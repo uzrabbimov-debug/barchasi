@@ -127,6 +127,9 @@ def qur_dispatcher() -> Dispatcher:
     dp.update.outer_middleware(TakroriyBosishMiddleware())
     dp.update.outer_middleware(DatabaseMiddleware())
     dp.update.outer_middleware(UserMiddleware())
+    # Reklama/havola manbasi: /start belgisini yozib olib tozalaydi (19.12.2026).
+    from bot.middlewares_manba import ManbaMiddleware
+    dp.update.outer_middleware(ManbaMiddleware())
     from bot.middlewares import TelefonMiddleware
     dp.update.outer_middleware(TelefonMiddleware())
     # Faoliyat jurnali (admin analytics v2): foydalanuvchi aniqlangandan
@@ -169,6 +172,8 @@ def qur_dispatcher() -> Dispatcher:
     from bot.handlers.mock import mock_premium as _mock_premium
     from bot.handlers.sotuv import tez_sotuv as _tez_q
     dp.include_router(_tez_q.qorovul)   # chek guruhlarida bot jim (eng birinchi)
+    from bot.handlers.sotuv import manba_admin as _manba_admin
+    dp.include_router(_manba_admin.router)   # /manbalar, /havola (19.12.2026)
     from bot.handlers.admin import moliya_bot as _moliya_bot
     dp.include_router(_moliya_bot.router)   # 💰 Moliya: /moliya, /kirim, /chiqim, #chek
     from bot.services.sotuv import kurs_guruh as _kurs_guruh
