@@ -1,0 +1,1570 @@
+{
+ "mavzu_id": 760,
+ "mavzu_kodi": "fzi_082",
+ "mavzu": "Bir jinsli elektr maydonning ishi. Potensial",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.4 (471–476: bir jinsli maydonda ish A = qEs cos α = qEd, konservativ kuch, berk yo‘lda ish, A = W₁ − W₂ = −ΔW, nuqtaviy zaryadlarning o‘zaro ta’sir energiyasi, potensial φ = W/q = A∞/q, volt, U = φ₁ − φ₂, A = qU); 11.5 (479: tezlatuvchi maydon, elektronvolt)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydon potensialining birligi qaysi?",
+   "A": "Joul (J)",
+   "B": "Volt (V)",
+   "C": "Volt metrga (V/m)",
+   "D": "Kulon (C)",
+   "kalit": "B",
+   "izoh": "φ = W/q, birligi J/C = V. V/m — kuchlanganlik birligi, J — energiya birligi.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektr maydon nuqtasining energetik xarakteristikasi qaysi kattalik?",
+   "A": "Kuchlanganlik",
+   "B": "Elektr kuchi",
+   "C": "Elektr zaryad",
+   "D": "Potensial",
+   "kalit": "D",
+   "izoh": "Potensial — maydonning energetik xarakteristikasi, kuchlanganlik esa kuch xarakteristikasi.",
+   "manba_bet": "471",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Maydon nuqtasining potensiali qaysi formula bilan aniqlanadi?",
+   "A": "φ = W/q",
+   "B": "φ = qW",
+   "C": "φ = Aq",
+   "D": "φ = F/q",
+   "kalit": "A",
+   "izoh": "Potensial — sinov zaryadi potensial energiyasining shu zaryadga nisbati: φ = W/q. F/q — kuchlanganlik.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikki nuqta orasida zaryadni ko‘chirishda elektr maydon bajargan ish qaysi formula bilan topiladi?",
+   "A": "A = qU²",
+   "B": "A = q/U",
+   "C": "A = U/q",
+   "D": "A = qU",
+   "kalit": "D",
+   "izoh": "Maydon ishi zaryad bilan kuchlanish ko‘paytmasiga teng: A = q(φ₁ − φ₂) = qU.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektrostatik maydonda zaryadni ko‘chirishda bajarilgan ish nimaga bog‘liq emas?",
+   "A": "Trayektoriya shakliga",
+   "B": "Oxirgi nuqtaning holatiga",
+   "C": "Ko‘chirilayotgan zaryad kattaligiga",
+   "D": "Boshlang‘ich nuqtaning holatiga",
+   "kalit": "A",
+   "izoh": "Ish faqat boshlang‘ich va oxirgi nuqtalarga hamda zaryadga bog‘liq, yo‘l shakliga bog‘liq emas.",
+   "manba_bet": "471",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektrostatik maydonda zaryad berk yo‘l bo‘ylab ko‘chirilib, boshlang‘ich nuqtaga qaytarilsa, maydon kuchlarining ishi nimaga teng?",
+   "A": "Nolga",
+   "B": "Yo‘l shakliga qarab har xil qiymatga",
+   "C": "Kuch bilan yo‘l uzunligi ko‘paytmasiga",
+   "D": "Ikki marta olingan qEd ga",
+   "kalit": "A",
+   "izoh": "Elektrostatik kuch konservativ, shuning uchun berk kontur bo‘ylab ish nolga teng.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bajargan ishi yo‘l shakliga bog‘liq bo‘lmagan kuch qanday ataladi?",
+   "A": "Ishqalanish kuchi",
+   "B": "Konservativ kuch",
+   "C": "Markazga intilma kuch",
+   "D": "Tashqi kuch",
+   "kalit": "B",
+   "izoh": "Ishi trayektoriyaga bog‘liq bo‘lmagan kuch konservativ, uning maydoni esa potensial maydon deyiladi.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrostatik kuch qaysi kuchlar kabi konservativ kuch hisoblanadi?",
+   "A": "Ishqalanish va muhit qarshiligi kuchlari",
+   "B": "Og‘irlik va elastiklik kuchlari",
+   "C": "Sirpanish va dumalash ishqalanish kuchlari",
+   "D": "Tortish kuchi va ishqalanish kuchi",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada elektrostatik kuch og‘irlik va elastiklik kuchlari kabi konservativ ekani aytilgan; ishqalanish kuchining ishi yo‘lga bog‘liq.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 V qaysi birlikka teng?",
+   "A": "1 J/C",
+   "B": "1 C/J",
+   "C": "1 J/s",
+   "D": "1 N/C",
+   "kalit": "A",
+   "izoh": "1 V — 1 C zaryad 1 J potensial energiyaga ega bo‘ladigan nuqtaning potensiali: 1 V = 1 J/C. N/C — kuchlanganlik, J/s — quvvat birligi.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Potensial birligi qaysi olim sharafiga nomlangan?",
+   "A": "M. Faradey",
+   "B": "A. Volta",
+   "C": "Sh. Kulon",
+   "D": "A. Amper",
+   "kalit": "B",
+   "izoh": "Volt birligi italyan olimi A. Volta sharafiga nomlangan. Kulon — zaryad birligi.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Amalda nol potensial sifatida nima olinadi?",
+   "A": "Musbat zaryad turgan nuqta",
+   "B": "Kuch chizig‘ining boshlanish nuqtasi",
+   "C": "Zaryadlangan o‘tkazgichning markazi",
+   "D": "Yer",
+   "kalit": "D",
+   "izoh": "Nazariyada cheksizlikdagi nuqta, amalda esa Yer nol potensialli deb olinadi.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikki nuqta orasidagi potensiallar farqi (kuchlanish) qaysi asbob bilan o‘lchanadi?",
+   "A": "Kalorimetr",
+   "B": "Elektrometr",
+   "C": "Manometr",
+   "D": "Dinamometr",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada kuchlanish elektrometr bilan o‘lchanishi aytilgan. Dinamometr — kuch, manometr — bosim o‘lchaydi.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Potensial qanday kattalik va uning birligi nima?",
+   "A": "Vektor kattalik, birligi nyuton kulonga",
+   "B": "Skalyar kattalik, birligi volt metrga",
+   "C": "Skalyar kattalik, birligi volt",
+   "D": "Vektor kattalik, birligi volt",
+   "kalit": "C",
+   "izoh": "Potensial — skalyar, birligi V. Vektor va V/m (N/C) — kuchlanganlikka xos.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektr maydon kuchlari musbat ish bajarsa, zaryadning potensial energiyasi qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Avval ortib, keyin kamayadi",
+   "D": "Ortadi",
+   "kalit": "A",
+   "izoh": "A = W₁ − W₂: ish musbat bo‘lsa, W₂ < W₁, ya’ni potensial energiya kamayadi.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydon kuchlarining ishi nimaga teng?",
+   "A": "Potensial energiyaning oxirgi qiymatiga",
+   "B": "Kinetik va potensial energiyalar yig‘indisiga",
+   "C": "Zaryad potensial energiyasining ortishiga",
+   "D": "Zaryad potensial energiyasining kamayishiga",
+   "kalit": "D",
+   "izoh": "A₁₂ = W₁ − W₂ = −ΔW: maydon ishni potensial energiyaning kamayishi hisobiga bajaradi.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli maydonda zaryad kuchlanganlik chiziqlariga tik ko‘chirilsa, maydon kuchlarining ishi qanday bo‘ladi?",
+   "A": "Ish doim manfiy bo‘ladi",
+   "B": "Ish eng katta bo‘ladi",
+   "C": "Ish bajarilmaydi",
+   "D": "Ish qEs ga teng bo‘ladi",
+   "kalit": "C",
+   "izoh": "A = qEs cos α, α = 90° da cos α = 0, shuning uchun A = 0.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Maydon nuqtasining potensiali son jihatdan nimaga teng?",
+   "A": "Shu nuqtadagi zaryadning kinetik energiyasiga",
+   "B": "Shu nuqtadagi birlik musbat zaryadga ta’sir etuvchi kuchga",
+   "C": "Birlik musbat zaryadni shu nuqtadan cheksizlikka ko‘chirishda maydon bajargan ishga",
+   "D": "Birlik musbat zaryadni shu nuqtadan Yer markaziga ko‘chirishdagi ishga",
+   "kalit": "C",
+   "izoh": "φ = A∞/q: potensial birlik musbat zaryadni nuqtadan cheksizlikka ko‘chirishda maydon ishiga teng. Birlik zaryadga ta’sir kuchi — kuchlanganlik.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Musbat zaryad faqat maydon kuchlari ta’sirida qaysi tomonga harakatlanadi?",
+   "A": "Potensiali kichik nuqtadan potensiali katta nuqtaga",
+   "B": "Kuchlanganlik chiziqlariga tik yo‘nalishda",
+   "C": "Faqat teng potensialli nuqtalar bo‘ylab",
+   "D": "Potensiali katta nuqtadan potensiali kichik nuqtaga",
+   "kalit": "D",
+   "izoh": "Musbat zaryadga kuch E bo‘ylab ta’sir qiladi, E esa potensial kamayadigan tomonga yo‘nalgan.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli elektr maydonda zaryadga qanday kuch ta’sir qiladi?",
+   "A": "F = qE², kattaligi o‘zgarmas",
+   "B": "F = E/q, kattaligi o‘zgarmas",
+   "C": "F = qE, kattaligi o‘zgarmas",
+   "D": "F = qE, masofa ortishi bilan kamayadi",
+   "kalit": "C",
+   "izoh": "Bir jinsli maydonda E = const, shuning uchun zaryadga o‘zgarmas F = qE kuch ta’sir qiladi.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 elektronvolt (1 eV) necha joulga teng?",
+   "A": "1,6·10¹⁹ J",
+   "B": "9,1·10⁻³¹ J",
+   "C": "1,6·10⁻¹⁹ J",
+   "D": "1,6·10⁻¹⁶ J",
+   "kalit": "C",
+   "izoh": "1 eV = 1,6·10⁻¹⁹ C · 1 V = 1,6·10⁻¹⁹ J. 9,1·10⁻³¹ — elektron massasining kilogrammdagi qiymati.",
+   "manba_bet": "479",
+   "tekshiruv": "1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Maydonning bir nuqtasida 4 nC zaryad 12 μJ potensial energiyaga ega. Shu nuqtaning potensiali qancha?",
+   "A": "48 μV",
+   "B": "300 V",
+   "C": "3 kV",
+   "D": "30 kV",
+   "kalit": "C",
+   "izoh": "φ = W/q = 12·10⁻⁶ / 4·10⁻⁹ = 3 000 V = 3 kV. 48 μV — W va q ko‘paytirilgan.",
+   "manba_bet": "473",
+   "tekshiruv": "12e-6/4e-9/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Potensiali 250 V bo‘lgan nuqtaga 6 nC zaryad joylashtirildi. Zaryadning potensial energiyasi qancha?",
+   "A": "0,15 μJ",
+   "B": "24 nJ",
+   "C": "15 μJ",
+   "D": "1,5 μJ",
+   "kalit": "D",
+   "izoh": "W = qφ = 6·10⁻⁹ · 250 = 1,5·10⁻⁶ J = 1,5 μJ. 24 nJ — q ni φ ga bo‘lishdan chiqqan.",
+   "manba_bet": "473",
+   "tekshiruv": "250*6e-9*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Maydon 1-nuqtasining potensiali 120 V, 2-nuqtasiniki 45 V. Shu nuqtalar orasidagi kuchlanish U = φ₁ − φ₂ qancha?",
+   "A": "82,5 V",
+   "B": "165 V",
+   "C": "75 V",
+   "D": "45 V",
+   "kalit": "C",
+   "izoh": "U = 120 − 45 = 75 V. 165 V — potensiallar qo‘shilgan, 82,5 V — o‘rtacha qiymat.",
+   "manba_bet": "474",
+   "tekshiruv": "120-45"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanishi 24 V bo‘lgan ikki nuqta orasida 5 mC zaryad ko‘chganda maydon qancha ish bajaradi?",
+   "A": "4,8 mJ",
+   "B": "0,21 mJ",
+   "C": "1,2 J",
+   "D": "0,12 J",
+   "kalit": "D",
+   "izoh": "A = qU = 5·10⁻³ · 24 = 0,12 J. 4,8 mJ — U ni q ga bo‘lish xatosi.",
+   "manba_bet": "474",
+   "tekshiruv": "24*5e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Maydon 3 μC zaryadni ikki nuqta orasida ko‘chirib, 0,9 mJ ish bajardi. Nuqtalar orasidagi kuchlanish qancha?",
+   "A": "300 V",
+   "B": "3 kV",
+   "C": "2,7 nV",
+   "D": "30 V",
+   "kalit": "A",
+   "izoh": "U = A/q = 0,9·10⁻³ / 3·10⁻⁶ = 300 V. 2,7 nV — A va q ko‘paytirilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "0.9e-3/3e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanishi 400 V bo‘lgan nuqtalar orasida maydon 80 μJ ish bajarishi uchun qancha zaryad ko‘chishi kerak?",
+   "A": "0,2 μC",
+   "B": "5 μC",
+   "C": "20 μC",
+   "D": "32 mC",
+   "kalit": "A",
+   "izoh": "q = A/U = 80·10⁻⁶ / 400 = 2·10⁻⁷ C = 0,2 μC. 5 μC — U/A nisbatidan chiqqan.",
+   "manba_bet": "474",
+   "tekshiruv": "80e-6/400*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "5 nC zaryad kuchlanganligi 4 kV/m bo‘lgan bir jinsli maydonda kuchlanganlik chizig‘i bo‘ylab 3 sm ko‘chdi. Maydon kuchlarining ishi qancha?",
+   "A": "0,06 μJ",
+   "B": "6 μJ",
+   "C": "0,6 μJ",
+   "D": "60 μJ",
+   "kalit": "C",
+   "izoh": "A = qEd = 5·10⁻⁹ · 4·10³ · 0,03 = 6·10⁻⁷ J = 0,6 μJ. 60 μJ — santimetr metrga o‘tkazilmagan.",
+   "manba_bet": "472",
+   "tekshiruv": "5e-9*4e3*0.03*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "8 nC zaryad kuchlanganligi 2 kV/m bo‘lgan bir jinsli maydonda kuchlanganlik chiziqlariga tik yo‘nalishda 5 sm ko‘chdi. Maydon kuchlarining ishi qancha?",
+   "A": "0",
+   "B": "80 μJ",
+   "C": "0,4 μJ",
+   "D": "0,8 μJ",
+   "kalit": "A",
+   "izoh": "Ko‘chish kuchga tik (α = 90°, cos α = 0), demak A = 0. 0,8 μJ — burchak hisobga olinmagan.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektr maydon kuchlari zaryadni ko‘chirib, 15 μJ ish bajardi. Zaryadning potensial energiyasi qanday o‘zgardi?",
+   "A": "15 μJ ga kamaydi",
+   "B": "O‘zgarmadi",
+   "C": "15 μJ ga ortdi",
+   "D": "30 μJ ga kamaydi",
+   "kalit": "A",
+   "izoh": "A = −ΔW: musbat ish potensial energiyani shuncha kamaytiradi, ΔW = −15 μJ.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Maydonda zaryadning potensial energiyasi 8 μJ dan 3 μJ gacha kamaydi. Maydon kuchlari qanday ish bajargan?",
+   "A": "11 μJ, manfiy ish",
+   "B": "5 μJ, musbat ish",
+   "C": "5 μJ, manfiy ish",
+   "D": "11 μJ, musbat ish",
+   "kalit": "B",
+   "izoh": "A = W₁ − W₂ = 8 − 3 = 5 μJ, ish musbat. «Manfiy» javobi ΔW bilan ishni almashtirishdan kelib chiqadi.",
+   "manba_bet": "472",
+   "tekshiruv": "8-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Maydonning bir nuqtasiga kiritilgan sinov zaryadi 3 marta orttirilsa, shu nuqtaning potensiali qanday o‘zgaradi?",
+   "A": "9 marta ortadi",
+   "B": "3 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "3 marta kamayadi",
+   "kalit": "C",
+   "izoh": "W ham q ga proporsional ortadi, φ = W/q nisbati esa faqat maydon nuqtasiga bog‘liq.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Musbat zaryad faqat maydon kuchlari ta’sirida A nuqtadan B nuqtaga ko‘chdi. Qaysi xulosa to‘g‘ri?",
+   "A": "A nuqtaning potensiali B nuqtanikidan kichik",
+   "B": "A nuqtaning potensiali B nuqtanikidan katta",
+   "C": "A va B nuqtalarning potensiallari teng",
+   "D": "A dagi kuchlanganlik B dagidan albatta katta",
+   "kalit": "B",
+   "izoh": "Musbat zaryad maydon ta’sirida potensiali katta nuqtadan kichik nuqtaga harakatlanadi. Kuchlanganliklar haqida xulosa chiqarib bo‘lmaydi.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Maydon 2 nC zaryadni nuqtadan cheksizlikka ko‘chirishda 0,6 μJ ish bajardi. Shu nuqtaning potensiali qancha?",
+   "A": "300 V",
+   "B": "3 V",
+   "C": "30 V",
+   "D": "3 kV",
+   "kalit": "A",
+   "izoh": "φ = A∞/q = 0,6·10⁻⁶ / 2·10⁻⁹ = 300 V.",
+   "manba_bet": "473",
+   "tekshiruv": "0.6e-6/2e-9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinch turgan proton 3 kV potensiallar farqini o‘tib tezlandi. U qanday kinetik energiya oldi?",
+   "A": "3 eV",
+   "B": "6 keV",
+   "C": "3 keV",
+   "D": "1,5 keV",
+   "kalit": "C",
+   "izoh": "Proton zaryadi e, shuning uchun Ek = eU = 3 keV. 3 eV — kilovolt voltga o‘tkazilmagan.",
+   "manba_bet": "479",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "2 μC zaryad kuchlanganligi 1 kV/m bo‘lgan bir jinsli maydonda kuchlanganlik bilan 60° burchak hosil qilib 10 sm ko‘chdi. Maydon ishi qancha?",
+   "A": "10 mJ",
+   "B": "0,1 mJ",
+   "C": "0,2 mJ",
+   "D": "0,17 mJ",
+   "kalit": "B",
+   "izoh": "A = qEs cos α = 2·10⁻⁶ · 10³ · 0,1 · 0,5 = 10⁻⁴ J = 0,1 mJ. 0,17 mJ — kosinus o‘rniga sinus olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "2e-6*1e3*0.1*cos(pi/3)*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Potensiallari 60 V va −20 V bo‘lgan ikki nuqta orasidagi kuchlanish qancha?",
+   "A": "3 V",
+   "B": "80 V",
+   "C": "40 V",
+   "D": "20 V",
+   "kalit": "B",
+   "izoh": "U = φ₁ − φ₂ = 60 − (−20) = 80 V. 40 V — ishora hisobga olinmagan.",
+   "manba_bet": "474",
+   "tekshiruv": "60-(-20)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydonda zaryadni 1-nuqtadan 2-nuqtaga to‘g‘ri yo‘l bilan ko‘chirishda maydon 6 μJ ish bajardi. Shu nuqtalar orasida 2 marta uzunroq egri yo‘l bilan ko‘chirishda ish qancha bo‘ladi?",
+   "A": "12 μJ",
+   "B": "3 μJ",
+   "C": "0",
+   "D": "6 μJ",
+   "kalit": "D",
+   "izoh": "Elektrostatik maydonda ish yo‘l shakliga bog‘liq emas, faqat boshlang‘ich va oxirgi nuqtalarga bog‘liq.",
+   "manba_bet": "472",
+   "tekshiruv": "6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zaryadni 1-nuqtadan 2-nuqtaga ko‘chirishda maydon 9 μJ ish bajardi. Shu zaryadni 2-nuqtadan 1-nuqtaga qaytarishda maydon qanday ish bajaradi?",
+   "A": "18 μJ, manfiy ish",
+   "B": "Ish bajarilmaydi",
+   "C": "9 μJ, musbat ish",
+   "D": "9 μJ, manfiy ish",
+   "kalit": "D",
+   "izoh": "Berk yo‘lda jami ish nol, demak A₂₁ = −A₁₂ = −9 μJ.",
+   "manba_bet": "472",
+   "tekshiruv": "9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "0,5 μC zaryadning maydon nuqtasidagi potensial energiyasi −40 μJ. Shu nuqtaning potensiali qancha?",
+   "A": "−800 V",
+   "B": "−80 V",
+   "C": "−20 V",
+   "D": "−8 V",
+   "kalit": "B",
+   "izoh": "φ = W/q = −40·10⁻⁶ / 0,5·10⁻⁶ = −80 V. −20 V — W va q ko‘paytirilgan.",
+   "manba_bet": "473",
+   "tekshiruv": "-40e-6/0.5e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "3 nC zaryad potensiali 500 V bo‘lgan nuqtadan potensiali 200 V bo‘lgan nuqtaga ko‘chdi. Maydon kuchlari qancha ish bajardi?",
+   "A": "1,5 μJ",
+   "B": "0,6 μJ",
+   "C": "2,1 μJ",
+   "D": "0,9 μJ",
+   "kalit": "D",
+   "izoh": "A = q(φ₁ − φ₂) = 3·10⁻⁹ · 300 = 9·10⁻⁷ J. 2,1 μJ — potensiallar qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "3e-9*300*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "−4 nC zaryad kuchlanganligi 5 kV/m bo‘lgan bir jinsli maydonda kuchlanganlik yo‘nalishida 2 sm ko‘chdi. Maydon kuchlari qanday ish bajardi?",
+   "A": "0,2 μJ, manfiy ish",
+   "B": "0,4 μJ, manfiy ish",
+   "C": "40 μJ, manfiy ish",
+   "D": "0,4 μJ, musbat ish",
+   "kalit": "B",
+   "izoh": "Manfiy zaryadga kuch E ga qarama-qarshi ta’sir qiladi: A = qEd = −4·10⁻⁹ · 5·10³ · 0,02 = −4·10⁻⁷ J.",
+   "manba_bet": "472",
+   "tekshiruv": "4e-9*5e3*0.02*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Proton kuchlanganligi 2·10⁴ V/m bo‘lgan bir jinsli maydonda kuch chiziqlari bo‘ylab 5 mm ko‘chdi. Maydon ishini elektronvoltda toping.",
+   "A": "200 eV",
+   "B": "10⁵ eV",
+   "C": "100 eV",
+   "D": "50 eV",
+   "kalit": "C",
+   "izoh": "A = eEd, elektronvoltda A = Ed = 2·10⁴ · 5·10⁻³ = 100 eV. 10⁵ eV — millimetr metrga o‘tkazilmagan.",
+   "manba_bet": "479",
+   "tekshiruv": "2e4*5e-3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "3 nC zaryad kuchlanganligi 6 kV/m bo‘lgan bir jinsli maydonda avval kuchlanganlik bo‘ylab 4 sm, so‘ng unga tik 3 sm ko‘chdi. Maydon kuchlarining ishi qancha?",
+   "A": "0,54 μJ",
+   "B": "0,9 μJ",
+   "C": "0,72 μJ",
+   "D": "1,26 μJ",
+   "kalit": "C",
+   "izoh": "Tik bo‘lakda ish nol, demak A = qEd = 3·10⁻⁹ · 6·10³ · 0,04 = 7,2·10⁻⁷ J. 1,26 μJ — butun yo‘l (7 sm), 0,9 μJ — to‘liq ko‘chish (5 sm) olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "3e-9*6e3*0.04*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Maydon 2 nC zaryadni A nuqtadan B nuqtaga ko‘chirishda 0,4 μJ ish bajardi. B nuqtaning potensiali 50 V bo‘lsa, A nuqtaniki qancha?",
+   "A": "250 V",
+   "B": "150 V",
+   "C": "200 V",
+   "D": "450 V",
+   "kalit": "A",
+   "izoh": "U = A/q = 200 V, φA = φB + U = 50 + 200 = 250 V. 150 V — kuchlanish ayirilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "50+0.4e-6/2e-9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "−5 nC zaryad potensiali 100 V bo‘lgan nuqtadan potensiali 300 V bo‘lgan nuqtaga ko‘chdi. Maydon kuchlari qanday ish bajardi?",
+   "A": "2 μJ, manfiy ish",
+   "B": "0,5 μJ, musbat ish",
+   "C": "1 μJ, musbat ish",
+   "D": "1 μJ, manfiy ish",
+   "kalit": "C",
+   "izoh": "A = q(φ₁ − φ₂) = (−5·10⁻⁹)(100 − 300) = +10⁻⁶ J. Manfiy zaryad potensiali katta tomonga o‘z-o‘zidan ko‘chadi.",
+   "manba_bet": "474",
+   "tekshiruv": "-5e-9*(100-300)*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "4 nC zaryad kuchlanganligi 3 kV/m bo‘lgan bir jinsli maydonda kuchlanganlikka qarshi yo‘nalishda 5 sm ko‘chirildi. Zaryadning potensial energiyasi qanday o‘zgardi?",
+   "A": "0,3 μJ ga ortdi",
+   "B": "0,6 μJ ga kamaydi",
+   "C": "60 μJ ga ortdi",
+   "D": "0,6 μJ ga ortdi",
+   "kalit": "D",
+   "izoh": "Maydon ishi A = −qEd = −0,6 μJ, ΔW = −A = +0,6 μJ — energiya ortadi.",
+   "manba_bet": "472",
+   "tekshiruv": "4e-9*3e3*0.05*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tinch turgan proton potensiali 700 V bo‘lgan nuqtadan potensiali 200 V bo‘lgan nuqtaga ko‘chdi. Uning kinetik energiyasi qancha bo‘ladi?",
+   "A": "8·10⁻¹⁷ J",
+   "B": "1,12·10⁻¹⁶ J",
+   "C": "1,44·10⁻¹⁶ J",
+   "D": "3,2·10⁻¹⁷ J",
+   "kalit": "A",
+   "izoh": "Ek = e(φ₁ − φ₂) = 1,6·10⁻¹⁹ · 500 = 8·10⁻¹⁷ J. 1,44·10⁻¹⁶ J — potensiallar qo‘shilgan.",
+   "manba_bet": "479",
+   "tekshiruv": "1.6e-19*500"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir jinsli maydonning bir xil ikki nuqtasi orasida avval q, keyin 3q zaryad ko‘chirildi. Ishlar nisbati A₂/A₁ va kuchlanishlar nisbati U₂/U₁ qanday?",
+   "A": "3 va 3",
+   "B": "1 va 3",
+   "C": "9 va 1",
+   "D": "3 va 1",
+   "kalit": "D",
+   "izoh": "A = qU: ish zaryadga proporsional (3 marta ortadi), kuchlanish esa nuqtalarga bog‘liq, zaryadga bog‘liq emas.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir jinsli maydonda 1→3 bo‘lak kuchlanganlik bo‘ylab, 3→2 bo‘lak esa unga tik. Nima uchun 1→3→2 siniq yo‘ldagi ish 1→2 to‘g‘ri yo‘ldagi ishga teng?",
+   "A": "1→3 bo‘lakdagi ish 3→2 bo‘lakdagi ishni to‘liq yo‘qotadi",
+   "B": "3→2 bo‘lakda kuch ko‘chishga tik, ish nolga teng",
+   "C": "Siniq yo‘lda kuch kichrayadi, yo‘l esa uzayadi",
+   "D": "3→2 bo‘lakda zaryadga kuch ta’sir qilmaydi",
+   "kalit": "B",
+   "izoh": "Kuch 3→2 da ham ta’sir qiladi, lekin cos 90° = 0. 1→3 dagi ish qE(x₂ − x₁) to‘g‘ri yo‘ldagiga teng.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "6 nC zaryad kuchlanganligi 10 kV/m bo‘lgan bir jinsli maydonda kuchlanganlik bilan 120° burchak hosil qilib 20 sm ko‘chdi. Maydon ishi qancha?",
+   "A": "6 μJ, manfiy ish",
+   "B": "6 μJ, musbat ish",
+   "C": "12 μJ, manfiy ish",
+   "D": "10,4 μJ, manfiy ish",
+   "kalit": "A",
+   "izoh": "A = qEs cos 120° = 6·10⁻⁹ · 10⁴ · 0,2 · (−0,5) = −6·10⁻⁶ J. 12 μJ — kosinus tashlab yuborilgan, 10,4 — sinus olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "6e-9*1e4*0.2*0.5*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 nC zaryadni 1-nuqtadan 2-nuqtaga ko‘chirishda maydon 12 μJ, 2-nuqtadan 3-nuqtaga ko‘chirishda −4 μJ ish bajardi. 1- va 3-nuqtalar orasidagi kuchlanish qancha?",
+   "A": "8 kV",
+   "B": "4 kV",
+   "C": "6 kV",
+   "D": "2 kV",
+   "kalit": "B",
+   "izoh": "A₁₃ = 12 − 4 = 8 μJ, U₁₃ = A₁₃/q = 8·10⁻⁶ / 2·10⁻⁹ = 4 000 V. 8 kV — ishlar ishorasiz qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "(12e-6-4e-6)/2e-9/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Maydon nuqtasidagi 5 nC zaryadning potensial energiyasi 2 μJ. Shu nuqtaga −3 nC zaryad qo‘yilsa, uning potensial energiyasi qanday bo‘ladi?",
+   "A": "2 μJ, manfiy",
+   "B": "1,2 μJ, musbat",
+   "C": "3,3 μJ, manfiy",
+   "D": "1,2 μJ, manfiy",
+   "kalit": "D",
+   "izoh": "φ = W/q = 400 V; W’ = q’φ = −3·10⁻⁹ · 400 = −1,2·10⁻⁶ J. Nuqta potensiali zaryadga bog‘liq emas.",
+   "manba_bet": "473",
+   "tekshiruv": "3e-9*2e-6/5e-9*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Tinch turgan elektron elektr maydon ta’sirida harakatlana boshladi. Qaysi fikr to‘g‘ri?",
+   "A": "Potensiali kichik tomonga harakatlanadi, potensial energiyasi kamayadi",
+   "B": "Potensiali katta tomonga harakatlanadi, potensial energiyasi ortadi",
+   "C": "Kuchlanganlik yo‘nalishida harakatlanadi, potensial energiyasi ortadi",
+   "D": "Potensiali katta tomonga harakatlanadi, potensial energiyasi kamayadi",
+   "kalit": "D",
+   "izoh": "Elektronga kuch E ga qarshi, ya’ni potensial ortadigan tomonga ta’sir qiladi; maydon musbat ish bajaradi, W kamayadi.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda 3 μC va 4 μC nuqtaviy zaryadlar bir-biridan 60 sm masofada turibdi. Ularning o‘zaro ta’sir potensial energiyasi qancha? k = 9·10⁹ N·m²/C².",
+   "A": "0,3 J",
+   "B": "0,18 J",
+   "C": "1,8 J",
+   "D": "0,108 J",
+   "kalit": "B",
+   "izoh": "W = kq₁q₂/r = 9·10⁹ · 12·10⁻¹² / 0,6 = 0,18 J. 0,3 J — masofa kvadratga oshirilgan (Kulon kuchi formulasi).",
+   "manba_bet": "472",
+   "tekshiruv": "9e9*3e-6*4e-6/0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki nuqtaviy zaryad orasidagi masofa 3 marta, zaryadlardan biri 2 marta orttirildi. Ularning o‘zaro ta’sir potensial energiyasi qanday o‘zgaradi?",
+   "A": "1,5 marta kamayadi",
+   "B": "1,5 marta ortadi",
+   "C": "6 marta ortadi",
+   "D": "4,5 marta kamayadi",
+   "kalit": "A",
+   "izoh": "W ~ q₁q₂/r: 2/3 marta o‘zgaradi, ya’ni 1,5 marta kamayadi. 4,5 — energiya r² ga teskari proporsional deb olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda mahkamlangan Q = 2 μC zaryad maydonida q = 5 nC zaryad undan 10 sm masofadagi nuqtadan 30 sm masofadagi nuqtaga ko‘chdi. Maydon ishi qancha? k = 9·10⁹ N·m²/C².",
+   "A": "1,2 mJ",
+   "B": "0,3 mJ",
+   "C": "0,6 mJ",
+   "D": "0,9 mJ",
+   "kalit": "C",
+   "izoh": "A = kQq(1/rA − 1/rN) = 9·10⁻⁵ · (10 − 3,33) = 6·10⁻⁴ J. 0,9 mJ — faqat boshlang‘ich energiya olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "9e9*2e-6*5e-9*(1/0.1-1/0.3)*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki nuqta orasida 2 μC zaryad ko‘chganda maydon 1 mJ ish bajardi. Nuqtalar orasidagi kuchlanish va shu nuqtalar orasida 6 μC zaryad ko‘chgandagi ish qancha?",
+   "A": "500 V; 3 mJ",
+   "B": "1 500 V; 3 mJ",
+   "C": "0,5 V; 3 μJ",
+   "D": "500 V; 1 mJ",
+   "kalit": "A",
+   "izoh": "U = A/q = 10⁻³ / 2·10⁻⁶ = 500 V; A’ = q’U = 6·10⁻⁶ · 500 = 3·10⁻³ J. Kuchlanish zaryadga bog‘liq emas.",
+   "manba_bet": "474",
+   "tekshiruv": "1e-3/2e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Potensial va kuchlanganlik taqqoslangan. Qaysi javob to‘g‘ri?",
+   "A": "Ikkalasi ham kuch xarakteristikasi, vektor",
+   "B": "φ — kuch xarakteristikasi, vektor; E — energetik xarakteristika, skalyar",
+   "C": "Ikkalasi ham energetik xarakteristika, skalyar",
+   "D": "φ — energetik xarakteristika, skalyar; E — kuch xarakteristikasi, vektor",
+   "kalit": "D",
+   "izoh": "Potensial — maydonning energetik xarakteristikasi (skalyar), kuchlanganlik — kuch xarakteristikasi (vektor).",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tashqi kuch 2 nC zaryadni potensiali 100 V bo‘lgan nuqtadan potensiali 400 V bo‘lgan nuqtaga sekin ko‘chirdi. Tashqi kuch qanday ish bajardi?",
+   "A": "1 μJ, musbat ish",
+   "B": "0,6 μJ, musbat ish",
+   "C": "0,6 μJ, manfiy ish",
+   "D": "0,2 μJ, musbat ish",
+   "kalit": "B",
+   "izoh": "Maydon ishi A = q(φ₁ − φ₂) = −0,6 μJ; sekin ko‘chirishda tashqi kuch ishi unga teskari: +0,6 μJ. 1 μJ — potensiallar qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "2e-9*300*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Qaysi holda elektr maydon kuchlarining ishi manfiy bo‘ladi?",
+   "A": "Zaryad berk yo‘l bo‘ylab aylantirib qaytarilganda",
+   "B": "Manfiy zaryad potensiali kichik nuqtadan katta nuqtaga ko‘chganda",
+   "C": "Musbat zaryad potensiali kichik nuqtadan katta nuqtaga ko‘chirilganda",
+   "D": "Musbat zaryad potensiali katta nuqtadan kichik nuqtaga ko‘chganda",
+   "kalit": "C",
+   "izoh": "A = q(φ₁ − φ₂): q > 0 va φ₁ < φ₂ bo‘lsa A < 0. Manfiy zaryad uchun xuddi shu ko‘chishda ish musbat, berk yo‘lda — nol.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 2 nC zaryadning bir jinsli maydondagi potensial energiyasi W ning kuchlanganlik chizig‘i bo‘ylab koordinata x ga bog‘liqligi berilgan. Maydon kuchlanganligi qancha?",
+   "A": "100 kV/m",
+   "B": "10 kV/m",
+   "C": "200 kV/m",
+   "D": "1 kV/m",
+   "kalit": "A",
+   "izoh": "ΔW = −qEΔx: E = 12·10⁻⁶ / (2·10⁻⁹ · 0,06) = 10⁵ V/m. 1 kV/m — santimetr metrga o‘tkazilmagan.",
+   "manba_bet": "472",
+   "tekshiruv": "12e-6/(2e-9*0.06)/1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "W, μJ",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        12
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "W(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonda potensialning x koordinataga bog‘liqligi berilgan. 4 nC zaryad x = 1 sm nuqtadan x = 4 sm nuqtaga ko‘chganda maydon qancha ish bajaradi?",
+   "A": "1 μJ",
+   "B": "0,6 μJ",
+   "C": "0,4 μJ",
+   "D": "1,4 μJ",
+   "kalit": "B",
+   "izoh": "φ(1) = 250 V, φ(4) = 100 V; A = q(φ₁ − φ₂) = 4·10⁻⁹ · 150 = 6·10⁻⁷ J. 1 μJ — faqat boshlang‘ich potensial olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "4e-9*150*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 300,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        300
+       ],
+       [
+        5,
+        50
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda maydonning to‘rt nuqtasidagi potensiallar berilgan. −3 nC zaryad qaysi ko‘chishda maydon eng katta musbat ish bajaradi?",
+   "A": "B dan C ga",
+   "B": "C dan A ga",
+   "C": "D dan B ga",
+   "D": "A dan C ga",
+   "kalit": "B",
+   "izoh": "q < 0 uchun A = q(φ₁ − φ₂) musbat bo‘lishi uchun φ₂ > φ₁ kerak; eng katta farq C (−40 V) → A (120 V): A = 0,48 μJ.",
+   "manba_bet": "474",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Nuqta",
+     "φ, V"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "120"
+     ],
+     [
+      "B",
+      "80"
+     ],
+     [
+      "C",
+      "−40"
+     ],
+     [
+      "D",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda maydonning bitta nuqtasiga navbat bilan qo‘yilgan zaryadlar va ularning potensial energiyalari berilgan. Nuqta potensiali va noma’lum zaryad q₃ qancha?",
+   "A": "300 V; 8 nC",
+   "B": "3 V; 8 nC",
+   "C": "0,3 V; 0,8 nC",
+   "D": "300 V; 4,8 nC",
+   "kalit": "A",
+   "izoh": "φ = W/q = 0,6·10⁻⁶ / 2·10⁻⁹ = 300 V (har qatorda bir xil). q₃ = W/φ = 2,4·10⁻⁶ / 300 = 8·10⁻⁹ C.",
+   "manba_bet": "473",
+   "tekshiruv": "2.4e-6/300*1e9",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "q, nC",
+     "W, μJ"
+    ],
+    "qatorlar": [
+     [
+      "2",
+      "0,6"
+     ],
+     [
+      "5",
+      "1,5"
+     ],
+     [
+      "q₃",
+      "2,4"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda maydonning ikki nuqtasi orasida ko‘chgan zaryad q va maydon ishi A orasidagi bog‘lanish berilgan. Shu nuqtalar orasida 8 μC zaryad ko‘chsa, maydon qancha ish bajaradi?",
+   "A": "4 mJ",
+   "B": "1,5 mJ",
+   "C": "0,24 mJ",
+   "D": "2,4 mJ",
+   "kalit": "D",
+   "izoh": "Grafik qiyaligi kuchlanishni beradi: U = A/q = 1,5·10⁻³ / 5·10⁻⁶ = 300 V. A’ = 8·10⁻⁶ · 300 = 2,4·10⁻³ J.",
+   "manba_bet": "474",
+   "tekshiruv": "1.5e-3/5e-6*8e-6*1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "q, μC",
+    "y": "A, mJ",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 1.5,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        1.5
+       ]
+      ],
+      "nom": "A(q)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Kuchlanganligi 5 kV/m bo‘lgan bir jinsli maydon Ox o‘qi bo‘ylab yo‘nalgan. 3 nC zaryad grafikda ko‘rsatilgan siniq yo‘l bo‘ylab (0; 0) nuqtadan (6; 0) nuqtaga ko‘chdi. Maydon ishi qancha?",
+   "A": "0",
+   "B": "1,5 μJ",
+   "C": "0,9 μJ",
+   "D": "2,1 μJ",
+   "kalit": "C",
+   "izoh": "Vertikal bo‘laklarda ish nol (ular bir-birini ham to‘ldiradi), faqat Δx = 6 sm hisobga olinadi: A = 3·10⁻⁹ · 5·10³ · 0,06 = 9·10⁻⁷ J. 2,1 μJ — butun yo‘l uzunligi (14 sm) olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "3e-9*5e3*0.06*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "yo‘l"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki bir xil ishorali nuqtaviy zaryadning o‘zaro ta’sir potensial energiyasi 0,6 J. Ular orasidagi masofa 3 marta orttirilsa, elektr maydon kuchlari qancha ish bajaradi?",
+   "A": "0,2 J",
+   "B": "0,6 J",
+   "C": "0,4 J",
+   "D": "0,53 J",
+   "kalit": "C",
+   "izoh": "W₂ = W₁/3 = 0,2 J; A = W₁ − W₂ = 0,4 J. 0,2 J — oxirgi energiya, 0,53 J — energiya r² ga teskari deb olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "0.6*(1-1/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda 2 μC va 5 μC nuqtaviy zaryadlar 50 sm masofada turibdi. Ularni 20 sm gacha sekin yaqinlashtirish uchun tashqi kuch qancha ish bajarishi kerak? k = 9·10⁹ N·m²/C².",
+   "A": "0,45 J",
+   "B": "0,27 J",
+   "C": "0,18 J",
+   "D": "0,63 J",
+   "kalit": "B",
+   "izoh": "A_tashqi = W₂ − W₁ = kq₁q₂(1/0,2 − 1/0,5) = 0,09 · 3 = 0,27 J. 0,45 J — faqat oxirgi energiya olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "9e9*2e-6*5e-6*(1/0.2-1/0.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kinetik energiyasi 50 eV bo‘lgan elektron potensiali 20 V bo‘lgan nuqtadan potensiali 120 V bo‘lgan nuqtaga ko‘chdi. Oxirgi nuqtada uning kinetik energiyasi qancha?",
+   "A": "100 eV",
+   "B": "190 eV",
+   "C": "150 eV",
+   "D": "50 eV",
+   "kalit": "C",
+   "izoh": "Maydon ishi A = q(φ₁ − φ₂) = (−e)(20 − 120) = 100 eV, Ek = 50 + 100 = 150 eV. 50 eV ishora xatosidan (50 − 100) chiqadi.",
+   "manba_bet": "474",
+   "tekshiruv": "50+100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "300 eV kinetik energiyali elektron kuchlanganligi 15 kV/m bo‘lgan bir jinsli maydonga kuch chiziqlari yo‘nalishida uchib kirdi. U qancha masofa o‘tib to‘xtaydi?",
+   "A": "2 sm",
+   "B": "1 sm",
+   "C": "4 sm",
+   "D": "20 sm",
+   "kalit": "A",
+   "izoh": "Elektronga kuch E ga qarshi ta’sir qiladi va uni sekinlatadi: eEd = Ek, d = 300 / 15 000 = 0,02 m.",
+   "manba_bet": "479",
+   "tekshiruv": "300/15e3*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda maydon potensialining x koordinataga bog‘liqligi berilgan. 5 nC zaryad x = 1 sm nuqtadan x = 6 sm nuqtaga ko‘chganda maydon qancha ish bajaradi?",
+   "A": "0",
+   "B": "1 μJ",
+   "C": "2 μJ",
+   "D": "0,5 μJ",
+   "kalit": "B",
+   "izoh": "φ(1) = 100 V, φ(6) = −100 V; A = q(φ₁ − φ₂) = 5·10⁻⁹ · 200 = 10⁻⁶ J. «0» — potensiallar modullari teng bo‘lgani uchun adashish.",
+   "manba_bet": "473",
+   "tekshiruv": "5e-9*200*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": -100,
+    "y_max": 100,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        100
+       ],
+       [
+        2,
+        100
+       ],
+       [
+        6,
+        -100
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "4 nC zaryadni A dan B ga ko‘chirishda maydon 2 μJ ish bajardi, B dan C ga ko‘chirishda esa tashqi kuch maydonga qarshi 3 μJ ish bajardi. A nuqtaning potensiali 600 V bo‘lsa, C nuqtaniki qancha?",
+   "A": "850 V",
+   "B": "350 V",
+   "C": "100 V",
+   "D": "−650 V",
+   "kalit": "A",
+   "izoh": "φB = 600 − 2·10⁻⁶/4·10⁻⁹ = 100 V; B→C da maydon ishi −3 μJ, U_BC = −750 V, φC = 100 + 750 = 850 V.",
+   "manba_bet": "474",
+   "tekshiruv": "600-2e-6/4e-9+3e-6/4e-9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Bir jinsli maydonda musbat zaryad uch xil ko‘chirildi: 1) E bo‘ylab 4 sm; 2) E bilan 60° burchak ostida 6 sm; 3) E ga tik 10 sm. Maydon ishlarini taqqoslang.",
+   "A": "A₃ > A₂ > A₁",
+   "B": "A₂ > A₁ > A₃",
+   "C": "Uchala holda ham ish bir xil",
+   "D": "A₁ > A₂ > A₃",
+   "kalit": "D",
+   "izoh": "Ish d = s cos α ga bog‘liq: d₁ = 4 sm, d₂ = 6 · 0,5 = 3 sm, d₃ = 0. A₃ > A₂ > A₁ — yo‘l uzunligi bo‘yicha xato tartib.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron kuchlanganligi 2 kV/m bo‘lgan bir jinsli maydonda kuch chiziqlariga qarshi yo‘nalishda 3 sm ko‘chdi. Uning potensial energiyasi qanday o‘zgardi?",
+   "A": "6 keV ga kamaydi",
+   "B": "60 eV ga kamaydi",
+   "C": "30 eV ga kamaydi",
+   "D": "60 eV ga ortdi",
+   "kalit": "B",
+   "izoh": "Elektronga kuch E ga qarshi ta’sir qiladi va ko‘chish shu tomonga: maydon ishi eEd = 60 eV musbat, W shuncha kamayadi.",
+   "manba_bet": "472",
+   "tekshiruv": "2e3*0.03"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dielektrik singdiruvchanligi 2 bo‘lgan suyuqlikda 4 μC va −6 μC zaryadlar 12 sm masofada turibdi. Ularning o‘zaro ta’sir potensial energiyasi qanday? k = 9·10⁹ N·m²/C².",
+   "A": "7,5 J, manfiy",
+   "B": "0,9 J, musbat",
+   "C": "1,8 J, manfiy",
+   "D": "0,9 J, manfiy",
+   "kalit": "D",
+   "izoh": "W = kq₁q₂/(εr) = 9·10⁹ · (−24·10⁻¹²) / (2 · 0,12) = −0,9 J; har xil ishorali zaryadlarda energiya manfiy. 1,8 J — ε hisobga olinmagan.",
+   "manba_bet": "472",
+   "tekshiruv": "9e9*24e-12/(2*0.12)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Elektrostatik maydondagi ish haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Berk yo‘l bo‘ylab ko‘chirishda ish nolga teng",
+   "B": "Ish ko‘chishning kuchlanganlik yo‘nalishidagi proyeksiyasiga bog‘liq",
+   "C": "Maydon ishi zaryad potensial energiyasining kamayishiga teng",
+   "D": "Bir jinsli maydonda ish zaryad bosib o‘tgan yo‘l uzunligiga to‘g‘ri proporsional",
+   "kalit": "D",
+   "izoh": "Ish yo‘l uzunligiga emas, d = s cos α proyeksiyaga bog‘liq; qolgan fikrlar qo‘llanmadagi qoidalar.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "5 nC zaryadni cheksizlikdan A nuqtaga keltirishda tashqi kuch 2 μJ, cheksizlikdan B nuqtaga keltirishda 0,5 μJ ish bajardi. A va B nuqtalar orasidagi kuchlanish qancha?",
+   "A": "100 V",
+   "B": "500 V",
+   "C": "400 V",
+   "D": "300 V",
+   "kalit": "D",
+   "izoh": "φA = 2·10⁻⁶/5·10⁻⁹ = 400 V, φB = 100 V; U_AB = 300 V. 500 V — potensiallar qo‘shilgan.",
+   "manba_bet": "473",
+   "tekshiruv": "(2e-6-0.5e-6)/5e-9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki zaryad uchun maydon ishi A ning kuchlanish U ga bog‘liqligi berilgan. 1-zaryad qancha?",
+   "A": "25 nC",
+   "B": "0,4 nC",
+   "C": "40 nC",
+   "D": "100 nC",
+   "kalit": "C",
+   "izoh": "A = qU, ya’ni q = A/U = 4·10⁻⁶ / 100 = 4·10⁻⁸ C. 25 nC — nisbat teskari olingan, 100 nC — 2-zaryad.",
+   "manba_bet": "474",
+   "tekshiruv": "4e-6/100*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "A, μJ",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 20,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        4
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        10
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "10 nC zaryad bir jinsli maydonda kuchlanganlik bilan 60° burchak hosil qilib 5 sm ko‘chganda maydon 3 μJ ish bajardi. Maydon kuchlanganligi qancha?",
+   "A": "12 kV/m",
+   "B": "120 V/m",
+   "C": "6 kV/m",
+   "D": "6,9 kV/m",
+   "kalit": "A",
+   "izoh": "E = A/(qs cos α) = 3·10⁻⁶ / (10⁻⁸ · 0,05 · 0,5) = 1,2·10⁴ V/m. 6 kV/m — kosinus hisobga olinmagan.",
+   "manba_bet": "472",
+   "tekshiruv": "3e-6/(1e-8*0.05*0.5)/1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadi 2e bo‘lgan ion tinch holatdan 1 kV potensiallar farqini o‘tdi. Uning kinetik energiyasi qanchaga ortdi?",
+   "A": "4 keV",
+   "B": "1 keV",
+   "C": "2 keV",
+   "D": "0,5 keV",
+   "kalit": "C",
+   "izoh": "Ek = qU = 2e · 1 kV = 2 keV. 1 keV — zaryad e deb olingan.",
+   "manba_bet": "479",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadi 2 nC, massasi 1 mg bo‘lgan zarra potensiali 800 V bo‘lgan nuqtada tinch holda qo‘yib yuborildi. Potensiali 300 V bo‘lgan nuqtada uning tezligi qancha? Og‘irlik kuchini hisobga olmang.",
+   "A": "≈ 1,4 m/s",
+   "B": "≈ 2,1 m/s",
+   "C": "1 m/s",
+   "D": "2 m/s",
+   "kalit": "A",
+   "izoh": "A = qU = 2·10⁻⁹ · 500 = 10⁻⁶ J = mv²/2, v = √(2·10⁻⁶/10⁻⁶) ≈ 1,41 m/s. 1 m/s — 2 ko‘paytuvchi unutilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "sqrt(2*2e-9*500/1e-6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 2 g, zaryadi 5 μC bo‘lgan sharcha vertikal pastga yo‘nalgan, kuchlanganligi 4 kV/m bo‘lgan maydonda 50 sm balandlikdan tinch holda tushdi. Yerga urilishdagi tezligi qancha? g = 10 m/s².",
+   "A": "≈ 4,5 m/s",
+   "B": "≈ 3,2 m/s",
+   "C": "0",
+   "D": "≈ 6,3 m/s",
+   "kalit": "A",
+   "izoh": "Og‘irlik va elektr kuchlarining ishi: mgh + qEh = 0,01 + 0,01 = 0,02 J; v = √(2 · 0,02 / 0,002) ≈ 4,47 m/s. 3,2 m/s — elektr kuchi hisobga olinmagan.",
+   "manba_bet": "472",
+   "tekshiruv": "sqrt(2*(0.002*10*0.5+5e-6*4e3*0.5)/0.002)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tomoni 5 sm bo‘lgan ABCD kvadratning AB tomoni kuchlanganligi 10 kV/m bo‘lgan bir jinsli maydon bo‘ylab yo‘nalgan. 4 nC zaryadni A→B→C va A→B→C→D→A yo‘llar bo‘ylab ko‘chirishdagi maydon ishlari qancha?",
+   "A": "2 μJ va 0",
+   "B": "2 μJ va 8 μJ",
+   "C": "2,83 μJ va 0",
+   "D": "4 μJ va 0",
+   "kalit": "A",
+   "izoh": "A→B da qEa = 4·10⁻⁹ · 10⁴ · 0,05 = 2 μJ, B→C da kuch ko‘chishga tik — ish nol; berk yo‘lda ish nol. 2,83 μJ — diagonal uzunligi olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "4e-9*1e4*0.05*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda 1 μC zaryad mahkamlangan, undan 20 sm masofada massasi 2 g, zaryadi 4 μC sharcha tinch holda qo‘yib yuborildi. Cheksiz uzoqlashgandagi tezligi qancha? k = 9·10⁹ N·m²/C²; boshqa kuchlar yo‘q.",
+   "A": "180 m/s",
+   "B": "≈ 13,4 m/s",
+   "C": "≈ 9,5 m/s",
+   "D": "≈ 6,7 m/s",
+   "kalit": "B",
+   "izoh": "Ta’sir energiyasi W = kq₁q₂/r = 0,18 J to‘liq kinetik energiyaga aylanadi: v = √(2 · 0,18 / 0,002) ≈ 13,4 m/s. 180 m/s — ildiz olinmagan.",
+   "manba_bet": "472",
+   "tekshiruv": "sqrt(2*9e9*1e-6*4e-6/0.2/0.002)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda zaryadi 3 μC, massasi 1 g bo‘lgan ikki bir xil sharcha 30 sm masofada tinch holda qo‘yib yuborildi. Ular bir-biridan cheksiz uzoqlashganda har birining tezligi qancha? k = 9·10⁹ N·m²/C².",
+   "A": "≈ 8,2 m/s",
+   "B": "≈ 11,6 m/s",
+   "C": "≈ 23,2 m/s",
+   "D": "≈ 16,4 m/s",
+   "kalit": "D",
+   "izoh": "W = kq²/r = 0,27 J ikkala sharchaga teng bo‘linadi: 2 · mv²/2 = W, v = √(W/m) ≈ 16,4 m/s. 23,2 m/s — energiyaning hammasi bitta sharchaga berilgan.",
+   "manba_bet": "472",
+   "tekshiruv": "sqrt(9e9*9e-12/0.3/0.001)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Fikrlar: 1) potensial — vektor kattalik; 2) maydon musbat ish bajarsa, potensial energiya kamayadi; 3) manfiy zaryad maydon ta’sirida potensiali katta nuqta tomon ko‘chadi; 4) berk yo‘lda ish nolga teng; 5) ish yo‘l uzunligiga bog‘liq. Qaysilari to‘g‘ri?",
+   "A": "1, 2, 4",
+   "B": "2, 4",
+   "C": "2, 3, 4",
+   "D": "2, 4, 5",
+   "kalit": "C",
+   "izoh": "Potensial skalyar (1 xato), ish yo‘l shakli va uzunligiga bog‘liq emas (5 xato). Manfiy zaryad potensial ortadigan tomonga ko‘chadi (3 to‘g‘ri).",
+   "manba_bet": "476",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron potensiali 200 V bo‘lgan nuqtadan 6·10⁶ m/s tezlik bilan potensial kamayadigan tomonga harakatlanmoqda. U potensiali qancha bo‘lgan nuqtada to‘xtaydi? me = 9,1·10⁻³¹ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 98 V",
+   "B": "≈ 149 V",
+   "C": "≈ 302 V",
+   "D": "≈ −5 V",
+   "kalit": "A",
+   "izoh": "Ek = mv²/2 ≈ 1,64·10⁻¹⁷ J ≈ 102 eV. Elektron potensial kamayadigan tomonda sekinlashadi: φ = 200 − 102 ≈ 98 V. 302 V — ishora xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "200-0.5*9.1e-31*36e12/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 3 kV/m bo‘lgan bir jinsli maydonda −2 nC zaryad kuchlanganlik bilan 150° burchak hosil qilib 4 sm ko‘chdi. Zaryadning potensial energiyasi qanday o‘zgardi?",
+   "A": "0,12 μJ ga kamaydi",
+   "B": "≈ 0,21 μJ ga ortdi",
+   "C": "≈ 0,21 μJ ga kamaydi",
+   "D": "0,24 μJ ga ortdi",
+   "kalit": "C",
+   "izoh": "A = qEs cos 150° = (−2·10⁻⁹)(3·10³)(0,04)(−0,866) ≈ +0,21 μJ; ΔW = −A — energiya kamayadi. 0,12 — sinus olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "2e-9*3e3*0.04*sqrt(3)/2*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "5 nC zaryad potensiali 300 V bo‘lgan A nuqtadan potensiali −100 V bo‘lgan B ga, so‘ng potensiali 200 V bo‘lgan C ga ko‘chdi. Butun yo‘lda maydon ishi va potensial energiya o‘zgarishi qanday?",
+   "A": "0,5 μJ; energiya 0,5 μJ ga kamaydi",
+   "B": "2 μJ; energiya 2 μJ ga kamaydi",
+   "C": "0,5 μJ; energiya 0,5 μJ ga ortdi",
+   "D": "3,5 μJ; energiya 3,5 μJ ga kamaydi",
+   "kalit": "A",
+   "izoh": "Ish faqat boshlang‘ich va oxirgi nuqtaga bog‘liq: A = q(φA − φC) = 5·10⁻⁹ · 100 = 0,5 μJ, ΔW = −0,5 μJ. 2 μJ — faqat A→B bo‘lagi.",
+   "manba_bet": "474",
+   "tekshiruv": "5e-9*(300-200)*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal stolda massasi 10 g, zaryadi 2 μC bo‘lgan brusok yotibdi. Gorizontal maydon (E = 50 kV/m) yoqilgach brusok 20 sm yo‘l o‘tdi. Ishqalanish koeffitsiyenti 0,5, g = 10 m/s². Shu paytdagi tezligi qancha?",
+   "A": "0",
+   "B": "1 m/s",
+   "C": "2 m/s",
+   "D": "≈ 1,4 m/s",
+   "kalit": "D",
+   "izoh": "qE = 0,1 N, F_ishq = μmg = 0,05 N; ishlar ayirmasi 0,05 · 0,2 = 0,01 J = mv²/2, v ≈ 1,41 m/s. 2 m/s — ishqalanish unutilgan.",
+   "manba_bet": "472",
+   "tekshiruv": "sqrt(2*(2e-6*5e4-0.5*0.01*10)*0.2/0.01)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda q, q va −q (q = 2 μC) zaryadlar tomoni 30 sm bo‘lgan teng tomonli uchburchak uchlarida turibdi. Sistemaning o‘zaro ta’sir potensial energiyasi qanday? k = 9·10⁹ N·m²/C².",
+   "A": "0,12 J, musbat",
+   "B": "0,12 J, manfiy",
+   "C": "0,24 J, manfiy",
+   "D": "0,36 J, musbat",
+   "kalit": "B",
+   "izoh": "Uch juftlik: kq²/a − kq²/a − kq²/a = −kq²/a = −0,12 J. 0,36 J — barcha juftliklar musbat olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "9e9*4e-12/0.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Proton va elektron tinch holatdan bir xil U kuchlanishni o‘tdi. Ular olgan kinetik energiyalar va tezliklar haqida qaysi fikr to‘g‘ri?",
+   "A": "Elektronning energiyasi ham, tezligi ham katta",
+   "B": "Energiyalari teng, elektronning tezligi katta",
+   "C": "Energiyalari ham, tezliklari ham teng",
+   "D": "Protonning energiyasi ham, tezligi ham katta",
+   "kalit": "B",
+   "izoh": "Zaryad modullari teng, Ek = eU bir xil; massasi kichik elektronning tezligi katta (v = √(2eU/m)).",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektronning tezligi ikki nuqta orasida 4·10⁶ m/s dan 2·10⁶ m/s gacha kamaydi. Nuqtalar orasidagi potensiallar farqi qancha va qaysi nuqta potensiali katta? me = 9,1·10⁻³¹ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 68 V, boshlang‘ich nuqtaniki katta",
+   "B": "≈ 34 V, oxirgi nuqtaniki katta",
+   "C": "≈ 34 V, boshlang‘ich nuqtaniki katta",
+   "D": "≈ 11 V, boshlang‘ich nuqtaniki katta",
+   "kalit": "C",
+   "izoh": "U = m(v₁² − v₂²)/(2e) ≈ 34 V. Elektron sekinlashgan, ya’ni potensial kamayadigan tomonga harakatlangan. 11 V — tezliklar ayirmasi kvadratga oshirilgan.",
+   "manba_bet": "479",
+   "tekshiruv": "9.1e-31*(16e12-4e12)/(2*1.6e-19)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 2 kV/m bo‘lgan bir jinsli maydon Ox o‘qi bo‘ylab yo‘nalgan. 6 nC zaryad (1; 2) sm nuqtadan (−3; 5) sm nuqtaga ko‘chdi. Maydon kuchlari qanday ish bajardi?",
+   "A": "0,36 μJ, musbat ish",
+   "B": "0,6 μJ, manfiy ish",
+   "C": "0,48 μJ, musbat ish",
+   "D": "0,48 μJ, manfiy ish",
+   "kalit": "D",
+   "izoh": "Faqat Δx = −4 sm hisobga olinadi: A = qEΔx = 6·10⁻⁹ · 2·10³ · (−0,04) = −4,8·10⁻⁷ J. 0,6 μJ — to‘liq ko‘chish (5 sm) olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "6e-9*2e3*0.04*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Agar elektrostatik kuchlar ishi yo‘l shakliga bog‘liq bo‘lganida, qaysi tushunchani kiritib bo‘lmas edi?",
+   "A": "Maydon kuchlanganligini",
+   "B": "Maydon nuqtasining potensialini",
+   "C": "Dielektrik singdiruvchanlikni",
+   "D": "Elektr zaryadini",
+   "kalit": "B",
+   "izoh": "Potensial energiya va potensial faqat ish yo‘lga bog‘liq bo‘lmagan (konservativ) maydonda bir qiymatli aniqlanadi. Kuchlanganlik — kuch xarakteristikasi.",
+   "manba_bet": "472",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda maydon potensialining x koordinataga bog‘liqligi berilgan. Tinch turgan elektron x = 8 sm nuqtada qo‘yib yuborildi. x = 3 sm nuqtadan o‘tishda uning kinetik energiyasi qancha bo‘ladi?",
+   "A": "40 eV",
+   "B": "20 eV",
+   "C": "60 eV",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Elektron potensial ortadigan tomonga tezlanadi: Ek = e(φ₃ − φ₈) = e(40 − (−20)) = 60 eV. 2–5 sm oralig‘ida maydon yo‘q, lekin elektron to‘xtamaydi.",
+   "manba_bet": "473",
+   "tekshiruv": "40-(-20)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": -20,
+    "y_max": 40,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        40
+       ],
+       [
+        5,
+        40
+       ],
+       [
+        8,
+        -20
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Musbat zaryad maydonning A nuqtasidan B nuqtasiga ko‘chganda potensial energiyasi 40 % ga kamaydi. A nuqtaning potensiali 500 V. B nuqtaning potensiali va U_AB qancha?",
+   "A": "300 V va 800 V",
+   "B": "200 V va 300 V",
+   "C": "700 V va 200 V",
+   "D": "300 V va 200 V",
+   "kalit": "D",
+   "izoh": "Bir xil zaryad uchun W ~ φ: φB = 0,6 · 500 = 300 V, U_AB = 500 − 300 = 200 V. 200 V va 300 V — 40 % φB deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "500*0.6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1 g, zaryadi −2 μC sharcha yuqoriga yo‘nalgan, kuchlanganligi 2,5 kV/m bo‘lgan maydonda 4 m/s tezlik bilan vertikal yuqoriga otildi. U qanday eng katta balandlikka ko‘tariladi? g = 10 m/s².",
+   "A": "≈ 0,27 m",
+   "B": "≈ 0,53 m",
+   "C": "1,6 m",
+   "D": "0,8 m",
+   "kalit": "B",
+   "izoh": "Manfiy zaryadga elektr kuchi pastga: qE = 0,005 N; a = g + qE/m = 15 m/s², h = v²/(2a) ≈ 0,53 m. 1,6 m — elektr kuchi yuqoriga deb olingan.",
+   "manba_bet": "472",
+   "tekshiruv": "16/(2*(10+2e-6*2.5e3/1e-3))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Maydonning A nuqtasidagi potensial B nuqtadagidan katta. Qaysi xulosa doimo to‘g‘ri?",
+   "A": "Manfiy zaryad A dan B ga o‘z-o‘zidan ko‘chadi",
+   "B": "A nuqtada har qanday zaryadning potensial energiyasi B dagidan katta",
+   "C": "Musbat zaryadni A dan B ga ko‘chirishda maydon musbat ish bajaradi",
+   "D": "A nuqtadagi kuchlanganlik B dagidan katta",
+   "kalit": "C",
+   "izoh": "A = q(φA − φB) > 0, agar q > 0. Manfiy zaryadning energiyasi aksincha A da kichik, kuchlanganlik haqida esa xulosa yo‘q.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Maydon 1 nC zaryadni A dan B ga ko‘chirishda 2 μJ, −3 nC zaryadni B dan C ga ko‘chirishda 9 μJ ish bajardi. A va C nuqtalarning potensiallari qanday farq qiladi?",
+   "A": "C nuqtaniki 5 kV ga katta",
+   "B": "A nuqtaniki 5 kV ga katta",
+   "C": "A nuqtaniki 1 kV ga katta",
+   "D": "C nuqtaniki 1 kV ga katta",
+   "kalit": "D",
+   "izoh": "U_AB = 2 000 V, U_BC = 9·10⁻⁶/(−3·10⁻⁹) = −3 000 V; U_AC = −1 000 V, demak φC − φA = 1 kV. 5 kV — manfiy zaryad ishorasi hisobga olinmagan.",
+   "manba_bet": "474",
+   "tekshiruv": "abs(2e-6/1e-9+9e-6/(-3e-9))/1e3"
+  }
+ ]
+}

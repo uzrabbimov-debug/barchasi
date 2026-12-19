@@ -1,0 +1,1786 @@
+{
+ "mavzu_id": 754,
+ "mavzu_kodi": "fzi_076",
+ "mavzu": "Issiqlik dvigatellari",
+ "bolim": "TERMODINAMIKA ASOSLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 8.7 (379–383: issiqlik dvigateli va uning qismlari, sikl, A = Q₁ − Q₂, real va ideal mashina FIK, dvigatel turlari, to‘rt taktli IYoD, karburatorli dvigatel va dizel, sovitish mashinasi, qo‘llanilishi); 8.8 (385–386: Q₂/Q₁ = T₂/T₁); 9.6 (420–421: yonilg‘ida ishlovchi dvigatel FIK)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Issiqlik dvigateli deb qanday qurilmaga aytiladi?",
+   "A": "Elektr energiyasini mexanik ishga aylantiradigan qurilmaga",
+   "B": "Mexanik ishni to‘liq issiqlikka aylantiradigan qurilmaga",
+   "C": "Sovuq jismdan issiq jismga issiqlik uzatadigan qurilmaga",
+   "D": "Yoqilg‘i yonganda ajralgan issiqlikning bir qismini mexanik ishga aylantiradigan qurilmaga",
+   "kalit": "D",
+   "izoh": "Issiqlik dvigateli yoqilg‘i issiqligining faqat bir qismini mexanik ishga aylantiradi. Issiqlikni sovuqdan issiqqa o‘tkazadigani — sovitish mashinasi.",
+   "manba_bet": "379",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Har qanday issiqlik dvigateli qaysi uch qismdan iborat?",
+   "A": "Silindr, porshen va klapan",
+   "B": "Yoqilg‘i, sham va karburator",
+   "C": "Isitkich, ishchi modda va sovitgich",
+   "D": "Isitkich, porshen va maxovik",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra har qanday issiqlik dvigateli isitkich (T₁), ishchi modda (gaz yoki bug‘) va sovitgichdan (T₂ < T₁) iborat. Qolganlari — ayrim dvigatellarning detallari.",
+   "manba_bet": "379",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Issiqlik dvigatelida ishchi modda vazifasini nima bajaradi?",
+   "A": "Sovitgichdagi suv",
+   "B": "Gaz yoki bug‘",
+   "C": "Silindr devorlari",
+   "D": "Faqat suyuq yoqilg‘i",
+   "kalit": "B",
+   "izoh": "Ishchi modda — gaz yoki bug‘: u isitkichdan issiqlik olib kengayadi va porshen yoki turbinani harakatga keltiradi.",
+   "manba_bet": "379",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir siklda issiqlik dvigatelining bajargan ishi A, isitkichdan olingan Q₁ va sovitgichga berilgan Q₂ issiqlik orasida qanday bog‘lanish bor?",
+   "A": "A = Q₂ (berilgan issiqlikka teng)",
+   "B": "A = Q₁ + Q₂ (issiqliklar yig‘indisiga teng)",
+   "C": "A = Q₁ (olingan issiqlikka teng)",
+   "D": "A = Q₁ − Q₂ (issiqliklar farqiga teng)",
+   "kalit": "D",
+   "izoh": "Siklda ichki energiya o‘zgarmaydi, shuning uchun olingan va berilgan issiqliklar farqi ishga aylanadi: A = Q₁ − Q₂.",
+   "manba_bet": "379",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Issiqlik dvigatelining FIK qaysi kattaliklar nisbati bilan aniqlanadi?",
+   "A": "Foydali ishning isitkichdan olingan issiqlikka nisbati",
+   "B": "Sovitgichga berilgan issiqlikning isitkichdan olingan issiqlikka nisbati",
+   "C": "Isitkichdan olingan issiqlikning foydali ishga nisbati",
+   "D": "Foydali ishning sovitgichga berilgan issiqlikka nisbati",
+   "kalit": "A",
+   "izoh": "η = A/Q₁. Q₂/Q₁ — isrof bo‘lgan ulush, A/Q₂ esa maxrajni noto‘g‘ri tanlash xatosi.",
+   "manba_bet": "380",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun issiqlik dvigatelining FIK doim 100 % dan kichik?",
+   "A": "Bajarilgan ish doim olingan issiqlikdan katta bo‘ladi",
+   "B": "Isitkichdan olinadigan Q₁ issiqlik doim nolga teng",
+   "C": "Sovitgichga beriladigan Q₂ issiqlik hech qachon nolga teng bo‘lmaydi",
+   "D": "Ishchi modda siklda ichki energiyasini to‘liq yo‘qotadi",
+   "kalit": "C",
+   "izoh": "η = 1 − Q₂/Q₁ va Q₂ ≠ 0, shuning uchun η < 1. Sovitgichga issiqlik berilmasa, dvigatel ishlay olmaydi.",
+   "manba_bet": "379",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal mashina FIK formulasi ηmax = 1 − T₂/T₁ ga temperaturalar qaysi birlikda qo‘yiladi?",
+   "A": "Faqat kelvinda",
+   "B": "Kelvinda yoki Selsiy gradusida — farqi yo‘q",
+   "C": "Farengeyt gradusida",
+   "D": "Faqat Selsiy gradusida",
+   "kalit": "A",
+   "izoh": "Formulaga absolyut temperatura qo‘yiladi: T = t + 273. °C ni qo‘yish — eng ko‘p uchraydigan xato.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Siqilgan havoda yoqilg‘i o‘z-o‘zidan alangalanadigan dvigatelni R. Dizel qaysi yili yaratgan?",
+   "A": "1897-yilda",
+   "B": "1912-yilda",
+   "C": "1876-yilda",
+   "D": "1824-yilda",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada dizel dvigateli R. Dizel nomi bilan 1897-yilga tegishli deb ko‘rsatilgan.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "To‘rt taktli ichki yonuv dvigatelida bir sikl davomida tirsakli val necha marta aylanadi?",
+   "A": "Yarim marta",
+   "B": "4 marta",
+   "C": "2 marta",
+   "D": "1 marta",
+   "kalit": "C",
+   "izoh": "Har takt — valning yarim aylanishi, to‘rt takt — 2 aylanish. 4 marta — taktlar soni bilan adashtirish.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "To‘rt taktli ichki yonuv dvigatelining qaysi takti ishchi takt hisoblanadi?",
+   "A": "Siqish (2-takt)",
+   "B": "Yonish va ishchi yurish (3-takt)",
+   "C": "Chiqarish (4-takt)",
+   "D": "So‘rish (1-takt)",
+   "kalit": "B",
+   "izoh": "Faqat 3-taktda gaz kengayib ish bajaradi; qolgan taktlar maxovik energiyasi hisobiga o‘tadi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bug‘ turbinasida isitkich, ishchi modda va sovitgich vazifasini nimalar bajaradi?",
+   "A": "Silindr, benzin–havo aralashmasi, maxovik",
+   "B": "Sopl, yonish mahsulotlari, turbina kuraklari",
+   "C": "Bug‘ qozoni, bug‘, atmosfera yoki kondensator",
+   "D": "Kondensator, suv, bug‘ qozoni",
+   "kalit": "C",
+   "izoh": "Bug‘ mashinasi va bug‘ turbinasida isitkich — bug‘ qozoni, ishchi modda — bug‘, sovitgich — atmosfera yoki kondensator.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Reaktiv dvigatelda tortish kuchi qaysi qonun asosida hosil bo‘ladi?",
+   "A": "Paskal qonuni",
+   "B": "Butun olam tortishish qonuni",
+   "C": "Energiyaning saqlanish qonuni",
+   "D": "Impulsning saqlanish qonuni",
+   "kalit": "D",
+   "izoh": "Yonish mahsulotlari soplodan katta tezlik bilan chiqadi va impulsning saqlanish qonuniga ko‘ra raketa teskari tomonga turtiladi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Issiqlik mashinalari va sovitish mashinalari qanday sikl asosida ishlaydi?",
+   "A": "Issiqlik mashinasi — to‘g‘ri sikl, sovitish mashinasi — teskari sikl",
+   "B": "Issiqlik mashinasi — teskari sikl, sovitish mashinasi — to‘g‘ri sikl",
+   "C": "Ikkalasi ham teskari sikl asosida",
+   "D": "Ikkalasi ham to‘g‘ri sikl asosida",
+   "kalit": "A",
+   "izoh": "To‘g‘ri siklda gaz avval kengayib, keyin siqiladi va ish bajaradi; teskari siklda tashqi kuchlar ishi hisobiga issiqlik sovuqdan issiqqa o‘tkaziladi.",
+   "manba_bet": "380",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Karburatorli dvigatelda yoqilg‘i–havo aralashmasi qayerda tayyorlanadi?",
+   "A": "Glushitelda",
+   "B": "Silindrdan tashqarida — karburatorda",
+   "C": "Silindr ichida — siqish taktida",
+   "D": "Sovitish radiatorida",
+   "kalit": "B",
+   "izoh": "Karburatorli dvigatelda aralashma silindrdan tashqarida tayyorlanib, silindrda uchqun bilan yondiriladi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Dizel dvigatelida yoqilg‘i qanday alangalanadi?",
+   "A": "Kuchli siqilib qizigan havoda o‘z-o‘zidan alangalanadi",
+   "B": "Karburatorda oldindan yondiriladi",
+   "C": "Sham uchquni yordamida yondiriladi",
+   "D": "Glushitelda yondirilib silindrga beriladi",
+   "kalit": "A",
+   "izoh": "Dizelda havo shunchalik siqiladiki, uning temperaturasi yoqilg‘ini o‘z-o‘zidan alangalatadi. Uchqun bilan yondirish — karburatorli dvigatelga xos.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Issiqlik dvigatelining FIK qanday kattalik?",
+   "A": "Joulda o‘lchanadi",
+   "B": "Vattda o‘lchanadi",
+   "C": "Kelvinda o‘lchanadi",
+   "D": "O‘lchamsiz; ulushda yoki foizda ifodalanadi",
+   "kalit": "D",
+   "izoh": "FIK ish va issiqlik nisbati, shuning uchun o‘lchamsiz: masalan, 0,4 yoki 40 %.",
+   "manba_bet": "380",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "p–V diagrammada issiqlik dvigatelining bir siklda bajargan ishi nimaga teng?",
+   "A": "Eng katta bosim va eng katta hajm ko‘paytmasiga",
+   "B": "Sikl chizig‘i o‘rab turgan yuzaga",
+   "C": "Siqilish chizig‘i ostidagi yuzaga",
+   "D": "Kengayish chizig‘i ostidagi yuzaga",
+   "kalit": "B",
+   "izoh": "Sikldagi ish kengayishdagi ish va siqilishdagi ish farqi, ya’ni berk chiziq o‘rab turgan yuzaga teng: A = Ssikl.",
+   "manba_bet": "380",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmaga ko‘ra dizel dvigatelining amaldagi FIK taxminan qancha?",
+   "A": "5–10 %",
+   "B": "20–30 %",
+   "C": "Qariyb 40 %",
+   "D": "Qariyb 90 %",
+   "kalit": "C",
+   "izoh": "Karburatorli dvigatel FIK taxminan 20–30 %, dizelniki esa qariyb 40 %; shuning uchun dizel tejamkor.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ideal (Karno) issiqlik mashinasining FIK nimaga bog‘liq?",
+   "A": "Faqat ishchi modda turiga",
+   "B": "Yoqilg‘ining solishtirma yonish issiqligiga",
+   "C": "Faqat silindr hajmiga",
+   "D": "Faqat isitkich va sovitgichning absolyut temperaturalariga",
+   "kalit": "D",
+   "izoh": "Ideal mashina FIK ishchi modda turiga bog‘liq emas: ηmax = 1 − T₂/T₁.",
+   "manba_bet": "380",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Issiqlik va atom elektr stansiyalarida qanday issiqlik dvigateli ishlatiladi?",
+   "A": "Karburatorli dvigatel",
+   "B": "Bug‘ turbinasi",
+   "C": "Dizel",
+   "D": "Reaktiv dvigatel",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra issiqlik va atom elektr stansiyalarida bug‘ turbinalari ishlaydi; reaktiv dvigatel — samolyot va raketalarda.",
+   "manba_bet": "383",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Issiqlik dvigateli bir siklda isitkichdan 5 kJ issiqlik olib, sovitgichga 3,5 kJ issiqlik beradi. Dvigatel bir siklda qancha ish bajaradi?",
+   "A": "5 kJ",
+   "B": "3,5 kJ",
+   "C": "8,5 kJ",
+   "D": "1,5 kJ",
+   "kalit": "D",
+   "izoh": "A = Q₁ − Q₂ = 5 − 3,5 = 1,5 kJ. 8,5 kJ — issiqliklar qo‘shilgan.",
+   "manba_bet": "380",
+   "tekshiruv": "5-3.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Issiqlik mashinasi bir siklda isitkichdan 900 J issiqlik olib, sovitgichga 630 J beradi. Mashinaning FIK qancha?",
+   "A": "27 %",
+   "B": "30 %",
+   "C": "70 %",
+   "D": "43 %",
+   "kalit": "B",
+   "izoh": "η = (Q₁ − Q₂)/Q₁ = 270/900 = 0,3 = 30 %. 70 % — Q₂/Q₁, 43 % — ish Q₂ ga bo‘lingan.",
+   "manba_bet": "380",
+   "tekshiruv": "(900-630)/900*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Issiqlik mashinasi bir siklda 300 J ish bajarib, sovitgichga 700 J issiqlik beradi. Mashinaning FIK qancha?",
+   "A": "43 %",
+   "B": "30 %",
+   "C": "70 %",
+   "D": "57 %",
+   "kalit": "B",
+   "izoh": "Q₁ = A + Q₂ = 1000 J, η = 300/1000 = 30 %. 43 % — ish Q₂ ga bo‘lingan (ADASHMANG: maxraj Q₁).",
+   "manba_bet": "380",
+   "tekshiruv": "300/(300+700)*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "FIK 35 % bo‘lgan issiqlik dvigateli bir siklda isitkichdan 2 kJ issiqlik oladi. U bir siklda qancha ish bajaradi?",
+   "A": "1 300 J",
+   "B": "70 J",
+   "C": "700 J",
+   "D": "5 714 J",
+   "kalit": "C",
+   "izoh": "A = ηQ₁ = 0,35·2000 = 700 J. 1 300 J — sovitgichga beriladigan issiqlik, 70 J — foiz ulushga noto‘g‘ri o‘tkazilgan.",
+   "manba_bet": "380",
+   "tekshiruv": "0.35*2000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "FIK 20 % bo‘lgan issiqlik mashinasi bir siklda 150 J ish bajaradi. Mashina bir siklda isitkichdan qancha issiqlik oladi?",
+   "A": "30 J",
+   "B": "600 J",
+   "C": "187,5 J",
+   "D": "750 J",
+   "kalit": "D",
+   "izoh": "Q₁ = A/η = 150/0,2 = 750 J. 30 J — ko‘paytirilgan, 600 J — sovitgichga beriladigan Q₂.",
+   "manba_bet": "380",
+   "tekshiruv": "150/0.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "FIK 30 % bo‘lgan issiqlik mashinasi bir siklda isitkichdan 4 kJ issiqlik oladi. U sovitgichga qancha issiqlik beradi?",
+   "A": "3,7 kJ",
+   "B": "2,8 kJ",
+   "C": "1,2 kJ",
+   "D": "5,2 kJ",
+   "kalit": "B",
+   "izoh": "Q₂ = (1 − η)Q₁ = 0,7·4 = 2,8 kJ. 1,2 kJ — bajarilgan ish, 3,7 kJ — 4 kJ dan 0,3 kJ ayirilgan.",
+   "manba_bet": "380",
+   "tekshiruv": "0.7*4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi isitkichining temperaturasi 800 K, sovitgichiniki 200 K. Mashinaning FIK qancha?",
+   "A": "60 %",
+   "B": "25 %",
+   "C": "400 %",
+   "D": "75 %",
+   "kalit": "D",
+   "izoh": "ηmax = 1 − T₂/T₁ = 1 − 200/800 = 0,75 = 75 %. 25 % — T₂/T₁ nisbatining o‘zi.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-200/800)*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi isitkichining temperaturasi 600 K, sovitgichiniki 420 K. Mashinaning FIK qancha?",
+   "A": "18 %",
+   "B": "30 %",
+   "C": "43 %",
+   "D": "70 %",
+   "kalit": "B",
+   "izoh": "ηmax = (T₁ − T₂)/T₁ = 180/600 = 30 %. 43 % — farq T₂ ga bo‘lingan, 70 % — T₂/T₁.",
+   "manba_bet": "381",
+   "tekshiruv": "(600-420)/600*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi isitkichining temperaturasi 327 °C, sovitgichiniki 27 °C. Mashinaning FIK qancha?",
+   "A": "8 %",
+   "B": "92 %",
+   "C": "50 %",
+   "D": "55 %",
+   "kalit": "C",
+   "izoh": "T₁ = 600 K, T₂ = 300 K: η = 1 − 300/600 = 50 %. 92 % — Selsiy gradusi qo‘yilgan (1 − 27/327).",
+   "manba_bet": "381",
+   "tekshiruv": "(1-300/600)*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasida isitkichning absolyut temperaturasi sovitgichnikidan 10 marta katta. Mashinaning FIK qancha?",
+   "A": "90 %",
+   "B": "9 %",
+   "C": "100 %",
+   "D": "10 %",
+   "kalit": "A",
+   "izoh": "η = 1 − T₂/T₁ = 1 − 1/10 = 0,9 = 90 %. 10 % — T₂/T₁ nisbatining o‘zi; FIK 100 % bo‘la olmaydi.",
+   "manba_bet": "383",
+   "tekshiruv": "(1-1/10)*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasining FIK 40 %, isitkichining temperaturasi 500 K. Sovitgichning temperaturasi qancha?",
+   "A": "300 K",
+   "B": "200 K",
+   "C": "460 K",
+   "D": "833 K",
+   "kalit": "A",
+   "izoh": "T₂ = (1 − η)T₁ = 0,6·500 = 300 K. 200 K — ηT₁ olingan, 833 K — T₁/(1 − η).",
+   "manba_bet": "381",
+   "tekshiruv": "0.6*500"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasining FIK 25 %, sovitgichining temperaturasi 330 K. Isitkichning temperaturasi qancha?",
+   "A": "1 320 K",
+   "B": "247,5 K",
+   "C": "412,5 K",
+   "D": "440 K",
+   "kalit": "D",
+   "izoh": "T₁ = T₂/(1 − η) = 330/0,75 = 440 K. 412,5 K — T₂(1 + η), 1 320 K — T₂/η.",
+   "manba_bet": "381",
+   "tekshiruv": "330/0.75"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Muzlatkich ichidagi mahsulotlardan 400 J issiqlik olib, kompressor 100 J ish bajardi. Xonaga qancha issiqlik berildi?",
+   "A": "100 J",
+   "B": "300 J",
+   "C": "400 J",
+   "D": "500 J",
+   "kalit": "D",
+   "izoh": "Sovitish mashinasida Q₁ = Q₂ + A = 400 + 100 = 500 J. 300 J — ish ayirilgan.",
+   "manba_bet": "381",
+   "tekshiruv": "400+100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ideal issiqlik mashinasining FIK ni oshirish uchun temperaturalarni qanday o‘zgartirish kerak?",
+   "A": "Isitkich temperaturasini oshirish, sovitgichnikini pasaytirish",
+   "B": "Isitkich temperaturasini pasaytirish, sovitgichnikini oshirish",
+   "C": "Ikkalasini bir xil kelvinga oshirish",
+   "D": "Ikkalasini bir xil kelvinga pasaytirish",
+   "kalit": "A",
+   "izoh": "ηmax = 1 − T₂/T₁: T₂/T₁ nisbati kichiklashsa, FIK ortadi. Buning uchun T₁ oshiriladi, T₂ pasaytiriladi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Isitkichi 500 K, sovitgichi 300 K bo‘lgan real dvigatel FIK haqida qaysi da’vo mumkin bo‘ladi?",
+   "A": "FIK 45 %",
+   "B": "FIK 100 %",
+   "C": "FIK 32 %",
+   "D": "FIK 40 %",
+   "kalit": "C",
+   "izoh": "Shu temperaturalarda ideal FIK 40 %, real mashinaniki undan doim kichik: ηreal < ηmax. Faqat 32 % bu shartga mos.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "To‘rt taktli dvigatelning siqish taktida klapanlar va aralashma holati qanday?",
+   "A": "Klapanlar yopiq, aralashma izotermik kengayadi",
+   "B": "Klapanlar yopiq, aralashma adiabatik siqiladi",
+   "C": "Kiritish klapani ochiq, aralashma so‘riladi",
+   "D": "Chiqarish klapani ochiq, gaz chiqarib yuboriladi",
+   "kalit": "B",
+   "izoh": "2-takt (1–2): klapanlar yopiq, aralashma 4–7 marta adiabatik siqiladi, oxirida 6–12 at, 200–400 °C.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sovitish mashinasida issiqlik sovuq jismdan issiq jismga qanday o‘tadi?",
+   "A": "Sovuq jismning ichki energiyasi ortishi hisobiga",
+   "B": "Faqat issiqlik o‘tkazuvchanlik orqali",
+   "C": "Tashqi kuchlar ish bajarishi hisobiga",
+   "D": "O‘z-o‘zidan, hech qanday ish sarflanmay",
+   "kalit": "C",
+   "izoh": "Issiqlik o‘z-o‘zidan sovuqdan issiqqa o‘tmaydi: muzlatkichda buni kompressor elektr energiyasi hisobiga bajaradi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Issiqlik mashinasining ishchi moddasi grafikdagi to‘g‘ri to‘rtburchak sikl bo‘yicha ishlaydi. Gaz bir siklda qancha ish bajaradi?",
+   "A": "800 J",
+   "B": "1 000 J",
+   "C": "400 J",
+   "D": "200 J",
+   "kalit": "C",
+   "izoh": "A = Δp·ΔV = 100 kPa·4 l = 10⁵·4·10⁻³ = 400 J. 800 J — yuqori izobara ostidagi yuza (kengayish ishi), 1 000 J — eng katta bosim va eng katta hajm ko‘paytmasi (200 kPa·5 l)",
+   "manba_bet": "380",
+   "tekshiruv": "1e5*4e-3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 250,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        100
+       ],
+       [
+        1,
+        200
+       ],
+       [
+        5,
+        200
+       ],
+       [
+        5,
+        100
+       ],
+       [
+        1,
+        100
+       ]
+      ],
+      "nom": "sikl"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch issiqlik dvigatelining bir sikldagi ko‘rsatkichlari keltirilgan. Qaysi dvigatelning FIK eng katta?",
+   "A": "2-dvigatelning (40 %)",
+   "B": "1-dvigatelning (30 %)",
+   "C": "3-dvigatelning — ishi eng katta",
+   "D": "3-dvigatelning (25 %)",
+   "kalit": "A",
+   "izoh": "η = A/Q₁: 3/10 = 30 %, 2,4/6 = 40 %, 5/20 = 25 %. Ishning kattaligi FIK katta ekanini bildirmaydi.",
+   "manba_bet": "380",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Dvigatel",
+     "Q₁, kJ",
+     "A, kJ"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "10",
+      "3"
+     ],
+     [
+      "2",
+      "6",
+      "2,4"
+     ],
+     [
+      "3",
+      "20",
+      "5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Issiqlik dvigateli bir siklda isitkichdan 3 kJ issiqlik olib, 900 J foydali ish bajaradi. Dvigatel sovitgichga qancha issiqlik beradi?",
+   "A": "2,1 kJ",
+   "B": "0,9 kJ",
+   "C": "2,7 kJ",
+   "D": "3,9 kJ",
+   "kalit": "A",
+   "izoh": "Q₂ = Q₁ − A = 3000 − 900 = 2100 J. 3,9 kJ — ish qo‘shilgan, 2,7 kJ — 3 kJ dan 0,3 kJ ayirilgan.",
+   "manba_bet": "380",
+   "tekshiruv": "3-0.9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi isitkichining temperaturasi 427 °C, sovitgichiniki 77 °C. Mashinaning FIK qancha?",
+   "A": "82 %",
+   "B": "50 %",
+   "C": "18 %",
+   "D": "67 %",
+   "kalit": "B",
+   "izoh": "T₁ = 700 K, T₂ = 350 K: η = 1 − 350/700 = 50 %. 82 % — Selsiy gradusi qo‘yilgan (1 − 77/427).",
+   "manba_bet": "381",
+   "tekshiruv": "(1-350/700)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi isitkichining temperaturasi 200 °C, sovitgichiniki 100 °C. Mashinaning FIK taxminan qancha?",
+   "A": "≈ 27 %",
+   "B": "≈ 21 %",
+   "C": "≈ 79 %",
+   "D": "50 %",
+   "kalit": "B",
+   "izoh": "η = 1 − 373/473 ≈ 0,211. 50 % — Selsiy gradusi qo‘yilgan: temperatura «2 marta farq qiladi» degan tuzoq.",
+   "manba_bet": "383",
+   "tekshiruv": "(1-373/473)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi isitkichining temperaturasi 600 K, sovitgichiniki 360 K. Mashina bir siklda isitkichdan 5 kJ issiqlik olsa, qancha ish bajaradi?",
+   "A": "1,2 kJ",
+   "B": "3,3 kJ",
+   "C": "3 kJ",
+   "D": "2 kJ",
+   "kalit": "D",
+   "izoh": "η = 1 − 360/600 = 0,4; A = ηQ₁ = 0,4·5 = 2 kJ. 3 kJ — sovitgichga beriladigan issiqlik.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-360/600)*5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "FIK 40 % bo‘lgan issiqlik mashinasi bir siklda 800 J ish bajaradi. Mashina sovitgichga bir siklda qancha issiqlik beradi?",
+   "A": "480 J",
+   "B": "1 200 J",
+   "C": "2 000 J",
+   "D": "320 J",
+   "kalit": "B",
+   "izoh": "Q₁ = A/η = 2000 J, Q₂ = Q₁ − A = 1200 J. 2 000 J — isitkichdan olingan issiqlik.",
+   "manba_bet": "381",
+   "tekshiruv": "800/0.4-800"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Issiqlik mashinasi sovitgichga bajargan ishidan 4 marta ko‘p issiqlik beradi. Mashinaning FIK qancha?",
+   "A": "25 %",
+   "B": "80 %",
+   "C": "20 %",
+   "D": "75 %",
+   "kalit": "C",
+   "izoh": "Q₂ = 4A, Q₁ = A + 4A = 5A, η = A/5A = 20 %. 25 % — maxraj Q₂ olingan (ADASHMANG).",
+   "manba_bet": "380",
+   "tekshiruv": "1/5*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi bir siklda isitkichdan 5 kJ olib, sovitgichga 3,5 kJ issiqlik beradi. Isitkich temperaturasi 400 K bo‘lsa, sovitgichniki qancha?",
+   "A": "120 K",
+   "B": "350 K",
+   "C": "280 K",
+   "D": "571 K",
+   "kalit": "C",
+   "izoh": "Ideal mashinada Q₂/Q₁ = T₂/T₁: T₂ = 400·3,5/5 = 280 K. 120 K — ηT₁, 571 K — T₁Q₁/Q₂.",
+   "manba_bet": "386",
+   "tekshiruv": "400*3.5/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Dvigatelning foydali quvvati 20 kW, u isitkichdan har sekundda 80 kJ issiqlik oladi. Dvigatelning FIK qancha?",
+   "A": "33 %",
+   "B": "75 %",
+   "C": "25 %",
+   "D": "4 %",
+   "kalit": "C",
+   "izoh": "Har sekundda A = 20 kJ, η = 20/80 = 25 %. 33 % — ish sovitgichga beriladigan 60 kJ ga bo‘lingan.",
+   "manba_bet": "380",
+   "tekshiruv": "20/80*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "FIK 30 % bo‘lgan dvigatel isitkichdan har minutda 1,2 MJ issiqlik oladi. Dvigatelning foydali quvvati qancha?",
+   "A": "6 kW",
+   "B": "14 kW",
+   "C": "360 kW",
+   "D": "20 kW",
+   "kalit": "A",
+   "izoh": "Bir minutda A = 0,3·1,2 MJ = 360 kJ, N = 360 000/60 = 6 kW. 360 kW — vaqtga bo‘linmagan, 20 kW — FIK hisobga olinmagan.",
+   "manba_bet": "380",
+   "tekshiruv": "0.3*1.2e6/60/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Foydali quvvati 30 kW, FIK 25 % bo‘lgan dvigatel sovitgichga har sekundda qancha issiqlik beradi?",
+   "A": "10 kJ",
+   "B": "22,5 kJ",
+   "C": "120 kJ",
+   "D": "90 kJ",
+   "kalit": "D",
+   "izoh": "Har sekundda Q₁ = 30/0,25 = 120 kJ, Q₂ = 120 − 30 = 90 kJ. 120 kJ — isitkichdan olingan issiqlik.",
+   "manba_bet": "380",
+   "tekshiruv": "30/0.25-30"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Isitkichi 500 K, sovitgichi 300 K bo‘lgan real dvigatel bir siklda 1 kJ issiqlik olib, 300 J ish bajaradi. Uning FIK shu temperaturalardagi ideal FIK ning qancha qismini tashkil etadi?",
+   "A": "40 %",
+   "B": "30 %",
+   "C": "133 %",
+   "D": "75 %",
+   "kalit": "D",
+   "izoh": "ηreal = 30 %, ηmax = 1 − 300/500 = 40 %; 30/40 = 0,75. 133 % — nisbat teskari olingan (real ideal FIK dan katta bo‘la olmaydi).",
+   "manba_bet": "381",
+   "tekshiruv": "0.3/0.4*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘rt taktli bir silindrli dvigatelning tirsakli vali minutiga 1 800 marta aylanadi, bir siklda 400 J foydali ish bajariladi. Dvigatelning quvvati qancha?",
+   "A": "6 kW",
+   "B": "3 kW",
+   "C": "12 kW",
+   "D": "720 kW",
+   "kalit": "A",
+   "izoh": "Bir sikl — 2 aylanish: sekundiga 1800/60/2 = 15 sikl, N = 15·400 = 6 kW. 12 kW — har aylanishda sikl deb olingan.",
+   "manba_bet": "381",
+   "tekshiruv": "1800/60/2*400/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasi sovitgichining temperaturasi 300 K. Isitkich temperaturasi 400 K dan 500 K gacha oshirilsa, FIK qanday o‘zgaradi?",
+   "A": "25 % dan 40 % gacha ortadi",
+   "B": "75 % dan 60 % gacha kamayadi",
+   "C": "25 % dan 50 % gacha ortadi",
+   "D": "33 % dan 67 % gacha ortadi",
+   "kalit": "A",
+   "izoh": "η₁ = 1 − 300/400 = 25 %, η₂ = 1 − 300/500 = 40 %. 75 % va 60 % — T₂/T₁ nisbatlari.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-300/500)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal mashinada isitkich 600 K da qoldirilib, sovitgich temperaturasi 300 K dan 200 K gacha pasaytirildi. FIK qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi, chunki isitkich temperaturasi o‘zgarmagan",
+   "B": "50 % dan ≈ 33 % gacha kamayadi",
+   "C": "50 % dan ≈ 67 % gacha ortadi",
+   "D": "50 % dan ≈ 83 % gacha ortadi",
+   "kalit": "C",
+   "izoh": "η₁ = 1 − 300/600 = 50 %, η₂ = 1 − 200/600 ≈ 67 %. T₂ pasaysa, FIK ortadi.",
+   "manba_bet": "383",
+   "tekshiruv": "(1-200/600)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Issiqlik mashinasi isitkichdan olgan issiqligi sovitgichga berganidan 1,25 marta ko‘p. Mashinaning FIK qancha?",
+   "A": "80 %",
+   "B": "25 %",
+   "C": "20 %",
+   "D": "12,5 %",
+   "kalit": "C",
+   "izoh": "Q₁ = 1,25Q₂: η = 1 − Q₂/Q₁ = 1 − 1/1,25 = 0,2. 25 % — ish Q₂ ga bo‘lingan, 80 % — Q₂/Q₁.",
+   "manba_bet": "380",
+   "tekshiruv": "(1-1/1.25)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ideal issiqlik mashinasi FIK ining isitkich temperaturasi o‘zgarmaganda sovitgich temperaturasiga bog‘liqligi tasvirlangan. Isitkichning temperaturasi qancha?",
+   "A": "500 K",
+   "B": "600 K",
+   "C": "250 K",
+   "D": "100 K",
+   "kalit": "A",
+   "izoh": "η = 0 bo‘lishi uchun T₂ = T₁ bo‘lishi kerak, grafik T₂ = 500 K da nolga tushadi. Tekshiruv: T₂ = 300 K da η = 1 − 300/500 = 40 % — grafikdagidek.",
+   "manba_bet": "381",
+   "tekshiruv": "500",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T₂, K",
+    "y": "η, %",
+    "x_min": 0,
+    "x_max": 600,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 100,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        100
+       ],
+       [
+        100,
+        80
+       ],
+       [
+        200,
+        60
+       ],
+       [
+        300,
+        40
+       ],
+       [
+        400,
+        20
+       ],
+       [
+        500,
+        0
+       ]
+      ],
+      "nom": "ηmax(T₂)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Issiqlik mashinasining ishchi moddasi grafikdagi uchburchak sikl bo‘yicha ishlaydi va bir siklda isitkichdan 2 kJ issiqlik oladi. Mashinaning FIK qancha?",
+   "A": "10 %",
+   "B": "60 %",
+   "C": "40 %",
+   "D": "20 %",
+   "kalit": "D",
+   "izoh": "A = ½·4 l·200 kPa = ½·4·10⁻³·2·10⁵ = 400 J, η = 400/2000 = 20 %. 40 % — uchburchak yuzasi o‘rniga to‘rtburchak yuzasi olingan.",
+   "manba_bet": "380",
+   "tekshiruv": "0.5*4e-3*2e5/2000*100",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 350,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        100
+       ],
+       [
+        1,
+        300
+       ],
+       [
+        5,
+        100
+       ],
+       [
+        1,
+        100
+       ]
+      ],
+      "nom": "sikl"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda to‘rt taktli karburatorli dvigatelning p–V diagrammasi (siqish darajasi 5) tasvirlangan. Qaysi bo‘lakda gaz ichki energiyasi hisobiga foydali ish bajaradi?",
+   "A": "1–2 (adiabatik siqish)",
+   "B": "3–4 (adiabatik kengayish — ishchi yurish)",
+   "C": "0–1 (so‘rish)",
+   "D": "2–3 (yonish, V = const)",
+   "kalit": "B",
+   "izoh": "3–4 da gaz issiqlik almashmasdan kengayadi va ichki energiyasi hisobiga ish bajaradi. 2–3 da hajm o‘zgarmaydi — ish nolga teng.",
+   "manba_bet": "382",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, birlik",
+    "y": "p, at",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 32,
+    "qadam_x": 1,
+    "qadam_y": 4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        1
+       ],
+       [
+        5,
+        1
+       ]
+      ],
+      "nom": "0–1"
+     },
+     {
+      "nuqtalar": [
+       [
+        5,
+        1
+       ],
+       [
+        4,
+        1.37
+       ],
+       [
+        3,
+        2.04
+       ],
+       [
+        2,
+        3.6
+       ],
+       [
+        1,
+        9.5
+       ]
+      ],
+      "nom": "1–2"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        9.5
+       ],
+       [
+        1,
+        30
+       ]
+      ],
+      "nom": "2–3"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        30
+       ],
+       [
+        2,
+        11.4
+       ],
+       [
+        3,
+        6.45
+       ],
+       [
+        4,
+        4.31
+       ],
+       [
+        5,
+        3.16
+       ]
+      ],
+      "nom": "3–4"
+     },
+     {
+      "nuqtalar": [
+       [
+        5,
+        3.16
+       ],
+       [
+        5,
+        1
+       ]
+      ],
+      "nom": "4–1"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda sovitgichi bir xil bo‘lgan ideal issiqlik mashinasi FIK ining isitkich temperaturasiga bog‘liqligi berilgan. T₁ = 750 K da FIK qancha bo‘ladi?",
+   "A": "55 %",
+   "B": "60 %",
+   "C": "65 %",
+   "D": "62,5 %",
+   "kalit": "B",
+   "izoh": "Jadvaldan T₂ = (1 − 0,25)·400 = 300 K. η = 1 − 300/750 = 60 %. 65 % — har 100 K ga FIK bir xil ortadi deb olingan.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-300/750)*100",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "T₁, K",
+     "η, %"
+    ],
+    "qatorlar": [
+     [
+      "400",
+      "25"
+     ],
+     [
+      "500",
+      "40"
+     ],
+     [
+      "600",
+      "50"
+     ],
+     [
+      "750",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Real issiqlik dvigatelining FIK nima uchun shu temperaturalardagi ideal FIK dan ancha kichik?",
+   "A": "Real dvigatelda isitkichdan olinadigan issiqlik bajarilgan ishdan kichik",
+   "B": "Real dvigatelda sovitgich bo‘lmaydi",
+   "C": "Real dvigatelda ishchi modda siklda ichki energiyasini to‘liq yo‘qotadi",
+   "D": "Gaz atmosferaga issiq holda chiqariladi, ishqalanish va yoqilg‘ining to‘la yonmasligi tufayli energiya yo‘qoladi",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada sanalgan yo‘qotishlar: issiq gazni chiqarish, issiqlik o‘tkazuvchanlik, ishqalanish, yoqilg‘ining to‘la yonmasligi.",
+   "manba_bet": "380",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Karburatorli dvigatel va dizel taqqoslanganda qaysi fikr to‘g‘ri?",
+   "A": "Dizelda yoqilg‘i asta-sekin, o‘zgarmas bosimda yonadi; karburatorlida — o‘zgarmas hajmda",
+   "B": "Ikkalasida ham aralashma sham uchquni bilan yondiriladi",
+   "C": "Dizelda yoqilg‘i o‘zgarmas hajmda yonadi; karburatorlida — o‘zgarmas bosimda",
+   "D": "Karburatorli dvigatel dizeldan tejamkorroq va FIK i kattaroq",
+   "kalit": "A",
+   "izoh": "Karburatorli dvigatelda yonish V = const da, dizelda p = const da boradi. Dizel tejamkorroq: FIK ≈ 40 %, karburatorlida 20–30 %.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dvigatel 1 soatda 12 kg benzin sarflaydi, FIK 30 %. Dvigatelning foydali quvvati qancha? q = 46 MJ/kg.",
+   "A": "≈ 46 kW",
+   "B": "≈ 2,8 kW",
+   "C": "≈ 107 kW",
+   "D": "≈ 153 kW",
+   "kalit": "A",
+   "izoh": "N = ηqm/t = 0,3·46·10⁶·12/3600 = 46 000 W. 153 kW — FIK hisobga olinmagan, 107 kW — isrof quvvati (0,7 ulush).",
+   "manba_bet": "420",
+   "tekshiruv": "0.3*46e6*12/3600/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Isitkichi 800 K, sovitgichi 300 K bo‘lgan real mashinaning FIK shu temperaturalardagi ideal FIK ning 60 % iga teng. Mashina bir siklda 10 kJ issiqlik olsa, qancha ish bajaradi?",
+   "A": "2,25 kJ",
+   "B": "6 kJ",
+   "C": "6,25 kJ",
+   "D": "3,75 kJ",
+   "kalit": "D",
+   "izoh": "ηmax = 1 − 300/800 = 0,625, ηreal = 0,6·0,625 = 0,375, A = 3,75 kJ. 6,25 kJ — ideal mashina ishi, 6 kJ — 60 % to‘g‘ridan FIK deb olingan.",
+   "manba_bet": "381",
+   "tekshiruv": "0.6*(1-300/800)*10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sovitgich temperaturasi 7 °C. FIK 30 % bo‘lgan dvigatel ishlashi uchun isitkich temperaturasi kamida qancha bo‘lishi kerak?",
+   "A": "23 °C",
+   "B": "400 °C",
+   "C": "10 °C",
+   "D": "127 °C",
+   "kalit": "D",
+   "izoh": "Real FIK ideal FIK dan oshmaydi: T₁ ≥ T₂/(1 − η) = 280/0,7 = 400 K = 127 °C. 400 °C — kelvin Selsiyga o‘tkazilmagan, 10 °C — Selsiy gradusi qo‘yilgan (7/0,7).",
+   "manba_bet": "381",
+   "tekshiruv": "280/0.7-273"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki ideal mashina ketma-ket ishlaydi: birinchisi 800 K li isitkichdan issiqlik olib, 500 K li jismga beradi; ikkinchisi shu issiqlikni olib, 300 K li sovitgichga beradi. Ikkalasining umumiy FIK qancha?",
+   "A": "77,5 %",
+   "B": "37,5 %",
+   "C": "50 %",
+   "D": "62,5 %",
+   "kalit": "D",
+   "izoh": "Q₂/Q₁ = T₂/T₁ dan umumiy ulush 500/800·300/500 = 3/8, η = 1 − 3/8 = 62,5 %. 77,5 % — FIK lar qo‘shilgan (37,5 + 40).",
+   "manba_bet": "386",
+   "tekshiruv": "(1-300/800)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Foydali quvvati 50 kW, FIK 25 % bo‘lgan dvigatel 1 soat ishlaganda sovitgichga qancha issiqlik beradi?",
+   "A": "180 MJ",
+   "B": "540 MJ",
+   "C": "150 kJ",
+   "D": "720 MJ",
+   "kalit": "B",
+   "izoh": "Q₂/A = (1 − η)/η = 3: Q₂ = 3·50 kW·3600 s = 540 MJ. 720 MJ — isitkichdan olingan issiqlik, 180 MJ — foydali ish.",
+   "manba_bet": "380",
+   "tekshiruv": "3*50e3*3600/1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda to‘rt taktli karburatorli dvigatelning p–V diagrammasi tasvirlangan. Qaysi ikki bo‘lakda gaz ish bajarmaydi (A = 0)?",
+   "A": "2–3 va 4–1 (izoxorik qismlar)",
+   "B": "1–2 va 2–3",
+   "C": "1–2 va 3–4 (adiabatik qismlar)",
+   "D": "3–4 va 4–1",
+   "kalit": "A",
+   "izoh": "Ish faqat hajm o‘zgarganda bajariladi; 2–3 va 4–1 da V = const, shuning uchun A = 0. Adiabatik qismlarda gaz siqiladi yoki kengayadi.",
+   "manba_bet": "382",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, birlik",
+    "y": "p, at",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 32,
+    "qadam_x": 1,
+    "qadam_y": 4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        5,
+        1
+       ],
+       [
+        4,
+        1.37
+       ],
+       [
+        3,
+        2.04
+       ],
+       [
+        2,
+        3.6
+       ],
+       [
+        1,
+        9.5
+       ]
+      ],
+      "nom": "1–2"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        9.5
+       ],
+       [
+        1,
+        30
+       ]
+      ],
+      "nom": "2–3"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        30
+       ],
+       [
+        2,
+        11.4
+       ],
+       [
+        3,
+        6.45
+       ],
+       [
+        4,
+        4.31
+       ],
+       [
+        5,
+        3.16
+       ]
+      ],
+      "nom": "3–4"
+     },
+     {
+      "nuqtalar": [
+       [
+        5,
+        3.16
+       ],
+       [
+        5,
+        1
+       ]
+      ],
+      "nom": "4–1"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sovitgichi bir xil bo‘lgan ideal mashina FIK ining isitkich temperaturasiga bog‘liqligi tasvirlangan. T₁ = 1 200 K da mashina bir siklda 8 kJ issiqlik olsa, qancha ish bajaradi?",
+   "A": "5,3 kJ",
+   "B": "2 kJ",
+   "C": "6 kJ",
+   "D": "8 kJ",
+   "kalit": "C",
+   "izoh": "Grafikdan T₂ = 300 K (η = 0) va T₁ = 1 200 K da η = 75 %: A = 0,75·8 = 6 kJ. 2 kJ — sovitgichga beriladigan issiqlik.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-300/1200)*8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T₁, K",
+    "y": "η, %",
+    "x_min": 0,
+    "x_max": 1300,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 100,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        300,
+        0
+       ],
+       [
+        400,
+        25
+       ],
+       [
+        500,
+        40
+       ],
+       [
+        600,
+        50
+       ],
+       [
+        750,
+        60
+       ],
+       [
+        900,
+        66.7
+       ],
+       [
+        1200,
+        75
+       ]
+      ],
+      "nom": "ηmax(T₁)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Issiqlik mashinasi grafikdagi sikl bo‘yicha ishlaydi, FIK 20 %. Mashina bir siklda sovitgichga qancha issiqlik beradi?",
+   "A": "2 kJ",
+   "B": "0,1 kJ",
+   "C": "2,5 kJ",
+   "D": "400 J",
+   "kalit": "A",
+   "izoh": "A = 250 kPa·2 l = 500 J, Q₁ = A/η = 2 500 J, Q₂ = Q₁ − A = 2 000 J. 2,5 kJ — isitkichdan olingan issiqlik.",
+   "manba_bet": "380",
+   "tekshiruv": "(2.5e5*2e-3/0.2-2.5e5*2e-3)/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 450,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        150
+       ],
+       [
+        1,
+        400
+       ],
+       [
+        3,
+        400
+       ],
+       [
+        3,
+        150
+       ],
+       [
+        1,
+        150
+       ]
+      ],
+      "nom": "sikl"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dizel dvigatelli avtobus 72 km/soat tezlikda 60 kW quvvat bilan harakatlanadi, FIK 36 %. 100 km yo‘lga qancha yonilg‘i sarflanadi? q = 42 MJ/kg.",
+   "A": "≈ 7,1 kg",
+   "B": "≈ 0,4 kg",
+   "C": "≈ 19,8 kg",
+   "D": "≈ 5,5 kg",
+   "kalit": "C",
+   "izoh": "m = NS/(ηqv) = 60 000·10⁵/(0,36·42·10⁶·20) ≈ 19,8 kg. 7,1 kg — FIK hisobga olinmagan, 5,5 kg — tezlik km/soatda qoldirilgan.",
+   "manba_bet": "421",
+   "tekshiruv": "60e3*1e5/(0.36*42e6*20)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Isitkichi 700 K, sovitgichi 350 K bo‘lgan real mashinaning tirsakli vali sekundiga 20 sikl bajaradi, har siklda 2 kJ issiqlik oladi, foydali quvvati 12 kW. Real FIK ideal FIK ning qancha qismi?",
+   "A": "60 %",
+   "B": "83 %",
+   "C": "30 %",
+   "D": "50 %",
+   "kalit": "A",
+   "izoh": "ηreal = 12 000/(20·2 000) = 30 %, ηmax = 1 − 350/700 = 50 %; 30/50 = 0,6. 30 % — real FIK ning o‘zi.",
+   "manba_bet": "381",
+   "tekshiruv": "(12000/40000)/0.5*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Xo‘jalik muzlatkichi xonaga 1 kJ issiqlik berdi, kompressor 200 J ish bajardi. Muzlatkich ichidan olingan issiqlik bajarilgan ishdan necha marta ko‘p?",
+   "A": "5 marta",
+   "B": "4 marta",
+   "C": "6 marta",
+   "D": "0,8 marta",
+   "kalit": "B",
+   "izoh": "Q₂ = Q₁ − A = 800 J, Q₂/A = 4. 5 marta — Q₁/A olingan, 6 marta — Q₂ = Q₁ + A deb hisoblangan.",
+   "manba_bet": "381",
+   "tekshiruv": "(1000-200)/200"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki ideal mashina bor: 1-sining isitkichi 600 K, sovitgichi 400 K; 2-siniki 500 K va 300 K. Qaysi mashinaning FIK katta?",
+   "A": "2-siniki: 40 % > 33 %",
+   "B": "1-siniki: 67 % > 60 %",
+   "C": "1-siniki: isitkichi issiqroq",
+   "D": "FIK lar teng, chunki temperaturalar farqi bir xil (200 K)",
+   "kalit": "A",
+   "izoh": "η₁ = 1 − 400/600 ≈ 33 %, η₂ = 1 − 300/500 = 40 %. FIK temperaturalar farqiga emas, T₂/T₁ nisbatiga bog‘liq. 67 % va 60 % — T₂/T₁.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-300/500)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ideal mashina isitkichi 500 K, sovitgichi 300 K. Qaysi biri FIK ni ko‘proq oshiradi: isitkichni 100 K ga isitishmi yoki sovitgichni 100 K ga sovitishmi?",
+   "A": "Ikkalasi bir xil: FIK 50 % bo‘ladi",
+   "B": "Isitkichni isitish: FIK 67 % bo‘ladi",
+   "C": "Isitkichni isitish: FIK 60 % bo‘ladi",
+   "D": "Sovitgichni sovitish: FIK 60 % bo‘ladi",
+   "kalit": "D",
+   "izoh": "T₁ = 600 K: η = 1 − 300/600 = 50 %. T₂ = 200 K: η = 1 − 200/500 = 60 %. Bir xil ΔT da T₂ ni pasaytirish foydaliroq.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-200/500)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektr quvvati 500 MW bo‘lgan issiqlik elektr stansiyasining FIK 40 %. Stansiya kondensator orqali har sekundda atrofga qancha issiqlik chiqaradi?",
+   "A": "300 MJ",
+   "B": "750 MJ",
+   "C": "200 MJ",
+   "D": "1 250 MJ",
+   "kalit": "B",
+   "izoh": "Q₁ = 500/0,4 = 1 250 MJ/s, Q₂ = 1250 − 500 = 750 MJ har sekundda. 1 250 MJ — isitkichdan olingan issiqlik, 300 MJ — 0,6·500.",
+   "manba_bet": "381",
+   "tekshiruv": "500/0.4-500"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "To‘rt silindrli, to‘rt taktli dvigatelning vali minutiga 2 400 marta aylanadi, har silindrda bir siklda 300 J foydali ish bajariladi. Dvigatelning quvvati qancha?",
+   "A": "48 kW",
+   "B": "24 kW",
+   "C": "6 kW",
+   "D": "12 kW",
+   "kalit": "B",
+   "izoh": "Har silindrda sekundiga 2400/60/2 = 20 sikl: N = 4·20·300 = 24 kW. 48 kW — har aylanishni sikl deb olish, 6 kW — bitta silindr.",
+   "manba_bet": "381",
+   "tekshiruv": "4*2400/60/2*300/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Issiqlik mashinasi sovitgichga bajargan ishidan 1,5 marta ko‘p issiqlik beradi. Bir siklda isitkichdan 5 kJ issiqlik olsa, qancha ish bajaradi?",
+   "A": "3,3 kJ",
+   "B": "7,5 kJ",
+   "C": "3 kJ",
+   "D": "2 kJ",
+   "kalit": "D",
+   "izoh": "Q₁ = A + 1,5A = 2,5A, A = 5/2,5 = 2 kJ (η = 40 %). 3 kJ — sovitgichga beriladigan issiqlik, 3,3 kJ — 5/1,5.",
+   "manba_bet": "380",
+   "tekshiruv": "5/2.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal issiqlik mashinasida isitkich va sovitgich temperaturalari farqi 240 K, FIK 40 %. Sovitgichning temperaturasi necha °C?",
+   "A": "33 °C",
+   "B": "327 °C",
+   "C": "87 °C",
+   "D": "360 °C",
+   "kalit": "C",
+   "izoh": "η = ΔT/T₁ → T₁ = 240/0,4 = 600 K, T₂ = 360 K = 87 °C. 360 °C — kelvin Selsiyga o‘tkazilmagan, 327 °C — isitkich temperaturasi.",
+   "manba_bet": "381",
+   "tekshiruv": "600-240-273"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Benzinli dvigatelda yonish oxiridagi gaz temperaturasi 1 600 °C, chiqarib yuboriladigan gazniki 400 °C deb olinsa, shu temperaturalar uchun FIK ning eng katta qiymati qancha?",
+   "A": "75 %",
+   "B": "≈ 36 %",
+   "C": "≈ 64 %",
+   "D": "≈ 25 %",
+   "kalit": "C",
+   "izoh": "T₁ = 1873 K, T₂ = 673 K: ηmax = 1 − 673/1873 ≈ 0,64. 75 % — Selsiy gradusi qo‘yilgan, 36 % — T₂/T₁.",
+   "manba_bet": "383",
+   "tekshiruv": "(1-673/1873)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "To‘rt taktli dvigatelda so‘rish, siqish va chiqarish taktlari qanday energiya hisobiga bajariladi?",
+   "A": "Akkumulyator energiyasi hisobiga",
+   "B": "Atmosfera bosimi bajargan ish hisobiga",
+   "C": "Ishchi taktda aylantirilgan maxovikning energiyasi hisobiga",
+   "D": "Har bir taktda yongan yoqilg‘i energiyasi hisobiga",
+   "kalit": "C",
+   "izoh": "Faqat 3-takt ishchi; qolgan uch takt shu taktda maxovikka berilgan kinetik energiya hisobiga o‘tadi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Teplovoz dizeli 280 kW foydali quvvat bilan ishlab, 1 soatda 60 kg dizel yonilg‘isi sarflaydi. Dizelning FIK qancha? q = 42 MJ/kg.",
+   "A": "≈ 11 %",
+   "B": "40 %",
+   "C": "60 %",
+   "D": "≈ 0,7 %",
+   "kalit": "B",
+   "izoh": "η = Nt/(qm) = 280 000·3600/(42·10⁶·60) = 0,4. 11 % — 280 kW·soat to‘g‘ridan 2 520 MJ ga bo‘lingan, 0,7 % — vaqt 60 s olingan, 60 % — isrof ulushi.",
+   "manba_bet": "420",
+   "tekshiruv": "280e3*3600/(42e6*60)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir silindrli, to‘rt taktli benzin dvigatelining vali 3 000 ayl/min tezlik bilan aylanadi, har siklda 0,1 g benzin yonadi, FIK 25 %. Dvigatelning quvvati qancha? q = 46 MJ/kg.",
+   "A": "≈ 115 kW",
+   "B": "≈ 28,8 kW",
+   "C": "≈ 57,5 kW",
+   "D": "≈ 1,15 kW",
+   "kalit": "B",
+   "izoh": "Bir siklda A = 0,25·10⁻⁴·46·10⁶ = 1 150 J; sekundiga 3000/60/2 = 25 sikl: N = 28 750 W. 57,5 kW — har aylanish sikl deb olingan, 115 kW — FIK unutilgan.",
+   "manba_bet": "421",
+   "tekshiruv": "0.25*1e-4*46e6*25/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki ideal mashina ketma-ket ishlaydi: birinchisining sovitgichi ikkinchisining isitkichi bo‘ladi. Eng yuqori temperatura 800 K, eng pasti 400 K. Ikkala mashina bir xil ish bajarishi uchun oraliq temperatura qancha bo‘lishi kerak?",
+   "A": "600 K",
+   "B": "≈ 566 K",
+   "C": "500 K",
+   "D": "700 K",
+   "kalit": "A",
+   "izoh": "Q₂/Q₁ = T₂/T₁ dan A = Q·ΔT/T, ya’ni bir xil Q oqimida A ∼ ΔT: 800 − T = T − 400 → T = 600 K. 566 K — FIK lar teng bo‘lish sharti (√(T₁T₂)).",
+   "manba_bet": "386",
+   "tekshiruv": "(800+400)/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki ideal mashina ketma-ket ishlaydi: birinchisining sovitgichi ikkinchisining isitkichi bo‘ladi. Eng yuqori temperatura 1 000 K, eng pasti 250 K. Ikkala mashinaning FIK i teng bo‘lishi uchun oraliq temperatura qancha bo‘lishi kerak?",
+   "A": "500 K",
+   "B": "375 K",
+   "C": "625 K",
+   "D": "750 K",
+   "kalit": "A",
+   "izoh": "1 − T/1000 = 1 − 250/T → T² = 1000·250, T = 500 K (har birining FIK 50 %). 625 K — o‘rta arifmetik: bu ishlar teng bo‘lish sharti.",
+   "manba_bet": "386",
+   "tekshiruv": "(1000*250)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Bir atomli ideal gaz grafikdagi sikl bo‘yicha soat mili yo‘nalishida (1–2–3–4) ishlaydi. Siklning FIK qancha?",
+   "A": "20 %",
+   "B": "≈ 66,7 %",
+   "C": "≈ 15,4 %",
+   "D": "75 %",
+   "kalit": "C",
+   "izoh": "A = 100 kPa·2 l = 200 J. Gaz issiqlikni 1–2 (izoxorik, 1,5VΔp = 300 J) va 2–3 (izobarik, 2,5pΔV = 1 000 J) da oladi: Q₁ = 1 300 J, η ≈ 15,4 %. 66,7 % — faqat 1–2 dagi issiqlik olingan, 20 % — faqat 2–3 dagi issiqlik olingan, 75 % — Karno FIK.",
+   "manba_bet": "380",
+   "tekshiruv": "200/1300*100",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 250,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        100
+       ],
+       [
+        2,
+        200
+       ],
+       [
+        4,
+        200
+       ],
+       [
+        4,
+        100
+       ],
+       [
+        2,
+        100
+       ]
+      ],
+      "nom": "1→2→3→4→1"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir atomli ideal gaz sikl bajaradi: 2 l, 100 kPa holatdan izoxorik 200 kPa gacha, izobarik 4 l gacha, izoxorik 100 kPa gacha va izobarik dastlabki holatga. Shu siklning eng yuqori va eng past temperaturalari orasida ishlaydigan Karno siklining FIK qancha?",
+   "A": "25 %",
+   "B": "≈ 15,4 %",
+   "C": "50 %",
+   "D": "75 %",
+   "kalit": "D",
+   "izoh": "T ∼ pV: Tmin (2 l, 100 kPa) va Tmax (4 l, 200 kPa) nisbati 4 ga teng: η = 1 − 1/4 = 75 %. 50 % — faqat bosim yoki hajm nisbati olingan; ≈ 15,4 % — siklning o‘z FIK i, 25 % — Tmin/Tmax nisbatining o‘zi.",
+   "manba_bet": "380",
+   "tekshiruv": "(1-1/4)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Real dvigatelning isitkichi 1 000 K, sovitgichi 300 K, FIK 35 %. Shu dvigatel FIK ini ideal FIK gacha yetkazish mumkin bo‘lganda, bir xil yoqilg‘idan olinadigan foydali ish necha marta ortardi?",
+   "A": "1,5 marta",
+   "B": "2 marta",
+   "C": "0,5 marta",
+   "D": "3,5 marta",
+   "kalit": "B",
+   "izoh": "ηmax = 1 − 300/1000 = 70 %; ish ∼ η: 70/35 = 2 marta. 0,5 — nisbat teskari olingan, 3,5 — 0,35·10 hisoblangan.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-300/1000)/0.35"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal mashina sovitgichi o‘zgarmagan holda isitkichining absolyut temperaturasi 20 % oshirildi. Dastlabki FIK 40 % bo‘lsa, yangi FIK qancha?",
+   "A": "60 %",
+   "B": "48 %",
+   "C": "50 %",
+   "D": "52 %",
+   "kalit": "C",
+   "izoh": "T₂/T₁ = 0,6 edi, endi 0,6/1,2 = 0,5: η = 50 %. 48 % — FIK 1,2 marta oshirilgan, 60 % — 20 foiz punkti qo‘shilgan.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-0.6/1.2)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal mashinaning FIK 30 %. Isitkich temperaturasi o‘zgarmagan holda sovitgichning absolyut temperaturasi 20 % pasaytirilsa, FIK qancha bo‘ladi?",
+   "A": "24 %",
+   "B": "50 %",
+   "C": "36 %",
+   "D": "44 %",
+   "kalit": "D",
+   "izoh": "T₂/T₁ = 0,7, yangi nisbat 0,7·0,8 = 0,56: η = 44 %. 36 % — FIK 1,2 marta oshirilgan, 50 % — 20 foiz punkti qo‘shilgan.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-0.7*0.8)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sovitgichi 240 K bo‘lgan ideal mashinaning FIK 20 % dan 40 % gacha oshishi uchun isitkich temperaturasini necha kelvinga oshirish kerak?",
+   "A": "60 K ga",
+   "B": "100 K ga",
+   "C": "300 K ga",
+   "D": "200 K ga",
+   "kalit": "B",
+   "izoh": "T₁ = 240/0,8 = 300 K, T₁′ = 240/0,6 = 400 K: ΔT = 100 K. 200 K — FIK 2 marta oshdi deb T₁ ham 2 marta oshirilgan, 60 K — 0,2·300.",
+   "manba_bet": "381",
+   "tekshiruv": "240/0.6-240/0.8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Foydali quvvati 21 kW, FIK 30 % bo‘lgan dvigatel sovitgichga beradigan issiqlikning hammasini sovituvchi suv olib ketadi. Suv 10 °C ga isisa, har sekundda qancha suv o‘tishi kerak? c = 4200 J/(kg·K).",
+   "A": "0,5 kg",
+   "B": "≈ 1,67 kg",
+   "C": "0,15 kg",
+   "D": "≈ 1,17 kg",
+   "kalit": "D",
+   "izoh": "Q₂ = N(1 − η)/η = 21·7/3 = 49 kW; m = 49 000/(4200·10) ≈ 1,17 kg/s. 1,67 kg — isitkich issiqligi Q₁ = 70 kW olingan, 0,5 kg — foydali quvvat olingan.",
+   "manba_bet": "380",
+   "tekshiruv": "21e3*0.7/0.3/(4200*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil 72 km/soat tezlikda 100 km ga 8 l benzin sarflaydi, dvigatel FIK 25 %. Dvigatelning o‘rtacha foydali quvvati qancha? q = 46 MJ/kg, ρ = 0,7 kg/l.",
+   "A": "≈ 46 kW",
+   "B": "≈ 12,9 kW",
+   "C": "≈ 3,6 kW",
+   "D": "≈ 18,4 kW",
+   "kalit": "B",
+   "izoh": "m = 5,6 kg; N = ηqmv/S = 0,25·46·10⁶·5,6·20/10⁵ ≈ 12 880 W. 46 kW — tezlik km/soatda (72) qo‘yilgan, 18,4 kW — zichlik hisobga olinmagan (8 kg).",
+   "manba_bet": "421",
+   "tekshiruv": "0.25*46e6*5.6*20/1e5/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ixtirochi isitkichi 600 K, sovitgichi 300 K bo‘lgan dvigatel 1 kg yoqilg‘idan (q = 40 MJ/kg) 25 MJ foydali ish oladi, deb da’vo qilmoqda. Bu da’vo haqida qaysi xulosa to‘g‘ri?",
+   "A": "Mumkin emas: FIK 62,5 % chiqadi, ideal FIK esa 50 %",
+   "B": "Mumkin emas: FIK 160 % chiqadi",
+   "C": "Mumkin: FIK 62,5 % — 100 % dan kichik",
+   "D": "Mumkin: Q₂ = 15 MJ — energiya saqlanadi",
+   "kalit": "A",
+   "izoh": "η = 25/40 = 62,5 %, ammo bu temperaturalarda ηmax = 1 − 300/600 = 50 %. Energiya saqlanishi yetarli emas — real FIK ideal FIK dan oshmaydi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Issiqlik dvigatellari haqidagi fikrlardan qaysi biri to‘g‘ri? 1) FIK = A/Q₂; 2) siklda ishchi modda ichki energiyasi o‘zgarmaydi; 3) ideal mashina FIK ishchi modda turiga bog‘liq; 4) sovitgichsiz dvigatel ishlay olmaydi.",
+   "A": "1 va 3",
+   "B": "2, 3 va 4",
+   "C": "1 va 2",
+   "D": "2 va 4",
+   "kalit": "D",
+   "izoh": "FIK maxraji Q₁ (1 noto‘g‘ri), ideal FIK faqat T₁ va T₂ ga bog‘liq (3 noto‘g‘ri). Siklda ΔU = 0 va Q₂ ≠ 0 — to‘g‘ri fikrlar.",
+   "manba_bet": "383",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal mashina bir siklda 600 J ish bajarib, sovitgichga 900 J beradi. Isitkichi 500 K. Sovitgich temperaturasini necha kelvinga pasaytirsak, xuddi shu Q₁ da ish 2 marta ortadi?",
+   "A": "200 K ga",
+   "B": "100 K ga",
+   "C": "300 K ga",
+   "D": "150 K ga",
+   "kalit": "A",
+   "izoh": "Q₁ = 1 500 J, η = 40 %, T₂ = 0,6·500 = 300 K. Ish 1 200 J bo‘lishi uchun η′ = 80 %, T₂′ = 0,2·500 = 100 K: pasayish 200 K. 150 K — T₂ ikki marta kamaytirilgan, 100 K — yangi temperaturaning o‘zi.",
+   "manba_bet": "386",
+   "tekshiruv": "0.6*500-0.2*500"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal mashina isitkichi 600 K, sovitgichi 300 K, foydali quvvati 10 kW. Mashina sovitgichga 1 minutda qancha issiqlik beradi?",
+   "A": "10 kJ",
+   "B": "1 200 kJ",
+   "C": "600 kJ",
+   "D": "300 kJ",
+   "kalit": "C",
+   "izoh": "η = 50 %, demak Q₂ = A: 1 minutda A = 10 kW·60 s = 600 kJ, Q₂ = 600 kJ. 1 200 kJ — isitkichdan olingan issiqlik.",
+   "manba_bet": "381",
+   "tekshiruv": "10*60*(1-0.5)/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Karburatorli dvigatelda aralashmani kuchliroq siqib FIK ni oshirish nega cheklangan, dizelda esa bu muammo yo‘q?",
+   "A": "Kuchli siqishda aralashma soviydi; dizelda havo isitiladi",
+   "B": "Qattiq siqilgan aralashma o‘z-o‘zidan yonib ketadi; dizelda esa avval faqat havo siqiladi",
+   "C": "Kuchli siqishda klapanlar ochilib ketadi; dizelda klapan yo‘q",
+   "D": "Siqish FIK ga ta’sir qilmaydi; dizel arzon yoqilg‘i ishlatadi",
+   "kalit": "B",
+   "izoh": "Karburatorli dvigatelda aralashma oldindan tayyorlanadi va qattiq siqilsa vaqtidan oldin alangalanadi. Dizelda havo siqiladi, yoqilg‘i keyin purkaladi va o‘z-o‘zidan yonadi.",
+   "manba_bet": "381",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Issiqlik mashinasining FIK 25 %. Isitkichdan olinadigan issiqlik o‘zgarmagan holda sovitgichga beriladigan issiqlik 20 % kamaytirilsa, FIK qancha bo‘ladi?",
+   "A": "40 %",
+   "B": "20 %",
+   "C": "45 %",
+   "D": "30 %",
+   "kalit": "A",
+   "izoh": "Q₂ = 0,75Q₁ edi, endi 0,8·0,75Q₁ = 0,6Q₁: η = 1 − 0,6 = 40 %. 30 % — FIK 1,2 marta oshirilgan, 45 % — 20 foiz punkti qo‘shilgan.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-0.8*0.75)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz p–V diagrammada 1 l, 100 kPa → 1 l, 300 kPa → 3 l, 300 kPa → 3 l, 100 kPa → boshlang‘ich holat siklini bajaradi. Sikl teskari yo‘nalishda o‘tkazilsa (sovitish mashinasi), tashqi kuchlar bir siklda qancha ish bajaradi?",
+   "A": "900 J",
+   "B": "600 J",
+   "C": "400 J",
+   "D": "0 J",
+   "kalit": "C",
+   "izoh": "Yo‘nalish o‘zgarsa ham sikl yuzasi o‘zgarmaydi: A = 200 kPa·2 l = 400 J, endi bu ishni tashqi kuchlar bajaradi. 600 J — pastki izobara ostidagi yuza qo‘shilgan.",
+   "manba_bet": "380",
+   "tekshiruv": "2e5*2e-3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal mashina isitkichi 400 K, sovitgichi 300 K. Ikkala temperatura bir xil — 100 K ga oshirilsa, FIK qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi, chunki farq 100 K ligicha qoladi",
+   "B": "25 % dan ≈ 33 % gacha ortadi",
+   "C": "25 % dan 20 % gacha kamayadi",
+   "D": "25 % dan 40 % gacha ortadi",
+   "kalit": "C",
+   "izoh": "η₁ = 1 − 300/400 = 25 %, η₂ = 1 − 400/500 = 20 %. FIK farqqa emas, T₂/T₁ nisbatiga bog‘liq: farq bir xil bo‘lsa, T₁ ortgani sari FIK kamayadi.",
+   "manba_bet": "381",
+   "tekshiruv": "(1-400/500)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Isitkichi 727 °C bo‘lgan ideal mashinaning sovitgichi — atmosfera havosi. Qishda havo −23 °C, yozda 27 °C. Fasllar bo‘yicha FIK qanday farq qiladi?",
+   "A": "Farq qilmaydi, chunki isitkich bir xil",
+   "B": "Qishda ≈ 7 foiz punktga katta (≈ 103 % va ≈ 96 %)",
+   "C": "Yozda 5 foiz punktga katta (75 % va 70 %)",
+   "D": "Qishda 5 foiz punktga katta (75 % va 70 %)",
+   "kalit": "D",
+   "izoh": "T₁ = 1000 K; qishda T₂ = 250 K → 75 %, yozda 300 K → 70 %. Sovitgich sovuqroq bo‘lsa, FIK katta. ≈ 103 % — Selsiy gradusi qo‘yilgan (FIK 100 % dan oshmaydi).",
+   "manba_bet": "381",
+   "tekshiruv": "(1-250/1000)*100"
+  }
+ ]
+}

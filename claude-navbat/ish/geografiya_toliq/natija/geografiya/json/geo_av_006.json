@@ -1,0 +1,1475 @@
+{
+ "mavzu_id": 1599,
+ "mavzu_kodi": "geo_av_006",
+ "mavzu": "Daraja to‘ri yordamida masofalarni aniqlash",
+ "bolim": "Amaliy mashg‘ulotlar (M. Avezov, M. Mirakmalov)",
+ "manba": "UZZEHN Geografiya premium qo‘llanmasi (Amaliy mashg‘ulotlar), 23–27-betlar",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Meridian bo‘ylab 1° yoyning o‘rtacha uzunligi qancha?",
+   "A": "111,3 km",
+   "B": "96,5 km",
+   "C": "100,0 km",
+   "D": "111,1 km",
+   "kalit": "D",
+   "izoh": "Meridian bo‘ylab 1° = 111,1 km; 111,3 km — ekvatordagi 1° parallel yoyi.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ekvatorda 1° parallel yoyining uzunligi qancha?",
+   "A": "55,8 km",
+   "B": "111,3 km",
+   "C": "104,6 km",
+   "D": "111,1 km",
+   "kalit": "B",
+   "izoh": "Ekvatorda l = 111,3 km; undan qutblarga tomon parallel yoyi qisqaradi.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "1° parallel yoyining uzunligi kenglikka qarab qaysi formula bilan topiladi?",
+   "A": "l = 111,3 : φ",
+   "B": "l = 111,3 cos φ",
+   "C": "l = 111,3 sin φ",
+   "D": "l = 111,1 tg φ",
+   "kalit": "B",
+   "izoh": "Parallel yoyi kenglik kosinusiga proporsional: l = 111,3 cos φ.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qutbda 1° parallel yoyining uzunligi qancha?",
+   "A": "111,3 km",
+   "B": "55,8 km",
+   "C": "0 km",
+   "D": "111,1 km",
+   "kalit": "C",
+   "izoh": "Qutbda cos 90° = 0, shuning uchun parallel bo‘ylab masofa bo‘lmaydi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "60° kenglikda 1° parallel yoyining uzunligi taxminan qancha?",
+   "A": "71,7 km",
+   "B": "55,8 km",
+   "C": "85,4 km",
+   "D": "96,5 km",
+   "kalit": "B",
+   "izoh": "60° da l ≈ 55,8 km — ekvatordagi qiymatning qariyb yarmi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Parallellarning uzunligi ekvatordan qutblarga tomon qanday o‘zgaradi?",
+   "A": "uzayib boradi",
+   "B": "45° gacha uzayadi",
+   "C": "o‘zgarmaydi",
+   "D": "qisqarib boradi",
+   "kalit": "D",
+   "izoh": "l = 111,3 cos φ: kenglik ortgan sari kosinus kamayadi, parallel qisqaradi.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki nuqta bir xil yarimsharda (masalan, ikkalasi sharqiy uzunlikda) bo‘lsa, darajalar bilan nima qilinadi?",
+   "A": "bo‘linadi",
+   "B": "qo‘shiladi",
+   "C": "ayiriladi",
+   "D": "ko‘paytiriladi",
+   "kalit": "C",
+   "izoh": "Bir xil yarimsharda darajalar ayiriladi; turli yarimsharda qo‘shiladi.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki nuqtadan biri sharqiy, ikkinchisi g‘arbiy uzunlikda bo‘lsa, darajalar bilan nima qilinadi?",
+   "A": "qo‘shiladi",
+   "B": "ayiriladi",
+   "C": "bo‘linadi",
+   "D": "ko‘paytiriladi",
+   "kalit": "A",
+   "izoh": "Turli yarimsharda nuqtalar boshlang‘ich meridianning ikki tomonida — darajalar qo‘shiladi.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Meridian bo‘ylab masofa topilganda gradus farqi qaysi songa ko‘paytiriladi?",
+   "A": "60 km ga",
+   "B": "55,8 km ga",
+   "C": "111,1 km ga",
+   "D": "111,3 km ga",
+   "kalit": "C",
+   "izoh": "Meridian bo‘ylab 1° yoy hamma joyda o‘rtacha 111,1 km.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Parallel bo‘ylab masofa topilganda gradus farqi nimaga ko‘paytiriladi?",
+   "A": "shu kenglikdagi 1° parallel yoyi uzunligiga",
+   "B": "har doim 111,1 km ga",
+   "C": "har doim 111,3 km ga",
+   "D": "1° meridian yoyi uzunligiga",
+   "kalit": "A",
+   "izoh": "Parallel bo‘ylab l kenglikka bog‘liq, shuning uchun mos kenglikdagi qiymat olinadi.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "30° kenglikda 1° parallel yoyining uzunligi qancha?",
+   "A": "85,384 km",
+   "B": "71,687 km",
+   "C": "96,475 km",
+   "D": "104,635 km",
+   "kalit": "C",
+   "izoh": "30° da l = 96,475 km; 104,635 km — 20° kenglikdagi qiymat.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "20° kenglikda 1° parallel yoyining uzunligi qancha?",
+   "A": "100,938 km",
+   "B": "96,475 km",
+   "C": "109,627 km",
+   "D": "104,635 km",
+   "kalit": "D",
+   "izoh": "20° da l = 104,635 km; 109,627 km — 10° kenglikdagi qiymat.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "10° kenglikda 1° parallel yoyining uzunligi qancha?",
+   "A": "111,307 km",
+   "B": "104,635 km",
+   "C": "100,938 km",
+   "D": "109,627 km",
+   "kalit": "D",
+   "izoh": "10° da l = 109,627 km; 111,307 km — ekvatordagi qiymat.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "50° kenglikda 1° parallel yoyining uzunligi qancha?",
+   "A": "71,687 km",
+   "B": "55,793 km",
+   "C": "85,384 km",
+   "D": "96,475 km",
+   "kalit": "A",
+   "izoh": "50° da l = 71,687 km; 55,793 km — 60° kenglikdagi qiymat.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "40° kenglikda 1° parallel yoyining uzunligi qancha?",
+   "A": "71,687 km",
+   "B": "55,793 km",
+   "C": "85,384 km",
+   "D": "96,475 km",
+   "kalit": "C",
+   "izoh": "40° da l = 85,384 km; 96,475 km — 30° kenglikdagi qiymat.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Masalalarda Toshkent qaysi kenglikda deb olinadi?",
+   "A": "43° sh.k.",
+   "B": "39,5° sh.k.",
+   "C": "45° sh.k.",
+   "D": "41° sh.k.",
+   "kalit": "D",
+   "izoh": "Toshkent 41° sh.k. da; 39,5° — Buxoroning kengligi.",
+   "manba_bet": "24",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Masalalarda Buxoro qaysi kenglikda deb olinadi?",
+   "A": "39,5° sh.k.",
+   "B": "37° sh.k.",
+   "C": "41° sh.k.",
+   "D": "40,5° sh.k.",
+   "kalit": "A",
+   "izoh": "Buxoro 39,5° sh.k. da; 41° — Toshkentning kengligi.",
+   "manba_bet": "24",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi kenglik ekvator bilan qutbning aynan o‘rtasida joylashgan?",
+   "A": "66,5°",
+   "B": "45°",
+   "C": "60°",
+   "D": "30°",
+   "kalit": "B",
+   "izoh": "45° dan ekvatorgacha ham, qutbgacha ham 45° — masofa teng, ≈ 5000 km.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "1° meridian yoyining uzunligi turli kengliklarda qanday bo‘ladi?",
+   "A": "hamma joyda bir xil",
+   "B": "ekvatorda eng katta",
+   "C": "kenglik ortishi bilan kamayadi",
+   "D": "qutbda nolga teng",
+   "kalit": "A",
+   "izoh": "Meridian bo‘ylab 1° = 111,1 km hamma joyda bir xil; kenglikka parallel yoyi bog‘liq.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Mavzu xulosasiga ko‘ra daraja to‘ri nimani aniqlash imkonini beradi?",
+   "A": "faqat koordinatani",
+   "B": "koordinatani ham, masofani ham",
+   "C": "faqat yo‘nalish azimutini",
+   "D": "faqat joyning balandligini",
+   "kalit": "B",
+   "izoh": "Daraja to‘ri nafaqat koordinatani, balki nuqtalar orasidagi masofani ham beradi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Toshkent 41° sh.k. da joylashgan. Undan ekvatorgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 4563 km",
+   "B": "≈ 14 554 km",
+   "C": "≈ 5444 km",
+   "D": "≈ 4555 km",
+   "kalit": "D",
+   "izoh": "41 · 111,1 ≈ 4555 km; 4563 km — meridian o‘rniga 111,3 olingan xato.",
+   "manba_bet": "24",
+   "tekshiruv": "41*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Toshkent 41° sh.k. da joylashgan. Undan Shimoliy qutbgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 5444 km",
+   "B": "≈ 5454 km",
+   "C": "≈ 14 554 km",
+   "D": "≈ 4555 km",
+   "kalit": "A",
+   "izoh": "90 − 41 = 49°; 49 · 111,1 ≈ 5444 km.",
+   "manba_bet": "24",
+   "tekshiruv": "49*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buxoro 39,5° sh.k. da joylashgan. Undan ekvatorgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 4396 km",
+   "B": "≈ 5611 km",
+   "C": "≈ 14 388 km",
+   "D": "≈ 4389 km",
+   "kalit": "D",
+   "izoh": "39,5 · 111,1 ≈ 4389 km; 5611 km — qutbgacha bo‘lgan masofa.",
+   "manba_bet": "24",
+   "tekshiruv": "39.5*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chelyuskin burni 77,7° sh.k. da. Undan ekvatorgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 8648 km",
+   "B": "≈ 1367 km",
+   "C": "≈ 8633 km",
+   "D": "≈ 9855 km",
+   "kalit": "C",
+   "izoh": "77,7 · 111,1 ≈ 8633 km; 1367 km — Shimoliy qutbgacha masofa.",
+   "manba_bet": "24",
+   "tekshiruv": "77.7*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Piay burni 1,3° sh.k. da. Undan ekvatorgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 144 km",
+   "B": "≈ 111 km",
+   "C": "≈ 10 143 km",
+   "D": "≈ 1443 km",
+   "kalit": "A",
+   "izoh": "1,3 · 111,1 ≈ 144 km; Piay ekvatorga juda yaqin.",
+   "manba_bet": "24",
+   "tekshiruv": "1.3*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Atlantika okeani ekvator bo‘ylab 50,8° g‘.u. dan 9,2° shq.u. gacha cho‘zilgan. Gradus farqi qancha?",
+   "A": "60°",
+   "B": "50,8°",
+   "C": "59°",
+   "D": "41,6°",
+   "kalit": "A",
+   "izoh": "Turli yarimsharlar — qo‘shiladi: 50,8° + 9,2° = 60°.",
+   "manba_bet": "23",
+   "tekshiruv": "50.8+9.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Afrika ekvator bo‘ylab 9,2° shq.u. dan 43,2° shq.u. gacha cho‘zilgan. Gradus farqi qancha?",
+   "A": "52,4°",
+   "B": "33°",
+   "C": "34°",
+   "D": "43,2°",
+   "kalit": "C",
+   "izoh": "Bir xil yarimshar — ayiriladi: 43,2° − 9,2° = 34°.",
+   "manba_bet": "23",
+   "tekshiruv": "43.2-9.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Avstraliya 140° shq.u. bo‘ylab 18° j.k. dan 38° j.k. gacha cho‘zilgan. Bu masofa qancha?",
+   "A": "6222 km",
+   "B": "2222 km",
+   "C": "2226 km",
+   "D": "3784 km",
+   "kalit": "B",
+   "izoh": "38° − 18° = 20°; meridian bo‘ylab 20 · 111,1 = 2222 km.",
+   "manba_bet": "24",
+   "tekshiruv": "20*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Meridian bo‘ylab 22° yoyning uzunligi qancha?",
+   "A": "≈ 4777 km",
+   "B": "≈ 2222 km",
+   "C": "≈ 2449 km",
+   "D": "≈ 2444 km",
+   "kalit": "D",
+   "izoh": "22 · 111,1 ≈ 2444 km; 2449 km — 111,3 ga ko‘paytirish xatosi.",
+   "manba_bet": "24",
+   "tekshiruv": "22*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Meridian bo‘ylab 43° yoyning uzunligi qancha?",
+   "A": "≈ 4777 km",
+   "B": "≈ 5444 km",
+   "C": "≈ 4786 km",
+   "D": "≈ 4555 km",
+   "kalit": "A",
+   "izoh": "43 · 111,1 ≈ 4777 km.",
+   "manba_bet": "24",
+   "tekshiruv": "43*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Meridian bo‘ylab 66,5° yoyning uzunligi qancha?",
+   "A": "≈ 6650 km",
+   "B": "≈ 2611 km",
+   "C": "≈ 7401 km",
+   "D": "≈ 7388 km",
+   "kalit": "D",
+   "izoh": "66,5 · 111,1 ≈ 7388 km; 2611 km — 90° dan ayirib olingan qoldiq uchun.",
+   "manba_bet": "24",
+   "tekshiruv": "66.5*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "45° sh.k. dagi nuqtadan ekvatorgacha va Shimoliy qutbgacha meridian bo‘ylab masofalar qanday?",
+   "A": "teng, ikkalasigacha ham ≈ 5000 km",
+   "B": "qutbgacha ≈ 5000 km, ekvatorgacha ≈ 10 000 km",
+   "C": "ekvatorgacha ≈ 5000 km, qutbgacha ≈ 10 000 km",
+   "D": "teng, ikkalasigacha ham ≈ 10 000 km",
+   "kalit": "A",
+   "izoh": "45 · 111,1 va (90 − 45) · 111,1 teng — ≈ 5000 km.",
+   "manba_bet": "24",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chelyuskin burni 77,7° sh.k. da. Undan Shimoliy qutbgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 8633 km",
+   "B": "≈ 1235 km",
+   "C": "≈ 1367 km",
+   "D": "≈ 1111 km",
+   "kalit": "C",
+   "izoh": "90 − 77,7 = 12,3°; 12,3 · 111,1 ≈ 1367 km.",
+   "manba_bet": "24",
+   "tekshiruv": "12.3*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Atlantika okeani ekvator bo‘ylab 60° ga cho‘zilgan. Uning ekvator bo‘ylab kengligi qancha?",
+   "A": "6666 km",
+   "B": "6678 km",
+   "C": "6000 km",
+   "D": "7000 km",
+   "kalit": "B",
+   "izoh": "Ekvator — parallel, 1° = 111,3 km: 60 · 111,3 = 6678 km.",
+   "manba_bet": "23",
+   "tekshiruv": "60*111.3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hind okeani ekvator bo‘ylab 42° shq.u. dan 100° shq.u. gacha cho‘zilgan. Bu masofa qancha?",
+   "A": "≈ 6444 km",
+   "B": "≈ 15 805 km",
+   "C": "≈ 4675 km",
+   "D": "≈ 6455 km",
+   "kalit": "D",
+   "izoh": "Bir yarimshar: 100 − 42 = 58°; 58 · 111,3 ≈ 6455 km.",
+   "manba_bet": "25",
+   "tekshiruv": "58*111.3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Manaus 3° j.k. da, Parana 32° j.k. da, ikkalasi bir uzunlikda. Ular orasidagi masofa qancha?",
+   "A": "≈ 3228 km",
+   "B": "≈ 3222 km",
+   "C": "≈ 2800 km",
+   "D": "≈ 3889 km",
+   "kalit": "B",
+   "izoh": "Bir yarimshar: 32 − 3 = 29°; meridian bo‘ylab 29 · 111,1 ≈ 3222 km.",
+   "manba_bet": "25",
+   "tekshiruv": "29*111.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Qaysi juft nuqtalar orasidagi gradus farqini topishda darajalar qo‘shiladi?",
+   "A": "18° j.k. va 38° j.k.",
+   "B": "50,8° g‘.u. va 9,2° shq.u.",
+   "C": "71° g‘.u. va 50° g‘.u.",
+   "D": "9,2° shq.u. va 43,2° shq.u.",
+   "kalit": "B",
+   "izoh": "Faqat birinchi juftlik turli yarimsharlarda — darajalar qo‘shiladi.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Qaysi juft nuqtalar orasidagi gradus farqini topishda darajalar ayiriladi?",
+   "A": "11° sh.k. va 38° j.k.",
+   "B": "32° sh.k. va 35° j.k.",
+   "C": "3° j.k. va 32° j.k.",
+   "D": "21° sh.k. va 66° j.k.",
+   "kalit": "C",
+   "izoh": "3° j.k. va 32° j.k. bir yarimsharda — ayiriladi; qolganlari turli yarimsharlarda.",
+   "manba_bet": "25",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun 90° kenglikda parallel bo‘ylab masofa bo‘lmaydi?",
+   "A": "qutbda parallel 111,3 km ga teng",
+   "B": "qutbda 1° parallel yoyi uzunligi nolga teng",
+   "C": "qutbda gradus farqini topib bo‘lmaydi",
+   "D": "qutbda 1° meridian yoyi nolga teng",
+   "kalit": "B",
+   "izoh": "l = 111,3 cos φ; φ = 90° da cos = 0, demak l = 0.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Parallel bo‘ylab 1° yoyning uzunligi nimaga bog‘liq?",
+   "A": "joyning uzunligiga",
+   "B": "yo‘nalish azimutiga",
+   "C": "joyning kengligiga",
+   "D": "joyning balandligiga",
+   "kalit": "C",
+   "izoh": "Parallel bo‘ylab masofa kenglikka bog‘liq; meridian bo‘ylab esa har doim 111,1 km.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Afrika ekvator bo‘ylab 34° ga cho‘zilgan. Uning ekvator bo‘ylab uzunligi qancha?",
+   "A": "3777,4 km",
+   "B": "5832,1 km",
+   "C": "3784,2 km",
+   "D": "6678 km",
+   "kalit": "C",
+   "izoh": "34 · 111,3 = 3784,2 km; 3777,4 km — ekvatorda 111,1 olingan xato.",
+   "manba_bet": "23",
+   "tekshiruv": "34*111.3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Toshkent 41° sh.k. da. Undan Janubiy qutbgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 4555 km",
+   "B": "≈ 14 580 km",
+   "C": "≈ 5444 km",
+   "D": "≈ 14 554 km",
+   "kalit": "D",
+   "izoh": "Janubiy qutbgacha 90 + 41 = 131°; 131 · 111,1 ≈ 14 554 km.",
+   "manba_bet": "24",
+   "tekshiruv": "131*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Buxoro 39,5° sh.k. da. Undan Shimoliy qutbgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 14 388 km",
+   "B": "≈ 4389 km",
+   "C": "≈ 5611 km",
+   "D": "≈ 5621 km",
+   "kalit": "C",
+   "izoh": "90 − 39,5 = 50,5°; 50,5 · 111,1 ≈ 5611 km.",
+   "manba_bet": "24",
+   "tekshiruv": "50.5*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Buxoro 39,5° sh.k. da. Undan Janubiy qutbgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 14 554 km",
+   "B": "≈ 14 388 km",
+   "C": "≈ 14 413 km",
+   "D": "≈ 5611 km",
+   "kalit": "B",
+   "izoh": "90 + 39,5 = 129,5°; 129,5 · 111,1 ≈ 14 388 km.",
+   "manba_bet": "24",
+   "tekshiruv": "129.5*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Piay burni 1,3° sh.k. da. Undan Janubiy qutbgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 144 km",
+   "B": "≈ 10 143 km",
+   "C": "≈ 10 162 km",
+   "D": "≈ 9855 km",
+   "kalit": "B",
+   "izoh": "90 + 1,3 = 91,3°; 91,3 · 111,1 ≈ 10 143 km.",
+   "manba_bet": "24",
+   "tekshiruv": "91.3*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Piay burni 1,3° sh.k. da. Undan Shimoliy qutbgacha meridian bo‘ylab masofa qancha?",
+   "A": "≈ 8633 km",
+   "B": "≈ 9872 km",
+   "C": "≈ 9855 km",
+   "D": "≈ 10 143 km",
+   "kalit": "C",
+   "izoh": "90 − 1,3 = 88,7°; 88,7 · 111,1 ≈ 9855 km.",
+   "manba_bet": "24",
+   "tekshiruv": "88.7*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Janubiy Amerika 30° j.k. bo‘ylab 71° g‘.u. dan 50° g‘.u. gacha cho‘zilgan. Shu kenglikda 1° = 96,475 km. Masofa qancha?",
+   "A": "≈ 1505 km",
+   "B": "≈ 2026 km",
+   "C": "≈ 2333 km",
+   "D": "≈ 2337 km",
+   "kalit": "B",
+   "izoh": "71 − 50 = 21°; 21 · 96,475 ≈ 2026 km. 2333 km — meridian qiymati olingan xato.",
+   "manba_bet": "25",
+   "tekshiruv": "21*96.475"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avstraliya 25° j.k. bo‘ylab 113° shq.u. dan 153° shq.u. gacha cho‘zilgan. Shu kenglikda 1° = 100,938 km. Masofa qancha?",
+   "A": "≈ 4038 km",
+   "B": "≈ 3859 km",
+   "C": "≈ 4452 km",
+   "D": "≈ 4444 km",
+   "kalit": "A",
+   "izoh": "153 − 113 = 40°; 40 · 100,938 ≈ 4038 km.",
+   "manba_bet": "25",
+   "tekshiruv": "40*100.938"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yevrosiyo 90° shq.u. meridiani bo‘ylab 76° sh.k. dan 22° sh.k. gacha cho‘zilgan. Masofa qancha?",
+   "A": "≈ 6000 km",
+   "B": "≈ 6010 km",
+   "C": "≈ 10 888 km",
+   "D": "≈ 3871 km",
+   "kalit": "A",
+   "izoh": "76 − 22 = 54°; 54 · 111,1 ≈ 6000 km.",
+   "manba_bet": "25",
+   "tekshiruv": "54*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Afrika 20° shq.u. meridiani bo‘ylab 32° sh.k. dan 35° j.k. gacha cho‘zilgan. Masofa qancha?",
+   "A": "≈ 6444 km",
+   "B": "≈ 333 km",
+   "C": "≈ 7444 km",
+   "D": "≈ 7457 km",
+   "kalit": "C",
+   "izoh": "Turli yarimsharlar: 32 + 35 = 67°; 67 · 111,1 ≈ 7444 km. 333 km — ayirish xatosi.",
+   "manba_bet": "25",
+   "tekshiruv": "67*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hind okeani 80° shq.u. meridiani bo‘ylab 21° sh.k. dan 66° j.k. gacha cho‘zilgan. Masofa qancha?",
+   "A": "≈ 5000 km",
+   "B": "≈ 9683 km",
+   "C": "≈ 9666 km",
+   "D": "≈ 9888 km",
+   "kalit": "C",
+   "izoh": "21 + 66 = 87°; 87 · 111,1 ≈ 9666 km. 5000 km — 66 − 21 = 45 deb ayirish xatosi.",
+   "manba_bet": "25",
+   "tekshiruv": "87*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "140° shq.u. meridiani bo‘ylab Avstraliyaning 38° j.k. dagi chekkasidan Antarktidaning 66,5° j.k. dagi qirg‘og‘igacha masofa qancha?",
+   "A": "≈ 3172 km",
+   "B": "≈ 3166 km",
+   "C": "≈ 4222 km",
+   "D": "≈ 11 610 km",
+   "kalit": "B",
+   "izoh": "Bir yarimshar: 66,5 − 38 = 28,5°; 28,5 · 111,1 ≈ 3166 km.",
+   "manba_bet": "25",
+   "tekshiruv": "28.5*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Janubiy Amerika 60° g‘.u. meridiani bo‘ylab 11° sh.k. dan 38° j.k. gacha cho‘zilgan. Masofa qancha?",
+   "A": "≈ 4727 km",
+   "B": "≈ 5454 km",
+   "C": "≈ 2999 km",
+   "D": "≈ 5444 km",
+   "kalit": "D",
+   "izoh": "11 + 38 = 49°; 49 · 111,1 ≈ 5444 km.",
+   "manba_bet": "25",
+   "tekshiruv": "49*111.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Afrika ekvator bo‘ylab 34° ga, Janubiy Amerika esa 80° g‘.u. dan 50° g‘.u. gacha cho‘zilgan. Qaysi xulosa to‘g‘ri?",
+   "A": "Janubiy Amerika 130° ga cho‘zilgan",
+   "B": "Afrika ekvator bo‘ylab uzoqroq cho‘zilgan",
+   "C": "Janubiy Amerika ekvator bo‘ylab uzoqroq cho‘zilgan",
+   "D": "ikkalasi ekvator bo‘ylab teng cho‘zilgan",
+   "kalit": "B",
+   "izoh": "Afrika: 34° (≈ 3784 km); Janubiy Amerika: 30° (≈ 3339 km).",
+   "manba_bet": "25",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "20° kenglikda 1° parallel yoyi va 1° meridian yoyi taqqoslanganda qaysi xulosa to‘g‘ri?",
+   "A": "meridian yoyi uzunroq",
+   "B": "ikkalasi teng",
+   "C": "parallel yoyi uzunroq",
+   "D": "parallel yoyi nolga teng",
+   "kalit": "A",
+   "izoh": "20° da parallel yoyi 104,635 km, meridian yoyi esa 111,1 km.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "1° parallel yoyining uzunligi ekvatorga nisbatan 60° kenglikda taxminan necha marta qisqa?",
+   "A": "1,5 marta",
+   "B": "3 marta",
+   "C": "4 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "Ekvatorda 111,3 km, 60° da 55,8 km — qariyb ikki baravar qisqa (cos 60° = 0,5).",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shimoliy Amerika 50° sh.k. bo‘ylab 128° g‘.u. dan 56° g‘.u. gacha cho‘zilgan. Shu kenglikda 1° = 71,687 km. Masofa qancha?",
+   "A": "≈ 8014 km",
+   "B": "≈ 3999 km",
+   "C": "≈ 13 190 km",
+   "D": "≈ 5161 km",
+   "kalit": "D",
+   "izoh": "Bir yarimshar: 128 − 56 = 72°; 72 · 71,687 ≈ 5161 km.",
+   "manba_bet": "25",
+   "tekshiruv": "72*71.687"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Afrika 10° sh.k. bo‘ylab 15° g‘.u. dan 51° shq.u. gacha cho‘zilgan. Shu kenglikda 1° = 109,627 km. Masofa qancha?",
+   "A": "≈ 7235 km",
+   "B": "≈ 7346 km",
+   "C": "≈ 7333 km",
+   "D": "≈ 3947 km",
+   "kalit": "A",
+   "izoh": "Turli yarimsharlar: 15 + 51 = 66°; 66 · 109,627 ≈ 7235 km.",
+   "manba_bet": "25",
+   "tekshiruv": "66*109.627"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hind okeani 20° j.k. bo‘ylab 35° shq.u. dan 114° shq.u. gacha cho‘zilgan. Shu kenglikda 1° = 104,635 km. Masofa qancha?",
+   "A": "≈ 8266 km",
+   "B": "≈ 15 591 km",
+   "C": "≈ 8777 km",
+   "D": "≈ 8793 km",
+   "kalit": "A",
+   "izoh": "114 − 35 = 79°; 79 · 104,635 ≈ 8266 km. 8777 km — meridian qiymati olingan xato.",
+   "manba_bet": "25",
+   "tekshiruv": "79*104.635"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Meridian bo‘ylab Shimoliy qutbdan Janubiy qutbgacha masofa qancha?",
+   "A": "10 017 km",
+   "B": "9999 km",
+   "C": "20 034 km",
+   "D": "19 998 km",
+   "kalit": "D",
+   "izoh": "180 · 111,1 = 19 998 km; 20 034 km — 111,3 ga ko‘paytirish xatosi.",
+   "manba_bet": "24",
+   "tekshiruv": "180*111.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Yevrosiyo va Shimoliy Amerika qirg‘oqlari 40° sh.k. bo‘ylab 9° g‘.u. va 74° g‘.u. da joylashgan. Ular orasidagi masofa qancha?",
+   "A": "≈ 6271 km",
+   "B": "≈ 4660 km",
+   "C": "≈ 5550 km",
+   "D": "≈ 7222 km",
+   "kalit": "C",
+   "izoh": "Bir yarimshar: 74 − 9 = 65°; 40° da l = 85,384 km; 65 · 85,384 ≈ 5550 km.",
+   "manba_bet": "25",
+   "tekshiruv": "65*85.384",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kenglik, °",
+     "1° parallel yoyi, km"
+    ],
+    "qatorlar": [
+     [
+      0,
+      111.307
+     ],
+     [
+      10,
+      109.627
+     ],
+     [
+      20,
+      104.635
+     ],
+     [
+      30,
+      96.475
+     ],
+     [
+      40,
+      85.384
+     ],
+     [
+      50,
+      71.687
+     ],
+     [
+      60,
+      55.793
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Janubiy Amerika va Afrika qirg‘oqlari 20° j.k. bo‘ylab 40° g‘.u. va 13° shq.u. da joylashgan. Ular orasidagi masofa qancha?",
+   "A": "≈ 5546 km",
+   "B": "≈ 5113 km",
+   "C": "≈ 2825 km",
+   "D": "≈ 5899 km",
+   "kalit": "A",
+   "izoh": "Turli yarimsharlar: 40 + 13 = 53°; 53 · 104,635 ≈ 5546 km. 2825 km — ayirish xatosi.",
+   "manba_bet": "25",
+   "tekshiruv": "53*104.635",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kenglik, °",
+     "1° parallel yoyi, km"
+    ],
+    "qatorlar": [
+     [
+      0,
+      111.307
+     ],
+     [
+      10,
+      109.627
+     ],
+     [
+      20,
+      104.635
+     ],
+     [
+      30,
+      96.475
+     ],
+     [
+      40,
+      85.384
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Yevrosiyo 50° sh.k. bo‘ylab 5° g‘.u. dan 140° shq.u. gacha cho‘zilgan. Uning shu parallel bo‘ylab uzunligi qancha?",
+   "A": "≈ 9678 km",
+   "B": "≈ 16 139 km",
+   "C": "≈ 10 395 km",
+   "D": "≈ 8090 km",
+   "kalit": "C",
+   "izoh": "5 + 140 = 145°; 145 · 71,687 ≈ 10 395 km. 9678 km — ayirish xatosi.",
+   "manba_bet": "25",
+   "tekshiruv": "145*71.687",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kenglik, °",
+     "1° parallel yoyi, km"
+    ],
+    "qatorlar": [
+     [
+      30,
+      96.475
+     ],
+     [
+      40,
+      85.384
+     ],
+     [
+      50,
+      71.687
+     ],
+     [
+      60,
+      55.793
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Syuard (149° g‘.u.) va Oslo (11° shq.u.) 60° sh.k. da joylashgan. Ular orasidagi parallel bo‘ylab masofa qancha?",
+   "A": "≈ 11 470 km",
+   "B": "≈ 7699 km",
+   "C": "≈ 17 808 km",
+   "D": "≈ 8927 km",
+   "kalit": "D",
+   "izoh": "149 + 11 = 160°; 160 · 55,793 ≈ 8927 km.",
+   "manba_bet": "25",
+   "tekshiruv": "160*55.793",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kenglik, °",
+     "1° parallel yoyi, km"
+    ],
+    "qatorlar": [
+     [
+      40,
+      85.384
+     ],
+     [
+      50,
+      71.687
+     ],
+     [
+      60,
+      55.793
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sankt-Peterburg (30° shq.u.) va Magadan (150° shq.u.) 60° sh.k. da joylashgan; bu kenglikda 1° = 55,793 km. Ular orasidagi parallel bo‘ylab masofa qancha?",
+   "A": "≈ 8602 km",
+   "B": "≈ 6695 km",
+   "C": "≈ 13 356 km",
+   "D": "≈ 10 043 km",
+   "kalit": "B",
+   "izoh": "Bir yarimshar: 150 − 30 = 120°; 120 · 55,793 ≈ 6695 km.",
+   "manba_bet": "25",
+   "tekshiruv": "120*55.793"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Samolyot 180° meridiandan 30° j.k. bo‘ylab g‘arbga uchib, 90° meridianga yetdi; bu kenglikda 1° ≈ 96,5 km. U qancha yo‘l bosgan?",
+   "A": "10 017 km",
+   "B": "9999 km",
+   "C": "8685 km",
+   "D": "6452 km",
+   "kalit": "C",
+   "izoh": "Siljish 90°; 90 · 96,5 = 8685 km. 10 017 km — ekvator bo‘ylab uchgandagi yo‘l.",
+   "manba_bet": "25",
+   "tekshiruv": "90*96.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki samolyot 180° meridiandan g‘arbga uchib, 90° meridianga yetdi: biri ekvator bo‘ylab, ikkinchisi 30° j.k. (1° ≈ 96,5 km) bo‘ylab. Ular bosgan yo‘llar farqi qancha?",
+   "A": "0 km",
+   "B": "1500 km",
+   "C": "2665 km",
+   "D": "1332 km",
+   "kalit": "D",
+   "izoh": "90 · 111,3 = 10 017 km, 90 · 96,5 = 8685 km; farqi 1332 km.",
+   "manba_bet": "25",
+   "tekshiruv": "90*111.3-90*96.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Ikki samolyot bir xil 90° ga siljigan bo‘lsa ham, nega ekvator bo‘ylab uchgani ko‘proq yo‘l bosadi?",
+   "A": "ekvator bo‘ylab 1° yoy 111,1 km, boshqa joyda 111,3 km",
+   "B": "ekvator bo‘ylab uchganda azimut o‘zgarib boradi",
+   "C": "parallellar qutbga tomon qisqaradi, ekvator esa eng uzun parallel",
+   "D": "meridianlar qutbga tomon uzayadi, ekvator esa eng qisqa",
+   "kalit": "C",
+   "izoh": "Ekvatorda 1° = 111,3 km, 30° da ≈ 96,5 km — shuning uchun yo‘l farqi 1332 km.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yevrosiyoning shimoliy chekkasi Chelyuskin (77,7° sh.k.), janubiy chekkasi Piay (1,3° sh.k.). Ular orasidagi meridian bo‘ylab masofa qancha?",
+   "A": "≈ 8503 km",
+   "B": "≈ 8488 km",
+   "C": "≈ 8633 km",
+   "D": "≈ 8777 km",
+   "kalit": "B",
+   "izoh": "Bir yarimshar: 77,7 − 1,3 = 76,4°; 76,4 · 111,1 ≈ 8488 km.",
+   "manba_bet": "25",
+   "tekshiruv": "76.4*111.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Afrikaning g‘arbiy chekkasi Almadi (17,5° g‘.u.), sharqiy chekkasi Ras-Xafun (51,4° shq.u.); bu kenglikda 1° ≈ 109,6 km. Masofa taxminan qancha?",
+   "A": "≈ 7680 km",
+   "B": "≈ 3715 km",
+   "C": "≈ 7666 km",
+   "D": "≈ 7562 km",
+   "kalit": "D",
+   "izoh": "17,5 + 51,4 ≈ 69°; 69 · 109,6 ≈ 7562 km.",
+   "manba_bet": "25",
+   "tekshiruv": "69*109.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Kitobdagi topshiriqda 1° parallel yoyi 109,6 km deb berilgan. Bu qiymat qaysi kenglikka mos?",
+   "A": "30°",
+   "B": "10°",
+   "C": "0°",
+   "D": "20°",
+   "kalit": "B",
+   "izoh": "109,6 km ≈ 109,627 km — 10° kenglik qatoriga mos.",
+   "manba_bet": "26",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kenglik, °",
+     "1° parallel yoyi, km"
+    ],
+    "qatorlar": [
+     [
+      0,
+      111.307
+     ],
+     [
+      10,
+      109.627
+     ],
+     [
+      20,
+      104.635
+     ],
+     [
+      30,
+      96.475
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir meridianda yotgan ikki nuqta orasidagi masofa 3333 km. Ularning kengliklari farqi qancha?",
+   "A": "35°",
+   "B": "30°",
+   "C": "27°",
+   "D": "33°",
+   "kalit": "B",
+   "izoh": "Δφ = 3333 : 111,1 = 30°.",
+   "manba_bet": "24",
+   "tekshiruv": "3333/111.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "60° sh.k. parallelida (1° = 55,793 km) ikki nuqta orasidagi masofa ≈ 2790 km. Ularning uzunliklari farqi qancha?",
+   "A": "50°",
+   "B": "60°",
+   "C": "25°",
+   "D": "40°",
+   "kalit": "A",
+   "izoh": "Δλ = 2790 : 55,793 ≈ 50°.",
+   "manba_bet": "25",
+   "tekshiruv": "2790/55.793"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ekvator bo‘ylab 90° yoy va meridian bo‘ylab 90° yoy taqqoslanganda qaysi xulosa to‘g‘ri?",
+   "A": "ekvator bo‘ylab yoy 2 marta uzunroq",
+   "B": "meridian bo‘ylab yoy 18 km uzunroq",
+   "C": "ikkala yoy bir xil uzunlikda",
+   "D": "ekvator bo‘ylab yoy 18 km uzunroq",
+   "kalit": "D",
+   "izoh": "90 · 111,3 = 10 017 km, 90 · 111,1 = 9999 km; farqi 18 km.",
+   "manba_bet": "26",
+   "tekshiruv": "90*111.3-90*111.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "A nuqta 20° sh.k., 30° shq.u. da, B nuqta 20° sh.k., 10° g‘.u. da. Bu kenglikda 1° = 104,635 km. Ular orasidagi masofa qancha?",
+   "A": "≈ 4185 km",
+   "B": "≈ 3859 km",
+   "C": "≈ 2093 km",
+   "D": "≈ 4452 km",
+   "kalit": "A",
+   "izoh": "Turli yarimsharlar: 30 + 10 = 40°; 40 · 104,635 ≈ 4185 km.",
+   "manba_bet": "23",
+   "tekshiruv": "40*104.635"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "A nuqta 10° sh.k. da, B nuqta 30° j.k. da, ikkalasi bir meridianda. Ular orasidagi masofa qancha?",
+   "A": "4444 km",
+   "B": "4452 km",
+   "C": "2222 km",
+   "D": "4185 km",
+   "kalit": "A",
+   "izoh": "Turli yarimsharlar: 10 + 30 = 40°; 40 · 111,1 = 4444 km.",
+   "manba_bet": "23",
+   "tekshiruv": "40*111.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "25° j.k. parallelida (1° = 100,938 km) 30° shq.u. va 40° shq.u. dagi nuqtalar orasidagi masofa qancha?",
+   "A": "≈ 1113 km",
+   "B": "≈ 965 km",
+   "C": "≈ 7066 km",
+   "D": "≈ 1009 km",
+   "kalit": "D",
+   "izoh": "40 − 30 = 10°; 10 · 100,938 ≈ 1009 km. 7066 km — qo‘shish xatosi.",
+   "manba_bet": "25",
+   "tekshiruv": "10*100.938"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tinch okean 180° meridian bo‘ylab 65° sh.k. dan 78° j.k. gacha cho‘zilgan. Masofa qancha?",
+   "A": "≈ 1444 km",
+   "B": "≈ 15 916 km",
+   "C": "≈ 15 887 km",
+   "D": "≈ 14 443 km",
+   "kalit": "C",
+   "izoh": "Turli yarimsharlar: 65 + 78 = 143°; 143 · 111,1 ≈ 15 887 km.",
+   "manba_bet": "25",
+   "tekshiruv": "143*111.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun materiklarning cho‘zilishi haqidagi javoblar 1–2° ga farq qilishi mumkin?",
+   "A": "ekvatorda parallel yoyi nolga teng",
+   "B": "chekka nuqtalar atlasdan o‘lchanadi",
+   "C": "1° meridian yoyi joyga qarab o‘zgaradi",
+   "D": "formula faqat qutblar uchun to‘g‘ri",
+   "kalit": "B",
+   "izoh": "Chekka nuqtalar koordinatalari atlasdan o‘lchanadi, shuning uchun natija biroz farq qilishi mumkin.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Qaysi kenglikda 1° parallel yoyi ekvatordagi qiymatning qariyb yarmiga teng?",
+   "A": "60°",
+   "B": "30°",
+   "C": "50°",
+   "D": "40°",
+   "kalit": "A",
+   "izoh": "55,793 km ≈ 111,307 : 2 — bu 60° kenglik.",
+   "manba_bet": "26",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kenglik, °",
+     "1° parallel yoyi, km"
+    ],
+    "qatorlar": [
+     [
+      0,
+      111.307
+     ],
+     [
+      30,
+      96.475
+     ],
+     [
+      40,
+      85.384
+     ],
+     [
+      50,
+      71.687
+     ],
+     [
+      60,
+      55.793
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch okean ekvator bo‘ylab 130° shq.u. dan 80° g‘.u. gacha cho‘zilgan (180° meridian orqali). Uning ekvator bo‘ylab kengligi qancha?",
+   "A": "≈ 23 373 km",
+   "B": "≈ 16 665 km",
+   "C": "≈ 5565 km",
+   "D": "≈ 16 695 km",
+   "kalit": "D",
+   "izoh": "180° meridian orqali: 360 − (130 + 80) = 150°; 150 · 111,3 ≈ 16 695 km.",
+   "manba_bet": "25",
+   "tekshiruv": "150*111.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ekvatorda 170° shq.u. va 170° g‘.u. dagi ikki orol orasidagi eng qisqa masofa (180° meridian orqali) qancha?",
+   "A": "2226 km",
+   "B": "37 842 km",
+   "C": "0 km",
+   "D": "2222 km",
+   "kalit": "A",
+   "izoh": "180° meridian orqali farq 20°; 20 · 111,3 = 2226 km. 340° — tuzoq.",
+   "manba_bet": "23",
+   "tekshiruv": "20*111.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "A nuqta 40° sh.k., B nuqta 40° j.k. da, ikkalasi 20° shq.u. meridianida. Ular orasidagi masofa qancha?",
+   "A": "8904 km",
+   "B": "0 km",
+   "C": "6831 km",
+   "D": "8888 km",
+   "kalit": "D",
+   "izoh": "Turli yarimsharlar: 40 + 40 = 80°; 80 · 111,1 = 8888 km. 0 km — ayirish xatosi.",
+   "manba_bet": "23",
+   "tekshiruv": "80*111.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "60° sh.k. parallelida (1° = 55,793 km) 10° g‘.u. va 50° shq.u. dagi nuqtalar orasidagi masofa qancha?",
+   "A": "≈ 6678 km",
+   "B": "≈ 3348 km",
+   "C": "≈ 2232 km",
+   "D": "≈ 6666 km",
+   "kalit": "B",
+   "izoh": "Turli yarimsharlar: 10 + 50 = 60°; 60 · 55,793 ≈ 3348 km. 2232 km — ayirish xatosi.",
+   "manba_bet": "23",
+   "tekshiruv": "60*55.793"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Shimoliy qutbda turgan ikki qutb tadqiqotchisi turli meridianlarda «joylashgan». Ular orasidagi parallel bo‘ylab masofa qancha?",
+   "A": "0 km, chunki qutbda parallel yoyi nolga teng",
+   "B": "111,1 km ning gradus farqiga ko‘paytmasi",
+   "C": "111,3 km ning gradus farqiga ko‘paytmasi",
+   "D": "55,8 km ning gradus farqiga ko‘paytmasi",
+   "kalit": "A",
+   "izoh": "Qutbda l = 0: barcha meridianlar bir nuqtada tutashadi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "45° sh.k. va 45° j.k. dagi ikki nuqta bir meridianda joylashgan. Ular orasidagi masofa qancha?",
+   "A": "10 017 km",
+   "B": "0 km",
+   "C": "5000 km",
+   "D": "9999 km",
+   "kalit": "D",
+   "izoh": "45 + 45 = 90°; meridian bo‘ylab 90 · 111,1 = 9999 km.",
+   "manba_bet": "24",
+   "tekshiruv": "90*111.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Toshkentdan (41° sh.k.) meridian bo‘ylab janubga 5555 km (50°) yurilsa, qaysi kenglikka yetiladi?",
+   "A": "91° j.k.",
+   "B": "9° j.k.",
+   "C": "9° sh.k.",
+   "D": "50° j.k.",
+   "kalit": "B",
+   "izoh": "41 − 50 = −9: ekvatordan 9° o‘tib ketiladi — 9° j.k.",
+   "manba_bet": "24",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "111,1 km — 1° meridian yoyining qanday qiymati?",
+   "A": "o‘rtacha uzunligi",
+   "B": "ekvatordagi uzunligi",
+   "C": "eng katta uzunligi",
+   "D": "qutbdagi uzunligi",
+   "kalit": "A",
+   "izoh": "Manbada 111,1 km — 1° meridian yoyining o‘rtacha uzunligi deb berilgan.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Fakt",
+   "savol": "Samolyotlar haqidagi masalada 270° azimut qaysi yo‘nalishni bildiradi?",
+   "A": "janubni",
+   "B": "shimolni",
+   "C": "g‘arbni",
+   "D": "sharqni",
+   "kalit": "C",
+   "izoh": "270° azimut — g‘arb; samolyotlar 180° meridiandan g‘arbga, 90° meridianga uchgan.",
+   "manba_bet": "25",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi yoy uzunroq: 40° kenglikdagi 65° parallel yoyi (1° = 85,384 km) yoki 60° kenglikdagi 100° parallel yoyi (1° = 55,793 km)?",
+   "A": "ikkala yoy aynan teng",
+   "B": "40° kenglikdagi yoy biroz uzunroq",
+   "C": "60° kenglikdagi yoy biroz uzunroq",
+   "D": "60° kenglikdagi yoy ikki marta uzunroq",
+   "kalit": "C",
+   "izoh": "65 · 85,384 ≈ 5550 km; 100 · 55,793 ≈ 5579 km — 60° dagi yoy biroz uzun.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "l = 111,3 cos φ formulasi bo‘yicha 60° kenglikda 1° parallel yoyi qancha chiqadi (cos 60° = 0,5)?",
+   "A": "≈ 111,3 km",
+   "B": "≈ 96,4 km",
+   "C": "≈ 55,65 km",
+   "D": "≈ 0 km",
+   "kalit": "C",
+   "izoh": "111,3 · 0,5 = 55,65 km; jadvaldagi 55,793 km ga juda yaqin.",
+   "manba_bet": "23",
+   "tekshiruv": "111.3*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun 1° parallel yoyi ekvatorda eng katta bo‘ladi?",
+   "A": "ekvatorda cos 0° = 1, l = 111,3 km",
+   "B": "ekvatorda meridian yoyi nolga teng",
+   "C": "ekvatorda cos 0° = 0, l = 0 km",
+   "D": "ekvatorda sin 0° = 1, l = 111,1 km",
+   "kalit": "A",
+   "izoh": "l = 111,3 cos φ; kosinus 0° da eng katta — 1 ga teng.",
+   "manba_bet": "23",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kema ekvator bo‘ylab 10° sharqqa, so‘ng meridian bo‘ylab 10° shimolga suzdi. U jami qancha yo‘l bosgan?",
+   "A": "2226 km",
+   "B": "2222 km",
+   "C": "2224 km",
+   "D": "2209 km",
+   "kalit": "C",
+   "izoh": "10 · 111,3 + 10 · 111,1 = 1113 + 1111 = 2224 km.",
+   "manba_bet": "23",
+   "tekshiruv": "10*111.3+10*111.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kema 60° sh.k. (1° = 55,793 km) bo‘ylab 20° g‘arbga, so‘ng meridian bo‘ylab 10° janubga suzdi. Jami yo‘l qancha?",
+   "A": "≈ 3333 km",
+   "B": "≈ 1674 km",
+   "C": "≈ 2785 km",
+   "D": "≈ 2227 km",
+   "kalit": "D",
+   "izoh": "20 · 55,793 + 10 · 111,1 ≈ 1116 + 1111 ≈ 2227 km.",
+   "manba_bet": "23",
+   "tekshiruv": "20*55.793+10*111.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ekvator bo‘ylab ikki nuqta orasidagi masofa 4452 km. Ularning uzunliklari farqi qancha?",
+   "A": "42°",
+   "B": "40°",
+   "C": "36°",
+   "D": "45°",
+   "kalit": "B",
+   "izoh": "Δλ = 4452 : 111,3 = 40°.",
+   "manba_bet": "23",
+   "tekshiruv": "4452/111.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "30° j.k. parallelida (1° = 96,475 km) ikki nuqta orasi ≈ 2026 km. Ularning uzunliklari farqi qancha?",
+   "A": "23°",
+   "B": "30°",
+   "C": "18°",
+   "D": "21°",
+   "kalit": "D",
+   "izoh": "Δλ = 2026 : 96,475 ≈ 21°.",
+   "manba_bet": "25",
+   "tekshiruv": "2026/96.475"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Toshkentdan (41° sh.k.) ekvatorgacha ≈ 4555 km, Shimoliy qutbgacha ≈ 5444 km. Qaysi xulosa to‘g‘ri?",
+   "A": "Toshkent ekvator va qutbdan teng uzoqlikda",
+   "B": "Toshkent ekvatorga yaqinroq, chunki 41° < 45°",
+   "C": "Toshkent qutbga yaqinroq, chunki 41° > 30°",
+   "D": "Toshkent qutbga yaqinroq, chunki 41° < 45°",
+   "kalit": "B",
+   "izoh": "45° — o‘rta chiziq; undan kichik kenglikdagi nuqta ekvatorga yaqin.",
+   "manba_bet": "24",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Daraja to‘ri yordamida masofa topish hisobining to‘g‘ri tartibi qaysi?",
+   "A": "avval uzunliklar qo‘shiladi, so‘ng har doim 111,1 ga ko‘paytiriladi",
+   "B": "avval gradus farqi topiladi, so‘ng 1° yoy uzunligiga ko‘paytiriladi",
+   "C": "avval 1° yoy uzunligi qo‘shiladi, so‘ng gradus farqiga bo‘linadi",
+   "D": "avval kengliklar ko‘paytiriladi, so‘ng 111,1 ga bo‘linadi",
+   "kalit": "B",
+   "izoh": "Hisob ikki bosqichli: gradus farqi (ayirish yoki qo‘shish), keyin 1° yoy uzunligi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir xil yarimshardagi ikki nuqta uchun o‘quvchi darajalarni qo‘shib yubordi. Natija qanday bo‘ladi?",
+   "A": "masofa to‘g‘ri chiqadi",
+   "B": "masofa haqiqiysidan kichik chiqadi",
+   "C": "masofa haqiqiysidan katta chiqadi",
+   "D": "masofa nolga teng chiqadi",
+   "kalit": "C",
+   "izoh": "Bir yarimsharda ayirish kerak; qo‘shilsa gradus farqi va masofa oshib ketadi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Afrika–Avstraliya oralig‘i 20° j.k. bo‘ylab 35° shq.u. dan 114° shq.u. gacha. Bu holda qaysi amal to‘g‘ri?",
+   "A": "114 − 35 = 79°, natija 104,635 ga ko‘paytiriladi",
+   "B": "114 + 35 = 149°, natija 104,635 ga ko‘paytiriladi",
+   "C": "114 − 35 = 79°, natija 111,1 ga ko‘paytiriladi",
+   "D": "114 + 35 = 149°, natija 111,3 ga ko‘paytiriladi",
+   "kalit": "A",
+   "izoh": "Bir yarimshar — ayiriladi; parallel bo‘ylab 20° kenglikdagi l = 104,635 km olinadi.",
+   "manba_bet": "25",
+   "tekshiruv": null
+  }
+ ]
+}

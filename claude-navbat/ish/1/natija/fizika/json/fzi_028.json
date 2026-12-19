@@ -1,0 +1,1596 @@
+{
+ "mavzu_id": 706,
+ "mavzu_kodi": "fzi_028",
+ "mavzu": "Sirpanish ishqalanish kuchi",
+ "bolim": "DINAMIKA ASOSLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 2.9-mavzu «Ishqalanish kuchlari» (110–115-betlar), 2.11-mavzu «Qiya tekislikda jism harakati» (124–126-betlar)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Sirpanish ishqalanish kuchi qachon ta’sir qiladi?",
+   "A": "G‘ildirak sirt bo‘ylab dumalaganda",
+   "B": "Jism sirtda qo‘zg‘almay turganda",
+   "C": "Jism sirt bo‘ylab sirpanib harakatlanganda",
+   "D": "Suyuqlik qatlamlari bir-biriga nisbatan oqqanda",
+   "kalit": "C",
+   "izoh": "Sirpanish ishqalanishi jism sirt bo‘ylab sirpanganda ta’sir qiladi. Tinch jismga — tinchlikdagi, dumalayotganiga — dumalashdagi ishqalanish ta’sir qiladi.",
+   "manba_bet": "111",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sirpanish ishqalanishi yana qanday ataladi?",
+   "A": "Dumalash ishqalanishi",
+   "B": "Dinamik ishqalanish",
+   "C": "Ichki ishqalanish",
+   "D": "Statik ishqalanish",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada «sirpanish (dinamik) ishqalanish kuchi» deyilgan; statik — tinchlikdagi ishqalanish.",
+   "manba_bet": "111",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Sirpanish ishqalanish kuchi qanday yo‘nalgan bo‘ladi?",
+   "A": "Sirtga tik ravishda yuqoriga",
+   "B": "Jism tezligi yo‘nalishida",
+   "C": "Doim vertikal pastga",
+   "D": "Jismning sirtga nisbatan tezligiga qarama-qarshi",
+   "kalit": "D",
+   "izoh": "Ishqalanish kuchi doim harakatga (nisbiy tezlikka) qarama-qarshi yo‘naladi.",
+   "manba_bet": "111",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "F_ish = μN formulasidagi N qanday kuch?",
+   "A": "Tayanchning reaksiya kuchi — sirtga tik bosim kuchiga miqdoran teng",
+   "B": "Jismni tortayotgan kuch",
+   "C": "Ishqalanish kuchining eng katta qiymati",
+   "D": "Jismning og‘irlik kuchi — har doim mg ga teng",
+   "kalit": "A",
+   "izoh": "N — tayanchning reaksiya kuchi, u sirtga tik bosim kuchiga teng. N har doim ham mg ga teng emas — qo‘llanma shu haqda ogohlantiradi.",
+   "manba_bet": "111",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal sirtda sirpanayotgan jismga faqat ishqalanish kuchi ta’sir qilsa, u qanday harakatlanadi?",
+   "A": "Tekis tezlanuvchan",
+   "B": "Notekis tezlanuvchan",
+   "C": "Tekis",
+   "D": "Tekis sekinlanuvchan",
+   "kalit": "D",
+   "izoh": "Ishqalanish kuchi o‘zgarmas va harakatga qarama-qarshi, shuning uchun jism o‘zgarmas sekinlanish bilan — tekis sekinlanuvchan harakat qiladi.",
+   "manba_bet": "111",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal sirtda faqat ishqalanish ta’sirida tormozlanayotgan jismning sekinlanishi qaysi formula bilan topiladi?",
+   "A": "a = g/μ",
+   "B": "a = μmg",
+   "C": "a = μg",
+   "D": "a = μ/g",
+   "kalit": "C",
+   "izoh": "ma = μmg → a = μg. μmg — ishqalanish kuchining o‘zi, tezlanish emas.",
+   "manba_bet": "112",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "v₀ tezlik bilan harakatlanib, faqat ishqalanish ta’sirida to‘xtagan jismning tormozlanish yo‘li qaysi formula bilan topiladi?",
+   "A": "s = v₀²/(2μg)",
+   "B": "s = v₀²/(μg)",
+   "C": "s = 2v₀²/(μg)",
+   "D": "s = v₀/(μg)",
+   "kalit": "A",
+   "izoh": "s = v₀²/(2a), a = μg. v₀/(μg) — tormozlanish vaqti.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "v₀ tezlik bilan harakatlanib, faqat ishqalanish ta’sirida to‘xtagan jismning tormozlanish vaqti qaysi formula bilan topiladi?",
+   "A": "t = v₀²/(2μg)",
+   "B": "t = μg/v₀",
+   "C": "t = 2v₀/(μg)",
+   "D": "t = v₀/(μg)",
+   "kalit": "D",
+   "izoh": "t = v₀/a = v₀/(μg). v₀²/(2μg) — tormozlanish yo‘li.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qiyalik burchagi α bo‘lgan qiya tekislikda sirpanayotgan m massali jism uchun tayanchning normal reaksiya kuchi nimaga teng?",
+   "A": "mg tg α",
+   "B": "mg cos α",
+   "C": "mg",
+   "D": "mg sin α",
+   "kalit": "B",
+   "izoh": "Sirtga tik yo‘nalishda harakat yo‘q: N = mg cos α. mg sin α — qiyalik bo‘ylab pastga tortuvchi kuch.",
+   "manba_bet": "125",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qiyalik burchagi α bo‘lgan qiya tekislikdan o‘zi sirpanib tushayotgan jismning tezlanishi qaysi formula bilan topiladi?",
+   "A": "a = g sin α",
+   "B": "a = g(sin α − μ cos α)",
+   "C": "a = μg cos α",
+   "D": "a = g(cos α − μ sin α)",
+   "kalit": "B",
+   "izoh": "ma = mg sin α − μmg cos α. g sin α — ishqalanish yo‘q holat, μg cos α — faqat ishqalanish beradigan tezlanish.",
+   "manba_bet": "126",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ishqalanishsiz qiya tekislikdan sirpanib tushayotgan jismning tezlanishi nimaga teng?",
+   "A": "g tg α",
+   "B": "g cos α",
+   "C": "g",
+   "D": "g sin α",
+   "kalit": "D",
+   "izoh": "μ = 0 bo‘lsa, a = g(sin α − 0) = g sin α. g — erkin tushishdagi tezlanish.",
+   "manba_bet": "126",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Jism qiya tekislikdan tekis sirpanib tushishi uchun ishqalanish koeffitsiyenti qanday bo‘lishi kerak?",
+   "A": "μ = ctg α",
+   "B": "μ = sin α",
+   "C": "μ = tg α",
+   "D": "μ = cos α",
+   "kalit": "C",
+   "izoh": "Tekis harakatda a = 0: sin α = μ cos α, bundan μ = tg α.",
+   "manba_bet": "126",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal sirtdagi jism gorizontga α burchak ostida yuqoriga yo‘nalgan F kuch bilan tortilsa, tayanchning reaksiya kuchi qanday bo‘ladi?",
+   "A": "mg dan F cos α ga kichik",
+   "B": "mg dan F sin α ga kichik",
+   "C": "mg dan F sin α ga katta",
+   "D": "mg ga teng",
+   "kalit": "B",
+   "izoh": "Kuchning tik tashkil etuvchisi F sin α jismni sirtdan ko‘taradi, shuning uchun N = mg − F sin α.",
+   "manba_bet": "112",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal sirtdagi jism gorizontga α burchak ostida pastga yo‘nalgan F kuch bilan itarilsa, tayanchning reaksiya kuchi qanday bo‘ladi?",
+   "A": "mg dan F cos α ga katta",
+   "B": "F sin α ga teng",
+   "C": "mg dan F sin α ga kichik",
+   "D": "mg dan F sin α ga katta",
+   "kalit": "D",
+   "izoh": "Kuchning tik tashkil etuvchisi jismni sirtga qo‘shimcha bosadi: N = mg + F sin α.",
+   "manba_bet": "112",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal sirtda m massali jismni tekis tortish uchun qanday gorizontal kuch kerak?",
+   "A": "F_tor = μmg",
+   "B": "F_tor = mg",
+   "C": "F_tor = 0",
+   "D": "F_tor = μg",
+   "kalit": "A",
+   "izoh": "Tekis harakatda tortish kuchi ishqalanishni muvozanatlaydi: F_tor = μmg. Kuch nolga teng bo‘lsa, jism tormozlanadi.",
+   "manba_bet": "112",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal sirtda m massali jismni a tezlanish bilan tortish uchun qanday gorizontal kuch kerak?",
+   "A": "F_tor = m(a − μg)",
+   "B": "F_tor = m(μg + a)",
+   "C": "F_tor = μmg",
+   "D": "F_tor = ma",
+   "kalit": "B",
+   "izoh": "Tortish kuchi ishqalanishni ham yengadi, tezlanish ham beradi: F_tor − μmg = ma.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Grafik/jadval",
+   "savol": "Faqat ishqalanish ta’sirida tormozlanayotgan jismning tezlik grafigi v(t) da tormozlanish yo‘li qanday aniqlanadi?",
+   "A": "Grafik chizig‘i ostidagi yuza bo‘yicha",
+   "B": "Grafik og‘ishi bo‘yicha",
+   "C": "Grafikning t o‘qini kesgan nuqtasi bo‘yicha",
+   "D": "Grafikning v o‘qini kesgan nuqtasi bo‘yicha",
+   "kalit": "A",
+   "izoh": "v(t) chizig‘i ostidagi yuza — bosib o‘tilgan yo‘l. Og‘ish — tezlanish, t o‘qi bilan kesishish — tormozlanish vaqti.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal sirtda faqat ishqalanish ta’sirida tormozlanayotgan jismning sekinlanishi qaysi kattalikka bog‘liq emas?",
+   "A": "Sirtlarning materialiga",
+   "B": "Erkin tushish tezlanishiga",
+   "C": "Jism massasiga",
+   "D": "Ishqalanish koeffitsiyentiga",
+   "kalit": "C",
+   "izoh": "a = μg — massa qisqarib ketadi. μ esa sirtlarning materialiga bog‘liq.",
+   "manba_bet": "112",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Avtomobil sirpanchiq (μ kichik) yo‘lda tormozlansa, bir xil boshlang‘ich tezlikda tormozlanish yo‘li qanday bo‘ladi?",
+   "A": "Quruq yo‘ldagidan uzunroq",
+   "B": "Quruq yo‘ldagi bilan bir xil",
+   "C": "Quruq yo‘ldagidan qisqaroq",
+   "D": "Nolga teng",
+   "kalit": "A",
+   "izoh": "s = v₀²/(2μg): μ kichik bo‘lsa, tormozlanish yo‘li uzayadi.",
+   "manba_bet": "114",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uzunligi l, balandligi h bo‘lgan qiya tekislik uchun qiyalik burchagining sinusi qanday topiladi?",
+   "A": "sin α = s/l",
+   "B": "sin α = l/h",
+   "C": "sin α = h/l",
+   "D": "sin α = h/s",
+   "kalit": "C",
+   "izoh": "sin α = h/l, cos α = s/l, tg α = h/s (s — qiya tekislik asosi).",
+   "manba_bet": "125",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 3 kg bo‘lgan brusok gorizontal sirt bo‘ylab sirpanmoqda, μ = 0,2, g = 10 m/s². Sirpanish ishqalanish kuchi qancha?",
+   "A": "30 N",
+   "B": "15 N",
+   "C": "6 N",
+   "D": "0,6 N",
+   "kalit": "C",
+   "izoh": "F_ish = μmg = 0,2·3·10 = 6 N. 0,6 N — g ga ko‘paytirmaslik, 30 N — og‘irlik kuchining o‘zi.",
+   "manba_bet": "111",
+   "tekshiruv": "0.2*3*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 50 kg bo‘lgan chanani qor ustida tekis tortish uchun qanday gorizontal kuch kerak? μ = 0,05, g = 10 m/s².",
+   "A": "250 N",
+   "B": "500 N",
+   "C": "2,5 N",
+   "D": "25 N",
+   "kalit": "D",
+   "izoh": "Tekis harakatda F = μmg = 0,05·500 = 25 N. 500 N — chana og‘irligi.",
+   "manba_bet": "112",
+   "tekshiruv": "0.05*50*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shayba muz ustida faqat ishqalanish ta’sirida sirpanmoqda, μ = 0,4, g = 10 m/s². Shaybaning sekinlanishi qancha?",
+   "A": "4 m/s²",
+   "B": "0,4 m/s²",
+   "C": "10 m/s²",
+   "D": "25 m/s²",
+   "kalit": "A",
+   "izoh": "a = μg = 0,4·10 = 4 m/s². 25 m/s² — g/μ.",
+   "manba_bet": "113",
+   "tekshiruv": "0.4*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Avtomobil 20 m/s tezlik bilan harakatlanib, tormozlandi, μ = 0,5, g = 10 m/s². Tormozlanish yo‘li qancha?",
+   "A": "20 m",
+   "B": "40 m",
+   "C": "80 m",
+   "D": "4 m",
+   "kalit": "B",
+   "izoh": "s = v₀²/(2μg) = 400/10 = 40 m. 80 m — 2 ga bo‘lmaslik, 4 m — tezlikni kvadratga ko‘tarmaslik.",
+   "manba_bet": "113",
+   "tekshiruv": "20**2/(2*0.5*10)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 15 m/s tezlik bilan sirpanib, faqat ishqalanish ta’sirida to‘xtadi, μ = 0,3, g = 10 m/s². Tormozlanish vaqti qancha?",
+   "A": "5 s",
+   "B": "0,2 s",
+   "C": "2 s",
+   "D": "37,5 s",
+   "kalit": "A",
+   "izoh": "t = v₀/(μg) = 15/3 = 5 s. 0,2 s — kasrni teskari olish.",
+   "manba_bet": "113",
+   "tekshiruv": "15/(0.3*10)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 4 kg bo‘lgan brusok gorizontal sirt bo‘ylab sirpanganda unga 12 N ishqalanish kuchi ta’sir qiladi (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,3",
+   "B": "0,48",
+   "C": "3",
+   "D": "0,33",
+   "kalit": "A",
+   "izoh": "μ = F_ish/(mg) = 12/40 = 0,3. 3 — mg o‘rniga m ga bo‘lish.",
+   "manba_bet": "111",
+   "tekshiruv": "12/40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Faqat ishqalanish ta’sirida tormozlanayotgan jismning sekinlanishi 2,5 m/s² (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "2,5",
+   "B": "0,4",
+   "C": "0,25",
+   "D": "4",
+   "kalit": "C",
+   "izoh": "a = μg → μ = 2,5/10 = 0,25. 4 — g/a.",
+   "manba_bet": "113",
+   "tekshiruv": "2.5/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 5 kg bo‘lgan jism qiya tekislik bo‘ylab sirpanmoqda: cos α = 0,8, μ = 0,25, g = 10 m/s². Ishqalanish kuchi qancha?",
+   "A": "10 N",
+   "B": "40 N",
+   "C": "7,5 N",
+   "D": "12,5 N",
+   "kalit": "A",
+   "izoh": "F_ish = μmg cos α = 0,25·50·0,8 = 10 N. 12,5 N — cos α ni unutish, 40 N — reaksiya kuchi.",
+   "manba_bet": "125",
+   "tekshiruv": "0.25*5*10*0.8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism ishqalanishsiz qiya tekislikdan sirpanib tushmoqda, qiyalik burchagi 30°, g = 10 m/s². Tezlanishi qancha?",
+   "A": "5,8 m/s²",
+   "B": "10 m/s²",
+   "C": "8,7 m/s²",
+   "D": "5 m/s²",
+   "kalit": "D",
+   "izoh": "a = g sin 30° = 5 m/s². 8,7 m/s² — g cos 30°, 5,8 m/s² — g tg 30°.",
+   "manba_bet": "126",
+   "tekshiruv": "10*sin(pi/6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism qiya tekislikdan sirpanib tushmoqda: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s². Tezlanishi qancha?",
+   "A": "1 m/s²",
+   "B": "2 m/s²",
+   "C": "10 m/s²",
+   "D": "6 m/s²",
+   "kalit": "B",
+   "izoh": "a = g(sin α − μ cos α) = 10(0,6 − 0,4) = 2 m/s². 6 m/s² — ishqalanishni unutish, 10 m/s² — ishqalanishni qo‘shish.",
+   "manba_bet": "126",
+   "tekshiruv": "10*(0.6-0.5*0.8)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Asosi 4 m, balandligi 1,2 m bo‘lgan qiya tekislikdan jism tekis sirpanib tushmoqda. Ishqalanish koeffitsiyenti qancha?",
+   "A": "3,33",
+   "B": "0,3",
+   "C": "0,12",
+   "D": "0,29",
+   "kalit": "B",
+   "izoh": "Tekis sirpanishda μ = tg α = h/s = 1,2/4 = 0,3. 0,29 — h/l (sin α).",
+   "manba_bet": "126",
+   "tekshiruv": "1.2/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 2 kg bo‘lgan brusokni gorizontal sirtda 1 m/s² tezlanish bilan tortish uchun qanday gorizontal kuch kerak? μ = 0,3, g = 10 m/s².",
+   "A": "6 N",
+   "B": "2 N",
+   "C": "4 N",
+   "D": "8 N",
+   "kalit": "D",
+   "izoh": "F = m(μg + a) = 2(3 + 1) = 8 N. 2 N — ishqalanishni unutish, 6 N — faqat ishqalanish kuchi.",
+   "manba_bet": "113",
+   "tekshiruv": "2*(0.3*10+1)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 4 kg massali brusokka 20 N gorizontal kuch ta’sir qilmoqda, μ = 0,25, g = 10 m/s². Brusok tezlanishi qancha?",
+   "A": "7,5 m/s²",
+   "B": "5 m/s²",
+   "C": "2,5 m/s²",
+   "D": "2,25 m/s²",
+   "kalit": "C",
+   "izoh": "a = (F − μmg)/m = (20 − 10)/4 = 2,5 m/s². 5 m/s² — ishqalanishni hisobga olmaslik.",
+   "manba_bet": "113",
+   "tekshiruv": "(20-0.25*4*10)/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 5 kg massali jism gorizontga 30° burchak ostida yuqoriga yo‘nalgan 20 N kuch bilan tortilmoqda (g = 10 m/s²). Tayanchning reaksiya kuchi qancha?",
+   "A": "60 N",
+   "B": "32,7 N",
+   "C": "50 N",
+   "D": "40 N",
+   "kalit": "D",
+   "izoh": "N = mg − F sin α = 50 − 10 = 40 N. 60 N — kuch pastga yo‘nalgan deb olish, 32,7 N — sin o‘rniga cos olish.",
+   "manba_bet": "112",
+   "tekshiruv": "50-20*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 5 kg massali jism gorizontga 30° burchak ostida pastga yo‘nalgan 20 N kuch bilan itarilib sirpanmoqda, μ = 0,2, g = 10 m/s². Ishqalanish kuchi qancha?",
+   "A": "10 N",
+   "B": "12 N",
+   "C": "8 N",
+   "D": "6,5 N",
+   "kalit": "B",
+   "izoh": "N = mg + F sin α = 50 + 10 = 60 N, F_ish = μN = 12 N. 10 N — N ni mg deb olish, 8 N — kuchni yuqoriga yo‘nalgan deb olish.",
+   "manba_bet": "112",
+   "tekshiruv": "0.2*(50+20*0.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Avtomobil tezligi 2 marta ortsa, bir xil yo‘lda tormozlanish yo‘li qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "≈ 1,41 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "s = v₀²/(2μg) — yo‘l tezlik kvadratiga proporsional: 2² = 4. Qo‘llanmada shu misol keltirilgan.",
+   "manba_bet": "114",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal sirtda faqat ishqalanish ta’sirida tormozlanayotgan jism tezligining vaqtga bog‘liqligi berilgan (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,5",
+   "B": "0,2",
+   "C": "0,25",
+   "D": "5",
+   "kalit": "A",
+   "izoh": "Grafikdan a = 10/2 = 5 m/s², μ = a/g = 0,5. 5 — tezlanishning o‘zini μ deb olish, 0,2 — t/v.",
+   "manba_bet": "113",
+   "tekshiruv": "10/2/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Faqat ishqalanish ta’sirida tormozlanayotgan jism 10 m/s tezlikdan 4 s da to‘xtadi. Tormozlanish yo‘li qancha?",
+   "A": "10 m",
+   "B": "40 m",
+   "C": "2,5 m",
+   "D": "20 m",
+   "kalit": "D",
+   "izoh": "Tekis sekinlanuvchan harakatda s = v₀t/2 = 10·4/2 = 20 m. 40 m — o‘zgarmas tezlik deb olish.",
+   "manba_bet": "113",
+   "tekshiruv": "10*4/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 10 m/s tezlik bilan sirpanib, faqat ishqalanish ta’sirida 25 m yo‘l o‘tib to‘xtadi (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,4",
+   "B": "0,2",
+   "C": "2,5",
+   "D": "0,04",
+   "kalit": "B",
+   "izoh": "μ = v₀²/(2gs) = 100/500 = 0,2. 0,4 — 2 ni unutish, 0,04 — v₀ ni kvadratga ko‘tarmaslik.",
+   "manba_bet": "113",
+   "tekshiruv": "100/(2*10*25)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir xil yo‘lda bir xil tezlik bilan ketayotgan bo‘sh va yuklangan yuk mashinalari g‘ildiraklari sirpanib tormozlandi. Ularning tormozlanish yo‘llari qanday?",
+   "A": "Bo‘shiniki 2 marta uzunroq",
+   "B": "Yuklanganiniki uzunroq",
+   "C": "Teng",
+   "D": "Yuklanganiniki qisqaroq",
+   "kalit": "C",
+   "izoh": "a = μg massaga bog‘liq emas, s = v₀²/(2μg) ham. Og‘irroq mashinaga ishqalanish kuchi ham shuncha katta.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 5 kg massali jism gorizontga 60° burchak ostida yuqoriga yo‘nalgan 25 N kuch bilan tekis tortilmoqda (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "≈ 0,87",
+   "B": "≈ 0,44",
+   "C": "0,25",
+   "D": "0,5",
+   "kalit": "B",
+   "izoh": "F cos α = μ(mg − F sin α): 12,5 = μ(50 − 21,65) → μ ≈ 0,44. 0,25 — N ni mg deb olish, 0,5 — kuchni gorizontal deb olish.",
+   "manba_bet": "112",
+   "tekshiruv": "12.5/(50-25*sin(pi/3))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil 72 km/soat tezlik bilan harakatlanayotib tormozlandi, μ = 0,4, g = 10 m/s². Tormozlanish yo‘li qancha?",
+   "A": "100 m",
+   "B": "25 m",
+   "C": "50 m",
+   "D": "648 m",
+   "kalit": "C",
+   "izoh": "v₀ = 20 m/s; s = 400/(2·4) = 50 m. 648 m — km/soat ni m/s ga o‘tkazmaslik.",
+   "manba_bet": "113",
+   "tekshiruv": "20**2/(2*0.4*10)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil 54 km/soat tezlik bilan harakatlanayotib tormozlandi, μ = 0,5, g = 10 m/s². Tormozlanish vaqti qancha?",
+   "A": "6 s",
+   "B": "1,5 s",
+   "C": "10,8 s",
+   "D": "3 s",
+   "kalit": "D",
+   "izoh": "v₀ = 15 m/s; t = v₀/(μg) = 15/5 = 3 s. 10,8 s — birlik o‘tkazilmagan.",
+   "manba_bet": "113",
+   "tekshiruv": "15/(0.5*10)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism qiyalik burchagi 30° bo‘lgan qiya tekislikdan sirpanib tushmoqda, μ = 0,2, g = 10 m/s². Tezlanishi qancha?",
+   "A": "5 m/s²",
+   "B": "≈ 4 m/s²",
+   "C": "≈ 6,73 m/s²",
+   "D": "≈ 3,27 m/s²",
+   "kalit": "D",
+   "izoh": "a = g(sin α − μ cos α) = 10(0,5 − 0,173) ≈ 3,27 m/s². 4 m/s² — cos α ni unutish (μg ayirish), 6,73 — ishqalanishni qo‘shish.",
+   "manba_bet": "126",
+   "tekshiruv": "10*(0.5-0.2*cos(pi/6))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism uzunligi 10 m bo‘lgan qiya tekislik tepasidan tinch holatdan sirpanib tushdi: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s². Qiya tekislik oxirida tezligi qancha?",
+   "A": "≈ 4,5 m/s",
+   "B": "≈ 11 m/s",
+   "C": "≈ 6,3 m/s",
+   "D": "20 m/s",
+   "kalit": "C",
+   "izoh": "a = 10(0,6 − 0,4) = 2 m/s², v = √(2al) = √40 ≈ 6,3 m/s. 11 m/s — ishqalanishsiz (a = 6 m/s²) hisob.",
+   "manba_bet": "126",
+   "tekshiruv": "(2*2*10)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi brusokka 30 N gorizontal kuch ta’sir qilib, unga 2 m/s² tezlanish beradi, μ = 0,1, g = 10 m/s². Brusok massasi qancha?",
+   "A": "15 kg",
+   "B": "10 kg",
+   "C": "30 kg",
+   "D": "7,5 kg",
+   "kalit": "B",
+   "izoh": "F = m(μg + a) = m(1 + 2) → m = 10 kg. 15 kg — ishqalanishni unutish (F/a).",
+   "manba_bet": "113",
+   "tekshiruv": "30/(0.1*10+2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism gorizontal sirt bo‘ylab sirpanib, faqat ishqalanish ta’sirida 8 m yo‘l o‘tib to‘xtadi, μ = 0,25, g = 10 m/s². Boshlang‘ich tezligi qancha edi?",
+   "A": "≈ 4,5 m/s",
+   "B": "40 m/s",
+   "C": "4 m/s",
+   "D": "≈ 6,3 m/s",
+   "kalit": "D",
+   "izoh": "v₀ = √(2μgs) = √(2·2,5·8) = √40 ≈ 6,3 m/s. 40 — ildiz chiqarmaslik, 4,5 m/s — 2 ni unutish.",
+   "manba_bet": "113",
+   "tekshiruv": "(2*0.25*10*8)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki xil sirtda faqat ishqalanish ta’sirida tormozlanayotgan jismlar tezligining vaqtga bog‘liqligi berilgan. 2-jismning tormozlanish yo‘li 1-jismnikidan necha marta katta?",
+   "A": "≈ 1,41 marta",
+   "B": "Teng",
+   "C": "4 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "Yo‘l — chiziq ostidagi uchburchak yuzasi: s₁ = 10·2/2 = 10 m, s₂ = 10·4/2 = 20 m. 4 marta — vaqtlar nisbatini kvadratga ko‘tarish.",
+   "manba_bet": "113",
+   "tekshiruv": "20/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        4,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil tormozlanganda tezligi 2 s da 20 m/s dan 10 m/s gacha kamaydi (g = 10 m/s²). G‘ildiraklar va yo‘l orasidagi ishqalanish koeffitsiyenti qancha?",
+   "A": "0,5",
+   "B": "5",
+   "C": "0,25",
+   "D": "1",
+   "kalit": "A",
+   "izoh": "a = Δv/Δt = 5 m/s², μ = a/g = 0,5. 1 — oxirgi tezlikni hisobga olmaslik (20/2/10), 5 — a ning o‘zi.",
+   "manba_bet": "113",
+   "tekshiruv": "(20-10)/2/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil yo‘lda avtomobilning boshlang‘ich tezligi va tormozlanish yo‘li berilgan. Boshlang‘ich tezlik 30 m/s bo‘lsa, tormozlanish yo‘li qancha?",
+   "A": "60 m",
+   "B": "70 m",
+   "C": "90 m",
+   "D": "30 m",
+   "kalit": "C",
+   "izoh": "s ∝ v₀²: 10 → 10 m, 20 → 40 m, demak 30 m/s da 9·10 = 90 m. 60 m — chiziqli bog‘liqlik deb olish, 70 m — farqlar ketma-ketligini davom ettirish.",
+   "manba_bet": "113",
+   "tekshiruv": "10*9",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v₀, m/s",
+     "s, m"
+    ],
+    "qatorlar": [
+     [
+      10,
+      10
+     ],
+     [
+      20,
+      40
+     ],
+     [
+      30,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Qiya tekislikdan sirpanib tushayotgan jismning massasi 2 marta oshirilsa, uning tezlanishi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "4 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "A",
+   "izoh": "a = g(sin α − μ cos α) — massa qisqaradi. Og‘irroq jismga pastga tortuvchi kuch ham, ishqalanish ham 2 marta katta.",
+   "manba_bet": "126",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Jism qiya tekislik bo‘ylab sirpanmoqda. Qiyalik burchagi oshirilsa, sirpanish ishqalanish kuchi qanday o‘zgaradi?",
+   "A": "Kamayadi, chunki N = mg cos α kamayadi",
+   "B": "O‘zgarmaydi, chunki μ o‘zgarmaydi",
+   "C": "Ortadi, chunki mg sin α ortadi",
+   "D": "Ortadi, chunki tezlanish ortadi",
+   "kalit": "A",
+   "izoh": "Sirpanishda F_ish = μmg cos α, burchak ortsa cos α kamayadi. mg sin α ga tinch jismdagi ishqalanish teng bo‘ladi — chalkashtirmang.",
+   "manba_bet": "125",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi jism F kuch ta’sirida tekis sirpanmoqda, μ = 0,3, g = 10 m/s². Kuch 2 marta oshirilsa, jism qanday tezlanish oladi?",
+   "A": "1,5 m/s²",
+   "B": "3 m/s²",
+   "C": "6 m/s²",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "F = μmg; 2F − μmg = ma → a = μg = 3 m/s². 6 m/s² — ishqalanishni hisobga olmaslik.",
+   "manba_bet": "113",
+   "tekshiruv": "0.3*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 1 kg bo‘lgan brusok vertikal devorga gorizontal 20 N kuch bilan bosilgan holda pastga sirpanmoqda, μ = 0,25, g = 10 m/s². Brusok tezlanishi qancha?",
+   "A": "5 m/s²",
+   "B": "10 m/s²",
+   "C": "7,5 m/s²",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "F_ish = μN = 5 N; a = (mg − F_ish)/m = 5 m/s². 7,5 m/s² — F_ish = μmg deb olish.",
+   "manba_bet": "112",
+   "tekshiruv": "(10-0.25*20)/1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 2 kg massali brusok gorizontal 10 N kuch bilan tortilmoqda, unga yana vertikal pastga 10 N kuch bosmoqda, μ = 0,3, g = 10 m/s². Brusok tezlanishi qancha?",
+   "A": "3,5 m/s²",
+   "B": "0,5 m/s²",
+   "C": "5 m/s²",
+   "D": "2 m/s²",
+   "kalit": "B",
+   "izoh": "N = mg + 10 = 30 N, F_ish = 9 N; a = (10 − 9)/2 = 0,5 m/s². 2 m/s² — qo‘shimcha bosim kuchini hisobga olmaslik.",
+   "manba_bet": "112",
+   "tekshiruv": "(10-0.3*30)/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Yomg‘irda yo‘l bilan shina orasidagi ishqalanish koeffitsiyenti 2 marta kamaydi. Bir xil tezlikda tormozlanish yo‘li qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "4 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "s = v₀²/(2μg) — μ ga teskari proporsional. 4 marta — tezlik o‘zgarishi bilan chalkashtirish.",
+   "manba_bet": "114",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir jism ishqalanishsiz, ikkinchisi ishqalanish bilan (μ = 0,25) bir xil qiya tekislikdan sirpanib tushmoqda: sin α = 0,6, cos α = 0,8. Birinchisining tezlanishi ikkinchisinikidan necha marta katta?",
+   "A": "1,5 marta",
+   "B": "2 marta",
+   "C": "1,33 marta",
+   "D": "1,25 marta",
+   "kalit": "A",
+   "izoh": "a₁ = g sin α = 6 m/s², a₂ = g(0,6 − 0,2) = 4 m/s²; nisbat 1,5.",
+   "manba_bet": "126",
+   "tekshiruv": "6/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal sirtda sirpanib kelayotgan jism to‘xtadi va uni endi hech kim tortmayapti. To‘xtagandan keyin unga ta’sir qiluvchi ishqalanish kuchi qancha?",
+   "A": "mg ga teng",
+   "B": "Nolga teng",
+   "C": "Sirpanishdagidan 2 marta kichik",
+   "D": "μmg ga teng",
+   "kalit": "B",
+   "izoh": "Jism to‘xtagach sirpanish tugaydi; tortish kuchi yo‘q bo‘lgani uchun tinchlikdagi ishqalanish ham nolga teng.",
+   "manba_bet": "111",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 20 kg bo‘lgan chanaga 60 N gorizontal kuch ta’sir qilib, unga 1 m/s² tezlanish bermoqda (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,3",
+   "B": "0,1",
+   "C": "0,2",
+   "D": "0,25",
+   "kalit": "C",
+   "izoh": "F_ish = F − ma = 60 − 20 = 40 N, μ = 40/200 = 0,2. 0,3 — tezlanishni unutish (60/200).",
+   "manba_bet": "113",
+   "tekshiruv": "(60-20*1)/(20*10)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Muz ustida sirpanayotgan shayba 10 s da 50 m yo‘l o‘tib to‘xtadi (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,5",
+   "B": "0,01",
+   "C": "0,05",
+   "D": "0,1",
+   "kalit": "D",
+   "izoh": "Tekis sekinlanuvchan harakatda s = at²/2 (oxiridan hisoblaganda) → a = 2·50/100 = 1 m/s², μ = 0,1. 0,05 — 2 ni unutish.",
+   "manba_bet": "113",
+   "tekshiruv": "2*50/100/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 10 kg massali yashik gorizontga 30° burchak ostida pastga yo‘nalgan kuch bilan tekis itarilmoqda, μ = 0,2, g = 10 m/s². Itarish kuchi qancha?",
+   "A": "≈ 20,7 N",
+   "B": "≈ 26,1 N",
+   "C": "≈ 23,1 N",
+   "D": "20 N",
+   "kalit": "B",
+   "izoh": "F cos α = μ(mg + F sin α) → F = μmg/(cos α − μ sin α) = 20/0,766 ≈ 26,1 N. 20,7 N — kuchni yuqoriga yo‘nalgan deb olish, 23,1 N — N ni mg deb olish.",
+   "manba_bet": "112",
+   "tekshiruv": "20/(cos(pi/6)-0.1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 10 kg massali yashik gorizontga 30° burchak ostida yuqoriga yo‘nalgan kuch bilan tekis tortilmoqda, μ = 0,2, g = 10 m/s². Tortish kuchi qancha?",
+   "A": "20 N",
+   "B": "≈ 23,1 N",
+   "C": "≈ 26,1 N",
+   "D": "≈ 20,7 N",
+   "kalit": "D",
+   "izoh": "F cos α = μ(mg − F sin α) → F = μmg/(cos α + μ sin α) = 20/0,966 ≈ 20,7 N. 23,1 N — N ning kamayishini hisobga olmaslik.",
+   "manba_bet": "112",
+   "tekshiruv": "20/(cos(pi/6)+0.1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal sirtda itarib yuborilgan 2 kg massali jism tezligining vaqtga bog‘liqligi berilgan (g = 10 m/s²). Jismga ta’sir qiluvchi ishqalanish kuchi qancha?",
+   "A": "4 N",
+   "B": "8 N",
+   "C": "24 N",
+   "D": "0,4 N",
+   "kalit": "B",
+   "izoh": "Grafikdan a = 12/3 = 4 m/s², F_ish = ma = 8 N (μ = 0,4). 24 N — m·v₀, 0,4 — μ ni kuch deb olish.",
+   "manba_bet": "113",
+   "tekshiruv": "2*12/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        12
+       ],
+       [
+        3,
+        0
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qiya tekislikdan tinch holatdan sirpanib tushayotgan jism tezligining vaqtga bog‘liqligi berilgan: sin α = 0,6, cos α = 0,8, g = 10 m/s². Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,2",
+   "B": "0,75",
+   "C": "0,25",
+   "D": "0,5",
+   "kalit": "D",
+   "izoh": "Grafikdan a = 6/3 = 2 m/s²; 2 = 10(0,6 − 0,8μ) → μ = 0,5. 0,2 — a/g, 0,75 — tg α (tekis sirpanish).",
+   "manba_bet": "126",
+   "tekshiruv": "(0.6-2/10)/0.8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda faqat ishqalanish ta’sirida tormozlanayotgan jism tezligining vaqtga bog‘liqligi berilgan. Jism to‘xtaguncha qancha yo‘l o‘tadi?",
+   "A": "75 m",
+   "B": "22,5 m",
+   "C": "24 m",
+   "D": "37,5 m",
+   "kalit": "D",
+   "izoh": "a = 3 m/s² (μ = 0,3); s = v₀²/(2a) = 225/6 = 37,5 m. 75 m — 2 ga bo‘lmaslik, 24 m — faqat jadvaldagi dastlabki 2 s ichidagi yo‘l, 22,5 m — v₀t/2 da t = 3 s olish.",
+   "manba_bet": "113",
+   "tekshiruv": "15**2/(2*3)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "v, m/s"
+    ],
+    "qatorlar": [
+     [
+      0,
+      15
+     ],
+     [
+      1,
+      12
+     ],
+     [
+      2,
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jismni qiya tekislik bo‘ylab yuqoriga 10 m/s tezlik bilan itarib yuborishdi: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s². Jism qiya tekislik bo‘ylab qancha masofaga ko‘tariladi?",
+   "A": "12,5 m",
+   "B": "8,3 m",
+   "C": "5 m",
+   "D": "25 m",
+   "kalit": "C",
+   "izoh": "Yuqoriga harakatda pastga tortuvchi kuch ham, ishqalanish ham pastga: a = g(sin α + μ cos α) = 10 m/s²; s = 100/20 = 5 m. 25 m — sin α − μ cos α olish, 8,3 m — ishqalanishni unutish.",
+   "manba_bet": "126",
+   "tekshiruv": "100/(2*10*(0.6+0.5*0.8))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Avtomobil 20 m/s tezlik bilan harakatlanayotib tormozlandi, μ = 0,5, g = 10 m/s². Tormozlanish boshlangandan 6 s o‘tguncha u qancha yo‘l o‘tadi?",
+   "A": "120 m",
+   "B": "40 m",
+   "C": "210 m",
+   "D": "30 m",
+   "kalit": "B",
+   "izoh": "Avtomobil t = v₀/(μg) = 4 s da to‘xtaydi; s = v₀²/(2μg) = 40 m. 30 m — s = v₀t − at²/2 ni 6 s uchun qo‘yish (to‘xtashni hisobga olmaslik).",
+   "manba_bet": "113",
+   "tekshiruv": "400/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 10 kg massali yashik gorizontga burchak ostida yuqoriga yo‘nalgan 50 N kuch bilan tortilmoqda: sin α = 0,6, cos α = 0,8, μ = 0,2, g = 10 m/s². Yashik tezlanishi qancha?",
+   "A": "2 m/s²",
+   "B": "3 m/s²",
+   "C": "4 m/s²",
+   "D": "2,6 m/s²",
+   "kalit": "D",
+   "izoh": "N = 100 − 30 = 70 N, F_ish = 14 N; a = (40 − 14)/10 = 2,6 m/s². 2 m/s² — N ni mg deb olish, 4 m/s² — ishqalanishni unutish.",
+   "manba_bet": "112",
+   "tekshiruv": "(50*0.8-0.2*(100-50*0.6))/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 4 kg massali jism 20 N gorizontal kuch bilan 4 s davomida tortildi, so‘ng kuch olib tashlandi, μ = 0,25, g = 10 m/s². Kuch olib tashlangandan keyin jism to‘xtaguncha qancha yo‘l o‘tadi?",
+   "A": "40 m",
+   "B": "10 m",
+   "C": "20 m",
+   "D": "80 m",
+   "kalit": "C",
+   "izoh": "a₁ = (20 − 10)/4 = 2,5 m/s², v = 10 m/s; keyin a₂ = μg = 2,5 m/s², s = 100/5 = 20 m. 80 m — ishqalanishni birinchi bosqichda unutish (v = 20 m/s).",
+   "manba_bet": "113",
+   "tekshiruv": "((20-10)/4*4)**2/(2*2.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism qiya tekislikdan sin α = 0,6 bo‘lganda tekis sirpanib tushadi. Xuddi shu sirtlar juftligida qiyalik sin α = 0,8, cos α = 0,6 bo‘lsa, jism qanday tezlanish bilan sirpanadi (g = 10 m/s²)?",
+   "A": "2 m/s²",
+   "B": "8 m/s²",
+   "C": "3,5 m/s²",
+   "D": "2,6 m/s²",
+   "kalit": "C",
+   "izoh": "μ = tg α₁ = 0,6/0,8 = 0,75; a = 10(0,8 − 0,75·0,6) = 3,5 m/s². 2 m/s² — μ = 0,6 (sin α) deb olish, 8 m/s² — ishqalanishni unutish.",
+   "manba_bet": "126",
+   "tekshiruv": "10*(0.8-0.75*0.6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir xil qiya tekislikdan (sin α = 0,6, cos α = 0,8) jismlar tinch holatdan sirpanib tushmoqda: biri ishqalanishsiz, ikkinchisi μ = 0,5 bilan. Ikkinchisi tushish uchun birinchisidan necha marta ko‘p vaqt sarflaydi?",
+   "A": "≈ 1,73 marta",
+   "B": "≈ 1,41 marta",
+   "C": "3 marta",
+   "D": "9 marta",
+   "kalit": "A",
+   "izoh": "l = at²/2 → t ∝ 1/√a; a₁ = 6, a₂ = 2 m/s²; t₂/t₁ = √3 ≈ 1,73. 3 — tezlanishlar nisbatini vaqt nisbati deb olish.",
+   "manba_bet": "126",
+   "tekshiruv": "3**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Avtomobil 54 km/soat tezlik bilan harakatlanayotib tormozlandi va 22,5 m yo‘l o‘tib to‘xtadi (g = 10 m/s²). Ishqalanish koeffitsiyenti va tormozlanish vaqti qancha?",
+   "A": "6,5; 0,4 s",
+   "B": "0,5; 1,5 s",
+   "C": "0,5; 3 s",
+   "D": "0,25; 3 s",
+   "kalit": "C",
+   "izoh": "v₀ = 15 m/s; μ = v₀²/(2gs) = 225/450 = 0,5; t = 2s/v₀ = 3 s. 0,25 — 2 ni ikki marta qo‘yish, 6,5 — birlik o‘tkazilmagan.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal sirtdagi 2 kg massali jism tezligining vaqtga bog‘liqligi berilgan: 4 s davomida jismga gorizontal F kuch ta’sir qilgan, keyin u olib tashlangan. F kuch qancha?",
+   "A": "12 N",
+   "B": "2 N",
+   "C": "8 N",
+   "D": "4 N",
+   "kalit": "C",
+   "izoh": "Tormozlanishda a = 8/4 = 2 m/s², F_ish = 4 N; tezlanishda a = 2 m/s², F = ma + F_ish = 4 + 4 = 8 N. 4 N — ishqalanishni unutish.",
+   "manba_bet": "113",
+   "tekshiruv": "2*2+2*2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        8
+       ],
+       [
+        8,
+        0
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil yo‘lda avtomobil tormozlanish yo‘lining boshlang‘ich tezlik kvadratiga bog‘liqligi berilgan (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,5",
+   "B": "0,05",
+   "C": "0,2",
+   "D": "0,1",
+   "kalit": "A",
+   "izoh": "s = v₀²/(2μg): og‘ish 10/100 = 0,1 = 1/(2μg) → μ = 0,5. 0,1 — og‘ishni μ deb olish, 0,05 — 2μg o‘rniga μg/2.",
+   "manba_bet": "113",
+   "tekshiruv": "1/(2*10*0.1)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v₀², m²/s²",
+    "y": "s, m",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 100,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        10
+       ],
+       [
+        200,
+        20
+       ],
+       [
+        400,
+        40
+       ]
+      ],
+      "nom": "s"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal sirtdagi jismni tortayotgan gorizontal kuchning jism tezlanishiga bog‘liqligi berilgan (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,6",
+   "B": "0,3",
+   "C": "0,5",
+   "D": "3",
+   "kalit": "B",
+   "izoh": "F = m(μg + a): og‘ish m = 4/2 = 2 kg, a = 0 da F = μmg = 6 N → μ = 6/20 = 0,3. 0,6 — 6 N ni 10 ga bo‘lish, 3 — μmg ni m ga bo‘lish.",
+   "manba_bet": "113",
+   "tekshiruv": "6/20",
+   "rasm": {
+    "tur": "grafik",
+    "x": "a, m/s²",
+    "y": "F, N",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        2,
+        10
+       ],
+       [
+        4,
+        14
+       ]
+      ],
+      "nom": "F"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 4 kg massali yashik gorizontga burchak ostida pastga yo‘nalgan 20 N kuch bilan itarilmoqda: sin α = 0,6, cos α = 0,8, μ = 0,25, g = 10 m/s². Yashik tezlanishi qancha?",
+   "A": "0,75 m/s²",
+   "B": "2,5 m/s²",
+   "C": "1,5 m/s²",
+   "D": "4 m/s²",
+   "kalit": "A",
+   "izoh": "N = 40 + 12 = 52 N, F_ish = 13 N; a = (16 − 13)/4 = 0,75 m/s². 1,5 m/s² — N ni mg deb olish, 4 m/s² — ishqalanishni unutish.",
+   "manba_bet": "112",
+   "tekshiruv": "(16-0.25*52)/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism gorizontal sirt bo‘ylab 6 m/s tezlik bilan sirpanib, faqat ishqalanish ta’sirida tormozlanmoqda, μ = 0,3, g = 10 m/s². 3 s dan keyin uning tezligi qancha bo‘ladi?",
+   "A": "3 m/s, harakatga teskari",
+   "B": "3 m/s",
+   "C": "1 m/s",
+   "D": "0",
+   "kalit": "D",
+   "izoh": "a = 3 m/s², jism 2 s da to‘xtaydi; ishqalanish uni orqaga harakatlantirmaydi. «−3 m/s» — v = v₀ − at ni to‘xtashdan keyin ham qo‘llash.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1 kg bo‘lgan brusok vertikal devorga gorizontal 20 N kuch bilan bosilgan va devor bo‘ylab 6 m/s² tezlanish bilan pastga sirpanmoqda (g = 10 m/s²). Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,2",
+   "B": "0,5",
+   "C": "0,4",
+   "D": "0,3",
+   "kalit": "A",
+   "izoh": "F_ish = m(g − a) = 4 N, μ = F_ish/N = 4/20 = 0,2. 0,4 — F_ish ni mg = 10 N ga bo‘lish, 0,3 — a ni g ga qo‘shish.",
+   "manba_bet": "112",
+   "tekshiruv": "(10-6)/20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Jismni qiya tekislik bo‘ylab yuqoriga itarib yuborishdi: sin α = 0,6, cos α = 0,8, μ = 0,8. Eng yuqori nuqtaga chiqqach jism bilan nima bo‘ladi?",
+   "A": "Pastga tekis sirpanadi",
+   "B": "To‘xtab qoladi",
+   "C": "Pastga tekis tezlanuvchan sirpanadi",
+   "D": "Yuqoriga sekinlanib harakatini davom ettiradi",
+   "kalit": "B",
+   "izoh": "Pastga tortuvchi kuch mg sin α = 0,6mg, tinchlikdagi ishqalanishning eng katta qiymati 0,64mg — katta. tg α = 0,75 < μ, jism tinch qoladi.",
+   "manba_bet": "126",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism 20 m/s tezlik bilan faqat ishqalanish ta’sirida tormozlana boshladi. Tormozlanish yo‘lining yarmini o‘tganda tezligi qancha bo‘ladi?",
+   "A": "≈ 14,1 m/s",
+   "B": "5 m/s",
+   "C": "10 m/s",
+   "D": "15 m/s",
+   "kalit": "A",
+   "izoh": "v² = v₀² − 2a·(s/2) = v₀²/2 → v = v₀/√2 ≈ 14,1 m/s. 10 m/s — yo‘l yarmini vaqt yarmi bilan chalkashtirish.",
+   "manba_bet": "113",
+   "tekshiruv": "20/2**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism qiyalik burchagi 30° bo‘lgan qiya tekislikdan tekis sirpanib tushadi. Uni shu tekislik bo‘ylab pastdan yuqoriga 10 m/s tezlik bilan itarib yuborishsa, qancha masofaga ko‘tariladi (g = 10 m/s²)?",
+   "A": "5 m",
+   "B": "20 m",
+   "C": "2,5 m",
+   "D": "10 m",
+   "kalit": "A",
+   "izoh": "μ = tg α; yuqoriga harakatda a = g(sin α + μ cos α) = 2g sin α = 10 m/s²; s = 100/20 = 5 m. 10 m — ishqalanishni unutish.",
+   "manba_bet": "126",
+   "tekshiruv": "100/(2*2*10*0.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil qiya yo‘lda pastga 20 m/s tezlik bilan harakatlanayotib tormozlandi: sin α = 0,1, cos α ≈ 1, μ = 0,5, g = 10 m/s². Tormozlanish yo‘li qancha?",
+   "A": "≈ 33 m",
+   "B": "40 m",
+   "C": "50 m",
+   "D": "200 m",
+   "kalit": "C",
+   "izoh": "Pastga harakatda mg sin α tormozlanishga to‘sqinlik qiladi: a = g(μ cos α − sin α) = 4 m/s², s = 400/8 = 50 m. 40 m — gorizontal yo‘l, 33 m — sin α ni qo‘shish.",
+   "manba_bet": "113",
+   "tekshiruv": "400/(2*10*(0.5-0.1))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism balandligi 2 m bo‘lgan ishqalanishsiz qiya tekislikdan tinch holatdan sirpanib tushib, μ = 0,4 bo‘lgan gorizontal sirtga o‘tdi (g = 10 m/s²). Gorizontal sirtda qancha yo‘l o‘tib to‘xtaydi?",
+   "A": "0,8 m",
+   "B": "10 m",
+   "C": "2,5 m",
+   "D": "5 m",
+   "kalit": "D",
+   "izoh": "Pastda v² = 2gh = 40, s = v²/(2μg) = 40/8 = 5 m (s = h/μ). 0,8 m — h·μ, 10 m — 2 ga bo‘lmaslik.",
+   "manba_bet": "126",
+   "tekshiruv": "2*10*2/(2*0.4*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jismni qiya tekislik bo‘ylab yuqoriga 8 m/s tezlik bilan itarishdi: sin α = 0,6, cos α = 0,8, μ = 0,25, g = 10 m/s². Jism boshlang‘ich nuqtaga qanday tezlik bilan qaytib keladi?",
+   "A": "8 m/s",
+   "B": "≈ 5,66 m/s",
+   "C": "≈ 4,62 m/s",
+   "D": "4 m/s",
+   "kalit": "B",
+   "izoh": "Yuqoriga: a₁ = 10(0,6 + 0,2) = 8 m/s², s = 4 m; pastga: a₂ = 10(0,6 − 0,2) = 4 m/s², v = √(2·4·4) ≈ 5,66 m/s. 8 m/s — ishqalanishni unutish.",
+   "manba_bet": "126",
+   "tekshiruv": "(2*4*4)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism qiya tekislik bo‘ylab yuqoriga itarildi va keyin qaytib tushdi: sin α = 0,6, cos α = 0,8, μ = 0,5. Ko‘tarilish vaqtining tushish vaqtiga nisbati qancha?",
+   "A": "0,2",
+   "B": "1",
+   "C": "≈ 2,24",
+   "D": "≈ 0,45",
+   "kalit": "D",
+   "izoh": "Bir xil s masofa: t ∝ 1/√a; a_yuq = 10 m/s², a_past = 2 m/s²; t_yuq/t_past = √(2/10) ≈ 0,45. 0,2 — ildizni unutish, 1 — harakatni simmetrik deb olish.",
+   "manba_bet": "126",
+   "tekshiruv": "(2/10)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qiya tekislik bo‘ylab yuqoriga itarilgan jism tezligining vaqtga bog‘liqligi berilgan (yuqoriga yo‘nalish musbat): sin α = 0,6, cos α = 0,8, g = 10 m/s². Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,5",
+   "B": "0,4",
+   "C": "0,25",
+   "D": "0,75",
+   "kalit": "A",
+   "izoh": "Ko‘tarilishda a₁ = 10 m/s² = g(sin α + μ cos α) → μ = 0,5; tekshiruv: tushishda a₂ = 10(0,6 − 0,4) = 2 m/s² — grafikka mos. 0,75 — tg α.",
+   "manba_bet": "126",
+   "tekshiruv": "(10/10-0.6)/0.8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": -6,
+    "y_max": 10,
+    "qadam_x": 0.5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        3,
+        -4
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Ikki jism bir xil boshlang‘ich tezlik bilan gorizontal sirtlarda sirpanmoqda. Birinchisining massasi ikkinchisinikidan 2 marta, ishqalanish koeffitsiyenti ham 2 marta katta. Birinchisining tormozlanish yo‘li ikkinchisinikidan qanday farq qiladi?",
+   "A": "2 marta katta",
+   "B": "Teng",
+   "C": "4 marta kichik",
+   "D": "2 marta kichik",
+   "kalit": "D",
+   "izoh": "s = v₀²/(2μg) massaga bog‘liq emas, faqat μ ga teskari proporsional — 2 marta kichik. 4 marta — massani ham hisobga qo‘shish.",
+   "manba_bet": "113",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chana uzunligi 20 m bo‘lgan tepalikdan tinch holatdan sirpanib tushdi (sin α = 0,3, cos α ≈ 0,95), so‘ng gorizontal joyda sirpanib to‘xtadi; hamma joyda μ = 0,1, g = 10 m/s². Gorizontal joyda chana qancha yo‘l o‘tadi?",
+   "A": "60 m",
+   "B": "≈ 41 m",
+   "C": "≈ 82 m",
+   "D": "20 m",
+   "kalit": "B",
+   "izoh": "Tepalikda a = 10(0,3 − 0,095) ≈ 2,05 m/s², v² = 2al ≈ 82; gorizontalda s = v²/(2μg) ≈ 41 m. 60 m — tepalikdagi ishqalanishni unutish, 82 m — 2 ga bo‘lmaslik.",
+   "manba_bet": "126",
+   "tekshiruv": "2*10*(0.3-0.1*0.95)*20/(2*0.1*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil tormozlanib, 4 s da 36 m yo‘l o‘tdi va to‘xtadi (g = 10 m/s²). G‘ildiraklar va yo‘l orasidagi ishqalanish koeffitsiyenti qancha?",
+   "A": "0,6",
+   "B": "0,45",
+   "C": "0,9",
+   "D": "0,225",
+   "kalit": "B",
+   "izoh": "v₀ = 2s/t = 18 m/s, a = v₀/t = 4,5 m/s², μ = 0,45. 0,225 — v₀ = s/t deb olish, 0,9 — s = at²/2 da 2 ni unutish.",
+   "manba_bet": "113",
+   "tekshiruv": "2*36/4/4/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jismni qiya tekislik bo‘ylab pastga 6 m/s tezlik bilan itarib yuborishdi: sin α = 0,6, cos α = 0,8, μ = 0,9, g = 10 m/s². Jism qancha yo‘l o‘tib to‘xtaydi?",
+   "A": "≈ 2,3 m",
+   "B": "Jism to‘xtamaydi",
+   "C": "15 m",
+   "D": "1,5 m",
+   "kalit": "C",
+   "izoh": "μ > tg α: ishqalanish (0,72mg) pastga tortuvchi kuchdan (0,6mg) katta, a = 10(0,72 − 0,6) = 1,2 m/s² sekinlanish; s = 36/2,4 = 15 m. 2,3 m — kuchlarni qo‘shib olish.",
+   "manba_bet": "126",
+   "tekshiruv": "36/(2*10*(0.9*0.8-0.6))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 2 kg massali jism gorizontga 30° burchak ostida yuqoriga tortilmoqda (g = 10 m/s²). Kuch qanday qiymatga yetganda jismga ishqalanish kuchi ta’sir qilmay qoladi?",
+   "A": "20 N",
+   "B": "10 N",
+   "C": "40 N",
+   "D": "≈ 23 N",
+   "kalit": "C",
+   "izoh": "Ishqalanish N = mg − F sin α nolga tushganda yo‘qoladi: F = mg/sin 30° = 40 N. 23 N — sin o‘rniga cos olish, 20 N — F = mg.",
+   "manba_bet": "112",
+   "tekshiruv": "20/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Sirpanish ishqalanishi haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Faqat ishqalanish ta’sirida tormozlanayotgan jism sekinlanishi massaga bog‘liq emas",
+   "B": "Sirpanish ishqalanish kuchi tegib turgan yuzaga to‘g‘ri proporsional",
+   "C": "Qiya tekislikda sirpanayotgan jism uchun N = mg cos α",
+   "D": "Sirpanish ishqalanish kuchi sirtga tik bosim kuchiga to‘g‘ri proporsional",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra sirpanish ishqalanish kuchi tegib turgan yuzaning kattaligiga bog‘liq emas. Qolgan fikrlar to‘g‘ri.",
+   "manba_bet": "115",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tormozlanayotgan avtomobil 20 m/s tezlikdan 4 s da to‘xtadi. Tormozlanishning birinchi sekundida o‘tgan yo‘l oxirgi sekundida o‘tgan yo‘ldan necha marta katta?",
+   "A": "4 marta",
+   "B": "3 marta",
+   "C": "7 marta",
+   "D": "5 marta",
+   "kalit": "C",
+   "izoh": "Tekis sekinlanuvchan harakatda teng vaqtlardagi yo‘llar to‘xtash tomonidan 1 : 3 : 5 : 7 nisbatda: birinchi sekundda 17,5 m, oxirgisida 2,5 m.",
+   "manba_bet": "113",
+   "tekshiruv": "17.5/2.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chana gorizontga 30° burchak ostidagi arqon bilan tortilib, 0,5 m/s² tezlanish bilan harakatlanmoqda: m = 20 kg, μ = 0,1, g = 10 m/s². Arqonning tortish kuchi qancha?",
+   "A": "≈ 34,6 N",
+   "B": "≈ 23,1 N",
+   "C": "30 N",
+   "D": "≈ 32,8 N",
+   "kalit": "D",
+   "izoh": "F cos α − μ(mg − F sin α) = ma → F = m(a + μg)/(cos α + μ sin α) = 30/0,916 ≈ 32,8 N. 34,6 N — N = mg deb olish, 30 N — burchakni hisobga olmaslik.",
+   "manba_bet": "113",
+   "tekshiruv": "20*(0.5+1)/(cos(pi/6)+0.05)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism gorizontal sirt bo‘ylab 10 m/s tezlik bilan sirpanib, faqat ishqalanish ta’sirida tormozlanmoqda. Tormozlanish yo‘lining 3/4 qismini o‘tganda tezligi qancha bo‘ladi?",
+   "A": "5 m/s",
+   "B": "2,5 m/s",
+   "C": "≈ 8,7 m/s",
+   "D": "7,5 m/s",
+   "kalit": "A",
+   "izoh": "v² = v₀²(1 − 3/4) = v₀²/4 → v = 5 m/s. 2,5 m/s — tezlikni yo‘lga chiziqli bog‘liq deb olish, 8,7 m/s — qolgan qism o‘rniga o‘tilgan qismni olish.",
+   "manba_bet": "113",
+   "tekshiruv": "10/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil balandlikdagi qiya tekislik tepasidan jismlar sirpanib tushmoqda: biri ishqalanishsiz, ikkinchisi μ = 0,25 bilan (sin α = 0,6, cos α = 0,8). Pastda ikkinchi jism tezligining birinchisinikiga nisbati qancha?",
+   "A": "≈ 0,82",
+   "B": "≈ 0,58",
+   "C": "0,75",
+   "D": "≈ 0,67",
+   "kalit": "A",
+   "izoh": "v = √(2al), l bir xil: v₂/v₁ = √(a₂/a₁) = √(4/6) ≈ 0,82. 0,67 — ildizni unutish.",
+   "manba_bet": "126",
+   "tekshiruv": "(4/6)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 2 kg bo‘lgan brusok gorizontal 12 N kuch ta’sirida 4 m/s² tezlanish bilan sirpanmoqda (g = 10 m/s²). Massasi 2 marta katta bo‘lgan xuddi shunday brusokka shu kuch qo‘yilsa, tezlanishi qancha bo‘ladi?",
+   "A": "3 m/s²",
+   "B": "0,5 m/s²",
+   "C": "1 m/s²",
+   "D": "2 m/s²",
+   "kalit": "C",
+   "izoh": "μ = (12 − 8)/20 = 0,2; 4 kg da a = (12 − 8)/4 = 1 m/s². 2 m/s² — ishqalanish ham 2 marta ortishini unutish.",
+   "manba_bet": "113",
+   "tekshiruv": "(12-0.2*4*10)/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal sirt bo‘ylab 10 m/s tezlik bilan sirpanayotgan 2 kg massali jismga harakatga qarama-qarshi 4 N gorizontal kuch ham ta’sir qilmoqda, μ = 0,3, g = 10 m/s². Jism qancha vaqtda to‘xtaydi?",
+   "A": "2 s",
+   "B": "5 s",
+   "C": "≈ 3,3 s",
+   "D": "1 s",
+   "kalit": "A",
+   "izoh": "a = (F + μmg)/m = (4 + 6)/2 = 5 m/s², t = 10/5 = 2 s. 3,3 s — faqat ishqalanishni hisobga olish, 5 s — faqat tashqi kuchni.",
+   "manba_bet": "113",
+   "tekshiruv": "10/((4+6)/2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qiyalik burchagi 45° bo‘lgan qiya tekislikdan jism ishqalanish bilan sirpanib tushish uchun ishqalanishsiz holdagidan 2 marta ko‘p vaqt sarflaydi. Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,5",
+   "B": "0,87",
+   "C": "0,25",
+   "D": "0,75",
+   "kalit": "D",
+   "izoh": "t ∝ 1/√a → a₂ = a₁/4: sin α − μ cos α = sin α/4 → μ = 0,75 tg 45° = 0,75. 0,5 — tezlanish 2 marta kichik deb olish.",
+   "manba_bet": "126",
+   "tekshiruv": "0.75"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shayba 10 m/s tezlik bilan avval μ₁ = 0,2 bo‘lgan 10 m uzunlikdagi sirtda, so‘ng μ₂ = 0,5 bo‘lgan sirtda sirpandi (g = 10 m/s²). Shayba to‘xtaguncha jami qancha yo‘l o‘tadi?",
+   "A": "20 m",
+   "B": "16 m",
+   "C": "25 m",
+   "D": "14,3 m",
+   "kalit": "B",
+   "izoh": "Birinchi bo‘lakdan keyin v² = 100 − 2·2·10 = 60; ikkinchisida s₂ = 60/(2·5) = 6 m; jami 16 m. 20 m — hamma yo‘lni μ₂ bilan, 25 m — μ₁ bilan hisoblash.",
+   "manba_bet": "113",
+   "tekshiruv": "10+(100-2*2*10)/(2*5)"
+  }
+ ]
+}

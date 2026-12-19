@@ -1,0 +1,2927 @@
+{
+ "mavzu_id": 794,
+ "mavzu_kodi": "fzi_116",
+ "mavzu": "O‘zgaruvchan tok zanjirida aktiv qarshilik",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.2 (629–632: u = Um sin ωt, i = Im sin ωt, Im = Um/R, bir fazada, ta’sir etuvchi qiymat — issiqlik ta’siri, ⟨i²⟩ = Im²/2, I = Im/√2, U = Um/√2, p = ImUm sin²ωt, P = ImUm/2 = IU = I²R = U²/R, p(t) grafigi, o‘lchov asboblari, «Adashmang»); 16.3 (635: aktiv qarshilik ta’rifi, φ = 0, vektor diagramma); 12.6 (Joul–Lens), 8.3/9.1 (issiqlik miqdori)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "O‘zgaruvchan tok zanjirida qanday iste’molchi aktiv qarshilik deyiladi?",
+   "A": "Tok kuchini o‘zgartirmay kuchlanishni oshiradigan qurilma",
+   "B": "Elektr energiyasini issiqlikka (yoki boshqa ish turiga) aylantiruvchi iste’molchi",
+   "C": "Elektr energiyasini magnit maydon energiyasi sifatida to‘playdigan iste’molchi",
+   "D": "Elektr energiyasini elektr maydon energiyasi sifatida to‘playdigan iste’molchi",
+   "kalit": "B",
+   "izoh": "Aktiv (faol, omik) qarshilikda elektr energiyasi qaytmas ravishda issiqlikka aylanadi; energiyani to‘plab qaytaradigan g‘altak va kondensator — reaktiv qarshiliklar.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi iste’molchi aktiv qarshilikka misol bo‘ladi?",
+   "A": "Kondensator",
+   "B": "O‘zaksiz g‘altak",
+   "C": "Cho‘g‘lanma lampa tolasi",
+   "D": "Transformatorning o‘zagi",
+   "kalit": "C",
+   "izoh": "Qo‘llanmada rezistor va lampa tolasi aktiv qarshilikka misol qilib keltirilgan; kondensator va g‘altak reaktiv qarshilik beradi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Faqat aktiv qarshilikdan iborat zanjirda tok va kuchlanish orasidagi fazalar farqi qancha?",
+   "A": "0",
+   "B": "π/2",
+   "C": "π",
+   "D": "π/4",
+   "kalit": "A",
+   "izoh": "Tok har onda Om qonuniga bo‘ysunadi: tok va kuchlanish bir vaqtda nolga, bir vaqtda maksimumga erishadi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aktiv qarshilikdagi tok amplitudasi kuchlanish amplitudasi orqali qanday topiladi?",
+   "A": "Im = R/Um",
+   "B": "Im = Um/R",
+   "C": "Im = Um/R²",
+   "D": "Im = UmR",
+   "kalit": "B",
+   "izoh": "Om qonuni amplitudalar uchun ham bajariladi: Im = Um/R.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aktiv qarshilikka u = Um sin ωt kuchlanish berilgan. Tok kuchi qanday o‘zgaradi?",
+   "A": "i = Im sin 2ωt",
+   "B": "i = Im sin(ωt + π/2)",
+   "C": "i = Im cos ωt",
+   "D": "i = Im sin ωt",
+   "kalit": "D",
+   "izoh": "i = u/R = (Um/R) sin ωt — tok kuchlanish bilan bir xil fazada va bir xil chastotada.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sinusoidal tok kuchining ta’sir etuvchi qiymati amplituda orqali qanday ifodalanadi?",
+   "A": "I = √2·Im",
+   "B": "I = 0,5·Im",
+   "C": "I = Im/√2",
+   "D": "I = Im²/2",
+   "kalit": "C",
+   "izoh": "Ta’sir etuvchi qiymat amplitudadan √2 marta kichik; 0,5·Im — keng tarqalgan xato.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sinusoidal kuchlanishning ta’sir etuvchi qiymati qaysi formula bilan topiladi?",
+   "A": "U = Um²/2",
+   "B": "U = √2·Um",
+   "C": "U = Um/√2",
+   "D": "U = 0,5·Um",
+   "kalit": "C",
+   "izoh": "U = Um/√2 ≈ 0,707Um; tarmoqdagi 220 V shu qiymat.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tok zanjiridagi ampermetr tok kuchining qaysi qiymatini ko‘rsatadi?",
+   "A": "Bir davrdagi o‘rtacha qiymatini",
+   "B": "Amplituda qiymatini",
+   "C": "Oniy qiymatini",
+   "D": "Ta’sir etuvchi qiymatini",
+   "kalit": "D",
+   "izoh": "Barcha ampermetr va voltmetrlar ta’sir etuvchi qiymatni o‘lchashga mo‘ljallangan.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tokning ta’sir etuvchi qiymati tokning qaysi ta’siri asosida kiritilgan?",
+   "A": "Kimyoviy ta’siri",
+   "B": "Magnit ta’siri",
+   "C": "Yorug‘lik ta’siri",
+   "D": "Issiqlik ta’siri",
+   "kalit": "D",
+   "izoh": "Issiqlik ta’siri tok yo‘nalishiga bog‘liq emas (I² ga proporsional), shuning uchun u tanlangan.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aktiv qarshilikda bir davrdagi o‘rtacha quvvat amplituda qiymatlar orqali qanday ifodalanadi?",
+   "A": "P = ImUm",
+   "B": "P = ImUm/2",
+   "C": "P = 2ImUm",
+   "D": "P = ImUm/4",
+   "kalit": "B",
+   "izoh": "O‘rtacha quvvat eng katta oniy quvvat ImUm ning yarmiga teng.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aktiv qarshilikdagi o‘rtacha quvvat tok kuchining ta’sir etuvchi qiymati orqali qanday yoziladi?",
+   "A": "P = I²R",
+   "B": "P = IR²",
+   "C": "P = I²/R",
+   "D": "P = IR",
+   "kalit": "A",
+   "izoh": "Ta’sir etuvchi qiymatlarda formula o‘zgarmas tok quvvati formulasi bilan bir xil: P = IU = I²R = U²/R.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ta’sir etuvchi qiymat yana qanday ataladi?",
+   "A": "Amplituda qiymat",
+   "B": "Effektiv (haqiqiy) qiymat",
+   "C": "Oniy qiymat",
+   "D": "Nominal qiymat",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada ta’sir etuvchi (haqiqiy, effektiv) qiymat deb berilgan; belgisi Ief, Uef.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1/√2 ning taqribiy qiymati qancha?",
+   "A": "0,707",
+   "B": "0,5",
+   "C": "1,41",
+   "D": "0,866",
+   "kalit": "A",
+   "izoh": "1/√2 ≈ 0,707; 1,41 — √2 ning o‘zi, 0,866 — √3/2.",
+   "manba_bet": "630",
+   "tekshiruv": "1/2**0.5"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aktiv qarshilikli zanjirning vektor diagrammasida Im va Um vektorlari qanday joylashadi?",
+   "A": "O‘zaro perpendikulyar",
+   "B": "Qarama-qarshi yo‘nalishda",
+   "C": "45° burchak ostida",
+   "D": "Bir yo‘nalishda",
+   "kalit": "D",
+   "izoh": "Fazalar farqi φ = 0 bo‘lgani uchun tok va kuchlanish vektorlari bir yo‘nalishda.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aktiv qarshilikdagi oniy quvvat qaysi ifoda bilan topiladi?",
+   "A": "p = iu",
+   "B": "p = i/u",
+   "C": "p = i²u",
+   "D": "p = u/i",
+   "kalit": "A",
+   "izoh": "Oniy quvvat — tok va kuchlanish oniy qiymatlarining ko‘paytmasi: p = iu = ImUm sin²ωt.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr asbobining pasportida «220 V» deb yozilgan. Bu kuchlanishning qaysi qiymati?",
+   "A": "Oniy qiymati",
+   "B": "Amplituda qiymati",
+   "C": "Eng kichik qiymati",
+   "D": "Ta’sir etuvchi qiymati",
+   "kalit": "D",
+   "izoh": "Asboblarda va tarmoqda yozilgan qiymatlar ta’sir etuvchi qiymatlardir; amplituda ≈ 311 V.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aktiv qarshilikda tok kuchi eng katta bo‘lgan paytda kuchlanish qanday bo‘ladi?",
+   "A": "Eng katta",
+   "B": "Amplitudaning yarmiga teng",
+   "C": "Ta’sir etuvchi qiymatga teng",
+   "D": "Nolga teng",
+   "kalit": "A",
+   "izoh": "Tok va kuchlanish bir fazada — ular bir vaqtda maksimumga erishadi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aktiv qarshilik qanday birlikda o‘lchanadi?",
+   "A": "Genri",
+   "B": "Om",
+   "C": "Farad",
+   "D": "Veber",
+   "kalit": "B",
+   "izoh": "Qarshilik birligi — om (Ω); genri — induktivlik, farad — sig‘im, veber — magnit oqimi birligi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aktiv qarshilikdagi oniy quvvat qanday qiymatlar qabul qiladi?",
+   "A": "Doim o‘zgarmas bo‘ladi",
+   "B": "Doim nolga teng bo‘ladi",
+   "C": "Hech qachon manfiy bo‘lmaydi",
+   "D": "Davrning yarmida manfiy bo‘ladi",
+   "kalit": "C",
+   "izoh": "p = ImUm sin²ωt ≥ 0: energiya faqat manbadan iste’molchiga uzatiladi, orqaga qaytmaydi.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ta’sir etuvchi tok kuchi qanday kattalikdan olingan kvadrat ildizga teng?",
+   "A": "Tok kuchi amplitudasining kvadratidan",
+   "B": "Tok kuchining oniy qiymatlari yig‘indisidan",
+   "C": "Tok kuchi kvadratining bir davrdagi o‘rtacha qiymatidan",
+   "D": "Tok kuchining bir davrdagi o‘rtacha qiymatidan",
+   "kalit": "C",
+   "izoh": "I = √⟨i²⟩; ⟨i⟩ = 0 bo‘lgani uchun tokning o‘rtacha qiymati uni baholashga yaramaydi.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 25 Ω bo‘lgan rezistordagi kuchlanish amplitudasi 100 V. Tok kuchi amplitudasi qancha?",
+   "A": "4 A",
+   "B": "2,8 A",
+   "C": "2 500 A",
+   "D": "0,25 A",
+   "kalit": "A",
+   "izoh": "Im = Um/R = 100/25 = 4 A; 2,8 A — ta’sir etuvchi qiymat.",
+   "manba_bet": "629",
+   "tekshiruv": "100/25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Rezistordagi tok kuchining amplitudasi 5 A. Ampermetr qancha ko‘rsatadi?",
+   "A": "3,5 A",
+   "B": "7,1 A",
+   "C": "2,5 A",
+   "D": "5 A",
+   "kalit": "A",
+   "izoh": "Ampermetr ta’sir etuvchi qiymatni ko‘rsatadi: I = 5/√2 ≈ 3,5 A; 2,5 A — 2 ga bo‘lish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "5/2**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Voltmetr 230 V ni ko‘rsatmoqda. Kuchlanish amplitudasi qancha?",
+   "A": "460 V",
+   "B": "325 V",
+   "C": "163 V",
+   "D": "230 V",
+   "kalit": "B",
+   "izoh": "Um = √2·U = 1,41·230 ≈ 325 V; 163 V — √2 ga ko‘paytirish o‘rniga bo‘lish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "230*2**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 50 Ω bo‘lgan rezistordan ta’sir etuvchi qiymati 2 A bo‘lgan tok o‘tmoqda. O‘rtacha quvvat qancha?",
+   "A": "200 W",
+   "B": "25 W",
+   "C": "400 W",
+   "D": "100 W",
+   "kalit": "A",
+   "izoh": "P = I²R = 4·50 = 200 W; 100 W — I²R ni yana 2 ga bo‘lish xatosi (I allaqachon ta’sir etuvchi).",
+   "manba_bet": "631",
+   "tekshiruv": "2**2*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ta’sir etuvchi kuchlanishi 220 V bo‘lgan tarmoqqa 110 Ω li rezistor ulangan. Rezistordagi o‘rtacha quvvat qancha?",
+   "A": "220 W",
+   "B": "2 W",
+   "C": "440 W",
+   "D": "880 W",
+   "kalit": "C",
+   "izoh": "P = U²/R = 220²/110 = 440 W.",
+   "manba_bet": "631",
+   "tekshiruv": "220**2/110"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Rezistorda tok amplitudasi 4 A, kuchlanish amplitudasi 50 V. O‘rtacha quvvat qancha?",
+   "A": "141 W",
+   "B": "50 W",
+   "C": "200 W",
+   "D": "100 W",
+   "kalit": "D",
+   "izoh": "P = ImUm/2 = 4·50/2 = 100 W; 200 W — eng katta oniy quvvat.",
+   "manba_bet": "631",
+   "tekshiruv": "4*50/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordagi kuchlanish va tok kuchining vaqtga bog‘liqligi berilgan (u — V da, i — A da). Rezistor qarshiligi qancha?",
+   "A": "180 Ω",
+   "B": "0,05 Ω",
+   "C": "20 Ω",
+   "D": "14 Ω",
+   "kalit": "C",
+   "izoh": "R = Um/Im = 60/3 = 20 Ω; tok va kuchlanish bir fazada — bu aktiv qarshilik belgisi.",
+   "manba_bet": "629",
+   "tekshiruv": "60/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "u, V; i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -70,
+    "y_max": 70,
+    "qadam_x": 5,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        15.5291
+       ],
+       [
+        1.6667,
+        30.0
+       ],
+       [
+        2.5,
+        42.4264
+       ],
+       [
+        3.3333,
+        51.9615
+       ],
+       [
+        4.1667,
+        57.9555
+       ],
+       [
+        5.0,
+        60.0
+       ],
+       [
+        5.8333,
+        57.9555
+       ],
+       [
+        6.6667,
+        51.9615
+       ],
+       [
+        7.5,
+        42.4264
+       ],
+       [
+        8.3333,
+        30.0
+       ],
+       [
+        9.1667,
+        15.5291
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -15.5291
+       ],
+       [
+        11.6667,
+        -30.0
+       ],
+       [
+        12.5,
+        -42.4264
+       ],
+       [
+        13.3333,
+        -51.9615
+       ],
+       [
+        14.1667,
+        -57.9555
+       ],
+       [
+        15.0,
+        -60.0
+       ],
+       [
+        15.8333,
+        -57.9555
+       ],
+       [
+        16.6667,
+        -51.9615
+       ],
+       [
+        17.5,
+        -42.4264
+       ],
+       [
+        18.3333,
+        -30.0
+       ],
+       [
+        19.1667,
+        -15.5291
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        15.5291
+       ],
+       [
+        21.6667,
+        30.0
+       ],
+       [
+        22.5,
+        42.4264
+       ],
+       [
+        23.3333,
+        51.9615
+       ],
+       [
+        24.1667,
+        57.9555
+       ],
+       [
+        25.0,
+        60.0
+       ],
+       [
+        25.8333,
+        57.9555
+       ],
+       [
+        26.6667,
+        51.9615
+       ],
+       [
+        27.5,
+        42.4264
+       ],
+       [
+        28.3333,
+        30.0
+       ],
+       [
+        29.1667,
+        15.5291
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -15.5291
+       ],
+       [
+        31.6667,
+        -30.0
+       ],
+       [
+        32.5,
+        -42.4264
+       ],
+       [
+        33.3333,
+        -51.9615
+       ],
+       [
+        34.1667,
+        -57.9555
+       ],
+       [
+        35.0,
+        -60.0
+       ],
+       [
+        35.8333,
+        -57.9555
+       ],
+       [
+        36.6667,
+        -51.9615
+       ],
+       [
+        37.5,
+        -42.4264
+       ],
+       [
+        38.3333,
+        -30.0
+       ],
+       [
+        39.1667,
+        -15.5291
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "u"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        0.7765
+       ],
+       [
+        1.6667,
+        1.5
+       ],
+       [
+        2.5,
+        2.1213
+       ],
+       [
+        3.3333,
+        2.5981
+       ],
+       [
+        4.1667,
+        2.8978
+       ],
+       [
+        5.0,
+        3.0
+       ],
+       [
+        5.8333,
+        2.8978
+       ],
+       [
+        6.6667,
+        2.5981
+       ],
+       [
+        7.5,
+        2.1213
+       ],
+       [
+        8.3333,
+        1.5
+       ],
+       [
+        9.1667,
+        0.7765
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -0.7765
+       ],
+       [
+        11.6667,
+        -1.5
+       ],
+       [
+        12.5,
+        -2.1213
+       ],
+       [
+        13.3333,
+        -2.5981
+       ],
+       [
+        14.1667,
+        -2.8978
+       ],
+       [
+        15.0,
+        -3.0
+       ],
+       [
+        15.8333,
+        -2.8978
+       ],
+       [
+        16.6667,
+        -2.5981
+       ],
+       [
+        17.5,
+        -2.1213
+       ],
+       [
+        18.3333,
+        -1.5
+       ],
+       [
+        19.1667,
+        -0.7765
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        0.7765
+       ],
+       [
+        21.6667,
+        1.5
+       ],
+       [
+        22.5,
+        2.1213
+       ],
+       [
+        23.3333,
+        2.5981
+       ],
+       [
+        24.1667,
+        2.8978
+       ],
+       [
+        25.0,
+        3.0
+       ],
+       [
+        25.8333,
+        2.8978
+       ],
+       [
+        26.6667,
+        2.5981
+       ],
+       [
+        27.5,
+        2.1213
+       ],
+       [
+        28.3333,
+        1.5
+       ],
+       [
+        29.1667,
+        0.7765
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -0.7765
+       ],
+       [
+        31.6667,
+        -1.5
+       ],
+       [
+        32.5,
+        -2.1213
+       ],
+       [
+        33.3333,
+        -2.5981
+       ],
+       [
+        34.1667,
+        -2.8978
+       ],
+       [
+        35.0,
+        -3.0
+       ],
+       [
+        35.8333,
+        -2.8978
+       ],
+       [
+        36.6667,
+        -2.5981
+       ],
+       [
+        37.5,
+        -2.1213
+       ],
+       [
+        38.3333,
+        -1.5
+       ],
+       [
+        39.1667,
+        -0.7765
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "i"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "40 Ω li rezistordagi kuchlanish u = 80 sin 100πt (V). Tok kuchi qanday o‘zgaradi?",
+   "A": "i = 2 sin 100πt (A)",
+   "B": "i = 0,5 sin 100πt (A)",
+   "C": "i = 2 cos 100πt (A)",
+   "D": "i = 3200 sin 100πt (A)",
+   "kalit": "A",
+   "izoh": "Im = Um/R = 2 A, faza o‘zgarmaydi; kosinus ko‘rinishi π/2 siljishni bildiradi.",
+   "manba_bet": "629",
+   "tekshiruv": "80/40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Rezistorda tok amplitudasi 3 A, kuchlanish amplitudasi 40 V. Oniy quvvatning eng katta qiymati qancha?",
+   "A": "240 W",
+   "B": "120 W",
+   "C": "60 W",
+   "D": "85 W",
+   "kalit": "B",
+   "izoh": "p = ImUm sin²ωt, eng kattasi ImUm = 120 W; 60 W — o‘rtacha quvvat.",
+   "manba_bet": "631",
+   "tekshiruv": "3*40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Rezistordan chastotasi 50 Hz bo‘lgan o‘zgaruvchan tok o‘tmoqda. Oniy quvvat qanday chastota bilan o‘zgaradi?",
+   "A": "25 Hz",
+   "B": "50 Hz",
+   "C": "314 Hz",
+   "D": "100 Hz",
+   "kalit": "D",
+   "izoh": "p ∼ sin²ωt = (1 − cos 2ωt)/2 — quvvat tok chastotasidan ikki marta katta chastota bilan o‘zgaradi.",
+   "manba_bet": "631",
+   "tekshiruv": "2*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 10 Ω bo‘lgan rezistordan ta’sir etuvchi qiymati 3 A bo‘lgan tok 1 minut o‘tdi. Qancha issiqlik ajraldi?",
+   "A": "1,8 kJ",
+   "B": "5,4 kJ",
+   "C": "2,7 kJ",
+   "D": "90 J",
+   "kalit": "B",
+   "izoh": "Q = I²Rt = 9·10·60 = 5 400 J; 2,7 kJ — I ni amplituda deb yana 2 ga bo‘lish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "3**2*10*60/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ampermetr 1,5 A ni ko‘rsatmoqda, rezistor qarshiligi 40 Ω. Rezistorga ulangan voltmetr qancha ko‘rsatadi?",
+   "A": "27 V",
+   "B": "42 V",
+   "C": "85 V",
+   "D": "60 V",
+   "kalit": "D",
+   "izoh": "Asboblar ta’sir etuvchi qiymatlarni ko‘rsatadi: U = IR = 60 V; 85 V — amplituda.",
+   "manba_bet": "631",
+   "tekshiruv": "1.5*40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sinusoidal tokning ta’sir etuvchi qiymati amplitudadan necha marta kichik?",
+   "A": "≈ 1,73 marta",
+   "B": "4 marta",
+   "C": "≈ 1,41 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "I = Im/√2; 2 marta — eng ko‘p uchraydigan xato.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Rezistordan o‘tayotgan tok bilan bir davrda oniy quvvat necha marta nolga teng bo‘ladi (davr boshi va oxiri bitta hisoblanadi)?",
+   "A": "4 marta",
+   "B": "1 marta",
+   "C": "3 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "p = ImUm sin²ωt ning davri T/2 — bir tok davrida u ikki marta nolga tushadi (tok nolga teng paytlarda).",
+   "manba_bet": "631",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Lampa o‘zgarmas 12 V kuchlanishda 6 W quvvat oladi. Uni ta’sir etuvchi qiymati 12 V bo‘lgan o‘zgaruvchan kuchlanishga ulansa, o‘rtacha quvvat qancha bo‘ladi?",
+   "A": "4,2 W",
+   "B": "3 W",
+   "C": "6 W",
+   "D": "12 W",
+   "kalit": "C",
+   "izoh": "Ta’sir etuvchi qiymatning ma’nosi shu: o‘zgarmas U va ta’sir etuvchi qiymati U bo‘lgan kuchlanishda bir xil quvvat ajraladi.",
+   "manba_bet": "631",
+   "tekshiruv": "6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 50 Ω bo‘lgan rezistordagi kuchlanish amplitudasi 200 V. O‘rtacha quvvat qancha?",
+   "A": "800 W",
+   "B": "400 W",
+   "C": "566 W",
+   "D": "200 W",
+   "kalit": "B",
+   "izoh": "P = Um²/(2R) = 40 000/100 = 400 W; 800 W — 2 ga bo‘lishni unutish.",
+   "manba_bet": "631",
+   "tekshiruv": "200**2/(2*50)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "200 Ω li rezistordan i = 0,5 sin 314t (A) tok o‘tmoqda. Rezistordagi kuchlanish amplitudasi qancha?",
+   "A": "400 V",
+   "B": "71 V",
+   "C": "157 V",
+   "D": "100 V",
+   "kalit": "D",
+   "izoh": "Um = ImR = 0,5·200 = 100 V; 71 V — ta’sir etuvchi qiymat.",
+   "manba_bet": "629",
+   "tekshiruv": "0.5*200"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ta’sir etuvchi kuchlanish 220 V bo‘lgan tarmoqqa ulangan isitkichdan 5 A tok o‘tmoqda (ampermetr ko‘rsatishi). Isitkich quvvati qancha?",
+   "A": "550 W",
+   "B": "44 W",
+   "C": "1 100 W",
+   "D": "2 200 W",
+   "kalit": "C",
+   "izoh": "P = IU = 5·220 = 1 100 W; 550 W — ta’sir etuvchi qiymatlarni yana 2 ga bo‘lish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "5*220"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "100 Ω li rezistordan o‘tayotgan tok amplitudasi √2 A. O‘rtacha quvvat qancha?",
+   "A": "200 W",
+   "B": "100 W",
+   "C": "141 W",
+   "D": "50 W",
+   "kalit": "B",
+   "izoh": "P = Im²R/2 = 2·100/2 = 100 W.",
+   "manba_bet": "631",
+   "tekshiruv": "2*100/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Aktiv qarshilikdagi o‘rtacha quvvat eng katta oniy quvvatning qanday qismini tashkil etadi?",
+   "A": "Yarmini",
+   "B": "0,707 qismini",
+   "C": "To‘liq unga teng",
+   "D": "Choragini",
+   "kalit": "A",
+   "izoh": "P = ImUm/2, eng katta oniy quvvat esa ImUm — o‘rtacha quvvat uning yarmi.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "39 Ω li rezistordagi kuchlanish u = 156 sin 100πt (V). Ampermetr qancha ko‘rsatadi?",
+   "A": "2,83 A",
+   "B": "4 A",
+   "C": "5,66 A",
+   "D": "2 A",
+   "kalit": "A",
+   "izoh": "Im = 156/39 = 4 A, I = Im/√2 ≈ 2,83 A; 4 A — amplituda, 2 A — 2 ga bo‘lish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "156/39/2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Voltmetr 120 V ni ko‘rsatmoqda, rezistor qarshiligi 48 Ω. Rezistordagi tok kuchining amplitudasi qancha?",
+   "A": "2,5 A",
+   "B": "1,77 A",
+   "C": "5 A",
+   "D": "3,54 A",
+   "kalit": "D",
+   "izoh": "I = U/R = 2,5 A — bu ta’sir etuvchi qiymat; Im = √2·I ≈ 3,54 A.",
+   "manba_bet": "630",
+   "tekshiruv": "120/48*2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektr choynak pasportida «220 V, 1 800 W» deb yozilgan. Choynak spiralidagi tok kuchining amplitudasi qancha?",
+   "A": "11,6 A",
+   "B": "8,2 A",
+   "C": "16,4 A",
+   "D": "5,8 A",
+   "kalit": "A",
+   "izoh": "I = P/U ≈ 8,2 A (ta’sir etuvchi qiymat), Im = √2·I ≈ 11,6 A.",
+   "manba_bet": "631",
+   "tekshiruv": "1800/220*2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "125 Ω li rezistorga u = 250 sin ωt (V) kuchlanish berilgan. 2 minutda qancha issiqlik ajraladi?",
+   "A": "42 kJ",
+   "B": "30 kJ",
+   "C": "15 kJ",
+   "D": "60 kJ",
+   "kalit": "B",
+   "izoh": "P = Um²/(2R) = 62 500/250 = 250 W; Q = Pt = 250·120 = 30 000 J.",
+   "manba_bet": "631",
+   "tekshiruv": "250**2/(2*125)*120/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "15 Ω li isitkichdan amplitudasi 4 A bo‘lgan tok 1 soat davomida o‘tdi. Qancha issiqlik ajraldi?",
+   "A": "120 kJ",
+   "B": "432 kJ",
+   "C": "216 kJ",
+   "D": "864 kJ",
+   "kalit": "B",
+   "izoh": "P = Im²R/2 = 16·15/2 = 120 W; Q = 120·3 600 = 432 000 J. 864 kJ — amplitudani ta’sir etuvchi deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "4**2*15/2*3600/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "30 Ω li rezistordan i = 2 sin 100πt (A) tok o‘tmoqda. t = 1/600 s paytdagi oniy quvvat qancha?",
+   "A": "15 W",
+   "B": "30 W",
+   "C": "120 W",
+   "D": "60 W",
+   "kalit": "B",
+   "izoh": "i = 2 sin(π/6) = 1 A, u = iR = 30 V, p = iu = 30 W; 60 W — o‘rtacha quvvat.",
+   "manba_bet": "631",
+   "tekshiruv": "(2*sin(pi/6))**2*30"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 10 Ω li rezistordan o‘tayotgan tok kuchining vaqtga bog‘liqligi berilgan. Rezistordagi o‘rtacha quvvat qancha?",
+   "A": "113 W",
+   "B": "40 W",
+   "C": "80 W",
+   "D": "160 W",
+   "kalit": "C",
+   "izoh": "Grafikdan Im = 4 A; P = Im²R/2 = 16·10/2 = 80 W; 160 W — eng katta oniy quvvat.",
+   "manba_bet": "631",
+   "tekshiruv": "4**2*10/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -5,
+    "y_max": 5,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        1.0353
+       ],
+       [
+        1.6667,
+        2.0
+       ],
+       [
+        2.5,
+        2.8284
+       ],
+       [
+        3.3333,
+        3.4641
+       ],
+       [
+        4.1667,
+        3.8637
+       ],
+       [
+        5.0,
+        4.0
+       ],
+       [
+        5.8333,
+        3.8637
+       ],
+       [
+        6.6667,
+        3.4641
+       ],
+       [
+        7.5,
+        2.8284
+       ],
+       [
+        8.3333,
+        2.0
+       ],
+       [
+        9.1667,
+        1.0353
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -1.0353
+       ],
+       [
+        11.6667,
+        -2.0
+       ],
+       [
+        12.5,
+        -2.8284
+       ],
+       [
+        13.3333,
+        -3.4641
+       ],
+       [
+        14.1667,
+        -3.8637
+       ],
+       [
+        15.0,
+        -4.0
+       ],
+       [
+        15.8333,
+        -3.8637
+       ],
+       [
+        16.6667,
+        -3.4641
+       ],
+       [
+        17.5,
+        -2.8284
+       ],
+       [
+        18.3333,
+        -2.0
+       ],
+       [
+        19.1667,
+        -1.0353
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        1.0353
+       ],
+       [
+        21.6667,
+        2.0
+       ],
+       [
+        22.5,
+        2.8284
+       ],
+       [
+        23.3333,
+        3.4641
+       ],
+       [
+        24.1667,
+        3.8637
+       ],
+       [
+        25.0,
+        4.0
+       ],
+       [
+        25.8333,
+        3.8637
+       ],
+       [
+        26.6667,
+        3.4641
+       ],
+       [
+        27.5,
+        2.8284
+       ],
+       [
+        28.3333,
+        2.0
+       ],
+       [
+        29.1667,
+        1.0353
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -1.0353
+       ],
+       [
+        31.6667,
+        -2.0
+       ],
+       [
+        32.5,
+        -2.8284
+       ],
+       [
+        33.3333,
+        -3.4641
+       ],
+       [
+        34.1667,
+        -3.8637
+       ],
+       [
+        35.0,
+        -4.0
+       ],
+       [
+        35.8333,
+        -3.8637
+       ],
+       [
+        36.6667,
+        -3.4641
+       ],
+       [
+        37.5,
+        -2.8284
+       ],
+       [
+        38.3333,
+        -2.0
+       ],
+       [
+        39.1667,
+        -1.0353
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "i(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezistordagi tok i = 0,8 sin 100πt (A), kuchlanish u = 40 sin 100πt (V). Rezistor qarshiligi va fazalar farqi qanday?",
+   "A": "50 Ω; 0",
+   "B": "32 Ω; 0",
+   "C": "50 Ω; π/2",
+   "D": "35 Ω; π/2",
+   "kalit": "A",
+   "izoh": "R = Um/Im = 40/0,8 = 50 Ω; ikkala ifodada faza bir xil (100πt) — fazalar farqi nol.",
+   "manba_bet": "629",
+   "tekshiruv": "40/0.8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezistorda Im = 2 A, Um = 100 V. t = T/8 paytdagi oniy quvvat qancha (t = 0 da i = 0)?",
+   "A": "141 W",
+   "B": "50 W",
+   "C": "100 W",
+   "D": "200 W",
+   "kalit": "C",
+   "izoh": "ωt = π/4, sin²45° = 0,5: p = ImUm·0,5 = 100 W — shu paytda oniy quvvat o‘rtacha quvvatga teng.",
+   "manba_bet": "631",
+   "tekshiruv": "2*100*sin(pi/4)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "«220 V, 100 W» li cho‘g‘lanma lampa tolasidan o‘tayotgan tok kuchining amplitudasi qancha?",
+   "A": "0,32 A",
+   "B": "0,64 A",
+   "C": "0,45 A",
+   "D": "0,91 A",
+   "kalit": "B",
+   "izoh": "I = P/U ≈ 0,455 A (ta’sir etuvchi), Im = √2·I ≈ 0,64 A.",
+   "manba_bet": "631",
+   "tekshiruv": "100/220*2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezistordagi kuchlanish amplitudasi 2 marta oshirildi. O‘rtacha quvvat qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "8 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "1,41 marta ortadi",
+   "kalit": "C",
+   "izoh": "P = Um²/(2R) — kuchlanish amplitudasi kvadratiga proporsional.",
+   "manba_bet": "631",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektr plitka ta’sir etuvchi 220 V kuchlanishda suvni 10 minutda qaynatadi. Kuchlanish 110 V bo‘lsa, shuncha suv qancha vaqtda qaynaydi (isroflar hisobga olinmaydi)?",
+   "A": "20 minutda",
+   "B": "14 minutda",
+   "C": "5 minutda",
+   "D": "40 minutda",
+   "kalit": "D",
+   "izoh": "P = U²/R — kuchlanish 2 marta kamaysa, quvvat 4 marta kamayadi; bir xil Q uchun vaqt 4 marta ortadi.",
+   "manba_bet": "631",
+   "tekshiruv": "10*(220/110)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "20 Ω li rezistorda 500 W o‘rtacha quvvat ajralmoqda. Rezistordagi kuchlanish amplitudasi qancha?",
+   "A": "100 V",
+   "B": "71 V",
+   "C": "200 V",
+   "D": "141 V",
+   "kalit": "D",
+   "izoh": "U = √(PR) = √10 000 = 100 V (ta’sir etuvchi), Um = √2·100 ≈ 141 V.",
+   "manba_bet": "631",
+   "tekshiruv": "(500*20)**0.5*2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Rezistordagi tok amplitudasi 6 A. Tokning bir davrdagi o‘rtacha qiymati va ta’sir etuvchi qiymati qanday?",
+   "A": "O‘rtacha qiymati 0, ta’sir etuvchi qiymati ≈ 4,24 A",
+   "B": "O‘rtacha qiymati 0, ta’sir etuvchi qiymati 3 A",
+   "C": "O‘rtacha qiymati 3 A, ta’sir etuvchi qiymati 3 A",
+   "D": "O‘rtacha qiymati ≈ 4,24 A, ta’sir etuvchi qiymati 0",
+   "kalit": "A",
+   "izoh": "Bir davrda ⟨i⟩ = 0, I = √⟨i²⟩ = Im/√2 ≈ 4,24 A; ta’sir etuvchi qiymat o‘rtacha qiymat emas.",
+   "manba_bet": "632",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordagi oniy quvvatning vaqtga bog‘liqligi berilgan. Tok amplitudasi 2 A bo‘lsa, rezistor qarshiligi qancha?",
+   "A": "200 Ω",
+   "B": "50 Ω",
+   "C": "100 Ω",
+   "D": "25 Ω",
+   "kalit": "C",
+   "izoh": "Grafikdan pmax = ImUm = 400 W, Um = 200 V, R = Um/Im = 100 Ω. Boshqacha: pmax = Im²R. 50 Ω — o‘rtacha quvvat P = 200 W ni Im²R ga tenglash xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "400/2**2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "p, W",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 450,
+    "qadam_x": 5,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.25,
+        58.6
+       ],
+       [
+        2.5,
+        200.0
+       ],
+       [
+        3.75,
+        341.4
+       ],
+       [
+        5.0,
+        400.0
+       ],
+       [
+        6.25,
+        341.4
+       ],
+       [
+        7.5,
+        200.0
+       ],
+       [
+        8.75,
+        58.6
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        11.25,
+        58.6
+       ],
+       [
+        12.5,
+        200.0
+       ],
+       [
+        13.75,
+        341.4
+       ],
+       [
+        15.0,
+        400.0
+       ],
+       [
+        16.25,
+        341.4
+       ],
+       [
+        17.5,
+        200.0
+       ],
+       [
+        18.75,
+        58.6
+       ],
+       [
+        20.0,
+        0.0
+       ],
+       [
+        21.25,
+        58.6
+       ],
+       [
+        22.5,
+        200.0
+       ],
+       [
+        23.75,
+        341.4
+       ],
+       [
+        25.0,
+        400.0
+       ],
+       [
+        26.25,
+        341.4
+       ],
+       [
+        27.5,
+        200.0
+       ],
+       [
+        28.75,
+        58.6
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        31.25,
+        58.6
+       ],
+       [
+        32.5,
+        200.0
+       ],
+       [
+        33.75,
+        341.4
+       ],
+       [
+        35.0,
+        400.0
+       ],
+       [
+        36.25,
+        341.4
+       ],
+       [
+        37.5,
+        200.0
+       ],
+       [
+        38.75,
+        58.6
+       ],
+       [
+        40.0,
+        0.0
+       ]
+      ],
+      "nom": "p(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun o‘zgaruvchan tokni baholash uchun aynan issiqlik ta’siri tanlangan?",
+   "A": "Issiqlik tok kuchiga to‘g‘ri proporsional",
+   "B": "Issiqlik ta’siri tok chastotasiga to‘g‘ri proporsional",
+   "C": "Issiqlik ta’siri faqat o‘zgaruvchan tokda kuzatiladi",
+   "D": "Ajraladigan issiqlik tok yo‘nalishiga bog‘liq emas, I² ga proporsional",
+   "kalit": "D",
+   "izoh": "Tokning bir davrdagi o‘rtacha qiymati nol; issiqlik esa i² ga bog‘liq va har ikki yo‘nalishda ham ajraladi.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun aktiv qarshilikda tok va kuchlanish bir fazada tebranadi?",
+   "A": "Tok har onda Om qonuniga bo‘ysunadi: i = u/R",
+   "B": "Rezistor qarshiligi chastotaga proporsional",
+   "C": "Rezistorda o‘zinduksiya EYK hosil bo‘ladi",
+   "D": "Rezistor qoplamalarida zaryad yig‘iladi",
+   "kalit": "A",
+   "izoh": "i = u/R — u nolga teng bo‘lsa, i ham nol; u maksimum bo‘lsa, i ham maksimum. O‘zinduksiya va zaryad yig‘ilishi g‘altak va kondensatorga xos.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Dazmol 220 V da 1 000 W quvvatga mo‘ljallangan. Tarmoq kuchlanishi 198 V ga tushsa, dazmol quvvati qancha bo‘ladi (qarshilik o‘zgarmaydi)?",
+   "A": "900 W",
+   "B": "729 W",
+   "C": "810 W",
+   "D": "1 000 W",
+   "kalit": "C",
+   "izoh": "P ∼ U²: P = 1 000·(198/220)² = 1 000·0,81 = 810 W; 900 W — quvvatni U ga proporsional deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "1000*(198/220)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "10 Ω li rezistordan i = 3 sin 100πt (A) tok o‘tmoqda. Bir davr davomida qancha issiqlik ajraladi?",
+   "A": "0",
+   "B": "0,9 J",
+   "C": "1,8 J",
+   "D": "0,45 J",
+   "kalit": "B",
+   "izoh": "P = Im²R/2 = 45 W, T = 0,02 s, Q = 45·0,02 = 0,9 J. Nol — tokning o‘rtacha qiymati bilan adashtirish.",
+   "manba_bet": "631",
+   "tekshiruv": "3**2*10/2*0.02"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "10 Ω va 30 Ω li rezistorlar ketma-ket ulanib, ta’sir etuvchi kuchlanishi 100 V bo‘lgan tarmoqqa ulangan. 30 Ω li rezistordagi kuchlanish amplitudasi qancha?",
+   "A": "75 V",
+   "B": "53 V",
+   "C": "141 V",
+   "D": "106 V",
+   "kalit": "D",
+   "izoh": "I = 100/40 = 2,5 A, U₂ = 2,5·30 = 75 V (ta’sir etuvchi), Um₂ = √2·75 ≈ 106 V.",
+   "manba_bet": "631",
+   "tekshiruv": "100/40*30*2**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "50 Ω li isitkichga u = 200 sin 100πt (V) kuchlanish berilgan. 5 minutda qancha issiqlik ajraladi?",
+   "A": "240 kJ",
+   "B": "60 kJ",
+   "C": "85 kJ",
+   "D": "120 kJ",
+   "kalit": "D",
+   "izoh": "P = Um²/(2R) = 40 000/100 = 400 W; Q = 400·300 = 120 000 J. 240 kJ — Um ni ta’sir etuvchi qiymat deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "200**2/(2*50)*300/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Isitkich 220 V da 2 kW quvvatga ega. Undagi tok va kuchlanish amplitudalari qanday?",
+   "A": "18,2 A; 311 V",
+   "B": "12,9 A; 220 V",
+   "C": "12,9 A; 311 V",
+   "D": "9,1 A; 220 V",
+   "kalit": "C",
+   "izoh": "I = P/U ≈ 9,1 A, Im = √2·9,1 ≈ 12,9 A, Um = √2·220 ≈ 311 V.",
+   "manba_bet": "631",
+   "tekshiruv": "2000/220*2**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "40 Ω va 60 Ω li isitkichlar parallel ulanib, ta’sir etuvchi kuchlanishi 120 V bo‘lgan tarmoqqa ulangan. Umumiy o‘rtacha quvvat qancha?",
+   "A": "1 200 W",
+   "B": "300 W",
+   "C": "600 W",
+   "D": "144 W",
+   "kalit": "C",
+   "izoh": "P = U²/R₁ + U²/R₂ = 360 + 240 = 600 W; 144 W — ketma-ket ulash, 300 W — ortiqcha 2 ga bo‘lish.",
+   "manba_bet": "631",
+   "tekshiruv": "120**2/40+120**2/60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "40 Ω va 60 Ω li isitkichlar ketma-ket ulanib, u = 120√2 sin 100πt (V) kuchlanishga ulangan. Umumiy o‘rtacha quvvat qancha?",
+   "A": "288 W",
+   "B": "204 W",
+   "C": "600 W",
+   "D": "144 W",
+   "kalit": "D",
+   "izoh": "U = 120 V (ta’sir etuvchi), R = 100 Ω, P = U²/R = 144 W; 288 W — amplitudani ta’sir etuvchi qiymat deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "120**2/100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordagi oniy quvvatning vaqtga bog‘liqligi berilgan. Rezistordan o‘tayotgan tokning chastotasi qancha?",
+   "A": "200 Hz",
+   "B": "50 Hz",
+   "C": "25 Hz",
+   "D": "100 Hz",
+   "kalit": "B",
+   "izoh": "Quvvat davri 10 ms, ya’ni quvvat chastotasi 100 Hz; tok chastotasi undan 2 marta kichik — 50 Hz.",
+   "manba_bet": "631",
+   "tekshiruv": "1/(2*0.010)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "p, W",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 120,
+    "qadam_x": 2.5,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1.25,
+        14.6
+       ],
+       [
+        2.5,
+        50
+       ],
+       [
+        3.75,
+        85.4
+       ],
+       [
+        5,
+        100
+       ],
+       [
+        6.25,
+        85.4
+       ],
+       [
+        7.5,
+        50
+       ],
+       [
+        8.75,
+        14.6
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        11.25,
+        14.6
+       ],
+       [
+        12.5,
+        50
+       ],
+       [
+        13.75,
+        85.4
+       ],
+       [
+        15,
+        100
+       ],
+       [
+        16.25,
+        85.4
+       ],
+       [
+        17.5,
+        50
+       ],
+       [
+        18.75,
+        14.6
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        21.25,
+        14.6
+       ],
+       [
+        22.5,
+        50
+       ],
+       [
+        23.75,
+        85.4
+       ],
+       [
+        25,
+        100
+       ],
+       [
+        26.25,
+        85.4
+       ],
+       [
+        27.5,
+        50
+       ],
+       [
+        28.75,
+        14.6
+       ],
+       [
+        30,
+        0
+       ]
+      ],
+      "nom": "p(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Isitkichga ulangan voltmetr 50 V, ampermetr 2 A ni ko‘rsatmoqda. Oniy quvvatning eng katta qiymati qancha?",
+   "A": "141 W",
+   "B": "200 W",
+   "C": "400 W",
+   "D": "100 W",
+   "kalit": "B",
+   "izoh": "P = IU = 100 W (o‘rtacha), pmax = ImUm = 2IU = 200 W.",
+   "manba_bet": "631",
+   "tekshiruv": "2*50*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "40 Ω li choynak ta’sir etuvchi 220 V tarmoqqa ulangan. 1,5 l suvni 20 °C dan 100 °C gacha qancha vaqtda isitadi (isroflar yo‘q, c = 4 200 J/(kg·K))?",
+   "A": "≈ 6,9 minutda",
+   "B": "≈ 3,5 minutda",
+   "C": "≈ 13,9 minutda",
+   "D": "≈ 9,8 minutda",
+   "kalit": "A",
+   "izoh": "P = U²/R = 1 210 W, Q = cmΔt = 504 000 J, t = Q/P ≈ 417 s ≈ 6,9 min. 3,5 min — 220 V ni amplituda deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "4200*1.5*80/(220**2/40)/60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "«220 V, 100 W» li lampada oniy quvvat qanday chegarada o‘zgaradi?",
+   "A": "50 W dan 141 W gacha",
+   "B": "0 dan 200 W gacha",
+   "C": "−100 W dan 100 W gacha",
+   "D": "0 dan 100 W gacha",
+   "kalit": "B",
+   "izoh": "p = ImUm sin²ωt: eng kichigi 0, eng kattasi ImUm = 2P = 200 W; manfiy bo‘lmaydi.",
+   "manba_bet": "631",
+   "tekshiruv": "2*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt iste’molchining pasport ma’lumotlari berilgan. Qaysi birining aktiv qarshiligi eng kichik?",
+   "A": "Choynak",
+   "B": "Dazmol",
+   "C": "Lampa",
+   "D": "Avtomobil lampasi",
+   "kalit": "D",
+   "izoh": "R = U²/P: dazmol 48,4 Ω, lampa 484 Ω, choynak 24,2 Ω, avtomobil lampasi 2,4 Ω. Quvvati eng kattasi emas, U²/P eng kichigi tanlanadi.",
+   "manba_bet": "631",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Iste’molchi",
+     "U, V",
+     "P, W"
+    ],
+    "qatorlar": [
+     [
+      "Dazmol",
+      "220",
+      "1000"
+     ],
+     [
+      "Lampa",
+      "220",
+      "100"
+     ],
+     [
+      "Choynak",
+      "220",
+      "2000"
+     ],
+     [
+      "Avtomobil lampasi",
+      "12",
+      "60"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "20 Ω li rezistordan o‘tayotgan tok amplitudasi 1,5 A, davri 10 ms (t = 0 da i = 0, tok ortib bormoqda). Rezistordagi kuchlanish qaysi tenglama bilan ifodalanadi?",
+   "A": "u = 30 sin 100πt (V)",
+   "B": "u = 21 sin 200πt (V)",
+   "C": "u = 30 cos 200πt (V)",
+   "D": "u = 30 sin 200πt (V)",
+   "kalit": "D",
+   "izoh": "Um = ImR = 30 V, ω = 2π/0,01 = 200π rad/s, faza tok bilan bir xil (sinus).",
+   "manba_bet": "629",
+   "tekshiruv": "1.5*20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rezistordan amplitudasi 4 A bo‘lgan o‘zgaruvchan tok 10 minut o‘tganda Q issiqlik ajraldi. Shu rezistordan 2 A o‘zgarmas tok qancha vaqt o‘tsa, shuncha issiqlik ajraladi?",
+   "A": "20 minut",
+   "B": "40 minut",
+   "C": "10 minut",
+   "D": "80 minut",
+   "kalit": "A",
+   "izoh": "Q ∼ I²t: o‘zgaruvchan tokda I² = Im²/2 = 8 A², o‘zgarmas tokda 4 A²; 8·10 = 4·t → t = 20 min.",
+   "manba_bet": "631",
+   "tekshiruv": "(4**2/2)*10/2**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rezistordagi oniy quvvat p = 400 sin² 100πt (W) qonun bo‘yicha o‘zgaradi, voltmetr 100 V ni ko‘rsatmoqda. Rezistor qarshiligi qancha?",
+   "A": "50 Ω",
+   "B": "100 Ω",
+   "C": "35 Ω",
+   "D": "25 Ω",
+   "kalit": "A",
+   "izoh": "P = pmax/2 = 200 W, R = U²/P = 10 000/200 = 50 Ω; 25 Ω — pmax ni o‘rtacha quvvat deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "100**2/(400/2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektr plitka spiralining to‘rtdan bir qismi kesib tashlandi va qolgani o‘sha tarmoqqa ulandi. Plitka quvvati qanday o‘zgaradi?",
+   "A": "1,25 marta kamayadi",
+   "B": "≈ 1,78 marta ortadi",
+   "C": "≈ 1,33 marta ortadi",
+   "D": "4 marta ortadi",
+   "kalit": "C",
+   "izoh": "R ∼ l, R’ = 3R/4; U o‘zgarmas, P = U²/R — quvvat 4/3 ≈ 1,33 marta ortadi; 1,78 — P ni R² ga bog‘lash xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "4/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rezistordagi o‘rtacha quvvat 300 W. Kuchlanish amplitudaning yarmiga teng bo‘lgan paytdagi oniy quvvat qancha?",
+   "A": "600 W",
+   "B": "300 W",
+   "C": "150 W",
+   "D": "75 W",
+   "kalit": "C",
+   "izoh": "u = Um/2 da i = Im/2, p = ImUm/4 = 2P/4 = P/2 = 150 W; 75 W — p ni o‘rtacha quvvatning choragi deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "2*300/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Isitkich spirali avval u = 100 sin ωt (V), keyin u = 60 sin ωt (V) kuchlanishga bir xil vaqt ulandi. Ajralgan issiqliklar nisbati Q₁/Q₂ qancha?",
+   "A": "3,56",
+   "B": "1,67",
+   "C": "1,29",
+   "D": "2,78",
+   "kalit": "D",
+   "izoh": "Q ∼ Um²: (100/60)² ≈ 2,78; 1,67 — kuchlanishga to‘g‘ri proporsional deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "(100/60)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 15 Ω li rezistorda ajralgan issiqlik miqdorining vaqtga bog‘liqligi berilgan. Rezistordagi tok amplitudasi qancha?",
+   "A": "8,9 A",
+   "B": "4,5 A",
+   "C": "6,3 A",
+   "D": "12,6 A",
+   "kalit": "A",
+   "izoh": "P = 36 000/60 = 600 W, I = √(P/R) = √40 ≈ 6,3 A (ta’sir etuvchi), Im = √2·6,3 ≈ 8,9 A.",
+   "manba_bet": "631",
+   "tekshiruv": "(36000/60/15)**0.5*2**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Q, kJ",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 10,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        60,
+        36
+       ]
+      ],
+      "nom": "Q(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Kondensator 250 V kuchlanishga mo‘ljallangan. Uni ta’sir etuvchi kuchlanishi 220 V bo‘lgan tarmoqqa ulash mumkinmi?",
+   "A": "Ha, chunki 220 V < 250 V",
+   "B": "Yo‘q, chunki kuchlanish amplitudasi ≈ 311 V ga yetadi",
+   "C": "Ha, chunki tarmoqdagi o‘rtacha kuchlanish nolga teng",
+   "D": "Yo‘q, chunki tarmoqda kuchlanish 440 V ga yetadi",
+   "kalit": "B",
+   "izoh": "Izolyatsiya amplituda qiymatga chidashi kerak: Um = √2·220 ≈ 311 V > 250 V.",
+   "manba_bet": "632",
+   "tekshiruv": "220*2**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "30 Ω li rezistordagi kuchlanish u = 180 sin(100πt + π/6) (V). Tok kuchi qaysi tenglama bilan ifodalanadi?",
+   "A": "i = 6 sin(100πt + π/6) (A)",
+   "B": "i = 6 sin(100πt + 2π/3) (A)",
+   "C": "i = 6 sin 100πt (A)",
+   "D": "i = 4,2 sin(100πt + π/6) (A)",
+   "kalit": "A",
+   "izoh": "Im = 180/30 = 6 A; aktiv qarshilikda faza siljimaydi — boshlang‘ich faza ham π/6 bo‘lib qoladi.",
+   "manba_bet": "629",
+   "tekshiruv": "180/30"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Aktiv qarshilikli o‘zgaruvchan tok zanjiri haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Oniy quvvat tok chastotasidan ikki marta katta chastota bilan o‘zgaradi",
+   "B": "O‘rtacha quvvat tok va kuchlanish amplitudalari ko‘paytmasiga teng",
+   "C": "Bir davrda tok yo‘nalishini ikki marta o‘zgartiradi",
+   "D": "Ta’sir etuvchi qiymatlarda quvvat formulasi o‘zgarmas tokdagidek yoziladi",
+   "kalit": "B",
+   "izoh": "O‘rtacha quvvat P = ImUm/2; ImUm — eng katta oniy quvvat.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "45 Ω li rezistorga u = 90 sin 100πt (V) kuchlanish berilgan. Zanjirdagi ampermetr va rezistorga ulangan voltmetr nimani ko‘rsatadi?",
+   "A": "2 A; 90 V",
+   "B": "1 A; 45 V",
+   "C": "1,41 A; 63,6 V",
+   "D": "2 A; 63,6 V",
+   "kalit": "C",
+   "izoh": "Asboblar ta’sir etuvchi qiymatlarni ko‘rsatadi: U = 90/√2 ≈ 63,6 V, I = U/R ≈ 1,41 A (Im = 2 A).",
+   "manba_bet": "631",
+   "tekshiruv": "90/45/2**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 10 Ω li rezistordan o‘tayotgan to‘g‘ri burchakli shakldagi o‘zgaruvchan tokning vaqtga bog‘liqligi berilgan. Rezistordagi o‘rtacha quvvat qancha?",
+   "A": "0",
+   "B": "64 W",
+   "C": "45 W",
+   "D": "90 W",
+   "kalit": "D",
+   "izoh": "i² doim 9 A², demak ta’sir etuvchi qiymat 3 A va P = 9·10 = 90 W. I = Im/√2 faqat sinusoidal tok uchun to‘g‘ri — 45 W shu tuzoq.",
+   "manba_bet": "630",
+   "tekshiruv": "3**2*10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -4,
+    "y_max": 4,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        3
+       ],
+       [
+        10,
+        3
+       ],
+       [
+        10,
+        -3
+       ],
+       [
+        20,
+        -3
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        30,
+        3
+       ],
+       [
+        30,
+        -3
+       ],
+       [
+        40,
+        -3
+       ]
+      ],
+      "nom": "i(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistordan sinusoidal tokning faqat musbat yarim to‘lqinlari o‘tadi (manfiy yarim davrlarda tok nol), Im = 4 A. 25 Ω li rezistordagi o‘rtacha quvvat qancha?",
+   "A": "100 W",
+   "B": "200 W",
+   "C": "141 W",
+   "D": "50 W",
+   "kalit": "A",
+   "izoh": "Yarim davrda ⟨i²⟩ = Im²/2, butun davrda esa Im²/4 = 4 A²; P = 4·25 = 100 W. 200 W — to‘liq sinusoida uchun natija.",
+   "manba_bet": "630",
+   "tekshiruv": "4**2/4*25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordan o‘tayotgan davriy tokning vaqtga bog‘liqligi berilgan. Tokning ta’sir etuvchi qiymati qancha?",
+   "A": "2 A",
+   "B": "1 A",
+   "C": "1,41 A",
+   "D": "0,5 A",
+   "kalit": "B",
+   "izoh": "Davr 20 ms, shundan 5 ms da i = 2 A: ⟨i²⟩ = 4·(5/20) = 1 A², I = 1 A. 0,5 A — tokning o‘rtacha qiymati, 1,41 A — Im/√2 ni qo‘llash xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "(2**2*5/20)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 5,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        20,
+        2
+       ],
+       [
+        25,
+        2
+       ],
+       [
+        25,
+        0
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "nom": "i(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "20 Ω li va noma’lum rezistorlar ketma-ket ulanib, u = 141 sin 100πt (V) kuchlanishga ulangan. 20 Ω li rezistordagi voltmetr 40 V ni ko‘rsatadi. Ikkinchi rezistordagi o‘rtacha quvvat qancha?",
+   "A": "80 W",
+   "B": "120 W",
+   "C": "240 W",
+   "D": "200 W",
+   "kalit": "B",
+   "izoh": "U = 141/√2 ≈ 100 V, I = 40/20 = 2 A, U₂ = 100 − 40 = 60 V (fazalar bir xil — oddiy ayirish mumkin), P₂ = 2·60 = 120 W. 200 W — 141 − 40 = 101 V dan hisoblash xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "(141/2**0.5-40)*40/20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Pasporti «220 V, 1 100 W» bo‘lgan plitka umumiy qarshiligi 4 Ω bo‘lgan uzun sim orqali 220 V tarmoqqa ulandi. Plitkada qancha quvvat ajraladi?",
+   "A": "≈ 775 W",
+   "B": "≈ 924 W",
+   "C": "1 100 W",
+   "D": "≈ 1 008 W",
+   "kalit": "B",
+   "izoh": "R = U²/P = 44 Ω, I = 220/48 ≈ 4,58 A, P = I²R ≈ 924 W; tarmoq kuchlanishining bir qismi simda tushadi.",
+   "manba_bet": "631",
+   "tekshiruv": "(220/48)**2*44"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 50 Ω li rezistordagi oniy quvvatning vaqtga bog‘liqligi berilgan. Voltmetr ko‘rsatishi va tok chastotasi qanday?",
+   "A": "≈ 158 V; 50 Hz",
+   "B": "≈ 158 V; 100 Hz",
+   "C": "≈ 112 V; 50 Hz",
+   "D": "≈ 112 V; 100 Hz",
+   "kalit": "C",
+   "izoh": "pmax = Um²/R = 500 W → Um = √25 000 ≈ 158 V, U ≈ 112 V. Quvvat davri 10 ms, tok davri 20 ms → 50 Hz.",
+   "manba_bet": "631",
+   "tekshiruv": "(500*50)**0.5/2**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "p, W",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 600,
+    "qadam_x": 5,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1.25,
+        73.2
+       ],
+       [
+        2.5,
+        250
+       ],
+       [
+        3.75,
+        426.8
+       ],
+       [
+        5,
+        500
+       ],
+       [
+        6.25,
+        426.8
+       ],
+       [
+        7.5,
+        250
+       ],
+       [
+        8.75,
+        73.2
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        11.25,
+        73.2
+       ],
+       [
+        12.5,
+        250
+       ],
+       [
+        13.75,
+        426.8
+       ],
+       [
+        15,
+        500
+       ],
+       [
+        16.25,
+        426.8
+       ],
+       [
+        17.5,
+        250
+       ],
+       [
+        18.75,
+        73.2
+       ],
+       [
+        20,
+        0
+       ],
+       [
+        21.25,
+        73.2
+       ],
+       [
+        22.5,
+        250
+       ],
+       [
+        23.75,
+        426.8
+       ],
+       [
+        25,
+        500
+       ],
+       [
+        26.25,
+        426.8
+       ],
+       [
+        27.5,
+        250
+       ],
+       [
+        28.75,
+        73.2
+       ],
+       [
+        30,
+        0
+       ],
+       [
+        31.25,
+        73.2
+       ],
+       [
+        32.5,
+        250
+       ],
+       [
+        33.75,
+        426.8
+       ],
+       [
+        35,
+        500
+       ],
+       [
+        36.25,
+        426.8
+       ],
+       [
+        37.5,
+        250
+       ],
+       [
+        38.75,
+        73.2
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "nom": "p(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistordagi oniy quvvat bir davrning qancha qismida o‘rtacha quvvatdan kichik emas?",
+   "A": "0,5 qismida",
+   "B": "≈ 0,67 qismida",
+   "C": "≈ 0,33 qismida",
+   "D": "0,25 qismida",
+   "kalit": "A",
+   "izoh": "p ≥ P sharti sin²ωt ≥ 1/2: har yarim davrda 45° dan 135° gacha — davrning yarmi.",
+   "manba_bet": "631",
+   "tekshiruv": "0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistordan sinusoidal tok o‘tmoqda; t = 0 da i = 0, t = T/8 paytda i = 2 A. 15 Ω li rezistordagi o‘rtacha quvvat qancha?",
+   "A": "42 W",
+   "B": "60 W",
+   "C": "120 W",
+   "D": "30 W",
+   "kalit": "B",
+   "izoh": "i = Im sin 45° = Im/√2 = 2 A, demak ta’sir etuvchi qiymat I = 2 A; P = I²R = 60 W. 30 W — 2 A ni amplituda deb olish, 120 W — Im²R ni 2 ga bo‘lmaslik xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "(2/sin(pi/4))**2/2*15"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistordan i = 3 + 4 sin ωt (A) tok o‘tmoqda (o‘zgarmas va sinusoidal tashkil etuvchilar yig‘indisi). Tokning ta’sir etuvchi qiymati qancha?",
+   "A": "≈ 4,12 A",
+   "B": "≈ 5,83 A",
+   "C": "≈ 3,54 A",
+   "D": "5 A",
+   "kalit": "A",
+   "izoh": "⟨i²⟩ = 9 + 2·3·4⟨sin ωt⟩ + 16⟨sin²ωt⟩ = 9 + 0 + 8 = 17 A², I ≈ 4,12 A. 5 A — √(3² + 4²) ni olish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "(9+16/2)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uchta 40 Ω li rezistordan ikkitasi parallel, uchinchisi ularga ketma-ket ulangan; zanjir ta’sir etuvchi 120 V tarmoqqa ulangan. Uchinchi rezistordagi tok amplitudasi qancha?",
+   "A": "2,83 A",
+   "B": "2 A",
+   "C": "4,24 A",
+   "D": "1,41 A",
+   "kalit": "A",
+   "izoh": "Rum = 20 + 40 = 60 Ω, I = 120/60 = 2 A — bu ta’sir etuvchi qiymat; Im = √2·2 ≈ 2,83 A. 1,41 A — parallel tarmoqdagi tokning amplitudasi.",
+   "manba_bet": "631",
+   "tekshiruv": "120/60*2**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Aktiv qarshilikli zanjir haqidagi fikrlardan qaysilari to‘g‘ri? I. Tok va kuchlanish bir fazada. II. P = ImUm/2. III. Oniy quvvat chastotasi tok chastotasiga teng. IV. I = Im/√2 har qanday davriy tok uchun to‘g‘ri.",
+   "A": "I va III",
+   "B": "II va III",
+   "C": "I, II va IV",
+   "D": "I va II",
+   "kalit": "D",
+   "izoh": "Oniy quvvat 2ν chastota bilan o‘zgaradi; I = Im/√2 faqat sinusoidal tok uchun to‘g‘ri.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Isitkich 2 l suvni 15 minutda 20 °C dan 80 °C gacha isitdi; FIK 84 %, tarmoq kuchlanishi 220 V (c = 4 200 J/(kg·K)). Isitkich spiralining qarshiligi qancha?",
+   "A": "≈ 36 Ω",
+   "B": "≈ 61 Ω",
+   "C": "≈ 73 Ω",
+   "D": "≈ 145 Ω",
+   "kalit": "C",
+   "izoh": "Q = cmΔt = 504 kJ, P = Q/(ηt) = 504 000/(0,84·900) ≈ 667 W, R = U²/P ≈ 73 Ω. 61 Ω — FIK ni hisobga olmaslik xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "220**2/(4200*2*60/(0.84*900))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir manbaga parallel ulangan ikki rezistordan o‘tayotgan toklarning vaqtga bog‘liqligi berilgan. Rezistorlardagi o‘rtacha quvvatlar nisbati P₁/P₂ qancha?",
+   "A": "9",
+   "B": "1/9",
+   "C": "1/3",
+   "D": "3",
+   "kalit": "D",
+   "izoh": "Parallel ulanishda U bir xil, P = UI ∼ I: 3/1 = 3. 9 — P = I²R da R ning ham farq qilishini unutish xatosi (R₂ = 3R₁).",
+   "manba_bet": "629",
+   "tekshiruv": "3/1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -4,
+    "y_max": 4,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        0.7765
+       ],
+       [
+        1.6667,
+        1.5
+       ],
+       [
+        2.5,
+        2.1213
+       ],
+       [
+        3.3333,
+        2.5981
+       ],
+       [
+        4.1667,
+        2.8978
+       ],
+       [
+        5.0,
+        3.0
+       ],
+       [
+        5.8333,
+        2.8978
+       ],
+       [
+        6.6667,
+        2.5981
+       ],
+       [
+        7.5,
+        2.1213
+       ],
+       [
+        8.3333,
+        1.5
+       ],
+       [
+        9.1667,
+        0.7765
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -0.7765
+       ],
+       [
+        11.6667,
+        -1.5
+       ],
+       [
+        12.5,
+        -2.1213
+       ],
+       [
+        13.3333,
+        -2.5981
+       ],
+       [
+        14.1667,
+        -2.8978
+       ],
+       [
+        15.0,
+        -3.0
+       ],
+       [
+        15.8333,
+        -2.8978
+       ],
+       [
+        16.6667,
+        -2.5981
+       ],
+       [
+        17.5,
+        -2.1213
+       ],
+       [
+        18.3333,
+        -1.5
+       ],
+       [
+        19.1667,
+        -0.7765
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        0.7765
+       ],
+       [
+        21.6667,
+        1.5
+       ],
+       [
+        22.5,
+        2.1213
+       ],
+       [
+        23.3333,
+        2.5981
+       ],
+       [
+        24.1667,
+        2.8978
+       ],
+       [
+        25.0,
+        3.0
+       ],
+       [
+        25.8333,
+        2.8978
+       ],
+       [
+        26.6667,
+        2.5981
+       ],
+       [
+        27.5,
+        2.1213
+       ],
+       [
+        28.3333,
+        1.5
+       ],
+       [
+        29.1667,
+        0.7765
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -0.7765
+       ],
+       [
+        31.6667,
+        -1.5
+       ],
+       [
+        32.5,
+        -2.1213
+       ],
+       [
+        33.3333,
+        -2.5981
+       ],
+       [
+        34.1667,
+        -2.8978
+       ],
+       [
+        35.0,
+        -3.0
+       ],
+       [
+        35.8333,
+        -2.8978
+       ],
+       [
+        36.6667,
+        -2.5981
+       ],
+       [
+        37.5,
+        -2.1213
+       ],
+       [
+        38.3333,
+        -1.5
+       ],
+       [
+        39.1667,
+        -0.7765
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        0.2588
+       ],
+       [
+        1.6667,
+        0.5
+       ],
+       [
+        2.5,
+        0.7071
+       ],
+       [
+        3.3333,
+        0.866
+       ],
+       [
+        4.1667,
+        0.9659
+       ],
+       [
+        5.0,
+        1.0
+       ],
+       [
+        5.8333,
+        0.9659
+       ],
+       [
+        6.6667,
+        0.866
+       ],
+       [
+        7.5,
+        0.7071
+       ],
+       [
+        8.3333,
+        0.5
+       ],
+       [
+        9.1667,
+        0.2588
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -0.2588
+       ],
+       [
+        11.6667,
+        -0.5
+       ],
+       [
+        12.5,
+        -0.7071
+       ],
+       [
+        13.3333,
+        -0.866
+       ],
+       [
+        14.1667,
+        -0.9659
+       ],
+       [
+        15.0,
+        -1.0
+       ],
+       [
+        15.8333,
+        -0.9659
+       ],
+       [
+        16.6667,
+        -0.866
+       ],
+       [
+        17.5,
+        -0.7071
+       ],
+       [
+        18.3333,
+        -0.5
+       ],
+       [
+        19.1667,
+        -0.2588
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        0.2588
+       ],
+       [
+        21.6667,
+        0.5
+       ],
+       [
+        22.5,
+        0.7071
+       ],
+       [
+        23.3333,
+        0.866
+       ],
+       [
+        24.1667,
+        0.9659
+       ],
+       [
+        25.0,
+        1.0
+       ],
+       [
+        25.8333,
+        0.9659
+       ],
+       [
+        26.6667,
+        0.866
+       ],
+       [
+        27.5,
+        0.7071
+       ],
+       [
+        28.3333,
+        0.5
+       ],
+       [
+        29.1667,
+        0.2588
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -0.2588
+       ],
+       [
+        31.6667,
+        -0.5
+       ],
+       [
+        32.5,
+        -0.7071
+       ],
+       [
+        33.3333,
+        -0.866
+       ],
+       [
+        34.1667,
+        -0.9659
+       ],
+       [
+        35.0,
+        -1.0
+       ],
+       [
+        35.8333,
+        -0.9659
+       ],
+       [
+        36.6667,
+        -0.866
+       ],
+       [
+        37.5,
+        -0.7071
+       ],
+       [
+        38.3333,
+        -0.5
+       ],
+       [
+        39.1667,
+        -0.2588
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistorga Um = 200 V amplitudali kuchlanish berilgan. Oniy quvvat eng katta qiymatining 3/4 qismiga teng bo‘lgan paytda kuchlanish moduli qancha?",
+   "A": "100 V",
+   "B": "≈ 141 V",
+   "C": "≈ 173 V",
+   "D": "150 V",
+   "kalit": "C",
+   "izoh": "p = pmax sin²ωt = 0,75pmax → |sin ωt| = √3/2, |u| = Um·0,866 ≈ 173 V. 150 V — quvvatni u ga proporsional deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "200*(0.75)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tarmoq kuchlanishi 10 % ga kamaydi. Rezistorli isitkichning quvvati necha foizga kamayadi?",
+   "A": "81 %",
+   "B": "20 %",
+   "C": "19 %",
+   "D": "10 %",
+   "kalit": "C",
+   "izoh": "P ∼ U²: 0,9² = 0,81 — quvvat 19 % ga kamayadi; 81 % — qolgan quvvat ulushi.",
+   "manba_bet": "631",
+   "tekshiruv": "(1-0.9**2)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Plitka spirali o‘rtasidan teng ikki bo‘lakka bo‘linib, bo‘laklar parallel ulandi va o‘sha tarmoqqa ulandi. Oldin quvvat 500 W edi. Endi quvvat qancha?",
+   "A": "500 W",
+   "B": "2 000 W",
+   "C": "250 W",
+   "D": "1 000 W",
+   "kalit": "B",
+   "izoh": "Har bo‘lak R/2, parallel ulanganda R/4; P = U²/R — 4 marta ortadi. 1 000 W — faqat bo‘lishni hisobga olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "500*4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil rezistorga avval amplitudasi 5 A bo‘lgan o‘zgaruvchan tok, keyin 4 A o‘zgarmas tok o‘tkazildi. Bir xil vaqtda qaysi holda ko‘proq issiqlik ajraladi va necha marta?",
+   "A": "O‘zgaruvchan tokda, 1,25 marta",
+   "B": "O‘zgaruvchan tokda, 1,56 marta",
+   "C": "O‘zgarmas tokda, 1,28 marta",
+   "D": "Ikkalasida bir xil",
+   "kalit": "C",
+   "izoh": "O‘zgaruvchan tokda I² = 25/2 = 12,5 A², o‘zgarmas tokda 16 A²: 16/12,5 = 1,28. 1,56 — amplitudani ta’sir etuvchi qiymat deb olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "16/(25/2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistordagi o‘rtacha quvvat 60 W. t = 0 da i = 0 bo‘lsa, t = T/6 paytdagi oniy quvvat qancha?",
+   "A": "60 W",
+   "B": "120 W",
+   "C": "30 W",
+   "D": "90 W",
+   "kalit": "D",
+   "izoh": "p = 2P sin²ωt; ωt = 60°, sin²60° = 0,75: p = 120·0,75 = 90 W. 30 W — sin² o‘rniga cos² olish xatosi.",
+   "manba_bet": "631",
+   "tekshiruv": "2*60*sin(pi/3)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Generatorning ta’sir etuvchi kuchlanishi 220 V. 20 Ω li iste’molchi umumiy qarshiligi 2 Ω bo‘lgan simlar orqali ulangan. Iste’molchidagi kuchlanish amplitudasi qancha?",
+   "A": "200 V",
+   "B": "≈ 311 V",
+   "C": "≈ 141 V",
+   "D": "≈ 283 V",
+   "kalit": "D",
+   "izoh": "I = 220/22 = 10 A, iste’molchida U = 10·20 = 200 V (ta’sir etuvchi), Um = √2·200 ≈ 283 V. 311 V — simdagi kuchlanish tushishini hisobga olmaslik.",
+   "manba_bet": "631",
+   "tekshiruv": "220/22*20*2**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Rezistorga u = Um sin ωt kuchlanish berilgan. Vaqtning 0 dan T/4 gacha va T/4 dan T/2 gacha oraliqlarida ajralgan issiqliklar qanday nisbatda?",
+   "A": "Teng",
+   "B": "Birinchisida 3 marta kam",
+   "C": "Ikkinchisida 2 marta ko‘p",
+   "D": "Birinchisida 2 marta ko‘p",
+   "kalit": "A",
+   "izoh": "p = ImUm sin²ωt grafigi T/4 nuqtaga nisbatan simmetrik — ikki oraliqda ajralgan energiya bir xil (har biri PT/4).",
+   "manba_bet": "631",
+   "tekshiruv": null
+  }
+ ]
+}

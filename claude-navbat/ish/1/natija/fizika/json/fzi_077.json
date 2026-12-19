@@ -1,0 +1,1628 @@
+{
+ "mavzu_id": 755,
+ "mavzu_kodi": "fzi_077",
+ "mavzu": "Elektr zaryad. Zaryadning saqlanish qonuni",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.1 (452–456: elektr zaryadi va uning ikki turi, elementar zaryad, zaryadning karraliligi, elektrlanish usullari, o‘tkazgich va dielektrik, elektroskop, zaryadning saqlanish qonuni, bir xil sharlarni tekkizish, zaryad birligi q = It)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tabiatda elektr zaryadining necha turi bor?",
+   "A": "To‘rt turi: proton, neytron, elektron va ion zaryadi",
+   "B": "Uch turi: musbat, manfiy va neytral",
+   "C": "Ikki turi: musbat va manfiy",
+   "D": "Bitta turi: faqat manfiy",
+   "kalit": "C",
+   "izoh": "Tabiatda faqat ikki xil, qarama-qarshi ishorali zaryad bor. «Neytral» — zaryad turi emas, musbat va manfiy zaryadlar tengligi.",
+   "manba_bet": "452",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir xil ishorali ikki zaryad bir-biriga qanday ta’sir qiladi?",
+   "A": "Tortishadi",
+   "B": "Faqat musbatlari itarishadi, manfiylari tortishadi",
+   "C": "Ta’sirlashmaydi",
+   "D": "Itarishadi",
+   "kalit": "D",
+   "izoh": "Bir xil ishorali zaryadlar itarishadi, turli ishoralilar tortishadi — bu ikkala ishora uchun ham o‘rinli.",
+   "manba_bet": "452",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Junga ishqalangan ebonit (qahrabo) tayoqcha qanday zaryadlanadi?",
+   "A": "Musbat",
+   "B": "Zaryadlanmaydi",
+   "C": "Manfiy",
+   "D": "Bir uchi musbat, ikkinchi uchi manfiy",
+   "kalit": "C",
+   "izoh": "Shartli ravishda mo‘yna yoki junga ishqalangan qahrabo (ebonit)dagi zaryad manfiy deb olingan: elektronlar jundan tayoqchaga o‘tadi.",
+   "manba_bet": "452",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Shoyi yoki charmga ishqalangan shisha tayoqcha qanday zaryadlanadi?",
+   "A": "Zaryadlanmaydi",
+   "B": "Manfiy",
+   "C": "Shoyiga ishqalansa manfiy, charmga ishqalansa musbat",
+   "D": "Musbat",
+   "kalit": "D",
+   "izoh": "Shoyi yoki charmga ishqalangan shishadagi zaryad shartli ravishda musbat deb olingan.",
+   "manba_bet": "452",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Tabiatda faqat ikki xil, qarama-qarshi ishorali zaryad borligini 1733-yilda kim aniqlagan?",
+   "A": "R. Milliken",
+   "B": "Sh. Dyufe",
+   "C": "M. Faradey",
+   "D": "B. Franklin",
+   "kalit": "B",
+   "izoh": "Ikki xil zaryadni Sh. Dyufe (1733) aniqlagan; «+» va «−» belgilarini B. Franklin 1750-yilda kiritgan.",
+   "manba_bet": "452",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Zaryadlarni «+» va «−» belgilari bilan ifodalashni kim va qachon kiritgan?",
+   "A": "B. Franklin, 1750-yilda",
+   "B": "Sh. Kulon, 1785-yilda",
+   "C": "Sh. Dyufe, 1733-yilda",
+   "D": "M. Faradey, 1843-yilda",
+   "kalit": "A",
+   "izoh": "Belgilarni 1750-yilda B. Franklin kiritgan. 1733 — Dyufe, 1785 — Kulon qonuni, 1843 — Faradey (saqlanish qonuni).",
+   "manba_bet": "452",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elementar zaryadning qiymati qancha?",
+   "A": "6,25·10¹⁸ C",
+   "B": "1,67·10⁻²⁷ C",
+   "C": "9,11·10⁻³¹ C",
+   "D": "1,6·10⁻¹⁹ C",
+   "kalit": "D",
+   "izoh": "e = 1,6·10⁻¹⁹ C. 9,11·10⁻³¹ va 1,67·10⁻²⁷ — elektron va proton massalari (kg), 6,25·10¹⁸ — 1 C dagi elementar zaryadlar soni.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr zaryadining birligi 1 kulon qanday ta’riflanadi?",
+   "A": "1 m masofadagi zaryadlar 1 N kuch bilan ta’sirlashadigan zaryad",
+   "B": "1 A tokli o‘tkazgich kesimidan 1 s da o‘tgan zaryad",
+   "C": "1 V kuchlanishda 1 s da o‘tgan zaryad",
+   "D": "Bitta elektronning zaryadi",
+   "kalit": "B",
+   "izoh": "q = It, 1 C = 1 A·1 s. 1 m da 1 C zaryadlar 9·10⁹ N kuch bilan ta’sirlashadi — 1 C juda katta zaryad.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Har qanday jismning zaryadi elementar zaryadga karrali ekanini kim tajribada ko‘rsatgan?",
+   "A": "Sh. Kulon",
+   "B": "B. Franklin",
+   "C": "R. Milliken",
+   "D": "Sh. Dyufe",
+   "kalit": "C",
+   "izoh": "Zaryadning karraliligi R. Milliken nomi bilan bog‘liq: zaryad uzluksiz emas, «bo‘lak-bo‘lak» o‘zgaradi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday sistema yopiq sistema deyiladi?",
+   "A": "Tashqaridan zaryadli zarralar kirmaydigan va undan chiqmaydigan sistema",
+   "B": "Faqat musbat zaryadli jismlardan iborat sistema",
+   "C": "Metall qobiq bilan o‘ralgan har qanday sistema",
+   "D": "Zaryadlari yig‘indisi doim nolga teng sistema",
+   "kalit": "A",
+   "izoh": "Yopiq sistemaga tashqaridan zaryadli zarra kirmaydi va chiqmaydi; uning umumiy zaryadi nol bo‘lishi shart emas.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Zaryadning saqlanish qonuni qo‘llanmada qaysi olim nomi va yili bilan berilgan?",
+   "A": "B. Franklin, 1750-yil",
+   "B": "R. Milliken, 1909-yil",
+   "C": "Sh. Kulon, 1785-yil",
+   "D": "M. Faradey, 1843-yil",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada: yopiq sistemada zaryadlarning algebraik yig‘indisi o‘zgarmaydi (M. Faradey, 1843).",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyidagi moddalardan qaysi biri o‘tkazgich?",
+   "A": "Ebonit",
+   "B": "Chinni",
+   "C": "Kauchuk",
+   "D": "Grafit",
+   "kalit": "D",
+   "izoh": "Grafit — o‘tkazgich (metallar, tuz, kislota va ishqor eritmalari bilan birga). Chinni, kauchuk, ebonit — dielektriklar.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyidagi moddalardan qaysi biri dielektrik?",
+   "A": "Ipak",
+   "B": "Mis",
+   "C": "Osh tuzi eritmasi",
+   "D": "Grafit",
+   "kalit": "A",
+   "izoh": "Ipak — dielektrik: unda zaryad erkin ko‘cha olmaydi. Mis, tuz eritmasi va grafit — o‘tkazgichlar.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektroskop nima uchun ishlatiladi?",
+   "A": "Zaryadlar orasidagi masofani o‘lchash uchun",
+   "B": "Jism zaryadlangan-zaryadlanmaganini aniqlash uchun",
+   "C": "Tok kuchini o‘lchash uchun",
+   "D": "Zaryadni bir jismdan ikkinchisiga uzatish uchun",
+   "kalit": "B",
+   "izoh": "Elektroskop zaryadlanganlikni aniqlaydi: zaryad qancha ko‘p bo‘lsa, yaproqchalari shuncha katta burchakka ochiladi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Jismni zaryadlashning qaysi usullari qo‘llanmada sanalgan?",
+   "A": "Isitish, sovitish, bosim berish",
+   "B": "Ishqalash, tekkizish, ta’sir orqali (elektrostatik induksiya)",
+   "C": "Faqat ishqalash",
+   "D": "Ishqalash va yoritish",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada uch usul berilgan: ishqalash, tekkizish va ta’sir orqali zaryadlash (elektrostatik induksiya).",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki jism ishqalanganda bir jismdan ikkinchisiga qanday zarralar o‘tadi?",
+   "A": "Neytronlar",
+   "B": "Atom yadrolari",
+   "C": "Yadroga zaif bog‘langan tashqi (valent) elektronlar",
+   "D": "Protonlar",
+   "kalit": "C",
+   "izoh": "Ishqalanganda faqat tashqi (valent) elektronlar o‘tadi; protonlar yadroda mustahkam bog‘langan.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 μC necha kulonga teng?",
+   "A": "10⁻⁶ C",
+   "B": "10⁻⁹ C",
+   "C": "10⁻¹² C",
+   "D": "10⁻³ C",
+   "kalit": "A",
+   "izoh": "1 μC (mikrokulon) = 10⁻⁶ C. 10⁻³ — millikulon, 10⁻⁹ — nanokulon.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Atom yadrosi qanday zarralardan iborat?",
+   "A": "Faqat elektronlar",
+   "B": "Protonlar va elektronlar",
+   "C": "Protonlar va zaryadsiz neytronlar",
+   "D": "Neytronlar va elektronlar",
+   "kalit": "C",
+   "izoh": "Atom musbat yadro (protonlar va zaryadsiz neytronlar) va uning atrofidagi manfiy elektronlardan iborat.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektron va proton zaryadlari bir-biridan qanday farq qiladi?",
+   "A": "Proton zaryadi 1836 marta katta",
+   "B": "Modullari teng, ishoralari qarama-qarshi",
+   "C": "Ishoralari bir xil, modullari har xil",
+   "D": "Elektron zaryadi 1836 marta katta",
+   "kalit": "B",
+   "izoh": "Elektron va proton zaryadlari moduli e ga teng, ishorasi har xil. 1836 — massalar nisbati, zaryadlar emas.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Proton massasi elektron massasidan taxminan necha marta katta?",
+   "A": "1 836 marta",
+   "B": "2 marta",
+   "C": "Massalari teng",
+   "D": "1 000 marta",
+   "kalit": "A",
+   "izoh": "me = 9,11·10⁻³¹ kg, mp = 1,67·10⁻²⁷ kg — proton taxminan 1 836 marta og‘ir.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Neytral metall shar 5 000 ta elektron yo‘qotdi. Sharning zaryadi qanday?",
+   "A": "Musbat, 3,2·10⁻²³ C",
+   "B": "Musbat, 8·10⁻¹⁶ C",
+   "C": "Manfiy, 8·10⁻¹⁶ C",
+   "D": "Musbat, 8·10⁻¹⁹ C",
+   "kalit": "B",
+   "izoh": "q = Ne = 5000·1,6·10⁻¹⁹ = 8·10⁻¹⁶ C; elektron yo‘qotgan jism musbat. 3,2·10⁻²³ — e ga bo‘lingan.",
+   "manba_bet": "453",
+   "tekshiruv": "5000*1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism zaryadi −4,8·10⁻¹⁸ C. Jismda nechta ortiqcha elektron bor?",
+   "A": "300 ta",
+   "B": "3 ta",
+   "C": "7,7·10⁻³⁷ ta",
+   "D": "30 ta",
+   "kalit": "D",
+   "izoh": "N = |q|/e = 4,8·10⁻¹⁸/1,6·10⁻¹⁹ = 30. 7,7·10⁻³⁷ — ko‘paytirilgan.",
+   "manba_bet": "453",
+   "tekshiruv": "4.8e-18/1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Qaysi zaryad tabiatdagi biror jismda uchramaydi?",
+   "A": "2,4·10⁻¹⁹ C",
+   "B": "8·10⁻¹⁹ C",
+   "C": "4,8·10⁻¹⁹ C",
+   "D": "1,6·10⁻¹⁸ C",
+   "kalit": "A",
+   "izoh": "Zaryad e ga karrali bo‘lishi kerak: 2,4·10⁻¹⁹/1,6·10⁻¹⁹ = 1,5 — butun son emas. Qolganlari 3e, 5e, 10e.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zaryadlari +6 nC, −2 nC va −9 nC bo‘lgan uchta simob tomchisi bitta tomchiga qo‘shildi. Hosil bo‘lgan tomchining zaryadi qanday?",
+   "A": "Manfiy, 5 nC",
+   "B": "Musbat, 13 nC",
+   "C": "Musbat, 5 nC",
+   "D": "Manfiy, 17 nC",
+   "kalit": "A",
+   "izoh": "Saqlanish qonuni: 6 − 2 − 9 = −5 nC. 17 nC — ishoralar hisobga olinmagan (2 + 9 + 6).",
+   "manba_bet": "453",
+   "tekshiruv": "-(6-2-9)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zaryadlari +8 μC va −2 μC bo‘lgan ikki bir xil metall shar tekkizilib, ajratildi. Har bir sharning zaryadi qanday bo‘ladi?",
+   "A": "+5 μC",
+   "B": "+3 μC",
+   "C": "+6 μC",
+   "D": "+10 μC",
+   "kalit": "B",
+   "izoh": "q′ = (q₁ + q₂)/2 = (8 − 2)/2 = 3 μC. 5 μC — ishoralar hisobga olinmagan, 6 μC — teng bo‘linmagan.",
+   "manba_bet": "453",
+   "tekshiruv": "(8-2)/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Zaryadlangan elektroskopga u bilan bir xil ishorali zaryadlangan jism yaqinlashtirilsa, yaproqchalar qanday o‘zgaradi?",
+   "A": "Yaqinlashadi",
+   "B": "Yana kengroq ochiladi",
+   "C": "O‘zgarmaydi",
+   "D": "Darhol butunlay yopiladi",
+   "kalit": "B",
+   "izoh": "Bir xil ishorali jism yaqinlashtirilsa yaproqchalar yana ochiladi, qarama-qarshi ishoralisi yaqinlashtirilsa yaqinlashadi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Teng miqdordagi musbat va manfiy zaryadlar neytrallanganda zaryad bilan nima sodir bo‘ladi?",
+   "A": "Yo‘qolmaydi: musbat va manfiy zaryadlar tenglashib, yig‘indi nolga teng bo‘ladi",
+   "B": "Zaryad ikki marta ortadi",
+   "C": "Zaryad yo‘qolib, issiqlikka aylanadi",
+   "D": "Musbat zaryad yo‘qolib, manfiysi qoladi",
+   "kalit": "A",
+   "izoh": "Saqlanish qonuniga ko‘ra zaryad o‘z-o‘zidan yo‘qolmaydi; neytrallanishda algebraik yig‘indi nolga teng bo‘ladi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ionda 11 ta proton va 10 ta elektron bor. Ionning zaryadi qanday?",
+   "A": "Musbat, 3,36·10⁻¹⁸ C",
+   "B": "Musbat, 1,76·10⁻¹⁸ C",
+   "C": "Manfiy, 1,6·10⁻¹⁹ C",
+   "D": "Musbat, 1,6·10⁻¹⁹ C",
+   "kalit": "D",
+   "izoh": "q = (11 − 10)e = +1,6·10⁻¹⁹ C. 3,36·10⁻¹⁸ — protonlar va elektronlar qo‘shilgan (21e), 1,76·10⁻¹⁸ — faqat protonlar (11e).",
+   "manba_bet": "453",
+   "tekshiruv": "1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdan 4 s davomida 2,5 A tok o‘tdi. O‘tkazgich kesimidan qancha zaryad o‘tgan?",
+   "A": "0,625 C",
+   "B": "1,6 C",
+   "C": "10 C",
+   "D": "6,5 C",
+   "kalit": "C",
+   "izoh": "q = It = 2,5·4 = 10 C. 0,625 C — tok vaqtga bo‘lingan, 6,5 C — qo‘shilgan.",
+   "manba_bet": "453",
+   "tekshiruv": "2.5*4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun jism zaryadi uzluksiz emas, «bo‘lak-bo‘lak» o‘zgaradi?",
+   "A": "Elektron yoki protonni bo‘laklarga ajratib bo‘lmaydi",
+   "B": "Zaryad faqat musbat bo‘ladi",
+   "C": "Jismlar doim ko‘p zaryad yo‘qotadi",
+   "D": "Elektronlar faqat juft-juft o‘tadi",
+   "kalit": "A",
+   "izoh": "Zaryadni eng kichik zarralar — elektron va proton tashiydi, ularni bo‘laklarga ajratib bo‘lmaydi, shuning uchun q = ±Ne.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ebonit tayoqcha junga ishqalanganda elektronlar qaysi tomonga o‘tadi?",
+   "A": "Faqat tayoqchada paydo bo‘ladi, jun zaryadlanmaydi",
+   "B": "Jundan tayoqchaga — tayoqcha manfiy, jun musbat zaryadlanadi",
+   "C": "Tayoqchadan junga — tayoqcha musbat, jun manfiy zaryadlanadi",
+   "D": "Jundan tayoqchaga — ikkalasi ham manfiy zaryadlanadi",
+   "kalit": "B",
+   "izoh": "Elektronlar jundan tayoqchaga o‘tadi: tayoqcha manfiy, jun musbat; zaryadlar yig‘indisi o‘zgarmaydi.",
+   "manba_bet": "452",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sh. Kulon zaryadni 2 marta kamaytirish uchun qanday usuldan foydalangan?",
+   "A": "Sharni dielektrik ip bilan bog‘lagan",
+   "B": "Sharni ikki marta uzoqlashtirgan",
+   "C": "Sharni qizdirgan",
+   "D": "Zaryadli sharni xuddi shunday zaryadsiz sharga tekkizgan",
+   "kalit": "D",
+   "izoh": "Ikki bir xil o‘tkazgich shar tekkizilsa umumiy zaryad teng bo‘linadi; Kulon shu usulda zaryadni 2, 4 marta kamaytirgan.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda jism zaryadining undagi ortiqcha elektronlar soniga bog‘liqligi tasvirlangan. Jismda 2,5·10¹² ta ortiqcha elektron bo‘lsa, uning zaryad moduli qancha?",
+   "A": "0,25 μC",
+   "B": "0,64 μC",
+   "C": "0,4 μC",
+   "D": "4 μC",
+   "kalit": "C",
+   "izoh": "Grafikdan har 10¹² elektronga 0,16 μC to‘g‘ri keladi: |q| = 2,5·0,16 = 0,4 μC (= 2,5·10¹²·1,6·10⁻¹⁹ C).",
+   "manba_bet": "453",
+   "tekshiruv": "2.5e12*1.6e-19*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "N, ·10¹²",
+    "y": "|q|, μC",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 1,
+    "qadam_y": 0.16,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.16
+       ],
+       [
+        2,
+        0.32
+       ],
+       [
+        3,
+        0.48
+       ],
+       [
+        4,
+        0.64
+       ],
+       [
+        5,
+        0.8
+       ]
+      ],
+      "nom": "|q|(N)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda moddalar o‘tkazgich va dielektriklarga ajratilgan. Qaysi qatorda xato bor?",
+   "A": "4-qatorda: ishqor eritmasi — dielektrik",
+   "B": "3-qatorda: shisha — o‘tkazgich",
+   "C": "1-qatorda: mis — dielektrik",
+   "D": "2-qatorda: kerosin — dielektrik",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada kerosin dielektriklar qatorida (shisha, chinni, kauchuk, ipak, ebonit, gazlar). Mis va ishqor eritmasi — o‘tkazgich.",
+   "manba_bet": "453",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Qator",
+     "Modda",
+     "Turi"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "Mis",
+      "o‘tkazgich"
+     ],
+     [
+      "2",
+      "Kerosin",
+      "o‘tkazgich"
+     ],
+     [
+      "3",
+      "Shisha",
+      "dielektrik"
+     ],
+     [
+      "4",
+      "Ishqor eritmasi",
+      "o‘tkazgich"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Elektroskopga beriladigan zaryad ortib borsa, yaproqchalar qanday o‘zgaradi?",
+   "A": "Avval ochilib, so‘ng yopiladi",
+   "B": "Kattaroq burchakka ochiladi",
+   "C": "O‘zgarmaydi",
+   "D": "Kichikroq burchakka yaqinlashadi",
+   "kalit": "B",
+   "izoh": "Zaryad qancha ko‘p bo‘lsa, bir xil zaryadlangan yaproqchalar shuncha kuchli itarishadi va katta burchakka ochiladi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "1 C zaryadda nechta elementar zaryad bor?",
+   "A": "1,6·10¹⁹ ta",
+   "B": "9·10⁹ ta",
+   "C": "6,25·10¹⁸ ta",
+   "D": "1,6·10⁻¹⁹ ta",
+   "kalit": "C",
+   "izoh": "N = 1/1,6·10⁻¹⁹ = 6,25·10¹⁸. 1,6·10¹⁹ — e ning daraja ko‘rsatkichi teskari olingan, 9·10⁹ — k ning qiymati.",
+   "manba_bet": "453",
+   "tekshiruv": "1/1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ishqalanib zaryadlangan ikki jismning zaryadlari haqida qaysi fikr to‘g‘ri?",
+   "A": "Ikkalasi bir xil ishorada zaryadlanadi",
+   "B": "Qattiqroq jism kattaroq zaryad oladi",
+   "C": "Ikkalasi bir vaqtda, teng miqdorda, qarama-qarshi ishorada zaryadlanadi",
+   "D": "Faqat biri zaryadlanadi, ikkinchisi neytral qoladi",
+   "kalit": "C",
+   "izoh": "Elektron bergan jism musbat, olgan jism manfiy zaryadlanadi — bir vaqtda va teng miqdorda; yig‘indi o‘zgarmaydi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Atom tarkibidagi qaysi zarra zaryadsiz?",
+   "A": "Neytron",
+   "B": "Elektron",
+   "C": "Proton",
+   "D": "Musbat ion",
+   "kalit": "A",
+   "izoh": "Yadro protonlar va zaryadsiz neytronlardan iborat; elektron manfiy, proton musbat zaryadli.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok kuchi 0,5 A. Kesimdan 12 C zaryad qancha vaqtda o‘tadi?",
+   "A": "0,04 s",
+   "B": "6 s",
+   "C": "12,5 s",
+   "D": "24 s",
+   "kalit": "D",
+   "izoh": "q = It → t = q/I = 12/0,5 = 24 s. 6 s — tokka ko‘paytirilgan, 0,04 s — teskari nisbat.",
+   "manba_bet": "453",
+   "tekshiruv": "12/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Zaryadlangan metall shar ebonit tayoqchaga tegizilsa, zaryad tayoqchaga deyarli o‘tmaydi; metall simga tegizilsa — o‘tadi. Sababi nima?",
+   "A": "Ebonit zaryadni yo‘qotib yuboradi",
+   "B": "Metall simda elektronlar yo‘q",
+   "C": "Ebonit dielektrik, unda zaryad erkin ko‘cha olmaydi; metall esa o‘tkazgich",
+   "D": "Ebonit faqat musbat zaryadni o‘tkazadi",
+   "kalit": "C",
+   "izoh": "Ebonit dielektriklar qatoriga kiradi — zaryad unda ko‘cha olmaydi. Metallarda zaryad erkin ko‘chadi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Neytral metall sharga 3·10¹⁰ ta elektron berildi. Sharning massasi qanchaga ortdi? me = 9,11·10⁻³¹ kg.",
+   "A": "≈ 2,7·10⁻²⁰ kg",
+   "B": "≈ 5·10⁻¹⁷ kg",
+   "C": "≈ 4,8·10⁻⁹ kg",
+   "D": "O‘zgarmadi",
+   "kalit": "A",
+   "izoh": "Δm = N·me = 3·10¹⁰·9,11·10⁻³¹ ≈ 2,7·10⁻²⁰ kg. 4,8·10⁻⁹ — zaryad (C) bilan adashtirilgan, 5·10⁻¹⁷ — proton massasi olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "3e10*9.11e-31"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sharning zaryadi −6,4 nC dan +3,2 nC gacha o‘zgardi. Shar nechta elektron yo‘qotgan?",
+   "A": "9,6·10¹⁰ ta",
+   "B": "4·10¹⁰ ta",
+   "C": "6·10¹⁰ ta",
+   "D": "2·10¹⁰ ta",
+   "kalit": "C",
+   "izoh": "Δq = 3,2 − (−6,4) = 9,6 nC, N = 9,6·10⁻⁹/1,6·10⁻¹⁹ = 6·10¹⁰. 2·10¹⁰ — modullar ayirilgan (3,2 nC).",
+   "manba_bet": "453",
+   "tekshiruv": "9.6e-9/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlari +10 nC va −4 nC bo‘lgan ikki bir xil metall shar tekkizildi. Qaysi sharlar orasida nechta elektron o‘tdi?",
+   "A": "1-shardan 2-sharga 4,375·10¹⁰ ta",
+   "B": "2-shardan 1-sharga 8,75·10¹⁰ ta",
+   "C": "2-shardan 1-sharga 1,875·10¹⁰ ta",
+   "D": "2-shardan 1-sharga 4,375·10¹⁰ ta",
+   "kalit": "D",
+   "izoh": "Har biri (10 − 4)/2 = +3 nC: 2-shar zaryadi −4 dan +3 ga — 7 nC elektron berdi: 7·10⁻⁹/1,6·10⁻¹⁹ = 4,375·10¹⁰. Elektronlar manfiy shardan o‘tadi.",
+   "manba_bet": "453",
+   "tekshiruv": "7e-9/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "q zaryadli metall shar navbat bilan uchta xuddi shunday zaryadsiz sharga tekkizildi (har safar yangi shar). Birinchi sharda qancha zaryad qoldi?",
+   "A": "q/8",
+   "B": "q/4",
+   "C": "q/3",
+   "D": "q/6",
+   "kalit": "A",
+   "izoh": "Har tekkizishda zaryad teng bo‘linadi: q/2, q/4, q/8. q/3 — zaryad uchta sharga bir yo‘la bo‘lingan deb olingan.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadi 24 nC bo‘lgan A shar zaryadsiz B sharga, so‘ng B shar zaryadsiz C sharga tekkizildi (sharlar bir xil). Sharlarning zaryadlari qanday bo‘ladi?",
+   "A": "A — 12 nC, B — 6 nC, C — 6 nC",
+   "B": "A — 8 nC, B — 8 nC, C — 8 nC",
+   "C": "A — 12 nC, B — 12 nC, C — 0",
+   "D": "A — 12 nC, B — 6 nC, C — 12 nC",
+   "kalit": "A",
+   "izoh": "A va B: 12 nC dan; B va C: 12/2 = 6 nC dan. Yig‘indi 24 nC — saqlanadi. 8 nC — uchala shar birga tekkizilgandagi natija.",
+   "manba_bet": "453",
+   "tekshiruv": "24/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlari +5 nC, −3 nC bo‘lgan A, B sharlar va zaryadsiz C shar yopiq sistema hosil qiladi. Bir qancha jarayondan keyin A zaryadi +1 nC, B niki +2 nC bo‘ldi. C shar zaryadi qanday?",
+   "A": "Musbat, 1 nC",
+   "B": "Manfiy, 1 nC",
+   "C": "Musbat, 5 nC",
+   "D": "Nolga teng",
+   "kalit": "B",
+   "izoh": "Yig‘indi o‘zgarmaydi: 5 − 3 + 0 = 2 nC = 1 + 2 + qC, qC = −1 nC. Musbat 5 nC — ishoralar hisobga olinmagan (5 + 3 − 1 − 2).",
+   "manba_bet": "453",
+   "tekshiruv": "-(5-3-1-2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdan 0,32 mA tok 1 minut davomida o‘tdi. Kesimdan nechta elektron o‘tgan?",
+   "A": "1,2·10¹⁴ ta",
+   "B": "2·10¹⁵ ta",
+   "C": "3,1·10⁻²¹ ta",
+   "D": "1,2·10¹⁷ ta",
+   "kalit": "D",
+   "izoh": "q = It = 0,32·10⁻³·60 = 0,0192 C, N = q/e = 1,2·10¹⁷. 2·10¹⁵ — vaqt 1 s olingan, 1,2·10¹⁴ — mA o‘tkazilmagan (×10⁻⁶).",
+   "manba_bet": "453",
+   "tekshiruv": "0.32e-3*60/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism zaryadi +4,8 μC. Unda neytral holatdagiga nisbatan nechta elektron yetishmaydi?",
+   "A": "3·10¹³ ta",
+   "B": "7,7·10⁻²⁵ ta",
+   "C": "3·10¹⁰ ta",
+   "D": "3·10¹⁶ ta",
+   "kalit": "A",
+   "izoh": "N = q/e = 4,8·10⁻⁶/1,6·10⁻¹⁹ = 3·10¹³. 3·10¹⁰ — μC o‘rniga nC olingan, 3·10¹⁶ — mC olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "4.8e-6/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda moy tomchilarining o‘lchangan zaryadlari berilgan. 4-tomchida nechta ortiqcha elementar zaryad bor?",
+   "A": "3,5 ta",
+   "B": "11 ta",
+   "C": "2 ta",
+   "D": "7 ta",
+   "kalit": "D",
+   "izoh": "Barcha qiymatlar e = 1,6·10⁻¹⁹ C ga karrali: 11,2/1,6 = 7. 3,5 — 3,2·10⁻¹⁹ ni elementar zaryad deb olish.",
+   "manba_bet": "453",
+   "tekshiruv": "11.2/1.6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Tomchi",
+     "q, ·10⁻¹⁹ C"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "3,2"
+     ],
+     [
+      "2",
+      "4,8"
+     ],
+     [
+      "3",
+      "8,0"
+     ],
+     [
+      "4",
+      "11,2"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgich kesimidan o‘tgan zaryadning vaqtga bog‘liqligi tasvirlangan. O‘tkazgichdagi tok kuchi qancha?",
+   "A": "0,4 mA",
+   "B": "2,5 mA",
+   "C": "250 mA",
+   "D": "25 mA",
+   "kalit": "B",
+   "izoh": "q = It → I = q/t = 25 mC/10 s = 2,5 mA. 0,4 mA — vaqt zaryadga bo‘lingan.",
+   "manba_bet": "453",
+   "tekshiruv": "25/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "q, mC",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 2,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        5
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        6,
+        15
+       ],
+       [
+        8,
+        20
+       ],
+       [
+        10,
+        25
+       ]
+      ],
+      "nom": "q(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Musbat zaryadlangan elektroskopga noma’lum zaryadli jism yaqinlashtirilganda yaproqchalar bir-biriga yaqinlashdi. Jism zaryadi haqida qanday xulosa chiqadi?",
+   "A": "Jism zaryadi elektroskopnikidan katta",
+   "B": "Jism musbat zaryadlangan",
+   "C": "Jism manfiy zaryadlangan",
+   "D": "Jism zaryadsiz va o‘tkazgich",
+   "kalit": "C",
+   "izoh": "Qarama-qarshi ishorali jism yaqinlashtirilsa yaproqchalar yaqinlashadi, bir xil ishoralisi yaqinlashtirilsa yana ochiladi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Neytral suv tomchisi 400 ta elektron oldi, so‘ng 650 ta elektron yo‘qotdi. Tomchining zaryadi qanday?",
+   "A": "Manfiy, 4·10⁻¹⁷ C",
+   "B": "Musbat, 4·10⁻¹⁷ C",
+   "C": "Manfiy, 6,4·10⁻¹⁷ C",
+   "D": "Musbat, 1,68·10⁻¹⁶ C",
+   "kalit": "B",
+   "izoh": "Natijada 650 − 400 = 250 ta elektron yetishmaydi: q = +250·1,6·10⁻¹⁹ = 4·10⁻¹⁷ C. 1,68·10⁻¹⁶ — elektronlar qo‘shilgan (1 050).",
+   "manba_bet": "453",
+   "tekshiruv": "250*1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Temir atomi yadrosida 26 ta proton bor. Zaryadi +3e bo‘lgan temir ionida nechta elektron bor?",
+   "A": "3 ta",
+   "B": "29 ta",
+   "C": "26 ta",
+   "D": "23 ta",
+   "kalit": "D",
+   "izoh": "Neytral atomda 26 elektron; musbat ion elektron yo‘qotgan: 26 − 3 = 23. 29 — manfiy ion deb olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "26-3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kislorod atomi yadrosida 8 ta proton bor. Yadro zaryadi necha kulon?",
+   "A": "2·10⁻²⁰ C",
+   "B": "1,6·10⁻¹⁹ C",
+   "C": "1,28·10⁻¹⁸ C",
+   "D": "1,34·10⁻²⁶ C",
+   "kalit": "C",
+   "izoh": "Yadro zaryadi = 8e = 8·1,6·10⁻¹⁹ = 1,28·10⁻¹⁸ C (neytronlar zaryadsiz). 2·10⁻²⁰ — e ga bo‘lingan, 1,34·10⁻²⁶ — massa bilan adashtirilgan.",
+   "manba_bet": "453",
+   "tekshiruv": "8*1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Proton massasi 1,67·10⁻²⁷ kg, elektronniki 9,11·10⁻³¹ kg. Bitta elektron yo‘qotgan vodorod atomi (proton) massasi elektron massasidan necha marta katta?",
+   "A": "≈ 18 330 marta",
+   "B": "≈ 1 833 marta",
+   "C": "≈ 5,5·10⁻⁴ marta",
+   "D": "≈ 183 marta",
+   "kalit": "B",
+   "izoh": "mp/me = 1,67·10⁻²⁷/9,11·10⁻³¹ ≈ 1 833 (qo‘llanmada taxminan 1 836). 5,5·10⁻⁴ — teskari nisbat.",
+   "manba_bet": "453",
+   "tekshiruv": "1.67e-27/9.11e-31"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Zaryadlangan metall sharga bir uchidan tegilganda zaryad butun sirtiga tarqaladi, ebonit tayoqchada esa ishqalangan joyida qoladi. Buning sababi nima?",
+   "A": "Metallda zaryad erkin ko‘cha oladi, ebonit (dielektrik)da ko‘cha olmaydi",
+   "B": "Ebonitda elektronlar yo‘q",
+   "C": "Ebonit zaryadni tezda yo‘qotadi",
+   "D": "Metallda zaryadlar doim musbat",
+   "kalit": "A",
+   "izoh": "O‘tkazgichda zaryad erkin ko‘chadi va tarqaladi, dielektrikda ko‘cha olmaydi — zaryad zaryadlangan joyida qoladi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlari +12 nC va −20 nC bo‘lgan ikki bir xil metall shar tekkizilib, ajratildi. Birinchi shar zaryadi qanchaga o‘zgardi?",
+   "A": "8 nC ga kamaydi (musbat 4 nC bo‘ldi)",
+   "B": "16 nC ga ortdi (musbat 28 nC bo‘ldi)",
+   "C": "4 nC ga kamaydi (musbat 8 nC bo‘ldi)",
+   "D": "16 nC ga kamaydi (manfiy 4 nC bo‘ldi)",
+   "kalit": "D",
+   "izoh": "q′ = (12 − 20)/2 = −4 nC; Δq = −4 − 12 = −16 nC. 8 nC — ishora noto‘g‘ri olingan (+4 nC).",
+   "manba_bet": "453",
+   "tekshiruv": "12-(12-20)/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok kuchi 1,6 A. Kesimdan 1 s da nechta elektron o‘tadi?",
+   "A": "1,6·10¹⁹ ta",
+   "B": "2,56·10⁻¹⁹ ta",
+   "C": "10¹⁹ ta",
+   "D": "10¹⁸ ta",
+   "kalit": "C",
+   "izoh": "q = It = 1,6 C, N = 1,6/1,6·10⁻¹⁹ = 10¹⁹. 2,56·10⁻¹⁹ — e ga ko‘paytirilgan.",
+   "manba_bet": "453",
+   "tekshiruv": "1.6/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Oltingugurt atomi yadrosida 16 ta proton bor. Zaryadi −2e bo‘lgan oltingugurt ionida nechta elektron bor?",
+   "A": "16 ta",
+   "B": "14 ta",
+   "C": "18 ta",
+   "D": "2 ta",
+   "kalit": "C",
+   "izoh": "Neytral atomda 16 elektron; manfiy ion qo‘shimcha elektron olgan: 16 + 2 = 18. 14 — musbat ion deb olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "16+2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Zaryadlangan elektroskop sharchasiga xuddi shunday zaryadsiz elektroskop sharchasi metall sim bilan ulandi. Birinchi elektroskop yaproqchalari qanday o‘zgaradi?",
+   "A": "Butunlay yopiladi: zaryad yo‘qoladi",
+   "B": "Biroz yaqinlashadi: zaryad ikki elektroskop orasida taqsimlanadi",
+   "C": "O‘zgarmaydi: zaryad simdan o‘tmaydi",
+   "D": "Yanada kengroq ochiladi",
+   "kalit": "B",
+   "izoh": "Metall sim o‘tkazgich — zaryadning bir qismi ikkinchi elektroskopga o‘tadi; zaryad kamaygani uchun yaproqchalar kichikroq burchakka ochiladi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uchta bir xil metall sharning dastlabki zaryadlari berilgan. Avval A va B tekkizilib ajratildi, keyin B va C tekkizilib ajratildi. C sharning oxirgi zaryadi qancha?",
+   "A": "+1 nC",
+   "B": "+4 nC",
+   "C": "+8/3 nC",
+   "D": "+2 nC",
+   "kalit": "D",
+   "izoh": "A va B: (12 − 4)/2 = +4 nC dan; B va C: (4 + 0)/2 = +2 nC. 8/3 nC — uchalasi birga tekkizilgandagi natija, 1 nC — B ning zaryadi yana ikkiga bo‘lingan. Yig‘indi 4 + 2 + 2 = 8 nC — saqlanadi.",
+   "manba_bet": "453",
+   "tekshiruv": "((12-4)/2+0)/2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Shar",
+     "q, nC"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "+12"
+     ],
+     [
+      "B",
+      "−4"
+     ],
+     [
+      "C",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1 g bo‘lgan metall sharcha zaryadi −8 μC ga yetguncha zaryadlandi. Sharcha massasi qanchaga ortdi? me = 9,11·10⁻³¹ kg.",
+   "A": "≈ 4,6·10⁻²⁰ kg",
+   "B": "≈ 7,3·10⁻³⁶ kg",
+   "C": "≈ 8,4·10⁻¹⁴ kg",
+   "D": "≈ 4,6·10⁻¹⁷ kg",
+   "kalit": "D",
+   "izoh": "N = 8·10⁻⁶/1,6·10⁻¹⁹ = 5·10¹³, Δm = 5·10¹³·9,11·10⁻³¹ ≈ 4,6·10⁻¹⁷ kg. 8,4·10⁻¹⁴ — proton massasi olingan, 4,6·10⁻²⁰ — μC o‘rniga nC olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "8e-6/1.6e-19*9.11e-31"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘tkazgich kesimidan 2 minutda 1,5·10²⁰ ta elektron o‘tdi. O‘tkazgichdagi tok kuchi qancha?",
+   "A": "12 A",
+   "B": "1,25·10¹⁸ A",
+   "C": "24 A",
+   "D": "0,2 A",
+   "kalit": "D",
+   "izoh": "q = Ne = 1,5·10²⁰·1,6·10⁻¹⁹ = 24 C, I = q/t = 24/120 = 0,2 A. 24 A — vaqtga bo‘linmagan, 12 A — vaqt 2 s olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "1.5e20*1.6e-19/120"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Yoritilgan metall plastinka elektron yo‘qotmoqda; uning zaryadi grafikdagidek o‘zgaradi. Dastlabki 3 s da plastinka nechta elektron yo‘qotgan?",
+   "A": "3,75·10¹⁰ ta",
+   "B": "6,25·10¹⁰ ta",
+   "C": "7,5·10¹⁰ ta",
+   "D": "1,25·10¹⁰ ta",
+   "kalit": "A",
+   "izoh": "3 s da q = −8 dan −2 nC gacha: Δq = 6 nC, N = 6·10⁻⁹/1,6·10⁻¹⁹ = 3,75·10¹⁰. 1,25·10¹⁰ — faqat oxirgi qiymat (2 nC) olingan, 7,5·10¹⁰ — butun 6 s dagi o‘zgarish.",
+   "manba_bet": "453",
+   "tekshiruv": "6e-9/1.6e-19",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "q, nC",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": -10,
+    "y_max": 6,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -8
+       ],
+       [
+        1,
+        -6
+       ],
+       [
+        2,
+        -4
+       ],
+       [
+        3,
+        -2
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        6,
+        4
+       ]
+      ],
+      "nom": "q(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadlari +5 nC va −11 nC bo‘lgan ikki bir xil metall shar tekkizildi. Qaysi shar elektron berdi va nechta?",
+   "A": "Ikkinchi shar, 3·10¹⁰ ta",
+   "B": "Ikkinchi shar, 1·10¹¹ ta",
+   "C": "Birinchi shar, 5·10¹⁰ ta",
+   "D": "Ikkinchi shar, 5·10¹⁰ ta",
+   "kalit": "D",
+   "izoh": "Har biri (5 − 11)/2 = −3 nC: ikkinchi shar −11 dan −3 gacha — 8 nC: N = 8·10⁻⁹/1,6·10⁻¹⁹ = 5·10¹⁰. 1·10¹¹ — zaryadlar farqi (16 nC) olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "8e-9/1.6e-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadlari +7 nC, −2 nC va +4 nC bo‘lgan uchta bir xil metall shar bir vaqtda o‘zaro tekkizilib, ajratildi. Har bir sharning zaryadi qanday bo‘ladi?",
+   "A": "+3 nC",
+   "B": "+9 nC",
+   "C": "+4,5 nC",
+   "D": "+4,33 nC",
+   "kalit": "A",
+   "izoh": "q′ = (7 − 2 + 4)/3 = 3 nC. 4,5 nC — ikkiga bo‘lingan, 4,33 nC — ishora hisobga olinmagan (13/3), 9 nC — umumiy zaryad.",
+   "manba_bet": "453",
+   "tekshiruv": "(7-2+4)/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "q₀ zaryadli shar navbat bilan zaryadsiz bir xil sharlarga tekkizilmoqda. Grafikda tekkizishlar soni n ga qarab shar zaryadi tasvirlangan. 5 ta tekkizishdan keyin shar zaryadi qancha bo‘ladi?",
+   "A": "12,8 nC",
+   "B": "0",
+   "C": "2 nC",
+   "D": "4 nC",
+   "kalit": "C",
+   "izoh": "Har tekkizishda zaryad 2 marta kamayadi: q = q₀/2ⁿ = 64/32 = 2 nC. 12,8 nC — 64/5, 4 nC — 4 ta tekkizish.",
+   "manba_bet": "453",
+   "tekshiruv": "64/2**5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "q, nC",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 70,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        64
+       ],
+       [
+        1,
+        32
+       ],
+       [
+        2,
+        16
+       ],
+       [
+        3,
+        8
+       ]
+      ],
+      "nom": "q(n)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Akkumulyator sig‘imi 60 A·soat (shuncha zaryad o‘tkaza oladi). Bu zaryadda nechta elektron bor?",
+   "A": "3,46·10¹⁴ ta",
+   "B": "1,35·10²⁴ ta",
+   "C": "3,75·10²⁰ ta",
+   "D": "2,25·10²² ta",
+   "kalit": "B",
+   "izoh": "q = It = 60·3600 = 216 000 C, N = 216 000/1,6·10⁻¹⁹ = 1,35·10²⁴. 3,75·10²⁰ — soat sekundga o‘tkazilmagan, 2,25·10²² — minutda olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "60*3600/1.6e-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadi +6 nC bo‘lgan tomchi teng ikki bo‘lakka bo‘lindi, so‘ng bo‘laklardan biri −8 nC zaryadli tomchi bilan qo‘shildi. Hosil bo‘lgan tomchining zaryadi qanday?",
+   "A": "Manfiy, 2 nC",
+   "B": "Manfiy, 11 nC",
+   "C": "Manfiy, 5 nC",
+   "D": "Musbat, 5 nC",
+   "kalit": "C",
+   "izoh": "Bo‘lakda 3 nC; 3 − 8 = −5 nC. 2 nC — bo‘linish hisobga olinmagan (6 − 8), 11 nC — ishora unutilgan (3 + 8).",
+   "manba_bet": "453",
+   "tekshiruv": "-(3-8)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism zaryadi −0,48 μC. Unga yana 2·10¹² ta elektron berilsa, ortiqcha elektronlar soni qancha bo‘ladi?",
+   "A": "2,48·10¹² ta",
+   "B": "5·10¹² ta",
+   "C": "1·10¹² ta",
+   "D": "3·10¹² ta",
+   "kalit": "B",
+   "izoh": "Avval N₁ = 0,48·10⁻⁶/1,6·10⁻¹⁹ = 3·10¹²; jami 3 + 2 = 5·10¹². 1·10¹² — elektron berish o‘rniga olish deb hisoblangan.",
+   "manba_bet": "453",
+   "tekshiruv": "0.48e-6/1.6e-19+2e12"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Metall jism manfiy zaryadlansa massasi ortadi, musbat zaryadlansa kamayadi. Buning sababi nima?",
+   "A": "Zaryadlanishda faqat elektronlar ko‘chadi: elektron olgan jism og‘irlashadi, bergan jism yengillashadi",
+   "B": "Musbat zaryadlanishda jismga protonlar o‘tadi",
+   "C": "Zaryadlanishda neytronlar ko‘chadi",
+   "D": "Manfiy zaryadlanishda jismdan protonlar chiqadi",
+   "kalit": "A",
+   "izoh": "Ishqalash va tekkizishda faqat elektronlar o‘tadi; elektron massaga ega, shuning uchun massa juda oz bo‘lsa-da o‘zgaradi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki bir xil metall shar tekkizilgach, har birining zaryadi +2 nC bo‘ldi. Tekkizishdan oldin birinchi sharda −6 nC bo‘lgan. Ikkinchi shar dastlab qanday zaryadga ega bo‘lgan?",
+   "A": "Musbat, 10 nC",
+   "B": "Musbat, 8 nC",
+   "C": "Manfiy, 2 nC",
+   "D": "Musbat, 4 nC",
+   "kalit": "A",
+   "izoh": "q₁ + q₂ = 2·2 = 4 nC → q₂ = 4 − (−6) = 10 nC. 8 nC — ishora noto‘g‘ri qo‘yilgan (2 + 6), 4 nC — umumiy zaryad.",
+   "manba_bet": "453",
+   "tekshiruv": "4+6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadsiz shisha tayoqcha shoyiga ishqalanib +3,2 nC zaryad oldi. Shoyi zaryadi va o‘tgan elektronlar soni qanday?",
+   "A": "Shoyi musbat 3,2 nC; shoyidan shishaga 2·10¹⁰ ta elektron o‘tgan",
+   "B": "Shoyi neytral; shishadan 2·10¹⁰ ta proton chiqqan",
+   "C": "Shoyi manfiy 3,2 nC; shishadan shoyiga 2·10¹⁰ ta elektron o‘tgan",
+   "D": "Shoyi manfiy 3,2 nC; shoyidan shishaga 2·10¹⁰ ta elektron o‘tgan",
+   "kalit": "C",
+   "izoh": "Shisha musbat — elektron yo‘qotgan, ular shoyiga o‘tgan: N = 3,2·10⁻⁹/1,6·10⁻¹⁹ = 2·10¹⁰; shoyi zaryadi −3,2 nC.",
+   "manba_bet": "453",
+   "tekshiruv": "3.2e-9/1.6e-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok kuchi 1,6 mA. Kesimdan 2·10¹⁷ ta elektron qancha vaqtda o‘tadi?",
+   "A": "5,12·10⁻⁵ s",
+   "B": "2 000 s",
+   "C": "0,05 s",
+   "D": "20 s",
+   "kalit": "D",
+   "izoh": "q = Ne = 2·10¹⁷·1,6·10⁻¹⁹ = 0,032 C, t = q/I = 0,032/1,6·10⁻³ = 20 s. 0,05 s — I/q olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "2e17*1.6e-19/1.6e-3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil A va B metall sharlar zaryadi +2 nC va −2 nC, C va D sharlarniki +6 nC va +2 nC. Har juft o‘zaro tekkizilsa, qaysi xulosa to‘g‘ri?",
+   "A": "A va B — har biri +2 nC, C va D — har biri +4 nC",
+   "B": "A va B neytral bo‘ladi, C va D — har biri +3 nC",
+   "C": "A va B neytral bo‘ladi, C va D — har biri +4 nC",
+   "D": "A va B zaryadlari yo‘qoladi, C va D — har biri +8 nC",
+   "kalit": "C",
+   "izoh": "(2 − 2)/2 = 0 — zaryad yo‘qolmaydi, neytrallanadi; (6 + 2)/2 = 4 nC. 8 nC — yig‘indi bo‘linmagan, 3 nC — faqat birinchi zaryad bo‘lingan.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadlari −1,6 nC dan bo‘lgan 1 000 ta bir xil simob tomchisi bitta katta tomchiga qo‘shildi. Katta tomchida nechta ortiqcha elektron bor?",
+   "A": "1,6·10¹³ ta",
+   "B": "10¹³ ta",
+   "C": "10¹⁰ ta",
+   "D": "10⁷ ta",
+   "kalit": "B",
+   "izoh": "Q = 1000·1,6 nC = 1,6 μC, N = 1,6·10⁻⁶/1,6·10⁻¹⁹ = 10¹³. 10¹⁰ — bitta tomchidagi elektronlar soni.",
+   "manba_bet": "453",
+   "tekshiruv": "1000*1.6e-9/1.6e-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Zaryadli elektroskop sharchasiga qo‘l bilan tegilganda yaproqchalar tushib qoldi. Bunga sabab nima?",
+   "A": "Qo‘l tegishi yaproqchalarni mexanik siqadi",
+   "B": "Inson tanasi o‘tkazgich: zaryad elektroskopdan tana orqali ketadi",
+   "C": "Inson tanasi dielektrik: zaryadni yutib yuboradi",
+   "D": "Zaryad qo‘lda yo‘q bo‘lib ketadi",
+   "kalit": "B",
+   "izoh": "Inson tanasi o‘tkazgich (tuz eritmasi kabi), zaryad u orqali qayta taqsimlanadi; zaryad yo‘qolmaydi — tana va Yerga o‘tadi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil metall sharlar juftlarining tekkizishdan oldingi (q₁, q₂) va keyingi (q′) zaryadlari berilgan. 2-juftdagi noma’lum q₂ qancha?",
+   "A": "+11 nC",
+   "B": "+7 nC",
+   "C": "+6 nC",
+   "D": "−3 nC",
+   "kalit": "B",
+   "izoh": "q′ = (q₁ + q₂)/2 → q₂ = 2q′ − q₁ = 2 − (−5) = 7 nC. +6 nC — 2 ga ko‘paytirish unutilgan (1 + 5), −3 nC — q₁ ayirish o‘rniga qo‘shilgan (2 − 5), +11 nC — 1-juftdagi q′ = +3 olingan (6 + 5).",
+   "manba_bet": "453",
+   "tekshiruv": "2*1+5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Juft",
+     "q₁, nC",
+     "q₂, nC",
+     "q′, nC"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "+8",
+      "−2",
+      "+3"
+     ],
+     [
+      "2",
+      "−5",
+      "?",
+      "+1"
+     ],
+     [
+      "3",
+      "+4",
+      "+6",
+      "+5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki bir xil shar tekkizilgandan keyin birinchi sharning zaryadi 3 marta kamayib, +4 nC bo‘ldi. Ikkinchi sharning dastlabki zaryadi qanday bo‘lgan?",
+   "A": "Musbat, 8 nC",
+   "B": "Manfiy, 8 nC",
+   "C": "Manfiy, 4 nC",
+   "D": "Musbat, 4 nC",
+   "kalit": "C",
+   "izoh": "q₁ = 12 nC, q₁ + q₂ = 2·4 = 8 nC → q₂ = −4 nC. Musbat 4 nC — sharlar teng zaryadli edi deb o‘ylangan, ammo unda zaryad o‘zgarmas edi.",
+   "manba_bet": "453",
+   "tekshiruv": "-(8-12)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Moy tomchisining zaryadi +3,2·10⁻¹⁸ C. Tomchiga 25 ta elektron o‘tirdi. Tomchi zaryadi qanday bo‘ladi?",
+   "A": "Manfiy, 8·10⁻¹⁹ C",
+   "B": "Musbat, 7,2·10⁻¹⁸ C",
+   "C": "Manfiy, 4·10⁻¹⁸ C",
+   "D": "Musbat, 8·10⁻¹⁹ C",
+   "kalit": "A",
+   "izoh": "Dastlab +20e; 25 elektron qo‘shilgach 20e − 25e = −5e = −8·10⁻¹⁹ C. 7,2·10⁻¹⁸ — elektronlar zaryadi qo‘shilgan (+45e).",
+   "manba_bet": "453",
+   "tekshiruv": "5*1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadi +16 nC bo‘lgan A shar navbat bilan zaryadsiz B, C, D sharlarga tekkizildi (hammasi bir xil), so‘ng to‘rttalasi bir vaqtda tekkizildi. A sharning oxirgi zaryadi qancha?",
+   "A": "8 nC",
+   "B": "2 nC",
+   "C": "1 nC",
+   "D": "4 nC",
+   "kalit": "D",
+   "izoh": "Ketma-ketlik muhim emas: yopiq sistemada 16 nC saqlanadi va oxirida to‘rt bir xil sharga teng bo‘linadi — 4 nC. 2 nC — oxirgi umumiy tekkizish hisobga olinmagan.",
+   "manba_bet": "453",
+   "tekshiruv": "16/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda o‘quvchi o‘lchagan tomchi zaryadlari berilgan. Qaysi o‘lchash aniq xato?",
+   "A": "2-o‘lchash: 9,6·10⁻¹⁹ C toq sondagi elektronga to‘g‘ri keladi",
+   "B": "1-o‘lchash: 6,4·10⁻¹⁹ C elementar zaryadga karrali emas",
+   "C": "3-o‘lchash: 4,0·10⁻¹⁹ C elementar zaryadga karrali emas",
+   "D": "4-o‘lchash: 12,8·10⁻¹⁹ C juda katta",
+   "kalit": "C",
+   "izoh": "6,4 = 4e, 9,6 = 6e, 12,8 = 8e; 4,0/1,6 = 2,5 — butun son emas, bunday zaryad tabiatda yo‘q.",
+   "manba_bet": "453",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "O‘lchash",
+     "q, ·10⁻¹⁹ C"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "6,4"
+     ],
+     [
+      "2",
+      "9,6"
+     ],
+     [
+      "3",
+      "4,0"
+     ],
+     [
+      "4",
+      "12,8"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "A shar −6 nC, xuddi shunday B shar +10 nC zaryadga ega. Tekkizilganda qaysi shardan qaysi sharga nechta elektron o‘tadi?",
+   "A": "A dan B ga 5·10¹⁰ ta",
+   "B": "A dan B ga 2,5·10¹⁰ ta",
+   "C": "B dan A ga 5·10¹⁰ ta",
+   "D": "A dan B ga 1·10¹¹ ta",
+   "kalit": "A",
+   "izoh": "Har biri (−6 + 10)/2 = +2 nC: A ning zaryadi −6 dan +2 gacha — 8 nC elektron yo‘qotdi, N = 5·10¹⁰; ular B ga o‘tdi. 1·10¹¹ — farq 16 nC olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "8e-9/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadlangandan keyin metall shar massasi 9,11·10⁻¹⁸ kg ga kamaydi. Shar zaryadi qanday? me = 9,11·10⁻³¹ kg.",
+   "A": "Musbat, 1,6 nC",
+   "B": "Musbat, 1,6 μC",
+   "C": "Musbat, 0,16 μC",
+   "D": "Manfiy, 1,6 μC",
+   "kalit": "B",
+   "izoh": "N = 9,11·10⁻¹⁸/9,11·10⁻³¹ = 10¹³ ta elektron ketgan; q = +10¹³·1,6·10⁻¹⁹ = 1,6·10⁻⁶ C. Massa kamaygan — elektron yo‘qotgan, zaryad musbat.",
+   "manba_bet": "453",
+   "tekshiruv": "1e13*1.6e-19*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘tkazgich kesimidan har sekundda 5·10¹⁸ ta elektron o‘tadi. 3 minutda kesimdan qancha zaryad o‘tadi va tok kuchi qancha?",
+   "A": "2,4 C; 0,8 A",
+   "B": "144 C; 0,8 A",
+   "C": "144 C; 48 A",
+   "D": "0,8 C; 144 A",
+   "kalit": "B",
+   "izoh": "I = Ne/t = 5·10¹⁸·1,6·10⁻¹⁹ = 0,8 A; q = It = 0,8·180 = 144 C. 2,4 C — vaqt minutda olingan, 48 A — tok ham vaqtga ko‘paytirilgan (minutda).",
+   "manba_bet": "453",
+   "tekshiruv": "0.8*180"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Erkin neytron parchalanib, proton, elektron va yana bitta zarraga aylanadi. Zaryadning saqlanish qonuniga ko‘ra uchinchi zarraning zaryadi qanday?",
+   "A": "Nolga teng",
+   "B": "Musbat, e ga teng",
+   "C": "Manfiy, e ga teng",
+   "D": "Musbat, 2e ga teng",
+   "kalit": "A",
+   "izoh": "Qonun elementar zarralar aylanganda ham bajariladi: 0 = (+e) + (−e) + q → q = 0. «musbat e» — elektron zaryadi hisobga olinmagan, «manfiy e» — proton zaryadi hisobga olinmagan.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Zaryad haqidagi fikrlardan qaysilari to‘g‘ri? 1) yopiq sistemada zaryadlar yig‘indisi doim nolga teng; 2) elektrlanishda zaryad paydo bo‘lmaydi, qayta taqsimlanadi; 3) zaryad 0,5e bo‘lishi mumkin; 4) ishqalanganda ikkala jism teng miqdorda zaryadlanadi.",
+   "A": "2, 3 va 4",
+   "B": "2 va 4",
+   "C": "1 va 4",
+   "D": "1 va 2",
+   "kalit": "B",
+   "izoh": "Yopiq sistemada yig‘indi o‘zgarmaydi, lekin nol bo‘lishi shart emas (1 xato); zaryad e ga karrali (3 xato). 2 va 4 — qo‘llanmadagi qoidalar.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uchta bir xil shar: A +9 nC, B −3 nC, C 0. Avval A va C, so‘ng B va C, keyin A va B tekkizildi. A sharning oxirgi zaryadi qancha?",
+   "A": "+2,625 nC",
+   "B": "+3 nC",
+   "C": "+2 nC",
+   "D": "+4,5 nC",
+   "kalit": "A",
+   "izoh": "A,C: 4,5 dan; B,C: (−3 + 4,5)/2 = 0,75; A,B: (4,5 + 0,75)/2 = 2,625 nC. +2 nC — uchalasi birga tekkizilgan deb olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "(4.5+(-3+4.5)/2)/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Ikki bir xil sharning zaryadlari tekkizishdan oldin q₁ va q₂, keyin ikkalasiniki 5 nC. Agar q₁ = 3q₂ bo‘lsa, q₁ qancha bo‘lgan?",
+   "A": "7,5 nC",
+   "B": "2,5 nC",
+   "C": "10 nC",
+   "D": "15 nC",
+   "kalit": "A",
+   "izoh": "q₁ + q₂ = 10 nC, q₁ = 3q₂ → 4q₂ = 10, q₂ = 2,5 nC, q₁ = 7,5 nC. 15 nC — umumiy zaryad 5 nC deb olingan va 3 ga ko‘paytirilgan.",
+   "manba_bet": "453",
+   "tekshiruv": "7.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Teng zaryadli 27 ta simob tomchisi bitta tomchiga birlashdi, so‘ng katta tomchi bir xil zaryadsiz shar bilan tekkizildi va tomchida 4,05 nC qoldi. Har bir mayda tomchining dastlabki zaryadi qancha bo‘lgan?",
+   "A": "0,15 nC",
+   "B": "0,6 nC",
+   "C": "8,1 nC",
+   "D": "0,3 nC",
+   "kalit": "D",
+   "izoh": "Tekkizishdan oldin katta tomchida 2·4,05 = 8,1 nC (shar va tomchi bir xil); 8,1/27 = 0,3 nC. 0,15 nC — tekkizish hisobga olinmagan, 8,1 nC — umumiy zaryad.",
+   "manba_bet": "453",
+   "tekshiruv": "2*4.05/27"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Neytral metall plastinkadan 2 minut davomida har sekundda 10⁹ ta elektron urib chiqarildi. Plastinka zaryadi qanday bo‘ldi?",
+   "A": "Musbat, 3,2·10⁻¹⁰ C",
+   "B": "Manfiy, 1,92·10⁻⁸ C",
+   "C": "Musbat, 1,92·10⁻⁸ C",
+   "D": "Musbat, 1,6·10⁻¹⁰ C",
+   "kalit": "C",
+   "izoh": "N = 10⁹·120 = 1,2·10¹¹, q = +1,2·10¹¹·1,6·10⁻¹⁹ = 1,92·10⁻⁸ C. 1,6·10⁻¹⁰ — 1 s dagi zaryad, 3,2·10⁻¹⁰ — vaqt 2 s olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "1e9*120*1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Kulon zaryadni tekkizish usuli bilan teng bo‘lishi uchun qaysi shart albatta bajarilishi kerak?",
+   "A": "Sharlarning biri zaryadsiz bo‘lishi shart",
+   "B": "Ikkala shar bir xil o‘tkazgich sharlar bo‘lishi kerak",
+   "C": "Sharlar qarama-qarshi ishorali bo‘lishi kerak",
+   "D": "Sharlardan biri dielektrik bo‘lishi kerak",
+   "kalit": "B",
+   "izoh": "Zaryad faqat bir xil o‘tkazgich sharlar orasida teng bo‘linadi; ikkinchi sharning zaryadsiz bo‘lishi shart emas — (q₁ + q₂)/2 har qanday holda.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil A va B metall sharlar tekkizildi. Shundan keyin A shar 2,5·10¹⁰ ta elektron olgani, oxirida ikkalasining zaryadi +1 nC bo‘lgani ma’lum. B sharning dastlabki zaryadi qanday bo‘lgan?",
+   "A": "Musbat, 5 nC",
+   "B": "Musbat, 3 nC",
+   "C": "Musbat, 1 nC",
+   "D": "Manfiy, 3 nC",
+   "kalit": "D",
+   "izoh": "Elektronlar B dan A ga o‘tgan: Δq = 2,5·10¹⁰·1,6·10⁻¹⁹ = 4 nC. Elektron bergan B ning zaryadi 4 nC ga ortib +1 nC bo‘lgan: dastlab 1 − 4 = −3 nC. Musbat 5 nC — A ning dastlabki zaryadi.",
+   "manba_bet": "453",
+   "tekshiruv": "2.5e10*1.6e-19*1e9-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Ikki bir xil sharning zaryadlari +q va −3q. Tekkizib ajratilgandan keyin har birida qanday zaryad bo‘ladi va umumiy zaryad qanday o‘zgaradi?",
+   "A": "Har biri +q; umumiy zaryad 2q ga ortadi",
+   "B": "Har biri −2q; umumiy zaryad 2 marta ortadi",
+   "C": "Har biri −q; umumiy zaryad −2q ligicha qoladi",
+   "D": "Har biri 0; umumiy zaryad yo‘qoladi",
+   "kalit": "C",
+   "izoh": "q′ = (q − 3q)/2 = −q; yig‘indi −2q o‘zgarmaydi. Har biri −2q — bo‘lmagan yig‘indi, «zaryad yo‘qoladi» — saqlanish qonuniga zid.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kesimidan 0,4 A tok o‘tayotgan o‘tkazgichda 1 soatda o‘tgan elektronlarning umumiy massasi qancha? me = 9,11·10⁻³¹ kg.",
+   "A": "≈ 2,3·10⁻¹² kg",
+   "B": "≈ 1,5·10⁻⁵ kg",
+   "C": "≈ 8,2·10⁻⁹ kg",
+   "D": "≈ 1,4·10⁻¹⁰ kg",
+   "kalit": "C",
+   "izoh": "q = 0,4·3600 = 1 440 C, N = 9·10²¹, m = 9·10²¹·9,11·10⁻³¹ ≈ 8,2·10⁻⁹ kg. 1,4·10⁻¹⁰ — vaqt minutda olingan, 1,5·10⁻⁵ — proton massasi olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "0.4*3600/1.6e-19*9.11e-31"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta bir xil metall sharning dastlabki zaryadlari berilgan. Ketma-ket A va B, C va D, A va C, B va D juftlari tekkizilib ajratildi. D sharning oxirgi zaryadi qancha?",
+   "A": "+1 nC",
+   "B": "+0,5 nC",
+   "C": "+2 nC",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "A,B: 0 dan; C,D: +2 dan; A,C: +1 dan; B,D: (0 + 2)/2 = +1 nC. Tekshiruv: 1 + 1 + 1 + 1 = 4 nC — boshlang‘ich yig‘indi. +2 nC — oxirgi tekkizish hisobga olinmagan.",
+   "manba_bet": "453",
+   "tekshiruv": "(0+2)/2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Shar",
+     "q, nC"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "+8"
+     ],
+     [
+      "B",
+      "−8"
+     ],
+     [
+      "C",
+      "+4"
+     ],
+     [
+      "D",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "q zaryadli shar navbat bilan bir xil zaryadsiz sharlarga tekkizilmoqda. Kamida nechta tekkizishdan keyin zaryadi dastlabkisining 1 % idan kam bo‘ladi?",
+   "A": "6 ta",
+   "B": "7 ta",
+   "C": "50 ta",
+   "D": "100 ta",
+   "kalit": "B",
+   "izoh": "q/2ⁿ < 0,01q → 2ⁿ > 100: 2⁶ = 64 yetmaydi, 2⁷ = 128 — 7 ta. 50 — zaryad har safar 2 birlikka kamayadi deb hisoblangan.",
+   "manba_bet": "453",
+   "tekshiruv": "ceil(log2(100))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Neytral jismga 1 C musbat zaryad berish uchun undan olinishi kerak bo‘lgan elektronlarning umumiy massasi qancha? me = 9,11·10⁻³¹ kg.",
+   "A": "≈ 1,04·10⁻⁸ kg",
+   "B": "≈ 5,7·10⁻¹¹ kg",
+   "C": "≈ 1,5·10⁻⁴⁹ kg",
+   "D": "≈ 5,7·10⁻¹² kg",
+   "kalit": "D",
+   "izoh": "N = 1/1,6·10⁻¹⁹ = 6,25·10¹⁸, m = 6,25·10¹⁸·9,11·10⁻³¹ ≈ 5,7·10⁻¹² kg. 1,04·10⁻⁸ — proton massasi olingan, 1,5·10⁻⁴⁹ — e ga ko‘paytirilgan.",
+   "manba_bet": "453",
+   "tekshiruv": "9.11e-31/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Neytral metall sharga musbat zaryadlangan metall tayoqcha tekkizildi va shar musbat zaryadlandi. Bunda qanday zarralar va qaysi tomonga ko‘chgan?",
+   "A": "Protonlar tayoqchadan sharga o‘tgan",
+   "B": "Elektronlar tayoqchadan sharga o‘tgan",
+   "C": "Musbat ionlar tayoqchadan sharga o‘tgan",
+   "D": "Elektronlar shardan tayoqchaga o‘tgan",
+   "kalit": "D",
+   "izoh": "Metallarda faqat elektronlar erkin ko‘chadi; musbat tayoqcha shardan elektron tortib oladi va shar musbat zaryadlanadi. Protonlar yadroda qoladi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Qaysi holda bitta metall sharning zaryadi uchun saqlanish qonunini (q = const) qo‘llab bo‘lmaydi?",
+   "A": "Sharga zaryadli jism faqat yaqinlashtirilib, tegizilmaganda",
+   "B": "Shar ipak ipga osilib, havoda turganda",
+   "C": "Shar metall sim bilan Yerga ulanganda",
+   "D": "Shar shisha tayanchda turganda",
+   "kalit": "C",
+   "izoh": "Yerga ulanganda sistemaga zaryadli zarralar kirib-chiqadi — shar yopiq sistema emas. Ipak va shisha — dielektrik, ular zaryadni olib ketmaydi.",
+   "manba_bet": "453",
+   "tekshiruv": null
+  }
+ ]
+}

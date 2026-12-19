@@ -1,0 +1,881 @@
+mavzu_id: 749
+mavzu_kodi: fzi_071
+mavzu: Ichki energiya
+bolim: TERMODINAMIKA ASOSLARI
+manba: UZZEHN Fizika Premium qo'llanma, 8.1 (346–350: ichki energiya ta'rifi, erkinlik darajalari, kT/2 qoidasi, U = (i/2)νRT = (i/2)pV, ΔU, U(T) grafigi, qo'llanilishi); 6.4 (kT, R = kN_A); 3.3, 3.6 (mexanik energiyaning ichki energiyaga aylanishi); 7.4 (idishlarni tutashtirish)
+
+# 1 Tushuncha 347
+S: Jismning ichki energiyasi deb nimaga aytiladi?
++ Molekulalar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyasi yig'indisiga
+- Jismning yerga nisbatan potensial energiyasi va kinetik energiyasi yig'indisiga
+- Jismni 1 K ga isitish uchun kerak bo'lgan issiqlik miqdoriga
+- Bitta molekulaning o'rtacha kinetik energiyasiga
+I: Ta'rif bo'yicha U = Wk + Wp — molekulalar betartib harakati kinetik energiyasi va o'zaro ta'sir potensial energiyasi yig'indisi. Jismning yaxlit harakati energiyasi (mexanik energiya) bunga kirmaydi.
+
+# 1 Sabab-oqibat 346
+S: Nima uchun ideal gazning ichki energiyasi faqat molekulalar kinetik energiyalari yig'indisidan iborat?
++ Ideal gaz molekulalari masofadan turib ta'sirlashmaydi, o'zaro ta'sir potensial energiyasi nolga teng
+- Ideal gaz molekulalari harakatlanmaydi, faqat tebranadi
+- Ideal gaz molekulalarining massasi juda kichik, shuning uchun potensial energiya hisobga olinmaydi
+- Ideal gazda molekulalar o'zaro faqat tortishadi, itarishmaydi
+I: Ideal gaz modelida molekulalar masofadan ta'sirlashmaydi, demak Wp = 0 va U = Wk. Massaning kichikligi bunga sabab emas.
+
+# 1 Fakt 347
+S: Ichki energiya SI da qanday birlikda o'lchanadi?
++ joul (J)
+- vatt (W)
+- kelvin (K)
+- J/K
+I: Ichki energiya ham energiya, SI dagi birligi — joul. J/K — Bolsman doimiysining birligi, W — quvvat birligi.
+
+# 1 Tushuncha 347
+S: Molekulaning erkinlik darajasi deb nimaga aytiladi?
++ Molekula o'rnini to'la aniqlash uchun zarur bo'lgan bir-biriga bog'liq bo'lmagan koordinatalar soniga
+- Molekuladagi atomlar soniga
+- Molekula bir sekundda bajaradigan to'qnashuvlar soniga
+- Molekula erkin harakatlana oladigan yo'l uzunligiga
+I: Erkinlik darajasi — molekula fazodagi o'rnini to'la aniqlaydigan mustaqil koordinatalar soni. Atomlar soni bilan bog'liq, lekin u bilan bir xil emas (ikki atomlida i = 5).
+
+# 1 Fakt 347
+S: Bir atomli gaz molekulasining erkinlik darajalari soni i nechaga teng?
++ 3
+- 1
+- 5
+- 6
+I: Bir atomli molekula faqat ilgarilanma harakat qiladi: i = 3 + 0 = 3.
+
+# 1 Fakt 347
+S: Ikki atomli gaz molekulasining (odatdagi temperaturalarda) erkinlik darajalari soni nechaga teng?
++ 5
+- 2
+- 3
+- 6
+I: Ikki atomli molekula: 3 ta ilgarilanma va 2 ta aylanma erkinlik darajasi, i = 5. Tebranma harakat odatdagi temperaturada kuzatilmaydi.
+
+# 1 Fakt 347
+S: Uch va undan ko'p atomli gaz molekulasining erkinlik darajalari soni nechaga teng?
++ 6
+- 3
+- 5
+- 9
+I: Uch atomli molekula 3 ta o'q atrofida aylana oladi: i = 3 + 3 = 6. 9 — atomlar soniga 3 ni ko'paytirish xatosi.
+
+# 1 Fakt 347
+S: Muvozanatdagi gazda molekulaning bitta erkinlik darajasiga qancha energiya to'g'ri keladi?
++ kT/2
+- kT
+- 3kT/2
+- RT/2
+I: Energiyaning erkinlik darajalari bo'yicha tekis taqsimoti (Bolsman qonuni): E₁ = kT/2. 3kT/2 — uchta ilgarilanma erkinlik darajasi yig'indisi.
+
+# 1 Tushuncha 348
+S: ν mol bir atomli ideal gazning ichki energiyasi qaysi formula bilan topiladi?
++ U = (3/2)νRT
+- U = (5/2)νRT
+- U = 3νRT
+- U = (3/2)kT
+I: i = 3 bo'lgani uchun U = (i/2)νRT = (3/2)νRT. (3/2)kT — bitta molekulaning o'rtacha energiyasi.
+
+# 1 Fakt 347
+S: Har qanday molekulada nechta ilgarilanma erkinlik darajasi bor?
++ 3
+- 1
+- 2
+- 5
+I: Ilgarilanma harakat Ox, Oy, Oz bo'ylab bo'ladi, shuning uchun ilgarilanma erkinlik darajalari doim 3 ta.
+
+# 1 Fakt 348
+S: Qaysi gaz bir atomli gazlar qatoriga kiradi?
++ neon
+- azot
+- kislorod
+- vodorod
+I: Bir atomli gazlar — inert gazlar: geliy, neon, argon, radon. Azot, kislorod, vodorod molekulalari ikki atomli.
+
+# 1 Tushuncha 347
+S: «Ichki energiya sistema holatining bir qiymatli funksiyasi» degan gap nimani anglatadi?
++ Har bir holatga ichki energiyaning aniq bir qiymati mos keladi, u holatga qanday kelinganiga bog'liq emas
+- Ichki energiya faqat bosimga bog'liq
+- Ichki energiya har qanday jarayonda o'zgarmaydi
+- Ichki energiya sistema bajargan ishga teng
+I: Ichki energiya holat funksiyasi: uning qiymati faqat holat bilan aniqlanadi, sistemaning shu holatga qaysi yo'l bilan kelganiga bog'liq emas.
+
+# 1 Sabab-oqibat 346
+S: Ideal gaz temperaturasi pasaytirilsa, uning ichki energiyasi qanday o'zgaradi?
++ Kamayadi
+- Ortadi
+- O'zgarmaydi
+- Avval ortib, keyin kamayadi
+I: U ∼ T: temperatura kamaysa, molekulalar sekinlashadi va ichki energiya ham kamayadi (ΔU < 0).
+
+# 1 Tushuncha 349
+S: Ideal gaz holati temperaturasi o'zgarmagan holda o'zgardi. Ichki energiyaning o'zgarishi ΔU nimaga teng?
++ Nolga
+- Bosim o'zgarishiga
+- Hajm o'zgarishining yarmiga
+- Har doim musbat songa
+I: Ideal gaz uchun ΔU = (i/2)νRΔT; ΔT = 0 bo'lsa, bosim va hajm o'zgarsa ham ΔU = 0.
+
+# 1 Fakt 348
+S: Universal gaz doimiysi R Bolsman doimiysi k bilan qanday bog'langan?
++ R = kN_A — k ning N_A ga ko'paytmasi
+- R = k/N_A — k ning N_A ga bo'linmasi
+- R = N_A/k — N_A ning k ga bo'linmasi
+- R = k + N_A — ularning yig'indisi
+I: 1 mol gazda N = N_A molekula bor, shuning uchun R = kN_A ≈ 8,31 J/(mol·K).
+
+# 1 Tushuncha 348
+S: Ideal gazning ichki energiyasini bosim va hajm orqali ifodalovchi formulani ko'rsating (i — erkinlik darajalari soni).
++ U = (i/2)pV
+- U = (2/i)pV
+- U = (i/2)p/V
+- U = ipV
+I: pV = νRT bo'lgani uchun νRT o'rniga pV qo'yiladi: U = (i/2)pV. Bir atomli gaz uchun U = (3/2)pV.
+
+# 1 Fakt 348
+S: Bosim (Pa) bilan hajm (m³) ko'paytmasi qanday birlikka teng?
++ J
+- N
+- W
+- Pa/m³
+I: Pa · m³ = (N/m²) · m³ = N · m = J. Shu sababli U = (i/2)pV dan ichki energiya joulda chiqadi.
+
+# 1 Qo'llash 350
+S: Gorizontal sirtda sirpanayotgan brusok ishqalanish tufayli to'xtadi. Uning kinetik energiyasi qayerga ketdi?
++ Brusok va sirtning ichki energiyasiga aylandi — ular qizidi
+- Butunlay yo'qoldi
+- Brusokning potensial energiyasiga aylandi
+- Yerning kinetik energiyasiga aylandi
+I: Mexanik energiya yo'qolmaydi: ishqalanish tufayli molekulalar urilib energiya oladi, jism va sirt qiziydi — ichki energiya ortadi.
+
+# 1 Fakt 350
+S: Ichki energiya formulasiga qo'yish uchun 127 °C temperatura kelvinda nechaga teng?
++ 400 K
+- 127 K
+- 146 K
+- 300 K
+I: T = t + 273 = 127 + 273 = 400 K. Selsiy bo'yicha temperaturani formulaga qo'yish — ko'p uchraydigan xato.
+
+# 1 Fakt 347
+S: Ikki atomli molekulada nechta aylanma erkinlik darajasi bor?
++ 2
+- 1
+- 3
+- 5
+I: Gantelsimon molekula o'z o'qiga perpendikulyar 2 ta o'q atrofida aylanadi: i_ayl = 2. Jami i = 3 + 2 = 5.
+
+# 2 Masala 348
+S: 3 mol bir atomli ideal gazning temperaturasi 250 K. Gazning ichki energiyasini toping. R = 8,31 J/(mol·K).
++ 9,35 kJ
+- 6,23 kJ
+- 15,6 kJ
+- 3,12 kJ
+I: U = (3/2)νRT = 1,5 · 3 · 8,31 · 250 ≈ 9 350 J. 15,6 kJ — i = 5 deb olingan; 6,23 kJ — 3/2 o'rniga 1 qo'yilgan.
+T: 1.5*3*8.31*250/1000
+
+# 2 Masala 348
+S: 1 mol ikki atomli ideal gazning 200 K dagi ichki energiyasini toping. R = 8,31 J/(mol·K).
++ 4,16 kJ
+- 2,49 kJ
+- 4,99 kJ
+- 1,66 kJ
+I: Ikki atomli gaz uchun U = (5/2)νRT = 2,5 · 8,31 · 200 ≈ 4 155 J. 2,49 kJ — bir atomli gaz formulasi qo'llangan.
+T: 2.5*8.31*200/1000
+
+# 2 Masala 347
+S: 300 K temperaturada bir atomli gaz molekulasining o'rtacha energiyasi qancha? k = 1,38·10⁻²³ J/K.
++ 6,21·10⁻²¹ J
+- 4,14·10⁻²¹ J
+- 2,07·10⁻²¹ J
+- 1,04·10⁻²⁰ J
+I: ⟨E⟩ = (3/2)kT = 1,5 · 1,38·10⁻²³ · 300 ≈ 6,21·10⁻²¹ J. 2,07·10⁻²¹ J — bitta erkinlik darajasining energiyasi (kT/2).
+T: 1.5*1.38e-23*300
+
+# 2 Masala 347
+S: 300 K temperaturada ikki atomli gaz molekulasining o'rtacha energiyasini toping. k = 1,38·10⁻²³ J/K.
++ 1,04·10⁻²⁰ J
+- 6,21·10⁻²¹ J
+- 4,14·10⁻²¹ J
+- 1,24·10⁻²⁰ J
+I: ⟨E⟩ = (5/2)kT = 2,5 · 1,38·10⁻²³ · 300 ≈ 1,04·10⁻²⁰ J. 1,24·10⁻²⁰ J — i = 6 deb olingan.
+T: 2.5*1.38e-23*300
+
+# 2 Masala 348
+S: Hajmi 4 l bo'lgan idishdagi bir atomli ideal gazning bosimi 50 kPa. Gazning ichki energiyasini toping.
++ 300 J
+- 200 J
+- 500 J
+- 300 kJ
+I: U = (3/2)pV = 1,5 · 5·10⁴ · 4·10⁻³ = 300 J. 300 kJ — litr m³ ga o'tkazilmagan.
+T: 1.5*5e4*4e-3
+
+# 2 Masala 348
+S: Bosimi 200 kPa, hajmi 3 l bo'lgan ikki atomli ideal gazning ichki energiyasini toping.
++ 1 500 J
+- 900 J
+- 1 800 J
+- 600 J
+I: U = (5/2)pV = 2,5 · 2·10⁵ · 3·10⁻³ = 1 500 J. 900 J — bir atomli gaz koeffitsienti (3/2) qo'llangan.
+T: 2.5*2e5*3e-3
+
+# 2 Masala 349
+S: 5 mol bir atomli ideal gaz 30 K ga isitildi. Uning ichki energiyasi qanchaga ortdi? R = 8,31 J/(mol·K).
++ 1,87 kJ
+- 1,25 kJ
+- 3,12 kJ
+- 0,62 kJ
+I: ΔU = (3/2)νRΔT = 1,5 · 5 · 8,31 · 30 ≈ 1 870 J. 3,12 kJ — ikki atomli gaz uchun hisob.
+T: 1.5*5*8.31*30/1000
+
+# 2 Masala 350
+S: Idishdagi ideal gazning absolyut temperaturasi 200 K dan 600 K gacha oshirildi. Ichki energiya necha marta ortdi?
++ 3 marta
+- 9 marta
+- 1,73 marta
+- 2 marta
+I: U ∼ T, demak U₂/U₁ = 600/200 = 3. 9 marta — U ni T² ga proporsional deb olish xatosi.
+T: 600/200
+
+# 2 Taqqoslash 348
+S: Ikki atomli gaz molekulasi o'rtacha energiyasining necha foizi ilgarilanma harakatga to'g'ri keladi?
++ 60 %
+- 40 %
+- 50 %
+- 100 %
+I: Ikki atomlida ilgarilanmaga (3/2)kT, aylanmaga kT to'g'ri keladi: (3/2)/(5/2) = 60 %. 100 % — bir atomli molekula uchun.
+
+# 2 Tushuncha 348
+S: Uch atomli ideal gaz molekulasining o'rtacha energiyasi qaysi ifoda bilan topiladi?
++ 3kT
+- (3/2)kT
+- (5/2)kT
+- 6kT
+I: i = 6, ⟨E⟩ = (i/2)kT = 3kT. 6kT — har erkinlik darajasiga kT/2 emas, kT berilgan deb hisoblash xatosi.
+
+# 2 Taqqoslash 348
+S: Bir xil temperaturadagi 1 mol geliy va 1 mol azotning ichki energiyalarini taqqoslang.
++ Azotniki 5/3 marta katta
+- Geliyniki 5/3 marta katta
+- Ikkalasiniki teng
+- Azotniki 7 marta katta
+I: U = (i/2)νRT: geliy (i = 3) va azot (i = 5) uchun nisbat 5/3. Molyar massalar bu yerda ahamiyatsiz, chunki ν teng.
+
+# 2 Sabab-oqibat 349
+S: Ballondagi gaz sovitilib, temperaturasi 20 K ga pasaydi. Ichki energiya o'zgarishi ΔU ning ishorasi qanday?
++ Manfiy (ΔU < 0)
+- Musbat (ΔU > 0)
+- Nolga teng
+- Ishorasi gaz turiga bog'liq
+I: ΔU = (i/2)νRΔT, ΔT < 0 bo'lgani uchun har qanday gazda ΔU < 0 — ichki energiya kamayadi.
+
+# 2 Tushuncha 349
+S: Gaz 20 °C ga isitildi. Formulaga qo'yiladigan ΔT nechaga teng?
++ 20 K
+- 293 K
+- 253 K
+- 313 K
+I: Temperatura farqi Selsiyda va kelvinda bir xil: ΔT = Δt = 20 K. 293 K — farqga 273 ni qo'shish xatosi.
+
+# 2 Masala 348
+S: 1 mol bir atomli ideal gazning 100 K dagi ichki energiyasini toping. R = 8,31 J/(mol·K).
++ 1 247 J
+- 831 J
+- 2 078 J
+- 1 247 kJ
+I: U_m = (3/2)RT = 1,5 · 8,31 · 100 ≈ 1 247 J. 2 078 J — ikki atomli gaz uchun (5/2)RT.
+T: 1.5*8.31*100
+
+# 2 Masala 348
+S: Bir atomli gazda 2·10²³ ta molekula bor, temperaturasi 500 K. Gazning ichki energiyasini toping. k = 1,38·10⁻²³ J/K.
++ 2 070 J
+- 1 380 J
+- 3 450 J
+- 690 J
+I: U = (3/2)NkT = 1,5 · 2·10²³ · 1,38·10⁻²³ · 500 = 2 070 J. 1 380 J — 3/2 koeffitsienti tushib qolgan.
+T: 1.5*2e23*1.38e-23*500
+
+# 2 Masala 348
+S: 2 mol bir atomli ideal gazning ichki energiyasi 4 986 J. Gaz temperaturasini toping. R = 8,31 J/(mol·K).
++ 200 K
+- 300 K
+- 120 K
+- 600 K
+I: T = 2U/(3νR) = 2 · 4 986/(3 · 2 · 8,31) = 200 K. 300 K — 2/3 koeffitsienti hisobga olinmagan.
+T: 2*4986/(3*2*8.31)
+
+# 2 Grafik/jadval 349
+S: Bir xil miqdordagi uch xil ideal gaz (bir, ikki va uch atomli) ichki energiyasining temperaturaga bog'liqlik grafigi berilgan. Ikki atomli gazga qaysi chiziq mos keladi?
+R: {"tur":"grafik","x":"T, K","y":"U, kJ","x_min":0,"x_max":400,"y_min":0,"y_max":12,"qadam_x":100,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[0,0],[400,10]],"nom":"1"},{"nuqtalar":[[0,0],[400,8.3]],"nom":"2"},{"nuqtalar":[[0,0],[400,5]],"nom":"3"}]}
++ 2-chiziq
+- 1-chiziq
+- 3-chiziq
+- Uchala chiziq ham mos keladi
+I: Qiyalik (i/2)νR ga teng: i qancha katta bo'lsa, chiziq shuncha tik. Eng tik (1) — uch atomli, eng yotiq (3) — bir atomli, o'rtadagi (2) — ikki atomli.
+
+# 3 Grafik/jadval 349
+S: Ideal gaz ichki energiyasining temperaturaga bog'liqlik grafigi berilgan. Gaz 100 K dan 300 K gacha isitilganda ichki energiyasi qanchaga ortadi?
+R: {"tur":"grafik","x":"T, K","y":"U, kJ","x_min":0,"x_max":400,"y_min":0,"y_max":7,"qadam_x":100,"qadam_y":1,"chiziqlar":[{"nuqtalar":[[0,0],[200,3],[400,6]],"nom":"U(T)"}]}
++ 3 kJ
+- 4,5 kJ
+- 1,5 kJ
+- 6 kJ
+I: Grafikdan U(100 K) = 1,5 kJ, U(300 K) = 4,5 kJ, ΔU = 3 kJ. 4,5 kJ — oxirgi holatdagi U ning o'zi.
+T: 4.5-1.5
+
+# 2 Qo'llash 350
+S: Tormozlangan avtomobil to'xtadi. Uning kinetik energiyasi asosan qanday energiyaga aylandi?
++ Tormoz kolodkalari, disklar va shinalarning ichki energiyasiga
+- Avtomobilning potensial energiyasiga
+- Yoqilg'ining kimyoviy energiyasiga
+- Elektr energiyasiga
+I: Ishqalanish tufayli mexanik energiya ichki energiyaga aylanadi — tormoz qismlari va shinalar qiziydi.
+
+# 2 Masala 348
+S: Bosimi 100 kPa bo'lgan bir atomli ideal gazning ichki energiyasi 600 J. Gaz hajmini toping.
++ 4 l
+- 6 l
+- 9 l
+- 2,4 l
+I: V = 2U/(3p) = 2 · 600/(3 · 10⁵) = 4·10⁻³ m³ = 4 l. 6 l — U = pV deb olingan.
+T: 2*600/(3*1e5)*1000
+
+# 2 Masala 348
+S: 300 K da ikki atomli gaz molekulasining aylanma harakatiga qancha energiya to'g'ri keladi? k = 1,38·10⁻²³ J/K.
++ 4,14·10⁻²¹ J
+- 2,07·10⁻²¹ J
+- 6,21·10⁻²¹ J
+- 1,04·10⁻²⁰ J
+I: Ikki atomli molekulaning 2 ta aylanma erkinlik darajasi bor: 2 · kT/2 = kT = 1,38·10⁻²³ · 300 ≈ 4,14·10⁻²¹ J. 6,21·10⁻²¹ J — ilgarilanma ulush.
+T: 1.38e-23*300
+
+# 3 Masala 348
+S: 8 g geliyning temperaturasi 300 K. Gazning ichki energiyasini toping. M(He) = 4 g/mol, R = 8,31 J/(mol·K).
++ 7,48 kJ
+- 3,74 kJ
+- 12,5 kJ
+- 14,96 kJ
+I: ν = 8/4 = 2 mol, U = 1,5 · 2 · 8,31 · 300 ≈ 7 480 J. 12,5 kJ — geliy ikki atomli deb olingan.
+T: 1.5*(8/4)*8.31*300/1000
+
+# 3 Masala 348
+S: 64 g kislorodning temperaturasi 27 °C. Uning ichki energiyasini toping. M(O₂) = 32 g/mol, R = 8,31 J/(mol·K).
++ 12,5 kJ
+- 7,48 kJ
+- 1,12 kJ
+- 25 kJ
+I: ν = 2 mol, T = 300 K, U = 2,5 · 2 · 8,31 · 300 ≈ 12,5 kJ. 1,12 kJ — temperatura Selsiyda (27) qo'yilgan; 7,48 kJ — 3/2 koeffitsienti olingan.
+T: 2.5*2*8.31*300/1000
+
+# 3 Masala 348
+S: 2 mol uch atomli ideal gazning temperaturasi 400 K. Gazning ichki energiyasi qancha? R = 8,31 J/(mol·K).
++ 19,9 kJ
+- 9,97 kJ
+- 16,6 kJ
+- 39,9 kJ
+I: U = 3νRT = 3 · 2 · 8,31 · 400 ≈ 19 944 J. 9,97 kJ — bir atomli gaz formulasi; 16,6 kJ — ikki atomli gaz formulasi.
+T: 3*2*8.31*400/1000
+
+# 3 Taqqoslash 350
+S: Teng massali geliy va neon bir xil temperaturada. Geliyning ichki energiyasi neonnikidan necha marta katta? M(He) = 4 g/mol, M(Ne) = 20 g/mol.
++ 5 marta
+- 1 marta (teng)
+- 0,2 marta
+- 25 marta
+I: Ikkalasi bir atomli, U ∼ ν = m/M; U(He)/U(Ne) = 20/4 = 5. 0,2 — nisbat teskari olingan.
+T: 20/4
+
+# 3 Taqqoslash 350
+S: Teng massali vodorod va kislorod bir xil temperaturada. Vodorodning ichki energiyasi kislorodnikidan necha marta katta? M(H₂) = 2 g/mol, M(O₂) = 32 g/mol.
++ 16 marta
+- 4 marta
+- 1/16 marta
+- 8 marta
+I: Ikkalasi ikki atomli (i = 5), U ∼ m/M: 32/2 = 16. 4 marta — molyar massalar nisbatidan ildiz olingan.
+T: 32/2
+
+# 3 Masala 350
+S: Idishdagi ideal gazning temperaturasi 27 °C dan 177 °C gacha oshirildi. Ichki energiya necha marta ortdi?
++ 1,5 marta
+- 6,6 marta
+- 2 marta
+- 1,22 marta
+I: T₁ = 300 K, T₂ = 450 K, U₂/U₁ = 450/300 = 1,5. 6,6 marta — Selsiydagi sonlar nisbati (177/27).
+T: 450/300
+
+# 3 Masala 348
+S: Ideal gazning bosimi 1,5 marta kamayib, hajmi 3 marta ortdi. Uning ichki energiyasi qanday o'zgardi?
++ 2 marta ortdi
+- 4,5 marta ortdi
+- 2 marta kamaydi
+- O'zgarmadi
+I: U ∼ pV: (1/1,5) · 3 = 2 — ichki energiya 2 marta ortadi. 4,5 — ikkala ko'paytuvchi ko'paytirilgan.
+T: 3/1.5
+
+# 3 Masala 348
+S: Ikki atomli ideal gaz 100 kPa o'zgarmas bosimda 2 l dan 6 l gacha kengaydi. Ichki energiya qanchaga ortdi?
++ 1 000 J
+- 600 J
+- 400 J
+- 1 500 J
+I: ΔU = (5/2)pΔV = 2,5 · 10⁵ · 4·10⁻³ = 1 000 J. 600 J — bir atomli gaz koeffitsienti; 400 J — gaz bajargan ish pΔV.
+T: 2.5*1e5*4e-3
+
+# 3 Masala 348
+S: Hajmi 20 l bo'lgan ballondagi azotning bosimi isitilganda 100 kPa dan 160 kPa gacha oshdi. Ichki energiya qanchaga ortdi?
++ 3 kJ
+- 1,8 kJ
+- 8 kJ
+- 1,2 kJ
+I: ΔU = (5/2)VΔp = 2,5 · 2·10⁻² · 6·10⁴ = 3 000 J. 1,8 kJ — azot bir atomli deb olingan; 8 kJ — oxirgi bosim olingan.
+T: 2.5*20e-3*60e3/1000
+
+# 3 Masala 348
+S: 300 K dagi bir atomli gazning ichki energiyasi 621 J. Gazda nechta molekula bor? k = 1,38·10⁻²³ J/K.
++ 1·10²³
+- 1,5·10²³
+- 6,7·10²²
+- 3·10²³
+I: N = 2U/(3kT) = 2 · 621/(3 · 1,38·10⁻²³ · 300) = 1·10²³. 1,5·10²³ — U = NkT deb olingan.
+T: 2*621/(3*1.38e-23*300)
+
+# 3 Masala 348
+S: Ikki atomli ideal gazning ichki energiyasi 10 kJ. Shundan qanchasi molekulalarning ilgarilanma harakatiga to'g'ri keladi?
++ 6 kJ
+- 4 kJ
+- 5 kJ
+- 3,3 kJ
+I: Ikki atomlida 3 ta ilgarilanma va 2 ta aylanma erkinlik darajasi: ilgarilanmaga 3/5 qism, 0,6 · 10 = 6 kJ.
+T: 0.6*10
+
+# 3 Taqqoslash 347
+S: Bir xil temperaturada bir atomli va ikki atomli gaz molekulalarining ilgarilanma harakat o'rtacha kinetik energiyalarini taqqoslang.
++ Teng, ikkalasida (3/2)kT
+- Ikki atomlida 5/3 marta katta
+- Bir atomlida 5/3 marta katta
+- Ikki atomlida 2 marta katta
+I: Har bir erkinlik darajasiga kT/2 to'g'ri keladi, ilgarilanma erkinlik darajalari har qanday molekulada 3 ta: (3/2)kT. Farq faqat aylanma qismda.
+
+# 4 Masala 348
+S: Idishda 2 mol geliy va 1 mol kislorod aralashmasi bor, temperaturasi 200 K. Aralashmaning ichki energiyasini toping. R = 8,31 J/(mol·K).
++ 9,14 kJ
+- 7,48 kJ
+- 12,5 kJ
+- 4,99 kJ
+I: U = (3/2)·2RT + (5/2)·1RT = 5,5 · 8,31 · 200 ≈ 9 141 J. 7,48 kJ — ikkala gaz bir atomli deb olingan.
+T: (1.5*2+2.5*1)*8.31*200/1000
+
+# 3 Masala 349
+S: 3 mol argon −13 °C dan 27 °C gacha isitildi. Ichki energiya qanchaga ortdi? R = 8,31 J/(mol·K).
++ 1,5 kJ
+- 0,52 kJ
+- 2,49 kJ
+- 0,6 kJ
+I: ΔT = 27 − (−13) = 40 K, ΔU = 1,5 · 3 · 8,31 · 40 ≈ 1 496 J. 0,52 kJ — ΔT = 27 − 13 = 14 K deb olingan.
+T: 1.5*3*8.31*40/1000
+
+# 3 Masala 350
+S: Massasi 2 kg bo'lgan tosh 20 m balandlikdan qumga tushib, to'xtadi. Tosh va qumning ichki energiyasi jami qanchaga ortdi? Havo qarshiligini hisobga olmang, g = 10 m/s².
++ 400 J
+- 200 J
+- 40 J
+- 800 J
+I: To'xtaganda butun mexanik energiya mgh = 2 · 10 · 20 = 400 J ichki energiyaga aylanadi. 200 J — mgh/2 deb olingan.
+T: 2*10*20
+
+# 3 Tushuncha 347
+S: Ideal gaz 1-holatdan 2-holatga, so'ng 3-holatga o'tib, yana 1-holatga qaytdi. Butun sikldagi ichki energiya o'zgarishi qanday?
++ Nolga teng
+- Musbat
+- Manfiy
+- Sikl yo'liga qarab har xil
+I: Ichki energiya holat funksiyasi: gaz boshlang'ich holatga qaytsa, U ham boshlang'ich qiymatiga qaytadi, ΔU = 0.
+
+# 4 Masala 348
+S: 1,204·10²⁴ ta atomdan iborat neonning temperaturasi 250 K. Gazning ichki energiyasini toping. N_A = 6,02·10²³ mol⁻¹, R = 8,31 J/(mol·K).
++ 6,23 kJ
+- 4,16 kJ
+- 10,4 kJ
+- 3,12 kJ
+I: ν = N/N_A = 2 mol, U = 1,5 · 2 · 8,31 · 250 ≈ 6 233 J. 10,4 kJ — neon ikki atomli deb olingan.
+T: 1.5*(1.204e24/6.02e23)*8.31*250/1000
+
+# 3 Masala 348
+S: Gaz molekulasining o'rtacha energiyasi 6·10⁻²¹ J, molekulalar soni 5·10²³. Gazning ichki energiyasi qancha?
++ 3 000 J
+- 300 J
+- 4 500 J
+- 2 000 J
+I: Ideal gazning ichki energiyasi U = N⟨E⟩ = 5·10²³ · 6·10⁻²¹ = 3 000 J. 4 500 J — ⟨E⟩ ga yana 3/2 ko'paytirilgan.
+T: 5e23*6e-21
+
+# 3 Masala 348
+S: Hajmi 0,5 m³ bo'lgan ballondagi azotning bosimi 150 kPa. Gazning ichki energiyasi qancha?
++ 187,5 kJ
+- 112,5 kJ
+- 75 kJ
+- 225 kJ
+I: Azot ikki atomli: U = (5/2)pV = 2,5 · 1,5·10⁵ · 0,5 = 187 500 J. 112,5 kJ — bir atomli gaz koeffitsienti; 75 kJ — U = pV.
+T: 2.5*1.5e5*0.5/1000
+
+# 3 Taqqoslash 348
+S: Bir atomli gazning temperaturasi 500 K. Xuddi shuncha mol ikki atomli gaz qanday temperaturada xuddi shunday ichki energiyaga ega bo'ladi?
++ 300 K
+- 500 K
+- 833 K
+- 200 K
+I: (3/2)νR · 500 = (5/2)νRT dan T = 3 · 500/5 = 300 K. 833 K — nisbat teskari olingan.
+T: 3*500/5
+
+# 3 Masala 348
+S: Bir atomli gazli ikki idish bir xil temperaturada. Birinchisida N ta, ikkinchisida 3N ta molekula bor; ikkinchi idish temperaturasi keyin 2 marta pasaytirildi. U₂/U₁ nisbat qanday?
++ 1,5
+- 6
+- 0,67
+- 3
+I: U ∼ NT: U₂/U₁ = 3 · (1/2) = 1,5. 6 — temperatura pasayishi o'rniga oshishi olingan.
+T: 3/2
+
+# 4 Grafik/jadval 349
+S: 2 mol ideal gaz ichki energiyasining temperaturaga bog'liqlik grafigi berilgan. Bu qanday gaz? R = 8,31 J/(mol·K).
+R: {"tur":"grafik","x":"T, K","y":"U, kJ","x_min":0,"x_max":300,"y_min":0,"y_max":14,"qadam_x":50,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[0,0],[300,12.465]],"nom":"U(T)"}]}
++ Ikki atomli (i = 5)
+- Bir atomli (i = 3)
+- Uch atomli (i = 6)
+- Ma'lumot yetarli emas
+I: i = 2U/(νRT) = 2 · 12 465/(2 · 8,31 · 300) = 5 — ikki atomli gaz. Qiyalikni (i/2)νR bilan solishtirish kerak.
+T: 2*12465/(2*8.31*300)
+
+# 5 Taqqoslash 348
+S: Teng massali vodorod va geliy bir xil temperaturada. Vodorodning ichki energiyasi geliynikidan necha marta katta? M(H₂) = 2 g/mol, M(He) = 4 g/mol.
++ 3,33 marta
+- 2 marta
+- 1,67 marta
+- 1,2 marta
+I: U ∼ (i/2)(m/M): (5/2 · 1/2)/(3/2 · 1/4) = 10/3 ≈ 3,33. 2 marta — faqat ν nisbati olingan, i farqi unutilgan; 5/3 — faqat i nisbati.
+T: (2.5/2)/(1.5/4)
+
+# 4 Grafik/jadval 348
+S: Jadvalda beshta idishdagi gaz massasi va temperaturasi berilgan. Qaysi gazning ichki energiyasi eng katta? M: He 4, Ne 20, Ar 40, N₂ 28, O₂ 32 g/mol.
+R: {"tur":"jadval","ustunlar":["Gaz","m, g","T, K"],"qatorlar":[["geliy",4,300],["neon",40,400],["argon",120,300],["azot",56,300],["kislorod",32,500]]}
++ azot
+- argon
+- kislorod
+- neon
+I: U = (i/2)(m/M)RT: geliy 1,5·300 = 450R; neon 1,5·2·400 = 1 200R; argon 1,5·3·300 = 1 350R; azot 2,5·2·300 = 1 500R; kislorod 2,5·1·500 = 1 250R. Eng kattasi — azot.
+
+# 4 Grafik/jadval 348
+S: p–V diagrammada bir xil massali ideal gazning to'rtta holati berilgan. D holatdagi ichki energiya A holatdagidan necha marta katta?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":5,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[1,300],[1,300]],"nom":"A"},{"nuqtalar":[[2,200],[2,200]],"nom":"B"},{"nuqtalar":[[4,100],[4,100]],"nom":"C"},{"nuqtalar":[[3,200],[3,200]],"nom":"D"}]}
++ 2 marta
+- 1,5 marta
+- 3 marta
+- 0,67 marta
+I: U ∼ pV: A uchun 1 · 300 = 300, D uchun 3 · 200 = 600, nisbat 2. 0,67 — faqat bosimlar nisbati olingan.
+T: 3*200/(1*300)
+
+# 4 Masala 348
+S: Ikki atomli ideal gaz (2 l; 100 kPa) holatdan (5 l; 300 kPa) holatga o'tdi. Ichki energiya qanchaga ortdi?
++ 3 250 J
+- 1 950 J
+- 1 300 J
+- 2 500 J
+I: ΔU = (5/2)(p₂V₂ − p₁V₁) = 2,5 · (1 500 − 200) = 3 250 J. 1 950 J — bir atomli gaz koeffitsienti; 1 300 J — U = pV deb olingan.
+T: 2.5*(5e-3*3e5-2e-3*1e5)
+
+# 5 Masala 348
+S: Ballondagi bir atomli gazning 40 % i chiqib ketdi, qolgan gazning absolyut temperaturasi esa 1,5 marta oshdi. Ichki energiya qanday o'zgardi?
++ 10 % ga kamaydi
+- 10 % ga ortdi
+- 50 % ga ortdi
+- 40 % ga kamaydi
+I: U ∼ νT: 0,6 · 1,5 = 0,9 — ichki energiya 10 % ga kamaygan. 40 % — temperatura ortishi hisobga olinmagan; 50 % — massa kamayishi unutilgan.
+T: (1-0.9)*100
+
+# 4 Masala 348
+S: Massasi 10 g bo'lgan bir atomli gaz molekulalarining o'rtacha kvadratik tezligi 600 m/s. Gazning ichki energiyasini toping.
++ 1 800 J
+- 3 600 J
+- 2 700 J
+- 900 J
+I: Bir atomli ideal gazda U = Σm₀v²/2 = mv̄²/2 = 0,01 · 600²/2 = 1 800 J. 2 700 J — yana 3/2 ga ko'paytirilgan.
+T: 0.01*600**2/2
+
+# 4 Masala 348
+S: 5 mol azotning temperaturasi 400 K. Molekulalarning aylanma harakati energiyasi jami qancha? R = 8,31 J/(mol·K).
++ 16,6 kJ
+- 24,9 kJ
+- 41,6 kJ
+- 8,31 kJ
+I: Aylanma erkinlik darajalari 2 ta: U_ayl = 2 · (1/2)νRT = νRT = 5 · 8,31 · 400 ≈ 16,6 kJ. 24,9 kJ — ilgarilanma ulush; 41,6 kJ — to'la U.
+T: 5*8.31*400/1000
+
+# 4 Masala 348
+S: Issiqlik o'tkazmaydigan idishda 2 mol 300 K li geliy bilan 3 mol 400 K li geliy aralashtirildi. Aralashma temperaturasini toping.
++ 360 K
+- 350 K
+- 700 K
+- 340 K
+I: Ichki energiya saqlanadi: 2 · 300 + 3 · 400 = 5T, T = 360 K. 350 K — temperaturalarning oddiy o'rtachasi.
+T: (2*300+3*400)/5
+
+# 4 Grafik/jadval 348
+S: Jadvalda geliyning ichki energiyasi temperaturaga qarab berilgan. Idishdagi geliyning massasini toping. M(He) = 4 g/mol, R = 8,31 J/(mol·K).
+R: {"tur":"jadval","ustunlar":["T, K","U, kJ"],"qatorlar":[[200,4.986],[300,7.479],[400,9.972]]}
++ 8 g
+- 4 g
+- 12 g
+- 2 g
+I: ν = 2U/(3RT) = 2 · 4 986/(3 · 8,31 · 200) = 2 mol, m = νM = 8 g. 12 g — 2/3 koeffitsienti unutilgan (ν = 3).
+T: 2*4986/(3*8.31*200)*4
+
+# 4 Masala 348
+S: Bir atomli gaz molekulalarining konsentratsiyasi 2·10²⁵ m⁻³, temperaturasi 300 K. Gaz hajmi 1 m³ bo'lsa, ichki energiyasi qancha? k = 1,38·10⁻²³ J/K.
++ 124 kJ
+- 82,8 kJ
+- 207 kJ
+- 41,4 kJ
+I: U = (3/2)NkT = (3/2)nVkT = 1,5 · 2·10²⁵ · 1 · 1,38·10⁻²³ · 300 ≈ 124 200 J. 82,8 kJ — 3/2 tushib qolgan (nkTV).
+T: 1.5*2e25*1.38e-23*300/1000
+
+# 4 Masala 348
+S: Hajmi 10 l bo'lgan yopiq idishdagi bir atomli gazning bosimi 100 kPa. Isitilganda bosim 20 % ga oshdi. Ichki energiya qanchaga ortdi?
++ 300 J
+- 200 J
+- 1 800 J
+- 500 J
+I: ΔU = (3/2)VΔp = 1,5 · 10⁻² · 2·10⁴ = 300 J. 1 800 J — oxirgi holatdagi U ning o'zi.
+T: 1.5*10e-3*2e4
+
+# 4 Masala 350
+S: Massasi 9 g bo'lgan o'q 800 m/s tezlik bilan taxtaga kirib, to'xtadi. Kinetik energiyaning 60 % i o'qning ichki energiyasiga aylansa, o'q ichki energiyasi qanchaga ortgan?
++ 1 728 J
+- 2 880 J
+- 3 456 J
+- 1 152 J
+I: Ek = mv²/2 = 0,009 · 640 000/2 = 2 880 J, ΔU = 0,6 · 2 880 = 1 728 J. 1 152 J — taxtaga o'tgan 40 % qism.
+T: 0.6*0.009*800**2/2
+
+# 4 Grafik/jadval 348
+S: O'zgarmas bosimda bir atomli ideal gaz ichki energiyasining hajmga bog'liqlik grafigi berilgan. Gaz bosimini toping.
+R: {"tur":"grafik","x":"V, l","y":"U, kJ","x_min":0,"x_max":4,"y_min":0,"y_max":1.4,"qadam_x":1,"qadam_y":0.2,"chiziqlar":[{"nuqtalar":[[0,0],[2,0.6],[4,1.2]],"nom":"U(V)"}]}
++ 200 kPa
+- 300 kPa
+- 450 kPa
+- 133 kPa
+I: U = (3/2)pV, p = 2U/(3V) = 2 · 1 200/(3 · 4·10⁻³) = 2·10⁵ Pa. 300 kPa — U = pV deb olingan; 450 kPa — 3/2 ga bo'lish o'rniga ko'paytirilgan.
+T: 2*1200/(3*4e-3)/1000
+
+# 4 Masala 348
+S: 2 mol azot o'zgarmas bosimda 6 l hajm va 300 K temperaturadan 10 l hajm va 500 K temperaturagacha kengaydi. Ichki energiya qanchaga ortdi? R = 8,31 J/(mol·K).
++ 8,31 kJ
+- 4,99 kJ
+- 20,8 kJ
+- 3,32 kJ
+I: ΔU = (5/2)νRΔT = 2,5 · 2 · 8,31 · 200 = 8 310 J. Hajmlar ortiqcha ma'lumot; 4,99 kJ — bir atomli gaz koeffitsienti; 20,8 kJ — oxirgi holatdagi U.
+T: 2.5*2*8.31*200/1000
+
+# 4 Grafik/jadval 349
+S: Bir xil gazning ikki xil portsiyasi uchun U(T) grafiklari berilgan. Birinchi portsiya massasi ikkinchisinikidan necha marta katta?
+R: {"tur":"grafik","x":"T, K","y":"U, kJ","x_min":0,"x_max":400,"y_min":0,"y_max":12,"qadam_x":100,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[0,0],[400,10]],"nom":"1"},{"nuqtalar":[[0,0],[400,4]],"nom":"2"}]}
++ 2,5 marta
+- 1,5 marta
+- 6 marta
+- 0,4 marta
+I: Gaz bir xil (i bir xil), U ∼ m bir xil temperaturada: m₁/m₂ = 10/4 = 2,5. 0,4 — nisbat teskari olingan.
+T: 10/4
+
+# 4 Masala 348
+S: Ikki atomli ideal gazning bosimi 3 marta ortib, hajmi 25 % ga kamaydi. Ichki energiya necha marta ortdi?
++ 2,25 marta
+- 2,75 marta
+- 12 marta
+- 3,75 marta
+I: U ∼ pV: 3 · 0,75 = 2,25. 2,75 — foizni ayirish noto'g'ri qilingan (3 − 0,25); 3,75 — 3 · 1,25.
+T: 3*0.75
+
+# 4 Masala 348
+S: Xona o'lchamlari 5 m × 4 m × 3 m, havo bosimi 100 kPa. Havoni ikki atomli ideal gaz deb hisoblab, xonadagi havoning ichki energiyasini toping.
++ 15 MJ
+- 9 MJ
+- 6 MJ
+- 25 MJ
+I: V = 60 m³, U = (5/2)pV = 2,5 · 10⁵ · 60 = 1,5·10⁷ J = 15 MJ. 9 MJ — bir atomli gaz koeffitsienti; 6 MJ — U = pV.
+T: 2.5*1e5*60/1e6
+
+# 4 Masala 348
+S: Idishda 1 mol geliy va 1 mol azot aralashmasi bor. Aralashma ichki energiyasining necha foizi geliyga to'g'ri keladi?
++ 37,5 %
+- 50 %
+- 60 %
+- 62,5 %
+I: U ∼ i·ν: geliy 3/2, azot 5/2; ulush 1,5/(1,5 + 2,5) = 37,5 %. 62,5 % — azot ulushi.
+T: 1.5/4*100
+
+# 4 Masala 347
+S: Ideal gaz 1 → 2 → 3 → 1 siklini bajardi. 1 → 2 da ΔU₁₂ = 500 J, 2 → 3 da ΔU₂₃ = −800 J. 3 → 1 da ΔU₃₁ nimaga teng?
++ 300 J
+- 800 J
+- 1 300 J
+- 0
+I: Sikl oxirida gaz boshlang'ich holatga qaytadi: ΔU₁₂ + ΔU₂₃ + ΔU₃₁ = 0, ΔU₃₁ = −(500 − 800) = 300 J. 800 J — faqat 2 → 3 bosqichning ishorasi almashtirilgan qiymat.
+T: -(500-800)
+
+# 5 Grafik/jadval 348
+S: Bir atomli ideal gaz p–V diagrammada 1-holatdan 2-holatga to'g'ri chiziq bo'ylab o'tdi. Butun jarayonda ichki energiyaning o'zgarishi ΔU₁₂ nimaga teng?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":7,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,300],[6,100]],"nom":"1→2"}]}
++ 0, chunki p₁V₁ = p₂V₂
+- 600 J ga ortgan
+- 300 J ga kamaygan
+- 900 J ga kamaygan
+I: p₁V₁ = 300 · 2 = 600 J, p₂V₂ = 100 · 6 = 600 J: T₁ = T₂, demak ΔU₁₂ = 0. Oraliqda T o'zgaradi, lekin ΔU faqat boshlang'ich va oxirgi holatga bog'liq.
+
+# 5 Grafik/jadval 348
+S: Bir atomli ideal gaz p–V diagrammada 1-holatdan 2-holatga to'g'ri chiziq bo'ylab o'tdi. Jarayon davomida ichki energiyaning eng katta qiymati qancha bo'lgan?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":6,"y_min":0,"y_max":600,"qadam_x":1,"qadam_y":100,"chiziqlar":[{"nuqtalar":[[1,500],[3,300],[5,100]],"nom":"1→2"}]}
++ 1 350 J
+- 750 J
+- 900 J
+- 1 500 J
+I: p = 600 − 100V (kPa, l), pV = 600V − 100V² eng katta V = 3 l da: 900 J; U_max = 1,5 · 900 = 1 350 J. 750 J — chetki holatlardagi U; 900 J — 3/2 unutilgan.
+T: 1.5*3e-3*3e5
+
+# 5 Masala 348
+S: Ballondan ikki atomli gazning 20 % i chiqib ketdi, qolganini isitganda bosim boshlang'ichdan 20 % ga oshdi. Ballondagi gazning ichki energiyasi qanday o'zgardi?
++ 20 % ga ortdi
+- O'zgarmadi
+- 4 % ga kamaydi
+- 50 % ga ortdi
+I: U = (5/2)pV, V o'zgarmagan: U faqat bosimga proporsional, demak 20 % ga ortadi. Massaning kamayishi bosimga allaqachon kirgan; 0,8 · 1,2 = 0,96 — massani ikki marta hisobga olish xatosi.
+T: 20
+
+# 5 Masala 348
+S: Issiqlik o'tkazmaydigan idishda 1 mol 300 K li geliy va 1 mol 500 K li azot aralashtirildi. Aralashmaning temperaturasini toping.
++ 425 K
+- 400 K
+- 375 K
+- 450 K
+I: Ichki energiya saqlanadi: 1,5 · 300 + 2,5 · 500 = (1,5 + 2,5)T, T = 1 700/4 = 425 K. 400 K — i farqi hisobga olinmagan oddiy o'rtacha.
+T: (1.5*300+2.5*500)/4
+
+# 5 Masala 348
+S: 2 l li idishda 100 kPa bosimli geliy, 4 l li idishda 300 kPa bosimli argon bor. Idishlar issiqlik izolyatsiyalangan nay bilan tutashtirildi. Muvozanat qaror topgach, bosim qancha bo'ladi?
++ 233 kPa
+- 200 kPa
+- 250 kPa
+- 175 kPa
+I: Ikkala gaz bir atomli, U = (3/2)pV saqlanadi: p(V₁ + V₂) = p₁V₁ + p₂V₂, p = (200 + 1 200)/6 ≈ 233 kPa. 200 kPa — bosimlarning oddiy o'rtachasi.
+T: (2*100+4*300)/6
+
+# 5 Taqqoslash 348
+S: Teng massali geliy va kislorod bir xil temperaturada. Geliy ichki energiyasining kislorod ichki energiyasiga nisbatini toping. M(He) = 4 g/mol, M(O₂) = 32 g/mol.
++ 4,8
+- 8
+- 0,6
+- 13,3
+I: U ∼ (i/2)(m/M): (1,5/4)/(2,5/32) = 0,375/0,078 = 4,8. 8 — faqat ν nisbati; 13,3 — i nisbati teskari olingan.
+T: (1.5/4)/(2.5/32)
+
+# 5 Taqqoslash 348
+S: Bir xil temperaturada uch atomli molekulaning aylanma harakat energiyasini bir atomli molekulaning to'la energiyasi bilan taqqoslang.
++ Teng — ikkalasi (3/2)kT
+- Uch atomlida 2 marta katta
+- Bir atomlida 2 marta katta
+- Uch atomlida 3 marta katta
+I: Uch atomli molekulada 3 ta aylanma erkinlik darajasi: 3 · kT/2. Bir atomli molekulaning to'la energiyasi ham 3 · kT/2 — ular teng.
+
+# 5 Masala 350
+S: 0,3 kg li plastilin shar 4 m/s tezlik bilan tinch turgan 0,1 kg li plastilin sharga urilib, unga yopishib qoldi. Urilishda ichki energiya qanchaga ortdi?
++ 0,6 J
+- 2,4 J
+- 1,8 J
+- 0
+I: v = 0,3 · 4/0,4 = 3 m/s; Ek₁ = 0,3 · 16/2 = 2,4 J, Ek₂ = 0,4 · 9/2 = 1,8 J; ΔU = 2,4 − 1,8 = 0,6 J. 0 — noelastik urilishda mexanik energiya saqlanadi deb o'ylash xatosi.
+T: 0.3*16/2-0.4*9/2
+
+# 5 Masala 348
+S: Hajmi 40 l bo'lgan ballondagi geliy bosimi 1,5 MPa. Gazning bir qismi chiqarilib, temperatura ham o'zgarganidan keyin bosim 0,9 MPa bo'ldi. Ballondagi gazning ichki energiyasi qanchaga kamaydi?
++ 36 kJ
+- 24 kJ
+- 60 kJ
+- Temperatura berilmagani uchun topib bo'lmaydi
+I: U = (3/2)pV, V o'zgarmas: ΔU = 1,5 · 0,04 · 0,6·10⁶ = 36 000 J. Temperatura va massani bilish shart emas — pV yetarli.
+T: 1.5*0.04*0.6e6/1000
+
+# 5 Masala 348
+S: Idishdagi bir atomli gaz molekulalarining 1/3 qismi chiqarib yuborildi, so'ng gaz 27 °C dan 177 °C gacha isitildi. Ichki energiya qanday o'zgardi?
++ O'zgarmadi (U₂/U₁ = 1)
+- 1,5 marta ortdi
+- 4,4 marta ortdi
+- 1,5 marta kamaydi
+I: U ∼ NT: (2/3) · (450/300) = 1 — ichki energiya o'zgarmadi. 4,4 marta — temperatura Selsiyda olingan (2/3 · 177/27).
+T: 2/3*450/300
+
+# 5 Sabab-oqibat 347
+S: 0 °C dagi suv muzlab, 0 °C dagi muzga aylandi. Moddaning ichki energiyasi haqida qaysi fikr to'g'ri?
++ Kamaydi: temperatura o'zgarmasa ham molekulalarning o'zaro ta'sir potensial energiyasi o'zgardi
+- O'zgarmadi, chunki temperatura o'zgarmadi
+- Ortdi, chunki muz qattiq jism
+- O'zgarmadi, chunki suv ideal gaz kabi faqat T ga bog'liq
+I: U = Wk + Wp. «Faqat T ga bog'liq» qoidasi faqat ideal gazga tegishli; muzlashda issiqlik ajraladi, ichki energiyaning potensial qismi kamayadi.
+
+# 5 Masala 349
+S: 1 mol bir atomli va 1 mol ikki atomli gazga bir xil temperaturada ichki energiyasini bir xil miqdorga oshiradigan energiya berildi. Bir atomli gaz temperaturasining ortishi ΔT₁ ikki atomlinikidan necha marta katta?
++ 1,67 marta
+- 0,6 marta
+- 1 marta (teng)
+- 2 marta
+I: (3/2)RΔT₁ = (5/2)RΔT₂ dan ΔT₁/ΔT₂ = 5/3. Ikki atomli gazda energiyaning bir qismi aylanma harakatga ketadi, shuning uchun u kamroq isiydi.
+T: 5/3
+
+# 5 Masala 349
+S: 1 mol bir atomli ideal gaz A (200 K; 100 kPa) holatdan B (400 K; 300 kPa) holatga o'tdi. A → B o'tishda ichki energiya qanchaga ortadi? R = 8,31 J/(mol·K).
++ 2,49 kJ
+- 7,48 kJ
+- 4,99 kJ
+- 4,16 kJ
+I: ΔU = (3/2)νRΔT = 1,5 · 8,31 · 200 ≈ 2 493 J — bosim o'zgarishi ahamiyatsiz. 7,48 kJ — T₂ uchun U ni bosimlar nisbatiga ko'paytirish xatosi; 4,16 kJ — i = 5 olingan.
+T: 1.5*8.31*200/1000
+
+# 5 Masala 348
+S: Azot molekulasining o'rtacha energiyasi 1,725·10⁻²⁰ J. Azot temperaturasini toping. k = 1,38·10⁻²³ J/K.
++ 500 K
+- 833 K
+- 1 250 K
+- 417 K
+I: ⟨E⟩ = (5/2)kT, T = 2 · 1,725·10⁻²⁰/(5 · 1,38·10⁻²³) = 500 K. 833 K — azot bir atomli deb olingan; 417 K — i = 6.
+T: 2*1.725e-20/(5*1.38e-23)
+
+# 5 Masala 348
+S: Germetik yopiq idishdagi ikki atomli gazning bosimi 150 kPa, zichligi 1,5 kg/m³. 1 kg gazning ichki energiyasini toping.
++ 250 kJ
+- 150 kJ
+- 100 kJ
+- 375 kJ
+I: V = m/ρ = 1/1,5 m³, U = (5/2)pV = 2,5 · 1,5·10⁵/1,5 = 250 000 J. 150 kJ — bir atomli gaz koeffitsienti; 375 kJ — zichlikka bo'lish o'rniga ko'paytirilgan.
+T: 2.5*1.5e5/1.5/1000
+
+# 5 Masala 348
+S: Silindrda 20 g argon 300 K da turibdi. Porshen siqilib, gaz hajmi 2 marta kamaydi, temperaturasi esa 450 K ga yetdi. Ichki energiya qanchaga ortdi? M(Ar) = 40 g/mol, R = 8,31 J/(mol·K).
++ 935 J
+- 1 870 J
+- 1 558 J
+- 2 805 J
+I: ν = 0,5 mol, ΔU = 1,5 · 0,5 · 8,31 · 150 ≈ 935 J. Hajm o'zgarishi ΔU ga ta'sir qilmaydi; 1 558 J — i = 5 olingan; 2 805 J — oxirgi holat U si.
+T: 1.5*0.5*8.31*150
+
+# 5 Masala 348
+S: Ideal gaz holati p–V diagrammada (1 l; 600 kPa), (3 l; 200 kPa), (3 l; 400 kPa) va (2 l; 250 kPa) nuqtalar bilan berilgan. Qaysi ikki holatda ichki energiya bir xil?
++ (1 l; 600 kPa) va (3 l; 200 kPa)
+- (3 l; 200 kPa) va (3 l; 400 kPa)
+- (1 l; 600 kPa) va (3 l; 400 kPa)
+- (2 l; 250 kPa) va (3 l; 200 kPa)
+I: U ∼ pV: ko'paytmalar 600, 600, 1 200 va 500 J. Teng — birinchi ikki holat; ular bitta izotermada yotadi.
+
+# 5 Masala 348
+S: Bir atomli ideal gazning ichki energiyasi 3 kJ, hajmi 10 l. Gaz molekulalarining konsentratsiyasi 5·10²⁵ m⁻³ bo'lsa, temperaturasi qancha? k = 1,38·10⁻²³ J/K.
++ 290 K
+- 435 K
+- 193 K
+- 29 K
+I: p = 2U/(3V) = 2·10⁵ Pa, T = p/(nk) = 2·10⁵/(5·10²⁵ · 1,38·10⁻²³) ≈ 290 K. 435 K — U = pV deb olingan; 29 K — litr noto'g'ri o'tkazilgan.
+T: 2*3000/(3*10e-3)/(5e25*1.38e-23)

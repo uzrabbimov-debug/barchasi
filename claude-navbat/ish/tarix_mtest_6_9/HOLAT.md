@@ -1,0 +1,25 @@
+# Ish holati
+
+- Joriy kitob — oz8 (8-sinf O‘zbekiston tarixi).
+- 01. «XIII asr boshlarida Xorazm davlatida siyosiy vaziyat», 8–11-betlar. `data/oz8/01.json` tayyor. 60 ta test va 12 ta yozma topshiriq. Tekshiruvda 0 ta xato, 0 ta ogohlantirish.
+- 02. «Xorazm va Mo‘g‘ul davlati o‘rtasidagi munosabatlar», 12–19-betlar. `data/oz8/02.json` tayyor. 48 ta oddiy va 12 ta murakkab test, 12 ta yozma topshiriq. Ikki mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 03. «Muhammad Xorazmshohning mamlakat mudofaasiga oid tadbirlari va buning oqibati», 20–35-betlar. `data/oz8/03.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. Uch mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 04. «Jaloliddin Manguberdi», 36–40-betlar. `data/oz8/04.json` tayyor. 49 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. To‘rt mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 05. «Jaloliddin Manguberdi Xorazmshohlar davlatini tiklash yo‘lida», 41–50-betlar. `data/oz8/05.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. Besh mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 06. «Chig‘atoy ulusining tashkil topishi», 52–62-betlar. `data/oz8/06.json` tayyor. 50 ta oddiy va 12 ta murakkab test, 12 ta yozma topshiriq. Olti mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 07. «Chig‘atoy ulusining ikki qismga bo‘linib ketishi va ijtimoiy-iqtisodiy hayot», 63–69-betlar. `data/oz8/07.json` tayyor. 50 ta oddiy va 12 ta murakkab test, 12 ta yozma topshiriq. Yetti mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 08. «XIII asr – XIV asr birinchi yarmida ilm-fan», 70–73-betlar. `data/oz8/08.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. Sakkiz mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 09. «XIV asrning o‘rtalarida Turonda yuzaga kelgan siyosiy vaziyat», 76–86-betlar. `data/oz8/09.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. To‘qqiz mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 10. «Amir Temur – Movarounnahr hukmdori», 87–93-betlar. `data/oz8/10.json` tayyor. 50 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 11. «Amir Temur markazlashgan davlat tuzish yo‘lida», 94–99-betlar. `data/oz8/11.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n bir mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 12. «Amir Temurning davlat chegaralarini mustahkamlashi», 100–111-betlar. `data/oz8/12.json` tayyor. 50 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n ikki mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 13. «Amir Temurning tashqi siyosati», 112–116-betlar. `data/oz8/13.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n uch mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 14. «Amir Temur davlatida qo‘shin tuzilishi», 117–126-betlar. `data/oz8/14.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n to‘rt mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 15. «Amir Temur davlatining boshqaruvi», 127–131-betlar. `data/oz8/15.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n besh mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 16. «Amir Temurning jahon tarixida tutgan o‘rni», 132–136-betlar. `data/oz8/16.json` tayyor. 50 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n olti mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 17. «Amir Temur davlatida obodonlashtirish va bunyodkorlik», 137–145-betlar. `data/oz8/17.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n yetti mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 18. «Temuriylar davrida Movarounnahr va Xuroson», 146–148-betlar. `data/oz8/18.json` tayyor. 51 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n sakkiz mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- 19. «Mirzo Ulug‘bek», 149–158-betlar. `data/oz8/19.json` tayyor. 50 ta oddiy va 11 ta murakkab test, 12 ta yozma topshiriq. O‘n to‘qqiz mavzu bo‘yicha tekshiruvda 0 ta xato va 0 ta ogohlantirish.
+- Keyingi mavzu — oz8/20, «Sulton Husayn Mirzo», 159–162-betlar.
+- oz8 ning matndagi mavzu sarlavhalari raqamsiz. `sar` maydonida sarlavha aynan saqlandi, `qisqa` maydonida tartib raqami asosida «1-mavzu»dan «19-mavzu»gacha shakl ishlatildi.
+- Navbat — oz8, oz7, qd6, jt9, jt8, jt7. Barcha kitoblar tugagach TUGADI yaratiladi.

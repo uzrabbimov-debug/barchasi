@@ -1,0 +1,2505 @@
+{
+ "mavzu_id": 797,
+ "mavzu_kodi": "fzi_119",
+ "mavzu": "O‘zgaruvchan tok zanjirida aktiv qarshilik, kondensator va induktiv g‘altak",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.3 (634–638: ketma-ket RLC, UR, UL, UC, Um = √(UR² + (UL − UC)²), impedans Z = √(R² + (XL − XC)²), X = XL − XC, tg φ, RC/RL/LC hollari, Z ≥ R); 16.4 (640–645: kuchlanishlar rezonansi, ωrez = 1/√(LC), Zmin = R, φ = 0, U0L = U0C, rezonans egri chiziqlari, parallel rezonans, oniy quvvat, P = IU cos φ = I²R, cos φ = R/Z, qo‘llanilishi)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan RLC zanjirning to‘la qarshiligi (impedansi) qaysi formula bilan topiladi?",
+   "A": "Z = √(R² + XL² + XC²)",
+   "B": "Z = R + XL + XC",
+   "C": "Z = √(R² + (XL − XC)²)",
+   "D": "Z = √(R² + XL²) − XC",
+   "kalit": "C",
+   "izoh": "Kuchlanishlar fazalari har xil bo‘lgani uchun qarshiliklar vektor kabi qo‘shiladi: Z = √(R² + (XL − XC)²); arifmetik yig‘indi — tipik xato.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirda elektr rezonans qanday shartda ro‘y beradi?",
+   "A": "Aktiv qarshilik nolga teng bo‘lganda",
+   "B": "Induktiv va sig‘im qarshiliklari tenglashganda",
+   "C": "Sig‘im qarshilik aktiv qarshilikka tenglashganda",
+   "D": "Induktiv qarshilik aktiv qarshilikka tenglashganda",
+   "kalit": "B",
+   "izoh": "Rezonansda ωL = 1/(ωC), ya’ni XL = XC va to‘la reaktiv qarshilik nolga teng.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Rezonans siklik chastotasi qaysi formula bilan topiladi?",
+   "A": "ωrez = 1/(2πLC)",
+   "B": "ωrez = √(LC)",
+   "C": "ωrez = 1/√(LC)",
+   "D": "ωrez = 2π√(LC)",
+   "kalit": "C",
+   "izoh": "ωL = 1/(ωC) dan ω² = 1/(LC), ωrez = 1/√(LC); 2π√(LC) — bu davr formulasi.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirda rezonans paytida to‘la qarshilik nimaga teng?",
+   "A": "Aktiv qarshilik R ga",
+   "B": "Nolga",
+   "C": "XL + XC ga",
+   "D": "Cheksiz katta qiymatga",
+   "kalit": "A",
+   "izoh": "Rezonansda XL − XC = 0, shuning uchun Z = R — eng kichik qiymat; Z = 0 faqat R = 0 bo‘lgan ideal zanjirda.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirda rezonans paytida tok va manba kuchlanishi orasidagi faza siljishi qancha?",
+   "A": "0",
+   "B": "π",
+   "C": "π/4",
+   "D": "π/2",
+   "kalit": "A",
+   "izoh": "tg φ = (XL − XC)/R = 0, demak φ = 0 — tok va kuchlanish bir xil fazada.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tokning o‘rtacha (aktiv) quvvati qaysi formula bilan topiladi?",
+   "A": "P = IU tg φ",
+   "B": "P = ImUm",
+   "C": "P = IU cos φ",
+   "D": "P = IU sin φ",
+   "kalit": "C",
+   "izoh": "O‘rtacha quvvat ta’sir etuvchi qiymatlar va faza siljishi orqali topiladi: P = IU cos φ.",
+   "manba_bet": "643",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quvvat koeffitsiyenti cos φ zanjir qarshiliklari orqali qanday ifodalanadi?",
+   "A": "cos φ = X/R",
+   "B": "cos φ = R/Z",
+   "C": "cos φ = X/Z",
+   "D": "cos φ = Z/R",
+   "kalit": "B",
+   "izoh": "Vektor diagrammadan Um cos φ = ImR, demak cos φ = R/Z; X/Z — bu sin φ.",
+   "manba_bet": "643",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirdagi rezonans yana qanday ataladi?",
+   "A": "Quvvatlar rezonansi",
+   "B": "Qarshiliklar rezonansi",
+   "C": "Kuchlanishlar rezonansi",
+   "D": "Toklar rezonansi",
+   "kalit": "C",
+   "izoh": "Ketma-ket zanjirda rezonansda UL va UC keskin ortadi — shuning uchun u kuchlanishlar rezonansi deyiladi.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan R, L, C elementlarda qaysi kattalik hamma elementda bir xil bo‘ladi?",
+   "A": "Kuchlanish fazasi",
+   "B": "Ajralayotgan quvvat",
+   "C": "Kuchlanish amplitudasi",
+   "D": "Tok kuchi (amplitudasi va fazasi)",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulanishda tok hamma elementda bir xil, shuning uchun vektor diagrammada tok gorizontal o‘qqa qo‘yiladi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirda g‘altak va kondensatordagi kuchlanishlar fazalari qanday bog‘langan?",
+   "A": "Qarama-qarshi fazada (farq π)",
+   "B": "Bir xil fazada",
+   "C": "Farq π/2",
+   "D": "Farq π/4",
+   "kalit": "A",
+   "izoh": "UL tokdan π/2 oldinda, UC π/2 orqada — ular qarama-qarshi fazada, shuning uchun ayiriladi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirning rezonans chastotasi qaysi kattaliklarga bog‘liq?",
+   "A": "Faqat R ga",
+   "B": "Faqat L va C ga",
+   "C": "R, L va C ga",
+   "D": "Manba kuchlanishiga",
+   "kalit": "B",
+   "izoh": "νrez = 1/(2π√(LC)) — R ga bog‘liq emas; R faqat rezonans cho‘qqisining balandligini belgilaydi.",
+   "manba_bet": "645",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "R, L, C parallel ulangan zanjirda rezonans paytida manbadan olinadigan tok qanday bo‘ladi?",
+   "A": "Cheksiz katta",
+   "B": "Eng kichik",
+   "C": "Nolga teng",
+   "D": "Eng katta",
+   "kalit": "B",
+   "izoh": "Parallel rezonansda IC va IL bir-birini yo‘qotadi: Z eng katta (Z = R), manbadan olinadigan tok eng kichik — I = U/R.",
+   "manba_bet": "642",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirda XL > XC bo‘lsa, kuchlanish tokka nisbatan qanday bo‘ladi?",
+   "A": "Tokdan oldinda boradi",
+   "B": "Tokka qarama-qarshi fazada",
+   "C": "Tok bilan bir fazada",
+   "D": "Tokdan orqada boradi",
+   "kalit": "A",
+   "izoh": "XL > XC da φ > 0 — zanjir induktiv xarakterga ega, kuchlanish tokdan oldinda.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zanjirda faqat g‘altak yoki faqat kondensator bo‘lsa (R = 0), quvvat koeffitsiyenti nimaga teng?",
+   "A": "1",
+   "B": "0,5",
+   "C": "0",
+   "D": "0,85",
+   "kalit": "C",
+   "izoh": "R = 0 da φ = ±π/2 va cos φ = 0: o‘rtacha quvvat nolga teng, energiya manbaga qaytariladi.",
+   "manba_bet": "643",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tok zanjirida elektr energiyasi qaysi elementda issiqlikka aylanadi?",
+   "A": "Faqat kondensatorda",
+   "B": "Faqat aktiv qarshilikda",
+   "C": "Uchala elementda teng",
+   "D": "Faqat g‘altakda",
+   "kalit": "B",
+   "izoh": "Energiya faqat R da ajraladi; g‘altak va kondensator energiyani bir chorakda olib, keyingi chorakda qaytaradi.",
+   "manba_bet": "643",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Radiopriyomnikda kerakli stansiyani tanlash qaysi hodisaga asoslangan?",
+   "A": "Fotoeffektga",
+   "B": "Termoelektron emissiyaga",
+   "C": "Elektromagnit induksiyaga",
+   "D": "Elektr rezonansga",
+   "kalit": "D",
+   "izoh": "Kontur sig‘imi o‘zgartirilib, rezonans chastotasi stansiya chastotasiga tenglashtiriladi — shu stansiya kuchli qabul qilinadi.",
+   "manba_bet": "644",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sanoat uskunalari uchun quvvat koeffitsiyentining eng kichik qabul qilinadigan qiymati taxminan qancha?",
+   "A": "0,25",
+   "B": "0,5",
+   "C": "0,65",
+   "D": "0,85",
+   "kalit": "D",
+   "izoh": "cos φ kichik bo‘lsa, shu quvvatni uzatish uchun tok katta bo‘lishi kerak; shuning uchun cos φ ≈ 0,85 dan kam bo‘lmasligi talab qilinadi.",
+   "manba_bet": "644",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket RLC zanjirda kuchlanish va tok orasidagi faza siljishining tangensi qanday topiladi?",
+   "A": "tg φ = (XL − XC)/R",
+   "B": "tg φ = (XL − XC)/Z",
+   "C": "tg φ = XL/R",
+   "D": "tg φ = R/(XL − XC)",
+   "kalit": "A",
+   "izoh": "Vektor diagrammada UL − UC va UR katetlar: tg φ = (UL − UC)/UR = (XL − XC)/R.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket zanjirda to‘la qarshilik Z va aktiv qarshilik R qanday munosabatda bo‘ladi?",
+   "A": "Z har doim R dan 2 marta katta",
+   "B": "Z hech qachon R dan katta bo‘lmaydi",
+   "C": "Z har doim R ga teng",
+   "D": "Z hech qachon R dan kichik bo‘lmaydi",
+   "kalit": "D",
+   "izoh": "Z = √(R² + X²) ≥ R; reaktiv qarshilik qo‘shilgan sari tok kamayadi, tenglik faqat rezonansda.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘rtacha quvvatni tok kuchining ta’sir etuvchi qiymati va aktiv qarshilik orqali qanday ifodalash mumkin?",
+   "A": "P = I²(XL − XC)",
+   "B": "P = I²XL",
+   "C": "P = I²Z",
+   "D": "P = I²R",
+   "kalit": "D",
+   "izoh": "Quvvat faqat aktiv qarshilikda ajraladi: P = IU cos φ = I²R; I²Z — IU ko‘paytma, o‘rtacha quvvatdan katta.",
+   "manba_bet": "643",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda R = 5 Ω, XL = 20 Ω, XC = 8 Ω. Zanjirning to‘la qarshiligi qancha?",
+   "A": "13 Ω",
+   "B": "22,1 Ω",
+   "C": "17 Ω",
+   "D": "33 Ω",
+   "kalit": "A",
+   "izoh": "Z = √(5² + (20 − 8)²) = √169 = 13 Ω; 33 Ω — arifmetik qo‘shish xatosi.",
+   "manba_bet": "636",
+   "tekshiruv": "sqrt(5**2+(20-8)**2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda kuchlanishlarning ta’sir etuvchi qiymatlari: UR = 24 V, UL = 10 V, UC = 17 V. Manba kuchlanishi qancha?",
+   "A": "51 V",
+   "B": "25 V",
+   "C": "31 V",
+   "D": "17 V",
+   "kalit": "B",
+   "izoh": "U = √(UR² + (UL − UC)²) = √(576 + 49) = 25 V; 51 V — kuchlanishlarni arifmetik qo‘shish.",
+   "manba_bet": "636",
+   "tekshiruv": "sqrt(24**2+(10-17)**2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Rezistor (R = 15 Ω) va g‘altak (XL = 8 Ω) ketma-ket ulangan. Zanjirning to‘la qarshiligi qancha?",
+   "A": "7 Ω",
+   "B": "12,7 Ω",
+   "C": "17 Ω",
+   "D": "23 Ω",
+   "kalit": "C",
+   "izoh": "RL zanjir uchun Z = √(R² + XL²) = √(225 + 64) = 17 Ω.",
+   "manba_bet": "637",
+   "tekshiruv": "sqrt(15**2+8**2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zanjirning aktiv qarshiligi 40 Ω, to‘la qarshiligi 50 Ω. Quvvat koeffitsiyenti qancha?",
+   "A": "1,25",
+   "B": "0,8",
+   "C": "0,75",
+   "D": "0,6",
+   "kalit": "B",
+   "izoh": "cos φ = R/Z = 40/50 = 0,8; 1,25 — nisbatni teskari olish (cos φ ≤ 1 bo‘lishi kerak).",
+   "manba_bet": "643",
+   "tekshiruv": "40/50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Iste’molchidagi tok 3 A, kuchlanish 220 V (ta’sir etuvchi qiymatlar), quvvat koeffitsiyenti 0,6. O‘rtacha quvvat qancha?",
+   "A": "1 100 W",
+   "B": "396 W",
+   "C": "528 W",
+   "D": "660 W",
+   "kalit": "B",
+   "izoh": "P = IU cos φ = 3·220·0,6 = 396 W; 660 W — cos φ ni hisobga olmaslik.",
+   "manba_bet": "643",
+   "tekshiruv": "3*220*0.6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda rezonans ro‘y bermoqda, R = 40 Ω, manba kuchlanishining ta’sir etuvchi qiymati 120 V. Ampermetr nimani ko‘rsatadi?",
+   "A": "2,12 A",
+   "B": "0 A",
+   "C": "3 A",
+   "D": "4,24 A",
+   "kalit": "C",
+   "izoh": "Rezonansda Z = R: I = U/R = 120/40 = 3 A; 0 A — rezonansda tok nol deb o‘ylash.",
+   "manba_bet": "641",
+   "tekshiruv": "120/40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H bo‘lgan g‘altak va sig‘imi 10 mkF bo‘lgan kondensator ketma-ket ulangan. Rezonans siklik chastotasi qancha?",
+   "A": "250 000 rad/s",
+   "B": "0,002 rad/s",
+   "C": "500 rad/s",
+   "D": "79,6 rad/s",
+   "kalit": "C",
+   "izoh": "ωrez = 1/√(LC) = 1/√(0,4·10⁻⁵) = 1/(2·10⁻³) = 500 rad/s; 250 000 — ildizni olmaslik.",
+   "manba_bet": "641",
+   "tekshiruv": "1/sqrt(0.4*10e-6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda L = 0,25 H, C = 4 mkF. Rezonans chastotasi (Hz) qancha?",
+   "A": "159 Hz",
+   "B": "318 Hz",
+   "C": "1 000 Hz",
+   "D": "6 280 Hz",
+   "kalit": "A",
+   "izoh": "ωrez = 1/√(LC) = 1 000 rad/s, νrez = ω/(2π) ≈ 159 Hz; 1 000 — bu siklik chastota (rad/s).",
+   "manba_bet": "641",
+   "tekshiruv": "1/(2*pi*sqrt(0.25*4e-6))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda kondensator sig‘imi 9 marta oshirildi. Rezonans chastotasi qanday o‘zgaradi?",
+   "A": "3 marta kamayadi",
+   "B": "3 marta ortadi",
+   "C": "81 marta kamayadi",
+   "D": "9 marta kamayadi",
+   "kalit": "A",
+   "izoh": "νrez ∼ 1/√C: sig‘im 9 marta ortsa, rezonans chastotasi √9 = 3 marta kamayadi.",
+   "manba_bet": "641",
+   "tekshiruv": "sqrt(9)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda XL = 70 Ω, XC = 25 Ω. Zanjirning to‘la reaktiv qarshiligi qancha?",
+   "A": "74,3 Ω",
+   "B": "2,8 Ω",
+   "C": "95 Ω",
+   "D": "45 Ω",
+   "kalit": "D",
+   "izoh": "X = XL − XC = 70 − 25 = 45 Ω; reaktiv qarshiliklar qarama-qarshi fazali kuchlanish beradi, shuning uchun ayiriladi.",
+   "manba_bet": "636",
+   "tekshiruv": "70-25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Rezistor va kondensator ketma-ket ulangan (RC) zanjirda kuchlanish tokka nisbatan qanday bo‘ladi?",
+   "A": "Chastotaga qarab oldinda yoki orqada",
+   "B": "Doim tokdan orqada (φ < 0)",
+   "C": "Doim tok bilan bir fazada",
+   "D": "Doim tokdan oldinda (φ > 0)",
+   "kalit": "B",
+   "izoh": "RC zanjirda XL = 0, tg φ = −XC/R < 0 — kuchlanish doim tokdan orqada.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Aktiv qarshiligi juda kichik g‘altak (XL = 50 Ω) va kondensator (XC = 20 Ω) ketma-ket ulangan. Zanjirning to‘la qarshiligi qancha?",
+   "A": "2,5 Ω",
+   "B": "30 Ω",
+   "C": "53,9 Ω",
+   "D": "70 Ω",
+   "kalit": "B",
+   "izoh": "R = 0 bo‘lgan LC zanjirda Z = |XL − XC| = 30 Ω; 53,9 Ω — kvadratlarni qo‘shish xatosi.",
+   "manba_bet": "637",
+   "tekshiruv": "50-20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket RLC zanjirda rezonans paytida g‘altak va kondensatordagi kuchlanishlar qanday bo‘ladi?",
+   "A": "G‘altakdagisi kondensatordagidan katta",
+   "B": "Ikkalasi ham nolga teng",
+   "C": "Kattaligi teng, fazalari bir xil",
+   "D": "Kattaligi teng, fazalari qarama-qarshi",
+   "kalit": "D",
+   "izoh": "Rezonansda XL = XC va tok bir xil, demak UL = UC; ular qarama-qarshi fazada bo‘lib, bir-birini yo‘qotadi.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket RLC zanjirda manba chastotasi rezonans chastotasidan katta qilib olindi. Zanjir qanday xarakterga ega bo‘ladi?",
+   "A": "Sig‘im: XL < XC, kuchlanish tokdan orqada",
+   "B": "Aktiv: XL = XC, φ = 0",
+   "C": "Induktiv: XL > XC, kuchlanish tokdan orqada",
+   "D": "Induktiv: XL > XC, kuchlanish tokdan oldinda",
+   "kalit": "D",
+   "izoh": "ν > νrez da XL = ωL ortadi, XC = 1/(ωC) kamayadi, XL > XC va φ > 0.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirning to‘la qarshiligi 45 Ω, ampermetr 2 A ni ko‘rsatadi. Manbaga ulangan voltmetr nimani ko‘rsatadi?",
+   "A": "90 V",
+   "B": "22,5 V",
+   "C": "47 V",
+   "D": "127 V",
+   "kalit": "A",
+   "izoh": "Om qonuni ta’sir etuvchi qiymatlar uchun: U = IZ = 2·45 = 90 V; 127 V — amplituda.",
+   "manba_bet": "636",
+   "tekshiruv": "2*45"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ketma-ket RLC zanjirdagi tok amplitudasining manba chastotasiga bog‘liqligi berilgan. Zanjirning rezonans chastotasi qancha?",
+   "A": "900 Hz",
+   "B": "250 Hz",
+   "C": "2 Hz",
+   "D": "500 Hz",
+   "kalit": "D",
+   "izoh": "Rezonans egri chizig‘ining cho‘qqisi rezonans chastotasini ko‘rsatadi: ν = 500 Hz; 2 — bu tokning eng katta qiymati (A).",
+   "manba_bet": "642",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "Im, A",
+    "x_min": 100,
+    "x_max": 900,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 100,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        100.0,
+        0.0663
+       ],
+       [
+        125.0,
+        0.0848
+       ],
+       [
+        150.0,
+        0.1048
+       ],
+       [
+        175.0,
+        0.1267
+       ],
+       [
+        200.0,
+        0.1511
+       ],
+       [
+        225.0,
+        0.1789
+       ],
+       [
+        250.0,
+        0.211
+       ],
+       [
+        275.0,
+        0.249
+       ],
+       [
+        300.0,
+        0.2951
+       ],
+       [
+        325.0,
+        0.3527
+       ],
+       [
+        350.0,
+        0.4268
+       ],
+       [
+        375.0,
+        0.5264
+       ],
+       [
+        400.0,
+        0.6669
+       ],
+       [
+        425.0,
+        0.8764
+       ],
+       [
+        450.0,
+        1.2039
+       ],
+       [
+        475.0,
+        1.6808
+       ],
+       [
+        500.0,
+        2.0
+       ],
+       [
+        525.0,
+        1.7049
+       ],
+       [
+        550.0,
+        1.2807
+       ],
+       [
+        575.0,
+        0.9872
+       ],
+       [
+        600.0,
+        0.7964
+       ],
+       [
+        625.0,
+        0.6669
+       ],
+       [
+        650.0,
+        0.5745
+       ],
+       [
+        675.0,
+        0.5055
+       ],
+       [
+        700.0,
+        0.4522
+       ],
+       [
+        725.0,
+        0.4098
+       ],
+       [
+        750.0,
+        0.3752
+       ],
+       [
+        775.0,
+        0.3465
+       ],
+       [
+        800.0,
+        0.3222
+       ],
+       [
+        825.0,
+        0.3014
+       ],
+       [
+        850.0,
+        0.2834
+       ],
+       [
+        875.0,
+        0.2677
+       ],
+       [
+        900.0,
+        0.2537
+       ]
+      ],
+      "nom": "Im(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Rezonansda ketma-ket va parallel RLC zanjirlarda manbadan olinadigan tok qanday bo‘ladi?",
+   "A": "Ikkalasida ham eng katta",
+   "B": "Ketma-ketda eng kichik, parallelda eng katta",
+   "C": "Ketma-ketda eng katta, parallelda eng kichik",
+   "D": "Ikkalasida ham nolga teng",
+   "kalit": "C",
+   "izoh": "Ketma-ket rezonansda Z eng kichik (tok eng katta), parallel rezonansda Z eng katta (tok eng kichik).",
+   "manba_bet": "645",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirning aktiv qarshiligi 2 marta oshirildi (L, C va EYK o‘zgarmadi). Rezonans paytidagi tok amplitudasi qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "4 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "A",
+   "izoh": "Rezonansda I0 max = E0/R: R ikki marta ortsa, cho‘qqi ikki marta pasayadi; rezonans chastotasi esa o‘zgarmaydi.",
+   "manba_bet": "642",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Iste’molchidagi tok va kuchlanishning ta’sir etuvchi qiymatlari ko‘paytmasi IU va o‘rtacha quvvat P qanday munosabatda?",
+   "A": "IU har doim o‘rtacha quvvatga teng",
+   "B": "IU o‘rtacha quvvatdan katta yoki teng, tenglik φ = π/2 da",
+   "C": "IU o‘rtacha quvvatdan kichik yoki teng, tenglik φ = 0 da",
+   "D": "IU o‘rtacha quvvatdan katta yoki teng, tenglik φ = 0 da",
+   "kalit": "D",
+   "izoh": "P = IU cos φ, cos φ ≤ 1: IU ko‘paytma o‘rtacha quvvatdan katta yoki teng, tenglik faqat aktiv yuklamada yoki rezonansda.",
+   "manba_bet": "645",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda XL = XC = 60 Ω, R = 15 Ω. Zanjirning to‘la qarshiligi qancha?",
+   "A": "60 Ω",
+   "B": "135 Ω",
+   "C": "15 Ω",
+   "D": "86,2 Ω",
+   "kalit": "C",
+   "izoh": "XL = XC — rezonans: X = 0 va Z = R = 15 Ω; 135 Ω — hamma qarshiliklarni qo‘shish xatosi.",
+   "manba_bet": "641",
+   "tekshiruv": "sqrt(15**2+(60-60)**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda R = 20 Ω, XL = 30 Ω, XC = 9 Ω. Quvvat koeffitsiyenti qancha?",
+   "A": "0,69",
+   "B": "0,95",
+   "C": "0,34",
+   "D": "0,4",
+   "kalit": "A",
+   "izoh": "Z = √(20² + 21²) = 29 Ω, cos φ = R/Z = 20/29 ≈ 0,69; 0,95 — R/X ni olish xatosi.",
+   "manba_bet": "643",
+   "tekshiruv": "20/sqrt(20**2+(30-9)**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezistor (R = 8 Ω) va g‘altak (XL = 15 Ω) ketma-ket ulanib, 170 V tarmoqqa ulangan. Ampermetr nimani ko‘rsatadi?",
+   "A": "7,4 A",
+   "B": "10 A",
+   "C": "21,3 A",
+   "D": "11,3 A",
+   "kalit": "B",
+   "izoh": "Z = √(64 + 225) = 17 Ω, I = U/Z = 170/17 = 10 A; 7,4 A — qarshiliklarni arifmetik qo‘shish (23 Ω).",
+   "manba_bet": "636",
+   "tekshiruv": "170/sqrt(8**2+15**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirdagi voltmetrlar: rezistorda 45 V, g‘altakda 100 V, kondensatorda 40 V. Manba kuchlanishi qancha?",
+   "A": "116 V",
+   "B": "185 V",
+   "C": "75 V",
+   "D": "105 V",
+   "kalit": "C",
+   "izoh": "U = √(45² + (100 − 40)²) = √(2 025 + 3 600) = 75 V; 116 V — UL va UC ni qo‘shish.",
+   "manba_bet": "636",
+   "tekshiruv": "sqrt(45**2+(100-40)**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,5 H bo‘lgan g‘altak 50 Hz tarmoqda kondensator bilan ketma-ket ulangan. Rezonans bo‘lishi uchun kondensator sig‘imi qancha bo‘lishi kerak?",
+   "A": "40 mkF",
+   "B": "0,8 mkF",
+   "C": "6,4 mkF",
+   "D": "20,3 mkF",
+   "kalit": "D",
+   "izoh": "C = 1/(4π²ν²L) = 1/(4·9,87·2 500·0,5) ≈ 2,03·10⁻⁵ F; 40 mkF — 1/(ν²L) da 4π² ni unutish.",
+   "manba_bet": "641",
+   "tekshiruv": "1/(4*pi**2*50**2*0.5)*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezonans paytida manba kuchlanishi 10 V, R = 5 Ω, g‘altakning induktiv qarshiligi 100 Ω. G‘altakdagi kuchlanish qancha?",
+   "A": "200 V",
+   "B": "20 V",
+   "C": "10 V",
+   "D": "100 V",
+   "kalit": "A",
+   "izoh": "I = U/R = 2 A, UL = IXL = 2·100 = 200 V — manba kuchlanishidan 20 marta katta; 10 V — rezonansda UL = U deb o‘ylash.",
+   "manba_bet": "641",
+   "tekshiruv": "10/5*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tarmoq kuchlanishi 127 V, iste’molchidagi tok 4 A, o‘rtacha quvvat 381 W. Quvvat koeffitsiyenti qancha?",
+   "A": "0,6",
+   "B": "0,8",
+   "C": "1,33",
+   "D": "0,75",
+   "kalit": "D",
+   "izoh": "cos φ = P/(IU) = 381/(4·127) = 0,75; 1,33 — nisbatni teskari olish.",
+   "manba_bet": "643",
+   "tekshiruv": "381/(4*127)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda R = 10 Ω, XL = 25 Ω, XC = 15 Ω. Kuchlanish tokka nisbatan qanday faza siljishiga ega?",
+   "A": "Tokdan 45° orqada",
+   "B": "Tokdan 45° oldinda",
+   "C": "Tokdan 60° oldinda",
+   "D": "Tok bilan bir fazada",
+   "kalit": "B",
+   "izoh": "tg φ = (25 − 15)/10 = 1, φ = 45°; XL > XC bo‘lgani uchun kuchlanish tokdan oldinda.",
+   "manba_bet": "637",
+   "tekshiruv": "degrees(atan((25-15)/10))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezistor (R = 30 Ω) va sig‘imi 50 mkF bo‘lgan kondensator ketma-ket ulangan, ω = 500 rad/s. Zanjirning to‘la qarshiligi qancha?",
+   "A": "30,5 Ω",
+   "B": "31,3 Ω",
+   "C": "70 Ω",
+   "D": "50 Ω",
+   "kalit": "D",
+   "izoh": "XC = 1/(ωC) = 1/(500·5·10⁻⁵) = 40 Ω, Z = √(30² + 40²) = 50 Ω; 70 Ω — arifmetik yig‘indi.",
+   "manba_bet": "637",
+   "tekshiruv": "sqrt(30**2+(1/(500*50e-6))**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezistor (R = 12 Ω) va induktivligi 0,05 H bo‘lgan g‘altak ketma-ket ulangan, ω = 700 rad/s. Zanjirning to‘la qarshiligi qancha?",
+   "A": "35 Ω",
+   "B": "47 Ω",
+   "C": "12 Ω",
+   "D": "37 Ω",
+   "kalit": "D",
+   "izoh": "XL = ωL = 700·0,05 = 35 Ω, Z = √(12² + 35²) = 37 Ω; 35 Ω — R ni hisobga olmaslik.",
+   "manba_bet": "637",
+   "tekshiruv": "sqrt(12**2+(700*0.05)**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ketma-ket RLC zanjir elementlariga ulangan voltmetrlar ko‘rsatishi berilgan. Zanjirning quvvat koeffitsiyenti qancha?",
+   "A": "0,45",
+   "B": "0,95",
+   "C": "0,69",
+   "D": "0,22",
+   "kalit": "C",
+   "izoh": "U = √(20² + (45 − 24)²) = 29 V, cos φ = UR/U = 20/29 ≈ 0,69; 0,22 — UR ni kuchlanishlar yig‘indisiga bo‘lish.",
+   "manba_bet": "643",
+   "tekshiruv": "20/sqrt(20**2+(45-24)**2)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Element",
+     "Rezistor",
+     "G‘altak",
+     "Kondensator"
+    ],
+    "qatorlar": [
+     [
+      "U, V",
+      "20",
+      "45",
+      "24"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil L, C va EYK da ikki xil aktiv qarshilik uchun rezonans egri chiziqlari berilgan. R2/R1 nisbati qancha?",
+   "A": "0,25",
+   "B": "4",
+   "C": "2",
+   "D": "16",
+   "kalit": "B",
+   "izoh": "Rezonansda I0 max = E0/R: cho‘qqilar 4 A va 1 A — R2/R1 = 4/1 = 4; rezonans chastotasi R ga bog‘liq emas.",
+   "manba_bet": "642",
+   "tekshiruv": "4/1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "Im, A",
+    "x_min": 100,
+    "x_max": 900,
+    "y_min": 0,
+    "y_max": 4.5,
+    "qadam_x": 100,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        100.0,
+        0.1326
+       ],
+       [
+        125.0,
+        0.1696
+       ],
+       [
+        150.0,
+        0.2096
+       ],
+       [
+        175.0,
+        0.2534
+       ],
+       [
+        200.0,
+        0.3023
+       ],
+       [
+        225.0,
+        0.3578
+       ],
+       [
+        250.0,
+        0.422
+       ],
+       [
+        275.0,
+        0.4981
+       ],
+       [
+        300.0,
+        0.5903
+       ],
+       [
+        325.0,
+        0.7053
+       ],
+       [
+        350.0,
+        0.8536
+       ],
+       [
+        375.0,
+        1.0528
+       ],
+       [
+        400.0,
+        1.3337
+       ],
+       [
+        425.0,
+        1.7528
+       ],
+       [
+        450.0,
+        2.4079
+       ],
+       [
+        475.0,
+        3.3615
+       ],
+       [
+        500.0,
+        4.0
+       ],
+       [
+        525.0,
+        3.4098
+       ],
+       [
+        550.0,
+        2.5614
+       ],
+       [
+        575.0,
+        1.9744
+       ],
+       [
+        600.0,
+        1.5927
+       ],
+       [
+        625.0,
+        1.3338
+       ],
+       [
+        650.0,
+        1.1489
+       ],
+       [
+        675.0,
+        1.011
+       ],
+       [
+        700.0,
+        0.9044
+       ],
+       [
+        725.0,
+        0.8195
+       ],
+       [
+        750.0,
+        0.7504
+       ],
+       [
+        775.0,
+        0.6929
+       ],
+       [
+        800.0,
+        0.6444
+       ],
+       [
+        825.0,
+        0.6029
+       ],
+       [
+        850.0,
+        0.5668
+       ],
+       [
+        875.0,
+        0.5353
+       ],
+       [
+        900.0,
+        0.5074
+       ]
+      ],
+      "nom": "R1"
+     },
+     {
+      "nuqtalar": [
+       [
+        100.0,
+        0.1315
+       ],
+       [
+        125.0,
+        0.1674
+       ],
+       [
+        150.0,
+        0.2054
+       ],
+       [
+        175.0,
+        0.2461
+       ],
+       [
+        200.0,
+        0.2901
+       ],
+       [
+        225.0,
+        0.3381
+       ],
+       [
+        250.0,
+        0.3907
+       ],
+       [
+        275.0,
+        0.4486
+       ],
+       [
+        300.0,
+        0.5125
+       ],
+       [
+        325.0,
+        0.5824
+       ],
+       [
+        350.0,
+        0.658
+       ],
+       [
+        375.0,
+        0.7373
+       ],
+       [
+        400.0,
+        0.8166
+       ],
+       [
+        425.0,
+        0.8898
+       ],
+       [
+        450.0,
+        0.9492
+       ],
+       [
+        475.0,
+        0.9873
+       ],
+       [
+        500.0,
+        1.0
+       ],
+       [
+        525.0,
+        0.9884
+       ],
+       [
+        550.0,
+        0.9579
+       ],
+       [
+        575.0,
+        0.9151
+       ],
+       [
+        600.0,
+        0.8666
+       ],
+       [
+        625.0,
+        0.8166
+       ],
+       [
+        650.0,
+        0.7681
+       ],
+       [
+        675.0,
+        0.7225
+       ],
+       [
+        700.0,
+        0.6804
+       ],
+       [
+        725.0,
+        0.642
+       ],
+       [
+        750.0,
+        0.6071
+       ],
+       [
+        775.0,
+        0.5754
+       ],
+       [
+        800.0,
+        0.5467
+       ],
+       [
+        825.0,
+        0.5207
+       ],
+       [
+        850.0,
+        0.4969
+       ],
+       [
+        875.0,
+        0.4753
+       ],
+       [
+        900.0,
+        0.4554
+       ]
+      ],
+      "nom": "R2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda R = 35 Ω, Z = 50 Ω, ampermetr 2 A ni ko‘rsatadi. Zanjirdagi o‘rtacha quvvat qancha?",
+   "A": "200 W",
+   "B": "280 W",
+   "C": "140 W",
+   "D": "70 W",
+   "kalit": "C",
+   "izoh": "P = I²R = 4·35 = 140 W; 200 W — I²Z (bu IU ko‘paytma, o‘rtacha quvvat emas).",
+   "manba_bet": "643",
+   "tekshiruv": "2**2*35"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda kondensator sig‘imi 2 marta kamaytirildi, g‘altak induktivligi 8 marta oshirildi. Rezonans chastotasi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta kamayadi",
+   "C": "16 marta kamayadi",
+   "D": "2 marta kamayadi",
+   "kalit": "D",
+   "izoh": "LC ko‘paytma 8/2 = 4 marta ortadi, νrez ∼ 1/√(LC) — 2 marta kamayadi.",
+   "manba_bet": "641",
+   "tekshiruv": "sqrt(8/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirning to‘la qarshiligi aktiv qarshiligidan 2 marta katta. Kuchlanish va tok orasidagi faza siljishi qancha?",
+   "A": "45°",
+   "B": "63°",
+   "C": "60°",
+   "D": "30°",
+   "kalit": "C",
+   "izoh": "cos φ = R/Z = 0,5, φ = 60°; 63° — tg φ = 2 deb olish xatosi.",
+   "manba_bet": "643",
+   "tekshiruv": "degrees(acos(0.5))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Iste’molchidagi tok 2 A, kuchlanish 220 V, quvvat koeffitsiyenti 0,5. 10 minutda qancha energiya sarflanadi?",
+   "A": "132 kJ",
+   "B": "66 kJ",
+   "C": "264 kJ",
+   "D": "2,2 kJ",
+   "kalit": "A",
+   "izoh": "P = IU cos φ = 220 W, A = Pt = 220·600 = 132 000 J = 132 kJ; 264 kJ — cos φ ni hisobga olmaslik.",
+   "manba_bet": "643",
+   "tekshiruv": "2*220*0.5*600/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirdagi voltmetrlar: g‘altakda 120 V, kondensatorda 120 V, rezistorda 50 V. Manba kuchlanishi qancha?",
+   "A": "180 V",
+   "B": "50 V",
+   "C": "290 V",
+   "D": "170 V",
+   "kalit": "B",
+   "izoh": "UL = UC — rezonans: g‘altak va kondensator kuchlanishlari bir-birini yo‘qotadi, U = UR = 50 V.",
+   "manba_bet": "641",
+   "tekshiruv": "sqrt(50**2+(120-120)**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Iste’molchining quvvati 4,4 kW, kuchlanishi 220 V. Quvvat koeffitsiyenti 0,5 dan 1 ga oshirilsa, tok kuchi qanday o‘zgaradi?",
+   "A": "40 A dan 20 A gacha kamayadi",
+   "B": "20 A dan 40 A gacha ortadi",
+   "C": "O‘zgarmaydi, 20 A bo‘lib qoladi",
+   "D": "20 A dan 10 A gacha kamayadi",
+   "kalit": "A",
+   "izoh": "I = P/(U cos φ): cos φ = 0,5 da 40 A, cos φ = 1 da 20 A; kichik cos φ simlarda qo‘shimcha isrofga olib keladi.",
+   "manba_bet": "643",
+   "tekshiruv": "4400/(220*0.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Nima uchun quvvat koeffitsiyenti kichik bo‘lgan iste’molchilar elektr uzatish liniyalari uchun noqulay?",
+   "A": "Iste’molchidagi kuchlanish keskin ortib ketadi",
+   "B": "Shu quvvat uchun tok katta bo‘lib, simlarda isrof ortadi",
+   "C": "Tarmoq chastotasi o‘zgarib qoladi",
+   "D": "Iste’molchida issiqlik umuman ajralmaydi",
+   "kalit": "B",
+   "izoh": "P = IU cos φ: cos φ kichik bo‘lsa, kerakli quvvat uchun tokni oshirish kerak — simlarda Joul issiqligi ortadi yoki simlar yo‘g‘onlashtiriladi.",
+   "manba_bet": "644",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun ketma-ket RLC zanjirda rezonans paytida manba kuchlanishi faqat rezistorga tushadi?",
+   "A": "Rezonansda XL va XC nolga teng bo‘ladi",
+   "B": "Rezonansda g‘altak va kondensatordan tok o‘tmaydi",
+   "C": "UL va UC teng va qarama-qarshi fazada, bir-birini yo‘qotadi",
+   "D": "Rezonansda aktiv qarshilik cheksiz katta bo‘ladi",
+   "kalit": "C",
+   "izoh": "Rezonansda XL = XC (nol emas!), tok bir xil — UL = UC, fazalari qarama-qarshi: Um = UR.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 2,5 mH bo‘lgan g‘altak bilan ketma-ket ulangan kondensator 1 kHz chastotada rezonans hosil qilishi uchun sig‘imi qancha bo‘lishi kerak?",
+   "A": "10,1 mkF",
+   "B": "400 mkF",
+   "C": "63,7 mkF",
+   "D": "101 mkF",
+   "kalit": "A",
+   "izoh": "C = 1/(4π²ν²L) = 1/(39,5·10⁶·2,5·10⁻³) ≈ 1,01·10⁻⁵ F = 10,1 mkF; 400 mkF — 4π² ni unutish.",
+   "manba_bet": "641",
+   "tekshiruv": "1e6/(4*pi**2*1000**2*2.5e-3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ta’sir etuvchi qiymati 40 V bo‘lgan kuchlanish berilgan ketma-ket RLC zanjirdagi tokning chastotaga bog‘liqligi keltirilgan. Zanjirning aktiv qarshiligi qancha?",
+   "A": "56 Ω",
+   "B": "20 Ω",
+   "C": "40 Ω",
+   "D": "96 Ω",
+   "kalit": "B",
+   "izoh": "Tok 200 Hz da eng katta — rezonans: Z = R = U/I = 40/2 = 20 Ω; boshqa chastotalarda Z > R.",
+   "manba_bet": "642",
+   "tekshiruv": "40/2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, Hz",
+     "100",
+     "150",
+     "200",
+     "250",
+     "300"
+    ],
+    "qatorlar": [
+     [
+      "I, A",
+      "0,42",
+      "0,96",
+      "2,0",
+      "1,16",
+      "0,71"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zanjirdagi g‘altakning XL va kondensatorning XC qarshiliklari chastotaga bog‘liqligi berilgan. Ular R = 30 Ω rezistor bilan ketma-ket ulangan. 200 Hz da to‘la qarshilik qancha?",
+   "A": "344 Ω",
+   "B": "314 Ω",
+   "C": "191 Ω",
+   "D": "30 Ω",
+   "kalit": "C",
+   "izoh": "Grafikdan 200 Hz da XL ≈ 251 Ω, XC ≈ 63 Ω (100 Hz da ikkalasi 126 Ω): Z = √(30² + 188²) ≈ 191 Ω; 344 Ω — arifmetik yig‘indi.",
+   "manba_bet": "637",
+   "tekshiruv": "sqrt(30**2+(2*pi*200*0.2-1/(2*pi*200*12.665e-6))**2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "X, Ω",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 550,
+    "qadam_x": 50,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        125.7
+       ],
+       [
+        200,
+        251.3
+       ],
+       [
+        400,
+        502.7
+       ]
+      ],
+      "nom": "XL"
+     },
+     {
+      "nuqtalar": [
+       [
+        25,
+        502.7
+       ],
+       [
+        40,
+        314.2
+       ],
+       [
+        50,
+        251.3
+       ],
+       [
+        75,
+        167.6
+       ],
+       [
+        100,
+        125.7
+       ],
+       [
+        150,
+        83.8
+       ],
+       [
+        200,
+        62.8
+       ],
+       [
+        300,
+        41.9
+       ],
+       [
+        400,
+        31.4
+       ]
+      ],
+      "nom": "XC"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda R = 30 Ω, L = 0,1 H, C = 20 mkF, tok i = 2 sin 1 000t (A). Manba kuchlanishining amplitudasi qancha?",
+   "A": "360 V",
+   "B": "82 V",
+   "C": "117 V",
+   "D": "300 V",
+   "kalit": "C",
+   "izoh": "XL = 100 Ω, XC = 50 Ω, Z = √(30² + 50²) ≈ 58,3 Ω, Um = ImZ ≈ 117 V; 360 V — qarshiliklarni arifmetik qo‘shish (180 Ω).",
+   "manba_bet": "636",
+   "tekshiruv": "2*sqrt(30**2+(1000*0.1-1/(1000*20e-6))**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda R = 40 Ω, XL = 60 Ω, XC = 20 Ω, tok i = Im sin ωt. Kuchlanish qaysi qonun bilan o‘zgaradi?",
+   "A": "u = Um sin(ωt + π/4)",
+   "B": "u = Um sin ωt",
+   "C": "u = Um sin(ωt + π/3)",
+   "D": "u = Um sin(ωt + π/2)",
+   "kalit": "A",
+   "izoh": "tg φ = (60 − 20)/40 = 1, φ = π/4 > 0 — kuchlanish tokdan π/4 oldinda.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda R = 10 Ω, L = 0,4 H, C = 10 mkF. Rezonansda kondensatordagi kuchlanish manba kuchlanishidan necha marta katta?",
+   "A": "20 marta",
+   "B": "40 marta",
+   "C": "200 marta",
+   "D": "2 marta",
+   "kalit": "A",
+   "izoh": "U0C/U0 = (1/R)√(L/C) = (1/10)·√(0,4/10⁻⁵) = 200/10 = 20; 200 — R ga bo‘lishni unutish.",
+   "manba_bet": "641",
+   "tekshiruv": "sqrt(0.4/10e-6)/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirga 200 V kuchlanish berilganda tok 3 A, o‘rtacha quvvat 480 W. Zanjirning aktiv qarshiligi qancha?",
+   "A": "40 Ω",
+   "B": "53,3 Ω",
+   "C": "66,7 Ω",
+   "D": "160 Ω",
+   "kalit": "B",
+   "izoh": "R = P/I² = 480/9 ≈ 53,3 Ω; 66,7 Ω — bu to‘la qarshilik Z = U/I.",
+   "manba_bet": "643",
+   "tekshiruv": "480/3**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Real g‘altak 12 V o‘zgarmas kuchlanishga ulanganda tok 0,4 A, 12 V, 50 Hz o‘zgaruvchan kuchlanishga ulanganda 0,24 A. G‘altak induktivligi qancha?",
+   "A": "0,064 H",
+   "B": "0,8 H",
+   "C": "0,127 H",
+   "D": "0,159 H",
+   "kalit": "C",
+   "izoh": "O‘zgarmas tokda faqat R = 30 Ω; o‘zgaruvchanda Z = 50 Ω, XL = √(50² − 30²) = 40 Ω, L = 40/(2π·50) ≈ 0,127 H; 0,159 H — Z ni XL deb olish.",
+   "manba_bet": "637",
+   "tekshiruv": "sqrt((12/0.24)**2-(12/0.4)**2)/(2*pi*50)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rezistor (R = 100 Ω) va sig‘imi 10 mkF bo‘lgan kondensator ketma-ket ulangan. Qanday siklik chastotada kuchlanish tokdan 45° orqada bo‘ladi?",
+   "A": "159 rad/s",
+   "B": "10 000 rad/s",
+   "C": "100 rad/s",
+   "D": "1 000 rad/s",
+   "kalit": "D",
+   "izoh": "φ = −45° da XC = R: 1/(ωC) = 100 Ω, ω = 1/(100·10⁻⁵) = 1 000 rad/s.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(100*10e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda rezonansda tok 2 A, kuchlanish 100 V. Boshqa chastotada shu kuchlanishda tok 1 A bo‘ldi. Bu chastotadagi to‘la reaktiv qarshilik moduli qancha?",
+   "A": "100 Ω",
+   "B": "86,6 Ω",
+   "C": "50 Ω",
+   "D": "150 Ω",
+   "kalit": "B",
+   "izoh": "R = 100/2 = 50 Ω; yangi chastotada Z = 100 Ω, |X| = √(100² − 50²) ≈ 86,6 Ω; 50 Ω — Z − R ayirma.",
+   "manba_bet": "643",
+   "tekshiruv": "sqrt(100**2-50**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda L = 0,2 H, C = 5 mkF, R = 10 Ω, rezonansda tok 5 A. Kondensatordagi kuchlanishning ta’sir etuvchi qiymati qancha?",
+   "A": "200 V",
+   "B": "50 V",
+   "C": "1 414 V",
+   "D": "1 000 V",
+   "kalit": "D",
+   "izoh": "ωrez = 1/√(LC) = 1 000 rad/s, XC = XL = 200 Ω, UC = IXC = 5·200 = 1 000 V; 50 V — manba kuchlanishi U = IR.",
+   "manba_bet": "641",
+   "tekshiruv": "5/(1/sqrt(0.2*5e-6)*5e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Rezonans paytida ketma-ket ulangan ideal g‘altak va kondensatorga birgalikda ulangan voltmetr nimani ko‘rsatadi?",
+   "A": "Nolni",
+   "B": "UL + UC yig‘indini",
+   "C": "UL ning ikki baravarini",
+   "D": "Manba kuchlanishini",
+   "kalit": "A",
+   "izoh": "Rezonansda UL = UC va qarama-qarshi fazada — ularning yig‘indisi har onda nolga teng.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ketma-ket RLC zanjirda ν = νrez. Chastota 2 marta oshirilsa yoki 2 marta kamaytirilsa, tok kuchlari qanday bo‘ladi?",
+   "A": "Ikkala holda nolga teng",
+   "B": "Chastota oshganda katta",
+   "C": "Chastota kamayganda katta",
+   "D": "Ikkala holda teng",
+   "kalit": "D",
+   "izoh": "νrez da XL = XC = X0: 2νrez da X = 2X0 − X0/2 = 1,5X0, νrez/2 da X = X0/2 − 2X0 = −1,5X0 — modullar teng, Z va tok teng.",
+   "manba_bet": "645",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda νrez da XL = XC = 40 Ω, R = 30 Ω. Chastota 2 marta oshirilsa, to‘la qarshilik qancha bo‘ladi?",
+   "A": "67,1 Ω",
+   "B": "30 Ω",
+   "C": "85,4 Ω",
+   "D": "50 Ω",
+   "kalit": "A",
+   "izoh": "2νrez da XL = 80 Ω, XC = 20 Ω: Z = √(30² + 60²) ≈ 67,1 Ω; 85,4 Ω — XL va XC ni qo‘shish.",
+   "manba_bet": "641",
+   "tekshiruv": "sqrt(30**2+(80-20)**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Ketma-ket RLC zanjirda rezonans ro‘y bermoqda. G‘altak ichiga temir o‘zak kiritilsa, zanjirdagi lampa qanday yonadi?",
+   "A": "Ravshanlashadi, chunki L ortadi",
+   "B": "Xiralashadi, chunki rezonans buziladi",
+   "C": "O‘chadi, chunki Z cheksiz bo‘ladi",
+   "D": "O‘zgarmaydi, chunki R o‘zgarmadi",
+   "kalit": "B",
+   "izoh": "Rezonansda tok eng katta; o‘zak L ni oshirib, XL ≠ XC qiladi — Z ortadi, tok kamayadi, lampa xiralashadi.",
+   "manba_bet": "641",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda R = 24 Ω, XL = 15 Ω, XC = 22 Ω, manba kuchlanishi 100 V. O‘rtacha quvvat qancha?",
+   "A": "384 W",
+   "B": "417 W",
+   "C": "400 W",
+   "D": "112 W",
+   "kalit": "A",
+   "izoh": "Z = √(24² + 7²) = 25 Ω, I = 4 A, P = I²R = 16·24 = 384 W; 400 W — IU ko‘paytma.",
+   "manba_bet": "643",
+   "tekshiruv": "(100/sqrt(24**2+(15-22)**2))**2*24"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda R = 9 Ω, XL va XC noma’lum, to‘la qarshilik 41 Ω, XL = 50 Ω. Kuchlanish tokdan orqada emas. XC qancha?",
+   "A": "90 Ω",
+   "B": "32 Ω",
+   "C": "10 Ω",
+   "D": "9 Ω",
+   "kalit": "C",
+   "izoh": "|XL − XC| = √(41² − 9²) = 40 Ω; kuchlanish tokdan orqada bo‘lmasa, XL ≥ XC: XC = 50 − 40 = 10 Ω; 90 Ω — sig‘im xarakterdagi yechim.",
+   "manba_bet": "636",
+   "tekshiruv": "50-sqrt(41**2-9**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda Z = 26 Ω, X = 24 Ω, ampermetr 3 A ni ko‘rsatadi. Zanjirdagi o‘rtacha quvvat qancha?",
+   "A": "702 W",
+   "B": "90 W",
+   "C": "234 W",
+   "D": "216 W",
+   "kalit": "B",
+   "izoh": "R = √(26² − 24²) = 10 Ω, P = I²R = 9·10 = 90 W; 216 W — reaktiv qarshilik bilan hisoblash.",
+   "manba_bet": "643",
+   "tekshiruv": "3**2*sqrt(26**2-24**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun elektr tarmoqlarida kuchlanishlar rezonansi xavfli bo‘lishi mumkin?",
+   "A": "Rezonansda aktiv qarshilik nolga tushadi",
+   "B": "Rezonansda tok nolga tushib, iste’molchilar o‘chib qoladi",
+   "C": "Rezonansda tarmoq chastotasi keskin ortadi",
+   "D": "G‘altak va kondensatordagi kuchlanish manbanikidan ko‘p marta oshib, izolyatsiyani teshishi mumkin",
+   "kalit": "D",
+   "izoh": "Rezonansda UL = UC = I0XL, R kichik bo‘lsa ular manba kuchlanishidan ko‘p marta katta — izolyatsiya yoki kondensator teshilishi mumkin.",
+   "manba_bet": "644",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda R = 4 Ω, L = 0,1 H, C = 1 mkF, manba kuchlanishi 2 V. Rezonansda g‘altakdagi kuchlanish qancha?",
+   "A": "2 V",
+   "B": "316 V",
+   "C": "0,5 V",
+   "D": "158 V",
+   "kalit": "D",
+   "izoh": "I0 = U/R = 0,5 A, ωrez = 1/√(LC) ≈ 3 162 rad/s, XL ≈ 316 Ω, UL = 0,5·316 ≈ 158 V.",
+   "manba_bet": "641",
+   "tekshiruv": "2/4*sqrt(0.1/1e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "R, L, C parallel ulangan zanjirda rezonans ro‘y bermoqda: rezistordagi tok 0,5 A, g‘altak va kondensatordagi toklar 3 A dan. Manbadan olinadigan tok qancha?",
+   "A": "4,3 A",
+   "B": "3,5 A",
+   "C": "0,5 A",
+   "D": "6,5 A",
+   "kalit": "C",
+   "izoh": "Parallel rezonansda IC = IL, ular qarama-qarshi fazada bo‘lib bir-birini yo‘qotadi: I = IR = U/R = 0,5 A.",
+   "manba_bet": "642",
+   "tekshiruv": "0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda RLC zanjirdagi oniy quvvatning vaqtga bog‘liqligi berilgan. Zanjirning quvvat koeffitsiyenti qancha?",
+   "A": "0,33",
+   "B": "0,25",
+   "C": "0,5",
+   "D": "1",
+   "kalit": "C",
+   "izoh": "p = (ImUm/2)cos φ − (ImUm/2)cos(2ωt + φ): o‘rtacha P = (300 − 100)/2 = 100 W, tebranish amplitudasi ImUm/2 = 200 W, cos φ = 100/200 = 0,5.",
+   "manba_bet": "642",
+   "tekshiruv": "((300-100)/2)/((300+100)/2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "p, W",
+    "x_min": 0,
+    "x_max": 20,
+    "y_min": -150,
+    "y_max": 350,
+    "qadam_x": 2.5,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.4167,
+        48.236
+       ],
+       [
+        0.8333,
+        100.0
+       ],
+       [
+        1.25,
+        151.764
+       ],
+       [
+        1.6667,
+        200.0
+       ],
+       [
+        2.0833,
+        241.421
+       ],
+       [
+        2.5,
+        273.205
+       ],
+       [
+        2.9167,
+        293.185
+       ],
+       [
+        3.3333,
+        300.0
+       ],
+       [
+        3.75,
+        293.185
+       ],
+       [
+        4.1667,
+        273.205
+       ],
+       [
+        4.5833,
+        241.421
+       ],
+       [
+        5.0,
+        200.0
+       ],
+       [
+        5.4167,
+        151.764
+       ],
+       [
+        5.8333,
+        100.0
+       ],
+       [
+        6.25,
+        48.236
+       ],
+       [
+        6.6667,
+        -0.0
+       ],
+       [
+        7.0833,
+        -41.421
+       ],
+       [
+        7.5,
+        -73.205
+       ],
+       [
+        7.9167,
+        -93.185
+       ],
+       [
+        8.3333,
+        -100.0
+       ],
+       [
+        8.75,
+        -93.185
+       ],
+       [
+        9.1667,
+        -73.205
+       ],
+       [
+        9.5833,
+        -41.421
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.4167,
+        48.236
+       ],
+       [
+        10.8333,
+        100.0
+       ],
+       [
+        11.25,
+        151.764
+       ],
+       [
+        11.6667,
+        200.0
+       ],
+       [
+        12.0833,
+        241.421
+       ],
+       [
+        12.5,
+        273.205
+       ],
+       [
+        12.9167,
+        293.185
+       ],
+       [
+        13.3333,
+        300.0
+       ],
+       [
+        13.75,
+        293.185
+       ],
+       [
+        14.1667,
+        273.205
+       ],
+       [
+        14.5833,
+        241.421
+       ],
+       [
+        15.0,
+        200.0
+       ],
+       [
+        15.4167,
+        151.764
+       ],
+       [
+        15.8333,
+        100.0
+       ],
+       [
+        16.25,
+        48.236
+       ],
+       [
+        16.6667,
+        -0.0
+       ],
+       [
+        17.0833,
+        -41.421
+       ],
+       [
+        17.5,
+        -73.205
+       ],
+       [
+        17.9167,
+        -93.185
+       ],
+       [
+        18.3333,
+        -100.0
+       ],
+       [
+        18.75,
+        -93.185
+       ],
+       [
+        19.1667,
+        -73.205
+       ],
+       [
+        19.5833,
+        -41.421
+       ],
+       [
+        20.0,
+        0.0
+       ]
+      ],
+      "nom": "p(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda RLC zanjirdagi manba kuchlanishi va tok kuchining vaqtga bog‘liqligi berilgan. Zanjirdagi o‘rtacha quvvat qancha?",
+   "A": "40 W",
+   "B": "20 W",
+   "C": "14,1 W",
+   "D": "28,3 W",
+   "kalit": "C",
+   "izoh": "Kuchlanish tokdan 2,5 ms = T/8 oldinda, ya’ni φ = π/4: P = (UmIm/2)cos φ = (10·4/2)·0,71 ≈ 14,1 W; 20 W — cos φ ni unutish.",
+   "manba_bet": "642",
+   "tekshiruv": "10*4/2*cos(pi/4)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "u, V; i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -12,
+    "y_max": 12,
+    "qadam_x": 2.5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        7.0711
+       ],
+       [
+        0.8333,
+        8.6603
+       ],
+       [
+        1.6667,
+        9.6593
+       ],
+       [
+        2.5,
+        10.0
+       ],
+       [
+        3.3333,
+        9.6593
+       ],
+       [
+        4.1667,
+        8.6603
+       ],
+       [
+        5.0,
+        7.0711
+       ],
+       [
+        5.8333,
+        5.0
+       ],
+       [
+        6.6667,
+        2.5882
+       ],
+       [
+        7.5,
+        -0.0
+       ],
+       [
+        8.3333,
+        -2.5882
+       ],
+       [
+        9.1667,
+        -5.0
+       ],
+       [
+        10.0,
+        -7.0711
+       ],
+       [
+        10.8333,
+        -8.6603
+       ],
+       [
+        11.6667,
+        -9.6593
+       ],
+       [
+        12.5,
+        -10.0
+       ],
+       [
+        13.3333,
+        -9.6593
+       ],
+       [
+        14.1667,
+        -8.6603
+       ],
+       [
+        15.0,
+        -7.0711
+       ],
+       [
+        15.8333,
+        -5.0
+       ],
+       [
+        16.6667,
+        -2.5882
+       ],
+       [
+        17.5,
+        0.0
+       ],
+       [
+        18.3333,
+        2.5882
+       ],
+       [
+        19.1667,
+        5.0
+       ],
+       [
+        20.0,
+        7.0711
+       ],
+       [
+        20.8333,
+        8.6603
+       ],
+       [
+        21.6667,
+        9.6593
+       ],
+       [
+        22.5,
+        10.0
+       ],
+       [
+        23.3333,
+        9.6593
+       ],
+       [
+        24.1667,
+        8.6603
+       ],
+       [
+        25.0,
+        7.0711
+       ],
+       [
+        25.8333,
+        5.0
+       ],
+       [
+        26.6667,
+        2.5882
+       ],
+       [
+        27.5,
+        -0.0
+       ],
+       [
+        28.3333,
+        -2.5882
+       ],
+       [
+        29.1667,
+        -5.0
+       ],
+       [
+        30.0,
+        -7.0711
+       ],
+       [
+        30.8333,
+        -8.6603
+       ],
+       [
+        31.6667,
+        -9.6593
+       ],
+       [
+        32.5,
+        -10.0
+       ],
+       [
+        33.3333,
+        -9.6593
+       ],
+       [
+        34.1667,
+        -8.6603
+       ],
+       [
+        35.0,
+        -7.0711
+       ],
+       [
+        35.8333,
+        -5.0
+       ],
+       [
+        36.6667,
+        -2.5882
+       ],
+       [
+        37.5,
+        0.0
+       ],
+       [
+        38.3333,
+        2.5882
+       ],
+       [
+        39.1667,
+        5.0
+       ],
+       [
+        40.0,
+        7.0711
+       ]
+      ],
+      "nom": "u"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        1.0353
+       ],
+       [
+        1.6667,
+        2.0
+       ],
+       [
+        2.5,
+        2.8284
+       ],
+       [
+        3.3333,
+        3.4641
+       ],
+       [
+        4.1667,
+        3.8637
+       ],
+       [
+        5.0,
+        4.0
+       ],
+       [
+        5.8333,
+        3.8637
+       ],
+       [
+        6.6667,
+        3.4641
+       ],
+       [
+        7.5,
+        2.8284
+       ],
+       [
+        8.3333,
+        2.0
+       ],
+       [
+        9.1667,
+        1.0353
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -1.0353
+       ],
+       [
+        11.6667,
+        -2.0
+       ],
+       [
+        12.5,
+        -2.8284
+       ],
+       [
+        13.3333,
+        -3.4641
+       ],
+       [
+        14.1667,
+        -3.8637
+       ],
+       [
+        15.0,
+        -4.0
+       ],
+       [
+        15.8333,
+        -3.8637
+       ],
+       [
+        16.6667,
+        -3.4641
+       ],
+       [
+        17.5,
+        -2.8284
+       ],
+       [
+        18.3333,
+        -2.0
+       ],
+       [
+        19.1667,
+        -1.0353
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        1.0353
+       ],
+       [
+        21.6667,
+        2.0
+       ],
+       [
+        22.5,
+        2.8284
+       ],
+       [
+        23.3333,
+        3.4641
+       ],
+       [
+        24.1667,
+        3.8637
+       ],
+       [
+        25.0,
+        4.0
+       ],
+       [
+        25.8333,
+        3.8637
+       ],
+       [
+        26.6667,
+        3.4641
+       ],
+       [
+        27.5,
+        2.8284
+       ],
+       [
+        28.3333,
+        2.0
+       ],
+       [
+        29.1667,
+        1.0353
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -1.0353
+       ],
+       [
+        31.6667,
+        -2.0
+       ],
+       [
+        32.5,
+        -2.8284
+       ],
+       [
+        33.3333,
+        -3.4641
+       ],
+       [
+        34.1667,
+        -3.8637
+       ],
+       [
+        35.0,
+        -4.0
+       ],
+       [
+        35.8333,
+        -3.8637
+       ],
+       [
+        36.6667,
+        -3.4641
+       ],
+       [
+        37.5,
+        -2.8284
+       ],
+       [
+        38.3333,
+        -2.0
+       ],
+       [
+        39.1667,
+        -1.0353
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "i"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda 40 Hz va 90 Hz chastotalarda (kuchlanish bir xil) tok kuchlari teng bo‘ldi. Rezonans chastotasi qancha?",
+   "A": "50 Hz",
+   "B": "130 Hz",
+   "C": "60 Hz",
+   "D": "65 Hz",
+   "kalit": "C",
+   "izoh": "Toklar teng bo‘lsa, |X| teng: ω1L − 1/(ω1C) = 1/(ω2C) − ω2L dan ω1ω2 = 1/(LC), νrez = √(40·90) = 60 Hz; 65 Hz — arifmetik o‘rtacha.",
+   "manba_bet": "642",
+   "tekshiruv": "sqrt(40*90)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirdan kondensator chiqarilib, uning o‘rni sim bilan tutashtirildi, lekin tok kuchi o‘zgarmadi. XC va XL qanday bog‘langan?",
+   "A": "XC = 0",
+   "B": "XC = 2XL",
+   "C": "XC = XL/2",
+   "D": "XC = XL",
+   "kalit": "B",
+   "izoh": "Tok o‘zgarmasa Z o‘zgarmagan: (XL − XC)² = XL², XC ≠ 0 bo‘lgani uchun XC − XL = XL, XC = 2XL; XC = XL — rezonans, unda tok o‘zgarardi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda reaktiv qarshilik X = 40 Ω, kuchlanish 200 V. Aktiv qarshilik R qanday tanlanganda zanjirda eng katta quvvat ajraladi va u qancha?",
+   "A": "R = 40 Ω, P = 500 W",
+   "B": "R = 20 Ω, P = 400 W",
+   "C": "R = 40 Ω, P = 1 000 W",
+   "D": "R = 0, P = 1 000 W",
+   "kalit": "A",
+   "izoh": "P = U²R/(R² + X²) eng katta R = X da: P = U²/(2X) = 40 000/80 = 500 W; R = 0 da P = 0, chunki energiya faqat R da ajraladi.",
+   "manba_bet": "643",
+   "tekshiruv": "200**2*40/(40**2+40**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket zanjirda kuchlanish tokdan 60° oldinda, chastota 50 Hz. Bir davr davomida oniy quvvat manfiy bo‘ladigan (energiya manbaga qaytadigan) jami vaqt qancha?",
+   "A": "10 ms",
+   "B": "6,67 ms",
+   "C": "5 ms",
+   "D": "3,33 ms",
+   "kalit": "B",
+   "izoh": "p ∼ cos φ − cos(2ωt + φ) < 0 bo‘lgan vaqt ulushi φ/π = 1/3: 20/3 ≈ 6,67 ms; φ = 90° da bu T/2 = 10 ms bo‘lardi.",
+   "manba_bet": "642",
+   "tekshiruv": "20/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "L = 0,2 H, C = 5 mkF, R = 10 Ω ketma-ket ulangan zanjirga rezonans chastotasida ta’sir etuvchi qiymati 30 V bo‘lgan kuchlanish berildi. Kondensator 600 V amplitudaga mo‘ljallangan. Nima bo‘ladi?",
+   "A": "Teshilmaydi: UC ta’sir etuvchi qiymati 600 V",
+   "B": "Teshiladi: UC amplitudasi ≈ 849 V",
+   "C": "Teshiladi: UC amplitudasi ≈ 1 200 V",
+   "D": "Teshilmaydi: UC = 30 V",
+   "kalit": "B",
+   "izoh": "I = 30/10 = 3 A, XC = √(L/C) = 200 Ω, UC = 600 V (ta’sir etuvchi), amplitudasi 600√2 ≈ 849 V > 600 V — teshiladi.",
+   "manba_bet": "641",
+   "tekshiruv": "30/10*sqrt(0.2/5e-6)*sqrt(2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda 50 Hz da XL = 20 Ω, XC = 80 Ω. Qanday chastotada rezonans ro‘y beradi?",
+   "A": "25 Hz",
+   "B": "12,5 Hz",
+   "C": "100 Hz",
+   "D": "200 Hz",
+   "kalit": "C",
+   "izoh": "XL ∼ ν, XC ∼ 1/ν: k marta oshirilsa 20k = 80/k, k² = 4, k = 2 — νrez = 100 Hz; 200 Hz — k² ni k deb olish.",
+   "manba_bet": "641",
+   "tekshiruv": "50*sqrt(80/20)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda UR = 30 V, UL = 90 V, UC = 50 V. Manba kuchlanishi o‘zgarmagan holda kondensator qisqa tutashtirilsa, tok qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "1,9 marta ortadi",
+   "C": "1,8 marta kamayadi",
+   "D": "1,9 marta kamayadi",
+   "kalit": "D",
+   "izoh": "R : XL : XC = 3 : 9 : 5. Avval Z ∼ √(3² + 4²) = 5, keyin Z ∼ √(3² + 9²) ≈ 9,49: tok ≈ 1,9 marta kamayadi; 1,8 — UL/UC nisbati.",
+   "manba_bet": "637",
+   "tekshiruv": "sqrt(9+81)/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirdagi kondensator sig‘imi C dan 4C ga o‘zgartirildi, shunda rezonans chastotasi 100 Hz bo‘ldi. Dastlabki rezonans chastotasi qancha bo‘lgan?",
+   "A": "200 Hz",
+   "B": "25 Hz",
+   "C": "400 Hz",
+   "D": "50 Hz",
+   "kalit": "A",
+   "izoh": "νrez ∼ 1/√C: sig‘im 4 marta ortganda chastota 2 marta kamaygan — dastlab 200 Hz bo‘lgan; 50 Hz — yo‘nalishni adashtirish.",
+   "manba_bet": "641",
+   "tekshiruv": "100*sqrt(4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistor va g‘altak ketma-ket, 220 V tarmoqda: rezistorda 132 V, g‘altakda (aktiv qarshiligi juda kichik) qancha kuchlanish bor va cos φ nima?",
+   "A": "88 V; 0,6",
+   "B": "176 V; 0,8",
+   "C": "88 V; 0,4",
+   "D": "176 V; 0,6",
+   "kalit": "D",
+   "izoh": "UL = √(220² − 132²) = 176 V, cos φ = UR/U = 132/220 = 0,6; 88 V — kuchlanishlarni arifmetik ayirish.",
+   "manba_bet": "643",
+   "tekshiruv": "sqrt(220**2-132**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Ketma-ket RLC zanjirda XL = 30 Ω, XC = 70 Ω, R = 30 Ω. Chastota asta-sekin oshirilsa, tok kuchi va φ qanday o‘zgaradi?",
+   "A": "Tok avval kamayib, keyin ortadi; φ musbatdan manfiyga o‘tadi",
+   "B": "Tok avval ortib, keyin kamayadi; φ manfiydan musbatga o‘tadi",
+   "C": "Tok uzluksiz kamayadi; φ musbatdan manfiyga o‘tadi",
+   "D": "Tok uzluksiz ortadi; φ doim manfiy qoladi",
+   "kalit": "B",
+   "izoh": "Avval XL < XC (φ < 0); chastota ortishi bilan rezonansga (tok maksimum, φ = 0) yetib, undan keyin XL > XC (φ > 0) va tok kamayadi.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Iste’molchi 220 V tarmoqqa ulangan, P = 1,1 kW, cos φ = 0,5. Kondensator ulab cos φ = 1 ga yetkazildi, quvvat o‘zgarmadi. Tok va IU ko‘paytma necha marta kamaydi?",
+   "A": "Tok 4 marta, IU 2 marta",
+   "B": "Tok o‘zgarmadi, IU 2 marta",
+   "C": "Tok 2 marta, IU o‘zgarmadi",
+   "D": "Ikkalasi 2 marta",
+   "kalit": "D",
+   "izoh": "I = P/(U cos φ): 10 A dan 5 A ga — 2 marta; U o‘zgarmagani uchun IU ham 2 marta kamaygan (2 200 → 1 100).",
+   "manba_bet": "643",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kontur 1 MHz chastotaga sozlangan. 2 MHz stansiyani qabul qilish uchun induktivlik o‘zgarmagan holda kondensator sig‘imini qanday o‘zgartirish kerak?",
+   "A": "2 marta kamaytirish",
+   "B": "2 marta oshirish",
+   "C": "4 marta oshirish",
+   "D": "4 marta kamaytirish",
+   "kalit": "D",
+   "izoh": "νrez ∼ 1/√C: chastotani 2 marta oshirish uchun sig‘imni 2² = 4 marta kamaytirish kerak.",
+   "manba_bet": "641",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda i = 2 sin 500t (A), R = 50 Ω, L = 0,3 H, C = 20 mkF. Kuchlanish amplitudasi va tokka nisbatan faza siljishi qanday?",
+   "A": "141 V; tokdan 45° orqada",
+   "B": "141 V; tokdan 45° oldinda",
+   "C": "500 V; tokdan 45° oldinda",
+   "D": "100 V; tok bilan bir fazada",
+   "kalit": "B",
+   "izoh": "XL = 500·0,3 = 150 Ω, XC = 1/(500·2·10⁻⁵) = 100 Ω, Z = √(50² + 50²) ≈ 70,7 Ω, Um ≈ 141 V; XL > XC — kuchlanish 45° oldinda. 500 V — arifmetik yig‘indi.",
+   "manba_bet": "637",
+   "tekshiruv": "2*sqrt(50**2+(500*0.3-1/(500*20e-6))**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ketma-ket RLC zanjirning to‘la qarshiligi uch chastotada berilgan. G‘altak induktivligi qancha?",
+   "A": "31,8 mH",
+   "B": "214 mH",
+   "C": "63,7 mH",
+   "D": "107 mH",
+   "kalit": "C",
+   "izoh": "50 va 200 Hz da Z teng — rezonans √(50·200) = 100 Hz, XL va XC tenglashadi. X(50) = −60 Ω: XL − XC = XL − 4XL = −60 → XL(50) = 20 Ω, L = 20/(2π·50) ≈ 63,7 mH.",
+   "manba_bet": "642",
+   "tekshiruv": "1000*20/(2*pi*50)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, Hz",
+     "50",
+     "200",
+     "400"
+    ],
+    "qatorlar": [
+     [
+      "Z, Ω",
+      "67,1",
+      "67,1",
+      "153"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket RLC zanjirda √(L/C) = 30 Ω. Chastota rezonans chastotasidan 3 marta katta bo‘lganda kuchlanish tokdan 45° oldinda. Aktiv qarshilik qancha?",
+   "A": "30 Ω",
+   "B": "90 Ω",
+   "C": "100 Ω",
+   "D": "80 Ω",
+   "kalit": "D",
+   "izoh": "Rezonansda XL = XC = √(L/C) = 30 Ω; 3νrez da XL = 90 Ω, XC = 10 Ω, X = 80 Ω. tg 45° = X/R = 1 → R = 80 Ω; 100 Ω — XL va XC ni qo‘shish.",
+   "manba_bet": "641",
+   "tekshiruv": "3*30-30/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistor va ideal g‘altak ketma-ket ulangan: 200 V kuchlanishda tok 5 A, o‘rtacha quvvat 600 W. G‘altakning induktiv qarshiligi qancha?",
+   "A": "32 Ω",
+   "B": "40 Ω",
+   "C": "16 Ω",
+   "D": "24 Ω",
+   "kalit": "A",
+   "izoh": "cos φ = P/(IU) = 0,6, Z = U/I = 40 Ω, R = Z cos φ = 24 Ω, XL = √(40² − 24²) = 32 Ω; 40 Ω — Z ni XL deb olish.",
+   "manba_bet": "643",
+   "tekshiruv": "sqrt((200/5)**2-(600/25)**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Qaysi fikrlar to‘g‘ri? 1) Ketma-ket rezonansda Z = R; 2) rezonans chastotasi R ga bog‘liq; 3) parallel rezonansda manbadan olinadigan tok eng katta; 4) ketma-ket rezonansda UL = UC.",
+   "A": "1 va 4",
+   "B": "1 va 2",
+   "C": "3 va 4",
+   "D": "1, 3 va 4",
+   "kalit": "A",
+   "izoh": "Ketma-ket rezonansda Z = R va UL = UC — to‘g‘ri; νrez faqat L va C ga bog‘liq, parallel rezonansda tok eng kichik.",
+   "manba_bet": "645",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Real g‘altak (R = 30 Ω, 50 Hz da XL = 60 Ω) kondensator bilan ketma-ket ulanib, 50 Hz da cos φ = 1 ga erishildi. Chastota 100 Hz ga oshirilsa, cos φ qancha bo‘ladi?",
+   "A": "0,32",
+   "B": "0,45",
+   "C": "0,24",
+   "D": "1",
+   "kalit": "A",
+   "izoh": "50 Hz da XC = XL = 60 Ω. 100 Hz da XL = 120 Ω, XC = 30 Ω, Z = √(30² + 90²) ≈ 94,9 Ω, cos φ = 30/94,9 ≈ 0,32; 0,45 — XC ni o‘zgarmas deb olish.",
+   "manba_bet": "643",
+   "tekshiruv": "30/sqrt(30**2+(120-30)**2)"
+  }
+ ]
+}

@@ -1,0 +1,1757 @@
+{
+ "mavzu_id": 742,
+ "mavzu_kodi": "fzi_064",
+ "mavzu": "Izojarayonlar",
+ "bolim": "MOLEKULYAR KINETIK NAZARIYA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 7.3 (321–324: izotermik jarayon, Boyl–Mariott qonuni), 7.4 (325–329: izobarik jarayon, Gey-Lyussak qonuni), 7.5 (330–334: izoxorik jarayon, Sharl qonuni)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Izotermik jarayonni amalda qanday amalga oshirish mumkin?",
+   "A": "Porshenni mahkamlab, gazni isitib",
+   "B": "Berk metall ballonni olovda qizdirib",
+   "C": "Gaz solingan silindrni temperaturasi o‘zgarmas suvga (termostatga) joylab",
+   "D": "Porshen ustidagi yukni o‘zgartirmay, gazni isitib",
+   "kalit": "C",
+   "izoh": "Izotermik jarayonda T = const bo‘lishi kerak — buni termostat ta’minlaydi. Porshen mahkamlansa — izoxorik, yuk o‘zgarmasa — izobarik jarayon bo‘ladi.",
+   "manba_bet": "321",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Izotermik jarayon qonunini qaysi olimlar bir-biridan bexabar holda kashf qilgan?",
+   "A": "Klapeyron va Mendeleyev",
+   "B": "J. Sharl va Gey-Lyussak",
+   "C": "Gey-Lyussak va E. Mariott",
+   "D": "R. Boyl va E. Mariott",
+   "kalit": "D",
+   "izoh": "Qonunni ingliz olimi R. Boyl va undan bexabar holda fransuz olimi E. Mariott kashf qilgan. Sharl va Gey-Lyussak izoxorik jarayon qonunini topgan.",
+   "manba_bet": "321",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Gey-Lyussak izobarik jarayon qonunini qaysi yilda kashf qilgan?",
+   "A": "1787-yilda",
+   "B": "1834-yilda",
+   "C": "1802-yilda",
+   "D": "1662-yilda",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra, Gey-Lyussak qonuni 1802-yilda kashf qilingan.",
+   "manba_bet": "325",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Izoxorik jarayon qonunini J. Sharl qachon kashf qilgan?",
+   "A": "XVII asr o‘rtasida",
+   "B": "XX asr boshida",
+   "C": "XIX asr o‘rtasida",
+   "D": "XVIII asr oxirida",
+   "kalit": "D",
+   "izoh": "Sharl qonuni XVIII asr oxirida kashf qilingan; Gey-Lyussak ham undan bexabar holda shu qonunga kelgan.",
+   "manba_bet": "330",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "p–V grafigida izoterma qanday chiziq bo‘ladi?",
+   "A": "Koordinata boshidan o‘tuvchi og‘ma to‘g‘ri chiziq",
+   "B": "Giperbola",
+   "C": "Parabola",
+   "D": "V o‘qiga parallel to‘g‘ri chiziq",
+   "kalit": "B",
+   "izoh": "pV = const, ya’ni p = const/V — bu y = k/x ko‘rinishidagi giperbola.",
+   "manba_bet": "322",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "V–T grafigida izobara qanday chiziq bo‘ladi?",
+   "A": "V o‘qiga parallel to‘g‘ri chiziq",
+   "B": "Giperbola",
+   "C": "Koordinata boshidan o‘tuvchi to‘g‘ri chiziq",
+   "D": "T o‘qiga parallel to‘g‘ri chiziq",
+   "kalit": "C",
+   "izoh": "V = (νR/p)T — bu y = kx ko‘rinishi, shuning uchun izobara koordinata boshiga yo‘nalgan to‘g‘ri chiziq.",
+   "manba_bet": "327",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "p–V grafigida izoxora qanday chiziq bo‘ladi?",
+   "A": "Giperbola",
+   "B": "V o‘qiga parallel (gorizontal) to‘g‘ri chiziq",
+   "C": "Koordinata boshidan o‘tuvchi og‘ma to‘g‘ri chiziq",
+   "D": "p o‘qiga parallel (vertikal) to‘g‘ri chiziq",
+   "kalit": "D",
+   "izoh": "Izoxorik jarayonda V o‘zgarmaydi, bosim esa o‘zgaradi — p–V grafigida bu vertikal kesma.",
+   "manba_bet": "331",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Izoxorik jarayonda gaz bajargan ish nimaga teng?",
+   "A": "Gazga berilgan issiqlik miqdoriga teng",
+   "B": "Bosim bilan hajm ko‘paytmasiga teng",
+   "C": "Nolga teng",
+   "D": "Ichki energiya o‘zgarishiga teng",
+   "kalit": "C",
+   "izoh": "Hajm o‘zgarmasa ko‘chish yo‘q, demak A′ = 0; berilgan issiqlikning hammasi ichki energiyaga ketadi (Q = ΔU).",
+   "manba_bet": "332",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Izotermik jarayonda gazga berilgan issiqlik nimaga sarflanadi?",
+   "A": "Hech nimaga — izotermik jarayonda issiqlik berilmaydi",
+   "B": "To‘liq gaz bajargan ishga",
+   "C": "To‘liq ichki energiyani oshirishga",
+   "D": "Yarmi ishga, yarmi ichki energiyaga",
+   "kalit": "B",
+   "izoh": "T = const bo‘lgani uchun ΔU = 0, demak Q = A′. Izotermik jarayonda issiqlik almashinuvi bo‘ladi.",
+   "manba_bet": "323",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sharl qonunidagi bosimning termik koeffitsiyenti α taxminan nimaga teng?",
+   "A": "1/273 K⁻¹",
+   "B": "273 K⁻¹",
+   "C": "1/100 K⁻¹",
+   "D": "1/373 K⁻¹",
+   "kalit": "A",
+   "izoh": "Gaz 1 °C ga isitilganda bosim 0 °C dagi bosimning 1/273 qismiga ortadi: α ≈ 1/273 K⁻¹.",
+   "manba_bet": "331",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gey-Lyussak qonuni Selsiy shkalasida qanday yoziladi?",
+   "A": "V = V₀ + αt",
+   "B": "V = V₀(1 + αt)",
+   "C": "p = p₀(1 + αt)",
+   "D": "V = V₀(1 + t)",
+   "kalit": "B",
+   "izoh": "O‘zgarmas bosimda hajm Selsiy temperaturasiga chiziqli bog‘liq: V = V₀(1 + αt), bu yerda V₀ — 0 °C dagi hajm. p = p₀(1 + αt) — Sharl qonuni.",
+   "manba_bet": "326",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gey-Lyussak va Sharl qonunlari formulalariga temperatura qaysi birlikda qo‘yiladi?",
+   "A": "Faqat Selsiy graduslarida",
+   "B": "Faqat kelvinda",
+   "C": "Farengeyt graduslarida",
+   "D": "Istalgan birlikda, chunki nisbat olinadi",
+   "kalit": "B",
+   "izoh": "V/T va p/T nisbatlarida T — absolyut temperatura. Hajm yoki bosimni istalgan bir xil birlikda olish mumkin, temperaturani esa yo‘q.",
+   "manba_bet": "326",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Izobarik jarayonni qaysi qurilmada kuzatish oson?",
+   "A": "Erkin siljiy oladigan porshenli silindrda",
+   "B": "Porsheni mahkamlangan silindrda",
+   "C": "Berk metall ballonda",
+   "D": "Termostatga joylangan berk ballonda",
+   "kalit": "A",
+   "izoh": "Porshen erkin siljisa va ustidagi yuk o‘zgarmasa, gaz bosimi ham o‘zgarmaydi; isitilganda porshen ko‘tariladi.",
+   "manba_bet": "325",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Gaz ballonlarini quyosh va olovdan uzoqda saqlash kerakligining sababi nima?",
+   "A": "Isitilganda bosim absolyut temperaturaga proporsional ortib, ballonni yorib yuborishi mumkin",
+   "B": "Isitilganda ballondagi gaz massasi ortadi",
+   "C": "Isitilganda molekulalar konsentratsiyasi ortadi",
+   "D": "Isitilganda gaz hajmi ortib, ballon cho‘ziladi",
+   "kalit": "A",
+   "izoh": "Ballon hajmi o‘zgarmaydi, shuning uchun Sharl qonuniga ko‘ra p ∼ T. Massa va konsentratsiya o‘zgarmaydi.",
+   "manba_bet": "334",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir xil miqdordagi gazning p–T grafigidagi izoxoralaridan kattaroq hajmga mosi qanday joylashadi?",
+   "A": "p o‘qiga parallel",
+   "B": "Tikroq — p o‘qiga yaqinroq",
+   "C": "Yotiqroq — T o‘qiga yaqinroq",
+   "D": "T o‘qiga parallel",
+   "kalit": "C",
+   "izoh": "Izoxora qiyaligi νR/V ga teng: hajm katta bo‘lsa, qiyalik kichik va chiziq yotiqroq bo‘ladi.",
+   "manba_bet": "331",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "O‘zgarmas hajmli gaz termometri qaysi bog‘lanishga asoslanib ishlaydi?",
+   "A": "Bosimning absolyut temperaturaga to‘g‘ri proporsionalligiga",
+   "B": "Bosimning absolyut temperaturaga teskari proporsionalligiga",
+   "C": "Hajmning absolyut temperaturaga to‘g‘ri proporsionalligiga",
+   "D": "Bosimning hajmga teskari proporsionalligiga",
+   "kalit": "A",
+   "izoh": "Hajm o‘zgarmas bo‘lsa p ∼ T (Sharl qonuni) — bosimni o‘lchab temperatura aniqlanadi.",
+   "manba_bet": "334",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Izobarik jarayonda gaz bajargan ish qaysi formula bilan hisoblanadi?",
+   "A": "A = pΔV",
+   "B": "A = VΔp",
+   "C": "A = νRT",
+   "D": "A = pV/T",
+   "kalit": "A",
+   "izoh": "O‘zgarmas bosimda gaz ishi A = pΔV = νRΔT. VΔp ifodasi izobarik jarayonda nolga teng bo‘lardi.",
+   "manba_bet": "328",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Izotermik kengayishda gaz bilan qanday energiya almashinuvi bo‘ladi?",
+   "A": "Gaz issiqlik yutadi, lekin ish bajarmaydi",
+   "B": "Gaz issiqlik yutadi va ish bajaradi",
+   "C": "Gaz issiqlik almashmaydi, ish ichki energiya hisobiga bajariladi",
+   "D": "Gaz issiqlik beradi va ish bajaradi",
+   "kalit": "B",
+   "izoh": "Izotermik kengayishda ΔU = 0 va Q = A′ > 0: gaz issiqlik yutadi va shuncha ish bajaradi. Issiqlik almashmaslik — adiabatik jarayon.",
+   "manba_bet": "323",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Izojarayon qonunlari nima uchun ideal gazning tajribaviy qonunlari deb ataladi?",
+   "A": "Ular faqat real gazlar uchun o‘rinli",
+   "B": "Ular faqat laboratoriya sharoitida bajariladi",
+   "C": "Ular molekulyar-kinetik nazariyadan keltirib chiqarilgan",
+   "D": "Ular molekulyar-kinetik nazariyadan oldin tajriba orqali topilgan",
+   "kalit": "D",
+   "izoh": "Boyl–Mariott, Gey-Lyussak va Sharl qonunlari MKN yaratilishidan oldin tajribada aniqlangan; keyin holat tenglamasidan ham olingan.",
+   "manba_bet": "321",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Hajmi o‘zgarmas gaz izoxoralari p–t (Selsiy) grafigida davom ettirilsa, qayerda kesishadi?",
+   "A": "t = 273 °C da",
+   "B": "Kesishmaydi, chunki ular o‘zaro parallel",
+   "C": "t = 0 °C da, p o‘qida",
+   "D": "t = −273 °C da, ya’ni absolyut nolda",
+   "kalit": "D",
+   "izoh": "p = p₀(1 + t/273) bo‘lgani uchun barcha izoxoralar t = −273 °C (0 K) da p = 0 nuqtaga keladi.",
+   "manba_bet": "331",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gaz 150 kPa bosimda 12 l hajmni egallaydi. U o‘zgarmas temperaturada 18 l gacha kengaysa, bosimi qancha bo‘ladi?",
+   "A": "100 kPa",
+   "B": "75 kPa",
+   "C": "225 kPa",
+   "D": "120 kPa",
+   "kalit": "A",
+   "izoh": "p₁V₁ = p₂V₂ ⇒ p₂ = 150 · 12/18 = 100 kPa. 225 kPa — hajm va bosimni to‘g‘ri proporsional deb olingan.",
+   "manba_bet": "322",
+   "tekshiruv": "150*12/18"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘zgarmas bosimda gaz 280 K da 7 l hajmni egallaydi. 400 K da uning hajmi qancha bo‘ladi?",
+   "A": "10 l",
+   "B": "14 l",
+   "C": "4,9 l",
+   "D": "8 l",
+   "kalit": "A",
+   "izoh": "V₁/T₁ = V₂/T₂ ⇒ V₂ = 7 · 400/280 = 10 l. 4,9 l — nisbat teskari olingan.",
+   "manba_bet": "326",
+   "tekshiruv": "7*400/280"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Berk ballondagi gazning bosimi 250 kPa, temperaturasi 250 K. Gaz 350 K gacha isitilsa, bosimi qancha bo‘ladi?",
+   "A": "179 kPa",
+   "B": "500 kPa",
+   "C": "300 kPa",
+   "D": "350 kPa",
+   "kalit": "D",
+   "izoh": "p₁/T₁ = p₂/T₂ ⇒ p₂ = 250 · 350/250 = 350 kPa. 179 kPa — temperatura nisbati teskari qo‘yilgan.",
+   "manba_bet": "331",
+   "tekshiruv": "250*350/250"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Izotermik jarayonda gaz zichligi 1,5 marta kamaydi. Gaz hajmi qanday o‘zgargan?",
+   "A": "O‘zgarmagan",
+   "B": "1,5 marta kamaygan",
+   "C": "2,25 marta ortgan",
+   "D": "1,5 marta ortgan",
+   "kalit": "D",
+   "izoh": "Massa o‘zgarmas, ρ = m/V — zichlik hajmga teskari proporsional. Zichlik 1,5 marta kamaysa, hajm 1,5 marta ortgan.",
+   "manba_bet": "322",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘zgarmas bosimda gaz 0 °C da 5,46 l hajmni egallaydi. 100 °C da uning hajmi qancha bo‘ladi?",
+   "A": "5,48 l",
+   "B": "6,46 l",
+   "C": "7,46 l",
+   "D": "10,92 l",
+   "kalit": "C",
+   "izoh": "V = V₀(1 + t/273) = 5,46 · 373/273 ≈ 7,46 l. 10,92 l — hajm temperaturaning °C dagi qiymatiga proporsional deb o‘ylangan.",
+   "manba_bet": "326",
+   "tekshiruv": "5.46*373/273"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gazning 0 °C dagi bosimi 91 kPa. Gaz 60 °C gacha isitilsa, bosimi qancha bo‘ladi?",
+   "A": "120 kPa",
+   "B": "151 kPa",
+   "C": "91,2 kPa",
+   "D": "111 kPa",
+   "kalit": "D",
+   "izoh": "p = p₀(1 + αt) = 91 · (1 + 60/273) = 91 · 333/273 ≈ 111 kPa. 151 kPa — p₀ ga 60 qo‘shilgan.",
+   "manba_bet": "331",
+   "tekshiruv": "91*333/273"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "O‘zgarmas bosimda gazning absolyut temperaturasi 15 % kamaydi. Uning hajmi qanday o‘zgaradi?",
+   "A": "15 % ortadi",
+   "B": "15 % kamayadi",
+   "C": "Taxminan 28 % kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "Gey-Lyussak qonunidan ΔV/V₀ = ΔT/T₀: hajmning nisbiy o‘zgarishi temperaturanikiga teng.",
+   "manba_bet": "326",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Izobarik kengayishda gaz hajmi 2,5 marta ortdi. Uning absolyut temperaturasi qanday o‘zgargan?",
+   "A": "6,25 marta ortgan",
+   "B": "2,5 marta kamaygan",
+   "C": "2,5 marta ortgan",
+   "D": "O‘zgarmagan",
+   "kalit": "C",
+   "izoh": "p = const da V/T = const: hajm necha marta ortsa, absolyut temperatura ham shuncha marta ortadi.",
+   "manba_bet": "328",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Izoxorik jarayonda gaz bosimi 9 marta ortdi. Gaz hajmi qanday o‘zgargan?",
+   "A": "9 marta ortgan",
+   "B": "O‘zgarmagan",
+   "C": "3 marta kamaygan",
+   "D": "9 marta kamaygan",
+   "kalit": "B",
+   "izoh": "Izoxorik jarayonda hajm o‘zgarmaydi, ta’rifning o‘zi shu. Bosim bilan birga 9 marta absolyut temperatura ortgan.",
+   "manba_bet": "334",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Izotermik kengayishda gazga 20 J issiqlik berildi. Gaz qancha ish bajargan?",
+   "A": "40 J",
+   "B": "0 J",
+   "C": "20 J",
+   "D": "10 J",
+   "kalit": "C",
+   "izoh": "Izotermik jarayonda ΔU = 0, shuning uchun Q = A′ = 20 J. «T o‘zgarmasa, ish ham bo‘lmaydi» degan fikr xato.",
+   "manba_bet": "323",
+   "tekshiruv": "20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Berk ballondagi gazga 300 J issiqlik berildi. Gaz ichki energiyasi qanchaga o‘zgargan?",
+   "A": "300 J ga ortgan",
+   "B": "150 J ga ortgan",
+   "C": "O‘zgarmagan",
+   "D": "600 J ga ortgan",
+   "kalit": "A",
+   "izoh": "Izoxorik jarayonda A′ = 0, demak Q = ΔU = 300 J. Berilgan issiqlikning hammasi ichki energiyaga ketadi.",
+   "manba_bet": "333",
+   "tekshiruv": "300"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘zgarmas temperaturadagi gaz bosimining hajmga bog‘liqligi berilgan. Gaz izotermik ravishda 8 l gacha kengaytirilsa, bosimi qancha bo‘ladi?",
+   "A": "2 kPa",
+   "B": "1,5 kPa",
+   "C": "0,75 kPa",
+   "D": "1,2 kPa",
+   "kalit": "B",
+   "izoh": "Grafikdan pV = 1 · 12 = 12 kPa·l, demak p = 12/8 = 1,5 kPa. 1,2 kPa — giperbola to‘g‘ri chiziq deb davom ettirilgan.",
+   "manba_bet": "323",
+   "tekshiruv": "12/8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        12
+       ],
+       [
+        1.5,
+        8
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        5,
+        2.4
+       ],
+       [
+        6,
+        2
+       ]
+      ],
+      "nom": "T = const"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘zgarmas bosimda gaz hajmi 0 °C da 2,73 l. Gaz 1 °C ga isitilsa, hajmi qanchaga ortadi?",
+   "A": "10 sm³ ga",
+   "B": "1 sm³ ga",
+   "C": "2,73 sm³ ga",
+   "D": "27,3 sm³ ga",
+   "kalit": "A",
+   "izoh": "ΔV = V₀αΔt = 2,73 l · 1/273 = 0,01 l = 10 sm³. Gaz 1 °C ga isitilganda hajm V₀ ning 1/273 qismiga ortadi.",
+   "manba_bet": "326",
+   "tekshiruv": "2.73/273*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gazning temperaturasi 300 K, bosimi 120 kPa. Bosim 180 kPa ga yetishi uchun gaz qanday temperaturagacha isitilishi kerak?",
+   "A": "600 K",
+   "B": "200 K",
+   "C": "450 K",
+   "D": "360 K",
+   "kalit": "C",
+   "izoh": "T₂ = T₁p₂/p₁ = 300 · 180/120 = 450 K. 200 K — nisbat teskari olingan.",
+   "manba_bet": "331",
+   "tekshiruv": "300*180/120"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda massasi o‘zgarmas gazning 1-holatdan (200 K) 2-holatga (500 K) o‘tishi berilgan. Bu qanday jarayon?",
+   "A": "Izobarik sovitish",
+   "B": "Izoxorik isitish",
+   "C": "Izotermik kengayish",
+   "D": "Izobarik isitish",
+   "kalit": "D",
+   "izoh": "p–T grafigida chiziq gorizontal — bosim o‘zgarmaydi, temperatura 200 K dan 500 K ga ortadi. Demak, bu izobarik isitish.",
+   "manba_bet": "328",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 600,
+    "y_min": 0,
+    "y_max": 200,
+    "qadam_x": 100,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        200,
+        150
+       ],
+       [
+        500,
+        150
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Izotermik jarayonda gaz hajmi 25 % kamaydi. Uning bosimi necha marta ortgan?",
+   "A": "4 marta",
+   "B": "1,25 marta",
+   "C": "1,33 marta",
+   "D": "0,75 marta",
+   "kalit": "C",
+   "izoh": "V₂ = 0,75V₁ ⇒ p₂ = p₁/0,75 ≈ 1,33p₁. Foizli masalada proporsiya marta bilan ishlaydi, shuning uchun 1,25 marta emas.",
+   "manba_bet": "324",
+   "tekshiruv": "1/0.75"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gaz 400 K da 2 atm bosimga ega. Gaz 100 K ga sovitilsa, bosimi qancha bo‘ladi?",
+   "A": "2,67 atm",
+   "B": "1,75 atm",
+   "C": "0,5 atm",
+   "D": "1,5 atm",
+   "kalit": "D",
+   "izoh": "T₂ = 300 K, p₂ = 2 · 300/400 = 1,5 atm. 0,5 atm — «100 K ga» va «100 K gacha» chalkashtirilgan.",
+   "manba_bet": "331",
+   "tekshiruv": "2*300/400"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘zgarmas bosimda 9 l hajmli gaz 420 K dan 280 K gacha sovitildi. Uning hajmi qancha bo‘ladi?",
+   "A": "13,5 l",
+   "B": "6 l",
+   "C": "3 l",
+   "D": "7 l",
+   "kalit": "B",
+   "izoh": "V₂ = V₁T₂/T₁ = 9 · 280/420 = 6 l. 13,5 l — nisbat teskari olingan: sovitilganda hajm kamayishi kerak.",
+   "manba_bet": "326",
+   "tekshiruv": "9*280/420"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Erkin porshen ostidagi gaz 100 kPa bosimda 2 l dan 5 l gacha kengaydi. Gaz qancha ish bajargan?",
+   "A": "300 kJ",
+   "B": "300 J",
+   "C": "500 J",
+   "D": "200 J",
+   "kalit": "B",
+   "izoh": "A = pΔV = 10⁵ Pa · 3·10⁻³ m³ = 300 J. 300 kJ — litr kubometrga o‘tkazilmagan.",
+   "manba_bet": "328",
+   "tekshiruv": "100e3*3e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘zgarmas temperaturada gaz 4 l hajmda 250 kPa bosimga ega. Bosim 100 kPa bo‘lganda gaz hajmi qancha bo‘ladi?",
+   "A": "10 l",
+   "B": "2,5 l",
+   "C": "6 l",
+   "D": "1,6 l",
+   "kalit": "A",
+   "izoh": "V₂ = p₁V₁/p₂ = 250 · 4/100 = 10 l. 1,6 l — bosim kamayganda hajm ham kamayadi deb o‘ylangan.",
+   "manba_bet": "322",
+   "tekshiruv": "250*4/100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Erkin porshen ostidagi gaz ustunining balandligi 30 sm, temperaturasi 300 K. Gaz 360 K gacha isitilsa, porshen necha santimetr ko‘tariladi?",
+   "A": "6 sm",
+   "B": "25 sm",
+   "C": "36 sm",
+   "D": "5 sm",
+   "kalit": "A",
+   "izoh": "Silindr kesimi o‘zgarmas, demak h ∼ V ∼ T: h₂ = 30 · 360/300 = 36 sm, porshen 36 − 30 = 6 sm ko‘tariladi. 36 sm — ko‘tarilish emas, ustun balandligi.",
+   "manba_bet": "328",
+   "tekshiruv": "30*360/300-30"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Temperaturalari bir xil ikki idish nay bilan tutashtirildi: 1-idish 3 l, 200 kPa; 2-idish 2 l, 50 kPa. Qaror topgan bosim qancha?",
+   "A": "140 kPa",
+   "B": "250 kPa",
+   "C": "110 kPa",
+   "D": "125 kPa",
+   "kalit": "A",
+   "izoh": "p = (p₁V₁ + p₂V₂)/(V₁ + V₂) = (600 + 100)/5 = 140 kPa. 125 kPa — bosimlarning oddiy o‘rta arifmetigi.",
+   "manba_bet": "323",
+   "tekshiruv": "(200*3+50*2)/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz o‘zgarmas bosimda 77 °C dan 427 °C gacha isitildi. Uning hajmi necha marta ortdi?",
+   "A": "4 marta",
+   "B": "1,5 marta",
+   "C": "2 marta",
+   "D": "5,5 marta",
+   "kalit": "C",
+   "izoh": "T₁ = 350 K, T₂ = 700 K, V₂/V₁ = 700/350 = 2. 5,5 marta — Selsiy graduslari nisbati olingan.",
+   "manba_bet": "329",
+   "tekshiruv": "700/350"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ballon 20 MPa bosimga chidaydi. 27 °C da undagi gaz bosimi 12 MPa. Ballon qanday temperaturada yorilishi mumkin?",
+   "A": "45 °C",
+   "B": "500 °C",
+   "C": "227 °C",
+   "D": "180 °C",
+   "kalit": "C",
+   "izoh": "T₂ = 300 · 20/12 = 500 K, ya’ni 227 °C. 45 °C — Selsiy graduslari bilan hisoblangan; 500 °C — kelvin Selsiy bilan chalkashtirilgan.",
+   "manba_bet": "331",
+   "tekshiruv": "300*20/12-273"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gaz 47 °C dan −33 °C gacha sovitildi. Boshlang‘ich bosim 160 kPa bo‘lsa, oxirgi bosim qancha?",
+   "A": "120 kPa",
+   "B": "140 kPa",
+   "C": "213 kPa",
+   "D": "112 kPa",
+   "kalit": "A",
+   "izoh": "T₁ = 320 K, T₂ = 240 K: p₂ = 160 · 240/320 = 120 kPa. 213 kPa — nisbat teskari olingan.",
+   "manba_bet": "331",
+   "tekshiruv": "160*240/320"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz izotermik siqilganda hajmi 3 l ga kamaydi, bosimi esa 1,6 marta ortdi. Gazning boshlang‘ich hajmi qancha bo‘lgan?",
+   "A": "1,9 l",
+   "B": "4,8 l",
+   "C": "5 l",
+   "D": "8 l",
+   "kalit": "D",
+   "izoh": "V₁ = 1,6V₂ va V₁ − V₂ = 3 l ⇒ 0,6V₂ = 3, V₂ = 5 l, V₁ = 8 l. 5 l — oxirgi hajm.",
+   "manba_bet": "322",
+   "tekshiruv": "3*1.6/0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz izobarik isitilganda hajmi 4 l dan 5 l ga ortdi, temperaturasi esa 75 K ga ko‘tarildi. Gazning oxirgi temperaturasi qancha?",
+   "A": "93,75 K",
+   "B": "300 K",
+   "C": "375 K",
+   "D": "400 K",
+   "kalit": "C",
+   "izoh": "ΔV/V₁ = ΔT/T₁ ⇒ T₁ = 75/0,25 = 300 K, T₂ = 375 K. 300 K — boshlang‘ich temperatura.",
+   "manba_bet": "326",
+   "tekshiruv": "75/0.25+75"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz izoxorik sovitildi: temperaturasi 120 K ga pasayganda bosimi 2,5 marta kamaydi. Gazning boshlang‘ich temperaturasi qancha bo‘lgan?",
+   "A": "80 K",
+   "B": "120 K",
+   "C": "200 K",
+   "D": "300 K",
+   "kalit": "C",
+   "izoh": "T₁ = NΔT/(N − 1) = 2,5 · 120/1,5 = 200 K, oxirgi temperatura 80 K. 80 K — oxirgi temperatura.",
+   "manba_bet": "332",
+   "tekshiruv": "2.5*120/1.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Izotermik siqishda gaz zichligi 1,2 kg/m³ dan 3 kg/m³ ga ortdi. Boshlang‘ich bosim 100 kPa bo‘lsa, oxirgi bosim qancha?",
+   "A": "40 kPa",
+   "B": "300 kPa",
+   "C": "180 kPa",
+   "D": "250 kPa",
+   "kalit": "D",
+   "izoh": "Izotermik jarayonda p ∼ ρ: p₂ = 100 · 3/1,2 = 250 kPa. 40 kPa — nisbat teskari olingan.",
+   "manba_bet": "322",
+   "tekshiruv": "100*3/1.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz izotermik siqilganda tashqi kuchlar 500 J ish bajardi. Gaz bilan qanday issiqlik almashinuvi bo‘lgan?",
+   "A": "Gaz 1000 J issiqlik bergan",
+   "B": "Gaz 500 J issiqlik olgan",
+   "C": "Gaz 250 J issiqlik olgan",
+   "D": "Gaz 500 J issiqlik bergan",
+   "kalit": "D",
+   "izoh": "ΔU = 0, shuning uchun tashqi kuchlar ishi to‘liq issiqlik sifatida chiqib ketadi: gaz 500 J issiqlik beradi.",
+   "manba_bet": "323",
+   "tekshiruv": "500"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 mol ideal gaz o‘zgarmas bosimda 50 K ga isitildi. Gaz qancha ish bajargan? (R = 8,31 J/(mol·K))",
+   "A": "831 J",
+   "B": "1 662 J",
+   "C": "2 493 J",
+   "D": "415,5 J",
+   "kalit": "A",
+   "izoh": "Izobarik jarayonda A = pΔV = νRΔT = 2 · 8,31 · 50 = 831 J.",
+   "manba_bet": "328",
+   "tekshiruv": "2*8.31*50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil massali gazning ikki izobarasi berilgan. Qaysi izobaraga katta bosim mos va necha marta?",
+   "A": "2-izobaraga, 4 marta katta",
+   "B": "2-izobaraga, 2 marta katta",
+   "C": "Ikkala izobarada bosim teng",
+   "D": "1-izobaraga, 2 marta katta",
+   "kalit": "B",
+   "izoh": "Izobara qiyaligi νR/p: 1-chiziqda 0,04 l/K, 2-chiziqda 0,02 l/K. Yotiqroq 2-izobaraning bosimi 2 marta katta.",
+   "manba_bet": "327",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "V, l",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 100,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        4
+       ],
+       [
+        200,
+        8
+       ],
+       [
+        300,
+        12
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        2
+       ],
+       [
+        200,
+        4
+       ],
+       [
+        300,
+        6
+       ],
+       [
+        400,
+        8
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir xil miqdordagi gazning p–T grafigidagi ikki izoxorasi qiyaliklari 0,5 kPa/K va 0,2 kPa/K. Mos hajmlar nisbati V₁/V₂ qancha?",
+   "A": "0,16",
+   "B": "0,4",
+   "C": "2,5",
+   "D": "1",
+   "kalit": "B",
+   "izoh": "Qiyalik νR/V ga teng, ya’ni hajmga teskari proporsional: V₁/V₂ = 0,2/0,5 = 0,4. Tikroq izoxora kichikroq hajmga mos.",
+   "manba_bet": "332",
+   "tekshiruv": "0.2/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil massali gazning ikki izotermasi berilgan. 1-izoterma temperaturasi 200 K bo‘lsa, 2-izotermaniki qancha?",
+   "A": "250 K",
+   "B": "400 K",
+   "C": "80 K",
+   "D": "500 K",
+   "kalit": "D",
+   "izoh": "1-izotermada pV = 10 kPa·l, 2-izotermada pV = 25 kPa·l. pV ∼ T bo‘lgani uchun T₂ = 200 · 25/10 = 500 K.",
+   "manba_bet": "323",
+   "tekshiruv": "200*25/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        10
+       ],
+       [
+        2,
+        5
+       ],
+       [
+        2.5,
+        4
+       ],
+       [
+        4,
+        2.5
+       ],
+       [
+        5,
+        2
+       ],
+       [
+        8,
+        1.25
+       ],
+       [
+        10,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        2.5,
+        10
+       ],
+       [
+        4,
+        6.25
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6.25,
+        4
+       ],
+       [
+        8,
+        3.125
+       ],
+       [
+        10,
+        2.5
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘zgarmas bosimda gaz 0 °C da 4 l hajmni egallaydi. Qanday temperaturada uning hajmi 6 l bo‘ladi?",
+   "A": "50 °C",
+   "B": "136,5 °C",
+   "C": "409,5 °C",
+   "D": "182 °C",
+   "kalit": "B",
+   "izoh": "V = V₀(1 + t/273) ⇒ t = 273 · (6/4 − 1) = 136,5 °C. 409,5 — kelvindagi qiymat, uni °C deb yozish xato.",
+   "manba_bet": "326",
+   "tekshiruv": "273*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir xil massali gazning T₁ = 300 K izotermasida p = 90 kPa bo‘lganda V = 4 l. T₂ = 450 K izotermasida xuddi shu bosimda hajm qancha?",
+   "A": "2,67 l",
+   "B": "4 l",
+   "C": "9 l",
+   "D": "6 l",
+   "kalit": "D",
+   "izoh": "Ikki holat bir xil bosimda — ularni izobara bog‘laydi: V₂ = 4 · 450/300 = 6 l.",
+   "manba_bet": "326",
+   "tekshiruv": "4*450/300"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘zgarmas bosimda havo 7 °C dan 77 °C gacha isitildi. Boshlang‘ich zichlik 1,25 kg/m³ bo‘lsa, oxirgi zichlik qancha?",
+   "A": "1,0 kg/m³",
+   "B": "0,11 kg/m³",
+   "C": "1,25 kg/m³",
+   "D": "1,56 kg/m³",
+   "kalit": "A",
+   "izoh": "ρ = m/V, V ∼ T ⇒ ρ₂ = 1,25 · 280/350 = 1,0 kg/m³. 0,11 kg/m³ — Selsiy graduslari nisbati olingan.",
+   "manba_bet": "326",
+   "tekshiruv": "1.25*280/350"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gazning temperaturasi 400 K. Gaz 30 K ga isitilsa, bosimi necha foizga ortadi?",
+   "A": "30 %",
+   "B": "7,0 %",
+   "C": "7,5 %",
+   "D": "0,075 %",
+   "kalit": "C",
+   "izoh": "Δp/p₁ = ΔT/T₁ = 30/400 = 0,075, ya’ni 7,5 %. 7,0 % — oxirgi temperaturaga (430 K) bo‘lingan.",
+   "manba_bet": "332",
+   "tekshiruv": "30/400*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Izobarik jarayonda gaz hajmi 3 marta kamaydi. Molekulalarning o‘rtacha kvadratik tezligi qanday o‘zgargan?",
+   "A": "O‘zgarmagan",
+   "B": "Taxminan 1,73 marta kamaygan",
+   "C": "9 marta kamaygan",
+   "D": "3 marta kamaygan",
+   "kalit": "B",
+   "izoh": "V ∼ T ⇒ T 3 marta kamaygan; v ∼ √T bo‘lgani uchun tezlik √3 ≈ 1,73 marta kamaygan.",
+   "manba_bet": "326",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz izotermik kengayganda bosimi 30 % kamaydi. Uning hajmi necha foizga ortgan?",
+   "A": "70 %",
+   "B": "42,9 %",
+   "C": "23,1 %",
+   "D": "30 %",
+   "kalit": "B",
+   "izoh": "p₂ = 0,7p₁ ⇒ V₂ = V₁/0,7 ≈ 1,429V₁, ya’ni hajm 42,9 % ortgan. Foizli o‘zgarishda proporsiya marta bilan ishlaydi.",
+   "manba_bet": "324",
+   "tekshiruv": "(1/0.7-1)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 mol ideal gaz 300 K da izotermik kengayib, hajmi 2 marta ortdi. Gaz qancha issiqlik olgan? (R = 8,31 J/(mol·K), ln 2 ≈ 0,69)",
+   "A": "4,99 kJ",
+   "B": "0 kJ",
+   "C": "7,48 kJ",
+   "D": "3,46 kJ",
+   "kalit": "D",
+   "izoh": "Q = A′ = νRT ln(V₂/V₁) = 2 · 8,31 · 300 · 0,69 ≈ 3,46 kJ. 4,99 kJ — ln 2 ko‘paytuvchisi unutilgan (νRT).",
+   "manba_bet": "323",
+   "tekshiruv": "2*8.31*300*log(2)/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gazning 1 → 2 → 3 jarayoni berilgan (1-holat: 2 l, 300 kPa; 3-holat: 6 l, 100 kPa). T₁ = 300 K. 3-holat temperaturasi qancha?",
+   "A": "600 K",
+   "B": "900 K",
+   "C": "300 K",
+   "D": "100 K",
+   "kalit": "C",
+   "izoh": "1→2 izobarada T₂ = 300 · 6/2 = 900 K, 2→3 izoxorada T₃ = 900 · 100/300 = 300 K. 1 va 3 holatlar bitta izotermada (pV = 600 kPa·l).",
+   "manba_bet": "323",
+   "tekshiruv": "300*(100*6)/(300*2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 350,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        300
+       ],
+       [
+        6,
+        300
+       ],
+       [
+        6,
+        100
+       ]
+      ],
+      "nom": "1→2→3"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Erkin porshen ostidagi gaz 200 kPa bosimda, 300 K da 6 l hajmni egallaydi. Gaz 400 K gacha isitilsa, qancha ish bajaradi?",
+   "A": "1 200 J",
+   "B": "400 J",
+   "C": "0,4 J",
+   "D": "1 600 J",
+   "kalit": "B",
+   "izoh": "V₂ = 6 · 400/300 = 8 l, A = pΔV = 2·10⁵ · 2·10⁻³ = 400 J. 0,4 J — litr kubometrga o‘tkazilmay, kPa bilan ham adashilgan.",
+   "manba_bet": "328",
+   "tekshiruv": "200e3*(6*400/300-6)*1e-3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz avval izotermik ravishda hajmi 2 marta kamaytirildi, keyin izoxorik ravishda 300 K dan 450 K gacha isitildi. Bosim jami necha marta ortdi?",
+   "A": "3,5 marta",
+   "B": "1,5 marta",
+   "C": "3 marta",
+   "D": "0,75 marta",
+   "kalit": "C",
+   "izoh": "Izotermik siqishda bosim 2 marta, izoxorik isitishda 450/300 = 1,5 marta ortadi: jami 2 · 1,5 = 3 marta.",
+   "manba_bet": "331",
+   "tekshiruv": "2*450/300"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz izobarik isitilib hajmi 1,5 marta ortdi, keyin izotermik siqilib boshlang‘ich hajmiga qaytarildi. Oxirgi bosim boshlang‘ichidan necha marta katta?",
+   "A": "1 marta (bosim o‘zgarmaydi)",
+   "B": "2,25 marta",
+   "C": "0,67 marta",
+   "D": "1,5 marta",
+   "kalit": "D",
+   "izoh": "Izobarik bosqichda p o‘zgarmaydi; izotermik siqishda hajm 1,5 marta kamaygani uchun bosim 1,5 marta ortadi.",
+   "manba_bet": "322",
+   "tekshiruv": "1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda massasi o‘zgarmas gazning 1→2 jarayoni berilgan (1-holat: 200 K, 2 l; 2-holat: 400 K, 6 l). Gaz bosimi qanday o‘zgargan?",
+   "A": "O‘zgarmagan",
+   "B": "1,5 marta kamaygan",
+   "C": "3 marta kamaygan",
+   "D": "1,5 marta ortgan",
+   "kalit": "B",
+   "izoh": "p ∼ T/V: 1-holatda 200/2 = 100, 2-holatda 400/6 ≈ 66,7 — bosim 1,5 marta kamaygan. Chiziq koordinata boshidan o‘tmagani uchun bu izobara emas.",
+   "manba_bet": "327",
+   "tekshiruv": "(200/2)/(400/6)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "V, l",
+    "x_min": 0,
+    "x_max": 500,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 100,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        200,
+        2
+       ],
+       [
+        400,
+        6
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gaz 0 °C da 80 kPa bosimga ega. Qanday temperaturada bosim 100 kPa bo‘ladi?",
+   "A": "25 °C",
+   "B": "50 °C",
+   "C": "341 °C",
+   "D": "68 °C",
+   "kalit": "D",
+   "izoh": "p = p₀(1 + t/273) ⇒ t = 273 · (100/80 − 1) ≈ 68 °C. 341 — kelvindagi qiymat, °C emas.",
+   "manba_bet": "331",
+   "tekshiruv": "273*0.25"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tik silindrdagi gaz ustuni 12 sm, bosimi 150 kPa. Porshen ustiga qo‘shimcha yuk qo‘yilgach, gaz ustuni o‘zgarmas temperaturada 10 sm bo‘ldi. Yuk qo‘shimcha qancha bosim bergan?",
+   "A": "30 kPa",
+   "B": "180 kPa",
+   "C": "25 kPa",
+   "D": "150 kPa",
+   "kalit": "A",
+   "izoh": "p₂ = 150 · 12/10 = 180 kPa; yukning qo‘shimcha bosimi 180 − 150 = 30 kPa. 180 kPa — umumiy bosim.",
+   "manba_bet": "322",
+   "tekshiruv": "150*12/10-150"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tik silindrda porshen ostidagi gaz ustuni 20 sm. Atmosfera bosimi 100 kPa, porshen og‘irligi beradigan bosim 20 kPa. Silindr o‘zgarmas temperaturada to‘nkarilsa, gaz ustuni qancha bo‘ladi?",
+   "A": "13,3 sm",
+   "B": "24 sm",
+   "C": "30 sm",
+   "D": "20 sm",
+   "kalit": "C",
+   "izoh": "Tik holatda p₁ = 100 + 20 = 120 kPa, to‘nkarilganda p₂ = 100 − 20 = 80 kPa: h₂ = 20 · 120/80 = 30 sm.",
+   "manba_bet": "324",
+   "tekshiruv": "20*120/80"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz 300 K da izobarik isitilganda molekulalar konsentratsiyasi 20 % kamaydi. Gaz qanday temperaturagacha isitilgan?",
+   "A": "240 K",
+   "B": "320 K",
+   "C": "375 K",
+   "D": "360 K",
+   "kalit": "C",
+   "izoh": "p = nkT, p = const ⇒ nT = const: T₂ = 300/0,8 = 375 K. 360 K — temperatura 20 % ortadi deb o‘ylangan.",
+   "manba_bet": "326",
+   "tekshiruv": "300/0.8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda berk ballondagi gaz bosimining Selsiy temperaturasiga bog‘liqligi berilgan. Gazning 0 °C dagi bosimi qancha?",
+   "A": "80 kPa",
+   "B": "100 kPa",
+   "C": "120 kPa",
+   "D": "109,2 kPa",
+   "kalit": "D",
+   "izoh": "Jadvaldan p/T = 80/200 = 0,4 kPa/K (T = t + 273). 0 °C da p₀ = 0,4 · 273 = 109,2 kPa.",
+   "manba_bet": "331",
+   "tekshiruv": "0.4*273",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "p, kPa"
+    ],
+    "qatorlar": [
+     [
+      -73,
+      80
+     ],
+     [
+      27,
+      120
+     ],
+     [
+      127,
+      160
+     ],
+     [
+      227,
+      200
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil gazning T₁, T₂, T₃ izotermalari va 1→2 izobarik jarayon berilgan. T₁ = 250 K bo‘lsa, 2-holat temperaturasi qancha?",
+   "A": "1 000 K",
+   "B": "750 K",
+   "C": "250 K",
+   "D": "500 K",
+   "kalit": "B",
+   "izoh": "1-holat (2 l; 3 kPa) T₁ izotermada, 2-holat (6 l; 3 kPa) T₃ izotermada. Izobarada V ∼ T: T = 250 · 6/2 = 750 K.",
+   "manba_bet": "323",
+   "tekshiruv": "250*6/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        6
+       ],
+       [
+        1.5,
+        4
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        4,
+        1.5
+       ],
+       [
+        6,
+        1
+       ]
+      ],
+      "nom": "T₁"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        6,
+        2
+       ],
+       [
+        8,
+        1.5
+       ]
+      ],
+      "nom": "T₂"
+     },
+     {
+      "nuqtalar": [
+       [
+        3,
+        6
+       ],
+       [
+        4,
+        4.5
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        8,
+        2.25
+       ]
+      ],
+      "nom": "T₃"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        3
+       ],
+       [
+        6,
+        3
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Og‘zi pastga qaratilgan stakan suvga botirilmoqda. Qanday chuqurlikda stakandagi havo hajmi 2 marta kamayadi? (patm = 10⁵ Pa, ρg = 10⁴ Pa/m, T = const)",
+   "A": "5 m",
+   "B": "20 m",
+   "C": "1 m",
+   "D": "10 m",
+   "kalit": "D",
+   "izoh": "p₂ = 2patm, ya’ni ρgh = patm ⇒ h = 10⁵/10⁴ = 10 m. 20 m — to‘liq bosim 2·10⁵ Pa ni ρg ga bo‘lish xatosi.",
+   "manba_bet": "324",
+   "tekshiruv": "1e5/1e4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘zgarmas bosimda gaz 0 °C dan 91 °C gacha isitilganda hajmi 2 l ga ortdi. Gazning 0 °C dagi hajmi qancha?",
+   "A": "8 l",
+   "B": "6 l",
+   "C": "2 l",
+   "D": "0,67 l",
+   "kalit": "B",
+   "izoh": "ΔV = V₀ · t/273 = V₀ · 91/273 = V₀/3 ⇒ V₀ = 6 l. 8 l — 91 °C dagi hajm.",
+   "manba_bet": "326",
+   "tekshiruv": "2*273/91"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz izobarik isitilib hajmi 1,2 marta ortdi, keyin porshen mahkamlanib, gaz boshlang‘ich temperaturasigacha sovitildi. Oxirgi bosim qanday o‘zgargan?",
+   "A": "1,2 marta kamaygan",
+   "B": "1,44 marta kamaygan",
+   "C": "O‘zgarmagan",
+   "D": "1,2 marta ortgan",
+   "kalit": "A",
+   "izoh": "Izobarada T 1,2 marta ortadi; izoxorik sovitishda p ∼ T, demak bosim 1,2 marta kamayadi. Oxirgi va boshlang‘ich holat bitta izotermada yotadi.",
+   "manba_bet": "331",
+   "tekshiruv": "1.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Bir xil gazning to‘rt holati berilgan: A (2 l; 300 kPa), B (3 l; 200 kPa), C (4 l; 200 kPa), D (6 l; 100 kPa). Qaysi holat qolgan uchtasi bilan bitta izotermada yotmaydi?",
+   "A": "D holat",
+   "B": "A holat",
+   "C": "C holat",
+   "D": "B holat",
+   "kalit": "C",
+   "izoh": "A, B, D holatlarda pV = 600 kPa·l, C da esa 800 kPa·l — u yuqoriroq izotermada (temperaturasi katta).",
+   "manba_bet": "322",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Shina manometri 27 °C da 200 kPa ortiqcha bosim ko‘rsatadi. Atmosfera bosimi 100 kPa, shina hajmi o‘zgarmaydi. −23 °C da manometr qancha ko‘rsatadi?",
+   "A": "150 kPa",
+   "B": "183 kPa",
+   "C": "167 kPa",
+   "D": "250 kPa",
+   "kalit": "A",
+   "izoh": "Sharl qonuniga to‘liq bosim qo‘yiladi: 300 · 250/300 = 250 kPa, manometr 250 − 100 = 150 kPa ko‘rsatadi. 167 kPa — ortiqcha bosimni to‘liq deb olish xatosi.",
+   "manba_bet": "331",
+   "tekshiruv": "300*250/300-100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz izobarik isitilganda hajmi 1,2 marta, keyin izoxorik isitilganda bosimi 1,5 marta ortdi. T₁ = 250 K bo‘lsa, oxirgi temperatura qancha?",
+   "A": "450 K",
+   "B": "675 K",
+   "C": "300 K",
+   "D": "375 K",
+   "kalit": "A",
+   "izoh": "Izobarada T₂ = 250 · 1,2 = 300 K, izoxorada T₃ = 300 · 1,5 = 450 K.",
+   "manba_bet": "331",
+   "tekshiruv": "250*1.2*1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz 280 K da izotermik ravishda 10 l dan 4 l gacha siqildi, keyin izobarik isitilib hajmi yana 10 l bo‘ldi. Oxirgi temperatura qancha?",
+   "A": "280 K",
+   "B": "700 K",
+   "C": "112 K",
+   "D": "1 750 K",
+   "kalit": "B",
+   "izoh": "Izotermada T o‘zgarmaydi (280 K); izobarada V ∼ T: T₃ = 280 · 10/4 = 700 K.",
+   "manba_bet": "326",
+   "tekshiruv": "280*10/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 2 mol ideal gazning izobarasi berilgan. Gaz bosimi qancha? (R = 8,31 J/(mol·K))",
+   "A": "200 kPa",
+   "B": "100 kPa",
+   "C": "50 kPa",
+   "D": "400 kPa",
+   "kalit": "A",
+   "izoh": "Grafikdan T = 300 K da V = 24,93 l. p = νRT/V = 2 · 8,31 · 300/0,02493 = 2·10⁵ Pa. 100 kPa — 1 mol deb olingan.",
+   "manba_bet": "327",
+   "tekshiruv": "2*8.31*300/24.93e-3/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "V, l",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 35,
+    "qadam_x": 100,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        100,
+        8.31
+       ],
+       [
+        200,
+        16.62
+       ],
+       [
+        300,
+        24.93
+       ],
+       [
+        400,
+        33.24
+       ]
+      ],
+      "nom": "p = const"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda massasi o‘zgarmas gazning 1→2 jarayoni berilgan (1-holat: 200 K, 80 kPa; 2-holat: 500 K, 140 kPa). Gaz hajmi qanday o‘zgargan?",
+   "A": "Taxminan 1,43 marta ortgan",
+   "B": "Taxminan 1,43 marta kamaygan",
+   "C": "1,75 marta ortgan",
+   "D": "O‘zgarmagan — chiziq to‘g‘ri, demak izoxora",
+   "kalit": "A",
+   "izoh": "V ∼ T/p: 200/80 = 2,5 va 500/140 ≈ 3,57, ya’ni hajm ≈ 1,43 marta ortgan. Chiziq koordinata boshidan o‘tmaydi — izoxora emas.",
+   "manba_bet": "327",
+   "tekshiruv": "(500/140)/(200/80)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 600,
+    "y_min": 0,
+    "y_max": 160,
+    "qadam_x": 100,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        200,
+        80
+       ],
+       [
+        500,
+        140
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘quvchi gazni o‘zgarmas bosimda 20 °C dan 40 °C gacha isitib, «hajm 2 marta ortdi» dedi. Hajm aslida necha foizga ortgan?",
+   "A": "5,0 %",
+   "B": "6,8 %",
+   "C": "100 %",
+   "D": "20 %",
+   "kalit": "B",
+   "izoh": "V₂/V₁ = 313/293 ≈ 1,068 — hajm 6,8 % ortgan. Selsiy graduslari nisbati olinsa, «2 marta» degan xato javob chiqadi.",
+   "manba_bet": "329",
+   "tekshiruv": "(313/293-1)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Izojarayonlar haqidagi qaysi tasdiq noto‘g‘ri?",
+   "A": "Izobarik jarayonda gaz ishi A = pΔV = νRΔT",
+   "B": "Izoxorik jarayonda gaz ish bajarmaydi va Q = ΔU bo‘ladi",
+   "C": "Izotermik jarayonda T o‘zgarmagani uchun gaz issiqlik olmaydi ham, bermaydi ham",
+   "D": "Izotermik kengayishda gaz olgan issiqlik to‘liq ishga sarflanadi",
+   "kalit": "C",
+   "izoh": "Izotermik jarayonda ΔU = 0, lekin Q = A′ ≠ 0. Issiqlik almashmaslik (Q = 0) — adiabatik jarayon sharti.",
+   "manba_bet": "324",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki gazning p–T grafigidagi izoxoralaridan 1-si 2-sidan 2 marta tikroq. Modda miqdorlari ν₁ = 3ν₂ bo‘lsa, V₁/V₂ nisbat qancha?",
+   "A": "0,5",
+   "B": "1,5",
+   "C": "6",
+   "D": "0,67",
+   "kalit": "B",
+   "izoh": "Qiyalik k = νR/V ⇒ V = νR/k: V₁/V₂ = (ν₁/ν₂)(k₂/k₁) = 3 · 1/2 = 1,5. 0,5 — modda miqdorlari farqi hisobga olinmagan.",
+   "manba_bet": "332",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezina sharcha 7 °C li ko‘chadan 27 °C li xonaga olib kirildi. Sharchadagi bosim deyarli o‘zgarmaydi. Ko‘chada sharcha diametri 20 sm bo‘lsa, xonada qancha bo‘ladi?",
+   "A": "21,4 sm",
+   "B": "20 sm",
+   "C": "77 sm",
+   "D": "20,5 sm",
+   "kalit": "D",
+   "izoh": "V ∼ T, diametr esa ∛V ga proporsional: d₂ = 20 · (300/280)^(1/3) ≈ 20,5 sm. 21,4 sm — diametr hajm kabi T ga proporsional deb olingan.",
+   "manba_bet": "328",
+   "tekshiruv": "20*(300/280)**(1/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz 300 K da izotermik kengayib hajmi 4 marta ortdi, keyin izobarik siqilib boshlang‘ich hajmga qaytdi, so‘ng izoxorik isitilib 1-holatga keldi. Siklda eng past temperatura qancha?",
+   "A": "300 K",
+   "B": "150 K",
+   "C": "1 200 K",
+   "D": "75 K",
+   "kalit": "D",
+   "izoh": "Izobarik siqishda hajm 4 marta kamayadi, demak T ham 4 marta kamayadi: 300/4 = 75 K. Keyin izoxorik isitishda 300 K ga qaytadi.",
+   "manba_bet": "331",
+   "tekshiruv": "300/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gaz isitilganda bosimi 60 kPa dan 75 kPa ga ortdi, temperaturasi esa 60 K ga ko‘tarildi. Gazning oxirgi temperaturasi Selsiy shkalasida qancha?",
+   "A": "−33 °C",
+   "B": "87 °C",
+   "C": "27 °C",
+   "D": "300 °C",
+   "kalit": "C",
+   "izoh": "Δp/p₁ = ΔT/T₁ ⇒ T₁ = 60/0,25 = 240 K, T₂ = 300 K = 27 °C. −33 °C — boshlang‘ich temperatura.",
+   "manba_bet": "332",
+   "tekshiruv": "60/0.25+60-273"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Izobarik isitishda gaz molekulalarining o‘rtacha kvadratik tezligi 20 % ortdi. Molekulalar konsentratsiyasi qanday o‘zgargan?",
+   "A": "44 % kamaygan",
+   "B": "20 % kamaygan",
+   "C": "Taxminan 16,7 % kamaygan",
+   "D": "Taxminan 30,6 % kamaygan",
+   "kalit": "D",
+   "izoh": "v ∼ √T ⇒ T 1,44 marta ortgan; p = nkT = const ⇒ n 1,44 marta kamaygan: 1 − 1/1,44 ≈ 0,306. 16,7 % — n ni 1/v ga proporsional deb olish xatosi.",
+   "manba_bet": "332",
+   "tekshiruv": "(1-1/1.44)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "27 °C, 100 kPa da 6 l hajmli gaz avval izotermik ravishda 3 l gacha siqildi, keyin izoxorik isitilib bosimi 400 kPa ga yetkazildi. Oxirgi temperatura Selsiy shkalasida qancha?",
+   "A": "127 °C",
+   "B": "54 °C",
+   "C": "600 °C",
+   "D": "327 °C",
+   "kalit": "D",
+   "izoh": "Izotermik siqishdan keyin p = 200 kPa; izoxorik isitishda bosim 2 marta ortadi: T = 600 K = 327 °C. 54 °C — Selsiy graduslari 2 ga ko‘paytirilgan.",
+   "manba_bet": "331",
+   "tekshiruv": "600-273"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil bosimdagi gazning 1-holati: 2 l, 27 °C. Qaysi holat 1-holat bilan bitta izobarada yotadi?",
+   "A": "4 l va 300 °C",
+   "B": "1 l va −150 °C",
+   "C": "3 l va 40,5 °C",
+   "D": "3 l va 177 °C",
+   "kalit": "D",
+   "izoh": "Izobarada V/T bir xil: 2/300 = 3/450, 177 °C = 450 K. 40,5 °C — Selsiy graduslari proporsiyasi; 4 l uchun 600 K = 327 °C kerak edi.",
+   "manba_bet": "326",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir xil gazning teng miqdori 1 K ga izoxorik va izobarik isitildi. Qaysi holda ko‘proq issiqlik kerak va nima uchun?",
+   "A": "Izoxorik holda — gaz ish bajarmaydi, shuning uchun ko‘proq issiqlik yutadi",
+   "B": "Izobarik holda — issiqlik ichki energiyaga ham, ishga ham sarflanadi",
+   "C": "Izoxorik holda — bosim ko‘proq ortadi",
+   "D": "Teng — temperatura bir xil o‘zgaradi",
+   "kalit": "B",
+   "izoh": "Ikkala holda ΔU bir xil. Izoxorik jarayonda Q = ΔU, izobarikda Q = ΔU + A, A = νRΔT > 0.",
+   "manba_bet": "328",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Molyar gaz doimiysi R qaysi fizik ma’noga ega?",
+   "A": "1 mol gazni o‘zgarmas bosimda 1 K ga isitganda gaz bajargan ish",
+   "B": "1 kg gazni o‘zgarmas bosimda 1 K ga isitganda bajarilgan ish",
+   "C": "1 mol gazni izotermik ravishda 2 marta kengaytirganda bajarilgan ish",
+   "D": "1 mol gazni o‘zgarmas hajmda 1 K ga isitish uchun kerak bo‘lgan issiqlik",
+   "kalit": "A",
+   "izoh": "Izobarik jarayonda A = νRΔT: ν = 1 mol, ΔT = 1 K bo‘lsa A = R. Izoxorik jarayonda ish nolga teng.",
+   "manba_bet": "328",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Temperaturalari bir xil 3 l, 100 kPa va 5 l, 300 kPa li idishlar tutashtirildi, so‘ng umumiy hajm izotermik ravishda 2 marta kamaytirildi. Oxirgi bosim qancha?",
+   "A": "450 kPa",
+   "B": "800 kPa",
+   "C": "225 kPa",
+   "D": "400 kPa",
+   "kalit": "A",
+   "izoh": "Tutashtirilgach p = (300 + 1 500)/8 = 225 kPa; hajm 2 marta kamayganda bosim 450 kPa. 400 kPa — bosimlar o‘rtachasi 2 ga ko‘paytirilgan.",
+   "manba_bet": "323",
+   "tekshiruv": "2*(100*3+300*5)/8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Izotermik siqishda gaz bosimi 2,5 marta ortdi, zichligi esa 1,5 kg/m³ ga ortdi. Gazning boshlang‘ich zichligi qancha bo‘lgan?",
+   "A": "1 kg/m³",
+   "B": "2,5 kg/m³",
+   "C": "3,75 kg/m³",
+   "D": "0,6 kg/m³",
+   "kalit": "A",
+   "izoh": "ρ ∼ p ⇒ ρ₂ = 2,5ρ₁, Δρ = 1,5ρ₁ = 1,5 kg/m³ ⇒ ρ₁ = 1 kg/m³. 0,6 kg/m³ — Δρ to‘g‘ridan-to‘g‘ri 2,5 ga bo‘lingan.",
+   "manba_bet": "322",
+   "tekshiruv": "1.5/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘zgarmas hajmli gaz termometri erayotgan muzda (0 °C) 80 kPa, suyuqlikka botirilganda 104 kPa ko‘rsatdi. Suyuqlik temperaturasi qancha?",
+   "A": "24 °C",
+   "B": "81,9 °C",
+   "C": "30 °C",
+   "D": "355 °C",
+   "kalit": "B",
+   "izoh": "T = 273 · 104/80 ≈ 354,9 K, ya’ni 81,9 °C. 355 — kelvindagi qiymat; 24 — bosimlar farqi.",
+   "manba_bet": "334",
+   "tekshiruv": "273*104/80-273"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Velosiped nasosi silindrining uzunligi 30 sm, undagi havo bosimi 100 kPa. Shinadagi bosim 250 kPa. Porshen necha santimetr surilganda havo shinaga o‘ta boshlaydi? (T = const)",
+   "A": "18 sm",
+   "B": "75 sm",
+   "C": "12 sm",
+   "D": "15 sm",
+   "kalit": "A",
+   "izoh": "Klapan p = 250 kPa da ochiladi: L₂ = 30 · 100/250 = 12 sm, porshen 30 − 12 = 18 sm suriladi. 12 sm — qolgan havo ustuni.",
+   "manba_bet": "322",
+   "tekshiruv": "30-30*100/250"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Berk idishdagi gaz −123 °C dan 177 °C gacha isitildi. Bosim necha marta ortdi?",
+   "A": "2 marta",
+   "B": "3 marta",
+   "C": "1,44 marta",
+   "D": "300 marta",
+   "kalit": "B",
+   "izoh": "T₁ = 150 K, T₂ = 450 K: p₂/p₁ = 3. 1,44 — Selsiy graduslari modullari nisbati; temperatura faqat kelvinda qo‘yiladi.",
+   "manba_bet": "331",
+   "tekshiruv": "450/150"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Gey-Lyussak qonunining V = V₀(1 + αt) ko‘rinishida V₀ qaysi hajm?",
+   "A": "Gazning normal atmosfera bosimidagi hajmi",
+   "B": "Gazning boshlang‘ich (istalgan temperaturadagi) hajmi",
+   "C": "Gazning 0 °C dagi hajmi",
+   "D": "Gazning 0 K dagi hajmi",
+   "kalit": "C",
+   "izoh": "V₀ — 0 °C dagi hajm: 1 °C ga isitilganda hajm aynan shu hajmning 1/273 qismiga ortadi. Boshlang‘ich holat 0 °C bo‘lmasa, V₁/T₁ = V₂/T₂ ishlatiladi.",
+   "manba_bet": "326",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil massali vodorod (M = 2 g/mol) va kislorod (M = 32 g/mol) bir xil hajmli idishlarda. p–T grafigidagi izoxoralar qiyaliklari nisbati k_H/k_O qancha?",
+   "A": "0,0625",
+   "B": "4",
+   "C": "16",
+   "D": "1",
+   "kalit": "C",
+   "izoh": "k = νR/V, ν = m/M: m va V bir xil bo‘lsa k ∼ 1/M, k_H/k_O = 32/2 = 16. 4 — molyar massalar nisbatining ildizi.",
+   "manba_bet": "332",
+   "tekshiruv": "32/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Gey-Lyussak qonuni bo‘yicha T = 0 da V = 0 chiqadi. Nega izobaraning koordinata boshiga yaqin qismi punktir bilan chiziladi?",
+   "A": "Grafikning bu qismini tajribada olish uchun gaz massasi yetmaydi",
+   "B": "Past temperaturada bosim keskin ortib ketadi",
+   "C": "Juda past temperaturalarda real gaz suyulib qoladi va qonun bajarilmaydi",
+   "D": "Absolyut nolda molekulalar yo‘qolib, gaz hajmi nolga teng bo‘ladi",
+   "kalit": "C",
+   "izoh": "Qonun ideal gaz uchun o‘rinli; past temperaturada real gaz suyuqlikka aylanadi, shuning uchun bu qism faqat davom ettirilgan chiziq.",
+   "manba_bet": "327",
+   "tekshiruv": null
+  }
+ ]
+}

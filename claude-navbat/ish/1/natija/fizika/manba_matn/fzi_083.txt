@@ -1,0 +1,882 @@
+mavzu_id: 761
+mavzu_kodi: fzi_083
+mavzu: Nuqtaviy zaryad va zaryadlangan sharning potensiali
+bolim: ELEKTROSTATIKA
+manba: UZZEHN Fizika Premium qo'llanma, 11.4 (473–476: nuqtaviy zaryad potensiali φ = kq/(εr), φ₂/φ₁ = r₁/r₂, superpozitsiya φ = φ₁ + φ₂ + …, nol potensial nuqtasi r₁ = |q₁|l/(|q₁| + |q₂|), sirtiy va hajmiy zaryadlangan shar potensiali, 1,5φ₀, sharlarni tutashtirish q₁′ = R₁(q₁ + q₂)/(R₁ + R₂), φ′ = (φ₁R₁ + φ₂R₂)/(R₁ + R₂), N ta tomchi φ = N^(2/3)φ₀, o'tkir joylarda zaryad)
+
+# 1 Fakt 473
+S: Muhitdagi nuqtaviy zaryad potensiali qaysi formula bilan hisoblanadi?
++ φ = kq/(εr)
+- φ = kq/(εr²)
+- φ = kq²/(εr)
+- φ = kεq/r
+I: Nuqtaviy zaryad potensiali zaryadga to'g'ri, masofaga teskari proporsional. kq/(εr²) — kuchlanganlik formulasi.
+
+# 1 Fakt 473
+S: Musbat nuqtaviy zaryad atrofidagi nuqtalarda potensial qanday ishorali?
++ Musbat
+- Manfiy
+- Nolga teng
+- Masofaga qarab ishorasi almashadi
+I: φ = kq/(εr), q > 0 bo'lsa, istalgan masofada φ > 0.
+
+# 1 Fakt 473
+S: Manfiy nuqtaviy zaryad atrofidagi nuqtalarda potensial qanday ishorali?
++ Manfiy
+- Musbat
+- Nolga teng
+- Yaqinda manfiy, uzoqda musbat
+I: Qo'llanmaga ko'ra, manfiy zaryad atrofida potensial manfiy, cheksizlikda esa nolga intiladi.
+
+# 1 Tushuncha 473
+S: Nuqtaviy zaryaddan uzoqlashgan sari potensial moduli qanday o'zgaradi?
++ Kamayadi va cheksizlikda nolga intiladi
+- Ortadi va cheksizlikda eng katta bo'ladi
+- O'zgarmaydi
+- Kamayadi va ma'lum masofada ishorasini o'zgartiradi
+I: |φ| ~ 1/r: masofa ortishi bilan kamayadi, cheksizlikda nolga intiladi.
+
+# 1 Fakt 473
+S: Maydonni bir nechta nuqtaviy zaryad hosil qilsa, nuqtadagi natijaviy potensial qanday topiladi?
++ Har bir zaryad potensiallarining algebraik yig'indisi sifatida
+- Potensiallarning vektor yig'indisi sifatida
+- Potensiallar modullarining yig'indisi sifatida
+- Potensiallar kvadratlari yig'indisidan ildiz olib
+I: Potensial skalyar, shuning uchun φ = φ₁ + φ₂ + … ishorasi bilan qo'shiladi; vektor qo'shish kerak emas.
+
+# 1 Tushuncha 473
+S: Nuqtaviy zaryad potensiali zaryaddan nuqtagacha masofaga qanday bog'liq?
++ Masofaga teskari proporsional
+- Masofa kvadratiga teskari proporsional
+- Masofaga to'g'ri proporsional
+- Masofaga bog'liq emas
+I: φ ~ 1/r. Masofa kvadratiga teskari proporsional kattalik — kuchlanganlik E.
+
+# 1 Fakt 474
+S: O'tkazgichga berilgan zaryad qayerda joylashadi?
++ O'tkazgich sirtida
+- O'tkazgich markazida
+- Butun hajm bo'ylab tekis
+- Sirt va markazda teng miqdorda
+I: Qo'llanmaga ko'ra, o'tkazgichga berilgan zaryad uning sirtida joylashadi.
+
+# 1 Fakt 474
+S: Sirtiy zaryadlangan shar ichida maydon kuchlanganligi qanday?
++ Nolga teng
+- Markazga qarab ortadi
+- Sirtdagi qiymatga teng
+- Markazda cheksiz katta
+I: Sirtiy zaryadlangan shar ichida maydon yo'q, E = 0.
+
+# 1 Fakt 474
+S: Sirtiy zaryadlangan shar ichida potensial qanday?
++ O'zgarmas va sirtdagiga teng
+- Nolga teng
+- Markazda sirtdagidan 1,5 marta katta
+- Markazga yaqinlashgan sari kamayadi
+I: Ichkarida maydon yo'q, shuning uchun potensial o'zgarmas va φ₀ = kQ/(εR) ga teng. 1,5φ₀ — hajmiy zaryadlangan shar markazi uchun.
+
+# 1 Fakt 474
+S: Zaryadlangan shar tashqarisida (r > R) potensial qanday hisoblanadi?
++ Butun zaryad markazga to'plangandek, nuqtaviy zaryadnikidek
+- Sirtdagi potensialga teng, o'zgarmas
+- Nolga teng
+- Masofa kvadratiga teskari proporsional
+I: Shar tashqarisida φ = kQ/(εr), ya'ni zaryad markazda turgan nuqtaviy zaryad kabi.
+
+# 1 Fakt 474
+S: Hajm bo'yicha tekis zaryadlangan dielektrik shar markazidagi potensial sirtdagidan necha marta katta?
++ 1,5 marta
+- 2 marta
+- 3 marta
+- Teng
+I: Hajmiy shar ichida φr = φ₀(3 − r²/R²)/2, markazda (r = 0) 1,5φ₀.
+T: 1.5
+
+# 1 Fakt 474
+S: Zaryadlangan o'tkazgich sirtining barcha nuqtalari qanday xususiyatga ega?
++ Bir xil potensialga ega
+- Kuchlanganligi nolga teng
+- Zaryadga ega emas
+- Potensiali nolga teng
+I: O'tkazgich sirtining barcha nuqtalari bir xil potensialli — sirt ekvipotensial.
+
+# 1 Fakt 474
+S: Ikki zaryadlangan o'tkazgich shar tekkizilsa, zaryad qachongacha oqadi?
++ Potensiallar tenglashguncha
+- Zaryadlar tenglashguncha
+- Sirtdagi kuchlanganliklar tenglashguncha
+- Sharlardan biri zaryadsizlanguncha
+I: Zaryad potensiali katta shardan kichigiga oqadi va potensiallar tenglashganda to'xtaydi.
+
+# 1 Fakt 474
+S: Tekkizilgan ikki o'tkazgich sharning umumiy zaryadi qanday taqsimlanadi?
++ Saqlanadi va radiuslarga proporsional taqsimlanadi
+- Saqlanadi va sharlar orasida teng bo'linadi
+- Saqlanadi va radiuslar kvadratlariga proporsional taqsimlanadi
+- Kamayadi, qolgani radiuslarga proporsional bo'linadi
+I: Potensiallar tenglashganda q₁/R₁ = q₂/R₂, umumiy zaryad esa saqlanadi.
+
+# 1 Fakt 474
+S: Tekkizilgan ikki shar orasida zaryad qaysi yo'nalishda oqadi?
++ Potensiali katta shardan potensiali kichik sharga
+- Zaryadi katta shardan zaryadi kichik sharga
+- Radiusi katta shardan radiusi kichik sharga
+- Doim radiusi kichik shardan katta sharga
+I: Zaryadning oqishini zaryad miqdori yoki radius emas, potensiallar farqi belgilaydi.
+
+# 1 Fakt 476
+S: Zaryad o'tkazgich sirtining qaysi joylarida ko'proq to'planadi?
++ O'tkir (egriligi katta) joylarida
+- Tekis joylarida
+- Botiq joylarida
+- Sirt bo'ylab tekis taqsimlanadi
+I: Qo'llanmaga ko'ra, zaryad o'tkazgichning o'tkir, egriligi katta joylarida ko'proq to'planadi.
+
+# 1 Fakt 476
+S: Nuqtaviy zaryaddan masofa 2 marta orttirilsa, potensial va kuchlanganlik qanday o'zgaradi?
++ φ 2 marta, E 4 marta kamayadi
+- Ikkalasi ham 2 marta kamayadi
+- φ 4 marta, E 2 marta kamayadi
+- Ikkalasi ham 4 marta kamayadi
+I: φ ~ 1/r, E ~ 1/r²: potensial 2 marta, kuchlanganlik 4 marta kamayadi.
+
+# 1 Fakt 475
+S: Sirtidagi potensiali φ₀ bo'lgan zaryadlangan sharning markazidan 2R masofadagi potensial qanday?
++ φ₀/2
+- φ₀/4
+- φ₀
+- 2φ₀
+I: Tashqarida φ = φ₀R/r, r = 2R da φ₀/2. φ₀/4 — potensial r² ga teskari proporsional deb olingan.
+
+# 1 Tushuncha 473
+S: Har xil ishorali ikki nuqtaviy zaryadni tutashtiruvchi kesmada qanday nuqta albatta mavjud?
++ Potensiali nolga teng nuqta
+- Kuchlanganligi nolga teng nuqta
+- Potensiali cheksiz katta nuqta
+- Barcha nuqtalarda potensial musbat
+I: Musbat va manfiy potensiallar algebraik qo'shiladi, shuning uchun kesmada ular o'zaro yo'qotadigan nuqta bor.
+
+# 1 Fakt 474
+S: Radiuslari teng, potensiallari φ₁ va φ₂ bo'lgan ikki shar tekkizilsa, ularning umumiy potensiali qanday bo'ladi?
++ (φ₁ + φ₂)/2
+- φ₁ + φ₂
+- √(φ₁φ₂)
+- φ₁φ₂/(φ₁ + φ₂)
+I: φ′ = (φ₁R₁ + φ₂R₂)/(R₁ + R₂), R₁ = R₂ bo'lganda o'rta arifmetik qiymat chiqadi.
+
+# 2 Masala 473
+S: Vakuumdagi 2 nC nuqtaviy zaryaddan 6 sm masofadagi nuqtaning potensiali qancha? k = 9·10⁹ N·m²/C².
++ 300 V
+- 5 kV
+- 3 V
+- 30 V
+I: φ = kq/r = 9·10⁹ · 2·10⁻⁹ / 0,06 = 300 V. 5 kV — masofa kvadratga oshirilgan.
+T: 9e9*2e-9/0.06
+
+# 2 Masala 473
+S: Vakuumdagi −4 nC nuqtaviy zaryaddan 12 sm masofadagi nuqtaning potensiali qancha? k = 9·10⁹ N·m²/C².
++ −300 V
+- −2,5 kV
+- −3 kV
+- −150 V
+I: φ = kq/r = 9·10⁹ · (−4·10⁻⁹) / 0,12 = −300 V. −2,5 kV — r² ga bo'lingan.
+T: -9e9*4e-9/0.12
+
+# 2 Masala 473
+S: Vakuumdagi nuqtaviy zaryaddan 20 sm masofada potensial 450 V. Zaryad qancha? k = 9·10⁹ N·m²/C².
++ 10 nC
+- 2 nC
+- 50 nC
+- 1 nC
+I: q = φr/k = 450 · 0,2 / 9·10⁹ = 10⁻⁸ C. 2 nC — r² ishlatilgan.
+T: 450*0.2/9e9*1e9
+
+# 2 Masala 473
+S: Dielektrik singdiruvchanligi 3 bo'lgan suyuqlikda 6 nC nuqtaviy zaryaddan 9 sm masofadagi potensial qancha? k = 9·10⁹ N·m²/C².
++ 200 V
+- 600 V
+- 66,7 V
+- 2,2 kV
+I: φ = kq/(εr) = 9·10⁹ · 6·10⁻⁹ / (3 · 0,09) = 200 V. 600 V — ε hisobga olinmagan.
+T: 9e9*6e-9/(3*0.09)
+
+# 2 Masala 473
+S: Uchta nuqtaviy zaryad A nuqtada mos ravishda 40 V, −65 V va 10 V potensial hosil qiladi. A nuqtadagi natijaviy potensial qancha?
++ −15 V
+- 115 V
+- −95 V
+- 35 V
+I: Potensiallar ishorasi bilan qo'shiladi: 40 − 65 + 10 = −15 V. 115 V — modullar qo'shilgan.
+T: 40-65+10
+
+# 2 Masala 473
+S: Nuqtaviy zaryaddan 15 sm masofada potensial 80 V. Shu zaryaddan 40 sm masofadagi potensial qancha?
++ 30 V
+- 11,25 V
+- 213 V
+- 60 V
+I: φ₂/φ₁ = r₁/r₂: φ₂ = 80 · 15/40 = 30 V. 11,25 V — potensial r² ga teskari deb olingan.
+T: 80*15/40
+
+# 2 Masala 474
+S: Radiusi 5 sm bo'lgan metall sharga 1 nC zaryad berildi. Shar markazidagi potensial qancha? k = 9·10⁹ N·m²/C².
++ 180 V
+- 0
+- 270 V
+- 3,6 kV
+I: Sirtiy shar ichida potensial sirtdagiga teng: φ = kQ/R = 9·10⁹ · 10⁻⁹ / 0,05 = 180 V. 270 V — hajmiy shar formulasi.
+T: 9e9*1e-9/0.05
+
+# 2 Masala 474
+S: Radiusi 10 sm bo'lgan zaryadlangan shar sirtidagi potensial 400 V. Shar markazidan 40 sm masofadagi potensial qancha?
++ 100 V
+- 25 V
+- 400 V
+- 80 V
+I: Tashqarida φ = φ₀R/r = 400 · 10/40 = 100 V. 80 V — masofa sirtdan (50 sm) olingan.
+T: 400*10/40
+
+# 2 Masala 474
+S: Radiusi 8 sm bo'lgan metall sharning sirtidagi potensial 250 V. Shar markazidan 3 sm masofadagi nuqtaning potensiali qancha?
++ 250 V
+- 0
+- 93,75 V
+- 667 V
+I: Sirtiy zaryadlangan shar ichida potensial o'zgarmas va sirtdagiga teng.
+T: 250
+
+# 2 Masala 474
+S: Hajm bo'yicha tekis zaryadlangan dielektrik shar sirtidagi potensial 60 V. Shar markazidagi potensial qancha?
++ 90 V
+- 60 V
+- 120 V
+- 0
+I: Hajmiy shar markazida φ = 1,5φ₀ = 90 V. 60 V — sirtiy shar holati.
+T: 60*1.5
+
+# 2 Masala 474
+S: Radiuslari teng, potensiallari 120 V va 40 V bo'lgan ikki metall shar tekkizildi. Ularning umumiy potensiali qancha?
++ 80 V
+- 160 V
+- 40 V
+- 120 V
+I: R₁ = R₂ bo'lsa, φ′ = (φ₁ + φ₂)/2 = 80 V. 40 V — ayirmaning yarmi olingan.
+T: (120+40)/2
+
+# 2 Masala 474
+S: Potensiali 5 V bo'lgan 27 ta bir xil zaryadlangan simob tomchisi qo'shilib, bitta katta tomchi hosil qildi. Uning potensiali qancha?
++ 45 V
+- 15 V
+- 135 V
+- 5 V
+I: φ = N^(2/3)φ₀ = 27^(2/3) · 5 = 9 · 5 = 45 V. 135 V — zaryad bilan birga radius ham ortishi unutilgan.
+T: 27**(2/3)*5
+
+# 2 Masala 473
+S: Vakuumda +6 nC va −2 nC nuqtaviy zaryadlardan A nuqtagacha masofalar mos ravishda 18 sm va 9 sm. A nuqtadagi potensial qancha? k = 9·10⁹ N·m²/C².
++ 100 V
+- 500 V
+- 0
+- 250 V
+I: φ = k(q₁/r₁ + q₂/r₂) = 300 − 200 = 100 V. 500 V — manfiy zaryad potensiali ham musbat olingan.
+T: 9e9*(6e-9/0.18-2e-9/0.09)
+
+# 2 Masala 473
+S: +2 nC va −6 nC nuqtaviy zaryadlar orasidagi masofa 20 sm. Zaryadlar orasidagi kesmada potensial nolga teng nuqta qayerda?
++ 1-zaryaddan 5 sm masofada
+- 1-zaryaddan 15 sm masofada
+- Kesma o'rtasida, 10 sm masofada
+- 1-zaryaddan 4 sm masofada
+I: r₁ = |q₁|l/(|q₁| + |q₂|) = 2 · 20/8 = 5 sm. Nol nuqta moduli kichik zaryadga yaqin bo'ladi.
+T: 2/(2+6)*20
+
+# 2 Masala 474
+S: Radiusi 3 sm bo'lgan metall sharning potensiali 600 V. Sharning zaryadi qancha? k = 9·10⁹ N·m²/C².
++ 2 nC
+- 0,06 nC
+- 200 nC
+- 20 nC
+I: q = φR/k = 600 · 0,03 / 9·10⁹ = 2·10⁻⁹ C. 200 nC — santimetr metrga o'tkazilmagan.
+T: 600*0.03/9e9*1e9
+
+# 2 Qo'llash 476
+S: Musbat zaryadlangan, izolyatsiyalangan o'tkazgich sim bilan Yerga ulandi. Nima sodir bo'ladi?
++ Zaryad Yerga oqib ketadi, o'tkazgich potensiali nolga tenglashadi
+- Yerdan qo'shimcha musbat zaryad keladi, potensial ortadi
+- Zaryad ham, potensial ham o'zgarmaydi
+- Zaryad saqlanadi, potensiali ikki marta ortadi
+I: Yer potensiali nol deb olinadi; Yerga ulangan o'tkazgichdan zaryad Yerga oqib ketadi.
+
+# 2 Masala 474
+S: Radiusi 5 sm, zaryadi 3 nC bo'lgan shar sirtidan 10 sm uzoqlikdagi nuqtaning potensiali qancha? k = 9·10⁹ N·m²/C².
++ 180 V
+- 270 V
+- 540 V
+- 90 V
+I: Markazgacha masofa r = 5 + 10 = 15 sm: φ = kQ/r = 27/0,15 = 180 V. 270 V — masofa sirtdan olingan.
+T: 9e9*3e-9/0.15
+
+# 2 Masala 473
+S: Vakuumdagi 8 nC nuqtaviy zaryaddan 24 sm masofaga 1 nC zaryad qo'yildi. Uning potensial energiyasi qancha? k = 9·10⁹ N·m²/C².
++ 0,3 μJ
+- 1,25 μJ
+- 2,4 μJ
+- 0,03 μJ
+I: φ = kQ/r = 72/0,24 = 300 V, W = qφ = 10⁻⁹ · 300 = 3·10⁻⁷ J. 1,25 μJ — masofa kvadratga oshirilgan.
+T: 9e9*8e-9/0.24*1e-9*1e6
+
+# 2 Masala 473
+S: Nuqtaviy zaryaddan 6 sm masofada potensial 200 V. Qanday masofada potensial 50 V bo'ladi?
++ 24 sm
+- 12 sm
+- 1,5 sm
+- 48 sm
+I: r₂ = r₁φ₁/φ₂ = 6 · 200/50 = 24 sm. 12 sm — potensial r² ga teskari deb olingan.
+T: 6*200/50
+
+# 2 Masala 474
+S: Radiuslari 2 sm va 6 sm bo'lgan metall sharlar uzun ingichka sim bilan tutashtirilgan, umumiy zaryadi 16 nC. Kichik sharda qancha zaryad bor?
++ 4 nC
+- 8 nC
+- 12 nC
+- 1,6 nC
+I: Zaryad radiuslarga proporsional: q₁ = R₁Q/(R₁ + R₂) = 2 · 16/8 = 4 nC. 12 nC — katta shardagi zaryad.
+T: 2*16/8
+
+# 3 Masala 474
+S: Hajm bo'yicha tekis zaryadlangan dielektrik shar sirtidagi potensial 80 V. Markazdan R/2 masofadagi nuqtaning potensiali qancha?
++ 110 V
+- 120 V
+- 80 V
+- 40 V
+I: φr = φ₀(3 − r²/R²)/2 = 40 · (3 − 0,25) = 110 V. 120 V — markazdagi qiymat.
+T: 80/2*(3-0.25)
+
+# 3 Masala 473
+S: Nuqtaviy zaryad maydonining bir nuqtasida potensial 90 V, kuchlanganlik 450 V/m. Shu nuqta zaryaddan qancha uzoqlikda va zaryad qancha? k = 9·10⁹ N·m²/C².
++ 20 sm; 2 nC
+- 5 sm; 0,5 nC
+- 40 sm; 4 nC
+- 20 sm; 0,4 nC
+I: φ/E = r = 0,2 m; q = φr/k = 90 · 0,2 / 9·10⁹ = 2·10⁻⁹ C. 5 sm — nisbat teskari olingan.
+T: 90/450*100
+
+# 3 Masala 473
+S: Vakuumda +4 nC zaryad x = 0 da, −1 nC zaryad x = 10 sm da turibdi. x = 5 sm nuqtadagi potensial qancha? k = 9·10⁹ N·m²/C².
++ 540 V
+- 900 V
+- 1 080 V
+- 270 V
+I: φ = k(q₁ + q₂)/r = 9·10⁹ · 3·10⁻⁹ / 0,05 = 540 V. 900 V — ikkala potensial musbat olingan.
+T: 9e9*(4e-9-1e-9)/0.05
+
+# 3 Masala 473
+S: Vakuumdagi 8 nC zaryaddan 12 sm masofadagi nuqtadan 36 sm masofadagi nuqtaga 3 nC zaryad ko'chdi. Maydon ishi qancha? k = 9·10⁹ N·m²/C².
++ 1,2 μJ
+- 1,8 μJ
+- 0,6 μJ
+- 2,4 μJ
+I: φ₁ = 600 V, φ₂ = 200 V; A = q(φ₁ − φ₂) = 3·10⁻⁹ · 400 = 1,2·10⁻⁶ J. 2,4 μJ — potensiallar qo'shilgan.
+T: 3e-9*(9e9*8e-9/0.12-9e9*8e-9/0.36)*1e6
+
+# 3 Masala 474
+S: Radiusi 2 sm, potensiali 300 V bo'lgan shar radiusi 4 sm bo'lgan zaryadsiz uzoq shar bilan ingichka sim orqali tutashtirildi. Umumiy potensial qancha?
++ 100 V
+- 150 V
+- 200 V
+- 300 V
+I: φ′ = (φ₁R₁ + φ₂R₂)/(R₁ + R₂) = 300 · 2/6 = 100 V. 150 V — radiuslar teng deb olingan.
+T: 300*2/6
+
+# 3 Masala 474
+S: Radiusi 3 sm, zaryadi 9 nC bo'lgan shar radiusi 6 sm bo'lgan zaryadsiz shar bilan tutashtirildi. Birinchi shardan ikkinchisiga qancha zaryad o'tdi?
++ 6 nC
+- 4,5 nC
+- 3 nC
+- 7,2 nC
+I: q₁′ = R₁Q/(R₁ + R₂) = 3 · 9/9 = 3 nC, o'tgan zaryad 9 − 3 = 6 nC. 4,5 nC — zaryad teng bo'lingan deb olingan.
+T: 9-3*(9+0)/(3+6)
+
+# 3 Masala 474
+S: Radiusi 2 sm sharda 6 nC zaryad bor. Radiusi 5 sm bo'lgan ikkinchi sharda qancha zaryad bo'lsa, ular tekkizilganda zaryad o'tmaydi?
++ 15 nC
+- 2,4 nC
+- 37,5 nC
+- 6 nC
+I: Zaryad o'tmasligi uchun q₁/R₁ = q₂/R₂: q₂ = 6 · 5/2 = 15 nC. 37,5 nC — radius kvadratlari olingan.
+T: 6*5/2
+
+# 3 Taqqoslash 475
+S: Zaryadi va radiusi bir xil bo'lgan ikki shar bor: biri sirtiy, ikkinchisi hajm bo'yicha tekis zaryadlangan. Ularning potensiallari haqidagi qaysi fikr to'g'ri?
++ Markazda hajmiy sharniki 1,5 marta katta, tashqarida potensiallar teng
+- Markazda teng, tashqarida hajmiy sharniki katta
+- Markazda sirtiy sharniki katta, tashqarida teng
+- Hamma nuqtalarda potensiallar teng
+I: Markazda hajmiy shar 1,5φ₀, sirtiy shar φ₀; tashqarida ikkalasi ham φ₀R/r.
+
+# 3 Tushuncha 473
+S: Manfiy nuqtaviy zaryadga yaqinlashgan sari maydon potensiali qanday o'zgaradi?
++ Kamayadi (tobora manfiyroq bo'ladi)
+- Ortadi
+- O'zgarmaydi
+- Avval ortadi, keyin kamayadi
+I: φ = kq/r, q < 0: r kamayganda φ modul jihatdan ortadi, lekin manfiy bo'lgani uchun qiymati kamayadi.
+
+# 3 Masala 473
+S: Kvadrat uchlarida +2 nC, +2 nC, +2 nC va −2 nC zaryadlar turibdi, ularning har biridan kvadrat markazigacha masofa 9 sm. Markazdagi potensial qancha? k = 9·10⁹ N·m²/C².
++ 400 V
+- 800 V
+- 0
+- 200 V
+I: φ = k(2 + 2 + 2 − 2)·10⁻⁹ / 0,09 = 400 V. 800 V — manfiy zaryad potensiali ham musbat olingan.
+T: 9e9*(3*2e-9-2e-9)/0.09
+
+# 3 Masala 476
+S: Nuqtaviy zaryaddan r masofada potensial 120 V, kuchlanganlik 600 V/m. 3r masofada ular qanday bo'ladi?
++ 40 V; ≈ 67 V/m
+- 40 V; 200 V/m
+- 13,3 V; ≈ 67 V/m
+- 40 V; 600 V/m
+I: φ ~ 1/r: 120/3 = 40 V; E ~ 1/r²: 600/9 ≈ 67 V/m. 200 V/m — E ham 1/r ga bog'liq deb olingan.
+T: 120/3
+
+# 3 Masala 474
+S: Har birining potensiali 12 V bo'lgan 64 ta bir xil zaryadlangan tomchi qo'shilib, bitta tomchi hosil bo'ldi. Uning potensiali qancha?
++ 192 V
+- 48 V
+- 768 V
+- 12 V
+I: Zaryad 64 marta, radius ∛64 = 4 marta ortadi: φ = 64/4 · 12 = 192 V. 48 V — N^(1/3) olingan.
+T: 64**(2/3)*12
+
+# 3 Masala 474
+S: Bir xil zaryadlangan tomchilar qo'shilganda katta tomchi potensiali bitta tomchinikidan 9 marta katta bo'ldi. Nechta tomchi qo'shilgan?
++ 27
+- 9
+- 81
+- 729
+I: φ/φ₀ = N^(2/3) = 9, bundan N = 9^(3/2) = 27. 729 — N³ olingan.
+T: 9**1.5
+
+# 3 Sabab-oqibat 474
+S: Nima uchun sirtiy zaryadlangan shar ichida potensial o'zgarmas va sirtdagiga teng?
++ Ichkarida maydon yo'q, zaryadni ko'chirishda ish bajarilmaydi
+- Ichkaridagi zaryadlar maydonlari bir-birini kuchaytiradi
+- Potensial hech qachon masofaga bog'liq emas
+- Shar ichida potensial doim nolga teng
+I: E = 0 bo'lgani uchun ichkarida A = q(φ₁ − φ₂) = 0, demak barcha nuqtalarda φ bir xil va sirtdagiga teng.
+
+# 3 Masala 474
+S: Radiusi 4 sm, zaryadi 4 nC bo'lgan shar dielektrik singdiruvchanligi 2 bo'lgan suyuqlikda turibdi. Shar sirtidagi potensial qancha? k = 9·10⁹ N·m²/C².
++ 450 V
+- 900 V
+- 225 V
+- 11,25 kV
+I: φ₀ = kQ/(εR) = 9·10⁹ · 4·10⁻⁹ / (2 · 0,04) = 450 V. 900 V — ε hisobga olinmagan.
+T: 9e9*4e-9/(2*0.04)
+
+# 3 Masala 474
+S: Radiusi 6 sm bo'lgan zaryadlangan metall shar markazidan 30 sm masofada potensial 60 V. Shar markazidagi potensial qancha?
++ 300 V
+- 0
+- 450 V
+- 60 V
+I: kQ = φr = 60 · 0,3 = 18 V·m; markazdagi potensial sirtdagiga teng: φ₀ = 18/0,06 = 300 V. 450 V — hajmiy shar uchun.
+T: 60*30/6
+
+# 3 Masala 473
+S: q va −3q nuqtaviy zaryadlar orasidagi masofa 24 sm. Zaryadlar orasidagi kesmada potensial nol bo'lgan nuqta q zaryaddan qancha uzoqda?
++ 6 sm
+- 18 sm
+- 12 sm
+- 8 sm
+I: r₁ = |q|l/(|q| + 3|q|) = 24/4 = 6 sm. 8 sm — l ni 3 ga bo'lish xatosi.
+T: 24/4
+
+# 3 Masala 474
+S: Radiusi 5 sm, zaryadi 10 nC bo'lgan shar sirtidagi 2 nC zaryad cheksizlikka ko'chirilganda maydon qancha ish bajaradi? k = 9·10⁹ N·m²/C².
++ 3,6 μJ
+- 1,8 μJ
+- 72 μJ
+- 0
+I: φ₀ = kQ/R = 1 800 V, A = q(φ₀ − 0) = 2·10⁻⁹ · 1 800 = 3,6·10⁻⁶ J. 72 μJ — R² ga bo'lingan.
+T: 2e-9*9e9*1e-8/0.05*1e6
+
+# 3 Taqqoslash 474
+S: Radiuslari R va 3R bo'lgan ikki metall sharga bir xil zaryad berildi. Ularning potensiallari φ₁ va φ₂ qanday bog'langan?
++ φ₁ = 3φ₂
+- φ₂ = 3φ₁
+- φ₁ = 9φ₂
+- φ₁ = φ₂
+I: φ = kQ/R: zaryad bir xil bo'lsa, radiusi 3 marta kichik sharning potensiali 3 marta katta.
+T: 3
+
+# 3 Masala 473
+S: Tomoni 30 sm bo'lgan teng tomonli uchburchakning ikki uchida +3 nC va +6 nC zaryadlar turibdi. Uchinchi uchidagi potensial qancha? k = 9·10⁹ N·m²/C².
++ 270 V
+- 90 V
+- 180 V
+- 2,7 V
+I: φ = k(q₁ + q₂)/a = 9·10⁹ · 9·10⁻⁹ / 0,3 = 270 V. 90 V va 180 V — faqat bitta zaryad hisobga olingan.
+T: 9e9*9e-9/0.3
+
+# 4 Masala 473
+S: Vakuumda +1 nC va −4 nC nuqtaviy zaryadlar orasidagi masofa 15 sm. Ularni tutashtiruvchi to'g'ri chiziqda potensial nol bo'lgan nuqtalar +1 nC zaryaddan qanday masofada?
++ 3 sm (zaryadlar orasida) va 5 sm (tashqarida, +1 nC tomonda)
+- Faqat 3 sm (zaryadlar orasida)
+- 3 sm (zaryadlar orasida) va 20 sm (tashqarida, −4 nC tomonda)
+- 12 sm (zaryadlar orasida) va 5 sm (tashqarida)
+I: Orada: 1/x = 4/(15 − x), x = 3 sm. Tashqarida modul kichik zaryad tomonda: 1/x = 4/(x + 15), x = 5 sm.
+T: 1/5*15
+
+# 4 Grafik/jadval 475
+S: Grafikda zaryadlangan metall shar potensialining markazgacha masofaga bog'liqligi berilgan. Sharning zaryadi qancha? k = 9·10⁹ N·m²/C².
+R: {"tur":"grafik","x":"r, sm","y":"φ, V","x_min":0,"x_max":12,"y_min":0,"y_max":600,"qadam_x":3,"qadam_y":100,"chiziqlar":[{"nuqtalar":[[0,600],[3,600],[6,300],[9,200],[12,150]],"nom":"φ(r)"}]}
++ 2 nC
+- 4 nC
+- 1 nC
+- 6 nC
+I: Grafikdan R = 3 sm, φ₀ = 600 V: Q = φ₀R/k = 600 · 0,03 / 9·10⁹ = 2·10⁻⁹ C. 4 nC — 6 sm masofa bilan 600 V olingan.
+T: 600*0.03/9e9*1e9
+
+# 4 Grafik/jadval 475
+S: Grafikda hajm bo'yicha tekis zaryadlangan dielektrik shar potensialining markazgacha masofaga bog'liqligi berilgan. Markazdan 8 sm masofadagi potensial qancha?
+R: {"tur":"grafik","x":"r, sm","y":"φ, V","x_min":0,"x_max":8,"y_min":0,"y_max":60,"qadam_x":1,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,60],[1,55],[2,40],[4,20],[6,13.33],[8,10]],"nom":"φ(r)"}]}
++ 10 V
+- 15 V
+- 2,5 V
+- 20 V
+I: Grafikdan R = 2 sm, φ₀ = 40 V; tashqarida φ = φ₀R/r = 40 · 2/8 = 10 V. 15 V — markazdagi 60 V dan hisoblangan.
+T: 40*2/8
+
+# 4 Grafik/jadval 473
+S: Jadvalda uchta nuqtaviy zaryad va ulardan A nuqtagacha bo'lgan masofalar berilgan. A nuqtadagi potensial qancha? k = 9·10⁹ N·m²/C².
+R: {"tur":"jadval","ustunlar":["Zaryad, nC","Masofa, sm"],"qatorlar":[["+4","12"],["−3","9"],["+2","6"]]}
++ 300 V
+- 900 V
+- 0
+- 600 V
+I: φ = 300 − 300 + 300 = 300 V. 900 V — manfiy zaryad potensiali musbat olingan.
+T: 9e9*(4e-9/0.12-3e-9/0.09+2e-9/0.06)
+
+# 4 Grafik/jadval 474
+S: Jadvalda bir-biridan uzoqda turgan ikki metall shar radiuslari va potensiallari berilgan. Sharlar ingichka sim bilan tutashtirilsa, umumiy potensial qancha bo'ladi?
+R: {"tur":"jadval","ustunlar":["Shar","R, sm","φ, V"],"qatorlar":[["1","2","450"],["2","3","−150"]]}
++ 90 V
+- 150 V
+- 270 V
+- 300 V
+I: φ′ = (φ₁R₁ + φ₂R₂)/(R₁ + R₂) = (900 − 450)/5 = 90 V. 150 V — radiuslar teng deb o'rtacha olingan.
+T: (450*2-150*3)/5
+
+# 4 Grafik/jadval 473
+S: Grafikda ikki nuqtaviy zaryad (1 va 2) potensialining masofaga bog'liqligi berilgan. 1-zaryad qancha? k = 9·10⁹ N·m²/C².
+R: {"tur":"grafik","x":"r, sm","y":"φ, V","x_min":0,"x_max":6,"y_min":0,"y_max":360,"qadam_x":1,"qadam_y":60,"chiziqlar":[{"nuqtalar":[[1,360],[2,180],[3,120],[4,90],[6,60]],"nom":"1"},{"nuqtalar":[[1,180],[2,90],[3,60],[4,45],[6,30]],"nom":"2"}]}
++ 0,4 nC
+- 4 nC
+- 0,2 nC
+- 40 nC
+I: q = φr/k = 360 · 0,01 / 9·10⁹ = 4·10⁻¹⁰ C. 40 nC — santimetr metrga o'tkazilmagan, 0,2 nC — 2-zaryad.
+T: 360*0.01/9e9*1e9
+
+# 4 Masala 473
+S: Vakuumdagi 6 nC zaryaddan 9 sm masofadagi A nuqtadan 18 sm masofadagi B nuqtaga −2 nC zaryad ko'chdi. Maydon kuchlari qanday ish bajardi? k = 9·10⁹ N·m²/C².
++ 0,6 μJ, manfiy ish
+- 0,6 μJ, musbat ish
+- 1,8 μJ, manfiy ish
+- 0,45 μJ, manfiy ish
+I: φA = 600 V, φB = 300 V; A = q(φA − φB) = −2·10⁻⁹ · 300 = −6·10⁻⁷ J. 1,8 μJ — potensiallar qo'shilgan.
+T: 2e-9*300*1e6
+
+# 4 Masala 474
+S: Radiusi 1 sm, zaryadi 10 nC bo'lgan shar radiusi 4 sm, zaryadi −5 nC bo'lgan uzoqdagi shar bilan sim orqali tutashtirildi. Sharlarning yangi zaryadlari qancha?
++ 1 nC va 4 nC
+- 2,5 nC va 2,5 nC
+- 4 nC va 1 nC
+- 0,3 nC va 4,7 nC
+I: Umumiy zaryad 5 nC radiuslarga proporsional bo'linadi: q₁′ = 1 · 5/5 = 1 nC, q₂′ = 4 nC. 0,3 va 4,7 — radius kvadratlari olingan.
+T: 1*5/5
+
+# 4 Taqqoslash 475
+S: Sirtiy zaryadlangan sharning markazidan R/2, R va 2R masofalardagi potensiallar nisbati qanday?
++ 2 : 2 : 1
+- 4 : 2 : 1
+- 0 : 2 : 1
+- 1 : 2 : 1
+I: Ichkarida va sirtda φ₀, 2R da φ₀/2. 4 : 2 : 1 — ichkarida ham φ ~ 1/r deb olingan.
+
+# 4 Masala 474
+S: Potensiali 900 V bo'lgan musbat zaryadlangan shar sirtidan proton tinch holda qo'yib yuborildi. Cheksiz uzoqlashganda uning kinetik energiyasi qancha bo'ladi?
++ 900 eV
+- 450 eV
+- 1 350 eV
+- 0
+I: Maydon ishi A = e(φ₀ − 0) = 900 eV to'liq kinetik energiyaga aylanadi. 1 350 eV — hajmiy shar markazi formulasi.
+T: 900
+
+# 4 Masala 474
+S: Radiusi 5 sm bo'lgan zaryadlangan shar markazidan 20 sm masofada potensial 90 V. Shar sirtidagi maydon kuchlanganligi qancha?
++ 7,2 kV/m
+- 360 V/m
+- 72 V/m
+- 1,8 kV/m
+I: kQ = φr = 18 V·m; sirtda E = kQ/R² = 18/0,0025 = 7 200 V/m. 360 V/m — sirtdagi potensial bilan adashtirilgan.
+T: 90*0.2/0.05/0.05/1e3
+
+# 4 Grafik/jadval 474
+S: Jadvalda potensiali 4 V bo'lgan bir xil tomchilar qo'shilishidan hosil bo'lgan tomchi potensiali berilgan. N = 125 bo'lganda potensial qancha?
+R: {"tur":"jadval","ustunlar":["N","φ, V"],"qatorlar":[["8","16"],["27","36"],["125","?"]]}
++ 100 V
+- 20 V
+- 500 V
+- 60 V
+I: φ = N^(2/3)φ₀ = 25 · 4 = 100 V (jadval: 8 → 4·4, 27 → 9·4). 20 V — N^(1/3) olingan.
+T: 125**(2/3)*4
+
+# 4 Sabab-oqibat 476
+S: Tuxumsimon zaryadlangan o'tkazgichda zaryadning sirt zichligi va potensial qanday taqsimlangan?
++ O'tkir uchida zichlik katta, potensial esa hamma joyda bir xil
+- O'tkir uchida zichlik ham, potensial ham katta
+- Zichlik bir xil, potensial o'tkir uchida katta
+- Tekis qismida zichlik katta, potensial bir xil
+I: Zaryad egriligi katta joylarda ko'proq to'planadi, ammo o'tkazgich sirti ekvipotensial.
+
+# 4 Masala 473
+S: q₁ = 3 nC zaryaddan 9 sm va noma'lum q₂ zaryaddan 6 sm masofadagi nuqtada potensial nolga teng. q₂ qancha?
++ −2 nC
+- −4,5 nC
+- −1,33 nC
+- −3 nC
+I: kq₁/r₁ + kq₂/r₂ = 0: q₂ = −q₁r₂/r₁ = −3 · 6/9 = −2 nC. −1,33 nC — masofa kvadratlari olingan.
+T: -3*6/9
+
+# 4 Masala 474
+S: Radiuslari 1 sm va 2 sm, potensiallari 600 V va 300 V bo'lgan uzoqdagi sharlar sim bilan tutashtirildi. Umumiy potensial qancha va zaryad qaysi tomonga o'tadi?
++ 400 V; 1-shardan 2-sharga
+- 450 V; 1-shardan 2-sharga
+- 400 V; 2-shardan 1-sharga
+- 450 V; zaryad o'tmaydi
+I: φ′ = (600 · 1 + 300 · 2)/3 = 400 V. Zaryad potensiali katta 1-shardan oqadi (zaryadi kichik bo'lsa ham). 450 V — oddiy o'rtacha.
+T: (600*1+300*2)/3
+
+# 4 Masala 474
+S: 5 nC zaryadni cheksizlikdan radiusi 3 sm, zaryadi 4 nC bo'lgan shar sirtiga sekin keltirish uchun tashqi kuch qancha ish bajaradi? k = 9·10⁹ N·m²/C².
++ 6 μJ
+- 9 μJ
+- 0
+- 200 μJ
+I: φ₀ = kQ/R = 1 200 V, A_tashqi = q(φ₀ − 0) = 5·10⁻⁹ · 1 200 = 6·10⁻⁶ J. 200 μJ — R² ga bo'lingan.
+T: 5e-9*9e9*4e-9/0.03*1e6
+
+# 4 Tushuncha 473
+S: Potensial haqidagi qaysi fikr noto'g'ri?
++ Bir xil ishorali ikki zaryad orasidagi kesmada potensial nol nuqta bor
+- Sirtiy zaryadlangan shar ichida potensial sirtdagiga teng
+- Bir nechta zaryad potensiallari algebraik qo'shiladi
+- Manfiy nuqtaviy zaryad atrofida potensial manfiy
+I: Bir xil ishorali zaryadlar potensiallari bir xil ishorali, kesmada yig'indi nolga aylanmaydi. Qolgan fikrlar qo'llanmada keltirilgan.
+
+# 4 Masala 474
+S: Radiusi 10 sm bo'lgan metall sharga 5 nC zaryad berildi. Markazdan 4 sm va 30 sm uzoqlikdagi nuqtalar orasidagi kuchlanish qancha? k = 9·10⁹ N·m²/C².
++ 300 V
+- 975 V
+- 0
+- 450 V
+I: Ichkarida φ = kQ/R = 450 V, 30 sm da 150 V; U = 300 V. 975 V — ichkarida ham nuqtaviy zaryad formulasi qo'llangan.
+T: 450-150
+
+# 4 Grafik/jadval 473
+S: Grafikda nuqtaviy zaryad potensialining masofaga bog'liqligi berilgan. 2 nC zaryadni 3 sm masofadan 9 sm masofaga ko'chirishda maydon qancha ish bajaradi?
+R: {"tur":"grafik","x":"r, sm","y":"φ, V","x_min":0,"x_max":9,"y_min":0,"y_max":450,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,450],[3,300],[5,180],[6,150],[9,100]],"nom":"φ(r)"}]}
++ 0,4 μJ
+- 0,6 μJ
+- 0,8 μJ
+- 0,2 μJ
+I: φ(3) = 300 V, φ(9) = 100 V; A = q(φ₁ − φ₂) = 2·10⁻⁹ · 200 = 4·10⁻⁷ J. 0,8 μJ — potensiallar qo'shilgan.
+T: 2e-9*(300-100)*1e6
+
+# 4 Masala 474
+S: Radiusi 3 sm bo'lgan ikki bir xil metall sharcha zaryadlari 20 nC va −8 nC. Ular tekkizilib, uzoqlashtirildi. Har bir sharcha potensiali qancha? k = 9·10⁹ N·m²/C².
++ 1,8 kV
+- 4,2 kV
+- 3,6 kV
+- 0,9 kV
+I: Har biriga (20 − 8)/2 = 6 nC: φ = kq/R = 54/0,03 = 1 800 V. 4,2 kV — zaryadlar ishorasiz qo'shilgan.
+T: 9e9*6e-9/0.03/1e3
+
+# 5 Masala 473
+S: Vakuumda +9 nC zaryad x = 0 da, −4 nC zaryad x = 10 sm da turibdi. Ox o'qida potensial nol bo'lgan nuqtalar koordinatalari qanday?
++ ≈ 6,9 sm va 18 sm
+- ≈ 3,1 sm va 18 sm
+- Faqat ≈ 6,9 sm
+- 6 sm va 30 sm
+I: Orada: 9/x = 4/(10 − x), x ≈ 6,9 sm; tashqarida (−4 nC ortida): 9/x = 4/(x − 10), x = 18 sm. 6 va 30 — E = 0 sharti (r²) ishlatilgan.
+T: 9/13*10
+
+# 5 Masala 474
+S: Radiusi 2 sm, zaryadi 9 nC bo'lgan shar radiusi 4 sm, zaryadi −3 nC bo'lgan uzoqdagi shar bilan sim orqali tutashtirildi. Sim orqali qancha zaryad o'tdi va qaysi tomonga?
++ 7 nC, 1-shardan 2-sharga
+- 6 nC, 1-shardan 2-sharga
+- 7 nC, 2-shardan 1-sharga
+- 7,8 nC, 1-shardan 2-sharga
+I: Umumiy 6 nC: q₁′ = 2 · 6/6 = 2 nC, demak 9 − 2 = 7 nC o'tgan; 1-shar potensiali katta. 6 nC — zaryad teng bo'lingan deb olingan.
+T: 9-2*6/6
+
+# 5 Masala 473
+S: Tomoni 10 sm bo'lgan kvadratning uch uchida zaryadlar turibdi: qo'shni ikki uchida +2 nC dan, qarama-qarshi uchida −4 nC. To'rtinchi uchdagi potensial qancha? k = 9·10⁹ N·m²/C².
++ ≈ 105 V
+- 0
+- ≈ 615 V
+- ≈ 233 V
+I: φ = k(2·2·10⁻⁹/0,1 − 4·10⁻⁹/(0,1√2)) = 360 − 255 ≈ 105 V. 0 — barcha masofalar 10 sm deb olingan.
+T: 9e9*(4e-9/0.1-4e-9/(0.1*sqrt(2)))
+
+# 5 Masala 474
+S: Hajm bo'yicha tekis zaryadlangan musbat dielektrik shar sirtidagi potensial 200 V. Proton shar markazidan sirtgacha ko'chganda maydon qancha ish bajaradi?
++ 100 eV
+- 0
+- 300 eV
+- 200 eV
+I: Markazda 1,5φ₀ = 300 V, sirtda 200 V: A = e(300 − 200) = 100 eV. «0» — hajmiy shar sirtiy shar bilan adashtirilgan.
+T: 1.5*200-200
+
+# 5 Masala 476
+S: Nuqtaviy zaryad maydonining A nuqtasida potensial 600 V, kuchlanganlik 2 kV/m. B nuqtada potensial 200 V. B dagi kuchlanganlik qancha?
++ ≈ 222 V/m
+- ≈ 667 V/m
+- ≈ 74 V/m
+- 2 kV/m
+I: rA = φ/E = 0,3 m, rB = 3rA = 0,9 m; E ~ 1/r²: E_B = 2 000/9 ≈ 222 V/m. 667 V/m — E ham 1/r ga bog'liq deb olingan.
+T: 200/0.9
+
+# 5 Masala 474
+S: Har birining radiusi 2 mm, potensiali 3 V bo'lgan 64 ta bir xil zaryadlangan tomchi qo'shildi. Katta tomchining potensiali va radiusi qancha?
++ 48 V; 8 mm
+- 12 V; 8 mm
+- 48 V; 128 mm
+- 192 V; 8 mm
+I: Hajm 64 marta, radius ∛64 = 4 marta ortadi (8 mm); zaryad 64 marta: φ = 64/4 · 3 = 48 V. 192 V — radius o'zgarishi unutilgan.
+T: 64**(2/3)*3
+
+# 5 Sabab-oqibat 474
+S: N ta bir xil zaryadlangan tomchi qo'shilganda potensial N^(2/3) marta ortishining sababi nimada?
++ Zaryad N marta, radius esa N ning kub ildizicha ortadi
+- Zaryad N marta, radius ham N marta ortadi
+- Zaryad N ning kub ildizicha, radius N marta ortadi
+- Zaryad N^(2/3) marta ortadi, radius o'zgarmaydi
+I: Hajm N marta ortgani uchun R ∛N marta ortadi; φ ~ Q/R = N/∛N = N^(2/3).
+
+# 5 Masala 474
+S: Radiusi 1 sm, zaryadi −2 nC bo'lgan shar markazidan 3 sm masofada elektron tinch holda qo'yib yuborildi. Cheksiz uzoqlashganda uning kinetik energiyasi qancha bo'ladi? k = 9·10⁹ N·m²/C².
++ 600 eV
+- 1 800 eV
+- 900 eV
+- 0
+I: φ(3 sm) = −600 V; elektron itariladi, A = q(φ − 0) = (−e)(−600 V) = 600 eV. 1 800 eV — shar sirtidagi potensial olingan.
+T: 9e9*2e-9/0.03
+
+# 5 Taqqoslash 474
+S: Radiusi R, zaryadi Q bo'lgan shar radiusi 2R, zaryadi Q bo'lgan uzoqdagi shar bilan ingichka sim orqali tutashtirildi. Birinchi sharda qancha zaryad qoladi?
++ 2Q/3
+- Q
+- 4Q/3
+- Q/3
+I: Umumiy 2Q radiuslarga proporsional bo'linadi: q₁′ = R · 2Q/(3R) = 2Q/3. Kichik sharning potensiali katta edi, zaryad undan oqadi.
+
+# 5 Masala 473
+S: Vakuumda +1 nC va −1 nC zaryadlar orasidagi masofa 20 sm. A — kesma o'rtasi, B — kesmada +1 nC dan 5 sm uzoqlikdagi nuqta. 3 nC zaryadni B dan A ga ko'chirishda maydon ishi qancha?
++ 0,36 μJ
+- 0,54 μJ
+- 0
+- 0,72 μJ
+I: φA = 0, φB = 9·10⁹ · 10⁻⁹(1/0,05 − 1/0,15) = 120 V; A = 3·10⁻⁹ · 120 = 3,6·10⁻⁷ J. 0,54 μJ — faqat +1 nC potensiali olingan.
+T: 3e-9*120*1e6
+
+# 5 Qo'llash 474
+S: Fikrlar: 1) sirtiy zaryadlangan shar ichida E = 0; 2) shar ichida φ = 0; 3) o'tkazgich sirti — ekvipotensial sirt; 4) shar tashqarisida φ ~ 1/r; 5) hajmiy shar markazida φ = 1,5φ₀. Qaysilari to'g'ri?
++ 1, 3, 4, 5
+- 1, 2, 3, 4
+- 2, 3, 4
+- 1, 4, 5
+I: Shar ichida E = 0, lekin φ = φ₀ ≠ 0 (2 xato). Qolgan to'rt fikr qo'llanmadagi xulosalar.
+
+# 5 Grafik/jadval 474
+S: Grafikda zaryadlangan metall shar potensialining markazgacha masofaga bog'liqligi berilgan. Bu shar radiusi 4 sm bo'lgan zaryadsiz uzoqdagi shar bilan sim orqali tutashtirilsa, umumiy potensial qancha bo'ladi?
+R: {"tur":"grafik","x":"r, sm","y":"φ, V","x_min":0,"x_max":9,"y_min":0,"y_max":450,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[0,450],[2,450],[3,300],[6,150],[9,100]],"nom":"φ(r)"}]}
++ 150 V
+- 225 V
+- 450 V
+- 300 V
+I: Grafikdan R₁ = 2 sm, φ₁ = 450 V: φ′ = 450 · 2/(2 + 4) = 150 V. 225 V — radiuslar teng deb olingan.
+T: 450*2/6
+
+# 5 Masala 474
+S: Radiusi 5 sm, potensiali 900 V bo'lgan shar sirtidan proton tinch holda qo'yib yuborildi. Markazdan 15 sm masofada uning tezligi qancha? mp = 1,67·10⁻²⁷ kg, e = 1,6·10⁻¹⁹ C.
++ ≈ 3,4·10⁵ m/s
+- ≈ 4,2·10⁵ m/s
+- ≈ 2,4·10⁵ m/s
+- ≈ 1,2·10¹¹ m/s
+I: φ(15 sm) = 900 · 5/15 = 300 V; eU = e · 600 = mv²/2, v ≈ 3,4·10⁵ m/s. 4,2·10⁵ m/s — cheksizlikdagi tezlik (900 V).
+T: sqrt(2*1.6e-19*600/1.67e-27)
+
+# 5 Tushuncha 473
+S: Ikki nuqtaviy zaryad maydonidagi nuqtada natijaviy potensial nolga teng. Qaysi xulosa to'g'ri?
++ Bu nuqtada kuchlanganlik noldan farqli bo'lishi mumkin
+- Bu nuqtada kuchlanganlik ham albatta nolga teng
+- Bu nuqtaga qo'yilgan zaryadga kuch ta'sir qilmaydi
+- Zaryadni bu nuqtadan istalgan nuqtaga ko'chirishda ish nol
+I: Potensial skalyar, kuchlanganlik vektor: +q va −q orasidagi o'rta nuqtada φ = 0, lekin E ≠ 0.
+
+# 5 Masala 473
+S: Nuqtaviy zaryaddan 5 sm va 20 sm masofada A va B nuqtalar bor. A dagi potensial 720 V. Zaryad qancha va 4 nC zaryadni A dan B ga ko'chirishda maydon qancha ish bajaradi? k = 9·10⁹ N·m²/C².
++ 4 nC; 2,16 μJ
+- 4 nC; 2,7 μJ
+- 4 nC; 0,72 μJ
+- 16 nC; 2,16 μJ
+I: Q = φr/k = 720 · 0,05 / 9·10⁹ = 4 nC; φB = 720/4 = 180 V, A = 4·10⁻⁹ · 540 = 2,16·10⁻⁶ J. 2,7 μJ — φ ~ 1/r² deb olingan.
+T: 4e-9*(720-180)*1e6
+
+# 5 Masala 473
+S: Vakuumda −2 nC zaryad x = 0 da, +8 nC zaryad x = 30 sm da turibdi. Manfiy zaryadning chap tomonida potensial nol bo'lgan nuqtaning koordinatasi qanday?
++ x = −10 sm
+- x = −30 sm
+- x = −7,5 sm
+- x = 6 sm
+I: 2/|x| = 8/(|x| + 30) dan |x| = 10 sm, ya'ni x = −10 sm. −30 sm — E = 0 sharti (r²) ishlatilgan, 6 sm — zaryadlar orasidagi nuqta.
+T: -10
+
+# 5 Sabab-oqibat 473
+S: Nima uchun natijaviy potensialni hisoblashda kuchlanganlikdan farqli ravishda vektor qo'shish kerak emas?
++ Potensial skalyar kattalik
+- Potensial doim musbat bo'ladi
+- Barcha zaryadlar potensiallari bir yo'nalishda
+- Potensial masofaga bog'liq emas
+I: Qo'llanmaga ko'ra, potensial skalyar, shuning uchun φ = φ₁ + φ₂ + … ishorasi bilan oddiy qo'shiladi.
+
+# 5 Masala 474
+S: Hajm bo'yicha tekis zaryadlangan dielektrik shar markazidagi potensial 90 V. Shar markazidan 2R masofadagi potensial qancha?
++ 30 V
+- 45 V
+- 22,5 V
+- 60 V
+I: φ₀ = 90/1,5 = 60 V, tashqarida φ = φ₀R/r = 30 V. 45 V — markazdagi potensial bevosita 2 ga bo'lingan.
+T: 90/1.5/2
+
+# 5 Qo'llash 476
+S: Radiuslari 1 sm va 3 sm bo'lgan ikki uzoqdagi shar sim bilan tutashtirilgan. Qaysi shar sirtida maydon kuchlanganligi katta va necha marta?
++ Kichik sharda, 3 marta
+- Katta sharda, 3 marta
+- Kuchlanganliklar teng
+- Kichik sharda, 9 marta
+I: Potensiallar teng: φ = kq/R, sirtda E = kq/R² = φ/R, ya'ni E ~ 1/R. Shuning uchun o'tkir joylarda maydon kuchli.
+T: 3
+
+# 5 Masala 473
+S: Vakuumdagi nuqtaviy zaryaddan 10 sm masofada potensial 360 V. Zaryad dielektrik singdiruvchanligi 4 bo'lgan suyuqlikka tushirildi va nuqta zaryadga 2 marta yaqinlashtirildi. Endi potensial qancha?
++ 180 V
+- 720 V
+- 360 V
+- 45 V
+I: φ ~ 1/(εr): 360 · 2/4 = 180 V. 720 V — ε hisobga olinmagan, 360 V — φ ~ 1/r² deb olingan.
+T: 360*2/4

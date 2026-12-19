@@ -1,0 +1,1618 @@
+{
+ "mavzu_id": 750,
+ "mavzu_kodi": "fzi_072",
+ "mavzu": "Termodinamikada ish",
+ "bolim": "TERMODINAMIKA ASOSLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 8.2 (352–356: ish ta’rifi, A’ = pΔV = pSΔl, A = −A’, ishning grafik ma’nosi, izobarik, izoxorik, izotermik va adiabatik jarayondagi ish, jarayonlarni taqqoslash, sikl ishi, qo‘llanilishi); 8.1 (ichki energiya); 2.8 (prujina energiyasi)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gazning ichki energiyasini qanday ikki usulda o‘zgartirish mumkin?",
+   "A": "Massani o‘zgartirish va bosimni o‘lchash",
+   "B": "Hajmni o‘lchash va temperaturani o‘lchash",
+   "C": "Ish bajarish va issiqlik uzatish",
+   "D": "Faqat isitish va sovitish",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra ichki energiya ikki usulda o‘zgaradi: ish bajarish va issiqlik uzatish orqali.",
+   "manba_bet": "352",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Termodinamikada ish deganda nima tushuniladi?",
+   "A": "Gaz bosimining temperaturaga ko‘paytmasi",
+   "B": "Gazni isitish uchun berilgan issiqlik miqdori",
+   "C": "Gaz hajmi o‘zgarganda tashqi kuchlarga qarshi bajariladigan ish",
+   "D": "Gaz molekulalarining issiqlik harakati energiyasi",
+   "kalit": "C",
+   "izoh": "Termodinamikada ish — gaz hajmi o‘zgarganda tashqi kuchlarga qarshi (masalan, porshenni surib) bajariladigan ish.",
+   "manba_bet": "352",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "O‘zgarmas bosimda gaz bajargan ish qaysi formula bilan hisoblanadi?",
+   "A": "A’ = pΔV",
+   "B": "A’ = VΔp",
+   "C": "A’ = pV/T",
+   "D": "A’ = p/ΔV",
+   "kalit": "A",
+   "izoh": "p = const da A’ = p(V₂ − V₁) = pΔV. VΔp — hajm o‘zgarmasdan bosim o‘zgarganda, u holda ish bajarilmaydi.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Gaz kengayganda (ΔV > 0) gaz bajargan ish A’ qanday ishorali bo‘ladi?",
+   "A": "Ishorasi gaz turiga bog‘liq",
+   "B": "Nolga teng",
+   "C": "Musbat",
+   "D": "Manfiy",
+   "kalit": "C",
+   "izoh": "A’ = pΔV, ΔV > 0 bo‘lsa, A’ > 0. Bunda tashqi kuchlar ishi A = −A’ manfiy.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Gaz siqilganda tashqi kuchlarning gaz ustida bajargan ishi A qanday ishorali bo‘ladi?",
+   "A": "Manfiy",
+   "B": "Musbat",
+   "C": "Ishorasi bosimga bog‘liq",
+   "D": "Nolga teng",
+   "kalit": "B",
+   "izoh": "Siqilishda ΔV < 0, gaz ishi A’ < 0, tashqi kuchlar ishi A = −A’ > 0.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Izoxorik jarayonda gaz bajargan ish nimaga teng?",
+   "A": "νRΔT ga",
+   "B": "VΔp ga",
+   "C": "pV ga",
+   "D": "Nolga",
+   "kalit": "D",
+   "izoh": "V = const da porshen siljimaydi, ΔV = 0, demak A’ = 0. VΔp — tipik xato: bosim o‘zgarsa ham ish bajarilmaydi.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gazning ishi A’ bilan tashqi kuchlarning gaz ustidagi ishi A qanday bog‘langan?",
+   "A": "A = 1/A’ — ular teskari kattaliklar",
+   "B": "A = −A’ — son jihatdan teng, ishorasi qarama-qarshi",
+   "C": "A = A’ — son qiymati ham, ishorasi ham bir xil",
+   "D": "A = 2A’ — tashqi kuchlar ishi ikki marta katta",
+   "kalit": "B",
+   "izoh": "Ular son jihatdan teng, ishorasi qarama-qarshi: A = −A’.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ish va issiqlik miqdori haqidagi qaysi fikr qo‘llanmaga mos?",
+   "A": "Ish — energiya ko‘rinishi, issiqlik esa temperaturaning o‘zi",
+   "B": "Ular energiyaning ko‘rinishi emas, balki uni uzatish shakli; faqat jarayon davomida mavjud",
+   "C": "Ular faqat kaloriyada o‘lchanadi",
+   "D": "Ular gaz holatining funksiyasi, har bir holatda aniq qiymatga ega",
+   "kalit": "B",
+   "izoh": "Ish va issiqlik — energiyani uzatish shakli, holatga emas, jarayonga tegishli. Ikkalasi ham joulda o‘lchanadi.",
+   "manba_bet": "352",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 J ish qaysi ifodaga teng?",
+   "A": "1 Pa/1 m³ (bosimning hajmga nisbati)",
+   "B": "1 Pa · 1 m² (bosim va yuza ko‘paytmasi)",
+   "C": "1 Pa · 1 m³ (bosim va hajm ko‘paytmasi)",
+   "D": "1 N/1 m² (kuchning yuzaga nisbati)",
+   "kalit": "C",
+   "izoh": "A’ = pΔV: 1 Pa bosimdagi gaz hajmi 1 m³ ga ortsa, 1 J ish bajaradi. Pa · m² — kuch birligi (N).",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ixtiyoriy jarayonda gaz bajargan ish p–V grafigida nimaga teng?",
+   "A": "p(V) grafigi ostidagi yuzaga (V₁ dan V₂ gacha)",
+   "B": "Grafik qiyaligiga",
+   "C": "p o‘qi bilan grafik orasidagi yuzaga",
+   "D": "Grafik chizig‘ining uzunligiga",
+   "kalit": "A",
+   "izoh": "A’ = ∫p dV — p(V) grafigi va V o‘qi orasidagi yuza. p o‘qi bo‘yicha olingan yuza ishni bermaydi.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Izobarik jarayonda gaz ishi p–V grafikda qanday shakl yuzasiga teng?",
+   "A": "To‘g‘ri to‘rtburchak",
+   "B": "Uchburchak",
+   "C": "Giperbola ostidagi egri chiziqli trapetsiya",
+   "D": "Nol yuzali kesma",
+   "kalit": "A",
+   "izoh": "p = const — gorizontal kesma, uning ostidagi yuza to‘g‘ri to‘rtburchak: A’ = pΔV. Giperbola — izoterma.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Porshenni Δl masofaga surgan gaz ishi qaysi formula bilan topiladi (S — porshen yuzi)?",
+   "A": "A’ = pS/Δl",
+   "B": "A’ = pΔl/S",
+   "C": "A’ = SΔl/p",
+   "D": "A’ = pSΔl",
+   "kalit": "D",
+   "izoh": "Gaz porshenga F = pS kuch bilan ta’sir qiladi, porshen Δl ga siljiydi: A’ = FΔl = pSΔl = pΔV.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Izotermik jarayonda gaz bajargan ish qaysi formula bilan topiladi?",
+   "A": "A’ = νRΔT",
+   "B": "A’ = νRT ln(V₂/V₁)",
+   "C": "A’ = νRT(V₂ − V₁)",
+   "D": "A’ = 0",
+   "kalit": "B",
+   "izoh": "T = const da A’ = νRT ln(V₂/V₁) = νRT ln(p₁/p₂) — giperbola ostidagi yuza. νRΔT — izobarik ish.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday jarayon adiabatik jarayon deyiladi?",
+   "A": "Gaz tashqi muhit bilan issiqlik almashmaydigan (Q = 0) jarayon",
+   "B": "Hajm o‘zgarmaydigan jarayon",
+   "C": "Bosim o‘zgarmaydigan jarayon",
+   "D": "Temperatura o‘zgarmaydigan jarayon",
+   "kalit": "A",
+   "izoh": "Adiabatik jarayonda Q = 0 (masalan, juda tez kengayish yoki siqilish). T = const — izotermik jarayon.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Gaz adiabatik kengayganda uning temperaturasi qanday o‘zgaradi?",
+   "A": "Ortadi — gaz isiydi",
+   "B": "Avval ortadi, keyin pasayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Pasayadi — gaz soviydi",
+   "kalit": "D",
+   "izoh": "Adiabatik kengayishda gaz ishni faqat o‘z ichki energiyasi hisobiga bajaradi: A’ = −ΔU, U kamayadi, gaz soviydi.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Termodinamikada sikl (aylanma jarayon) deb nimaga aytiladi?",
+   "A": "Gaz bir marta isitilib sovitilmaydigan jarayonga",
+   "B": "Faqat izotermik kengayishdan iborat jarayonga",
+   "C": "Gaz hajmi o‘zgarmay qoladigan jarayonga",
+   "D": "Sistema bir qancha holatlardan o‘tib, dastlabki holatiga qaytadigan jarayonga",
+   "kalit": "D",
+   "izoh": "Sikl — sistema bir necha holatdan o‘tib, yana boshlang‘ich holatga qaytadigan jarayon.",
+   "manba_bet": "355",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "p–V diagrammada sikl soat strelkasi bo‘ylab bajarilsa, siklda gaz bajargan ish qanday bo‘ladi?",
+   "A": "Manfiy; sovitgichlar shunday siklda ishlaydi",
+   "B": "Ishorasi sikl shakliga bog‘liq",
+   "C": "Nolga teng, chunki gaz boshlang‘ich holatga qaytadi",
+   "D": "Musbat; issiqlik mashinalari shunday siklda ishlaydi",
+   "kalit": "D",
+   "izoh": "To‘g‘ri siklda gaz oldin kengayadi (yuqori bosimda), keyin siqiladi: A’_sikl > 0. Siklda ish emas, ΔU nolga teng bo‘ladi.",
+   "manba_bet": "355",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gaz ishi haqida qaysi fikr to‘g‘ri?",
+   "A": "Ish hech qachon manfiy bo‘lmaydi",
+   "B": "Ish ichki energiya kabi holat funksiyasi",
+   "C": "Ish holatga emas, jarayonga bog‘liq kattalik",
+   "D": "Ish faqat boshlang‘ich va oxirgi holatga bog‘liq",
+   "kalit": "C",
+   "izoh": "Bir holatdan bir xil V₂ gacha turli jarayonlarda turlicha ish bajariladi, demak ish jarayonga bog‘liq.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Choynakdagi suv qaynaganda qopqoq ko‘tarilib-tushib turadi. Qaysi fikr to‘g‘ri?",
+   "A": "Qopqoqni havo bosimi ko‘taradi",
+   "B": "Suv bug‘i qopqoq og‘irligiga qarshi ish bajaradi",
+   "C": "Qopqoq bug‘ ustida musbat ish bajaradi",
+   "D": "Bug‘ hech qanday ish bajarmaydi",
+   "kalit": "B",
+   "izoh": "Kengayayotgan bug‘ qopqoqni ko‘taradi — tashqi kuchga (og‘irlikka) qarshi ish bajaradi.",
+   "manba_bet": "356",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir atomli ideal gaz uchun Puasson koeffitsiyenti γ nechaga teng?",
+   "A": "5/3",
+   "B": "7/5",
+   "C": "3/2",
+   "D": "4/3",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada: bir atomli gaz uchun γ = 5/3, ikki atomli uchun 7/5, uch va ko‘p atomli uchun 4/3.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gaz 300 kPa o‘zgarmas bosimda kengayib, hajmi 4 l ga ortdi. Gaz qancha ish bajardi?",
+   "A": "1 200 J",
+   "B": "75 J",
+   "C": "120 J",
+   "D": "1,2 MJ",
+   "kalit": "A",
+   "izoh": "A’ = pΔV = 3·10⁵ · 4·10⁻³ = 1 200 J. 1,2 MJ — litr m³ ga o‘tkazilmagan.",
+   "manba_bet": "353",
+   "tekshiruv": "3e5*4e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 50 sm² bo‘lgan porshen 200 kPa bosimli gaz ta’sirida 10 sm ga surildi. Gaz qancha ish bajardi?",
+   "A": "1 000 J",
+   "B": "100 J",
+   "C": "10 J",
+   "D": "10 kJ",
+   "kalit": "B",
+   "izoh": "A’ = pSΔl = 2·10⁵ · 5·10⁻³ · 0,1 = 100 J. 10 kJ — sm² va sm SI ga o‘tkazilmagan.",
+   "manba_bet": "353",
+   "tekshiruv": "2e5*50e-4*0.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gaz 100 kPa o‘zgarmas bosimda 8 l dan 3 l gacha siqildi. Gaz bajargan ish A’ nimaga teng?",
+   "A": "800 J",
+   "B": "−500 J",
+   "C": "−300 J",
+   "D": "1 100 J",
+   "kalit": "B",
+   "izoh": "A’ = p(V₂ − V₁) = 10⁵ · (3 − 8)·10⁻³ = −500 J. Siqilishda gaz ishi manfiy.",
+   "manba_bet": "353",
+   "tekshiruv": "1e5*(3-8)*1e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gaz 150 kPa o‘zgarmas bosimda 6 l dan 2 l gacha siqildi. Tashqi kuchlarning gaz ustida bajargan ishi A qancha?",
+   "A": "300 J",
+   "B": "900 J",
+   "C": "1 200 J",
+   "D": "600 J",
+   "kalit": "D",
+   "izoh": "A’ = 1,5·10⁵ · (2 − 6)·10⁻³ = −600 J, A = −A’ = 600 J. 900 J — oxirgi hajm olingan (pV₁).",
+   "manba_bet": "353",
+   "tekshiruv": "1.5e5*4e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "1 mol ideal gaz izobarik ravishda 50 K ga isitildi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).",
+   "A": "415,5 J",
+   "B": "166 J",
+   "C": "623 J",
+   "D": "831 J",
+   "kalit": "A",
+   "izoh": "A’ = νRΔT = 1 · 8,31 · 50 ≈ 415,5 J. 623 J — (3/2)νRΔT, ya’ni ichki energiya o‘zgarishi.",
+   "manba_bet": "353",
+   "tekshiruv": "8.31*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yopiq ballondagi gaz isitilib, bosimi 100 kPa dan 300 kPa gacha oshdi. Ballon hajmi 10 l. Gaz qancha ish bajardi?",
+   "A": "2 000 J",
+   "B": "1 000 J",
+   "C": "0",
+   "D": "3 000 J",
+   "kalit": "C",
+   "izoh": "Ballon hajmi o‘zgarmaydi — izoxorik jarayon, A’ = 0. 2 000 J — VΔp ni ish deb olish xatosi.",
+   "manba_bet": "353",
+   "tekshiruv": "0"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gaz 150 kPa o‘zgarmas bosimda kengayib, 600 J ish bajardi. Gaz hajmi qanchaga ortgan?",
+   "A": "0,4 l",
+   "B": "40 l",
+   "C": "2,5 l",
+   "D": "4 l",
+   "kalit": "D",
+   "izoh": "ΔV = A’/p = 600/(1,5·10⁵) = 4·10⁻³ m³ = 4 l. 2,5 l — p/A’ nisbati olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "600/1.5e5*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gaz izobarik kengayishda hajmi 3 l ga ortib, 900 J ish bajardi. Gaz bosimi qancha?",
+   "A": "3 MPa",
+   "B": "300 kPa",
+   "C": "2,7 kPa",
+   "D": "30 kPa",
+   "kalit": "B",
+   "izoh": "p = A’/ΔV = 900/(3·10⁻³) = 3·10⁵ Pa = 300 kPa. 2,7 kPa — ish hajmga ko‘paytirilgan.",
+   "manba_bet": "353",
+   "tekshiruv": "900/3e-3/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Gaz holatining p–V grafigi berilgan. 1 → 2 o‘tishda gaz qancha ish bajargan?",
+   "A": "200 J",
+   "B": "1 000 J",
+   "C": "600 J",
+   "D": "800 J",
+   "kalit": "C",
+   "izoh": "Izobarik kengayish: A’ = pΔV = 2·10⁵ · 3·10⁻³ = 600 J — to‘g‘ri to‘rtburchak yuzi. 800 J — V₂ = 4 l olingan (pV₂).",
+   "manba_bet": "353",
+   "tekshiruv": "2e5*3e-3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 300,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        200
+       ],
+       [
+        4,
+        200
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gaz holatining p–V koordinatalardagi o‘zgarishi tasvirlangan. 1 → 2 jarayonda gaz ishini toping.",
+   "A": "1 200 J",
+   "B": "900 J",
+   "C": "0",
+   "D": "300 J",
+   "kalit": "C",
+   "izoh": "Grafik — vertikal kesma, hajm o‘zgarmagan (izoxorik jarayon): yuza nol, A’ = 0. 900 J — VΔp ni ish deb olish xatosi.",
+   "manba_bet": "353",
+   "tekshiruv": "0",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 450,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        3,
+        100
+       ],
+       [
+        3,
+        400
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "3 mol ideal gaz o‘zgarmas bosimda 20 K ga isitildi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).",
+   "A": "166,2 J",
+   "B": "1 496 J",
+   "C": "747,9 J",
+   "D": "498,6 J",
+   "kalit": "D",
+   "izoh": "A’ = νRΔT = 3 · 8,31 · 20 ≈ 498,6 J. 166,2 J — ν hisobga olinmagan.",
+   "manba_bet": "353",
+   "tekshiruv": "3*8.31*20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "2 mol ideal gaz o‘zgarmas bosimda 27 °C dan 127 °C gacha isitildi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).",
+   "A": "1 662 J",
+   "B": "2 493 J",
+   "C": "6 648 J",
+   "D": "831 J",
+   "kalit": "A",
+   "izoh": "ΔT = Δt = 100 K, A’ = νRΔT = 2 · 8,31 · 100 = 1 662 J. 6 648 J — oxirgi temperatura 400 K olingan (νRT₂).",
+   "manba_bet": "353",
+   "tekshiruv": "2*8.31*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Ideal gaz izobarik kengayganda uning temperaturasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "Kamayadi",
+   "C": "Avval kamayib, keyin ortadi",
+   "D": "Ortadi",
+   "kalit": "D",
+   "izoh": "p = const da V ∼ T: hajm ortsa, temperatura ham ortadi — izobarik kengayishda gaz isiydi.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ideal gaz izotermik kengayib ish bajardi. Bunda gaz temperaturasi va ichki energiyasi qanday o‘zgaradi?",
+   "A": "Temperatura ortadi, ichki energiya o‘zgarmaydi",
+   "B": "Ikkalasi ham o‘zgarmaydi",
+   "C": "Ikkalasi ham kamayadi",
+   "D": "Temperatura o‘zgarmaydi, ichki energiya kamayadi",
+   "kalit": "B",
+   "izoh": "T = const, ideal gazda U faqat T ga bog‘liq — ΔU = 0. Ichki energiya kamayadi deyish adiabatik jarayonga xos.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Ichki yonish dvigatelida qizigan gaz kengayib, porshenni suradi. Bunda qanday energiya aylanishi sodir bo‘ladi?",
+   "A": "Mexanik energiya gaz ichki energiyasiga aylanadi",
+   "B": "Gaz ichki energiyasi o‘zgarmaydi",
+   "C": "Porshen gaz ustida musbat ish bajaradi",
+   "D": "Gaz kengayishi ishi porshenning mexanik ishiga aylanadi",
+   "kalit": "D",
+   "izoh": "Issiqlik mashinalarida qizigan gaz kengayib (A’ > 0) porshen yoki turbina parraklarini suradi — gaz ishi mexanik ishga aylanadi.",
+   "manba_bet": "356",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Velosiped nasosida havo tez siqilganda nasos qiziydi. Buning sababi nima?",
+   "A": "Tashqi kuchlar ishi hisobiga gazning ichki energiyasi ortadi",
+   "B": "Siqilishda gazdan issiqlik ajralmaydi, shuning uchun soviydi",
+   "C": "Havo massasi ortadi",
+   "D": "Gaz o‘zi musbat ish bajaradi",
+   "kalit": "A",
+   "izoh": "Tez siqilishda issiqlik almashishga ulgurmaydi, tashqi kuchlar ishi (A > 0) gaz ichki energiyasini oshiradi — u qiziydi.",
+   "manba_bet": "356",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ikki gaz bir xil ΔV ga izobarik kengaydi; birinchi gaz bosimi ikkinchisinikidan 2 marta katta. Birinchi gaz ishi ikkinchisinikidan necha marta katta?",
+   "A": "Teng",
+   "B": "0,5 marta",
+   "C": "2 marta",
+   "D": "4 marta",
+   "kalit": "C",
+   "izoh": "A’ = pΔV, ΔV bir xil bo‘lgani uchun A’₁/A’₂ = p₁/p₂ = 2.",
+   "manba_bet": "353",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Gaz kengayib, musbat ish bajardi (A’ > 0). Tashqi kuchlar ishi A haqida nima deyish mumkin?",
+   "A": "Musbat va A’ ga teng",
+   "B": "Musbat va A’ dan katta",
+   "C": "Manfiy, moduli A’ ga teng",
+   "D": "Nolga teng",
+   "kalit": "C",
+   "izoh": "A = −A’: gaz ishi musbat bo‘lsa, tashqi kuchlar ishi manfiy, modullari teng.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Ikki atomli ideal gaz uchun Puasson koeffitsiyenti γ nechaga teng?",
+   "A": "5/2",
+   "B": "7/5",
+   "C": "4/3",
+   "D": "5/3",
+   "kalit": "B",
+   "izoh": "Ikki atomli gaz uchun γ = 7/5. 5/3 — bir atomli, 4/3 — uch va ko‘p atomli gaz uchun.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "250 kPa bosimli gaz izobarik kengayib, hajmi 2 l ga ortdi. Gaz ishi qancha?",
+   "A": "500 J",
+   "B": "50 J",
+   "C": "125 J",
+   "D": "500 kJ",
+   "kalit": "A",
+   "izoh": "A’ = pΔV = 2,5·10⁵ · 2·10⁻³ = 500 J. Qulay qoida: kPa · l = J.",
+   "manba_bet": "353",
+   "tekshiruv": "2.5e5*2e-3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "6 l hajmli gaz 200 kPa o‘zgarmas bosimda 300 K dan 450 K gacha isitildi. Gaz qancha ish bajardi?",
+   "A": "1 200 J",
+   "B": "900 J",
+   "C": "1 800 J",
+   "D": "600 J",
+   "kalit": "D",
+   "izoh": "V₂ = V₁T₂/T₁ = 9 l, ΔV = 3 l, A’ = 2·10⁵ · 3·10⁻³ = 600 J. 1 800 J — oxirgi hajm olingan (pV₂).",
+   "manba_bet": "353",
+   "tekshiruv": "2e5*(6*450/300-6)*1e-3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "56 g azot o‘zgarmas bosimda 50 K ga isitildi. Gaz qancha ish bajardi? M(N₂) = 28 g/mol, R = 8,31 J/(mol·K).",
+   "A": "415,5 J",
+   "B": "831 J",
+   "C": "2 078 J",
+   "D": "1 662 J",
+   "kalit": "B",
+   "izoh": "ν = 56/28 = 2 mol, A’ = νRΔT = 2 · 8,31 · 50 = 831 J. 2 078 J — (5/2)νRΔT, ya’ni ΔU.",
+   "manba_bet": "353",
+   "tekshiruv": "2*8.31*50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Gaz holatining p–V grafigi berilgan. Bosim hajmga chiziqli bog‘liq o‘zgargan 1 → 2 jarayonda gaz qancha ish bajargan?",
+   "A": "400 J",
+   "B": "1 800 J",
+   "C": "1 200 J",
+   "D": "800 J",
+   "kalit": "D",
+   "izoh": "Trapetsiya yuzi: A’ = (p₁ + p₂)/2 · ΔV = 200 · 4 = 800 J. 1 200 J — eng katta bosim olingan; 400 J — eng kichik bosim olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "(100+300)/2*4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 350,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        100
+       ],
+       [
+        6,
+        300
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz (1 l; 400 kPa) holatdan (5 l; 200 kPa) holatga p–V diagrammada to‘g‘ri chiziq bo‘ylab o‘tdi. Gaz qancha ish bajardi?",
+   "A": "1 200 J",
+   "B": "1 600 J",
+   "C": "800 J",
+   "D": "600 J",
+   "kalit": "A",
+   "izoh": "Bosim chiziqli o‘zgaradi: A’ = (400 + 200)/2 · 4 = 1 200 J. 800 J — oxirgi bosim olingan; 1 600 J — boshlang‘ich bosim olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "(400+200)/2*4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 mol ideal gaz 300 K da izotermik kengayib, hajmi 2 marta ortdi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K), ln 2 ≈ 0,69.",
+   "A": "1,73 kJ",
+   "B": "3,46 kJ",
+   "C": "2,49 kJ",
+   "D": "4,99 kJ",
+   "kalit": "B",
+   "izoh": "A’ = νRT ln(V₂/V₁) = 2 · 8,31 · 300 · 0,693 ≈ 3 456 J. 4,99 kJ — ln tushib qolgan (νRT).",
+   "manba_bet": "354",
+   "tekshiruv": "2*8.31*300*log(2)/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "1 mol ideal gaz 400 K da izotermik kengayib, bosimi 300 kPa dan 100 kPa gacha kamaydi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.",
+   "A": "6,65 kJ",
+   "B": "3,65 kJ",
+   "C": "3,32 kJ",
+   "D": "0,8 kJ",
+   "kalit": "B",
+   "izoh": "A’ = νRT ln(p₁/p₂) = 8,31 · 400 · 1,0986 ≈ 3 652 J. 3,32 kJ — ln tushib qolgan; 6,65 kJ — bosimlar nisbati 2 deb olingan.",
+   "manba_bet": "354",
+   "tekshiruv": "8.31*400*log(3)/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir holatdan bir xil V₂ hajmgacha kengayishda gaz ishlari to‘g‘ri tartiblangan javobni toping.",
+   "A": "A’adiabat < A’izoxor < A’izobar < A’izoterm",
+   "B": "A’izobar < A’izoterm < A’adiabat < A’izoxor",
+   "C": "A’izoxor < A’adiabat < A’izoterm < A’izobar",
+   "D": "A’izoxor < A’izoterm < A’adiabat < A’izobar",
+   "kalit": "C",
+   "izoh": "p–V da izobara eng yuqorida, so‘ng izoterma, eng pastda adiabata yotadi; izoxorik jarayonda ish nol.",
+   "manba_bet": "354",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz avval 200 kPa o‘zgarmas bosimda 1 l dan 3 l gacha kengaydi, so‘ng izoxorik ravishda sovitildi. Ikki bosqichda gaz jami qancha ish bajardi?",
+   "A": "400 J",
+   "B": "600 J",
+   "C": "200 J",
+   "D": "800 J",
+   "kalit": "A",
+   "izoh": "Izobarik bosqich: A’ = 2·10⁵ · 2·10⁻³ = 400 J; izoxorik bosqichda ish nol. 600 J — pV₂ olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "2e5*2e-3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Gaz p–V diagrammada 1 → 2 → 3 → 4 → 1 siklini bajardi. Bir siklda gaz bajargan ish qancha?",
+   "A": "1 500 J",
+   "B": "1 000 J",
+   "C": "600 J",
+   "D": "400 J",
+   "kalit": "C",
+   "izoh": "Sikl ishi — sikl o‘ragan yuza: (250 − 100) · (6 − 2) = 150 · 4 = 600 J. 1 000 J — yuqori izobara ostidagi yuza (faqat kengayish ishi).",
+   "manba_bet": "355",
+   "tekshiruv": "150*4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 300,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        100
+       ],
+       [
+        2,
+        250
+       ],
+       [
+        6,
+        250
+       ],
+       [
+        6,
+        100
+       ],
+       [
+        2,
+        100
+       ]
+      ],
+      "nom": "1→2→3→4→1"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Ideal gaz sikl bajarib, dastlabki holatga qaytdi. Siklda ichki energiya o‘zgarishi va gaz ishi haqida qaysi fikr to‘g‘ri?",
+   "A": "Ikkalasi ham doim musbat",
+   "B": "Ikkalasi ham doim nolga teng",
+   "C": "ΔU_sikl musbat, ish nolga teng",
+   "D": "ΔU_sikl nolga teng, gaz ishi esa nolga teng bo‘lmasligi mumkin",
+   "kalit": "D",
+   "izoh": "U — holat funksiyasi, siklda ΔU = 0. Ish jarayonga bog‘liq: u sikl o‘ragan yuzaga teng.",
+   "manba_bet": "355",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "p–V diagrammada sikl soat strelkasiga qarshi yo‘nalishda bajariladi. Qaysi fikr to‘g‘ri?",
+   "A": "Bunday sikl faqat izotermik jarayonlardan iborat bo‘ladi",
+   "B": "Bunday siklda gaz ishi nolga teng",
+   "C": "Gaz bir siklda manfiy ish bajaradi; bunday sikl sovitgichlarda ishlatiladi",
+   "D": "Gaz musbat ish bajaradi; issiqlik mashinalari shunday ishlaydi",
+   "kalit": "C",
+   "izoh": "Teskari siklda gaz yuqori bosimda siqiladi, past bosimda kengayadi: A’_sikl < 0. Bunday sikl sovitgichlarda ishlatiladi.",
+   "manba_bet": "355",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "120 kPa bosimli gaz isitilganda yuzi 0,04 m² bo‘lgan porshen 5 sm ko‘tarildi. Gaz qancha ish bajardi?",
+   "A": "600 J",
+   "B": "2 400 J",
+   "C": "24 J",
+   "D": "240 J",
+   "kalit": "D",
+   "izoh": "A’ = pSΔl = 1,2·10⁵ · 0,04 · 0,05 = 240 J. 2 400 J — 5 sm o‘rniga 0,5 m olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "1.2e5*0.04*0.05"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Azot izobarik ravishda 20 K ga isitilganda 1 662 J ish bajardi. Azot massasini toping. M(N₂) = 28 g/mol, R = 8,31 J/(mol·K).",
+   "A": "140 g",
+   "B": "280 g",
+   "C": "28 g",
+   "D": "2,8 kg",
+   "kalit": "B",
+   "izoh": "ν = A’/(RΔT) = 1 662/(8,31 · 20) = 10 mol, m = νM = 280 g.",
+   "manba_bet": "353",
+   "tekshiruv": "1662/(8.31*20)*28"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir atomli ideal gaz izobarik kengayganda ichki energiyasi 900 J ga ortdi. Gaz qancha ish bajardi?",
+   "A": "360 J",
+   "B": "1 350 J",
+   "C": "600 J",
+   "D": "900 J",
+   "kalit": "C",
+   "izoh": "Izobarik jarayonda A’ = νRΔT, ΔU = (3/2)νRΔT, demak A’ = (2/3)ΔU = 600 J. 1 350 J — 3/2 ga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "349",
+   "tekshiruv": "2/3*900"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz adiabatik siqildi, tashqi kuchlar uning ustida 500 J ish bajardi. Gaz ichki energiyasi qanday o‘zgardi?",
+   "A": "500 J ga kamaydi",
+   "B": "250 J ga ortdi",
+   "C": "500 J ga ortdi",
+   "D": "O‘zgarmadi",
+   "kalit": "C",
+   "izoh": "Adiabatik jarayonda Q = 0, A’ = −ΔU. Gaz ishi A’ = −500 J, demak ΔU = +500 J — gaz qiziydi.",
+   "manba_bet": "354",
+   "tekshiruv": "500"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal gaz izobarik isitildi: boshlang‘ich holatda pV₁ = 400 J, absolyut temperatura 1,5 marta ortdi. Gaz qancha ish bajardi?",
+   "A": "200 J",
+   "B": "600 J",
+   "C": "400 J",
+   "D": "267 J",
+   "kalit": "A",
+   "izoh": "p = const da V ∼ T: V₂ = 1,5V₁, A’ = p(V₂ − V₁) = 0,5pV₁ = 200 J. 600 J — pV₂ olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "0.5*400"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 mol ideal gaz o‘zgarmas bosimda 100 K ga sovitildi. Gaz bajargan ish A’ nimaga teng? R = 8,31 J/(mol·K).",
+   "A": "−1 662 J",
+   "B": "−2 493 J",
+   "C": "4 155 J",
+   "D": "831 J",
+   "kalit": "A",
+   "izoh": "A’ = νRΔT = 2 · 8,31 · (−100) = −1 662 J: izobarik sovishda gaz siqiladi, uning ishi manfiy.",
+   "manba_bet": "353",
+   "tekshiruv": "-2*8.31*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "4 g vodorod o‘zgarmas bosimda 1 K ga isitildi. Gaz qancha ish bajardi? M(H₂) = 2 g/mol, R = 8,31 J/(mol·K).",
+   "A": "41,6 J",
+   "B": "16,6 J",
+   "C": "33,2 J",
+   "D": "8,31 J",
+   "kalit": "B",
+   "izoh": "ν = 2 mol, A’ = νRΔT = 2 · 8,31 · 1 ≈ 16,6 J. R ning ma’nosi: 1 mol gaz izobarik 1 K ga isiganda bajargan ish.",
+   "manba_bet": "353",
+   "tekshiruv": "2*8.31*1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Ideal gaz izobarik siqildi. Gaz ishi va temperaturasi haqida qaysi fikr to‘g‘ri?",
+   "A": "Gaz ishi nolga teng, temperatura pasayadi",
+   "B": "Gaz ishi manfiy, temperatura ortadi",
+   "C": "Gaz ishi musbat, temperatura ortadi",
+   "D": "Gaz ishi manfiy, temperatura pasayadi",
+   "kalit": "D",
+   "izoh": "ΔV < 0 bo‘lgani uchun A’ = pΔV < 0; p = const da V ∼ T, hajm kamaysa, temperatura ham pasayadi.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Atmosferaga ochiq gorizontal silindrda yengil porshen ostidagi 6 l havo 27 °C dan 127 °C gacha isitildi. Atmosfera bosimi 100 kPa. Havo qancha ish bajardi?",
+   "A": "200 J",
+   "B": "2 222 J",
+   "C": "600 J",
+   "D": "800 J",
+   "kalit": "A",
+   "izoh": "p = 100 kPa o‘zgarmas, V₂ = 6 · 400/300 = 8 l, A’ = 10⁵ · 2·10⁻³ = 200 J. 2 222 J — temperaturalar Selsiyda olingan (6 · 127/27).",
+   "manba_bet": "353",
+   "tekshiruv": "1e5*(6*400/300-6)*1e-3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Gaz 1-holatdan 2-holatga ikki usulda o‘tkazildi: 1 → a → 2 va 1 → b → 2. a-yo‘ldagi ish b-yo‘ldagidan necha marta katta?",
+   "A": "9 marta",
+   "B": "1,5 marta",
+   "C": "3 marta",
+   "D": "1 marta (teng)",
+   "kalit": "C",
+   "izoh": "a: izoxor (ish nol) + 300 kPa da kengayish: 900 J; b: 100 kPa da kengayish (300 J) + izoxor. Nisbat 3. Ish jarayonga bog‘liq, shuning uchun «teng» noto‘g‘ri.",
+   "manba_bet": "353",
+   "tekshiruv": "900/300",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 350,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        100
+       ],
+       [
+        2,
+        300
+       ],
+       [
+        5,
+        300
+       ]
+      ],
+      "nom": "1→a→2"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        100
+       ],
+       [
+        5,
+        100
+       ],
+       [
+        5,
+        300
+       ]
+      ],
+      "nom": "1→b→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz p–V diagrammada (1 l; 200 kPa) → (2 l; 400 kPa) → (5 l; 400 kPa) siniq chiziq bo‘ylab (har bo‘lagi to‘g‘ri chiziq) o‘tdi. Gaz jami qancha ish bajardi?",
+   "A": "1 500 J",
+   "B": "1 400 J",
+   "C": "1 200 J",
+   "D": "1 600 J",
+   "kalit": "A",
+   "izoh": "1-bo‘lak trapetsiya: (200 + 400)/2 · 1 = 300 J; 2-bo‘lak to‘rtburchak: 400 · 3 = 1 200 J; jami 1 500 J. 1 600 J — butun yo‘lda 400 kPa olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "(200+400)/2*1+400*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Gaz p–V diagrammada uchburchak sikl bajardi. Bir siklda gaz bajargan ish qancha?",
+   "A": "900 J",
+   "B": "300 J",
+   "C": "200 J",
+   "D": "600 J",
+   "kalit": "B",
+   "izoh": "Sikl ishi — uchburchak yuzi: (1/2) · 3·10⁻³ · 2·10⁵ = 300 J. 600 J — yarim ko‘paytuvchi unutilgan (to‘rtburchak yuzi).",
+   "manba_bet": "355",
+   "tekshiruv": "0.5*3e-3*2e5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 350,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        100
+       ],
+       [
+        4,
+        300
+       ],
+       [
+        4,
+        100
+       ],
+       [
+        1,
+        100
+       ]
+      ],
+      "nom": "sikl"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz 1 (2 l; 100 kPa) → 2 (2 l; 300 kPa) → 3 (6 l; 300 kPa) → 4 (6 l; 100 kPa) → 1 sikl bajardi. Bir siklda gaz qancha ish bajaradi?",
+   "A": "800 J",
+   "B": "400 J",
+   "C": "1 600 J",
+   "D": "1 200 J",
+   "kalit": "A",
+   "izoh": "Sikl soat strelkasi bo‘ylab: yuqori bosimda kengayish (1 200 J), past bosimda siqilish (−400 J), jami 800 J — to‘rtburchak yuzi. 1 200 J — faqat kengayish ishi; 1 600 J — kengayish va siqilish ishlari modullari qo‘shilgan.",
+   "manba_bet": "355",
+   "tekshiruv": "200*4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "2 mol ideal gaz holatining o‘zgarmas bosimdagi V–T grafigi berilgan. 1 → 2 o‘tishda gaz qancha ish bajargan? R = 8,31 J/(mol·K).",
+   "A": "1,66 kJ",
+   "B": "3,32 kJ",
+   "C": "4,99 kJ",
+   "D": "8,31 kJ",
+   "kalit": "B",
+   "izoh": "A’ = νRΔT = 2 · 8,31 · 200 ≈ 3 324 J. Tekshiruv: p = νRT/V = 831 kPa, A’ = 831 kPa · 4 l. 8,31 kJ — ΔU (ikki atomli gaz) bilan aralashtirish.",
+   "manba_bet": "353",
+   "tekshiruv": "2*8.31*200/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "V, l",
+    "x_min": 0,
+    "x_max": 600,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 100,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        300,
+        6
+       ],
+       [
+        500,
+        10
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Ideal gaz p–T grafigida koordinata boshidan o‘tuvchi to‘g‘ri chiziq bo‘ylab 1-holatdan 2-holatga o‘tdi. Gaz qancha ish bajargan?",
+   "A": "p–T grafigi ostidagi yuzaga teng",
+   "B": "νRΔT ga teng",
+   "C": "150 kPa · ΔT ga teng",
+   "D": "0, chunki jarayon izoxorik",
+   "kalit": "D",
+   "izoh": "p–T da koordinata boshidan o‘tuvchi to‘g‘ri chiziq — izoxora (p ∼ T, V = const). Hajm o‘zgarmagani uchun A’ = 0; p–T grafigi ostidagi yuza ish emas.",
+   "manba_bet": "353",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 600,
+    "y_min": 0,
+    "y_max": 300,
+    "qadam_x": 100,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        200,
+        100
+       ],
+       [
+        500,
+        250
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir atomli ideal gaz izobarik kengaydi. Ichki energiya o‘zgarishining gaz ishiga nisbati ΔU/A’ nechaga teng?",
+   "A": "1",
+   "B": "1,5",
+   "C": "2,5",
+   "D": "0,67",
+   "kalit": "B",
+   "izoh": "A’ = νRΔT, ΔU = (3/2)νRΔT, nisbat 3/2. 2,5 — ikki atomli gaz uchun.",
+   "manba_bet": "353",
+   "tekshiruv": "1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki atomli ideal gaz izobarik kengayib, 400 J ish bajardi. Ichki energiyasi qanchaga ortdi?",
+   "A": "1 400 J",
+   "B": "400 J",
+   "C": "1 000 J",
+   "D": "600 J",
+   "kalit": "C",
+   "izoh": "ΔU/A’ = (5/2)νRΔT/(νRΔT) = 2,5, ΔU = 2,5 · 400 = 1 000 J. 600 J — bir atomli gaz uchun nisbat; 1 400 J — ΔU + A’.",
+   "manba_bet": "353",
+   "tekshiruv": "2.5*400"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vertikal silindrdagi gaz massasi 10 kg, yuzi 10 sm² bo‘lgan porshen ostida. Atmosfera bosimi 100 kPa, g = 10 m/s². Gaz isitilib, porshen 10 sm ko‘tarildi. Gaz qancha ish bajardi?",
+   "A": "200 J",
+   "B": "2 J",
+   "C": "10 J",
+   "D": "20 J",
+   "kalit": "D",
+   "izoh": "p = p_atm + mg/S = 10⁵ + 100/10⁻³ = 2·10⁵ Pa; A’ = p · SΔl = 2·10⁵ · 10⁻⁴ = 20 J. 10 J — faqat yukni ko‘tarish ishi (atmosfera bosimi unutilgan).",
+   "manba_bet": "353",
+   "tekshiruv": "(1e5+10*10/1e-3)*1e-3*0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 mol bir atomli ideal gaz adiabatik kengayib, 50 K ga soviydi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).",
+   "A": "1 247 J",
+   "B": "831 J",
+   "C": "0",
+   "D": "2 078 J",
+   "kalit": "A",
+   "izoh": "Adiabatik jarayonda A’ = −ΔU = (3/2)νR(T₁ − T₂) = 1,5 · 2 · 8,31 · 50 ≈ 1 247 J. 831 J — izobarik ish formulasi νRΔT qo‘llangan.",
+   "manba_bet": "354",
+   "tekshiruv": "1.5*2*8.31*50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1 mol ideal gaz 300 K da izotermik siqilib, hajmi 3 marta kamaydi. Tashqi kuchlar gaz ustida qancha ish bajardi? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.",
+   "A": "2,74 kJ",
+   "B": "7,48 kJ",
+   "C": "0,83 kJ",
+   "D": "2,49 kJ",
+   "kalit": "A",
+   "izoh": "A’ = νRT ln(V₂/V₁) = 8,31 · 300 · ln(1/3) ≈ −2 739 J; A = −A’ ≈ 2,74 kJ. 7,48 kJ — ln o‘rniga 3 ga ko‘paytirilgan.",
+   "manba_bet": "354",
+   "tekshiruv": "8.31*300*log(3)/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz bosimi hajmiga to‘g‘ri proporsional ravishda o‘zgarib (p ∼ V), (1 l; 100 kPa) holatdan (3 l; 300 kPa) holatga o‘tdi. Gaz qancha ish bajardi?",
+   "A": "200 J",
+   "B": "400 J",
+   "C": "900 J",
+   "D": "600 J",
+   "kalit": "B",
+   "izoh": "p(V) — koordinata boshidan o‘tuvchi to‘g‘ri chiziq, ostidagi trapetsiya yuzi: (100 + 300)/2 · 2 = 400 J. 600 J — oxirgi bosim olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "(100+300)/2*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda gaz ketma-ket o‘tgan holatlar berilgan (har bosqich p–V diagrammada to‘g‘ri kesma). 1 → 2 → 3 → 4 o‘tishda gaz jami qancha ish bajargan?",
+   "A": "900 J",
+   "B": "300 J",
+   "C": "400 J",
+   "D": "500 J",
+   "kalit": "D",
+   "izoh": "1 → 2: 300 · 1 = 300 J; 2 → 3 izoxor: 0; 3 → 4: 100 · 2 = 200 J; jami 500 J. 900 J — butun ΔV = 3 l ni 300 kPa ga ko‘paytirish xatosi.",
+   "manba_bet": "353",
+   "tekshiruv": "300*1+100*2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Holat",
+     "V, l",
+     "p, kPa"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      1,
+      300
+     ],
+     [
+      "2",
+      2,
+      300
+     ],
+     [
+      "3",
+      2,
+      100
+     ],
+     [
+      "4",
+      4,
+      100
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "1 mol ideal gaz bir marta 300 K da, ikkinchi marta 600 K da izotermik kengayib, ikkala holda ham hajmi 2 marta ortdi. Ikkinchi holdagi ish birinchisidan necha marta katta?",
+   "A": "1 marta (teng)",
+   "B": "4 marta",
+   "C": "2 marta",
+   "D": "1,41 marta",
+   "kalit": "C",
+   "izoh": "A’ = νRT ln 2 — hajmlar nisbati bir xil, ish T ga proporsional: 600/300 = 2.",
+   "manba_bet": "354",
+   "tekshiruv": "600/300"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1 mol ideal gaz o‘zgarmas bosimda isitilib, hajmi 3 marta ortdi. Boshlang‘ich temperatura 300 K. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).",
+   "A": "4,99 kJ",
+   "B": "7,48 kJ",
+   "C": "2,49 kJ",
+   "D": "1,66 kJ",
+   "kalit": "A",
+   "izoh": "T₂ = 3T₁ = 900 K, A’ = νR(T₂ − T₁) = 8,31 · 600 ≈ 4 986 J. 7,48 kJ — T₂ ning o‘zi olingan (νRT₂).",
+   "manba_bet": "353",
+   "tekshiruv": "8.31*600/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "100 kPa o‘zgarmas bosimdagi 3 l gaz 300 J ish bajardi. Boshlang‘ich temperatura 300 K bo‘lsa, oxirgi temperatura qancha?",
+   "A": "400 K",
+   "B": "900 K",
+   "C": "450 K",
+   "D": "600 K",
+   "kalit": "D",
+   "izoh": "ΔV = A’/p = 3 l, V₂ = 6 l, T₂ = T₁V₂/V₁ = 600 K. 900 K — V₂ = 9 l deb olish xatosi.",
+   "manba_bet": "353",
+   "tekshiruv": "300*(3+300/1e5*1000)/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir atomli ideal gaz izobarik kengaydi va uning ichki energiyasi 1,5 kJ ga ortdi. Gaz bosimi 200 kPa bo‘lsa, hajmi qanchaga ortgan?",
+   "A": "12,5 l",
+   "B": "7,5 l",
+   "C": "3 l",
+   "D": "5 l",
+   "kalit": "D",
+   "izoh": "A’ = (2/3)ΔU = 1 000 J, ΔV = A’/p = 1 000/(2·10⁵) = 5·10⁻³ m³ = 5 l. 7,5 l — ΔU ni ish deb olish xatosi.",
+   "manba_bet": "353",
+   "tekshiruv": "2/3*1500/2e5*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Silindrdagi gaz 1,2 MPa o‘rtacha bosimda porshenni bir marta 15 sm ga surdi. Porshen yuzi 80 sm². Bir yurishda gaz bajargan ishni toping.",
+   "A": "1,44 MJ",
+   "B": "14,4 kJ",
+   "C": "1,44 kJ",
+   "D": "0,144 kJ",
+   "kalit": "C",
+   "izoh": "A’ = pSΔl = 1,2·10⁶ · 8·10⁻³ · 0,15 = 1 440 J. Birliklar: 80 sm² = 8·10⁻³ m², 15 sm = 0,15 m.",
+   "manba_bet": "353",
+   "tekshiruv": "1.2e6*80e-4*0.15/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 mol ideal gaz 300 K dan boshlab avval izoxorik isitilib, bosimi 2 marta ortdi, so‘ng izobarik isitilib, hajmi 2 marta ortdi. Ikki bosqichda gaz jami qancha ish bajardi? R = 8,31 J/(mol·K).",
+   "A": "19,9 kJ",
+   "B": "4,99 kJ",
+   "C": "9,97 kJ",
+   "D": "14,96 kJ",
+   "kalit": "C",
+   "izoh": "Izoxorik bosqichda ish nol, T = 600 K bo‘ladi. Izobarik bosqichda T 600 K dan 1 200 K gacha: A’ = νRΔT = 2 · 8,31 · 600 ≈ 9 972 J. 4,99 kJ — ΔT = 300 K deb olingan.",
+   "manba_bet": "353",
+   "tekshiruv": "2*8.31*600/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dvigatel silindrida gaz har siklda 1,44 kJ ish bajaradi, sekundiga 25 ta sikl bo‘ladi. Gaz ishi hisobidagi quvvat qancha?",
+   "A": "57,6 W",
+   "B": "36 kW",
+   "C": "3,6 kW",
+   "D": "1,44 kW",
+   "kalit": "B",
+   "izoh": "N = A/t = 25 · 1 440/1 = 36 000 W = 36 kW. 57,6 W — sikllar soniga bo‘lish xatosi.",
+   "manba_bet": "353",
+   "tekshiruv": "25*1440/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vertikal silindrda porshen va yukning jami massasi 50 kg, porshen yuzi 0,01 m². Atmosfera bosimi 100 kPa, g = 10 m/s². Gaz isitilib, porshen 20 sm ko‘tarildi. Gaz ishining qancha qismi porshen va yukni ko‘tarishga ketgan?",
+   "A": "Uchdan bir qismi (≈ 33 %)",
+   "B": "Uchdan ikki qismi (≈ 67 %)",
+   "C": "Hammasi (100 %)",
+   "D": "Yarmi (50 %)",
+   "kalit": "A",
+   "izoh": "p = 10⁵ + 500/0,01 = 1,5·10⁵ Pa; A’ = pSΔh = 300 J; mgΔh = 500 · 0,2 = 100 J — 1/3 qism. Qolgan 200 J atmosfera bosimiga qarshi sarflangan.",
+   "manba_bet": "353",
+   "tekshiruv": "100*(50*10*0.2)/((1e5+500/0.01)*0.01*0.2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 mol ideal gaz p–T diagrammada to‘g‘ri to‘rtburchak sikl bajardi: (300 K; 100 kPa) → (300 K; 200 kPa) → (600 K; 200 kPa) → (600 K; 100 kPa) → boshlang‘ich holat. Siklda gaz bajargan ish qancha? R = 8,31 J/(mol·K), ln 2 ≈ 0,69.",
+   "A": "0",
+   "B": "2,49 kJ",
+   "C": "1,73 kJ",
+   "D": "3,46 kJ",
+   "kalit": "C",
+   "izoh": "Izobaralardagi ishlar ±νR · 300 bir-birini yo‘qotadi. Izotermalar: 600 K da kengayish +R · 600 ln 2, 300 K da siqilish −R · 300 ln 2. Jami R · 300 ln 2 ≈ 1 728 J.",
+   "manba_bet": "355",
+   "tekshiruv": "8.31*300*log(2)/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "1 mol ideal gaz 300 K dan boshlab hajmi 2 marta ortguncha bir marta izobarik, bir marta izotermik kengaydi. Izobarik ish izotermik ishdan necha marta katta? ln 2 ≈ 0,69.",
+   "A": "2 marta",
+   "B": "0,69 marta",
+   "C": "1,44 marta",
+   "D": "1 marta (teng)",
+   "kalit": "C",
+   "izoh": "Izobarik: A’ = pΔV = pV₁ = RT₁; izotermik: A’ = RT₁ ln 2. Nisbat 1/ln 2 ≈ 1,44 — izobara izotermadan yuqorida yotadi.",
+   "manba_bet": "354",
+   "tekshiruv": "1/log(2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz p–V diagrammada (6 l; 100 kPa) holatdan (2 l; 300 kPa) holatga to‘g‘ri chiziq bo‘ylab o‘tdi. Tashqi kuchlarning gaz ustidagi ishi A qancha?",
+   "A": "0",
+   "B": "1 200 J",
+   "C": "800 J",
+   "D": "400 J",
+   "kalit": "C",
+   "izoh": "Gaz siqiladi: A’ = −(100 + 300)/2 · 4 = −800 J, tashqi kuchlar ishi A = −A’ = 800 J. 1 200 J — eng katta bosim olingan; 0 — p₁V₁ = p₂V₂ ekanidan ishni ham nol deb o‘ylash.",
+   "manba_bet": "353",
+   "tekshiruv": "(100+300)/2*4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Bir atomli ideal gaz p–V diagrammada 1 → 2 to‘g‘ri chiziq bo‘ylab o‘tdi. Gaz ishi va ichki energiya o‘zgarishi haqida qaysi javob to‘g‘ri?",
+   "A": "A’ = 200 J, ΔU = 0",
+   "B": "A’ = 400 J, ΔU = 400 J",
+   "C": "A’ = 0, ΔU = −300 J",
+   "D": "A’ = 400 J, ΔU = 0",
+   "kalit": "D",
+   "izoh": "A’ = (300 + 100)/2 · 2 = 400 J. p₁V₁ = p₂V₂ = 300 J, demak T₁ = T₂ va ΔU = 0, ammo jarayon izotermik emas — ish nolga teng emas.",
+   "manba_bet": "353",
+   "tekshiruv": "(300+100)/2*2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 350,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        300
+       ],
+       [
+        3,
+        100
+       ]
+      ],
+      "nom": "1→2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 mol ideal gaz V–T diagrammada to‘g‘ri to‘rtburchak sikl bajardi: hajm 2 l va 6 l (izoxoralar), temperatura 300 K va 600 K (izotermalar). Bir siklda gaz ishining moduli qancha? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.",
+   "A": "5,48 kJ",
+   "B": "2,49 kJ",
+   "C": "0",
+   "D": "2,74 kJ",
+   "kalit": "D",
+   "izoh": "Izoxoralarda ish nol. Izotermalar: |A’| = R · 600 ln 3 − R · 300 ln 3 = R · 300 ln 3 ≈ 2 739 J. 5,48 kJ — faqat 600 K dagi izoterma ishi.",
+   "manba_bet": "355",
+   "tekshiruv": "8.31*300*log(3)/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz silindrda prujinaga ulangan porshenni surib kengaydi; bosim 100 kPa dan 300 kPa gacha hajmga chiziqli bog‘liq ortdi, hajm 1 l dan 3 l gacha ortdi. Atmosfera bosimi 100 kPa, ishqalanish yo‘q. Prujinaning potensial energiyasi qanchaga ortdi?",
+   "A": "100 J",
+   "B": "200 J",
+   "C": "600 J",
+   "D": "400 J",
+   "kalit": "B",
+   "izoh": "A’ = (100 + 300)/2 · 2 = 400 J; atmosferaga qarshi ish p_atm · ΔV = 200 J; qolgan 200 J prujinaga o‘tadi. 400 J — gazning to‘la ishi.",
+   "manba_bet": "353",
+   "tekshiruv": "(100+300)/2*2-100*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "0,5 mol bir atomli gaz adiabatik siqilib, temperaturasi 300 K dan 900 K gacha ko‘tarildi. Tashqi kuchlar gaz ustida qancha ish bajardi? R = 8,31 J/(mol·K).",
+   "A": "3,74 kJ",
+   "B": "6,23 kJ",
+   "C": "2,49 kJ",
+   "D": "11,2 kJ",
+   "kalit": "A",
+   "izoh": "Q = 0 bo‘lgani uchun A = ΔU = (3/2)νRΔT = 1,5 · 0,5 · 8,31 · 600 ≈ 3 740 J. 2,49 kJ — νRΔT (izobarik formulasi); 11,2 kJ — T₂ olingan.",
+   "manba_bet": "354",
+   "tekshiruv": "1.5*0.5*8.31*600/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 mol ikki atomli ideal gaz adiabatik kengayib, 1 kJ ish bajardi. Gaz temperaturasi qanchaga pasaydi? R = 8,31 J/(mol·K).",
+   "A": "80 K",
+   "B": "34 K",
+   "C": "120 K",
+   "D": "48 K",
+   "kalit": "D",
+   "izoh": "A’ = −ΔU = (5/2)R(T₁ − T₂), ΔT = 1 000/(2,5 · 8,31) ≈ 48 K. 80 K — bir atomli gaz koeffitsienti; 120 K — 1 000/8,31.",
+   "manba_bet": "354",
+   "tekshiruv": "1000/(2.5*8.31)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Ideal gaz izotermik siqildi. Qaysi javobda barcha xulosalar to‘g‘ri?",
+   "A": "Tashqi kuchlar ishi musbat, gaz ishi manfiy, ichki energiya ortadi",
+   "B": "Tashqi kuchlar ishi manfiy, gaz ishi musbat, ichki energiya o‘zgarmaydi",
+   "C": "Ikkala ish ham nolga teng, ichki energiya o‘zgarmaydi",
+   "D": "Tashqi kuchlar ishi musbat, gaz ishi manfiy, ichki energiya o‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Siqilishda tashqi kuchlar musbat ish bajaradi (A > 0), gaz ishi manfiy; T = const bo‘lgani uchun ΔU = 0. ΔU > 0 — adiabatik siqilishga xos.",
+   "manba_bet": "353",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Teng massali geliy va azot bir xil bosimda bir xil ΔT ga izobarik isitildi. Geliy bajargan ish azotnikidan necha marta katta? M(He) = 4 g/mol, M(N₂) = 28 g/mol.",
+   "A": "1 marta (teng)",
+   "B": "11,7 marta",
+   "C": "4,2 marta",
+   "D": "7 marta",
+   "kalit": "D",
+   "izoh": "A’ = (m/M)RΔT — ish faqat ν ga bog‘liq, erkinlik darajalariga emas: 28/4 = 7. 4,2 — i nisbati (3/5) ham qo‘shilgan; 11,7 — 7 · 5/3.",
+   "manba_bet": "353",
+   "tekshiruv": "28/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz p–V diagrammada 1 (1 l; 100 kPa) → 2 (3 l; 300 kPa) to‘g‘ri chiziq bo‘ylab kengayib, so‘ng 2 → 3 (3 l; 100 kPa) izoxorik va 3 → 1 izobarik qaytdi. Bir siklda gaz ishi qancha?",
+   "A": "400 J",
+   "B": "200 J",
+   "C": "600 J",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "1 → 2: (100 + 300)/2 · 2 = 400 J; 2 → 3: 0; 3 → 1: 100 · (−2) = −200 J. Jami 200 J — uchburchak yuzi (1/2 · 2 · 200). Sikl soat strelkasi bo‘ylab, ish musbat; 0 — siklda ΔU = 0 ni ish bilan aralashtirish.",
+   "manba_bet": "353",
+   "tekshiruv": "400-200"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz izobarik ravishda 300 K dan 400 K gacha isitilib, 500 J ish bajardi. Shu gaz xuddi shu bosimda 400 K dan 700 K gacha isitilsa, qancha ish bajaradi?",
+   "A": "1 750 J",
+   "B": "1 500 J",
+   "C": "500 J",
+   "D": "875 J",
+   "kalit": "B",
+   "izoh": "A’ = νRΔT ∼ ΔT: 300/100 · 500 = 1 500 J. 875 J — T₂ nisbatidan (700/400) hisoblash xatosi.",
+   "manba_bet": "353",
+   "tekshiruv": "500*300/100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz izobarik kengayishda 2 kJ ish bajardi, bunda uning hajmi 1,5 marta ortdi. Boshlang‘ich holatda gaz bosimi 200 kPa bo‘lgan. Gazning boshlang‘ich hajmi qancha?",
+   "A": "20 l",
+   "B": "10 l",
+   "C": "30 l",
+   "D": "6,7 l",
+   "kalit": "A",
+   "izoh": "A’ = p(1,5V₁ − V₁) = 0,5pV₁, V₁ = 2A’/p = 4 000/(2·10⁵) = 0,02 m³ = 20 l. 10 l — 0,5 ko‘paytuvchi unutilgan.",
+   "manba_bet": "353",
+   "tekshiruv": "2*2000/2e5*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki atomli ideal gaz izobarik kengayib, ichki energiyasi 2,5 kJ ga ortdi. Gaz bajargan ish va ΔU ning yig‘indisi qancha?",
+   "A": "3,5 kJ",
+   "B": "5 kJ",
+   "C": "2,5 kJ",
+   "D": "4,17 kJ",
+   "kalit": "A",
+   "izoh": "Ikki atomli gazda A’ = (2/5)ΔU = 1 kJ, yig‘indi ΔU + A’ = 3,5 kJ. 4,17 kJ — bir atomli gaz nisbati (A’ = (2/3)ΔU) qo‘llangan.",
+   "manba_bet": "353",
+   "tekshiruv": "2.5+0.4*2.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir atomli ideal gaz izobarik isitilganda 600 J ish bajardi. Xuddi shu gaz xuddi shuncha ΔT ga izoxorik isitilsa, ichki energiyasi qanchaga ortadi?",
+   "A": "1 500 J",
+   "B": "600 J",
+   "C": "900 J",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Izobarik bosqichdan νRΔT = 600 J; ΔU = (3/2)νRΔT = 900 J va u jarayonga bog‘liq emas. 0 — izoxorik jarayonda ish nolligini ΔU bilan aralashtirish.",
+   "manba_bet": "353",
+   "tekshiruv": "1.5*600"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vertikal silindrdagi gaz ustida massasi 4 kg, yuzi 20 sm² bo‘lgan porshen bor, atmosfera bosimi 100 kPa, g = 10 m/s². Gaz sovitilib, porshen 5 sm pastga tushdi. Tashqi kuchlarning gaz ustidagi ishi qancha?",
+   "A": "10 J",
+   "B": "120 J",
+   "C": "12 J",
+   "D": "2 J",
+   "kalit": "C",
+   "izoh": "p = 10⁵ + 40/(2·10⁻³) = 1,2·10⁵ Pa, |ΔV| = 2·10⁻³ · 0,05 = 10⁻⁴ m³; A = p|ΔV| = 12 J. 2 J — faqat porshen og‘irligi ishi; 10 J — faqat atmosfera ishi.",
+   "manba_bet": "353",
+   "tekshiruv": "(1e5+40/2e-3)*2e-3*0.05"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal gaz 100 kPa o‘zgarmas bosimda kengayib, 831 J ish bajardi, temperaturasi 100 K ga ortdi. Boshlang‘ich hajm 24,93 l bo‘lsa, boshlang‘ich temperatura qancha? R = 8,31 J/(mol·K).",
+   "A": "200 K",
+   "B": "300 K",
+   "C": "30 K",
+   "D": "400 K",
+   "kalit": "B",
+   "izoh": "ν = A’/(RΔT) = 831/(8,31 · 100) = 1 mol; T₁ = pV₁/(νR) = 10⁵ · 0,02493/8,31 = 300 K. 400 K — oxirgi temperatura.",
+   "manba_bet": "353",
+   "tekshiruv": "1e5*0.02493/(831/(8.31*100)*8.31)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "200 kPa bosimli, 5 l hajmli gaz izotermik kengayib, hajmi 4 marta ortdi. Gaz qancha ish bajardi? ln 4 ≈ 1,39.",
+   "A": "4 000 J",
+   "B": "1 386 J",
+   "C": "750 J",
+   "D": "3 000 J",
+   "kalit": "B",
+   "izoh": "A’ = νRT ln(V₂/V₁) = p₁V₁ ln 4 = 1 000 · 1,386 ≈ 1 386 J. 3 000 J — p₁ΔV (izobarik deb olingan); 750 J — p₂ΔV.",
+   "manba_bet": "354",
+   "tekshiruv": "2e5*5e-3*log(4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "1 mol bir atomli va 1 mol ikki atomli ideal gaz izobarik isitildi, ikkalasining ichki energiyasi bir xil miqdorga ortdi. Ikki atomli gaz ishining bir atomli gaz ishiga nisbati qancha?",
+   "A": "0,6",
+   "B": "0,4",
+   "C": "1",
+   "D": "1,67",
+   "kalit": "A",
+   "izoh": "(3/2)RΔT₁ = (5/2)RΔT₂ dan ΔT₂/ΔT₁ = 3/5; ish A’ = RΔT ∼ ΔT, nisbat 0,6. 1 — ishni ΔU ga teng deb o‘ylash.",
+   "manba_bet": "353",
+   "tekshiruv": "3/5"
+  }
+ ]
+}

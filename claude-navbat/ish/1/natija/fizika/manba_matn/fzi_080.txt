@@ -1,0 +1,868 @@
+mavzu_id: 758
+mavzu_kodi: fzi_080
+mavzu: Elektr maydondagi o'tkazgichlar. Zaryadlangan shar va tekislik maydonlari
+bolim: ELEKTROSTATIKA
+manba: UZZEHN Fizika Premium qo'llanma, 11.3 (465–469: σ = q/S, kuchlanganlik oqimi, Ostrogradskiy–Gauss teoremasi, tekislik σ/(2ε₀ε), ikki tekislik σ/(ε₀ε), sfera va hajmiy zaryadlangan shar maydoni); 11.6 (484–488: o'tkazgich, elektrostatik induksiya, zaryadning sirtda taqsimlanishi, Faradey qafasi)
+
+# 1 Fakt 484
+S: Qaysi qatorda faqat o'tkazgichlar keltirilgan?
++ Metallar, grafit, tuz eritmasi
+- Shisha, chinni, ebonit
+- Germaniy, kremniy, selen
+- Toza suv, kerosin, parafin
+I: Erkin zaryadlari bor moddalar — metallar, ko'mir, grafit, kislota, tuz va asos eritmalari. Germaniy, kremniy, selen — yarimo'tkazgichlar.
+
+# 1 Fakt 484
+S: Metallarda erkin zaryad tashuvchilar nima?
++ Atomlardan ajralgan erkin elektronlar
+- Musbat ionlar
+- Protonlar
+- Musbat va manfiy ionlar
+I: Metallda erkin zaryad — atomidan ajralgan erkin elektronlar; ionlar kristall panjara tugunlarida qo'zg'almaydi.
+
+# 1 Fakt 484
+S: Metallarda erkin elektronlar konsentratsiyasi qancha atrofida bo'ladi?
++ 10²⁸ m⁻³
+- 10¹⁹ m⁻³
+- 6·10²³ m⁻³
+- 10⁵ m⁻³
+I: Qo'llanmada metallardagi erkin elektronlar konsentratsiyasi 10²⁸ m⁻³ atrofida deb berilgan. 6·10²³ — Avogadro soniga o'xshatish xatosi.
+
+# 1 Fakt 484
+S: Qaysi moddalar yarimo'tkazgichlar guruhiga kiradi?
++ Germaniy, kremniy, selen
+- Mis, alyuminiy, temir
+- Shisha, chinni, kauchuk
+- Kerosin, parafin, moy
+I: Germaniy, kremniy, selen o'tkazgich va dielektrik orasida turadi: isitilsa yoki nurlantirilsa o'tkazgichga aylanadi.
+
+# 1 Tushuncha 485
+S: Elektrostatik muvozanatdagi o'tkazgichning turli nuqtalari potensiali haqida nima deyish mumkin?
++ Hamma nuqtalarining potensiali bir xil
+- Markazida potensial nolga teng
+- Potensial sirtdan ichkariga kamayadi
+- Sirtida potensial nolga teng
+I: Muvozanatda o'tkazgich ichida E = 0, shuning uchun φ₁ − φ₂ = Ed = 0 — hamma nuqtalar bir xil potensialda, sirt ekvipotensial.
+
+# 1 Fakt 485
+S: Faradey tajribasida sim to'r qafasning ichi va tashqarisiga qog'oz bargchalar osilib, qafas zaryadlandi. Qaysi bargchalar ko'tariladi?
++ Faqat tashqi bargchalar
+- Faqat ichki bargchalar
+- Ichki va tashqi bargchalar baravar
+- Hech qaysi bargcha ko'tarilmaydi
+I: Zaryad qafasning faqat tashqi sirtiga joylashadi, ichida maydon yo'q — ichki bargchalar osilib turadi.
+
+# 1 Tushuncha 485
+S: Metall tashqi elektr maydonga kiritilganda kristall panjaradagi musbat ionlar o'zini qanday tutadi?
++ Panjara tugunlarida qo'zg'almay qoladi
+- Maydon yo'nalishida siljiydi
+- Maydonga qarshi siljiydi
+- Metall sirtiga chiqib to'planadi
+I: Maydon ta'sirida faqat erkin elektronlar (maydonga qarshi) siljiydi, ionlar tugunlarda qoladi.
+
+# 1 Fakt 466
+S: Zaryadning sirt zichligi qaysi formula bilan aniqlanadi?
++ σ = q/S
+- σ = qS
+- σ = q/V
+- σ = S/q
+I: Sirt zichligi — birlik yuzaga to'g'ri keladigan zaryad: σ = q/S. q/V — hajmiy zichlik.
+
+# 1 Fakt 466
+S: Zaryad sirt zichligining SI dagi birligi qaysi?
++ C/m²
+- C/m³
+- C·m
+- N/C
+I: σ = q/S bo'lgani uchun birligi C/m²; C/m³ — hajmiy zichlik birligi, C·m — dipol momenti, N/C — kuchlanganlik birligi.
+
+# 1 Fakt 467
+S: Vakuumdagi tekis zaryadlangan cheksiz tekislik maydonining kuchlanganligi qaysi formula bilan hisoblanadi?
++ E = σ/(2ε₀)
+- E = σ/ε₀
+- E = 2σ/ε₀
+- E = kσ/r²
+I: Bitta tekislik kuch chiziqlarining yarmi bir tomonga, yarmi ikkinchi tomonga chiqadi: E = σ/(2ε₀). σ/ε₀ — ikki qarama-qarshi tekislik orasidagi maydon.
+
+# 1 Tushuncha 467
+S: Tekis zaryadlangan cheksiz tekislik qanday maydon hosil qiladi?
++ Bir jinsli, tekislikka tik kuch chiziqli
+- Radial, tekislikdan uzoqlashgan sari susayadigan
+- Faqat tekislikning bir tomonida mavjud
+- Tekislikka parallel kuch chiziqli
+I: Simmetriya tufayli kuch chiziqlari tekislikka tik va ikkala tomonda teng zich — maydon bir jinsli.
+
+# 1 Fakt 466
+S: Ostrogradskiy–Gauss teoremasiga ko'ra berk sirt orqali o'tuvchi kuchlanganlik oqimi nimaga teng?
++ Sirt ichidagi zaryadlar algebraik yig'indisining ε₀ ga nisbatiga
+- Sirt ichidagi zaryadlar ko'paytmasiga
+- Sirt yuzi bilan ichidagi zaryad ko'paytmasiga
+- Sirtdan tashqaridagi zaryadlar yig'indisiga
+I: N = Σqᵢ/ε₀: oqimni faqat berk sirt ichidagi zaryadlar belgilaydi.
+
+# 1 Fakt 467
+S: Kuchlanganlik oqimining birligi qaysi?
++ V·m
+- V/m²
+- C/m²
+- N/C
+I: N = ES cos α: (V/m)·m² = V·m. N/C — kuchlanganlik birligi, C/m² — sirt zichligi birligi.
+
+# 1 Tushuncha 468
+S: Hajmi bo'yicha tekis zaryadlangan sharning markazida maydon kuchlanganligi qancha?
++ Nolga teng
+- Eng katta qiymatga ega
+- Sirtdagi E₀ ga teng
+- E₀/2 ga teng
+I: Shar ichida E = E₀r/R: markazda (r = 0) kuchlanganlik nol, sirtda eng katta.
+
+# 1 Qo'llash 488
+S: Faradey qafasi (metall qobiq, sim to'r) nima uchun ishlatiladi?
++ Sezgir asboblarni tashqi elektr maydondan himoya qilish uchun
+- Ko'p zaryad to'plab saqlash uchun
+- Tok kuchini oshirish uchun
+- Ichidagi maydonni bir jinsli qilish uchun
+I: O'tkazgich ichida maydon bo'lmaydi — elektrostatik himoya shunga asoslanadi.
+
+# 1 Fakt 485
+S: Egri sirtli o'tkazgichda zaryad qayerda ko'proq to'planadi?
++ Uchli joylarida
+- Botiq joylarida
+- Hamma joyda bir tekis
+- O'tkazgichning ichki qismida
+I: Faqat sharda zaryad tekis taqsimlanadi; egri sirtda uchli joylarda sirt zichligi katta.
+
+# 1 Taqqoslash 467
+S: Qarama-qarshi zaryadlangan (+σ va −σ) ikki parallel tekislik orasidagi maydon bitta tekislik maydoniga nisbatan qanday?
++ 2 marta kuchli
+- Unga teng
+- 2 marta kuchsiz
+- 4 marta kuchli
+I: Tekisliklar orasida σ/(2ε₀) li ikki maydon bir tomonga yo'nalib qo'shiladi: σ/ε₀ — bitta tekislikdagidan 2 marta katta.
+
+# 1 Fakt 466
+S: R radiusli sferada σ sirt zichlik bilan tekis taqsimlangan zaryad qanday ifodalanadi?
++ q = 4πR²σ
+- q = πR²σ
+- q = (4/3)πR³σ
+- q = 2πRσ
+I: Sfera yuzi S = 4πR², demak q = σS = 4πR²σ. πR² — doira yuzi.
+
+# 1 Tushuncha 485
+S: Elektrostatik induksiyada o'tkazgichning zaryadli jismga yaqin uchida qanday zaryad hosil bo'ladi?
++ Jism zaryadiga qarama-qarshi ishorali
+- Jism zaryadi bilan bir xil ishorali
+- Hech qanday zaryad hosil bo'lmaydi
+- Ikkala ishorali zaryad teng miqdorda
+I: Yaqin uchda qarama-qarshi, uzoq uchda bir xil ishorali zaryad paydo bo'ladi.
+
+# 1 Fakt 485
+S: Ichi bo'sh zaryadli metall sharning ichki sirtiga tekkizilgan sinash shari elektroskopga tekkizilsa, nima bo'ladi?
++ Elektroskop zaryadlanmaydi
+- Elektroskop zaryadlanadi
+- Elektroskop tashqi sirtdagidan ko'proq zaryadlanadi
+- Elektroskop qarama-qarshi ishorada zaryadlanadi
+I: Zaryad kovak o'tkazgichning faqat tashqi sirtida bo'ladi; ichki sirtga tekkizilgan shar zaryad olmaydi.
+
+# 2 Qo'llash 485
+S: Manfiy zaryadli jism yaqinida turgan o'tkazgichga qisqa vaqt barmoq tekkizildi, so'ng jism uzoqlashtirildi. O'tkazgich qanday zaryadlanib qoladi?
++ Musbat
+- Manfiy
+- Neytral bo'lib qoladi
+- Jism zaryadiga teng manfiy
+I: Manfiy jism elektronlarni itaradi, ular barmoq orqali Yerga ketadi; jism uzoqlashtirilgach o'tkazgichda elektron yetishmaydi — u musbat.
+
+# 2 Masala 466
+S: Radiusi 5 sm bo'lgan sferada 3,14 nC zaryad tekis taqsimlangan. Zaryadning sirt zichligi qancha?
++ 100 nC/m²
+- 400 nC/m²
+- 10 nC/m²
+- 25 nC/m²
+I: σ = q/(4πR²) = 3,14·10⁻⁹/(4·3,14·0,0025) = 10⁻⁷ C/m². 400 nC/m² — sfera yuzi o'rniga doira yuzi (πR²) olingan.
+T: 3.14e-9/(4*pi*0.05**2)*1e9
+
+# 2 Masala 467
+S: Vakuumdagi cheksiz tekislikda zaryadning sirt zichligi 8,85 nC/m². U qanday kuchlanganlikli maydon hosil qiladi? ε₀ = 8,85·10⁻¹² F/m.
++ 500 V/m
+- 1 000 V/m
+- 250 V/m
+- 5 V/m
+I: E = σ/(2ε₀) = 8,85·10⁻⁹/(2·8,85·10⁻¹²) = 500 V/m. 1 000 V/m — 2 ga bo'linmagan (ikki tekislik formulasi).
+T: 8.85e-9/(2*8.85e-12)
+
+# 2 Masala 467
+S: Vakuumdagi ikki parallel tekislik +26,55 nC/m² va −26,55 nC/m² sirt zichlik bilan zaryadlangan. Ular orasidagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 3 kV/m
+- 1,5 kV/m
+- 0
+- 6 kV/m
+I: E = σ/ε₀ = 26,55·10⁻⁹/8,85·10⁻¹² = 3 000 V/m. 1,5 kV/m — bitta tekislik formulasi olingan.
+T: 26.55e-9/8.85e-12/1e3
+
+# 2 Masala 467
+S: Radiusi 20 sm bo'lgan sferaga 4 nC zaryad berilgan (vakuum). Sfera sirtidan 10 sm uzoqlikdagi kuchlanganlik qancha?
++ 400 V/m
+- 3 600 V/m
+- 900 V/m
+- 1 200 V/m
+I: Masofa markazdan o'lchanadi: r = R + h = 30 sm; E = kq/r² = 36/0,09 = 400 V/m. 3 600 V/m — r = 10 sm olingan.
+T: 9e9*4e-9/0.3**2
+
+# 2 Sabab-oqibat 485
+S: Muvozanatdagi o'tkazgich ichida maydon kuchlanganligi nima sababdan nolga teng bo'ladi?
++ Induksiyalangan zaryadlar maydoni tashqi maydonni ichkarida to'la yo'qotadi
+- Metall ichida erkin elektronlar bo'lmagani uchun
+- Ionlar tashqi maydonni yutib yuborgani uchun
+- Tashqi maydon metall sirtidan qaytgani uchun
+I: Elektronlar siljib, sirtlarda induksiyalangan zaryadlar hosil qiladi; ularning E′ maydoni E₀ ga teng va qarama-qarshi: ichkarida E = 0.
+
+# 2 Tushuncha 485
+S: Tashqi maydonda turgan o'tkazgich ikki bo'lakka ajratildi, so'ng bo'laklar maydondan chiqarildi. Bo'laklar qanday zaryadlangan bo'ladi?
++ Miqdori teng, ishorasi qarama-qarshi
+- Ikkalasi ham neytral
+- Ikkalasi bir xil ishorali
+- Faqat bittasi zaryadlangan
+I: Induksiyada uchlarda teng va qarama-qarshi zaryadlar to'planadi; bo'linganda ular bo'laklarda qoladi.
+
+# 2 Masala 466
+S: Berk sirt ichida +5 nC va −2 nC zaryadlar bor. Sirt orqali o'tuvchi kuchlanganlik oqimi qancha? ε₀ = 8,85·10⁻¹² F/m.
++ ≈ 339 V·m
+- ≈ 791 V·m
+- 0
+- ≈ 3·10⁻⁹ V·m
+I: N = Σq/ε₀ = 3·10⁻⁹/8,85·10⁻¹² ≈ 339 V·m. 791 — zaryadlar modullari qo'shilgan (algebraik yig'indi emas).
+T: 3e-9/8.85e-12
+
+# 2 Masala 468
+S: Hajmi bo'yicha tekis zaryadlangan sharning sirtida kuchlanganlik E₀. Markazdan R/2 masofada kuchlanganlik qancha?
++ E₀/2
+- 0
+- E₀/4
+- 4E₀
+I: Shar ichida E = E₀r/R — chiziqli: r = R/2 da E₀/2. 0 — sirtiy zaryadlangan sfera bilan adashtirish.
+
+# 2 Masala 467
+S: Vakuumdagi zaryadlangan cheksiz tekislik 600 V/m kuchlanganlik hosil qiladi. Shu tekislik kerosinga (ε = 2) botirilsa, kuchlanganlik qancha bo'ladi?
++ 300 V/m
+- 1 200 V/m
+- 150 V/m
+- 600 V/m
+I: Muhitda E = σ/(2ε₀ε) — ε marta kichik: 600/2 = 300 V/m. 150 — ε kvadratga oshirilgan.
+T: 600/2
+
+# 2 Tushuncha 467
+S: Musbat zaryadlangan tekislik maydonining kuchlanganligi qanday yo'nalgan?
++ Tekislikdan tashqariga, unga tik
+- Tekislik tomonga, unga tik
+- Tekislikka parallel
+- Tekislikning bir tomonida tashqariga, ikkinchisida ichkariga
+I: Musbat tekislikda E ikkala tomonda ham tekislikdan tashqariga, manfiyda tekislik tomonga yo'naladi.
+
+# 2 Grafik/jadval 468
+S: Grafikda zaryadlangan metall sfera maydon kuchlanganligining markazgacha masofaga bog'liqligi tasvirlangan. Markazdan 2 sm uzoqlikda kuchlanganlik qancha?
+R: {"tur":"grafik","x":"r, sm","y":"E, kV/m","x_min":0,"x_max":9,"y_min":0,"y_max":100,"qadam_x":1,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,0],[3,0]],"nom":"ichida"},{"nuqtalar":[[3,90],[4,50.6],[5,32.4],[6,22.5],[9,10]],"nom":"tashqarida"}]}
++ 0
+- 90 kV/m
+- 202,5 kV/m
+- 60 kV/m
+I: Grafikdan sfera radiusi 3 sm; 2 sm — sfera ichi, u yerda E = 0. 202,5 kV/m — 1/r² qonuni ichkariga ham davom ettirilgan.
+
+# 2 Masala 468
+S: Vakuumdagi metall shar sirtida zaryadning sirt zichligi 0,885 μC/m². Shar sirti yonidagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 100 kV/m
+- 50 kV/m
+- 200 kV/m
+- 10 kV/m
+I: Sirtda E₀ = σ/ε₀ = 0,885·10⁻⁶/8,85·10⁻¹² = 10⁵ V/m. 50 kV/m — tekislik formulasi σ/(2ε₀) olingan.
+T: 0.885e-6/8.85e-12/1e3
+
+# 2 Qo'llash 488
+S: Yopiq metall quti ichidagi asbob kuchlanganligi 5 kV/m bo'lgan tashqi maydonga olib kirildi. Quti ichidagi maydon kuchlanganligi qancha bo'ladi?
++ 0
+- 5 kV/m
+- 2,5 kV/m
+- 10 kV/m
+I: O'tkazgich qobiq ichida elektrostatik maydon bo'lmaydi — elektrostatik himoya shunga asoslangan.
+
+# 2 Grafik/jadval 466
+S: Jadvalda to'rtta metall sharning zaryadi va radiusi berilgan. Qaysi sharda zaryadning sirt zichligi eng katta?
+R: {"tur":"jadval","ustunlar":["Shar","q, nC","R, sm"],"qatorlar":[["A","2","1"],["B","8","2"],["C","9","3"],["D","4","1"]]}
++ D
+- B
+- A va B (teng)
+- C
+I: σ = q/(4πR²) ∼ q/R²: A — 2, B — 2, C — 1, D — 4. Eng kattasi D. C — zaryad eng katta deb tanlangan.
+
+# 2 Masala 467
+S: Vakuumdagi zaryadlangan cheksiz tekislik 900 V/m kuchlanganlik hosil qiladi. Zaryadning sirt zichligi qancha? ε₀ = 8,85·10⁻¹² F/m.
++ ≈ 15,9 nC/m²
+- ≈ 8,0 nC/m²
+- ≈ 31,9 nC/m²
+- ≈ 1,6 nC/m²
+I: σ = 2ε₀E = 2·8,85·10⁻¹²·900 ≈ 1,59·10⁻⁸ C/m². 8,0 — ikki tekislik formulasi (σ = ε₀E) olingan.
+T: 2*8.85e-12*900*1e9
+
+# 2 Masala 467
+S: Sirt zichligi 17,7 μC/m² bo'lgan vakuumdagi cheksiz tekislik yaqinidagi 2 nC zaryadga qanday kuch ta'sir qiladi? ε₀ = 8,85·10⁻¹² F/m.
++ 2 mN
+- 4 mN
+- 1 mN
+- 0,2 mN
+I: E = σ/(2ε₀) = 10⁶ V/m; F = qE = 2·10⁻⁹·10⁶ = 2·10⁻³ N. 4 mN — 2 ga bo'linmagan.
+T: 2e-9*17.7e-6/(2*8.85e-12)*1e3
+
+# 2 Taqqoslash 488
+S: Metall plastinka va dielektrik plastinka bir xil tashqi E₀ maydonga kiritildi. Ularning ichidagi maydon qanday bo'ladi?
++ Metallda 0, dielektrikda E₀/ε
+- Ikkalasida ham 0
+- Metallda E₀/ε, dielektrikda 0
+- Ikkalasida ham E₀
+I: O'tkazgich maydonni ichida to'la yo'qotadi, dielektrik esa uni faqat ε marta susaytiradi.
+
+# 2 Tushuncha 485
+S: Ichi bo'sh metall sharga zaryad berildi. Zaryad qayerda joylashadi?
++ Faqat tashqi sirtida
+- Faqat ichki sirtida
+- Ichki va tashqi sirtlarida teng
+- Devorining butun hajmida
+I: Bir xil ishorali zaryadlar itarilib, faqat tashqi sirtga yoyiladi — kovak o'tkazgichda ham.
+
+# 2 Tushuncha 468
+S: Hajmi bo'yicha tekis zaryadlangan shar maydon kuchlanganligining markazgacha masofaga bog'liqligi qanday?
++ Sirtgacha chiziqli ortadi, tashqarida 1/r² bo'yicha kamayadi
+- Ichida nol, tashqarida 1/r² bo'yicha kamayadi
+- Ichida o'zgarmas, tashqarida 1/r² bo'yicha kamayadi
+- Markazdan boshlab hamma joyda 1/r² bo'yicha kamayadi
+I: Shar ichida E = E₀r/R (chiziqli), tashqarida E = kQ/r². Ichida nol — sirtiy zaryadlangan sferaga xos.
+
+# 3 Tushuncha 485
+S: Tashqi maydonda turgan metall sterjen uchta bo'lakka ajratildi va bo'laklar maydondan chiqarildi. Bo'laklar zaryadi qanday bo'ladi?
++ Chetkilari teng va qarama-qarshi ishorali, o'rtadagisi neytral
+- Uchala bo'lak turli miqdorda zaryadlangan
+- Uchala bo'lak ham neytral
+- O'rtadagi bo'lak eng ko'p zaryadlangan
+I: Induksiyalangan zaryadlar faqat uchlarda to'planadi; uch va ko'p bo'lakda faqat chetki ikkitasi zaryadlanadi.
+
+# 3 Masala 468
+S: Radiusi 2 sm bo'lgan metall shar sirtida kuchlanganlik 90 kV/m (vakuum). Shar zaryadi qancha?
++ 4 nC
+- 200 nC
+- 40 nC
+- 8 nC
+I: E₀ = kq/R² dan q = E₀R²/k = 9·10⁴·4·10⁻⁴/9·10⁹ = 4·10⁻⁹ C. 200 nC — R kvadratga oshirilmagan.
+T: 9e4*0.02**2/9e9*1e9
+
+# 3 Masala 468
+S: Radiusi 6 sm bo'lgan sharning hajmi bo'yicha 12 nC zaryad tekis taqsimlangan (vakuum). Markazdan 2 sm uzoqlikdagi kuchlanganlik qancha?
++ 10 kV/m
+- 0
+- 270 kV/m
+- 30 kV/m
+I: Ichida E = kQr/R³ = 9·10⁹·12·10⁻⁹·0,02/0,06³ = 10⁴ V/m. 270 kV/m — nuqtaviy zaryad formulasi qo'llangan, 0 — sfera bilan adashtirish.
+T: 9e9*12e-9*0.02/0.06**3/1e3
+
+# 3 Tushuncha 467
+S: Ikki parallel cheksiz tekislik bir xil +σ sirt zichlik bilan zaryadlangan. Tekisliklar orasida va tashqarisida kuchlanganlik qanday?
++ Orasida 0, tashqarida σ/ε₀
+- Orasida σ/ε₀, tashqarida 0
+- Hamma joyda σ/(2ε₀)
+- Orasida σ/ε₀, tashqarida σ/(2ε₀)
+I: Superpozitsiya: bir xil tekisliklar orasida σ/(2ε₀) li maydonlar qarama-qarshi — yo'qoladi, tashqarida bir tomonga — qo'shiladi.
+
+# 3 Masala 467
+S: Sirt zichligi 4,425 nC/m² bo'lgan vakuumdagi cheksiz tekislik maydonida elektron qanday tezlanish oladi? ε₀ = 8,85·10⁻¹² F/m, e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.
++ ≈ 4,4·10¹³ m/s²
+- ≈ 8,8·10¹³ m/s²
+- ≈ 2,2·10¹³ m/s²
+- ≈ 1,76·10¹¹ m/s²
+I: E = σ/(2ε₀) = 250 V/m; a = eE/mₑ ≈ 4,4·10¹³ m/s². 8,8·10¹³ — σ/ε₀ olingan.
+T: 1.6e-19*4.425e-9/(2*8.85e-12)/9.1e-31
+
+# 3 Masala 467
+S: Vakuumdagi +σ va −σ tekisliklar orasida proton qanday tezlanish oladi? σ = 0,354 μC/m², ε₀ = 8,85·10⁻¹² F/m, e = 1,6·10⁻¹⁹ C, mₚ = 1,67·10⁻²⁷ kg.
++ ≈ 3,8·10¹² m/s²
+- ≈ 1,9·10¹² m/s²
+- ≈ 7·10¹⁵ m/s²
+- 0
+I: E = σ/ε₀ = 4·10⁴ V/m; a = eE/mₚ ≈ 3,8·10¹² m/s². 7·10¹⁵ — elektron massasi olingan.
+T: 1.6e-19*0.354e-6/8.85e-12/1.67e-27
+
+# 3 Masala 469
+S: Massasi 3,2·10⁻¹⁵ kg, zaryadi 3,2·10⁻¹⁹ C bo'lgan tomchi qarama-qarshi zaryadlangan gorizontal tekisliklar orasida muallaq turibdi. Tekisliklardagi zaryadning sirt zichligi qancha? g = 10 m/s², ε₀ = 8,85·10⁻¹² F/m.
++ 0,885 μC/m²
+- 1,77 μC/m²
+- 0,4425 μC/m²
+- 8,85 μC/m²
+I: qE = mg dan E = 10⁵ V/m; tekisliklar orasida E = σ/ε₀, demak σ = ε₀E = 8,85·10⁻⁷ C/m². 1,77 — bitta tekislik formulasi olingan.
+T: 3.2e-15*10/3.2e-19*8.85e-12*1e6
+
+# 3 Masala 468
+S: Metall sferaning zaryadi o'zgarmagan holda radiusi 2 marta orttirildi. Sfera sirti yonidagi kuchlanganlik qanday o'zgaradi?
++ 4 marta kamayadi
+- 2 marta kamayadi
+- O'zgarmaydi
+- 2 marta ortadi
+I: E₀ = kq/R² (yoki σ/ε₀, σ = q/4πR² esa 4 marta kamayadi) — 4 marta kamayadi.
+T: 2**2
+
+# 3 Masala 466
+S: Kuchlanganligi 200 V/m bo'lgan bir jinsli maydonda yuzi 0,5 m² bo'lgan tekis sirt joylashgan; E bilan sirt normali orasidagi burchak 60°. Sirt orqali kuchlanganlik oqimi qancha?
++ 50 V·m
+- 100 V·m
+- ≈ 86,6 V·m
+- 400 V·m
+I: N = ES cos α = 200·0,5·0,5 = 50 V·m. 86,6 — kosinus o'rniga sinus olingan, 100 — burchak hisobga olinmagan.
+T: 200*0.5*cos(pi/3)
+
+# 3 Taqqoslash 467
+S: Kuzatish nuqtasi nuqtaviy zaryaddan ham, cheksiz zaryadlangan tekislikdan ham 10 sm dan 20 sm ga uzoqlashtirildi. Kuchlanganliklar qanday o'zgaradi?
++ Nuqtaviy zaryadniki 4 marta kamayadi, tekislikniki o'zgarmaydi
+- Ikkalasi ham 4 marta kamayadi
+- Nuqtaviy zaryadniki 2 marta, tekislikniki 4 marta kamayadi
+- Nuqtaviy zaryadniki o'zgarmaydi, tekislikniki 2 marta kamayadi
+I: Nuqtaviy zaryad maydoni E ∼ 1/r², tekislik maydoni bir jinsli — masofaga bog'liq emas.
+
+# 3 Masala 468
+S: Radiusi 5 sm bo'lgan metall sferaga 5 nC zaryad berilgan (vakuum). Markazdan 4 sm va 10 sm uzoqlikdagi kuchlanganliklar qancha?
++ 0 va 4,5 kV/m
+- 28,1 kV/m va 4,5 kV/m
+- 0 va 18 kV/m
+- 18 kV/m va 4,5 kV/m
+I: Sfera ichida E = 0; tashqarida E = kq/r² = 45/0,01 = 4 500 V/m. 28,1 kV/m — ichkarida ham nuqtaviy zaryad formulasi qo'llangan.
+T: 9e9*5e-9/0.1**2/1e3
+
+# 3 Grafik/jadval 468
+S: Grafikda vakuumdagi zaryadlangan metall sfera maydon kuchlanganligining markazgacha masofaga bog'liqligi tasvirlangan. Sfera zaryadi qancha?
+R: {"tur":"grafik","x":"r, sm","y":"E, kV/m","x_min":0,"x_max":6,"y_min":0,"y_max":50,"qadam_x":1,"qadam_y":5,"chiziqlar":[{"nuqtalar":[[0,0],[2,0]],"nom":"ichida"},{"nuqtalar":[[2,45],[3,20],[4,11.25],[5,7.2],[6,5]],"nom":"tashqarida"}]}
++ 2 nC
+- 100 nC
+- 0,2 nC
+- 20 nC
+I: Grafikdan R = 2 sm, sirtda E₀ = 45 kV/m: q = E₀R²/k = 4,5·10⁴·4·10⁻⁴/9·10⁹ = 2·10⁻⁹ C. 100 nC — R kvadratga oshirilmagan.
+T: 4.5e4*0.02**2/9e9*1e9
+
+# 3 Sabab-oqibat 485
+S: Muvozanatdagi o'tkazgich sirti yaqinida kuch chiziqlari nega sirtga tik bo'ladi?
++ Aks holda E ning sirt bo'ylab tashkil etuvchisi elektronlarni sirt bo'ylab siljitar edi
+- Kuch chiziqlari o'tkazgich ichidan chiqib kelgani uchun
+- Sirtda zaryad bo'lmagani uchun
+- O'tkazgich tashqi maydonni qaytargani uchun
+I: Muvozanatda sirt ekvipotensial: sirt bo'ylab kuchlanganlik bo'lsa, erkin elektronlar ko'chib muvozanatni buzar edi. Shuning uchun E sirtga tik.
+
+# 3 Taqqoslash 468
+S: Bir xil σ sirt zichlik bilan zaryadlangan metall sfera sirti yonidagi va cheksiz tekislik yonidagi kuchlanganliklar qanday nisbatda (vakuum)?
++ Sfera yonida 2 marta katta
+- Teng
+- Sfera yonida 2 marta kichik
+- Sfera yonida 4 marta katta
+I: Sfera sirtida E₀ = σ/ε₀, tekislik yonida E = σ/(2ε₀) — nisbat 2.
+T: 2
+
+# 3 Grafik/jadval 467
+S: Jadvalda vakuumdagi zaryadlangan jismdan turli masofalarda o'lchangan kuchlanganlik berilgan. Bu qanday jism maydoni va zaryadning sirt zichligi qancha? ε₀ = 8,85·10⁻¹² F/m.
+R: {"tur":"jadval","ustunlar":["d, sm","1","2","3","5"],"qatorlar":[["E, V/m","450","450","450","450"]]}
++ Cheksiz tekislik, ≈ 8 nC/m²
+- Nuqtaviy zaryad, ≈ 8 nC/m²
+- Cheksiz tekislik, ≈ 4 nC/m²
+- Cheksiz tekislik, ≈ 16 nC/m²
+I: Kuchlanganlik masofaga bog'liq emas — bu tekislik: σ = 2ε₀E = 2·8,85·10⁻¹²·450 ≈ 8·10⁻⁹ C/m². 4 nC/m² — 2 ga ko'paytirish unutilgan.
+T: 2*8.85e-12*450*1e9
+
+# 3 Taqqoslash 468
+S: Hajmi bo'yicha tekis zaryadlangan sharning markazidan R/3 va 3R masofadagi kuchlanganliklar nisbati E(R/3)/E(3R) qancha?
++ 3
+- 1
+- 9
+- 1/3
+I: Ichida E = E₀/3, tashqarida E = E₀(R/3R)² = E₀/9; nisbat 3.
+T: (1/3)/(1/9)
+
+# 3 Masala 469
+S: Radiusi 4 sm bo'lgan metall shar sirtidan 2 sm uzoqlikda kuchlanganlik 10 kV/m (vakuum). Shar zaryadi qancha?
++ 4 nC
+- ≈ 0,44 nC
+- ≈ 1,8 nC
+- 40 nC
+I: r = R + h = 6 sm: q = Er²/k = 10⁴·0,0036/9·10⁹ = 4·10⁻⁹ C. 0,44 nC — masofa sirtdan (2 sm) olingan.
+T: 1e4*0.06**2/9e9*1e9
+
+# 3 Masala 467
+S: Sirt zichligi 17,7 nC/m² bo'lgan cheksiz tekislik suyuqlikka botirilgan; maydon kuchlanganligi 400 V/m. Suyuqlikning dielektrik singdiruvchanligi qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 2,5
+- 5
+- 1,25
+- 0,4
+I: E = σ/(2ε₀ε) dan ε = σ/(2ε₀E) = 17,7·10⁻⁹/(2·8,85·10⁻¹²·400) = 2,5. 5 — 2 ga bo'linmagan.
+T: 17.7e-9/(2*8.85e-12*400)
+
+# 3 Masala 467
+S: Vakuumdagi musbat zaryadlangan cheksiz tekislik (σ = 8,85 nC/m²) dan P nuqta orqali o'tgan tik chiziqda, P dan 30 sm narida +1 nC nuqtaviy zaryad turibdi; P tekislik va zaryad orasida. P dagi kuchlanganlik qancha?
++ 400 V/m
+- 600 V/m
+- 500 V/m
+- 100 V/m
+I: Tekislik maydoni 500 V/m zaryad tomonga, zaryad maydoni 9·10⁹·10⁻⁹/0,09 = 100 V/m tekislik tomonga: E = 500 − 100 = 400 V/m. 600 — yo'nalishlar bir xil deb olingan.
+T: 8.85e-9/(2*8.85e-12)-9e9*1e-9/0.3**2
+
+# 3 Sabab-oqibat 467
+S: Nima uchun sirtiy zaryadlangan sfera ichida maydon kuchlanganligi nolga teng?
++ Ichidagi istalgan markazdosh berk sirt ichida zaryad yo'q, simmetriya tufayli E = 0
+- Sfera ichida havo bo'lmagani uchun
+- Sfera zaryadi ichkariga kirgan maydonni yutib qo'ygani uchun
+- Ichki nuqtalar markazga juda yaqin bo'lgani uchun
+I: Gauss teoremasi: r < R sfera ichida zaryad yo'q — oqim nol; maydon radial va simmetrik bo'lgani uchun E = 0.
+
+# 4 Masala 466
+S: Vakuumda kubning markazida 5,31 nC nuqtaviy zaryad turibdi. Kubning bitta yog'i orqali o'tuvchi kuchlanganlik oqimi qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 100 V·m
+- 600 V·m
+- 50 V·m
+- 0
+I: To'la oqim q/ε₀ = 600 V·m, simmetriya bo'yicha 6 ta yoqqa teng bo'linadi: 100 V·m. 600 — butun kub oqimi.
+T: 5.31e-9/8.85e-12/6
+
+# 4 Masala 467
+S: Ikki parallel cheksiz tekislik +26,55 nC/m² va +8,85 nC/m² sirt zichlik bilan zaryadlangan (vakuum). Tekisliklar orasidagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 1 kV/m
+- 2 kV/m
+- 3 kV/m
+- 4 kV/m
+I: Orasida maydonlar qarama-qarshi: E = (σ₁ − σ₂)/(2ε₀) = 17,7·10⁻⁹/17,7·10⁻¹² = 1 000 V/m. 2 kV/m — 2 ga bo'linmagan yoki tashqi soha javobi.
+T: (26.55e-9-8.85e-9)/(2*8.85e-12)/1e3
+
+# 4 Grafik/jadval 468
+S: Grafikda hajmi bo'yicha tekis zaryadlangan shar maydon kuchlanganligining markazgacha masofaga bog'liqligi tasvirlangan. Markazdan 1 sm va 6 sm uzoqlikdagi kuchlanganliklar nisbati E₁/E₆ qancha?
+R: {"tur":"grafik","x":"r, sm","y":"E, kV/m","x_min":0,"x_max":5,"y_min":0,"y_max":100,"qadam_x":1,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,0],[2,90]],"nom":"ichida"},{"nuqtalar":[[2,90],[3,40],[4,22.5],[5,14.4]],"nom":"tashqarida"}]}
++ 4,5
+- 18
+- 9
+- 2
+I: Ichida E = E₀r/R: 1 sm da 45 kV/m; tashqarida E = E₀(R/r)²: 6 sm da 90/9 = 10 kV/m. Nisbat 4,5. 18 — markazdan 1 sm da ham 1/r² qonuni olingan.
+T: 45/(90*(2/6)**2)
+
+# 4 Masala 469
+S: Vakuumdagi +σ va −σ tekisliklar oralig'i 1 sm, σ = 0,885 nC/m². Elektron manfiy tekislik yonidan tinch holatdan chiqib, musbat tekislikka qanday tezlik bilan yetadi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.
++ ≈ 5,9·10⁵ m/s
+- ≈ 4,2·10⁵ m/s
+- ≈ 1,9·10⁶ m/s
+- ≈ 1,4·10⁴ m/s
+I: E = σ/ε₀ = 100 V/m, a = eE/mₑ ≈ 1,76·10¹³ m/s²; v = √(2ad) ≈ 5,9·10⁵ m/s. 4,2·10⁵ — bitta tekislik maydoni olingan, 1,4·10⁴ — proton massasi.
+T: (2*1.6e-19*0.885e-9/8.85e-12/9.1e-31*0.01)**0.5
+
+# 4 Masala 468
+S: Radiusi 8 sm bo'lgan sharning hajmi bo'yicha zaryad tekis taqsimlangan. Shar ichidagi qaysi nuqtada kuchlanganlik shar sirtidan 8 sm uzoqlikdagi kuchlanganlikka teng?
++ Markazdan 2 sm uzoqlikda
+- Markazdan 4 sm uzoqlikda
+- Markazdan 1 sm uzoqlikda
+- Markazdan 6 sm uzoqlikda
+I: Sirtdan 8 sm da r = 2R: E = E₀/4. Ichida E₀r/R = E₀/4 dan r = R/4 = 2 sm. 4 sm — r = R masofadan o'lchangan deb olingan.
+T: 8/4
+
+# 4 Masala 468
+S: Vakuumdagi metall sfera sirtida zaryadning sirt zichligi 1,77 nC/m². Sfera sirtidan radiusining yarmiga teng uzoqlikdagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ ≈ 89 V/m
+- 200 V/m
+- ≈ 133 V/m
+- 50 V/m
+I: E₀ = σ/ε₀ = 200 V/m; r = 1,5R: E = E₀(R/r)² = 200/2,25 ≈ 89 V/m. 133 — E masofaga teskari deb olingan.
+T: 1.77e-9/8.85e-12/1.5**2
+
+# 4 Tushuncha 468
+S: Zaryadlangan metall sferadagi kichik teshikdan uning ichiga elektron uchib kirdi. Sfera ichida elektron qanday harakatlanadi?
++ To'g'ri chiziqli tekis, chunki ichida maydon yo'q
+- Markazga tomon tezlanib
+- Devorga tomon tezlanib
+- Aylana bo'ylab
+I: Sfera ichida E = 0 — elektronga elektr kuch ta'sir qilmaydi, u inersiya bo'yicha tekis harakatlanadi.
+
+# 4 Masala 467
+S: Vakuumdagi +σ va −σ tekisliklar uchun σ = 1,77 nC/m². Tekisliklar orasidagi va tashqarisidagi nuqtalarda 3 nC zaryadga ta'sir etuvchi kuchlar qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 0,6 μN va 0
+- 0,3 μN va 0,3 μN
+- 0,6 μN va 0,6 μN
+- 0,3 μN va 0
+I: Orasida E = σ/ε₀ = 200 V/m, F = 3·10⁻⁹·200 = 0,6 μN; tashqarida maydonlar yo'qoladi — kuch nol.
+T: 3e-9*1.77e-9/8.85e-12*1e6
+
+# 4 Sabab-oqibat 488
+S: Maydondagi o'tkazgichning bo'laklari maydondan chiqarilgach zaryadli qoladi, dielektrik bo'laklari esa neytral. Sababi nimada?
++ Dielektrikdagi bog'langan zaryadlar molekulalarga tegishli, ularni ajratib bo'lmaydi
+- Dielektrikda zaryadlar o'tkazgichdagidan ko'p
+- Dielektrik maydonni ichida to'la yo'qotadi
+- O'tkazgichda bog'langan zaryadlar ko'p
+I: O'tkazgichda erkin zaryadlar bo'laklar orasida qayta taqsimlanadi; dielektrikda bog'langan zaryadlar molekula ichida qoladi.
+
+# 4 Grafik/jadval 467
+S: Grafikda vakuumdagi ikki parallel tekislik (x = 0 va x = 4 sm) maydon kuchlanganligining koordinataga bog'liqligi tasvirlangan. Tekisliklardagi zaryadning sirt zichligi moduli qancha? ε₀ = 8,85·10⁻¹² F/m.
+R: {"tur":"grafik","x":"x, sm","y":"E, kV/m","x_min":-4,"x_max":8,"y_min":0,"y_max":3,"qadam_x":2,"qadam_y":0.5,"chiziqlar":[{"nuqtalar":[[-4,0],[0,0]],"nom":"chapda"},{"nuqtalar":[[0,2],[4,2]],"nom":"orasida"},{"nuqtalar":[[4,0],[8,0]],"nom":"o'ngda"}]}
++ ≈ 17,7 nC/m²
+- ≈ 8,85 nC/m²
+- ≈ 35,4 nC/m²
+- ≈ 2,3 nC/m²
+I: Maydon faqat orasida — tekisliklar qarama-qarshi zaryadlangan: σ = ε₀E = 8,85·10⁻¹²·2 000 = 17,7 nC/m². 35,4 — bitta tekislik formulasi (2ε₀E) olingan.
+T: 8.85e-12*2000*1e9
+
+# 4 Grafik/jadval 468
+S: Jadvalda vakuumdagi zaryadlangan jism markazidan turli masofalarda o'lchangan kuchlanganlik berilgan. Bu qanday jism va radiusi qancha?
+R: {"tur":"jadval","ustunlar":["r, sm","1","2","3","4","6"],"qatorlar":[["E, kV/m","30","60","90","50,6","22,5"]]}
++ Hajmi bo'yicha zaryadlangan shar, R = 3 sm
+- Sirtiy zaryadlangan sfera, R = 3 sm
+- Hajmi bo'yicha zaryadlangan shar, R = 6 sm
+- Nuqtaviy zaryad
+I: 3 sm gacha E chiziqli ortadi (ichida nol emas) — bu hajmiy zaryadlangan shar; keyin E·r² = const (90·9 = 50,6·16). Demak, R = 3 sm.
+
+# 4 Masala 468
+S: Radiusi 10 sm bo'lgan sharning hajmi bo'yicha 2,655 μC/m³ zichlikda zaryad tekis taqsimlangan (vakuum). Shar sirtidagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 10 kV/m
+- 30 kV/m
+- ≈ 3,3 kV/m
+- 100 kV/m
+I: E₀ = ρR/(3ε₀) = 2,655·10⁻⁶·0,1/(3·8,85·10⁻¹²) = 10⁴ V/m. 30 kV/m — 3 ga bo'linmagan.
+T: 2.655e-6*0.1/(3*8.85e-12)/1e3
+
+# 4 Masala 485
+S: Zaryadsiz metall plastinka kuchlanganligi 5 kV/m bo'lgan bir jinsli maydonga kuch chiziqlariga tik qo'yildi. Plastinka sirtlarida qanday sirt zichlikli induksiyalangan zaryadlar hosil bo'ladi? ε₀ = 8,85·10⁻¹² F/m.
++ ≈ 44 nC/m²
+- ≈ 88,5 nC/m²
+- ≈ 22 nC/m²
+- 0
+I: Ichkarida E′ = −E₀; ±σ sirtlar ichkarida σ/ε₀ maydon beradi: σ = ε₀E₀ = 8,85·10⁻¹²·5 000 ≈ 44 nC/m². 88,5 — bitta tekislik formulasi olingan.
+T: 8.85e-12*5e3*1e9
+
+# 4 Taqqoslash 468
+S: Radiuslari R va 3R bo'lgan ikki metall sfera bir xil σ sirt zichlik bilan zaryadlangan. Zaryadlar nisbati q₂/q₁ va sirtdagi kuchlanganliklar nisbati E₂/E₁ qancha?
++ q₂/q₁ = 9, E₂/E₁ = 1
+- q₂/q₁ = 3, E₂/E₁ = 1
+- q₂/q₁ = 9, E₂/E₁ = 3
+- q₂/q₁ = 9, E₂/E₁ = 1/9
+I: q = 4πR²σ — R² ga proporsional: 9 marta. Sirtda E₀ = σ/ε₀ — radiusga bog'liq emas.
+T: 3**2
+
+# 4 Masala 467
+S: Gorizontal cheksiz tekislik ustida massasi 2 g, zaryadi 4 μC bo'lgan sharcha muallaq turibdi (vakuum). Tekislikdagi zaryadning sirt zichligi qancha? g = 10 m/s², ε₀ = 8,85·10⁻¹² F/m.
++ 88,5 nC/m²
+- 44,25 nC/m²
+- 177 nC/m²
+- 8,85 nC/m²
+I: qE = mg dan E = 0,02/4·10⁻⁶ = 5 000 V/m; σ = 2ε₀E = 8,85·10⁻⁸ C/m². 44,25 — ikki tekislik formulasi (σ = ε₀E) olingan.
+T: 2*8.85e-12*2e-3*10/4e-6*1e9
+
+# 4 Masala 468
+S: Radiusi 10 sm bo'lgan metall sferaga 10 nC zaryad berilgan. Sfera sirtidan 20 sm uzoqlikdagi 1 nC nuqtaviy zaryadga qanday kuch ta'sir qiladi (vakuum)?
++ 1 μN
+- 2,25 μN
+- 9 μN
+- 0,33 μN
+I: r = R + h = 0,3 m: F = kQq/r² = 9·10⁹·10⁻⁸·10⁻⁹/0,09 = 10⁻⁶ N. 2,25 μN — masofa sirtdan olingan.
+T: 9e9*1e-8*1e-9/0.3**2*1e6
+
+# 4 Qo'llash 488
+S: Musbat zaryadli tayoqcha zaryadsiz elektroskop sharchasiga tegmasdan yaqinlashtirildi. Yaproqchalar bilan nima bo'ladi?
++ Ochiladi, ular musbat zaryadlanadi
+- Ochiladi, ular manfiy zaryadlanadi
+- Ochilmaydi, chunki tayoqcha tegmagan
+- Ochilib, tayoqcha uzoqlashtirilganda ham ochiq qoladi
+I: Induksiya: elektronlar tayoqcha tomonga — sharchaga tortiladi, yaproqchalarda musbat zaryad ortadi va ular itariladi. Tayoqcha uzoqlashsa, elektroskop yana neytral.
+
+# 4 Masala 466
+S: Radiusi 10 sm bo'lgan sferada 4,425 nC zaryad tekis taqsimlangan (vakuum). Markazdosh 5 sm va 20 sm radiusli fikriy sferalar orqali kuchlanganlik oqimlari qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 0 va 500 V·m
+- 500 V·m va 500 V·m
+- 125 V·m va 500 V·m
+- 0 va 250 V·m
+I: Gauss teoremasi: 5 sm li sirt ichida zaryad yo'q — oqim 0; 20 sm li sirt butun zaryadni o'rab oladi: N = q/ε₀ = 500 V·m.
+T: 4.425e-9/8.85e-12
+
+# 4 Masala 468
+S: Metall sferaning zaryad sirt zichligi 2 marta orttirilib, radiusi 2 marta kamaytirildi. Sfera sirti yonidagi kuchlanganlik qanday o'zgaradi?
++ 2 marta ortadi
+- 8 marta ortadi
+- O'zgarmaydi
+- 4 marta ortadi
+I: Sirtda E₀ = σ/ε₀ — faqat σ ga bog'liq: 2 marta ortadi. 8 marta — E₀ = kq/R² dagi q ni o'zgarmas deb olish xatosi.
+T: 2
+
+# 4 Masala 467
+S: Musbat zaryadlangan cheksiz tekislikdan (σ = 8,85 nC/m², vakuum) 1 m uzoqlikda tinch turgan elektron qo'yib yuborildi. U tekislikka qanday tezlik bilan yetib keladi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.
++ ≈ 1,3·10⁷ m/s
+- ≈ 9,4·10⁶ m/s
+- ≈ 1,9·10⁷ m/s
+- ≈ 3,1·10⁵ m/s
+I: E = σ/(2ε₀) = 500 V/m, a = eE/mₑ ≈ 8,8·10¹³ m/s²; v = √(2as) ≈ 1,3·10⁷ m/s. 1,9·10⁷ — σ/ε₀ olingan, 3,1·10⁵ — proton massasi.
+T: (2*1.6e-19*500/9.1e-31*1)**0.5
+
+# 5 Masala 468
+S: Radiusi 2 sm bo'lgan metall sharga 8 nC zaryad berilgan (vakuum). Markazdan 1 sm, 2 sm va 4 sm uzoqlikdagi kuchlanganliklar qancha?
++ 0; 180 kV/m; 45 kV/m
+- 720 kV/m; 180 kV/m; 45 kV/m
+- 90 kV/m; 180 kV/m; 45 kV/m
+- 0; 180 kV/m; 90 kV/m
+I: Metall shar ichida E = 0; sirtda E₀ = kq/R² = 180 kV/m; 4 sm da E₀/4 = 45 kV/m. 90 kV/m (1 sm) — hajmiy zaryadlangan shar formulasi qo'llangan.
+T: 9e9*8e-9/0.02**2/1e3
+
+# 5 Masala 468
+S: Radiusi 5 sm bo'lgan sharning hajmi bo'yicha zaryad tekis taqsimlangan. Markazdan qanday masofalarda kuchlanganlik sirtdagi qiymatning yarmiga teng?
++ 2,5 sm va ≈ 7,1 sm
+- Faqat 2,5 sm
+- Faqat ≈ 7,1 sm
+- 2,5 sm va 10 sm
+I: Ichida E₀r/R = E₀/2 → r = 2,5 sm; tashqarida E₀(R/r)² = E₀/2 → r = R√2 ≈ 7,1 sm. 10 sm — tashqarida E ∼ 1/r deb olingan.
+T: 5*2**0.5
+
+# 5 Masala 467
+S: Uch parallel cheksiz tekislik vakuumda: x = 0 da +σ, x = 2 sm da −2σ, x = 4 sm da +σ; σ = 8,85 nC/m². Birinchi va ikkinchi tekislik orasidagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 1 kV/m
+- 2 kV/m
+- 0
+- 0,5 kV/m
+I: E₁ = σ/(2ε₀) = 500 V/m. Orasida: +σ dan +x ga 500, −2σ tomonga +x ga 1 000, uchinchisidan −x ga 500: E = 1 000 V/m. 2 kV/m — uchinchi tekislik hisobga olinmagan.
+T: (500+1000-500)/1e3
+
+# 5 Masala 467
+S: Vakuumdagi vertikal cheksiz tekislikda σ = 8,85 μC/m². Unga ipda massasi 0,5 g, zaryadi 5 nC (bir xil ishorali) sharcha osilgan. Ip vertikaldan qanday burchakka og'adi? g = 10 m/s², ε₀ = 8,85·10⁻¹² F/m.
++ ≈ 26,6°
+- 45°
+- ≈ 14°
+- ≈ 63,4°
+I: E = σ/(2ε₀) = 5·10⁵ V/m, qE = 2,5 mN, mg = 5 mN: tg α = 0,5, α ≈ 26,6°. 45° — σ/ε₀ olingan, 63,4° — tg α = mg/(qE) olingan.
+T: degrees(atan(5e-9*8.85e-6/(2*8.85e-12)/(0.5e-3*10)))
+
+# 5 Grafik/jadval 468
+S: Radiusi 2 sm bo'lgan vakuumdagi metall sferaning tashqarisidagi kuchlanganlik grafigi berilgan. Sferadagi zaryadning sirt zichligi qancha? ε₀ = 8,85·10⁻¹² F/m.
+R: {"tur":"grafik","x":"r, sm","y":"E, kV/m","x_min":4,"x_max":8,"y_min":0,"y_max":20,"qadam_x":1,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[4,18],[5,11.52],[6,8],[7,5.88],[8,4.5]],"nom":"E(r)"}]}
++ ≈ 0,64 μC/m²
+- ≈ 0,16 μC/m²
+- ≈ 0,32 μC/m²
+- ≈ 1,27 μC/m²
+I: E·r² = const: sirtda E₀ = 18·(4/2)² = 72 kV/m; σ = ε₀E₀ ≈ 6,4·10⁻⁷ C/m². 0,16 — r = 4 sm dagi E to'g'ridan-to'g'ri olingan.
+T: 8.85e-12*18e3*(4/2)**2*1e6
+
+# 5 Tushuncha 488
+S: Elektrostatik muvozanatdagi o'tkazgich haqidagi qaysi fikr noto'g'ri?
++ O'tkazgich ichida potensial nolga teng
+- O'tkazgich ichida kuchlanganlik nolga teng
+- O'tkazgich sirti ekvipotensial
+- Berilgan zaryad tashqi sirtda joylashadi
+I: Ichkarida E = 0, lekin potensial nol emas — u o'zgarmas va sirtdagi potensialga teng.
+
+# 5 Masala 467
+S: Vakuumdagi musbat zaryadlangan cheksiz tekislik (σ = 8,85 nC/m²) yaqinida +2 nC nuqtaviy zaryad bor. Zaryaddan tekislikka tushirilgan perpendikulyarda zaryaddan qanday masofada natijaviy kuchlanganlik nolga teng?
++ ≈ 19 sm
+- 3,6 sm
+- ≈ 13,4 sm
+- ≈ 6 sm
+I: Zaryad bilan tekislik orasida maydonlar qarama-qarshi: kq/r² = σ/(2ε₀) = 500 V/m, r = √(18/500) ≈ 0,19 m. 13,4 sm — σ/ε₀ olingan, 3,6 sm — ildiz chiqarilmagan.
+T: (9e9*2e-9/500)**0.5*100
+
+# 5 Masala 469
+S: Vakuumdagi +σ va −σ tekisliklar oralig'i 4 sm, σ = 0,885 nC/m². Elektron manfiy tekislik yonidan tinch holatdan chiqib, musbat tekislikka qancha vaqtda yetadi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.
++ ≈ 67 ns
+- ≈ 48 ns
+- ≈ 95 ns
+- ≈ 2,9 μs
+I: E = σ/ε₀ = 100 V/m, a ≈ 1,76·10¹³ m/s²; t = √(2d/a) ≈ 6,7·10⁻⁸ s. 95 ns — bitta tekislik maydoni, 2,9 μs — proton massasi olingan.
+T: (2*0.04/(1.6e-19*100/9.1e-31))**0.5*1e9
+
+# 5 Taqqoslash 468
+S: Zaryadi va radiusi bir xil bo'lgan sirtiy zaryadlangan sfera va hajmi bo'yicha zaryadlangan shar maydonlari qayerda farq qiladi?
++ Faqat ichkarida (r < R)
+- Faqat tashqarida (r > R)
+- Hamma nuqtalarda
+- Hech qayerda farq qilmaydi
+I: Tashqarida ikkalasi ham E = kQ/r²; ichkarida sferada E = 0, sharda E = E₀r/R.
+
+# 5 Masala 468
+S: Radiusi 3 sm bo'lgan sharning hajmi bo'yicha 1,77 μC/m³ zichlikda zaryad tekis taqsimlangan (vakuum). Markazdan 6 sm uzoqlikdagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 500 V/m
+- 2 000 V/m
+- 1 000 V/m
+- 4 000 V/m
+I: Sirtda E₀ = ρR/(3ε₀) = 2 000 V/m; tashqarida E = E₀(R/r)² = 2 000/4 = 500 V/m. 1 000 — E ∼ 1/r deb olingan, 4 000 — ichkaridagi chiziqli qonun davom ettirilgan.
+T: 1.77e-6*0.03/(3*8.85e-12)/4
+
+# 5 Masala 467
+S: Ikki parallel cheksiz tekislik +17,7 nC/m² va +8,85 nC/m² sirt zichlik bilan zaryadlangan (vakuum). Tekisliklardan tashqaridagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 1,5 kV/m (ikkala tashqi sohada)
+- 0,5 kV/m (ikkala tashqi sohada)
+- 3 kV/m (ikkala tashqi sohada)
+- 0 (maydon faqat orasida)
+I: Tashqarida maydonlar bir tomonga: E = (σ₁ + σ₂)/(2ε₀) = 26,55·10⁻⁹/17,7·10⁻¹² = 1 500 V/m. 0,5 kV/m — orasidagi maydon.
+T: (17.7e-9+8.85e-9)/(2*8.85e-12)/1e3
+
+# 5 Grafik/jadval 468
+S: Grafikda markazdosh ikki metall sfera (radiuslari 2 sm va 4 sm) maydon kuchlanganligining radial proyeksiyasi tasvirlangan (vakuum). Sferalar zaryadi qancha?
+R: {"tur":"grafik","x":"r, sm","y":"Eᵣ, kV/m","x_min":0,"x_max":8,"y_min":-25,"y_max":50,"qadam_x":1,"qadam_y":5,"chiziqlar":[{"nuqtalar":[[0,0],[2,0]],"nom":"r < 2"},{"nuqtalar":[[2,45],[3,20],[4,11.25]],"nom":"2 < r < 4"},{"nuqtalar":[[4,-22.5],[5,-14.4],[6,-10],[8,-5.625]],"nom":"r > 4"}]}
++ Ichkisi 2 nC (musbat), tashqisi 6 nC (manfiy)
+- Ichkisi 2 nC (musbat), tashqisi 4 nC (manfiy)
+- Ichkisi 2 nC (manfiy), tashqisi 6 nC (musbat)
+- Ichkisi 4,5 nC (musbat), tashqisi 6 nC (manfiy)
+I: 3 sm da 20 kV/m: q₁ = Er²/k = 2 nC. 6 sm da −10 kV/m: q₁ + q₂ = −4 nC, demak q₂ = −6 nC. 4 nC — umumiy zaryad tashqi sferaniki deb olingan.
+T: 2e4*0.03**2/9e9*1e9
+
+# 5 Masala 467
+S: Kerosinda (ε = 2) +σ va −σ tekisliklar joylashgan, σ = 0,354 μC/m². Tekisliklar orasidagi elektronga qanday kuch ta'sir qiladi? ε₀ = 8,85·10⁻¹² F/m, e = 1,6·10⁻¹⁹ C.
++ 3,2·10⁻¹⁵ N
+- 6,4·10⁻¹⁵ N
+- 1,6·10⁻¹⁵ N
+- 1,28·10⁻¹⁴ N
+I: E = σ/(ε₀ε) = 2·10⁴ V/m; F = eE = 3,2·10⁻¹⁵ N. 6,4·10⁻¹⁵ — ε hisobga olinmagan, 1,6·10⁻¹⁵ — bitta tekislik formulasi.
+T: 1.6e-19*0.354e-6/(8.85e-12*2)
+
+# 5 Sabab-oqibat 467
+S: Nega o'tkazgichga berilgan zaryad faqat uning tashqi sirtida joylashadi?
++ Bir xil ishorali zaryadlar itarilib, iloji boricha uzoqlashadi; muvozanatda ichkarida E = 0
+- Tashqi sirt yuzi ichki qismdan katta bo'lgani uchun
+- Atrofdagi havo molekulalari zaryadni tortgani uchun
+- O'tkazgich ichida erkin elektron bo'lmagani uchun
+I: Zaryadlar o'zaro itarilib tashqi sirtga yoyiladi; ichkarida zaryad qolsa, maydon bo'lib, erkin zaryadlar yana siljigan bo'lardi.
+
+# 5 Masala 466
+S: Berk kub ichida +8,85 nC zaryad, kubdan tashqarida unga yaqin joyda 100 nC zaryad turibdi. Kub sirti orqali o'tuvchi to'la kuchlanganlik oqimi qancha? ε₀ = 8,85·10⁻¹² F/m.
++ 1 000 V·m
+- ≈ 12 300 V·m
+- 0
+- ≈ 10 300 V·m
+I: Gauss teoremasi bo'yicha oqimni faqat ichidagi zaryad belgilaydi: N = 8,85·10⁻⁹/8,85·10⁻¹² = 1 000 V·m. Tashqi zaryad kirgan va chiqqan oqimlari teng.
+T: 8.85e-9/8.85e-12
+
+# 5 Qo'llash 485
+S: Musbat tayoqcha yaqinida turgan zaryadsiz elektroskop sharchasiga barmoq tekkizildi, barmoq olingach tayoqcha uzoqlashtirildi. Elektroskop yaproqchalari qanday bo'ladi?
++ Ochiladi, elektroskop manfiy zaryadlangan
+- Yopiq qoladi, elektroskop neytral
+- Ochiladi, elektroskop musbat zaryadlangan
+- Avval ochilib, keyin yopiladi
+I: Tayoqcha Yerdan elektronlarni elektroskopga tortadi; barmoq olingach ular qoladi — elektroskop manfiy zaryadlanadi.
+
+# 5 Masala 469
+S: Qarama-qarshi zaryadlangan gorizontal tekisliklar (σ = 0,885 μC/m², vakuum) orasidagi tomchining massasi 1,6·10⁻¹⁴ kg va u muallaq turibdi. Tomchida nechta ortiqcha elektron bor? g = 10 m/s², ε₀ = 8,85·10⁻¹² F/m, e = 1,6·10⁻¹⁹ C.
++ 10 ta
+- 20 ta
+- 5 ta
+- 100 ta
+I: E = σ/ε₀ = 10⁵ V/m; q = mg/E = 1,6·10⁻¹⁸ C; N = q/e = 10. 20 ta — bitta tekislik maydoni (σ/2ε₀) olingan.
+T: 1.6e-14*10/(0.885e-6/8.85e-12)/1.6e-19
+
+# 5 Taqqoslash 468
+S: Hajmi bo'yicha zaryadlangan R radiusli shar uchun A (r = R/2), B (r = R) va C (r = 2R) nuqtalardagi kuchlanganliklar qanday tartiblanadi?
++ E_B > E_A > E_C
+- E_A > E_B > E_C
+- E_B > E_C > E_A
+- E_A = E_C < E_B
+I: E_A = E₀/2, E_B = E₀, E_C = E₀/4. Ikkinchi variant — markazga yaqin joyda maydon kuchli deb o'ylash xatosi.
+
+# 5 Masala 467
+S: Proton musbat zaryadlangan cheksiz tekislikka (σ = 1,77 nC/m², vakuum) tik ravishda 2·10⁵ m/s tezlik bilan yaqinlashmoqda. U to'xtaguncha qancha yo'l bosadi (tekislikka yetib bormaydi deb hisoblang)? e = 1,6·10⁻¹⁹ C, mₚ = 1,67·10⁻²⁷ kg.
++ ≈ 2,1 m
+- ≈ 1,04 m
+- ≈ 4,2 m
+- ≈ 1,1 mm
+I: E = σ/(2ε₀) = 100 V/m, a = eE/mₚ ≈ 9,6·10⁹ m/s²; s = v₀²/(2a) ≈ 2,1 m. 1,04 m — σ/ε₀ olingan, 1,1 mm — elektron massasi.
+T: (2e5)**2/(2*1.6e-19*1.77e-9/(2*8.85e-12)/1.67e-27)
+
+# 5 Tushuncha 485
+S: Zaryadsiz metall plastinka bir jinsli E₀ maydonga kuch chiziqlariga tik qo'yildi. Plastinkadan tashqarida va uning ichida maydon qanday bo'ladi?
++ Tashqarida E₀, ichida 0
+- Hamma joyda E₀/2
+- Tashqarida 2E₀, ichida 0
+- Tashqarida 0, ichida E₀
+I: Induksiyalangan ±σ zaryadlar maydoni faqat plastinka ichida (σ/ε₀ = E₀) va tashqi maydonni yo'qotadi; tashqarida ularning maydoni nol — E₀ saqlanadi.

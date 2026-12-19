@@ -1,0 +1,1636 @@
+{
+ "mavzu_id": 821,
+ "mavzu_kodi": "fzi_143",
+ "mavzu": "Yadro reaksiyalari",
+ "bolim": "Atom va yadro fizikasi",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 22.4 «Yadro reaksiyalari. Yadro energiyasi. Bo‘linish va sintez» (794–798: yadro reaksiyasi, saqlanish qonunlari, birinchi yadro reaksiyalari, Q = Δm c² = Δm · 931 MeV, ekzotermik va endotermik reaksiyalar, og‘ir yadrolarning bo‘linishi, zanjir reaksiyasi, ko‘payish koeffitsiyenti Ni = N0 kⁱ, kritik massa, yadro reaktori, termoyadro sintezi, AES, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yadro reaksiyasi deb nimaga aytiladi?",
+   "A": "Yadroning g‘alayonlangan holatdan γ-kvant chiqarmay o‘tishiga",
+   "B": "Yadrolarning zarralar yoki boshqa yadrolar bilan ta’sirlashib boshqa yadrolarga aylanishiga",
+   "C": "Molekulalarning atomlarga ajralishiga",
+   "D": "Atom elektron qobig‘idan elektronlarning uzilib chiqishiga",
+   "kalit": "B",
+   "izoh": "Yadro reaksiyasida yadrolar 10⁻¹⁵ m gacha yaqinlashib, yadro kuchlari ta’sirida boshqa yadrolarga aylanadi. Elektron uzilishi — ionlanish, molekulaning ajralishi — kimyoviy jarayon.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "γ-kvant ta’sirida boradigan yadro reaksiyasi qanday ataladi?",
+   "A": "Zanjir reaksiyasi",
+   "B": "Fotoyadro reaksiyasi",
+   "C": "Termoyadro reaksiyasi",
+   "D": "Fotoeffekt",
+   "kalit": "B",
+   "izoh": "γ-kvant ta’siridagi yadro reaksiyasi — fotoyadro reaksiyasi. Fotoeffektda yorug‘lik atomdan elektron urib chiqaradi, yadro o‘zgarmaydi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yadro reaksiyasida pastki indekslar yig‘indisining saqlanishi qaysi qonunni ifodalaydi?",
+   "A": "Impulsning saqlanishini",
+   "B": "Nuklonlar sonining saqlanishini",
+   "C": "Tinchlikdagi massaning saqlanishini",
+   "D": "Elektr zaryadining saqlanishini",
+   "kalit": "D",
+   "izoh": "Pastki indeks — zaryad soni Z, uning yig‘indisi saqlanadi: Z₁ + Z₂ = Z₃ + Z₄. Nuklonlar (massa) soni yuqori indekslar bilan ifodalanadi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yadro reaksiyasida yuqori indekslar yig‘indisining saqlanishi nimani bildiradi?",
+   "A": "Elektronlar soni saqlanadi",
+   "B": "Protonlar soni saqlanadi",
+   "C": "Nuklonlar (massa) soni saqlanadi",
+   "D": "Yadrolar massasi yig‘indisi saqlanadi",
+   "kalit": "C",
+   "izoh": "Yuqori indeks — massa soni A, ya’ni nuklonlar soni: A₁ + A₂ = A₃ + A₄. Massa soni saqlanadi, lekin massalar yig‘indisi saqlanmaydi — farqi Q energiyaga aylanadi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Birinchi sun’iy yadro aylanishini kim va qachon kuzatgan?",
+   "A": "A. Bekkerel, 1896-yil",
+   "B": "E. Fermi, 1942-yil",
+   "C": "E. Rezerford, 1919-yil",
+   "D": "J. Chedvik, 1932-yil",
+   "kalit": "C",
+   "izoh": "1919-yil Rezerford azotni α-zarralar bilan bombardimon qilib birinchi sun’iy yadro aylanishini kuzatgan, proton kashf etilgan. 1932-yil — neytron kashfi, 1942-yil — birinchi reaktor.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Berilliyni α-zarralar bilan bombardimon qilganda hosil bo‘lgan zarrani kim neytron deb atagan?",
+   "A": "Chedvik",
+   "B": "Bote va Bekker",
+   "C": "Jolio-Kyuri",
+   "D": "Rezerford",
+   "kalit": "A",
+   "izoh": "1932-yil Bote va Bekker berilliyni α-zarralar bilan bombardimon qilgan, hosil bo‘lgan zarrani Chedvik neytron deb atagan.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Jolio-Kyurilar alyuminiydan qaysi birinchi sun’iy radioaktiv izotopni olishgan?",
+   "A": "Kremniy-30",
+   "B": "Fosfor-30",
+   "C": "Kislorod-17",
+   "D": "Fosfor-31",
+   "kalit": "B",
+   "izoh": "Jolio-Kyurilar alyuminiydan birinchi sun’iy radioaktiv izotop — fosfor-30 ni olishgan, u pozitron chiqarib kremniy-30 ga aylanadi. Kislorod-17 — Rezerford reaksiyasi mahsuloti.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday yadro reaksiyasi ekzotermik deyiladi?",
+   "A": "Faqat yuqori temperaturada boradigan reaksiya",
+   "B": "Neytronlar soni ortib boradigan reaksiya",
+   "C": "Energiya ajraladigan, mahsulotlar massasi kichik bo‘lgan reaksiya",
+   "D": "Energiya yutiladigan, mahsulotlar massasi katta bo‘lgan reaksiya",
+   "kalit": "C",
+   "izoh": "Ekzotermik reaksiyada Q musbat: mahsulotlar massasi kichik, farq energiya bo‘lib ajraladi. Energiya yutilsa — endotermik reaksiya.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Neytron bilan bombardimon qilingan urandan bariy va kripton hosil bo‘lishini kimlar aniqlagan?",
+   "A": "E. Fermi, 1954-yil",
+   "B": "E. Rezerford va F. Soddi, 1919-yil",
+   "C": "Bote va Bekker, 1932-yil",
+   "D": "O. Gan va F. Shtrassman, 1938–1939-yillar",
+   "kalit": "D",
+   "izoh": "Og‘ir yadrolarning bo‘linishini 1938–1939-yillarda O. Gan va F. Shtrassman aniqlagan. Bote va Bekker berilliy bilan tajriba o‘tkazgan.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bitta uran-235 yadrosi bo‘linganda taxminan qancha energiya ajraladi?",
+   "A": "≈ 0,85 MeV",
+   "B": "≈ 931 MeV",
+   "C": "≈ 200 MeV",
+   "D": "≈ 17,6 MeV",
+   "kalit": "C",
+   "izoh": "Bir bo‘linishda ≈ 200 MeV ajraladi. 17,6 MeV — D + T sintezida, 0,85 MeV — bo‘linishda bir nuklonga to‘g‘ri keladigan energiya.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uran-235 yadrosi bo‘linganda o‘rtacha nechta ikkilamchi neytron chiqadi?",
+   "A": "2–3 ta (o‘rtacha 2,5 ta)",
+   "B": "5–6 ta (o‘rtacha 5,5 ta)",
+   "C": "Faqat 1 ta",
+   "D": "Neytron chiqmaydi, faqat parchalar hosil bo‘ladi",
+   "kalit": "A",
+   "izoh": "Bo‘linishda 2–3 ta (o‘rtacha 2,5 ta) ikkilamchi neytron chiqadi — zanjir reaksiyasi shularga asoslanadi.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Neytronlarning ko‘payish koeffitsiyenti k qanday aniqlanadi?",
+   "A": "Keyingi va oldingi avlodda bo‘linish keltirib chiqaradigan neytronlar soni nisbati",
+   "B": "Bo‘lingan yadrolar sonining yoqilg‘idagi barcha yadrolarga nisbati",
+   "C": "Bitta bo‘linishda chiqadigan barcha neytronlar soni",
+   "D": "Yutilgan neytronlarning chiqqan neytronlarga nisbati",
+   "kalit": "A",
+   "izoh": "k = Ni/Ni−1 — keyingi va oldingi avlod neytronlari soni nisbati. Bitta bo‘linishda chiqadigan neytronlar soni (2–3) k ga teng emas: ularning bir qismi yutiladi yoki uchib ketadi.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kritik massa deb nimaga aytiladi?",
+   "A": "Reaktordagi barcha yoqilg‘i massasiga",
+   "B": "Yadroning bo‘linishi uchun yutishi kerak bo‘lgan neytron massasiga",
+   "C": "Bitta bo‘linishda yo‘qoladigan massaga",
+   "D": "Zanjir reaksiyasi borishi mumkin bo‘lgan eng kichik hajmdagi yoqilg‘i massasiga",
+   "kalit": "D",
+   "izoh": "Zanjir reaksiyasi boradigan eng kichik hajm — kritik hajm, undagi yoqilg‘i massasi — kritik massa. Undan kam bo‘lsa, neytronlar tashqariga uchib ketadi.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Birinchi yadro reaktori qachon, qayerda va kim rahbarligida qurilgan?",
+   "A": "1954-yil, Obninskda, E. Fermi rahbarligida",
+   "B": "1932-yil, Kembrijda, J. Chedvik rahbarligida",
+   "C": "1942-yil, Chikagoda, E. Fermi rahbarligida",
+   "D": "1939-yil, Berlinda, O. Gan rahbarligida",
+   "kalit": "C",
+   "izoh": "Birinchi reaktor 1942-yil E. Fermi rahbarligida Chikagoda qurilgan. 1954-yil Obninskda — birinchi AES.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yadro reaktorida sekinlatgich sifatida qaysi modda ishlatiladi?",
+   "A": "Suyuq natriy",
+   "B": "Grafit",
+   "C": "Plutoniy-239",
+   "D": "Kadmiy",
+   "kalit": "B",
+   "izoh": "Sekinlatgich — og‘ir yoki oddiy suv, grafit, berilliy: neytronni sekinlatadi, lekin yutmaydi. Kadmiy neytronni yutadi, suyuq natriy — issiqlik tashuvchi, plutoniy — yoqilg‘i.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Termoyadro sintezi taxminan qanday temperaturada boradi?",
+   "A": "10⁷ K va undan yuqori",
+   "B": "10⁵ K atrofida",
+   "C": "10³ K atrofida",
+   "D": "Xona temperaturasida",
+   "kalit": "A",
+   "izoh": "Yengil yadrolar Kulon itarishini yengib qo‘shilishi uchun 10⁷ K va undan yuqori temperatura kerak — Quyosh markazidagi kabi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Birinchi atom elektr stansiyasi qachon va qayerda ishga tushgan?",
+   "A": "1942-yil, Obninskda",
+   "B": "1954-yil, Chikagoda",
+   "C": "1942-yil, Chikagoda",
+   "D": "1954-yil, Obninskda",
+   "kalit": "D",
+   "izoh": "Birinchi AES 1954-yil Obninskda ishga tushgan. 1942-yil Chikagoda — birinchi yadro reaktori (elektr ishlab chiqarmagan).",
+   "manba_bet": "798",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Boshqariladigan termoyadro sintezi qurilmasi — Tokamakda plazma devorlardan qanday ajratiladi?",
+   "A": "Grafit sekinlatgich bilan",
+   "B": "Magnit maydon bilan",
+   "C": "Temirbeton himoya bilan",
+   "D": "Kadmiy sterjenlar bilan",
+   "kalit": "B",
+   "izoh": "Tokamakda yuqori temperaturali plazma devorlarga tegmasligi uchun magnit maydon bilan ushlab turiladi. Grafit, kadmiy, temirbeton — bo‘linish reaktori qismlari.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tabiiy uranda uran-235 izotopining ulushi qancha?",
+   "A": "7 %",
+   "B": "99,3 %",
+   "C": "50 %",
+   "D": "0,7 %",
+   "kalit": "D",
+   "izoh": "Tabiiy uran: 99,3 % ²³⁸U va 0,7 % ²³⁵U. Zanjir reaksiyasi ²³⁵U bilan boradi, shuning uchun uran boyitiladi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyosh va yulduzlarning energiya manbayi qaysi jarayon?",
+   "A": "Vodoroddan geliy hosil bo‘ladigan termoyadro sintezi",
+   "B": "Uran yadrolarining bo‘linishi",
+   "C": "Vodorodning kislorodda yonishi",
+   "D": "Radioaktiv α-yemirilish",
+   "kalit": "A",
+   "izoh": "Quyosh markazida (≈ 10⁷ K, to‘la ionlashgan plazma) vodoroddan geliy hosil bo‘ladi. Yonish — kimyoviy reaksiya, yadro reaksiyasidan million marta kam energiya beradi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "¹⁰₅B + ¹₀n → ⁷₃Li + X reaksiyada X qanday zarra?",
+   "A": "Neytron (¹₀n)",
+   "B": "Proton (¹₁p)",
+   "C": "α-zarra (⁴₂He)",
+   "D": "Deytron (²₁H)",
+   "kalit": "C",
+   "izoh": "A: 10 + 1 = 7 + A, A = 4; Z: 5 + 0 = 3 + Z, Z = 2 — bu ⁴₂He, ya’ni α-zarra.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "²³₁₁Na + ¹₁p → ²⁰₁₀Ne + X reaksiyada X qanday zarra?",
+   "A": "Neytron (¹₀n)",
+   "B": "α-zarra (⁴₂He)",
+   "C": "Tritiy yadrosi (³₁H)",
+   "D": "Deytron (²₁H)",
+   "kalit": "B",
+   "izoh": "A: 23 + 1 = 20 + A, A = 4; Z: 11 + 1 = 10 + Z, Z = 2 — α-zarra. Tritiy yadrosida Z = 1 bo‘lgani uchun zaryad saqlanmaydi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "³²₁₆S + ¹₀n → ³²₁₅P + X reaksiyada X qanday zarra?",
+   "A": "Proton (¹₁p)",
+   "B": "Neytron (¹₀n)",
+   "C": "α-zarra (⁴₂He)",
+   "D": "Elektron (⁰₋₁e)",
+   "kalit": "A",
+   "izoh": "A: 32 + 1 = 32 + A, A = 1; Z: 16 = 15 + Z, Z = 1 — proton. Elektron ham Z ni bittaga o‘zgartiradi deb o‘ylash xato: u holda A saqlanmaydi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "⁹₄Be + γ → ⁸₄Be + X fotoyadro reaksiyasida X qanday zarra?",
+   "A": "Neytron (¹₀n)",
+   "B": "Deytron (²₁H)",
+   "C": "Pozitron (⁰₊₁e)",
+   "D": "Proton (¹₁p)",
+   "kalit": "A",
+   "izoh": "γ-kvantda A = 0, Z = 0. A: 9 = 8 + A, A = 1; Z: 4 = 4 + Z, Z = 0 — neytron.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "⁵⁵₂₅Mn + ¹₁p → ⁵⁵₂₆Fe + X reaksiyada X qanday zarra?",
+   "A": "Proton (¹₁p)",
+   "B": "Elektron (⁰₋₁e)",
+   "C": "γ-kvant",
+   "D": "Neytron (¹₀n)",
+   "kalit": "D",
+   "izoh": "A: 55 + 1 = 55 + A, A = 1; Z: 25 + 1 = 26 + Z, Z = 0 — neytron. γ-kvantda A = 0, nuklonlar soni saqlanmay qoladi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "⁶₃Li + ¹₁p → ³₂He + X reaksiyada X qanday yadro?",
+   "A": "⁴₂He",
+   "B": "⁴₁H",
+   "C": "³₁H",
+   "D": "²₁H",
+   "kalit": "A",
+   "izoh": "A: 6 + 1 = 3 + A, A = 4; Z: 3 + 1 = 2 + Z, Z = 2 — geliy-4 yadrosi (α-zarra).",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "¹¹³₄₈Cd + ¹₀n → ¹¹⁴₄₈Cd + X reaksiyada X nima?",
+   "A": "Proton (¹₁p)",
+   "B": "Neytron (¹₀n)",
+   "C": "γ-kvant",
+   "D": "α-zarra (⁴₂He)",
+   "kalit": "C",
+   "izoh": "A: 113 + 1 = 114 + A, A = 0; Z: 48 = 48 + Z, Z = 0 — γ-kvant. Kadmiy neytronni shu tarzda yutgani uchun boshqaruvchi sterjenlarda ishlatiladi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yadro reaksiyasida massalar farqi 0,005 m.a.b. Reaksiya energiyasi taxminan qancha (1 m.a.b. ga 931 MeV mos keladi)?",
+   "A": "≈ 186 MeV",
+   "B": "≈ 46,6 MeV",
+   "C": "≈ 4,66 MeV",
+   "D": "≈ 0,47 MeV",
+   "kalit": "C",
+   "izoh": "Q = Δm · 931 MeV = 0,005 · 931 ≈ 4,66 MeV. 46,6 va 0,47 — vergulni noto‘g‘ri qo‘yish natijasi.",
+   "manba_bet": "795",
+   "tekshiruv": "0.005*931"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yadro reaksiyasida 5 MeV energiya ajraladi. Bu necha joul (1 MeV = 1,6·10⁻¹³ J)?",
+   "A": "8·10⁻¹⁹ J",
+   "B": "8·10⁻¹³ J",
+   "C": "3,2·10⁻¹⁴ J",
+   "D": "8·10⁻¹⁰ J",
+   "kalit": "B",
+   "izoh": "5 · 1,6·10⁻¹³ = 8·10⁻¹³ J. 8·10⁻¹⁹ J — MeV o‘rniga eV bilan hisoblash xatosi.",
+   "manba_bet": "795",
+   "tekshiruv": "5*1.6e-13"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yadro reaksiyasida mahsulotlar massalari yig‘indisi reaksiyaga kirgan zarralar massalari yig‘indisidan katta chiqdi. Bu reaksiya qanday?",
+   "A": "Energiya ajralmaydi ham, yutilmaydi ham",
+   "B": "Zanjir reaksiyasi — neytronlar ko‘payadi",
+   "C": "Endotermik — energiya yutiladi",
+   "D": "Ekzotermik — energiya ajraladi",
+   "kalit": "C",
+   "izoh": "Q = (Σm oldin − Σm keyin)c²; mahsulotlar og‘irroq bo‘lsa Q manfiy — energiya yutiladi, reaksiya endotermik.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ko‘payish koeffitsiyenti k = 1 bo‘lganda zanjir reaksiyasi qanday boradi?",
+   "A": "Asta-sekin so‘nadi",
+   "B": "Jalasimon o‘sib, portlash sodir bo‘ladi",
+   "C": "Reaksiya to‘xtaydi",
+   "D": "Doimiy intensivlik bilan (reaktorning ish rejimi)",
+   "kalit": "D",
+   "izoh": "k = 1 — kritik rejim, reaksiya doimiy quvvat bilan boradi. «Adashmang»: k = 1 reaksiya to‘xtagani emas, to‘xtash — k < 1.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zanjir reaksiyasida N0 = 1, ko‘payish koeffitsiyenti k = 2. Uchinchi avlodda nechta neytron bo‘ladi?",
+   "A": "6 ta",
+   "B": "9 ta",
+   "C": "4 ta",
+   "D": "8 ta",
+   "kalit": "D",
+   "izoh": "Ni = N0 kⁱ = 1 · 2³ = 8. 6 — kⁱ o‘rniga k · i olish xatosi.",
+   "manba_bet": "796",
+   "tekshiruv": "1*2**3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uran-235 bo‘linishida 200 MeV ajraladi, bo‘linadigan yadroda (²³⁶U) 236 nuklon bor. Bir nuklonga qancha energiya to‘g‘ri keladi?",
+   "A": "≈ 0,085 MeV",
+   "B": "≈ 0,85 MeV",
+   "C": "≈ 1,18 MeV",
+   "D": "≈ 8,5 MeV",
+   "kalit": "B",
+   "izoh": "200 MeV / 236 ≈ 0,85 MeV/nuklon. 8,5 va 0,085 — vergul xatosi; 1,18 — nisbatni teskari olish (236/200).",
+   "manba_bet": "796",
+   "tekshiruv": "200/236"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "²₁H + ³₁H → ⁴₂He + ¹₀n sintezida 17,6 MeV ajraladi. Reaksiyaga kirgan bir nuklonga qancha energiya to‘g‘ri keladi?",
+   "A": "3,52 MeV",
+   "B": "8,8 MeV",
+   "C": "17,6 MeV",
+   "D": "4,4 MeV",
+   "kalit": "A",
+   "izoh": "Reaksiyada 2 + 3 = 5 nuklon: 17,6/5 = 3,52 MeV. 4,4 — faqat geliy nuklonlariga bo‘lish, 8,8 — ikki yadroga bo‘lish xatosi.",
+   "manba_bet": "797",
+   "tekshiruv": "17.6/5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Reaktordan boshqaruvchi sterjenlar chiqarilsa, ko‘payish koeffitsiyenti qanday bo‘ladi?",
+   "A": "k > 1 — reaksiya kuchayadi",
+   "B": "k < 1 — reaksiya so‘nadi",
+   "C": "k = 1 — o‘zgarmaydi",
+   "D": "k = 0 — darhol to‘xtaydi",
+   "kalit": "A",
+   "izoh": "Kadmiy va bor sterjenlar neytronlarni yutadi: chiqarilsa yutilish kamayib k birdan oshadi, to‘la kiritilsa k birdan kichik bo‘ladi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "²³⁸U neytron yutgandan keyin ikki marta β⁻-yemirilsa, qaysi yadro hosil bo‘ladi?",
+   "A": "²³⁵₉₂U",
+   "B": "²³⁹₉₄Pu",
+   "C": "²³⁸₉₄Pu",
+   "D": "²³⁹₉₀Th",
+   "kalit": "B",
+   "izoh": "²³⁸₉₂U + n → ²³⁹₉₂U; har β⁻ da Z bittaga ortadi, A o‘zgarmaydi: ²³⁹₉₃Np → ²³⁹₉₄Pu — yangi yoqilg‘i.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Issiq neytronli reaktorda sekinlatgich nima uchun kerak?",
+   "A": "Sekinlatgich neytronlarni yutib, reaksiyani to‘xtatadi",
+   "B": "U-235 issiq (sekin) neytronlardan yaxshi bo‘linadi, bo‘linish neytronlari esa ≈ 2 MeV energiyali",
+   "C": "Sekinlatgich U-238 ni U-235 ga aylantiradi",
+   "D": "Sekinlatgich faol zona issiqligini turbinaga olib boradi",
+   "kalit": "B",
+   "izoh": "Bo‘linish neytronlari tez (≈ 2 MeV), U-235 esa 0,005–0,5 eV li issiq neytronlardan yaxshi bo‘linadi. Neytronni yutish — boshqaruvchi sterjenlar vazifasi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Atom bombasida portlash qanday yuzaga keltiriladi?",
+   "A": "Uran grafit bilan aralashtiriladi",
+   "B": "Yoqilg‘iga ko‘p kadmiy qo‘shiladi",
+   "C": "Yoqilg‘i massasi kritik massadan kichik qilinadi",
+   "D": "Kritik massadan kichik ikki bo‘lak tez birlashtiriladi",
+   "kalit": "D",
+   "izoh": "Har bir bo‘lak kritik massadan kichik (k < 1), tez birlashtirilganda massa kritikdan oshib, k > 1 bo‘ladi va reaksiya jalasimon o‘sadi.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Vodorod bombasida sintez uchun kerakli temperatura qanday hosil qilinadi?",
+   "A": "Kuchli magnit maydon bilan",
+   "B": "Kimyoviy portlovchi modda bilan",
+   "C": "Avval atom bombasi portlatiladi",
+   "D": "Elektr razryadi bilan",
+   "kalit": "C",
+   "izoh": "Sintez 10⁷ K dan yuqori temperaturada boradi; vodorod bombasida bunday temperaturani avval portlagan atom bombasi hosil qiladi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Bo‘linishda chiqadigan neytronlar taxminan qanday energiyaga ega?",
+   "A": "≈ 17,6 MeV",
+   "B": "≈ 0,025 eV",
+   "C": "≈ 200 MeV",
+   "D": "≈ 2 MeV",
+   "kalit": "D",
+   "izoh": "Bo‘linish neytronlari ≈ 2 MeV energiyali (tez neytronlar). 200 MeV — butun bo‘linish energiyasi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "⁷₃Li + ²₁H → ⁸₄Be + ¹₀n. Atom massalari: Li 7,016004; H 2,014102; Be 8,005307; n 1,008665 m.a.b. Reaksiya energiyasini toping (1 m.a.b. → 931 MeV).",
+   "A": "≈ 15 MeV, energiya ajraladi",
+   "B": "≈ 1,5 MeV, energiya ajraladi",
+   "C": "≈ 0,016 MeV, energiya ajraladi",
+   "D": "≈ 15 MeV, energiya yutiladi",
+   "kalit": "A",
+   "izoh": "Δm = (7,016004 + 2,014102) − (8,005307 + 1,008665) = 0,016134 m.a.b.; Q ≈ 0,016134 · 931 ≈ 15 MeV > 0 — ekzotermik. 0,016 — 931 ga ko‘paytirmaslik.",
+   "manba_bet": "795",
+   "tekshiruv": "((7.016004+2.014102)-(8.005307+1.008665))*931"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H. Atom massalari: N 14,003074; He 4,002603; O 16,999132; H 1,007825 m.a.b. Reaksiyada energiya ajraladimi yoki yutiladimi va qancha?",
+   "A": "≈ 1,19 MeV yutiladi",
+   "B": "≈ 0,0013 MeV ajraladi",
+   "C": "≈ 1,19 MeV ajraladi",
+   "D": "≈ 11,9 MeV yutiladi",
+   "kalit": "A",
+   "izoh": "Δm = 18,005677 − 18,006957 = −0,00128 m.a.b.: mahsulotlar og‘irroq, Q ≈ −1,19 MeV — endotermik. «Keyin − oldin» olinsa ishora xato chiqadi.",
+   "manba_bet": "795",
+   "tekshiruv": "-((14.003074+4.002603)-(16.999132+1.007825))*931"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "²³⁹₉₃Np yadrosida nechta neytron bor?",
+   "A": "239 ta",
+   "B": "147 ta",
+   "C": "146 ta",
+   "D": "93 ta",
+   "kalit": "C",
+   "izoh": "N = A − Z = 239 − 93 = 146. 147 — uran-239 (Z = 92) niki bilan adashtirish.",
+   "manba_bet": "797",
+   "tekshiruv": "239-93"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "²³⁹₉₄Pu + ¹₀n → ¹³⁴₅₄Xe + ¹⁰³₄₀Zr + x·¹₀n bo‘linishida nechta neytron chiqadi?",
+   "A": "2 ta",
+   "B": "1 ta",
+   "C": "4 ta",
+   "D": "3 ta",
+   "kalit": "D",
+   "izoh": "A: 239 + 1 = 134 + 103 + x, x = 3; Z: 94 = 54 + 40 — zaryad ham saqlanadi. 2 — reaksiyaga kirgan neytronni hisobga olmaslik.",
+   "manba_bet": "796",
+   "tekshiruv": "239+1-134-103"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + X + 3·¹₀n bo‘linishida X qanday yadro?",
+   "A": "⁸⁹₃₆Kr",
+   "B": "⁸⁹₃₇Rb",
+   "C": "⁹¹₃₆Kr",
+   "D": "⁹²₃₆Kr",
+   "kalit": "A",
+   "izoh": "A: 236 = 144 + A + 3, A = 89; Z: 92 = 56 + Z, Z = 36 — kripton-89. 92 — chiqqan 3 neytronni hisobga olmaslik.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2,35 g uran-235 yadrolari to‘liq bo‘linganda qancha energiya ajraladi (bir bo‘linishda 200 MeV, NA = 6·10²³ mol⁻¹, M = 0,235 kg/mol)?",
+   "A": "≈ 3,2·10⁻¹¹ J",
+   "B": "≈ 1,92·10¹⁴ J",
+   "C": "≈ 1,92·10¹¹ J",
+   "D": "≈ 1,2·10³⁰ J",
+   "kalit": "C",
+   "izoh": "N = (m/M)NA = 0,01 · 6·10²³ = 6·10²¹; E = 6·10²¹ · 3,2·10⁻¹¹ J ≈ 1,92·10¹¹ J. 1,92·10¹⁴ — grammni kilogrammga o‘tkazmaslik.",
+   "manba_bet": "796",
+   "tekshiruv": "2.35e-3/0.235*6e23*200*1.6e-13"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "5·10²⁰ ta uran-235 yadrosi bo‘linganda qancha energiya ajraladi (bir bo‘linishda 200 MeV, 1 MeV = 1,6·10⁻¹³ J)?",
+   "A": "1,6·10⁴ J",
+   "B": "3,2·10⁻¹¹ J",
+   "C": "1·10²³ J",
+   "D": "1,6·10¹⁰ J",
+   "kalit": "D",
+   "izoh": "Bir bo‘linishda 200 · 1,6·10⁻¹³ = 3,2·10⁻¹¹ J; E = 5·10²⁰ · 3,2·10⁻¹¹ = 1,6·10¹⁰ J. 10²³ — MeV ni joulga o‘tkazmaslik.",
+   "manba_bet": "796",
+   "tekshiruv": "5e20*200*1.6e-13"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zanjir reaksiyasida neytronlar sonining avlodga bog‘liqligi berilgan. Ko‘payish koeffitsiyenti qancha va reaksiya qanday rejimda boradi?",
+   "A": "k = 1,5; reaksiya jalasimon o‘sadi",
+   "B": "k = 0,5; reaksiya so‘nadi",
+   "C": "k = 1; reaksiya doimiy quvvat bilan boradi",
+   "D": "k = 1,5; reaksiya doimiy quvvat bilan boradi",
+   "kalit": "A",
+   "izoh": "k = N1/N0 = 1,5/1 = 1,5 (N2/N1 = 2,25/1,5 ham 1,5). k > 1 — neytronlar soni geometrik progressiya bo‘yicha o‘sadi. 0,5 — ayirmani nisbat o‘rniga olish.",
+   "manba_bet": "797",
+   "tekshiruv": "2.25/1.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "i (avlod)",
+    "y": "N",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1.5
+       ],
+       [
+        2,
+        2.25
+       ],
+       [
+        3,
+        3.375
+       ],
+       [
+        4,
+        5.0625
+       ]
+      ],
+      "nom": "N(i)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda zanjir reaksiyasining ketma-ket avlodlaridagi neytronlar soni berilgan. Ko‘payish koeffitsiyenti qancha va reaksiya qanday boradi?",
+   "A": "k = 0,8; reaksiya doimiy quvvat bilan boradi",
+   "B": "k = 0,2; reaksiya so‘nadi",
+   "C": "k = 0,8; reaksiya so‘nadi",
+   "D": "k = 1,25; reaksiya kuchayadi",
+   "kalit": "C",
+   "izoh": "k = Ni/Ni−1 = 800/1 000 = 640/800 = 0,8 < 1 — reaksiya so‘nadi. 1,25 — nisbatni teskari olish, 0,2 — kamayish ulushini k deb olish.",
+   "manba_bet": "796",
+   "tekshiruv": "800/1000",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Avlod i",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "Ni",
+      "1 000",
+      "800",
+      "640",
+      "512"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zanjir reaksiyasi 100 ta neytrondan boshlandi, ko‘payish koeffitsiyenti 1,3. Beshinchi avlodda taxminan nechta neytron bo‘ladi?",
+   "A": "≈ 230 ta",
+   "B": "≈ 371 ta",
+   "C": "≈ 650 ta",
+   "D": "≈ 286 ta",
+   "kalit": "B",
+   "izoh": "N5 = N0 k⁵ = 100 · 1,3⁵ ≈ 371. 650 — k · i (100 · 1,3 · 5), 286 — to‘rtinchi avlod (1,3⁴).",
+   "manba_bet": "796",
+   "tekshiruv": "100*1.3**5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ekzotermik yadro reaksiyasida 5,5 MeV energiya ajraldi. Mahsulotlar massasi reaksiyaga kirgan zarralar massasidan qancha kam (1 m.a.b. → 931 MeV)?",
+   "A": "≈ 0,059 m.a.b.",
+   "B": "≈ 5,5 m.a.b.",
+   "C": "≈ 5 120 m.a.b.",
+   "D": "≈ 0,0059 m.a.b.",
+   "kalit": "D",
+   "izoh": "Δm = Q/931 = 5,5/931 ≈ 0,0059 m.a.b. 5 120 — bo‘lish o‘rniga ko‘paytirish xatosi.",
+   "manba_bet": "795",
+   "tekshiruv": "5.5/931"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bitta reaksiyada bo‘linish (≈ 200 MeV) D + T sintezidan (17,6 MeV) necha marta ko‘p energiya beradi?",
+   "A": "≈ 2,6 marta",
+   "B": "≈ 0,09 marta",
+   "C": "≈ 11,4 marta",
+   "D": "≈ 4 marta",
+   "kalit": "C",
+   "izoh": "200/17,6 ≈ 11,4. «Adashmang»: bir nuklonga hisoblaganda esa aksincha, sintez qariyb 4 marta ko‘p beradi.",
+   "manba_bet": "798",
+   "tekshiruv": "200/17.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "³₂He + ²₁H → ⁴₂He + ¹₁p reaksiyasida bog‘lanish energiyalari: ³He — 7,7 MeV, ²H — 2,2 MeV, ⁴He — 28,3 MeV. Reaksiya energiyasini toping.",
+   "A": "≈ 38,2 MeV ajraladi",
+   "B": "≈ 18,4 MeV ajraladi",
+   "C": "≈ 23,8 MeV ajraladi",
+   "D": "≈ 18,4 MeV yutiladi",
+   "kalit": "B",
+   "izoh": "Q = ΣEbog‘,keyin − ΣEbog‘,oldin = 28,3 − (7,7 + 2,2) = 18,4 MeV (qo‘llanmada ≈ 18,3 MeV). Protonning bog‘lanish energiyasi nolga teng. 38,2 — yig‘ish xatosi.",
+   "manba_bet": "797",
+   "tekshiruv": "28.3-(7.7+2.2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Bor nazariyasiga ko‘ra ¹⁴₇N + ⁴₂He reaksiyasida avval qanday oraliq yadro hosil bo‘ladi?",
+   "A": "¹⁸₈O",
+   "B": "¹⁷₈O",
+   "C": "¹⁸₁₀Ne",
+   "D": "¹⁸₉F",
+   "kalit": "D",
+   "izoh": "Avval g‘alayonlangan oraliq yadro hosil bo‘ladi: A = 14 + 4 = 18, Z = 7 + 2 = 9 — ftor-18, keyin u ¹⁷₈O va protonga parchalanadi.",
+   "manba_bet": "795",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "1 kg uran-235 da taxminan nechta yadro bor (M = 0,235 kg/mol, NA = 6·10²³ mol⁻¹)?",
+   "A": "≈ 2,55·10²⁴",
+   "B": "≈ 6·10²³",
+   "C": "≈ 1,41·10²⁶",
+   "D": "≈ 2,55·10²¹",
+   "kalit": "A",
+   "izoh": "N = (m/M) NA = (1/0,235) · 6·10²³ ≈ 2,55·10²⁴ (qo‘llanmada ≈ 2,5·10²⁴). 1,41·10²⁶ — M ni grammda olib ko‘paytirish, 2,55·10²¹ — 1 g uchun.",
+   "manba_bet": "796",
+   "tekshiruv": "1/0.235*6e23"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Reaktorda har sekundda 3·10¹⁹ ta uran-235 yadrosi bo‘linadi (bir bo‘linishda 200 MeV). Reaktorning issiqlik quvvati qancha?",
+   "A": "≈ 6 GW",
+   "B": "≈ 9,6 GW",
+   "C": "≈ 96 MW",
+   "D": "≈ 960 MW",
+   "kalit": "D",
+   "izoh": "P = N · E1 = 3·10¹⁹ · 3,2·10⁻¹¹ J/s ≈ 9,6·10⁸ W = 960 MW. 6 GW — MeV ni joulga o‘tkazishda 1,6 ni tushirib qoldirish.",
+   "manba_bet": "796",
+   "tekshiruv": "3e19*200*1.6e-13/1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "1 t tabiiy uranda taxminan qancha uran-235 bor?",
+   "A": "≈ 70 kg",
+   "B": "≈ 7 kg",
+   "C": "≈ 0,7 kg",
+   "D": "≈ 993 kg",
+   "kalit": "B",
+   "izoh": "Tabiiy uranda ²³⁵U ulushi 0,7 %: 1 000 · 0,007 = 7 kg. 993 kg — ²³⁸U massasi.",
+   "manba_bet": "797",
+   "tekshiruv": "1000*0.007"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Og‘ir yadro o‘rta yadrolarga bo‘linganda energiya nima uchun ajraladi?",
+   "A": "Neytron yutilganda uning massasi energiyaga aylanadi",
+   "B": "Parchalarning solishtirma bog‘lanish energiyasi og‘ir yadronikidan kichik",
+   "C": "Parchalarning solishtirma bog‘lanish energiyasi og‘ir yadronikidan katta",
+   "D": "Bo‘linishda nuklonlar soni kamayadi",
+   "kalit": "C",
+   "izoh": "Solishtirma bog‘lanish energiyasi o‘rta yadrolarda eng katta; og‘ir yadro bo‘linganda har nuklonga bog‘lanish energiyasi ortadi, farq ajraladi. Nuklonlar soni saqlanadi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Termoyadro sintezi uchun nima sababdan juda yuqori temperatura kerak?",
+   "A": "Yuqori temperaturada neytronlar sekinlashadi",
+   "B": "Yadrolar Kulon itarishini yengib yaqinlashishi uchun katta kinetik energiya kerak",
+   "C": "Yuqori temperaturada yadro kuchlari kuchsizlanadi",
+   "D": "Yuqori temperaturada yadrolarning massasi ortadi",
+   "kalit": "B",
+   "izoh": "Yengil yadrolar musbat zaryadli, ular bir-birini itaradi; yadro kuchlari ta’sir qilguncha yaqinlashish uchun katta kinetik energiya, ya’ni 10⁷ K dan yuqori temperatura kerak.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Yadro reaksiyasida qaysi kattalik saqlanmaydi?",
+   "A": "Elektr zaryadi",
+   "B": "Zarralarning tinchlikdagi massalari yig‘indisi",
+   "C": "Nuklonlar soni",
+   "D": "Impuls",
+   "kalit": "B",
+   "izoh": "«Adashmang»: nuklonlar soni saqlanadi, massa emas. Massalar farqi Q = Δm c² energiya bo‘lib ajraladi yoki yutiladi.",
+   "manba_bet": "798",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt reaksiyada zarralar massalari yig‘indisi berilgan. Qaysi reaksiya endotermik va unda qancha energiya yutiladi (1 m.a.b. → 931 MeV)?",
+   "A": "1-reaksiya; ≈ 15 MeV",
+   "B": "2-reaksiya; ≈ 1,21 MeV",
+   "C": "3-reaksiya; ≈ 17,3 MeV",
+   "D": "2-reaksiya; ≈ 0,0013 MeV",
+   "kalit": "B",
+   "izoh": "Endotermikda mahsulotlar og‘irroq: faqat 2-reaksiyada Σm keyin > Σm oldin. |Q| = (18,0070 − 18,0057) · 931 ≈ 1,21 MeV. 3- va 1-reaksiyada energiya ajraladi.",
+   "manba_bet": "795",
+   "tekshiruv": "(18.0070-18.0057)*931",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Reaksiya",
+     "Σm oldin, m.a.b.",
+     "Σm keyin, m.a.b."
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "9,0301",
+      "9,0140"
+     ],
+     [
+      "2",
+      "18,0057",
+      "18,0070"
+     ],
+     [
+      "3",
+      "8,0238",
+      "8,0052"
+     ],
+     [
+      "4",
+      "16,0079",
+      "16,0026"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zanjir reaksiyasida neytronlar sonining avlodga bog‘liqligi berilgan (N0 = 100). Grafikka ko‘ra ko‘payish koeffitsiyentini toping va uchinchi avlodda nechta neytron qolishini aniqlang.",
+   "A": "k = 0,4; ≈ 6 ta",
+   "B": "k = 0,6; ≈ 40 ta",
+   "C": "k = 1,67; ≈ 463 ta",
+   "D": "k = 0,6; ≈ 22 ta",
+   "kalit": "D",
+   "izoh": "k = 60/100 = 0,6; N3 = 100 · 0,6³ ≈ 21,6 ≈ 22. 0,4 — kamayish ulushini k deb olish, 1,67 — nisbatni teskari olish.",
+   "manba_bet": "797",
+   "tekshiruv": "100*0.6**3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "i (avlod)",
+    "y": "N",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        100
+       ],
+       [
+        1,
+        60
+       ],
+       [
+        2,
+        36
+       ],
+       [
+        3,
+        21.6
+       ],
+       [
+        4,
+        12.96
+       ]
+      ],
+      "nom": "N(i)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "AES ning elektr quvvati 1 000 MW, FIK 33 %. 1 kg uran-235 bo‘linganda 8·10¹³ J ajraladi. Stansiya bir sutkada qancha uran-235 sarflaydi?",
+   "A": "≈ 0,36 kg",
+   "B": "≈ 3,3 kg",
+   "C": "≈ 1,1 kg",
+   "D": "≈ 330 kg",
+   "kalit": "B",
+   "izoh": "Issiqlik quvvati 1 000/0,33 ≈ 3 030 MW; sutkada 3,03·10⁹ · 86 400 ≈ 2,6·10¹⁴ J; m = 2,6·10¹⁴/8·10¹³ ≈ 3,3 kg. 1,1 kg — FIK ni hisobga olmaslik.",
+   "manba_bet": "796",
+   "tekshiruv": "1e9/0.33*86400/8e13"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Atom muzyorari reaktorining issiqlik quvvati 50 MW. 1 kg uran-235 bo‘linganda 8·10¹³ J ajralsa, shu yoqilg‘i necha sutkaga yetadi?",
+   "A": "≈ 18,5 sutka",
+   "B": "≈ 1,6·10⁶ sutka",
+   "C": "≈ 0,77 sutka",
+   "D": "≈ 444 sutka",
+   "kalit": "A",
+   "izoh": "t = E/P = 8·10¹³/5·10⁷ = 1,6·10⁶ s; 1,6·10⁶/86 400 ≈ 18,5 sutka. 444 — soatni sutka deb olish (1,6·10⁶/3 600).",
+   "manba_bet": "798",
+   "tekshiruv": "8e13/5e7/86400"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "⁶₃Li + ¹₁H → ³₂He + ⁴₂He. Atom massalari: Li 6,015123; H 1,007825; ³He 3,016029; ⁴He 4,002603 m.a.b. Reaksiya energiyasini toping (1 m.a.b. → 931 MeV).",
+   "A": "≈ 4,02 MeV ajraladi",
+   "B": "≈ 0,0043 MeV ajraladi",
+   "C": "≈ 4,02 MeV yutiladi",
+   "D": "≈ 6,5 MeV ajraladi",
+   "kalit": "A",
+   "izoh": "Δm = (6,015123 + 1,007825) − (3,016029 + 4,002603) = 0,004316 m.a.b.; Q ≈ 0,004316 · 931 ≈ 4,02 MeV > 0 — ekzotermik.",
+   "manba_bet": "795",
+   "tekshiruv": "((6.015123+1.007825)-(3.016029+4.002603))*931"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jolio-Kyurilar reaksiyasi ²⁷₁₃Al + ⁴₂He → ³⁰₁₅P + ¹₀n. Atom massalari: Al 26,981539; He 4,002603; P 29,978314; n 1,008665 m.a.b. Reaksiya energetik jihatdan qanday?",
+   "A": "Ekzotermik, ≈ 26,4 MeV ajraladi",
+   "B": "Endotermik, ≈ 0,0028 MeV yutiladi",
+   "C": "Endotermik, ≈ 2,64 MeV yutiladi",
+   "D": "Ekzotermik, ≈ 2,64 MeV ajraladi",
+   "kalit": "C",
+   "izoh": "Δm = 30,984142 − 30,986979 = −0,002837 m.a.b.; Q ≈ −2,64 MeV — mahsulotlar og‘irroq, energiya yutiladi.",
+   "manba_bet": "795",
+   "tekshiruv": "-((26.981539+4.002603)-(29.978314+1.008665))*931"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta yadro reaksiyasining yozuvi berilgan. Qaysi yozuvda saqlanish qonuni buzilgan?",
+   "A": "1-yozuvda — nuklonlar soni saqlanmagan",
+   "B": "4-yozuvda — nuklonlar soni saqlanmagan",
+   "C": "2-yozuvda — zaryad saqlanmagan",
+   "D": "3-yozuvda — zaryad saqlanmagan",
+   "kalit": "D",
+   "izoh": "3-yozuvda Z: 13 + 2 = 15, o‘ngda esa 14 + 0 = 14 — zaryad saqlanmagan (fosforning zaryad soni 15). Qolganlarida A va Z yig‘indilari teng.",
+   "manba_bet": "795",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "№",
+     "Reaksiya"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "⁷₃Li + ¹₁p → ⁴₂He + ⁴₂He"
+     ],
+     [
+      "2",
+      "¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁p"
+     ],
+     [
+      "3",
+      "²⁷₁₃Al + ⁴₂He → ³⁰₁₄P + ¹₀n"
+     ],
+     [
+      "4",
+      "⁹₄Be + ⁴₂He → ¹²₆C + ¹₀n"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "²³⁸₉₂U neytron yutib ikki marta β⁻-yemiriladi, hosil bo‘lgan yadro keyin α-zarra chiqaradi. Oxirida qanday yadro hosil bo‘ladi?",
+   "A": "²³⁵₉₂U",
+   "B": "²³⁵₉₄Pu",
+   "C": "²³⁹₉₂U",
+   "D": "²³⁴₉₂U",
+   "kalit": "A",
+   "izoh": "²³⁸U + n → ²³⁹U → ²³⁹Np → ²³⁹₉₄Pu; α-yemirilishda A 4 ga, Z 2 ga kamayadi: ²³⁵₉₂U. ²³⁴U — neytron yutilishini hisobga olmaslik.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zanjir reaksiyasi bitta neytrondan boshlandi, ko‘payish koeffitsiyenti 2,5. Nechanchi avlodda neytronlar soni birinchi marta 10⁶ dan oshadi?",
+   "A": "400 000-avlodda",
+   "B": "15-avlodda",
+   "C": "16-avlodda",
+   "D": "6-avlodda",
+   "kalit": "C",
+   "izoh": "2,5ⁱ > 10⁶ ⇒ i > lg 10⁶/lg 2,5 ≈ 15,08, demak i = 16 (2,5¹⁵ ≈ 9,3·10⁵ hali kam). 400 000 — kⁱ o‘rniga k · i olish.",
+   "manba_bet": "796",
+   "tekshiruv": "ceil(log(1e6)/log(2.5))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Reaktorda ko‘payish koeffitsiyenti tasodifan 1,02 bo‘lib qoldi. 50 avloddan keyin neytronlar soni necha marta ortadi?",
+   "A": "≈ 51 marta",
+   "B": "≈ 2,7 marta",
+   "C": "≈ 1,02 marta",
+   "D": "≈ 2 marta",
+   "kalit": "B",
+   "izoh": "N50/N0 = 1,02⁵⁰ ≈ 2,69. 2 marta — 2 % ni 50 ga oddiy ko‘paytirish (1 + 0,02 · 50), 51 — k · i.",
+   "manba_bet": "796",
+   "tekshiruv": "1.02**50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bo‘linishda ajraladigan ≈ 200 MeV energiyaning ≈ 165 MeV i parchalarning kinetik energiyasi. 1 kg uran-235 bo‘linganda (8·10¹³ J) parchalarga qancha kinetik energiya to‘g‘ri keladi?",
+   "A": "≈ 8·10¹³ J",
+   "B": "≈ 9,7·10¹³ J",
+   "C": "≈ 1,4·10¹³ J",
+   "D": "≈ 6,6·10¹³ J",
+   "kalit": "D",
+   "izoh": "Ulush 165/200 = 0,825; 0,825 · 8·10¹³ ≈ 6,6·10¹³ J. 1,4·10¹³ — qolgan 35 MeV ga mos qism, 9,7·10¹³ — nisbatni teskari olish.",
+   "manba_bet": "796",
+   "tekshiruv": "165/200*8e13"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "⁹₄Be + γ → ⁸₄Be + ¹₀n. Atom massalari: ⁹Be 9,012182; ⁸Be 8,005305; n 1,008665 m.a.b. Reaksiya borishi uchun γ-kvant energiyasi kamida qancha bo‘lishi kerak (tepkini hisobga olmang)?",
+   "A": "≈ 16,6 MeV",
+   "B": "≈ 0,0018 MeV",
+   "C": "≈ 1,66 MeV",
+   "D": "≈ 8,4 MeV",
+   "kalit": "C",
+   "izoh": "Δm = 9,012182 − 9,013970 = −0,001788 m.a.b.; |Q| ≈ 1,66 MeV — reaksiya endotermik, kvant kamida shuncha energiya berishi kerak. 0,0018 — 931 ga ko‘paytirmaslik.",
+   "manba_bet": "795",
+   "tekshiruv": "-(9.012182-(8.005305+1.008665))*931"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "2·10⁷ m/s tezlikli neytron tinch turgan ²³⁵U yadrosiga yutildi. Hosil bo‘lgan ²³⁶U yadrosi qanday tezlik bilan harakatlanadi?",
+   "A": "≈ 8,5·10⁷ m/s",
+   "B": "≈ 4,7·10¹⁰ m/s",
+   "C": "≈ 8,5·10⁴ m/s",
+   "D": "≈ 2·10⁷ m/s",
+   "kalit": "C",
+   "izoh": "Impuls saqlanadi: mₙv = 236mₙu, u = 2·10⁷/236 ≈ 8,5·10⁴ m/s. 4,7·10¹⁰ — ko‘paytirish xatosi.",
+   "manba_bet": "795",
+   "tekshiruv": "2e7/236"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ³₁H + ¹₁H → ³₂He + ¹₀n reaksiyasidagi zarralarning atom massalari berilgan. Reaksiya energiyasini toping (1 m.a.b. → 931 MeV).",
+   "A": "≈ 0,76 MeV yutiladi",
+   "B": "≈ 7,6 MeV yutiladi",
+   "C": "≈ 0,02 MeV yutiladi",
+   "D": "≈ 0,76 MeV ajraladi",
+   "kalit": "A",
+   "izoh": "Δm = 4,023874 − 4,024694 = −0,00082 m.a.b.; Q ≈ −0,76 MeV — endotermik. 0,02 MeV — faqat ³H va ³He massalari farqini olish.",
+   "manba_bet": "795",
+   "tekshiruv": "-((3.016049+1.007825)-(3.016029+1.008665))*931",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Zarra",
+     "³₁H",
+     "¹₁H",
+     "³₂He",
+     "¹₀n"
+    ],
+    "qatorlar": [
+     [
+      "m, m.a.b.",
+      "3,016049",
+      "1,007825",
+      "3,016029",
+      "1,008665"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda reaktor quvvatining vaqtga bog‘liqligi berilgan. Qaysi vaqt oralig‘ida ko‘payish koeffitsiyenti birdan kichik bo‘lgan?",
+   "A": "4–6 min oralig‘ida",
+   "B": "6–8 min oralig‘ida",
+   "C": "2–4 min oralig‘ida",
+   "D": "0–2 min oralig‘ida",
+   "kalit": "B",
+   "izoh": "k < 1 da reaksiya so‘nadi, quvvat kamayadi — 6–8 min. 2–4 min da quvvat ortgan (k > 1), 0–2 va 4–6 min da o‘zgarmagan (k = 1).",
+   "manba_bet": "797",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "P, MW",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 350,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        100
+       ],
+       [
+        2,
+        100
+       ],
+       [
+        4,
+        300
+       ],
+       [
+        6,
+        300
+       ],
+       [
+        8,
+        150
+       ]
+      ],
+      "nom": "P(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda zanjir reaksiyasining dastlabki avlodlaridagi neytronlar soni berilgan. k o‘zgarmasa, beshinchi avlodda nechta neytron bo‘ladi?",
+   "A": "≈ 2 278 ta",
+   "B": "≈ 1 013 ta",
+   "C": "≈ 750 ta",
+   "D": "≈ 1 519 ta",
+   "kalit": "D",
+   "izoh": "k = 300/200 = 1,5; N5 = 200 · 1,5⁵ ≈ 1 519. 1 013 — 4-avlod, 750 — har avlodda 150 tadan qo‘shiladi deb arifmetik progressiya olish.",
+   "manba_bet": "796",
+   "tekshiruv": "200*1.5**5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Avlod i",
+     "0",
+     "1",
+     "2"
+    ],
+    "qatorlar": [
+     [
+      "Ni",
+      "200",
+      "300",
+      "450"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Kritik massadan kichik uran bo‘lagida zanjir reaksiyasi nima uchun so‘nadi?",
+   "A": "Kichik bo‘lakda yadrolar bo‘linganda neytron chiqmaydi",
+   "B": "Neytronlarning ko‘p qismi bo‘linish keltirib chiqarmay tashqariga uchib ketadi, k < 1 bo‘ladi",
+   "C": "Kichik bo‘lak tez qizib, uran-235 uran-238 ga aylanadi",
+   "D": "Kichik bo‘lakda har bo‘linish 200 MeV dan kam energiya beradi",
+   "kalit": "B",
+   "izoh": "Kichik hajmda sirtga nisbatan yoqilg‘i kam, neytronlar tashqariga uchib ketadi va keyingi avlod neytronlari kamayadi (k < 1). Bo‘linishning o‘zi o‘zgarmaydi.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1 t tabiiy urandan undagi barcha uran-235 ajratib olinib to‘liq bo‘lindi. 1 kg uran-235 bo‘linganda 8·10¹³ J ajralsa, qancha energiya olinadi?",
+   "A": "≈ 5,6·10¹⁵ J",
+   "B": "≈ 8·10¹⁶ J",
+   "C": "≈ 7,9·10¹⁶ J",
+   "D": "≈ 5,6·10¹⁴ J",
+   "kalit": "D",
+   "izoh": "²³⁵U ulushi 0,7 %: 7 kg; 7 · 8·10¹³ = 5,6·10¹⁴ J. 7,9·10¹⁶ — 99,3 % ni olish, 8·10¹⁶ — butun 1 t ni U-235 deb hisoblash.",
+   "manba_bet": "797",
+   "tekshiruv": "1000*0.007*8e13"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1 kg uran-235 bo‘linganda ajraladigan energiya 1 800 t benzin yonganidagiga teng. 1 g uran-235 necha tonna benzinga teng keladi?",
+   "A": "1 800 t",
+   "B": "0,18 t",
+   "C": "1,8 t",
+   "D": "18 t",
+   "kalit": "C",
+   "izoh": "1 g = 10⁻³ kg: 1 800 t · 10⁻³ = 1,8 t. 18 va 0,18 — o‘tkazishda 10 marta adashish.",
+   "manba_bet": "796",
+   "tekshiruv": "1800/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Teng sondagi deyteriy va tritiy yadrolaridan iborat 1 g aralashma to‘liq sintezga kirishdi (D + T → ⁴He + n, 17,6 MeV; NA = 6·10²³ mol⁻¹). Qancha energiya ajraladi?",
+   "A": "≈ 3,4·10¹¹ J",
+   "B": "≈ 1,7·10¹¹ J",
+   "C": "≈ 6,8·10¹¹ J",
+   "D": "≈ 3,4·10⁸ J",
+   "kalit": "A",
+   "izoh": "Bir juft massasi 2 + 3 = 5 g/mol: juftlar soni 0,2 · 6·10²³ = 1,2·10²³; E = 1,2·10²³ · 17,6 · 1,6·10⁻¹³ ≈ 3,4·10¹¹ J. 6,8·10¹¹ — har yadroni alohida reaksiya deb sanash.",
+   "manba_bet": "797",
+   "tekshiruv": "1/5*6e23*17.6*1.6e-13"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch turgan deyteriy va tritiy D + T → ⁴₂He + ¹₀n reaksiyasiga kirishdi, 17,6 MeV ajraldi. Neytron qancha kinetik energiya oladi (massalarni 4 va 1 m.a.b. deb oling)?",
+   "A": "≈ 17,6 MeV",
+   "B": "≈ 3,5 MeV",
+   "C": "≈ 8,8 MeV",
+   "D": "≈ 14,1 MeV",
+   "kalit": "D",
+   "izoh": "Impuls saqlanadi: p_He = p_n, E = p²/2m ⇒ Eₙ/E_He = 4/1; Eₙ = 17,6 · 4/5 ≈ 14,1 MeV. 8,8 — teng bo‘lish, 3,5 — energiyani massaga proporsional taqsimlash.",
+   "manba_bet": "797",
+   "tekshiruv": "17.6*4/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sekin neytron tinch turgan bor yadrosiga yutildi: ¹⁰B + n → ⁷Li + ⁴He. Massalar: B 10,012937; n 1,008665; Li 7,016004; He 4,002603 m.a.b. α-zarra qancha kinetik energiya oladi?",
+   "A": "≈ 1,39 MeV",
+   "B": "≈ 1,78 MeV",
+   "C": "≈ 1,01 MeV",
+   "D": "≈ 2,79 MeV",
+   "kalit": "B",
+   "izoh": "Q = (11,021602 − 11,018607) · 931 ≈ 2,79 MeV. Impuls nolga teng, energiya massaga teskari taqsimlanadi: E_α = 2,79 · 7/11 ≈ 1,78 MeV. 1,01 — litiy ulushi, 1,39 — teng bo‘lish.",
+   "manba_bet": "795",
+   "tekshiruv": "(10.012937+1.008665-7.016004-4.002603)*931*7/11"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "²₁H + ²₁H → ³₂He + ¹₀n. Massalar: ²H 2,014102; ³He 3,016029; n 1,008665 m.a.b. O‘quvchi Δm ni «keyin − oldin» deb hisobladi. To‘g‘ri xulosani toping.",
+   "A": "Q ≈ 3,27 MeV, energiya ajraladi",
+   "B": "Q ≈ 3,27 MeV, energiya yutiladi",
+   "C": "Q ≈ 6,54 MeV, energiya ajraladi",
+   "D": "Q ≈ 1,63 MeV, energiya ajraladi",
+   "kalit": "A",
+   "izoh": "Δm = «oldin − keyin» = 4,028204 − 4,024694 = 0,00351 m.a.b.; Q ≈ 3,27 MeV > 0. «Keyin − oldin» olinsa ishora teskari chiqib, «yutiladi» degan xato xulosa kelib chiqadi.",
+   "manba_bet": "795",
+   "tekshiruv": "(2*2.014102-(3.016029+1.008665))*931"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "AES ning elektr quvvati 1 GW, FIK 32 %. Yoqilg‘i 4 % gacha boyitilgan uran (qolgani bo‘linmaydigan U-238), 1 kg U-235 dan 8·10¹³ J olinadi. Sutkada qancha yoqilg‘i sarflanadi?",
+   "A": "≈ 2 110 kg",
+   "B": "≈ 27 kg",
+   "C": "≈ 84 kg",
+   "D": "≈ 3,4 kg",
+   "kalit": "C",
+   "izoh": "Issiqlik energiyasi 10⁹/0,32 · 86 400 ≈ 2,7·10¹⁴ J; U-235: 2,7·10¹⁴/8·10¹³ ≈ 3,4 kg; yoqilg‘i 3,4/0,04 ≈ 84 kg. 3,4 kg — boyitishni, 27 kg — FIK ni hisobga olmaslik.",
+   "manba_bet": "797",
+   "tekshiruv": "1e9/0.32*86400/8e13/0.04"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "²³⁵U + n → ¹³⁹₅₄Xe + ⁹⁵₃₈Sr + 2n bo‘linishidan keyin ksenon parchasi ketma-ket uch marta β⁻-yemiriladi. Qanday yadro hosil bo‘ladi?",
+   "A": "¹³⁹₅₁Sb",
+   "B": "¹²⁷₄₈Cd",
+   "C": "¹³⁶₅₇La",
+   "D": "¹³⁹₅₇La",
+   "kalit": "D",
+   "izoh": "β⁻-yemirilishda A o‘zgarmaydi, Z bittaga ortadi: Z = 54 + 3 = 57, A = 139 — lantan-139. ¹³⁹₅₁Sb — Z ni kamaytirish, ¹²⁷₄₈Cd — β ni α deb olish xatosi.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "²⁵²₉₈Cf yadrosi o‘z-o‘zidan bo‘linadi: ²⁵²₉₈Cf → ¹⁴⁰₅₄Xe + X + 4·¹₀n. X qanday yadro?",
+   "A": "¹⁰⁸₄₄Ru",
+   "B": "¹⁰⁴₄₄Ru",
+   "C": "¹⁰⁸₄₀Zr",
+   "D": "¹¹²₄₄Ru",
+   "kalit": "A",
+   "izoh": "A: 252 = 140 + A + 4, A = 108; Z: 98 = 54 + Z, Z = 44 — ruteniy-108. 112 — chiqqan 4 neytronni unutish, 104 — neytronlarni ikki marta ayirish.",
+   "manba_bet": "796",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda uch xil ko‘payish koeffitsiyentida neytronlar sonining avlodga bog‘liqligi berilgan (N0 = 1). Beshinchi avlodda eng tez o‘suvchi chiziq eng tez so‘nuvchi chiziqdan necha marta yuqori?",
+   "A": "≈ 2,2 marta",
+   "B": "≈ 22 marta",
+   "C": "≈ 48 marta",
+   "D": "≈ 3,7 marta",
+   "kalit": "C",
+   "izoh": "Grafikdan k₁ = 1,3, k₃ = 0,6; N5 nisbati (1,3/0,6)⁵ ≈ 47,7. 2,2 — faqat k lar nisbati, 3,7 — faqat 1-chiziq qiymati, 22 — to‘rtinchi avlodni olish ((1,3/0,6)⁴).",
+   "manba_bet": "797",
+   "tekshiruv": "(1.3/0.6)**5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "i (avlod)",
+    "y": "N",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1.3
+       ],
+       [
+        2,
+        1.69
+       ],
+       [
+        3,
+        2.197
+       ],
+       [
+        4,
+        2.856
+       ],
+       [
+        5,
+        3.713
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        5,
+        1
+       ]
+      ],
+      "nom": "2"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0.6
+       ],
+       [
+        2,
+        0.36
+       ],
+       [
+        3,
+        0.216
+       ],
+       [
+        4,
+        0.13
+       ],
+       [
+        5,
+        0.078
+       ]
+      ],
+      "nom": "3"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 g uran-235 bo‘linganda ajralgan energiya (bir bo‘linishda 200 MeV, NA = 6·10²³ mol⁻¹) to‘liq suvni 20 °C dan 100 °C gacha isitishga sarflandi. Qancha suv isiydi (c = 4 200 J/(kg·°C))?",
+   "A": "≈ 243 kg",
+   "B": "≈ 243 t",
+   "C": "≈ 194 t",
+   "D": "≈ 19,4 t",
+   "kalit": "B",
+   "izoh": "E = (10⁻³/0,235) · 6·10²³ · 3,2·10⁻¹¹ ≈ 8,2·10¹⁰ J; m = E/(cΔt) = 8,2·10¹⁰/(4 200 · 80) ≈ 2,43·10⁵ kg = 243 t. 194 t — Δt o‘rniga 100 °C olish.",
+   "manba_bet": "796",
+   "tekshiruv": "1e-3/0.235*6e23*200*1.6e-13/(4200*80)/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Fikrlar: 1) k = 1 da zanjir reaksiyasi to‘xtaydi; 2) bir nuklonga hisoblaganda sintez bo‘linishdan qariyb 4 marta ko‘p energiya beradi; 3) bitta reaksiyada sintez bo‘linishdan ko‘p energiya beradi; 4) mahsulotlar massasi kichik bo‘lsa, energiya ajraladi. Qaysilari to‘g‘ri?",
+   "A": "1 va 4",
+   "B": "1 va 3",
+   "C": "2 va 4",
+   "D": "2 va 3",
+   "kalit": "C",
+   "izoh": "k = 1 — doimiy rejim, to‘xtash emas; bitta reaksiyada bo‘linish ko‘p beradi (200 va 17,6 MeV), bir nuklonga esa sintez ko‘p (3,52 va 0,85 MeV). Mahsulotlar yengil bo‘lsa Q musbat.",
+   "manba_bet": "798",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Reaktor haqidagi fikrlar: 1) sekinlatgich neytronlarni yutadi; 2) kadmiy sterjenlar neytronlarni yutadi; 3) U-238 issiq neytronlardan yaxshi bo‘linadi; 4) U-238 dan reaktorda yangi yoqilg‘i — Pu-239 hosil bo‘ladi. Qaysilari to‘g‘ri?",
+   "A": "1 va 2",
+   "B": "1 va 3",
+   "C": "2 va 4",
+   "D": "3 va 4",
+   "kalit": "C",
+   "izoh": "Sekinlatgich neytronni sekinlatadi, lekin yutmaydi; U-238 faqat 1 MeV dan tez neytronlardan bo‘linadi. Kadmiy yutadi, U-238 neytron yutib ikki β⁻ dan keyin Pu-239 ga aylanadi.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "⁷₃Li + ¹₁p → ⁴₂He + ⁴₂He. Massalar: Li 7,016004; H 1,007825; He 4,002603 m.a.b. Proton energiyasi va impulsi juda kichik, α-zarralar qarama-qarshi tomonga uchadi. Har bir α-zarraning kinetik energiyasini toping.",
+   "A": "≈ 8,7 MeV",
+   "B": "≈ 4,3 MeV",
+   "C": "≈ 17,3 MeV",
+   "D": "≈ 0,0093 MeV",
+   "kalit": "A",
+   "izoh": "Q = (8,023829 − 8,005206) · 931 ≈ 17,3 MeV. Impuls nolga yaqin, massalar teng — energiya teng bo‘linadi: ≈ 8,7 MeV. 17,3 — butun Q ni bitta zarraga berish.",
+   "manba_bet": "795",
+   "tekshiruv": "(7.016004+1.007825-2*4.002603)*931/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 kg D–T aralashmasi (teng sondagi yadrolar, 17,6 MeV) sintezida ajraladigan energiya 1 kg uran-235 bo‘linishidagidan (200 MeV) necha marta ko‘p?",
+   "A": "≈ 11,4 marta",
+   "B": "≈ 4,1 marta",
+   "C": "≈ 0,24 marta",
+   "D": "≈ 0,09 marta",
+   "kalit": "B",
+   "izoh": "Bir kilogrammdagi reaksiyalar soni 1/(5 g/mol) va 1/(235 g/mol) ga proporsional: (17,6/5)/(200/235) ≈ 4,1. 11,4 marta — bitta reaksiyalarni taqqoslash, 0,24 — nisbatni teskari olish.",
+   "manba_bet": "797",
+   "tekshiruv": "(17.6/5)/(200/235)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ¹⁵₇N + ¹₁H → ¹²₆C + ⁴₂He reaksiyasi zarralarining atom massalari berilgan. Reaksiya energiyasini toping (1 m.a.b. → 931 MeV).",
+   "A": "≈ 0,0053 MeV ajraladi",
+   "B": "≈ 4,96 MeV ajraladi",
+   "C": "≈ 4,96 MeV yutiladi",
+   "D": "≈ 2,8 MeV ajraladi",
+   "kalit": "B",
+   "izoh": "Δm = 16,007934 − 16,002603 = 0,005331 m.a.b.; Q ≈ 4,96 MeV > 0 — ekzotermik. 0,0053 — m.a.b. ni MeV ga o‘tkazmaslik.",
+   "manba_bet": "795",
+   "tekshiruv": "((15.000109+1.007825)-(12+4.002603))*931",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Zarra",
+     "¹⁵₇N",
+     "¹₁H",
+     "¹²₆C",
+     "⁴₂He"
+    ],
+    "qatorlar": [
+     [
+      "m, m.a.b.",
+      "15,000109",
+      "1,007825",
+      "12,000000",
+      "4,002603"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kinetik energiyasi 5 MeV bo‘lgan α-zarra tinch turgan ¹⁴N yadrosiga yutilib, oraliq ¹⁸F yadrosi hosil bo‘ldi. Oraliq yadro tezligini toping (1 m.a.b. = 1,66·10⁻²⁷ kg; massalarni 4 va 18 m.a.b. deb oling).",
+   "A": "≈ 3,4·10⁶ m/s",
+   "B": "≈ 7·10⁷ m/s",
+   "C": "≈ 1,55·10⁷ m/s",
+   "D": "≈ 1,1·10⁶ m/s",
+   "kalit": "A",
+   "izoh": "v_α = √(2E/m) = √(2 · 8·10⁻¹³/6,64·10⁻²⁷) ≈ 1,55·10⁷ m/s; impuls saqlanadi: u = 4v_α/18 ≈ 3,4·10⁶ m/s. 1,55·10⁷ — α tezligining o‘zi.",
+   "manba_bet": "795",
+   "tekshiruv": "4/18*sqrt(2*5*1.6e-13/(4*1.66e-27))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "²³²₉₀Th neytron yutib, so‘ng ikki marta β⁻-yemiriladi. Qanday yadro hosil bo‘ladi?",
+   "A": "²³³₈₈Ra",
+   "B": "²³³₉₂U",
+   "C": "²²⁹₉₀Th",
+   "D": "²³²₉₂U",
+   "kalit": "B",
+   "izoh": "²³²Th + n → ²³³₉₀Th; ikki β⁻ da Z 2 ga ortadi, A o‘zgarmaydi — ²³³₉₂U (U-238 → Pu-239 jarayoniga o‘xshash). ²³²U — neytron yutilishini unutish.",
+   "manba_bet": "797",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Reaktor quvvati 100 avlodda 2 marta ortdi. Ko‘payish koeffitsiyenti taxminan qancha bo‘lgan?",
+   "A": "≈ 1,007",
+   "B": "≈ 2",
+   "C": "≈ 1,02",
+   "D": "≈ 0,02",
+   "kalit": "A",
+   "izoh": "Ni = N0 kⁱ: k¹⁰⁰ = 2, k = 2^(1/100) ≈ 1,007. 1,02 — 2 ni 100 ga bo‘lib birga qo‘shish (1 + 2/100), 2 — bitta avlodda ikki marta ortish deb olish.",
+   "manba_bet": "796",
+   "tekshiruv": "2**(1/100)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "²³⁵U + n → ¹⁴¹Ba + ⁹²Kr + 3n. Massalar: U 235,043930; n 1,008665; Ba 140,914411; Kr 91,926156 m.a.b. Bitta bo‘linish energiyasini toping (1 m.a.b. → 931 MeV).",
+   "A": "≈ 200 MeV",
+   "B": "≈ 0,19 MeV",
+   "C": "≈ 1 112 MeV",
+   "D": "≈ 173 MeV",
+   "kalit": "D",
+   "izoh": "Δm = (235,043930 + 1,008665) − (140,914411 + 91,926156 + 3 · 1,008665) = 0,186033 m.a.b.; Q ≈ 173 MeV. 1 112 — mahsulotlarda ikki neytron yozish (A saqlanmaydi), 200 MeV — massalardan hisoblamay, taxminiy qiymatni yozish, 0,19 — 931 ga ko‘paytirmaslik.",
+   "manba_bet": "796",
+   "tekshiruv": "((235.043930+1.008665)-(140.914411+91.926156+3*1.008665))*931"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch turgan yadro ¹⁴¹Ba va ⁹²Kr parchalariga bo‘lindi, ularning umumiy kinetik energiyasi 165 MeV (neytronlarni hisobga olmang). Kripton parchasi qancha kinetik energiya oladi?",
+   "A": "≈ 65 MeV",
+   "B": "≈ 82,5 MeV",
+   "C": "≈ 165 MeV",
+   "D": "≈ 100 MeV",
+   "kalit": "D",
+   "izoh": "Impuls saqlanadi, energiya massaga teskari taqsimlanadi: E_Kr = 165 · 141/(141 + 92) ≈ 99,8 MeV. 65 MeV — massaga to‘g‘ri proporsional taqsimlash, 82,5 — teng bo‘lish.",
+   "manba_bet": "796",
+   "tekshiruv": "165*141/(141+92)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sof uran-235 shar uchun kritik massa ≈ 50 kg. Uranning zichligi 19 000 kg/m³ bo‘lsa, kritik shar radiusi taxminan qancha?",
+   "A": "≈ 2,6 sm",
+   "B": "≈ 14 sm",
+   "C": "≈ 8,6 sm",
+   "D": "≈ 17 sm",
+   "kalit": "C",
+   "izoh": "V = m/ρ = 50/19 000 ≈ 2,63·10⁻³ m³; R = ∛(3V/4π) ≈ 0,086 m. 17 sm — diametr, 14 sm — V = R³ deb olish.",
+   "manba_bet": "796",
+   "tekshiruv": "(3*50/19000/(4*pi))**(1/3)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "⁷₃Li + ²₁H → ⁸₄Be + ¹₀n reaksiyasida 15 MeV ajraladi. 1 mg litiy-7 to‘liq reaksiyaga kirsa, qancha energiya ajraladi (M = 7 g/mol, NA = 6·10²³ mol⁻¹)?",
+   "A": "≈ 2,06·10¹¹ J",
+   "B": "≈ 1,3·10²¹ J",
+   "C": "≈ 2,4·10⁻¹² J",
+   "D": "≈ 2,06·10⁸ J",
+   "kalit": "D",
+   "izoh": "N = (10⁻³/7) · 6·10²³ ≈ 8,6·10¹⁹; E = 8,6·10¹⁹ · 15 · 1,6·10⁻¹³ ≈ 2,06·10⁸ J. 2,06·10¹¹ — milligrammni grammga o‘tkazmaslik, 2,4·10⁻¹² — bitta reaksiya energiyasi.",
+   "manba_bet": "795",
+   "tekshiruv": "1e-3/7*6e23*15*1.6e-13"
+  }
+ ]
+}

@@ -1,0 +1,1612 @@
+{
+ "mavzu_id": 814,
+ "mavzu_kodi": "fzi_136",
+ "mavzu": "Yorug‘lik kvantlari. Fotonlar",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 20.1 (743–745: ultrabinafsha halokat, Plank gipotezasi, E = hν, En = nhν, foton, Plank va Eynshteyn fikri, E = hν = hc/λ = pc, muhitda E = hc/(nλ), 1 eV, foton massasi m = hν/c², m0 = 0, impuls p = h/λ, fotonlar soni N = Ptλ/(hc), ηPtλ/(hc), «Adashmang») va 20.3 (753–758: yorug‘lik bosimi, kometa dumi, Maksvell, Lebedev tajribasi, P = F/S, P = Ee(1 + ρ)/c, ρ, to‘lqin va kvant nazariyasi bo‘yicha tushuntirish, pf va 2pf, ω = I/c, P = (1 + ρ)ω, quyosh doimiysi 1 370 W/m², P(ρ) grafigi, qo‘llanilishi)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nurlanish energiyasi alohida porsiyalar — kvantlardan iborat degan gipotezani kim ilgari surgan?",
+   "A": "J. Jins",
+   "B": "P. N. Lebedev",
+   "C": "M. Plank",
+   "D": "A. Eynshteyn",
+   "kalit": "C",
+   "izoh": "Plank gipotezasi: nurlanish energiyasi uzluksiz emas, chastotaga proporsional kvantlardan iborat. Jins — klassik formula mualliflaridan biri.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik kvanti qanday nomlanadi?",
+   "A": "Pozitron",
+   "B": "Foton",
+   "C": "Elektron",
+   "D": "Proton",
+   "kalit": "B",
+   "izoh": "Yorug‘lik kvanti foton deyiladi.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Foton vakuumda qanday tezlik bilan harakatlanadi?",
+   "A": "c dan katta tezlik bilan",
+   "B": "Tinch turadi",
+   "C": "c/2 tezlik bilan",
+   "D": "Yorug‘lik tezligi c bilan",
+   "kalit": "D",
+   "izoh": "Foton yorug‘lik tezligida harakatlanadi va faqat harakatda mavjud bo‘ladi.",
+   "manba_bet": "741",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Eynshteyn fikricha yorug‘lik kvantlari bilan nima sodir bo‘ladi?",
+   "A": "Ular kvantlar tarzida nurlanadi, tarqaladi va yutiladi ham",
+   "B": "Ular kvantlarga bo‘linmaydi",
+   "C": "Ular faqat yutilishda paydo bo‘ladi",
+   "D": "Ular faqat nurlanishda kvant, tarqalishda uzluksiz to‘lqin bo‘ladi",
+   "kalit": "A",
+   "izoh": "Plank fikricha yorug‘lik kvantlar ko‘rinishida nurlanadi, Eynshteyn fikricha kvantlar tarzida tarqaladi va yutiladi ham.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Plank gipotezasiga ko‘ra atom energiyasi qanday qiymatlarni qabul qiladi?",
+   "A": "Faqat E, 2E, …, nE qiymatlarni",
+   "B": "Faqat bitta E qiymatni",
+   "C": "Faqat E/2, E/4, … qiymatlarni",
+   "D": "Istalgan qiymatlarni",
+   "kalit": "A",
+   "izoh": "Atom energiyasi faqat kvant energiyasiga karrali qiymatlarni oladi: En = nhν.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Foton energiyasi yorug‘lik chastotasiga qanday bog‘liq?",
+   "A": "Chastotaga bog‘liq emas",
+   "B": "Chastotaga to‘g‘ri proporsional",
+   "C": "Chastotaga teskari proporsional",
+   "D": "Chastota kvadratiga proporsional",
+   "kalit": "B",
+   "izoh": "E = hν — foton energiyasi chastotaga to‘g‘ri, to‘lqin uzunligiga teskari proporsional.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 eV necha joulga teng?",
+   "A": "6,62·10⁻³⁴ J",
+   "B": "1,6·10¹⁹ J",
+   "C": "9,1·10⁻³¹ J",
+   "D": "1,6·10⁻¹⁹ J",
+   "kalit": "D",
+   "izoh": "1 eV = 1,6·10⁻¹⁹ J. 9,1·10⁻³¹ — elektron massasi (kg), 6,62·10⁻³⁴ — Plank doimiysi (J·s).",
+   "manba_bet": "743",
+   "tekshiruv": "1.6e-19"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Fotonning «to‘xtashi» nimani bildiradi?",
+   "A": "Tinchlikdagi massaga ega bo‘lishini",
+   "B": "Tezligining nolga tushishini",
+   "C": "Uning modda tomonidan yutilishini",
+   "D": "Elektronga aylanishini",
+   "kalit": "C",
+   "izoh": "Fotonni to‘xtatib ham, tezlatib ham bo‘lmaydi; «to‘xtashi» — yutilishi: energiyasi va massasi yutuvchi jismga o‘tadi.",
+   "manba_bet": "744",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Foton vakuumdan shishaga o‘tganda uning energiyasi qanday o‘zgaradi?",
+   "A": "n marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "n² marta kamayadi",
+   "D": "n marta ortadi",
+   "kalit": "B",
+   "izoh": "Muhitga o‘tganda chastota saqlanadi, shuning uchun foton energiyasi hν o‘zgarmaydi; to‘lqin uzunligi n marta kamayadi.",
+   "manba_bet": "745",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi nurlanish kvantining energiyasi eng katta?",
+   "A": "Ko‘rinadigan yorug‘lik",
+   "B": "Gamma nurlanish",
+   "C": "Ultrabinafsha nurlanish",
+   "D": "Radioto‘lqin",
+   "kalit": "B",
+   "izoh": "Kvant energiyasi radioto‘lqinlarda juda kichik, ultrabinafsha, rentgen va gamma nurlarda katta; gamma nurlar chastotasi eng katta.",
+   "manba_bet": "745",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Yorug‘lik bosimini tajribada birinchi bo‘lib kim o‘lchagan?",
+   "A": "I. Kepler",
+   "B": "M. Plank",
+   "C": "J. Maksvell",
+   "D": "P. N. Lebedev",
+   "kalit": "D",
+   "izoh": "Maksvell nazariyasi yorug‘lik bosimini bashorat qilgan, tajribada esa uni birinchi bo‘lib P. N. Lebedev o‘lchagan.",
+   "manba_bet": "753",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyosh yaqinidan o‘tayotgan kometaning dumi qaysi tomonga cho‘ziladi?",
+   "A": "Kometa harakati yo‘nalishida",
+   "B": "Tasodifiy tomonga",
+   "C": "Doim Quyosh tomonga",
+   "D": "Doim Quyoshga teskari tomonga",
+   "kalit": "D",
+   "izoh": "Kometa dumi yorug‘lik bosimi tufayli doim Quyoshga teskari tomonga cho‘ziladi.",
+   "manba_bet": "753",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik bosimi qaysi formula bilan aniqlanadi?",
+   "A": "P = S/F",
+   "B": "P = F/c",
+   "C": "P = F/S",
+   "D": "P = FS",
+   "kalit": "C",
+   "izoh": "Bosim — sirt birlik yuziga yorug‘lik ta’sir etuvchi kuch: P = F/S.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal qora sirtning qaytarish koeffitsienti ρ nechaga teng?",
+   "A": "1",
+   "B": "0,5",
+   "C": "0",
+   "D": "2",
+   "kalit": "C",
+   "izoh": "Ideal qora sirt yorug‘likni to‘liq yutadi: ρ = 0. Ideal oq (ko‘zgu) sirtda ρ = 1.",
+   "manba_bet": "754",
+   "tekshiruv": "0"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ko‘zgu sirtga tik tushib qaytgan foton sirtga qancha impuls beradi? (pf — foton impulsi)",
+   "A": "2pf",
+   "B": "pf",
+   "C": "0",
+   "D": "pf/2",
+   "kalit": "A",
+   "izoh": "Qaytgan foton impulsi pf dan −pf ga o‘zgaradi, sirt 2pf impuls oladi. Yutilgan foton esa pf beradi.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Energetik yoritilganlik Ee ning SI dagi birligi qanday?",
+   "A": "J",
+   "B": "Pa",
+   "C": "W/m²",
+   "D": "W",
+   "kalit": "C",
+   "izoh": "Ee — 1 s da sirt birlik yuziga tik tushayotgan yorug‘lik energiyasi: W/m².",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik energiyasining hajmiy zichligi birligi 1 J/m³ yana nimaga teng?",
+   "A": "1 Pa",
+   "B": "1 N",
+   "C": "1 W",
+   "D": "1 J·m",
+   "kalit": "A",
+   "izoh": "1 J/m³ = 1 N·m/m³ = 1 N/m² = 1 Pa — energiya zichligi va bosim bir xil birlikda o‘lchanadi.",
+   "manba_bet": "755",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyosh doimiysi — Yer sirtidagi nurga tik 1 m² yuzaga 1 s da tushadigan energiya — taxminan qancha?",
+   "A": "3·10⁸ J",
+   "B": "1,6·10⁻¹⁹ J",
+   "C": "9,8 J",
+   "D": "1 370 J",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra, Quyosh nurlariga tik 1 m² yuzaga 1 s da o‘rtacha 1 370 J energiya tushadi.",
+   "manba_bet": "755",
+   "tekshiruv": "1370"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik bosimi borligini qaysi nazariya bashorat qilgan?",
+   "A": "Maksvellning elektromagnit nazariyasi",
+   "B": "Molekulyar kinetik nazariya",
+   "C": "Nyutonning butun olam tortishish nazariyasi",
+   "D": "Gyuygens prinsipi",
+   "kalit": "A",
+   "izoh": "Yorug‘lik bosimi borligini Maksvellning elektromagnit nazariyasi bashorat qilgan.",
+   "manba_bet": "753",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Lebedev tajribasidagi parrakning qanotchalari qanday bo‘lgan?",
+   "A": "Ikkalasi ham shaffof shishadan",
+   "B": "Biri qoraytirilgan, ikkinchisi yaltiroq",
+   "C": "Ikkalasi ham qoraytirilgan",
+   "D": "Ikkalasi ham yaltiroq",
+   "kalit": "B",
+   "izoh": "Havosi so‘rilgan idishdagi parrakning bir qanoti qora, ikkinchisi yaltiroq (oq) bo‘lgan.",
+   "manba_bet": "755",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastotasi 5·10¹⁴ Hz bo‘lgan yorug‘lik fotonining energiyasi qancha? h = 6,6·10⁻³⁴ J·s.",
+   "A": "3,3·10⁻²⁰ J",
+   "B": "1,32·10⁻⁴⁸ J",
+   "C": "3,3·10⁻¹⁹ J",
+   "D": "1,1·10⁻²⁷ J",
+   "kalit": "C",
+   "izoh": "E = hν = 6,6·10⁻³⁴ · 5·10¹⁴ = 3,3·10⁻¹⁹ J. 1,1·10⁻²⁷ — c ga ham bo‘lish, 1,32·10⁻⁴⁸ — h ni ν ga bo‘lish.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-34*5e14"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 330 nm bo‘lgan fotonning energiyasi qancha? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "2·10⁻²⁷ J",
+   "B": "1,2·10⁻¹⁸ J",
+   "C": "6·10⁻¹⁹ J",
+   "D": "6·10⁻¹⁰ J",
+   "kalit": "C",
+   "izoh": "E = hc/λ = 6,6·10⁻³⁴ · 3·10⁸ : 3,3·10⁻⁷ = 6·10⁻¹⁹ J. 6·10⁻¹⁰ J — nanometrni metrga o‘tkazmaslik, 2·10⁻²⁷ — impuls soni.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-34*3e8/3.3e-7"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Energiyasi 9·10⁻¹⁹ J bo‘lgan fotonning massasi qancha? c = 3·10⁸ m/s.",
+   "A": "3·10⁻²⁷ kg",
+   "B": "5·10⁻³⁶ kg",
+   "C": "1·10⁻³⁵ kg",
+   "D": "8,1·10⁻² kg",
+   "kalit": "C",
+   "izoh": "m = E/c² = 9·10⁻¹⁹ : 9·10¹⁶ = 10⁻³⁵ kg. 3·10⁻²⁷ — c ga bir marta bo‘lish (bu impuls soni).",
+   "manba_bet": "744",
+   "tekshiruv": "9e-19/9e16"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 0,66 mkm bo‘lgan fotonning impulsi qancha? h = 6,6·10⁻³⁴ J·s.",
+   "A": "1·10⁻²⁷ kg·m/s",
+   "B": "3,3·10⁻³⁶ kg·m/s",
+   "C": "4,36·10⁻⁴⁰ kg·m/s",
+   "D": "3·10⁻¹⁹ kg·m/s",
+   "kalit": "A",
+   "izoh": "p = h/λ = 6,6·10⁻³⁴ : 6,6·10⁻⁷ = 10⁻²⁷ kg·m/s. 3,3·10⁻³⁶ — foton massasi soni, 4,36·10⁻⁴⁰ — h ni λ ga ko‘paytirish.",
+   "manba_bet": "744",
+   "tekshiruv": "6.6e-34/0.66e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Manba har sekundda 2 J yorug‘lik energiyasi nurlaydi, har bir fotonning energiyasi 4·10⁻¹⁹ J. Manba 1 s da nechta foton chiqaradi?",
+   "A": "2·10¹⁸",
+   "B": "5·10¹⁸",
+   "C": "8·10⁻¹⁹",
+   "D": "5·10¹⁹",
+   "kalit": "B",
+   "izoh": "N = W/E = 2 : 4·10⁻¹⁹ = 5·10¹⁸. 8·10⁻¹⁹ — energiyalarni ko‘paytirish.",
+   "manba_bet": "744",
+   "tekshiruv": "2/4e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ikki fotonning to‘lqin uzunliklari 300 nm va 600 nm. Birinchi foton impulsi ikkinchisinikidan necha marta katta?",
+   "A": "0,5 marta",
+   "B": "4 marta",
+   "C": "2 marta",
+   "D": "1 marta (teng)",
+   "kalit": "C",
+   "izoh": "p = h/λ — impuls to‘lqin uzunligiga teskari proporsional: 600 : 300 = 2.",
+   "manba_bet": "744",
+   "tekshiruv": "600/300"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastotasi 10¹⁰ Hz bo‘lgan radioto‘lqin kvantining energiyasi qancha? h = 6,62·10⁻³⁴ J·s.",
+   "A": "6,62·10⁻²⁴ J",
+   "B": "1,51·10⁴³ J",
+   "C": "6,62·10⁻⁴⁴ J",
+   "D": "6,62·10⁻¹⁹ J",
+   "kalit": "A",
+   "izoh": "E = hν = 6,62·10⁻³⁴ · 10¹⁰ = 6,62·10⁻²⁴ J — juda kichik. 6,62·10⁻¹⁹ J — 10¹⁵ Hz li ultrabinafsha kvant energiyasi.",
+   "manba_bet": "743",
+   "tekshiruv": "6.62e-34*1e10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Chastotasi 10¹⁵ Hz bo‘lgan ultrabinafsha nurlanish kvanti chastotasi 10¹⁰ Hz bo‘lgan radioto‘lqin kvantidan necha marta katta energiyaga ega?",
+   "A": "5 marta",
+   "B": "10¹⁵ marta",
+   "C": "10⁵ marta",
+   "D": "10⁻⁵ marta",
+   "kalit": "C",
+   "izoh": "E ∼ ν: 10¹⁵ : 10¹⁰ = 10⁵. 5 marta — daraja ko‘rsatkichlari ayirmasini javob deb olish, 10⁻⁵ — teskari nisbat.",
+   "manba_bet": "743",
+   "tekshiruv": "1e15/1e10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Energiyasi 3·10⁻¹⁹ J bo‘lgan foton havodan sindirish ko‘rsatkichi 1,5 bo‘lgan shishaga o‘tdi. Shishada fotonning energiyasi qancha?",
+   "A": "1,33·10⁻¹⁹ J",
+   "B": "3·10⁻¹⁹ J",
+   "C": "2·10⁻¹⁹ J",
+   "D": "4,5·10⁻¹⁹ J",
+   "kalit": "B",
+   "izoh": "Muhitga o‘tganda chastota, demak foton energiyasi ham o‘zgarmaydi. 2·10⁻¹⁹ J — energiyani n ga bo‘lish.",
+   "manba_bet": "745",
+   "tekshiruv": "3e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qora sirtga tik tushayotgan yorug‘likning energetik yoritilganligi 900 W/m². Yorug‘lik bosimi qancha? c = 3·10⁸ m/s.",
+   "A": "3·10⁻⁶ Pa",
+   "B": "6·10⁻⁶ Pa",
+   "C": "3·10⁻³ Pa",
+   "D": "2,7·10¹¹ Pa",
+   "kalit": "A",
+   "izoh": "Qora sirtda ρ = 0: P = Ee/c = 900 : 3·10⁸ = 3·10⁻⁶ Pa. 6·10⁻⁶ Pa — oq sirt uchun.",
+   "manba_bet": "754",
+   "tekshiruv": "900/3e8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ko‘zgu sirtga tik tushayotgan yorug‘likning energetik yoritilganligi 600 W/m². Yorug‘lik bosimi qancha? c = 3·10⁸ m/s.",
+   "A": "4·10⁻⁶ Pa",
+   "B": "1,8·10¹¹ Pa",
+   "C": "2·10⁻⁶ Pa",
+   "D": "4·10⁻³ Pa",
+   "kalit": "A",
+   "izoh": "Ko‘zgu sirtda ρ = 1: P = 2Ee/c = 1 200 : 3·10⁸ = 4·10⁻⁶ Pa. 2·10⁻⁶ Pa — qora sirt formulasi.",
+   "manba_bet": "754",
+   "tekshiruv": "2*600/3e8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 20 m² bo‘lgan sirtga yorug‘lik 5 μPa bosim beradi. Yorug‘likning sirtga bosim kuchi qancha?",
+   "A": "2,5·10⁻⁷ N",
+   "B": "4·10⁶ N",
+   "C": "1·10² N",
+   "D": "1·10⁻⁴ N",
+   "kalit": "D",
+   "izoh": "F = PS = 5·10⁻⁶ · 20 = 10⁻⁴ N. 2,5·10⁻⁷ N — bosimni yuzaga bo‘lish, 10² N — mikropaskalni paskalga o‘tkazmaslik.",
+   "manba_bet": "754",
+   "tekshiruv": "5e-6*20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘lik dastasining intensivligi 1 500 W/m². Dastadagi yorug‘lik energiyasining hajmiy zichligi qancha? c = 3·10⁸ m/s.",
+   "A": "2,5·10⁻⁶ J/m³",
+   "B": "5·10⁻⁶ J/m³",
+   "C": "4,5·10¹¹ J/m³",
+   "D": "1·10⁻⁵ J/m³",
+   "kalit": "B",
+   "izoh": "ω = I/c = 1 500 : 3·10⁸ = 5·10⁻⁶ J/m³. 4,5·10¹¹ — c ga ko‘paytirish.",
+   "manba_bet": "755",
+   "tekshiruv": "1500/3e8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qora sirt impulsi 10⁻²⁷ kg·m/s bo‘lgan 10²⁰ ta fotonni yutdi. Sirt qancha impuls oldi?",
+   "A": "1·10⁻⁴⁷ kg·m/s",
+   "B": "1·10⁻⁷ kg·m/s",
+   "C": "2·10⁻⁷ kg·m/s",
+   "D": "1·10⁻²⁷ kg·m/s",
+   "kalit": "B",
+   "izoh": "Yutilgan har bir foton o‘z impulsini beradi: Δp = Npf = 10²⁰ · 10⁻²⁷ = 10⁻⁷ kg·m/s. 2·10⁻⁷ — fotonlar qaytgan hol.",
+   "manba_bet": "754",
+   "tekshiruv": "1e20*1e-27"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sirtning qaytarish koeffitsienti ρ deb nimaga aytiladi?",
+   "A": "Yutilgan yorug‘lik oqimining tushgan oqimga nisbatiga",
+   "B": "Qaytgan yorug‘lik oqimining tushgan oqimga nisbatiga",
+   "C": "Tushgan yorug‘lik oqimining qaytgan oqimga nisbatiga",
+   "D": "Yorug‘lik bosimining energiya zichligiga nisbatiga",
+   "kalit": "B",
+   "izoh": "ρ = Φq/Φt — qaytgan oqimning tushgan oqimga nisbati, 0 ≤ ρ ≤ 1.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kvant nazariyasi yorug‘lik bosimini qanday tushuntiradi?",
+   "A": "Fotonlar o‘z impulsini sirtga beradi",
+   "B": "Yoritilgan sirt isib, kengayadi",
+   "C": "To‘lqin maydoni sirt elektronlariga Lorens kuchi bilan ta’sir qiladi",
+   "D": "Havo molekulalari yoritilgan sirtga ko‘proq uriladi",
+   "kalit": "A",
+   "izoh": "Kvant nazariyasida bosim fotonlarning impulsni sirtga berishi bilan tushuntiriladi. Lorens kuchi — to‘lqin nazariyasidagi tushuntirish.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "To‘lqin nazariyasiga ko‘ra metall sirtiga yorug‘lik bosimini qaysi kuch hosil qiladi?",
+   "A": "Arximed kuchi",
+   "B": "Og‘irlik kuchi",
+   "C": "Elektronlar orasidagi Kulon kuchi",
+   "D": "Harakatlanayotgan elektronlarga ta’sir etuvchi Lorens kuchi",
+   "kalit": "D",
+   "izoh": "E maydon elektronlarni harakatga keltiradi, B maydon ularga sirtga tik, ichkariga yo‘nalgan Lorens kuchi bilan ta’sir qiladi.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Lebedev tajribasi natijasi nazariy hisobdan taxminan qancha farq qilgan?",
+   "A": "Taxminan 50 %",
+   "B": "Taxminan 2 %",
+   "C": "Umuman farq qilmagan",
+   "D": "Taxminan 20 %",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra Lebedev natijasi nazariy hisobdan taxminan 20 % farq qilgan, lekin bosim borligi isbotlangan.",
+   "manba_bet": "755",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Kundalik hayotda yorug‘lik bosimini nima uchun sezmaymiz?",
+   "A": "Yorug‘lik faqat vakuumda bosim beradi",
+   "B": "Yorug‘lik bosimi faqat qora sirtlarga ta’sir qiladi",
+   "C": "Atmosfera yorug‘likni to‘liq yutadi",
+   "D": "U normal atmosfera bosimidan o‘n milliardlab marta kichik",
+   "kalit": "D",
+   "izoh": "Quyosh nuri 1 m² qora sirtga ≈ 4,5·10⁻⁶ N kuch bilan bosadi — bu atmosfera bosimidan o‘n milliardlab marta kichik.",
+   "manba_bet": "755",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yulduzni barqaror holatda va o‘lchamini ma’lum chegarada nima saqlab turadi?",
+   "A": "Yulduz atmosferasining ishqalanish kuchi",
+   "B": "Gravitatsion kuchlar va magnit maydon orasidagi muvozanat",
+   "C": "Faqat gravitatsion kuchlar",
+   "D": "Markazga siquvchi gravitatsion kuchlar va tashqariga yo‘nalgan yorug‘lik bosimi orasidagi muvozanat",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra yulduz qatlamlarini siquvchi gravitatsiya bilan ichkaridan tashqariga yo‘nalgan yorug‘lik bosimi muvozanatlashadi.",
+   "manba_bet": "757",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 500 nm bo‘lgan fotonning energiyasi necha elektronvolt? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 2,48 eV",
+   "B": "≈ 0,25 eV",
+   "C": "≈ 3,96 eV",
+   "D": "≈ 24,8 eV",
+   "kalit": "A",
+   "izoh": "E = hc/λ = 3,96·10⁻¹⁹ J; 3,96·10⁻¹⁹ : 1,6·10⁻¹⁹ ≈ 2,48 eV. 3,96 eV — joulni elektronvoltga o‘tkazmaslik.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-34*3e8/5e-7/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Energiyasi 2 eV bo‘lgan fotonning to‘lqin uzunligi qancha? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 310 nm",
+   "B": "≈ 619 nm",
+   "C": "≈ 6,19·10⁻²⁶ nm",
+   "D": "≈ 1 238 nm",
+   "kalit": "B",
+   "izoh": "λ = hc/E = 1,98·10⁻²⁵ : 3,2·10⁻¹⁹ ≈ 6,19·10⁻⁷ m = 619 nm. 310 nm — E ni 2 marta katta olish.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-34*3e8/(2*1.6e-19)*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fotonning sindirish ko‘rsatkichi 1,5 bo‘lgan muhitdagi to‘lqin uzunligi 400 nm. Foton energiyasi qancha? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "7,43·10⁻¹⁹ J",
+   "B": "2,2·10⁻¹⁹ J",
+   "C": "4,95·10⁻¹⁹ J",
+   "D": "3,3·10⁻¹⁹ J",
+   "kalit": "D",
+   "izoh": "Muhitdagi λ orqali: E = hc/(nλ) = 1,98·10⁻²⁵ : (1,5 · 4·10⁻⁷) = 3,3·10⁻¹⁹ J. 4,95·10⁻¹⁹ J — 400 nm ni vakuumdagi uzunlik deb olish.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-34*3e8/(1.5*4e-7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Energiyasi 2,5 eV bo‘lgan fotonning impulsi qancha? c = 3·10⁸ m/s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 8,3·10⁻⁹ kg·m/s",
+   "B": "≈ 1,33·10⁻²⁷ kg·m/s",
+   "C": "1,2·10⁻¹⁰ kg·m/s",
+   "D": "4·10⁻¹⁹ kg·m/s",
+   "kalit": "B",
+   "izoh": "p = E/c = 4·10⁻¹⁹ : 3·10⁸ ≈ 1,33·10⁻²⁷ kg·m/s. 8,3·10⁻⁹ — elektronvoltni joulga o‘tkazmaslik.",
+   "manba_bet": "744",
+   "tekshiruv": "2.5*1.6e-19/3e8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Quvvati 60 W bo‘lgan lampa quvvatining 5 % i to‘lqin uzunligi 550 nm bo‘lgan yorug‘likka aylanadi. Lampa 1 s da nechta shunday foton chiqaradi? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 8,33·10²⁰",
+   "B": "≈ 1,67·10²⁰",
+   "C": "≈ 8,33·10¹⁸",
+   "D": "≈ 4,17·10¹⁸",
+   "kalit": "C",
+   "izoh": "N = ηPtλ/(hc) = 0,05 · 60 · 5,5·10⁻⁷ : 1,98·10⁻²⁵ ≈ 8,33·10¹⁸. 1,67·10²⁰ — FIK hisobga olinmagan, 8,33·10²⁰ — 5 % ni 5 deb olish.",
+   "manba_bet": "744",
+   "tekshiruv": "0.05*60*5.5e-7/(6.6e-34*3e8)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qaytarish koeffitsienti 0,6 bo‘lgan sirtga tik tushayotgan yorug‘likning energetik yoritilganligi 1 000 W/m². Yorug‘lik bosimi qancha? c = 3·10⁸ m/s.",
+   "A": "≈ 3,33·10⁻⁶ Pa",
+   "B": "≈ 1,33·10⁻⁶ Pa",
+   "C": "≈ 5,33·10⁻⁶ Pa",
+   "D": "≈ 6,67·10⁻⁶ Pa",
+   "kalit": "C",
+   "izoh": "P = Ee(1 + ρ)/c = 1 000 · 1,6 : 3·10⁸ ≈ 5,33·10⁻⁶ Pa. 6,67·10⁻⁶ — ko‘zgu deb olish, 1,33·10⁻⁶ — (1 − ρ) olish.",
+   "manba_bet": "754",
+   "tekshiruv": "1000*1.6/3e8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 50 sm² bo‘lgan qora sirtga 2 minutda 90 J yorug‘lik energiyasi tik tushdi. Yorug‘lik bosimi qancha? c = 3·10⁸ m/s.",
+   "A": "5·10⁻⁹ Pa",
+   "B": "5·10⁻⁷ Pa",
+   "C": "3·10⁻⁵ Pa",
+   "D": "1·10⁻⁶ Pa",
+   "kalit": "B",
+   "izoh": "Ee = W/(SΔt) = 90 : (5·10⁻³ · 120) = 150 W/m²; P = Ee/c = 5·10⁻⁷ Pa. 3·10⁻⁵ Pa — minutni sekundga o‘tkazmaslik, 10⁻⁶ Pa — ko‘zgu formulasi.",
+   "manba_bet": "758",
+   "tekshiruv": "90/(50e-4*120)/3e8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 100 m² bo‘lgan ko‘zgu yelkan Quyosh nurlariga tik qo‘yilgan. Quyosh doimiysi 1 370 W/m². Yelkanga yorug‘lik bosim kuchi qancha? c = 3·10⁸ m/s.",
+   "A": "≈ 9,13·10⁻⁴ N",
+   "B": "≈ 4,57·10⁻⁴ N",
+   "C": "≈ 2,74·10⁻² N",
+   "D": "≈ 9,13·10⁻⁶ N",
+   "kalit": "A",
+   "izoh": "P = 2I/c ≈ 9,13·10⁻⁶ Pa; F = PS ≈ 9,13·10⁻⁴ N. 4,57·10⁻⁴ N — qora sirt deb olish, 9,13·10⁻⁶ — yuzaga ko‘paytirilmagan.",
+   "manba_bet": "755",
+   "tekshiruv": "2*1370/3e8*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki fotonning to‘lqin uzunliklari 450 nm va 675 nm. Birinchi foton massasi ikkinchisinikidan necha marta katta?",
+   "A": "≈ 0,67 marta",
+   "B": "1,5 marta",
+   "C": "1 marta (teng)",
+   "D": "2,25 marta",
+   "kalit": "B",
+   "izoh": "m = h/(cλ) — massa to‘lqin uzunligiga teskari proporsional: 675 : 450 = 1,5. 2,25 — nisbatni kvadratga ko‘tarish.",
+   "manba_bet": "744",
+   "tekshiruv": "675/450"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda foton energiyasining chastotaga bog‘liqligi berilgan. Grafikdan Plank doimiysini toping.",
+   "A": "6,6·10⁻³³ J·s",
+   "B": "1,5·10³³ J·s",
+   "C": "6,6·10⁻¹⁹ J·s",
+   "D": "6,6·10⁻³⁴ J·s",
+   "kalit": "D",
+   "izoh": "h = E/ν = 6,6·10⁻¹⁹ : 10¹⁵ = 6,6·10⁻³⁴ J·s (to‘g‘ri chiziq qiyaligi). 1,5·10³³ — teskari nisbat, 6,6·10⁻¹⁹ — shkala ko‘paytuvchilarini hisobga olmaslik.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-19/1e15",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, 10¹⁴ Hz",
+    "y": "E, 10⁻¹⁹ J",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        3.3
+       ],
+       [
+        10,
+        6.6
+       ]
+      ],
+      "nom": "E(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda yorug‘lik chastotasi va foton energiyasi berilgan. Bo‘sh katakdagi chastota qancha?",
+   "A": "4,96·10¹⁴ Hz",
+   "B": "10·10¹⁴ Hz",
+   "C": "12·10¹⁴ Hz",
+   "D": "7,2·10¹⁴ Hz",
+   "kalit": "C",
+   "izoh": "E ∼ ν: ν = 5·10¹⁴ · 4,96 : 2,07 ≈ 12·10¹⁴ Hz. 10·10¹⁴ — chastotani teng qadam bilan davom ettirish.",
+   "manba_bet": "743",
+   "tekshiruv": "5*4.96/2.07",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, 10¹⁴ Hz",
+     "5",
+     "7,5",
+     "?"
+    ],
+    "qatorlar": [
+     [
+      "E, eV",
+      "2,07",
+      "3,1",
+      "4,96"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Lebedev tajribasida yaltiroq qanotga bosim qora qanotdagidan 2 marta katta chiqdi. Bu natija nimani tasdiqladi?",
+   "A": "Yaltiroq sirt yorug‘likni ko‘proq yutishini",
+   "B": "Yorug‘lik bosimi faqat qora sirtlarga ta’sir qilishini",
+   "C": "Yorug‘likning faqat to‘lqin tabiatga ega ekanini",
+   "D": "Maksvell nazariyasining yorug‘lik bosimi haqidagi bashoratini",
+   "kalit": "D",
+   "izoh": "Ko‘zgu sirtga bosim 2 marta katta bo‘lishi Maksvell nazariyasiga mos — yorug‘lik bosimi borligi amalda isbotlandi.",
+   "manba_bet": "755",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun ultrabinafsha, rentgen va gamma nurlar moddaga kuchli ta’sir qiladi?",
+   "A": "Ular modda tomonidan umuman yutilmaydi",
+   "B": "Ularning kvant energiyasi katta",
+   "C": "Ularning tarqalish tezligi katta",
+   "D": "Ularning to‘lqin uzunligi katta",
+   "kalit": "B",
+   "izoh": "E = hν: bu nurlarning chastotasi katta, demak kvant energiyasi ham katta — ular moddaga kuchli ta’sir qiladi.",
+   "manba_bet": "745",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Chastotasi 2,4·10¹⁵ Hz bo‘lgan nurlanish kvantining energiyasi necha elektronvolt? h = 6,6·10⁻³⁴ J·s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "9,9 eV",
+   "B": "99 eV",
+   "C": "1,58 eV",
+   "D": "0,99 eV",
+   "kalit": "A",
+   "izoh": "E = hν = 1,584·10⁻¹⁸ J = 1,584·10⁻¹⁸ : 1,6·10⁻¹⁹ ≈ 9,9 eV. 1,58 — joul qiymatining sonini olish.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-34*2.4e15/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Yorug‘lik bosimining ham to‘lqin, ham kvant nazariyasida bir xil formula bilan tushuntirilishi nimani ko‘rsatadi?",
+   "A": "Yorug‘lik faqat elektromagnit to‘lqin",
+   "B": "Ikki nazariyadan biri noto‘g‘ri",
+   "C": "Yorug‘lik ham to‘lqin, ham zarra xossasiga ega",
+   "D": "Yorug‘lik faqat zarralar oqimi",
+   "kalit": "C",
+   "izoh": "Ikkala nazariya bir xil P = Ee(1 + ρ)/c formulaga olib keladi — bu yorug‘likning ikki yoqlama tabiatining dalili.",
+   "manba_bet": "757",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ko‘zgu sirtga tik tushayotgan yorug‘lik energiyasining hajmiy zichligi 2·10⁻⁶ J/m³. Yorug‘lik bosimi qancha?",
+   "A": "2·10⁻⁶ Pa",
+   "B": "1·10⁻⁶ Pa",
+   "C": "6·10² Pa",
+   "D": "4·10⁻⁶ Pa",
+   "kalit": "D",
+   "izoh": "P = (1 + ρ)ω = 2 · 2·10⁻⁶ = 4·10⁻⁶ Pa. 2·10⁻⁶ Pa — qora sirt, 6·10² — ω ni c ga ko‘paytirish.",
+   "manba_bet": "755",
+   "tekshiruv": "2*2e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi to‘lqin uzunligi 600 nm bo‘lgan yorug‘lik suvga (n = 4/3) o‘tdi. Suvda foton energiyasi necha elektronvolt? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 1,55 eV",
+   "B": "2,75 eV",
+   "C": "≈ 2,06 eV",
+   "D": "≈ 1,16 eV",
+   "kalit": "C",
+   "izoh": "Energiya muhitda o‘zgarmaydi: E = hc/λ0 = 3,3·10⁻¹⁹ J ≈ 2,06 eV. 2,75 eV — suvdagi 450 nm uzunlikni vakuumdagi deb olish.",
+   "manba_bet": "745",
+   "tekshiruv": "6.6e-34*3e8/6e-7/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Mikrozarralar to‘qnashuvini o‘rganishda nega yorug‘lik bosimini hisobga olmaslikning iloji yo‘q?",
+   "A": "Mikrozarralar faqat yorug‘lik tezligida harakatlanadi",
+   "B": "Mikrozarralar yorug‘likni umuman yutmaydi",
+   "C": "Mikrozarralarning massasi nolga teng",
+   "D": "Mikrozarralar impulsi foton impulsiga yaqin",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra zarralar impulsi foton impulsiga yaqin bo‘lgani uchun to‘qnashuvlarda yorug‘lik bosimi sezilarli.",
+   "manba_bet": "757",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 500 nm bo‘lgan 6·10²³ ta fotonning umumiy energiyasi qancha? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 2,38·10⁵ J",
+   "B": "≈ 3,96·10⁻¹⁹ J",
+   "C": "≈ 2,38·10⁻⁴ J",
+   "D": "≈ 2,38·10¹⁴ J",
+   "kalit": "A",
+   "izoh": "Bitta foton E = 3,96·10⁻¹⁹ J; jami 6·10²³ · 3,96·10⁻¹⁹ ≈ 2,38·10⁵ J. 2,38·10¹⁴ — nanometrni metrga o‘tkazmaslik.",
+   "manba_bet": "743",
+   "tekshiruv": "6e23*6.6e-34*3e8/5e-7"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Energiyasi 2 eV bo‘lgan fotonlardan iborat yorug‘lik dastasining quvvati 1 mW. Dasta 1 s da nechta foton olib o‘tadi? 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 3,13·10¹⁵",
+   "B": "≈ 6,25·10¹⁵",
+   "C": "≈ 3,13·10¹⁸",
+   "D": "5·10⁻⁴",
+   "kalit": "A",
+   "izoh": "N = Pt/E = 10⁻³ : 3,2·10⁻¹⁹ ≈ 3,13·10¹⁵. 3,13·10¹⁸ — milliwattni wattga o‘tkazmaslik, 6,25·10¹⁵ — E ni 1 eV deb olish.",
+   "manba_bet": "744",
+   "tekshiruv": "1e-3/(2*1.6e-19)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda foton energiyasining (eV hisobida) to‘lqin uzunligiga bog‘liqligi berilgan. Grafikdan foydalanib, to‘lqin uzunligi 400 nm bo‘lgan fotonning impulsini toping. 1 eV = 1,6·10⁻¹⁹ J, c = 3·10⁸ m/s.",
+   "A": "≈ 1,65·10⁻²⁷ kg·m/s",
+   "B": "≈ 4,96·10⁻¹⁹ kg·m/s",
+   "C": "≈ 3,3·10⁻²⁷ kg·m/s",
+   "D": "≈ 1,03·10⁻⁸ kg·m/s",
+   "kalit": "A",
+   "izoh": "Grafikdan E = 3,1 eV = 4,96·10⁻¹⁹ J; p = E/c ≈ 1,65·10⁻²⁷ kg·m/s. 1,03·10⁻⁸ — eV ni J ga o‘tkazmaslik, 3,3·10⁻²⁷ — 200 nm nuqtadan olingan qiymat.",
+   "manba_bet": "744",
+   "tekshiruv": "3.1*1.6e-19/3e8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "λ, nm",
+    "y": "E, eV",
+    "x_min": 200,
+    "x_max": 800,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 100,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        200,
+        6.2
+       ],
+       [
+        250,
+        4.96
+       ],
+       [
+        300,
+        4.13
+       ],
+       [
+        400,
+        3.1
+       ],
+       [
+        500,
+        2.48
+       ],
+       [
+        600,
+        2.07
+       ],
+       [
+        700,
+        1.77
+       ],
+       [
+        800,
+        1.55
+       ]
+      ],
+      "nom": "E(λ)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt lazerning quvvati va to‘lqin uzunligi berilgan. Qaysi lazer har sekundda eng ko‘p foton chiqaradi?",
+   "A": "A",
+   "B": "B",
+   "C": "D",
+   "D": "C",
+   "kalit": "B",
+   "izoh": "N/t = Pλ/(hc), ya’ni N ∼ Pλ: A — 400, B — 800, C — 600, D — 640 (mW·nm). Eng ko‘pi B da. C — faqat quvvatga, D — faqat to‘lqin uzunligiga qarash.",
+   "manba_bet": "744",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Lazer",
+     "P, mW",
+     "λ, nm"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "1",
+      "400"
+     ],
+     [
+      "B",
+      "1",
+      "800"
+     ],
+     [
+      "C",
+      "2",
+      "300"
+     ],
+     [
+      "D",
+      "0,4",
+      "1 600"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda monoxromatik manba chiqargan fotonlar sonining vaqtga bog‘liqligi berilgan. Nurlanish to‘lqin uzunligi 660 nm. Manbaning nurlanish quvvati qancha? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "4,5 W",
+   "B": "0,9 W",
+   "C": "0,18 W",
+   "D": "3·10⁻¹⁹ W",
+   "kalit": "B",
+   "izoh": "Grafikdan 1 s da 3·10¹⁸ foton; bitta foton E = hc/λ = 3·10⁻¹⁹ J; P = 3·10¹⁸ · 3·10⁻¹⁹ = 0,9 W. 4,5 W — 5 s dagi to‘la energiya.",
+   "manba_bet": "744",
+   "tekshiruv": "3e18*6.6e-34*3e8/6.6e-7",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "N, 10¹⁸ ta",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        9
+       ],
+       [
+        4,
+        12
+       ],
+       [
+        5,
+        15
+       ]
+      ],
+      "nom": "N(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qanday to‘lqin uzunlikda foton massasi elektronning tinchlikdagi massasiga (9,1·10⁻³¹ kg) teng bo‘ladi? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 2,42·10⁻¹² m",
+   "B": "≈ 2,42·10⁻⁴ m",
+   "C": "≈ 7,25·10⁻⁴ m",
+   "D": "≈ 2,18·10⁻²⁰ m",
+   "kalit": "A",
+   "izoh": "m = h/(cλ) ⇒ λ = h/(mc) = 6,6·10⁻³⁴ : (9,1·10⁻³¹ · 3·10⁸) ≈ 2,42·10⁻¹² m. 7,25·10⁻⁴ m — c ni hisobga olmaslik.",
+   "manba_bet": "744",
+   "tekshiruv": "6.6e-34/(9.1e-31*3e8)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Lazer nuri uni to‘liq yutadigan sirtga tik tushib, unga 10⁻⁸ N kuch bilan ta’sir qiladi. Lazerning nurlanish quvvati qancha? c = 3·10⁸ m/s.",
+   "A": "3,3·10⁻¹⁷ W",
+   "B": "3 W",
+   "C": "1,5 W",
+   "D": "6 W",
+   "kalit": "B",
+   "izoh": "Qora sirtga F = P/c (P — quvvat), demak P = Fc = 10⁻⁸ · 3·10⁸ = 3 W. 1,5 W — ko‘zgu formulasi, 3,3·10⁻¹⁷ — c ga bo‘lish.",
+   "manba_bet": "754",
+   "tekshiruv": "1e-8*3e8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ko‘z 1 s da to‘lqin uzunligi 550 nm bo‘lgan 60 ta foton tushganda yorug‘likni sezadi deb hisoblang. Bu qanday nurlanish quvvatiga mos keladi? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 7,2·10⁻²⁶ W",
+   "B": "≈ 3,6·10⁻¹⁹ W",
+   "C": "≈ 2,16·10⁻¹⁷ W",
+   "D": "≈ 2,16·10⁻⁸ W",
+   "kalit": "C",
+   "izoh": "Bitta foton E = hc/λ = 3,6·10⁻¹⁹ J; P = 60 · 3,6·10⁻¹⁹ ≈ 2,16·10⁻¹⁷ W. 2,16·10⁻⁸ — nanometrni metrga o‘tkazmaslik.",
+   "manba_bet": "743",
+   "tekshiruv": "60*6.6e-34*3e8/5.5e-7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yuzi 1 sm² bo‘lgan qora sirtga har sekundda to‘lqin uzunligi 660 nm bo‘lgan 5·10¹⁷ ta foton tik tushadi. Yorug‘lik bosimi qancha? h = 6,6·10⁻³⁴ J·s.",
+   "A": "5·10⁻¹⁰ Pa",
+   "B": "1·10⁻⁵ Pa",
+   "C": "2,5·10⁻⁶ Pa",
+   "D": "5·10⁻⁶ Pa",
+   "kalit": "D",
+   "izoh": "Δp/Δt = Nh/λ = 5·10¹⁷ · 10⁻²⁷ = 5·10⁻¹⁰ N; P = F/S = 5·10⁻¹⁰ : 10⁻⁴ = 5·10⁻⁶ Pa. 5·10⁻¹⁰ — yuzaga bo‘linmagan (bu kuch).",
+   "manba_bet": "754",
+   "tekshiruv": "5e17*6.6e-34/6.6e-7/1e-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Quyosh nuri bosimining (nurga tik sirt) qaytarish koeffitsientiga bog‘liqligi berilgan. Qaytarish koeffitsienti 0,5 bo‘lgan 400 m² yelkanga bosim kuchi qancha?",
+   "A": "≈ 3,65·10⁻³ N",
+   "B": "≈ 2,74·10⁻³ N",
+   "C": "≈ 6,85·10⁻⁶ N",
+   "D": "≈ 1,83·10⁻³ N",
+   "kalit": "B",
+   "izoh": "Grafikdan ρ = 0,5 da P ≈ 6,85 μPa; F = PS ≈ 6,85·10⁻⁶ · 400 ≈ 2,74·10⁻³ N. 1,83·10⁻³ — qora, 3,65·10⁻³ — ko‘zgu sirt qiymati.",
+   "manba_bet": "756",
+   "tekshiruv": "6.85e-6*400",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ρ",
+    "y": "P, μPa",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        4.57
+       ],
+       [
+        0.2,
+        5.48
+       ],
+       [
+        0.4,
+        6.39
+       ],
+       [
+        0.6,
+        7.31
+       ],
+       [
+        0.8,
+        8.22
+       ],
+       [
+        1,
+        9.13
+       ]
+      ],
+      "nom": "P(ρ)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Quyosh doimiysi 1 370 W/m². Nurlanish o‘rtacha to‘lqin uzunligi 550 nm deb, nurga tik 1 m² yuzaga 1 s da tushadigan fotonlar sonini toping. h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 3,8·10¹²",
+   "B": "≈ 2,6·10⁻²²",
+   "C": "≈ 3,8·10²¹",
+   "D": "≈ 3,6·10⁻¹⁹",
+   "kalit": "C",
+   "izoh": "Bitta foton E = 3,6·10⁻¹⁹ J; N = 1 370 : 3,6·10⁻¹⁹ ≈ 3,8·10²¹. 3,8·10¹² — nanometrni metrga o‘tkazmaslik.",
+   "manba_bet": "755",
+   "tekshiruv": "1370*5.5e-7/(6.6e-34*3e8)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Energiyasi 0,3 J bo‘lgan lazer impulsi 10 ns davom etadi va ko‘zgu sirtga tik tushib qaytadi. Impuls davomida ko‘zguga ta’sir etuvchi o‘rtacha kuch qancha? c = 3·10⁸ m/s.",
+   "A": "0,2 N",
+   "B": "2·10⁻⁹ N",
+   "C": "0,1 N",
+   "D": "3·10⁷ N",
+   "kalit": "A",
+   "izoh": "Quvvat 0,3 : 10⁻⁸ = 3·10⁷ W; ko‘zguga F = 2P/c = 0,2 N. 0,1 N — qora sirt, 2·10⁻⁹ — impuls vaqtiga bo‘linmagan (bu sirt olgan impuls).",
+   "manba_bet": "754",
+   "tekshiruv": "2*0.3/1e-8/3e8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "To‘rt sirtga yorug‘lik tik tushmoqda: A) qora, I = 2 000 W/m²; B) ko‘zgu, I = 1 200 W/m²; C) ρ = 0,5, I = 1 500 W/m²; D) ρ = 0,2, I = 1 800 W/m². Qaysi sirtga bosim eng katta?",
+   "A": "D",
+   "B": "C",
+   "C": "B",
+   "D": "A",
+   "kalit": "C",
+   "izoh": "P ∼ I(1 + ρ): A — 2 000, B — 2 400, C — 2 250, D — 2 160. Eng kattasi B. A — faqat intensivlikka qarash.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda foton impulsining chastotaga bog‘liqligi berilgan. Chastotasi 6·10¹⁴ Hz bo‘lgan fotonning massasi qancha? c = 3·10⁸ m/s.",
+   "A": "≈ 1,47·10⁻⁴⁴ kg",
+   "B": "≈ 3,96·10⁻¹⁹ kg",
+   "C": "≈ 1,32·10⁻²⁷ kg",
+   "D": "≈ 4,4·10⁻³⁶ kg",
+   "kalit": "D",
+   "izoh": "Grafikdan 6·10¹⁴ Hz da p ≈ 1,32·10⁻²⁷ kg·m/s; p = mc ⇒ m = p/c ≈ 4,4·10⁻³⁶ kg. 1,47·10⁻⁴⁴ — c² ga bo‘lish.",
+   "manba_bet": "744",
+   "tekshiruv": "1.32e-27/3e8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, 10¹⁴ Hz",
+    "y": "p, 10⁻²⁷ kg·m/s",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        1.1
+       ],
+       [
+        10,
+        2.2
+       ]
+      ],
+      "nom": "p(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Chastotasi 10¹⁴ Hz bo‘lgan ossillyator energiyasi 1,32·10⁻¹⁹ J dan 3,3·10⁻¹⁹ J gacha ortdi. U nechta kvant yutgan? h = 6,6·10⁻³⁴ J·s.",
+   "A": "2 ta",
+   "B": "7 ta",
+   "C": "5 ta",
+   "D": "3 ta",
+   "kalit": "D",
+   "izoh": "Kvant energiyasi hν = 6,6·10⁻²⁰ J; ΔE = 1,98·10⁻¹⁹ J; n = 1,98·10⁻¹⁹ : 6,6·10⁻²⁰ = 3. 5 ta — oxirgi energiyani kvantga bo‘lish.",
+   "manba_bet": "743",
+   "tekshiruv": "(3.3e-19-1.32e-19)/(6.6e-34*1e14)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1 g suvni 1 K ga isitish uchun to‘lqin uzunligi 1 mkm bo‘lgan infraqizil fotonlardan nechtasini yutishi kerak? Suv uchun ciss = 4 200 J/(kg·K), h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 2,12·10²²",
+   "B": "≈ 2,12·10¹⁹",
+   "C": "≈ 2,12·10¹⁶",
+   "D": "≈ 1,98·10⁻¹⁹",
+   "kalit": "B",
+   "izoh": "Q = 4 200 · 0,001 · 1 = 4,2 J; foton E = 1,98·10⁻¹⁹ J; N = 4,2 : 1,98·10⁻¹⁹ ≈ 2,12·10¹⁹. 2,12·10²² — grammni kilogrammga o‘tkazmaslik.",
+   "manba_bet": "743",
+   "tekshiruv": "4.2/(6.6e-34*3e8/1e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 600 nm bo‘lgan yorug‘lik qora sirtga 2 μPa bosim beradi. 1 m² sirtga 1 s da nechta foton tushadi? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 6·10²",
+   "B": "≈ 3,64·10²¹",
+   "C": "≈ 1,82·10²¹",
+   "D": "≈ 9,1·10²⁰",
+   "kalit": "C",
+   "izoh": "Ee = Pc = 2·10⁻⁶ · 3·10⁸ = 600 W/m²; foton E = 3,3·10⁻¹⁹ J; N = 600 : 3,3·10⁻¹⁹ ≈ 1,82·10²¹. 9,1·10²⁰ — sirtni ko‘zgu deb olish.",
+   "manba_bet": "754",
+   "tekshiruv": "2e-6*3e8*6e-7/(6.6e-34*3e8)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Lazer 1 soat davomida 1 kW quvvat bilan nurlandi. Nurlanish olib ketgan fotonlarning umumiy massasi qancha? c = 3·10⁸ m/s.",
+   "A": "1,1·10⁻¹⁴ kg",
+   "B": "1,2·10⁻² kg",
+   "C": "6,7·10⁻¹³ kg",
+   "D": "4·10⁻¹¹ kg",
+   "kalit": "D",
+   "izoh": "W = Pt = 3,6·10⁶ J; m = W/c² = 4·10⁻¹¹ kg. 1,2·10⁻² — c ga bir marta bo‘lish, 6,7·10⁻¹³ — 1 minut uchun.",
+   "manba_bet": "744",
+   "tekshiruv": "1e3*3600/9e16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qora sirtga tushayotgan yorug‘lik 3 μPa bosim beradi. Yuzi 0,5 m² bo‘lgan sirt 10 s da qancha impuls oladi?",
+   "A": "1,5·10⁻⁵ kg·m/s",
+   "B": "1,5·10⁻⁶ kg·m/s",
+   "C": "3·10⁻⁵ kg·m/s",
+   "D": "6·10⁻⁷ kg·m/s",
+   "kalit": "A",
+   "izoh": "F = PS = 1,5·10⁻⁶ N; Δp = FΔt = 1,5·10⁻⁵ kg·m/s. 1,5·10⁻⁶ — vaqtga ko‘paytirilmagan (bu kuch soni).",
+   "manba_bet": "754",
+   "tekshiruv": "3e-6*0.5*10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Lazer diodi 20 mW elektr quvvat iste’mol qiladi, FIK 25 %, nurlanish to‘lqin uzunligi 660 nm. Diod 1 minutda nechta foton chiqaradi? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "1,67·10¹⁶",
+   "B": "1·10²⁰",
+   "C": "4·10¹⁸",
+   "D": "1·10¹⁸",
+   "kalit": "D",
+   "izoh": "N = ηPtλ/(hc) = 0,25 · 0,02 · 60 · 6,6·10⁻⁷ : 1,98·10⁻²⁵ = 10¹⁸. 4·10¹⁸ — FIK hisobga olinmagan, 1,67·10¹⁶ — 1 s uchun.",
+   "manba_bet": "744",
+   "tekshiruv": "0.25*0.02*60*6.6e-7/(6.6e-34*3e8)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yorug‘lik qora sirtga 4,5 μPa bosim beradi. Xuddi shu yorug‘lik yuzi 2 m² bo‘lgan ko‘zguga tik tushsa, ko‘zguga bosim kuchi qancha bo‘ladi?",
+   "A": "1,8·10⁻⁵ N",
+   "B": "9·10⁻⁶ N",
+   "C": "4,5·10⁻⁶ N",
+   "D": "2,25·10⁻⁶ N",
+   "kalit": "A",
+   "izoh": "Ko‘zguga bosim 2 marta katta: 9 μPa; F = PS = 9·10⁻⁶ · 2 = 1,8·10⁻⁵ N. 9·10⁻⁶ N — qora sirt uchun kuch.",
+   "manba_bet": "754",
+   "tekshiruv": "2*4.5e-6*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 330 nm bo‘lgan foton ko‘zguga tik tushib qaytdi. Foton impulsining o‘zgarishi moduli qancha? h = 6,6·10⁻³⁴ J·s.",
+   "A": "4·10⁻¹⁸ kg·m/s",
+   "B": "0",
+   "C": "4·10⁻²⁷ kg·m/s",
+   "D": "2·10⁻²⁷ kg·m/s",
+   "kalit": "C",
+   "izoh": "Impuls pf = h/λ = 2·10⁻²⁷ dan −pf ga o‘zgaradi: |Δp| = 2pf = 4·10⁻²⁷ kg·m/s. 0 — impulsning yo‘nalishini hisobga olmaslik.",
+   "manba_bet": "754",
+   "tekshiruv": "2*6.6e-34/3.3e-7"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 660 nm bo‘lgan foton ko‘zguga normalga nisbatan 45° burchak ostida tushib qaytdi. Foton impulsi o‘zgarishining moduli qancha? h = 6,6·10⁻³⁴ J·s.",
+   "A": "0",
+   "B": "1·10⁻²⁷ kg·m/s",
+   "C": "≈ 1,41·10⁻²⁷ kg·m/s",
+   "D": "2·10⁻²⁷ kg·m/s",
+   "kalit": "C",
+   "izoh": "pf = 10⁻²⁷; impulsning faqat normal tashkil etuvchisi teskarisiga o‘zgaradi: |Δp| = 2pf cos 45° ≈ 1,41·10⁻²⁷ kg·m/s. 2·10⁻²⁷ — tik tushish formulasi.",
+   "manba_bet": "754",
+   "tekshiruv": "2*6.6e-34/6.6e-7*cos(pi/4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Quvvati 100 W bo‘lgan nuqtaviy lampa energiyasining 4 % ini 550 nm li yorug‘likka aylantiradi va hamma tomonga bir tekis nurlaydi. Lampadan 2 m masofadagi 1 sm² yuzaga 1 s da nechta foton tushadi? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 5,5·10²⁰",
+   "B": "≈ 2,2·10¹³",
+   "C": "≈ 1,1·10¹⁹",
+   "D": "≈ 8,8·10¹³",
+   "kalit": "B",
+   "izoh": "Lampa 1 s da 0,04 · 100 · 5,5·10⁻⁷ : 1,98·10⁻²⁵ ≈ 1,11·10¹⁹ foton chiqaradi; ular 4πr² ≈ 50,3 m² sferaga taqsimlanadi: 1,11·10¹⁹ · 10⁻⁴ : 50,3 ≈ 2,2·10¹³. 8,8·10¹³ — sfera yuzini πr² deb olish.",
+   "manba_bet": "744",
+   "tekshiruv": "0.04*100*5.5e-7/(6.6e-34*3e8)*1e-4/(4*pi*4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer radiusi 6,4·10⁶ m. Yerni Quyosh nurlarini to‘liq yutadigan shar deb hisoblab, Quyosh nurlarining Yerga bosim kuchini toping. Quyosh doimiysi 1 370 W/m², c = 3·10⁸ m/s.",
+   "A": "≈ 2,35·10⁹ N",
+   "B": "≈ 1,18·10⁹ N",
+   "C": "≈ 4,57·10⁻⁶ N",
+   "D": "≈ 5,9·10⁸ N",
+   "kalit": "D",
+   "izoh": "Nurga tik kesim yuzi πR² ≈ 1,29·10¹⁴ m²; F = (I/c)πR² ≈ 4,57·10⁻⁶ · 1,29·10¹⁴ ≈ 5,9·10⁸ N. 2,35·10⁹ — butun sirt 4πR² olingan.",
+   "manba_bet": "755",
+   "tekshiruv": "1370/3e8*pi*(6.4e6)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1 t bo‘lgan kosmik apparatning yuzi 1 km² li ko‘zgu yelkani Quyosh nurlariga tik turibdi. Quyosh doimiysi 1 370 W/m². Yorug‘lik bosimi apparatga qanday tezlanish beradi? c = 3·10⁸ m/s.",
+   "A": "≈ 9,13·10⁻³ m/s²",
+   "B": "≈ 4,57·10⁻³ m/s²",
+   "C": "≈ 9,13 m/s²",
+   "D": "≈ 9,13·10⁻⁹ m/s²",
+   "kalit": "A",
+   "izoh": "F = 2IS/c = 2 · 1 370 · 10⁶ : 3·10⁸ ≈ 9,13 N; a = F/m ≈ 9,13·10⁻³ m/s². 4,57·10⁻³ — qora sirt, 9,13 — kuchning o‘zi.",
+   "manba_bet": "755",
+   "tekshiruv": "2*1370*1e6/3e8/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Quvvati 1 W, to‘lqin uzunligi 600 nm bo‘lgan parallel lazer dastasining 1 m uzunlikdagi bo‘lagida nechta foton bor? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 9,1·10²⁶",
+   "B": "≈ 3·10¹⁸",
+   "C": "≈ 1·10¹⁰",
+   "D": "≈ 3,3·10⁻¹⁹",
+   "kalit": "C",
+   "izoh": "Har sekundda N = Pλ/(hc) ≈ 3,03·10¹⁸ foton chiqadi, ular 1 s da c = 3·10⁸ m masofani egallaydi; 1 m da ≈ 3,03·10¹⁸ : 3·10⁸ ≈ 10¹⁰. 3·10¹⁸ — 1 s dagi fotonlar soni.",
+   "manba_bet": "755",
+   "tekshiruv": "1*6e-7/(6.6e-34*3e8)/3e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sirtga tik tushayotgan dastada har sekundda 1 m² yuzadan to‘lqin uzunligi 500 nm bo‘lgan 3·10²¹ ta foton o‘tadi. Dastadagi yorug‘lik energiyasining hajmiy zichligi qancha? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "≈ 3,56·10¹¹ J/m³",
+   "B": "≈ 7,92·10⁻⁶ J/m³",
+   "C": "≈ 1 188 J/m³",
+   "D": "≈ 3,96·10⁻⁶ J/m³",
+   "kalit": "D",
+   "izoh": "I = N·hc/λ = 3·10²¹ · 3,96·10⁻¹⁹ ≈ 1 188 W/m²; ω = I/c ≈ 3,96·10⁻⁶ J/m³. 1 188 — intensivlikning o‘zi, 7,92·10⁻⁶ — ko‘zgudagi bosim qiymati.",
+   "manba_bet": "755",
+   "tekshiruv": "3e21*6.6e-34*3e8/5e-7/3e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Intensivligi 1 200 W/m² bo‘lgan yorug‘lik sirtga tik tushib, 6 μPa bosim beradi. Sirtning qaytarish koeffitsienti qancha? c = 3·10⁸ m/s.",
+   "A": "0,25",
+   "B": "≈ 0,67",
+   "C": "1,5",
+   "D": "0,5",
+   "kalit": "D",
+   "izoh": "P = I(1 + ρ)/c ⇒ 1 + ρ = 6·10⁻⁶ · 3·10⁸ : 1 200 = 1,5; ρ = 0,5. 1,5 — (1 + ρ) ning o‘zini javob deb olish.",
+   "manba_bet": "754",
+   "tekshiruv": "6e-6*3e8/1200-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 1,6 bo‘lgan shishada fotonning to‘lqin uzunligi 300 nm. Foton energiyasi necha elektronvolt? h = 6,6·10⁻³⁴ J·s, c = 3·10⁸ m/s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 1,61 eV",
+   "B": "≈ 4,13 eV",
+   "C": "≈ 2,58 eV",
+   "D": "≈ 6,6 eV",
+   "kalit": "C",
+   "izoh": "E = hc/(nλ) = 1,98·10⁻²⁵ : (1,6 · 3·10⁻⁷) ≈ 4,13·10⁻¹⁹ J ≈ 2,58 eV. 4,13 eV — 300 nm ni vakuumdagi uzunlik deb olish, 6,6 eV — n ga ko‘paytirish.",
+   "manba_bet": "743",
+   "tekshiruv": "6.6e-34*3e8/(1.6*3e-7)/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer orbitasi atrofida Quyoshga tortilish tezlanishi 5,9·10⁻³ m/s², Quyosh doimiysi 1 370 W/m². Zichligi 1 000 kg/m³ bo‘lgan qora sferik chang zarrasining qanday radiusida yorug‘lik bosim kuchi tortishish kuchiga teng bo‘ladi? c = 3·10⁸ m/s.",
+   "A": "≈ 7,7·10⁻⁷ m",
+   "B": "≈ 5,8·10⁻⁷ m",
+   "C": "≈ 1,16·10⁻⁶ m",
+   "D": "≈ 2,9·10⁻⁷ m",
+   "kalit": "B",
+   "izoh": "(I/c)πr² = (4/3)πr³ρg ⇒ r = 3I/(4cρg) ≈ 5,8·10⁻⁷ m. 7,7·10⁻⁷ — 3/4 ko‘paytuvchi unutilgan, 1,16·10⁻⁶ — ko‘zgu sirt deb olish. Shunday mayda zarralarni yorug‘lik bosimi kometa dumiga haydaydi.",
+   "manba_bet": "757",
+   "tekshiruv": "3*1370/(4*3e8*1000*5.9e-3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Quyosh nuri bosimining (nurga tik sirt) qaytarish koeffitsientiga bog‘liqligi berilgan. Yuzi 2 m² bo‘lgan plastinkaning yarmi qora, yarmi ko‘zgu. Quyosh nurlarining plastinkaga bosim kuchi qancha?",
+   "A": "≈ 13,7 μN",
+   "B": "≈ 27,4 μN",
+   "C": "≈ 9,13 μN",
+   "D": "≈ 6,85 μN",
+   "kalit": "A",
+   "izoh": "Har bir yarmi 1 m²: qora qismga 4,57 μN, ko‘zgu qismga 9,13 μN; jami ≈ 13,7 μN. 6,85 μN — o‘rtacha bosimni 1 m² ga ko‘paytirish, 27,4 — har ikki yarmini 2 m² deb olish.",
+   "manba_bet": "756",
+   "tekshiruv": "4.57+9.13",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ρ",
+    "y": "P, μPa",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        4.57
+       ],
+       [
+        0.2,
+        5.48
+       ],
+       [
+        0.4,
+        6.39
+       ],
+       [
+        0.6,
+        7.31
+       ],
+       [
+        0.8,
+        8.22
+       ],
+       [
+        1,
+        9.13
+       ]
+      ],
+      "nom": "P(ρ)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ko‘zguga tik tushayotgan ikki lazer dastasining quvvati va to‘lqin uzunligi berilgan. Ko‘zguga ta’sir etuvchi kuchlar nisbati FA/FB va har sekundda tushadigan fotonlar soni nisbati NA/NB qancha?",
+   "A": "FA/FB = 4, NA/NB = 1",
+   "B": "FA/FB = 1, NA/NB = 2",
+   "C": "FA/FB = 2, NA/NB = 4",
+   "D": "FA/FB = 2, NA/NB = 1",
+   "kalit": "D",
+   "izoh": "F = 2P/c — faqat quvvatga bog‘liq: 2. N ∼ Pλ: 2 · 500 = 1 · 1 000 — teng. FA/FB = 1 — kuchni foton impulsiga bog‘lab, quvvatni unutish.",
+   "manba_bet": "754",
+   "tekshiruv": "2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Lazer",
+     "P, W",
+     "λ, nm"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "2",
+      "500"
+     ],
+     [
+      "B",
+      "1",
+      "1 000"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Energiyasi 1 J bo‘lgan lazer impulsi ko‘zguga tik tushib, to‘liq qaytdi. Ko‘zgu qancha impuls oladi? c = 3·10⁸ m/s.",
+   "A": "0",
+   "B": "≈ 6,67·10⁻⁹ kg·m/s",
+   "C": "≈ 3,33·10⁻⁹ kg·m/s",
+   "D": "6·10⁸ kg·m/s",
+   "kalit": "B",
+   "izoh": "Fotonlar umumiy impulsi W/c, qaytganda 2W/c: Δp = 2 : 3·10⁸ ≈ 6,67·10⁻⁹ kg·m/s. 3,33·10⁻⁹ — yutilgan hol, 0 — impulslar yo‘nalishini hisobga olmaslik.",
+   "manba_bet": "754",
+   "tekshiruv": "2*1/3e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun fotonni to‘xtatib yoki tezlatib bo‘lmaydi?",
+   "A": "Uning energiyasi chastotaga bog‘liq emas",
+   "B": "Uning tinchlikdagi massasi nolga teng, u faqat c tezlikdagi harakatda mavjud",
+   "C": "Uning massasi cheksiz katta",
+   "D": "U zaryadga ega bo‘lgani uchun maydonda tutib bo‘lmaydi",
+   "kalit": "B",
+   "izoh": "Fotonning tinchlikdagi massasi nol; u faqat yorug‘lik tezligida mavjud, «to‘xtashi» — yutilishi. m = hν/c² — harakatdagi massa.",
+   "manba_bet": "744",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Fotonlar haqidagi qaysi tasdiq noto‘g‘ri?",
+   "A": "Qisqa to‘lqinli foton energiyasi uzun to‘lqinlinikidan katta",
+   "B": "Fotonning harakatdagi massasi m = hν/c²",
+   "C": "Foton vakuumdan muhitga o‘tganda energiyasi n marta kamayadi",
+   "D": "Foton impulsi p = h/λ ga teng",
+   "kalit": "C",
+   "izoh": "Muhitga o‘tganda chastota saqlanadi — foton energiyasi o‘zgarmaydi; faqat to‘lqin uzunligi n marta kamayadi.",
+   "manba_bet": "745",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunliklari 400 nm va 600 nm bo‘lgan ikki foton energiyalari yig‘indisiga teng energiyali bitta fotonning to‘lqin uzunligi qancha?",
+   "A": "240 nm",
+   "B": "200 nm",
+   "C": "500 nm",
+   "D": "1 000 nm",
+   "kalit": "A",
+   "izoh": "E ∼ 1/λ: 1/λ = 1/400 + 1/600 ⇒ λ = 240 nm. 1 000 nm — to‘lqin uzunliklarini qo‘shish, 500 nm — o‘rtacha.",
+   "manba_bet": "743",
+   "tekshiruv": "1/(1/400+1/600)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sirtga to‘lqin uzunligi 660 nm bo‘lgan 10¹⁹ ta foton tik tushdi, ularning 30 % i qaytdi, qolgani yutildi. Sirt qancha impuls oldi? h = 6,6·10⁻³⁴ J·s.",
+   "A": "2·10⁻⁸ kg·m/s",
+   "B": "0,7·10⁻⁸ kg·m/s",
+   "C": "1·10⁻⁸ kg·m/s",
+   "D": "1,3·10⁻⁸ kg·m/s",
+   "kalit": "D",
+   "izoh": "Δp = (1 + ρ)Npf = 1,3 · 10¹⁹ · 10⁻²⁷ = 1,3·10⁻⁸ kg·m/s. 0,7·10⁻⁸ — (1 − ρ) olish, 2·10⁻⁸ — hammasi qaytgan.",
+   "manba_bet": "754",
+   "tekshiruv": "1.3*1e19*6.6e-34/6.6e-7"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Diametri 2 mm bo‘lgan parallel lazer dastasining quvvati 1 W. Dastadagi yorug‘lik energiyasining hajmiy zichligi qancha? c = 3·10⁸ m/s.",
+   "A": "≈ 1,06·10⁻³ J/m³",
+   "B": "≈ 3,18·10⁵ J/m³",
+   "C": "≈ 2,65·10⁻⁴ J/m³",
+   "D": "≈ 2,12·10⁻³ J/m³",
+   "kalit": "A",
+   "izoh": "S = π(10⁻³)² ≈ 3,14·10⁻⁶ m²; I ≈ 3,18·10⁵ W/m²; ω = I/c ≈ 1,06·10⁻³ J/m³. 2,65·10⁻⁴ — diametrni radius deb olish.",
+   "manba_bet": "755",
+   "tekshiruv": "1/(pi*1e-6)/3e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Energiyalari bir xil bo‘lgan ikki yorug‘lik dastasi (400 nm va 800 nm) qora sirtga yutildi. Sirt olgan impulslar va dastalardagi fotonlar soni qanday taqqoslanadi?",
+   "A": "Impulslar teng; 800 nm li dastada fotonlar 2 marta ko‘p",
+   "B": "400 nm li dasta 2 marta ko‘p impuls beradi; fotonlar soni teng",
+   "C": "800 nm li dasta 2 marta ko‘p impuls beradi; fotonlar soni teng",
+   "D": "Impulslar teng; 400 nm li dastada fotonlar 2 marta ko‘p",
+   "kalit": "A",
+   "izoh": "Yutilganda Δp = W/c — faqat energiyaga bog‘liq, teng. N = Wλ/(hc): 800 nm da fotonlar 2 marta ko‘p, lekin har birining impulsi 2 marta kichik.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ko‘zguga tik tushayotgan fotonlar soni 2 marta oshirildi, to‘lqin uzunligi ham 2 marta oshirildi (vaqt bir xil). Yorug‘lik bosimi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta kamayadi",
+   "kalit": "C",
+   "izoh": "P ∼ N·pf = N·h/λ: N 2 marta ortdi, pf 2 marta kamaydi — bosim o‘zgarmaydi. 4 marta — λ ni impulsga to‘g‘ri proporsional deb olish.",
+   "manba_bet": "754",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qaytarish koeffitsienti 0,7 bo‘lgan yelkan Yerdan Quyoshgacha bo‘lgan masofaning yarmida nurga tik turibdi. Yorug‘lik intensivligi masofa kvadratiga teskari proporsional; Yer yonida 1 370 W/m². Yelkanga yorug‘lik bosimi qancha? c = 3·10⁸ m/s.",
+   "A": "≈ 3,65·10⁻⁵ Pa",
+   "B": "≈ 3,1·10⁻⁵ Pa",
+   "C": "≈ 7,8·10⁻⁶ Pa",
+   "D": "≈ 1,55·10⁻⁵ Pa",
+   "kalit": "B",
+   "izoh": "Yarim masofada I = 4 · 1 370 = 5 480 W/m²; P = I(1 + ρ)/c = 5 480 · 1,7 : 3·10⁸ ≈ 3,1·10⁻⁵ Pa. 1,55·10⁻⁵ — I ni 2 marta oshirish, 3,65·10⁻⁵ — ko‘zgu sirt.",
+   "manba_bet": "755",
+   "tekshiruv": "4*1370*1.7/3e8"
+  }
+ ]
+}

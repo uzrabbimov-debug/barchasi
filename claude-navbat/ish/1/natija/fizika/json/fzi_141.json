@@ -1,0 +1,1607 @@
+{
+ "mavzu_id": 819,
+ "mavzu_kodi": "fzi_141",
+ "mavzu": "Radioaktiv yemirilish qonuni",
+ "bolim": "Atom va yadro fizikasi",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 22.3 «Radioaktiv yemirilish qonuni. Yarim yemirilish davri» (788–792: yemirilishning tasodifiyligi, yemirilish doimiysi λ, dN/dt = −λN, N = N0e^(−λt), T = ln 2/λ, N = N0·2^(−t/T), o‘rtacha yashash vaqti τ = 1/λ ≈ 1,44T, ΔN = N0 − N, aktivlik A = λN, bekkerel, kyuri, rezerford, A(t) grafigi, yoshni aniqlash, tibbiyot, radioaktiv chiqindilar)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yarim yemirilish davri deb nimaga aytiladi?",
+   "A": "Yadrolar soni e marta kamayadigan vaqtga",
+   "B": "Bitta yadro yashaydigan eng katta vaqtga",
+   "C": "Radioaktiv yadrolar soni ikki marta kamayadigan vaqtga",
+   "D": "Namuna butunlay yemiriladigan vaqtning yarmiga",
+   "kalit": "C",
+   "izoh": "T — boshlang‘ich yadrolar soni ikki marta kamayadigan vaqt. Bu to‘liq yemirilish vaqtining yarmi emas; e marta kamayish vaqti — o‘rtacha yashash vaqti τ.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radioaktiv yemirilish doimiysi λ ning SI dagi birligi qanday?",
+   "A": "Bq·s",
+   "B": "s⁻¹",
+   "C": "m⁻¹",
+   "D": "s",
+   "kalit": "B",
+   "izoh": "[λ] = 1 s⁻¹ — vaqtga teskari birlik: λ yadroning 1 s davomida yemirilish ehtimolini ifodalaydi. s — T va τ ning birligi.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radioaktiv yemirilish qonuni qaysi formula bilan ifodalanadi?",
+   "A": "N = N₀(1 − λt) — chiziqli kamayish",
+   "B": "N = N₀e^(−λt) — eksponensial kamayish",
+   "C": "N = N₀λt — vaqtga to‘g‘ri proporsional",
+   "D": "N = N₀e^(λt) — eksponensial o‘sish",
+   "kalit": "B",
+   "izoh": "Yemirilmay qolgan yadrolar soni eksponensial kamayadi: N = N₀e^(−λt). Musbat daraja ko‘rsatkichi yadrolar soni ortishini bildirgan bo‘lardi.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yarim yemirilish davri T bilan yemirilish doimiysi λ qanday bog‘langan?",
+   "A": "T = 1/λ (ln 2 ko‘paytuvchisiz)",
+   "B": "T = λ·ln 2 (λ bilan birga ortadi)",
+   "C": "T = ln 2/λ (λ ga teskari proporsional)",
+   "D": "T = λ/ln 2 (λ ga to‘g‘ri proporsional)",
+   "kalit": "C",
+   "izoh": "T = ln 2/λ ≈ 0,693/λ. T = 1/λ — o‘rtacha yashash vaqti τ ning formulasi.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘rtacha yashash vaqti τ yemirilish doimiysi λ orqali qanday ifodalanadi?",
+   "A": "τ = ln 2/λ",
+   "B": "τ = λ",
+   "C": "τ = 1/λ",
+   "D": "τ = 2/λ",
+   "kalit": "C",
+   "izoh": "τ = 1/λ. ln 2/λ — yarim yemirilish davri T, u τ dan kichik.",
+   "manba_bet": "790",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘rtacha yashash vaqti τ yarim yemirilish davri T dan taxminan necha marta katta?",
+   "A": "≈ 0,69 marta",
+   "B": "≈ 1,44 marta",
+   "C": "2 marta",
+   "D": "≈ 2,72 marta",
+   "kalit": "B",
+   "izoh": "τ = T/ln 2 ≈ 1,44T. 0,69 = ln 2, 2,72 = e — bular boshqa sonlar.",
+   "manba_bet": "790",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘rtacha yashash vaqti τ davomida radioaktiv yadrolar soni necha marta kamayadi?",
+   "A": "e ≈ 2,72 marta",
+   "B": "10 marta",
+   "C": "2 marta",
+   "D": "≈ 1,44 marta",
+   "kalit": "A",
+   "izoh": "t = τ = 1/λ da N = N₀/e ≈ 0,37N₀ — e marta kamayish. 2 marta kamayish — T vaqtda.",
+   "manba_bet": "790",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aktivlikning SI dagi birligi qanday ataladi?",
+   "A": "Bekkerel (Bq)",
+   "B": "Gerts (Hz)",
+   "C": "Kyuri (Ku)",
+   "D": "Rezerford (Rd)",
+   "kalit": "A",
+   "izoh": "SI da aktivlik birligi — bekkerel: 1 Bq = 1 yemirilish/s. Kyuri va rezerford — sistemadan tashqari birliklar.",
+   "manba_bet": "791",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 kyuri necha bekkerelga teng?",
+   "A": "3,7·10⁶ Bq",
+   "B": "10⁶ Bq",
+   "C": "6·10²³ Bq",
+   "D": "3,7·10¹⁰ Bq",
+   "kalit": "D",
+   "izoh": "1 Ku = 3,7·10¹⁰ Bq — 1 g radiyning aktivligi. 10⁶ Bq — 1 rezerford.",
+   "manba_bet": "791",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 rezerford (Rd) necha bekkerelga teng?",
+   "A": "10³ Bq",
+   "B": "10⁹ Bq",
+   "C": "10⁶ Bq",
+   "D": "3,7·10¹⁰ Bq",
+   "kalit": "C",
+   "izoh": "1 Rd = 10⁶ Bq. 3,7·10¹⁰ Bq — 1 kyuri.",
+   "manba_bet": "791",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 kyuri aktivlik qaysi namunaning aktivligi asosida qabul qilingan?",
+   "A": "Massasi 1 g radiyning",
+   "B": "Massasi 1 kg poloniyning",
+   "C": "Massasi 1 g uran-238 ning",
+   "D": "1 mol tritiyning",
+   "kalit": "A",
+   "izoh": "Massasi 1 g radiyda har sekundda 3,7·10¹⁰ ta yadro yemiriladi — bu aktivlik 1 kyuri deb qabul qilingan.",
+   "manba_bet": "790",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uran-238 ning yarim yemirilish davri taxminan qancha?",
+   "A": "4,5 mlrd yil",
+   "B": "1 600 yil",
+   "C": "4,5 mln yil",
+   "D": "12 yil",
+   "kalit": "A",
+   "izoh": "Uran-238 uchun T ≈ 4,5 mlrd yil. 1 600 yil — radiy, 12 yil — tritiy.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tritiyning yarim yemirilish davri taxminan qancha?",
+   "A": "1,5·10⁻⁴ s",
+   "B": "12 yil",
+   "C": "4,5 mlrd yil",
+   "D": "1 600 yil",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada tritiy uchun T ≈ 12 yil. 1,5·10⁻⁴ s — poloniy izotopiniki.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada keltirilgan poloniy izotopining yarim yemirilish davri qancha?",
+   "A": "1,5·10⁻⁴ s",
+   "B": "1 600 yil",
+   "C": "12 yil",
+   "D": "1,5·10⁴ s",
+   "kalit": "A",
+   "izoh": "Poloniy izotopi uchun T atigi 1,5·10⁻⁴ s — juda tez yemiriladi. 1,5·10⁴ s — daraja ishorasini adashtirish.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 mg uran-238 dagi taxminan 2,5·10¹⁸ ta atomdan har sekundda nechtasi yemiriladi?",
+   "A": "Taxminan yarmi",
+   "B": "Taxminan 12 tasi",
+   "C": "Taxminan 1 200 tasi",
+   "D": "Taxminan 2,5·10⁹ tasi",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra 1 mg uran-238 da har sekundda 12 ta atom yemiriladi; aynan qaysilari yemirilishini oldindan aytib bo‘lmaydi.",
+   "manba_bet": "788",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bitta radioaktiv yadroning qachon yemirilishi haqida qaysi fikr to‘g‘ri?",
+   "A": "U aniq T vaqtdan keyin yemiriladi",
+   "B": "U aniq τ vaqtdan keyin yemiriladi",
+   "C": "Eng «keksa» yadrolar birinchi bo‘lib yemiriladi",
+   "D": "Uni oldindan aytib bo‘lmaydi — yemirilish tasodifiy",
+   "kalit": "D",
+   "izoh": "Ayrim yadroning yemirilishi tasodifiy hodisa; qonun faqat juda ko‘p yadrolar uchun bajariladi. Radioaktiv atomlar «qarimaydi».",
+   "manba_bet": "788",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Radioaktiv manbaning aktivligi nima?",
+   "A": "Namunadagi barcha radioaktiv yadrolar soni",
+   "B": "Bitta yadroning yemirilish ehtimoli",
+   "C": "Namuna yarmi yemiriladigan vaqt",
+   "D": "Namunada 1 s da sodir bo‘ladigan yemirilishlar soni",
+   "kalit": "D",
+   "izoh": "Aktivlik A — 1 s dagi yemirilishlar soni, A = λN. Bitta yadroning 1 s dagi yemirilish ehtimoli — yemirilish doimiysi λ.",
+   "manba_bet": "790",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "dN/dt = −λN tenglamasidagi minus ishorasi nimani bildiradi?",
+   "A": "λ ning manfiy son ekanini",
+   "B": "Vaqt teskari yo‘nalishda o‘tishini",
+   "C": "Yemirilishda radioaktiv yadrolar soni kamayishini",
+   "D": "Yadrolar zaryadi manfiy ekanini",
+   "kalit": "C",
+   "izoh": "Minus ishorasi yemirilish natijasida radioaktiv yadrolar soni kamayishini ko‘rsatadi; λ esa musbat kattalik.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Tibbiyotda tashxis va davolash uchun qanday izotoplar tanlanadi?",
+   "A": "Yarim yemirilish davri milliard yillik izotoplar",
+   "B": "Faqat turg‘un izotoplar",
+   "C": "Yemirilish doimiysi eng kichik izotoplar",
+   "D": "Yarim yemirilish davri qisqa izotoplar",
+   "kalit": "D",
+   "izoh": "Qisqa T li izotoplar tez yemirilib, organizmda uzoq qolmaydi. Katta T li izotoplar uzoq ishlashi kerak bo‘lgan manbalarga olinadi.",
+   "manba_bet": "791",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tog‘ jinslari va qadimiy qoldiqlar yoshini radioaktiv izotoplarning qancha qismi yemirilganiga qarab aniqlash usuli qanday ataladi?",
+   "A": "Mass-spektrometriya",
+   "B": "Spektral analiz",
+   "C": "Gamma-defektoskopiya",
+   "D": "Radiometrik usul",
+   "kalit": "D",
+   "izoh": "Yoshni N = N₀·2^(−t/T) asosida aniqlash radiometrik usul deyiladi. Gamma-defektoskopiya — metall nuqsonlarini topish usuli.",
+   "manba_bet": "791",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Izotopning yarim yemirilish davri 6 soat. Bir sutkadan keyin radioaktiv yadrolarning qancha qismi qoladi?",
+   "A": "1/8 qismi",
+   "B": "1/4 qismi",
+   "C": "1/24 qismi",
+   "D": "1/16 qismi",
+   "kalit": "D",
+   "izoh": "n = 24/6 = 4 davr, N/N₀ = 1/2⁴ = 1/16. 1/4 — n ni daraja emas, bo‘luvchi sifatida olish.",
+   "manba_bet": "789",
+   "tekshiruv": "2**(24/6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Izotopning yarim yemirilish davri 693 s. Yemirilish doimiysini toping.",
+   "A": "693 s⁻¹",
+   "B": "10⁻³ s⁻¹",
+   "C": "0,48 s⁻¹",
+   "D": "1,44·10⁻³ s⁻¹",
+   "kalit": "B",
+   "izoh": "λ = ln 2/T = 0,693/693 = 10⁻³ s⁻¹. 1,44·10⁻³ s⁻¹ — 1/T, ya’ni ln 2 ko‘paytuvchi unutilgan.",
+   "manba_bet": "789",
+   "tekshiruv": "0.693/693"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Izotopning yemirilish doimiysi 2·10⁻³ s⁻¹. Uning o‘rtacha yashash vaqti qancha?",
+   "A": "2·10⁻³ s",
+   "B": "720 s",
+   "C": "347 s",
+   "D": "500 s",
+   "kalit": "D",
+   "izoh": "τ = 1/λ = 1/(2·10⁻³) = 500 s. 347 s — yarim yemirilish davri T = ln 2/λ.",
+   "manba_bet": "790",
+   "tekshiruv": "1/2e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Namunada 5·10¹⁰ ta radioaktiv yadro bor, yemirilish doimiysi 2·10⁻⁸ s⁻¹. Namuna aktivligini toping.",
+   "A": "100 Bq",
+   "B": "1 000 Bq",
+   "C": "2,5·10⁻¹⁸ Bq",
+   "D": "2,5·10¹⁸ Bq",
+   "kalit": "B",
+   "izoh": "A = λN = 2·10⁻⁸ · 5·10¹⁰ = 10³ Bq. 2,5·10¹⁸ — N ni λ ga bo‘lish xatosi.",
+   "manba_bet": "791",
+   "tekshiruv": "2e-8*5e10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Preparat aktivligi 2 mKu. Uni bekkerellarda ifodalang.",
+   "A": "1,85·10⁷ Bq",
+   "B": "7,4·10⁷ Bq",
+   "C": "7,4·10¹⁰ Bq",
+   "D": "2·10³ Bq",
+   "kalit": "B",
+   "izoh": "1 Ku = 3,7·10¹⁰ Bq: 2·10⁻³ · 3,7·10¹⁰ = 7,4·10⁷ Bq. 7,4·10¹⁰ — «milli» qo‘shimchasini hisobga olmaslik.",
+   "manba_bet": "791",
+   "tekshiruv": "2e-3*3.7e10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yarim yemirilish davri 5T ga teng vaqt o‘tdi. Radioaktiv yadrolarning taxminan necha foizi qoladi?",
+   "A": "≈ 3,1 %",
+   "B": "20 %",
+   "C": "≈ 96,9 %",
+   "D": "10 %",
+   "kalit": "A",
+   "izoh": "N/N₀ = 1/2⁵ = 1/32 ≈ 3,1 %. 96,9 % — yemirilgan qism, 20 % — 1/5 deb olish.",
+   "manba_bet": "789",
+   "tekshiruv": "100/2**5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "12 g radioaktiv moddadan uchta yarim yemirilish davridan keyin necha gramm yemirilmay qoladi?",
+   "A": "3 g",
+   "B": "1,5 g",
+   "C": "4 g",
+   "D": "10,5 g",
+   "kalit": "B",
+   "izoh": "m = m₀/2³ = 12/8 = 1,5 g. 10,5 g — yemirilgan massa, 4 g — 3 ga bo‘lish xatosi.",
+   "manba_bet": "789",
+   "tekshiruv": "12/2**3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tritiy (T = 12 yil) namunasidagi yadrolarning qancha qismi 36 yildan keyin yemirilmay qoladi?",
+   "A": "7/8 qismi",
+   "B": "1/3 qismi",
+   "C": "1/36 qismi",
+   "D": "1/8 qismi",
+   "kalit": "D",
+   "izoh": "n = 36/12 = 3, N/N₀ = 1/2³ = 1/8. 7/8 — yemirilgan qism.",
+   "manba_bet": "789",
+   "tekshiruv": "2**(36/12)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Namunada 10¹² ta radioaktiv yadro bor, λ = 10⁻⁶ s⁻¹. 10 s ichida taxminan nechta yadro yemiriladi?",
+   "A": "10⁷ ta",
+   "B": "10⁶ ta",
+   "C": "10⁵ ta",
+   "D": "10¹⁷ ta",
+   "kalit": "A",
+   "izoh": "Δt ≪ T bo‘lgani uchun ΔN ≈ λNΔt = 10⁻⁶ · 10¹² · 10 = 10⁷. 10⁶ — Δt ni hisobga olmaslik (bu 1 s dagi soni).",
+   "manba_bet": "789",
+   "tekshiruv": "1e-6*1e12*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Namunada 10⁶ ta radioaktiv yadro bor edi. O‘rtacha yashash vaqti τ o‘tgach, taxminan nechtasi qoladi?",
+   "A": "≈ 6,3·10⁵ ta",
+   "B": "5·10⁵ ta",
+   "C": "≈ 3,7·10⁵ ta",
+   "D": "≈ 6,9·10⁵ ta",
+   "kalit": "C",
+   "izoh": "N(τ) = N₀/e ≈ 0,37N₀ = 3,7·10⁵. 5·10⁵ — τ ni T bilan adashtirish, 6,3·10⁵ — yemirilganlar soni.",
+   "manba_bet": "790",
+   "tekshiruv": "1e6/e"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Radioaktiv chiqindi aktivligi taxminan 1 000 marta kamayishi uchun nechta yarim yemirilish davri o‘tishi kerak?",
+   "A": "3 ta",
+   "B": "1 000 ta",
+   "C": "10 ta",
+   "D": "500 ta",
+   "kalit": "C",
+   "izoh": "2¹⁰ = 1 024 ≈ 1 000 — 10 davrda aktivlik taxminan 1 000 marta kamayadi. 500 — kamayishni chiziqli deb hisoblash.",
+   "manba_bet": "791",
+   "tekshiruv": "log2(1000)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Radioaktiv namuna 2T vaqt saqlandi. Keyingi T vaqt ichida qolgan yadrolarning qancha qismi yemiriladi?",
+   "A": "Hammasi",
+   "B": "Choragi",
+   "C": "Yarmi",
+   "D": "Sakkizdan biri",
+   "kalit": "C",
+   "izoh": "Radioaktiv atomlar «qarimaydi»: yemirilish ehtimoli vaqt o‘tishi bilan o‘zgarmaydi, shuning uchun har navbatdagi T da qolganning yana yarmi yemiriladi.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Birinchi izotopning yarim yemirilish davri 5 sutka, ikkinchisiniki 2 soat. Ularning yemirilish doimiylarini taqqoslang.",
+   "A": "Birinchisiniki 60 marta katta",
+   "B": "Ikkinchisiniki 2,5 marta katta",
+   "C": "Ikkinchisiniki 60 marta katta",
+   "D": "Ikkalasiniki teng",
+   "kalit": "C",
+   "izoh": "λ = ln 2/T — T ga teskari proporsional: T₁/T₂ = 120 soat / 2 soat = 60, demak λ₂ = 60λ₁. 2,5 — birliklarni o‘tkazmasdan 5/2 olish.",
+   "manba_bet": "789",
+   "tekshiruv": "5*24/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun uran namunasining aktivligi bir necha yil ichida sezilarli o‘zgarmaydi?",
+   "A": "Uran namunasi doim qizdirilgan holda saqlanadi",
+   "B": "Uran-238 ning yarim yemirilish davri juda katta (≈ 4,5 mlrd yil)",
+   "C": "Uran yadrolari yemirilmaydi",
+   "D": "Uran yemirilganda yadrolar soni ortadi",
+   "kalit": "B",
+   "izoh": "T ≈ 4,5 mlrd yil bo‘lgani uchun bir necha yilda yadrolar soni, demak aktivlik ham, deyarli o‘zgarmaydi. Temperatura λ ga ta’sir qilmaydi.",
+   "manba_bet": "789",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "t vaqtda radioaktiv yadrolar soni 32 marta kamaydi. Necha yarim yemirilish davri o‘tgan?",
+   "A": "32 ta",
+   "B": "4 ta",
+   "C": "5 ta",
+   "D": "16 ta",
+   "kalit": "C",
+   "izoh": "k = N₀/N = 2ⁿ = 32, demak n = 5. 16 — k ni 2 ga bo‘lish xatosi.",
+   "manba_bet": "790",
+   "tekshiruv": "log2(32)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir xil izotopdan iborat ikki namunadan birinchisida radioaktiv yadrolar 3 marta ko‘p. Ularning aktivliklarini taqqoslang.",
+   "A": "Birinchisining aktivligi 3 marta katta",
+   "B": "Ikkinchisining aktivligi 3 marta katta",
+   "C": "Birinchisining aktivligi 9 marta katta",
+   "D": "Aktivliklar teng",
+   "kalit": "A",
+   "izoh": "A = λN, izotop bir xil — λ teng, shuning uchun aktivlik N ga proporsional: 3 marta katta. «Teng» — λ bilan A ni adashtirish.",
+   "manba_bet": "791",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda radioaktiv preparat aktivligining vaqtga bog‘liqligi berilgan. Izotopning yarim yemirilish davri qancha?",
+   "A": "10 sutka",
+   "B": "15 sutka",
+   "C": "2,5 sutka",
+   "D": "5 sutka",
+   "kalit": "D",
+   "izoh": "Aktivlik 600 s⁻¹ dan 300 s⁻¹ gacha, ya’ni ikki marta, 5 sutkada kamaygan: T = 5 sutka. 10 sutka — 4 marta kamayish vaqti.",
+   "manba_bet": "791",
+   "tekshiruv": "5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, sutka",
+    "y": "A, s⁻¹",
+    "x_min": 0,
+    "x_max": 20,
+    "y_min": 0,
+    "y_max": 700,
+    "qadam_x": 5,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        600
+       ],
+       [
+        2.5,
+        424
+       ],
+       [
+        5,
+        300
+       ],
+       [
+        7.5,
+        212
+       ],
+       [
+        10,
+        150
+       ],
+       [
+        12.5,
+        106
+       ],
+       [
+        15,
+        75
+       ],
+       [
+        20,
+        37.5
+       ]
+      ],
+      "nom": "A(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda namunadagi radioaktiv yadrolar sonining vaqtga bog‘liqligi berilgan. Yarim yemirilish davrini toping.",
+   "A": "4,5 soat",
+   "B": "9 soat",
+   "C": "6 soat",
+   "D": "3 soat",
+   "kalit": "D",
+   "izoh": "Har 3 soatda N ikki marta kamayadi: 800 → 400 → 200 → 100. 4,5 soat — 9 soatni ikkiga bo‘lish xatosi.",
+   "manba_bet": "789",
+   "tekshiruv": "3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, soat",
+     "0",
+     "3",
+     "6",
+     "9"
+    ],
+    "qatorlar": [
+     [
+      "N, 10⁶ ta",
+      "800",
+      "400",
+      "200",
+      "100"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Radioaktiv yemirilish doimiysi λ nimaga bog‘liq?",
+   "A": "Faqat izotop turiga",
+   "B": "Namunadagi yadrolar soniga",
+   "C": "Namunaning temperaturasiga",
+   "D": "Izotop qaysi kimyoviy birikmada ekaniga",
+   "kalit": "A",
+   "izoh": "λ, τ va T faqat izotop turiga bog‘liq: harorat, bosim, maydonlar, birikma va agregat holat ularni o‘zgartirmaydi. Yadrolar soniga aktivlik bog‘liq, λ emas.",
+   "manba_bet": "788",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Preparatning boshlang‘ich aktivligi 900 Bq, yarim yemirilish davri 7 sutka. 14 sutkadan keyin aktivlik qancha bo‘ladi?",
+   "A": "225 Bq",
+   "B": "64 Bq",
+   "C": "450 Bq",
+   "D": "0 Bq",
+   "kalit": "A",
+   "izoh": "14 sutka = 2T: A = 900/2² = 225 Bq. 0 Bq — «2T da hammasi yemiriladi» degan xato, 64 Bq — 900 ni 14 ga bo‘lish.",
+   "manba_bet": "791",
+   "tekshiruv": "900/2**(14/7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Izotopning yarim yemirilish davri 15 soat. 60 soatdan keyin yadrolarning necha foizi yemirilgan bo‘ladi?",
+   "A": "100 %",
+   "B": "93,75 %",
+   "C": "6,25 %",
+   "D": "75 %",
+   "kalit": "B",
+   "izoh": "n = 60/15 = 4, qolgan qism 1/16 = 6,25 %, yemirilgan — 93,75 %. 6,25 % — qolgan qism, 100 % — «4 davrda hammasi yemiriladi» degan xato.",
+   "manba_bet": "790",
+   "tekshiruv": "(1-1/2**4)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Namunadagi radioaktiv yadrolarning 87,5 % i 45 minutda yemirildi. Yarim yemirilish davrini toping.",
+   "A": "5,6 min",
+   "B": "22,5 min",
+   "C": "15 min",
+   "D": "51,4 min",
+   "kalit": "C",
+   "izoh": "Qolgan qism 12,5 % = 1/8 = 1/2³, ya’ni 45 min = 3T, T = 15 min. 22,5 min — «yarmi yemirilsa yarim vaqt» degan xato.",
+   "manba_bet": "790",
+   "tekshiruv": "45/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Namunada 10²⁰ ta radiy yadrosi bor (T = 1 600 yil, 1 yil ≈ 3,15·10⁷ s). Namuna aktivligini toping.",
+   "A": "≈ 1,4·10⁹ Bq",
+   "B": "≈ 6,3·10¹⁶ Bq",
+   "C": "≈ 4,3·10¹⁶ Bq",
+   "D": "≈ 2·10⁹ Bq",
+   "kalit": "A",
+   "izoh": "A = 0,693N/T = 0,693 · 10²⁰ / (1 600 · 3,15·10⁷) ≈ 1,4·10⁹ Bq. 2·10⁹ — ln 2 ko‘paytuvchi unutilgan; 4,3·10¹⁶ — T ni yilda qoldirish.",
+   "manba_bet": "791",
+   "tekshiruv": "0.693*1e20/(1600*3.15e7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Izotopning o‘rtacha yashash vaqti 72 soat. Uning yarim yemirilish davri qancha?",
+   "A": "36 soat",
+   "B": "≈ 104 soat",
+   "C": "72 soat",
+   "D": "50 soat",
+   "kalit": "D",
+   "izoh": "τ ≈ 1,44T, T = 72/1,44 = 50 soat. 104 soat — 1,44 ga bo‘lish o‘rniga ko‘paytirish, 36 soat — τ ni ikkiga bo‘lish.",
+   "manba_bet": "790",
+   "tekshiruv": "72/1.44"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radioaktiv izotopning massasi 25 soatda 64 g dan 2 g gacha kamaydi. Yarim yemirilish davrini toping.",
+   "A": "≈ 6,25 soat",
+   "B": "12,5 soat",
+   "C": "≈ 0,8 soat",
+   "D": "5 soat",
+   "kalit": "D",
+   "izoh": "k = 64/2 = 32 = 2⁵, demak 25 soat = 5T, T = 5 soat. 0,8 soat — 25 ni 32 ga bo‘lish, 6,25 soat — k = 16 deb olish.",
+   "manba_bet": "790",
+   "tekshiruv": "25/log2(64/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Preparat aktivligi 4,8 kBq, izotopning yarim yemirilish davri 2 sutka. 6 sutkadan keyin aktivlik qancha bo‘ladi?",
+   "A": "1,2 kBq",
+   "B": "600 Bq",
+   "C": "4,2 kBq",
+   "D": "1,6 kBq",
+   "kalit": "B",
+   "izoh": "A₁/A₂ = 2^(6/2) = 8, A₂ = 4 800/8 = 600 Bq. 1,6 kBq — 3 marta kamaytirish, 4,2 kBq — 600 ni ayirib tashlash.",
+   "manba_bet": "791",
+   "tekshiruv": "4800/2**(6/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radioaktiv izotop uchun λt = 2. Yadrolarning taxminan necha foizi yemirilmay qolgan?",
+   "A": "50 %",
+   "B": "≈ 13,5 %",
+   "C": "25 %",
+   "D": "≈ 86,5 %",
+   "kalit": "B",
+   "izoh": "N/N₀ = e^(−λt) = e⁻² ≈ 0,135. 25 % — e^(−2) o‘rniga 2^(−2) olish, 86,5 % — yemirilgan qism.",
+   "manba_bet": "789",
+   "tekshiruv": "100*e**-2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "t = 1,5T vaqtdan keyin radioaktiv yadrolarning taxminan necha foizi qoladi?",
+   "A": "≈ 35,4 %",
+   "B": "25 %",
+   "C": "≈ 64,6 %",
+   "D": "≈ 33,3 %",
+   "kalit": "A",
+   "izoh": "N/N₀ = 2^(−1,5) = 1/(2√2) ≈ 0,354. 33,3 % — 1/3 deb olish, 64,6 % — yemirilgan qism.",
+   "manba_bet": "789",
+   "tekshiruv": "100*2**-1.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Namunada 4,8·10²⁰ ta radioaktiv yadro bor edi. 2T vaqt ichida nechta yadro yemiriladi?",
+   "A": "4,8·10²⁰ ta",
+   "B": "3,6·10²⁰ ta",
+   "C": "1,2·10²⁰ ta",
+   "D": "2,4·10²⁰ ta",
+   "kalit": "B",
+   "izoh": "ΔN = N₀(1 − 1/4) = 0,75 · 4,8·10²⁰ = 3,6·10²⁰. 1,2·10²⁰ — qolgan yadrolar soni, 4,8·10²⁰ — «2T da hammasi yemiriladi» xatosi.",
+   "manba_bet": "790",
+   "tekshiruv": "4.8e20*(1-1/2**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiy preparatining aktivligi 3,7·10⁸ Bq. Preparatda taxminan necha milligramm radiy bor?",
+   "A": "0,1 mg",
+   "B": "1 mg",
+   "C": "10 mg",
+   "D": "100 mg",
+   "kalit": "C",
+   "izoh": "3,7·10⁸ Bq = 0,01 Ku; 1 g radiy aktivligi 1 Ku bo‘lgani uchun m = 0,01 g = 10 mg. 100 mg — Bq ni Ku ga o‘tkazishda tartib xatosi.",
+   "manba_bet": "791",
+   "tekshiruv": "3.7e8/3.7e10*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Izotopning yarim yemirilish davri 8 soat. Uning yemirilish doimiysi λ qancha?",
+   "A": "≈ 2,4·10⁻⁵ s⁻¹",
+   "B": "≈ 0,087 s⁻¹",
+   "C": "≈ 3,5·10⁻⁵ s⁻¹",
+   "D": "≈ 4,2·10⁴ s⁻¹",
+   "kalit": "A",
+   "izoh": "λ = 0,693/(8 · 3 600 s) ≈ 2,4·10⁻⁵ s⁻¹. 0,087 — soatni sekundga o‘tkazmaslik, 3,5·10⁻⁵ — ln 2 unutilgan.",
+   "manba_bet": "789",
+   "tekshiruv": "0.693/(8*3600)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki izotopning yadrolari soni boshida teng, yarim yemirilish davrlari 2 soat va 3 soat. 6 soatdan keyin ikkinchi izotop yadrolari birinchisinikidan necha marta ko‘p bo‘ladi?",
+   "A": "2 marta",
+   "B": "4 marta",
+   "C": "1,5 marta",
+   "D": "8 marta",
+   "kalit": "A",
+   "izoh": "N₁ = N₀/2³, N₂ = N₀/2²: N₂/N₁ = 8/4 = 2. 1,5 — davrlar nisbati, 8 — faqat birinchi izotopning kamayishi.",
+   "manba_bet": "789",
+   "tekshiruv": "2**(6/2)/2**(6/3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir xil sondagi radioaktiv yadrolarga ega ikki namuna izotoplarining yarim yemirilish davrlari 10 sutka va 40 sutka. Aktivliklari nisbati A₁/A₂ qancha?",
+   "A": "1",
+   "B": "1/4",
+   "C": "16",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "A = 0,693N/T, N teng: A₁/A₂ = T₂/T₁ = 40/10 = 4. 1/4 — nisbatni teskari olish, 1 — «N teng bo‘lsa aktivlik ham teng» xatosi.",
+   "manba_bet": "791",
+   "tekshiruv": "40/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘rtacha yashash vaqti τ ichida radioaktiv yadrolarning taxminan necha foizi yemiriladi?",
+   "A": "≈ 72 %",
+   "B": "50 %",
+   "C": "≈ 63 %",
+   "D": "≈ 37 %",
+   "kalit": "C",
+   "izoh": "N(τ) = N₀/e ≈ 0,37N₀, yemirilgan qism 1 − 0,37 ≈ 0,63. 37 % — qolgan qism, 50 % — τ ni T bilan adashtirish.",
+   "manba_bet": "790",
+   "tekshiruv": "100*(1-1/e)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qolgan (N/N₀) va yemirilgan (ΔN/N₀) yadrolar ulushining vaqtga bog‘liqligi berilgan. 18 soatdan keyin qolgan yadrolar ulushi qancha?",
+   "A": "87,5 %",
+   "B": "6,25 %",
+   "C": "12,5 %",
+   "D": "25 %",
+   "kalit": "C",
+   "izoh": "Egri chiziqlar t = T da (0,5 ulushda) kesishadi: T = 6 soat. 18 soat = 3T, qolgan ulush 1/8 = 12,5 %. 87,5 % — yemirilgan ulush.",
+   "manba_bet": "791",
+   "tekshiruv": "100/2**(18/6)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, soat",
+    "y": "ulush",
+    "x_min": 0,
+    "x_max": 18,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 3,
+    "qadam_y": 0.25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        3,
+        0.707
+       ],
+       [
+        6,
+        0.5
+       ],
+       [
+        9,
+        0.354
+       ],
+       [
+        12,
+        0.25
+       ]
+      ],
+      "nom": "N/N₀"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0.293
+       ],
+       [
+        6,
+        0.5
+       ],
+       [
+        9,
+        0.646
+       ],
+       [
+        12,
+        0.75
+       ]
+      ],
+      "nom": "ΔN/N₀"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda preparat aktivligining vaqtga bog‘liqligi berilgan. 12 sutkadan keyin aktivlik qancha bo‘ladi?",
+   "A": "150 s⁻¹",
+   "B": "0 s⁻¹",
+   "C": "200 s⁻¹",
+   "D": "75 s⁻¹",
+   "kalit": "A",
+   "izoh": "Grafikdan T = 4 sutka (1 200 → 600). 12 sutka = 3T: A = 1 200/8 = 150 s⁻¹. 0 — grafikni to‘g‘ri chiziq deb davom ettirish xatosi.",
+   "manba_bet": "791",
+   "tekshiruv": "1200/2**(12/4)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, sutka",
+    "y": "A, s⁻¹",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 1400,
+    "qadam_x": 2,
+    "qadam_y": 200,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1200
+       ],
+       [
+        2,
+        849
+       ],
+       [
+        4,
+        600
+       ],
+       [
+        6,
+        424
+       ],
+       [
+        8,
+        300
+       ]
+      ],
+      "nom": "A(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Namunada 4·10⁹ ta radioaktiv yadro bor, yarim yemirilish davri 2 772 s. Aktivlikni toping.",
+   "A": "≈ 7·10⁵ Bq",
+   "B": "10⁶ Bq (1 Rd)",
+   "C": "10⁶ Ku",
+   "D": "≈ 1,44·10⁶ Bq",
+   "kalit": "B",
+   "izoh": "A = 0,693N/T = 0,693 · 4·10⁹ / 2 772 = 10⁶ Bq = 1 Rd. 1,44·10⁶ — ln 2 unutilgan.",
+   "manba_bet": "791",
+   "tekshiruv": "0.693*4e9/2772"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Namunadagi radioaktiv yadrolarning 3/4 qismi 8 soatda yemirildi. Qancha vaqtda 7/8 qismi yemiriladi?",
+   "A": "≈ 9,3 soat",
+   "B": "10 soat",
+   "C": "12 soat",
+   "D": "16 soat",
+   "kalit": "C",
+   "izoh": "3/4 yemirilgan — 1/4 qolgan, 8 soat = 2T, T = 4 soat; 7/8 yemirilishi uchun 3T = 12 soat. ≈ 9,3 soat — ulushlar nisbati bo‘yicha chiziqli hisoblash.",
+   "manba_bet": "790",
+   "tekshiruv": "3*8/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Namunada 6·10⁹ ta radioaktiv yadro bor, izotopning o‘rtacha yashash vaqti 2·10³ s. Aktivlik necha rezerford?",
+   "A": "≈ 2,1 Rd",
+   "B": "3·10⁶ Rd",
+   "C": "12 Rd",
+   "D": "3 Rd",
+   "kalit": "D",
+   "izoh": "A = N/τ = 6·10⁹/2·10³ = 3·10⁶ Bq = 3 Rd (1 Rd = 10⁶ Bq). 2,1 Rd — ln 2 ga ko‘paytirish (N/τ formulasida u yo‘q).",
+   "manba_bet": "791",
+   "tekshiruv": "6e9/2e3/1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Izotopning yemirilish doimiysi 10⁻³ s⁻¹. Bitta yadroning keyingi 1 s ichida yemirilish ehtimoli taxminan qancha?",
+   "A": "1 %",
+   "B": "10⁻³ %",
+   "C": "50 %",
+   "D": "0,1 %",
+   "kalit": "D",
+   "izoh": "λ — yadroning 1 s davomida yemirilish ehtimoli: 10⁻³ = 0,1 %. 10⁻³ % — ulushni foizga o‘tkazmaslik.",
+   "manba_bet": "789",
+   "tekshiruv": "1e-3*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1 mg uran-238 da 2,5·10¹⁸ ta atom bor va har sekundda 12 tasi yemiriladi. Shu ma’lumotdan uran-238 ning yarim yemirilish davrini baholang (1 yil ≈ 3,15·10⁷ s).",
+   "A": "≈ 4,6·10⁹ yil",
+   "B": "≈ 1,4·10¹⁷ yil",
+   "C": "≈ 6,6·10⁹ yil",
+   "D": "≈ 6,6·10⁹ s",
+   "kalit": "A",
+   "izoh": "λ = A/N = 12/2,5·10¹⁸ = 4,8·10⁻¹⁸ s⁻¹; T = 0,693/λ ≈ 1,44·10¹⁷ s ≈ 4,6·10⁹ yil — qo‘llanmadagi 4,5 mlrd yilga mos. 6,6·10⁹ yil — τ = 1/λ.",
+   "manba_bet": "790",
+   "tekshiruv": "0.693/(12/2.5e18)/3.15e7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Izotopning yarim yemirilish davri 10 kun. Qancha vaqtdan keyin yadrolarning 2 % i qoladi?",
+   "A": "≈ 56 kun",
+   "B": "≈ 98 kun",
+   "C": "20 kun",
+   "D": "500 kun",
+   "kalit": "A",
+   "izoh": "1/0,02 = 50 = 2ⁿ, n = log₂50 ≈ 5,64; t = 5,64 · 10 ≈ 56 kun. 500 kun — kamayishni chiziqli deb hisoblash.",
+   "manba_bet": "790",
+   "tekshiruv": "10*log2(50)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1 g radiyda (M = 226 g/mol) har sekundda 3,7·10¹⁰ ta yadro yemiriladi. Radiyning yarim yemirilish davrini baholang (NA = 6·10²³ mol⁻¹, 1 yil ≈ 3,15·10⁷ s).",
+   "A": "≈ 1 580 yil",
+   "B": "≈ 5·10¹⁰ yil",
+   "C": "≈ 7 yil",
+   "D": "≈ 2 280 yil",
+   "kalit": "A",
+   "izoh": "N = 6·10²³/226 ≈ 2,65·10²¹; λ = A/N ≈ 1,39·10⁻¹¹ s⁻¹; T = 0,693/λ ≈ 5·10¹⁰ s ≈ 1 580 yil — qo‘llanmadagi 1 600 yilga yaqin. 2 280 yil — τ = 1/λ.",
+   "manba_bet": "791",
+   "tekshiruv": "0.693/(3.7e10/(6e23/226))/3.15e7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ln(N/N₀) ning vaqtga bog‘liqligi berilgan. Izotopning yarim yemirilish davrini toping.",
+   "A": "2 soat",
+   "B": "12 soat",
+   "C": "≈ 5,8 soat",
+   "D": "4 soat",
+   "kalit": "D",
+   "izoh": "ln N − ln N₀ = −λt — to‘g‘ri chiziq, og‘malik −λ: λ = 2,079/12 ≈ 0,173 soat⁻¹, T = 0,693/λ = 4 soat (ln(N/N₀) = −0,693 nuqtasi). 5,8 soat — τ = 1/λ.",
+   "manba_bet": "789",
+   "tekshiruv": "0.693/(2.079/12)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, soat",
+    "y": "ln(N/N₀)",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": -2.5,
+    "y_max": 0,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        -0.693
+       ],
+       [
+        8,
+        -1.386
+       ],
+       [
+        12,
+        -2.079
+       ]
+      ],
+      "nom": "ln(N/N₀)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda preparat aktivligining o‘lchash natijalari berilgan. Qancha vaqtdan keyin aktivlik 50 Bq ga tushadi?",
+   "A": "18 soat",
+   "B": "96 soat",
+   "C": "12 soat",
+   "D": "15 soat",
+   "kalit": "D",
+   "izoh": "Jadvaldan T = 3 soat; 1 600/50 = 32 = 2⁵, demak t = 5T = 15 soat. 96 soat — kamayishni chiziqli deb hisoblash.",
+   "manba_bet": "791",
+   "tekshiruv": "3*log2(1600/50)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, soat",
+     "0",
+     "3",
+     "6"
+    ],
+    "qatorlar": [
+     [
+      "A, Bq",
+      "1 600",
+      "800",
+      "400"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Aralashmada ikki izotop yadrolari soni boshida teng, yarim yemirilish davrlari 1 soat va 2 soat. 4 soatdan keyin dastlabki umumiy yadrolarning necha foizi yemirilmay qoladi?",
+   "A": "25 %",
+   "B": "≈ 15,6 %",
+   "C": "≈ 6,3 %",
+   "D": "≈ 31,3 %",
+   "kalit": "B",
+   "izoh": "N = (N₀/2⁴ + N₀/2²)/2 = N₀(1/16 + 1/4)/2 ≈ 0,156N₀. 31,3 % — ikkiga bo‘lmaslik, 25 % — faqat sekin, 6,3 % — faqat tez yemiriladigan izotopni hisobga olish.",
+   "manba_bet": "790",
+   "tekshiruv": "100*(1/16+1/4)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tog‘ jinsi namunasida radioaktiv izotop (T = 1,3 mlrd yil) yemirilishidan hosil bo‘lgan turg‘un bola yadrolar soni qolgan ona yadrolardan 3 marta ko‘p. Jins yoshini baholang.",
+   "A": "5,2 mlrd yil",
+   "B": "1,3 mlrd yil",
+   "C": "2,6 mlrd yil",
+   "D": "3,9 mlrd yil",
+   "kalit": "C",
+   "izoh": "N_bola/N = 3 bo‘lsa, N₀ = 4N, ya’ni N = N₀/4 = N₀/2²: t = 2T = 2,6 mlrd yil. 3,9 mlrd — «3 marta» ni 3 davr deb olish.",
+   "manba_bet": "791",
+   "tekshiruv": "2*1.3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qadimiy yog‘och qoldig‘ida ¹⁴C ulushi tirik daraxtdagidan 8 marta kam. ¹⁴C ning yarim yemirilish davri 5 700 yil bo‘lsa, qoldiq yoshi qancha?",
+   "A": "712,5 yil",
+   "B": "45 600 yil",
+   "C": "11 400 yil",
+   "D": "17 100 yil",
+   "kalit": "D",
+   "izoh": "k = 8 = 2³, t = 3T = 3 · 5 700 = 17 100 yil. 45 600 — 8T, 712,5 — T ni 8 ga bo‘lish.",
+   "manba_bet": "791",
+   "tekshiruv": "3*5700"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Preparatning aktivligi 5·10⁶ Bq, izotopning o‘rtacha yashash vaqti 10⁴ s. Preparatda nechta radioaktiv yadro bor?",
+   "A": "3,5·10¹⁰ ta",
+   "B": "500 ta",
+   "C": "5·10¹⁰ ta",
+   "D": "7,2·10¹⁰ ta",
+   "kalit": "C",
+   "izoh": "A = N/τ, N = Aτ = 5·10⁶ · 10⁴ = 5·10¹⁰. 3,5·10¹⁰ — τ o‘rniga T = 0,693τ ni olish, 500 — A ni τ ga bo‘lish.",
+   "manba_bet": "791",
+   "tekshiruv": "5e6*1e4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bemorga yarim yemirilish davri 6 soat bo‘lgan izotop kiritildi, boshlang‘ich aktivlik 400 MBq. Bir sutkadan keyin aktivlik qancha bo‘ladi?",
+   "A": "50 MBq",
+   "B": "25 MBq",
+   "C": "100 MBq",
+   "D": "0 MBq",
+   "kalit": "B",
+   "izoh": "24/6 = 4 davr: A = 400/2⁴ = 25 MBq. 100 MBq — 4 ga bo‘lish, 50 MBq — 3 davr deb hisoblash.",
+   "manba_bet": "791",
+   "tekshiruv": "400/2**4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Namunada 1,6·10¹² ta radioaktiv yadro bor edi. t = 2T dan t = 4T gacha bo‘lgan vaqtda nechta yadro yemiriladi?",
+   "A": "1,5·10¹² ta",
+   "B": "3·10¹¹ ta",
+   "C": "1·10¹¹ ta",
+   "D": "4·10¹¹ ta",
+   "kalit": "B",
+   "izoh": "N(2T) = N₀/4 = 4·10¹¹, N(4T) = N₀/16 = 10¹¹; yemirilgan 3·10¹¹. 4·10¹¹ — 2T dagi qolgan soni, 1,5·10¹² — boshidan 4T gacha yemirilgan.",
+   "manba_bet": "790",
+   "tekshiruv": "1.6e12*(1/4-1/16)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Izotopning yarim yemirilish davri 1 soat, namunada 10¹⁰ ta radioaktiv yadro bor. 1 s ichida taxminan nechta yadro yemiriladi?",
+   "A": "≈ 2,8·10⁶ ta",
+   "B": "≈ 6,9·10⁹ ta",
+   "C": "5·10⁹ ta",
+   "D": "≈ 1,9·10⁶ ta",
+   "kalit": "D",
+   "izoh": "Δt ≪ T: ΔN ≈ λNΔt = 0,693/3 600 · 10¹⁰ ≈ 1,9·10⁶. 2,8·10⁶ — ln 2 unutilgan, 6,9·10⁹ — soatni sekundga o‘tkazmaslik.",
+   "manba_bet": "789",
+   "tekshiruv": "0.693/3600*1e10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yod izotopidan (M = 131 g/mol, T = 8 sutka) 1 μg olindi. Uning aktivligini toping (NA = 6·10²³ mol⁻¹).",
+   "A": "≈ 4,6·10¹² Bq",
+   "B": "≈ 4·10¹⁴ Bq",
+   "C": "≈ 4,6·10⁹ Bq",
+   "D": "≈ 6,6·10⁹ Bq",
+   "kalit": "C",
+   "izoh": "N = 10⁻⁶/131 · 6·10²³ ≈ 4,58·10¹⁵; λ = 0,693/(8 · 86 400) ≈ 10⁻⁶ s⁻¹; A ≈ 4,6·10⁹ Bq. 4·10¹⁴ — sutkani sekundga o‘tkazmaslik, 4,6·10¹² — μg ni mg deb olish.",
+   "manba_bet": "791",
+   "tekshiruv": "0.693/(8*86400)*1e-6/131*6e23"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki preparatning aktivliklari teng, birinchi izotopning yarim yemirilish davri ikkinchisinikidan 2 marta katta. Birinchi preparatdagi radioaktiv yadrolar soni ikkinchisidagidan necha marta farq qiladi?",
+   "A": "2 marta ko‘p",
+   "B": "2 marta kam",
+   "C": "Teng",
+   "D": "4 marta ko‘p",
+   "kalit": "A",
+   "izoh": "A = 0,693N/T teng bo‘lsa, N ∼ T: N₁/N₂ = T₁/T₂ = 2. «Teng» — aktivlikni yadrolar soni bilan adashtirish.",
+   "manba_bet": "791",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki izotop yadrolari sonining vaqtga bog‘liqligi berilgan. 12 soatdan keyin N₂/N₁ nisbati qancha bo‘ladi?",
+   "A": "16",
+   "B": "4",
+   "C": "2",
+   "D": "1,5",
+   "kalit": "B",
+   "izoh": "Grafikdan T₁ = 2 soat, T₂ = 3 soat. 12 soatda N₁ = N₀/2⁶, N₂ = N₀/2⁴: N₂/N₁ = 2² = 4. 2 — 6 soatdagi nisbat, 1,5 — davrlar nisbati.",
+   "manba_bet": "789",
+   "tekshiruv": "2**(12/2)/2**(12/3)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, soat",
+    "y": "N, 10⁶ ta",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        8
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        6,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        8
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        6,
+        2
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 8 g bo‘lgan radioaktiv izotopning 30 kunda 7 g i yemirildi. Yarim yemirilish davrini toping.",
+   "A": "15 kun",
+   "B": "≈ 34,3 kun",
+   "C": "10 kun",
+   "D": "3,75 kun",
+   "kalit": "C",
+   "izoh": "Qolgan 1 g = 8/2³, demak 30 kun = 3T, T = 10 kun. 3,75 kun — 30 ni 8 ga bo‘lish, 34,3 kun — yemirilgan va qolgan massalarni adashtirish.",
+   "manba_bet": "790",
+   "tekshiruv": "30/log2(8/1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Izotopning yemirilish doimiysi 0,1 s⁻¹. 23 s dan keyin yadrolarning taxminan necha foizi qoladi?",
+   "A": "≈ 90 %",
+   "B": "≈ 10 %",
+   "C": "≈ 0,02 %",
+   "D": "≈ 20 %",
+   "kalit": "B",
+   "izoh": "N/N₀ = e^(−λt) = e^(−2,3) ≈ 0,10. 20 % — e o‘rniga 2 olish (2^(−2,3) ≈ 0,2), 90 % — yemirilgan qism.",
+   "manba_bet": "789",
+   "tekshiruv": "100*e**(-2.3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radioaktiv yadrolar soni 20 minutda e² marta kamaydi. Yarim yemirilish davrini toping.",
+   "A": "10 min",
+   "B": "≈ 14,4 min",
+   "C": "20 min",
+   "D": "≈ 6,9 min",
+   "kalit": "D",
+   "izoh": "N₀/N = e^(λt) = e², demak λt = 2, τ = t/2 = 10 min; T = 0,693τ ≈ 6,9 min. 10 min — τ, 14,4 min — τ ni 1,44 ga ko‘paytirish.",
+   "manba_bet": "790",
+   "tekshiruv": "0.693*10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Preparat aktivligi 2 Ku, izotopning yarim yemirilish davri 5 kun. 25 kundan keyin aktivlik necha bekkerel bo‘ladi?",
+   "A": "≈ 2,3·10⁹ Bq",
+   "B": "≈ 1,5·10¹⁰ Bq",
+   "C": "6,25·10⁻² Bq",
+   "D": "≈ 1,5·10⁹ Bq",
+   "kalit": "A",
+   "izoh": "n = 5: A = 2/32 = 0,0625 Ku = 0,0625 · 3,7·10¹⁰ ≈ 2,3·10⁹ Bq. 1,5·10¹⁰ — 2/5 deb kamaytirish, 6,25·10⁻² — Ku ni Bq ga o‘tkazmaslik.",
+   "manba_bet": "791",
+   "tekshiruv": "2/2**5*3.7e10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki preparatning aktivliklari boshida teng, yarim yemirilish davrlari 3 soat va 6 soat. 12 soatdan keyin ikkinchi preparat aktivligi birinchisinikidan necha marta katta bo‘ladi?",
+   "A": "2 marta",
+   "B": "Teng bo‘lib qoladi",
+   "C": "4 marta",
+   "D": "16 marta",
+   "kalit": "C",
+   "izoh": "A₁ = A₀/2⁴, A₂ = A₀/2²: A₂/A₁ = 4. 2 marta — davrlar nisbati, 16 marta — faqat birinchisining kamayishi.",
+   "manba_bet": "791",
+   "tekshiruv": "2**(12/3)/2**(12/6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki izotop yadrolari soni boshida teng. 12 soatdan keyin birinchisining yadrolari ikkinchisinikidan 8 marta kam bo‘ldi. Ikkinchi izotopning yarim yemirilish davri 4 soat bo‘lsa, birinchisiniki qancha?",
+   "A": "0,5 soat",
+   "B": "1,5 soat",
+   "C": "2 soat",
+   "D": "3 soat",
+   "kalit": "C",
+   "izoh": "N₁/N₂ = 2^(−12/T₁)/2^(−3) = 1/8 → 2^(−12/T₁) = 2^(−6), T₁ = 2 soat. 0,5 soat — T₂ ni 8 ga bo‘lish.",
+   "manba_bet": "789",
+   "tekshiruv": "12/6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Namunada turg‘un bola yadrolar soni qolgan radioaktiv ona yadrolardan 15 marta ko‘p. Ona izotopning yarim yemirilish davri 1,25 mlrd yil. Namuna yoshi qancha?",
+   "A": "5 mlrd yil",
+   "B": "4,9 mlrd yil",
+   "C": "18,75 mlrd yil",
+   "D": "3,75 mlrd yil",
+   "kalit": "A",
+   "izoh": "N₀ = N + 15N = 16N = 2⁴N: t = 4T = 5 mlrd yil. 18,75 — 15T, 4,9 — log₂15 ≈ 3,9 davr deb olish (N₀ = 15N xatosi).",
+   "manba_bet": "791",
+   "tekshiruv": "4*1.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Hisoblagich fon nurlanishini 100 imp/min qayd qiladi. Preparat bilan boshida 4 100 imp/min, 6 soatdan keyin 600 imp/min qayd qilindi. Yarim yemirilish davrini toping.",
+   "A": "3 soat",
+   "B": "2 soat",
+   "C": "≈ 2,2 soat",
+   "D": "≈ 0,9 soat",
+   "kalit": "B",
+   "izoh": "Fonni ayirsak, preparat sanog‘i 4 000 dan 500 gacha — 8 marta kamaygan: 6 soat = 3T, T = 2 soat. ≈ 2,2 soat — fonni hisobga olmaslik (4 100/600 ≈ 6,8).",
+   "manba_bet": "791",
+   "tekshiruv": "6/log2((4100-100)/(600-100))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uchinchi yarim yemirilish davri (2T dan 3T gacha) ichida boshlang‘ich yadrolarning necha foizi yemiriladi?",
+   "A": "87,5 %",
+   "B": "25 %",
+   "C": "12,5 %",
+   "D": "50 %",
+   "kalit": "C",
+   "izoh": "N(2T) = 25 %, N(3T) = 12,5 %: yemirilgan 25 − 12,5 = 12,5 %. 50 % — 2T dagi qolgan yadrolarga nisbatan ulush, 87,5 % — 3T gacha jami yemirilgan.",
+   "manba_bet": "790",
+   "tekshiruv": "100*(1/4-1/8)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Bitta radioaktiv yadroning o‘rtacha yashash vaqti τ ichida yemirilmay qolish ehtimoli qancha?",
+   "A": "≈ 37 %",
+   "B": "50 %",
+   "C": "0 %",
+   "D": "≈ 63 %",
+   "kalit": "A",
+   "izoh": "Ehtimol N(τ)/N₀ = e⁻¹ ≈ 0,37. 50 % — T vaqt uchun, 0 % — «o‘rtacha yashash vaqti — yadro yashaydigan eng katta vaqt» degan xato.",
+   "manba_bet": "790",
+   "tekshiruv": "100/e"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "X preparat: 1 mg, M = 100 g/mol, T = 2 soat. Y preparat: 2 mg, M = 200 g/mol, T = 10 soat. Aktivliklari nisbati A_X/A_Y qancha?",
+   "A": "2,5",
+   "B": "5",
+   "C": "10",
+   "D": "0,2",
+   "kalit": "B",
+   "izoh": "Yadrolar soni N = m/M·NA ikkalasida teng; A = 0,693N/T, demak A_X/A_Y = T_Y/T_X = 5. 2,5 — massalar nisbatini ham kiritish xatosi.",
+   "manba_bet": "791",
+   "tekshiruv": "10/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Boshlang‘ich paytda birinchi preparat aktivligi ikkinchisinikidan 8 marta katta; yarim yemirilish davrlari 1 soat va 2 soat. Qancha vaqtdan keyin aktivliklar tenglashadi?",
+   "A": "2 soat",
+   "B": "3 soat",
+   "C": "16 soat",
+   "D": "6 soat",
+   "kalit": "D",
+   "izoh": "8 · 2^(−t/1) = 2^(−t/2) → 2³ = 2^(t/2) → t = 6 soat. 3 soat — faqat birinchi preparatning 8 marta kamayish vaqti.",
+   "manba_bet": "791",
+   "tekshiruv": "6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Izotopning yemirilish doimiysi 5·10⁻⁴ s⁻¹. 2 000 s ichida yadrolarning necha foizi yemiriladi?",
+   "A": "≈ 50 %",
+   "B": "≈ 37 %",
+   "C": "≈ 63 %",
+   "D": "100 %",
+   "kalit": "C",
+   "izoh": "λt = 1: yemirilgan ulush 1 − e⁻¹ ≈ 0,63. 100 % — taqribiy ΔN ≈ λNΔt formulasini Δt ≪ T bo‘lmaganda qo‘llash xatosi.",
+   "manba_bet": "790",
+   "tekshiruv": "100*(1-e**-1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "ΔN ≈ λNΔt formulasi Δt = T bo‘lganda qo‘llansa, natija yemirilgan yadrolarning haqiqiy sonidan necha marta katta chiqadi?",
+   "A": "≈ 0,72 marta",
+   "B": "2 marta",
+   "C": "≈ 1,44 marta",
+   "D": "≈ 1,39 marta",
+   "kalit": "D",
+   "izoh": "Taqribiy: λNT = 0,693N; haqiqiy: N/2. Nisbat 0,693/0,5 ≈ 1,39. Formula faqat Δt ≪ T da yaroqli.",
+   "manba_bet": "789",
+   "tekshiruv": "0.693/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekshiruvni 18 soatdan keyin o‘tkazish uchun bemordagi izotop aktivligi kamida 50 MBq bo‘lishi kerak. Izotopning yarim yemirilish davri 6 soat. Eng kichik boshlang‘ich aktivlik qancha?",
+   "A": "400 MBq",
+   "B": "150 MBq",
+   "C": "200 MBq",
+   "D": "900 MBq",
+   "kalit": "A",
+   "izoh": "18/6 = 3 davr: A₀ = 50 · 2³ = 400 MBq. 150 MBq — 3 ga ko‘paytirish, 900 MBq — 18 ga ko‘paytirish.",
+   "manba_bet": "791",
+   "tekshiruv": "50*2**(18/6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda preparat aktivligining o‘nli logarifmi (lg A) vaqtga bog‘liqligi berilgan. Yarim yemirilish davrini toping.",
+   "A": "≈ 33 kun",
+   "B": "5 kun",
+   "C": "≈ 3 kun",
+   "D": "10 kun",
+   "kalit": "C",
+   "izoh": "10 kunda lg A 1 ga kamaydi — aktivlik 10 marta kamaydi: 10 = 2^(10/T), T = 10·lg 2 ≈ 3 kun. 5 kun — «10 kunda ikki marta» deb o‘qish.",
+   "manba_bet": "791",
+   "tekshiruv": "10*log10(2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, kun",
+    "y": "lg(A/Bq)",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 2.5,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        4
+       ],
+       [
+        10,
+        3
+       ]
+      ],
+      "nom": "lg A"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tirik yog‘ochning 1 g uglerodida minutiga 15 ta ¹⁴C yadrosi yemiriladi, qadimiy qoldiqning 1 g uglerodida esa 3,75 ta. ¹⁴C uchun T = 5 700 yil bo‘lsa, qoldiq yoshi qancha?",
+   "A": "11 400 yil",
+   "B": "17 100 yil",
+   "C": "1 425 yil",
+   "D": "22 800 yil",
+   "kalit": "A",
+   "izoh": "Aktivlik 15/3,75 = 4 = 2² marta kamaygan: t = 2T = 11 400 yil. 22 800 — 4T, 1 425 — T ni 4 ga bo‘lish.",
+   "manba_bet": "791",
+   "tekshiruv": "5700*log2(15/3.75)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch turgan ²¹⁰Po namunasi (m₀ = 2,1 g, T = 138 sutka) 276 sutka saqlandi. Bu vaqtda qancha ²⁰⁶Pb hosil bo‘lgan (har bir yemirilgan Po yadrosi bitta Pb yadrosiga aylanadi)?",
+   "A": "≈ 1,58 g",
+   "B": "≈ 0,52 g",
+   "C": "≈ 1,55 g",
+   "D": "≈ 1,03 g",
+   "kalit": "C",
+   "izoh": "2 davrda yadrolarning 3/4 qismi yemiriladi: ν = 0,75 · 2,1/210 = 7,5·10⁻³ mol; m(Pb) = 7,5·10⁻³ · 206 ≈ 1,55 g. 1,58 g — Po massasining 3/4 qismi (molyar massalar farqini unutish).",
+   "manba_bet": "790",
+   "tekshiruv": "0.75*2.1/210*206"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Qaysi fikrlar to‘g‘ri? I. τ vaqtda yadrolar soni 2 marta kamayadi. II. 2T dan keyin namuna to‘liq yemiriladi. III. Aktivlik ham har T vaqtda 2 marta kamayadi. IV. λ qancha katta bo‘lsa, T shuncha kichik.",
+   "A": "I va III",
+   "B": "III va IV",
+   "C": "I, III va IV",
+   "D": "II va IV",
+   "kalit": "B",
+   "izoh": "τ vaqtda e marta kamayadi (I noto‘g‘ri); 2T dan keyin chorak qism qoladi (II noto‘g‘ri); A ∼ N (III to‘g‘ri); T = ln 2/λ (IV to‘g‘ri).",
+   "manba_bet": "790",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir paytda yemirilgan yadrolar qolganlaridan 3 marta ko‘p edi. Yana 6 soat o‘tgach, yemirilganlar qolganlardan 31 marta ko‘p bo‘ldi. Yarim yemirilish davrini toping.",
+   "A": "0,2 soat",
+   "B": "2 soat",
+   "C": "1,5 soat",
+   "D": "3 soat",
+   "kalit": "B",
+   "izoh": "Avval qolgan ulush 1/4, keyin 1/32 — 8 marta kamaygan: 6 soat = 3T, T = 2 soat. 0,2 soat — 6 ni 31 ga bo‘lish.",
+   "manba_bet": "790",
+   "tekshiruv": "6/log2(32/4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Preparatning boshlang‘ich aktivligi 10⁹ Bq, izotopning yarim yemirilish davri 1 soat. Preparat to‘liq yemirilguncha jami nechta yemirilish sodir bo‘ladi?",
+   "A": "3,6·10¹²",
+   "B": "≈ 5,2·10¹²",
+   "C": "≈ 2,5·10¹²",
+   "D": "10⁹",
+   "kalit": "B",
+   "izoh": "Jami yemirilishlar N₀ ga teng: N₀ = A₀τ = A₀T/ln 2 = 10⁹ · 3 600/0,693 ≈ 5,2·10¹². 3,6·10¹² — τ o‘rniga T olish.",
+   "manba_bet": "791",
+   "tekshiruv": "1e9*3600/0.693"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Boshida ikki izotop yadrolari soni teng, λ₁ = 2λ₂, ikkinchisining yarim yemirilish davri 5 soat. Qancha vaqtdan keyin N₂ = 4N₁ bo‘ladi?",
+   "A": "20 soat",
+   "B": "2,5 soat",
+   "C": "5 soat",
+   "D": "10 soat",
+   "kalit": "D",
+   "izoh": "N₂/N₁ = e^((λ₁ − λ₂)t) = e^(λ₂t) = 4 → λ₂t = ln 4, t = 2 ln 2/λ₂ = 2T₂ = 10 soat. Tekshirish: 10 soatda N₂ = N₀/4, N₁ = N₀/16 (T₁ = 2,5 soat).",
+   "manba_bet": "790",
+   "tekshiruv": "2*5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Hozir namunada qolgan va yemirilgan yadrolar soni nisbati 1 : 7. 2T vaqt oldin bu nisbat qanday edi?",
+   "A": "1 : 3",
+   "B": "1 : 1,75",
+   "C": "4 : 7",
+   "D": "1 : 1",
+   "kalit": "D",
+   "izoh": "Hozir qolgan ulush 1/8 = 2⁻³, demak t = 3T; 2T oldin t = T — qolgan ulush 1/2, ya’ni 1 : 1. 1 : 1,75 — nisbatni 4 ga bo‘lish (chiziqli fikr).",
+   "manba_bet": "790",
+   "tekshiruv": "1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Hisoblagich preparatdan chiqqan zarralarning 5 % ini qayd qiladi. 40 minutdan keyin u 1 s da 30 ta impuls qayd qildi, izotop uchun T = 20 min. Preparatning boshlang‘ich aktivligi qancha?",
+   "A": "2 400 Bq",
+   "B": "600 Bq",
+   "C": "1 200 Bq",
+   "D": "120 Bq",
+   "kalit": "A",
+   "izoh": "Hozirgi aktivlik 30/0,05 = 600 Bq; 40 min = 2T, A₀ = 600 · 4 = 2 400 Bq. 120 Bq — hisoblagich samaradorligini hisobga olmaslik, 600 Bq — vaqtni hisobga olmaslik.",
+   "manba_bet": "791",
+   "tekshiruv": "30/0.05*2**(40/20)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Preparat aktivligi 1 soatda 1,5 % ga kamaydi. Yarim yemirilish davrini baholang.",
+   "A": "≈ 67 soat",
+   "B": "≈ 33 soat",
+   "C": "≈ 0,46 soat",
+   "D": "≈ 46 soat",
+   "kalit": "D",
+   "izoh": "Δt ≪ T bo‘lgani uchun ΔA/A ≈ λΔt: λ ≈ 0,015 soat⁻¹, T = 0,693/0,015 ≈ 46 soat. 67 soat — τ = 1/λ, 33 soat — 1/(2 · 0,015).",
+   "manba_bet": "791",
+   "tekshiruv": "0.693/0.015"
+  }
+ ]
+}

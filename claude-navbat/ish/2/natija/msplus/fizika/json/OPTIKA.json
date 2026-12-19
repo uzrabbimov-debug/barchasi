@@ -1,0 +1,543 @@
+{
+ "mavzu_id": null,
+ "mavzu_idlar": [
+  801,
+  802,
+  803,
+  804,
+  805,
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  812,
+  813,
+  814,
+  815,
+  816
+ ],
+ "mavzu_kodi": "MSP_14",
+ "mavzu": "OPTIKA — MS+ masalalar",
+ "bolim": "OPTIKA",
+ "bolim_no": 14,
+ "manba": "UZZEHN Fizika Premium qo‘llanma",
+ "testlar": [
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ikki yassi ko‘zgu bir-biriga 60° burchak ostida joylashgan, ular orasida buyum turibdi. Ko‘zgularda buyumning nechta tasviri hosil bo‘ladi?",
+   "A": "3 ta",
+   "B": "4 ta",
+   "C": "5 ta",
+   "D": "6 ta",
+   "kalit": "C",
+   "izoh": "Burchak ostidagi ko‘zgular uchun tasvirlar soni N = 360°/α − 1 (360/α butun son bo‘lganda). N = 6 − 1 = 5. 6 javobi buyumning o‘zini ham tasvir deb hisoblashdir. Ko‘zgular parallel bo‘lsa (α → 0), tasvirlar soni cheksiz bo‘ladi.",
+   "manba_bet": "666–670",
+   "tekshiruv": "360/60-1",
+   "mavzular": [
+    "fzi_123"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Quyosh gorizontdan 30° balandlikda turibdi. Quyosh nurlarini tik pastga — quduq tubiga yo‘naltirish uchun yassi ko‘zguni gorizont bilan qanday burchak ostida o‘rnatish kerak?",
+   "A": "75°",
+   "B": "60°",
+   "C": "45°",
+   "D": "30°",
+   "kalit": "B",
+   "izoh": "Tushgan nur (Quyoshga qarab) gorizontdan 30° yuqorida, qaytgan nur tik pastga: ular orasidagi burchak 30° + 90° = 120°. Ko‘zgu normali shu burchakni teng ikkiga bo‘ladi va gorizontdan 30° pastga yo‘naladi. Ko‘zgu tekisligi normalga perpendikulyar, demak gorizont bilan 60° hosil qiladi. 45° javobi Quyosh gorizontda turgan holga mos.",
+   "manba_bet": "666–670",
+   "tekshiruv": "(90+30)/2",
+   "mavzular": [
+    "fzi_123"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Quyosh nurlanish spektridagi energiya eng ko‘p to‘g‘ri keladigan to‘lqin uzunligi taxminan 500 nm. Quyosh sirtining temperaturasini baholang. Vin doimiysi 2,9·10⁻³ m·K.",
+   "A": "1 450 K",
+   "B": "2 900 K",
+   "C": "5 800 K",
+   "D": "10 500 K",
+   "kalit": "C",
+   "izoh": "Vinning siljish qonuni: λ_max·T = b. T = 2,9·10⁻³/5·10⁻⁷ = 5800 K. Jism qizigan sari nurlanish maksimumi qisqa to‘lqinlar tomonga siljiydi. Nanometrni metrga o‘tkazmaslik natijani milliard marta buzadi.",
+   "manba_bet": "741–746",
+   "tekshiruv": "2.9e-3/500e-9",
+   "mavzular": [
+    "fzi_135"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Hovuz tubida tanga yotibdi. Hovuzda 2 m suv (n = 4/3), uning ustida 1 m qalinlikda yog‘ (n = 1,5) qatlami bor. Tik yuqoridan qaragan kuzatuvchiga tanga qanday chuqurlikda ko‘rinadi?",
+   "A": "2 m",
+   "B": "2,17 m",
+   "C": "2,25 m",
+   "D": "3 m",
+   "kalit": "B",
+   "izoh": "Tik qarashda har bir qatlamning ko‘rinma qalinligi h/n ga teng. Suv qatlami 2/(4/3) = 1,5 m, yog‘ qatlami 1/1,5 ≈ 0,67 m bo‘lib ko‘rinadi. Jami ≈ 2,17 m. Butun qatlamni bitta sindirish ko‘rsatkichi bilan hisoblash qatlamlar turli ekanini unutishdir.",
+   "manba_bet": "677–682",
+   "tekshiruv": "2/(4/3)+1/1.5",
+   "mavzular": [
+    "fzi_124"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Suv havzasida 2 m chuqurlikda nuqtaviy yorug‘lik manbai joylashgan. Suvning sindirish ko‘rsatkichi 4/3. Suv sirtida nur chiqib keta oladigan doiraning radiusini toping.",
+   "A": "1,5 m",
+   "B": "1,76 m",
+   "C": "2,27 m",
+   "D": "2,67 m",
+   "kalit": "C",
+   "izoh": "Doira chetida nurlar to‘la ichki qaytish chegaraviy burchagi ostida tushadi: sin α₀ = 1/n = 0,75. Radius R = h·tg α₀ = 2·1,134 ≈ 2,27 m. Bu doiradan tashqariga tushgan nurlar suvga to‘liq qaytadi. tg o‘rniga sin olish (1,5 m) radiusni kamaytirib yuboradi.",
+   "manba_bet": "677–682",
+   "tekshiruv": "2*tan(asin(3/4))",
+   "mavzular": [
+    "fzi_126"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Optik tola o‘zagining sindirish ko‘rsatkichi 1,5, qobig‘iniki 1,4. Tola uchiga havodan tushgan nur o‘zakda to‘la ichki qaytish bilan tarqalishi uchun tola o‘qiga nisbatan eng katta tushish burchagi qancha?",
+   "A": "20,1°",
+   "B": "32,6°",
+   "C": "41,8°",
+   "D": "69°",
+   "kalit": "B",
+   "izoh": "O‘zak–qobiq chegarasida to‘la qaytish uchun sin φ ≥ 1,4/1,5, ya’ni o‘zakdagi nur o‘qqa nisbatan β ≤ 90° − φ. Tola uchida sinish qonuni: sin α = n₁ sin β ≤ √(n₁² − n₂²) ≈ 0,539. α_max ≈ 32,6°. Chegaraviy burchakning o‘zini (69°) javob deb olish nur yo‘nalishini o‘qqa emas, normalga nisbatan o‘lchashdir.",
+   "manba_bet": "677–682",
+   "tekshiruv": "degrees(asin((1.5**2-1.4**2)**0.5))",
+   "mavzular": [
+    "fzi_126",
+    "fzi_124"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Qalinligi 3 sm, sindirish ko‘rsatkichi 1,5 bo‘lgan shisha plastinkaga nur 60° burchak ostida tushdi. Plastinkadan chiqqan nur dastlabki yo‘nalishidan qancha masofaga suriladi?",
+   "A": "0,866 sm",
+   "B": "1,38 sm",
+   "C": "1,54 sm",
+   "D": "3 sm",
+   "kalit": "C",
+   "izoh": "Sinish burchagi: sin β = sin 60°/1,5 ≈ 0,577, β ≈ 35,3°. Plastinkadagi nur yo‘li d/cos β ≈ 3,67 sm. Surilish x = d sin(α − β)/cos β ≈ 1,54 sm; chiqqan nur tushgan nurga parallel. Plastinka qalinligini javob deb olish geometrik ma’noga ega emas.",
+   "manba_bet": "677–682",
+   "tekshiruv": "3*sin(radians(60)-asin(sin(radians(60))/1.5))/cos(asin(sin(radians(60))/1.5))",
+   "mavzular": [
+    "fzi_124"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linzadan 30 sm uzoqlikda buyum turibdi. Buyum va uning tasviri orasidagi masofani toping.",
+   "A": "12 sm",
+   "B": "30 sm",
+   "C": "60 sm",
+   "D": "90 sm",
+   "kalit": "D",
+   "izoh": "Linza formulasi: 1/d + 1/f = 1/F, bundan f = 1/(1/20 − 1/30) = 60 sm. Tasvir haqiqiy, linzaning narigi tomonida; buyum va tasvir orasi 30 + 60 = 90 sm. 60 sm — tasvirning linzadan masofasi. Ishorani adashtirish (12 sm) 1/F = 1/d − 1/f deb yozishdan kelib chiqadi.",
+   "manba_bet": "688–694",
+   "tekshiruv": "30+1/(1/20-1/30)",
+   "mavzular": [
+    "fzi_128"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Buyum va ekran orasidagi masofa 80 sm. Ular orasida fokus masofasi 15 sm bo‘lgan yig‘uvchi linza siljitilmoqda. Ekranda aniq tasvir hosil bo‘ladigan linzaning ikki holati orasidagi masofani toping.",
+   "A": "20 sm",
+   "B": "40 sm",
+   "C": "60 sm",
+   "D": "80 sm",
+   "kalit": "B",
+   "izoh": "d + f = L va 1/d + 1/f = 1/F dan d² − Ld + LF = 0. Ildizlar d = (80 ± √(6400 − 4800))/2 = 60 sm va 20 sm. Holatlar orasidagi masofa √(L² − 4LF) = 40 sm. Ikki holat simmetrik: biri kattalashtirilgan, ikkinchisi kichiklashtirilgan tasvir beradi.",
+   "manba_bet": "688–694",
+   "tekshiruv": "(80**2-4*80*15)**0.5",
+   "mavzular": [
+    "fzi_128"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Fokus masofasi 20 sm bo‘lgan sochuvchi linzadan 20 sm uzoqlikda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "6,67 sm (mavhum)",
+   "B": "10 sm (mavhum)",
+   "C": "20 sm (mavhum)",
+   "D": "40 sm (mavhum)",
+   "kalit": "B",
+   "izoh": "Sochuvchi linza uchun 1/d − 1/|f| = −1/|F|, bundan 1/|f| = 1/20 + 1/20 va |f| = 10 sm. Tasvir mavhum, to‘g‘ri, kichiklashgan (Γ = 0,5) va buyum tomonda joylashadi. Yig‘uvchi linzadagidek tasvir cheksizlikda yoki 20 sm da deb o‘ylash ishoralar qoidasini buzishdir. Sochuvchi linza har doim mavhum tasvir beradi.",
+   "manba_bet": "688–694",
+   "tekshiruv": "1/(1/20+1/20)",
+   "mavzular": [
+    "fzi_128",
+    "fzi_127"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Optik kuchlari +5 dptr va −3 dptr bo‘lgan ikki yupqa linza bir-biriga zich taqab qo‘yilgan. Tizimning fokus masofasini toping.",
+   "A": "12,5 sm",
+   "B": "13,3 sm",
+   "C": "50 sm",
+   "D": "53,3 sm",
+   "kalit": "C",
+   "izoh": "Zich taqalgan yupqa linzalar optik kuchlari qo‘shiladi: D = 5 − 3 = 2 dptr. F = 1/D = 0,5 m = 50 sm. Ishoralarni hisobga olmaslik 8 dptr va 12,5 sm beradi. Fokus masofalarini to‘g‘ridan to‘g‘ri qo‘shish yoki ayirish noto‘g‘ri.",
+   "manba_bet": "688–694",
+   "tekshiruv": "1/(5-3)*100",
+   "mavzular": [
+    "fzi_128"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yaqindan ko‘ruvchi odam 40 sm dan uzoqdagi narsalarni aniq ko‘rmaydi. Unga uzoqni yaxshi ko‘rishi uchun qanday optik kuchli ko‘zoynak kerak?",
+   "A": "−4 dptr",
+   "B": "−2,5 dptr",
+   "C": "−0,4 dptr",
+   "D": "+2,5 dptr",
+   "kalit": "B",
+   "izoh": "Ko‘zoynak cheksizlikdagi buyumning mavhum tasvirini aniq ko‘rish chegarasida (40 sm da) hosil qilishi kerak. Bu sochuvchi linza: F = −40 sm, D = −2,5 dptr. Musbat ishora (yig‘uvchi linza) uzoqdan ko‘ruvchi ko‘z uchun. −4 dptr javobi eng yaxshi ko‘rish masofasi (25 sm) bilan adashtirishdan kelib chiqadi.",
+   "manba_bet": "695–700",
+   "tekshiruv": "-1/0.4",
+   "mavzular": [
+    "fzi_129"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Rentgen trubkasiga 50 kV kuchlanish berilgan. Trubka nurlanishining eng qisqa to‘lqin uzunligini toping. h = 6,63·10⁻³⁴ J·s, c = 3·10⁸ m/s, e = 1,6·10⁻¹⁹ C.",
+   "A": "2,49 pm",
+   "B": "12,4 pm",
+   "C": "24,9 pm",
+   "D": "49,7 pm",
+   "kalit": "C",
+   "izoh": "Elektron anodga eU energiya bilan yetadi; uni bitta fotonga to‘liq berganda eng qisqa to‘lqin hosil bo‘ladi. λ_min = hc/(eU) ≈ 2,49·10⁻¹¹ m ≈ 24,9 pm. Kuchlanish oshirilsa, λ_min kamayadi — nurlar «qattiqlashadi». Spektrning qisqa to‘lqinli chegarasi anod materialiga bog‘liq emas.",
+   "manba_bet": "741–746",
+   "tekshiruv": "6.63e-34*3e8/(1.6e-19*50e3)*1e12",
+   "mavzular": [
+    "fzi_137",
+    "fzi_136"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Mikroskop obyektivining fokus masofasi 4 mm, okulyarniki 25 mm, tubus uzunligi (fokuslar orasidagi masofa) 16 sm. Eng yaxshi ko‘rish masofasi 25 sm. Mikroskopning kattalashtirishini toping.",
+   "A": "40 marta",
+   "B": "62,5 marta",
+   "C": "400 marta",
+   "D": "1 600 marta",
+   "kalit": "C",
+   "izoh": "Mikroskop kattalashtirishi Γ = δD/(F₁F₂). Γ = 160·250/(4·25) = 400 marta. Faqat obyektiv yoki faqat okulyar kattalashtirishini olish (40 yoki 62,5) — tizimni to‘liq ko‘rmaslik. Umumiy kattalashtirish ikki bosqich kattalashtirishlari ko‘paytmasiga teng.",
+   "manba_bet": "695–700",
+   "tekshiruv": "160*250/(4*25)",
+   "mavzular": [
+    "fzi_129"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yung tajribasida tirqishlar orasidagi masofa 0,5 mm, ekrangacha masofa 2 m, yorug‘lik to‘lqin uzunligi 500 nm. Ekrandagi qo‘shni yorug‘ yo‘llar orasidagi masofani toping.",
+   "A": "4 mm",
+   "B": "2 mm",
+   "C": "1 mm",
+   "D": "0,2 mm",
+   "kalit": "B",
+   "izoh": "Interferension yo‘llar kengligi Δx = λL/d. Δx = 5·10⁻⁷·2/5·10⁻⁴ = 2·10⁻³ m = 2 mm. Yorug‘ va qorong‘i yo‘l orasidagi masofa bundan ikki baravar kichik (1 mm). Tirqishlarni yaqinlashtirsak, yo‘llar kengayadi.",
+   "manba_bet": "701–706",
+   "tekshiruv": "500e-9*2/0.5e-3*1000",
+   "mavzular": [
+    "fzi_130"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sovun pardasi (n = 1,33) havoda turibdi va unga tik tushgan 532 nm to‘lqin uzunlikli yashil yorug‘likni eng kuchli qaytaradi. Pardaning eng kichik qalinligini toping.",
+   "A": "100 nm",
+   "B": "133 nm",
+   "C": "200 nm",
+   "D": "400 nm",
+   "kalit": "A",
+   "izoh": "Parda yuqori sirtidan qaytgan nur yarim to‘lqin yo‘qotadi, pastki sirtidan qaytgani esa yo‘qotmaydi. Maksimum sharti: 2nd + λ/2 = kλ, eng kichik qalinlik k = 1 da: d = λ/(4n) = 100 nm. Yarim to‘lqin yo‘qotishni hisobga olmaslik d = λ/(2n) = 200 nm beradi — bu qaytgan yorug‘lik minimumi. Sindirish ko‘rsatkichiga bo‘lishni unutish (133 nm) parda ichidagi to‘lqin uzunligi qisqarishini e’tiborsiz qoldiradi.",
+   "manba_bet": "701–706",
+   "tekshiruv": "532/(4*1.33)",
+   "mavzular": [
+    "fzi_130"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Har millimetrida 500 ta shtrix bo‘lgan difraksion panjaraga 600 nm to‘lqin uzunlikli yorug‘lik tik tushmoqda. Ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "3 ta",
+   "B": "4 ta",
+   "C": "6 ta",
+   "D": "7 ta",
+   "kalit": "D",
+   "izoh": "Panjara davri d = 1/500 mm = 2 μm. Eng katta tartib k ≤ d/λ = 3,33, ya’ni k_max = 3. Markaziy maksimum va ikki tomonda 3 tadan: jami 2·3 + 1 = 7 ta. Faqat bir tomondagi maksimumlarni sanash (3 ta) yoki markaziyni unutish (6 ta) tipik xatolar.",
+   "manba_bet": "707–711",
+   "tekshiruv": "2*floor(1e-3/500/600e-9)+1",
+   "mavzular": [
+    "fzi_131"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Davri 2 μm bo‘lgan difraksion panjaraga 500 nm to‘lqin uzunlikli yorug‘lik tik tushmoqda. Ikkinchi tartibli maksimum qanday burchak ostida kuzatiladi?",
+   "A": "14,5°",
+   "B": "28,6°",
+   "C": "30°",
+   "D": "60°",
+   "kalit": "C",
+   "izoh": "Panjara formulasi: d sin φ = kλ. sin φ = 2·5·10⁻⁷/2·10⁻⁶ = 0,5, φ = 30°. Birinchi tartib uchun burchak ≈ 14,5° — ikkinchisi uning ikki barobari emas, chunki sinus chiziqli emas. Radianni gradus deb olish (≈ 28,6) ham xato.",
+   "manba_bet": "707–711",
+   "tekshiruv": "degrees(asin(2*500e-9/2e-6))",
+   "mavzular": [
+    "fzi_131"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tabiiy yorug‘lik bir-biriga nisbatan o‘tkazish tekisliklari 60° burilgan ikki polyaroiddan o‘tdi. O‘tgan yorug‘lik intensivligi boshlang‘ich intensivlikning necha foizini tashkil qiladi? Yutilish yo‘q.",
+   "A": "6,25 %",
+   "B": "12,5 %",
+   "C": "25 %",
+   "D": "50 %",
+   "kalit": "B",
+   "izoh": "Birinchi polyaroid tabiiy yorug‘likning yarmini o‘tkazadi va uni qutblaydi. Ikkinchisidan Malyus qonuni bo‘yicha I = I₁cos²60° = I₁/4 o‘tadi. Jami I₀/8 = 12,5 %. Birinchi polyaroidda yarmi yo‘qolishini unutish 25 % beradi.",
+   "manba_bet": "718–726",
+   "tekshiruv": "0.5*cos(radians(60))**2*100",
+   "mavzular": [
+    "fzi_132"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yorug‘lik havodan sindirish ko‘rsatkichi √3 bo‘lgan shishaga Bryuster burchagi ostida tushmoqda. Sinish burchagini toping.",
+   "A": "30°",
+   "B": "35,3°",
+   "C": "45°",
+   "D": "60°",
+   "kalit": "A",
+   "izoh": "Bryuster sharti: tg α_B = n = √3, ya’ni α_B = 60°. Bu holda qaytgan va singan nurlar perpendikulyar: β = 90° − 60° = 30°. Sinish qonuni bilan tekshiramiz: sin 60°/sin 30° = √3. Qaytgan nur bu holda to‘liq qutblangan bo‘ladi.",
+   "manba_bet": "718–726",
+   "tekshiruv": "90-degrees(atan(3**0.5))",
+   "mavzular": [
+    "fzi_132",
+    "fzi_124"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Myuonning xususiy yashash vaqti 2,2 μs. U atmosferada 0,99c tezlik bilan harakatlanmoqda. Yerdagi kuzatuvchi nuqtai nazaridan myuon yemirilguncha qancha masofa o‘tadi? c = 3·10⁸ m/s.",
+   "A": "4,63 km",
+   "B": "0,0922 km",
+   "C": "0,653 km",
+   "D": "32,8 km",
+   "kalit": "A",
+   "izoh": "Harakatlanayotgan soat sekin yuradi: τ = τ₀/√(1 − v²/c²) ≈ 2,2·7,09 ≈ 15,6 μs. Masofa l = vτ ≈ 0,99·3·10⁸·1,56·10⁻⁵ ≈ 4,63 km. Klassik hisob (0,65 km) myuonlar atmosfera ostiga yetib kelishini tushuntira olmaydi. Myuon sistemasida esa atmosfera qalinligi shuncha marta qisqargan bo‘ladi.",
+   "manba_bet": "727–732",
+   "tekshiruv": "0.99*3e8*2.2e-6/(1-0.99**2)**0.5/1000",
+   "mavzular": [
+    "fzi_133"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sterjen o‘z uzunligi bo‘ylab harakatlanmoqda. Qo‘zg‘almas kuzatuvchi o‘lchagan uzunligi xususiy uzunligining yarmiga teng bo‘lishi uchun sterjen qanday tezlikda harakatlanishi kerak? Javobni c ulushlarida bering.",
+   "A": "0,5c",
+   "B": "0,707c",
+   "C": "0,75c",
+   "D": "0,866c",
+   "kalit": "D",
+   "izoh": "Uzunlik qisqarishi: l = l₀√(1 − v²/c²). √(1 − v²/c²) = 0,5, bundan v = c√0,75 ≈ 0,866c. Tezlikni uzunlik qisqarishiga chiziqli bog‘liq deb olish (0,5c) noto‘g‘ri. 0,75 — ildiz chiqarilmagan qiymat.",
+   "manba_bet": "727–732",
+   "tekshiruv": "(1-0.5**2)**0.5",
+   "mavzular": [
+    "fzi_133"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "1 g modda massasiga ekvivalent energiyani toshko‘mir yoqib olish uchun qancha ko‘mir kerak? Ko‘mirning solishtirma yonish issiqligi 3·10⁷ J/kg, c = 3·10⁸ m/s.",
+   "A": "3 000 t",
+   "B": "10 t",
+   "C": "300 t",
+   "D": "3·10⁶ t",
+   "kalit": "A",
+   "izoh": "Massa–energiya bog‘lanishi: E = mc² = 10⁻³·9·10¹⁶ = 9·10¹³ J. Ko‘mir massasi m = E/q = 9·10¹³/3·10⁷ = 3·10⁶ kg = 3000 t. Massani grammda qoldirish 1000 marta katta natija beradi. Yadro reaksiyalarida massaning juda kichik qismi energiyaga aylansa ham, ulkan energiya ajraladi.",
+   "manba_bet": "733–740",
+   "tekshiruv": "1e-3*(3e8)**2/3e7/1000",
+   "mavzular": [
+    "fzi_134"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Elektronning kinetik energiyasi uning tinchlikdagi energiyasiga teng. Elektron tezligini c ulushlarida toping.",
+   "A": "0,5c",
+   "B": "0,707c",
+   "C": "1,41c",
+   "D": "0,866c",
+   "kalit": "D",
+   "izoh": "To‘liq energiya E = E₀ + E_k = 2mc², ya’ni γ = 2. 1/√(1 − v²/c²) = 2, bundan v = c√(3/4) ≈ 0,866c. Klassik formula mv²/2 = mc² dan v = √2·c chiqadi — yorug‘likdan tez, bu mumkin emas. Yuqori energiyalarda faqat relyativistik formulalar to‘g‘ri.",
+   "manba_bet": "733–740",
+   "tekshiruv": "(1-1/2**2)**0.5",
+   "mavzular": [
+    "fzi_134",
+    "fzi_133"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Quvvati 1 mW bo‘lgan lazer 500 nm to‘lqin uzunlikli yorug‘lik chiqaradi. Lazer har sekundda nechta foton chiqaradi? h = 6,63·10⁻³⁴ J·s, c = 3·10⁸ m/s.",
+   "A": "2,51·10¹⁵ ta",
+   "B": "2,51·10¹² ta",
+   "C": "6,25·10¹⁵ ta",
+   "D": "2,51·10¹⁸ ta",
+   "kalit": "A",
+   "izoh": "Bitta foton energiyasi E = hc/λ ≈ 3,98·10⁻¹⁹ J (≈ 2,5 eV). Sekundiga fotonlar soni N = P/E = 10⁻³/3,98·10⁻¹⁹ ≈ 2,5·10¹⁵. Quvvatni elementar zaryadga bo‘lish (6,25·10¹⁵) foton energiyasini 1 eV deb olishga teng. Kichik lazer ham juda ko‘p foton chiqaradi — shuning uchun yorug‘lik uzluksiz ko‘rinadi.",
+   "manba_bet": "741–746",
+   "tekshiruv": "1e-3*500e-9/(6.63e-34*3e8)",
+   "mavzular": [
+    "fzi_136"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Chiqish ishi 2 eV bo‘lgan metall 400 nm to‘lqin uzunlikli yorug‘lik bilan yoritildi. Fotoelektronlarni to‘xtatuvchi kuchlanishni toping. hc = 1240 eV·nm.",
+   "A": "5,1 V",
+   "B": "3,1 V",
+   "C": "2 V",
+   "D": "1,1 V",
+   "kalit": "D",
+   "izoh": "Foton energiyasi hc/λ = 1240/400 = 3,1 eV. Eynshteyn tenglamasi: E_k max = 3,1 − 2 = 1,1 eV. To‘xtatuvchi kuchlanish eU = E_k max, U = 1,1 V. Foton energiyasini to‘g‘ridan to‘g‘ri kuchlanish deb olish (3,1 V) chiqish ishini unutishdir.",
+   "manba_bet": "747–752",
+   "tekshiruv": "1240/400-2",
+   "mavzular": [
+    "fzi_138"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Volframning chiqish ishi 4,5 eV. Volfram uchun fotoeffektning qizil chegarasi (eng katta to‘lqin uzunligi) qancha? hc = 1240 eV·nm.",
+   "A": "276 nm",
+   "B": "138 nm",
+   "C": "372 nm",
+   "D": "551 nm",
+   "kalit": "A",
+   "izoh": "Qizil chegarada foton energiyasi chiqish ishiga teng: hc/λ₀ = A. λ₀ = 1240/4,5 ≈ 276 nm — ultrabinafsha soha. Bundan uzun to‘lqinli yorug‘lik, intensivligi qanchalik katta bo‘lmasin, fotoeffekt bermaydi. Shuning uchun volfram ko‘rinadigan yorug‘likka sezgir emas.",
+   "manba_bet": "747–752",
+   "tekshiruv": "1240/4.5",
+   "mavzular": [
+    "fzi_138"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Fotoeffektda to‘xtatuvchi kuchlanishning yorug‘lik chastotasiga bog‘liqlik grafigi berilgan. Metallning chiqish ishini toping. h = 6,63·10⁻³⁴ J·s, e = 1,6·10⁻¹⁹ C.",
+   "A": "0,414 eV",
+   "B": "1,04 eV",
+   "C": "4,14 eV",
+   "D": "2,07 eV",
+   "kalit": "D",
+   "izoh": "Grafik chastota o‘qini qizil chegara ν₀ = 5·10¹⁴ Hz da kesadi. Chiqish ishi A = hν₀ = 6,63·10⁻³⁴·5·10¹⁴ ≈ 3,3·10⁻¹⁹ J ≈ 2,07 eV. Grafik qiyaligi h/e — u barcha metallar uchun bir xil. Grafikdagi eng katta chastotani olish chiqish ishini ikki baravar oshiradi.",
+   "manba_bet": "747–752",
+   "tekshiruv": "6.63e-34*5e14/1.6e-19",
+   "mavzular": [
+    "fzi_138"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, 10¹⁴ Hz",
+    "y": "U, V",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        5,
+        0
+       ],
+       [
+        10,
+        2.07
+       ],
+       [
+        12,
+        2.9
+       ]
+      ],
+      "nom": "U"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Quvvati 1 W bo‘lgan lazer nuri ideal ko‘zguga tik tushib, to‘liq qaytmoqda. Nurning ko‘zguga bosim kuchini toping. c = 3·10⁸ m/s.",
+   "A": "6,67 nN",
+   "B": "0 nN",
+   "C": "3,33 nN",
+   "D": "13,3 nN",
+   "kalit": "A",
+   "izoh": "Yorug‘lik impulsi oqimi P/c ga teng. To‘liq qaytishda impuls o‘zgarishi ikki baravar: F = 2P/c ≈ 6,67·10⁻⁹ N. 3,33 nN — qora (yutuvchi) sirt uchun javob. Bu kuch juda kichik, lekin quyosh yelkanlari aynan shu hodisaga asoslangan.",
+   "manba_bet": "753–758",
+   "tekshiruv": "2*1/3e8*1e9",
+   "mavzular": [
+    "fzi_136"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch holatdan 100 V potensiallar farqida tezlatilgan elektronning de-Broyl to‘lqin uzunligini toping. h = 6,63·10⁻³⁴ J·s, mₑ = 9,1·10⁻³¹ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "0,0614 nm",
+   "B": "0,174 nm",
+   "C": "0,246 nm",
+   "D": "0,123 nm",
+   "kalit": "D",
+   "izoh": "Elektron impulsi p = √(2meU) ≈ 5,4·10⁻²⁴ kg·m/s. de-Broyl to‘lqin uzunligi λ = h/p ≈ 1,23·10⁻¹⁰ m = 0,123 nm. Bu kristall panjara davriga yaqin — shuning uchun elektronlar kristallda difraksiyalanadi. Impulsdagi 2 ni unutish 0,174 nm beradi.",
+   "manba_bet": "759–764",
+   "tekshiruv": "6.63e-34/(2*9.1e-31*1.6e-19*100)**0.5*1e9",
+   "mavzular": [
+    "fzi_136"
+   ]
+  }
+ ]
+}

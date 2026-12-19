@@ -1,0 +1,445 @@
+#!/usr/bin/env python3
+# Yakuniy 100 ta savol: asl savollardan (saqlangan/tahrirlangan/ko'chirilgan) + yangilar → qism_1..5.json, yakuniy_xom.json
+import json, os, copy
+P = os.path.dirname(os.path.abspath(__file__))
+asl = {t["asl_id"]: t for t in json.load(open(f"{P}/asl.json", encoding="utf-8"))["testlar"]}
+xar = json.load(open(f"{P}/xarita.json", encoding="utf-8"))
+E = {e["id"]: e for e in xar["elementlar"]}
+au = {a["asl_id"]: a for a in json.load(open(f"{P}/audit.json", encoding="utf-8"))}
+
+
+def aid(n): return f"trd_11_021#{n:03d}"
+
+
+def fix(s):
+    return s.replace("O'", "O‘").replace("o'", "o‘").replace("g'", "g‘").replace("G'", "G‘")
+
+
+# ---------- asl savollardan olinadiganlar ----------
+# n: dict(d=daraja, tur, kog, be, dz, [izoh], [savol], [A..D], [ms], [rasm_fix])
+K = {
+ 1: dict(d=1, tur="Fakt", kog="eslash", be=["02"], dz="1991-yil — mustaqillik yili; 1993 va 1994-yillar keyingi aloqalarga tegishli (1994-yil mayda Yaponiyada oliy darajadagi uchrashuv bo‘lgan)."),
+ 2: dict(d=1, tur="Fakt", kog="eslash", be=["04"], dz="Sindzo Abe — 2015-yilda O‘zbekistonga kelgan Yaponiya Bosh vaziri; Narendra Modi va Narasimxa Rao — Hindiston Bosh vazirlari."),
+ 3: dict(d=1, tur="Fakt", kog="eslash", be=["06"], dz="Amir Temur, Mirzo Ulug‘bek va Imom Buxoriy haykallari haqida mavzuda ma’lumot yo‘q; Soka universitetida Navoiy haykali o‘rnatilgan."),
+ 4: dict(d=1, tur="Fakt", kog="eslash", be=["08"], dz="5,8 mlrd — raqamlar o‘rni almashgan; 12 mlrd darslikda yo‘q; 8,5 mln — o‘lchov birligi xato (mlrd emas)."),
+ 5: dict(d=1, tur="Fakt", kog="eslash", be=["11"], dz="Tokio — Navoiy haykali o‘rnatilgan shahar; Nyu-Dehli va Samarqand bayonnoma imzolangan joy sifatida tilga olinmagan."),
+ 6: dict(d=1, tur="Fakt", kog="eslash", be=["11"], savol="Hindiston bilan diplomatik munosabatlar o‘rnatilganini rasmiylashtirgan bayonnoma qaysi oy va yilda imzolangan?",
+         dz="1991-yil avgust — Karimovning Hindistonga ilk rasmiy tashrifi; 1992-yil yanvar — Yaponiya va Koreya bilan diplomatik munosabatlar; 1993-yil may — Narasimxa Rao tashrifi."),
+ 7: dict(d=1, tur="Fakt", kog="eslash", be=["13"], dz="1993-yil may — Narasimxa Rao tashrifi; 2011-yil may — Prezidentning davlat tashrifi; 1992-yil mart — diplomatik bayonnoma sanasi."),
+ 8: dict(d=1, tur="Fakt", kog="eslash", be=["12"], dz="12 — Koreya Respublikasi bilan oliy darajadagi uchrashuvlar soni; 3 va 7 darslikda uchramaydi."),
+ 9: dict(d=1, tur="Fakt", kog="eslash", be=["14"], dz="M. Singx 2006-yilda, Narendra Modi 2015-yilda kelgan; Jun’itiro Koidzumi — Yaponiya Bosh vaziri."),
+ 10: dict(d=1, tur="Fakt", kog="eslash", be=["18"], dz="Narasimxa Rao 1993-yilda, M. Singx 2006-yilda kelgan; Sindzo Abe — Yaponiya Bosh vaziri, 2015-yil oktabrda kelgan."),
+ 11: dict(d=1, tur="Fakt", kog="eslash", be=["21"], dz="Diplomatik bayonnoma (1992) va savdo-iqtisodiy bitim (1993) ham imzolangan, lekin darslik eng muhimi deb Strategik sheriklik bayonotini ko‘rsatadi; Hindiston bilan «do‘stlik va hamkorlik shartnomasi» tilga olinmagan."),
+ 12: dict(d=1, tur="Fakt", kog="eslash", be=["22"], dz="400 — Koreya investitsiyasi ishtirokidagi korxonalar; 40 — Hindiston bilan qabul qilingan hujjatlar (40 ga yaqin); 12 — Koreya bilan oliy darajadagi uchrashuvlar."),
+ 13: dict(d=1, tur="Fakt", kog="eslash", be=["29"], dz="60 — Hindiston sarmoyasi ishtirokidagi korxonalar; 40 — hujjatlar va «yo‘l xaritalari» soni; 4000 darslikda yo‘q."),
+ 14: dict(d=1, tur="Fakt", kog="eslash", be=["23"], dz="1991-yil dekabr — mustaqillikning tan olinishi; 1992-yil mart — Hindiston bilan bayonnoma; 2012-yil sentabr — O‘zbekiston rahbarining Koreyaga tashrifi."),
+ 15: dict(d=1, tur="Fakt", kog="eslash", be=["27"], savol="2014-yil iyunda O‘zbekistonga rasmiy tashrif bilan kelgan xorijiy davlat rahbari kim?",
+          A="Park Geunhe", B="Sindzo Abe", C="Mun Chje In", D="Narendra Modi", kalit="A",
+          izoh="Darslikka ko‘ra, 2014-yil iyunda Koreya Respublikasi Prezidenti Park Geunhe O‘zbekistonga rasmiy tashrif buyurgan.",
+          dz="Mun Chje In 2017-yilda Sh. Mirziyoyevni Koreyaga taklif qilgan; Sindzo Abe (oktabr) va Narendra Modi (iyun) O‘zbekistonga 2015-yilda kelgan."),
+ 16: dict(d=1, tur="Fakt", kog="eslash", be=["25"], dz="40 — Hindiston bilan qabul qilingan hujjatlar; 5 — Karimovning Hindistonga tashriflari; 8 darslikda uchramaydi."),
+ 17: dict(d=1, tur="Fakt", kog="eslash", be=["32"], dz="Park Geunhe 2014-yilda O‘zbekistonga kelgan; Koidzumi va Modi — Yaponiya va Hindiston Bosh vazirlari."),
+ 18: dict(d=1, tur="Fakt", kog="eslash", be=["36"], dz="60 — Hindiston sarmoyali korxonalar; 12 — Koreya bilan oliy darajadagi uchrashuvlar; 10 — Janubi-sharqiy Osiyodagi rivojlanayotgan mamlakatlar soni."),
+ 19: dict(d=1, tur="Tushuncha", kog="eslash", be=["42"], savol="Xalqaro munosabatlarda «ikki tomonlama aloqalar» atamasi qanday ma’noni bildiradi?", C="Bir davlat ichidagi ikki muassasaning o‘zaro aloqalari",
+          izoh="Darslikdagi atamalar izohiga ko‘ra, ikki tomonlama aloqalar — xalqaro munosabatlarda ikkita mustaqil subyektning, ya’ni ikki davlat yoki ikki xalqaro tashkilotning o‘zaro aloqalari.",
+          dz="Ta’rif rahbarlarning shaxsiy uchrashuvlari bilan cheklanmaydi; bir davlat ichidagi muassasalar mustaqil xalqaro subyekt emas; uch va undan ortiq davlat aloqalari ko‘p tomonlama hisoblanadi."),
+ 20: dict(d=1, tur="Fakt", kog="eslash", be=["34"], dz="«Tarixiy burilish yasovchi» — 2017-yilgi tashrifga berilgan baho, kitob nomi emas; qolgan ikki nom darslikda uchramaydi."),
+ 21: dict(d=2, tur="Taqqoslash", kog="tushunish", be=["44", "02", "23"], dz="1992-yil mart — Hindiston bilan bayonnoma sanasi; 1991-yil dekabrda Koreya O‘zbekiston mustaqilligini tan olgan, diplomatik munosabatlar esa keyin o‘rnatilgan."),
+ 23: dict(d=2, tur="Tushuncha", kog="tushunish", be=["05", "04"], savol="2002-yilgi Karimov–Koidzumi Qo‘shma bayonoti darslikda qanday hujjat sifatida baholangan?",
+          A="Qarashlar o‘xshashligi va hamkorlikni kengaytirish istagini tasdiqlagan hujjat",
+          B="Yaponiya sarmoyasini sanoatga jalb etish bo‘yicha savdo-iqtisodiy bitim",
+          C="Ikki davlat o‘rtasida harbiy-siyosiy ittifoq tuzish to‘g‘risidagi shartnoma",
+          D="Diplomatik munosabatlarni o‘rnatish to‘g‘risidagi dastlabki bayonnoma", kalit="A",
+          izoh="Darslikka ko‘ra, 2002-yilgi Qo‘shma bayonot tomonlarning xalqaro muammolar bo‘yicha qarashlari o‘xshashligini va ko‘p qirrali hamkorlikni kengaytirishga intilishini tasdiqlovchi rasmiy hujjat bo‘lib qoldi.",
+          dz="Investitsiya jalb etish bitimlari 2011-yilda tuzilgan; harbiy ittifoq haqida darslikda gap yo‘q; diplomatik munosabatlar 1992-yil yanvarda o‘rnatilgan."),
+ 24: dict(d=2, tur="Fakt", kog="tushunish", be=["07"], dz="Moliya, investitsiya, muqobil energetika va madaniyat — Koreya bilan 2014-yilgi hujjatlar sohalari; qolgan ikki ro‘yxat darslikda Yaponiya bilan bog‘lanmagan."),
+ 25: dict(d=2, tur="Taqqoslash", kog="tushunish", be=["03"], dz="1994-yil may, 2002-yil iyul va 2011-yil fevraldagi uchrashuvlar Yaponiyada o‘tgan."),
+ 28: dict(d=2, tur="Fakt", kog="tushunish", be=["14"], dz="Strategik sheriklik bayonoti — Hindiston bilan keyingi eng muhim hujjat; deklaratsiya — Koreya bilan 2014-yilda; diplomatik bayonnoma 1992-yilda imzolangan."),
+ 32: dict(d=2, tur="Fakt", kog="tushunish", be=["26"], dz="Qo‘shma deklaratsiya 2014-yilda imzolangan; diplomatik bayonnoma Hindiston bilan 1992-yilda; «yo‘l xaritalari» xalqaro kelishuvlarni bajarish uchun tuzilgan."),
+ 33: dict(d=2, tur="Fakt", kog="tushunish", be=["27"], savol="2014-yil iyunda Park Geunhening O‘zbekistonga tashrifi chog‘ida qaysi hujjat imzolangan?",
+          A="Do‘stlik, strategik sheriklik va hamkorlik to‘g‘risida Qo‘shma bayonot",
+          C="Hamkorlik holatiga baho bergan va ustuvor yo‘nalishlarni belgilagan Qo‘shma bayonot",
+          D="Davlatlararo munosabatlar va hamkorlik prinsiplari to‘g‘risidagi shartnoma",
+          dz="Do‘stlik, strategik sheriklik va hamkorlik bayonoti Yaponiya bilan 2002-yilda; hamkorlikka baho bergan bayonot Koreya bilan 2012-yilda; prinsiplar shartnomasi Hindiston bilan 1993-yilda imzolangan."),
+ 34: dict(d=2, tur="Fakt", kog="tushunish", be=["28"], dz="Neft-gaz, kimyo, mashinasozlik, to‘qimachilik — Yaponiya bilan 2011-yilgi bitimlar sohalari; qolgan ro‘yxatlar 2014-yilgi hujjatlarga tegishli emas."),
+ 35: dict(d=2, tur="Xronologiya", kog="tushunish", be=["23"], dz="2012 va 2014-yillar — keyingi tashriflar sanalari; 1992-yil mart — Hindiston bilan bayonnoma; mustaqillik diplomatik munosabatlardan oldin tan olingan."),
+ 36: dict(d=2, tur="Fakt", kog="eslash", be=["31"], dz="Qolgan muassasalar darslikda koreys tili markazlari bilan bog‘lanmagan."),
+ 37: dict(d=2, tur="Tushuncha", kog="tushunish", be=["32"], dz="Birinchi rasmiy tashrif Hindistonga (1991) tegishli; diplomatik munosabatlar 1992-yilda o‘rnatilgan; tashrif norasmiy bo‘lmagan."),
+ 39: dict(d=2, tur="Fakt", kog="eslash", be=["38"], dz="Yaponiya, Hindiston, Koreya Janubi-sharqiy Osiyoga kirmaydi; darslikda Vetnam, Filippin, Laos, Kambodja ajralib turuvchi mamlakatlar sifatida tilga olinmagan."),
+ 40: dict(d=2, tur="Fakt", kog="tushunish", be=["30"], dz="Koreys tili va madaniyati markazlari ikki oliy ta’lim muassasasida ishlaydi; Koreya savdo markazi va Yaponiya ta’lim markazi darslikda tilga olinmagan."),
+ 52: dict(d=2, tur="Sabab-oqibat", kog="tushunish", be=["26"], izoh="Darslikka ko‘ra, 2012-yil sentabrdagi tashrif yakunida qabul qilingan Qo‘shma bayonotda tomonlarning ko‘p taraflama hamkorligi holatiga baho berildi va munosabatlarning istiqboldagi ustuvor yo‘nalishlari belgilandi.", A="O‘zbekiston mustaqilligi tan olinib, diplomatik munosabatlar o‘rnatildi", B="Strategik sherikchilikni chuqurlashtirish to‘g‘risida deklaratsiya imzolandi", C="Koreya investitsiyasi bilan 400 dan ortiq korxona ochishga qaror qilindi", dz="Mustaqillik 1991-yilda tan olingan, diplomatik munosabatlar 1992-yilda o‘rnatilgan; deklaratsiya 2014-yilda imzolangan; 400 dan ortiq korxona — umumiy natija, 2012-yilgi qaror emas."),
+ 54: dict(d=2, tur="Fakt", kog="tushunish", be=["33"], dz="Moliya, investitsiya va muqobil energetika — 2014-yilgi hujjatlar; neft-gaz va to‘qimachilik — Yaponiya bilan 2011-yilgi bitimlar; harbiy soha tilga olinmagan."),
+ 55: dict(d=2, tur="Tushuncha", kog="tushunish", be=["35"], dz="Darslikda faol va tashabbuskor kurs ta’kidlangan; bir davlat bilan cheklanish yoki chetda turish bu kursga zid."),
+ 56: dict(d=2, tur="Sabab-oqibat", kog="tushunish", be=["36"], dz="«Yo‘l xaritalari» diplomatik aloqa o‘rnatish, elchixona ochish yoki investitsiyani cheklash uchun emas, qabul qilingan hujjatlarni bajarish uchun tuzilgan."),
+ 58: dict(d=2, tur="Tushuncha", kog="tushunish", be=["38", "37"], dz="Mintaqada o‘nta mamlakat bor; Yaponiya bu mintaqaga kirmaydi; «strategik sheriklar toifasi» darslikda bu mamlakatlarga nisbatan ishlatilmagan."),
+ 59: dict(d=2, tur="Tushuncha", kog="tushunish", be=["43"], A="Xorijiy sarmoyani jalb etish orqali savdo aloqalarining kengayib borishi", B="Ikki davlat yoki ikki xalqaro tashkilot o‘rtasidagi aloqalarning rivojlanishi", C="Asosan qishloq xo‘jaligi mahsulotlari ishlab chiqarishning ko‘payishi", D="Og‘ir va yengil sanoat hamda iqtisodiy yuksalishga hal qiluvchi tarmoqlar rivoji", dz="Ikki davlat yoki ikki xalqaro tashkilot aloqalari — «ikki tomonlama aloqalar» ta’rifi; savdo aloqalari va qishloq xo‘jaligi industrial rivojlanish ta’rifiga kirmaydi."),
+ 71: dict(d=2, tur="Tushuncha", kog="tushunish", be=["42"], dz="Uch davlat, ko‘plab hamkorlar yoki bir guruh mamlakatlar bilan aloqalarda subyektlar ikkitadan ko‘p."),
+ 43: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["04", "08"], dz="Koidzumi bilan uchrashuv 2002-yilda Yaponiyada bo‘lgan; Abe 2015-yilda kelgan; diplomatik munosabatlar 1992-yilda o‘rnatilgan."),
+ 44: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["06", "04", "07"], dz="Abe tashrifi 2015-yilda, ya’ni 2011-yildan keyin; 1994-yilgi uchrashuv va 1992-yilgi diplomatik munosabatlar 2002-yildan oldin."),
+ 45: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["13", "11", "14"], dz="Rao tashrifi (1993) bayonnomadan (1992) keyin; birinchi rasmiy tashrif (1991) bayonnomadan oldin bo‘lgan."),
+ 46: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["14", "16", "18"], dz="Modi 2015-yilda — eng oxirgi; Singx 2006-yilda — Rao (1993) dan keyin."),
+ 47: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["14", "15"], dz="Rao 1993-yilda O‘zbekistonga kelgan; Karimovning birinchi tashrifi 1991-yilda bo‘lgan; Rao Yaponiyaga bormagan."),
+ 50: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["23", "26", "27"], dz="Diplomatik munosabatlar mustaqillik tan olingandan keyin o‘rnatilgan; Qo‘shma bayonot (2012) Park Geunhe tashrifidan (2014) oldin."),
+ 53: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["32", "27"], dz="Park Geunhe 2014-yilda O‘zbekistonga kelgan, Mirziyoyevni 2017-yilda Mun Chje In taklif qilgan; 2012 va 2015-yillar bu Prezidentlar bilan bog‘lanmagan."),
+ 57: dict(d=3, tur="Sabab-oqibat", kog="tushunish", be=["39", "37"], savol="Nima sababdan Janubi-sharqiy Osiyo mamlakatlarining tajribasi O‘zbekiston uchun foydali hisoblanadi?",
+          B="Ular Yaponiya va Koreya Respublikasi bilan harbiy-siyosiy ittifoqda bo‘lgan",
+          C="Ular O‘zbekiston bilan umumiy chegara va o‘xshash tabiiy sharoitga ega",
+          D="Ular O‘zbekistonda yuzlab qo‘shma korxona tashkil etgan yirik sarmoyadorlar",
+          dz="Ittifoq, umumiy chegara haqida darslikda gap yo‘q; yuzlab korxonalar Koreya investitsiyasi bilan bog‘liq."),
+ 60: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["45", "04", "21"], savol="Yaponiya va Hindiston bilan imzolangan strategik sheriklikka oid hujjatlar to‘g‘ri ko‘rsatilgan javobni toping.", D="Yaponiya bilan 1992-yil bayonnoma; Hindiston bilan 1993-yil savdo-iqtisodiy bitim",
+          dz="Yaponiya bilan 2012-yilda hujjat tilga olinmagan; Qo‘shma deklaratsiya (2014) Koreyaga tegishli; 1992-yilgi bayonnoma va 1993-yilgi bitimlar strategik sheriklik hujjati emas."),
+ 62: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["46", "18", "08"], savol="2015-yilda Osiyoning ikki davlati Bosh vazirlari O‘zbekistonga tashrif buyurgan. Ular kimlar edi va qaysi oyda kelgan?",
+          dz="M. Singx 2006-yilda kelgan; Modi mayda emas, iyunda; Abe iyunda emas, oktabrda kelgan."),
+ 67: dict(d=3, tur="Xronologiya", kog="tahlil", be=["13", "11"], dz="Diplomatik bayonnoma 1992-yil martda imzolangan, ya’ni tashrifdan keyin; 1993-yil may — Rao tashrifi."),
+ 69: dict(d=3, tur="Qo‘llash", kog="qo‘llash", be=["25", "32", "27"],
+          savol="O‘zbekiston bilan diplomatik munosabatlar o‘rnatilganidan buyon 12 marotaba oliy darajadagi uchrashuv o‘tkazgan davlatning Prezidenti 2017-yil noyabrda Sh. Mirziyoyevni tashrifga taklif qilgan. U kim?",
+          izoh="Diplomatik munosabatlar o‘rnatilganidan buyon O‘zbekiston va Koreya Respublikasi o‘rtasida 12 marta oliy darajadagi uchrashuv bo‘lgan. 2017-yil noyabrdagi tashrif Koreya Respublikasi Prezidenti Mun Chje Inning taklifiga binoan bo‘lgan; Park Geunhe O‘zbekistonga 2014-yilda kelgan.",
+          dz="Park Geunhe ham Koreya Prezidenti, lekin 2017-yilgi taklif unga tegishli emas; Modi va Abe — Bosh vazirlar, 12 uchrashuv ularning davlatlari bilan bog‘lanmagan."),
+ 77: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["04", "14", "27", "08"], dz="Abe 2015-yilda, Rao 1993-yilda, Park Geunhe 2014-yilda O‘zbekistonga kelgan — yillar mos emas."),
+ 79: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["21", "20"], dz="Prinsiplar shartnomasi (1993) diplomatik aloqa o‘rnatmagan; Qo‘shma deklaratsiya — Koreya bilan; savdo-iqtisodiy bitimda to‘qimachilik tilga olinmagan."),
+ 92: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["13", "23", "02", "11"], dz="Koreya mustaqillikni 1991-yil dekabrda, Yaponiya bilan munosabatlar 1992-yil yanvarda, Hindiston bilan bayonnoma 1992-yil martda — hammasi avgustdan keyin."),
+ 76: dict(d=4, tur="Grafik/jadval", kog="tahlil", be=["11", "14", "16", "17"], rasm_fix=True, savol="Jadvalda O‘zbekistonning bir davlat bilan aloqalaridagi asosiy bosqichlar berilgan. Bu qaysi davlat?",
+          dz="Koreya va Yaponiya bilan diplomatik munosabatlar 1992-yil yanvarda o‘rnatilgan, ularning rahbarlari bu yillarda kelmagan; Malayziya — Janubi-sharqiy Osiyo mamlakati."),
+ 82: dict(d=4, tur="Qo‘llash", kog="tahlil", be=["03", "04", "07", "08"], dz="1-mulohaza noto‘g‘ri, shuning uchun uni o‘z ichiga olgan javoblar mos emas; faqat 2 va 4 ni tanlash 3-mulohazani tushirib qoldiradi."),
+ 85: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["14", "15"], dz="Rao va Karimov tashriflari hujjatlari almashtirilgan yoki strategik bayonot, diplomatik bayonnoma kabi boshqa hujjatlar keltirilgan."),
+ 86: dict(d=4, tur="Qo‘llash", kog="tahlil", be=["30", "31", "32", "27"], dz="b) markaz Samarqand davlat chet tillari institutida; d) deklaratsiya Park Geunhe tashrifida imzolangan — ikki mulohaza noto‘g‘ri, shuning uchun 1, 3 yoki 4 ta deb sanash xato."),
+ 87: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["14", "16", "08", "27"], dz="Boshqa moslashtirishlarda Singx bilan Modi yoki Abe bilan Park Geunhe yillari almashtirilgan."),
+ 96: dict(d=4, tur="Xronologiya", kog="tahlil", be=["47", "07", "17"], dz="Fevraldagi tashrif Yaponiyaga, maydagisi Hindistonga bo‘lgan; Koreyaga tashrif 2012-yilda."),
+ 98: dict(d=4, tur="Qo‘llash", kog="tahlil", be=["11", "20", "14", "16"], dz="1-mulohaza xato (bayonnoma Toshkentda), 4-mulohaza xato (Singx rasmiy tashrif bilan kelgan), shuning uchun ularni o‘z ichiga olgan javoblar mos emas."),
+ 81: dict(d=5, ms="xronologik", tur="Xronologiya", kog="tahlil", be=["06", "16", "26", "27"],
+          izoh="Voqealarni yillar bo‘yicha aniqlash kerak: Navoiy haykali — 2004-yil (Yaponiya), M. Singx tashrifi — 2006-yil (Hindiston), Qo‘shma bayonot qabul qilingan Koreyaga tashrif — 2012-yil sentabr, Park Geunhe tashrifi — 2014-yil iyun. Uch davlat voqealarini yagona vaqt chizig‘iga joylasak, tartib 1, 3, 4, 2 bo‘ladi. 2012 va 2014-yildagi Koreya voqealarini almashtirish eng ko‘p uchraydigan xato.",
+          dz="Singx tashrifini haykaldan oldin qo‘yish (2006 > 2004) yoki Park Geunhe tashrifini Qo‘shma bayonotdan oldin qo‘yish (2014 > 2012) xato."),
+ 88: dict(d=5, ms="manba", tur="Manba tahlili", kog="tahlil", be=["26", "27", "32"],
+          savol="Parcha: «Uchrashuv yakunlariga ko‘ra, Qo‘shma bayonot qabul qilinib, unda tomonlarning ko‘p taraflama hamkorligi holatiga baho berildi va ... istiqboldagi ustuvor yo‘nalishlari belgilandi». Bu hujjat qaysi tashrif yakunida qabul qilingan?",
+          izoh="Parchada hamkorlik holatiga baho berilgani va ustuvor yo‘nalishlar belgilangani aytilgan — bu 2012-yil sentabrda O‘zbekiston rahbarining Koreya Respublikasiga tashrifi yakunida qabul qilingan Qo‘shma bayonot mazmuni. 2002-yilgi Yaponiya bilan Qo‘shma bayonot esa tomonlar qarashlarining o‘xshashligini tasdiqlagan, 2014-yilda Park Geunhe tashrifida Qo‘shma deklaratsiya imzolangan, 2017-yilgi tashrifda keng sohalar bo‘yicha bitimlar tuzilgan. Demak, parcha mazmuni faqat 2012-yilgi hujjatga mos.",
+          dz="2002-yilgi hujjat ham Qo‘shma bayonot, lekin uning mazmuni boshqa; 2014-yilda bayonot emas, deklaratsiya imzolangan; 2017-yilda bitimlar imzolangan."),
+ 90: dict(d=5, ms="ziddiyat", tur="Grafik/jadval", kog="baholash", be=["44", "02", "11", "23"], rasm_fix=True, savol="Jadvaldagi ma’lumotlardan biri darslikka zid. Xato qaysi qatorning qaysi ustunida?",
+          izoh="Jadvaldagi har bir qatorni darslik bilan solishtiramiz. Yaponiya bilan diplomatik munosabatlar 1992-yil yanvarda, Hindiston bilan 1992-yil martda o‘rnatilgan; Abe (2015-yil oktabr), Modi (2015-yil iyun) va Park Geunhe (2014-yil iyun) tashriflari ham to‘g‘ri berilgan. Koreya Respublikasi bilan esa diplomatik munosabatlar 1992-yil yanvarda o‘rnatilgan, jadvaldagi «1992-yil mart» Hindistonga tegishli sana. Demak, xato Koreya qatorining diplomatik munosabatlar ustunida.",
+          dz="Hindiston va Yaponiya qatorlaridagi sanalar darslikka mos; Park Geunhe tashrifi sanasi ham to‘g‘ri."),
+ 93: dict(d=5, ms="sabab_oqibat", tur="Sabab-oqibat", kog="tahlil", be=["35", "36"],
+          izoh="Darslikka ko‘ra, zamonaviy tashqi siyosat XXI asrning o‘ta shiddat bilan o‘zgarib borayotgan xalqaro-siyosiy voqeliklarini inobatga olib quriladi. Bu voqelik faol, tashabbuskor va pragmatik kurs hamda xavf-xatarlarga o‘z vaqtida va adekvat javob berishni talab etadi. 40 ta «yo‘l xaritasi» esa shu siyosatning amaliy natijasi bo‘lib, uning sababi emas; Janubi-sharqiy Osiyo tajribasi ham alohida masala.",
+          dz="«Ehtiyotkor, kutish, yopiq kurs» darslikdagi tavsifga zid; «yo‘l xaritalari» va Janubi-sharqiy Osiyo tajribasi sabab emas."),
+ 95: dict(d=5, ms="kop_faktli", tur="Taqqoslash", kog="tahlil", be=["12", "13", "15", "17"],
+          izoh="Darslikda Karimovning Hindistonga beshta tashrifidan uchtasining vaqti aniq ko‘rsatilgan: 1991-yil avgustdagi birinchi rasmiy tashrif, 1993-yilgi rasmiy tashrif va 2011-yil maydagi davlat tashrifi. 1993-yil may, 2006 va 2015-yil iyun — Hindiston Bosh vazirlarining O‘zbekistonga kelgan sanalari, 1992-yil mart — bayonnoma sanasi. Shuning uchun ularni o‘z ichiga olgan qatorlar mos emas.",
+          dz="Boshqa qatorlarda Hindiston Bosh vazirlarining O‘zbekistonga tashriflari (1993-yil may, 2006, 2015) yoki bayonnoma sanasi (1992-yil mart) aralashtirilgan."),
+ 100: dict(d=5, ms="xronologik", tur="Xronologiya", kog="tahlil", be=["04", "07", "27", "08"],
+          izoh="Voqealarni sanalashtiramiz: Koidzumi bilan Qo‘shma bayonot — 2002-yil iyul, yapon investitsiyasini neft-gaz sohasiga jalb etish bitimlari — 2011-yil fevral, Koreya bilan strategik sherikchilik bo‘yicha Qo‘shma deklaratsiya — 2014-yil iyun, 8,5 mlrd dollarlik kelishuv — 2015-yil oktabr. Demak, tartib 2, 4, 3, 1. Yaponiya va Koreya voqealari aralash berilgani uchun bitta davlat xronologiyasini bilish yetmaydi.",
+          dz="Deklaratsiyani (2014) bitimlardan (2011) oldin yoki 8,5 mlrd dollarlik kelishuvni (2015) deklaratsiyadan oldin qo‘yish xato."),
+}
+
+# ---------- yangi savollar ----------
+Y = {
+ # --- 3-daraja ---
+ 41: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["04", "06", "03", "08"],
+  savol="O‘zbekiston–Yaponiya aloqalariga oid voqealarni xronologik tartibda joylashtiring: 1) Tokioda Alisher Navoiy haykalining o‘rnatilishi; 2) Koidzumi bilan Qo‘shma bayonot imzolanishi; 3) Sindzo Abening O‘zbekistonga tashrifi; 4) O‘zbekistonda o‘tgan oliy darajadagi uchrashuv.",
+  A="2, 1, 4, 3", B="1, 2, 4, 3", C="2, 4, 1, 3", D="4, 2, 1, 3", kalit="A",
+  izoh="Qo‘shma bayonot 2002-yil iyulda imzolangan, Navoiy haykali 2004-yilda o‘rnatilgan, O‘zbekistondagi oliy darajadagi uchrashuv 2006-yil avgustda bo‘lgan, Sindzo Abe 2015-yil oktabrda kelgan. Demak, tartib: 2, 1, 4, 3.",
+  dz="Haykalni bayonotdan oldin qo‘yish (2004 > 2002) yoki 2006-yilgi uchrashuvni haykaldan yoxud bayonotdan oldin qo‘yish xato."),
+ 42: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["15", "07", "14", "04", "17"],
+  savol="I. Karimovning xorijiy tashrifi va uning natijasi to‘g‘ri moslangan javobni toping.",
+  A="1993-yil, Hindiston — iqtisodiy, savdo va ilmiy-texnikaviy hamkorlik bitimlari",
+  B="2002-yil, Yaponiya — yapon texnologiyalarini neft-gaz sohasiga jalb etish bitimlari",
+  C="2011-yil, Hindiston — davlatlararo munosabatlar va hamkorlik prinsiplari shartnomasi",
+  D="1994-yil, Yaponiya — do‘stlik, strategik sheriklik va hamkorlik to‘g‘risida bayonot", kalit="A",
+  izoh="Darslikka ko‘ra, I. Karimovning 1993-yilgi Hindistonga rasmiy tashrifi chog‘ida iqtisodiy, savdo va ilmiy-texnikaviy hamkorlik to‘g‘risida qator bitimlar imzolangan.",
+  dz="Texnologiya va investitsiya bitimlari 2011-yilda, do‘stlik va strategik sheriklik bayonoti 2002-yilda Yaponiyada; prinsiplar shartnomasi 1993-yilda Rao O‘zbekistonga kelganda imzolangan."),
+ 48: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["25", "26", "27", "32"],
+  savol="O‘zbekiston va Koreya Respublikasi o‘rtasida 12 marta oliy darajadagi uchrashuv bo‘lgan. Ulardan darslikda alohida yoritilganlari qaysi yillarga to‘g‘ri keladi?",
+  A="2012, 2014, 2017", B="2006, 2012, 2017", C="2012, 2014, 2015", D="2002, 2014, 2017", kalit="A",
+  izoh="Darslikda 2012-yil sentabrdagi O‘zbekiston rahbarining tashrifi (Qo‘shma bayonot), 2014-yil iyunda Park Geunhe tashrifi (Qo‘shma deklaratsiya) va 2017-yil noyabrdagi Sh. Mirziyoyev tashrifi yoritilgan.",
+  dz="2006 — Yaponiya bilan O‘zbekistondagi uchrashuv va M. Singx tashrifi; 2015 — Modi va Abe tashriflari; 2002 — Koidzumi bilan Qo‘shma bayonot."),
+ 49: dict(d=3, tur="Taqqoslash", kog="qo‘llash", be=["25", "12", "20", "29", "22"],
+  savol="Raqam va u ifodalagan fakt to‘g‘ri juftlangan javobni toping.",
+  A="12 — Koreya Respublikasi bilan oliy darajadagi uchrashuvlar soni",
+  B="40 — I. Karimovning 2016-yilgacha Hindistonga tashriflari soni",
+  C="5 — O‘zbekiston va Hindiston o‘rtasida qabul qilingan hujjatlar soni",
+  D="60 dan ortiq — Koreya investitsiyasi ishtirokidagi korxonalar soni", kalit="A",
+  izoh="Darslikka ko‘ra, diplomatik munosabatlar o‘rnatilganidan buyon O‘zbekiston va Koreya Respublikasi o‘rtasida 12 marta oliy darajadagi uchrashuv bo‘lgan.",
+  dz="Karimov Hindistonga 5 marta borgan, ikki davlat o‘rtasida 40 ga yaqin hujjat qabul qilingan — raqamlar o‘rni almashtirilgan; Koreya investitsiyasi bilan 400 dan ortiq, Hindiston sarmoyasi bilan 60 dan ortiq korxona ishlaydi."),
+ 91: dict(d=3, tur="Xronologiya", kog="qo‘llash", be=["30", "23"],
+  savol="Toshkentda Koreya ta’lim markazi faoliyat boshlagan yili O‘zbekiston–Koreya Respublikasi munosabatlarida yana qanday voqea yuz bergan?",
+  A="Ikki davlat o‘rtasida diplomatik munosabatlar o‘rnatilgan",
+  B="Koreya Respublikasi O‘zbekiston mustaqilligini tan olgan",
+  C="Qo‘shma bayonot qabul qilingan tashrif bo‘lib o‘tgan",
+  D="Strategik sherikchilik bo‘yicha Qo‘shma deklaratsiya imzolangan", kalit="A",
+  izoh="Koreya ta’lim markazi Toshkentda 1992-yildan beri ishlaydi. Shu yilning yanvarida O‘zbekiston va Koreya Respublikasi o‘rtasida diplomatik munosabatlar o‘rnatilgan; demak, ta’lim sohasidagi hamkorlik aloqalarning ilk yilidanoq boshlangan.",
+  dz="Mustaqillik 1991-yil dekabrda tan olingan; Qo‘shma bayonot 2012-yilda, Qo‘shma deklaratsiya 2014-yilda qabul qilingan."),
+ # --- 4-daraja ---
+ 61: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["46", "03", "16", "18", "08"],
+  savol="Qaysi ikki yilning har birida O‘zbekiston hududida ham Yaponiya, ham Hindiston bilan oliy darajadagi uchrashuv yoki tashrif bo‘lib o‘tgan?",
+  A="2006 va 2015", B="1993 va 2015", C="2011 va 2015", D="2002 va 2006", kalit="A",
+  izoh="2006-yil avgustda O‘zbekistonda Yaponiya bilan oliy darajadagi uchrashuv o‘tgan, shu yili Hindiston Bosh vaziri M. Singx ham kelgan. 2015-yilda iyunda Narendra Modi, oktabrda Sindzo Abe O‘zbekistonga tashrif buyurgan. Ikkala shart faqat shu ikki yilda bajariladi.",
+  dz="1993-yilda faqat Hindiston Bosh vaziri kelgan; 2011-yilda O‘zbekiston Prezidenti Yaponiya va Hindistonga o‘zi borgan; 2002-yilgi uchrashuv Yaponiyada bo‘lgan."),
+ 63: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["13", "07", "26", "03", "27"],
+  savol="Qaysi sanalar O‘zbekiston rahbarining Yaponiya, Hindiston yoki Koreya Respublikasiga qilgan tashrifiga to‘g‘ri keladi? 1) 1991-yil avgust; 2) 2006-yil avgust; 3) 2011-yil fevral; 4) 2012-yil sentabr; 5) 2014-yil iyun.",
+  A="1, 3, 4", B="1, 2, 3", C="2, 4, 5", D="3, 4, 5", kalit="A",
+  izoh="1991-yil avgustda I. Karimov Hindistonga ilk rasmiy tashrif bilan borgan, 2011-yil fevralda Yaponiyaga, 2012-yil sentabrda Koreya Respublikasiga tashrif qilgan. 2006-yil avgustdagi oliy darajadagi uchrashuv O‘zbekistonda o‘tgan, 2014-yil iyunda esa Park Geunhe O‘zbekistonga kelgan.",
+  dz="2006-yil avgust va 2014-yil iyun — uchrashuv O‘zbekistonda o‘tgan yoki xorijiy rahbar O‘zbekistonga kelgan sanalar, shuning uchun ularni o‘z ichiga olgan javoblar mos emas."),
+ 64: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["01", "37", "39", "07"],
+  savol="O‘zbekiston tashqi siyosatida Osiyoning ikki guruh mamlakatlari bilan aloqalar alohida ajratib ko‘rsatilgan. Guruhlar va ular bilan hamkorlikning darslikda ta’kidlangan asosiy mazmuni to‘g‘ri berilgan javobni toping.",
+  A="Yaponiya, Hindiston, Koreya — manfaatli hamkorlik, investitsiya; Janubi-sharqiy Osiyo — islohotlar tajribasi",
+  B="Yaponiya, Hindiston, Koreya — mustamlakadan keyingi islohot tajribasi; Janubi-sharqiy Osiyo — yuqori texnologiya",
+  C="Yaponiya va Koreya — islohotlar tajribasi; Hindiston va Janubi-sharqiy Osiyo — yirik kompaniyalar sarmoyasi",
+  D="Hindiston va Koreya — mustamlakadan keyingi tajriba; Yaponiya va Janubi-sharqiy Osiyo — strategik sheriklik", kalit="A",
+  izoh="Sharqiy yo‘nalishda Yaponiya, Hindiston va Koreya Respublikasi bilan davlatlararo munosabatlar va manfaatli hamkorlik mustahkamlangan: yapon texnologiya va investitsiyalari, Hindiston va Koreya sarmoyasi ishtirokidagi korxonalar. Yangi industrial rivojlanayotgan Janubi-sharqiy Osiyo mamlakatlarining esa mustamlaka muteligidan keyin to‘plagan islohotlar tajribasi yangi mustaqil davlatlar uchun foydali deb ko‘rsatilgan.",
+  dz="Islohot tajribasi darslikda faqat Janubi-sharqiy Osiyo mamlakatlariga nisbatan aytilgan; yuqori texnologiyali kompaniyalar Yaponiya bilan bog‘liq; guruhlarni aralashtirish xato."),
+ 65: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["44", "45", "02", "23", "04", "27"],
+  savol="O‘zbekistonning Yaponiya va Koreya Respublikasi bilan aloqalarini taqqoslang. Qaysi xususiyat ikkala davlat uchun ham umumiy?",
+  A="Diplomatik munosabatlar 1992-yil yanvarda o‘rnatilib, keyin strategik sheriklikka oid hujjat imzolangan",
+  B="Hukumat rahbari 2015-yilda O‘zbekistonga tashrif buyurgan",
+  C="O‘zbekistonda shu davlat investitsiyasi ishtirokida 400 dan ortiq korxona faoliyat yuritmoqda",
+  D="Poytaxtidagi universitet hududida o‘zbek mutafakkiri Alisher Navoiyga haykal o‘rnatilgan", kalit="A",
+  izoh="Yaponiya bilan ham, Koreya Respublikasi bilan ham diplomatik munosabatlar 1992-yil yanvarda o‘rnatilgan. Keyin Yaponiya bilan 2002-yilda do‘stlik, strategik sheriklik va hamkorlik to‘g‘risida Qo‘shma bayonot, Koreya bilan 2014-yilda strategik sherikchilikni rivojlantirish va chuqurlashtirish to‘g‘risida Qo‘shma deklaratsiya imzolangan.",
+  dz="2015-yilda Yaponiya Bosh vaziri kelgan, Koreya Prezidenti esa 2014-yilda; 400 dan ortiq korxona faqat Koreyaga, Navoiy haykali faqat Yaponiyaga (Tokio) tegishli."),
+ 66: dict(d=4, tur="Qo‘llash", kog="tahlil", be=["02", "04", "06", "08", "29", "22", "28"],
+  savol="Bir davlat haqida ma’lum: diplomatik munosabatlar 1992-yil yanvarda o‘rnatilgan; 2002-yilda strategik sheriklikka oid Qo‘shma bayonot imzolangan; 2004-yilda poytaxtida o‘zbek mutafakkiriga haykal qo‘yilgan. Shu davlat bilan bog‘liq iqtisodiy natija qaysi?",
+  A="Bosh vazir tashrifida 8,5 mlrd dollardan ortiq qo‘shma loyihalar kelishilgan",
+  B="Uning investitsiyasi ishtirokida O‘zbekistonda 400 dan ortiq korxona ishlaydi",
+  C="Uning sarmoyasi ishtirokida O‘zbekistonda 60 dan ortiq korxona faoliyat yuritadi",
+  D="Moliya, investitsiya va muqobil energetika sohalarida hujjatlar imzolangan", kalit="A",
+  izoh="Belgilar Yaponiyaga tegishli: 1992-yil yanvardagi diplomatik munosabatlar, 2002-yilgi Karimov–Koidzumi Qo‘shma bayonoti, 2004-yilda Tokiodagi Navoiy haykali. Yaponiya bilan iqtisodiy natija — 2015-yil oktabrda Sindzo Abe tashrifida 8,5 mlrd dollardan ortiq qo‘shma loyihalar bo‘yicha kelishuv.",
+  dz="400 dan ortiq korxona va moliya, muqobil energetika hujjatlari Koreya Respublikasiga, 60 dan ortiq korxona Hindistonga tegishli."),
+ 68: dict(d=4, tur="Xronologiya", kog="tahlil", be=["16", "06", "14", "04", "13", "23", "27", "18"],
+  savol="Qaysi juftlikda birinchi ko‘rsatilgan voqea ikkinchisidan KEYIN sodir bo‘lgan?",
+  A="M. Singxning O‘zbekistonga tashrifi — Tokioda Navoiy haykalining o‘rnatilishi",
+  B="Narasimxa Raoning davlat tashrifi — Koidzumi bilan Qo‘shma bayonot imzolanishi",
+  C="Karimovning Hindistonga ilk rasmiy tashrifi — Koreyaning mustaqillikni tan olishi",
+  D="Park Geunhening O‘zbekistonga tashrifi — Narendra Modining rasmiy tashrifi", kalit="A",
+  izoh="M. Singx O‘zbekistonga 2006-yilda kelgan, Navoiy haykali esa 2004-yilda o‘rnatilgan — birinchi voqea ikkinchisidan keyin. Qolgan juftliklarda birinchi voqea oldin: 1993 → 2002, 1991-yil avgust → 1991-yil dekabr, 2014 → 2015.",
+  dz="Rao tashrifi (1993) bayonotdan (2002) oldin; ilk tashrif (1991-yil avgust) tan olinishdan (1991-yil dekabr) oldin; Park Geunhe (2014) Modidan (2015) oldin kelgan."),
+ 70: dict(d=4, tur="Grafik/jadval", kog="tahlil", be=["45", "44", "21", "27", "04", "48"],
+  savol="Jadvalda X, Y, Z harflari bilan belgilangan davlatlarni aniqlang.",
+  A="X — Hindiston, Y — Koreya Respublikasi, Z — Yaponiya",
+  B="X — Hindiston, Y — Yaponiya, Z — Koreya Respublikasi",
+  C="X — Koreya Respublikasi, Y — Hindiston, Z — Yaponiya",
+  D="X — Yaponiya, Y — Koreya Respublikasi, Z — Hindiston", kalit="A",
+  rasm={"tur": "jadval", "ustunlar": ["Davlat", "Diplomatik munosabatlar", "Strategik sheriklikka oid hujjat", "Qo‘shma korxonalar"],
+        "qatorlar": [["X", "1992-yil mart", "Strategik sheriklik to‘g‘risidagi Qo‘shma bayonot", "60 dan ortiq"],
+                     ["Y", "1992-yil yanvar", "Strategik sherikchilikni yanada rivojlantirish va chuqurlashtirish to‘g‘risida Qo‘shma deklaratsiya (2014)", "400 dan ortiq"],
+                     ["Z", "1992-yil yanvar", "Do‘stlik, strategik sheriklik va hamkorlik to‘g‘risida Qo‘shma bayonot (2002)", "darslikda berilmagan"]]},
+  izoh="1992-yil mart va 60 dan ortiq korxona — Hindiston; 2014-yilgi Qo‘shma deklaratsiya va 400 dan ortiq korxona — Koreya Respublikasi; 2002-yilgi do‘stlik, strategik sheriklik va hamkorlik to‘g‘risidagi bayonot — Yaponiya. Ikki davlatning diplomatik sanasi bir xil (1992-yil yanvar), shuning uchun ularni hujjat va korxonalar soni ajratadi.",
+  dz="1992-yil mart faqat Hindistonga tegishli; Yaponiya bilan 2014-yilda deklaratsiya imzolanmagan; Koreya bilan 2002-yilda bayonot tilga olinmagan."),
+ 72: dict(d=4, tur="Sabab-oqibat", kog="tahlil", be=["39", "40", "37"],
+  savol="Janubi-sharqiy Osiyo bilan aloqalarga oid fikrlarni sabab — jarayon — natija tartibida joylashtiring: 1) savdo-iqtisodiy va madaniy-gumanitar hamkorlik ravnaq topdi; 2) mintaqa davlatlarining islohot tajribasi foydali deb qaraldi; 3) rasmiy uchrashuvlarda shartnoma va bitimlar tuzildi.",
+  A="2, 3, 1", B="3, 2, 1", C="2, 1, 3", D="3, 1, 2", kalit="A",
+  izoh="Darslikka ko‘ra, mustamlaka muteligidan qutulgan bu mamlakatlarning islohot tajribasi yangi mustaqil davlatlarga asqatishi mumkin — hamkorlikka e’tibor sababi. Rahbarlarning rasmiy uchrashuvlarida shartnoma va bitimlar tuzilib, munosabatlarga poydevor yaratildi — jarayon. Natijada savdo-iqtisodiy, ilmiy-texnikaviy va madaniy-gumanitar hamkorlik ravnaq topdi.",
+  dz="Hamkorlik ravnaqi shartnomalar natijasi, shuning uchun u o‘rtada yoki boshda turolmaydi; shartnomalar esa hamkorlikka e’tibor qaratilganidan keyin tuzilgan."),
+ 73: dict(d=4, tur="Tushuncha", kog="tahlil", be=["37", "38", "45"],
+  savol="O‘quvchi yozdi: «Darslikka ko‘ra, yangi industrial rivojlanayotgan mamlakatlar toifasiga to‘la ma’noda Yaponiya va Koreya Respublikasi kiradi, chunki ular bilan strategik sheriklik hujjatlari imzolangan». Fikrdagi xato nimada?",
+  A="Bu toifaga to‘la ma’noda Janubi-sharqiy Osiyo mamlakatlari kiritilgan; strategik sheriklik toifa mezoni emas",
+  B="Yaponiya bilan strategik sheriklikka oid hech qanday hujjat imzolanmagan, faqat iqtisodiy bitimlar tuzilgan",
+  C="Koreya Respublikasi bilan strategik hujjatlar faqat 2017-yilgi tashrif chog‘ida imzolangan",
+  D="Bu toifaga faqat Hindiston kiritilgan, chunki darslikda u yirik strategik hamkor deb atalgan", kalit="A",
+  izoh="Darslikda yangi industrial rivojlanayotgan mamlakatlar toifasiga to‘la ma’noda Janubi-sharqiy Osiyo mamlakatlari kiritiladi (ular orasida Indoneziya, Malayziya, Singapur, Tailand ajralib turadi). Yaponiya va Koreya bilan strategik hujjatlar haqiqatan imzolangan, ammo bu ularni shu toifaga kiritish uchun asos emas — o‘quvchi ikki xil belgini aralashtirgan.",
+  dz="Yaponiya bilan 2002-yilda strategik sheriklikka oid bayonot imzolangan; Koreya bilan 2014-yilda deklaratsiya imzolangan; Hindiston bu toifaga kiritilmagan."),
+ 74: dict(d=4, tur="Xronologiya", kog="tahlil", be=["44", "02", "11", "23", "30"],
+  savol="1992-yil O‘zbekistonning Yaponiya, Hindiston va Koreya Respublikasi bilan aloqalarida qanday ahamiyatga ega bo‘lgan?",
+  A="Uchala davlat bilan diplomatik munosabatlar o‘rnatilgan, Toshkentda Koreya ta’lim markazi ish boshlagan",
+  B="Uchala davlat bilan strategik sheriklik to‘g‘risidagi qo‘shma hujjatlar birin-ketin imzolangan",
+  C="I. Karimov Hindistonga ilk rasmiy tashrif qilgan, Koreya O‘zbekiston mustaqilligini tan olgan",
+  D="Yaponiya bilan Qo‘shma bayonot, Hindiston bilan hamkorlik prinsiplari shartnomasi imzolangan", kalit="A",
+  izoh="1992-yil yanvarda Yaponiya va Koreya Respublikasi bilan, martda Hindiston bilan diplomatik munosabatlar o‘rnatilgan; shu yildan Toshkentda Koreya ta’lim markazi faoliyat olib boradi. Shuning uchun 1992-yil uch yo‘nalishdagi aloqalarning boshlanish yili hisoblanadi.",
+  dz="Ilk tashrif va mustaqillikning tan olinishi 1991-yilga, Yaponiya bilan Qo‘shma bayonot 2002-yilga, prinsiplar shartnomasi 1993-yilga tegishli; strategik hujjatlar ancha keyin imzolangan."),
+ 75: dict(d=4, tur="Sabab-oqibat", kog="tahlil", be=["06", "04", "07", "08"],
+  savol="2004-yilda Tokiodagi Soka universiteti hududida Alisher Navoiyga haykal o‘rnatilishi O‘zbekiston–Yaponiya aloqalarining qaysi jihatini ko‘rsatadi va u qaysi voqeadan keyin yuz bergan?",
+  A="Madaniy-gumanitar aloqalarni; 2002-yilgi Qo‘shma bayonotdan keyin",
+  B="Iqtisodiy hamkorlikni; 2011-yilgi texnologiya bitimlaridan keyin",
+  C="Madaniy-gumanitar aloqalarni; 2015-yilgi qo‘shma loyihalar kelishuvidan keyin",
+  D="Iqtisodiy hamkorlikni; 2002-yilgi Qo‘shma bayonotdan keyin", kalit="A",
+  izoh="Mutafakkir haykalining o‘rnatilishi iqtisodiy emas, madaniy-gumanitar aloqalar belgisidir. U 2004-yilda, ya’ni 2002-yilgi Karimov–Koidzumi Qo‘shma bayonotidan keyin, 2011-yilgi bitimlar va 2015-yilgi kelishuvdan esa oldin yuz bergan.",
+  dz="Haykal iqtisodiy hamkorlik belgisi emas; 2011 va 2015-yillar haykal o‘rnatilgan 2004-yildan keyin keladi."),
+ 78: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["45", "04", "21", "44", "47", "20"],
+  savol="O‘zbekistonning Yaponiya va Hindiston bilan aloqalariga oid qaysi taqqoslash to‘g‘ri?",
+  A="Ikkala davlat bilan ham diplomatik munosabatlar 1992-yilning bir oyida o‘rnatilgan",
+  B="Ikkala davlat bilan ham strategik sheriklikka oid Qo‘shma bayonot imzolangan",
+  C="2011-yilda O‘zbekiston Prezidenti ikkala davlatga ham davlat tashrifi bilan borgan",
+  D="Ikkala davlat bilan ham 40 ga yaqin hujjat qabul qilingani darslikda qayd etilgan", kalit="B",
+  izoh="Yaponiya bilan 2002-yilda do‘stlik, strategik sheriklik va hamkorlik to‘g‘risida Qo‘shma bayonot, Hindiston bilan esa Strategik sheriklik to‘g‘risidagi Qo‘shma bayonot imzolangan. Demak, strategik sheriklikka oid Qo‘shma bayonot ikkala davlat uchun umumiy.",
+  dz="Diplomatik munosabatlar Yaponiya bilan yanvarda, Hindiston bilan martda o‘rnatilgan; 2011-yilda Yaponiyaga rasmiy, Hindistonga davlat tashrifi bo‘lgan; 40 ga yaqin hujjat faqat Hindiston bilan aloqalarda tilga olingan."),
+ 80: dict(d=4, tur="Taqqoslash", kog="tahlil", be=["26", "28", "04", "07", "27"],
+  savol="Tashrif va uning natijasi juftliklaridan qaysi biri NOTO‘G‘RI?",
+  A="2002-yil, Yaponiya — do‘stlik, strategik sheriklik va hamkorlik to‘g‘risida Qo‘shma bayonot",
+  B="2011-yil fevral, Yaponiya — yapon texnologiya va investitsiyalarini jalb etish bitimlari",
+  C="2014-yil iyun, Park Geunhe — strategik sherikchilikni chuqurlashtirish deklaratsiyasi",
+  D="2012-yil sentabr, Koreya — moliya va muqobil energetika sohalaridagi hujjatlar", kalit="D",
+  izoh="Moliya, investitsiya, muqobil energetika va madaniyat sohalaridagi hujjatlar 2014-yil iyunda Park Geunhe tashrifida imzolangan. 2012-yil sentabrdagi tashrifda esa hamkorlik holatiga baho berib, ustuvor yo‘nalishlarni belgilagan Qo‘shma bayonot qabul qilingan.",
+  dz="Qolgan uch juftlik darslikka mos: 2002 — Koidzumi bilan bayonot, 2011 — Yaponiya bilan bitimlar, 2014 — Park Geunhe tashrifida deklaratsiya."),
+ # --- 5-daraja ---
+ 22: dict(d=5, ms="manba", tur="Manba tahlili", kog="tahlil", be=["27", "28", "26"],
+  savol="Parcha: «...ikki davlat o‘rtasida Strategik sherikchilikni yanada rivojlantirish va chuqurlashtirish to‘g‘risida Qo‘shma deklaratsiya ... imzolandi». Hujjat nomi va boshqa faktlarga tayanib, qaysi xulosaga kelish mumkin?",
+  A="Hujjat 2014-yilda Park Geunhe tashrifida imzolanib, mavjud strategik sherikchilikni chuqurlashtirishni ko‘zlagan",
+  B="Hujjat 2012-yilgi tashrifda imzolanib, ikki davlat strategik sherikchiligini ilk bor e’lon qilgan",
+  C="Hujjat 2017-yilda Mun Chje In taklifi bilan bo‘lgan tashrifda imzolanib, diplomatik aloqalarni tiklagan",
+  D="Hujjat 2014-yilda imzolangan, lekin u faqat madaniyat sohasidagi hamkorlikni tartibga solgan", kalit="A",
+  izoh="Deklaratsiya 2014-yil iyunda Koreya Respublikasi Prezidenti Park Geunhening O‘zbekistonga rasmiy tashrifi chog‘ida imzolangan. Nomidagi «yanada rivojlantirish va chuqurlashtirish» so‘zlari strategik sherikchilik bu paytda mavjud bo‘lganini va hujjat uni yangi bosqichga olib chiqishni ko‘zlaganini ko‘rsatadi. Shu tashrifda moliya, investitsiya, muqobil energetika va madaniyat sohalarida ham hujjatlar imzolangan, demak hamkorlik bir soha bilan cheklanmagan.",
+  dz="2012-yilda deklaratsiya emas, Qo‘shma bayonot qabul qilingan; 2017-yilgi tashrifda deklaratsiya imzolanmagan, diplomatik aloqalar esa 1992-yildan beri mavjud; madaniyat 2014-yilgi hujjatlar sohalaridan faqat biri."),
+ 26: dict(d=5, ms="manba", tur="Manba tahlili", kog="tahlil", be=["21", "20", "10", "14"],
+  savol="Parcha: «...40 ga yaqin hujjatlar qabul qilingan bo‘lib, ularning orasida eng muhimi – ikki davlat munosabatlarini sifat jihatidan yangi darajaga ko‘tarishga qaratilgan ... Qo‘shma bayonotidir». Parcha qaysi davlat bilan aloqalarga tegishli va tushirib qoldirilgan hujjat nomi qanday?",
+  A="Hindiston; Strategik sheriklik to‘g‘risidagi Qo‘shma bayonot",
+  B="Yaponiya; do‘stlik, strategik sheriklik va hamkorlik to‘g‘risidagi Qo‘shma bayonot",
+  C="Koreya Respublikasi; hamkorlik holatiga baho bergan Qo‘shma bayonot",
+  D="Hindiston; davlatlararo munosabatlar va hamkorlik prinsiplari to‘g‘risidagi bayonot", kalit="A",
+  izoh="«40 ga yaqin hujjat» haqidagi ma’lumot darslikda faqat Hindiston bilan aloqalarga tegishli. Munosabatlarni «sifat jihatidan yangi darajaga ko‘tarish» strategik sheriklikni anglatadi, shuning uchun tushirib qoldirilgan nom — Strategik sheriklik to‘g‘risidagi Qo‘shma bayonot. Davlatlararo munosabatlar va hamkorlik prinsiplari esa 1993-yilda bayonot bilan emas, shartnoma bilan belgilangan.",
+  dz="Do‘stlik, strategik sheriklik va hamkorlik bayonoti Yaponiya bilan 2002-yilda, hamkorlikka baho bergan bayonot Koreya bilan 2012-yilda qabul qilingan — 40 ga yaqin hujjat ular bilan bog‘lanmagan; prinsiplar hujjati shartnoma shaklida bo‘lgan."),
+ 27: dict(d=5, ms="manba", tur="Manba tahlili", kog="tahlil", be=["39", "37", "38"],
+  savol="Parcha: «Ularning mustamlaka muteligidan qutulgandan so‘ng to‘plagan siyosiy va ijtimoiy-iqtisodiy islohotlar borasidagi tajribasi yangi mustaqil mamlakatlar uchun asqatishi mumkin». Muallif qaysi mamlakatlarni nazarda tutgan va bu fikr O‘zbekiston uchun nima uchun muhim?",
+  A="Janubi-sharqiy Osiyo mamlakatlarini; O‘zbekiston ham islohotlar yo‘lidan borayotgan yangi mustaqil davlat",
+  B="Janubi-sharqiy Osiyo mamlakatlarini; O‘zbekiston ular bilan umumiy chegaraga ega bo‘lgan qo‘shni davlat",
+  C="Yaponiya va Koreya Respublikasini; O‘zbekiston ular bilan strategik sheriklik hujjatlarini imzolagan",
+  D="Hindiston va Koreya Respublikasini; ular O‘zbekistonda yuzlab qo‘shma korxonalar tashkil etgan", kalit="A",
+  izoh="Parcha yangi industrial rivojlanayotgan Janubi-sharqiy Osiyo mamlakatlari (Indoneziya, Malayziya, Singapur, Tailand va boshqalar) haqida. Ular mustamlakachilikdan keyin islohotlar tajribasini to‘plagan; O‘zbekiston ham mustaqillikka yaqinda erishgan va islohotlarni amalga oshirayotgan davlat. Shu o‘xshashlik tufayli bu tajriba O‘zbekiston uchun foydali deb hisoblanadi.",
+  dz="Darslikda umumiy chegara haqida gap yo‘q; Yaponiya, Koreya va Hindiston mustamlakadan keyingi islohot tajribasi misolida tilga olinmagan."),
+ 29: dict(d=5, ms="manba", tur="Manba tahlili", kog="tahlil", be=["24", "23", "26", "27"],
+  savol="Parcha: «Bu tarixiy sanalar ikki davlat o‘zaro munosabatlarida faol siyosiy muloqot olib borish va har tomonlama o‘zaro manfaatli hamkorlikning shakllanishi uchun yo‘l ochdi». Qaysi sanalar nazarda tutilgan va keyingi qaysi voqealar bu fikrni tasdiqlaydi?",
+  A="1991-yil dekabr va 1992-yil yanvar; 2012-yilgi Qo‘shma bayonot va 2014-yilgi Qo‘shma deklaratsiya",
+  B="1992-yil yanvar va 1992-yil mart; 2002-yilgi Qo‘shma bayonot va 2015-yilgi qo‘shma loyihalar",
+  C="1991-yil avgust va 1992-yil mart; 1993-yilgi prinsiplar shartnomasi va 40 ga yaqin hujjat",
+  D="1991-yil dekabr va 1992-yil yanvar; 2002-yilgi Qo‘shma bayonot va 2011-yilgi bitimlar", kalit="A",
+  izoh="Parcha Koreya Respublikasi bilan aloqalarga oid: 1991-yil dekabrda O‘zbekiston mustaqilligi tan olingan, 1992-yil yanvarda diplomatik munosabatlar o‘rnatilgan. Keyingi faol siyosiy muloqotni 2012-yil sentabrdagi tashrifda qabul qilingan Qo‘shma bayonot va 2014-yil iyundagi Qo‘shma deklaratsiya tasdiqlaydi. Sanalar Koreyaga tegishli bo‘lgani uchun Yaponiya (2002, 2011, 2015) yoki Hindiston (1993) voqealari bu parchaga mos emas.",
+  dz="1992-yil mart, 1991-yil avgust — Hindiston bilan aloqalar sanalari; to‘g‘ri sanalar yonida Yaponiya voqealari berilgan juftlik ham mos emas."),
+ 30: dict(d=5, ms="kop_faktli", tur="Qo‘llash", kog="baholash", be=["30", "31", "28", "34", "29"],
+  savol="Faktlar: 1) Toshkentda 1992-yildan Koreya ta’lim markazi ishlaydi; 2) ikki oliy ta’lim muassasasida koreys tili va madaniyati markazlari bor; 3) 2014-yilgi hujjatlar madaniyat sohasini ham qamragan; 4) 2017-yilda Koreyada koreys tilida O‘zbekiston Prezidenti haqida kitob chiqdi. Qaysi xulosa asosli?",
+  A="O‘zbek-koreys aloqalarida madaniy-gumanitar yo‘nalish ilk yillardan boshlab izchil rivojlangan",
+  B="O‘zbek-koreys aloqalari faqat madaniy-gumanitar soha bilan cheklangan, iqtisodiy hamkorlik bo‘lmagan",
+  C="O‘zbek-koreys madaniy aloqalari faqat 2017-yilgi tashrifdan keyin boshlangan",
+  D="Koreys tili va madaniyati markazlari Koreya Respublikasining o‘zidagi universitetlarda ochilgan", kalit="A",
+  izoh="1-fakt madaniy-ma’rifiy aloqalar diplomatik munosabatlar o‘rnatilgan 1992-yildayoq boshlanganini, 2–4-faktlar bu yo‘nalish keyingi yillarda ham davom etganini ko‘rsatadi. Iqtisodiy hamkorlik ham bo‘lgan (Koreya investitsiyasi bilan 400 dan ortiq korxona), shuning uchun «faqat madaniy» degan xulosa noto‘g‘ri. Til markazlari O‘zbekistondagi O‘zbekiston davlat jahon tillari universiteti va Samarqand davlat chet tillari institutida ishlaydi.",
+  dz="1-fakt 2017-yildan keyin boshlangan degan xulosani rad etadi; 400 dan ortiq korxona iqtisodiy hamkorlik borligini ko‘rsatadi; til markazlari O‘zbekistonda joylashgan."),
+ 31: dict(d=5, ms="kop_faktli", tur="Qo‘llash", kog="baholash", be=["03", "07", "08", "04"],
+  savol="Faktlar: 1994, 2002 va 2011-yillarda oliy darajadagi uchrashuvlar Yaponiyada, 2006-yilda O‘zbekistonda bo‘lgan; 2011-yilda texnologiya va investitsiya jalb etish bitimlari tuzilgan; 2015-yilda 8,5 mlrd dollardan ortiq qo‘shma loyihalar kelishilgan. Qaysi xulosa asosli?",
+  A="Yaponiya bilan muntazam siyosiy muloqot yirik iqtisodiy loyihalar bilan mustahkamlanib borgan",
+  B="Yaponiya bilan iqtisodiy bitimlar diplomatik munosabatlar o‘rnatilishidan oldin tuzilgan",
+  C="Yaponiya bilan oliy darajadagi uchrashuvlarning aksariyati O‘zbekiston hududida o‘tgan",
+  D="Yirik qo‘shma loyihalar 2002-yilda Koidzumi bilan uchrashuvda kelishib olingan", kalit="A",
+  izoh="Oliy darajadagi uchrashuvlar 1994–2011-yillarda muntazam o‘tgan, keyingi bosqichlarda ularga aniq iqtisodiy natijalar qo‘shilgan: 2011-yilda yapon texnologiya va investitsiyalarini jalb etish bitimlari, 2015-yilda 8,5 mlrd dollardan ortiq qo‘shma loyihalar. Demak, siyosiy muloqot iqtisodiy hamkorlik bilan mustahkamlanib borgan.",
+  dz="Diplomatik munosabatlar 1992-yilda o‘rnatilgan, bitimlar 2011-yilda tuzilgan; to‘rt uchrashuvdan uchtasi Yaponiyada o‘tgan; 8,5 mlrd dollarlik kelishuv 2015-yilda Sindzo Abe tashrifida bo‘lgan."),
+ 38: dict(d=5, ms="kop_faktli", tur="Taqqoslash", kog="baholash", be=["48", "12", "20", "22", "29", "14", "16", "18"],
+  savol="Faktlar: I. Karimov 2016-yilgacha Hindistonga besh marta borgan; Hindiston Bosh vazirlari 1993, 2006 va 2015-yillarda O‘zbekistonga kelgan; 40 ga yaqin hujjat qabul qilingan; Hindiston sarmoyasi bilan 60 dan ortiq korxona ishlaydi. Qaysi xulosa asossiz?",
+  A="Oliy darajadagi muloqot ikki tomonlama bo‘lgan: rahbarlar bir-birining mamlakatiga borgan",
+  B="Ikki davlat hamkorligi keng shartnomaviy-huquqiy asosga ega bo‘lgan",
+  C="Hindiston sarmoyasi O‘zbekiston iqtisodiyotiga kirib kelgan",
+  D="Hindiston sarmoyali korxonalar Koreya investitsiyali korxonalardan ko‘proq", kalit="D",
+  izoh="Birinchi uch xulosa berilgan faktlardan bevosita kelib chiqadi: tashriflar ikki tomonlama bo‘lgan, 40 ga yaqin hujjat huquqiy asosni, 60 dan ortiq korxona sarmoya kirib kelganini ko‘rsatadi. Korxonalar sonini taqqoslash esa noto‘g‘ri: darslikka ko‘ra Koreya investitsiyasi ishtirokida 400 dan ortiq, Hindiston sarmoyasi ishtirokida 60 dan ortiq korxona ishlaydi. Demak, bu xulosa faktlarga emas, xato taxminga tayangan.",
+  dz="Tashriflar, hujjatlar va korxonalar haqidagi qolgan uch xulosa berilgan faktlarga mos, shuning uchun ular asosli."),
+ 51: dict(d=5, ms="kop_faktli", tur="Taqqoslash", kog="tahlil", be=["13", "11", "44", "45", "47"],
+  savol="Yaponiya, Hindiston va Koreya Respublikasi bilan aloqalarga oid qaysi xususiyat faqat Hindistonga xos?",
+  A="O‘zbekiston rahbari diplomatik munosabatlar o‘rnatilishidan oldin u yerga rasmiy tashrif qilgan",
+  B="Diplomatik munosabatlar 1992-yilda o‘rnatilib, keyin strategik sheriklikka oid hujjat imzolangan",
+  C="Bu davlat bilan strategik sheriklik to‘g‘risida Qo‘shma bayonot imzolangan",
+  D="O‘zbekiston Prezidenti 2011-yilda bu davlatga tashrif buyurgan", kalit="A",
+  izoh="I. Karimov Hindistonga birinchi rasmiy tashrifini 1991-yil avgustda qilgan, diplomatik munosabatlar to‘g‘risidagi bayonnoma esa 1992-yil martda imzolangan; Yaponiya va Koreya bilan bunday holat darslikda qayd etilmagan. Qolgan belgilar kamida ikki davlatga tegishli: strategik sheriklik haqidagi Qo‘shma bayonot Yaponiya (2002) va Hindiston bilan, 2011-yilgi tashriflar Yaponiya (fevral) va Hindiston (may) bilan bog‘liq, 1992-yildagi diplomatik munosabatlar va keyingi strategik hujjat esa uchala davlatga xos.",
+  dz="1992-yildagi diplomatik munosabatlar va strategik hujjat uchala davlatga, Qo‘shma bayonot va 2011-yilgi tashrif Yaponiya bilan Hindistonga tegishli — ular faqat Hindistonga xos emas."),
+ 83: dict(d=5, ms="sabab_oqibat", tur="Sabab-oqibat", kog="tahlil", be=["05", "04", "07", "08"],
+  savol="2002-yilgi Karimov–Koidzumi Qo‘shma bayonoti tomonlarning ko‘p qirrali hamkorlikni kengaytirishga intilishini tasdiqlagan. Keyingi qaysi voqealar bu intilish amalda ro‘yobga chiqqanini ko‘rsatadi?",
+  A="2011-yilgi texnologiya va investitsiya bitimlari hamda 2015-yilgi qo‘shma loyihalar kelishuvi",
+  B="1994-yilgi oliy darajadagi uchrashuv hamda 1992-yilda diplomatik munosabatlar o‘rnatilishi",
+  C="2014-yilgi Qo‘shma deklaratsiya hamda 400 dan ortiq qo‘shma korxona faoliyati",
+  D="1993-yilgi prinsiplar shartnomasi hamda 60 dan ortiq qo‘shma korxona faoliyati", kalit="A",
+  izoh="Oqibat sababdan keyin keladi, shuning uchun 2002-yildan oldingi voqealar (1992, 1994) mos emas. Yaponiya bilan keyingi natijalar — 2011-yil fevraldagi tashrifda yapon texnologiya va investitsiyalarini neft-gaz, kimyo, energetika, mashinasozlik, to‘qimachilikka jalb etish bitimlari va 2015-yil oktabrda 8,5 mlrd dollardan ortiq qo‘shma loyihalar kelishuvi. 2014-yilgi deklaratsiya Koreyaga, 1993-yilgi shartnoma Hindistonga tegishli.",
+  dz="1992 va 1994-yil voqealari bayonotdan oldin bo‘lgan, ular oqibat bo‘lolmaydi; deklaratsiya va 400 korxona — Koreya, prinsiplar shartnomasi va 60 korxona — Hindiston bilan bog‘liq."),
+ 84: dict(d=5, ms="sabab_oqibat", tur="Sabab-oqibat", kog="baholash", be=["43", "07"],
+  savol="2011-yilgi bitimlar yapon texnologiya va investitsiyalarini neft-gaz, kimyo, energetika, mashinasozlik va to‘qimachilik sanoatiga jalb etishga qaratilgan edi. «Industrial rivojlanish» atamasining izohiga tayanib, bu tanlovni qanday izohlash mumkin?",
+  A="Bu tarmoqlar og‘ir va yengil sanoatga kirib, iqtisodiy yuksalishga hal qiluvchi ta’sir ko‘rsatadi",
+  B="Bu tarmoqlar O‘zbekistonda rivojlanmay qolgani uchun ularga faqat tashqi yordam zarur edi",
+  C="Bu tarmoqlarga sarmoya kiritish 2002-yilgi Qo‘shma bayonotda majburiyat qilib belgilangan",
+  D="Bu tarmoqlar qishloq xo‘jaligiga xizmat qilib, asosan aholi bandligini ta’minlaydi", kalit="A",
+  izoh="Darslik izohiga ko‘ra, industrial rivojlanish — og‘ir va yengil sanoat hamda jamiyat iqtisodiy yuksalishiga hal qiluvchi ta’sir ko‘rsatadigan muhim tarmoqlarning rivojlanishi. Neft-gaz, kimyo, energetika, mashinasozlik va to‘qimachilik aynan shunday sanoat tarmoqlari; darslikda ular «tez rivojlanayotgan sohalar» deb atalgan. Shuning uchun yapon texnologiya va investitsiyalarini shu tarmoqlarga jalb etish iqtisodiy yuksalishni tezlashtirishga xizmat qilgan.",
+  dz="Darslikda bu sohalar «tez rivojlanayotgan» deb ko‘rsatilgan, rivojlanmay qolgan emas; 2002-yilgi bayonotda bunday majburiyat tilga olinmagan; tarmoqlar qishloq xo‘jaligiga emas, sanoatga oid."),
+ 89: dict(d=5, ms="sabab_oqibat", tur="Sabab-oqibat", kog="tahlil", be=["21", "11", "14", "10"],
+  savol="O‘zbekiston–Hindiston aloqalaridagi uch hujjat: 1992-yilgi diplomatik munosabatlar to‘g‘risidagi bayonnoma, 1993-yilgi davlatlararo munosabatlar va hamkorlik prinsiplari shartnomasi, Strategik sheriklik to‘g‘risidagi Qo‘shma bayonot. Ular qanday bog‘langan?",
+  A="Avval munosabatlar va hamkorlikning huquqiy asoslari yaratilib, keyin ular sifat jihatidan yangi darajaga ko‘tarilgan",
+  B="Strategik sheriklik bayonoti diplomatik munosabatlar o‘rnatilishiga va prinsiplar shartnomasiga asos bo‘lgan",
+  C="Uchala hujjat 1993-yil mayda Narasimxa Raoning davlat tashrifi chog‘ida bir vaqtda imzolangan",
+  D="Prinsiplar shartnomasi 1992-yilgi bayonnomani bekor qilib, uning o‘rniga qabul qilingan", kalit="A",
+  izoh="1992-yil martdagi bayonnoma diplomatik munosabatlarni rasmiylashtirdi, 1993-yil maydagi shartnoma davlatlararo munosabatlar va hamkorlik prinsiplarini belgiladi — bu hamkorlikning huquqiy poydevori. Darslikka ko‘ra, 40 ga yaqin hujjatning eng muhimi — Strategik sheriklik to‘g‘risidagi Qo‘shma bayonot munosabatlarni «sifat jihatidan yangi darajaga ko‘tarishga» qaratilgan; yangi darajaga esa faqat mavjud asos ustida ko‘tarish mumkin. Demak, hujjatlar «poydevor → yuksalish» zanjirini tashkil etadi.",
+  dz="Bayonnoma 1992-yilda, shartnoma 1993-yilda imzolangan — ular bir tashrifda imzolanmagan; darslikda biror hujjatning bekor qilingani aytilmagan; strategik bayonot mavjud munosabatlarni yuksaltirishga qaratilgan, ularga asos bo‘lmagan."),
+ 94: dict(d=5, ms="ziddiyat", tur="Manba tahlili", kog="baholash", be=["14", "13", "15", "21"],
+  savol="Matn: «1993-yil mayda Narasimxa Rao davlat tashrifi bilan O‘zbekistonga keldi va Strategik sheriklik to‘g‘risida Qo‘shma bayonot imzolandi. Shu yili I. Karimov Hindistonga ilk rasmiy tashrifini amalga oshirdi». Matndagi xatolar qaysi javobda to‘liq ko‘rsatilgan?",
+  A="Imzolangan hujjat nomi va Karimov ilk tashrifining vaqti",
+  B="Rao tashrifining maqomi va imzolangan hujjat nomi",
+  C="Rao tashrifining sanasi va Karimov ilk tashrifining vaqti",
+  D="Faqat Karimov ilk tashrifining vaqti", kalit="A",
+  izoh="1993-yil mayda Rao haqiqatan davlat tashrifi bilan kelgan, ammo o‘shanda davlatlararo munosabatlar va hamkorlik prinsiplari to‘g‘risidagi shartnoma hamda savdo-iqtisodiy hamkorlik bitimi imzolangan — Strategik sheriklik bayonoti emas. Karimov 1993-yilda ham Hindistonga rasmiy tashrif qilgan, lekin ilk rasmiy tashrif 1991-yil avgustda bo‘lgan. Demak, matnda ikki xato bor: hujjat nomi va ilk tashrif vaqti.",
+  dz="Rao tashrifining maqomi (davlat tashrifi) va sanasi (1993-yil may) to‘g‘ri berilgan; faqat bitta xatoni ko‘rsatish to‘liq javob emas."),
+ 97: dict(d=5, ms="ziddiyat", tur="Manba tahlili", kog="baholash", be=["04", "03", "06", "08"],
+  savol="Matn: «2002-yilda Yaponiyada I. Karimov va Bosh vazir Sindzo Abe Qo‘shma bayonot imzoladi. Oradan ikki yil o‘tib Tokioda Alisher Navoiyga haykal o‘rnatildi. 2006-yil avgustdagi oliy darajadagi uchrashuv ham Yaponiyada bo‘ldi». Qaysi tuzatish matnni darslikka to‘liq moslashtiradi?",
+  A="Sindzo Abe o‘rniga Jun’itiro Koidzumi; 2006-yilgi uchrashuv joyi — O‘zbekiston",
+  B="Sindzo Abe o‘rniga Jun’itiro Koidzumi; «ikki yil» o‘rniga «to‘qqiz yil»",
+  C="2002-yil o‘rniga 2015-yil; 2006-yilgi uchrashuv joyi — O‘zbekiston",
+  D="Faqat 2006-yilgi uchrashuv joyi — O‘zbekiston", kalit="A",
+  izoh="2002-yilgi Qo‘shma bayonot Bosh vazir Jun’itiro Koidzumi bilan imzolangan; Sindzo Abe O‘zbekistonga 2015-yilda kelgan. 2006-yil avgustdagi oliy darajadagi uchrashuv O‘zbekistonda o‘tgan. Haykal haqidagi gap to‘g‘ri: 2004-yil — bayonotdan ikki yil keyin. Shuning uchun ikki tuzatish kerak: Bosh vazir ismi va uchrashuv joyi.",
+  dz="Haykal bayonotdan ikki yil o‘tib (2004) o‘rnatilgan, bu qism tuzatilmaydi; yilni 2015 ga almashtirish haykal sanasini buzadi va 2015-yilgi tashrif O‘zbekistonda bo‘lgan; bitta tuzatish yetarli emas."),
+ 99: dict(d=5, ms="xronologik", tur="Xronologiya", kog="tahlil", be=["16", "17", "26", "18", "04", "27"],
+  savol="Quyidagi voqealardan qaysi biri Yaponiya bilan Qo‘shma bayonot (2002) va Koreya Respublikasi bilan Qo‘shma deklaratsiya (2014) oralig‘ida sodir BO‘LMAGAN?",
+  A="M. Singxning O‘zbekistonga rasmiy tashrifi",
+  B="O‘zbekiston Prezidentining Hindistonga davlat tashrifi",
+  C="Qo‘shma bayonot qabul qilingan Koreya Respublikasiga tashrif",
+  D="Narendra Modining O‘zbekistonga rasmiy tashrifi", kalit="D",
+  izoh="Oraliq 2002–2014-yillarni qamraydi. M. Singx 2006-yilda kelgan, O‘zbekiston Prezidentining Hindistonga davlat tashrifi 2011-yil mayda, Qo‘shma bayonot qabul qilingan Koreyaga tashrif 2012-yil sentabrda bo‘lgan — hammasi oraliq ichida. Narendra Modi esa 2015-yil iyunda, ya’ni Qo‘shma deklaratsiyadan keyin kelgan. Shuning uchun u oraliqqa kirmaydi.",
+  dz="2006, 2011 va 2012-yil voqealari 2002–2014-yillar oralig‘iga kiradi."),
+}
+
+assert not set(K) & set(Y)
+assert set(K) | set(Y) == set(range(1, 101)), sorted(set(range(1, 101)) - set(K) - set(Y))
+
+
+def bet(be):
+    b = sorted({int(x) for e in be for x in E[e]["bet"].replace("–", "-").split("-")})
+    return str(b[0]) if b[0] == b[-1] else f"{b[0]}–{b[-1]}"
+
+
+out = []
+for n in range(1, 101):
+    a = aid(n)
+    if n in K:
+        k = K[n]
+        t = copy.deepcopy(asl[a])
+        for f in ("savol", "A", "B", "C", "D", "kalit", "izoh"):
+            if f in k:
+                t[f] = k[f]
+        if k.get("rasm_fix"):
+            t["rasm"]["qatorlar"] = [[fix(c) for c in q] for q in t["rasm"]["qatorlar"]]
+            t["rasm"]["ustunlar"] = [fix(c) for c in t["rasm"]["ustunlar"]]
+    else:
+        k = Y[n]
+        t = {f: k[f] for f in ("savol", "A", "B", "C", "D", "kalit", "izoh")}
+        if "rasm" in k:
+            t["rasm"] = k["rasm"]
+    be = [f"E21-{b}" for b in k["be"]]
+    r = {"daraja": k["d"], "tur": k["tur"], "ms_turi": k.get("ms") if k["d"] == 5 else None,
+         "savol": t["savol"], "A": t["A"], "B": t["B"], "C": t["C"], "D": t["D"], "kalit": t["kalit"],
+         "izoh": t["izoh"], "distraktor_izoh": k["dz"], "bilim_elementi": f"{be[0]} — {E[be[0]]['nom']}",
+         "be_idlar": be, "kognitiv": k["kog"], "manba_bet": bet(be), "audit_holati": au[a]["yakuniy_holat"],
+         "asl_id": a}
+    if t.get("rasm"):
+        r["rasm"] = t["rasm"]
+    out.append(r)
+
+# daraja tekshiruvi
+import collections
+c = collections.Counter(r["daraja"] for r in out)
+assert all(c[d] == 20 for d in range(1, 6)), c
+for d in range(1, 6):
+    q = [r for r in out if r["daraja"] == d]
+    json.dump(q, open(f"{P}/qism_{d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+out.sort(key=lambda r: r["daraja"])
+json.dump(out, open(f"{P}/yakuniy_xom.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+# audit be_idlar ni yakuniy savolga moslash (saqlangan/tahrirlangan/ko'chirilganlar uchun) va qamrov
+aud = json.load(open(f"{P}/audit.json", encoding="utf-8"))
+qam = collections.Counter(b for r in out for b in r["be_idlar"])
+dast = collections.Counter(b for x in aud for b in x["be_idlar"])
+ids = [e["id"] for e in xar["elementlar"] if e["testga_yaroqli"]]
+bank = []
+for e in xar["elementlar"]:
+    if e["testga_yaroqli"] and not qam[e["id"]]:
+        e["istisno"] = "100 talik limit — darslik bahosi gapi, alohida savolga yetarli mazmun yo‘q; qo‘shimcha bankka"
+        bank.append({"element": e["id"], "tavsiya": "2–3-daraja: tashriflar va ularning darslikdagi bahosini moslashtirish (sabab-oqibat) savoli"})
+xar["qoshimcha_bank"] = bank
+yak = sum(1 for i in ids if qam[i]); bosh = sum(1 for i in ids if dast[i])
+xar["mavzu_xulosa"] = {
+    "dastlabki_muammolar": f"Asl 100 savolda kuchli takror bor edi: diplomatik sanalar, Bosh vazirlar tashriflari, korxonalar soni, 2012/2014-yil Koreya hujjatlari 3–6 martadan so‘ralgan; bir nechta juft savollar (#050/#070, #051/#065, #049/#066, #057/#074, #059/#072) aynan bir xil. 5-darajadagi savollarning ko‘pi eslash bilan yechilardi, ikki savol arifmetik masala edi. #069 da 12 ta oliy uchrashuv davlat rahbariga nisbat berilgan (fakt xatosi). Asl savollar qamrovi: {bosh}/{len(ids)} ({100*bosh/len(ids):.1f}%).",
+    "hal_etilmagan": "Modi tashrifi oyi (darslik: 2015-yil iyun, hozirgi ma’lumot: iyul) va keyin o‘zgargan statistika rasmiy manba bilan tekshirilmagan. E21-09 va E21-19 (C, darslik baholari) yakuniy testda qamralmagan — qo‘shimcha bankda. Mavzu materiali kichik (4,5 bet), shuning uchun ayrim faktlar turli darajalarda turli ko‘nikma bilan qayta ishlatilgan."}
+json.dump(xar, open(f"{P}/xarita.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("yakuniy:", dict(c), "qamrov:", yak, "/", len(ids), "dastlabki:", bosh, "bank:", [b["element"] for b in bank])
+print("kalitlar:", collections.Counter(r["kalit"] for r in out))

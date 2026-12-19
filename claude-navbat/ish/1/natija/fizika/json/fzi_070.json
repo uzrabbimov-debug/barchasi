@@ -1,0 +1,1701 @@
+{
+ "mavzu_id": 748,
+ "mavzu_kodi": "fzi_070",
+ "mavzu": "Issiqlikdan kengayish",
+ "bolim": "MOLEKULYAR KINETIK NAZARIYA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 9.7 (423–427: chiziqli va hajmiy kengayish, α va β, β = 3α, zichlik, teshiklar, suvning o‘ziga xos kengayishi, qo‘llanilishi); 10.4 (444–448: Guk qonuni, mexanik kuchlanish); 5.3 (mayatnik davri); 4.6, 4.7 (barometr, Arximed kuchi)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Issiqlikdan kengayish deb nimaga aytiladi?",
+   "A": "Jismning issiqlik olib, eriy boshlashiga",
+   "B": "Jism ichki energiyasining kamayishiga",
+   "C": "Temperatura ko‘tarilishi natijasida jism chiziqli o‘lchamlari va hajmining ortishiga",
+   "D": "Temperatura ko‘tarilishi natijasida jism massasining ortishiga",
+   "kalit": "C",
+   "izoh": "Qo‘llanmadagi ta’rif: temperatura ko‘tarilganda chiziqli o‘lchamlar va hajmning ortishi — issiqlikdan kengayish. Massa o‘zgarmaydi.",
+   "manba_bet": "423",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Qattiq jism isitilganda nima uchun kengayadi?",
+   "A": "Zarralarning o‘zi kattalashadi",
+   "B": "Zarralar massasi ortadi",
+   "C": "Zarralar tebranishlari amplitudasi ortib, ular orasidagi o‘rtacha masofa kattalashadi",
+   "D": "Jismdagi zarralar soni ortadi",
+   "kalit": "C",
+   "izoh": "Temperatura ortsa, atomlarning issiqlik tebranishlari amplitudasi ortadi va muvozanat holatlari orasidagi o‘rtacha masofa kattalashadi.",
+   "manba_bet": "423",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Isitilgan ingichka sterjenning uzunligi qaysi formula bilan topiladi?",
+   "A": "l = l₀αΔT",
+   "B": "l = l₀/(αΔT)",
+   "C": "l = l₀(1 + αΔT²)",
+   "D": "l = l₀(1 + αΔT)",
+   "kalit": "D",
+   "izoh": "l = l₀(1 + αΔT), ya’ni Δl = αl₀ΔT. l₀αΔT — uzunlikning o‘zi emas, uzayish.",
+   "manba_bet": "423",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Chiziqli kengayish koeffitsiyenti α qanday birlikda o‘lchanadi?",
+   "A": "m/K",
+   "B": "K⁻¹",
+   "C": "K",
+   "D": "J/K",
+   "kalit": "B",
+   "izoh": "α = Δl/(l₀ΔT) — nisbiy uzayish (o‘lchamsiz) temperaturaga bo‘linadi, demak birligi K⁻¹ (= °C⁻¹).",
+   "manba_bet": "424",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Hajmiy kengayish koeffitsiyenti β chiziqli kengayish koeffitsiyenti α dan necha marta katta?",
+   "A": "2 marta",
+   "B": "9 marta",
+   "C": "3 marta",
+   "D": "Ular teng",
+   "kalit": "C",
+   "izoh": "Kub uchun har qirra (1 + αΔT) marta uzayadi; αΔT kichik bo‘lgani uchun β = 3α.",
+   "manba_bet": "424",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suv qanday temperaturada eng katta zichlikka ega?",
+   "A": "20 °C da",
+   "B": "0 °C da",
+   "C": "100 °C da",
+   "D": "4 °C da",
+   "kalit": "D",
+   "izoh": "Suv eng katta zichligiga (≈ 1 000 kg/m³) 4 °C da erishadi; undan yuqorida ham, pastda ham zichlik kamayadi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Muz nima uchun suvda suzadi?",
+   "A": "Muz ichida havo pufaklari bo‘lgani uchun",
+   "B": "Muz suvdan sovuqroq bo‘lgani uchun",
+   "C": "Muz massasi suvnikidan kichik bo‘lgani uchun",
+   "D": "Muz kristall panjarasida bo‘shliqlar bor, zichligi suvnikidan kichik",
+   "kalit": "D",
+   "izoh": "Muzlaganda molekulalar orasida bo‘shliq hosil bo‘ladi: muz hajmi katta, zichligi kichik — Arximed kuchi uni suzdiradi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Invor (temir–nikel qotishmasi) qayerda ishlatiladi?",
+   "A": "Suyuqlikli termometrlarda",
+   "B": "Avtomobil sovitkichlarida",
+   "C": "Soat mayatniklari va geodeziya uzunlik o‘lchov asboblarida",
+   "D": "Elektr uzatish simlarida",
+   "kalit": "C",
+   "izoh": "Invorning α si juda kichik (0,9·10⁻⁶ K⁻¹), shuning uchun ko‘rsatishi temperaturaga bog‘liq bo‘lmasligi kerak bo‘lgan qismlar undan yasaladi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Quvurlarda ma’lum oraliqda bukri (kompensator) qismlar nima uchun qilinadi?",
+   "A": "Temperatura o‘zgarganda quvur uzunligi o‘zgarib buzilmasligi uchun",
+   "B": "Quvurni chiroyli ko‘rsatish uchun",
+   "C": "Quvurdagi bosimni oshirish uchun",
+   "D": "Suyuqlik oqimini tezlashtirish uchun",
+   "kalit": "A",
+   "izoh": "Isish-sovishda quvur uzunligi o‘zgaradi; bukri qism bu o‘zgarishni o‘ziga oladi va quvur buzilmaydi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyidagi metallardan qaysi birining chiziqli kengayish koeffitsiyenti eng katta?",
+   "A": "Rux",
+   "B": "Temir",
+   "C": "Mis",
+   "D": "Alyuminiy",
+   "kalit": "A",
+   "izoh": "Jadvalda (10⁻⁶ K⁻¹): rux 30, alyuminiy 24, mis 17, temir 12.",
+   "manba_bet": "424",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Modda qizdirilganda uning zichligi qanday o‘zgaradi (suvning 0–4 °C oralig‘idan tashqari)?",
+   "A": "Ortadi",
+   "B": "Kamayadi",
+   "C": "Massa bilan birga ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "Massa o‘zgarmaydi, hajm ortadi, demak ρ = m/V kamayadi: ρ = ρ₀/(1 + βΔT).",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suyuqliklarning hajmiy kengayish koeffitsiyenti qanday tartibda bo‘ladi?",
+   "A": "10⁻³ K⁻¹",
+   "B": "10⁻⁹ K⁻¹",
+   "C": "1 K⁻¹",
+   "D": "10⁻⁶ K⁻¹",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra, suyuqliklarning β si qattiq jismlarnikidan ancha katta — 10⁻³ K⁻¹ tartibida. 10⁻⁶ K⁻¹ — qattiq jismlar α si tartibi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Metall plastinkadagi teshik plastinka isitilganda qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "Shakli buziladi",
+   "C": "Kichrayadi",
+   "D": "Kattalashadi",
+   "kalit": "D",
+   "izoh": "Isitilganda istalgan ikki nuqta orasidagi masofa ortadi; teshik xuddi shu metall bilan to‘ldirilgandek kengayadi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Elektr uzatish simlari nima uchun osiltirib tortiladi?",
+   "A": "Elektr qarshiligini kamaytirish uchun",
+   "B": "Shamolda tebranmasligi uchun",
+   "C": "Sovuqda qisqarganda uzilib ketmasligi uchun",
+   "D": "Qushlar qo‘nmasligi uchun",
+   "kalit": "C",
+   "izoh": "Sim sovuqda qisqaradi; tarang tortilgan bo‘lsa, qisqarish uni uzib yuborishi mumkin. Osiltirilgan sim uzunlik o‘zgarishini o‘ziga oladi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Jism 20 °C dan 70 °C gacha isitildi. Temperatura o‘zgarishi ΔT qancha?",
+   "A": "50 K",
+   "B": "293 K",
+   "C": "90 K",
+   "D": "343 K",
+   "kalit": "A",
+   "izoh": "Temperatura farqi Kelvin va Selsiyda bir xil: ΔT = 70 − 20 = 50 K. 343 K — oxirgi temperaturaning o‘zi.",
+   "manba_bet": "427",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Suv havzalari qishda nima uchun tubigacha muzlamaydi?",
+   "A": "4 °C dagi eng zich suv pastda qoladi, muz ustki qatlamda hosil bo‘ladi",
+   "B": "Chuqurlikda bosim katta bo‘lgani uchun suv muzlamaydi",
+   "C": "Muz suvdan og‘ir bo‘lib, tubga cho‘kadi",
+   "D": "Suv tubida doim issiq manbalar bo‘ladi",
+   "kalit": "A",
+   "izoh": "4 °C dagi suv eng zich bo‘lgani uchun tubda qoladi; sovuqroq suv va muz yuqorida bo‘ladi — jonzotlar hayoti saqlanadi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suyuqlikli termometrlar qaysi hodisaga asoslangan?",
+   "A": "Suyuqlikning sirt tarangligiga",
+   "B": "Suyuqlikning issiqlikdan kengayishiga",
+   "C": "Suyuqlikning bug‘lanishiga",
+   "D": "Suyuqlikning qaynashiga",
+   "kalit": "B",
+   "izoh": "Qizdirilganda suyuqlik hajmi ortadi va ingichka naydagi ustun ko‘tariladi — termometrlar shunga asoslangan.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyidagi materiallardan qaysi birining chiziqli kengayish koeffitsiyenti eng kichik?",
+   "A": "Chinni",
+   "B": "Superinvor",
+   "C": "Kvars shisha",
+   "D": "Invor",
+   "kalit": "B",
+   "izoh": "Jadvalda (10⁻⁶ K⁻¹): superinvor 0,03, kvars shisha 0,7, invor 0,9, chinni 3.",
+   "manba_bet": "424",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Qishda avtomobil sovitkichlariga nima uchun muzlamaydigan suyuqlik quyiladi?",
+   "A": "Suv sovuqda tez bug‘lanib ketadi",
+   "B": "Suv muzlaganda hajmi ortib, sovitkichni yorib yuborishi mumkin",
+   "C": "Muzlamaydigan suyuqlik dvigatelni tezroq qizdiradi",
+   "D": "Suv muzlaganda hajmi kamayib, sovitkich bo‘shab qoladi",
+   "kalit": "B",
+   "izoh": "Muzning hajmi suvnikidan katta; yopiq idishda muzlagan suv uni yoradi. Shuning uchun muzlamaydigan suyuqlik ishlatiladi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Metall bilan shishani kavsharlashda qanday materiallar tanlanadi?",
+   "A": "Chiziqli kengayish koeffitsiyentlari keskin farq qiladiganlari",
+   "B": "Zichliklari bir xillari",
+   "C": "Erish temperaturalari bir xillari",
+   "D": "Chiziqli kengayish koeffitsiyentlari bir-biriga yaqinlari",
+   "kalit": "D",
+   "izoh": "α lar farq qilsa, isish-sovishda mexanik kuchlanish paydo bo‘lib, asbobni buzadi. Shuning uchun α lari yaqin materiallar tanlanadi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi 2 m bo‘lgan mis sterjen 50 K ga isitildi. U qanchaga uzayadi? (α = 17·10⁻⁶ K⁻¹)",
+   "A": "0,17 mm",
+   "B": "0,85 mm",
+   "C": "1,7 mm",
+   "D": "17 mm",
+   "kalit": "C",
+   "izoh": "Δl = αl₀ΔT = 17·10⁻⁶·2·50 = 1,7·10⁻³ m = 1,7 mm. 0,85 mm — uzunlik 1 m deb olingan.",
+   "manba_bet": "423",
+   "tekshiruv": "17e-6*2*50*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi 100 m bo‘lgan alyuminiy sim 30 K ga isidi. U qanchaga uzayadi? (α = 24·10⁻⁶ K⁻¹)",
+   "A": "7,2 mm",
+   "B": "72 mm",
+   "C": "24 mm",
+   "D": "720 mm",
+   "kalit": "B",
+   "izoh": "Δl = αl₀ΔT = 24·10⁻⁶·100·30 = 0,072 m = 72 mm.",
+   "manba_bet": "423",
+   "tekshiruv": "24e-6*100*30*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Temirning chiziqli kengayish koeffitsiyenti 12·10⁻⁶ K⁻¹. Uning hajmiy kengayish koeffitsiyenti qancha?",
+   "A": "12·10⁻⁶ K⁻¹",
+   "B": "24·10⁻⁶ K⁻¹",
+   "C": "4·10⁻⁶ K⁻¹",
+   "D": "36·10⁻⁶ K⁻¹",
+   "kalit": "D",
+   "izoh": "β = 3α = 36·10⁻⁶ K⁻¹. 4·10⁻⁶ — 3 ga bo‘lingan, 24·10⁻⁶ — yuza kengayishi (2α).",
+   "manba_bet": "424",
+   "tekshiruv": "3*12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda uzunligi 1 m bo‘lgan turli sterjenlar uzayishining temperatura o‘zgarishiga bog‘liqligi berilgan. ΔT = 50 K da mis sterjen qanchaga uzayadi?",
+   "A": "1,2 mm",
+   "B": "0,6 mm",
+   "C": "1,7 mm",
+   "D": "0,85 mm",
+   "kalit": "D",
+   "izoh": "Mis chizig‘i 100 K da 1,7 mm, bog‘lanish chiziqli: 50 K da 0,85 mm. 0,6 mm — temir chizig‘idan olingan.",
+   "manba_bet": "426",
+   "tekshiruv": "1.7/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ΔT, K",
+    "y": "Δl, mm",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 20,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        2.4
+       ]
+      ],
+      "nom": "alyuminiy"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        1.7
+       ]
+      ],
+      "nom": "mis"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        1.2
+       ]
+      ],
+      "nom": "temir"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        0.09
+       ]
+      ],
+      "nom": "invor"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hajmi 1 dm³ bo‘lgan temir kub 100 K ga isitildi. Hajmi qanchaga ortadi? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "1,2 sm³",
+   "B": "0,36 sm³",
+   "C": "36 sm³",
+   "D": "3,6 sm³",
+   "kalit": "D",
+   "izoh": "ΔV = 3αV₀ΔT = 3·12·10⁻⁶·1 000 sm³·100 = 3,6 sm³. 1,2 sm³ — β o‘rniga α olingan.",
+   "manba_bet": "424",
+   "tekshiruv": "3*12e-6*1000*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Suyuqlikning 0 °C dagi zichligi 800 kg/m³, β = 10⁻³ K⁻¹. 25 °C dagi zichligi qancha?",
+   "A": "≈ 20 kg/m³",
+   "B": "≈ 780 kg/m³",
+   "C": "800 kg/m³",
+   "D": "≈ 820 kg/m³",
+   "kalit": "B",
+   "izoh": "ρ = ρ₀/(1 + βΔT) = 800/1,025 ≈ 780 kg/m³. 820 — isitilganda zichlik ortadi degan xato.",
+   "manba_bet": "425",
+   "tekshiruv": "800/1.025"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi 1 m bo‘lgan sterjen 100 K ga isitilganda 0,4 mm ga uzaydi. Chiziqli kengayish koeffitsiyenti qancha?",
+   "A": "4·10⁻⁸ K⁻¹",
+   "B": "4·10⁻⁴ K⁻¹",
+   "C": "2,5·10⁵ K⁻¹",
+   "D": "4·10⁻⁶ K⁻¹",
+   "kalit": "D",
+   "izoh": "α = Δl/(l₀ΔT) = 4·10⁻⁴/(1·100) = 4·10⁻⁶ K⁻¹ (volframniki kabi). 4·10⁻⁴ — mm metrga o‘tkazilmagan.",
+   "manba_bet": "424",
+   "tekshiruv": "0.0004/(1*100)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ba’zi materiallarning chiziqli kengayish koeffitsiyentlari berilgan. Uzunligi 50 sm bo‘lgan sterjen 100 K ga isitilganda 0,9 mm ga uzaydi. U qaysi materialdan?",
+   "A": "Jez (18·10⁻⁶ K⁻¹)",
+   "B": "Alyuminiy (24·10⁻⁶ K⁻¹)",
+   "C": "Mis (17·10⁻⁶ K⁻¹)",
+   "D": "Temir (12·10⁻⁶ K⁻¹)",
+   "kalit": "A",
+   "izoh": "α = Δl/(l₀ΔT) = 0,9·10⁻³/(0,5·100) = 18·10⁻⁶ K⁻¹ — jez. Uzunlikni 1 m deb olish 9·10⁻⁶ ga olib keladi.",
+   "manba_bet": "424",
+   "tekshiruv": "0.9e-3/(0.5*100)*1e6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Material",
+     "α, 10⁻⁶ K⁻¹"
+    ],
+    "qatorlar": [
+     [
+      "alyuminiy",
+      24
+     ],
+     [
+      "rux",
+      30
+     ],
+     [
+      "jez",
+      18
+     ],
+     [
+      "mis",
+      17
+     ],
+     [
+      "temir",
+      12
+     ],
+     [
+      "volfram",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kub shaklidagi jism isitilganda har bir qirrasi 0,1 % ga uzaydi. Hajmi taxminan necha foiz ortadi?",
+   "A": "0,001 %",
+   "B": "0,1 %",
+   "C": "0,3 %",
+   "D": "0,03 %",
+   "kalit": "C",
+   "izoh": "β = 3α, demak ΔV/V ≈ 3·Δl/l = 0,3 %. 0,001 % — foizlar ko‘paytirilgan.",
+   "manba_bet": "424",
+   "tekshiruv": "3*0.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil metalldan yasalgan teshikli va yaxlit plastinkalarga bir xil aylanalar chizilgan. Plastinkalar bir xil isitilsa, aylanalar qanday o‘zgaradi?",
+   "A": "Teshikli plastinkadagi aylana ko‘proq kattalashadi",
+   "B": "Faqat yaxlit plastinkadagi aylana kattalashadi",
+   "C": "Ikkalasi bir xil kattalashadi",
+   "D": "Teshikli plastinkadagi aylana kichrayadi",
+   "kalit": "C",
+   "izoh": "Bir jinsli jism isitilganda istalgan ikki nuqta orasidagi masofa bir xil nisbatda ortadi; teshik bunga ta’sir qilmaydi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi 10 sm bo‘lgan oddiy shisha naycha 100 K ga isitildi. U qanchaga uzayadi? (α = 10·10⁻⁶ K⁻¹)",
+   "A": "0,1 mm",
+   "B": "0,3 mm",
+   "C": "1 mm",
+   "D": "0,01 mm",
+   "kalit": "A",
+   "izoh": "Δl = αl₀ΔT = 10⁻⁵·100 mm·100 = 0,1 mm. 0,3 mm — β olingan.",
+   "manba_bet": "424",
+   "tekshiruv": "10e-6*100*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Metall plastinkaga teng tomonli uchburchak chizilgan. Plastinka bir tekis isitilsa, uchburchak qanday o‘zgaradi?",
+   "A": "Faqat bir tomoni uzayadi",
+   "B": "O‘xshashligini saqlab kattalashadi",
+   "C": "O‘xshashligini saqlab kichrayadi",
+   "D": "Burchaklari o‘zgarib, teng yonli bo‘ladi",
+   "kalit": "B",
+   "izoh": "Bir jinsli plastinkaning barcha o‘lchamlari bir xil nisbatda ortadi, shuning uchun shakl o‘xshashligini saqlaydi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Yog‘ochning chiziqli kengayish koeffitsiyenti tola bo‘ylab 6·10⁻⁶ K⁻¹, tolaga ko‘ndalang 30·10⁻⁶ K⁻¹. Ko‘ndalang yo‘nalishda kengayish tola bo‘ylabgidan necha marta katta?",
+   "A": "5 marta",
+   "B": "1,5 marta",
+   "C": "0,2 marta",
+   "D": "24 marta",
+   "kalit": "A",
+   "izoh": "30/6 = 5. Yog‘och anizotrop: xossalari yo‘nalishga bog‘liq. 24 — ayirma, 0,2 — teskari nisbat.",
+   "manba_bet": "424",
+   "tekshiruv": "30/6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Yopiq idishlar nima uchun suyuqlik bilan to‘la to‘ldirilmaydi?",
+   "A": "To‘la idishni yopib bo‘lmaydi",
+   "B": "Suyuqlik bug‘lanishi uchun joy kerak",
+   "C": "Qizdirilganda suyuqlik kengayib, idishni yorib yuborishi mumkin",
+   "D": "Suyuqlik sovuganda kengayib, idishni yoradi",
+   "kalit": "C",
+   "izoh": "Suyuqliklarning β si katta; isiganda hajmi idishnikidan ko‘proq ortadi. Shuning uchun bo‘shliq qoldiriladi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "0 °C da uzunligi 12,5 m bo‘lgan temir rels 40 °C gacha isidi. Uning uzunligi qancha bo‘ladi? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "12,5006 m",
+   "B": "12,506 m",
+   "C": "12,56 m",
+   "D": "12,494 m",
+   "kalit": "B",
+   "izoh": "l = l₀(1 + αΔT) = 12,5·(1 + 12·10⁻⁶·40) = 12,506 m. 12,494 m — rels qisqaradi deb olingan.",
+   "manba_bet": "423",
+   "tekshiruv": "12.5*(1+12e-6*40)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Alyuminiy plastinkadagi teshik diametri 10 mm. Plastinka 200 K ga isitilsa, teshik diametri qanday o‘zgaradi? (α = 24·10⁻⁶ K⁻¹)",
+   "A": "0,48 mm ga kattalashadi",
+   "B": "0,048 mm ga kichrayadi",
+   "C": "0,048 mm ga kattalashadi",
+   "D": "0,0048 mm ga kattalashadi",
+   "kalit": "C",
+   "izoh": "Teshik metalldek kengayadi: Δd = αd₀ΔT = 24·10⁻⁶·10·200 = 0,048 mm.",
+   "manba_bet": "425",
+   "tekshiruv": "24e-6*10*200"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hajmiy kengayish koeffitsiyenti 10⁻³ K⁻¹ bo‘lgan 20 l suyuqlik 30 K ga isitildi. Hajmi qanchaga ortadi?",
+   "A": "0,6 l",
+   "B": "1,8 l",
+   "C": "0,02 l",
+   "D": "6 l",
+   "kalit": "A",
+   "izoh": "ΔV = βV₀ΔT = 10⁻³·20·30 = 0,6 l. 1,8 l — suyuqlik β si yana 3 ga ko‘paytirilgan.",
+   "manba_bet": "425",
+   "tekshiruv": "1e-3*20*30"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Uzunligi 1 m bo‘lgan invor sterjen 100 K ga isitildi. U qanchaga uzayadi? (α = 0,9·10⁻⁶ K⁻¹)",
+   "A": "0,9 mm",
+   "B": "0,09 mm",
+   "C": "2,4 mm",
+   "D": "9 mm",
+   "kalit": "B",
+   "izoh": "Δl = 0,9·10⁻⁶·1·100 = 9·10⁻⁵ m = 0,09 mm — alyuminiyniki (2,4 mm) dan 27 martacha kichik.",
+   "manba_bet": "426",
+   "tekshiruv": "0.9e-6*1*100*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Oddiy shishaning α si 10·10⁻⁶ K⁻¹. Shishaga kavsharlash uchun quyidagi metallardan qaysi biri eng mos? (α, 10⁻⁶ K⁻¹: alyuminiy 24, rux 30, mis 17, temir 12)",
+   "A": "Temir",
+   "B": "Alyuminiy",
+   "C": "Rux",
+   "D": "Mis",
+   "kalit": "A",
+   "izoh": "Kavsharlashda α lari yaqin materiallar tanlanadi: temirniki (12) shishanikiga (10) eng yaqin.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Chiziqli kengayish koeffitsiyentining son qiymati temperatura Kelvin yoki Selsiyda berilganda qanday bo‘ladi?",
+   "A": "Kelvinda 273 marta katta",
+   "B": "Selsiyda 273 ga ko‘p",
+   "C": "Selsiyda 273 marta katta",
+   "D": "Bir xil, chunki 1 °C⁻¹ = 1 K⁻¹",
+   "kalit": "D",
+   "izoh": "α formulasiga temperatura farqi kiradi, farq esa K va °C da bir xil. Shuning uchun 1 °C⁻¹ = 1 K⁻¹.",
+   "manba_bet": "424",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda uzunligi 1 m bo‘lgan X sterjen uzayishining temperatura o‘zgarishiga bog‘liqligi berilgan. Sterjen qaysi materialdan? (α, 10⁻⁶ K⁻¹: alyuminiy 24, jez 18, mis 17, temir 12)",
+   "A": "Alyuminiy",
+   "B": "Jez",
+   "C": "Temir",
+   "D": "Mis",
+   "kalit": "B",
+   "izoh": "α = Δl/(l₀ΔT) = 1,44·10⁻³/(1·80) = 18·10⁻⁶ K⁻¹ — jez. Mis (17) yaqin, lekin 80 K da 1,36 mm berardi.",
+   "manba_bet": "426",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "ΔT, K",
+    "y": "Δl, mm",
+    "x_min": 0,
+    "x_max": 80,
+    "y_min": 0,
+    "y_max": 2,
+    "qadam_x": 20,
+    "qadam_y": 0.4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        40,
+        0.72
+       ],
+       [
+        80,
+        1.44
+       ]
+      ],
+      "nom": "X"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda sterjen uzunligining temperaturaga bog‘liqligi bo‘yicha tajriba natijalari berilgan. Sterjen materialining chiziqli kengayish koeffitsiyenti qancha?",
+   "A": "2,4·10⁻⁵ K⁻¹",
+   "B": "2,4·10⁻² K⁻¹",
+   "C": "1,2·10⁻⁵ K⁻¹",
+   "D": "4,8·10⁻⁵ K⁻¹",
+   "kalit": "A",
+   "izoh": "Har 20 K da 0,48 mm: α = 0,48/(1 000·20) = 2,4·10⁻⁵ K⁻¹ (alyuminiy). 2,4·10⁻² — uzunlikka bo‘linmagan.",
+   "manba_bet": "424",
+   "tekshiruv": "0.48/(1000*20)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "l, mm"
+    ],
+    "qatorlar": [
+     [
+      20,
+      1000.0
+     ],
+     [
+      40,
+      1000.48
+     ],
+     [
+      60,
+      1000.96
+     ],
+     [
+      80,
+      1001.44
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Alyuminiyning 0 °C dagi zichligi 2 700 kg/m³, α = 24·10⁻⁶ K⁻¹. 200 °C dagi zichligi qancha?",
+   "A": "≈ 2 687 kg/m³",
+   "B": "≈ 2 662 kg/m³",
+   "C": "2 700 kg/m³",
+   "D": "≈ 2 739 kg/m³",
+   "kalit": "B",
+   "izoh": "β = 3α = 72·10⁻⁶ K⁻¹; ρ = 2 700/(1 + 72·10⁻⁶·200) ≈ 2 662 kg/m³. 2 687 — β o‘rniga α olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "2700/(1+3*24e-6*200)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda suv zichligining 0–10 °C oralig‘idagi temperaturaga bog‘liqligi berilgan. Suv 0 °C dan 8 °C gacha isitilsa, uning hajmi qanday o‘zgaradi?",
+   "A": "Doim ortib boradi",
+   "B": "Avval ortadi, 4 °C dan keyin kamayadi",
+   "C": "Avval kamayadi, 4 °C dan keyin ortadi",
+   "D": "Doim kamayib boradi",
+   "kalit": "C",
+   "izoh": "Massa o‘zgarmaydi, V = m/ρ. Zichlik 4 °C gacha ortadi (hajm kamayadi), keyin kamayadi (hajm ortadi).",
+   "manba_bet": "425",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, °C",
+    "y": "ρ, kg/m³",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 999.6,
+    "y_max": 1000.1,
+    "qadam_x": 2,
+    "qadam_y": 0.1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        999.84
+       ],
+       [
+        2,
+        999.94
+       ],
+       [
+        4,
+        1000.0
+       ],
+       [
+        6,
+        999.94
+       ],
+       [
+        8,
+        999.85
+       ],
+       [
+        10,
+        999.7
+       ]
+      ],
+      "nom": "suv"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzunliklari 1 m bo‘lgan alyuminiy (α = 24·10⁻⁶ K⁻¹) va temir (α = 12·10⁻⁶ K⁻¹) sterjenlar 100 K ga isitildi. Ularning uzunliklari farqi qancha bo‘ladi?",
+   "A": "1,2 mm",
+   "B": "0,12 mm",
+   "C": "3,6 mm",
+   "D": "2,4 mm",
+   "kalit": "A",
+   "izoh": "Δl_Al − Δl_Fe = (24 − 12)·10⁻⁶·1·100 = 1,2·10⁻³ m. 3,6 mm — uzayishlar qo‘shilgan.",
+   "manba_bet": "424",
+   "tekshiruv": "(24-12)*1e-6*1*100*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Temir relslar (har biri 12,5 m) 10 °C da yotqizilmoqda. Yozda ular 50 °C gacha isiydi. Relslar orasida kamida qancha tirqish qoldirish kerak? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "60 mm",
+   "B": "7,5 mm",
+   "C": "0,6 mm",
+   "D": "6 mm",
+   "kalit": "D",
+   "izoh": "ΔT = 40 K; Δl = αl₀ΔT = 12·10⁻⁶·12,5·40 = 6·10⁻³ m. 7,5 mm — ΔT = 50 K olingan (boshlang‘ich temperatura unutilgan).",
+   "manba_bet": "423",
+   "tekshiruv": "12e-6*12.5*40*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hajmi 1 l bo‘lgan idish β = 10⁻³ K⁻¹ suyuqlik bilan to‘la. Suyuqlik 40 K ga isitilsa, qancha suyuqlik toshib chiqadi? Idishning kengayishini hisobga olmang.",
+   "A": "400 ml",
+   "B": "13,3 ml",
+   "C": "40 ml",
+   "D": "4 ml",
+   "kalit": "C",
+   "izoh": "ΔV = βV₀ΔT = 10⁻³·1 000 ml·40 = 40 ml. 13,3 ml — β ni yana 3 ga bo‘lish xatosi.",
+   "manba_bet": "425",
+   "tekshiruv": "1e-3*1000*40"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "20 °C da temir plastinkadagi teshik diametri 20,00 mm, alyuminiy bolt diametri 20,02 mm. Faqat plastinka isitilsa, bolt teshikka kirishi uchun uni kamida necha kelvinga isitish kerak? (α_Fe = 12·10⁻⁶ K⁻¹)",
+   "A": "≈ 42 K",
+   "B": "≈ 50 K",
+   "C": "≈ 833 K",
+   "D": "≈ 83 K",
+   "kalit": "D",
+   "izoh": "Teshik kengayadi: Δd = αd₀ΔT ⇒ ΔT = 0,02/(12·10⁻⁶·20) ≈ 83 K. 42 K — alyuminiyning α si olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "0.02/(12e-6*20)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Temir va mis plastinkalar bir-biriga mustahkam kavsharlangan (α_Fe = 12·10⁻⁶ K⁻¹, α_Cu = 17·10⁻⁶ K⁻¹). Plastinka isitilsa, u qanday egiladi?",
+   "A": "Temir tashqi (qavariq) tomonda qoladigan qilib egiladi",
+   "B": "To‘g‘ri qoladi, faqat uzayadi",
+   "C": "Buralib, spiral shaklini oladi",
+   "D": "Mis tashqi (qavariq) tomonda qoladigan qilib egiladi",
+   "kalit": "D",
+   "izoh": "Mis ko‘proq uzayadi; uzunroq qatlam yoyning tashqi tomonida bo‘ladi — plastinka temir tomonga egiladi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suyuqlikning zichligi 2 % ga kamayishi uchun uni qancha isitish kerak? (β = 10⁻³ K⁻¹)",
+   "A": "≈ 200 K",
+   "B": "≈ 2 K",
+   "C": "≈ 20 K",
+   "D": "≈ 0,02 K",
+   "kalit": "C",
+   "izoh": "ρ₀/ρ = 1 + βΔT = 1/0,98 ⇒ βΔT ≈ 0,0204, ΔT ≈ 20 K.",
+   "manba_bet": "425",
+   "tekshiruv": "(1/0.98-1)/1e-3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Birinchi sterjenning α si ikkinchisinikidan 2 marta katta, uzunligi esa 2 marta kichik. Ikkalasi bir xil ΔT ga isitildi. Uzayishlari nisbati Δl₁/Δl₂ qancha?",
+   "A": "4",
+   "B": "1 (uzayishlar teng)",
+   "C": "0,5",
+   "D": "2",
+   "kalit": "B",
+   "izoh": "Δl = αl₀ΔT: (2α)·(l/2) = α·l. Ikkala o‘zgarish bir-birini kompensatsiya qiladi.",
+   "manba_bet": "424",
+   "tekshiruv": "2*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Qalin devorli shisha stakanga qaynoq suv quyilsa, u nima uchun yorilishi mumkin?",
+   "A": "Qaynoq suv shishani eritadi",
+   "B": "Shisha isiganda qisqaradi",
+   "C": "Ichki qatlam isib kengayadi, tashqisi hali sovuq — mexanik kuchlanish paydo bo‘ladi",
+   "D": "Suv bug‘i stakan ichida portlaydi",
+   "kalit": "C",
+   "izoh": "Turli qismlar turlicha kengaysa, ular orasida mexanik kuchlanish paydo bo‘ladi (qo‘llanmadagi kavsharlash misoli kabi) va mo‘rt shisha yoriladi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzasi 1 m² bo‘lgan alyuminiy list 100 K ga isitildi. Uning yuzasi qanchaga ortadi? (α = 24·10⁻⁶ K⁻¹)",
+   "A": "48 sm²",
+   "B": "24 sm²",
+   "C": "72 sm²",
+   "D": "4,8 sm²",
+   "kalit": "A",
+   "izoh": "Har bir tomon (1 + αΔT) marta uzayadi, yuza (1 + αΔT)² ≈ 1 + 2αΔT marta: ΔS = 2·24·10⁻⁶·1·100 = 4,8·10⁻³ m². 72 sm² — hajm kabi 3α olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "2*24e-6*1*100*1e4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Suv bilan to‘la idish 4 °C dan 2 °C gacha sovitildi. Idishdagi suv sathi qanday o‘zgaradi? Idish kengayishini hisobga olmang.",
+   "A": "O‘zgarmaydi",
+   "B": "Ko‘tariladi",
+   "C": "Avval pasayib, keyin ko‘tariladi",
+   "D": "Pasayadi",
+   "kalit": "B",
+   "izoh": "4 °C dan pastda suv sovuganda zichligi kamayadi, hajmi ortadi — sath ko‘tariladi. Bu suvning o‘ziga xos kengayishi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Termometr shariga 0,2 sm³ suyuqlik sig‘adi (β = 1,8·10⁻⁴ K⁻¹), kapillyar nayining kesimi 0,02 mm². Temperatura 1 K ga ko‘tarilsa, ustun qanchaga ko‘tariladi? Shisha kengayishini hisobga olmang.",
+   "A": "1,8 mm",
+   "B": "0,6 mm",
+   "C": "0,18 mm",
+   "D": "18 mm",
+   "kalit": "A",
+   "izoh": "ΔV = βV₀ΔT = 1,8·10⁻⁴·200 mm³·1 = 0,036 mm³; h = ΔV/S = 0,036/0,02 = 1,8 mm.",
+   "manba_bet": "425",
+   "tekshiruv": "1.8e-4*0.2e-6/0.02e-6*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "0 °C da uzunligi 20 m bo‘lgan mis sim qanday temperaturada 20,017 m bo‘ladi? (α = 17·10⁻⁶ K⁻¹)",
+   "A": "50 °C da",
+   "B": "5 °C da",
+   "C": "500 °C da",
+   "D": "323 °C da",
+   "kalit": "A",
+   "izoh": "ΔT = Δl/(αl₀) = 0,017/(17·10⁻⁶·20) = 50 K, demak t = 50 °C. 323 — Kelvinga o‘tkazilgan qiymat bilan adashtirish.",
+   "manba_bet": "423",
+   "tekshiruv": "0.017/(17e-6*20)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ustunlar orasidagi masofa 100 m bo‘lgan alyuminiy sim qishda −30 °C gacha soviydi, yozda +40 °C gacha isiydi. Sim uzunligining yillik o‘zgarishi qancha? (α = 24·10⁻⁶ K⁻¹)",
+   "A": "≈ 16,8 mm",
+   "B": "≈ 96 mm",
+   "C": "≈ 24 mm",
+   "D": "≈ 168 mm",
+   "kalit": "D",
+   "izoh": "ΔT = 40 − (−30) = 70 K; Δl = 24·10⁻⁶·100·70 = 0,168 m. 24 mm — ΔT = 10 K (ishora xatosi), 96 mm — faqat 40 K olingan.",
+   "manba_bet": "426",
+   "tekshiruv": "24e-6*100*70*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kub shaklidagi jism isitilganda hajmi 0,6 % ga ortdi. Uning qirrasi necha foiz uzaygan?",
+   "A": "0,6 %",
+   "B": "0,2 %",
+   "C": "1,8 %",
+   "D": "0,3 %",
+   "kalit": "B",
+   "izoh": "ΔV/V ≈ 3Δl/l ⇒ Δl/l ≈ 0,6/3 = 0,2 %. 1,8 % — 3 ga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "424",
+   "tekshiruv": "0.6/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Fakt",
+   "savol": "Invor nima va uning chiziqli kengayish koeffitsiyenti qancha?",
+   "A": "Temir–nikel qotishmasi, α = 12·10⁻⁶ K⁻¹",
+   "B": "Mis–rux qotishmasi, α = 18·10⁻⁶ K⁻¹",
+   "C": "Temir–nikel qotishmasi, α = 0,9·10⁻⁶ K⁻¹",
+   "D": "Kvars shishaning turi, α = 0,7·10⁻⁶ K⁻¹",
+   "kalit": "C",
+   "izoh": "Invor — temir–nikel qotishmasi, α = 0,9·10⁻⁶ K⁻¹ (temirnikidan 13 martacha kichik). Mis–rux qotishmasi — jez.",
+   "manba_bet": "424",
+   "tekshiruv": "0.9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Tirqishli metall halqa isitilsa, tirqish qanday o‘zgaradi?",
+   "A": "Torayadi",
+   "B": "Butunlay yopiladi",
+   "C": "O‘zgarmaydi",
+   "D": "Kengayadi",
+   "kalit": "D",
+   "izoh": "Isitilganda halqaning barcha o‘lchamlari, jumladan tirqish ham, xuddi metall bilan to‘ldirilgandek kattalashadi.",
+   "manba_bet": "427",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Mis (α = 17·10⁻⁶ K⁻¹) va temir (α = 12·10⁻⁶ K⁻¹) sterjenlar uzunliklarining farqi har qanday temperaturada 5 sm bo‘lishi kerak. 0 °C da sterjenlar uzunligi qancha bo‘lishi kerak?",
+   "A": "Mis 12 sm, temir 17 sm",
+   "B": "Mis 17 sm, temir 12 sm",
+   "C": "Mis 5 sm, temir 10 sm",
+   "D": "Mis 24 sm, temir 29 sm",
+   "kalit": "A",
+   "izoh": "Farq o‘zgarmasligi uchun uzayishlar teng: α_Cu·l_Cu = α_Fe·l_Fe va l_Fe − l_Cu = 5 sm. Bundan l_Cu = 5·12/(17 − 12) = 12 sm, l_Fe = 17 sm.",
+   "manba_bet": "424",
+   "tekshiruv": "0.05*12/(17-12)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunliklari 2 m bo‘lgan mis (α = 17·10⁻⁶ K⁻¹) va temir (α = 12·10⁻⁶ K⁻¹) simlar bir xil isitilmoqda. Qancha isitilganda ularning uzunliklari farqi 1 mm bo‘ladi?",
+   "A": "200 K",
+   "B": "50 K",
+   "C": "100 K",
+   "D": "≈ 29 K",
+   "kalit": "C",
+   "izoh": "Δ(Δl) = (α_Cu − α_Fe)l₀ΔT ⇒ ΔT = 0,001/(5·10⁻⁶·2) = 100 K. 29 K — α lar ayirmasi o‘rniga yig‘indisi olingan.",
+   "manba_bet": "424",
+   "tekshiruv": "0.001/(5e-6*2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda suyuqlik hajmining temperaturaga bog‘liqligi berilgan. Suyuqlikning hajmiy kengayish koeffitsiyenti qancha?",
+   "A": "2,5·10⁻⁴ K⁻¹",
+   "B": "4·10⁻² K⁻¹",
+   "C": "1·10⁻³ K⁻¹",
+   "D": "1·10⁻¹ K⁻¹",
+   "kalit": "C",
+   "izoh": "β = ΔV/(V₀ΔT) = 4/(100·40) = 10⁻³ K⁻¹. 4·10⁻² — V₀ ga bo‘linmagan, 10⁻¹ — ΔT ga bo‘linmagan.",
+   "manba_bet": "425",
+   "tekshiruv": "4/(100*40)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, °C",
+    "y": "V, sm³",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 99,
+    "y_max": 105,
+    "qadam_x": 10,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        100
+       ],
+       [
+        20,
+        102
+       ],
+       [
+        40,
+        104
+       ]
+      ],
+      "nom": "V(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Temir relslar uchlari tiralib qolgan, kengaya olmaydi. Relsda qoldiq deformatsiya paydo bo‘lmasligi uchun ular ko‘pi bilan necha kelvinga isishi mumkin? (α = 12·10⁻⁶ K⁻¹, E = 2,1·10¹¹ Pa, σₑ = 5·10⁸ Pa)",
+   "A": "≈ 20 K",
+   "B": "≈ 198 K",
+   "C": "≈ 2 K",
+   "D": "≈ 1 984 K",
+   "kalit": "B",
+   "izoh": "Erkin kengayish αΔT ga teng siqilish deformatsiyasiga aylanadi: σ = EαΔT ≤ σₑ ⇒ ΔT ≤ 5·10⁸/(2,1·10¹¹·12·10⁻⁶) ≈ 198 K.",
+   "manba_bet": "446",
+   "tekshiruv": "5e8/(2.1e11*12e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "20 °C da mis vtulkaning ichki diametri 50,00 mm, temir valning diametri 50,05 mm. Ikkalasi birga qanday temperaturagacha isitilsa, val vtulkaga kiradi? (α_Cu = 17·10⁻⁶ K⁻¹, α_Fe = 12·10⁻⁶ K⁻¹)",
+   "A": "≈ 200 °C",
+   "B": "≈ 120 °C",
+   "C": "≈ 220 °C",
+   "D": "≈ 79 °C",
+   "kalit": "C",
+   "izoh": "50(1 + 17·10⁻⁶ΔT) = 50,05(1 + 12·10⁻⁶ΔT) ⇒ ΔT ≈ 200 K, t ≈ 220 °C. 79 °C — faqat vtulka isitilgan deb hisoblangan, 200 °C — boshlang‘ich 20 °C unutilgan.",
+   "manba_bet": "424",
+   "tekshiruv": "20+0.05/(50*17e-6-50.05*12e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Kerosinda biroz botib suzib yurgan jism bor; jismning kengayishi kerosinnikidan ancha kichik. Kerosin isitilsa, jism qanday holatga keladi?",
+   "A": "Ko‘proq qalqib chiqadi, chunki kerosin zichligi ortadi",
+   "B": "Chuqurroq botadi, chunki kerosin zichligi kamayadi",
+   "C": "O‘zgarmaydi, chunki jism massasi o‘zgarmagan",
+   "D": "Ko‘proq qalqib chiqadi, chunki jism hajmi ortadi",
+   "kalit": "B",
+   "izoh": "Isitilgan suyuqlik zichligi kamayadi: o‘sha og‘irlikni muvozanatlash uchun jism ko‘proq suyuqlikni siqib chiqarishi, ya’ni chuqurroq botishi kerak.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda uzunligi 1 m bo‘lgan sterjenlar uzayishining temperatura o‘zgarishiga bog‘liqligi berilgan. Uzunligi 2,5 m bo‘lgan alyuminiy sterjen 40 K ga isitilsa, qanchaga uzayadi?",
+   "A": "0,38 mm",
+   "B": "2,4 mm",
+   "C": "6 mm",
+   "D": "0,96 mm",
+   "kalit": "B",
+   "izoh": "Grafikdan 1 m alyuminiy 40 K da 0,96 mm uzayadi; 2,5 m sterjen 2,5 marta ko‘p: 2,4 mm. 0,96 mm — uzunlik hisobga olinmagan.",
+   "manba_bet": "426",
+   "tekshiruv": "24e-6*2.5*40*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ΔT, K",
+    "y": "Δl, mm",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 20,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        2.4
+       ]
+      ],
+      "nom": "alyuminiy"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        1.7
+       ]
+      ],
+      "nom": "mis"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        1.2
+       ]
+      ],
+      "nom": "temir"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        0.09
+       ]
+      ],
+      "nom": "invor"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Suv 4 °C dan 10 °C gacha isitildi, boshqa idishdagi suv esa 4 °C dan 0 °C gacha (muzlamasdan) sovitildi. Qaysi idishda suv hajmi ortadi?",
+   "A": "Faqat isitilganida",
+   "B": "Faqat sovitilganida",
+   "C": "Ikkalasida ham",
+   "D": "Ikkalasida ham kamayadi",
+   "kalit": "C",
+   "izoh": "Suv zichligi 4 °C da eng katta; undan ham yuqoriga, ham pastga o‘tganda zichlik kamayadi, hajm ortadi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "0 °C da alyuminiy sharcha mis plastinkadagi teshikdan zo‘rg‘a o‘tadi (α_Al = 24·10⁻⁶, α_Cu = 17·10⁻⁶ K⁻¹). Sharcha va plastinka birga 100 °C gacha isitilsa nima bo‘ladi?",
+   "A": "Hech narsa o‘zgarmaydi: ikkalasi bir xil kengayadi",
+   "B": "Sharcha bemalol o‘tadi: isitilganda teshik kattalashadi",
+   "C": "Sharcha bemalol o‘tadi: teshik sharchadan ko‘proq kattalashadi",
+   "D": "Sharcha teshikdan o‘tmaydi: u teshikdan ko‘proq kattalashadi",
+   "kalit": "D",
+   "izoh": "Teshik mis kabi (17·10⁻⁶) kengayadi, sharcha esa alyuminiy kabi (24·10⁻⁶) — sharcha ko‘proq kattalashib, teshikka sig‘maydi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 0 °C da uzunliklari 1 000 mm (alyuminiy) va 1 001 mm (temir) bo‘lgan sterjenlar uzunligining temperaturaga bog‘liqligi berilgan. Qaysi temperaturada alyuminiy sterjen temirnikidan 0,5 mm uzun bo‘ladi?",
+   "A": "167 °C da",
+   "B": "125 °C da",
+   "C": "83 °C da",
+   "D": "42 °C da",
+   "kalit": "B",
+   "izoh": "Grafikdan alyuminiy 0,024 mm/K, temir 0,012 mm/K ga uzayadi; farq −1 + 0,012t = 0,5 ⇒ t = 125 °C. 83 °C — uzunliklar tenglashadigan temperatura.",
+   "manba_bet": "423",
+   "tekshiruv": "(1+0.5)/0.012",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, °C",
+    "y": "l, mm",
+    "x_min": 0,
+    "x_max": 150,
+    "y_min": 999.5,
+    "y_max": 1004,
+    "qadam_x": 25,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1000
+       ],
+       [
+        150,
+        1003.6
+       ]
+      ],
+      "nom": "alyuminiy"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        1001
+       ],
+       [
+        150,
+        1002.8
+       ]
+      ],
+      "nom": "temir"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda suyuqlik zichligining temperaturaga bog‘liqligi berilgan. 25 °C dagi 1 kg suyuqlikning hajmi qancha?",
+   "A": "≈ 1,22 l",
+   "B": "≈ 0,78 l",
+   "C": "≈ 1,28 l",
+   "D": "1,25 l",
+   "kalit": "C",
+   "izoh": "Grafikdan ρ(25 °C) ≈ 780,5 kg/m³; V = m/ρ = 1/780,5 m³ ≈ 1,28 l. 1,25 l — 0 °C dagi zichlik olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "1/(800/1.025)*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, °C",
+    "y": "ρ, kg/m³",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 700,
+    "y_max": 820,
+    "qadam_x": 25,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        800
+       ],
+       [
+        25,
+        780.5
+       ],
+       [
+        50,
+        761.9
+       ],
+       [
+        75,
+        744.2
+       ],
+       [
+        100,
+        727.3
+       ]
+      ],
+      "nom": "ρ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Po‘lat o‘lchov lentasi 20 °C da darajalangan. U bilan qishda −20 °C da masofa o‘lchandi. O‘lchash natijasi haqiqiy masofaga nisbatan qanday chiqadi?",
+   "A": "Haqiqiydan kichik: lenta uzaygan",
+   "B": "Haqiqiydan kichik: lenta qisqargan",
+   "C": "Haqiqiyga teng: lenta o‘lchamlari o‘zgarmaydi",
+   "D": "Haqiqiydan katta: lenta qisqargan, bo‘linmalari kichraygan",
+   "kalit": "D",
+   "izoh": "Sovuqda lenta qisqaradi, har bir «metr» haqiqiy metrdan kichik bo‘ladi; masofaga ko‘proq bo‘linma sig‘adi — natija oshib chiqadi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Kuzda ko‘l sovimoqda. Sirtdagi suv 4 °C dan past sovigach, u nima uchun pastga cho‘kmaydi?",
+   "A": "4 °C dan past sovigan suv yengilroq bo‘lib, yuqorida qoladi",
+   "B": "Sovuq suv har doim yuqorida bo‘ladi",
+   "C": "Sirtdagi suv darhol muzlab qoladi",
+   "D": "Pastdagi suvning bosimi uni yuqoriga itaradi",
+   "kalit": "A",
+   "izoh": "4 °C gacha sovigan suv og‘irlashib pastga tushadi (aralashish bor). 4 °C dan past sovigan suv zichligi kichik — u sirtda qoladi va muzlaydi.",
+   "manba_bet": "426",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Uchlari mahkamlangan sterjen isitilgan holda devorlar orasiga o‘rnatildi va so‘ng sovidi. Unda qanday mexanik kuchlanish paydo bo‘ladi?",
+   "A": "Siquvchi: sovib uzayishga intiladi",
+   "B": "Hech qanday kuchlanish paydo bo‘lmaydi",
+   "C": "Faqat buraluvchi kuchlanish paydo bo‘ladi",
+   "D": "Cho‘zuvchi: sovib qisqarishga intiladi, devorlar bunga yo‘l qo‘ymaydi",
+   "kalit": "D",
+   "izoh": "Sovishda sterjen qisqarishi kerak edi; mahkamlangan uchlar uni «cho‘zib» turadi — cho‘zuvchi kuchlanish σ = EαΔT paydo bo‘ladi.",
+   "manba_bet": "446",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Temir plastinkadagi teshik yuzasi 10 sm². Plastinka 500 K ga isitilsa, teshik yuzasi qanchaga ortadi? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "0,12 sm²",
+   "B": "0,06 sm²",
+   "C": "1,2 sm²",
+   "D": "0,18 sm²",
+   "kalit": "A",
+   "izoh": "Teshik metalldek kengayadi: ΔS ≈ 2αS₀ΔT = 2·12·10⁻⁶·10·500 = 0,12 sm². 0,06 — α, 0,18 — 3α olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "2*12e-6*10*500"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Temir quyma ichida hajmi 10 sm³ bo‘lgan bo‘shliq bor. Quyma 200 K ga isitilsa, bo‘shliq hajmi qanday o‘zgaradi? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "O‘zgarmaydi",
+   "B": "0,072 sm³ ga ortadi",
+   "C": "0,072 sm³ ga kamayadi",
+   "D": "0,024 sm³ ga ortadi",
+   "kalit": "B",
+   "izoh": "Bo‘shliq xuddi temir bilan to‘ldirilgandek kengayadi: ΔV = 3αV₀ΔT = 36·10⁻⁶·10·200 = 0,072 sm³.",
+   "manba_bet": "425",
+   "tekshiruv": "3*12e-6*10*200"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunliklari teng alyuminiy (α = 24·10⁻⁶ K⁻¹) va invor (α = 0,9·10⁻⁶ K⁻¹) sterjenlar bir xil isitildi. Alyuminiy sterjen invornikidan necha marta ko‘p uzayadi?",
+   "A": "≈ 26,7 marta",
+   "B": "≈ 2,7 marta",
+   "C": "24 marta",
+   "D": "≈ 0,04 marta",
+   "kalit": "A",
+   "izoh": "Δl ∼ α: 24/0,9 ≈ 26,7. 24 — invorning α si 1 deb olingan.",
+   "manba_bet": "424",
+   "tekshiruv": "24/0.9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunligi 500 m bo‘lgan temir ko‘prik −20 °C dan +40 °C gacha temperaturada ishlaydi. Ko‘prik uchidagi kompensatsiya tirqishi kamida qancha bo‘lishi kerak? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "3,6 sm",
+   "B": "24 sm",
+   "C": "12 sm",
+   "D": "36 sm",
+   "kalit": "D",
+   "izoh": "ΔT = 60 K; Δl = 12·10⁻⁶·500·60 = 0,36 m. 24 sm — faqat 40 K olingan, 12 sm — ishora xatosi (ΔT = 20 K).",
+   "manba_bet": "426",
+   "tekshiruv": "12e-6*500*60*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Eni (tolaga ko‘ndalang) 20 sm bo‘lgan yog‘och taxta 40 K ga isidi. Eni qanchaga ortadi? (α: tola bo‘ylab 6·10⁻⁶, tolaga ko‘ndalang 30·10⁻⁶ K⁻¹)",
+   "A": "0,048 mm",
+   "B": "2,4 mm",
+   "C": "0,024 mm",
+   "D": "0,24 mm",
+   "kalit": "D",
+   "izoh": "Ko‘ndalang yo‘nalish uchun α = 30·10⁻⁶: Δl = 30·10⁻⁶·200 mm·40 = 0,24 mm. 0,048 mm — tola bo‘ylab koeffitsiyent olingan.",
+   "manba_bet": "424",
+   "tekshiruv": "30e-6*200*40"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Simobning 0 °C dagi zichligi 13 600 kg/m³, β = 1,8·10⁻⁴ K⁻¹. Qanday temperaturada uning zichligi 13 465 kg/m³ bo‘ladi?",
+   "A": "≈ 56 °C",
+   "B": "100 °C",
+   "C": "≈ 556 °C",
+   "D": "≈ 5,6 °C",
+   "kalit": "A",
+   "izoh": "ρ₀/ρ = 1 + βΔT = 13 600/13 465 ≈ 1,01 ⇒ ΔT ≈ 0,01/1,8·10⁻⁴ ≈ 56 K.",
+   "manba_bet": "425",
+   "tekshiruv": "(13600/13465-1)/1.8e-4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Temir mayatnikli soat 20 °C da aniq yuradi. Temperatura 40 °C bo‘lsa, soat bir sutkada qancha orqada qoladi? (α = 12·10⁻⁶ K⁻¹, T = 2π√(l/g))",
+   "A": "≈ 5,2 s",
+   "B": "≈ 20,7 s",
+   "C": "0 s",
+   "D": "≈ 10,4 s",
+   "kalit": "D",
+   "izoh": "T ∼ √l: ΔT/T ≈ αΔt/2 = 12·10⁻⁶·20/2 = 1,2·10⁻⁴; sutkada 86 400·1,2·10⁻⁴ ≈ 10,4 s. 20,7 s — 2 ga bo‘linmagan (davr l ga proporsional deb olingan).",
+   "manba_bet": "254",
+   "tekshiruv": "0.5*12e-6*20*86400"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Oddiy shishadan yasalgan kolba (α = 10·10⁻⁶ K⁻¹) 0 °C da simob bilan to‘la (β = 1,8·10⁻⁴ K⁻¹). 100 °C gacha isitilsa, simobning necha foizi toshib chiqadi?",
+   "A": "≈ 1,8 %",
+   "B": "≈ 1,5 %",
+   "C": "≈ 1,7 %",
+   "D": "≈ 2,1 %",
+   "kalit": "B",
+   "izoh": "Kolba ham kengayadi (β = 3α = 3·10⁻⁵): toshgan ulush ≈ (1,8·10⁻⁴ − 0,3·10⁻⁴)·100 = 1,5 %. 1,8 % — kolba kengayishi unutilgan, 1,7 % — kolba uchun α olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "(1.8e-4-3*10e-6)*100*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 1 m bo‘lgan ikki temir sterjen bir chiziqda turibdi, uchlari orasida 0,3 mm tirqish bor; tashqi uchlari mahkamlangan. Ikkalasi qanchaga isitilsa, tirqish yopiladi? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "6,25 K",
+   "B": "12,5 K",
+   "C": "125 K",
+   "D": "25 K",
+   "kalit": "B",
+   "izoh": "Ikkala sterjen tirqish tomonga uzayadi: 2αl₀ΔT = 0,3·10⁻³ ⇒ ΔT = 12,5 K. 25 K — faqat bitta sterjen uzayadi deb olingan.",
+   "manba_bet": "424",
+   "tekshiruv": "0.0003/(2*12e-6*1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Temir relslar orasidagi tirqishlar 30 °C da yopiladi. Temperatura 50 °C gacha ko‘tarilsa, relsda qanday mexanik kuchlanish paydo bo‘ladi? (α = 12·10⁻⁶ K⁻¹, E = 2,1·10¹¹ Pa)",
+   "A": "≈ 50,4 MPa",
+   "B": "0",
+   "C": "≈ 75,6 MPa",
+   "D": "≈ 126 MPa",
+   "kalit": "A",
+   "izoh": "Tirqish yopilgach, faqat qolgan 20 K kengayish qisilishga aylanadi: σ = EαΔT = 2,1·10¹¹·12·10⁻⁶·20 ≈ 50,4 MPa. 126 MPa — butun 50 K olingan.",
+   "manba_bet": "446",
+   "tekshiruv": "2.1e11*12e-6*20/1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Alyuminiy kubning zichligi 1 % ga kamayishi uchun uni qancha isitish kerak? (α = 24·10⁻⁶ K⁻¹)",
+   "A": "≈ 140 K",
+   "B": "≈ 14 K",
+   "C": "≈ 420 K",
+   "D": "≈ 46 K",
+   "kalit": "A",
+   "izoh": "ρ₀/ρ = 1 + 3αΔT = 1/0,99 ⇒ ΔT ≈ 0,0101/(72·10⁻⁶) ≈ 140 K. 420 K — β o‘rniga α olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "(1/0.99-1)/(3*24e-6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Mis sim 20 °C da ikki ustun orasiga taranglanmagan holda tortilgan. Sim uzilmasligi uchun temperatura qaysi qiymatdan pastga tushmasligi kerak? (α = 17·10⁻⁶ K⁻¹, E = 1,2·10¹¹ Pa, σₘ = 2,45·10⁸ Pa)",
+   "A": "−100 °C",
+   "B": "−39 °C",
+   "C": "−120 °C",
+   "D": "−80 °C",
+   "kalit": "A",
+   "izoh": "Sovishda cho‘zuvchi kuchlanish σ = EαΔT ≤ σₘ ⇒ ΔT ≤ 2,45·10⁸/(1,2·10¹¹·17·10⁻⁶) ≈ 120 K, t = 20 − 120 = −100 °C. −120 °C — boshlang‘ich 20 °C unutilgan.",
+   "manba_bet": "446",
+   "tekshiruv": "20-2.45e8/(1.2e11*17e-6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Suvda (4 °C) suzib turgan jismning zichligi suvnikiga aynan teng; jismning kengayishi juda kichik. Suv 4 °C dan biroz isitilsa yoki biroz sovitilsa, jism qanday harakatlanadi?",
+   "A": "Isitilsa cho‘kadi, sovitilsa qalqib chiqadi",
+   "B": "Ikkala holda ham qalqib chiqadi",
+   "C": "Ikkala holda ham cho‘ka boshlaydi",
+   "D": "Isitilsa qalqib chiqadi, sovitilsa cho‘kadi",
+   "kalit": "C",
+   "izoh": "4 °C da suv zichligi eng katta; har ikki yo‘nalishda zichlik kamayadi va Arximed kuchi og‘irlikdan kichik bo‘lib qoladi — jism cho‘kadi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Po‘lat chizg‘ich (α = 12·10⁻⁶ K⁻¹) 20 °C da darajalangan. 70 °C da u bilan o‘lchangan alyuminiy sterjen (α = 24·10⁻⁶ K⁻¹) uzunligi rosa 1 000 mm chiqdi. Sterjenning 20 °C dagi uzunligi qancha?",
+   "A": "≈ 1 000,6 mm",
+   "B": "≈ 1 001,2 mm",
+   "C": "≈ 999,4 mm",
+   "D": "≈ 998,8 mm",
+   "kalit": "C",
+   "izoh": "Chizg‘ich bo‘linmalari uzaygan: haqiqiy uzunlik 1 000·(1 + 12·10⁻⁶·50) = 1 000,6 mm; 20 °C da 1 000,6/(1 + 24·10⁻⁶·50) ≈ 999,4 mm.",
+   "manba_bet": "424",
+   "tekshiruv": "1000*(1+12e-6*50)/(1+24e-6*50)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Volfram simni (α = 4·10⁻⁶ K⁻¹) oddiy shisha (α = 10·10⁻⁶ K⁻¹) yoki kvars shisha (α = 0,7·10⁻⁶ K⁻¹) bilan kavsharlash mumkin. Qaysi biri afzal?",
+   "A": "Farqi yo‘q: shisha amorf jism",
+   "B": "Oddiy shisha: uning α si volframnikidan katta",
+   "C": "Oddiy shisha: α lar farqi 6·10⁻⁶ K⁻¹",
+   "D": "Kvars shisha: α lar farqi 3,3·10⁻⁶ K⁻¹",
+   "kalit": "D",
+   "izoh": "α lari yaqin materiallar tanlanadi: |4 − 0,7| = 3,3 < |10 − 4| = 6, demak kvars shisha bilan mexanik kuchlanish kichikroq.",
+   "manba_bet": "426",
+   "tekshiruv": "4-0.7"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Simobli barometr 30 °C da 760 mm ko‘rsatdi. Shu bosimda 0 °C dagi simob ustuni qancha bo‘lardi? (β = 1,8·10⁻⁴ K⁻¹; shkala kengayishini hisobga olmang)",
+   "A": "760 mm",
+   "B": "≈ 755,9 mm",
+   "C": "≈ 719 mm",
+   "D": "≈ 764,1 mm",
+   "kalit": "B",
+   "izoh": "Bosim bir xil: ρh = ρ₀h₀, ρ = ρ₀/(1 + βΔT) ⇒ h₀ = h/(1 + βΔT) = 760/1,0054 ≈ 755,9 mm. 764,1 — ko‘paytirilgan.",
+   "manba_bet": "225",
+   "tekshiruv": "760/(1+1.8e-4*30)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "20 °C da kerosin zichligi 800 kg/m³ (β = 10⁻³ K⁻¹). Unda zichligi 790 kg/m³ bo‘lgan jism suzib yuribdi (jism kengayishini hisobga olmang). Kerosin qanday temperaturagacha isitilganda jism cho‘ka boshlaydi?",
+   "A": "30 °C",
+   "B": "≈ 13 °C",
+   "C": "20 °C",
+   "D": "≈ 33 °C",
+   "kalit": "D",
+   "izoh": "Cho‘kish sharti ρ_ker = 790: 800/(1 + βΔT) = 790 ⇒ ΔT ≈ 12,7 K, t ≈ 33 °C. 13 °C — ΔT ning o‘zi temperatura deb olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "20+(800/790-1)/1e-3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Quyidagi tasdiqlardan qaysi biri NOTO‘G‘RI?",
+   "A": "Isitilganda plastinkadagi teshik kichrayadi",
+   "B": "Hajmiy kengayish koeffitsiyenti chiziqlisidan 3 marta katta",
+   "C": "Soat mayatniklari invordan yasaladi",
+   "D": "Suvning zichligi 4 °C da eng katta",
+   "kalit": "A",
+   "izoh": "Isitilganda teshik kichraymaydi, kattalashadi — xuddi metall bilan to‘ldirilgandek. Qolgan tasdiqlar qo‘llanmaga mos.",
+   "manba_bet": "427",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Po‘lat bak (α = 12·10⁻⁶ K⁻¹) 10 °C da 100 l benzin (β = 10⁻³ K⁻¹) bilan to‘la. 40 °C gacha isiganda qancha benzin toshib chiqadi?",
+   "A": "≈ 2,96 l",
+   "B": "≈ 2,89 l",
+   "C": "≈ 3,1 l",
+   "D": "3 l",
+   "kalit": "B",
+   "izoh": "Toshgan hajm = (β − 3α)V₀ΔT = (10⁻³ − 36·10⁻⁶)·100·30 ≈ 2,89 l. 3 l — bak kengayishi unutilgan, 2,96 l — bak uchun α olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "(1e-3-3*12e-6)*100*30"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Alyuminiy (α = 24·10⁻⁶ K⁻¹) va suyuqlik (β = 10⁻³ K⁻¹) bir xil ΔT ga isitildi. Suyuqlik zichligining nisbiy kamayishi alyuminiynikidan necha marta katta?",
+   "A": "≈ 41,7 marta",
+   "B": "1 marta",
+   "C": "≈ 4,6 marta",
+   "D": "≈ 13,9 marta",
+   "kalit": "D",
+   "izoh": "Zichlikning nisbiy o‘zgarishi hajmiy koeffitsiyent bilan aniqlanadi: 10⁻³/(3·24·10⁻⁶) ≈ 13,9. 41,7 — alyuminiy uchun α olingan.",
+   "manba_bet": "425",
+   "tekshiruv": "1e-3/(3*24e-6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Shisha kolbadagi suyuqlikning ko‘rinma hajmi o‘lchandi (jadval). Shishaning α si 10·10⁻⁶ K⁻¹. Suyuqlikning haqiqiy hajmiy kengayish koeffitsiyenti qancha?",
+   "A": "8,7·10⁻⁴ K⁻¹",
+   "B": "9,1·10⁻⁴ K⁻¹",
+   "C": "9,3·10⁻⁴ K⁻¹",
+   "D": "9,0·10⁻⁴ K⁻¹",
+   "kalit": "C",
+   "izoh": "Ko‘rinma β = 9/(500·20) = 9·10⁻⁴ K⁻¹; kolba ham kengayadi (3α = 0,3·10⁻⁴), haqiqiy β = 9,3·10⁻⁴ K⁻¹. 8,7 — kolba koeffitsiyenti ayirilgan.",
+   "manba_bet": "425",
+   "tekshiruv": "9/(500*20)+3*10e-6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "V ko‘rinma, ml"
+    ],
+    "qatorlar": [
+     [
+      0,
+      500
+     ],
+     [
+      20,
+      509
+     ],
+     [
+      40,
+      518
+     ],
+     [
+      60,
+      527
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Termometrda nima uchun suv emas, masalan, simob yoki spirt ishlatiladi (0–10 °C oralig‘ini nazarda tuting)?",
+   "A": "Suv 0 °C da kengayishdan to‘xtaydi",
+   "B": "Suvning hajmiy kengayish koeffitsiyenti juda katta",
+   "C": "0–4 °C da suv isitilganda qisqaradi — bir hajmga ikki temperatura to‘g‘ri keladi",
+   "D": "Suv shishani ho‘llamaydi",
+   "kalit": "C",
+   "izoh": "Suv hajmi 4 °C da eng kichik; masalan 2 °C va 6 °C da hajm deyarli bir xil — termometr ko‘rsatishi bir ma’noli bo‘lmaydi.",
+   "manba_bet": "425",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Invor mayatnikli soat (α = 0,9·10⁻⁶ K⁻¹) 20 °C da aniq yuradi. 40 °C da u bir sutkada qancha orqada qoladi?",
+   "A": "≈ 1,56 s",
+   "B": "≈ 0,39 s",
+   "C": "≈ 10,4 s",
+   "D": "≈ 0,78 s",
+   "kalit": "D",
+   "izoh": "ΔT/T ≈ αΔt/2 = 0,9·10⁻⁶·20/2 = 9·10⁻⁶; 86 400·9·10⁻⁶ ≈ 0,78 s — temir mayatnikdagidan 13 martacha kam. 1,56 s — 2 ga bo‘linmagan.",
+   "manba_bet": "254",
+   "tekshiruv": "0.5*0.9e-6*20*86400"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yog‘ochdan to‘g‘ri burchakli brus kesilgan: uzunligi tola bo‘ylab. α: tola bo‘ylab 6·10⁻⁶, tolaga ko‘ndalang 30·10⁻⁶ K⁻¹. Brusning hajmiy kengayish koeffitsiyenti qancha?",
+   "A": "36·10⁻⁶ K⁻¹",
+   "B": "90·10⁻⁶ K⁻¹",
+   "C": "66·10⁻⁶ K⁻¹",
+   "D": "18·10⁻⁶ K⁻¹",
+   "kalit": "C",
+   "izoh": "Uch o‘lcham uchun nisbiy uzayishlar qo‘shiladi: β = α₁ + α₂ + α₃ = 6 + 30 + 30 = 66 (·10⁻⁶ K⁻¹). β = 3α faqat izotrop jism uchun; yog‘och anizotrop.",
+   "manba_bet": "424",
+   "tekshiruv": "6+30+30"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radiusi 10 sm bo‘lgan alyuminiy halqa 100 K ga isitildi. Halqa aylanasining uzunligi qanchaga ortadi? (α = 24·10⁻⁶ K⁻¹)",
+   "A": "≈ 0,24 mm",
+   "B": "≈ 1,5 mm",
+   "C": "≈ 0,48 mm",
+   "D": "≈ 3,0 mm",
+   "kalit": "B",
+   "izoh": "Aylana uzunligi l₀ = 2πR ≈ 628 mm; Δl = αl₀ΔT = 24·10⁻⁶·628·100 ≈ 1,5 mm. 0,24 mm — radiusning o‘zgarishi.",
+   "manba_bet": "423",
+   "tekshiruv": "2*pi*100*24e-6*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1 kg bo‘lgan temir kub 0 °C dan 500 °C gacha isitildi. Uning massasi va hajmi qanday o‘zgaradi? (α = 12·10⁻⁶ K⁻¹)",
+   "A": "Massa 1 kg ligicha qoladi, hajm ≈ 1,8 % ortadi",
+   "B": "Massa ortadi, hajm ≈ 1,8 % ortadi",
+   "C": "Massa 1 kg ligicha qoladi, hajm ≈ 0,6 % ortadi",
+   "D": "Massa kamayadi, hajm ≈ 1,8 % kamayadi",
+   "kalit": "A",
+   "izoh": "Isitilganda modda miqdori o‘zgarmaydi; ΔV/V = 3αΔT = 36·10⁻⁶·500 = 0,018 = 1,8 %. 0,6 % — β o‘rniga α olingan.",
+   "manba_bet": "424",
+   "tekshiruv": "3*12e-6*500*100"
+  }
+ ]
+}

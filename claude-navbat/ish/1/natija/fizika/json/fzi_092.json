@@ -1,0 +1,1607 @@
+{
+ "mavzu_id": 770,
+ "mavzu_kodi": "fzi_092",
+ "mavzu": "Ampermetr va voltmetrga qo‘shimcha qarshilik ulash",
+ "bolim": "O‘ZGARMAS TOK QONUNLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 12.8 (549–553: ampermetr va voltmetrning ulanishi, ichki qarshiliklar rA ≪ R, rV katta, I₂ = U/(R + rA), PV = U²/rV, o‘lchash chegarasi, n = I/IA, n = U/UV, shunt Rsh = rA/(n − 1), Rum = rA/n, qo‘shimcha qarshilik Rq = (n − 1)rV, Rum = nrV, Rsh/rA va Rq/rV ning n ga bog‘liqligi grafiklari, multimetr, «Adashmang»); 12.3 (520–521: ρ jadvali)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ampermetrning o‘lchash chegarasini oshirish uchun unga parallel ulanadigan kichik qarshilik qanday ataladi?",
+   "A": "Qo‘shimcha qarshilik",
+   "B": "Shunt",
+   "C": "Reostat",
+   "D": "Kuchlanish bo‘lgich",
+   "kalit": "B",
+   "izoh": "Ampermetrga parallel ulanadigan kichik qarshilik — shunt. Voltmetrga ketma-ket ulanadigani — qo‘shimcha qarshilik.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Voltmetrning o‘lchash chegarasini oshirish uchun unga ketma-ket ulanadigan katta qarshilik qanday ataladi?",
+   "A": "Reostat",
+   "B": "Saqlagich",
+   "C": "Shunt",
+   "D": "Qo‘shimcha qarshilik",
+   "kalit": "D",
+   "izoh": "Voltmetrga ketma-ket ulanadigan katta qarshilik — qo‘shimcha qarshilik. Uni «shunt» deyish noto‘g‘ri.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Voltmetrning o‘lchash chegarasini oshirish uchun nima qilinadi?",
+   "A": "Unga ketma-ket kichik qarshilik ulanadi",
+   "B": "Unga parallel katta qarshilik ulanadi",
+   "C": "Unga parallel kichik qarshilik ulanadi",
+   "D": "Unga ketma-ket katta qarshilik ulanadi",
+   "kalit": "D",
+   "izoh": "Qo‘shimcha qarshilik voltmetrga ketma-ket ulanadi va kuchlanishning katta qismini oladi. Parallel kichik qarshilik — ampermetr shunti.",
+   "manba_bet": "549",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ampermetrning ichki qarshiligi qanday bo‘lishi kerak?",
+   "A": "Iste’molchi qarshiligiga teng",
+   "B": "Iste’molchi qarshiligidan juda katta",
+   "C": "Iste’molchi qarshiligidan juda kichik",
+   "D": "Ichki qarshilik ahamiyatga ega emas",
+   "kalit": "C",
+   "izoh": "Ampermetr ketma-ket ulanadi; zanjir tokini sezilarli o‘zgartirmasligi uchun rA ≪ R bo‘ladi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Voltmetrning ichki qarshiligi qanday bo‘lishi kerak?",
+   "A": "Nolga teng",
+   "B": "Iste’molchilarnikidan ancha katta",
+   "C": "Iste’molchilarnikidan ancha kichik",
+   "D": "Iste’molchi qarshiligiga teng",
+   "kalit": "B",
+   "izoh": "Voltmetr parallel ulanadi; undan juda kichik tok o‘tishi uchun rV juda katta bo‘ladi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ampermetrning o‘lchash chegarasini n marta oshiradigan shunt qarshiligi qaysi formula bilan topiladi?",
+   "A": "Rsh = nrA",
+   "B": "Rsh = rA/(n − 1)",
+   "C": "Rsh = (n − 1)rA",
+   "D": "Rsh = rA/n",
+   "kalit": "B",
+   "izoh": "Tokning bir qismi asbobning o‘zidan o‘tgani uchun maxrajda n − 1 turadi. (n − 1)rA — qo‘shimcha qarshilik formulasi bilan adashtirish.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Voltmetrning o‘lchash chegarasini n marta oshiradigan qo‘shimcha qarshilik qaysi formula bilan topiladi?",
+   "A": "Rq = rV/(n − 1)",
+   "B": "Rq = nrV",
+   "C": "Rq = rV/n",
+   "D": "Rq = (n − 1)rV",
+   "kalit": "D",
+   "izoh": "Kuchlanishning bir qismi voltmetrning o‘ziga tushadi, shuning uchun (n − 1)rV. rV/(n − 1) — shunt formulasi.",
+   "manba_bet": "552",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Ampermetrning o‘lchash chegarasi 0,5 A. U bilan 5 A gacha tokni o‘lchash kerak. O‘lchash chegarasini necha marta oshirish kerak?",
+   "A": "9 marta",
+   "B": "0,1 marta",
+   "C": "10 marta",
+   "D": "4,5 marta",
+   "kalit": "C",
+   "izoh": "n = I/IA = 5/0,5 = 10. 9 — bu Rsh formulasidagi n − 1.",
+   "manba_bet": "551",
+   "tekshiruv": "5/0.5"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ampermetrning o‘lchash chegarasini 2 marta oshirish uchun shunt qarshiligi ampermetr qarshiligiga nisbatan qanday bo‘lishi kerak?",
+   "A": "Unga teng",
+   "B": "Undan 2 marta kichik",
+   "C": "Undan 4 marta kichik",
+   "D": "Undan 2 marta katta",
+   "kalit": "A",
+   "izoh": "n = 2 da Rsh = rA/(2 − 1) = rA: tok asbob va shunt orasida teng bo‘linadi.",
+   "manba_bet": "552",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Voltmetrning ichki qarshiligi 5 kΩ. O‘lchash chegarasini 4 marta oshirish uchun qanday qo‘shimcha qarshilik kerak?",
+   "A": "20 kΩ",
+   "B": "1,67 kΩ",
+   "C": "15 kΩ",
+   "D": "1,25 kΩ",
+   "kalit": "C",
+   "izoh": "Rq = (n − 1)rV = 3 · 5 = 15 kΩ. 20 kΩ — n · rV, ya’ni asbobning umumiy qarshiligi.",
+   "manba_bet": "552",
+   "tekshiruv": "3*5"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Ampermetrning ichki qarshiligi 0,9 Ω. O‘lchash chegarasini 10 marta oshirish uchun qanday shunt kerak?",
+   "A": "0,1 Ω",
+   "B": "9 Ω",
+   "C": "8,1 Ω",
+   "D": "0,09 Ω",
+   "kalit": "A",
+   "izoh": "Rsh = rA/(n − 1) = 0,9/9 = 0,1 Ω. 0,09 Ω — rA/10 olingan; 8,1 Ω — qo‘shimcha qarshilik formulasi.",
+   "manba_bet": "551",
+   "tekshiruv": "0.9/9"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ampermetrni tok manbaiga to‘g‘ridan-to‘g‘ri ulash mumkinmi?",
+   "A": "Yo‘q: qisqa tutashuv bo‘lib, asbob kuyadi",
+   "B": "Ha: u manba kuchlanishini ko‘rsatadi",
+   "C": "Yo‘q: undan umuman tok o‘tmaydi",
+   "D": "Ha: qarshiligi kichik bo‘lgani uchun xavfsiz",
+   "kalit": "A",
+   "izoh": "Ampermetr qarshiligi juda kichik, manbaga to‘g‘ridan-to‘g‘ri ulansa, undan juda katta tok o‘tadi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Voltmetrni tok manbaiga to‘g‘ridan-to‘g‘ri ulash mumkinmi?",
+   "A": "Mumkin",
+   "B": "Faqat shunt ulangandagina mumkin",
+   "C": "Mumkin emas, asbob kuyadi",
+   "D": "Faqat ampermetr bilan ketma-ket ulangandagina mumkin",
+   "kalit": "A",
+   "izoh": "Voltmetrning qarshiligi juda katta, undan kichik tok o‘tadi — uni manbaga to‘g‘ridan-to‘g‘ri ulash mumkin.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Shunt qarshiligi ampermetrning ichki qarshiligiga nisbatan qanday bo‘ladi?",
+   "A": "Ampermetr qarshiligiga bog‘liq emas",
+   "B": "Har doim n marta katta",
+   "C": "Har doim katta",
+   "D": "Har doim kichik (yoki n = 2 da teng)",
+   "kalit": "D",
+   "izoh": "Rsh = rA/(n − 1), n ≥ 2 da Rsh ≤ rA: tokning katta qismi shuntdan o‘tadi.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qo‘shimcha qarshilik voltmetrning ichki qarshiligiga nisbatan qanday bo‘ladi?",
+   "A": "Nolga yaqin bo‘ladi",
+   "B": "Odatda katta: kuchlanishning katta qismi unga tushadi",
+   "C": "Har doim kichik: tok asosan undan o‘tadi",
+   "D": "Har doim voltmetr qarshiligiga teng",
+   "kalit": "B",
+   "izoh": "Rq = (n − 1)rV; chegara bir necha marta oshirilganda Rq > rV va U ning katta qismi Rq ga tushadi.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘lchov asbobining o‘lchash chegarasi deb nimaga aytiladi?",
+   "A": "Asbobning ichki qarshiligiga",
+   "B": "Asbob o‘lchay oladigan eng kichik tok yoki kuchlanishga",
+   "C": "Asbob o‘lchay oladigan eng katta tok yoki kuchlanishga",
+   "D": "Shkala bitta bo‘limining qiymatiga",
+   "kalit": "C",
+   "izoh": "O‘lchash chegarasi — asbob o‘lchay oladigan eng katta qiymat; undan katta qiymatga ulangan asbob kuyadi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ko‘p chegarali o‘lchov asbobi — multimetrdagi chegara almashtirgich nimani tanlaydi?",
+   "A": "Ichidagi batareyalardan birini",
+   "B": "O‘lchanayotgan zanjir manbaini",
+   "C": "Ichidagi shuntlar va qo‘shimcha qarshiliklardan birini",
+   "D": "Asbobning shkala rangini",
+   "kalit": "C",
+   "izoh": "Multimetr ichida almashtiriladigan shuntlar va qo‘shimcha qarshiliklar to‘plami bor; almashtirgich ulardan birini ulaydi.",
+   "manba_bet": "553",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Voltmetrda ajraladigan quvvat qaysi formula bilan topiladi?",
+   "A": "PV = U²/rV",
+   "B": "PV = U²/rV²",
+   "C": "PV = U/rV",
+   "D": "PV = U · rV²",
+   "kalit": "A",
+   "izoh": "PV = U²/rV: rV katta bo‘lgani uchun asbobda kam quvvat ajraladi va u qizib ketmaydi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Asbobning o‘lchash chegarasi n marta oshirilganda shkala bitta bo‘limining qiymati qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "(n − 1) marta ortadi",
+   "C": "n marta kamayadi",
+   "D": "n marta ortadi",
+   "kalit": "D",
+   "izoh": "Strelka avvalgi joyiga og‘adi, lekin endi n marta katta qiymatga mos keladi — bo‘lim qiymati n marta ortadi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Voltmetrning o‘lchash chegarasi 50 V. U bilan 250 V gacha kuchlanishni o‘lchash uchun chegarani necha marta oshirish kerak?",
+   "A": "4 marta",
+   "B": "5 marta",
+   "C": "200 marta",
+   "D": "0,2 marta",
+   "kalit": "B",
+   "izoh": "n = U/UV = 250/50 = 5. 4 — bu Rq formulasidagi n − 1.",
+   "manba_bet": "551",
+   "tekshiruv": "250/50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,6 Ω bo‘lgan ampermetrga chegarani 3 marta oshiradigan shunt ulandi. Shuntlangan ampermetrning umumiy qarshiligi qancha?",
+   "A": "0,3 Ω",
+   "B": "1,8 Ω",
+   "C": "0,15 Ω",
+   "D": "0,2 Ω",
+   "kalit": "D",
+   "izoh": "Rum = rA/n = 0,6/3 = 0,2 Ω. 0,3 Ω — shuntning o‘z qarshiligi (rA/2).",
+   "manba_bet": "551",
+   "tekshiruv": "0.6/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 2 kΩ bo‘lgan voltmetrga chegarani 6 marta oshiradigan qo‘shimcha qarshilik ulandi. Asbobning umumiy qarshiligi qancha bo‘ldi?",
+   "A": "10 kΩ",
+   "B": "0,33 kΩ",
+   "C": "12 kΩ",
+   "D": "14 kΩ",
+   "kalit": "C",
+   "izoh": "Rum = nrV = 6 · 2 = 12 kΩ. 10 kΩ — faqat qo‘shimcha qarshilik (n − 1)rV.",
+   "manba_bet": "552",
+   "tekshiruv": "6*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘lchash chegarasi 20 mA bo‘lgan ampermetr shunt yordamida 0,5 A gacha tokni o‘lchashga moslandi. To‘la tok 0,5 A bo‘lganda shuntdan qancha tok o‘tadi?",
+   "A": "500 mA",
+   "B": "480 mA",
+   "C": "25 mA",
+   "D": "20 mA",
+   "kalit": "B",
+   "izoh": "Ish = I − IA = 500 − 20 = 480 mA. 25 mA — n = I/IA qiymati tok deb olingan.",
+   "manba_bet": "551",
+   "tekshiruv": "500-20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘lchash chegarasi 30 V bo‘lgan voltmetrga qo‘shimcha qarshilik ulanib, 120 V gacha o‘lchashga moslandi. 120 V o‘lchanganda qo‘shimcha qarshilikka qancha kuchlanish tushadi?",
+   "A": "120 V",
+   "B": "90 V",
+   "C": "30 V",
+   "D": "4 V",
+   "kalit": "B",
+   "izoh": "Uq = U − UV = 120 − 30 = 90 V. 30 V voltmetrning o‘ziga tushadi.",
+   "manba_bet": "552",
+   "tekshiruv": "120-30"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Iste’molchiga ketma-ket ampermetr ulanganda zanjirdagi tok nima uchun biroz kamayadi (I₂ < I₁)?",
+   "A": "Ampermetr iste’molchi qarshiligini kamaytiradi",
+   "B": "Ampermetrning ichki qarshiligi zanjir qarshiligini oshiradi",
+   "C": "Ampermetr tokning bir qismini o‘zida to‘playdi",
+   "D": "Ampermetr manba kuchlanishini kamaytiradi",
+   "kalit": "B",
+   "izoh": "I₂ = U/(R + rA) < U/R. Farq sezilmasligi uchun ampermetr qarshiligi juda kichik qilib yasaladi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Voltmetrning ichki qarshiligi nima uchun juda katta qilib yasaladi?",
+   "A": "O‘zidan katta tok o‘tkazib, aniqroq ko‘rsatishi uchun",
+   "B": "Ketma-ket ulanganda zanjir tokini oshirishi uchun",
+   "C": "Manbaga ulanganda qisqa tutashuv hosil qilishi uchun",
+   "D": "Parallel ulanganda zanjir tokini va kuchlanishini sezilarli o‘zgartirmasligi uchun",
+   "kalit": "D",
+   "izoh": "Voltmetr qismga parallel ulanadi va qarshilikni kamaytiradi; rV katta bo‘lsa, undan juda kichik tok o‘tadi va qizib ham ketmaydi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Lampa va voltmetr xato bilan ketma-ket ulanib, 220 V ga ulandi. Lampa nima uchun arang cho‘g‘lanadi?",
+   "A": "Kuchlanishning deyarli hammasi katta qarshilikli voltmetrga tushadi",
+   "B": "Voltmetr zanjirdagi tokni keskin oshiradi",
+   "C": "Lampa qisqa tutashib qoladi",
+   "D": "Voltmetr darhol kuyib, zanjirni uzadi",
+   "kalit": "A",
+   "izoh": "Ketma-ketda kuchlanish qarshilikka proporsional bo‘linadi: rV katta bo‘lgani uchun lampaga juda kam kuchlanish qoladi.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,2 Ω bo‘lgan ampermetrga 0,05 Ω li shunt ulandi. O‘lchash chegarasi necha marta ortadi?",
+   "A": "5 marta",
+   "B": "4 marta",
+   "C": "3 marta",
+   "D": "0,25 marta",
+   "kalit": "A",
+   "izoh": "n = rA/Rsh + 1 = 4 + 1 = 5. 4 — faqat qarshiliklar nisbati olingan.",
+   "manba_bet": "551",
+   "tekshiruv": "0.2/0.05+1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Milliampermetrdan voltmetr sifatida foydalanish uchun nima qilish kerak?",
+   "A": "Unga kichik qarshilik parallel ulab, shkalani kuchlanishga darajalash",
+   "B": "Uni zanjirga ketma-ket ulab, ko‘rsatishni qarshilikka ko‘paytirish",
+   "C": "Unga katta qarshilik ketma-ket ulab, shkalani kuchlanishga darajalash",
+   "D": "Uni manbaga shuntsiz to‘g‘ridan-to‘g‘ri ulash",
+   "kalit": "C",
+   "izoh": "Milliampermetrga katta qarshilik ketma-ket ulansa, u voltmetr kabi ishlaydi: U ∼ I bo‘lgani uchun shkala kuchlanishga darajalanadi.",
+   "manba_bet": "553",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 1,5 Ω bo‘lgan ampermetrga 0,5 Ω li shunt ulangan. Ampermetrdan 2 A tok o‘tayotgan bo‘lsa, shuntdan qancha tok o‘tadi?",
+   "A": "0,67 A",
+   "B": "3 A",
+   "C": "6 A",
+   "D": "8 A",
+   "kalit": "C",
+   "izoh": "Parallelda IA rA = Ish Rsh: Ish = 2 · 1,5/0,5 = 6 A. 8 A — to‘la tok, 0,67 A — nisbat teskari olingan.",
+   "manba_bet": "551",
+   "tekshiruv": "2*1.5/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 3 kΩ bo‘lgan voltmetrga 9 kΩ qo‘shimcha qarshilik ulangan. Voltmetr 40 V ni ko‘rsatmoqda. O‘lchanayotgan kuchlanish qancha?",
+   "A": "160 V",
+   "B": "120 V",
+   "C": "40 V",
+   "D": "53 V",
+   "kalit": "A",
+   "izoh": "Uq/UV = Rq/rV = 3, Uq = 120 V, U = 40 + 120 = 160 V. 120 V — faqat qo‘shimcha qarshilikdagi kuchlanish.",
+   "manba_bet": "552",
+   "tekshiruv": "40*(1+9/3)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ampermetrga chegarani n marta oshiradigan shunt ulansa, asbobning umumiy qarshiligi qanday o‘zgaradi?",
+   "A": "n marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "(n − 1) marta kamayadi",
+   "D": "n marta kamayadi",
+   "kalit": "D",
+   "izoh": "Rum = rA Rsh/(rA + Rsh) = rA/n. Shunt parallel ulangani uchun qarshilik kamayadi.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Voltmetrga chegarani n marta oshiradigan qo‘shimcha qarshilik ulansa, asbobning umumiy qarshiligi qanday o‘zgaradi?",
+   "A": "(n − 1) marta ortadi",
+   "B": "n marta ortadi",
+   "C": "n marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "Rum = rV + Rq = rV + (n − 1)rV = nrV.",
+   "manba_bet": "552",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qo‘shimcha qarshilikning voltmetr qarshiligiga nisbati Rq/rV ning n ga bog‘liqligi berilgan. Ichki qarshiligi 2 kΩ voltmetrning chegarasini 7 marta oshirish uchun qanday qo‘shimcha qarshilik kerak?",
+   "A": "14 kΩ",
+   "B": "0,33 kΩ",
+   "C": "12 kΩ",
+   "D": "7 kΩ",
+   "kalit": "C",
+   "izoh": "Grafikdan n = 7 da Rq/rV = 6, Rq = 6 · 2 = 12 kΩ. 14 kΩ — n · rV.",
+   "manba_bet": "552",
+   "tekshiruv": "6*2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "Rq/rV",
+    "x_min": 0,
+    "x_max": 11,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0
+       ],
+       [
+        11,
+        10
+       ]
+      ],
+      "nom": "Rq/rV = n − 1"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,8 Ω bo‘lgan ampermetrning o‘lchash chegarasini 5 marta oshirish uchun qanday shunt kerak?",
+   "A": "4 Ω",
+   "B": "3,2 Ω",
+   "C": "0,16 Ω",
+   "D": "0,2 Ω",
+   "kalit": "D",
+   "izoh": "Rsh = rA/(n − 1) = 0,8/4 = 0,2 Ω. 0,16 Ω — rA/n, 3,2 Ω — (n − 1)rA.",
+   "manba_bet": "551",
+   "tekshiruv": "0.8/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 20 kΩ bo‘lgan voltmetr 100 V kuchlanishni o‘lchamoqda. Voltmetrda qancha quvvat ajraladi?",
+   "A": "0,005 W",
+   "B": "50 W",
+   "C": "0,5 W",
+   "D": "5 W",
+   "kalit": "C",
+   "izoh": "PV = U²/rV = 10 000/20 000 = 0,5 W. 0,005 W — U/rV, ya’ni voltmetrdagi tok.",
+   "manba_bet": "550",
+   "tekshiruv": "100**2/20000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "12 V kuchlanishga ulangan 5,9 Ω li iste’molchiga ichki qarshiligi 0,1 Ω bo‘lgan ampermetr ketma-ket ulandi. Ampermetr nimani ko‘rsatadi?",
+   "A": "120 A",
+   "B": "2 A",
+   "C": "2,03 A",
+   "D": "1,97 A",
+   "kalit": "B",
+   "izoh": "I₂ = U/(R + rA) = 12/6 = 2 A. 2,03 A — ampermetr ulanmagandagi tok (12/5,9).",
+   "manba_bet": "550",
+   "tekshiruv": "12/6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "O‘quvchi ampermetrni xato bilan iste’molchiga parallel ulab qo‘ydi. Nima bo‘lishi mumkin?",
+   "A": "Ampermetrdan juda katta tok o‘tib, u kuyishi mumkin",
+   "B": "Ampermetr iste’molchidagi tokni to‘g‘ri ko‘rsatadi",
+   "C": "Zanjirda tok to‘xtaydi va ampermetr nolni ko‘rsatadi",
+   "D": "Ampermetr iste’molchi uchlaridagi kuchlanishni ko‘rsatadi",
+   "kalit": "A",
+   "izoh": "Qarshiligi juda kichik ampermetr iste’molchini qisqa tutashtiradi; undan katta tok o‘tadi.",
+   "manba_bet": "553",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chegarasi 2 A bo‘lgan ampermetrga shunt ulanib, chegara 10 A ga yetkazildi. Avval shkala bitta bo‘limining qiymati 0,1 A edi. Endi qancha bo‘ladi?",
+   "A": "0,5 A",
+   "B": "0,4 A",
+   "C": "0,1 A",
+   "D": "0,02 A",
+   "kalit": "A",
+   "izoh": "n = 10/2 = 5, bo‘lim qiymati 5 marta ortadi: 0,1 · 5 = 0,5 A. 0,4 A — (n − 1) ga ko‘paytirilgan.",
+   "manba_bet": "551",
+   "tekshiruv": "0.1*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 10 kΩ bo‘lgan voltmetrning o‘lchash chegarasi 3 V. Chegaraviy kuchlanishda voltmetrdan qancha tok o‘tadi?",
+   "A": "0,03 mA",
+   "B": "3 mA",
+   "C": "30 mA",
+   "D": "0,3 mA",
+   "kalit": "D",
+   "izoh": "IV = UV/rV = 3/10 000 = 0,0003 A = 0,3 mA. Boshqa javoblar — milli- ga o‘tkazishda xato.",
+   "manba_bet": "552",
+   "tekshiruv": "3/10000*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘lchash chegarasi 40 mA va ichki qarshiligi 4,9 Ω bo‘lgan ampermetr bilan 2 A gacha tokni o‘lchash uchun qanday shunt kerak?",
+   "A": "0,1 Ω",
+   "B": "1 Ω",
+   "C": "0,02 Ω",
+   "D": "240 Ω",
+   "kalit": "A",
+   "izoh": "n = 2/0,04 = 50, Rsh = rA/(n − 1) = 4,9/49 = 0,1 Ω. 240 Ω — (n − 1)rA, ya’ni qo‘shimcha qarshilik formulasi.",
+   "manba_bet": "551",
+   "tekshiruv": "4.9/49"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘lchash chegarasi 6 V va ichki qarshiligi 1,5 kΩ bo‘lgan voltmetr bilan 300 V gacha kuchlanishni o‘lchash uchun qanday qo‘shimcha qarshilik kerak?",
+   "A": "73,5 kΩ",
+   "B": "48 kΩ",
+   "C": "75 kΩ",
+   "D": "0,03 kΩ",
+   "kalit": "A",
+   "izoh": "n = 300/6 = 50, Rq = (n − 1)rV = 49 · 1,5 = 73,5 kΩ. 75 kΩ — nrV, ya’ni voltmetrning o‘z qarshiligi ayirilmagan.",
+   "manba_bet": "552",
+   "tekshiruv": "49*1.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,45 Ω bo‘lgan ampermetrga 0,05 Ω li shunt ulangan. Shuntlangan ampermetrning umumiy qarshiligi qancha?",
+   "A": "0,5 Ω",
+   "B": "0,045 Ω",
+   "C": "0,4 Ω",
+   "D": "0,05 Ω",
+   "kalit": "B",
+   "izoh": "Rum = rA Rsh/(rA + Rsh) = 0,0225/0,5 = 0,045 Ω (n = 10, rA/n). 0,5 Ω — qarshiliklar ketma-ket qo‘shilgan.",
+   "manba_bet": "551",
+   "tekshiruv": "0.45*0.05/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 6 kΩ bo‘lgan voltmetrga 18 kΩ qo‘shimcha qarshilik ulanib, 200 V kuchlanish o‘lchanmoqda. Qo‘shimcha qarshilikka qancha kuchlanish tushadi?",
+   "A": "66,7 V",
+   "B": "200 V",
+   "C": "50 V",
+   "D": "150 V",
+   "kalit": "D",
+   "izoh": "I = 200/24 000 A, Uq = U · Rq/(rV + Rq) = 200 · 18/24 = 150 V. 50 V — voltmetrning o‘ziga tushadigan kuchlanish.",
+   "manba_bet": "552",
+   "tekshiruv": "200*18/24"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "6 V kuchlanishli zanjir qismida 2 Ω li iste’molchi bor. Unga ichki qarshiligi 0,5 Ω ampermetr ketma-ket ulandi. Ampermetr nimani ko‘rsatadi?",
+   "A": "3 A",
+   "B": "2,4 A",
+   "C": "2,5 A",
+   "D": "12 A",
+   "kalit": "B",
+   "izoh": "I₂ = U/(R + rA) = 6/2,5 = 2,4 A. 3 A — ampermetr ulanmagandagi tok, 12 A — U/rA.",
+   "manba_bet": "550",
+   "tekshiruv": "6/2.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘lchash chegarasi 10 mA va ichki qarshiligi 20 Ω bo‘lgan milliampermetrdan 10 V gacha o‘lchaydigan voltmetr yasash uchun qanday qo‘shimcha qarshilik kerak?",
+   "A": "1000 Ω",
+   "B": "1020 Ω",
+   "C": "980 Ω",
+   "D": "0,41 Ω",
+   "kalit": "C",
+   "izoh": "Asbobning kuchlanish chegarasi 0,01 · 20 = 0,2 V, n = 50, Rq = 49 · 20 = 980 Ω. 1000 Ω — asbobning o‘z qarshiligi ayirilmagan.",
+   "manba_bet": "552",
+   "tekshiruv": "10/0.01-20"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Bitta ampermetrga turli shuntlar ulanganda chegara necha marta oshgani (n) jadvalda berilgan. Chegarani 7 marta oshirish uchun qanday shunt kerak?",
+   "A": "3,6 Ω",
+   "B": "0,1 Ω",
+   "C": "0,086 Ω",
+   "D": "0,12 Ω",
+   "kalit": "B",
+   "izoh": "n = 2 da Rsh = rA, demak rA = 0,6 Ω (tekshiruv: n = 4 da 0,6/3 = 0,2 Ω). n = 7 da Rsh = 0,6/6 = 0,1 Ω; 0,086 Ω — rA/n.",
+   "manba_bet": "551",
+   "tekshiruv": "0.6/6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "n",
+     "Rsh, Ω"
+    ],
+    "qatorlar": [
+     [
+      2,
+      0.6
+     ],
+     [
+      4,
+      0.2
+     ],
+     [
+      7,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Ampermetrning chegarasini 10 marta oshirish uchun shunt nima uchun rA/10 emas, rA/9 bo‘ladi?",
+   "A": "Ampermetr ulanganda zanjir tokini 10 % ga kamaytiradi",
+   "B": "To‘la tokning bir qismi asbobning o‘zidan o‘tadi",
+   "C": "Shunt qizib, qarshiligi 10 % ga ortadi",
+   "D": "Shkala 9 ta teng bo‘limga bo‘lingan",
+   "kalit": "B",
+   "izoh": "I = IA + Ish, Ish/IA = n − 1 = 9; shuning uchun rA/Rsh = 9.",
+   "manba_bet": "553",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shuntlangan ampermetr: asbob 0,1 A ko‘rsatganda (o‘zidan o‘tganda) to‘la tok 2 A bo‘ladi. Shunt qarshiligi 0,05 Ω. Ampermetrning ichki qarshiligi qancha?",
+   "A": "0,9 Ω",
+   "B": "1 Ω",
+   "C": "0,0026 Ω",
+   "D": "0,95 Ω",
+   "kalit": "D",
+   "izoh": "n = 20, rA = Rsh(n − 1) = 0,05 · 19 = 0,95 Ω. 1 Ω — Rsh · n olingan.",
+   "manba_bet": "551",
+   "tekshiruv": "0.05*19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘lchash chegarasi 50 V bo‘lgan voltmetrga 30 kΩ qo‘shimcha qarshilik ulanganda chegara 200 V ga yetdi. Voltmetrning ichki qarshiligi qancha?",
+   "A": "7,5 kΩ",
+   "B": "40 kΩ",
+   "C": "10 kΩ",
+   "D": "6 kΩ",
+   "kalit": "C",
+   "izoh": "n = 4, rV = Rq/(n − 1) = 30/3 = 10 kΩ. 7,5 kΩ — Rq/n olingan.",
+   "manba_bet": "552",
+   "tekshiruv": "30/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Shunt va qo‘shimcha qarshilik haqidagi qaysi fikr to‘g‘ri?",
+   "A": "Ikkalasi ham asbobga ketma-ket ulanadi, faqat qiymati bilan farq qiladi",
+   "B": "Ikkalasi ham asbobga parallel ulanadi va ikkalasi ham «shunt» deyiladi",
+   "C": "Shunt voltmetrga ketma-ket, qo‘shimcha qarshilik ampermetrga parallel ulanadi",
+   "D": "Shunt ampermetrga parallel, qo‘shimcha qarshilik voltmetrga ketma-ket ulanadi",
+   "kalit": "D",
+   "izoh": "Shunt — ampermetrga parallel va kichik; qo‘shimcha qarshilik — voltmetrga ketma-ket va katta. Qo‘shimcha qarshilikni «shunt» deyish noto‘g‘ri.",
+   "manba_bet": "553",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda shuntlangan ampermetrning shuntidan o‘tadigan tokning to‘la tokka bog‘liqligi berilgan. Ampermetrning ichki qarshiligi 2 Ω. Shunt qarshiligi qancha?",
+   "A": "8 Ω",
+   "B": "0,4 Ω",
+   "C": "0,5 Ω",
+   "D": "2,5 Ω",
+   "kalit": "C",
+   "izoh": "Grafikdan I = 5 A da Ish = 4 A, IA = 1 A; Ish/IA = rA/Rsh = 4, Rsh = 0,5 Ω. 8 Ω — nisbat teskari olingan.",
+   "manba_bet": "551",
+   "tekshiruv": "2/4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "Ish, A",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        4
+       ],
+       [
+        6,
+        4.8
+       ]
+      ],
+      "nom": "Ish(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiligi 500 Ω bo‘lgan lampa va ichki qarshiligi 4,5 kΩ bo‘lgan voltmetr xato bilan ketma-ket ulanib, 220 V ga ulangan. Lampaga qancha kuchlanish tushadi?",
+   "A": "110 V",
+   "B": "22 V",
+   "C": "198 V",
+   "D": "220 V",
+   "kalit": "B",
+   "izoh": "Umumiy qarshilik 5 kΩ, lampada 220 · 500/5000 = 22 V; 198 V voltmetrga tushadi. Lampa arang cho‘g‘lanadi.",
+   "manba_bet": "550",
+   "tekshiruv": "220*500/5000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "10 V kuchlanishga ulangan 9,9 Ω li iste’molchiga ichki qarshiligi 0,1 Ω ampermetr ketma-ket ulandi. Ampermetr ko‘rsatishi ulanmagandagi tokdan necha foiz kam?",
+   "A": "10 %",
+   "B": "0,1 %",
+   "C": "99 %",
+   "D": "1 %",
+   "kalit": "D",
+   "izoh": "I₂/I₁ = R/(R + rA) = 9,9/10 = 0,99, ya’ni tok 1 % ga kamaygan. 99 % — I₂/I₁ ning o‘zi.",
+   "manba_bet": "550",
+   "tekshiruv": "(1-9.9/10)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shuntlangan ampermetrdan 5 A to‘la tok o‘tganda shuntdan 4,8 A o‘tadi. O‘lchash chegarasi necha marta oshirilgan?",
+   "A": "1,04 marta",
+   "B": "0,96 marta",
+   "C": "25 marta",
+   "D": "24 marta",
+   "kalit": "C",
+   "izoh": "IA = 5 − 4,8 = 0,2 A, n = I/IA = 25. 24 — Ish/IA = n − 1.",
+   "manba_bet": "551",
+   "tekshiruv": "5/0.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ichki qarshiliklari 3 kΩ va 6 kΩ bo‘lgan ikki voltmetr ketma-ket ulanib, 90 V kuchlanishga ulangan. Ikkinchi voltmetr nimani ko‘rsatadi?",
+   "A": "30 V",
+   "B": "90 V",
+   "C": "45 V",
+   "D": "60 V",
+   "kalit": "D",
+   "izoh": "Voltmetrdan o‘tadigan tok bir xil, ko‘rsatishlar qarshiliklarga proporsional: 90 · 6/9 = 60 V. 30 V — birinchi voltmetr ko‘rsatishi.",
+   "manba_bet": "551",
+   "tekshiruv": "90*6/9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shkalasi 150 bo‘limli voltmetrning chegarasi 15 V. Unga o‘z qarshiligidan 4 marta katta qo‘shimcha qarshilik ulandi. Endi bitta bo‘limning qiymati qancha?",
+   "A": "0,1 V",
+   "B": "0,02 V",
+   "C": "0,5 V",
+   "D": "0,4 V",
+   "kalit": "C",
+   "izoh": "n = Rq/rV + 1 = 5, chegara 75 V, bo‘lim qiymati 75/150 = 0,5 V. 0,4 V — n = 4 deb olingan.",
+   "manba_bet": "550",
+   "tekshiruv": "15*5/150"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Zanjir qismiga voltmetr parallel ulanganda shu qismning qarshiligi va zanjirdagi tok qanday o‘zgaradi?",
+   "A": "Qarshilik kamayadi, tok ortadi",
+   "B": "Qarshilik ortadi, tok ham ortadi",
+   "C": "Ikkalasi ham o‘zgarmaydi",
+   "D": "Qarshilik ortadi, tok kamayadi",
+   "kalit": "A",
+   "izoh": "Parallel ulangan har qanday tarmoq qarshilikni kamaytiradi; ta’sir sezilmasligi uchun rV juda katta bo‘lishi kerak.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Chegarasi 1 A va ichki qarshiligi 0,18 Ω bo‘lgan ampermetrga 0,02 Ω li shunt ulandi. Yangi o‘lchash chegarasi qancha?",
+   "A": "10 A",
+   "B": "1,1 A",
+   "C": "9 A",
+   "D": "0,11 A",
+   "kalit": "A",
+   "izoh": "n = rA/Rsh + 1 = 9 + 1 = 10, chegara 10 A. 9 A — faqat qarshiliklar nisbati olingan.",
+   "manba_bet": "551",
+   "tekshiruv": "1*(0.18/0.02+1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Chegarasi 100 V va ichki qarshiligi 10 kΩ bo‘lgan voltmetr bor; qo‘lda 30 kΩ va 10 kΩ li rezistorlar bor. Chegarani 400 V ga yetkazish uchun nima qilish kerak?",
+   "A": "30 kΩ li rezistorni voltmetrga ketma-ket ulash",
+   "B": "Ikkala rezistorni ketma-ket qilib voltmetrga ketma-ket ulash",
+   "C": "30 kΩ li rezistorni voltmetrga parallel ulash",
+   "D": "10 kΩ li rezistorni voltmetrga ketma-ket ulash",
+   "kalit": "A",
+   "izoh": "n = 4, Rq = 3 · 10 = 30 kΩ, ketma-ket. 10 kΩ chegarani 200 V ga, 40 kΩ esa 500 V ga yetkazadi.",
+   "manba_bet": "552",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ichki qarshiligi r bo‘lgan bitta asbobning chegarasini tok bo‘yicha 10 marta oshirish uchun shunt, kuchlanish bo‘yicha 10 marta oshirish uchun qo‘shimcha qarshilik tanlandi. Qo‘shimcha qarshilik shuntdan necha marta katta?",
+   "A": "100 marta",
+   "B": "1 marta",
+   "C": "10 marta",
+   "D": "81 marta",
+   "kalit": "D",
+   "izoh": "Rsh = r/9, Rq = 9r; Rq/Rsh = 81. 100 — r/10 va 10r deb olingan.",
+   "manba_bet": "553",
+   "tekshiruv": "9/(1/9)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Iste’molchiga ichki qarshiligi 600 Ω bo‘lgan voltmetr parallel ulangan, ampermetr esa ularga ketma-ket. Voltmetr 6 V, ampermetr 0,25 A ni ko‘rsatmoqda. Iste’molchining qarshiligi qancha?",
+   "A": "0,04 Ω",
+   "B": "24 Ω",
+   "C": "25 Ω",
+   "D": "600 Ω",
+   "kalit": "C",
+   "izoh": "Voltmetrdan 6/600 = 0,01 A o‘tadi, iste’molchidan 0,24 A; R = 6/0,24 = 25 Ω. 24 Ω — voltmetr toki hisobga olinmagan.",
+   "manba_bet": "550",
+   "tekshiruv": "6/(0.25-6/600)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiligi 19 Ω bo‘lgan iste’molchiga ampermetr ketma-ket ulanganda zanjirdagi tok 5 % ga kamaydi (kuchlanish o‘zgarmas). Ampermetrning ichki qarshiligi qancha?",
+   "A": "0,95 Ω",
+   "B": "1 Ω",
+   "C": "0,05 Ω",
+   "D": "5 Ω",
+   "kalit": "B",
+   "izoh": "R/(R + rA) = 0,95, R + rA = 20 Ω, rA = 1 Ω. 0,95 Ω — 5 % to‘g‘ridan-to‘g‘ri 19 Ω dan olingan.",
+   "manba_bet": "550",
+   "tekshiruv": "19/0.95-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ampermetrning ichki qarshiligi iste’molchi qarshiligining to‘rtdan biriga teng. Ampermetr ko‘rsatishi u ulanmagandagi tokdan necha foiz kam?",
+   "A": "4 %",
+   "B": "20 %",
+   "C": "25 %",
+   "D": "80 %",
+   "kalit": "B",
+   "izoh": "I₂/I₁ = R/(R + 0,25R) = 0,8, tok 20 % ga kamaygan. 25 % — rA/R nisbatning o‘zi.",
+   "manba_bet": "550",
+   "tekshiruv": "(1-1/1.25)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Ichki qarshiligi 0,4 Ω bo‘lgan ampermetrga turli shuntlar ulanganda olingan o‘lchash chegaralari jadvalda berilgan. 3-shunt bilan chegara qancha bo‘ladi?",
+   "A": "8 A",
+   "B": "10 A",
+   "C": "9 A",
+   "D": "1 A",
+   "kalit": "C",
+   "izoh": "0,4 Ω shuntda n = 2, chegara 2 A, demak IA = 1 A. 0,05 Ω da n = 0,4/0,05 + 1 = 9, chegara 9 A. 8 A — «+1» unutilgan.",
+   "manba_bet": "551",
+   "tekshiruv": "1*(0.4/0.05+1)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Shunt",
+     "Rsh, Ω",
+     "Chegara, A"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      0.4,
+      2
+     ],
+     [
+      "2",
+      0.1,
+      5
+     ],
+     [
+      "3",
+      0.05,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Chegarasi 2 mA va ichki qarshiligi 50 Ω bo‘lgan galvanometrdan 0,5 A gacha o‘lchaydigan ampermetr yasash uchun qanday shunt kerak?",
+   "A": "0,2 Ω",
+   "B": "12 450 Ω",
+   "C": "25 Ω",
+   "D": "2 Ω",
+   "kalit": "A",
+   "izoh": "n = 0,5/0,002 = 250, Rsh = 50/249 ≈ 0,2 Ω. 12 450 Ω — (n − 1)rA, qo‘shimcha qarshilik formulasi.",
+   "manba_bet": "551",
+   "tekshiruv": "50/249"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki voltmetr uchun qo‘shimcha qarshilik Rq ning n ga bog‘liqligi berilgan. Ikkala voltmetrning chegarasi 4 marta oshirilsa, ularning qo‘shimcha qarshiliklari farqi qancha bo‘ladi?",
+   "A": "15 kΩ",
+   "B": "3 kΩ",
+   "C": "9 kΩ",
+   "D": "12 kΩ",
+   "kalit": "C",
+   "izoh": "Rq = (n − 1)rV: grafikdan rV₁ = 12/6 = 2 kΩ, rV₂ = 30/6 = 5 kΩ. n = 4 da 6 kΩ va 15 kΩ, farqi 9 kΩ. 12 kΩ — n · (rV₂ − rV₁).",
+   "manba_bet": "552",
+   "tekshiruv": "3*(5-2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "Rq, kΩ",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0
+       ],
+       [
+        7,
+        12
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        0
+       ],
+       [
+        7,
+        30
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 10 kΩ bo‘lgan voltmetrga 30 kΩ qo‘shimcha qarshilik ulanib, 800 V kuchlanish o‘lchanmoqda. Asbobda (voltmetr va qo‘shimcha qarshilikda) jami qancha quvvat ajraladi?",
+   "A": "4 W",
+   "B": "64 W",
+   "C": "21,3 W",
+   "D": "16 W",
+   "kalit": "D",
+   "izoh": "Umumiy qarshilik 40 kΩ, P = U²/R = 640 000/40 000 = 16 W. 64 W — qo‘shimcha qarshilik hisobga olinmagan, 4 W — faqat voltmetrdagi quvvat.",
+   "manba_bet": "550",
+   "tekshiruv": "800**2/40000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Voltmetrga qo‘shimcha qarshilik ketma-ket ulanganda uning o‘lchash chegarasi nima uchun ortadi?",
+   "A": "O‘lchanayotgan kuchlanishning katta qismi qo‘shimcha qarshilikka tushib, voltmetrga faqat mo‘ljaldagi qismi qoladi",
+   "B": "Qo‘shimcha qarshilik voltmetrning ichki qarshiligini kamaytiradi",
+   "C": "Qo‘shimcha qarshilik voltmetrdan o‘tadigan tokni oshiradi",
+   "D": "Kuchlanish qo‘shimcha qarshilik va voltmetrga teng taqsimlanadi",
+   "kalit": "A",
+   "izoh": "Ketma-ketda U = UV + Uq va Uq/UV = Rq/rV = n − 1; voltmetrga U/n tushadi.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Voltmetrga ulangan qo‘shimcha qarshilik voltmetr qarshiligidan 7 marta katta. Voltmetr 25 V ni ko‘rsatsa, o‘lchanayotgan kuchlanish qancha?",
+   "A": "200 V",
+   "B": "3,6 V",
+   "C": "175 V",
+   "D": "225 V",
+   "kalit": "A",
+   "izoh": "Bu yerda Rq/rV = 7, chegara n = 7 + 1 = 8 marta ortgan: U = 25 · 8 = 200 V. 175 V — n = 7 deb olingan.",
+   "manba_bet": "553",
+   "tekshiruv": "25*8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "6 V kuchlanishga 2,925 Ω li iste’molchi va shuntlangan ampermetr ketma-ket ulangan. Ampermetrning ichki qarshiligi 0,3 Ω, shunt 0,1 Ω. Asbobning o‘zidan qancha tok o‘tadi?",
+   "A": "2 A",
+   "B": "0,5 A",
+   "C": "0,67 A",
+   "D": "1,5 A",
+   "kalit": "B",
+   "izoh": "Rum = 0,3 · 0,1/0,4 = 0,075 Ω, umumiy 3 Ω, I = 2 A; n = 4, asbobdan IA = I/4 = 0,5 A. 1,5 A — shuntdagi tok.",
+   "manba_bet": "551",
+   "tekshiruv": "6/3/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Bitta voltmetrga turli qo‘shimcha qarshiliklar ulanganda olingan o‘lchash chegaralari jadvalda berilgan. 3-qatordagi chegara qancha?",
+   "A": "30 V",
+   "B": "50 V",
+   "C": "35 V",
+   "D": "25 V",
+   "kalit": "A",
+   "izoh": "Rq = 0 da chegara 5 V; 10 kΩ da n = 3, demak rV = 10/2 = 5 kΩ. 25 kΩ da n = 25/5 + 1 = 6, chegara 30 V. 25 V — «+1» unutilgan.",
+   "manba_bet": "552",
+   "tekshiruv": "5*(25/5+1)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Rq, kΩ",
+     "Chegara, V"
+    ],
+    "qatorlar": [
+     [
+      0,
+      5
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      25,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Chegaralari 100 V dan, ichki qarshiliklari 4 kΩ va 6 kΩ bo‘lgan ikki voltmetr ketma-ket ulangan. Ular birgalikda eng ko‘pi bilan qancha kuchlanishni o‘lchay oladi?",
+   "A": "100 V",
+   "B": "250 V",
+   "C": "200 V",
+   "D": "166,7 V",
+   "kalit": "D",
+   "izoh": "Kuchlanish qarshiliklarga proporsional: 6 kΩ li voltmetr birinchi bo‘lib 100 V ga yetadi, unda 4 kΩ li voltmetrda 66,7 V. Jami 166,7 V. 200 V — kuchlanish teng bo‘linadi deb olingan.",
+   "manba_bet": "551",
+   "tekshiruv": "100+100*4/6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Chegarasi 1 mA va ichki qarshiligi 100 Ω bo‘lgan asbobdan 1 A gacha o‘lchaydigan ampermetr va 100 V gacha o‘lchaydigan voltmetr yasash kerak. Qaysi javob to‘g‘ri?",
+   "A": "Ampermetr uchun ≈ 0,1 Ω parallel, voltmetr uchun 99,9 kΩ ketma-ket",
+   "B": "Ampermetr uchun 100 kΩ ketma-ket, voltmetr uchun 0,1 Ω parallel",
+   "C": "Ampermetr uchun 99,9 kΩ parallel, voltmetr uchun ≈ 0,1 Ω ketma-ket",
+   "D": "Ampermetr uchun ≈ 0,1 Ω ketma-ket, voltmetr uchun 99,9 kΩ parallel",
+   "kalit": "A",
+   "izoh": "Rsh = 100/999 ≈ 0,1 Ω (parallel); UV = 0,1 V, n = 1000, Rq = 999 · 100 = 99 900 Ω (ketma-ket).",
+   "manba_bet": "553",
+   "tekshiruv": "100/999"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Shunt qarshiligi ampermetr qarshiligidan 19 marta kichik. Shunt ulanmaganda shkala bitta bo‘limining qiymati 0,05 A edi. Endi qancha bo‘ladi?",
+   "A": "0,95 A",
+   "B": "0,05 A",
+   "C": "0,0025 A",
+   "D": "1 A",
+   "kalit": "D",
+   "izoh": "rA/Rsh = 19, chegara n = 19 + 1 = 20 marta ortadi: 0,05 · 20 = 1 A. 0,95 A — n = 19 deb olingan.",
+   "manba_bet": "553",
+   "tekshiruv": "0.05*20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda shunt qarshiligining ampermetr qarshiligiga nisbati Rsh/rA ning n ga bog‘liqligi berilgan. Rsh = 0,25rA bo‘lsa, o‘lchash chegarasi necha marta ortadi?",
+   "A": "4 marta",
+   "B": "5 marta",
+   "C": "1,25 marta",
+   "D": "0,25 marta",
+   "kalit": "B",
+   "izoh": "Grafikdan Rsh/rA = 0,25 nuqta n = 5 ga mos: n = rA/Rsh + 1 = 5. 4 — «+1» unutilgan.",
+   "manba_bet": "552",
+   "tekshiruv": "1/0.25+1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "Rsh/rA",
+    "x_min": 0,
+    "x_max": 11,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 1,
+    "qadam_y": 0.1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        0.5
+       ],
+       [
+        4,
+        0.333
+       ],
+       [
+        5,
+        0.25
+       ],
+       [
+        6,
+        0.2
+       ],
+       [
+        7,
+        0.167
+       ],
+       [
+        9,
+        0.125
+       ],
+       [
+        11,
+        0.1
+       ]
+      ],
+      "nom": "Rsh/rA = 1/(n − 1)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ichki qarshiliklari 0,1 Ω va 0,3 Ω bo‘lgan ikki ampermetr parallel ulanib, zanjirga ulangan; tarmoqlanmagan qismdagi tok 8 A. Birinchi ampermetr nimani ko‘rsatadi?",
+   "A": "2 A",
+   "B": "4 A",
+   "C": "6 A",
+   "D": "8 A",
+   "kalit": "C",
+   "izoh": "Parallelda toklar qarshiliklarga teskari proporsional: I₁ = 8 · 0,3/0,4 = 6 A. 2 A — ikkinchi ampermetr ko‘rsatishi.",
+   "manba_bet": "551",
+   "tekshiruv": "8*0.3/0.4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Shuntlangan ampermetrning umumiy qarshiligi rA/n ga teng. Bu zanjirdagi o‘lchashga qanday ta’sir qiladi?",
+   "A": "Asbob zanjir tokini shuntsiz holdagidan ko‘proq kamaytiradi",
+   "B": "Zanjir uziladi va asbob nolni ko‘rsatadi",
+   "C": "Asbob zanjir tokini shuntsiz holdagidan ham kamroq o‘zgartiradi",
+   "D": "Asbob voltmetr kabi ishlay boshlaydi",
+   "kalit": "C",
+   "izoh": "Shuntlangan ampermetr qarshiligi n marta kichik, shuning uchun u zanjirga kamroq ta’sir qiladi.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Voltmetrga qo‘shimcha qarshilik ulanganda chegara 3 marta ortdi. Qo‘shimcha qarshilik yana 6 kΩ ga oshirilganda chegara 5 marta ortdi (asl chegaraga nisbatan). Voltmetrning ichki qarshiligi qancha?",
+   "A": "1,5 kΩ",
+   "B": "2 kΩ",
+   "C": "6 kΩ",
+   "D": "3 kΩ",
+   "kalit": "D",
+   "izoh": "Rq = 2rV va Rq + 6 = 4rV, bundan 2rV = 6 kΩ, rV = 3 kΩ. 1,5 kΩ — n va n − 1 adashtirilgan.",
+   "manba_bet": "552",
+   "tekshiruv": "6/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiliklari R = 4 kΩ va R₂ = 2 kΩ bo‘lgan rezistorlar ketma-ket ulanib, 12 V kuchlanishga ulangan. R ga ichki qarshiligi 4 kΩ voltmetr ulandi. Voltmetr nimani ko‘rsatadi?",
+   "A": "8 V",
+   "B": "6 V",
+   "C": "12 V",
+   "D": "4 V",
+   "kalit": "B",
+   "izoh": "R va rV parallel — 2 kΩ, kuchlanish teng bo‘linadi: 6 V. 8 V — voltmetr ulanmagandagi haqiqiy kuchlanish.",
+   "manba_bet": "550",
+   "tekshiruv": "12*2/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,84 Ω bo‘lgan ampermetrning chegarasini 5 marta oshiradigan shunt kesimi 0,5 mm² bo‘lgan nikelin simdan (ρ = 0,42 Ω·mm²/m) yasalmoqda. Simning uzunligi qancha bo‘lishi kerak?",
+   "A": "4 m",
+   "B": "1 m",
+   "C": "0,25 m",
+   "D": "0,2 m",
+   "kalit": "C",
+   "izoh": "Rsh = 0,84/4 = 0,21 Ω, l = RS/ρ = 0,21 · 0,5/0,42 = 0,25 m. 0,2 m — Rsh = rA/5 olingan.",
+   "manba_bet": "520",
+   "tekshiruv": "0.84/4*0.5/0.42"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Voltmetrga qo‘shimcha qarshilik Rq ulanganda chegara 4 marta ortadi. Xuddi shunday ikkita Rq o‘zaro parallel ulanib, voltmetrga ketma-ket ulansa, chegara necha marta ortadi?",
+   "A": "8 marta",
+   "B": "2,5 marta",
+   "C": "2 marta",
+   "D": "7 marta",
+   "kalit": "B",
+   "izoh": "Rq = 3rV, ikkitasi parallel — 1,5rV; n = 1,5 + 1 = 2,5. 7 marta — ikkita Rq ketma-ket ulangan hol.",
+   "manba_bet": "552",
+   "tekshiruv": "3/2+1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ampermetr iste’molchiga ketma-ket ulangan, voltmetr esa ampermetr va iste’molchiga birgalikda parallel ulangan. Voltmetr 10 V, ampermetr 0,5 A ni ko‘rsatmoqda, ampermetr qarshiligi 0,5 Ω. Iste’molchining qarshiligi qancha?",
+   "A": "0,05 Ω",
+   "B": "20,5 Ω",
+   "C": "19,5 Ω",
+   "D": "20 Ω",
+   "kalit": "C",
+   "izoh": "Voltmetr ampermetr va iste’molchidagi kuchlanishlar yig‘indisini o‘lchaydi: R + rA = 10/0,5 = 20 Ω, R = 19,5 Ω. 20 Ω — ampermetr qarshiligi hisobga olinmagan.",
+   "manba_bet": "550",
+   "tekshiruv": "10/0.5-0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chegarasi 0,2 A va ichki qarshiligi 1 Ω bo‘lgan ampermetrga chegarani 10 marta oshiradigan shunt ulangan. Asbob 4,9 Ω li iste’molchi bilan ketma-ket 10 V ga ulangan. Shunt uzilib qolsa, asbobdan o‘tadigan tok uning chegarasidan necha marta ortib ketadi?",
+   "A": "1,2 marta",
+   "B": "8,5 marta",
+   "C": "10 marta",
+   "D": "9 marta",
+   "kalit": "B",
+   "izoh": "Shunt uzilsa, I = 10/(4,9 + 1) ≈ 1,69 A, 1,69/0,2 ≈ 8,5 marta — asbob kuyadi. 10 marta — zanjir qarshiligining ortishi hisobga olinmagan.",
+   "manba_bet": "551",
+   "tekshiruv": "(10/5.9)/0.2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda shuntlangan ampermetrning o‘zidan o‘tadigan tok IA ning to‘la tok I ga bog‘liqligi berilgan. Ampermetrning ichki qarshiligi 4,8 Ω. Shunt qarshiligi qancha?",
+   "A": "115 Ω",
+   "B": "0,19 Ω",
+   "C": "0,2 Ω",
+   "D": "0,4 Ω",
+   "kalit": "C",
+   "izoh": "Grafikdan I = 10 A da IA = 0,4 A, n = 25; Rsh = 4,8/24 = 0,2 Ω. 0,19 Ω — rA/n, 115 Ω — (n − 1)rA.",
+   "manba_bet": "551",
+   "tekshiruv": "4.8/24",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "IA, A",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 0.5,
+    "qadam_x": 2,
+    "qadam_y": 0.1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        0.4
+       ]
+      ],
+      "nom": "IA(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "120 V kuchlanishga ketma-ket ulangan R₁ = R₂ = 6 kΩ rezistorlardan R₂ ga voltmetr ulandi va u 40 V ni ko‘rsatdi. Voltmetrning ichki qarshiligi qancha?",
+   "A": "3 kΩ",
+   "B": "6 kΩ",
+   "C": "2 kΩ",
+   "D": "12 kΩ",
+   "kalit": "B",
+   "izoh": "R₂ dagi 40 V va R₁ dagi 80 V dan R₂||rV = 3 kΩ; 1/rV = 1/3 − 1/6, rV = 6 kΩ. 3 kΩ — parallel qism qarshiligi.",
+   "manba_bet": "550",
+   "tekshiruv": "1/(1/3-1/6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil R rezistorlar ketma-ket ulangan; ulardan biridagi kuchlanish voltmetr bilan o‘lchanmoqda. Ko‘rsatish haqiqiy qiymatdan ko‘pi bilan 1 % kam bo‘lishi uchun voltmetr qarshiligi R dan kamida necha marta katta bo‘lishi kerak?",
+   "A": "49,5 marta",
+   "B": "99 marta",
+   "C": "100 marta",
+   "D": "9,9 marta",
+   "kalit": "A",
+   "izoh": "Ko‘rsatish/haqiqiy = 2x/(2x + 1) ≥ 0,99, bunda x = rV/R; bundan x ≥ 49,5. 99 — R ga tushadigan kuchlanish o‘zgarmaydi deb, faqat parallel qism hisoblangan.",
+   "manba_bet": "550",
+   "tekshiruv": "0.99/0.02"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chegarasi 1 A ampermetrga Rsh₁ ulanganda chegara 6 A, Rsh₂ ulanganda 11 A bo‘ladi. Ikkala shunt birga (o‘zaro parallel) ulansa, chegara qancha bo‘ladi?",
+   "A": "17 A",
+   "B": "3,7 A",
+   "C": "66 A",
+   "D": "16 A",
+   "kalit": "D",
+   "izoh": "Rsh₁ = rA/5, Rsh₂ = rA/10; parallel: rA/15, n = 15 + 1 = 16, chegara 16 A. 17 A — chegaralar qo‘shilgan.",
+   "manba_bet": "551",
+   "tekshiruv": "1*(5+10+1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chegarasi 10 V voltmetr Rq₁ bilan 50 V gacha, Rq₂ bilan 80 V gacha o‘lchaydi. Ikkala qo‘shimcha qarshilik ketma-ket ulansa, chegara qancha bo‘ladi?",
+   "A": "110 V",
+   "B": "120 V",
+   "C": "130 V",
+   "D": "400 V",
+   "kalit": "B",
+   "izoh": "Rq₁ = 4rV, Rq₂ = 7rV; birgalikda 11rV, n = 12, chegara 120 V. 130 V — chegaralar qo‘shilgan.",
+   "manba_bet": "552",
+   "tekshiruv": "10*(4+7+1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Bitta asbob bilan ham tok kuchini, ham kuchlanishni o‘lchash mumkinligining sababi nimada?",
+   "A": "Tok va kuchlanish bir xil birlikda o‘lchanadi",
+   "B": "Asbob ichida alohida ampermetr va voltmetr mexanizmi bor",
+   "C": "Om qonuniga ko‘ra asbobdagi kuchlanish undan o‘tayotgan tokka proporsional, shkala mos darajalanadi",
+   "D": "Asbob qarshiligi tokka qarab avtomatik o‘zgaradi",
+   "kalit": "C",
+   "izoh": "Ko‘pchilik asboblar tok ta’siriga asoslangan; U = IrV bo‘lgani uchun shkalani kuchlanishga ham darajalash mumkin.",
+   "manba_bet": "550",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "12 V manbaga 10 Ω li iste’molchi ulanmoqchi edi. Xato bilan ampermetr (rA = 0,2 Ω) iste’molchiga parallel, voltmetr (rV = 12 kΩ) esa zanjirga ketma-ket ulandi. Qanday natija bo‘ladi?",
+   "A": "Ampermetrdan katta tok o‘tib, u kuyadi",
+   "B": "Voltmetr 0 V ni ko‘rsatadi, iste’molchi odatdagidek ishlaydi",
+   "C": "Ampermetr 1,2 A ni, voltmetr 12 V ni ko‘rsatadi",
+   "D": "Voltmetr ≈ 12 V, ampermetr ≈ 1 mA ko‘rsatadi; iste’molchi deyarli ishlamaydi",
+   "kalit": "D",
+   "izoh": "Ketma-ket voltmetr tokni ≈ 12/12 000 = 1 mA gacha cheklaydi, kuchlanish deyarli butunlay voltmetrga tushadi; ampermetr kuymaydi.",
+   "manba_bet": "553",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chegarasi 1 mA va ichki qarshiligi 99 Ω galvanometrga 1 Ω shunt ulanib, chegara 0,1 A ga yetkazildi. Shu shuntlangan asbobni 10 V gacha o‘lchaydigan voltmetrga aylantirish uchun unga ketma-ket qanday qarshilik ulash kerak?",
+   "A": "9,9 Ω",
+   "B": "9 901 Ω",
+   "C": "100 Ω",
+   "D": "99 Ω",
+   "kalit": "D",
+   "izoh": "Shuntlangan asbob qarshiligi 0,99 Ω, chegara toki 0,1 A; 10/0,1 = 100 Ω, Rq = 100 − 0,99 ≈ 99 Ω. 9 901 Ω — shunt e’tiborga olinmagan.",
+   "manba_bet": "551",
+   "tekshiruv": "10/0.1-0.99"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Bitta voltmetrga turli qo‘shimcha qarshiliklar ulanganda olingan chegaralar jadvalda berilgan (voltmetr qarshiligi noma’lum). Chegarani 50 V ga yetkazish uchun qanday qo‘shimcha qarshilik kerak?",
+   "A": "24 kΩ",
+   "B": "20 kΩ",
+   "C": "25 kΩ",
+   "D": "45 kΩ",
+   "kalit": "A",
+   "izoh": "Chegara (rV + Rq) ga proporsional: (rV + 4)/(rV + 9) = 10/20, rV = 1 kΩ, UV = 10/5 = 2 V. 50 V da n = 25, Rq = 24 kΩ. 25 kΩ — nrV.",
+   "manba_bet": "552",
+   "tekshiruv": "50/2-1",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Rq, kΩ",
+     "Chegara, V"
+    ],
+    "qatorlar": [
+     [
+      4,
+      10
+     ],
+     [
+      9,
+      20
+     ],
+     [
+      "?",
+      50
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Iste’molchiga ketma-ket ulangan ampermetr 12 V da 2,4 A ni ko‘rsatdi. Zanjirga xuddi shunday ikkinchi ampermetr ham ketma-ket ulanganda ikkalasi 2 A ni ko‘rsatdi. Ampermetrning ichki qarshiligi qancha?",
+   "A": "2 Ω",
+   "B": "0,5 Ω",
+   "C": "1 Ω",
+   "D": "5 Ω",
+   "kalit": "C",
+   "izoh": "R + rA = 12/2,4 = 5 Ω, R + 2rA = 12/2 = 6 Ω, rA = 1 Ω. 5 Ω — iste’molchi va ampermetrning umumiy qarshiligi.",
+   "manba_bet": "550",
+   "tekshiruv": "12/2-12/2.4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Masalada «shunt qarshiligi ampermetr qarshiligidan n marta kichik» deyilgan. O‘lchash chegarasi necha marta ortadi?",
+   "A": "(n + 1) marta",
+   "B": "n² marta",
+   "C": "2n marta",
+   "D": "n marta",
+   "kalit": "A",
+   "izoh": "rA/Rsh = n bo‘lsa, I/IA = Ish/IA + 1 = n + 1. n qanday ta’riflanganiga qarash kerak.",
+   "manba_bet": "553",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shkalasi 100 bo‘limli voltmetrning chegarasi 3 V, ichki qarshiligi 1,5 kΩ. Bitta bo‘lim 0,6 V ga mos kelishi uchun qanday qo‘shimcha qarshilik ulash kerak?",
+   "A": "28,5 kΩ",
+   "B": "30 kΩ",
+   "C": "27 kΩ",
+   "D": "0,08 kΩ",
+   "kalit": "A",
+   "izoh": "Yangi chegara 0,6 · 100 = 60 V, n = 20, Rq = 19 · 1,5 = 28,5 kΩ. 30 kΩ — nrV.",
+   "manba_bet": "552",
+   "tekshiruv": "19*1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ikki ampermetr ketma-ket ulangan: birinchisiga chegarani 5 marta oshiradigan shunt ulangan, ikkinchisi shuntsiz. Ikkalasining shkalasi mos darajalangan. Birinchisi 1 A ni ko‘rsatsa, ikkinchisi nimani ko‘rsatadi?",
+   "A": "0,2 A",
+   "B": "0,8 A",
+   "C": "5 A",
+   "D": "1 A",
+   "kalit": "D",
+   "izoh": "Ketma-ket asboblardan bir xil tok o‘tadi; shkala darajalangani uchun ikkalasi ham 1 A ni ko‘rsatadi. 0,2 A — birinchi asbobning o‘zidan o‘tadigan tok.",
+   "manba_bet": "551",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 200 Ω va chegarasi 1 mA bo‘lgan galvanometrga 19,8 kΩ qo‘shimcha qarshilik ketma-ket ulandi. Hosil bo‘lgan voltmetrning chegarasi qancha?",
+   "A": "0,2 V",
+   "B": "19,8 V",
+   "C": "2 V",
+   "D": "20 V",
+   "kalit": "D",
+   "izoh": "Umumiy qarshilik 20 kΩ, chegara U = IG(rG + Rq) = 0,001 · 20 000 = 20 V. 19,8 V — faqat qo‘shimcha qarshilikdagi kuchlanish.",
+   "manba_bet": "552",
+   "tekshiruv": "0.001*(200+19800)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ichki qarshiliklari 2 kΩ va 8 kΩ bo‘lgan ikki voltmetr ketma-ket ulanib, 100 V ga ulangan. Ikkinchi voltmetrda ajraladigan quvvat birinchisinikidan necha marta katta?",
+   "A": "4 marta",
+   "B": "1 marta",
+   "C": "16 marta",
+   "D": "0,25 marta",
+   "kalit": "A",
+   "izoh": "Tok bir xil, P = I²r: P₂/P₁ = 8/2 = 4. 0,25 — PV = U²/r formulasi tok bir xil bo‘lganda noto‘g‘ri qo‘llangan.",
+   "manba_bet": "550",
+   "tekshiruv": "8/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ichki qarshiligi 3 kΩ bo‘lgan voltmetr ko‘rsatishining o‘lchanayotgan kuchlanishga bog‘liqligi ikki xil qo‘shimcha qarshilik uchun berilgan. Qo‘shimcha qarshiliklar farqi qancha?",
+   "A": "6 kΩ",
+   "B": "18 kΩ",
+   "C": "21 kΩ",
+   "D": "12 kΩ",
+   "kalit": "B",
+   "izoh": "1-chiziq: UV = U/4, n = 4, Rq₁ = 9 kΩ; 2-chiziq: n = 10, Rq₂ = 27 kΩ. Farqi 18 kΩ. 21 kΩ — Rq₂ o‘rniga nrV olingan.",
+   "manba_bet": "552",
+   "tekshiruv": "3*(9-3)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "UV, V",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 20,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        25
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        10
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  }
+ ]
+}

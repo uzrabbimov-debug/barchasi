@@ -1,0 +1,1614 @@
+{
+ "mavzu_id": 808,
+ "mavzu_kodi": "fzi_130",
+ "mavzu": "Interferensiya",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 18.1 (701–705: interferensiya ta’rifi, kogerentlik, I = I1 + I2 + 2√(I1I2) cos Δφ, optik yo‘l L = nl, δ = kλ va (2k + 1)λ/2, Δφ = 2πδ/λ, Yung tajribasi: δ = dx/ℓ, xk, Δx = λℓ/d, kmax = d/λ, N = 2kmax + 1, yupqa parda δ = 2d√(n² − sin²α) + λ/2, pona Δx = λ/(2nα), Nyuton halqalari rk = √(kRλ), √((2k − 1)Rλ/2), muhitda √(kRλ/n), qo‘llanilishi, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yorug‘lik interferensiyasida yorug‘lik oqimi bilan nima sodir bo‘ladi?",
+   "A": "Bir tekislikda tebranadigan bo‘lib qoladi",
+   "B": "Fazoda qayta taqsimlanadi: ba’zi joyda maksimum, ba’zi joyda minimum",
+   "C": "Muhitda to‘liq yutiladi",
+   "D": "Turli rangdagi nurlarga ajraladi",
+   "kalit": "B",
+   "izoh": "Interferensiya — kogerent to‘lqinlar qo‘shilganda yorug‘lik oqimining fazoda qayta taqsimlanishi. Rangli nurlarga ajralish — dispersiya, bir tekislikda tebranish — qutblanish.",
+   "manba_bet": "701",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Interferensiya maksimumining sharti qaysi?",
+   "A": "δ = kλ",
+   "B": "δ = (2k + 1)λ/2",
+   "C": "δ = kλ/4",
+   "D": "δ = (2k + 1)λ",
+   "kalit": "A",
+   "izoh": "Maksimumda yo‘llar farqi butun sondagi to‘lqin uzunligiga (yarim to‘lqinning juft soniga) teng: δ = kλ. (2k + 1)λ/2 — minimum sharti.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Optik yo‘llar farqi yarim to‘lqinning qanday soniga teng bo‘lsa, interferensiya minimumi kuzatiladi?",
+   "A": "Faqat bittasiga",
+   "B": "Toq soniga",
+   "C": "Juft soniga",
+   "D": "Istalgan butun soniga",
+   "kalit": "B",
+   "izoh": "Minimum sharti δ = (2k + 1)λ/2 — yarim to‘lqinning toq soni. Juft soni (kλ) — maksimum.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Optik yo‘l uzunligi qaysi formula bilan topiladi?",
+   "A": "L = nl",
+   "B": "L = l/n",
+   "C": "L = nλ",
+   "D": "L = n/l",
+   "kalit": "A",
+   "izoh": "Sindirish ko‘rsatkichi n bo‘lgan muhitda l masofaning optik yo‘li L = nl — shu vaqtda yorug‘lik vakuumda bosib o‘tadigan yo‘l.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yung tajribasida qo‘shni maksimumlar orasidagi masofa qaysi formula bilan topiladi?",
+   "A": "Δx = λℓ/d",
+   "B": "Δx = λd/ℓ",
+   "C": "Δx = λ/(ℓd)",
+   "D": "Δx = dℓ/λ",
+   "kalit": "A",
+   "izoh": "Δx = λℓ/d: polosa kengligi to‘lqin uzunligi va ekrangacha masofaga to‘g‘ri, tirqishlar orasidagi masofaga teskari proporsional.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nyuton halqalari qaytgan yorug‘likda kuzatilganda markazda nima ko‘rinadi?",
+   "A": "Qora dog‘",
+   "B": "Eng keng yorug‘ halqa",
+   "C": "Rangli dog‘",
+   "D": "Yorug‘ dog‘",
+   "kalit": "A",
+   "izoh": "Qaytgan yorug‘likda markazda qora dog‘ bo‘ladi: havo qatlami qalinligi nolga yaqin, qaytishdagi λ/2 tufayli minimum. O‘tgan yorug‘likda markaz yorug‘.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik interferensiyasini qaysi nazariya tushuntiradi?",
+   "A": "Geometrik optika qonunlari",
+   "B": "Molekulyar kinetik nazariya",
+   "C": "Korpuskulyar nazariya",
+   "D": "To‘lqin nazariyasi",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra, to‘lqinlarning bir-birini kuchaytirishi va susaytirishini faqat to‘lqin nazariyasi tushuntiradi.",
+   "manba_bet": "701",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ko‘zga ko‘rinadigan yorug‘likning to‘lqin uzunligi taxminan qanday oraliqda yotadi?",
+   "A": "3,9–8 mm",
+   "B": "39–80 nm",
+   "C": "390–800 nm",
+   "D": "390–800 mkm",
+   "kalit": "C",
+   "izoh": "Ko‘rinadigan yorug‘lik taxminan 390–800 nm (1 nm = 10⁻⁹ m) oralig‘ida yotadi.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 nanometr necha metrga teng?",
+   "A": "10⁻⁹ m",
+   "B": "10⁻³ m",
+   "C": "10⁻¹² m",
+   "D": "10⁻⁶ m",
+   "kalit": "A",
+   "izoh": "1 nm = 10⁻⁹ m. 10⁻⁶ m — mikrometr, 10⁻³ m — millimetr.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Maykelson interferometri uzunlikni qanday aniqlikkacha o‘lchay oladi?",
+   "A": "10⁻¹ m gacha",
+   "B": "10⁻⁷ m gacha",
+   "C": "10⁻³ m gacha",
+   "D": "10⁻⁵ m gacha",
+   "kalit": "B",
+   "izoh": "Maykelson interferometri uzunlikni 10⁻⁷ m gacha aniqlikda o‘lchaydi; u bilan metr etaloni to‘lqin uzunligi bilan solishtirilgan.",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suv yuzidagi moy pardasining rang-barang tovlanishi qaysi hodisa bilan tushuntiriladi?",
+   "A": "To‘liq ichki qaytish",
+   "B": "Yupqa parda interferensiyasi",
+   "C": "Yorug‘lik qutblanishi",
+   "D": "Yorug‘lik dispersiyasi",
+   "kalit": "B",
+   "izoh": "Moy pardasi va sovun pufagining tovlanishi — yupqa parda interferensiyasi: parda sirtlaridan qaytgan kogerent nurlar qo‘shiladi.",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nyuton halqalarini kuzatish qurilmasi nimadan iborat?",
+   "A": "Uchburchakli prizma va ekrandan",
+   "B": "Yassi plastinka va uning ustidagi egrilik radiusi katta yassi-qavariq linzadan",
+   "C": "Ikki tirqishli to‘siq va ekrandan",
+   "D": "Bir-biriga burchak ostida turgan ikki yassi ko‘zgudan",
+   "kalit": "B",
+   "izoh": "Nyuton halqalari yassi plastinka bilan katta R li yassi-qavariq linza orasidagi havo qatlamidan qaytgan to‘lqinlar qo‘shilishidan hosil bo‘ladi.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik optik zichroq muhitdan qaytganda tebranish fazasi qanday o‘zgaradi?",
+   "A": "π/2 ga o‘zgaradi",
+   "B": "2π ga o‘zgaradi",
+   "C": "O‘zgarmaydi",
+   "D": "π ga o‘zgaradi",
+   "kalit": "D",
+   "izoh": "Optik zichroq muhitdan qaytishda faza π ga o‘zgaradi, bu yo‘l farqiga λ/2 qo‘shilishiga teng.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Fazalar farqi bilan optik yo‘llar farqi qanday bog‘langan?",
+   "A": "Δφ = δ/(2πλ)",
+   "B": "Δφ = 2πλ/δ",
+   "C": "Δφ = πδ/λ",
+   "D": "Δφ = 2πδ/λ",
+   "kalit": "D",
+   "izoh": "Δφ = 2πδ/λ: yo‘l farqi λ ga teng bo‘lsa, fazalar farqi 2π.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaytgan yorug‘likda Nyuton halqalarining k-qorong‘u halqasi radiusi qaysi formula bilan topiladi?",
+   "A": "r = √(Rλ/k)",
+   "B": "r = √(2kRλ)",
+   "C": "r = √(kRλ)",
+   "D": "r = √(kR/λ)",
+   "kalit": "C",
+   "izoh": "Qorong‘u halqalar radiusi rk = √(kRλ): k va λ ortsa, radius ortadi.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Refraktometr nimani tekshiradi?",
+   "A": "Linzaning egrilik radiusini",
+   "B": "Sirtning sayqalligini",
+   "C": "Yorug‘lik manbaining quvvatini",
+   "D": "Moddaning sindirish ko‘rsatkichini",
+   "kalit": "D",
+   "izoh": "Refraktometr sindirish ko‘rsatkichini, mikrointerferometr esa sirt sayqalligini tekshiradi.",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Interferensiya manzarasi oq yorug‘likda qanday ko‘rinadi?",
+   "A": "Faqat qizil polosalar",
+   "B": "Manzara umuman hosil bo‘lmaydi",
+   "C": "Faqat oq va qora polosalar",
+   "D": "Rang-barang",
+   "kalit": "D",
+   "izoh": "Oq yorug‘likda har bir rang maksimumi o‘z joyida bo‘ladi, shuning uchun manzara rang-barang ko‘rinadi.",
+   "manba_bet": "701",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yung tajribasida ekran markazida (x = 0) nima kuzatiladi?",
+   "A": "Birinchi maksimum",
+   "B": "Nolinchi minimum",
+   "C": "Nolinchi maksimum",
+   "D": "Birinchi minimum",
+   "kalit": "C",
+   "izoh": "Markazda ikki tirqishdan yo‘llar farqi nol, shuning uchun u yerda nolinchi (k = 0) maksimum turadi.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Quyidagilardan qaysi biri kogerent to‘lqinlar olish usuli emas?",
+   "A": "Yung usuli (ikki tirqish)",
+   "B": "Yupqa parda sirtlaridan qaytish",
+   "C": "Ikki alohida lampochkani yoqish",
+   "D": "Frenel biprizmasi",
+   "kalit": "C",
+   "izoh": "Kogerent to‘lqinlar olish uchun bitta manba yorug‘ligi ikkiga ajratiladi. Ikki alohida lampochka kogerent emas — atomlar mustaqil nurlanadi.",
+   "manba_bet": "701",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Interferensiya tartibi k qanday qiymatlar qabul qiladi?",
+   "A": "Istalgan haqiqiy son",
+   "B": "Faqat kasr sonlar",
+   "C": "Butun sonlar: 0, 1, 2, …",
+   "D": "Faqat 0 va 1",
+   "kalit": "C",
+   "izoh": "k — interferensiya tartibi, butun son: k = 0, 1, 2, … Maksimum δ = kλ, minimum δ = (2k + 1)λ/2.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yung tajribasida λ = 500 nm, tirqishlardan ekrangacha masofa 2 m, tirqishlar orasidagi masofa 0,5 mm. Qo‘shni maksimumlar orasidagi masofa qancha?",
+   "A": "2 mm",
+   "B": "0,2 mm",
+   "C": "0,5 mm",
+   "D": "20 mm",
+   "kalit": "A",
+   "izoh": "Δx = λℓ/d = 5·10⁻⁷·2/5·10⁻⁴ = 2·10⁻³ m = 2 mm.",
+   "manba_bet": "702",
+   "tekshiruv": "5e-7*2/5e-4*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shisha (n = 1,5) qatlamining qalinligi 4 sm. Undagi optik yo‘l uzunligi qancha?",
+   "A": "5,5 sm",
+   "B": "2,67 sm",
+   "C": "4 sm",
+   "D": "6 sm",
+   "kalit": "D",
+   "izoh": "L = nl = 1,5·4 = 6 sm. 2,67 sm — l/n, 5,5 sm — n + l.",
+   "manba_bet": "702",
+   "tekshiruv": "1.5*4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki kogerent nurning optik yo‘llar farqi 1,2 mkm, to‘lqin uzunligi 400 nm. Shu nuqtada nima kuzatiladi?",
+   "A": "Yarim yorug‘ oraliq holat",
+   "B": "Manzara kuzatilmaydi",
+   "C": "Qorong‘u polosa (minimum)",
+   "D": "Yorug‘ polosa (maksimum)",
+   "kalit": "D",
+   "izoh": "δ/λ = 1200/400 = 3 — butun son, ya’ni yarim to‘lqinning juft soni (6 ta): maksimum.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki kogerent to‘lqinning optik yo‘llar farqi 3λ/4. Fazalar farqi qancha?",
+   "A": "3π ≈ 9,42 rad",
+   "B": "π/2 ≈ 1,57 rad",
+   "C": "3π/4 ≈ 2,36 rad",
+   "D": "3π/2 ≈ 4,71 rad",
+   "kalit": "D",
+   "izoh": "Δφ = 2πδ/λ = 2π·3/4 = 3π/2. 3π/4 — 2 ko‘paytuvchini unutish.",
+   "manba_bet": "702",
+   "tekshiruv": "3*pi/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nyuton halqalari qaytgan yorug‘likda kuzatilmoqda: λ = 500 nm, linzaning egrilik radiusi 2 m. 4-qorong‘u halqa radiusi qancha?",
+   "A": "0,2 mm",
+   "B": "4 mm",
+   "C": "2 mm",
+   "D": "1 mm",
+   "kalit": "C",
+   "izoh": "r4 = √(kRλ) = √(4·2·5·10⁻⁷) = 2·10⁻³ m. 4 mm — ildiz olmaslik (kRλ ni mm² da 4 deb olish).",
+   "manba_bet": "703",
+   "tekshiruv": "(4*2*5e-7)**0.5*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki tirqish orasidagi masofa 2 mkm, to‘lqin uzunligi 500 nm. Eng yuqori maksimum tartibi qancha?",
+   "A": "40",
+   "B": "0,25",
+   "C": "4",
+   "D": "9",
+   "kalit": "C",
+   "izoh": "kmax = d/λ = 2000/500 = 4. 9 — ekrandagi maksimumlar soni N = 2kmax + 1.",
+   "manba_bet": "702",
+   "tekshiruv": "2000/500"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yung tajribasida yashil nur qizil nur bilan almashtirildi. Polosalar kengligi qanday o‘zgaradi?",
+   "A": "Polosalar yo‘qoladi",
+   "B": "Torayadi",
+   "C": "Kengayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Δx ∼ λ, qizil nurning to‘lqin uzunligi kattaroq, shuning uchun polosalar kengayadi.",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yung tajribasida tirqishlar orasidagi masofa oshirildi. Polosalar qanday o‘zgaradi?",
+   "A": "Kengayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Torayadi",
+   "D": "Rang-barang bo‘lib qoladi",
+   "kalit": "C",
+   "izoh": "Δx = λℓ/d, d ortsa polosalar torayadi («Adashmang»).",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Nyuton halqalari qurilmasida linza va plastinka orasidagi havo sindirish ko‘rsatkichi n > 1 bo‘lgan suyuqlik bilan almashtirildi. Halqalar qanday o‘zgaradi?",
+   "A": "Kattalashadi",
+   "B": "Kichrayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Yo‘qoladi",
+   "kalit": "B",
+   "izoh": "Muhitda rk = √(kRλ/n), n > 1 bo‘lgani uchun halqalar kichrayadi.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Nyuton halqalari radiusi yorug‘likning to‘lqin uzunligiga qanday bog‘liq?",
+   "A": "λ ga proporsional",
+   "B": "λ ning kvadrat ildiziga proporsional",
+   "C": "λ ga teskari proporsional",
+   "D": "λ ga bog‘liq emas",
+   "kalit": "B",
+   "izoh": "rk = √(kRλ), ya’ni rk ∼ √λ: qizil nurda halqalar kattaroq.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Nyuton halqalari qaytgan va o‘tgan yorug‘likda kuzatildi. Markazdagi dog‘ haqida qaysi fikr to‘g‘ri?",
+   "A": "Qaytgan yorug‘likda qora, o‘tgan yorug‘likda yorug‘",
+   "B": "Ikkala holatda ham qora",
+   "C": "Ikkala holatda ham yorug‘",
+   "D": "Qaytgan yorug‘likda yorug‘, o‘tgan yorug‘likda qora",
+   "kalit": "A",
+   "izoh": "Qaytgan yorug‘likda qo‘shimcha λ/2 tufayli markaz qora; o‘tgan yorug‘likda yorug‘ va qorong‘u halqalar o‘rin almashadi, markaz yorug‘.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yung tajribasida qo‘shni maksimumlar oralig‘i 1,5 mm, ekrangacha masofa 1,2 m, tirqishlar orasidagi masofa 0,4 mm. Yorug‘likning to‘lqin uzunligi qancha?",
+   "A": "5 000 nm",
+   "B": "800 nm",
+   "C": "450 nm",
+   "D": "500 nm",
+   "kalit": "D",
+   "izoh": "λ = Δx·d/ℓ = 1,5·10⁻³·4·10⁻⁴/1,2 = 5·10⁻⁷ m = 500 nm.",
+   "manba_bet": "702",
+   "tekshiruv": "1.5e-3*4e-4/1.2*1e9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yung tajribasida qo‘shni maksimumlar oralig‘i 1,6 mm. Birinchi minimum ekran markazidan qancha masofada?",
+   "A": "0,8 mm",
+   "B": "2,4 mm",
+   "C": "0,4 mm",
+   "D": "1,6 mm",
+   "kalit": "A",
+   "izoh": "x1 min = (2·1 − 1)/2 · Δx = Δx/2 = 0,8 mm. 2,4 mm — 1,5Δx, ya’ni 2-minimum.",
+   "manba_bet": "702",
+   "tekshiruv": "1.6/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki kogerent to‘lqinning fazalar farqi 4π. Shu nuqtada nima kuzatiladi?",
+   "A": "Minimum, chunki yo‘l farqi 2λ",
+   "B": "Minimum, chunki yo‘l farqi 4λ",
+   "C": "Maksimum, chunki yo‘l farqi 2λ",
+   "D": "Maksimum, chunki yo‘l farqi 4λ",
+   "kalit": "C",
+   "izoh": "δ = Δφλ/(2π) = 2λ — butun son, demak to‘lqinlar bir xil fazada uchrashadi: maksimum.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yorishtirilgan optikada optik asbob sirtiga yupqa parda surtishdan maqsad nima?",
+   "A": "Yorug‘likni qutblash",
+   "B": "Qaytgan yorug‘likni susaytirish",
+   "C": "Yorug‘likni spektrga ajratish",
+   "D": "Linzaning fokus masofasini oshirish",
+   "kalit": "B",
+   "izoh": "Optik asboblar sirtiga yupqa parda surtib, qaytgan yorug‘lik interferensiya yordamida susaytiriladi (yoki ko‘zgularda kuchaytiriladi).",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Yupqa parda va Nyuton halqalari formulalarida yo‘l farqiga nima uchun λ/2 qo‘shiladi?",
+   "A": "Pardaning sindirish ko‘rsatkichi 2 ga yaqin bo‘lgani uchun",
+   "B": "Optik zichroq muhitdan qaytishda faza π ga o‘zgargani uchun",
+   "C": "Nur pardada ikki marta sinib o‘tgani uchun",
+   "D": "Yorug‘lik pardada yarim marta sekinlashgani uchun",
+   "kalit": "B",
+   "izoh": "Optik zichroq muhitdan qaytishda faza π ga o‘zgaradi — bu yo‘l farqiga λ/2 qo‘shilishiga teng.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Yupqa pardaning ustki va ostki sirtlaridan qaytgan 1- va 2-nurlar nima uchun kogerent?",
+   "A": "Ikkalasi bitta nurdan hosil bo‘lgani uchun",
+   "B": "Parda shaffof bo‘lgani uchun",
+   "C": "Ikkalasi bir xil burchak ostida qaytgani uchun",
+   "D": "Ikkalasi bir xil intensivlikka ega bo‘lgani uchun",
+   "kalit": "A",
+   "izoh": "Tushgan nur ustki sirtda qisman qaytadi, qisman sinib ostki sirtdan qaytadi — ikkalasi bitta nurdan hosil bo‘lgani uchun kogerent.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Ponasimon parda tik yoritilganda pona burchagi kamaytirildi. Polosalar qanday o‘zgaradi?",
+   "A": "Kengayadi",
+   "B": "Torayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Konsentrik halqalarga aylanadi",
+   "kalit": "A",
+   "izoh": "Ponada Δx = λ/(2nα), α kichraygan sari polosalar kengayadi.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yung tajribasida ekrandagi polosalar qanday joylashadi?",
+   "A": "Markazdan uzoqlashgan sari kengayadi",
+   "B": "Bir xil kenglikda va teng oraliqda",
+   "C": "Markazdan uzoqlashgan sari zichlashadi",
+   "D": "Konsentrik halqalar shaklida",
+   "kalit": "B",
+   "izoh": "Yung tajribasida xk max = kλℓ/d, ya’ni polosalar bir xil kenglikda va teng oraliqda. Zichlashuvchi halqalar — Nyuton halqalari.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘lik suvda (n = 4/3) 0,6 mkm masofani o‘tdi. Shu yo‘lning optik uzunligi qancha?",
+   "A": "0,6 mkm",
+   "B": "0,45 mkm",
+   "C": "1,93 mkm",
+   "D": "0,8 mkm",
+   "kalit": "D",
+   "izoh": "L = nl = 4/3·0,6 = 0,8 mkm — shu vaqtda yorug‘lik vakuumda 0,8 mkm yo‘l bosadi. 0,45 mkm — l/n.",
+   "manba_bet": "702",
+   "tekshiruv": "4/3*0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki kogerent nurning optik yo‘llar farqi 3 mkm, to‘lqin uzunligi 600 nm. Yo‘l farqiga nechta yarim to‘lqin sig‘adi va nima kuzatiladi?",
+   "A": "10 ta, minimum",
+   "B": "10 ta, maksimum",
+   "C": "5 ta, minimum",
+   "D": "5 ta, maksimum",
+   "kalit": "B",
+   "izoh": "δ/(λ/2) = 3000/300 = 10 — juft son, demak maksimum (δ = 5λ). 5 — yarim to‘lqinlar emas, to‘lqinlar soni.",
+   "manba_bet": "705",
+   "tekshiruv": "3000/300"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki tirqish orasidagi masofa 3 mkm, to‘lqin uzunligi 600 nm. Ekranda nechta maksimum kuzatiladi?",
+   "A": "11",
+   "B": "6",
+   "C": "5",
+   "D": "10",
+   "kalit": "A",
+   "izoh": "kmax = d/λ = 5, N = 2kmax + 1 = 11 (markazdagi nolinchi va ikki tomonda 5 tadan). 10 — nolinchi maksimumni unutish.",
+   "manba_bet": "702",
+   "tekshiruv": "2*3000/600+1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yung tajribasida λ = 600 nm, ekrangacha masofa 1 m, tirqishlar orasidagi masofa 0,4 mm. 3-maksimum ekran markazidan qancha uzoqda?",
+   "A": "3,75 mm",
+   "B": "6 mm",
+   "C": "4,5 mm",
+   "D": "1,5 mm",
+   "kalit": "C",
+   "izoh": "Δx = λℓ/d = 1,5 mm, x3 max = 3Δx = 4,5 mm. 3,75 mm — 3-minimum (2,5Δx), ya’ni minimum formulasini qo‘llash.",
+   "manba_bet": "702",
+   "tekshiruv": "3*6e-7*1/4e-4*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shisha (n = 1,5) pona tik yoritilmoqda: λ = 600 nm, pona burchagi 2·10⁻⁴ rad. Qo‘shni polosalar oralig‘i qancha?",
+   "A": "1,5 mm",
+   "B": "1 mm",
+   "C": "0,5 mm",
+   "D": "2 mm",
+   "kalit": "B",
+   "izoh": "Δx = λ/(2nα) = 6·10⁻⁷/(2·1,5·2·10⁻⁴) = 10⁻³ m. 1,5 mm — n ga ko‘paytirish, 2 mm — 2 ni unutish.",
+   "manba_bet": "703",
+   "tekshiruv": "6e-7/(2*1.5*2e-4)*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qalinligi 100 nm, sindirish ko‘rsatkichi 1,5 bo‘lgan parda 600 nm li nur bilan tik yoritildi. Qaytgan yorug‘likda nima kuzatiladi?",
+   "A": "Maksimum, chunki δ = 2dn + λ/2 = λ",
+   "B": "Maksimum, chunki δ = 2dn = λ",
+   "C": "Minimum, chunki δ = 2dn = λ/2",
+   "D": "Minimum, chunki δ = 2dn + λ/2 = 3λ/2",
+   "kalit": "A",
+   "izoh": "δ = 2·100·1,5 + 300 = 600 nm = λ — maksimum. λ/2 ni hisobga olmasa, minimum chiqib qoladi.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Intensivligi 3 W/m² dan bo‘lgan ikki kogerent to‘lqin fazalar farqi π/2 bo‘lgan nuqtada uchrashdi. Natijaviy intensivlik qancha?",
+   "A": "12 W/m²",
+   "B": "9 W/m²",
+   "C": "0",
+   "D": "6 W/m²",
+   "kalit": "D",
+   "izoh": "I = I1 + I2 + 2√(I1I2) cos(π/2) = 3 + 3 + 0 = 6 W/m². 12 W/m² — maksimum (4I0).",
+   "manba_bet": "701",
+   "tekshiruv": "3+3+2*3*cos(pi/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Intensivliklari 9 W/m² va 4 W/m² bo‘lgan ikki kogerent to‘lqin uchrashadi. Maksimumdagi intensivlik qancha?",
+   "A": "36 W/m²",
+   "B": "1 W/m²",
+   "C": "25 W/m²",
+   "D": "13 W/m²",
+   "kalit": "C",
+   "izoh": "Imax = I1 + I2 + 2√(I1I2) = 9 + 4 + 12 = 25 W/m². 13 — intensivliklarni oddiy qo‘shish, 1 — minimum.",
+   "manba_bet": "701",
+   "tekshiruv": "9+4+2*(9*4)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nyuton halqalarida havoda 5-qorong‘u halqa radiusi 2 mm edi. Oraliq suv (n = 4/3) bilan to‘ldirilsa, shu halqa radiusi qancha bo‘ladi?",
+   "A": "1,5 mm",
+   "B": "2,67 mm",
+   "C": "≈ 1,73 mm",
+   "D": "≈ 2,31 mm",
+   "kalit": "C",
+   "izoh": "rk = √(kRλ/n), radius √n marta kichrayadi: 2/√(4/3) ≈ 1,73 mm. 1,5 mm — n marta kamaytirish.",
+   "manba_bet": "703",
+   "tekshiruv": "2/(4/3)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nyuton halqalarida 4-qorong‘u halqa radiusi 1-qorong‘u halqa radiusidan necha marta katta?",
+   "A": "2",
+   "B": "4",
+   "C": "1,41",
+   "D": "16",
+   "kalit": "A",
+   "izoh": "rk ∼ √k: r4/r1 = √4 = 2. 4 — radiusni k ga proporsional deb olish.",
+   "manba_bet": "703",
+   "tekshiruv": "4**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yung tajribasida tirqishlar orasidagi masofa 2 marta, ekrangacha masofa 3 marta oshirildi. Polosalar kengligi qanday o‘zgaradi?",
+   "A": "1,5 marta kamayadi",
+   "B": "6 marta ortadi",
+   "C": "6 marta kamayadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "Δx = λℓ/d: 3/2 = 1,5 marta ortadi. 6 — d va ℓ ni ko‘paytirish.",
+   "manba_bet": "702",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sovun pardasi (n = 1,32) 660 nm li nur bilan tik yoritilganda qaytgan yorug‘likda yorug‘ ko‘rinishi uchun eng kichik qalinlik qancha bo‘lishi kerak?",
+   "A": "165 nm",
+   "B": "500 nm",
+   "C": "250 nm",
+   "D": "125 nm",
+   "kalit": "D",
+   "izoh": "2dn + λ/2 = λ (k = 1) → d = λ/(4n) = 660/5,28 = 125 nm. 250 nm — λ/2 ni hisobga olmay 2dn = λ deb olish.",
+   "manba_bet": "703",
+   "tekshiruv": "660/(4*1.32)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil to‘lqin uzunligida Nyuton halqalarining k-qorong‘u halqasi va k-yorug‘ halqasi (qaytgan yorug‘likda) radiuslarini solishtiring.",
+   "A": "Yorug‘ halqa radiusi kattaroq",
+   "B": "Taqqoslab bo‘lmaydi, R ga bog‘liq",
+   "C": "Ular teng",
+   "D": "Yorug‘ halqa radiusi kichikroq: √((2k − 1)/2) < √k",
+   "kalit": "D",
+   "izoh": "rk yor = √((2k − 1)Rλ/2), rk qor = √(kRλ). (2k − 1)/2 < k bo‘lgani uchun k-yorug‘ halqa k-qorong‘u halqadan ichkarida joylashadi.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yung tajribasida qo‘shni maksimumlar oralig‘i 2 mm. 2-minimum ekran markazidan qancha uzoqda?",
+   "A": "3 mm",
+   "B": "5 mm",
+   "C": "1 mm",
+   "D": "4 mm",
+   "kalit": "A",
+   "izoh": "xk min = (2k − 1)/2 · Δx = 1,5·2 = 3 mm. 4 mm — 2-maksimum.",
+   "manba_bet": "702",
+   "tekshiruv": "(2*2-1)/2*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yung tajribasida λ = 500 nm, ekrangacha masofa 1,5 m, qo‘shni maksimumlar oralig‘i 1,5 mm. Tirqishlar orasidagi masofa qancha?",
+   "A": "2 mm",
+   "B": "0,05 mm",
+   "C": "0,5 mm",
+   "D": "5 mm",
+   "kalit": "C",
+   "izoh": "d = λℓ/Δx = 5·10⁻⁷·1,5/1,5·10⁻³ = 5·10⁻⁴ m = 0,5 mm.",
+   "manba_bet": "702",
+   "tekshiruv": "5e-7*1.5/1.5e-3*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nyuton halqalari 500 nm li nurda qaytgan yorug‘likda kuzatilmoqda. 3-qorong‘u halqa radiusi 1,5 mm. Linzaning egrilik radiusi qancha?",
+   "A": "4,5 m",
+   "B": "3 m",
+   "C": "0,5 m",
+   "D": "1,5 m",
+   "kalit": "D",
+   "izoh": "R = r²/(kλ) = (1,5·10⁻³)²/(3·5·10⁻⁷) = 1,5 m. 4,5 m — k ga bo‘lmaslik.",
+   "manba_bet": "703",
+   "tekshiruv": "(1.5e-3)**2/(3*5e-7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Yung tajribasida ekrandagi intensivlik taqsimoti berilgan (I1 = I2 = I0). λ = 600 nm, ekrangacha masofa 2 m. Tirqishlar orasidagi masofa qancha?",
+   "A": "0,3 mm",
+   "B": "0,6 mm",
+   "C": "2,4 mm",
+   "D": "1,2 mm",
+   "kalit": "B",
+   "izoh": "Grafikdan qo‘shni maksimumlar oralig‘i Δx = 2 mm (x = 0 va x = 2 mm). d = λℓ/Δx = 6·10⁻⁷·2/2·10⁻³ = 0,6 mm. 1,2 mm — maksimum va minimum orasini (1 mm) Δx deb olish.",
+   "manba_bet": "704",
+   "tekshiruv": "6e-7*2/2e-3*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, mm",
+    "y": "I/I0",
+    "x_min": -2,
+    "x_max": 2,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 0.5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -2,
+        4
+       ],
+       [
+        -1.5,
+        2
+       ],
+       [
+        -1,
+        0
+       ],
+       [
+        -0.5,
+        2
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        0.5,
+        2
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1.5,
+        2
+       ],
+       [
+        2,
+        4
+       ]
+      ],
+      "nom": "I(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta Yung qurilmasida turli nurlar uchun polosalar kengligi berilgan. 700 nm li nur uchun polosa kengligi qancha?",
+   "A": "3,5 mm",
+   "B": "2,4 mm",
+   "C": "2,8 mm",
+   "D": "1,1 mm",
+   "kalit": "C",
+   "izoh": "Δx ∼ λ: Δx/λ = 1,6/400 = 0,004 mm/nm, 700 nm da 2,8 mm. 2,4 mm — farqni (0,4 mm) qo‘shib borish.",
+   "manba_bet": "705",
+   "tekshiruv": "1.6/400*700",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "λ, nm",
+     "400",
+     "500",
+     "700"
+    ],
+    "qatorlar": [
+     [
+      "Δx, mm",
+      "1,6",
+      "2,0",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nyuton halqalari markazdan tashqariga qarab nima uchun zichlashadi?",
+   "A": "Chetlarda havo qatlami yupqalashadi",
+   "B": "Halqa radiusi tartib raqamining kvadrat ildiziga proporsional",
+   "C": "Halqa radiusi tartib raqamiga teskari proporsional",
+   "D": "Chetlarda yorug‘lik kuchliroq sinadi",
+   "kalit": "B",
+   "izoh": "rk ∼ √k, shuning uchun qo‘shni halqalar oralig‘i √(k + 1) − √k kamayib boradi. Havo qatlami chetga qarab yupqalashmaydi, aksincha qalinlashadi.",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki kogerent nurning optik yo‘llar farqi 0,9 mkm, to‘lqin uzunligi 600 nm. Fazalar farqi qancha va nima kuzatiladi?",
+   "A": "3π, maksimum",
+   "B": "3π, minimum",
+   "C": "1,5π, minimum",
+   "D": "1,5π, maksimum",
+   "kalit": "B",
+   "izoh": "Δφ = 2πδ/λ = 2π·1,5 = 3π — qarama-qarshi fazada uchrashadi: minimum. 1,5π — 2 ko‘paytuvchini unutish.",
+   "manba_bet": "702",
+   "tekshiruv": "2*0.9/0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Teng intensivlikli ikki kogerent to‘lqin maksimumda 4I0, minimumda 0 intensivlik beradi. Bunda energiya saqlanish qonuni buziladimi?",
+   "A": "Yo‘q, energiya faqat fazoda qayta taqsimlanadi, o‘rtacha 2I0",
+   "B": "Ha, minimumlarda energiya yo‘qoladi",
+   "C": "Yo‘q, chunki maksimumdagi intensivlik aslida 2I0",
+   "D": "Ha, maksimumlarda energiya yo‘qdan paydo bo‘ladi",
+   "kalit": "A",
+   "izoh": "Interferensiya — yorug‘lik oqimining qayta taqsimlanishi: maksimumlardagi ortiqcha energiya minimumlardagi kamomadga teng, o‘rtacha intensivlik 2I0.",
+   "manba_bet": "701",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Nyuton halqalari (qaytgan yorug‘lik) radiusi kvadratining qorong‘u halqa tartibiga bog‘liqligi berilgan. λ = 500 nm. Linzaning egrilik radiusi qancha?",
+   "A": "0,12 m",
+   "B": "1,2 m",
+   "C": "6 m",
+   "D": "0,6 m",
+   "kalit": "B",
+   "izoh": "r² = kRλ, og‘ish Rλ = 0,6 mm² = 6·10⁻⁷ m². R = 6·10⁻⁷/5·10⁻⁷ = 1,2 m. 0,6 m — og‘ishni R deb olish.",
+   "manba_bet": "703",
+   "tekshiruv": "6e-7/5e-7",
+   "rasm": {
+    "tur": "grafik",
+    "x": "k",
+    "y": "r², mm²",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0.6
+       ],
+       [
+        2,
+        1.2
+       ],
+       [
+        3,
+        1.8
+       ],
+       [
+        4,
+        2.4
+       ],
+       [
+        5,
+        3
+       ]
+      ],
+      "nom": "r²(k)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Yung tajribasida polosalar kengligining ekrangacha bo‘lgan masofaga bog‘liqligi berilgan. Tirqishlar orasidagi masofa 0,4 mm. To‘lqin uzunligi qancha?",
+   "A": "800 nm",
+   "B": "500 nm",
+   "C": "625 nm",
+   "D": "320 nm",
+   "kalit": "B",
+   "izoh": "Og‘ish Δx/ℓ = λ/d = 1,25·10⁻³. λ = 1,25·10⁻³·4·10⁻⁴ = 5·10⁻⁷ m. 800 nm — og‘ishni teskari olish (ℓ/Δx · d).",
+   "manba_bet": "702",
+   "tekshiruv": "1/0.8*1e-3*4e-4*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ℓ, m",
+    "y": "Δx, mm",
+    "x_min": 0,
+    "x_max": 2.4,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 0.4,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        1.6,
+        2
+       ],
+       [
+        2.4,
+        3
+       ]
+      ],
+      "nom": "Δx(ℓ)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda havo ponasi (n = 1) tik 600 nm li nur bilan yoritilganda polosalarning pona qirrasidan masofalari berilgan. Pona burchagi qancha?",
+   "A": "3·10⁻⁴ rad",
+   "B": "7,5·10⁻⁵ rad",
+   "C": "1,5·10⁻⁴ rad",
+   "D": "1,5·10⁻³ rad",
+   "kalit": "C",
+   "izoh": "Jadvaldan Δx = 2 mm. α = λ/(2nΔx) = 6·10⁻⁷/(2·2·10⁻³) = 1,5·10⁻⁴ rad. 3·10⁻⁴ — 2 ni unutish.",
+   "manba_bet": "703",
+   "tekshiruv": "6e-7/(2*2e-3)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Polosa raqami",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "qatorlar": [
+     [
+      "x, mm",
+      "2",
+      "4",
+      "6",
+      "8"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda Nyuton halqalari qurilmasida oraliq havo va suyuqlik bilan to‘ldirilganda 5-qorong‘u halqa radiusi berilgan. Suyuqlikning sindirish ko‘rsatkichi qancha?",
+   "A": "1,1",
+   "B": "0,83",
+   "C": "1,2",
+   "D": "1,44",
+   "kalit": "D",
+   "izoh": "rk ∼ 1/√n: n = (r_havo/r_suyuq)² = (2,4/2)² = 1,44. 1,2 — kvadratga ko‘tarmaslik.",
+   "manba_bet": "703",
+   "tekshiruv": "(2.4/2)**2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Oraliqdagi muhit",
+     "havo",
+     "suyuqlik"
+    ],
+    "qatorlar": [
+     [
+      "r5, mm",
+      "2,4",
+      "2,0"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki tirqish orasidagi masofa 1,5 mkm, to‘lqin uzunligi 600 nm. Ekranda nechta maksimum kuzatiladi?",
+   "A": "3",
+   "B": "2",
+   "C": "5",
+   "D": "6",
+   "kalit": "C",
+   "izoh": "d/λ = 2,5, kmax — butun qismi, ya’ni 2. N = 2·2 + 1 = 5. 6 — kasr qiymatni (2,5) formulaga qo‘yish.",
+   "manba_bet": "702",
+   "tekshiruv": "2*floor(1.5/0.6)+1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nyuton halqalarida 600 nm li nurdagi 4-qorong‘u halqa radiusi boshqa nurdagi 6-qorong‘u halqa radiusiga teng. Ikkinchi nurning to‘lqin uzunligi qancha?",
+   "A": "267 nm",
+   "B": "900 nm",
+   "C": "490 nm",
+   "D": "400 nm",
+   "kalit": "D",
+   "izoh": "kλ = const: 4·600 = 6λ2, λ2 = 400 nm. 900 nm — nisbatni teskari olish; 490 nm — √ ni saqlab qolish.",
+   "manba_bet": "703",
+   "tekshiruv": "4*600/6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yung tajribasida 1- va 6-maksimumlar orasidagi masofa 6 mm, tirqishlar orasidagi masofa 0,3 mm, ekrangacha masofa 0,6 m. To‘lqin uzunligi qancha?",
+   "A": "600 nm",
+   "B": "500 nm",
+   "C": "1 200 nm",
+   "D": "720 nm",
+   "kalit": "A",
+   "izoh": "Ular orasida 5 ta oraliq: Δx = 6/5 = 1,2 mm. λ = Δx·d/ℓ = 1,2·10⁻³·3·10⁻⁴/0,6 = 600 nm. 500 nm — 6 ta oraliq deb olish.",
+   "manba_bet": "702",
+   "tekshiruv": "6/5*1e-3*3e-4/0.6*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 1,25 bo‘lgan parda 500 nm li nur bilan tik yoritilgan. Qaytgan yorug‘likda qorong‘u ko‘rinishi uchun eng kichik nolmas qalinlik qancha?",
+   "A": "400 nm",
+   "B": "100 nm",
+   "C": "250 nm",
+   "D": "200 nm",
+   "kalit": "D",
+   "izoh": "Minimum: 2dn + λ/2 = (2k + 1)λ/2 → 2dn = kλ; k = 1 da d = λ/(2n) = 200 nm. 100 nm — maksimum sharti (λ/4n).",
+   "manba_bet": "703",
+   "tekshiruv": "500/(2*1.25)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Intensivliklari 16 W/m² va 4 W/m² bo‘lgan ikki kogerent to‘lqin interferensiyasida maksimum va minimum intensivliklar nisbati qancha?",
+   "A": "4",
+   "B": "9",
+   "C": "3",
+   "D": "5",
+   "kalit": "B",
+   "izoh": "Imax = (√16 + √4)² = 36, Imin = (√16 − √4)² = 4. Nisbat 9. 4 — intensivliklar nisbati, 3 — amplitudalar yig‘indisi va ayirmasi nisbati.",
+   "manba_bet": "701",
+   "tekshiruv": "((16**0.5+4**0.5)/(16**0.5-4**0.5))**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yung tajribasida tirqishlar orasidagi masofa 0,5 mm, ekrangacha masofa 1 m, λ = 500 nm. Ekran markazidan 3 mm uzoqdagi nuqtada nima kuzatiladi?",
+   "A": "6-tartibli maksimum",
+   "B": "3-tartibli minimum",
+   "C": "3-tartibli maksimum",
+   "D": "2-tartibli minimum",
+   "kalit": "C",
+   "izoh": "δ = dx/ℓ = 5·10⁻⁴·3·10⁻³/1 = 1,5 mkm = 3λ — 3-tartibli maksimum. 6 — yarim to‘lqinlar sonini tartib deb olish.",
+   "manba_bet": "702",
+   "tekshiruv": "5e-4*3e-3/1/5e-7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nyuton halqalari qaytgan yorug‘likda kuzatilmoqda: λ = 640 nm, R = 1 m. 3-yorug‘ halqa radiusi qancha?",
+   "A": "≈ 1,6 mm",
+   "B": "≈ 1,13 mm",
+   "C": "≈ 1,26 mm",
+   "D": "≈ 1,39 mm",
+   "kalit": "C",
+   "izoh": "rk yor = √((2k − 1)Rλ/2) = √(2,5·6,4·10⁻⁷) ≈ 1,26 mm. 1,39 mm — qorong‘u halqa formulasi √(kRλ).",
+   "manba_bet": "703",
+   "tekshiruv": "(2.5*6.4e-7)**0.5*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ponasimon havo qatlamida qo‘shni polosalar oralig‘i 1,5 mm edi. Qatlam suyuqlik bilan to‘ldirilganda oraliq 1,2 mm bo‘ldi. Suyuqlikning sindirish ko‘rsatkichi qancha?",
+   "A": "1,25",
+   "B": "1,56",
+   "C": "1,12",
+   "D": "0,8",
+   "kalit": "A",
+   "izoh": "Δx = λ/(2nα) ∼ 1/n: n = 1,5/1,2 = 1,25. 1,56 — kvadratga ko‘tarish (Nyuton halqalaridagi kabi).",
+   "manba_bet": "703",
+   "tekshiruv": "1.5/1.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Intensivligi I0 dan bo‘lgan ikki kogerent to‘lqin fazalar farqi 2π/3 bo‘lgan nuqtada uchrashdi. Natijaviy intensivlik qancha?",
+   "A": "0",
+   "B": "3I0",
+   "C": "2I0",
+   "D": "I0",
+   "kalit": "D",
+   "izoh": "I = I0 + I0 + 2I0 cos 120° = 2I0 − I0 = I0. 3I0 — cos 120° ni +0,5 deb olish.",
+   "manba_bet": "701",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yung tajribasida tirqishlardan biri oldiga qalinligi 2 mkm, sindirish ko‘rsatkichi 1,5 bo‘lgan shisha plastinka qo‘yildi, λ = 500 nm. Ekran markazida nima kuzatiladi?",
+   "A": "Maksimum, chunki qo‘shimcha optik yo‘l 6λ",
+   "B": "Minimum, chunki qo‘shimcha optik yo‘l 2,5λ",
+   "C": "Minimum, chunki qo‘shimcha optik yo‘l 1,5λ",
+   "D": "Maksimum, chunki qo‘shimcha optik yo‘l 2λ",
+   "kalit": "D",
+   "izoh": "Plastinka optik yo‘lni (n − 1)l = 0,5·2 = 1 mkm ga oshiradi, bu 2λ — maksimum. 6λ — nl ni to‘liq olish (3 mkm).",
+   "manba_bet": "702",
+   "tekshiruv": "0.5*2/0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Qaytgan yorug‘likda Nyuton halqalari markazi nima uchun qora bo‘ladi?",
+   "A": "Qalinlik d ≈ 0 da yo‘l farqi faqat qaytishdagi λ/2 dan iborat — minimum",
+   "B": "Markazda yorug‘lik to‘liq ichki qaytadi",
+   "C": "Markazda havo qatlami eng qalin bo‘ladi",
+   "D": "Markazda linza yorug‘likni to‘liq yutadi",
+   "kalit": "A",
+   "izoh": "Linza plastinkaga tegib turgan joyda d ≈ 0, δ = 2d + λ/2 ≈ λ/2 — minimum sharti. O‘tgan yorug‘likda bu qo‘shimcha yo‘q, markaz yorug‘.",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Yung tajribasi haqidagi fikrlardan qaysilari to‘g‘ri? 1) Δx ∼ λ; 2) d ortsa polosalar kengayadi; 3) ℓ ortsa polosalar kengayadi; 4) markazda minimum turadi; 5) polosalar teng oraliqda joylashadi.",
+   "A": "1, 3 va 4",
+   "B": "1, 3 va 5",
+   "C": "1, 2 va 3",
+   "D": "2, 4 va 5",
+   "kalit": "B",
+   "izoh": "Δx = λℓ/d: λ va ℓ ortsa kengayadi, d ortsa torayadi (2 noto‘g‘ri); markazda nolinchi maksimum (4 noto‘g‘ri).",
+   "manba_bet": "705",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yung tajribasida λ = 480 nm, ekrangacha masofa 1,25 m, tirqishlar orasidagi masofa 0,5 mm. Markazdan 4,2 mm uzoqdagi nuqtada nima kuzatiladi?",
+   "A": "4-tartibli maksimum",
+   "B": "3-tartibli minimum",
+   "C": "4-tartibli minimum",
+   "D": "3-tartibli maksimum",
+   "kalit": "C",
+   "izoh": "Δx = 1,2 mm, x = 3,5Δx. (2k − 1)/2 = 3,5 → k = 4: 4-minimum (1-minimum 0,5Δx da).",
+   "manba_bet": "702",
+   "tekshiruv": "(4.2/1.2*2+1)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yung tajribasida λ = 500 nm, tirqishlar orasidagi masofa 1 mm, ekrangacha masofa 2 m. Markazi ekran markazida bo‘lgan 11 mm kenglikdagi sohada nechta maksimum bor?",
+   "A": "10",
+   "B": "11",
+   "C": "5",
+   "D": "22",
+   "kalit": "B",
+   "izoh": "Δx = 1 mm. Soha −5,5 mm dan +5,5 mm gacha: maksimumlar 0, ±1, …, ±5 mm — 11 ta. 10 — nolinchi maksimumni unutish.",
+   "manba_bet": "702",
+   "tekshiruv": "2*floor(5.5/1)+1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki kogerent nur suvda (n = 4/3) tarqaladi, ularning geometrik yo‘llar farqi 0,9 mkm, vakuumdagi to‘lqin uzunligi 600 nm. Uchrashgan nuqtada nima kuzatiladi?",
+   "A": "Maksimum, chunki optik yo‘l farqi 2λ",
+   "B": "Minimum, chunki optik yo‘l farqi 2,5λ",
+   "C": "Minimum, chunki yo‘l farqi 1,5λ",
+   "D": "Maksimum, chunki yo‘l farqi λ",
+   "kalit": "A",
+   "izoh": "Muhitda optik yo‘l hisoblanadi: δ = nΔl = 4/3·0,9 = 1,2 mkm = 2λ — maksimum. 1,5λ — geometrik farqni olish xatosi («Adashmang»).",
+   "manba_bet": "702",
+   "tekshiruv": "4/3*0.9/0.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qalinligi 300 nm, sindirish ko‘rsatkichi 1,33 bo‘lgan suv pardasi oq yorug‘lik bilan tik yoritilgan. Qaytgan yorug‘likda ko‘rinadigan diapazondagi qaysi to‘lqin uzunlik kuchayadi?",
+   "A": "532 nm",
+   "B": "266 nm",
+   "C": "399 nm",
+   "D": "798 nm",
+   "kalit": "A",
+   "izoh": "2dn = 798 nm = (k − 1/2)λ: k = 2 da λ = 532 nm (k = 1 da 1 596 nm — ko‘rinmaydi). 798 va 399 nm — λ/2 ni unutib, maksimumni 2dn = kλ deb olish (aslida minimumlar).",
+   "manba_bet": "703",
+   "tekshiruv": "2*300*1.33/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki kogerent to‘lqin interferensiyasida ekrandagi intensivlik taqsimoti berilgan. Har bir to‘lqinning alohida intensivligi qancha?",
+   "A": "4 W/m² va 1 W/m²",
+   "B": "9 W/m² va 1 W/m²",
+   "C": "5 W/m² va 4 W/m²",
+   "D": "4,5 W/m² va 4,5 W/m²",
+   "kalit": "A",
+   "izoh": "Imax = (√I1 + √I2)² = 9, Imin = (√I1 − √I2)² = 1: √I1 + √I2 = 3, √I1 − √I2 = 1 → I1 = 4, I2 = 1 W/m². 9 va 1 — grafikdagi qiymatlarni o‘zini olish.",
+   "manba_bet": "701",
+   "tekshiruv": "((9**0.5+1)/2)**2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, mm",
+    "y": "I, W/m²",
+    "x_min": -2,
+    "x_max": 2,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 0.5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -2,
+        9
+       ],
+       [
+        -1.5,
+        5
+       ],
+       [
+        -1,
+        1
+       ],
+       [
+        -0.5,
+        5
+       ],
+       [
+        0,
+        9
+       ],
+       [
+        0.5,
+        5
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1.5,
+        5
+       ],
+       [
+        2,
+        9
+       ]
+      ],
+      "nom": "I(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Qalinligi 400 nm, sindirish ko‘rsatkichi 1,5 bo‘lgan parda oq yorug‘lik bilan tik yoritilgan. Jadvaldagi to‘lqin uzunliklardan qaysilari qaytgan yorug‘likda kuchayadi?",
+   "A": "480, 600 va 800 nm",
+   "B": "Faqat 600 nm",
+   "C": "480 va 800 nm",
+   "D": "400 va 600 nm",
+   "kalit": "C",
+   "izoh": "2dn = 1 200 nm. Maksimum: 2dn = (k − 1/2)λ → λ = 800 nm (k = 2), 480 nm (k = 3). 400 va 600 nm uchun 2dn = kλ — minimum.",
+   "manba_bet": "703",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Nur",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "qatorlar": [
+     [
+      "λ, nm",
+      "400",
+      "480",
+      "600",
+      "800"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yung tajribasida tirqishlardan biri oldiga qalinligi 6 mkm, sindirish ko‘rsatkichi 1,5 bo‘lgan plastinka qo‘yildi, λ = 600 nm. Interferensiya manzarasi necha polosaga siljiydi?",
+   "A": "2,5",
+   "B": "15",
+   "C": "10",
+   "D": "5",
+   "kalit": "D",
+   "izoh": "Qo‘shimcha optik yo‘l (n − 1)l = 0,5·6 = 3 mkm = 5λ, manzara 5 ta polosaga siljiydi. 15 — nl = 9 mkm ni olish.",
+   "manba_bet": "702",
+   "tekshiruv": "0.5*6/0.6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yung tajribasida tirqishlar 600 nm va 400 nm li nurlar bilan bir vaqtda yoritilgan: d = 0,5 mm, ℓ = 1 m. Markazdan eng yaqin qayerda ikki nurning maksimumlari birinchi marta ustma-ust tushadi?",
+   "A": "4,8 mm",
+   "B": "0,8 mm",
+   "C": "1,2 mm",
+   "D": "2,4 mm",
+   "kalit": "D",
+   "izoh": "k1·600 = k2·400 → eng kichik k1 = 2, k2 = 3: δ = 1 200 nm. x = δℓ/d = 1,2·10⁻⁶·1/5·10⁻⁴ = 2,4 mm. 1,2 mm — faqat 600 nm ning 1-maksimumi.",
+   "manba_bet": "702",
+   "tekshiruv": "1.2e-6*1/5e-4*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nyuton halqalarida (R = 1 m, qaytgan yorug‘lik) 20- va 5-qorong‘u halqalar radiuslari farqi 1,58 mm. Yorug‘likning to‘lqin uzunligi qancha?",
+   "A": "250 nm",
+   "B": "500 nm",
+   "C": "2 500 nm",
+   "D": "167 nm",
+   "kalit": "B",
+   "izoh": "r20 − r5 = √(Rλ)(√20 − √5) = 2,236√(Rλ) → √(Rλ) = 0,707 mm, λ = 5·10⁻⁷ m. 167 nm — radiuslarni k ga proporsional deb olish (1,58²/15).",
+   "manba_bet": "703",
+   "tekshiruv": "(1.58e-3/(20**0.5-5**0.5))**2/1*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki shisha plastinka bir chetidan tegib, ikkinchi chetidan ingichka sim bilan ajratilgan; plastinka uzunligi 10 sm. Tik tushgan 600 nm li nurda polosalar oralig‘i 0,5 mm. Simning diametri qancha?",
+   "A": "60 mkm",
+   "B": "6 mkm",
+   "C": "120 mkm",
+   "D": "30 mkm",
+   "kalit": "A",
+   "izoh": "Havo ponasi: α = λ/(2Δx) = 6·10⁻⁷/10⁻³ = 6·10⁻⁴ rad; D = αL = 6·10⁻⁴·0,1 = 6·10⁻⁵ m. 120 mkm — 2 ga bo‘lmaslik.",
+   "manba_bet": "703",
+   "tekshiruv": "6e-7/(2*0.5e-3)*0.1*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qalinligi 0,25 mkm, sindirish ko‘rsatkichi 1,3 bo‘lgan pardaga oq yorug‘lik 30° burchak ostida tushmoqda. Qaytgan yorug‘likda ko‘rinadigan diapazondagi qaysi to‘lqin uzunlik kuchayadi?",
+   "A": "650 nm",
+   "B": "600 nm",
+   "C": "400 nm",
+   "D": "433 nm",
+   "kalit": "C",
+   "izoh": "δ = 2d√(n² − sin²α) + λ/2 = 2·0,25·1,2 + λ/2 = 0,6 mkm + λ/2. Maksimum: 0,6 = (k − 1/2)λ → λ = 400 nm (k = 2). 433 nm — burchakni hisobga olmay 2dn = 0,65 mkm deb olish.",
+   "manba_bet": "703",
+   "tekshiruv": "2*0.25*(1.3**2-0.25)**0.5/1.5*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Intensivligi I0 dan bo‘lgan ikki kogerent to‘lqin uchrashgan nuqtada natijaviy intensivlik 3I0. Fazalar farqining eng kichik qiymati qancha?",
+   "A": "π/4 ≈ 0,79 rad",
+   "B": "2π/3 ≈ 2,09 rad",
+   "C": "π/6 ≈ 0,52 rad",
+   "D": "π/3 ≈ 1,05 rad",
+   "kalit": "D",
+   "izoh": "2I0 + 2I0 cos Δφ = 3I0 → cos Δφ = 0,5, Δφ = π/3. 2π/3 da cos = −0,5 va I = I0 bo‘lardi.",
+   "manba_bet": "701",
+   "tekshiruv": "pi/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Qaysi fikrlar to‘g‘ri? 1) qaytgan yorug‘likda Nyuton halqalari markazi qora; 2) rk ∼ √λ; 3) oraliq suyuqlik bilan to‘ldirilsa halqalar kattalashadi; 4) pona burchagi kichraysa polosalar torayadi; 5) parda sirtlaridan qaytgan nurlar kogerent.",
+   "A": "1, 2 va 5",
+   "B": "2, 3 va 5",
+   "C": "1, 2 va 4",
+   "D": "1, 3 va 4",
+   "kalit": "A",
+   "izoh": "Muhitda rk = √(kRλ/n) — halqalar kichrayadi (3 noto‘g‘ri); Δx = λ/(2nα) — α kichraysa polosalar kengayadi (4 noto‘g‘ri).",
+   "manba_bet": "703",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yung tajribasida λ = 500 nm, d = 0,25 mm, ℓ = 1 m. Markazdan bir tomondagi 3-minimum va ikkinchi tomondagi 2-maksimum orasidagi masofa qancha?",
+   "A": "9 mm",
+   "B": "10 mm",
+   "C": "2 mm",
+   "D": "1 mm",
+   "kalit": "A",
+   "izoh": "Δx = 2 mm. x3 min = 2,5Δx = 5 mm, x2 max = 2Δx = 4 mm; ular qarama-qarshi tomonda: 5 + 4 = 9 mm. 1 mm — bir tomonda deb ayirish.",
+   "manba_bet": "702",
+   "tekshiruv": "2.5*2+2*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nyuton halqalari qurilmasida havodagi 5-qorong‘u halqa radiusi o‘lchandi. Oraliq n = 1,6 bo‘lgan suyuqlik bilan to‘ldirilgach, xuddi shu radiusda nechanchi qorong‘u halqa joylashadi?",
+   "A": "8-halqa",
+   "B": "3-halqa",
+   "C": "4-halqa",
+   "D": "6-halqa",
+   "kalit": "A",
+   "izoh": "kRλ = k′Rλ/n → k′ = kn = 5·1,6 = 8. 3 — n ga bo‘lish (aslida halqalar kichrayib, shu radiusga ko‘proq halqa sig‘adi).",
+   "manba_bet": "703",
+   "tekshiruv": "5*1.6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bitta Nyuton qurilmasida ikki nur uchun qorong‘u halqa radiusi kvadratining tartibga bog‘liqligi berilgan. 1-nurning to‘lqin uzunligi 600 nm. 2-nurning to‘lqin uzunligi qancha?",
+   "A": "337,5 nm",
+   "B": "450 nm",
+   "C": "800 nm",
+   "D": "520 nm",
+   "kalit": "B",
+   "izoh": "r² = kRλ, og‘ishlar nisbati λ2/λ1 = 0,45/0,6 = 0,75, λ2 = 450 nm. 520 nm — radiuslar nisbatini (√0,75) olish; 800 nm — nisbatni teskari olish.",
+   "manba_bet": "703",
+   "tekshiruv": "600*0.45/0.6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "k",
+    "y": "r², mm²",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0.6
+       ],
+       [
+        2,
+        1.2
+       ],
+       [
+        3,
+        1.8
+       ],
+       [
+        4,
+        2.4
+       ]
+      ],
+      "nom": "1-nur"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        0.45
+       ],
+       [
+        2,
+        0.9
+       ],
+       [
+        3,
+        1.35
+       ],
+       [
+        4,
+        1.8
+       ]
+      ],
+      "nom": "2-nur"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil fazada chiqqan ikki nurdan biri havoda 3 mkm, ikkinchisi shishada (n = 1,5) 2 mkm yo‘l bosib uchrashdi, λ = 400 nm. Nima kuzatiladi?",
+   "A": "Minimum, chunki yo‘l farqi 2,5λ",
+   "B": "Minimum, chunki optik yo‘l farqi 1,5λ",
+   "C": "Maksimum, chunki yo‘l farqi 2λ",
+   "D": "Maksimum, chunki optik yo‘llar teng (δ = 0)",
+   "kalit": "D",
+   "izoh": "Optik yo‘llar: 1·3 = 3 mkm va 1,5·2 = 3 mkm, δ = 0 — maksimum. Geometrik farq 1 mkm = 2,5λ minimum beradi, lekin bu xato.",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nyuton halqalari o‘tgan yorug‘likda kuzatilmoqda: R = 1 m, λ = 500 nm. 3-qorong‘u halqa radiusi qancha?",
+   "A": "≈ 0,87 mm",
+   "B": "≈ 1,12 mm",
+   "C": "≈ 1,58 mm",
+   "D": "≈ 1,22 mm",
+   "kalit": "B",
+   "izoh": "O‘tgan yorug‘likda yorug‘ va qorong‘u halqalar o‘rin almashadi: qorong‘u halqalar radiusi √((2k − 1)Rλ/2) = √(2,5·5·10⁻⁷) ≈ 1,12 mm. 1,22 mm — qaytgan yorug‘lik formulasi √(kRλ).",
+   "manba_bet": "703",
+   "tekshiruv": "(2.5*5e-7)**0.5*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yung tajribasida λ = 600 nm, d = 0,3 mm, ℓ = 1,5 m. Markazi ekran markazida bo‘lgan 1 sm kenglikdagi sohada nechta qorong‘u polosa bor?",
+   "A": "2",
+   "B": "6",
+   "C": "4",
+   "D": "3",
+   "kalit": "C",
+   "izoh": "Δx = 3 mm. Minimumlar ±1,5 va ±4,5 mm da (±7,5 mm sohadan tashqarida): 4 ta. 3 — maksimumlar soni (0, ±3 mm).",
+   "manba_bet": "702",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Atom yorug‘likni taxminan 10⁻⁸ s davomida chiqaradi. Shu vaqtda chiqqan to‘lqin qatoriga 600 nm li to‘lqinlardan nechtasi sig‘adi?",
+   "A": "10⁷",
+   "B": "5·10⁻⁶",
+   "C": "5·10⁶",
+   "D": "3·10⁸",
+   "kalit": "C",
+   "izoh": "Qator uzunligi cτ = 3·10⁸·10⁻⁸ = 3 m; 3/6·10⁻⁷ = 5·10⁶ ta to‘lqin. 10⁷ — to‘lqinlar emas, yarim to‘lqinlar soni.",
+   "manba_bet": "701",
+   "tekshiruv": "3e8*1e-8/6e-7"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yung tajribasida tirqishlar orasidagi masofa o‘zgartirilgach, 1-minimum avvalgi 1-maksimum turgan joyga tushdi. Tirqishlar orasidagi masofa qanday o‘zgartirilgan?",
+   "A": "2 marta oshirilgan",
+   "B": "4 marta kamaytirilgan",
+   "C": "1,5 marta kamaytirilgan",
+   "D": "2 marta kamaytirilgan",
+   "kalit": "D",
+   "izoh": "x1 min′ = Δx′/2 = Δx → Δx′ = 2Δx. Δx ∼ 1/d, demak d 2 marta kamaygan.",
+   "manba_bet": "702",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki kogerent oq nurning optik yo‘llar farqi 1,8 mkm. Ko‘rinadigan diapazondagi (390–800 nm) qaysi to‘lqin uzunliklar shu nuqtada maksimum beradi?",
+   "A": "720, 514 va 400 nm",
+   "B": "600 va 450 nm",
+   "C": "900 va 600 nm",
+   "D": "600, 450 va 360 nm",
+   "kalit": "B",
+   "izoh": "λ = δ/k = 1 800/k: 900, 600, 450, 360 nm — diapazonda 600 va 450 nm. 720, 514, 400 nm — minimumlar (δ = (2k + 1)λ/2).",
+   "manba_bet": "702",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yung tajribasi oq yorug‘likda o‘tkazildi: d = 0,5 mm, ℓ = 1 m. Birinchi tartibli spektrda qizil (760 nm) va binafsha (400 nm) chiziqlari orasidagi masofa qancha?",
+   "A": "1,52 mm",
+   "B": "0,8 mm",
+   "C": "0,72 mm",
+   "D": "0,36 mm",
+   "kalit": "C",
+   "izoh": "x1 = λℓ/d: qizil 1,52 mm, binafsha 0,8 mm; farq (760 − 400)·10⁻⁹·1/5·10⁻⁴ = 0,72 mm. 0,36 mm — d ni 1 mm deb olish.",
+   "manba_bet": "702",
+   "tekshiruv": "360e-9*1/5e-4*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi parda (n = 1,5) tik yoritilganda qaytgan yorug‘likda 600 nm va 480 nm li nurlar uchun qorong‘u, ular orasidagi to‘lqin uzunliklarda boshqa minimum yo‘q. Parda qalinligi qancha?",
+   "A": "1 600 nm",
+   "B": "800 nm",
+   "C": "400 nm",
+   "D": "960 nm",
+   "kalit": "B",
+   "izoh": "Minimum: 2dn = kλ. k·600 = (k + 1)·480 → k = 4, 2dn = 2 400 nm, d = 2 400/3 = 800 nm. 1 600 nm — n ga bo‘lmaslik.",
+   "manba_bet": "703",
+   "tekshiruv": "4*600/(2*1.5)"
+  }
+ ]
+}

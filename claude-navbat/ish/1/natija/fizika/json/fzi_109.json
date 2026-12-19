@@ -1,0 +1,1615 @@
+{
+ "mavzu_id": 787,
+ "mavzu_kodi": "fzi_109",
+ "mavzu": "Elektromagnit induksiya qonuni. Lens qoidasi",
+ "bolim": "ELEKTROMAGNIT HODISALAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 15.1 (604–608: Faradey tajribalari, induksion tok va EYK, Ei = −NΔΦ/Δt, Wb = V·s, ishora, ΔB/ΔS hollari, Ii, Δq = NΔΦ/R, Lens qoidasi, uyurmali maydon, Φ(t) grafigi, uch magnit tajribasi), 15.2 (610–614: Bvl sin α, Lorens kuchi, FL = FK, o‘ng qo‘l qoidasi, Ii = vBS/ρ, FA = B²l²v/R, A = IiBlΔx, ½Bωl², E(α) grafigi); 2.x (dinamika), 12.6 (Joul–Lens)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Faradey elektromagnit induksiya hodisasini tajribada nechanchi yilda kashf etgan?",
+   "A": "1820-yilda",
+   "B": "1864-yilda",
+   "C": "1833-yilda",
+   "D": "1831-yilda",
+   "kalit": "D",
+   "izoh": "Faradey 1831-yilda magnit maydon tok hosil qila olishini isbotlagan; 1820-yil — Ersted kashfiyoti, 1833-yil — Lens qoidasi yili.",
+   "manba_bet": "604",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Induksion tok yo‘nalishini aniqlash qoidasini 1833-yilda kim ta’riflagan?",
+   "A": "E. X. Lens",
+   "B": "A. Amper",
+   "C": "X. Ersted",
+   "D": "M. Faradey",
+   "kalit": "A",
+   "izoh": "Induksion tok yo‘nalishi haqidagi qoida Lens nomi bilan ataladi; Faradey induksion EYK kattaligini, Ersted tokning magnit maydonini aniqlagan.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ersted kashfiyotidan keyin Faradey qanday teskari savolni qo‘ygan?",
+   "A": "Elektr maydon magnitni buradimi?",
+   "B": "Magnit maydon elektr toki hosil qila oladimi?",
+   "C": "Elektr toki magnit maydon hosil qiladimi?",
+   "D": "Magnit maydon zaryadni tezlatadimi?",
+   "kalit": "B",
+   "izoh": "Ersted tok atrofida magnit maydon borligini ko‘rsatgan; Faradey buning teskarisini — magnit maydondan tok olish mumkinligini so‘ragan va isbotlagan.",
+   "manba_bet": "604",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektromagnit induksiya hodisasi deb nimaga aytiladi?",
+   "A": "Zaryadlangan jism yonida o‘tkazgich zaryadlanishiga",
+   "B": "Magnit maydonda tokli o‘tkazgichga kuch ta’sir qilishiga",
+   "C": "Tokli o‘tkazgich atrofida magnit maydon hosil bo‘lishiga",
+   "D": "Berk konturni kesuvchi magnit oqimi o‘zgarganda konturda tok hosil bo‘lishiga",
+   "kalit": "D",
+   "izoh": "Induksiya — magnit oqimi o‘zgarishidan tok paydo bo‘lishi; tok atrofidagi maydon Ersted tajribasi, kuch ta’siri esa Amper kuchi.",
+   "manba_bet": "604",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Berk konturda induksion tok qancha vaqt mavjud bo‘ladi?",
+   "A": "Kontur magnit maydonda turgan butun vaqt davomida",
+   "B": "Faqat magnit eng katta qiymatga yetgan paytda",
+   "C": "Oqim o‘zgarishi to‘xtagandan keyin ham uzoq vaqt",
+   "D": "Faqat magnit oqimi o‘zgarib turgan vaqt davomida",
+   "kalit": "D",
+   "izoh": "Tok oqim o‘zgarayotgan vaqtdagina oqadi; maydon kuchli bo‘lsa ham oqim o‘zgarmasa, tok bo‘lmaydi.",
+   "manba_bet": "604",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Faradey qonunidagi minus ishora nimani ifodalaydi?",
+   "A": "Oqimning har doim kamayishini",
+   "B": "EYK ning har doim manfiy bo‘lishini",
+   "C": "Tokning musbat zaryaddan oqishini",
+   "D": "Lens qoidasini",
+   "kalit": "D",
+   "izoh": "Minus ishora — Lens qoidasining matematik ifodasi: induksion tok oqim o‘zgarishiga to‘sqinlik qiladi.",
+   "manba_bet": "605",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "1 Wb magnit oqimining ta’rifi qaysi javobda to‘g‘ri berilgan?",
+   "A": "1 s da nolgacha bir tekis kamayib, konturda 1 V EYK hosil qiladigan oqim",
+   "B": "1 A tok o‘tganda konturda 1 V EYK hosil qiladigan oqim",
+   "C": "1 s da konturdan 1 C zaryad o‘tkazadigan oqim",
+   "D": "1 m² yuzada 1 N kuch hosil qiladigan oqim",
+   "kalit": "A",
+   "izoh": "1 V = 1 Wb/s, ya’ni 1 Wb = 1 V·s: 1 s da nolgacha bir tekis kamayganda 1 V EYK hosil qiluvchi oqim.",
+   "manba_bet": "605",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Induksion tok va induksion EYK haqidagi qaysi fikr to‘g‘ri?",
+   "A": "EYK uzuq o‘tkazgichda ham hosil bo‘ladi, tok esa faqat berk konturda",
+   "B": "Ikkalasi ham faqat berk konturda hosil bo‘ladi",
+   "C": "EYK qarshilikka bog‘liq, tok esa bog‘liq emas",
+   "D": "Tok uzuq o‘tkazgichda ham oqadi, EYK esa faqat berk konturda",
+   "kalit": "A",
+   "izoh": "Uzuq halqa uchlari qarama-qarshi zaryadlanib, EYK hosil bo‘ladi, lekin tok oqmaydi; EYK qarshilikka bog‘liq emas, tok esa bog‘liq.",
+   "manba_bet": "605",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Induksion EYK qanday ish orqali ta’riflanadi?",
+   "A": "Birlik musbat zaryadni cheksizlikka olib ketishdagi ish",
+   "B": "Birlik musbat zaryadni berk kontur bo‘ylab ko‘chirishdagi ish",
+   "C": "Magnitni konturga kiritishda bajarilgan ish",
+   "D": "Konturni maydondan chiqarishda bajarilgan ish",
+   "kalit": "B",
+   "izoh": "Ei = A/q — birlik musbat zaryadni berk kontur bo‘ylab ko‘chirishdagi ish; boshqa variantlar potensial yoki mexanik ishga tegishli.",
+   "manba_bet": "605",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Lens qoidasiga ko‘ra induksion tokning magnit maydoni nimaga to‘sqinlik qiladi?",
+   "A": "Shu tokni vujudga keltirgan magnit oqimining o‘zgarishiga",
+   "B": "Konturning qizib ketishiga",
+   "C": "Tashqi magnit maydonning o‘ziga",
+   "D": "Konturdagi erkin elektronlarning harakatiga",
+   "kalit": "A",
+   "izoh": "Induksion tok oqimning o‘zgarishiga qarshilik qiladi: ortayotganda ortishiga, kamayayotganda kamayishiga; tashqi maydonning o‘ziga emas.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Magnit uzuq (kesilgan) halqaga yaqinlashtirilsa, halqa qanday harakat qiladi?",
+   "A": "Magnitga tortiladi",
+   "B": "Magnit atrofida aylana boshlaydi",
+   "C": "Joyida qoladi",
+   "D": "Magnitdan itariladi",
+   "kalit": "C",
+   "izoh": "Uzuq halqada aylanma tok bo‘lmaydi, shuning uchun magnit unga ta’sir qilmaydi; itarilish faqat berk halqada kuzatiladi.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ei = Bvl sin α formulasida α qaysi burchak?",
+   "A": "Kontur normali bilan gorizont orasidagi burchak",
+   "B": "O‘tkazgich bilan B induksiya vektori orasidagi burchak",
+   "C": "Tezlik v bilan B induksiya vektori orasidagi burchak",
+   "D": "Tezlik bilan o‘tkazgich orasidagi burchak",
+   "kalit": "C",
+   "izoh": "Harakatlanuvchi o‘tkazgichda α — v va B orasidagi burchak; v ∥ B bo‘lsa EYK nolga teng.",
+   "manba_bet": "610",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit maydonda harakatlanayotgan o‘tkazgichda EYK ni qaysi kuch vujudga keltiradi?",
+   "A": "Elektronlar orasidagi Kulon kuchi",
+   "B": "O‘tkazgichga ta’sir etuvchi Amper kuchi",
+   "C": "Erkin elektronlarga ta’sir etuvchi Lorens kuchi",
+   "D": "O‘tkazgichning og‘irlik kuchi",
+   "kalit": "C",
+   "izoh": "Elektronlar o‘tkazgich bilan birga harakatlanadi, ularga ta’sir etuvchi Lorens kuchi ularni bir uchiga suradi; Amper kuchi tok paydo bo‘lgach yuzaga keladi.",
+   "manba_bet": "610",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘zg‘almas kontur o‘zgaruvchan magnit maydonda turganda induksion tokni nima vujudga keltiradi?",
+   "A": "Konturning og‘irlik kuchi",
+   "B": "Tinch elektronlarga ta’sir etuvchi Lorens kuchi",
+   "C": "Uyurmali elektr maydon",
+   "D": "Elektrostatik (potensial) maydon",
+   "kalit": "C",
+   "izoh": "Lorens kuchi tinch zaryadlarga ta’sir qilmaydi; Maksvell tushuntirishicha, o‘zgaruvchan magnit maydon uyurmali elektr maydon hosil qiladi.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uyurmali elektr maydonning kuch chiziqlari qanday bo‘ladi?",
+   "A": "Musbat zaryadda boshlanib, manfiyda tugaydi",
+   "B": "Yopiq",
+   "C": "Faqat to‘g‘ri chiziqli va parallel",
+   "D": "Manfiy zaryadda boshlanib, musbatda tugaydi",
+   "kalit": "B",
+   "izoh": "Uyurmali maydon chiziqlari yopiq bo‘ladi, u potensial maydon emas; zaryaddan boshlanuvchi chiziqlar elektrostatik maydonga xos.",
+   "manba_bet": "607",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir uchi atrofida ω burchak tezlik bilan aylanayotgan l uzunlikdagi o‘tkazgichda (sin α = 1) EYK qanday topiladi?",
+   "A": "Ei = Bωl²",
+   "B": "Ei = Bωl/2",
+   "C": "Ei = Bωl²/2",
+   "D": "Ei = 2Bωl²",
+   "kalit": "C",
+   "izoh": "Nuqtalar tezligi chiziqli ortadi, shuning uchun o‘rtasining tezligi ωl/2 olinadi: Ei = Bωl²/2; Bωl² — uchining tezligini olish xatosi.",
+   "manba_bet": "612",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Elektr generatorlarining ishlashi qaysi hodisaga asoslangan?",
+   "A": "Elektromagnit induksiya",
+   "B": "Elektrostatik induksiya",
+   "C": "Elektroliz",
+   "D": "Termoelektron emissiya",
+   "kalit": "A",
+   "izoh": "Generatorda ramka magnit maydonda aylantiriladi, oqim davriy o‘zgarib, induksion EYK hosil bo‘ladi.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Faradey tajribasida magnit g‘altakdan chiqarilganda galvanometr strelkasi qanday og‘adi?",
+   "A": "Magnit kiritilgandagi tomonga",
+   "B": "Magnit kiritilgandagiga qarama-qarshi tomonga",
+   "C": "Faqat magnit to‘xtagandan keyin og‘adi",
+   "D": "Og‘maydi, chunki magnit uzoqlashmoqda",
+   "kalit": "B",
+   "izoh": "Kiritish va chiqarishda oqim qarama-qarshi tomonga o‘zgaradi, shuning uchun strelka qarama-qarshi tomonlarga og‘adi.",
+   "manba_bet": "604",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit maydonda harakatlanayotgan induksion tokli o‘tkazgichga ta’sir etuvchi Amper kuchi tezlikka nisbatan qanday yo‘nalgan?",
+   "A": "Tezlikka tik va B bo‘ylab",
+   "B": "Tezlikka tik va pastga",
+   "C": "Tezlik bilan bir yo‘nalishda",
+   "D": "Tezlikka qarama-qarshi",
+   "kalit": "D",
+   "izoh": "Lens qoidasiga ko‘ra induksion tok harakatga to‘sqinlik qiladi, shuning uchun Amper kuchi tezlikka qarama-qarshi yo‘naladi.",
+   "manba_bet": "612",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘ng qo‘l qoidasida B kaftga kirib, bosh barmoq o‘tkazgich harakati yo‘nalishini ko‘rsatsa, yozilgan to‘rt barmoq nimani ko‘rsatadi?",
+   "A": "Lorens kuchining elektronga ta’sirini",
+   "B": "Induksion tok yo‘nalishini",
+   "C": "Magnit induksiya yo‘nalishini",
+   "D": "Amper kuchi yo‘nalishini",
+   "kalit": "B",
+   "izoh": "O‘ng qo‘l qoidasida to‘rt barmoq induksion tok yo‘nalishini ko‘rsatadi; Amper kuchi yo‘nalishi chap qo‘l qoidasi bilan topiladi.",
+   "manba_bet": "611",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kontur orqali o‘tuvchi magnit oqimi 0,02 s da 0,06 Wb ga tekis o‘zgardi. Induksion EYK moduli qanday?",
+   "A": "0,3 V",
+   "B": "0,0012 V",
+   "C": "3 V",
+   "D": "1,2 V",
+   "kalit": "C",
+   "izoh": "|Ei| = ΔΦ/Δt = 0,06/0,02 = 3 V; 0,0012 V — ΔΦ va Δt ko‘paytirilgan.",
+   "manba_bet": "605",
+   "tekshiruv": "0.06/0.02"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "50 o‘ramli g‘altakdagi magnit oqimi 0,1 s da 4 mWb ga tekis o‘zgardi. G‘altakdagi EYK moduli qanday?",
+   "A": "0,2 V",
+   "B": "2 V",
+   "C": "20 V",
+   "D": "0,04 V",
+   "kalit": "B",
+   "izoh": "|Ei| = NΔΦ/Δt = 50·4·10⁻³/0,1 = 2 V; 0,04 V — o‘ramlar soni hisobga olinmagan.",
+   "manba_bet": "605",
+   "tekshiruv": "50*4e-3/0.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kuchli doimiy magnit g‘altak ichida qo‘zg‘almay turibdi. G‘altakdagi induksion EYK qanday?",
+   "A": "Magnit kuchiga proporsional",
+   "B": "Eng katta, chunki oqim katta",
+   "C": "Nolga teng, chunki oqim o‘zgarmaydi",
+   "D": "O‘ramlar soniga teskari proporsional",
+   "kalit": "C",
+   "izoh": "EYK oqimning o‘zgarishiga bog‘liq, oqimning o‘ziga emas; Φ katta bo‘lsa ham o‘zgarmasa, Ei = 0.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kontur orqali tashqi oqim ortayotganda induksion tok maydoni B′ qanday yo‘naladi?",
+   "A": "Tashqi B ga tik",
+   "B": "Konturning tekisligi bo‘ylab",
+   "C": "Tashqi B bilan bir yo‘nalishda",
+   "D": "Tashqi B ga qarama-qarshi",
+   "kalit": "D",
+   "izoh": "ΔΦ > 0 bo‘lsa, B′ oqim ortishiga qarshi — tashqi B ga qarama-qarshi yo‘naladi.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kontur orqali tashqi oqim kamayayotganda induksion tok maydoni B′ qanday yo‘naladi?",
+   "A": "Tashqi B ga qarama-qarshi",
+   "B": "Tashqi B ga tik",
+   "C": "Induksion tok bo‘lmagani uchun maydon yo‘q",
+   "D": "Tashqi B bilan bir yo‘nalishda",
+   "kalit": "D",
+   "izoh": "ΔΦ < 0 bo‘lsa, induksion tok kamayayotgan oqimni saqlab turishga intiladi: B′ tashqi B bilan bir yo‘nalishda; B′ har doim qarshi degan fikr xato.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Magnitning shimoliy (N) qutbi g‘altakdan uzoqlashtirilmoqda. G‘altakning magnitga yaqin uchida qaysi qutb hosil bo‘ladi?",
+   "A": "Janubiy (S) qutb",
+   "B": "Qutb hosil bo‘lmaydi",
+   "C": "Shimoliy (N) qutb",
+   "D": "Ikkala qutb navbat bilan",
+   "kalit": "A",
+   "izoh": "Magnit uzoqlashsa, g‘altakning yaqin uchida qarama-qarshi qutb hosil bo‘ladi va g‘altak magnitga tortiladi.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 4 Ω bo‘lgan kontur orqali o‘tuvchi oqim 0,25 s da 0,5 Wb ga tekis o‘zgardi. Konturdagi induksion tok kuchi qanday?",
+   "A": "8 A",
+   "B": "0,03 A",
+   "C": "0,5 A",
+   "D": "2 A",
+   "kalit": "C",
+   "izoh": "Ei = 0,5/0,25 = 2 V, Ii = Ei/R = 2/4 = 0,5 A; 2 A — EYK ning o‘zi tok deb olingan.",
+   "manba_bet": "606",
+   "tekshiruv": "0.5/0.25/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 3 Ω bo‘lgan konturdan o‘tuvchi magnit oqimi 6 mWb ga o‘zgardi. Kontur kesimidan qancha zaryad oqib o‘tgan?",
+   "A": "18 mC",
+   "B": "6 mC",
+   "C": "2 mC",
+   "D": "0,5 mC",
+   "kalit": "C",
+   "izoh": "Δq = |ΔΦ|/R = 6·10⁻³/3 = 2·10⁻³ C = 2 mC; 18 mC — ΔΦ qarshilikka ko‘paytirilgan.",
+   "manba_bet": "606",
+   "tekshiruv": "6e-3/3*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi 0,5 m bo‘lgan o‘tkazgich 0,5 T maydonda induksiya chiziqlariga tik 4 m/s tezlik bilan harakatlanmoqda. EYK qanday?",
+   "A": "2 V",
+   "B": "0,25 V",
+   "C": "4 V",
+   "D": "1 V",
+   "kalit": "D",
+   "izoh": "Ei = Bvl = 0,5·4·0,5 = 1 V; 4 V — B va l ga ko‘paytirish o‘rniga bo‘lingan.",
+   "manba_bet": "611",
+   "tekshiruv": "0.5*4*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "O‘tkazgich bir jinsli magnit maydonda induksiya chiziqlari bo‘ylab harakatlanmoqda. Undagi EYK qanday?",
+   "A": "Tezlikning kvadratiga proporsional",
+   "B": "Eng katta qiymatning yarmiga teng",
+   "C": "Eng katta qiymatga ega",
+   "D": "Nolga teng",
+   "kalit": "D",
+   "izoh": "v ∥ B bo‘lsa, α = 0° va sin α = 0, shuning uchun Ei = Bvl sin α = 0.",
+   "manba_bet": "614",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda harakatlanayotgan o‘tkazgichda v ⊥ B bo‘lganda EYK 1,6 V. Tezlik moduli o‘zgarmay, v va B orasidagi burchak 30° bo‘lsa, EYK qanday bo‘ladi?",
+   "A": "1,6 V",
+   "B": "0,8 V",
+   "C": "0,4 V",
+   "D": "1,39 V",
+   "kalit": "B",
+   "izoh": "Ei = Emax sin 30° = 1,6·0,5 = 0,8 V; 1,39 V — sin o‘rniga cos olingan.",
+   "manba_bet": "613",
+   "tekshiruv": "1.6*sin(radians(30))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi 1 m bo‘lgan o‘tkazgich 0,2 T maydonda bir uchi atrofida 10 rad/s burchak tezlik bilan aylanmoqda (sin α = 1). EYK qanday?",
+   "A": "1 V",
+   "B": "20 V",
+   "C": "0,5 V",
+   "D": "2 V",
+   "kalit": "A",
+   "izoh": "Ei = Bωl²/2 = 0,2·10·1/2 = 1 V; 2 V — uchining tezligi olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.5*0.2*10*1**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzasi 0,02 m² bo‘lgan halqa B ga tik joylashgan. Maydon induksiyasi 0,1 s da 0,3 T ga tekis ortdi. Halqadagi EYK moduli qanday?",
+   "A": "0,6 V",
+   "B": "0,0006 V",
+   "C": "0,06 V",
+   "D": "1,5 V",
+   "kalit": "C",
+   "izoh": "|Ei| = SΔB/Δt = 0,02·0,3/0,1 = 0,06 V; 1,5 V — ΔB/Δt yuzaga bo‘lingan.",
+   "manba_bet": "606",
+   "tekshiruv": "0.02*0.3/0.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ochiq (uzuq) o‘tkazgich magnit maydonda harakatlanmoqda. Uning uchlari orasidagi potensiallar farqi nimaga teng?",
+   "A": "EYK ning yarmiga",
+   "B": "Induksion EYK ga",
+   "C": "Nolga, chunki tok yo‘q",
+   "D": "O‘tkazgich qarshiligiga bog‘liq qiymatga",
+   "kalit": "B",
+   "izoh": "Zanjir ochiq bo‘lsa tok yo‘q, ichki kuchlanish tushuvi ham yo‘q: φ₊ − φ₋ = Ei = Bvl sin α.",
+   "manba_bet": "611",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Magnit g‘altakka avval sekin, keyin tez kiritildi. Ikkinchi holda g‘altakdan oqib o‘tgan zaryad qanday bo‘ladi?",
+   "A": "O‘zgarmaydi",
+   "B": "Ortadi, chunki tok katta",
+   "C": "Kamayadi, chunki vaqt qisqa",
+   "D": "Nolga teng bo‘ladi",
+   "kalit": "A",
+   "izoh": "Δq = NΔΦ/R kiritish tezligiga bog‘liq emas: tez kiritilsa tok katta, lekin vaqt qisqa bo‘ladi.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Kontur orqali oqim avvalgi qiymatga o‘zgardi, lekin bu o‘zgarish 2 marta qisqa vaqtda yuz berdi. Induksion EYK qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "D",
+   "izoh": "Ei = ΔΦ/Δt: ΔΦ o‘zgarmay, Δt ikki marta kamaysa, EYK ikki marta ortadi.",
+   "manba_bet": "605",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kontur orqali o‘tuvchi magnit oqimining vaqtga bog‘lanishi ko‘rsatilgan. Konturdagi induksion EYK moduli qanday?",
+   "A": "0,2 V",
+   "B": "1,8 V",
+   "C": "5 V",
+   "D": "0,6 V",
+   "kalit": "A",
+   "izoh": "Oqim bir tekis ortadi: |Ei| = ΔΦ/Δt = 0,6/3 = 0,2 V; 0,6 V — oqimning oxirgi qiymati olingan.",
+   "manba_bet": "607",
+   "tekshiruv": "0.6/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Φ, Wb",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 0.8,
+    "qadam_x": 1,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.2
+       ],
+       [
+        2,
+        0.4
+       ],
+       [
+        3,
+        0.6
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda kontur orqali o‘tuvchi magnit oqimining vaqt bo‘yicha qiymatlari berilgan. Konturdagi induksion EYK moduli qanday?",
+   "A": "3 mV",
+   "B": "11 mV",
+   "C": "3,7 mV",
+   "D": "33 mV",
+   "kalit": "A",
+   "izoh": "Oqim har sekundda 3 mWb ga ortadi: |Ei| = 3 mWb/1 s = 3 mV; 3,7 mV — 11 mWb ni 3 s ga bo‘lish xatosi.",
+   "manba_bet": "605",
+   "tekshiruv": "(11-2)/3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "Φ, mWb",
+      "2",
+      "5",
+      "8",
+      "11"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induksion EYK zaryadni berk kontur bo‘ylab ko‘chirishda 6 J ish bajaradi. Ko‘chirilgan zaryad 2 C bo‘lsa, EYK qanday?",
+   "A": "0,33 V",
+   "B": "3 V",
+   "C": "8 V",
+   "D": "12 V",
+   "kalit": "B",
+   "izoh": "Ei = A/q = 6/2 = 3 V; 12 V — ish zaryadga ko‘paytirilgan.",
+   "manba_bet": "605",
+   "tekshiruv": "6/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Magnit maydonda harakatlanayotgan o‘tkazgichning qaysi uchi manfiy zaryadlanadi?",
+   "A": "Har doim oldingi uchi",
+   "B": "Lorens kuchi elektronlarni surgan uchi",
+   "C": "Elektronlar yetishmay qolgan uchi",
+   "D": "Har doim yuqori uchi",
+   "kalit": "B",
+   "izoh": "Lorens kuchi elektronlarni bir uchiga to‘playdi: bu uch manfiy, elektron yetishmagan uch musbat zaryadlanadi.",
+   "manba_bet": "610",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "200 o‘ramli g‘altakning kesim yuzasi 50 sm², o‘qi B ga parallel. Induksiya 0,2 s da 0,1 T dan 0,5 T gacha tekis ortdi. EYK moduli qanday?",
+   "A": "2,5 V",
+   "B": "0,01 V",
+   "C": "2 V",
+   "D": "200 V",
+   "kalit": "C",
+   "izoh": "|Ei| = NSΔB/Δt = 200·5·10⁻³·0,4/0,2 = 2 V; 2,5 V — ΔB o‘rniga oxirgi B = 0,5 T olingan.",
+   "manba_bet": "606",
+   "tekshiruv": "200*50e-4*0.4/0.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "100 o‘ramli g‘altakning qarshiligi 2 Ω. Undagi oqim 0,05 s da 3 mWb ga tekis o‘zgardi. G‘altakdagi induksion tok kuchi qanday?",
+   "A": "0,03 A",
+   "B": "3 A",
+   "C": "12 A",
+   "D": "6 A",
+   "kalit": "B",
+   "izoh": "Ei = NΔΦ/Δt = 100·3·10⁻³/0,05 = 6 V, I = 6/2 = 3 A; 6 A — EYK tok deb olingan.",
+   "manba_bet": "606",
+   "tekshiruv": "100*3e-3/0.05/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "50 o‘ramli g‘altakdagi oqim 2 mWb ga o‘zgardi. G‘altak qarshiligi 5 Ω bo‘lsa, g‘altak kesimidan qancha zaryad o‘tgan?",
+   "A": "500 mC",
+   "B": "2 mC",
+   "C": "20 mC",
+   "D": "0,4 mC",
+   "kalit": "C",
+   "izoh": "Δq = NΔΦ/R = 50·2·10⁻³/5 = 0,02 C = 20 mC; 0,4 mC — o‘ramlar soni hisobga olinmagan.",
+   "manba_bet": "606",
+   "tekshiruv": "50*2e-3/5*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Relslar ustidagi 0,5 m uzunlikdagi sterjen 0,4 T maydonda (v ⊥ B) 5 m/s tezlik bilan sirpanmoqda. Zanjir qarshiligi 2 Ω. Induksion tok kuchi qanday?",
+   "A": "1 A",
+   "B": "0,25 A",
+   "C": "0,5 A",
+   "D": "2 A",
+   "kalit": "C",
+   "izoh": "Ei = Bvl = 0,4·5·0,5 = 1 V, Ii = 1/2 = 0,5 A; 1 A — Om qonuni qo‘llanmagan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.4*0.5*5/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Relslar ustidagi 0,4 m uzunlikdagi sterjen 0,5 T maydonda (v ⊥ B) 10 m/s tezlik bilan harakatlanmoqda, zanjir qarshiligi 1 Ω. Sterjenga ta’sir etuvchi Amper kuchi qanday?",
+   "A": "0,4 N",
+   "B": "2 N",
+   "C": "0,2 N",
+   "D": "0,8 N",
+   "kalit": "A",
+   "izoh": "Ii = Bvl/R = 2 A, FA = IiBl = 2·0,5·0,4 = 0,4 N (FA = B²l²v/R); 2 N — tok kuchi kuch deb olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.5**2*0.4**2*10/1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "0,25 m uzunlikdagi o‘tkazgich 0,8 T maydonda o‘ziga tik 10 m/s tezlik bilan harakatlanmoqda, tezlik B bilan 30° burchak hosil qiladi. EYK qanday?",
+   "A": "2 V",
+   "B": "0,5 V",
+   "C": "1 V",
+   "D": "1,73 V",
+   "kalit": "C",
+   "izoh": "Ei = Bvl sin 30° = 0,8·10·0,25·0,5 = 1 V; 1,73 V — sin o‘rniga cos olingan.",
+   "manba_bet": "611",
+   "tekshiruv": "0.8*10*0.25*sin(radians(30))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzunligi 0,5 m bo‘lgan sterjen 0,4 T maydonda bir uchi atrofida aylanmoqda, erkin uchining tezligi 20 m/s (sin α = 1). EYK qanday?",
+   "A": "1 V",
+   "B": "4 V",
+   "C": "8 V",
+   "D": "2 V",
+   "kalit": "D",
+   "izoh": "Ei = Blvm/2 = 0,4·0,5·20/2 = 2 V; 4 V — o‘rtasi emas, uchining tezligi olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.4*0.5*20/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "0,4 m uzunlikdagi sterjen 0,1 T maydonda bir uchi atrofida sekundiga 5 marta aylanmoqda (sin α = 1). EYK taxminan qanday?",
+   "A": "0,25 V",
+   "B": "0,1 V",
+   "C": "0,5 V",
+   "D": "0,04 V",
+   "kalit": "A",
+   "izoh": "ω = 2πν ≈ 31,4 rad/s, Ei = Bωl²/2 = 0,1·31,4·0,16/2 ≈ 0,25 V; 0,04 V — ω o‘rniga ν olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.5*0.1*2*pi*5*0.4**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Zanjir qarshiligi faqat harakatlanuvchi o‘tkazgichning o‘zidan iborat (v ⊥ B). Kesim yuzasi o‘zgarmay, o‘tkazgich uzunligi 2 marta oshirilsa, induksion tok qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "B",
+   "izoh": "Ii = vBS/ρ — uzunlikka bog‘liq emas: l oshganda EYK ham, qarshilik ham 2 marta ortadi.",
+   "manba_bet": "612",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzasi 0,1 m² bo‘lgan ramka 0,2 T maydonda chiziqlarga tik turibdi. U 0,05 s da 90° ga burilib, chiziqlarga parallel bo‘lib qoldi. O‘rtacha EYK moduli qanday?",
+   "A": "0,4 V",
+   "B": "0,001 V",
+   "C": "0,8 V",
+   "D": "0,2 V",
+   "kalit": "A",
+   "izoh": "ΔΦ = BS − 0 = 0,02 Wb, Ei = 0,02/0,05 = 0,4 V; 0,8 V — 180° burilishdagi o‘zgarish olingan.",
+   "manba_bet": "605",
+   "tekshiruv": "0.2*0.1/0.05"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "10 o‘ramli ramka (S = 0,05 m²) 0,1 T maydonda chiziqlarga tik turibdi. U 0,1 s da 180° ga burildi. O‘rtacha EYK moduli qanday?",
+   "A": "1 V",
+   "B": "0 V",
+   "C": "0,5 V",
+   "D": "0,1 V",
+   "kalit": "A",
+   "izoh": "Normal teskari bo‘ladi: ΔΦ = 2BS, Ei = N·2BS/Δt = 10·2·0,1·0,05/0,1 = 1 V; 0 V — oxirgi va boshlang‘ich oqim modullari tenglashtirilgan.",
+   "manba_bet": "605",
+   "tekshiruv": "10*2*0.1*0.05/0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "0,5 T maydonda chiziqlarga tik joylashgan konturning yuzasi 0,2 s da 400 sm² dan 100 sm² gacha tekis kamaydi. EYK moduli qanday?",
+   "A": "7,5 mV",
+   "B": "100 mV",
+   "C": "75 mV",
+   "D": "25 mV",
+   "kalit": "C",
+   "izoh": "|Ei| = BΔS/Δt = 0,5·0,03/0,2 = 0,075 V = 75 mV; 100 mV — boshlang‘ich yuza olingan.",
+   "manba_bet": "606",
+   "tekshiruv": "0.5*0.03/0.2*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kontur orqali o‘tuvchi magnit oqimining vaqtga bog‘lanishi ko‘rsatilgan. Qaysi oraliqda EYK moduli eng katta va u qanday?",
+   "A": "0–2 s da, 2 V",
+   "B": "4–5 s da, 1 V",
+   "C": "2–4 s da, 4 V",
+   "D": "4–5 s da, 4 V",
+   "kalit": "D",
+   "izoh": "Eng tik qiyalik 4–5 s da: |Ei| = 4/1 = 4 V; 2–4 s da oqim katta, lekin o‘zgarmaydi — EYK nol.",
+   "manba_bet": "607",
+   "tekshiruv": "4/1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Φ, Wb",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        0
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Faradey qonuniga ko‘ra oqim ortayotgan oraliqda induksion EYK ishorasi qanday?",
+   "A": "Manfiy",
+   "B": "Har doim nol",
+   "C": "Oqim qiymatiga qarab o‘zgaradi",
+   "D": "Musbat",
+   "kalit": "A",
+   "izoh": "Ei = −ΔΦ/Δt: ΔΦ > 0 bo‘lsa Ei < 0; oqim kamayayotganda EYK musbat.",
+   "manba_bet": "605",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil balandlikdan uchta magnit tushadi: 1-si erkin, 2-si uzuq solenoid orqali, 3-si berk solenoid orqali. Ular qanday tartibda tushadi?",
+   "A": "Uchala magnit bir vaqtda tushadi",
+   "B": "3-magnit birinchi, 1- va 2-magnit keyin tushadi",
+   "C": "1-magnit birinchi, 2-magnit keyin, 3-magnit eng keyin tushadi",
+   "D": "1- va 2-magnit bir vaqtda, 3-magnit eng keyin tushadi",
+   "kalit": "D",
+   "izoh": "Uzuq solenoidda tok yo‘q, magnit erkin tushadi; berk solenoiddagi induksion tok kirishga ham, chiqishga ham qarshilik qiladi.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Magnit maydonda tebranayotgan yaxlit metall mayatnik nega tez to‘xtaydi?",
+   "A": "Havo qarshiligi magnit maydonda ortadi",
+   "B": "Unda hosil bo‘lgan induksion toklar harakatga to‘sqinlik qiladi",
+   "C": "Magnit uni o‘ziga tortib, ushlab qoladi",
+   "D": "Metall magnit maydonda og‘irlashib qoladi",
+   "kalit": "B",
+   "izoh": "Lens qoidasiga ko‘ra induksion toklar harakatga qarshilik qiladi; bu o‘lchov asboblari strelkalarini tinchlantirishda qo‘llanadi.",
+   "manba_bet": "613",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Birinchi g‘altak zanjiridagi kalit ulangan va unda o‘zgarmas tok oqmoqda. Yonidagi ikkinchi g‘altakda nima kuzatiladi?",
+   "A": "O‘zgarmas induksion tok oqadi",
+   "B": "Induksion tok bo‘lmaydi",
+   "C": "Tok yo‘nalishi davriy o‘zgaradi",
+   "D": "Tok kuchi asta-sekin ortadi",
+   "kalit": "B",
+   "izoh": "Tok o‘zgarmasa, ikkinchi g‘altakdagi oqim ham o‘zgarmaydi; induksion tok faqat kalit ulanayotgan yoki uzilayotgan paytda paydo bo‘ladi.",
+   "manba_bet": "604",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Generator ramkasini aylantirish uchun nima sababdan tashqi kuch ish bajarishi kerak?",
+   "A": "Ishqalanish kuchi faqat tok bor paytda ta’sir qiladi",
+   "B": "Magnit maydon ramkani har doim tortib turadi",
+   "C": "Ramkaning massasi aylanish davomida ortadi",
+   "D": "Induksion tok Lens qoidasiga ko‘ra aylanishga qarshilik qiladi",
+   "kalit": "D",
+   "izoh": "Induksion tok aylanishga to‘sqinlik qiladi, shuning uchun tashqi kuch ish bajaradi — mexanik energiya elektr energiyaga aylanadi.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Magnit berk halqa ichidan o‘tib ketmoqda. Halqa magnit harakatiga qanday ta’sir qiladi?",
+   "A": "Hech qanday ta’sir qilmaydi",
+   "B": "Kirishda tezlashtiradi, chiqishda sekinlashtiradi",
+   "C": "Kirishda sekinlashtiradi, chiqishda tezlashtiradi",
+   "D": "Kirishda ham, chiqishda ham harakatni sekinlashtiradi",
+   "kalit": "D",
+   "izoh": "Yaqinlashganda halqa magnitni itaradi, uzoqlashganda tortadi — ikkala holda ham kuch harakatga qarshi.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzasi 0,04 m² bo‘lgan halqa B ga tik joylashgan. Induksiya 0,1 s da 0 dan 0,2 T gacha, keyingi 0,1 s da 0,4 T gacha tekis ortdi. EYK moduli qanday?",
+   "A": "0,04 V",
+   "B": "0,08 V",
+   "C": "0,16 V",
+   "D": "0,016 V",
+   "kalit": "B",
+   "izoh": "ΔB/Δt = 2 T/s, |Ei| = SΔB/Δt = 0,04·2 = 0,08 V; 0,16 V — umumiy ΔB = 0,4 T faqat 0,1 s ga bo‘lingan.",
+   "manba_bet": "606",
+   "tekshiruv": "0.04*0.2/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "20 o‘ramli g‘altak qarshiligi 4 Ω. Grafikda g‘altakdagi bir o‘ram orqali oqimning vaqtga bog‘lanishi ko‘rsatilgan. 0–0,2 s oralig‘ida tok kuchi qanday?",
+   "A": "0,25 A",
+   "B": "1 A",
+   "C": "0,0125 A",
+   "D": "0,5 A",
+   "kalit": "A",
+   "izoh": "Ei = NΔΦ/Δt = 20·0,01/0,2 = 1 V, I = 1/4 = 0,25 A; 0,0125 A — o‘ramlar soni hisobga olinmagan.",
+   "manba_bet": "606",
+   "tekshiruv": "20*0.01/0.2/4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 0.8,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        10
+       ],
+       [
+        0.6,
+        10
+       ],
+       [
+        0.8,
+        0
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiligi 3 Ω bo‘lgan kontur orqali oqim 2 s da 0 dan 6 mWb gacha tekis ortdi, 2 s o‘zgarmay turdi, so‘ng 1 s da nolgacha kamaydi. Dastlabki 2 s da qancha zaryad oqib o‘tgan?",
+   "A": "4 mC",
+   "B": "6 mC",
+   "C": "2 mC",
+   "D": "1 mC",
+   "kalit": "C",
+   "izoh": "Δq = ΔΦ/R = 6·10⁻³/3 = 2 mC, vaqtga bog‘liq emas; 4 mC — butun jarayondagi ikki o‘zgarish qo‘shilgan.",
+   "manba_bet": "606",
+   "tekshiruv": "6e-3/3*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Relslardagi 0,4 m sterjen 0,5 T maydonda (v ⊥ B) 5 m/s o‘zgarmas tezlik bilan tortilmoqda, zanjir qarshiligi 0,5 Ω, ishqalanish yo‘q. Tashqi kuch quvvati qanday?",
+   "A": "4 W",
+   "B": "0,4 W",
+   "C": "1 W",
+   "D": "2 W",
+   "kalit": "D",
+   "izoh": "FA = B²l²v/R = 0,25·0,16·5/0,5 = 0,4 N; tekis harakatda F = FA, P = Fv = 2 W; 0,4 W — kuch quvvat deb olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.5**2*0.4**2*5**2/0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tomoni 0,1 m bo‘lgan kvadrat ramka (R = 0,1 Ω) 2 m/s tezlik bilan 0,5 T maydonli sohaga tomoni bilan kirmoqda (v ⊥ B, B ramkaga tik). Kirish paytida tok kuchi qanday?",
+   "A": "0 A",
+   "B": "2 A",
+   "C": "0,5 A",
+   "D": "1 A",
+   "kalit": "D",
+   "izoh": "Ramka yuzasi maydonda ortadi: Ei = Bav = 0,5·0,1·2 = 0,1 V, I = 0,1/0,1 = 1 A; 0 A — ramka to‘liq ichkarida bo‘lgandagi holat.",
+   "manba_bet": "606",
+   "tekshiruv": "0.5*0.1*2/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tomoni 0,2 m bo‘lgan kvadrat ramka (R = 0,08 Ω) 0,4 T maydondan 1 m/s o‘zgarmas tezlik bilan tortib chiqarilmoqda. Tashqi kuchning ishi qanday?",
+   "A": "8 mJ",
+   "B": "80 mJ",
+   "C": "16 mJ",
+   "D": "32 mJ",
+   "kalit": "C",
+   "izoh": "FA = B²a²v/R = 0,16·0,04·1/0,08 = 0,08 N; ramka a = 0,2 m yo‘l bosadi: A = FA·a = 0,016 J; 80 mJ — kuch J deb olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.4**2*0.2**2*1/0.08*0.2*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Gorizontal relslarda vertikal joylashgan o‘tkazgich o‘ngga harakatlanmoqda, B bizdan nariga (⊗) yo‘nalgan. O‘tkazgichning qaysi uchi musbat zaryadlanadi?",
+   "A": "Yuqori uchi",
+   "B": "Uchlari zaryadlanmaydi",
+   "C": "Ikkala uchi bir xil",
+   "D": "Pastki uchi",
+   "kalit": "A",
+   "izoh": "Elektronlarga Lorens kuchi pastga ta’sir qiladi: pastki uch manfiy, yuqori uch musbat; zanjir tutashsa, tok sterjenda yuqoriga oqadi.",
+   "manba_bet": "613",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Sterjen bir uchi atrofida soat miliga teskari aylanmoqda, B bizga qarab (⊙) yo‘nalgan. Sterjenning qaysi uchi musbat zaryadlanadi?",
+   "A": "Aylanish o‘qidan uzoqdagi erkin uchi",
+   "B": "Aylanish o‘qidagi uchi",
+   "C": "Ikkala uchi bir xil zaryadlanadi",
+   "D": "Uchlari zaryadlanmaydi",
+   "kalit": "A",
+   "izoh": "Musbat zaryadga ta’sir qiluvchi Lorens kuchi (v soat miliga teskari, B bizga qarab) o‘qdan tashqariga yo‘nalgan: erkin uch musbat, elektronlar o‘qqa to‘planadi.",
+   "manba_bet": "612",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Gorizontal halqa orqali tik yuqoriga yo‘nalgan maydon induksiyasi kamaymoqda. Yuqoridan qaraganda halqadagi induksion tok qanday yo‘nalgan?",
+   "A": "Tok yo‘q, chunki B yuqoriga yo‘nalgan",
+   "B": "Yo‘nalishi har sekundda o‘zgaradi",
+   "C": "Soat mili bo‘ylab",
+   "D": "Soat miliga teskari",
+   "kalit": "D",
+   "izoh": "Oqim kamaymoqda, shuning uchun B′ tashqi B bilan bir yo‘nalishda — yuqoriga; o‘ng parma qoidasiga ko‘ra yuqoridan qaraganda tok soat miliga teskari.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Ikki halqa umumiy o‘qda turibdi. Birinchi halqadagi tok ortmoqda. Ikkinchi (berk) halqa qanday harakat qiladi va undagi tok qanday yo‘nalgan?",
+   "A": "Tortiladi; tok birinchi halqadagi bilan bir yo‘nalishda",
+   "B": "Itariladi; tok birinchi halqadagiga qarama-qarshi",
+   "C": "Itariladi; tok birinchi halqadagi bilan bir yo‘nalishda",
+   "D": "Tortiladi; tok birinchi halqadagiga qarama-qarshi",
+   "kalit": "B",
+   "izoh": "Oqim ortgani uchun B′ qarama-qarshi: toklar qarama-qarshi yo‘nalgan, qarama-qarshi toklar itarishadi.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Ei/Emax ning v va B orasidagi α burchakka bog‘lanishi ko‘rsatilgan. B = 0,5 T, l = 0,4 m, v = 10 m/s bo‘lsa, α = 150° da EYK qanday?",
+   "A": "2 V",
+   "B": "0,5 V",
+   "C": "1 V",
+   "D": "1,73 V",
+   "kalit": "C",
+   "izoh": "Emax = Bvl = 2 V, grafikdan 150° da Ei/Emax = 0,5, demak Ei = 1 V; 1,73 V — cos 30° olingan.",
+   "manba_bet": "613",
+   "tekshiruv": "0.5*0.4*10*sin(radians(150))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "Ei/Emax",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": 0,
+    "y_max": 1.2,
+    "qadam_x": 30,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        30,
+        0.5
+       ],
+       [
+        60,
+        0.866
+       ],
+       [
+        90,
+        1
+       ],
+       [
+        120,
+        0.866
+       ],
+       [
+        150,
+        0.5
+       ],
+       [
+        180,
+        0
+       ]
+      ],
+      "nom": "sin α"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uchta g‘altak haqida ma’lumot berilgan (oqim bir tekis o‘zgaradi). Qaysi g‘altakda EYK eng katta va u qanday?",
+   "A": "2-g‘altakda, 1,5 V",
+   "B": "1-g‘altakda, 2 V",
+   "C": "3-g‘altakda, 0,02 V",
+   "D": "3-g‘altakda, 4 V",
+   "kalit": "D",
+   "izoh": "Ei = NΔΦ/Δt: 2 V, 1,5 V va 4 V; eng kattasi 3-g‘altakda. 0,02 V — o‘ramlar soni hisobga olinmagan.",
+   "manba_bet": "605",
+   "tekshiruv": "200*1e-3/0.05",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "G‘altak",
+     "N",
+     "ΔΦ, mWb",
+     "Δt, s"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "100",
+      "2",
+      "0,1"
+     ],
+     [
+      "2",
+      "50",
+      "6",
+      "0,2"
+     ],
+     [
+      "3",
+      "200",
+      "1",
+      "0,05"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kontur orqali magnit oqimining vaqtga bog‘lanishi ko‘rsatilgan. Qaysi oraliqda induksion EYK musbat va u qanday?",
+   "A": "5–6 s da, 2 V",
+   "B": "3–5 s da, 2 V",
+   "C": "2–3 s da, 4 V",
+   "D": "0–2 s da, 2 V",
+   "kalit": "B",
+   "izoh": "Ei = −ΔΦ/Δt: oqim kamaygan 3–5 s da EYK musbat, 4/2 = 2 V; 0–2 s va 5–6 s da oqim ortadi — EYK manfiy.",
+   "manba_bet": "607",
+   "tekshiruv": "4/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Φ, Wb",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        6,
+        2
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Magnit g‘altakka birinchi marta 0,1 s da, ikkinchi marta 0,4 s da bir xil kiritildi. Induksion tok kuchlari va oqib o‘tgan zaryadlar nisbatlari I₁/I₂ va q₁/q₂ qanday?",
+   "A": "4 va 1",
+   "B": "0,25 va 1",
+   "C": "4 va 4",
+   "D": "1 va 4",
+   "kalit": "A",
+   "izoh": "Tok vaqtga teskari proporsional: I₁/I₂ = 0,4/0,1 = 4; zaryad Δq = NΔΦ/R vaqtga bog‘liq emas: q₁/q₂ = 1.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Induksion tok kuchi 2 A bo‘lgan 0,5 m sterjen 0,3 T maydonda (v ⊥ B) relslar bo‘ylab 0,5 m ko‘chdi. Amper kuchiga qarshi bajarilgan ish qanday?",
+   "A": "0,075 J",
+   "B": "0,6 J",
+   "C": "0,3 J",
+   "D": "0,15 J",
+   "kalit": "D",
+   "izoh": "A = IiBlΔx = 2·0,3·0,5·0,5 = 0,15 J; 0,3 J — Amper kuchi ish deb olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "2*0.3*0.5*0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiligi 0,5 Ω, yuzasi 0,01 m² bo‘lgan halqa B ga tik turibdi. Induksiya 0,1 s da 0 dan 1 T gacha tekis ortdi. Halqada qancha issiqlik ajraladi?",
+   "A": "20 mJ",
+   "B": "2 mJ",
+   "C": "0,2 mJ",
+   "D": "1 mJ",
+   "kalit": "B",
+   "izoh": "Ei = 0,01·1/0,1 = 0,1 V, I = 0,2 A, Q = I²Rt = 0,04·0,5·0,1 = 2·10⁻³ J; 20 mJ — t = 1 s olingan.",
+   "manba_bet": "606",
+   "tekshiruv": "(0.01*1/0.1)**2/0.5*0.1*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Sterjen bir uchi atrofida aylanib, erkin uchining tezligi vm. Shu sterjen B ga tik vm tezlik bilan ilgarilanma harakatlansa, EYK aylanishdagidan necha marta katta bo‘ladi?",
+   "A": "0,5 marta",
+   "B": "2 marta",
+   "C": "1 marta (teng)",
+   "D": "4 marta",
+   "kalit": "B",
+   "izoh": "Aylanishda o‘rtacha tezlik vm/2, ya’ni Ei = Blvm/2; ilgarilanma harakatda Ei = Blvm — 2 marta katta.",
+   "manba_bet": "612",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "50 o‘ramli g‘altakning yuzasi 100 sm², qarshiligi 10 Ω. Induksiya 0,1 s da 0,2 T ga ortdi, 0,2 s o‘zgarmadi, keyin 0,1 s da nolgacha kamaydi. Oxirgi oraliqda tok qanday?",
+   "A": "0,1 A, birinchi oraliqdagiga teskari",
+   "B": "0,2 A, birinchi oraliqdagiga teskari",
+   "C": "0,1 A, birinchi oraliqdagi bilan bir yo‘nalishda",
+   "D": "Nol, chunki B kamaymoqda",
+   "kalit": "A",
+   "izoh": "|Ei| = NSΔB/Δt = 50·0,01·0,2/0,1 = 1 V, I = 0,1 A; oqim kamaygani uchun tok yo‘nalishi oqim ortgandagiga teskari.",
+   "manba_bet": "606",
+   "tekshiruv": "50*0.01*0.2/0.1/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Halqaning yuzasi 0,04 m², normali B bilan 60° burchak hosil qiladi. Induksiya 0,1 s da 0,5 T ga tekis ortdi. EYK moduli qanday?",
+   "A": "0,17 V",
+   "B": "0,2 V",
+   "C": "0,1 V",
+   "D": "0,05 V",
+   "kalit": "C",
+   "izoh": "|Ei| = SΔB cos α/Δt = 0,04·0,5·0,5/0,1 = 0,1 V; 0,17 V — cos o‘rniga sin olingan.",
+   "manba_bet": "605",
+   "tekshiruv": "0.04*0.5*cos(radians(60))/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yuzasi 0,01 m², qarshiligi 0,5 Ω bo‘lgan halqa chiziqlarga tik holda maydondan tashqariga chiqarilganda undan 4 mC zaryad oqdi. Maydon induksiyasi qanday?",
+   "A": "0,8 T",
+   "B": "0,2 T",
+   "C": "0,02 T",
+   "D": "2 T",
+   "kalit": "B",
+   "izoh": "Δq = BS/R ⇒ B = ΔqR/S = 4·10⁻³·0,5/0,01 = 0,2 T; 0,8 T — R ga bo‘lingan.",
+   "manba_bet": "606",
+   "tekshiruv": "4e-3*0.5/0.01"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sterjen 0,2 T maydonda o‘ziga va B ga tik 10 m/s tezlik bilan harakatlanmoqda. Muvozanat qaror topgach, sterjen ichidagi elektr maydon kuchlanganligi qanday?",
+   "A": "20 V/m",
+   "B": "50 V/m",
+   "C": "2 V/m",
+   "D": "0,02 V/m",
+   "kalit": "C",
+   "izoh": "Zaryadlar to‘planishi FL = FK bo‘lguncha davom etadi: eE = evB, E = vB = 10·0,2 = 2 V/m; 50 V/m — v ni B ga bo‘lish xatosi.",
+   "manba_bet": "611",
+   "tekshiruv": "10*0.2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vertikal relslar bo‘ylab 10 g massali, 0,2 m uzunlikdagi sterjen ishqalanishsiz tushmoqda. Gorizontal B = 0,5 T relslar tekisligiga tik, zanjir qarshiligi 0,2 Ω. Sterjenning eng katta tezligi (g = 10 m/s²)?",
+   "A": "4 m/s",
+   "B": "0,5 m/s",
+   "C": "20 m/s",
+   "D": "2 m/s",
+   "kalit": "D",
+   "izoh": "Tezlik barqarorlashganda mg = FA = B²l²v/R: v = mgR/(B²l²) = 0,1·0,2/(0,25·0,04) = 2 m/s; 20 m/s — massa grammda qoldirilgan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.01*10*0.2/(0.5**2*0.2**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "L uzunlikdagi bir xil simdan aylana va kvadrat shaklidagi halqalar yasalib, bir xil tekis o‘zgarayotgan maydonda B ga tik qo‘yildi. Aylanadagi EYK kvadratdagidan necha marta katta?",
+   "A": "π ≈ 3,14 marta",
+   "B": "4/π ≈ 1,27 marta",
+   "C": "Teng",
+   "D": "π/4 ≈ 0,79 marta",
+   "kalit": "B",
+   "izoh": "Ei ∼ S: aylana uchun S = L²/(4π), kvadrat uchun S = L²/16; nisbat 16/(4π) = 4/π ≈ 1,27. Qarshiliklar ham teng (bir xil sim).",
+   "manba_bet": "606",
+   "tekshiruv": "4/pi"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "l uzunlikdagi sterjen B ga tik tekislikda o‘rtasidan o‘tuvchi o‘q atrofida ω burchak tezlik bilan aylanmoqda. Uning uchlari orasidagi EYK qanday?",
+   "A": "Bωl²/8",
+   "B": "Bωl²/4",
+   "C": "Nolga teng",
+   "D": "Bωl²/2",
+   "kalit": "C",
+   "izoh": "Har bir yarmida o‘qdan uchga tomon Bω(l/2)²/2 EYK hosil bo‘ladi; ikki uch bir xil potensialga ega, uchlar orasida EYK nol. Bωl²/8 — bitta yarmining EYKi.",
+   "manba_bet": "612",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal relslardagi 0,1 kg, 0,2 m sterjenga 0,3 N kuch qo‘yildi (μ = 0,1). B = 0,5 T vertikal, zanjir qarshiligi 0,5 Ω. Sterjenning barqaror tezligi (g = 10 m/s²)?",
+   "A": "10 m/s",
+   "B": "5 m/s",
+   "C": "2,5 m/s",
+   "D": "15 m/s",
+   "kalit": "A",
+   "izoh": "F = μmg + B²l²v/R: 0,3 − 0,1 = 0,01·v/0,5 ⇒ v = 10 m/s; 15 m/s — ishqalanish hisobga olinmagan.",
+   "manba_bet": "612",
+   "tekshiruv": "(0.3-0.1*0.1*10)*0.5/(0.5**2*0.2**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Berk ramka maydondan o‘zgarmas tezlik bilan tortib chiqarilmoqda. Tezlik 2 marta oshirilsa, ramkadan oqib o‘tgan zaryad va tashqi kuch ishi qanday o‘zgaradi?",
+   "A": "Zaryad o‘zgarmaydi, ish 2 marta ortadi",
+   "B": "Zaryad 2 marta ortadi, ish o‘zgarmaydi",
+   "C": "Zaryad 2 marta ortadi, ish 4 marta ortadi",
+   "D": "Zaryad ham, ish ham o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "Δq = BS/R tezlikka bog‘liq emas; FA = B²l²v/R tezlikka proporsional, yo‘l bir xil — ish 2 marta ortadi.",
+   "manba_bet": "612",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yuzasi 0,01 m², qarshiligi 0,02 Ω bo‘lgan halqa 0,2 T maydonda chiziqlarga tik turibdi. Halqa 180° ga ag‘darildi. Halqadan qancha zaryad oqib o‘tgan?",
+   "A": "0 C",
+   "B": "0,2 C",
+   "C": "0,4 C",
+   "D": "0,1 C",
+   "kalit": "B",
+   "izoh": "Normal teskari bo‘ladi: |ΔΦ| = 2BS = 4·10⁻³ Wb, Δq = 2BS/R = 0,2 C; 0 C — oqim modullari teng deb hisoblangan.",
+   "manba_bet": "605",
+   "tekshiruv": "2*0.2*0.01/0.02"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yuzasi 0,05 m² bo‘lgan uzuq halqa B ga tik joylashgan, induksiya 2 T/s tezlik bilan tekis ortmoqda. Halqa uchlari orasidagi kuchlanish qanday?",
+   "A": "0 V",
+   "B": "40 V",
+   "C": "0,025 V",
+   "D": "0,1 V",
+   "kalit": "D",
+   "izoh": "Uzuq halqada tok yo‘q, lekin EYK bor: U = Ei = SΔB/Δt = 0,05·2 = 0,1 V; 0 V — EYK ni tok bilan adashtirish.",
+   "manba_bet": "605",
+   "tekshiruv": "0.05*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Qarshiligi 0,1 Ω bo‘lgan kontur orqali magnit oqimining vaqtga bog‘lanishi grafikda ko‘rsatilgan. 0–5 s davomida konturda qancha issiqlik ajraladi?",
+   "A": "6 mJ",
+   "B": "4 mJ",
+   "C": "2 mJ",
+   "D": "9 mJ",
+   "kalit": "A",
+   "izoh": "0–2 s: Ei = 0,01 V, Q = Ei²t/R = 2 mJ; 4–5 s: Ei = 0,02 V, Q = 4 mJ; 2–4 s da EYK nol. Jami 6 mJ.",
+   "manba_bet": "607",
+   "tekshiruv": "(0.01**2*2+0.02**2*1)/0.1*1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 25,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        20
+       ],
+       [
+        4,
+        20
+       ],
+       [
+        5,
+        0
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘tkazgich gorizontal 4 m/s tezlik bilan harakatlanmoqda. B = 0,4 T vektori tezlik yotgan vertikal tekislikda, gorizont bilan 30° hosil qiladi; o‘tkazgich (0,5 m) shu tekislikka tik. EYK qanday?",
+   "A": "0,69 V",
+   "B": "0,2 V",
+   "C": "0,8 V",
+   "D": "0,4 V",
+   "kalit": "D",
+   "izoh": "α — v va B orasidagi burchak: 30°, Ei = Bvl sin 30° = 0,4·4·0,5·0,5 = 0,4 V; 0,69 V — cos olingan.",
+   "manba_bet": "610",
+   "tekshiruv": "0.4*4*0.5*sin(radians(30))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Magnit vertikal berk solenoid ichidan tushib o‘tmoqda. Uning tezlanishi solenoidga kirish va undan chiqish paytida qanday bo‘ladi?",
+   "A": "Kirishda g dan kichik, chiqishda g dan katta",
+   "B": "Ikkala paytda ham g ga teng",
+   "C": "Ikkala paytda ham g dan kichik",
+   "D": "Kirishda g dan katta, chiqishda g dan kichik",
+   "kalit": "C",
+   "izoh": "Lens qoidasiga ko‘ra induksion tok magnitning kirishiga ham, chiqishiga ham qarshilik qiladi — ikkala holda tormozlovchi kuch yuqoriga.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "0,5 m sterjen 1 T maydonda (v ⊥ B) relslarda 4 m/s o‘zgarmas tezlik bilan tortilmoqda, zanjir qarshiligi 2 Ω. 5 s da zanjirda qancha issiqlik ajraladi?",
+   "A": "5 J",
+   "B": "10 J",
+   "C": "2 J",
+   "D": "20 J",
+   "kalit": "B",
+   "izoh": "Ei = 2 V, I = 1 A, Q = I²Rt = 1·2·5 = 10 J — tashqi kuch ishi FAvt = 0,5·4·5 = 10 J ga teng (energiya saqlanadi).",
+   "manba_bet": "612",
+   "tekshiruv": "(1*0.5*4)**2/2*5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "100 o‘ramli ramka (S = 0,02 m²) 0,1 T maydonda 5 ayl/s chastota bilan aylanmoqda. Ramka chiziqlarga tik holatdan chorak aylanishda hosil bo‘lgan o‘rtacha EYK qanday?",
+   "A": "0,04 V",
+   "B": "1 V",
+   "C": "4 V",
+   "D": "8 V",
+   "kalit": "C",
+   "izoh": "Chorak aylanish vaqti T/4 = 0,05 s, ΔΦ = BS = 2·10⁻³ Wb, Ei = NΔΦ/Δt = 100·2·10⁻³/0,05 = 4 V; 8 V — yarim aylanishdagi 2BS olingan.",
+   "manba_bet": "605",
+   "tekshiruv": "100*0.1*0.02/0.05"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda relslardagi sterjen (l = 0,2 m, B = 0,5 T, v ⊥ B) tezligi va unga ta’sir etuvchi Amper kuchi berilgan. Zanjir qarshiligi qanday?",
+   "A": "2 Ω",
+   "B": "5 Ω",
+   "C": "0,2 Ω",
+   "D": "0,02 Ω",
+   "kalit": "C",
+   "izoh": "FA = B²l²v/R ⇒ R = B²l²v/FA = 0,25·0,04·1/0,05 = 0,2 Ω; 5 Ω — nisbat teskari olingan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.5**2*0.2**2*1/0.05",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v, m/s",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "FA, N",
+      "0,05",
+      "0,1",
+      "0,15"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Fikrlar: I) EYK oqimning o‘zgarishiga bog‘liq; II) B′ har doim tashqi B ga qarshi; III) oqib o‘tgan zaryad magnit tezligiga bog‘liq emas; IV) uzuq halqada EYK hosil bo‘lmaydi. Qaysilari to‘g‘ri?",
+   "A": "I, III va IV",
+   "B": "I va III",
+   "C": "II va IV",
+   "D": "I va II",
+   "kalit": "B",
+   "izoh": "II noto‘g‘ri — oqim kamayganda B′ tashqi B bilan bir yo‘nalishda; IV noto‘g‘ri — uzuq halqada EYK bor, faqat tok yo‘q.",
+   "manba_bet": "608",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tomoni 0,1 m kvadrat ramka 0,5 m/s tezlik bilan kengligi 0,3 m bo‘lgan maydonli sohani kesib o‘tadi (v ⊥ B). Ramkada jami necha sekund tok oqadi?",
+   "A": "0,8 s",
+   "B": "0,4 s",
+   "C": "0,2 s",
+   "D": "0,6 s",
+   "kalit": "B",
+   "izoh": "Tok faqat kirish (a/v = 0,2 s) va chiqish (0,2 s) paytida oqadi; to‘liq ichkarida oqim o‘zgarmaydi. Jami 0,4 s; 0,8 s — sohada bo‘lgan butun vaqt.",
+   "manba_bet": "606",
+   "tekshiruv": "2*0.1/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil o‘zgaruvchan maydonda turgan simli halqa o‘rniga shu simdan (kesimi bir xil) radiusi 2 marta katta halqa qo‘yildi. Induksion tok qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "4 marta ortadi",
+   "D": "2 marta kamayadi",
+   "kalit": "A",
+   "izoh": "EYK yuzaga (r² ga), qarshilik sim uzunligiga (r ga) proporsional: I ∼ r²/r = r, ya’ni 2 marta ortadi.",
+   "manba_bet": "606",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vertikal relslarda 20 g massali sterjen o‘zgarmas 3 m/s tezlik bilan tushmoqda (magnit tormozlanish, ishqalanish yo‘q). Zanjirda har sekundda qancha issiqlik ajraladi (g = 10 m/s²)?",
+   "A": "0,6 W",
+   "B": "0,09 W",
+   "C": "0,2 W",
+   "D": "0,06 W",
+   "kalit": "A",
+   "izoh": "Tekis harakatda FA = mg, issiqlik quvvati P = mgv = 0,02·10·3 = 0,6 W; 0,09 W — mv²/2 hisoblangan.",
+   "manba_bet": "612",
+   "tekshiruv": "0.02*10*3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "100 o‘ramli g‘altak (S = 20 sm², R = 5 Ω) 0,05 T maydonda o‘qi B ga parallel turibdi. G‘altak 60° ga burildi. G‘altakdan qancha zaryad oqib o‘tgan?",
+   "A": "1,73 mC",
+   "B": "2 mC",
+   "C": "0,01 mC",
+   "D": "1 mC",
+   "kalit": "D",
+   "izoh": "ΔΦ = BS(1 − cos 60°) = BS/2, Δq = NΔΦ/R = 100·0,05·2·10⁻³·0,5/5 = 1 mC; 1,73 mC — sin 60° olingan.",
+   "manba_bet": "606",
+   "tekshiruv": "100*0.05*20e-4*(1-cos(radians(60)))/5*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Relslardagi 0,2 m sterjenga boshlang‘ich tezlik berildi, u 0,5 T vertikal maydonda 0,4 m yurib to‘xtadi. Zanjir qarshiligi 0,1 Ω. Zanjirdan qancha zaryad oqib o‘tgan?",
+   "A": "0,1 C",
+   "B": "0,04 C",
+   "C": "4 C",
+   "D": "0,4 C",
+   "kalit": "D",
+   "izoh": "Sterjen ΔS = lΔx = 0,08 m² yuza chizadi: ΔΦ = BlΔx = 0,04 Wb, Δq = ΔΦ/R = 0,4 C; 0,04 C — R ga bo‘linmagan.",
+   "manba_bet": "611",
+   "tekshiruv": "0.5*0.2*0.4/0.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 10 o‘ramli g‘altakdagi bir o‘ram orqali oqimning qiymatlari berilgan (har oraliqda oqim bir tekis o‘zgaradi). Qaysi oraliqda EYK moduli eng katta va u qanday?",
+   "A": "2–3 s da, 9 V",
+   "B": "1–2 s da, 6 V",
+   "C": "3–4 s da, 8 V",
+   "D": "3–4 s da, 0,8 V",
+   "kalit": "C",
+   "izoh": "Oraliqlarda |ΔΦ|: 0,3; 0,6; 0; 0,8 Wb. Eng kattasi 3–4 s da: Ei = 10·0,8/1 = 8 V; 2–3 s da oqim katta, lekin o‘zgarmaydi.",
+   "manba_bet": "605",
+   "tekshiruv": "10*0.8/1",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "qatorlar": [
+     [
+      "Φ, Wb",
+      "0",
+      "0,3",
+      "0,9",
+      "0,9",
+      "0,1"
+     ]
+    ]
+   }
+  }
+ ]
+}

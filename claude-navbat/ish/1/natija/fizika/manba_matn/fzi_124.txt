@@ -1,0 +1,877 @@
+mavzu_id: 802
+mavzu_kodi: fzi_124
+mavzu: Yorug'likning sinishi
+bolim: OPTIKA
+manba: UZZEHN Fizika Premium qo'llanma, 17.4 (677–681: sinish ta'rifi va sababi, sinish qonuni sin α/sin β = n2/n1, n1 sin α = n2 sin β, absolyut va nisbiy sindirish ko'rsatkichi n = c/v = √(εμ), n21 = v1/v2, optik zich va siyrak muhit, chastota o'zgarmasligi, λ = λ0/n, β(α) grafigi, yassi parallel plastinka y = d sin(α − β)/cos β, ko'rinma chuqurlik h1 = h/n, prizma θ = α + β′ − φ, θ ≈ (n − 1)φ). To'liq ichki qaytish fzi_126 ga qoldirildi
+
+# 1 Tushuncha 677
+S: Yorug'likning sinishi deb nimaga aytiladi?
++ Bir shaffof muhitdan ikkinchisiga o'tganda tarqalish yo'nalishining o'zgarishiga
+- Muhitlar chegarasidan yorug'likning birinchi muhitga qaytishiga
+- Yorug'likning to'siq chetini aylanib o'tishiga
+- Yorug'likning muhitda yutilib, kuchsizlanishiga
+I: Sinish — muhitlar chegarasida tarqalish yo'nalishining o'zgarishi. Birinchi muhitga qaytish — yorug'likning qaytishi.
+
+# 1 Sabab-oqibat 677
+S: Yorug'lik sinishining sababi nima?
++ Yorug'lik tezligi muhitga bog'liq
+- Yorug'lik chastotasi muhitda ortadi
+- Muhitlar chegarasida yorug'lik yutiladi
+- Yorug'lik nurlari bir-biriga ta'sir qiladi
+I: Qo'llanmaga ko'ra sinish sababi — yorug'lik tezligining muhitga bog'liqligi. Chastota esa o'zgarmaydi.
+
+# 1 Tushuncha 678
+S: Sinish burchagi qaysi chiziqlar orasidagi burchak?
++ Singan nur va tushish nuqtasiga o'tkazilgan normal orasidagi
+- Singan nur va muhitlar chegarasi orasidagi
+- Singan nur va tushgan nur orasidagi
+- Singan nur va qaytgan nur orasidagi
+I: Barcha burchaklar normaldan o'lchanadi: sinish burchagi β — singan nur bilan normal orasidagi burchak.
+
+# 1 Fakt 678
+S: Yorug'likning sinish qonuni qaysi formula bilan ifodalanadi?
++ Sinuslar nisbati sin α/sin β ikkinchi va birinchi muhit ko'rsatkichlari nisbati n2/n1 ga teng
+- Sinuslar nisbati sin α/sin β birinchi va ikkinchi muhit ko'rsatkichlari nisbati n1/n2 ga teng
+- Burchaklarning o'zi nisbati α/β ko'rsatkichlar nisbati n2/n1 ga teng
+- Sinuslar ko'paytmasi sin α·sin β ko'rsatkichlar nisbati n2/n1 ga teng
+I: Tushish burchagi sinusining sinish burchagi sinusiga nisbati n21 = n2/n1 ga teng; boshqacha yozuvi n1 sin α = n2 sin β.
+
+# 1 Fakt 678
+S: Muhitning absolyut sindirish ko'rsatkichi qanday aniqlanadi?
++ Vakuumdagi tezlikni muhitdagi tezlikka bo'lib: n = c/v
+- Muhitdagi tezlikni vakuumdagi tezlikka bo'lib: n = v/c
+- Vakuumdagi va muhitdagi tezliklarni ko'paytirib
+- Muhitdagi to'lqin uzunligini vakuumdagisiga bo'lib
+I: Absolyut sindirish ko'rsatkichi — vakuumdagi tezlikning muhitdagi tezlikka nisbati. v/c — teskari nisbat, u 1 dan kichik chiqadi.
+
+# 1 Fakt 678
+S: Vakuum va havoning sindirish ko'rsatkichi nimaga teng deb olinadi?
++ 1 ga
+- 0 ga
+- 4/3 ga
+- 1,5 ga
+I: Vakuum va havo uchun n = 1, boshqa shaffof muhitlarda n > 1. 4/3 — suv uchun.
+
+# 1 Fakt 678
+S: Qo'llanmada suvning sindirish ko'rsatkichi qancha deb berilgan?
++ 4/3
+- 3/4
+- 3/2
+- 2/3
+I: Suv uchun n = 4/3 ≈ 1,33. 3/4 — teskari kasr, 3/2 — misoldagi shisha uchun.
+
+# 1 Fakt 678
+S: Sindirish ko'rsatkichining SI dagi birligi qanday?
++ O'lchamsiz kattalik
+- m/s
+- Gradus
+- 1/m
+I: n ikki tezlik nisbati, shuning uchun o'lchamsiz.
+
+# 1 Tushuncha 678
+S: Qaysi muhit optik zichroq deyiladi?
++ Sindirish ko'rsatkichi kattaroq, yorug'lik sekinroq tarqaladigan muhit
+- Sindirish ko'rsatkichi kichikroq, yorug'lik tezroq tarqaladigan muhit
+- Massa zichligi kattaroq bo'lgan har qanday muhit
+- Yorug'likni ko'proq qaytaradigan muhit
+I: n katta muhit optik zichroq, unda yorug'lik sekinroq tarqaladi. Optik zichlik massa zichligi bilan bir xil narsa emas.
+
+# 1 Tushuncha 678
+S: Optik siyrakroq muhitdan zichroq muhitga o'tgan nur qanday sinadi?
++ Normalga yaqinlashadi (β < α)
+- Normaldan uzoqlashadi (β > α)
+- Sinmay o'tadi (β = α)
+- Chegara bo'ylab ketadi (β = 90°)
+I: Siyrakdan zichga o'tganda β < α — nur normalga yaqinlashadi. Zichdan siyrakka o'tganda aksincha.
+
+# 1 Tushuncha 678
+S: Optik zichroq muhitdan siyrakroq muhitga o'tgan nur qanday sinadi?
++ Normaldan uzoqlashadi
+- Normalga yaqinlashadi
+- Doim normal bo'ylab ketadi
+- Doim to'la qaytadi
+I: Zichdan siyrakka o'tganda β > α, singan nur normaldan uzoqlashadi.
+
+# 1 Fakt 678
+S: Yorug'lik bir muhitdan ikkinchisiga o'tganda qaysi kattalik o'zgarmaydi?
++ Chastota
+- Tezlik
+- To'lqin uzunligi
+- Tarqalish yo'nalishi
+I: Muhitga o'tganda chastota (rang) saqlanadi, tezlik va to'lqin uzunligi o'zgaradi.
+
+# 1 Fakt 678
+S: Nisbiy sindirish ko'rsatkichi n21 yorug'likning muhitlardagi tezliklari bilan qanday bog'langan?
++ n21 = v1/v2
+- n21 = v2/v1
+- n21 = v1·v2/c
+- n21 = c/v1
+I: n21 = n2/n1 = (c/v2)/(c/v1) = v1/v2 — tezliklarning teskari nisbati.
+
+# 1 Fakt 678
+S: Sinish qonunining birinchi qismiga ko'ra qaysi chiziqlar bir tekislikda yotadi?
++ Tushgan nur, singan nur va normal
+- Singan nur, muhitlar chegarasi va qaytgan nur
+- Tushgan nur, singan nur va muhitlar chegarasi
+- Faqat tushgan nur va normal
+I: 1) Tushgan nur, singan nur va normal bir tekislikda yotadi; 2) sinuslar nisbati o'zgarmas.
+
+# 1 Fakt 677
+S: Ikki shaffof muhit chegarasiga tushgan nur odatda qanday bo'ladi?
++ Bir qismi qaytadi, qolgani sinib ikkinchi muhitga o'tadi
+- Hammasi sinib ikkinchi muhitga o'tadi
+- Hammasi qaytib birinchi muhitga qaytadi
+- Hammasi chegarada yutiladi
+I: Qo'llanmaga ko'ra chegaraga tushgan nur odatda ikkiga ajraladi: bir qismi qaytadi, qolgani sinadi.
+
+# 1 Fakt 679
+S: Yassi parallel plastinkadan o'tgan nur qanday chiqadi?
++ Tushgan nurga parallel, lekin yon tomonga siljigan
+- Tushgan nurga perpendikulyar
+- Tushgan nur bilan bir to'g'ri chiziqda, siljimay
+- Plastinka asosi tomonga og'ib
+I: Nur ikki marta sinib, tushgan burchagi ostida, dastlabki yo'nalishiga parallel, lekin y ga siljib chiqadi.
+
+# 1 Fakt 679
+S: Suv to'ldirilgan idish tubiga tik qaralganda tub qanday ko'rinadi?
++ Haqiqiydan sayozroq (h/n chuqurlikda)
+- Haqiqiydan chuqurroq (nh chuqurlikda)
+- Haqiqiy chuqurlikda
+- Ikki baravar sayozroq
+I: Sinish tufayli tub n marta sayozroq ko'rinadi: h1 = h/n.
+
+# 1 Fakt 679
+S: Havodagi shisha uchburchakli prizma nurni qaysi tomonga og'diradi?
++ Prizmaning katta asosi tomonga
+- Prizmaning sindiruvchi burchagi (uchi) tomonga
+- Og'dirmaydi, faqat siljitadi
+- Doimo nur kelgan tomonga qaytaradi
+I: Havodagi shisha prizma nurni katta asosi tomonga og'diradi.
+
+# 1 Tushuncha 679
+S: Prizmadagi og'ish burchagi θ qaysi yo'nalishlar orasidagi burchak?
++ Nurning prizmaga kirguncha va chiqqandan keyingi yo'nalishlari orasidagi
+- Prizmaning ikki sindiruvchi yog'i orasidagi
+- Nur va prizma asosi orasidagi
+- Tushish va sinish burchaklari orasidagi
+I: Og'ish burchagi — prizmaga kirguncha va undan chiqqandan keyingi yo'nalishlar orasidagi burchak. Yoqlar orasidagi burchak — sindiruvchi burchak φ.
+
+# 1 Fakt 678
+S: Absolyut sindirish ko'rsatkichi muhitning dielektrik va magnit singdiruvchanligi bilan qanday bog'langan?
++ ε va μ ko'paytmasidan olingan kvadrat ildizga teng
+- ε va μ ning ko'paytmasiga teng
+- ε ning μ ga nisbatiga teng
+- ε va μ ko'paytmasi ildiziga teskari kattalikka teng
+I: Qo'llanmada n = c/v = √(εμ). 1/√(εμ) — v/c nisbatini ifodalaydi.
+
+# 2 Masala 678
+S: Shishaning sindirish ko'rsatkichi 1,5. Yorug'likning shishadagi tezligi qancha?
++ 2·10⁸ m/s
+- 4,5·10⁸ m/s
+- 1,5·10⁸ m/s
+- 3·10⁸ m/s
+I: v = c/n = 3·10⁸/1,5 = 2·10⁸ m/s. 4,5·10⁸ m/s — c ni n ga ko'paytirish xatosi.
+T: 3e8/1.5
+
+# 2 Masala 678
+S: Yorug'likning suvdagi tezligini toping (n = 4/3).
++ 2,25·10⁸ m/s
+- 4·10⁸ m/s
+- 2·10⁸ m/s
+- 1,33·10⁸ m/s
+I: v = c/n = 3·10⁸·3/4 = 2,25·10⁸ m/s. 4·10⁸ m/s — c·n.
+T: 3e8*3/4
+
+# 2 Masala 678
+S: Yorug'likning muhitdagi tezligi 1,25·10⁸ m/s. Muhitning absolyut sindirish ko'rsatkichi qancha?
++ 2,4
+- 0,42
+- 1,25
+- 3,75
+I: n = c/v = 3·10⁸/1,25·10⁸ = 2,4. 0,42 — v/c nisbati.
+T: 3/1.25
+
+# 2 Masala 678
+S: Shishaning sindirish ko'rsatkichi 1,5, suvniki 4/3. Suvning shishaga nisbatan nisbiy sindirish ko'rsatkichi qancha?
++ ≈ 0,89
+- 1,125
+- 2
+- 0,75
+I: n21 = n2/n1 = (4/3)/1,5 ≈ 0,89. 1,125 — shishaning suvga nisbatan ko'rsatkichi.
+T: (4/3)/1.5
+
+# 2 Masala 678
+S: Nur havodan shaffof muhitga o'tganda sin α = 0,8, sin β = 0,5 bo'ldi. Muhitning sindirish ko'rsatkichi qancha?
++ 1,6
+- 0,625
+- 1,3
+- 0,4
+I: n = sin α/sin β = 0,8/0,5 = 1,6. 0,625 — nisbatni teskari olish.
+T: 0.8/0.5
+
+# 2 Masala 678
+S: Nur havodan suvga 30° tushish burchagi bilan o'tdi (n = 4/3). Sinish burchagining sinusi qancha?
++ 0,375
+- 0,667
+- 0,5
+- 0,25
+I: sin β = sin α/n = 0,5·3/4 = 0,375. 0,667 — sin α ga n ni ko'paytirish.
+T: 0.5*3/4
+
+# 2 Masala 679
+S: Hovuz chuqurligi 2 m. Suv sirtidan tik qaralganda hovuz tubi qanday chuqurlikda ko'rinadi (n = 4/3)?
++ 1,5 m
+- 2,67 m
+- 2 m
+- 1,33 m
+I: h1 = h/n = 2·3/4 = 1,5 m. 2,67 m — h·n, tub chuqurroq ko'rinadi deb o'ylash.
+T: 2*3/4
+
+# 2 Masala 679
+S: Shisha prizmaning sindiruvchi burchagi 6°, sindirish ko'rsatkichi 1,5. Prizma nurni qanchaga og'diradi?
++ 3°
+- 9°
+- 4°
+- 6°
+I: Kichik burchakda θ ≈ (n − 1)φ = 0,5·6° = 3°. 9° — n·φ.
+T: (1.5-1)*6
+
+# 2 Tushuncha 678
+S: Chastotasi 5·10¹⁴ Hz bo'lgan yorug'lik havodan suvga o'tdi. Suvdagi chastota qancha?
++ 5·10¹⁴ Hz
+- 6,67·10¹⁴ Hz
+- 3,75·10¹⁴ Hz
+- 2,5·10¹⁴ Hz
+I: Muhitga o'tganda chastota o'zgarmaydi; o'zgaradigani tezlik va to'lqin uzunligi.
+T: 5e14
+
+# 2 Masala 678
+S: Vakuumda to'lqin uzunligi 600 nm bo'lgan yorug'lik sindirish ko'rsatkichi 1,5 bo'lgan shishaga o'tdi. Shishadagi to'lqin uzunligi qancha?
++ 400 nm
+- 900 nm
+- 600 nm
+- 300 nm
+I: λ = λ0/n = 600/1,5 = 400 nm. 900 nm — λ0·n.
+T: 600/1.5
+
+# 2 Sabab-oqibat 681
+S: Suvga qiya botirilgan tayoqcha suv sirtida singandek ko'rinadi. Bunga nima sabab?
++ Suvdan havoga chiqayotgan nurlarning sinishi
+- Nurlarning suv sirtidan tarqoq qaytishi
+- Yorug'lik chastotasining suvda o'zgarishi
+- Tayoqchaning suvda haqiqatan egilishi
+I: Suvdagi qismdan kelayotgan nurlar chegarada sinadi, shuning uchun u yuqoriroqda ko'rinadi va tayoqcha singandek tuyuladi.
+
+# 2 Tushuncha 678
+S: Nur havodan shishaga 40° tushish burchagi bilan tushdi. Sinish burchagi qaysi biri bo'lishi mumkin?
++ 25°
+- 40°
+- 55°
+- 90°
+I: Siyrakdan zichga o'tganda β < α, faqat 25° bu shartga mos. 40° — sinmaslik, 55° — zichdan siyrakka o'tish holi.
+
+# 2 Tushuncha 678
+S: Nur shishadan havoga 20° tushish burchagi bilan chiqmoqda. Sinish burchagi qaysi biri bo'lishi mumkin?
++ 31°
+- 13°
+- 20°
+- 0°
+I: Zichdan siyrakka o'tganda β > α, demak faqat 31° mos. 13° — havodan shishaga o'tish holi.
+
+# 2 Masala 678
+S: Yorug'likning birinchi muhitdagi tezligi 2,4·10⁸ m/s, ikkinchisida 2·10⁸ m/s. Ikkinchi muhitning birinchisiga nisbatan sindirish ko'rsatkichi qancha?
++ 1,2
+- 0,83
+- 1,25
+- 1,5
+I: n21 = v1/v2 = 2,4/2 = 1,2. 0,83 — tezliklarning to'g'ri nisbati, 1,5 — ikkinchi muhitning absolyut ko'rsatkichi.
+T: 2.4/2
+
+# 2 Taqqoslash 678
+S: Ikki muhitning sindirish ko'rsatkichlari 1,33 va 1,5. Qaysi muhit optik zichroq va qaysi birida yorug'lik tezroq tarqaladi?
++ 1,5 li muhit zichroq, 1,33 li muhitda tezroq
+- 1,33 li muhit zichroq, 1,5 li muhitda tezroq
+- 1,5 li muhit zichroq va unda tezroq
+- 1,33 li muhit zichroq va unda tezroq
+I: n katta muhit optik zichroq, v = c/n bo'lgani uchun unda yorug'lik sekinroq; tezroq tarqaladigan muhit 1,33 li.
+
+# 2 Tushuncha 678
+S: Ikkinchi muhitning birinchisiga nisbatan sindirish ko'rsatkichi 1 ga teng. Nur ular chegarasidan qanday o'tadi?
++ Sinmay o'tadi (β = α)
+- Normalga yaqinlashadi
+- Normaldan uzoqlashadi
+- To'la qaytadi
+I: n21 = 1 bo'lsa sin α = sin β, ya'ni β = α — nur yo'nalishi o'zgarmaydi.
+
+# 2 Tushuncha 679
+S: Nur havodagi yassi parallel shisha plastinkaga 35° tushish burchagi bilan tushdi. Plastinkadan havoga chiqqan nur normal bilan qanday burchak hosil qiladi?
++ 35°
+- 0°
+- 55°
+- 70°
+I: Plastinkadan chiqqan nur tushgan nurga parallel, ya'ni tushgan burchagi ostida — 35° chiqadi.
+
+# 2 Masala 678
+S: Muhitning dielektrik singdiruvchanligi 4, magnit singdiruvchanligi 1. Uning sindirish ko'rsatkichi qancha?
++ 2
+- 4
+- 16
+- 0,5
+I: n = √(εμ) = √4 = 2. 4 — ildizni unutish.
+T: (4*1)**0.5
+
+# 2 Masala 678
+S: Yorug'lik suvda vakuumdagidan necha marta sekin tarqaladi (n = 4/3)?
++ ≈ 1,33 marta
+- ≈ 0,75 marta
+- 3 marta
+- 4 marta
+I: c/v = n = 4/3 ≈ 1,33. 0,75 — v/c nisbati.
+T: 4/3
+
+# 2 Masala 678
+S: Yorug'likning shaffof muhitdagi tezligi vakuumdagidan 2 marta kichik. Muhitning absolyut sindirish ko'rsatkichi qancha?
++ 2
+- 0,5
+- 1
+- 4
+I: n = c/v = 2. 0,5 — v/c nisbati.
+T: 2
+
+# 3 Masala 678
+S: Nur havodan sindirish ko'rsatkichi 1,2 bo'lgan muhitga 37° tushish burchagi bilan tushdi (sin 37° = 0,6). Sinish burchagi qancha?
++ 30°
+- 37°
+- ≈ 46°
+- ≈ 31°
+I: sin β = 0,6/1,2 = 0,5, β = 30°. ≈ 46° — sin β = 0,6·1,2 (zichdan siyrakka o'tish formulasi), ≈ 31° — 37°/1,2.
+T: degrees(asin(0.6/1.2))
+
+# 3 Masala 678
+S: Yorug'likning shishadagi (n = 1,5) to'lqin uzunligi 500 nm. Uning vakuumdagi to'lqin uzunligi qancha?
++ 750 nm
+- ≈ 333 nm
+- 500 nm
+- 1 000 nm
+I: λ0 = nλ = 1,5·500 = 750 nm. ≈ 333 nm — λ ni yana n ga bo'lish.
+T: 1.5*500
+
+# 3 Masala 678
+S: Ikki moddaning sindirish ko'rsatkichlari 2,4 va 1,5. Birinchi moddadagi yorug'lik tezligining ikkinchisidagi tezlikka nisbati qancha?
++ 0,625
+- 1,6
+- 0,9
+- 3,6
+I: v = c/n bo'lgani uchun v1/v2 = n2/n1 = 1,5/2,4 = 0,625. 1,6 — ko'rsatkichlarning to'g'ri nisbati.
+T: 1.5/2.4
+
+# 3 Masala 681
+S: Nur shisha sirtiga sirt bilan 60° burchak hosil qilib tushdi (n = 1,6). Sinish burchagining sinusi qancha?
++ ≈ 0,31
+- ≈ 0,54
+- 0,8
+- 0,5
+I: Tushish burchagi 90° − 60° = 30°: sin β = 0,5/1,6 ≈ 0,31. ≈ 0,54 — 60° ni tushish burchagi deb olish.
+T: 0.5/1.6
+
+# 3 Masala 678
+S: Nur havodan sindirish ko'rsatkichi 1,6 bo'lgan shishaga 53° tushish burchagi bilan tushdi (sin 53° = 0,8). Sinish burchagi qancha?
++ 30°
+- 37°
+- 53°
+- 60°
+I: sin β = 0,8/1,6 = 0,5, β = 30°. 37° — sin β = 0,6 (n ni hisobga olmay 53° ning to'ldiruvchisi).
+T: 30
+
+# 3 Masala 678
+S: Nur suvdan havoga 30° tushish burchagi bilan chiqmoqda (n = 4/3). Sinish burchagining sinusi qancha?
++ ≈ 0,67
+- 0,375
+- 0,5
+- 0,75
+I: n sin α = sin β: sin β = 4/3·0,5 ≈ 0,67. 0,375 — havodan suvga o'tish formulasini qo'llash.
+T: 4/3*0.5
+
+# 3 Masala 678
+S: Nur shishadan (n = 1,5) suvga (n = 4/3) o'tmoqda, sin α = 0,6. Sinish burchagining sinusi qancha?
++ 0,675
+- ≈ 0,53
+- 0,6
+- 0,9
+I: n1 sin α = n2 sin β: sin β = 1,5·0,6·3/4 = 0,675. ≈ 0,53 — ko'rsatkichlar nisbatini teskari olish.
+T: 1.5*0.6*3/4
+
+# 3 Masala 678
+S: Yorug'likning birinchi muhitdagi tezligi 2,25·10⁸ m/s, ikkinchisida 2·10⁸ m/s. Tushish burchagi sinusi 0,6 bo'lsa, sinish burchagining sinusi qancha?
++ ≈ 0,53
+- 0,675
+- 0,6
+- ≈ 0,45
+I: sin α/sin β = v1/v2: sin β = 0,6·2/2,25 ≈ 0,53. 0,675 — tezliklar nisbatini teskari olish.
+T: 0.6*2/2.25
+
+# 3 Masala 678
+S: Nur havodan shaffof muhitga 50° tushish burchagi bilan tushib, 30° sinish burchagi ostida sindi. Nur dastlabki yo'nalishidan qanchaga og'gan?
++ 20°
+- 80°
+- 30°
+- 50°
+I: Og'ish α − β = 50° − 30° = 20°. 80° — burchaklarni qo'shish.
+T: 50-30
+
+# 3 Masala 679
+S: Ko'lga tik qaraganda tosh suv sirtidan 0,9 m chuqurlikda ko'rinadi (n = 4/3). Tosh haqiqatda qanday chuqurlikda?
++ 1,2 m
+- 0,675 m
+- 0,9 m
+- 1,8 m
+I: h = n·h1 = 4/3·0,9 = 1,2 m. 0,675 m — ko'rinma chuqurlikni yana n ga bo'lish.
+T: 4/3*0.9
+
+# 3 Masala 678
+S: Bir xil yorug'likning suvdagi (n = 4/3) to'lqin uzunligi shishadagidan (n = 1,5) necha marta katta?
++ 1,125 marta
+- ≈ 0,89 marta
+- 2 marta
+- O'zgarmaydi
+I: λ = λ0/n: λsuv/λshisha = 1,5/(4/3) = 1,125. 0,89 — nisbatni teskari olish.
+T: 1.5/(4/3)
+
+# 3 Masala 679
+S: Kichik sindiruvchi burchagi 4° bo'lgan prizma nurni 2,4° ga og'dirdi. Prizma moddasining sindirish ko'rsatkichi qancha?
++ 1,6
+- 0,6
+- 1,67
+- 2,4
+I: θ = (n − 1)φ: n − 1 = 2,4/4 = 0,6, n = 1,6. 0,6 — 1 ni qo'shishni unutish, 1,67 — φ/θ.
+T: 2.4/4+1
+
+# 3 Masala 678
+S: Yorug'lik sindirish ko'rsatkichi 1,5 bo'lgan shishada 1 m yo'lni qancha vaqtda bosib o'tadi?
++ 5 ns
+- 3,3 ns
+- 2 ns
+- 4,5 ns
+I: v = c/n = 2·10⁸ m/s, t = 1/(2·10⁸) = 5·10⁻⁹ s. 3,3 ns — vakuumdagi vaqt.
+T: 1/(3e8/1.5)*1e9
+
+# 3 Masala 678
+S: Birinchi muhitning absolyut sindirish ko'rsatkichi 1,2, ikkinchisiniki 1,6. Birinchi muhitning ikkinchisiga nisbatan sindirish ko'rsatkichi qancha?
++ 0,75
+- ≈ 1,33
+- 1,92
+- 0,4
+I: n12 = n1/n2 = 1,2/1,6 = 0,75. ≈ 1,33 — ikkinchi muhitning birinchisiga nisbatan ko'rsatkichi n21.
+T: 1.2/1.6
+
+# 3 Taqqoslash 678
+S: Yorug'lik havodan suvga o'tganda uning tezligi, to'lqin uzunligi va chastotasi qanday o'zgaradi?
++ Tezlik va to'lqin uzunligi kamayadi, chastota o'zgarmaydi
+- Tezlik kamayadi, to'lqin uzunligi va chastota o'zgarmaydi
+- Tezlik va chastota kamayadi, to'lqin uzunligi o'zgarmaydi
+- Uchala kattalik ham n marta kamayadi
+I: n katta muhitda tezlik ham, to'lqin uzunligi ham kichik; chastota (rang) saqlanadi.
+
+# 3 Masala 678
+S: Ikkinchi muhitning birinchisiga nisbatan sindirish ko'rsatkichi 1,2, birinchi muhitning absolyut sindirish ko'rsatkichi 1,25. Ikkinchi muhitning absolyut sindirish ko'rsatkichi qancha?
++ 1,5
+- ≈ 1,04
+- 0,96
+- 2,45
+I: n21 = n2/n1, n2 = 1,2·1,25 = 1,5. ≈ 1,04 — 1,25/1,2.
+T: 1.2*1.25
+
+# 3 Tushuncha 678
+S: Nur suvdan (n = 1,33) shishaga (n = 1,5) qiya o'tmoqda. Singan nur qanday yo'naladi?
++ Normalga yaqinlashadi, chunki shisha optik zichroq
+- Normaldan uzoqlashadi, chunki suv suyuqlik
+- Sinmaydi, chunki ikkalasi ham shaffof
+- Normaldan uzoqlashadi, chunki shishada yorug'lik sekinroq
+I: Ikkinchi muhit (shisha) optik zichroq bo'lgani uchun β < α. Agregat holat ahamiyatsiz, faqat n solishtiriladi.
+
+# 3 Masala 678
+S: Nur havodan sindirish ko'rsatkichi 1,6 bo'lgan shishaga 53° tushish burchagi bilan tushdi (sin 53° = 0,8). Shishada nur dastlabki yo'nalishidan qanchaga og'adi?
++ 23°
+- 30°
+- 37°
+- 7°
+I: sin β = 0,8/1,6 = 0,5, β = 30°; og'ish α − β = 53° − 30° = 23°. 30° — sinish burchagining o'zi.
+T: 53-30
+
+# 3 Sabab-oqibat 678
+S: Oq yorug'lik shishaga o'tganda turli rangli nurlar turlicha sinadi. Bunga nima sabab?
++ Sindirish ko'rsatkichi to'lqin uzunligiga bog'liq
+- Turli rangli nurlarning chastotasi shishada turlicha o'zgaradi
+- Turli rangli nurlar shishaga turli burchak ostida tushadi
+- Shisha ba'zi ranglarni qaytarib, boshqalarini o'tkazadi
+I: n to'lqin uzunligiga ham bog'liq (dispersiya), shuning uchun bir xil α da β turlicha. Chastota muhitda o'zgarmaydi.
+
+# 3 Sabab-oqibat 681
+S: Qirg'oqdagi odam suvdagi baliqni qayerda ko'radi?
++ Haqiqiy joyidan yuqoriroqda (sayozroqda)
+- Haqiqiy joyidan chuqurroqda
+- Aynan haqiqiy joyida
+- Suv sirtida, chegarada
+I: Baliqdan kelayotgan nurlar suvdan havoga chiqishda normaldan uzoqlashadi, ularning davomi yuqoriroqda kesishadi — baliq sayozroqda ko'rinadi.
+
+# 4 Grafik/jadval 678
+S: Grafikda nur havodan shaffof muhitga o'tganda sinish burchagi sinusining tushish burchagi sinusiga bog'liqligi berilgan. Muhitning sindirish ko'rsatkichi qancha?
++ 1,6
+- 0,625
+- 1,25
+- 1,5
+R: {"tur":"grafik","x":"sin α","y":"sin β","x_min":0,"x_max":1,"y_min":0,"y_max":1,"qadam_x":0.2,"qadam_y":0.2,"chiziqlar":[{"nuqtalar":[[0,0],[0.4,0.25],[0.8,0.5],[1,0.625]],"nom":"sin β(sin α)"}]}
+I: sin β = sin α/n, grafik qiyaligi 1/n = 0,625, demak n = 1,6. 0,625 — qiyalikning o'zi.
+T: 1/0.625
+
+# 4 Grafik/jadval 678
+S: Jadvalda nur havodan shaffof moddaga o'tgandagi tushish va sinish burchaklari berilgan. Moddaning sindirish ko'rsatkichi qancha?
++ 1,5
+- ≈ 1,7
+- ≈ 0,67
+- 1,33
+R: {"tur":"jadval","ustunlar":["α","20°","40°","60°"],"qatorlar":[["β","13,2°","25,4°","35,3°"]]}
+I: n = sin α/sin β: sin 40°/sin 25,4° ≈ 0,643/0,429 ≈ 1,5 (boshqa juftlarda ham shunday). ≈ 1,7 — burchaklarning o'zini bo'lish (α/β).
+T: sin(radians(40))/sin(radians(25.4))
+
+# 4 Grafik/jadval 678
+S: Jadvalda yorug'likning turli muhitlardagi tezliklari berilgan. X moddaning absolyut sindirish ko'rsatkichi qancha?
++ ≈ 2,42
+- ≈ 0,41
+- ≈ 1,81
+- ≈ 1,61
+R: {"tur":"jadval","ustunlar":["Muhit","v, 10⁸ m/s"],"qatorlar":[["suv","2,25"],["shisha","2"],["X modda","1,24"]]}
+I: n = c/v = 3/1,24 ≈ 2,42. ≈ 1,81 — suvdagi tezlikka nisbatan, ≈ 1,61 — shishadagi tezlikka nisbatan olingan ko'rsatkich.
+T: 3/1.24
+
+# 4 Grafik/jadval 679
+S: Grafikda suyuqlik solingan idishlar tubining tik qaralgandagi ko'rinma chuqurligi h1 ning haqiqiy chuqurlik h ga bog'liqligi berilgan. Suyuqlikning sindirish ko'rsatkichi qancha?
++ ≈ 1,33
+- 0,75
+- 1,5
+- 3
+R: {"tur":"grafik","x":"h, m","y":"h₁, m","x_min":0,"x_max":4,"y_min":0,"y_max":4,"qadam_x":1,"qadam_y":1,"chiziqlar":[{"nuqtalar":[[0,0],[2,1.5],[4,3]],"nom":"h₁(h)"}]}
+I: h1 = h/n: 4 m da h1 = 3 m, n = 4/3 ≈ 1,33. 0,75 — grafik qiyaligi (1/n).
+T: 4/3
+
+# 4 Masala 679
+S: Qalinligi 3 sm bo'lgan yassi parallel shisha plastinkaga (n = 1,6) nur 53° burchak ostida tushdi (sin 53° = 0,8). Plastinkadan chiqqan nur qanchaga siljiydi?
++ ≈ 1,36 sm
+- ≈ 1,18 sm
+- ≈ 1,73 sm
+- 3 sm
+I: β = 30°; y = d sin(α − β)/cos β = 3·sin 23°/cos 30° ≈ 1,36 sm. ≈ 1,18 sm — cos β ga bo'lishni unutish.
+T: 3*sin(radians(23.13))/cos(radians(30))
+
+# 4 Masala 679
+S: Sindiruvchi burchagi 60° bo'lgan prizmaga nur 50° burchak ostida tushib, ikkinchi yog'idan 40° burchak ostida chiqdi. Og'ish burchagi qancha?
++ 30°
+- 90°
+- 150°
+- 10°
+I: θ = α + β′ − φ = 50° + 40° − 60° = 30°. 90° — φ ni ayirmaslik.
+T: 50+40-60
+
+# 4 Masala 678
+S: Yorug'lik avval 3 m qalinlikdagi suv qatlamidan (n = 4/3), keyin 2 m shishadan (n = 1,5) o'tdi. Umumiy vaqt qancha?
++ ≈ 23,3 ns
+- ≈ 16,7 ns
+- ≈ 25 ns
+- ≈ 12,5 ns
+I: t = 3/2,25·10⁸ + 2/2·10⁸ ≈ 13,3 + 10 = 23,3 ns. ≈ 16,7 ns — vakuumdagi tezlik bilan hisoblash.
+T: (3/(3e8*3/4)+2/(3e8/1.5))*1e9
+
+# 4 Masala 678
+S: Nur suvdan (n = 4/3) shishaga (n = 1,5) 45° tushish burchagi bilan o'tdi. Sinish burchagi taxminan qancha?
++ ≈ 39°
+- ≈ 52°
+- ≈ 28°
+- 45°
+I: sin β = (4/3)·0,707/1,5 ≈ 0,63, β ≈ 39°. ≈ 52° — ko'rsatkichlar nisbatini teskari olish.
+T: degrees(asin((4/3)*sin(radians(45))/1.5))
+
+# 4 Masala 678
+S: Vakuumda to'lqin uzunligi 600 nm bo'lgan yorug'likning muhitdagi to'lqin uzunligi 450 nm. Yorug'likning shu muhitdagi tezligi qancha?
++ 2,25·10⁸ m/s
+- 4·10⁸ m/s
+- 1,5·10⁸ m/s
+- 3·10⁸ m/s
+I: n = λ0/λ = 4/3, v = c/n = 2,25·10⁸ m/s. 4·10⁸ m/s — c·n.
+T: 3e8*450/600
+
+# 4 Masala 678
+S: Nur havodan sindirish ko'rsatkichi 1,5 bo'lgan shishaga tushmoqda. Sinish burchagi 30° bo'lishi uchun tushish burchagi qancha bo'lishi kerak?
++ ≈ 48,6°
+- 45°
+- ≈ 19,5°
+- 60°
+I: sin α = n sin β = 1,5·0,5 = 0,75, α ≈ 48,6°. ≈ 19,5° — sin α = 0,5/1,5 deb olish.
+T: degrees(asin(0.75))
+
+# 4 Tushuncha 679
+S: Havodagi ustma-ust qo'yilgan ikki yassi parallel plastinkaga (n = 1,5 va n = 2) nur 40° burchak ostida tushdi. Pastki plastinkadan havoga chiqqan nur normal bilan qanday burchak hosil qiladi?
++ 40°
+- n = 2 plastinkada sinish burchagiga teng
+- 40° dan kichik, chunki nur ikki marta sinadi
+- 40° dan katta, chunki ikkinchi plastinka zichroq
+I: Parallel chegaralarda n1 sin α1 = n2 sin α2 = … saqlanadi; oxirgi muhit yana havo, demak chiqish burchagi 40°.
+
+# 4 Masala 678
+S: Nur havodan shaffof muhitga 60° tushish burchagi bilan tushib, dastlabki yo'nalishidan 15° ga og'di. Muhitning sindirish ko'rsatkichi qancha?
++ ≈ 1,22
+- ≈ 1,41
+- ≈ 3,35
+- 4
+I: β = 60° − 15° = 45°, n = sin 60°/sin 45° ≈ 1,22. ≈ 3,35 — 15° ni sinish burchagi deb olish.
+T: sin(radians(60))/sin(radians(45))
+
+# 4 Masala 678
+S: Nur birinchi muhitdan ikkinchisiga o'tganda tezligi 25 % ga kamaydi. Ikkinchi muhitning birinchisiga nisbatan sindirish ko'rsatkichi qancha?
++ ≈ 1,33
+- 0,75
+- 1,25
+- 0,25
+I: v2 = 0,75v1, n21 = v1/v2 = 1/0,75 ≈ 1,33. 1,25 — foizni to'g'ridan qo'shish.
+T: 1/0.75
+
+# 4 Masala 678
+S: Nur havodan shishaga (n = 1,6) va suvga (n = 4/3) bir xil 53° tushish burchagi bilan tushdi (sin 53° = 0,8). Suvdagi sinish burchagi shishadagidan qanchaga katta?
++ ≈ 7°
+- ≈ 16°
+- ≈ 23°
+- 0°
+I: Shishada sin β = 0,5 → 30°, suvda sin β = 0,6 → ≈ 37°. Farq ≈ 7°. 0° — ikkala holda bir xil sinadi deb o'ylash.
+T: degrees(asin(0.6))-30
+
+# 4 Tushuncha 679
+S: Yassi parallel plastinkaning qalinligi 2 marta oshirildi, tushish burchagi o'zgarmadi. Nurning siljishi y qanday o'zgaradi?
++ 2 marta ortadi
+- O'zgarmaydi
+- 4 marta ortadi
+- 2 marta kamayadi
+I: y = d sin(α − β)/cos β: burchaklar o'zgarmagani uchun y qalinlik d ga to'g'ri proporsional.
+
+# 4 Masala 679
+S: Qalinligi 6 sm bo'lgan shisha kubning (n = 1,5) pastki yog'idagi nuqtaga yuqoridan tik qaralmoqda. Nuqta haqiqiy joyidan qancha yuqoriroqda ko'rinadi?
++ 2 sm
+- 4 sm
+- 3 sm
+- 9 sm
+I: h1 = h/n = 4 sm, ko'tarilish 6 − 4 = 2 sm. 4 sm — ko'rinma chuqurlikning o'zi.
+T: 6-6/1.5
+
+# 4 Masala 678
+S: Nur shishadan (n = 1,5) havoga 30° tushish burchagi bilan chiqmoqda. Sinish burchagi qancha?
++ ≈ 48,6°
+- ≈ 19,5°
+- 45°
+- 30°
+I: sin β = n sin α = 1,5·0,5 = 0,75, β ≈ 48,6°. ≈ 19,5° — havodan shishaga o'tish formulasini qo'llash.
+T: degrees(asin(0.75))
+
+# 4 Taqqoslash 678
+S: Ikki muhit uchun n21 va n12 nisbiy sindirish ko'rsatkichlari qanday bog'langan?
++ Ko'paytmasi 1 ga teng (o'zaro teskari)
+- Ular har doim o'zaro teng
+- Yig'indisi 1 ga teng
+- Ayirmasi 1 ga teng
+I: n21 = n2/n1 va n12 = n1/n2 — o'zaro teskari kattaliklar, ko'paytmasi 1 ga teng.
+
+# 4 Masala 680
+S: Nur havodan sindirish ko'rsatkichi 1,5 bo'lgan shishaga sirtga deyarli sirpanib (α ≈ 90°) tushmoqda. Sinish burchagi taxminan qancha?
++ ≈ 41,8°
+- 90°
+- 60°
+- ≈ 33,7°
+I: sin β = 1/1,5, β ≈ 41,8°: havodan shishaga o'tganda β 90° da ham atigi 41,8°. 60° — 90°/1,5.
+T: degrees(asin(1/1.5))
+
+# 4 Masala 678
+S: Nur havodan suv qatlamiga (n = 4/3), undan uning ostidagi shishaga (n = 1,5) o'tdi; chegaralar parallel. Havodagi tushish burchagi 53° (sin 53° = 0,8). Shishadagi sinish burchagi taxminan qancha?
++ ≈ 32°
+- ≈ 37°
+- ≈ 30°
+- ≈ 45°
+I: Parallel chegaralarda sin α = n sin β ketma-ket saqlanadi: sin β = 0,8/1,5 ≈ 0,53, β ≈ 32°. ≈ 37° — suvdagi sinish burchagi.
+T: degrees(asin(0.8/1.5))
+
+# 5 Masala 679
+S: Idishda 1,2 m suv (n = 4/3), uning ustida 0,6 m qalinlikdagi shaffof moy (n = 1,5) qatlami bor. Yuqoridan tik qaralganda idish tubi qanday chuqurlikda ko'rinadi?
++ 1,3 m
+- 1,8 m
+- 0,9 m
+- 1,2 m
+I: Har qatlam o'z h/n ini beradi: 1,2·3/4 + 0,6/1,5 = 0,9 + 0,4 = 1,3 m. 1,2 m — butun qalinlikni 1,5 ga bo'lish.
+T: 1.2*3/4+0.6/1.5
+
+# 5 Masala 679
+S: Baliq suv ostidan suv sirtidan 3 m balandlikda uchib turgan qushga tik yuqoriga qarayapti (n = 4/3). Qush baliqqa suv sirtidan qanday balandlikda ko'rinadi?
++ 4 m
+- 2,25 m
+- 3 m
+- 5,33 m
+I: Nur siyrakdan zichga o'tib normalga yaqinlashadi, davomi uzoqroqda kesishadi: h1 = nh = 4 m. 2,25 m — h/n formulasini teskari yo'nalishda qo'llash.
+T: 3*4/3
+
+# 5 Masala 679
+S: Sindiruvchi burchagi 40° bo'lgan shisha prizmaning (n = 1,5) birinchi yog'iga nur tik tushdi. Prizmadan chiqqan nurning og'ish burchagi taxminan qancha?
++ ≈ 35°
+- 20°
+- ≈ 75°
+- 40°
+I: Ikkinchi yoqqa tushish burchagi 40°, sin β′ = 1,5 sin 40° ≈ 0,96, β′ ≈ 75°. θ = 0° + 75° − 40° ≈ 35°. 20° — (n − 1)φ, katta burchakda yaramaydi.
+T: degrees(asin(1.5*sin(radians(40))))-40
+
+# 5 Grafik/jadval 678
+S: Grafikda nur havodan A va B muhitlarga o'tganda sin β ning sin α ga bog'liqligi berilgan. B muhitning A muhitga nisbatan sindirish ko'rsatkichi qancha?
++ ≈ 0,89
+- 1,125
+- 0,75
+- 1,5
+R: {"tur":"grafik","x":"sin α","y":"sin β","x_min":0,"x_max":1,"y_min":0,"y_max":1,"qadam_x":0.2,"qadam_y":0.2,"chiziqlar":[{"nuqtalar":[[0,0],[0.6,0.4],[0.9,0.6]],"nom":"A"},{"nuqtalar":[[0,0],[0.4,0.3],[0.8,0.6]],"nom":"B"}]}
+I: Qiyalik 1/n: nA = 0,9/0,6 = 1,5, nB = 0,8/0,6 = 4/3. nBA = nB/nA ≈ 0,89. 1,125 — A ning B ga nisbatan ko'rsatkichi.
+T: (0.8/0.6)/(0.9/0.6)
+
+# 5 Masala 678
+S: Yorug'lik havoda 30 sm yo'l bosgan vaqt ichida sindirish ko'rsatkichi 1,5 bo'lgan shishada qancha yo'l bosadi?
++ 20 sm
+- 45 sm
+- 30 sm
+- 15 sm
+I: Shishada tezlik n marta kichik: s = 30/1,5 = 20 sm. 45 sm — n ga ko'paytirish.
+T: 30/1.5
+
+# 5 Masala 679
+S: Uzunligi 1 m bo'lgan tayoqning yarmi suvga tik botirilgan (n = 4/3). Yuqoridan tik qaralganda tayoq qanday uzunlikda ko'rinadi?
++ 0,875 m
+- 1 m
+- 0,75 m
+- 1,17 m
+I: Suvdagi 0,5 m qism 0,5·3/4 = 0,375 m bo'lib ko'rinadi: 0,5 + 0,375 = 0,875 m. 0,75 m — butun tayoqni 4/3 ga bo'lish.
+T: 0.5+0.5*3/4
+
+# 5 Grafik/jadval 678
+S: O'quvchi nurni havodan bitta shaffof moddaga yuborib, to'rt marta o'lchash o'tkazdi. Qaysi o'lchashda xato qilingan?
++ 3-o'lchashda
+- 1-o'lchashda
+- 2-o'lchashda
+- 4-o'lchashda
+R: {"tur":"jadval","ustunlar":["O'lchash","α","β"],"qatorlar":[["1","20°","13,2°"],["2","40°","25,4°"],["3","50°","35,0°"],["4","60°","35,3°"]]}
+I: sin α/sin β: 1-, 2- va 4-o'lchashda 1,5 chiqadi, 3-o'lchashda sin 50°/sin 35° ≈ 1,34. To'g'risi β ≈ 30,7° bo'lishi kerak edi.
+T: 3
+
+# 5 Masala 678
+S: Chastotasi 5·10¹⁴ Hz bo'lgan yorug'likning shaffof muhitdagi to'lqin uzunligi 400 nm. Muhitning sindirish ko'rsatkichi qancha?
++ 1,5
+- ≈ 0,67
+- 1,33
+- 2
+I: λ0 = c/ν = 600 nm, n = λ0/λ = 600/400 = 1,5. ≈ 0,67 — λ/λ0 nisbati.
+T: 3e8/(400e-9*5e14)
+
+# 5 Tushuncha 679
+S: Yassi parallel plastinkada tushish burchagi 0° dan 90° ga yaqin qiymatgacha oshirilsa, nurning siljishi y qanday o'zgaradi?
++ 0 dan boshlab ortadi va plastinka qalinligi d ga yaqinlashadi
+- d dan boshlab kamayib, 0 ga yaqinlashadi
+- Doimo d ga teng bo'lib qoladi
+- 0 dan boshlab cheksiz ortadi
+I: α = 0 da y = 0; α → 90° da sin(α − β)/cos β → cos β/cos β = 1, ya'ni y → d. Siljish qalinlikdan oshmaydi.
+
+# 5 Masala 678
+S: Yorug'likning suvdagi (n = 4/3) to'lqin uzunligi 450 nm. Shu yorug'lik shishaga (n = 1,5) o'tsa, to'lqin uzunligi qancha bo'ladi?
++ 400 nm
+- ≈ 506 nm
+- 450 nm
+- 300 nm
+I: λsuv·nsuv = λshisha·nshisha = λ0: λshisha = 450·(4/3)/1,5 = 400 nm. ≈ 506 nm — nisbatni teskari olish.
+T: 450*(4/3)/1.5
+
+# 5 Masala 679
+S: Idishga suv quyilmoqda, suv sathi 0,4 sm/s tezlik bilan ko'tarilmoqda (n = 4/3). Yuqoridan tik qaralganda idish tubidagi tanga qanday tezlik bilan ko'tarilayotgandek ko'rinadi?
++ 0,1 sm/s
+- 0,3 sm/s
+- 0,4 sm/s
+- 0,53 sm/s
+I: Tanganing ko'rinma ko'tarilishi h − h/n = h/4: tezlik 0,4/4 = 0,1 sm/s. 0,3 sm/s — ko'rinma chuqurlikning ortish tezligi (h/n).
+T: 0.4*(1-3/4)
+
+# 5 Grafik/jadval 680
+S: Grafikda nur havodan shaffof moddaga o'tganda sinish burchagining tushish burchagiga bog'liqligi berilgan. Moddaning sindirish ko'rsatkichi taxminan qancha?
++ 1,6
+- ≈ 2,1
+- ≈ 2,3
+- 1,33
+R: {"tur":"grafik","x":"α, °","y":"β, °","x_min":0,"x_max":90,"y_min":0,"y_max":90,"qadam_x":10,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,0],[10,6.23],[20,12.34],[30,18.21],[40,23.69],[50,28.61],[60,32.77],[70,35.97],[80,37.99],[90,38.68]],"nom":"β(α)"},{"nuqtalar":[[0,0],[90,90]],"nom":"β = α"}]}
+I: Grafikdan α = 30° da β ≈ 18,2°: n = sin 30°/sin 18,2° ≈ 1,6. ≈ 2,3 — 90°/38,7° (burchaklar nisbati), ≈ 2,1 — 80°/38° kabi burchaklarni bo'lish.
+T: sin(radians(30))/sin(radians(18.21))
+
+# 5 Sabab-oqibat 678
+S: Suv ostidagi g'avvos qizil buyumni qanday rangda ko'radi va nima uchun?
++ Qizil, chunki rang chastotaga bog'liq va u suvda o'zgarmaydi
+- To'q sariq, chunki suvda to'lqin uzunligi qisqaradi
+- Binafsha, chunki suvda chastota ortadi
+- Qizil, chunki suvda to'lqin uzunligi o'zgarmaydi
+I: Muhitga o'tganda to'lqin uzunligi o'zgaradi, lekin chastota (rang) saqlanadi. Shuning uchun buyum qizil ko'rinadi.
+
+# 5 Masala 678
+S: Yorug'likning birinchi muhitdagi tezligi 2,4·10⁸ m/s, ikkinchisida 1,8·10⁸ m/s. Tushish burchagi 53° (sin 53° = 0,8). Sinish burchagi taxminan qancha?
++ ≈ 37°
+- ≈ 53°
+- ≈ 30°
+- Nur ikkinchi muhitga o'tmaydi
+I: sin β = sin α·v2/v1 = 0,8·0,75 = 0,6, β ≈ 37°. «O'tmaydi» — sin β = 0,8·4/3 > 1 chiqaradigan teskari nisbat xatosi.
+T: degrees(asin(0.8*1.8/2.4))
+
+# 5 Masala 678
+S: Ikkinchi muhitning birinchisiga nisbatan sindirish ko'rsatkichi 1,25, uchinchisiniki birinchisiga nisbatan 1,5. Uchinchi muhitning ikkinchisiga nisbatan sindirish ko'rsatkichi qancha?
++ 1,2
+- 1,875
+- ≈ 0,83
+- 0,25
+I: n32 = n3/n2 = (n3/n1)/(n2/n1) = 1,5/1,25 = 1,2. 1,875 — ko'rsatkichlarni ko'paytirish, ≈ 0,83 — n23.
+T: 1.5/1.25
+
+# 5 Masala 678
+S: Yorug'lik 3 sm qalinlikdagi shishadan (n = 1,5) qancha vaqtda o'tsa, suv qatlamidan (n = 4/3) ham shuncha vaqtda o'tishi uchun suv qatlami qalinligi qancha bo'lishi kerak?
++ 3,375 sm
+- 2,67 sm
+- 3 sm
+- 4 sm
+I: Vaqtlar teng: d·n bir xil, dsuv = 3·1,5/(4/3) = 3,375 sm. 2,67 sm — nisbatni teskari olish.
+T: 3*1.5/(4/3)
+
+# 5 Masala 679
+S: Kitob ustiga qo'yilgan shisha plastinka (n = 1,5) orqali tik qaralganda yozuv 1 sm yuqoriroq ko'rindi. Plastinka qalinligi qancha?
++ 3 sm
+- 1,5 sm
+- 2 sm
+- 0,67 sm
+I: Ko'tarilish d − d/n = d/3 = 1 sm, d = 3 sm. 1,5 sm — 1 sm ni n ga ko'paytirish.
+T: 1/(1-1/1.5)
+
+# 5 Masala 678
+S: Nur havodan sindirish ko'rsatkichi 1,5 bo'lgan shishaga 30° burchak bilan tushganda sinish burchagi ≈ 19,5° bo'ldi. Tushish burchagi 60° ga oshirilsa, sinish burchagi taxminan qancha bo'ladi?
++ ≈ 35,3°
+- 39°
+- ≈ 41,8°
+- ≈ 30,5°
+I: sin β = sin 60°/1,5 ≈ 0,577, β ≈ 35,3°. 39° — burchaklarni proporsional deb ikkilash; sinuslar proporsional, burchaklar emas.
+T: degrees(asin(sin(radians(60))/1.5))
+
+# 5 Masala 679
+S: Shisha prizma (n = 1,5) havoda nurni 4° ga og'diradi. Shu prizma suyuqlikka botirilganda og'ish 1° ga tushdi. Suyuqlikning sindirish ko'rsatkichi qancha (burchaklar kichik)?
++ ≈ 1,33
+- 1,25
+- 1,125
+- 1,5
+I: Havoda (1,5 − 1)φ = 4°, φ = 8°. Suyuqlikda (1,5/nc − 1)·8° = 1°, 1,5/nc = 1,125, nc ≈ 1,33. 1,125 — nisbiy ko'rsatkichning o'zi.
+T: 1.5/(1+1/8)
+
+# 5 Masala 678
+S: Nur 1-muhitdan 2-muhitga 53° tushish burchagi bilan o'tib 37° burchak bilan sindi, so'ng parallel chegaradan 3-muhitga o'tib 30° burchak bilan sindi (sin 53° = 0,8, sin 37° = 0,6). 3-muhitning 1-muhitga nisbatan sindirish ko'rsatkichi qancha?
++ 1,6
+- 1,2
+- ≈ 1,78
+- ≈ 1,33
+I: n1 sin 53° = n3 sin 30° (oraliq muhit qisqaradi): n31 = 0,8/0,5 = 1,6. ≈ 1,33 — n21, 1,2 — n32.
+T: 0.8/0.5

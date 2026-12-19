@@ -1,0 +1,1617 @@
+{
+ "mavzu_id": 726,
+ "mavzu_kodi": "fzi_048",
+ "mavzu": "Suyuqliklarning naydagi harakati. Bernulli qonuni",
+ "bolim": "SUYUQLIK VA GAZLAR MEXANIKASI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 4.8-mavzu «Suyuqlik va gaz oqimi. Uzluksizlik va Bernulli tenglamasi» (236–240-betlar); 1.10 (gorizontal otish), 3.5 (quvvat)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suyuqliklarning harakat qonunlarini va ularda harakatlanayotgan jismlarga ta’sir etuvchi kuchlarni fizikaning qaysi bo‘limi o‘rganadi?",
+   "A": "Kinematika",
+   "B": "Aerostatika",
+   "C": "Gidrostatika",
+   "D": "Gidrodinamika",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada: suyuqlik va gazlarning harakat qonunlarini gidrodinamika o‘rganadi. Gidrostatika tinch turgan suyuqlikni o‘rganadi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gazlarning harakat qonunlarini va ularda harakatlanayotgan jismlarga ta’sir etuvchi kuchlarni o‘rganadigan bo‘lim qanday ataladi?",
+   "A": "Aerostatika",
+   "B": "Aerodinamika",
+   "C": "Gidrostatika",
+   "D": "Termodinamika",
+   "kalit": "B",
+   "izoh": "Gazlar uchun gidrodinamika aerodinamika deb ataladi; aerostatika esa tinch turgan gazlarni o‘rganadi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Muayyan tezlik bilan harakatlanayotgan suyuqlik zarralari to‘plami qanday ataladi?",
+   "A": "Oqim",
+   "B": "Oqim naychasi",
+   "C": "Oqim chizig‘i",
+   "D": "Hajmiy sarf",
+   "kalit": "A",
+   "izoh": "Harakatlanayotgan zarralar to‘plami oqim deyiladi. Oqim naychasi — oqim chiziqlari bilan chegaralangan qism.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Oqim chizig‘ining har bir nuqtasida zarraning oniy tezligi qanday yo‘nalgan bo‘ladi?",
+   "A": "Oqimga qarama-qarshi",
+   "B": "Chiziqqa perpendikulyar",
+   "C": "Chiziqqa urinma bo‘ylab",
+   "D": "Doim vertikal pastga",
+   "kalit": "C",
+   "izoh": "Oqim chiziqlari — har bir nuqtasida zarraning oniy tezligi urinma bo‘ylab yo‘nalgan chiziqlar.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Oqim chiziqlari zich joylashgan sohada oqim tezligi haqida nima deyish mumkin?",
+   "A": "Tezlik zichlikka bog‘liq emas",
+   "B": "Tezlik kichik",
+   "C": "Tezlik katta",
+   "D": "Tezlik nolga teng",
+   "kalit": "C",
+   "izoh": "Oqim chiziqlari qancha zich bo‘lsa, oqim tezligi shuncha katta bo‘ladi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Oqim chiziqlari bilan chegaralangan suyuqlik qismi qanday ataladi?",
+   "A": "Tutash idish",
+   "B": "Oqim naychasi",
+   "C": "Oqim chizig‘i",
+   "D": "Pito nayi",
+   "kalit": "B",
+   "izoh": "Oqim chiziqlari bilan chegaralangan qism oqim naychasi deyiladi; zarralar uning chegarasidan chiqib keta olmaydi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kichik tezlikda suyuqlik qatlamlari aralashmasdan bir-biri ustida sirpanib oqadi. Bunday oqim qanday ataladi?",
+   "A": "Turbulent oqim",
+   "B": "Statsionar bo‘lmagan oqim",
+   "C": "Uyurmali oqim",
+   "D": "Laminar oqim",
+   "kalit": "D",
+   "izoh": "Qatlamlar aralashmasdan oqishi — laminar (qatlamli) oqim. Turbulent oqimda uyurmalar hosil bo‘ladi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qatlamlari aralashib, uyurmalar (girdoblar) hosil bo‘ladigan oqim qanday ataladi?",
+   "A": "Ideal oqim",
+   "B": "Laminar oqim",
+   "C": "Turbulent oqim",
+   "D": "Statsionar oqim",
+   "kalit": "C",
+   "izoh": "Uyurmali oqim turbulent oqim deyiladi; u tezlik kritik qiymatdan oshganda yuzaga keladi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Har bir nuqtasida tezlik vaqt o‘tishi bilan o‘zgarmaydigan oqim qanday ataladi?",
+   "A": "Tekis tezlanuvchan oqim",
+   "B": "Statsionar (barqaror) oqim",
+   "C": "Laminar oqim",
+   "D": "Turbulent oqim",
+   "kalit": "B",
+   "izoh": "Har bir nuqtada tezlik vaqt bo‘yicha o‘zgarmasa, oqim statsionar deyiladi. Laminar oqim qatlamlarning aralashmasligi bilan ta’riflanadi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday suyuqlik ideal suyuqlik deyiladi?",
+   "A": "Siqilmaydigan va ichki ishqalanishi yo‘q suyuqlik",
+   "B": "Faqat laminar oqadigan suyuqlik",
+   "C": "Zichligi suvnikiga teng suyuqlik",
+   "D": "Siqiladigan, lekin bug‘lanmaydigan suyuqlik",
+   "kalit": "A",
+   "izoh": "Ideal suyuqlik — siqilmaydigan va qovushqoqligi (ichki ishqalanishi) yo‘q suyuqlik.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Siqilmaydigan suyuqlik uchun uzluksizlik tenglamasi qaysi javobda to‘g‘ri yozilgan?",
+   "A": "S₁v₂ = S₂v₁",
+   "B": "S₁v₁² = S₂v₂²",
+   "C": "S₁v₁ = S₂v₂",
+   "D": "S₁/v₁ = S₂/v₂",
+   "kalit": "C",
+   "izoh": "Har bir kesimdan teng vaqtda teng hajm o‘tadi: S₁v₁ = S₂v₂, ya’ni tezlik kesim yuziga teskari proporsional.",
+   "manba_bet": "237",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bernulli tenglamasi oqim uchun qaysi qonunning ifodasi hisoblanadi?",
+   "A": "Massaning saqlanish qonuni",
+   "B": "Impulsning saqlanish qonuni",
+   "C": "Nyutonning uchinchi qonuni",
+   "D": "Energiyaning saqlanish qonuni",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada: Bernulli tenglamasi — oqim uchun energiyaning saqlanish qonuni. Massa saqlanishi uzluksizlik tenglamasida aks etadi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Oqim tenglamasini keltirib chiqargan D. Bernulli qaysi mamlakatlik fizik edi?",
+   "A": "Ingliz",
+   "B": "Shveysariyalik",
+   "C": "Italiyalik",
+   "D": "Fransuz",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada: Bernulli tenglamasi shveysariyalik fizik D. Bernulli nomi bilan ataladi.",
+   "manba_bet": "237",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bernulli tenglamasidagi dinamik bosim qaysi ifoda bilan topiladi?",
+   "A": "ρv²/2",
+   "B": "ρgv²",
+   "C": "ρgh",
+   "D": "ρv",
+   "kalit": "A",
+   "izoh": "Dinamik bosim — suyuqlik harakati tufayli bosim, ρv²/2. ρgh — gidrostatik bosim.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vaqt birligida kesimdan oqib o‘tgan hajm (hajmiy sarf) Sv ning SI dagi birligi qaysi?",
+   "A": "m/s",
+   "B": "m²/s",
+   "C": "m³/s",
+   "D": "kg/s",
+   "kalit": "C",
+   "izoh": "S (m²) · v (m/s) = m³/s. kg/s — massa sarfining birligi.",
+   "manba_bet": "237",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Teshigi oqimga qarshi qaragan Pito nayi qaysi bosimni o‘lchaydi?",
+   "A": "To‘la bosim p + ρv²/2",
+   "B": "Atmosfera bosimini",
+   "C": "Faqat gidrostatik bosim ρgh",
+   "D": "Faqat statik bosim p",
+   "kalit": "A",
+   "izoh": "Pito nayi to‘la bosimni o‘lchaydi; teshigi oqim chiziqlariga parallel nay statik bosimni ko‘rsatadi.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Teshigi oqim chiziqlariga parallel bo‘lgan manometr nayi qaysi bosimni ko‘rsatadi?",
+   "A": "Faqat atmosfera bosimini",
+   "B": "To‘la bosimni",
+   "C": "Dinamik bosimni",
+   "D": "Statik bosimni",
+   "kalit": "D",
+   "izoh": "Oqim chiziqlariga parallel teshikli manometr statik bosim p ni ko‘rsatadi; to‘la bosimni Pito nayi o‘lchaydi.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Keng idish tubidagi kichik teshikdan suyuqlikning otilib chiqish tezligi (Torrichelli formulasi) qaysi?",
+   "A": "v = √(2gH) — ildiz ostida 2gH",
+   "B": "v = 2gH — ildizsiz",
+   "C": "v = gH²/2 — kvadrat bilan",
+   "D": "v = √(gH/2) — ildiz ostida gH/2",
+   "kalit": "A",
+   "izoh": "S₁ ≫ S₂ bo‘lsa, v = √(2gH) — H balandlikdan erkin tushgan jism tezligi bilan bir xil.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suyuqlik yoki gazda harakatlanayotgan jismga ta’sir etuvchi peshana qarshilik kuchi qanday yo‘nalgan?",
+   "A": "Doim vertikal pastga",
+   "B": "Harakat yo‘nalishida",
+   "C": "Harakatga tik yuqoriga",
+   "D": "Harakatga qarama-qarshi",
+   "kalit": "D",
+   "izoh": "Peshana qarshilik Rx harakatga qarama-qarshi, ko‘taruvchi kuch Ry esa harakatga tik yo‘nalgan.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Samolyot qanotining sifati K qaysi ifoda bilan aniqlanadi?",
+   "A": "K = Cx/Cy (teskari nisbat)",
+   "B": "K = Cy/Cx (nisbat)",
+   "C": "K = Cy − Cx (ayirma)",
+   "D": "K = Cx · Cy (ko‘paytma)",
+   "kalit": "B",
+   "izoh": "Qanot sifati — ko‘taruvchi kuch va peshana qarshilik koeffitsiyentlari nisbati K = Cy/Cx; u qancha katta bo‘lsa, shuncha yaxshi.",
+   "manba_bet": "239",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal trubaning keng va tor qismlaridan suv oqmoqda. Qaysi qismida statik bosim kichik?",
+   "A": "Keng qismida",
+   "B": "Tor qismida",
+   "C": "Oqim yo‘nalishiga bog‘liq",
+   "D": "Ikkalasida bir xil",
+   "kalit": "B",
+   "izoh": "Tor joyda tezlik katta, p + ρv²/2 = const bo‘lgani uchun statik bosim kichik. Tez oqqan joyda bosim katta deyish — asosiy xato.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Trubaning kesim yuzi 20 sm² bo‘lgan qismida suv 1,5 m/s tezlik bilan oqmoqda. Kesim yuzi 5 sm² bo‘lgan qismida suv qanday tezlik bilan oqadi?",
+   "A": "3 m/s",
+   "B": "0,375 m/s",
+   "C": "6 m/s",
+   "D": "7,5 m/s",
+   "kalit": "C",
+   "izoh": "S₁v₁ = S₂v₂: v₂ = 20 · 1,5/5 = 6 m/s. 0,375 m/s — nisbat teskari olingan.",
+   "manba_bet": "237",
+   "tekshiruv": "20*1.5/5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Trubaning keng qismidagi diametri tor qismidagidan 3 marta katta. Keng qismida suv 0,5 m/s tezlik bilan oqsa, tor qismida tezlik qancha?",
+   "A": "0,17 m/s",
+   "B": "13,5 m/s",
+   "C": "1,5 m/s",
+   "D": "4,5 m/s",
+   "kalit": "D",
+   "izoh": "v₁d₁² = v₂d₂²: v₂ = 0,5 · 3² = 4,5 m/s. 1,5 m/s — tezlik diametrga proporsional deb olingan.",
+   "manba_bet": "237",
+   "tekshiruv": "0.5*3**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 4 sm² bo‘lgan trubadan suv 2,5 m/s tezlik bilan oqmoqda. Hajmiy sarf (sekundiga necha litr) qancha?",
+   "A": "0,1 l/s",
+   "B": "1,6 l/s",
+   "C": "1 l/s",
+   "D": "10 l/s",
+   "kalit": "C",
+   "izoh": "Sv = 4 · 10⁻⁴ · 2,5 = 10⁻³ m³/s = 1 l/s. 10 l/s — sm² ni m² ga o‘tkazishda xato.",
+   "manba_bet": "237",
+   "tekshiruv": "4e-4*2.5*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Suv 4 m/s tezlik bilan oqmoqda. Dinamik bosim qancha? Suvning zichligi 1 000 kg/m³.",
+   "A": "4 kPa",
+   "B": "16 kPa",
+   "C": "8 kPa",
+   "D": "2 kPa",
+   "kalit": "C",
+   "izoh": "ρv²/2 = 1 000 · 16/2 = 8 000 Pa = 8 kPa. 16 kPa — 2 ga bo‘lish unutilgan.",
+   "manba_bet": "238",
+   "tekshiruv": "1000*4**2/2/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Keng bakdagi suv sathi tubdagi kichik teshikdan 5 m balandda. Suv teshikdan qanday tezlik bilan otilib chiqadi? g = 10 m/s².",
+   "A": "50 m/s",
+   "B": "10 m/s",
+   "C": "100 m/s",
+   "D": "7,1 m/s",
+   "kalit": "B",
+   "izoh": "Torrichelli formulasi: v = √(2gH) = √(2 · 10 · 5) = 10 m/s. 100 m/s — ildiz olinmagan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*5)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Dinamik bosim ρv²/2 qanday birlikda o‘lchanadi?",
+   "A": "Paskalda (J/m³)",
+   "B": "Vattda (W)",
+   "C": "Joulda (J)",
+   "D": "Nyutonda (N)",
+   "kalit": "A",
+   "izoh": "kg/m³ · m²/s² = N/m² = Pa; bu hajm birligidagi kinetik energiya J/m³ bilan bir xil.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Samolyot qanoti ustida oqim chiziqlari ostidagidan zichroq. Bu qanot ustidagi havo haqida nimani bildiradi?",
+   "A": "Tezlik kichik, bosim kichik",
+   "B": "Tezlik katta, bosim kichik",
+   "C": "Tezlik katta, bosim katta",
+   "D": "Tezlik kichik, bosim katta",
+   "kalit": "B",
+   "izoh": "Zich oqim chiziqlari — katta tezlik; Bernulli tenglamasiga ko‘ra u yerda bosim kichik, shuning uchun ko‘taruvchi kuch paydo bo‘ladi.",
+   "manba_bet": "238–239",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Shlang uchini barmoq bilan qisib, suvni uzoqroqqa sachratish mumkin. Bu nimaga asoslangan?",
+   "A": "Kesim kichrayganda suv bosimi ortib, tezlik kamayadi",
+   "B": "Kesim kichrayganda hajmiy sarf ortadi",
+   "C": "Barmoq suvga qo‘shimcha energiya beradi",
+   "D": "Kesim kichrayganda suv tezligi ortadi (Sv = const)",
+   "kalit": "D",
+   "izoh": "Uzluksizlik tenglamasiga ko‘ra Sv o‘zgarmaydi: kesim kichraysa, tezlik ortadi. Hajmiy sarf esa o‘zgarmaydi.",
+   "manba_bet": "240",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima sababdan samolyot havoga ko‘tarilishda shamolga qarshi uchadi?",
+   "A": "Qarshi oqim qanot ostidagi bosimni oshiradi, energiya kam sarflanadi",
+   "B": "Qarshi shamol qanot ustidagi bosimni oshiradi",
+   "C": "Qarshi shamol samolyot og‘irligini kamaytiradi",
+   "D": "Qarshi shamolda peshana qarshilik nolga teng bo‘ladi",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada: qarshi oqim qanot ostidagi bosimni oshiradi, ko‘tarilish uchun energiya kam sarflanadi.",
+   "manba_bet": "240",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda keng idish teshigidan suvning otilib chiqish tezligining suv ustuni balandligiga bog‘liqligi berilgan. H = 3,2 m bo‘lganda tezlik qancha?",
+   "A": "8 m/s",
+   "B": "10 m/s",
+   "C": "6 m/s",
+   "D": "6,4 m/s",
+   "kalit": "A",
+   "izoh": "Grafikdan H = 3,2 m da v = 8 m/s; tekshirish: √(2 · 10 · 3,2) = 8 m/s. 6,4 m/s — bog‘lanish chiziqli deb olingan.",
+   "manba_bet": "239",
+   "tekshiruv": "(2*10*3.2)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "H, m",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 0.4,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        2
+       ],
+       [
+        0.8,
+        4
+       ],
+       [
+        1.8,
+        6
+       ],
+       [
+        3.2,
+        8
+       ],
+       [
+        5,
+        10
+       ]
+      ],
+      "nom": "v = √(2gH)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 2 sm² bo‘lgan trubadan suv 3 m/s tezlik bilan oqmoqda. 10 s da qancha massali suv oqib o‘tadi? Suvning zichligi 1 000 kg/m³.",
+   "A": "60 kg",
+   "B": "0,6 kg",
+   "C": "6 kg",
+   "D": "600 kg",
+   "kalit": "C",
+   "izoh": "m = ρSvt = 1 000 · 2 · 10⁻⁴ · 3 · 10 = 6 kg. 600 kg — sm² ni m² ga 10⁻² bilan o‘tkazish xatosi.",
+   "manba_bet": "237",
+   "tekshiruv": "1000*2e-4*3*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 10 sm² bo‘lgan trubadan suv 0,5 m/s tezlik bilan oqmoqda. 1 minutda qancha hajm suv oqib o‘tadi?",
+   "A": "0,5 l",
+   "B": "300 l",
+   "C": "30 l",
+   "D": "5 l",
+   "kalit": "C",
+   "izoh": "V = Svt = 10⁻³ · 0,5 · 60 = 0,03 m³ = 30 l. 0,5 l — vaqt sekundga o‘tkazilmagan.",
+   "manba_bet": "237",
+   "tekshiruv": "10e-4*0.5*60*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Bernulli tenglamasidagi barcha hadlar (p, ρgh, ρv²/2) qanday birlikda o‘lchanadi?",
+   "A": "Paskalda",
+   "B": "Joulda",
+   "C": "Har bir had o‘z birligida",
+   "D": "Nyutonda",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada: Bernulli tenglamasining barcha hadlari paskalda o‘lchanadi.",
+   "manba_bet": "237",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal trubada Bernulli tenglamasini yozishda qaysi had ikkala tomonda bir xil bo‘lib, qisqarib ketadi?",
+   "A": "Hech bir had qisqarmaydi, hammasi qoladi",
+   "B": "p (statik bosim)",
+   "C": "ρv²/2 (dinamik bosim)",
+   "D": "ρgh (gidrostatik bosim)",
+   "kalit": "D",
+   "izoh": "Gorizontal trubada h₁ = h₂, shuning uchun ρgh qisqaradi va p + ρv²/2 = const qoladi.",
+   "manba_bet": "237",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal trubaning ikki kesimida suv tezligi 1 m/s va 3 m/s. Shu kesimlardagi statik bosimlar farqi qancha? ρ = 1 000 kg/m³.",
+   "A": "1 kPa",
+   "B": "4 kPa",
+   "C": "8 kPa",
+   "D": "2 kPa",
+   "kalit": "B",
+   "izoh": "p₁ − p₂ = ρ(v₂² − v₁²)/2 = 1 000 · (9 − 1)/2 = 4 000 Pa. 2 kPa — tezliklar ayirmasi kvadratga oshirilgan: (3 − 1)²/2.",
+   "manba_bet": "238",
+   "tekshiruv": "1000*(3**2-1**2)/2/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Oqimda harakatlanayotgan jismga ta’sir etuvchi ko‘taruvchi kuch Ry qanday yo‘nalgan?",
+   "A": "Harakat yo‘nalishida",
+   "B": "Harakat yo‘nalishiga tik",
+   "C": "Doim Yer markaziga",
+   "D": "Harakatga qarama-qarshi",
+   "kalit": "B",
+   "izoh": "Ko‘taruvchi kuch harakatga tik, peshana qarshilik esa harakatga qarama-qarshi yo‘nalgan.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal trubaning keng va tor qismlariga tik manometr naychalari ulangan. Qaysi naychada suv ustuni balandroq?",
+   "A": "Tor qismdagi naychada",
+   "B": "Ikkala naycha ham bo‘sh bo‘ladi",
+   "C": "Ikkalasida bir xil",
+   "D": "Keng qismdagi naychada",
+   "kalit": "D",
+   "izoh": "Keng joyda tezlik kichik, statik bosim katta — naychadagi ustun baland; tor joyda ustun past.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Laminar oqim qachon turbulent oqimga o‘tadi?",
+   "A": "Oqim tezligi kritik qiymatdan oshganda",
+   "B": "Oqim tezligi kamayganda",
+   "C": "Suyuqlik ideal bo‘lganda",
+   "D": "Truba gorizontal holatga keltirilganda",
+   "kalit": "A",
+   "izoh": "Tezlik kritik qiymatdan oshsa, qatlamlar aralashib uyurmalar hosil bo‘ladi — oqim turbulent bo‘ladi.",
+   "manba_bet": "236",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda gorizontal trubaning uch kesimining yuzlari keltirilgan. Qaysi kesimda statik bosim eng kichik?",
+   "A": "3-kesimda",
+   "B": "1-kesimda",
+   "C": "Uchalasida bir xil",
+   "D": "2-kesimda",
+   "kalit": "D",
+   "izoh": "Eng tor kesimda (4 sm²) tezlik eng katta, statik bosim esa eng kichik. 1-kesimda bosim eng katta.",
+   "manba_bet": "239",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kesim",
+     "S, sm²"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "12"
+     ],
+     [
+      "2",
+      "4"
+     ],
+     [
+      "3",
+      "8"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Trubaning diametri 1,5 marta kichrayadi. Keng qismida suv 0,4 m/s tezlik bilan oqsa, tor qismida tezlik qancha?",
+   "A": "0,6 m/s",
+   "B": "0,9 m/s",
+   "C": "1,35 m/s",
+   "D": "0,27 m/s",
+   "kalit": "B",
+   "izoh": "Tezlik diametr kvadratiga teskari proporsional: 0,4 · 1,5² = 0,9 m/s. 0,6 m/s — 1,5 marta deb olingan.",
+   "manba_bet": "240",
+   "tekshiruv": "0.4*1.5**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Trubaning diametri 10 sm bo‘lgan qismida suv 0,8 m/s tezlik bilan oqmoqda. Diametri 4 sm bo‘lgan qismida tezlik qancha?",
+   "A": "2 m/s",
+   "B": "3,2 m/s",
+   "C": "0,128 m/s",
+   "D": "5 m/s",
+   "kalit": "D",
+   "izoh": "v₂ = v₁(d₁/d₂)² = 0,8 · 2,5² = 5 m/s. 2 m/s — diametrlar nisbati kvadratga oshirilmagan.",
+   "manba_bet": "237",
+   "tekshiruv": "0.8*(10/4)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Diametri 2 sm bo‘lgan trubadan suv 2 m/s tezlik bilan oqmoqda. Hajmiy sarf qancha? π ≈ 3,14.",
+   "A": "1,26 l/s",
+   "B": "0,63 l/s",
+   "C": "0,13 l/s",
+   "D": "2,5 l/s",
+   "kalit": "B",
+   "izoh": "Sv = πd²v/4 = 3,14 · 4 · 10⁻⁴ · 2/4 ≈ 6,3 · 10⁻⁴ m³/s = 0,63 l/s. 2,5 l/s — diametr radius o‘rniga olingan (πd²v).",
+   "manba_bet": "237",
+   "tekshiruv": "3.14*0.02**2/4*2*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hajmi 0,6 m³ bo‘lgan bak kesim yuzi 5 sm² trubadan 2 m/s tezlik bilan oqayotgan suv bilan to‘ldirilmoqda. Bak necha minutda to‘ladi?",
+   "A": "600 min",
+   "B": "6 min",
+   "C": "1 min",
+   "D": "10 min",
+   "kalit": "D",
+   "izoh": "Sv = 5 · 10⁻⁴ · 2 = 10⁻³ m³/s; t = 0,6/10⁻³ = 600 s = 10 min. 600 — sekund minut deb olingan.",
+   "manba_bet": "237",
+   "tekshiruv": "0.6/(5e-4*2)/60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal trubaning keng qismida suv tezligi 2 m/s, statik bosim 120 kPa. Tor qismida tezlik 6 m/s. U yerdagi statik bosim qancha? ρ = 1 000 kg/m³.",
+   "A": "104 kPa",
+   "B": "136 kPa",
+   "C": "112 kPa",
+   "D": "102 kPa",
+   "kalit": "A",
+   "izoh": "p₂ = p₁ − ρ(v₂² − v₁²)/2 = 120 − 1 000 · 32/2 · 10⁻³ = 104 kPa. 136 kPa — bosim tor joyda ortadi deb olingan.",
+   "manba_bet": "237–238",
+   "tekshiruv": "120-1000*(6**2-2**2)/2/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal trubaning keng qismi kesimi tor qismidagidan 4 marta katta, keng qismida suv tezligi 0,5 m/s. Keng va tor qismlardagi statik bosimlar farqi qancha?",
+   "A": "1 875 Pa",
+   "B": "2 000 Pa",
+   "C": "1 500 Pa",
+   "D": "3 750 Pa",
+   "kalit": "A",
+   "izoh": "v₂ = 4 · 0,5 = 2 m/s; Δp = 1 000 · (4 − 0,25)/2 = 1 875 Pa. 2 000 Pa — keng qismdagi dinamik bosim hisobga olinmagan.",
+   "manba_bet": "237–238",
+   "tekshiruv": "1000*(2**2-0.5**2)/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kesimi o‘zgarmas trubaning bir uchi ikkinchisidan 5 m yuqorida, suv statsionar oqmoqda. Pastki uchida statik bosim 200 kPa bo‘lsa, yuqori uchida qancha? g = 10 m/s².",
+   "A": "250 kPa",
+   "B": "100 kPa",
+   "C": "195 kPa",
+   "D": "150 kPa",
+   "kalit": "D",
+   "izoh": "Kesim bir xil — tezlik ham bir xil, Bernulli tenglamasidan p₂ = p₁ − ρgh = 200 − 50 = 150 kPa. 250 kPa — ishora xatosi.",
+   "manba_bet": "237",
+   "tekshiruv": "200-1000*10*5/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suv oqimiga qo‘yilgan Pito nayi va statik bosim nayi ko‘rsatishlari farqi 2 kPa. Oqim tezligi qancha? ρ = 1 000 kg/m³.",
+   "A": "0,2 m/s",
+   "B": "2 m/s",
+   "C": "4 m/s",
+   "D": "1,4 m/s",
+   "kalit": "B",
+   "izoh": "Farq dinamik bosimga teng: ρv²/2 = 2 000 Pa, v = √(2 · 2 000/1 000) = 2 m/s. 1,4 m/s — 2 ga ko‘paytirish unutilgan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*2000/1000)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Samolyotdagi Pito nayi va statik bosim nayi ko‘rsatishlari farqi 2 500 Pa. Havo zichligi 1,25 kg/m³. Samolyotning havoga nisbatan tezligi qancha?",
+   "A": "2 000 m/s",
+   "B": "45 m/s",
+   "C": "63 m/s",
+   "D": "4 000 m/s",
+   "kalit": "C",
+   "izoh": "ρv²/2 = Δp: v = √(2 · 2 500/1,25) = √4 000 ≈ 63 m/s. 4 000 m/s — ildiz olinmagan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*2500/1.25)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Keng idishdagi suv sathi yon devordagi kichik teshikdan 45 sm yuqorida. Suv teshikdan qanday tezlik bilan otilib chiqadi? g = 10 m/s².",
+   "A": "3 m/s",
+   "B": "9 m/s",
+   "C": "30 m/s",
+   "D": "2,1 m/s",
+   "kalit": "A",
+   "izoh": "v = √(2gH) = √(2 · 10 · 0,45) = 3 m/s. 30 m/s — sm m ga o‘tkazilmagan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*0.45)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Keng bakning tubidagi yuzi 2 sm² teshik ustida suv sathi 1,8 m (o‘zgarmas saqlanadi). 50 s da teshikdan qancha massali suv oqib chiqadi? g = 10 m/s².",
+   "A": "60 kg",
+   "B": "180 kg",
+   "C": "36 kg",
+   "D": "6 kg",
+   "kalit": "A",
+   "izoh": "v = √(2 · 10 · 1,8) = 6 m/s; m = ρSvt = 1 000 · 2 · 10⁻⁴ · 6 · 50 = 60 kg. 180 kg — tezlik o‘rniga H · 100 olingan.",
+   "manba_bet": "238",
+   "tekshiruv": "1000*2e-4*(2*10*1.8)**0.5*50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 10 sm² bo‘lgan nasadkadan suv 10 m/s tezlik bilan otilib chiqmoqda. Oqim quvvati qancha?",
+   "A": "1 000 W",
+   "B": "50 W",
+   "C": "500 W",
+   "D": "5 000 W",
+   "kalit": "C",
+   "izoh": "N = ρSv³/2 = 1 000 · 10⁻³ · 1 000/2 = 500 W. 1 000 W — 2 ga bo‘lish unutilgan.",
+   "manba_bet": "237",
+   "tekshiruv": "1000*10e-4*10**3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal uchayotgan samolyot qanoti ostida havo tezligi 60 m/s, ustida 70 m/s. Qanot yuzi 20 m², havo zichligi 1,2 kg/m³. Ko‘taruvchi kuch qancha?",
+   "A": "15,6 kN",
+   "B": "31,2 kN",
+   "C": "7,8 kN",
+   "D": "1,2 kN",
+   "kalit": "A",
+   "izoh": "Δp = ρ(v₁² − v₂²)/2 = 0,6 · 1 300 = 780 Pa; F = ΔpS = 15 600 N. 1,2 kN — tezliklar ayirmasi kvadratga oshirilgan (0,6 · 10² · 20).",
+   "manba_bet": "238–239",
+   "tekshiruv": "0.6*(70**2-60**2)*20/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Gorizontal trubaning kesimlari S₁ > S₃ > S₂. Shu kesimlardagi statik bosimlar qanday munosabatda?",
+   "A": "p₃ > p₁ > p₂",
+   "B": "p₂ > p₃ > p₁",
+   "C": "p₁ > p₃ > p₂",
+   "D": "p₁ = p₂ = p₃",
+   "kalit": "C",
+   "izoh": "Eng keng kesimda tezlik eng kichik, statik bosim eng katta; eng tor S₂ da bosim eng kichik: p₁ > p₃ > p₂.",
+   "manba_bet": "239",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal truba bo‘ylab statik bosimning trubaning boshidan masofaga bog‘liqligi berilgan. Trubaning qaysi qismida kesim yuzi eng kichik?",
+   "A": "3,5 m dan 5 m gacha",
+   "B": "Hamma joyda kesim bir xil",
+   "C": "0 dan 1 m gacha",
+   "D": "1,5 m dan 3 m gacha",
+   "kalit": "D",
+   "izoh": "Statik bosim eng kichik bo‘lgan joyda tezlik eng katta, demak kesim eng tor: 1,5–3 m oralig‘i. 0–1 m da bosim eng katta — kesim eng keng.",
+   "manba_bet": "238",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 100,
+    "y_max": 125,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        120
+       ],
+       [
+        1,
+        120
+       ],
+       [
+        1.5,
+        105
+       ],
+       [
+        3,
+        105
+       ],
+       [
+        3.5,
+        115
+       ],
+       [
+        5,
+        115
+       ]
+      ],
+      "nom": "p(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Keng suv minorasidagi sath yerdan 8,2 m balandda. Yerdan 1 m balandlikdagi jo‘mrak ochilsa, suv qanday tezlik bilan otilib chiqadi? g = 10 m/s².",
+   "A": "4,5 m/s",
+   "B": "144 m/s",
+   "C": "12,8 m/s",
+   "D": "12 m/s",
+   "kalit": "D",
+   "izoh": "H — jo‘mrakdan sathgacha: 8,2 − 1 = 7,2 m; v = √(2 · 10 · 7,2) = 12 m/s. 12,8 m/s — balandlik yerdan olingan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*7.2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Peshana qarshilik koeffitsiyenti 0,4, eng katta ko‘ndalang kesimi 0,5 m² bo‘lgan jism havoda 20 m/s tezlik bilan harakatlanmoqda. ρ = 1,2 kg/m³. Peshana qarshilik kuchi qancha?",
+   "A": "96 N",
+   "B": "48 N",
+   "C": "4,8 N",
+   "D": "2,4 N",
+   "kalit": "B",
+   "izoh": "Rx = Cx ρv²S/2 = 0,4 · 1,2 · 400 · 0,5/2 = 48 N. 96 N — 2 ga bo‘lish unutilgan.",
+   "manba_bet": "239",
+   "tekshiruv": "0.4*1.2*20**2*0.5/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qanot sifati K = 15. Samolyot qanotiga 6 000 N ko‘taruvchi kuch ta’sir qilsa, peshana qarshilik kuchi qancha?",
+   "A": "4 000 N",
+   "B": "600 N",
+   "C": "400 N",
+   "D": "90 000 N",
+   "kalit": "C",
+   "izoh": "K = Cy/Cx = Ry/Rx (ρ, v, S bir xil): Rx = 6 000/15 = 400 N. 90 000 N — K ga ko‘paytirilgan.",
+   "manba_bet": "239",
+   "tekshiruv": "6000/15"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Diametri 4 sm bo‘lgan trubadan suv 0,5 m/s tezlik bilan 1 soat davomida oqdi. Qancha hajm suv oqib o‘tgan? π ≈ 3,14.",
+   "A": "0,63 m³",
+   "B": "2,26 m³",
+   "C": "0,038 m³",
+   "D": "9,04 m³",
+   "kalit": "B",
+   "izoh": "V = πd²vt/4 = 3,14 · 0,0016 · 0,5 · 3 600/4 ≈ 2,26 m³. 9,04 m³ — diametr radius o‘rniga olingan.",
+   "manba_bet": "237",
+   "tekshiruv": "3.14*0.04**2/4*0.5*3600"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda trubaning uch kesimining yuzlari va ulardagi suv tezligi keltirilgan. Jadvaldagi noma’lum kesim yuzi qancha?",
+   "A": "40 sm²",
+   "B": "1,6 sm²",
+   "C": "2,5 sm²",
+   "D": "16 sm²",
+   "kalit": "C",
+   "izoh": "Sv = 10 · 2 = 20 sm² · m/s hamma kesimda bir xil: S₃ = 20/8 = 2,5 sm². 16 sm² — tezlik kesimga to‘g‘ri proporsional deb olingan.",
+   "manba_bet": "237",
+   "tekshiruv": "10*2/8",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kesim",
+     "S, sm²",
+     "v, m/s"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "10",
+      "2"
+     ],
+     [
+      "2",
+      "4",
+      "5"
+     ],
+     [
+      "3",
+      "?",
+      "8"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Silindrik idish tubidagi teshik yuzi idish kesimidan 2 marta kichik. Suv ustuni balandligi 1,2 m. Teshikdan otilib chiqish tezligi qancha? g = 10 m/s².",
+   "A": "9,8 m/s",
+   "B": "6,93 m/s",
+   "C": "4,9 m/s",
+   "D": "5,66 m/s",
+   "kalit": "D",
+   "izoh": "v₂ = √(2gH · S₁²/(S₁² − S₂²)) = √(24 · 4/3) = √32 ≈ 5,66 m/s. 4,9 m/s — S₁ ≫ S₂ bo‘lmasa ham Torrichelli formulasi qo‘llangan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*1.2*4/3)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kesimi 0,5 m² bo‘lgan bak tubidagi 2 sm² teshikdan suv oqmoqda, suv ustuni 0,8 m. Shu paytda bakdagi sath qanday tezlik bilan pasayadi? g = 10 m/s².",
+   "A": "16 mm/s",
+   "B": "0,16 mm/s",
+   "C": "4 mm/s",
+   "D": "1,6 mm/s",
+   "kalit": "D",
+   "izoh": "v₂ = √(2 · 10 · 0,8) = 4 m/s; v₁ = v₂S₂/S₁ = 4 · 2 · 10⁻⁴/0,5 = 1,6 · 10⁻³ m/s. 16 mm/s — sm² dan m² ga o‘tkazishda xato.",
+   "manba_bet": "238",
+   "tekshiruv": "4*2e-4/0.5*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Stolda turgan keng idish yon devoridagi kichik teshik sathdan 0,8 m pastda va yerdan 0,45 m balandda. Suv oqimi yerga teshik ostidagi nuqtadan qanday masofada tushadi? g = 10 m/s².",
+   "A": "1,8 m",
+   "B": "0,6 m",
+   "C": "2,4 m",
+   "D": "1,2 m",
+   "kalit": "D",
+   "izoh": "v = √(2 · 10 · 0,8) = 4 m/s, tushish vaqti t = √(2 · 0,45/10) = 0,3 s; L = vt = 1,2 m. 0,6 m — oqim tezligi √(gH) deb olingan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*0.8)**0.5*(2*0.45/10)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal trubaning keng qismidagi diametri tor qismidagidan 2 marta katta, keng qismida suv tezligi 1 m/s. Ikki qismga ulangan manometr naychalaridagi suv sathlari farqi qancha? g = 10 m/s².",
+   "A": "15 sm",
+   "B": "30 sm",
+   "C": "75 sm",
+   "D": "80 sm",
+   "kalit": "C",
+   "izoh": "v₂ = 1 · 2² = 4 m/s; Δp = 1 000 · (16 − 1)/2 = 7 500 Pa; Δh = Δp/(ρg) = 0,75 m. 15 sm — v₂ = 2 m/s (diametr kvadratga oshirilmagan).",
+   "manba_bet": "238",
+   "tekshiruv": "1000*(4**2-1)/2/(1000*10)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Venturi trubasining keng qismi kesimi tor qismidagidan 3 marta katta. Ularga ulangan manometr naychalaridagi suv sathlari farqi 20 sm. Keng qismdagi suv tezligi qancha? g = 10 m/s².",
+   "A": "2 m/s",
+   "B": "2,12 m/s",
+   "C": "0,71 m/s",
+   "D": "0,67 m/s",
+   "kalit": "C",
+   "izoh": "ρgΔh = ρ(9v₁² − v₁²)/2: v₁² = 2gΔh/8 = 0,5, v₁ ≈ 0,71 m/s. 2,12 m/s — tor qismdagi tezlik topilgan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*0.2/8)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Trubaning birinchi kesimida suv tezligi 1 m/s, statik bosim 200 kPa. Ikkinchi kesimi 3 marta tor va birinchisidan 4 m yuqorida. Ikkinchi kesimdagi statik bosim qancha? g = 10 m/s².",
+   "A": "196 kPa",
+   "B": "156 kPa",
+   "C": "160 kPa",
+   "D": "244 kPa",
+   "kalit": "B",
+   "izoh": "v₂ = 3 m/s; p₂ = p₁ − ρ(v₂² − v₁²)/2 − ρgh = 200 − 4 − 40 = 156 kPa. 160 kPa — tezlik o‘zgarishi hisobga olinmagan.",
+   "manba_bet": "237",
+   "tekshiruv": "(200000-1000*(3**2-1)/2-1000*10*4)/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Diametri 4 sm bo‘lgan trubadan suv 5 m/s tezlik bilan otilib chiqmoqda. Oqim quvvati qancha? π ≈ 3,14.",
+   "A": "314 W",
+   "B": "78,5 W",
+   "C": "157 W",
+   "D": "15,7 W",
+   "kalit": "B",
+   "izoh": "N = πd²ρv³/8 = 3,14 · 0,0016 · 1 000 · 125/8 ≈ 78,5 W. 314 W — kesim yuzi S = πd² deb olingan.",
+   "manba_bet": "237",
+   "tekshiruv": "3.14*0.04**2*1000*5**3/8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 1 sm² bo‘lgan favvora nasadkasidan suv tik yuqoriga otilib, 5 m balandlikka ko‘tariladi. Nasadkadan chiqayotgan oqim quvvati qancha? g = 10 m/s².",
+   "A": "50 W",
+   "B": "5 W",
+   "C": "25 W",
+   "D": "100 W",
+   "kalit": "A",
+   "izoh": "v = √(2gh) = 10 m/s; N = ρSv³/2 = 1 000 · 10⁻⁴ · 1 000/2 = 50 W. 100 W — 2 ga bo‘lish unutilgan.",
+   "manba_bet": "237–238",
+   "tekshiruv": "1000*1e-4*(2*10*5)**1.5/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda keng bak tubidagi teshikdan oqib chiqayotgan suvning hajmiy sarfi bakdagi suv ustuni balandligiga bog‘liqligi berilgan. Teshik yuzi qancha? g = 10 m/s².",
+   "A": "2,5 sm²",
+   "B": "5 sm²",
+   "C": "10 sm²",
+   "D": "50 sm²",
+   "kalit": "B",
+   "izoh": "H = 0,2 m da v = √(2 · 10 · 0,2) = 2 m/s, Q = 10⁻³ m³/s; S = Q/v = 5 · 10⁻⁴ m² = 5 sm². 2,5 sm² — v = √(2gH) o‘rniga 2gH olingan.",
+   "manba_bet": "238",
+   "tekshiruv": "1e-3/(2*10*0.2)**0.5*1e4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "H, m",
+    "y": "Q, l/s",
+    "x_min": 0,
+    "x_max": 3.2,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 0.4,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        1
+       ],
+       [
+        0.8,
+        2
+       ],
+       [
+        1.8,
+        3
+       ],
+       [
+        3.2,
+        4
+       ]
+      ],
+      "nom": "Q(H)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal trubadagi suyuqlik statik bosimining oqim tezligi kvadratiga bog‘liqligi berilgan. Suyuqlik zichligi qancha?",
+   "A": "1 000 kg/m³",
+   "B": "2 000 kg/m³",
+   "C": "500 kg/m³",
+   "D": "800 kg/m³",
+   "kalit": "A",
+   "izoh": "p + ρv²/2 = const: ρ/2 = (110 − 90) · 10³/40 = 500, ρ = 1 000 kg/m³. 500 kg/m³ — grafik qiyaligi ρ deb olingan.",
+   "manba_bet": "237–238",
+   "tekshiruv": "2*(110-90)*1000/40",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v², m²/s²",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 50,
+    "y_min": 80,
+    "y_max": 115,
+    "qadam_x": 10,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        110
+       ],
+       [
+        40,
+        90
+       ]
+      ],
+      "nom": "p(v²)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal truba bo‘ylab suv tezligining masofaga bog‘liqligi berilgan. A qism (0–2 m) va B qism (3–5 m) diametrlari nisbati dA/dB qancha?",
+   "A": "4",
+   "B": "2",
+   "C": "16",
+   "D": "0,5",
+   "kalit": "B",
+   "izoh": "vA = 1 m/s, vB = 4 m/s; v d² = const: dA/dB = √(vB/vA) = √4 = 2. 4 — kesim yuzlari nisbati topilgan.",
+   "manba_bet": "237",
+   "tekshiruv": "(4/1)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        5,
+        4
+       ]
+      ],
+      "nom": "v(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 12 sm² bo‘lgan gorizontal truba 4 sm² gacha torayadi. Keng va tor qismlardagi statik bosimlar farqi 4 kPa. Hajmiy sarf qancha?",
+   "A": "3,6 l/s",
+   "B": "0,4 l/s",
+   "C": "2,4 l/s",
+   "D": "1,2 l/s",
+   "kalit": "D",
+   "izoh": "v₂ = 3v₁; Δp = ρ(9v₁² − v₁²)/2 = 4 000v₁² = 4 000, v₁ = 1 m/s; Q = 12 · 10⁻⁴ · 1 = 1,2 · 10⁻³ m³/s. 3,6 l/s — tor qismdagi tezlik keng kesimga ko‘paytirilgan.",
+   "manba_bet": "237",
+   "tekshiruv": "12e-4*(4000/(1000*(9-1)/2))**0.5*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yerdan 1,25 m balandda gorizontal tutilgan shlangdan suv 6 m/s tezlik bilan otilmoqda. Shlang uchi barmoq bilan qisilib, kesimi 2 marta kichraytirildi. Endi suv qancha masofaga tushadi? g = 10 m/s².",
+   "A": "12 m",
+   "B": "3 m",
+   "C": "6 m",
+   "D": "4,2 m",
+   "kalit": "C",
+   "izoh": "Sv = const: v = 12 m/s; t = √(2 · 1,25/10) = 0,5 s; L = 12 · 0,5 = 6 m. 3 m — kesim kichraygani hisobga olinmagan.",
+   "manba_bet": "237",
+   "tekshiruv": "12*(2*1.25/10)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 2 t samolyot gorizontal uchmoqda, qanotlar yuzi 25 m². Qanot ostida havo tezligi 50 m/s. Qanot ustidagi havo tezligi qancha? ρ = 1,25 kg/m³, g = 10 m/s².",
+   "A": "61,5 m/s",
+   "B": "66 m/s",
+   "C": "51,3 m/s",
+   "D": "85,8 m/s",
+   "kalit": "A",
+   "izoh": "Δp = mg/S = 800 Pa = ρ(v₂² − v₁²)/2: v₂² = 2 500 + 1 280, v₂ ≈ 61,5 m/s. 85,8 m/s — 50 ga √(2Δp/ρ) ≈ 35,8 m/s qo‘shilgan.",
+   "manba_bet": "238–239",
+   "tekshiruv": "(50**2+2*2000*10/25/1.25)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Jismning havodagi tezligi 2 marta oshdi (Cx, S, ρ o‘zgarmas). Peshana qarshilik kuchi va uni yengishga sarflanadigan quvvat qanday o‘zgaradi?",
+   "A": "Kuch 2 marta, quvvat 4 marta ortadi",
+   "B": "Kuch 2 marta, quvvat 2 marta ortadi",
+   "C": "Kuch 4 marta, quvvat 4 marta ortadi",
+   "D": "Kuch 4 marta, quvvat 8 marta ortadi",
+   "kalit": "D",
+   "izoh": "Rx = Cxρv²S/2 ∝ v², N = Rx v ∝ v³: kuch 4, quvvat 8 marta ortadi.",
+   "manba_bet": "239",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir xil keng idishlarda suv va kerosin bir xil H balandlikkacha quyilgan, tublaridagi teshiklar bir xil. Qaysi suyuqlik teshikdan tezroq otilib chiqadi?",
+   "A": "Tezliklar teng — v = √(2gH) zichlikka bog‘liq emas",
+   "B": "Suv tezroq — tubdagi bosimi katta",
+   "C": "Suv tezroq — uning zichligi katta",
+   "D": "Kerosin tezroq — uning zichligi kichik",
+   "kalit": "A",
+   "izoh": "Bosim ρgH ham, kinetik energiya zichligi ρv²/2 ham ρ ga proporsional, ρ qisqaradi: v = √(2gH) ikkalasida bir xil.",
+   "manba_bet": "238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Suv oqimiga qo‘yilgan Pito nayi va statik bosim nayidagi suv sathlari farqi 5 sm. Oqim tezligi qancha? g = 10 m/s².",
+   "A": "1 m/s",
+   "B": "0,71 m/s",
+   "C": "3,2 m/s",
+   "D": "0,5 m/s",
+   "kalit": "A",
+   "izoh": "ρgΔh = ρv²/2: v = √(2gΔh) = √(2 · 10 · 0,05) = 1 m/s. 3,2 m/s — sm m ga o‘tkazilmagan (√(2 · 10 · 0,5)).",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*0.05)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "To‘g‘ondagi kesimi 0,2 m² bo‘lgan teshik suv sathidan 5 m pastda. Teshikdan otilib chiqayotgan suv oqimining quvvati qancha? g = 10 m/s².",
+   "A": "50 kW",
+   "B": "1 kW",
+   "C": "100 kW",
+   "D": "200 kW",
+   "kalit": "C",
+   "izoh": "v = √(2 · 10 · 5) = 10 m/s; N = ρSv³/2 = 1 000 · 0,2 · 1 000/2 = 10⁵ W. 200 kW — 2 ga bo‘lish unutilgan; 1 kW — v³ o‘rniga v olingan.",
+   "manba_bet": "240",
+   "tekshiruv": "1000*0.2*(2*10*5)**1.5/2/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Daryo eni 20 m, chuqurligi 2 m bo‘lgan joyda suv 0,5 m/s tezlik bilan oqadi. Eni 10 m, chuqurligi 1,6 m bo‘lgan tor joyda oqim tezligi qancha?",
+   "A": "1 m/s",
+   "B": "1,25 m/s",
+   "C": "0,2 m/s",
+   "D": "0,8 m/s",
+   "kalit": "B",
+   "izoh": "Q = 20 · 2 · 0,5 = 20 m³/s; v₂ = 20/(10 · 1,6) = 1,25 m/s. 1 m/s — faqat en o‘zgarishi hisobga olingan.",
+   "manba_bet": "237",
+   "tekshiruv": "20*2*0.5/(10*1.6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1 200 kg samolyot qanotlari yuzi 16 m², ko‘taruvchi kuch koeffitsiyenti Cy = 1,2, havo zichligi 1,25 kg/m³. Samolyot qanday eng kichik tezlikda yerdan ko‘tariladi? g = 10 m/s².",
+   "A": "22,4 m/s",
+   "B": "44,7 m/s",
+   "C": "31,6 m/s",
+   "D": "1 000 m/s",
+   "kalit": "C",
+   "izoh": "Ry = Cy ρv²S/2 = mg: v = √(2mg/(CyρS)) = √(24 000/24) ≈ 31,6 m/s. 22,4 m/s — 2 ga ko‘paytirish unutilgan.",
+   "manba_bet": "239",
+   "tekshiruv": "(2*1200*10/(1.2*1.25*16))**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Suv tik trubada pastga oqmoqda; truba kesimi 2 marta torayadi. Yuqori kesimda tezlik 2 m/s, pastki kesim undan 1 m pastda. Pastki kesimdagi statik bosim yuqoridagidan qanchaga farq qiladi? g = 10 m/s².",
+   "A": "4 kPa katta",
+   "B": "10 kPa katta",
+   "C": "16 kPa katta",
+   "D": "6 kPa kichik",
+   "kalit": "A",
+   "izoh": "v₂ = 4 m/s; p₂ − p₁ = ρgh − ρ(v₂² − v₁²)/2 = 10 − 6 = 4 kPa. «Tor joyda bosim kichik» deb balandlik unutilsa, 6 kPa kichik chiqadi.",
+   "manba_bet": "237",
+   "tekshiruv": "(1000*10*1-1000*(4**2-2**2)/2)/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yerda turgan balandligi 2 m keng idish suvga to‘la. Yon devordagi teshikdan chiqqan oqim eng uzoqqa tushishi uchun teshik sathdan qanday chuqurlikda bo‘lishi kerak va oqim qayerga tushadi?",
+   "A": "2 m chuqurlikda (tubda); 4 m uzoqlikka",
+   "B": "1 m chuqurlikda; idishdan 1 m uzoqlikka",
+   "C": "0,5 m chuqurlikda; idishdan 1,7 m uzoqlikka",
+   "D": "1 m chuqurlikda; idishdan 2 m uzoqlikka",
+   "kalit": "D",
+   "izoh": "L = vt = √(2gh) · √(2(H − h)/g) = 2√(h(H − h)) — h = H/2 = 1 m da eng katta, L = H = 2 m. Tubda h(H − h) = 0, oqim uzoqqa ketmaydi.",
+   "manba_bet": "238",
+   "tekshiruv": "2*(1*(2-1))**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Silindrik idish tubidagi teshik yuzi idish kesimidan 2 marta kichik, suv ustuni 0,6 m. Shu paytda idishdagi sath qanday tezlik bilan pasayadi? g = 10 m/s².",
+   "A": "4 m/s",
+   "B": "3,46 m/s",
+   "C": "2 m/s",
+   "D": "1,73 m/s",
+   "kalit": "C",
+   "izoh": "2gH + v₁² = v₂², v₂ = 2v₁: 3v₁² = 12, v₁ = 2 m/s. 1,73 m/s — v₂ = √(2gH) deb olinib, 2 ga bo‘lingan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*10*0.6/3)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yopiq bakdagi suv ustida havo bosimi atmosfera bosimidan 30 kPa ortiq. Suv sathidan 1 m pastdagi kichik teshikdan suv qanday tezlik bilan otilib chiqadi? g = 10 m/s².",
+   "A": "7,7 m/s",
+   "B": "4,5 m/s",
+   "C": "8,9 m/s",
+   "D": "10 m/s",
+   "kalit": "C",
+   "izoh": "Bernulli: Δp + ρgH = ρv²/2, v = √(2(30 000 + 10 000)/1 000) = √80 ≈ 8,9 m/s. 4,5 m/s — ortiqcha havo bosimi hisobga olinmagan.",
+   "manba_bet": "237–238",
+   "tekshiruv": "(2*(30000+1000*10*1)/1000)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1,5 t samolyot 50 m/s tezlik bilan gorizontal tekis uchmoqda, qanot sifati K = 10. Peshana qarshilikni yengish uchun dvigatelning foydali quvvati qancha? g = 10 m/s².",
+   "A": "750 kW",
+   "B": "7,5 kW",
+   "C": "1,5 kW",
+   "D": "75 kW",
+   "kalit": "D",
+   "izoh": "Tekis uchishda Ry = mg = 15 kN, Rx = Ry/K = 1,5 kN; N = Rx v = 1 500 · 50 = 75 000 W. 750 kW — Rx o‘rniga mg olingan.",
+   "manba_bet": "239",
+   "tekshiruv": "1500*10/10*50/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Gorizontal trubaning ikki kesimi va ularga ulangan manometr naychalaridagi suv sathlari jadvalda berilgan. Hajmiy sarf qancha? g = 10 m/s².",
+   "A": "0,6 l/s",
+   "B": "1,04 l/s",
+   "C": "0,35 l/s",
+   "D": "1,2 l/s",
+   "kalit": "A",
+   "izoh": "Δp = ρgΔh = 1 500 Pa = ρ(4v₁² − v₁²)/2, v₁ = 1 m/s; Q = 6 · 10⁻⁴ m³/s. 1,2 l/s — tor qismdagi tezlik keng kesimga ko‘paytirilgan.",
+   "manba_bet": "238",
+   "tekshiruv": "6e-4*(2*10*0.15/3)**0.5*1000",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kesim",
+     "S, sm²",
+     "h, sm"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "6",
+      "40"
+     ],
+     [
+      "2",
+      "3",
+      "25"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Balandligi 1,25 m stolda turgan keng idish yon devoridagi teshikdan chiqqan suv stol oyog‘idan 2 m uzoqlikka tushmoqda. Teshik suv sathidan qanday chuqurlikda? Teshik stol sathida, g = 10 m/s².",
+   "A": "3,2 m",
+   "B": "0,8 m",
+   "C": "1,6 m",
+   "D": "0,4 m",
+   "kalit": "B",
+   "izoh": "L = vt = √(2gh) · √(2y/g) = 2√(hy): h = L²/(4y) = 4/5 = 0,8 m. 1,6 m — 4 o‘rniga 2 ga bo‘lingan.",
+   "manba_bet": "238",
+   "tekshiruv": "2**2/(4*1.25)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 1 sm² nasadkadan suv tik yuqoriga 10 m/s tezlik bilan otilmoqda. 3,2 m balandlikda oqim kesimi qancha? g = 10 m/s².",
+   "A": "1,67 sm²",
+   "B": "0,6 sm²",
+   "C": "2,78 sm²",
+   "D": "1,25 sm²",
+   "kalit": "A",
+   "izoh": "v = √(100 − 2 · 10 · 3,2) = 6 m/s; Sv = const: S = 1 · 10/6 ≈ 1,67 sm² — ko‘tarilgan oqim kengayadi. 0,6 sm² — nisbat teskari olingan.",
+   "manba_bet": "238",
+   "tekshiruv": "1*10/(10**2-2*10*3.2)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nasos suvni kesim yuzi 10 sm² truba bo‘ylab 10 m balandlikka chiqarib, truba uchidan 4 m/s tezlik bilan otib chiqarmoqda. Nasosning foydali quvvati qancha? g = 10 m/s².",
+   "A": "432 W",
+   "B": "32 W",
+   "C": "464 W",
+   "D": "400 W",
+   "kalit": "A",
+   "izoh": "Har sekundda m = ρSv = 4 kg suv: N = m(gh + v²/2) = 4 · (100 + 8) = 432 W. 400 W — kinetik energiya hisobga olinmagan.",
+   "manba_bet": "237",
+   "tekshiruv": "1000*10e-4*4*(10*10+4**2/2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Silindrik idish tubidagi teshikdan otilib chiqayotgan suv tezligi kvadratining suv ustuni balandligiga bog‘liqligi grafikda berilgan (S₁ ≫ S₂ emas). Idish va teshik kesimlari nisbati S₁/S₂ qancha? g = 10 m/s².",
+   "A": "1,12",
+   "B": "2,24",
+   "C": "5",
+   "D": "1,25",
+   "kalit": "B",
+   "izoh": "v² = 2gH · S₁²/(S₁² − S₂²): qiyalik 25 = 20k, k = 1,25; S₂²/S₁² = 1 − 1/k = 0,2, S₁/S₂ = √5 ≈ 2,24. 5 — kvadrat ildiz olinmagan.",
+   "manba_bet": "238",
+   "tekshiruv": "(1/(1-20/25))**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "H, m",
+    "y": "v², m²/s²",
+    "x_min": 0,
+    "x_max": 1.2,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 0.2,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        25
+       ]
+      ],
+      "nom": "v²(H)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal truba bo‘ylab statik bosim berilgan. Keng qismi (0–2 m) kesimi tor qismidagidan (3–5 m) 3 marta katta. Tor qismda suv tezligi qancha?",
+   "A": "4 m/s",
+   "B": "4,24 m/s",
+   "C": "1,41 m/s",
+   "D": "3 m/s",
+   "kalit": "B",
+   "izoh": "Δp = 8 kPa = ρ(9v₁² − v₁²)/2 = 4 000v₁²: v₁ = √2 m/s, v₂ = 3√2 ≈ 4,24 m/s. 4 m/s — v₁ hisobga olinmay, ρv₂²/2 = Δp deb olingan.",
+   "manba_bet": "238",
+   "tekshiruv": "3*(8000/4000)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 90,
+    "y_max": 110,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        105
+       ],
+       [
+        2,
+        105
+       ],
+       [
+        3,
+        97
+       ],
+       [
+        5,
+        97
+       ]
+      ],
+      "nom": "p(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Suyuqlik oqimi haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Hajmiy sarf Sv trubaning hamma kesimida bir xil",
+   "B": "Gorizontal trubada suv tez oqayotgan joyda statik bosim katta",
+   "C": "Uzluksizlik va Bernulli tenglamalari ideal suyuqlikning statsionar oqimi uchun yozilgan",
+   "D": "Pito nayi va statik nay ko‘rsatishlari farqi dinamik bosimga teng",
+   "kalit": "B",
+   "izoh": "Qo‘llanmadagi «Adashmang!» bandi: tez oqayotgan joyda bosim katta emas, kichik. Qolgan uchta fikr to‘g‘ri.",
+   "manba_bet": "236–240",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal trubaning diametri 6 sm dan 4 sm gacha torayadi. Keng qismida suv 2 m/s tezlik bilan oqsa, statik bosimlar farqi qancha?",
+   "A": "4,5 kPa",
+   "B": "2,5 kPa",
+   "C": "8,1 kPa",
+   "D": "16,3 kPa",
+   "kalit": "C",
+   "izoh": "v₂ = 2 · 1,5² = 4,5 m/s; Δp = 1 000 · (20,25 − 4)/2 ≈ 8 125 Pa. 2,5 kPa — v₂ = 3 m/s (diametr kvadratga oshirilmagan).",
+   "manba_bet": "240",
+   "tekshiruv": "1000*((2*1.5**2)**2-2**2)/2/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil keng idishlarda bir xil balandlikkacha suv va kerosin (800 kg/m³) quyilgan, tubdagi teshiklar bir xil. Kerosinning oqib chiqish tezligi va massa sarfi suvnikiga nisbatan qanday?",
+   "A": "Tezligi bir xil, massa sarfi bir xil",
+   "B": "Tezligi 1,25 marta, massa sarfi bir xil",
+   "C": "Tezligi 0,8 marta, massa sarfi 0,64 marta",
+   "D": "Tezligi bir xil, massa sarfi 0,8 marta",
+   "kalit": "D",
+   "izoh": "v = √(2gH) zichlikka bog‘liq emas; m/t = ρSv esa zichlikka proporsional — 800/1 000 = 0,8 marta.",
+   "manba_bet": "237–238",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1,44 marta oshirilgan samolyotning yerdan ko‘tarilish tezligi 50 m/s edi. Qolgan shartlar o‘zgarmasa, endi yerdan ko‘tarilish tezligi qancha bo‘ladi?",
+   "A": "60 m/s",
+   "B": "72 m/s",
+   "C": "51,2 m/s",
+   "D": "41,7 m/s",
+   "kalit": "A",
+   "izoh": "Ry = Cyρv²S/2 = mg ⇒ v ∝ √m: v = 50 · √1,44 = 60 m/s. 72 m/s — tezlik massaga proporsional deb olingan.",
+   "manba_bet": "239",
+   "tekshiruv": "50*1.44**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ichki diametri 2 sm shlangdan 0,5 l/s suv oqmoqda. Shlang uchiga diametri 1 sm nasadka kiydirilib, suv tik yuqoriga otildi. Suv qanday balandlikka ko‘tariladi? g = 10 m/s², π ≈ 3,14.",
+   "A": "0,13 m",
+   "B": "0,32 m",
+   "C": "2,03 m",
+   "D": "6,37 m",
+   "kalit": "C",
+   "izoh": "v = Q/S = 5 · 10⁻⁴/(3,14 · 0,005²) ≈ 6,37 m/s; h = v²/(2g) ≈ 2,03 m. 0,13 m — shlangdagi tezlik (1,59 m/s) olingan.",
+   "manba_bet": "237–238",
+   "tekshiruv": "(0.5e-3/(3.14*0.005**2))**2/20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Samolyotdagi Pito nayi va statik nay suvli manometrga ulangan, sathlar farqi 10 sm. Havo zichligi 1,25 kg/m³. Samolyotning havoga nisbatan tezligi qancha? g = 10 m/s².",
+   "A": "28 m/s",
+   "B": "40 m/s",
+   "C": "4 m/s",
+   "D": "1,4 m/s",
+   "kalit": "B",
+   "izoh": "Δp = ρsuv gΔh = 1 000 Pa = ρhavo v²/2: v = √(2 000/1,25) = 40 m/s. 1,4 m/s — dinamik bosimda ham suv zichligi olingan.",
+   "manba_bet": "238",
+   "tekshiruv": "(2*1000*10*0.1/1.25)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sathidagi trubada suv tezligi 2 m/s, statik bosim 300 kPa. Truba 15 m yuqoriga ko‘tarilib, diametri 2 marta kichrayadi. U yerdagi statik bosim qancha? g = 10 m/s².",
+   "A": "144 kPa",
+   "B": "150 kPa",
+   "C": "270 kPa",
+   "D": "120 kPa",
+   "kalit": "D",
+   "izoh": "v₂ = 2 · 4 = 8 m/s; p₂ = 300 − 1 000 · (64 − 4)/2 · 10⁻³ − 150 = 120 kPa. 144 kPa — v₂ = 4 m/s (diametr kvadratga oshirilmagan).",
+   "manba_bet": "237",
+   "tekshiruv": "(300000-1000*(8**2-2**2)/2-1000*10*15)/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal uchayotgan samolyot qanoti ostida havo tezligi 80 m/s, ustida 90 m/s; qanotlar yuzi 30 m², ρ = 1,2 kg/m³. Samolyot massasi qancha? g = 10 m/s².",
+   "A": "180 kg",
+   "B": "6 120 kg",
+   "C": "1 800 kg",
+   "D": "3 060 kg",
+   "kalit": "D",
+   "izoh": "Δp = 0,6 · (8 100 − 6 400) = 1 020 Pa; mg = ΔpS = 30 600 N, m = 3 060 kg. 180 kg — tezliklar ayirmasi kvadratga oshirilgan.",
+   "manba_bet": "238–239",
+   "tekshiruv": "0.6*(90**2-80**2)*30/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Diametri 4 sm magistral trubada suv 1 m/s tezlik bilan oqadi; u diametri 2 sm bo‘lgan ikkita bir xil trubaga ajraladi. Ingichka trubalarda suv tezligi qancha?",
+   "A": "1 m/s",
+   "B": "0,5 m/s",
+   "C": "2 m/s",
+   "D": "4 m/s",
+   "kalit": "C",
+   "izoh": "S v = 2 · s v′: v′ = 1 · (4/2)²/2 = 2 m/s. 4 m/s — oqim ikkiga bo‘linishi hisobga olinmagan.",
+   "manba_bet": "237",
+   "tekshiruv": "1*(4/2)**2/2"
+  }
+ ]
+}

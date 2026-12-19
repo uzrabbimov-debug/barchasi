@@ -1,0 +1,12 @@
+ashkil etadi? Dunyo okeani tizmalari 60 ming km.
++ To‘rtdan bir qismini
+- Uchdan bir qismini
+- Yarmini
+- Beshdan bir qismini
+I: O‘rta Atlantika tizmasi 15 000 km, bu 60 000 km ning to‘rtdan biri. Ikki raqamni almashtirmaslik kerak.
+T: 15000/60000
+XATO: tekshiruv 0.25 to'g'ri variant soniga mos emas
+
+
+===== JAVOB =====
+{"duration_api_ms":304196,"stop_reason":"end_turn","session_id":"8058efa3-5163-4289-a78d-6fde20e03211","total_cost_usd":1.0240271999999997,"usage":{"input_tokens":4,"cache_creation_input_tokens":8574,"cache_read_input_tokens":32469,"output_tokens":295,"output_tokens_details":{"thinking_tokens":103},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":8574,"ephemeral_5m_input_tokens":0},"inference_geo":"global","iterations":[{"input_tokens":4,"output_tokens":295,"cache_read_input_tokens":32469,"cache_creation_input_tokens":8574,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":8574},"type":"message"}],"speed":"standard","fallback_credit":null},"modelUsage":{"claude-opus-5-5":{"inputTokens":22,"outputTokens":33861,"thinkingTokens":9537,"cacheReadInputTokens":91876,"cacheCreationInputTokens":41043,"cacheCreationEphemeral5mInputTokens":0,"cacheCreationEphemeral1hInputTokens":41043,"webSearchRequests":0,"costUSD":1.0240271999999997,"contextWindow":1000000,"maxOutputTokens":128000,"canonicalModel":"claude-opus-5-5","provider":"firstParty","costBasis":"list"}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subagent_stats":{"spawned":0,"requested":{"background":0,"foreground":0,"unset":0},"started_in_background":0,"max_depth":0,"spawned_by_subagents":0,"completed":0,"failed":0,"killed":{"parent":0,"user":0,"system":0},"refused":{"depth_limit":0,"concurrency_limit":0,"budget":0},"by_type":{}},"safety_stops":0,"is_error":false,"num_turns":1,"subtype":"success","api_error_status":null,"result":"[44]\n# 3 Taqqoslash 71\nS: O‘rta Atlantika tizmasi butun Dunyo okeani tizmalari uzunligining necha foizini tashkil etadi? Dunyo okeani tizmalari 60 ming km.\n+ 25 %\n- 33 %\n- 50 %\n- 20 %\nI: O‘rta Atlantika tizmasi 15 000 km: 15 000 : 60 000 × 100 = 25 %. Ikki raqamni almashtirmaslik kerak.\nT: 15000/60000*100","ttft_ms":3267,"type":"result","duration_ms":4622,"uuid":"b5455a80-27e3-4715-92d1-f1f6877c859b","ttft_stream_ms":2237,"time_to_request_ms":818,"first_content_frame_ms":2238,"queued_turn_count":0,"result_index":0}

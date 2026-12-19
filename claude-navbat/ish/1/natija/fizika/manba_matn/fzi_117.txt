@@ -1,0 +1,873 @@
+mavzu_id: 795
+mavzu_kodi: fzi_117
+mavzu: O'zgaruvchan tok zanjirida kondensator
+bolim: ELEKTROMAGNIT TEBRANISHLAR VA TO'LQINLAR
+manba: UZZEHN Fizika Premium qo'llanma, 16.3 (634–638: sig'im qarshilik XC = 1/(ωC) = 1/(2πνC), Im = ωCUm, u = Um sin ωt, i = Im sin(ωt + π/2), tok kuchlanishdan π/2 oldinda, o'zgarmas tokda XC = ∞, XC(ν) giperbola, birlik, reaktiv qarshilik issiqlik ajratmaydi, qo'llanilishi); 16.2 (ta'sir etuvchi qiymat); 11.7–11.9 (C = εε₀S/d, ulash, CU²/2)
+
+# 1 Fakt 635
+S: Kondensatorning sig'im qarshiligi qaysi formula bilan topiladi?
++ XC = 1/(ωC)
+- XC = ωC
+- XC = ω/C
+- XC = C/ω
+I: Sig'im qarshilik siklik chastota va sig'imga teskari proporsional: XC = 1/(ωC).
+
+# 1 Fakt 635
+S: Sig'im qarshilik chastota ν orqali qanday ifodalanadi?
++ XC = 1/(2πνC)
+- XC = 2πνC
+- XC = 1/(νC)
+- XC = 2π/(νC)
+I: ω = 2πν bo'lgani uchun XC = 1/(2πνC); ν ni to'g'ridan-to'g'ri qo'yish — tipik xato.
+
+# 1 Fakt 635
+S: O'zgaruvchan tok zanjiriga ulangan kondensatorda tok va kuchlanish fazalari qanday bog'langan?
++ Tok kuchlanishdan π/2 oldinda
+- Kuchlanish tokdan π/2 oldinda
+- Tok va kuchlanish bir fazada
+- Tok kuchlanishdan π oldinda
+I: q = Cu, tok esa zaryadning o'zgarish tezligi — u kuchlanishdan chorak davr oldin maksimumga erishadi.
+
+# 1 Sabab-oqibat 635
+S: Nima uchun o'zgarmas tok kondensatordan o'tmaydi?
++ Qoplamalari dielektrik bilan ajratilgan
+- Qoplamalari juda katta qarshilikka ega
+- Kondensatorda o'zinduksiya EYK hosil bo'ladi
+- Kondensator magnit maydon hosil qiladi
+I: Qoplamalar orasida erkin zaryad tashuvchilar yo'q; o'zgarmas kuchlanishda kondensator zaryadlanib bo'lgach tok to'xtaydi.
+
+# 1 Fakt 635
+S: O'zgarmas tokda (ω = 0) kondensatorning sig'im qarshiligi qanday bo'ladi?
++ Cheksiz katta
+- Nolga teng
+- Aktiv qarshilikka teng
+- 1 Om ga teng
+I: XC = 1/(ωC) da ω → 0 bo'lsa, XC → ∞: o'zgarmas tok o'tmaydi.
+
+# 1 Tushuncha 634
+S: Sig'im qarshilik qarshilikning qaysi turiga kiradi?
++ Reaktiv qarshilikka
+- Aktiv qarshilikka
+- Solishtirma qarshilikka
+- Ichki qarshilikka
+I: Induktiv va sig'im qarshiliklar — reaktiv: ular faza siljishini hosil qiladi va issiqlik ajratmaydi.
+
+# 1 Fakt 636
+S: Sig'im qarshilik qanday birlikda o'lchanadi?
++ Om
+- Farad
+- Genri
+- Gers
+I: [XC] = 1/([C][ω]) = s/F = V/A = Om; farad — sig'im birligi.
+
+# 1 Fakt 635
+S: Kondensatordagi tok amplitudasi kuchlanish amplitudasi orqali qanday ifodalanadi?
++ Im = ωCUm
+- Im = Um/(ωC)
+- Im = CUm/ω
+- Im = ωUm/C
+I: Im = Um/XC = ωCUm; Um/(ωC) — XC ni ωC deb olish xatosi.
+
+# 1 Fakt 635
+S: Kondensatordagi kuchlanish u = Um sin ωt bo'lsa, tok kuchi qanday o'zgaradi?
++ i = Im sin(ωt + π/2)
+- i = Im cos(ωt + π/2)
+- i = Im sin ωt
+- i = Im sin(ωt + π)
+I: Kondensatorda tok kuchlanishdan π/2 oldinda: i = Im sin(ωt + π/2) = Im cos ωt.
+
+# 1 Tushuncha 637
+S: O'zgaruvchan tok chastotasi ortsa, kondensatorning sig'im qarshiligi qanday o'zgaradi?
++ Kamayadi
+- Ortadi
+- O'zgarmaydi
+- Avval ortib, keyin kamayadi
+I: XC = 1/(2πνC) — chastotaga teskari proporsional.
+
+# 1 Fakt 637
+S: Sig'im qarshilikning chastotaga bog'liqlik grafigi qanday chiziq?
++ Giperbola
+- Koordinata boshidan o'tuvchi to'g'ri chiziq
+- Gorizontal to'g'ri chiziq
+- Parabola
+I: XC ∼ 1/ν — teskari proporsionallik grafigi giperbola; to'g'ri chiziq — XL(ν), gorizontal chiziq — R(ν).
+
+# 1 Fakt 636
+S: Ideal kondensatorli o'zgaruvchan tok zanjirida Joul–Lens issiqligi qanday?
++ Ajralmaydi
+- Rezistordagidek ajraladi
+- Faqat yuqori chastotada ajraladi
+- Kuchlanish kvadratiga proporsional ajraladi
+I: Kondensator elektr maydoni olgan energiya davriy ravishda zanjirga qaytadi; energiya faqat aktiv qarshilikda ajraladi.
+
+# 1 Tushuncha 635
+S: Kondensator ulangan o'zgaruvchan tok zanjirida zaryadlar qanday harakatlanadi?
++ Simlarda dam bir, dam ikkinchi yo'nalishda oqadi, qoplamalar orasidan o'tmaydi
+- Qoplamalar orasidagi dielektrik orqali o'tadi
+- Faqat bir yo'nalishda oqadi
+- Umuman harakatlanmaydi
+I: Qoplamalar davriy zaryadlanib-razryadlanib turadi; zaryad dielektrikdan o'tmaydi, tok simlarda oqadi.
+
+# 1 Tushuncha 635
+S: Kondensator sig'imi ortsa, uning sig'im qarshiligi qanday o'zgaradi?
++ Kamayadi
+- Ortadi
+- O'zgarmaydi
+- Sig'imga to'g'ri proporsional ortadi
+I: C qancha katta bo'lsa, vaqt birligida shuncha ko'p zaryad ko'chadi — tok katta, XC kichik.
+
+# 1 Fakt 637
+S: Kondensatorda kuchlanish tokka nisbatan qancha vaqtga orqada qoladi?
++ Chorak davrga
+- Yarim davrga
+- Bir davrga
+- Sakkizdan bir davrga
+I: π/2 faza farqi T/4 vaqtga mos keladi.
+
+# 1 Fakt 635
+S: Kondensator zaryadi uning kuchlanishi bilan qanday bog'langan?
++ q = Cu
+- q = u/C
+- q = C/u
+- q = Cu²/2
+I: q = Cu; Cu²/2 — kondensator energiyasi.
+
+# 1 Fakt 636
+S: Kondensator sig'imi qanday birlikda o'lchanadi?
++ F
+- Ω
+- H
+- Wb
+I: Sig'im birligi — farad (F); Ω — qarshilik, H — induktivlik, Wb — magnit oqimi birligi.
+
+# 1 Tushuncha 637
+S: Kondensatordagi kuchlanish u = Um sin ωt. t = 0 paytda (kondensator zaryadsiz) tok qanday bo'ladi?
++ Eng katta
+- Nolga teng
+- Amplitudaning yarmiga teng
+- Ta'sir etuvchi qiymatga teng
+I: Tok kuchlanishdan π/2 oldinda: u = 0 bo'lgan paytda i = Im.
+
+# 1 Tushuncha 638
+S: Kondensatordan tokning o'zgarmas va o'zgaruvchan qismlarini ajratishda qanday foydalaniladi?
++ U o'zgarmas tokni o'tkazmaydi, o'zgaruvchan tokni o'tkazadi
+- U o'zgaruvchan tokni o'tkazmaydi, o'zgarmas tokni o'tkazadi
+- U ikkala tokni ham bir xil o'tkazadi
+- U ikkala tokni ham o'tkazmaydi
+I: O'zgarmas tokda XC = ∞, o'zgaruvchan tokda XC chekli — kondensator o'zgarmas qismni to'sib qoladi.
+
+# 1 Tushuncha 636
+S: Kondensatorli zanjirning vektor diagrammasida Im va Um vektorlari qanday joylashadi?
++ O'zaro perpendikulyar, Im oldinda
+- O'zaro perpendikulyar, Um oldinda
+- Bir yo'nalishda
+- Qarama-qarshi yo'nalishda
+I: Faza farqi π/2: tok vektori kuchlanish vektoridan 90° oldinda.
+
+# 2 Masala 637
+S: Sig'imi 10 mkF bo'lgan kondensator 50 Hz chastotali tok zanjiriga ulangan. Uning sig'im qarshiligi qancha?
++ ≈ 318 Ω
+- ≈ 3,1·10⁻³ Ω
+- 2 000 Ω
+- ≈ 31,4 Ω
+I: XC = 1/(2πνC) = 1/(2π·50·10⁻⁵) ≈ 318 Ω; 2 000 Ω — 2π ni tashlab yuborish xatosi.
+T: 1/(2*pi*50*10e-6)
+
+# 2 Masala 635
+S: Sig'imi 50 mkF bo'lgan kondensator siklik chastotasi 200 rad/s bo'lgan zanjirga ulangan. Sig'im qarshilik qancha?
++ 100 Ω
+- 0,01 Ω
+- 16 Ω
+- 628 Ω
+I: XC = 1/(ωC) = 1/(200·5·10⁻⁵) = 100 Ω; 16 Ω — ω ni yana 2π ga ko'paytirish xatosi.
+T: 1/(200*50e-6)
+
+# 2 Masala 635
+S: Kondensatorning sig'im qarshiligi 50 Ω, undagi kuchlanish amplitudasi 100 V. Tok amplitudasi qancha?
++ 2 A
+- 5 000 A
+- 0,5 A
+- 1,41 A
+I: Im = Um/XC = 100/50 = 2 A; 1,41 A — ta'sir etuvchi qiymat.
+T: 100/50
+
+# 2 Masala 637
+S: Tok chastotasi 3 marta oshirildi. Kondensatorning sig'im qarshiligi qanday o'zgaradi?
++ 3 marta kamayadi
+- 3 marta ortadi
+- 9 marta kamayadi
+- O'zgarmaydi
+I: XC = 1/(ωC) — chastotaga teskari proporsional.
+
+# 2 Masala 635
+S: Kondensator sig'imi 4 marta oshirildi, chastota o'zgarmadi. Sig'im qarshilik qanday o'zgaradi?
++ 4 marta kamayadi
+- 4 marta ortadi
+- 2 marta kamayadi
+- 16 marta kamayadi
+I: XC ∼ 1/C: sig'im 4 marta ortsa, qarshilik 4 marta kamayadi.
+
+# 2 Masala 635
+S: Sig'imi 20 mkF bo'lgan kondensatordagi kuchlanish u = 50 sin 1 000t (V). Tok amplitudasi qancha?
++ 1 A
+- 2,5 A
+- 0,4 A
+- 0,71 A
+I: Im = ωCUm = 1 000·2·10⁻⁵·50 = 1 A; 2,5 A — Um/(ωC) ni hisoblash xatosi.
+T: 1000*20e-6*50
+
+# 2 Masala 636
+S: Kondensatorga ulangan voltmetr 120 V, kondensatorning sig'im qarshiligi 60 Ω. Ampermetr qancha ko'rsatadi?
++ 2 A
+- 2,83 A
+- 0,5 A
+- 7 200 A
+I: Om qonuni ta'sir etuvchi qiymatlar uchun ham bajariladi: I = U/XC = 2 A.
+T: 120/60
+
+# 2 Qo'llash 635
+S: Lampa va kondensator ketma-ket ulanib, 12 V li o'zgarmas tok manbaiga ulandi. Lampa qanday holatda bo'ladi?
++ Yonmaydi, chunki o'zgarmas tok kondensatordan o'tmaydi
+- To'liq yonadi, chunki kondensator qarshilik ko'rsatmaydi
+- Xira yonadi, chunki kondensator tokni qisman o'tkazadi
+- Lipillab yonadi, chunki kondensator davriy razryadlanadi
+I: O'zgarmas tokda XC = ∞: kondensator zaryadlanib bo'lgach zanjirda tok bo'lmaydi.
+
+# 2 Grafik/jadval 637
+S: Grafikda o'zgaruvchan tok zanjiriga ulangan element kuchlanishi va tok kuchining vaqtga bog'liqligi berilgan (u — V da, i — A da). Bu qanday element?
+R: {"tur":"grafik","x":"t, ms","y":"u, V; i, A","x_min":0,"x_max":40,"y_min":-6,"y_max":6,"qadam_x":5,"qadam_y":1,"chiziqlar":[{"nuqtalar":[[0.0,0.0],[0.8333,1.2941],[1.6667,2.5],[2.5,3.5355],[3.3333,4.3301],[4.1667,4.8296],[5.0,5.0],[5.8333,4.8296],[6.6667,4.3301],[7.5,3.5355],[8.3333,2.5],[9.1667,1.2941],[10.0,0.0],[10.8333,-1.2941],[11.6667,-2.5],[12.5,-3.5355],[13.3333,-4.3301],[14.1667,-4.8296],[15.0,-5.0],[15.8333,-4.8296],[16.6667,-4.3301],[17.5,-3.5355],[18.3333,-2.5],[19.1667,-1.2941],[20.0,-0.0],[20.8333,1.2941],[21.6667,2.5],[22.5,3.5355],[23.3333,4.3301],[24.1667,4.8296],[25.0,5.0],[25.8333,4.8296],[26.6667,4.3301],[27.5,3.5355],[28.3333,2.5],[29.1667,1.2941],[30.0,0.0],[30.8333,-1.2941],[31.6667,-2.5],[32.5,-3.5355],[33.3333,-4.3301],[34.1667,-4.8296],[35.0,-5.0],[35.8333,-4.8296],[36.6667,-4.3301],[37.5,-3.5355],[38.3333,-2.5],[39.1667,-1.2941],[40.0,-0.0]],"nom":"u"},{"nuqtalar":[[0.0,2.0],[0.8333,1.9318],[1.6667,1.732],[2.5,1.4142],[3.3333,1.0],[4.1667,0.5176],[5.0,-0.0],[5.8333,-0.5176],[6.6667,-1.0],[7.5,-1.4142],[8.3333,-1.7321],[9.1667,-1.9319],[10.0,-2.0],[10.8333,-1.9318],[11.6667,-1.732],[12.5,-1.4142],[13.3333,-1.0],[14.1667,-0.5176],[15.0,0.0],[15.8333,0.5176],[16.6667,1.0],[17.5,1.4142],[18.3333,1.7321],[19.1667,1.9319],[20.0,2.0],[20.8333,1.9318],[21.6667,1.732],[22.5,1.4142],[23.3333,1.0],[24.1667,0.5176],[25.0,-0.0],[25.8333,-0.5176],[26.6667,-1.0],[27.5,-1.4142],[28.3333,-1.7321],[29.1667,-1.9319],[30.0,-2.0],[30.8333,-1.9318],[31.6667,-1.732],[32.5,-1.4142],[33.3333,-1.0],[34.1667,-0.5176],[35.0,0.0],[35.8333,0.5176],[36.6667,1.0],[37.5,1.4142],[38.3333,1.7321],[39.1667,1.9319],[40.0,2.0]],"nom":"i"}]}
++ Kondensator
+- Rezistor
+- G'altak
+- Lampa tolasi
+I: t = 0 da u = 0, i esa maksimal: tok kuchlanishdan chorak davr (5 ms) oldin maksimumga erishadi — bu kondensatorga xos.
+
+# 2 Masala 635
+S: Sig'imi 1 mkF bo'lgan kondensator 1 kHz chastotali tok zanjiriga ulangan. Sig'im qarshilik qancha?
++ ≈ 159 Ω
+- 1 000 Ω
+- ≈ 6,3·10⁻³ Ω
+- ≈ 1 590 Ω
+I: XC = 1/(2π·10³·10⁻⁶) ≈ 159 Ω; 1 000 Ω — 2π ni hisobga olmaslik xatosi.
+T: 1/(2*pi*1000*1e-6)
+
+# 2 Tushuncha 636
+S: Ideal kondensatorda bir davrdagi o'rtacha quvvat qancha?
++ Nolga teng
+- ImUm/2 ga teng
+- ImUm ga teng
+- I²XC ga teng
+I: Kondensator chorak davrda energiya oladi, keyingi chorakda uni zanjirga qaytaradi — o'rtacha quvvat nol.
+
+# 2 Masala 637
+S: Kondensatorning sig'im qarshiligi 2 marta ortishi uchun tok chastotasini qanday o'zgartirish kerak?
++ 2 marta kamaytirish
+- 2 marta oshirish
+- 4 marta kamaytirish
+- 1,41 marta kamaytirish
+I: XC ∼ 1/ν — qarshilikni oshirish uchun chastotani shuncha marta kamaytirish kerak.
+
+# 2 Masala 636
+S: Kondensatorli zanjirdagi ampermetr 0,5 A ni ko'rsatmoqda, sig'im qarshilik 440 Ω. Kondensatorga ulangan voltmetr qancha ko'rsatadi?
++ 220 V
+- 311 V
+- 880 V
+- 156 V
+I: U = IXC = 0,5·440 = 220 V; ikkala asbob ham ta'sir etuvchi qiymatni ko'rsatadi.
+T: 0.5*440
+
+# 2 Tushuncha 637
+S: Kondensatordagi kuchlanish u = Um sin ωt. t = T/4 paytda kuchlanish va tok qanday bo'ladi?
++ u = Um, i = 0
+- u = 0, i = Im
+- u = Um, i = Im
+- u = 0, i = 0
+I: T/4 da kuchlanish maksimal (kondensator to'la zaryadlangan), tok esa nolga tushadi va yo'nalishini o'zgartiradi.
+
+# 2 Masala 635
+S: Siklik chastota 400 rad/s bo'lganda kondensatorning sig'im qarshiligi 50 Ω. Kondensator sig'imi qancha?
++ 50 mkF
+- 20 mF
+- 8 mkF
+- 0,05 mkF
+I: C = 1/(ωXC) = 1/(400·50) = 5·10⁻⁵ F = 50 mkF.
+T: 1/(400*50)*1e6
+
+# 2 Masala 635
+S: Kuchlanish va chastota o'zgarmagan holda kondensator sig'imi 3 marta oshirildi. Zanjirdagi tok kuchi qanday o'zgaradi?
++ 3 marta ortadi
+- 3 marta kamayadi
+- 9 marta ortadi
+- O'zgarmaydi
+I: I = U/XC = UωC — sig'imga to'g'ri proporsional.
+
+# 2 Masala 637
+S: Har birining sig'im qarshiligi XC bo'lgan ikki bir xil kondensator ketma-ket ulandi. Ularning umumiy sig'im qarshiligi qancha?
++ 2XC
+- XC/2
+- XC
+- 4XC
+I: Ketma-ket ulashda umumiy sig'im C/2, demak XC umumiy = 1/(ω·C/2) = 2XC.
+
+# 2 Masala 637
+S: Har birining sig'im qarshiligi XC bo'lgan ikki bir xil kondensator parallel ulandi. Umumiy sig'im qarshilik qancha?
++ XC/2
+- 2XC
+- XC
+- XC/4
+I: Parallel ulashda sig'im 2C, qarshilik 1/(2ωC) = XC/2.
+
+# 2 Tushuncha 636
+S: Kondensatorning elektr maydoni chorak davrda olgan energiya keyin nima bo'ladi?
++ Keyingi chorak davrda zanjirga qaytadi
+- Issiqlikka aylanadi
+- Kondensatorda doim to'planib boradi
+- Magnit maydon energiyasiga aylanib, yo'qoladi
+I: Reaktiv qarshiliklarda energiya davriy ravishda zanjirga qaytadi, shuning uchun issiqlik ajralmaydi.
+
+# 2 Masala 635
+S: 50 Hz chastotada kondensatorning sig'im qarshiligi 100 Ω. Kondensator sig'imi qancha?
++ ≈ 31,8 mkF
+- 200 mkF
+- ≈ 3,18 mkF
+- ≈ 318 mkF
+I: C = 1/(2πνXC) = 1/(2π·50·100) ≈ 3,18·10⁻⁵ F = 31,8 mkF; 200 mkF — 2π ni hisobga olmaslik.
+T: 1/(2*pi*50*100)*1e6
+
+# 3 Masala 635
+S: Sig'imi 4 mkF bo'lgan kondensator 220 V, 50 Hz tarmoqqa ulangan. Ampermetr qancha ko'rsatadi?
++ ≈ 0,28 A
+- ≈ 0,39 A
+- ≈ 0,04 A
+- ≈ 0,20 A
+I: XC = 1/(2π·50·4·10⁻⁶) ≈ 796 Ω, I = 220/796 ≈ 0,28 A; 0,39 A — amplituda qiymati.
+T: 220*2*pi*50*4e-6
+
+# 3 Grafik/jadval 637
+S: Grafikda kondensatorning sig'im qarshiligi chastotaga bog'liqligi berilgan. Kondensator sig'imi qancha?
+R: {"tur":"grafik","x":"ν, Hz","y":"XC, Ω","x_min":0,"x_max":400,"y_min":0,"y_max":500,"qadam_x":50,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[25,400],[40,250],[50,200],[75,133.3],[100,100],[125,80],[150,66.7],[200,50],[250,40],[300,33.3],[400,25]],"nom":"XC(ν)"}]}
++ ≈ 15,9 mkF
+- 100 mkF
+- ≈ 1,59 mkF
+- ≈ 50 mkF
+I: Grafikdan ν = 100 Hz da XC = 100 Ω: C = 1/(2πνXC) = 1/(2π·10⁴) ≈ 15,9 mkF. 100 mkF — 2π ni tashlab yuborish.
+T: 1/(2*pi*100*100)*1e6
+
+# 3 Masala 635
+S: Sig'imi 5 mkF bo'lgan kondensator zaryadi q = 2·10⁻⁴ cos 1 000t (C) qonun bo'yicha o'zgaradi. Kondensatordagi kuchlanish amplitudasi qancha?
++ 40 V
+- 0,2 V
+- 1·10⁻⁹ V
+- 200 V
+I: Um = qm/C = 2·10⁻⁴/5·10⁻⁶ = 40 V; 0,2 — bu tok amplitudasi qm·ω (A).
+T: 2e-4/5e-6
+
+# 3 Masala 635
+S: Sig'imi 40 mkF bo'lgan kondensatordagi kuchlanish u = 60 sin 500t (V). Tok kuchi qaysi tenglama bilan ifodalanadi?
++ i = 1,2 cos 500t (A)
+- i = 1,2 sin 500t (A)
+- i = 1,2 sin(500t − π/2) (A)
+- i = 3 cos 500t (A)
+I: Im = ωCUm = 500·4·10⁻⁵·60 = 1,2 A; tok π/2 oldinda: sin(ωt + π/2) = cos ωt. 3 A — Um/(ωC) xatosi.
+T: 500*40e-6*60
+
+# 3 Masala 635
+S: Kondensator ulangan zanjirda kuchlanishning ta'sir etuvchi qiymati o'zgarmay, chastota 50 Hz dan 200 Hz ga oshirildi. Ampermetr ko'rsatishi qanday o'zgaradi?
++ 4 marta ortadi
+- 4 marta kamayadi
+- 16 marta ortadi
+- O'zgarmaydi
+I: I = UωC — chastotaga to'g'ri proporsional: 200/50 = 4.
+T: 200/50
+
+# 3 Masala 635
+S: Kondensator sig'imi 2 marta, tok chastotasi 3 marta oshirildi. Sig'im qarshilik qanday o'zgaradi?
++ 6 marta kamayadi
+- 1,5 marta kamayadi
+- 6 marta ortadi
+- 1,5 marta ortadi
+I: XC = 1/(ωC): 1/(2·3) = 1/6 — 6 marta kamayadi.
+T: 2*3
+
+# 3 Masala 635
+S: Kondensatordagi kuchlanish u = Um sin ωt, tok amplitudasi 2 A. t = T/8 paytdagi tok kuchi qancha?
++ ≈ 1,41 A
+- 2 A
+- 1 A
+- 0
+I: i = Im cos ωt; ωt = 45°, i = 2·0,707 ≈ 1,41 A.
+T: 2*cos(pi/4)
+
+# 3 Grafik/jadval 635
+S: Jadvalda kondensatorga ta'sir etuvchi qiymati 10 V bo'lgan kuchlanish berilganda tokning chastotaga bog'liqligi keltirilgan. Kondensator sig'imi qancha?
+R: {"tur":"jadval","ustunlar":["ν, Hz","100","200","400","800"],"qatorlar":[["I, mA","6,28","12,6","25,1","50,3"]]}
++ 1 mkF
+- 6,28 mkF
+- 0,16 mkF
+- 10 mkF
+I: I = 2πνCU, I/ν = 2πCU: 6,28·10⁻³/100 = 2π·C·10 → C = 10⁻⁶ F. 6,28 mkF — 2π ni hisobga olmaslik.
+T: 6.28e-3/(2*pi*100*10)*1e6
+
+# 3 Sabab-oqibat 636
+S: Nima uchun ideal kondensatorda tok o'tsa ham issiqlik ajralmaydi?
++ Olgan energiyasini elektr maydonda to'playdi va keyin zanjirga qaytaradi
+- Kondensatordan tok umuman o'tmaydi
+- Kondensator sig'imi chastotaga bog'liq
+- Kondensatordagi kuchlanish doim nolga teng
+I: Reaktiv qarshilikda energiya maydonda to'planib davriy ravishda qaytadi; issiqlikka faqat aktiv qarshilikda aylanadi.
+
+# 3 Masala 637
+S: 1 kHz chastotada kondensatorning sig'im qarshiligi 1 kΩ. 50 Hz chastotada uning sig'im qarshiligi qancha?
++ 20 kΩ
+- 50 Ω
+- 1 kΩ
+- 400 kΩ
+I: XC ∼ 1/ν: chastota 20 marta kamaysa, qarshilik 20 marta ortadi.
+T: 1*1000/50
+
+# 3 Masala 636
+S: Faqat kondensatorli zanjirda kondensator qoplamalari orasiga ε = 4 bo'lgan dielektrik kiritildi. Ta'sir etuvchi kuchlanish va chastota o'zgarmasa, tok qanday o'zgaradi?
++ 4 marta ortadi
+- 4 marta kamayadi
+- 2 marta ortadi
+- O'zgarmaydi
+I: C ∼ ε — sig'im 4 marta ortadi, XC 4 marta kamayadi, I = U/XC 4 marta ortadi.
+T: 4
+
+# 3 Masala 636
+S: Faqat kondensatorli zanjirda kondensator qoplamalari orasidagi masofa 2 marta oshirildi. Tok kuchi qanday o'zgaradi (U va ν o'zgarmas)?
++ 2 marta kamayadi
+- 2 marta ortadi
+- 4 marta kamayadi
+- O'zgarmaydi
+I: C = εε₀S/d — masofa ortsa sig'im kamayadi, XC ortadi: tok 2 marta kamayadi.
+
+# 3 Grafik/jadval 637
+S: Grafikda kondensatordagi kuchlanish va tok kuchining vaqtga bog'liqligi berilgan (u — V da; tok 100 marta kattalashtirilgan: i·100 — A da). Kondensator sig'imi qancha?
+R: {"tur":"grafik","x":"t, ms","y":"u, V; i, A","x_min":0,"x_max":40,"y_min":-120,"y_max":120,"qadam_x":5,"qadam_y":20,"chiziqlar":[{"nuqtalar":[[0.0,0.0],[0.8333,25.8819],[1.6667,50.0],[2.5,70.7107],[3.3333,86.6025],[4.1667,96.5926],[5.0,100.0],[5.8333,96.5926],[6.6667,86.6025],[7.5,70.7107],[8.3333,50.0],[9.1667,25.8819],[10.0,0.0],[10.8333,-25.8819],[11.6667,-50.0],[12.5,-70.7107],[13.3333,-86.6025],[14.1667,-96.5926],[15.0,-100.0],[15.8333,-96.5926],[16.6667,-86.6025],[17.5,-70.7107],[18.3333,-50.0],[19.1667,-25.8819],[20.0,-0.0],[20.8333,25.8819],[21.6667,50.0],[22.5,70.7107],[23.3333,86.6025],[24.1667,96.5926],[25.0,100.0],[25.8333,96.5926],[26.6667,86.6025],[27.5,70.7107],[28.3333,50.0],[29.1667,25.8819],[30.0,0.0],[30.8333,-25.8819],[31.6667,-50.0],[32.5,-70.7107],[33.3333,-86.6025],[34.1667,-96.5926],[35.0,-100.0],[35.8333,-96.5926],[36.6667,-86.6025],[37.5,-70.7107],[38.3333,-50.0],[39.1667,-25.8819],[40.0,-0.0]],"nom":"u"},{"nuqtalar":[[0.0,20.0],[0.8333,19.3185],[1.6667,17.3205],[2.5,14.1421],[3.3333,9.9999],[4.1667,5.1763],[5.0,-0.0001],[5.8333,-5.1765],[6.6667,-10.0001],[7.5,-14.1422],[8.3333,-17.3205],[9.1667,-19.3185],[10.0,-20.0],[10.8333,-19.3185],[11.6667,-17.3205],[12.5,-14.1421],[13.3333,-9.9999],[14.1667,-5.1763],[15.0,0.0001],[15.8333,5.1765],[16.6667,10.0001],[17.5,14.1422],[18.3333,17.3205],[19.1667,19.3185],[20.0,20.0],[20.8333,19.3185],[21.6667,17.3205],[22.5,14.1421],[23.3333,9.9999],[24.1667,5.1763],[25.0,-0.0001],[25.8333,-5.1765],[26.6667,-10.0001],[27.5,-14.1422],[28.3333,-17.3205],[29.1667,-19.3185],[30.0,-20.0],[30.8333,-19.3185],[31.6667,-17.3205],[32.5,-14.1421],[33.3333,-9.9999],[34.1667,-5.1763],[35.0,0.0001],[35.8333,5.1765],[36.6667,10.0001],[37.5,14.1422],[38.3333,17.3205],[39.1667,19.3185],[40.0,20.0]],"nom":"i·100"}]}
++ ≈ 6,4 mkF
+- ≈ 64 mkF
+- 40 mkF
+- ≈ 1,3 mkF
+I: Grafikdan Um = 100 V, Im = 20/100 = 0,2 A (i 100 marta kattalashtirilgan), T = 20 ms → ω = 314 rad/s; C = Im/(ωUm) ≈ 6,4 mkF.
+T: 0.2/(2*pi/0.02*100)*1e6
+
+# 3 Masala 635
+S: Kondensatordagi kuchlanish u = Um sin ωt, tok amplitudasi 4 A. Kuchlanish Um/2 ga teng bo'lgan paytda tok moduli qancha?
++ ≈ 3,46 A
+- 2 A
+- 4 A
+- ≈ 2,83 A
+I: sin ωt = 0,5 → |cos ωt| = √3/2: |i| = Im·0,866 ≈ 3,46 A. 2 A — tokni kuchlanish bilan bir fazada deb o'ylash xatosi.
+T: 4*(3**0.5)/2
+
+# 3 Masala 637
+S: Sig'imlari 3 mkF va 6 mkF bo'lgan kondensatorlar ketma-ket ulanib, 50 Hz tarmoqqa ulandi. Umumiy sig'im qarshilik qancha?
++ ≈ 1 590 Ω
+- ≈ 354 Ω
+- ≈ 1 060 Ω
+- ≈ 530 Ω
+I: Cum = 3·6/9 = 2 mkF, XC = 1/(2π·50·2·10⁻⁶) ≈ 1 590 Ω; 354 Ω — kondensatorlarni parallel deb hisoblash xatosi.
+T: 1/(2*pi*50*2e-6)
+
+# 3 Masala 637
+S: Sig'imlari 3 mkF va 7 mkF bo'lgan kondensatorlar parallel ulanib, siklik chastotasi 1 000 rad/s bo'lgan zanjirga ulandi. Umumiy sig'im qarshilik qancha?
++ 100 Ω
+- ≈ 476 Ω
+- 1 000 Ω
+- ≈ 16 Ω
+I: Cum = 10 mkF, XC = 1/(10³·10⁻⁵) = 100 Ω; 476 Ω — ketma-ket ulash formulasi.
+T: 1/(1000*10e-6)
+
+# 3 Masala 635
+S: O'zgaruvchan tok davri 2 ms, kondensator sig'imi 1 mkF. Sig'im qarshilik qancha?
++ ≈ 318 Ω
+- 2 000 Ω
+- ≈ 0,003 Ω
+- ≈ 159 Ω
+I: XC = T/(2πC) = 0,002/(6,28·10⁻⁶) ≈ 318 Ω; 2 000 Ω — 2π ni hisobga olmaslik.
+T: 0.002/(2*pi*1e-6)
+
+# 3 Taqqoslash 637
+S: Tok chastotasi oshirilsa, rezistor va kondensatorning qarshiligi qanday o'zgaradi?
++ Rezistorniki o'zgarmaydi, kondensatorniki kamayadi
+- Ikkalasiniki ham kamayadi
+- Rezistorniki ortadi, kondensatorniki kamayadi
+- Rezistorniki o'zgarmaydi, kondensatorniki ortadi
+I: Aktiv qarshilik chastotaga bog'liq emas, XC = 1/(2πνC) esa chastota ortishi bilan kamayadi.
+
+# 3 Masala 635
+S: Sig'imi 15,9 mkF bo'lgan kondensator ta'sir etuvchi kuchlanishi 100 V, chastotasi 50 Hz bo'lgan manbaga ulangan. Ampermetr qancha ko'rsatadi?
++ 0,5 A
+- 0,71 A
+- 0,08 A
+- 2 A
+I: XC = 1/(2π·50·15,9·10⁻⁶) ≈ 200 Ω, I = 100/200 = 0,5 A; 0,71 A — amplituda, 0,08 A — 2π ni tashlab yuborish xatosi.
+T: 100*2*pi*50*15.9e-6
+
+# 3 Masala 637
+S: 50 Hz chastotada kondensatorning sig'im qarshiligi 64 Ω. Qanday chastotada u 16 Ω bo'ladi?
++ 200 Hz
+- 12,5 Hz
+- 100 Hz
+- 800 Hz
+I: XC ∼ 1/ν: qarshilik 4 marta kamayishi uchun chastota 4 marta oshishi kerak — 200 Hz.
+T: 50*64/16
+
+# 4 Grafik/jadval 637
+S: Grafikda kondensatordan o'tayotgan tok ta'sir etuvchi qiymatining chastotaga bog'liqligi berilgan; kuchlanishning ta'sir etuvchi qiymati 50 V o'zgarmas. Kondensator sig'imi qancha?
+R: {"tur":"grafik","x":"ν, Hz","y":"I, A","x_min":0,"x_max":500,"y_min":0,"y_max":0.35,"qadam_x":50,"qadam_y":0.05,"chiziqlar":[{"nuqtalar":[[0,0],[500,0.314]],"nom":"I(ν)"}]}
++ 2 mkF
+- 12,6 mkF
+- 0,2 mkF
+- 6,3 mkF
+I: I = 2πνCU: C = I/(2πνU) = 0,314/(2π·500·50) = 2·10⁻⁶ F. To'g'ri chiziq — tok chastotaga proporsional.
+T: 0.314/(2*pi*500*50)*1e6
+
+# 4 Masala 636
+S: Kondensatordagi kuchlanish amplitudasi 100 V, tok amplitudasi 2 A. Kondensatordagi oniy quvvatning eng katta qiymati qancha?
++ 100 W
+- 200 W
+- 0
+- 50 W
+I: p = ui = UmIm sin ωt cos ωt = (UmIm/2) sin 2ωt; eng katta qiymati UmIm/2 = 100 W, o'rtachasi esa nol.
+T: 100*2/2
+
+# 4 Masala 637
+S: Sig'imlari 2 mkF va 8 mkF bo'lgan kondensatorlar parallel ulanib, 220 V, 50 Hz tarmoqqa ulandi. Tarmoqdagi tok qancha?
++ ≈ 0,69 A
+- ≈ 0,11 A
+- ≈ 0,98 A
+- ≈ 0,14 A
+I: Cum = 10 mkF, I = UωC = 220·314·10⁻⁵ ≈ 0,69 A; 0,11 A — ketma-ket ulash (1,6 mkF).
+T: 220*2*pi*50*10e-6
+
+# 4 Taqqoslash 635
+S: Kondensatorli zanjirga avval o'zgarmas 50 V li manba, keyin ta'sir etuvchi kuchlanishi 50 V bo'lgan o'zgaruvchan manba ulandi. Ampermetr ko'rsatishi qanday o'zgaradi?
++ Avval nol edi, endi noldan farqli tokni ko'rsatadi
+- Avval tok bor edi, endi nol ko'rsatadi
+- O'zgarmaydi, chunki kuchlanishlar teng
+- Ikkala holda ham nol bo'ladi
+I: O'zgarmas tokda XC = ∞ (tok nol), o'zgaruvchan tokda XC chekli — tok paydo bo'ladi.
+
+# 4 Masala 635
+S: Kondensatordagi kuchlanish u = 100 sin 100πt (V), sig'imi 31,8 mkF. t = 1/300 s paytdagi tok kuchi qancha?
++ 0,5 A
+- 0,87 A
+- 1 A
+- 0
+I: XC = 1/(100π·31,8·10⁻⁶) ≈ 100 Ω, Im = 1 A; i = Im cos(100π/300) = cos 60° = 0,5 A. 0,87 A — sinus bilan hisoblash xatosi.
+T: 100*100*pi*31.8e-6*cos(pi/3)
+
+# 4 Masala 635
+S: Kondensator 50 Hz li tarmoqdan 60 Hz li tarmoqqa (ta'sir etuvchi kuchlanish bir xil) ulandi. Tok qanday o'zgaradi?
++ 1,2 marta ortadi
+- 1,2 marta kamayadi
+- 1,44 marta ortadi
+- O'zgarmaydi
+I: I = UωC ∼ ν: 60/50 = 1,2.
+T: 60/50
+
+# 4 Grafik/jadval 637
+S: Jadvalda uch elementning ikki chastotadagi qarshiligi berilgan. Kondensator qaysi biri va uning sig'imi qancha?
+R: {"tur":"jadval","ustunlar":["Element","50 Hz da, Ω","100 Hz da, Ω"],"qatorlar":[["1","100","100"],["2","400","200"],["3","100","200"]]}
++ 2-element, ≈ 8 mkF
+- 3-element, ≈ 8 mkF
+- 2-element, ≈ 4 mkF
+- 1-element, ≈ 32 mkF
+I: Chastota 2 marta ortganda qarshiligi 2 marta kamaygan element — kondensator; C = 1/(2π·50·400) ≈ 7,96 mkF. 3-element — g'altak, 1-element — rezistor.
+T: 1/(2*pi*50*400)*1e6
+
+# 4 Grafik/jadval 635
+S: Grafikda kondensator zaryadining vaqtga bog'liqligi berilgan. Zanjirdagi tok amplitudasi qancha?
+R: {"tur":"grafik","x":"t, ms","y":"q, mC","x_min":0,"x_max":8,"y_min":-2.5,"y_max":2.5,"qadam_x":1,"qadam_y":0.5,"chiziqlar":[{"nuqtalar":[[0.0,0.0],[0.1667,0.5176],[0.3333,1.0],[0.5,1.4142],[0.6667,1.7321],[0.8333,1.9319],[1.0,2.0],[1.1667,1.9319],[1.3333,1.7321],[1.5,1.4142],[1.6667,1.0],[1.8333,0.5176],[2.0,0.0],[2.1667,-0.5176],[2.3333,-1.0],[2.5,-1.4142],[2.6667,-1.7321],[2.8333,-1.9319],[3.0,-2.0],[3.1667,-1.9319],[3.3333,-1.7321],[3.5,-1.4142],[3.6667,-1.0],[3.8333,-0.5176],[4.0,-0.0],[4.1667,0.5176],[4.3333,1.0],[4.5,1.4142],[4.6667,1.7321],[4.8333,1.9319],[5.0,2.0],[5.1667,1.9319],[5.3333,1.7321],[5.5,1.4142],[5.6667,1.0],[5.8333,0.5176],[6.0,0.0],[6.1667,-0.5176],[6.3333,-1.0],[6.5,-1.4142],[6.6667,-1.7321],[6.8333,-1.9319],[7.0,-2.0],[7.1667,-1.9319],[7.3333,-1.7321],[7.5,-1.4142],[7.6667,-1.0],[7.8333,-0.5176],[8.0,-0.0]],"nom":"q(t)"}]}
++ ≈ 3,14 A
+- 0,5 A
+- 2 A
+- ≈ 0,79 A
+I: qm = 2·10⁻³ C, T = 4 ms → ω = 2π/0,004 ≈ 1 571 rad/s; Im = qmω ≈ 3,14 A. 0,5 A — qm/T xatosi.
+T: 2e-3*2*pi/0.004
+
+# 4 Tushuncha 636
+S: Sig'im qarshilik birligining keltirib chiqarilishida qaysi tenglik to'g'ri?
++ [XC] = s/F = V/A = Om
+- [XC] = F/s = A/V = Om
+- [XC] = F·s = V·A = Om
+- [XC] = s/F = A/V = Om
+I: 1/([C][ω]) = 1/(F·s⁻¹) = s/F = s/(C/V) = V/A = Om.
+
+# 4 Masala 637
+S: Sig'imi 10 mkF bo'lgan kondensatorning sig'im qarshiligi 100 Ω li rezistor qarshiligiga qanday chastotada teng bo'ladi?
++ ≈ 159 Hz
+- 1 000 Hz
+- ≈ 50 Hz
+- ≈ 6 280 Hz
+I: 1/(2πνC) = R → ν = 1/(2πRC) = 1/(2π·10⁻³) ≈ 159 Hz; 1 000 Hz — bu siklik chastota (rad/s).
+T: 1/(2*pi*100*10e-6)
+
+# 4 Masala 636
+S: Kondensator qoplamalarining yuzi 2 marta oshirildi, orasidagi masofa 2 marta kamaytirildi, chastota 2 marta kamaytirildi. Ta'sir etuvchi kuchlanish o'zgarmasa, tok qanday o'zgaradi?
++ 2 marta ortadi
+- 8 marta ortadi
+- 4 marta ortadi
+- 2 marta kamayadi
+I: C = εε₀S/d — 4 marta ortadi; I = UωC: 4·(1/2) = 2 marta ortadi.
+T: 2*2/2
+
+# 4 Qo'llash 638
+S: Zanjirdagi tok o'zgarmas va o'zgaruvchan tashkil etuvchilardan iborat. Yuklamaga faqat o'zgaruvchan tashkil etuvchini o'tkazish uchun unga ketma-ket nima ulash kerak?
++ Kondensator
+- G'altak
+- Rezistor
+- Ampermetr
+I: Kondensator o'zgarmas tokni o'tkazmaydi (XC = ∞), o'zgaruvchanini o'tkazadi; g'altak esa aksincha — o'zgarmas tokka deyarli qarshilik ko'rsatmaydi.
+
+# 4 Masala 636
+S: Sig'imi 20 mkF bo'lgan kondensator ta'sir etuvchi 220 V tarmoqqa ulangan. Kondensator elektr maydon energiyasining eng katta qiymati qancha?
++ ≈ 0,97 J
+- ≈ 0,48 J
+- ≈ 2,2·10⁻³ J
+- ≈ 1,94 J
+I: Kondensator Um ≈ 311 V gacha zaryadlanadi: W = CUm²/2 = 2·10⁻⁵·311²/2 ≈ 0,97 J. 0,48 J — 220 V ni amplituda deb olish xatosi.
+T: 20e-6*(220*2**0.5)**2/2
+
+# 4 Masala 635
+S: Kondensator ulangan zanjirda chastota 2 marta oshirildi, sig'im 2 marta kamaytirildi. Ta'sir etuvchi kuchlanish o'zgarmasa, tok qanday o'zgaradi?
++ O'zgarmaydi
+- 4 marta ortadi
+- 4 marta kamayadi
+- 2 marta ortadi
+I: I = UωC: 2·(1/2) = 1 — sig'im qarshilik o'zgarmaydi, tok ham.
+
+# 4 Masala 635
+S: Sig'imi 50 mkF bo'lgan kondensatordan i = 3 sin(400t + π/3) (A) tok o'tmoqda. Kondensatordagi kuchlanish qanday o'zgaradi?
++ u = 150 sin(400t − π/6) (V)
+- u = 150 sin(400t + 5π/6) (V)
+- u = 150 sin(400t + π/3) (V)
+- u = 0,06 sin(400t − π/6) (V)
+I: XC = 1/(400·5·10⁻⁵) = 50 Ω, Um = ImXC = 150 V; kuchlanish tokdan π/2 orqada: π/3 − π/2 = −π/6. 5π/6 — kuchlanishni oldinga surish xatosi.
+T: 3/(400*50e-6)
+
+# 4 Masala 637
+S: Kondensatordagi kuchlanish u = Um sin 100πt. t = 0 dan keyin tok birinchi marta nolga teng bo'ladigan payt qachon?
++ 5 ms
+- 10 ms
+- 20 ms
+- 2,5 ms
+I: i = Im cos ωt — birinchi nol ωt = π/2 da: t = T/4 = 5 ms (kuchlanish shu paytda maksimal).
+T: 1000*0.02/4
+
+# 4 Sabab-oqibat 636
+S: Kondensatorli zanjirda ampermetr tokni ko'rsatadi, lekin o'rtacha quvvat nolga teng. Buning sababi nima?
++ Kondensator chorak davrda olgan energiyani keyingi chorakda manbaga qaytaradi
+- Kondensatordan tok aslida o'tmaydi, ampermetr xato ko'rsatadi
+- Kondensatordagi kuchlanish doim nolga teng
+- Tok va kuchlanish bir fazada tebranadi
+I: p = (UmIm/2) sin 2ωt — davrning yarmida musbat, yarmida manfiy; energiya almashinadi, lekin sarflanmaydi.
+
+# 4 Masala 635
+S: Sig'imi 10 mkF bo'lgan kondensator ta'sir etuvchi 220 V tarmoqqa ulanganda ampermetr 1 A ni ko'rsatishi uchun tok chastotasi qancha bo'lishi kerak?
++ ≈ 72 Hz
+- ≈ 455 Hz
+- ≈ 51 Hz
+- ≈ 7,2 Hz
+I: I = 2πνCU → ν = I/(2πCU) = 1/(2π·10⁻⁵·220) ≈ 72 Hz; 455 — siklik chastota (rad/s).
+T: 1/(2*pi*10e-6*220)
+
+# 4 Tushuncha 637
+S: Kondensatorning sig'im qarshiligi XC ning 1/ν ga bog'liqlik grafigi qanday bo'ladi?
++ Koordinata boshidan o'tuvchi to'g'ri chiziq
+- Giperbola
+- Parabola
+- Gorizontal to'g'ri chiziq
+I: XC = (1/2πC)·(1/ν) — 1/ν ga to'g'ri proporsional; XC(ν) esa giperbola.
+
+# 4 Masala 636
+S: Sig'imi 10 mkF bo'lgan kondensatordagi kuchlanish u = 220√2 sin 100πt (V). Kondensator zaryadining amplitudasi qancha?
++ ≈ 3,11 mC
+- 2,2 mC
+- ≈ 0,98 mC
+- ≈ 6,22 mC
+I: qm = CUm = 10⁻⁵·311 ≈ 3,11·10⁻³ C; 2,2 mC — ta'sir etuvchi kuchlanishni olish xatosi.
+T: 10e-6*220*2**0.5*1000
+
+# 5 Masala 637
+S: Sig'imlari 2 mkF va 6 mkF bo'lgan kondensatorlar ketma-ket ulanib, 220 V, 50 Hz tarmoqqa ulangan. 2 mkF li kondensatordagi voltmetr qancha ko'rsatadi?
++ 165 V
+- 55 V
+- 110 V
+- 233 V
+I: Tok bir xil, U ∼ XC ∼ 1/C: U₁ = U·C₂/(C₁ + C₂) = 220·6/8 = 165 V. 55 V — kuchlanishni sig'imga proporsional taqsimlash xatosi.
+T: 220*6/8
+
+# 5 Grafik/jadval 637
+S: Grafikda ikki kondensatorning sig'im qarshiligi chastotaga bog'liqligi berilgan. Ular parallel ulansa, 100 Hz chastotada umumiy sig'im qarshilik qancha bo'ladi?
+R: {"tur":"grafik","x":"ν, Hz","y":"XC, Ω","x_min":0,"x_max":200,"y_min":0,"y_max":700,"qadam_x":25,"qadam_y":100,"chiziqlar":[{"nuqtalar":[[25,600],[30,500],[50,300],[75,200],[100,150],[150,100],[200,75]],"nom":"1"},{"nuqtalar":[[50,600],[60,500],[75,400],[100,300],[150,200],[200,150]],"nom":"2"}]}
++ 100 Ω
+- 450 Ω
+- 225 Ω
+- 50 Ω
+I: 100 Hz da XC₁ = 150 Ω, XC₂ = 300 Ω. Parallelda sig'imlar qo'shiladi, demak 1/X = 1/150 + 1/300 → X = 100 Ω. 450 Ω — qarshiliklarni qo'shish (ketma-ket) xatosi.
+T: 1/(1/150+1/300)
+
+# 5 Masala 635
+S: Kondensatorli zanjirda chastota 50 Hz dan 150 Hz ga oshirildi, kondensator esa sig'imi 2 marta kichigiga almashtirildi. Ta'sir etuvchi kuchlanish o'zgarmasa, tok qanday o'zgaradi?
++ 1,5 marta ortadi
+- 6 marta ortadi
+- 1,5 marta kamayadi
+- 3 marta ortadi
+I: I ∼ νC: 3·(1/2) = 1,5.
+T: 3/2
+
+# 5 Masala 637
+S: Kondensatordagi kuchlanish u = Um sin 100πt. t = 0 dan keyin oniy quvvat birinchi marta eng katta qiymatga erishadigan payt qachon?
++ 2,5 ms
+- 5 ms
+- 10 ms
+- 1,25 ms
+I: p = (UmIm/2) sin 2ωt; sin 2ωt = 1 → ωt = π/4, t = T/8 = 2,5 ms. 5 ms — bu paytda u maksimal, lekin i = 0 va p = 0.
+T: 1000*0.02/8
+
+# 5 Masala 637
+S: Kondensator 50 Hz chastotali tarmoqqa ulangan. Bir sekundda kondensatordagi zaryad necha marta eng katta modulga (|q| = qm) erishadi?
++ 100 marta
+- 50 marta
+- 200 marta
+- 25 marta
+I: q = Cu: |u| = Um har davrda 2 marta (+Um va −Um) — 2·50 = 100 marta.
+T: 2*50
+
+# 5 Tushuncha 637
+S: Kondensatorli zanjir haqidagi fikrlardan qaysilari to'g'ri? I. Tok kuchlanishdan π/2 oldinda. II. XC chastotaga teskari proporsional. III. Kondensatorda Joul–Lens issiqligi ajraladi. IV. O'zgarmas tokda XC = 0.
++ I va II
+- I, II va III
+- II va IV
+- I va IV
+I: Ideal kondensatorda issiqlik ajralmaydi, o'zgarmas tokda XC = ∞ (nol emas).
+
+# 5 Masala 637
+S: Sig'imi 10 mkF bo'lgan kondensator 220 V, 50 Hz tarmoqqa ulangan. Tok 0,5 A bo'lishi uchun unga ketma-ket sig'imi qancha bo'lgan kondensator ulash kerak?
++ ≈ 26 mkF
+- ≈ 7,2 mkF
+- ≈ 2,8 mkF
+- ≈ 17 mkF
+I: Kerakli Cum = I/(ωU) = 0,5/(314·220) ≈ 7,23 mkF; 1/C₂ = 1/7,23 − 1/10 → C₂ ≈ 26 mkF. 7,2 mkF — umumiy sig'imni javob deb olish xatosi.
+T: 1/(1/(0.5/(2*pi*50*220)*1e6)-1/10)
+
+# 5 Grafik/jadval 635
+S: Grafikda sig'imi 5 mkF bo'lgan kondensatordagi kuchlanishning vaqtga bog'liqligi berilgan. Tok kuchi qaysi tenglama bilan ifodalanadi?
+R: {"tur":"grafik","x":"t, ms","y":"u, V","x_min":0,"x_max":20,"y_min":-250,"y_max":250,"qadam_x":2.5,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[0.0,0.0],[0.4167,51.7638],[0.8333,100.0],[1.25,141.4214],[1.6667,173.2051],[2.0833,193.1852],[2.5,200.0],[2.9167,193.1852],[3.3333,173.2051],[3.75,141.4214],[4.1667,100.0],[4.5833,51.7638],[5.0,0.0],[5.4167,-51.7638],[5.8333,-100.0],[6.25,-141.4214],[6.6667,-173.2051],[7.0833,-193.1852],[7.5,-200.0],[7.9167,-193.1852],[8.3333,-173.2051],[8.75,-141.4214],[9.1667,-100.0],[9.5833,-51.7638],[10.0,-0.0],[10.4167,51.7638],[10.8333,100.0],[11.25,141.4214],[11.6667,173.2051],[12.0833,193.1852],[12.5,200.0],[12.9167,193.1852],[13.3333,173.2051],[13.75,141.4214],[14.1667,100.0],[14.5833,51.7638],[15.0,0.0],[15.4167,-51.7638],[15.8333,-100.0],[16.25,-141.4214],[16.6667,-173.2051],[17.0833,-193.1852],[17.5,-200.0],[17.9167,-193.1852],[18.3333,-173.2051],[18.75,-141.4214],[19.1667,-100.0],[19.5833,-51.7638],[20.0,-0.0]],"nom":"u(t)"}]}
++ i = 0,63 cos 200πt (A)
+- i = 0,63 sin 200πt (A)
+- i = 0,31 cos 100πt (A)
+- i = 0,63 cos 100πt (A)
+I: Um = 200 V, T = 10 ms → ω = 200π; Im = ωCUm = 628·5·10⁻⁶·200 ≈ 0,63 A; tok π/2 oldinda — kosinus.
+T: 200*pi*5e-6*200
+
+# 5 Masala 636
+S: Kondensator qoplamalari orasiga ε = 3 dielektrik kiritildi, chastota 2 marta kamaytirildi, kuchlanish 1,5 marta oshirildi. Tok kuchi qanday o'zgaradi?
++ 2,25 marta ortadi
+- 9 marta ortadi
+- 4 marta ortadi
+- 1 marta (o'zgarmaydi)
+I: I = UωC: 1,5·(1/2)·3 = 2,25.
+T: 1.5*0.5*3
+
+# 5 Taqqoslash 635
+S: Ikki bir xil kondensatordan biri 220 V, 50 Hz tarmoqqa, ikkinchisi ta'sir etuvchi kuchlanishi 11 V, chastotasi 1 kHz bo'lgan manbaga ulandi. Toklar qanday nisbatda?
++ Toklar teng
+- Birinchisida 20 marta katta
+- Ikkinchisida 20 marta katta
+- Birinchisida 400 marta katta
+I: I = 2πνCU ∼ νU: 50·220 = 11 000 va 1 000·11 = 11 000 — teng.
+
+# 5 Masala 635
+S: Sig'imi 10 mkF bo'lgan kondensatordagi kuchlanish u = 100 sin 1 000t (V). Kuchlanish ortib borib 60 V ga yetgan paytdagi tok kuchi qancha?
++ 0,8 A
+- 0,6 A
+- 1 A
+- 0,36 A
+I: Im = ωCUm = 1 A; sin ωt = 0,6 → cos ωt = 0,8 (kuchlanish ortayotgani uchun musbat): i = 0,8 A. 0,6 A — tokni bir fazada deb olish xatosi.
+T: 1000*10e-6*100*0.8
+
+# 5 Masala 635
+S: Ikki kondensatorning birinchisi 1 mkF bo'lib 1 kHz chastotada, ikkinchisi 100 mkF bo'lib 50 Hz chastotada ishlaydi. Kuchlanishlar teng bo'lsa, toklar nisbati I₂/I₁ qancha?
++ 5
+- 0,2
+- 100
+- 20
+I: I ∼ νC: (50·100)/(1 000·1) = 5. XC₁ ≈ 159 Ω, XC₂ ≈ 31,8 Ω.
+T: (50*100)/(1000*1)
+
+# 5 Masala 636
+S: Kondensatorli zanjirda voltmetr 100 V, ampermetr 0,5 A ni ko'rsatmoqda. Kondensatordagi oniy quvvatning eng katta qiymati qancha?
++ 50 W
+- 100 W
+- 25 W
+- 0
+I: pmax = UmIm/2 = (√2U)(√2I)/2 = UI = 50 W. 100 W — UmIm; 0 — o'rtacha quvvat.
+T: 100*0.5
+
+# 5 Masala 635
+S: Kondensatordagi kuchlanish amplitudasi 100 V, sig'imi 4 mkF. Yarim davr davomida zanjir simlaridan qancha zaryad o'tadi?
++ 0,8 mC
+- 0,4 mC
+- 0
+- 1,6 mC
+I: Yarim davrda kondensator +qm dan −qm gacha qayta zaryadlanadi: Δq = 2CUm = 2·4·10⁻⁶·100 = 8·10⁻⁴ C. 0,4 mC — faqat qm ni olish xatosi.
+T: 2*4e-6*100*1000
+
+# 5 Masala 636
+S: Faqat kondensatorli zanjirda qoplamalar orasidagi masofa 3 marta, yuzi 2 marta kamaytirildi. Ta'sir etuvchi kuchlanish va chastota o'zgarmasa, tok qanday o'zgaradi?
++ 1,5 marta ortadi
+- 6 marta kamayadi
+- 1,5 marta kamayadi
+- 6 marta ortadi
+I: C ∼ S/d: (1/2)/(1/3) = 1,5 — sig'im, demak tok ham 1,5 marta ortadi.
+T: 3/2
+
+# 5 Masala 637
+S: Kondensatorning sig'im qarshiligi 300 Ω edi. U ikki shunday kondensatorning ketma-ket ulanishi bilan almashtirildi va chastota 4 marta oshirildi. Endi sig'im qarshilik qancha?
++ 150 Ω
+- 37,5 Ω
+- 600 Ω
+- 2 400 Ω
+I: Ketma-ket ulashda C/2 → XC 2 marta ortadi; chastota 4 marta ortsa — 4 marta kamayadi: 300·2/4 = 150 Ω.
+T: 300*2/4
+
+# 5 Masala 637
+S: Sig'im qarshiligi 1 kΩ bo'lgan kondensator ta'sir etuvchi 220 V tarmoqqa ulangan. Kondensatordagi kuchlanish nolga teng bo'lgan paytda tok moduli qancha?
++ ≈ 0,31 A
+- 0
+- 0,22 A
+- ≈ 0,16 A
+I: u = 0 da tok eng katta: Im = √2·U/XC ≈ 0,31 A. Nol — tokni kuchlanish bilan bir fazada deb olish, 0,22 A — ta'sir etuvchi qiymat.
+T: 220*2**0.5/1000
+
+# 5 Masala 636
+S: Kondensatorli zanjirda kuchlanishning bir davri davomida kondensator energiyani manbaga necha marta qaytaradi (qayta zaryadlanish sikllarini hisoblang)?
++ 2 marta
+- 1 marta
+- 4 marta
+- Hech qachon
+I: Bir davrda kondensator ikki marta zaryadlanadi (|u| ortadi) va ikki marta razryadlanib energiyani qaytaradi: p = (UmIm/2) sin 2ωt davrda 2 marta manfiy bo'ladi.
+T: 2
+
+# 5 Masala 635
+S: 50 Hz chastotada kondensatorning sig'im qarshiligi 3 180 Ω. Siklik chastota 2 000 rad/s bo'lganda uning sig'im qarshiligi qancha?
++ 500 Ω
+- 79,5 Ω
+- 3 180 Ω
+- 20 kΩ
+I: C = 1/(2π·50·3 180) ≈ 1 mkF; XC = 1/(2 000·10⁻⁶) = 500 Ω. 79,5 Ω — 2 000 ni Hz deb olish xatosi.
+T: 1/(2000/(2*pi*50*3180))
+
+# 5 Masala 635
+S: Sig'imi 25 mkF bo'lgan kondensatordan i = 0,5 sin(1 000t + π/2) (A) tok o'tmoqda. Kondensatorga ulangan voltmetr qancha ko'rsatadi?
++ ≈ 14,1 V
+- 20 V
+- ≈ 0,0088 V
+- 10 V
+I: XC = 1/(10³·2,5·10⁻⁵) = 40 Ω, Um = 0,5·40 = 20 V; voltmetr U = Um/√2 ≈ 14,1 V.
+T: 0.5/(1000*25e-6)/2**0.5
+

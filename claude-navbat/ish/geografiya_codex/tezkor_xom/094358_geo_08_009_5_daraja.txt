@@ -1,0 +1,165 @@
+5-daraja: 20 ta YANGI test yoz (har blok «# 5 <tur> <bet>» bilan boshlansin).
+
+===== JAVOB =====
+# 5 Grafik/jadval 28
+S: Hisobotda 2019-yilgi shahar va shaharchalar soni o‘zaro almashtirilgan, qishloq va ovullarning umumiy soni esa har biriga alohida yozilgan. Ikkala xatoni qaysi tahrir tuzatadi?
++ Shahar — 119 ta, shaharcha — 1071 ta, qishloq va ovul birgalikda — 11 mingdan ortiq
+- Shahar — 1071 ta, shaharcha — 119 ta, qishloq va ovul birgalikda — 11 mingdan ortiq
+- Shahar — 119 ta, shaharcha — 1071 ta, qishloq va ovulning har biri — 11 mingdan ortiq
+- Shahar — 1071 ta, shaharcha — 119 ta, qishloq va ovulning har biri — 11 mingdan ortiq
+I: 119 ta shahar, 1071 ta shaharcha qayd etilgan. 11 mingdan ortiq degan ko‘rsatkich qishloq va ovullarning umumiy sonidir.
+R: {"tur":"jadval","ustunlar":["Punkt turi","Soni (2019-yil)"],"qatorlar":[["Shahar",119],["Shaharcha",1071],["Qishloq va ovul","11 mingdan ortiq"]]}
+
+# 5 Grafik/jadval 28
+S: A shahar aholisi 100 mingdan ortiq, lekin 250 mingdan kam. B shaharniki 1 mlndan ortiq. Har biriga mos eng yuqori toifa belgilansa, ularning orasida qaysi toifalar qoladi?
++ Yirik va juda yirik
+- Katta va juda yirik
+- Yirik va millioner
+- Katta va millioner
+I: A katta, B millioner toifasiga kiradi. Yirik va juda yirik toifalar shu ikki toifa orasida joylashadi.
+R: {"tur":"jadval","ustunlar":["Shahar toifasi","Aholisi"],"qatorlar":[["Katta","100 mingdan ortiq"],["Yirik","250 mingdan ortiq"],["Juda yirik","500 mingdan ortiq"],["Millioner","1 mlndan ortiq"]]}
+
+# 5 Grafik/jadval 29
+S: A qishloq aholisi roppa-rosa 5 ming. B qishloq aholisi 5 mingdan ko‘p, lekin 7 mingga yetmagan. Qaysi qishloqlar katta qishloq toifasidan chiqqan va qaysilari shahar maqomi uchun aholi soni talabiga yetgan?
++ Katta toifadan faqat B chiqqan, shahar maqomining son talabiga ikkalasi ham yetmagan
+- Katta toifadan A va B chiqqan, shahar maqomining son talabiga ikkalasi ham yetmagan
+- Katta toifadan faqat B chiqqan, shahar maqomining son talabiga faqat B yetgan
+- Katta toifadan A va B chiqqan, shahar maqomining son talabiga faqat B yetgan
+I: 5 ming aholi katta qishloq toifasiga kiradi. B yirik qishloq, ammo uning aholisi ham shahar maqomi uchun zarur 7 mingga yetmagan.
+R: {"tur":"jadval","ustunlar":["Qishloq toifasi","Aholisi"],"qatorlar":[["Yirik","5 mingdan ko‘p"],["Katta","3–5 ming"],["O‘rta","1–3 ming"],["Kichik","1 minggacha"]]}
+
+# 5 Fakt 28
+S: Qaysi fikrlar to‘g‘ri? 1) Buxoro qadimiy savdo va hunarmandchilik shaharlaridan. 2) XX asr boshlarida hududda 119 ta shahar bo‘lgan. 3) Karvon yo‘llari shaharlar paydo bo‘lgan joylardan biri. 4) Qadimiy shahar sanalishining mezoni 100 mingdan ortiq aholidir.
++ 1 va 3
+- 1 va 4
+- 2 va 3
+- 2 va 4
+I: Buxoro savdo va hunarmandchilik bilan bog‘liq qadimiy shaharlardan. Karvon yo‘llari shaharlar joylashuviga ta’sir qilgan. 119 ta shahar 2019-yilda qayd etilgan.
+
+# 5 Fakt 28
+S: Ibn Battuta tasvirlariga doir qaysi fikrlar to‘g‘ri? 1) Xorazmda aholi ko‘pligi ta’kidlangan. 2) Samarqand yirik va go‘zal shahar sifatida tasvirlangan. 3) Binolar orqali Xorazm aholisining mahorati ta’riflangan. 4) Aholining dengizga qiyoslanishi Samarqandga tegishli.
++ 1 va 2
+- 1 va 3
+- 2 va 4
+- 3 va 4
+I: Aholining dengizga qiyoslanishi Xorazmga tegishli. Samarqandning yirikligi va go‘zalligi, shuningdek, binolarida namoyon bo‘lgan mahorat ta’kidlangan.
+
+# 5 Fakt 29
+S: Uch juftlikdan qaysilarida ikkala punkt ham bir xil omillar asosida shakllangan? 1) Iskandar — Kegayli. 2) Olmaliq — Taxiatosh. 3) Yangiyer — Zarafshon. 4) Guliston — Chirchiq.
++ 1 va 2
+- 1 va 3
+- 2 va 4
+- 3 va 4
+I: Iskandar va Kegayli sanoat rivoji bilan bog‘liq shaharchalar. Olmaliq va Taxiatosh qazilma hamda suv boyligi bor hududlardagi yangi shaharlardir.
+
+# 5 Fakt 29
+S: Qaysi fikrlar ikki xil mezonni chalkashtirmaydi? 1) Konchilar shaharchasi nomi aholining bandligini ifodalaydi. 2) 7 ming aholi shahar maqomining son talabiga yetadi. 3) Sanoat korxonasi borligi punktning shahar maqomini belgilaydi. 4) 2/3 mezoni korxonalar ulushiga tegishli.
++ 1 va 2
+- 1 va 3
+- 2 va 4
+- 3 va 4
+I: Shaharcha nomi bandlik xususiyatini bildirishi mumkin. 7 ming — aholi soniga, 2/3 esa aholi tarkibiga oid talab.
+
+# 5 Fakt 30
+S: Katta qishloqdagi o‘zgarishlar ikki guruhga ajratildi. I — qurilayotgan muassasalar. II — uzluksiz yetkazilayotgan kundalik ta’minot. Qaysi qatorda ikkala guruh ham o‘ziga mos misollar bilan to‘ldirilgan?
++ I — ta’lim va madaniy-maishiy muassasalar, II — tabiiy gaz va ichimlik suvi
+- I — ta’lim va madaniy-maishiy muassasalar, II — tabiiy gaz va tibbiy xizmat
+- I — sanoat va madaniy-maishiy muassasalar, II — tabiiy gaz va ichimlik suvi
+- I — sanoat va madaniy-maishiy muassasalar, II — tabiiy gaz va tibbiy xizmat
+I: Ta’lim va madaniy-maishiy muassasalar qurilmoqda. Tabiiy gaz, ichimlik suvi va elektr energiyasi uzluksiz yetkazilmoqda.
+
+# 5 Fakt 29
+S: Rejada I — ish joyidan uzoq turar joylar, II — yirik shaharda ekologik vaziyatni buzadigan yangi korxona, III — qadimiy shahardagi qulayliklar yetishmasligi qayd etildi. Qaysi choralar shu tartibda qo‘llanadi?
++ Masofani qisqartirish, qurilishni cheklash, qulayliklar yaratish
+- Masofani qisqartirish, qurilishni tezlatish, qulayliklar yaratish
+- Masofani uzaytirish, qurilishni cheklash, qulayliklar yaratish
+- Masofani qisqartirish, qurilishni cheklash, qulayliklarni qisqartirish
+I: Ish joyi turar joydan 4–5 km dan uzoq bo‘lmasligi kerak. Ekologik zararli yangi qurilish cheklanadi, qadimiy shahar zamonaviy qulayliklar bilan ta’minlanadi.
+
+# 5 Taqqoslash 28
+S: Buxoro va Toshkentning kelib chiqish omili, Toshkent va Samarqandning esa hozirgi vazifalari qiyoslandi. Har bir juftlikka xos umumiy belgilar qaysi javobda shu tartibda berilgan?
++ Hunarmandchilik va savdo-sotiq, sanoat va tarixiy-madaniy vazifalar
+- Hunarmandchilik va savdo-sotiq, transport va tarixiy-madaniy vazifalar
+- Yangi yerlar va qayta ishlash, sanoat va tarixiy-madaniy vazifalar
+- Yangi yerlar va qayta ishlash, transport va tarixiy-madaniy vazifalar
+I: Buxoro va Toshkent qadimiy savdo va hunarmandchilik shaharlaridir. Toshkent va Samarqandga sanoat hamda tarixiy-madaniy vazifalar xos.
+
+# 5 Taqqoslash 29
+S: Birinchi qishloqning aholisi o‘zgarmadi, ammo asosiy mashg‘ulot dehqonchilikdan uning mahsulotini qayta ishlashga o‘tdi. Ikkinchisida mashg‘ulot o‘zgarmadi, aholi soni esa 1 mingdan kam holatdan 3–5 ming oralig‘iga yetdi. Qaysi xulosa asosli?
++ Birinchisida faoliyat qishloqqa xosligicha qoldi, ikkinchisi kichik toifadan katta toifaga o‘tdi
+- Birinchisida faoliyat qishloqqa xosligini yo‘qotdi, ikkinchisi kichik toifadan katta toifaga o‘tdi
+- Birinchisida faoliyat qishloqqa xosligicha qoldi, ikkinchisi kichik toifadan yirik toifaga o‘tdi
+- Birinchisida faoliyat qishloqqa xosligini yo‘qotdi, ikkinchisi kichik toifadan yirik toifaga o‘tdi
+I: Qishloq xo‘jaligi mahsulotini qayta ishlash ham qishloqqa xos faoliyat. Ikkinchi qishloq aholi soniga ko‘ra kichik toifadan katta toifaga o‘tgan.
+
+# 5 Taqqoslash 29
+S: A punktda 7 ming aholi va shahar turmush tarziga xos qulayliklar bor, ammo ishchi-xizmatchilar oilalari bilan birga 2/3 ga yetmaydi. B punktda ikkala demografik talab bajarilgan, turmush tarzi haqida ma’lumot yo‘q. Har biriga qanday baho beriladi?
++ A — tarkib talabi bajarilmagan, B — turmush tarzi qo‘shimcha baholanadi
+- A — son talabi bajarilmagan, B — turmush tarzi qo‘shimcha baholanadi
+- A — tarkib talabi bajarilmagan, B — aholi tarkibi qo‘shimcha baholanadi
+- A — son talabi bajarilmagan, B — aholi tarkibi qo‘shimcha baholanadi
+I: A punktda aholi soni yetarli, lekin tarkib talabi bajarilmagan. B punktda shahar turmush tarzi qay darajada shakllangani ham hisobga olinadi.
+
+# 5 Taqqoslash 30
+S: I hududda sug‘orma dehqonchilik rivojlangan va shaharcha temiryo‘l tuguni negizida paydo bo‘lgan. II hududda cho‘l chorvachiligi rivojlangan va shaharcha kon negizida paydo bo‘lgan. Qaysi javob har bir hududning zichligi va shaharchasining shakllanish omilini to‘g‘ri bog‘laydi?
++ I — zich, transport; II — siyrak, foydali qazilma
+- I — zich, foydali qazilma; II — siyrak, transport
+- I — siyrak, transport; II — zich, foydali qazilma
+- I — siyrak, foydali qazilma; II — zich, transport
+I: Sug‘orma dehqonchilik hududida aholi zich, cho‘l chorvachiligi hududida siyrak. Shaharchalar temiryo‘l tuguni va kon negizida shakllangan.
+
+# 5 Taqqoslash 29
+S: I shaharning aholisi 1 mlndan ortiq, uning yo‘ldosh shaharlari haqida ma’lumot yo‘q. II shaharning aholisi noma’lum, ammo u yo‘ldosh shaharlari bilan birga o‘rganildi. Qaysi xulosa berilgan ma’lumotlarga tayanadi?
++ I shahar millioner toifasida, II shahar yo‘ldoshlari bilan aglomeratsiya hosil qiladi
+- I shahar millioner toifasida, II shahar juda yirik toifaga kiradi
+- I shahar aglomeratsiya markazi, II shahar yo‘ldoshlari bilan aglomeratsiya hosil qiladi
+- I shahar aglomeratsiya markazi, II shahar juda yirik toifaga kiradi
+I: Millioner toifasi aholi soniga ko‘ra, aglomeratsiya esa markaziy shahar va uning yo‘ldosh shaharlari mavjudligiga ko‘ra aniqlanadi.
+
+# 5 Sabab-oqibat 29
+S: Yirik shahardagi ekologik vaziyatni buzayotgan korxona ko‘chiriladi. Bir joy ishchilarning turar joylaridan 4–5 km dan olis, ikkinchisi esa kengayayotgan qishloqdagi ekinga yaroqli yerda. Har bir joy tanlansa, qanday muammo tug‘iladi?
++ Birinchisida turar joy bilan ish joyi orasidagi masofa ortiqcha, ikkinchisida ekinga yaroqli yer qisqaradi
+- Birinchisida ekinga yaroqli yer qisqaradi, ikkinchisida turar joy bilan ish joyi orasidagi masofa ortiqcha
+- Birinchisida turar joy bilan ish joyi orasidagi masofa ortiqcha, ikkinchisida ekinga yaroqli yer ko‘payadi
+- Birinchisida turar joy bilan ish joyi orasidagi masofa me’yorda, ikkinchisida ekinga yaroqli yer qisqaradi
+I: Korxona ko‘chirilganda ish joyi bilan turar joy orasidagi masofa hisobga olinadi. Ekinga yaroqli yerda qurilish qilinsa, shu yerning maydoni qisqaradi.
+
+# 5 Sabab-oqibat 30
+S: Qishloqda maktab va shifoxona qurildi, keyin unga shaharcha maqomi berildi. Shu davrda punkt hududi ekinga yaroqli yer hisobiga kengaydi. Uch o‘zgarishning bevosita oqibatlari qaysi javobda berilgan?
++ Turmush shahardagiga yaqinlashadi, aholi shahar aholisi tarkibiga o‘tadi, ekinga yaroqli yer qisqaradi
+- Turmush shahardagiga yaqinlashadi, aholi qishloq aholisi tarkibida qoladi, ekinga yaroqli yer qisqaradi
+- Turmush shahardagidan uzoqlashadi, aholi shahar aholisi tarkibiga o‘tadi, ekinga yaroqli yer qisqaradi
+- Turmush shahardagiga yaqinlashadi, aholi shahar aholisi tarkibiga o‘tadi, ekinga yaroqli yer ko‘payadi
+I: Muassasalar turmushni shahardagiga yaqinlashtiradi, maqom aholini hisobga olish guruhini o‘zgartiradi, ekin yeriga qurilish esa uning maydonini qisqartiradi.
+
+# 5 Sabab-oqibat 29
+S: Kon negizidagi shaharcha atrofida boshqa aholi punktlari bor, ammo ularning yo‘ldosh shahar ekani aniqlanmagan. Shaharcha aholisining ko‘pi konchilikda ishlaydi. Qaysi xulosa ikkala holatni to‘g‘ri baholaydi?
++ Konchilik bandlik yo‘nalishini ko‘rsatadi, atrofdagi punktlarning o‘zi aglomeratsiyani tasdiqlamaydi
+- Konchilik bandlik yo‘nalishini ko‘rsatadi, atrofdagi punktlarning o‘zi aglomeratsiyani tasdiqlaydi
+- Konchilik ko‘p funksiyalilikni ko‘rsatadi, atrofdagi punktlarning o‘zi aglomeratsiyani tasdiqlamaydi
+- Konchilik ko‘p funksiyalilikni ko‘rsatadi, atrofdagi punktlarning o‘zi aglomeratsiyani tasdiqlaydi
+I: Konchilikdagi bandlik shaharchaning ixtisosini bildiradi. Aglomeratsiyani aniqlash uchun markaziy shahar va uning yo‘ldosh shaharlari bo‘lishi kerak.
+
+# 5 Sabab-oqibat 29
+S: Yangi yerlar o‘zlashtirilib, mahsulotni qayta ishlash rivojlandi va shahar shakllandi. Keyin shahar hududi qishloq xo‘jaligiga yaroqli yer hisobiga kengaydi. Qaysi javob shahar paydo bo‘lishi bilan kengayishining yerga ta’sirini to‘g‘ri ajratadi?
++ Yangi yer va qayta ishlash shahar shakllanishiga zamin yaratdi, hududiy kengayish yaroqli yerni qisqartirdi
+- Qazilma va suv boyligi shahar shakllanishiga zamin yaratdi, hududiy kengayish yaroqli yerni qisqartirdi
+- Yangi yer va qayta ishlash shahar shakllanishiga zamin yaratdi, hududiy kengayish yaroqli yerni ko‘paytirdi
+- Qazilma va suv boyligi shahar shakllanishiga zamin yaratdi, hududiy kengayish yaroqli yerni ko‘paytirdi
+I: Yangi yerlar va qayta ishlash sanoati shahar vujudga kelishiga asos bo‘lishi mumkin. Yaroqli yerga qurilish qilinganda shu yerning maydoni qisqaradi.
+
+# 5 Sabab-oqibat 30
+S: Shaharcha kon negizida vujudga kelgan. Keyinchalik unda temiryo‘l tuguni va qishloq xo‘jaligi mahsulotlarini qayta ishlash korxonasi paydo bo‘lgan. Punktning kelib chiqishi bilan keyin qo‘shilgan faoliyatlar qaysi javobda to‘g‘ri ajratilgan?
++ Dastlab — foydali qazilma, keyinchalik — transport va mahsulotni qayta ishlash
+- Dastlab — transport, keyinchalik — foydali qazilma va mahsulotni qayta ishlash
+- Dastlab — mahsulotni qayta ishlash, keyinchalik — foydali qazilma va transport
+- Dastlab — foydali qazilma, keyinchalik — transport va cho‘l chorvachiligi
+I: Kon punktning shakllanish omilini ko‘rsatadi. Temiryo‘l tuguni va qayta ishlash korxonasi esa keyin qo‘shilgan faoliyatlarni bildiradi.
+
+# 5 Sabab-oqibat 28
+S: Savdo va hunarmandchilik negizida vujudga kelgan shaharda keyinchalik sanoat va transport vazifalari rivojlandi. Yo‘ldosh shaharlar haqida ma’lumot berilmagan. Shaharning kelib chiqishi va keyingi rivojiga doir qaysi xulosa asosli?
++ Savdo va hunarmandchilik — kelib chiqish omili, yangi vazifalar — ko‘p funksiyalilik belgisi
+- Savdo va hunarmandchilik — kelib chiqish omili, yangi vazifalar — aglomeratsiya belgisi
+- Sanoat va transport — kelib chiqish omili, yangi vazifalar — ko‘p funksiyalilik belgisi
+- Sanoat va transport — kelib chiqish omili, yangi vazifalar — aglomeratsiya belgisi
+I: Savdo va hunarmandchilik shahar shakllanishiga zamin yaratgan. Vazifalarning ko‘payishi ko‘p funksiyalilikni bildiradi, aglomeratsiya uchun yo‘ldosh shaharlar kerak.

@@ -1,0 +1,1598 @@
+{
+ "mavzu_id": 789,
+ "mavzu_kodi": "fzi_111",
+ "mavzu": "Tok magnit maydoni energiyasi",
+ "bolim": "ELEKTROMAGNIT HODISALAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 15.3 (617–619: W = LI²/2 = ΦI/2 = Φ²/2L, manba ishi A = W2 − W1, issiqlik Q = W1 − W2, kinetik energiya o‘xshashligi, energiya zichligi w = B²/2μμ0 = BH/2 = μμ0H²/2, W = B²V/2μμ0, L = μμ0n²V, RL zanjir, «Adashmang» L(I2² − I1²)/2); 11.9 (elektr maydon energiyasi), 7.x (issiqlik miqdori), 12.5 (Om qonuni)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Induktivligi L bo‘lgan g‘altakdan I tok o‘tganda uning magnit maydon energiyasi qaysi formula bilan topiladi?",
+   "A": "W = L²I/2",
+   "B": "W = 2LI²",
+   "C": "W = LI/2",
+   "D": "W = LI²/2",
+   "kalit": "D",
+   "izoh": "W = LI²/2 — kinetik energiya mv²/2 ga o‘xshash; LI/2 da birlik J emas, Wb chiqadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi ifoda g‘altak magnit maydoni energiyasini to‘g‘ri bermaydi?",
+   "A": "W = Φ²/(2L)",
+   "B": "W = Φ²L/2",
+   "C": "W = LI²/2",
+   "D": "W = ΦI/2",
+   "kalit": "B",
+   "izoh": "Φ = LI ni qo‘yib, LI²/2 = ΦI/2 = Φ²/(2L) olinadi; Φ²L/2 da L surat emas, maxrajda bo‘lishi kerak.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "W = LI²/2 formulasini kinetik energiya bilan taqqoslaganda induktivlik L qaysi kattalikka mos keladi?",
+   "A": "Tezlikka",
+   "B": "Impulsga",
+   "C": "Massaga",
+   "D": "Kuchga",
+   "kalit": "C",
+   "izoh": "LI²/2 ↔ mv²/2: L massa o‘rnida, tok kuchi esa tezlik o‘rnida turadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "W = LI²/2 ni kinetik energiya bilan taqqoslaganda tok kuchi I qaysi kattalikka mos keladi?",
+   "A": "Tezlanishga",
+   "B": "Tezlikka",
+   "C": "Massaga",
+   "D": "Yo‘lga",
+   "kalit": "B",
+   "izoh": "mv²/2 da tezlik kvadrati bor, LI²/2 da esa tok kuchi kvadrati — I tezlik o‘rnida.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "G‘altak magnit maydonining energiyasi nimaga teng?",
+   "A": "G‘altak qarshiligining tokka ko‘paytmasiga",
+   "B": "Manbaning to‘la EYK iga",
+   "C": "Manbaning o‘zinduksiya EYK iga qarshi bajargan ishiga",
+   "D": "G‘altak chulg‘amida ajralgan issiqlikka",
+   "kalit": "C",
+   "izoh": "Tok noldan I gacha ortganda manba o‘zinduksiya EYK iga qarshi ish bajaradi; bu ish maydon energiyasiga aylanadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altakli zanjir manbadan uzilganda magnit maydon energiyasi nima bo‘ladi?",
+   "A": "G‘altakda abadiy saqlanib qoladi",
+   "B": "Izsiz yo‘qoladi",
+   "C": "Manbaga to‘liq qaytadi",
+   "D": "Issiqlikka aylanib, chulg‘amlarni qizdiradi",
+   "kalit": "D",
+   "izoh": "Energiya yo‘qolmaydi: o‘zinduksiya toki orqali issiqlikka aylanadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit maydon energiyasining zichligi deb nimaga aytiladi?",
+   "A": "Hajm birligiga to‘g‘ri keladigan energiyaga",
+   "B": "Tok birligiga to‘g‘ri keladigan energiyaga",
+   "C": "Yuza birligiga to‘g‘ri keladigan energiyaga",
+   "D": "Vaqt birligida ajraladigan energiyaga",
+   "kalit": "A",
+   "izoh": "w = W/V — hajm birligidagi energiya; vaqt birligidagi energiya — quvvat.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit maydon energiyasining hajmiy zichligi B orqali qanday ifodalanadi?",
+   "A": "w = B/(2μμ0)",
+   "B": "w = 2μμ0/B²",
+   "C": "w = μμ0B²/2",
+   "D": "w = B²/(2μμ0)",
+   "kalit": "D",
+   "izoh": "w = B²/(2μμ0); μμ0B²/2 — ko‘paytuvchi suratga noto‘g‘ri qo‘yilgan.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit maydon energiyasi zichligining birligi nima?",
+   "A": "J/m²",
+   "B": "W/m³",
+   "C": "J/m³",
+   "D": "N/m",
+   "kalit": "C",
+   "izoh": "w = W/V: joul hajmga bo‘linadi — J/m³.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Magnit maydon energiyasi zichligi formulasi elektr maydonning qaysi formulasiga o‘xshaydi?",
+   "A": "we = εε0E²/2",
+   "B": "E = F/q",
+   "C": "C = εε0S/d",
+   "D": "F = kq₁q₂/r²",
+   "kalit": "A",
+   "izoh": "Ikkala maydon energiyasining zichligi ham maydon kattaligining kvadratiga proporsional: we = εε0E²/2, w = B²/(2μμ0).",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uzun solenoidning magnit maydoni qayerda jamlangan bo‘ladi?",
+   "A": "Solenoiddan tashqarida",
+   "B": "Solenoid ichida, bir jinsli holda",
+   "C": "Faqat solenoid uchlari yaqinida",
+   "D": "Faqat solenoid sirtida",
+   "kalit": "B",
+   "izoh": "Uzun solenoid maydoni ichida bir jinsli va jamlangan; shuning uchun W = wV, V = lS.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit maydon energiyasi tok kuchiga qanday bog‘liq?",
+   "A": "Tok kuchiga teskari proporsional",
+   "B": "Tok kuchining kvadratiga proporsional",
+   "C": "Tok kuchiga to‘g‘ri proporsional",
+   "D": "Tok kuchiga bog‘liq emas",
+   "kalit": "B",
+   "izoh": "W = LI²/2 ∼ I²: tok 2 marta ortsa, energiya 4 marta ortadi.",
+   "manba_bet": "619",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tok o‘zgarmas bo‘lsa, g‘altak magnit maydon energiyasi induktivlikka qanday bog‘liq?",
+   "A": "Induktivlikka teskari proporsional",
+   "B": "Induktivlikka bog‘liq emas",
+   "C": "Induktivlikka to‘g‘ri proporsional",
+   "D": "Induktivlik kvadratiga proporsional",
+   "kalit": "C",
+   "izoh": "W = LI²/2: I o‘zgarmasa W ∼ L.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altakdagi tok I1 dan I2 gacha ortganda manba bajargan qo‘shimcha ish qanday topiladi?",
+   "A": "A = LI2²/2",
+   "B": "A = L(I2 − I1)²/2",
+   "C": "A = L(I2 − I1)/2",
+   "D": "A = LI2²/2 − LI1²/2",
+   "kalit": "D",
+   "izoh": "Ish energiyalar farqiga teng: A = W2 − W1 = L(I2² − I1²)/2; L(I2 − I1)²/2 — «Adashmang» bandidagi tipik xato.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altakdagi tok I1 dan I2 gacha kamayganda (I2 < I1) qancha issiqlik ajraladi?",
+   "A": "Q = W1 − W2",
+   "B": "Q = W2",
+   "C": "Q = (W1 + W2)/2",
+   "D": "Q = W2 − W1",
+   "kalit": "A",
+   "izoh": "Kamaygan maydon energiyasi issiqlikka aylanadi: Q = W1 − W2 = L(I1² − I2²)/2.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "H·A² (genri ko‘paytirilgan amper kvadrati) qaysi kattalikning birligi?",
+   "A": "Kuchlanishning (V)",
+   "B": "Energiyaning (J)",
+   "C": "Magnit oqimining (Wb)",
+   "D": "Quvvatning (W)",
+   "kalit": "B",
+   "izoh": "H·A² = (V·s/A)·A² = V·A·s = J; shuning uchun LI²/2 joulda o‘lchanadi. Wb = H·A.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit maydon energiyasi zichligi maydon induksiyasi B va kuchlanganligi H orqali qanday ifodalanadi?",
+   "A": "w = H/(2B)",
+   "B": "w = B/(2H)",
+   "C": "w = 2BH",
+   "D": "w = BH/2",
+   "kalit": "D",
+   "izoh": "B = μμ0H ni qo‘yib, B²/(2μμ0) = BH/2 = μμ0H²/2 olinadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli muhitda magnit induksiyasi 2 marta oshsa, maydon energiyasi zichligi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "A",
+   "izoh": "w = B²/(2μμ0) ∼ B²: 2² = 4 marta.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tok hosil qilgan magnit maydon energiyasi qayerda jamg‘ariladi?",
+   "A": "Ulovchi simlarning sirtida",
+   "B": "G‘altak simining qarshiligida",
+   "C": "G‘altakning magnit maydonida",
+   "D": "Manbaning ichida",
+   "kalit": "C",
+   "izoh": "Energiya g‘altak hosil qilgan magnit maydonda jamg‘ariladi; qarshilikda energiya faqat issiqlik sifatida ajraladi.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit oqimi o‘zgarmas bo‘lsa, g‘altak induktivligi ortganda maydon energiyasi qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Avval ortib, so‘ng kamayadi",
+   "D": "Ortadi",
+   "kalit": "A",
+   "izoh": "W = Φ²/(2L): Φ o‘zgarmasa W ∼ 1/L; tok o‘zgarmasa esa W ∼ L — qaysi kattalik o‘zgarmasligini farqlang.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H bo‘lgan g‘altakdan 5 A tok o‘tmoqda. Magnit maydon energiyasi qanday?",
+   "A": "5 J",
+   "B": "10 J",
+   "C": "1 J",
+   "D": "2,5 J",
+   "kalit": "A",
+   "izoh": "W = LI²/2 = 0,4·25/2 = 5 J; 10 J — 2 ga bo‘linmagan, 1 J — tok kvadratga ko‘tarilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.4*5**2/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "G‘altakdan 4 A tok o‘tganda to‘la magnit oqimi 0,3 Wb. Maydon energiyasi qanday?",
+   "A": "0,0375 J",
+   "B": "0,6 J",
+   "C": "2,4 J",
+   "D": "1,2 J",
+   "kalit": "B",
+   "izoh": "W = ΦI/2 = 0,3·4/2 = 0,6 J; 1,2 J — 2 ga bo‘linmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.3*4/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,1 H bo‘lgan g‘altak orqali to‘la magnit oqimi 0,2 Wb. Maydon energiyasi qanday?",
+   "A": "0,002 J",
+   "B": "0,01 J",
+   "C": "0,2 J",
+   "D": "0,4 J",
+   "kalit": "C",
+   "izoh": "W = Φ²/(2L) = 0,04/0,2 = 0,2 J; 0,002 J — L maxraj o‘rniga suratga qo‘yilgan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.2**2/(2*0.1)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "G‘altakdan 3 A tok o‘tganda maydon energiyasi 0,9 J. G‘altak induktivligi qanday?",
+   "A": "0,1 H",
+   "B": "0,3 H",
+   "C": "0,2 H",
+   "D": "0,6 H",
+   "kalit": "C",
+   "izoh": "L = 2W/I² = 1,8/9 = 0,2 H; 0,1 H — 2 ga ko‘paytirilmagan, 0,6 H — I kvadratga ko‘tarilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "2*0.9/3**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 50 mH bo‘lgan g‘altakning maydon energiyasi 0,25 J. Undan qanday tok o‘tmoqda?",
+   "A": "10 A",
+   "B": "2,24 A",
+   "C": "5 A",
+   "D": "3,16 A",
+   "kalit": "D",
+   "izoh": "I = √(2W/L) = √(0,5/0,05) = √10 ≈ 3,16 A; 10 A — ildiz chiqarilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "sqrt(2*0.25/0.05)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,2 H bo‘lgan g‘altakdagi tok 2 A dan 4 A gacha oshirildi. Maydon energiyasi qanchaga ortdi?",
+   "A": "1,2 J",
+   "B": "0,4 J",
+   "C": "1,6 J",
+   "D": "0,8 J",
+   "kalit": "A",
+   "izoh": "ΔW = L(I2² − I1²)/2 = 0,2·12/2 = 1,2 J; 0,4 J — L(I2 − I1)²/2 xatosi.",
+   "manba_bet": "619",
+   "tekshiruv": "0.2*(4**2-2**2)/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,5 H bo‘lgan g‘altakdagi 6 A tok nolgacha kamaydi. Qancha issiqlik ajraladi?",
+   "A": "3 J",
+   "B": "9 J",
+   "C": "1,5 J",
+   "D": "18 J",
+   "kalit": "B",
+   "izoh": "Q = W1 − 0 = LI²/2 = 0,5·36/2 = 9 J; 18 J — 2 ga bo‘linmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.5*6**2/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Havoda magnit induksiyasi 0,2 T. Maydon energiyasi zichligi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "1,6·10⁴ J/m³",
+   "B": "2,5·10⁻⁸ J/m³",
+   "C": "8·10⁴ J/m³",
+   "D": "3,2·10⁴ J/m³",
+   "kalit": "A",
+   "izoh": "w = B²/(2μ0) = 0,04/(8π·10⁻⁷) ≈ 1,6·10⁴ J/m³; 2,5·10⁻⁸ — μ0 suratga qo‘yilgan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.2**2/(2*4*pi*1e-7)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Solenoid ichida maydon energiyasi zichligi 200 J/m³, solenoid hajmi 0,01 m³. Maydon energiyasi qanday?",
+   "A": "0,00005 J",
+   "B": "200 J",
+   "C": "20 000 J",
+   "D": "2 J",
+   "kalit": "D",
+   "izoh": "W = wV = 200·0,01 = 2 J; 20 000 J — hajmga bo‘lingan.",
+   "manba_bet": "617",
+   "tekshiruv": "200*0.01"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Maydon induksiyasi 0,5 T, kuchlanganligi 400 A/m. Energiya zichligi qanday?",
+   "A": "800 J/m³",
+   "B": "0,000625 J/m³",
+   "C": "100 J/m³",
+   "D": "200 J/m³",
+   "kalit": "C",
+   "izoh": "w = BH/2 = 0,5·400/2 = 100 J/m³; 200 J/m³ — 2 ga bo‘linmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.5*400/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir jinsli muhitda magnit induksiyasi 3 marta oshirildi. Energiya zichligi qanday o‘zgaradi?",
+   "A": "3 marta ortadi",
+   "B": "9 marta ortadi",
+   "C": "6 marta ortadi",
+   "D": "9 marta kamayadi",
+   "kalit": "B",
+   "izoh": "w ∼ B²: 3² = 9 marta ortadi.",
+   "manba_bet": "617",
+   "tekshiruv": "3**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "G‘altak orqali to‘la oqim o‘zgarmay qolib, induktivligi 2 marta oshirildi. Maydon energiyasi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "2 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "W = Φ²/(2L): Φ o‘zgarmasa, L 2 marta ortganda W 2 marta kamayadi (tok ham 2 marta kamayadi).",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt g‘altakning induktivligi va undagi tok berilgan. Qaysi g‘altakda maydon energiyasi eng katta?",
+   "A": "1-g‘altakda",
+   "B": "4-g‘altakda",
+   "C": "3-g‘altakda",
+   "D": "2-g‘altakda",
+   "kalit": "B",
+   "izoh": "W = LI²/2: 0,8 J; 0,8 J; 0,45 J; 0,9 J — eng kattasi 4-g‘altakda; 3-sida L eng katta, lekin tok kichik.",
+   "manba_bet": "617",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "G‘altak",
+     "L, H",
+     "I, A"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "0,1",
+      "4"
+     ],
+     [
+      "2",
+      "0,4",
+      "2"
+     ],
+     [
+      "3",
+      "0,9",
+      "1"
+     ],
+     [
+      "4",
+      "0,05",
+      "6"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda g‘altak orqali to‘la magnit oqimining tok kuchiga bog‘lanishi ko‘rsatilgan. Tok 4 A bo‘lganda maydon energiyasi qanday?",
+   "A": "0,05 J",
+   "B": "1,6 J",
+   "C": "0,4 J",
+   "D": "0,8 J",
+   "kalit": "D",
+   "izoh": "Grafikdan I = 4 A da Φ = 0,4 Wb: W = ΦI/2 = 0,8 J (L = 0,1 H); 1,6 J — 2 ga bo‘linmagan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.4*4/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "Φ, Wb",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 0.6,
+    "qadam_x": 1,
+    "qadam_y": 0.1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0.2
+       ],
+       [
+        4,
+        0.4
+       ],
+       [
+        5,
+        0.5
+       ]
+      ],
+      "nom": "Φ(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ikki g‘altakda maydon energiyalari teng, birinchisining induktivligi ikkinchisinikidan 4 marta katta. I₂/I₁ nisbat qanday?",
+   "A": "0,5",
+   "B": "4",
+   "C": "2",
+   "D": "16",
+   "kalit": "C",
+   "izoh": "L₁I₁² = L₂I₂² ⇒ (I₂/I₁)² = L₁/L₂ = 4, I₂/I₁ = 2; 4 — ildiz chiqarilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "sqrt(4)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 1 H bo‘lgan g‘altakdan 1 A tok o‘tmoqda. Maydon energiyasi qanday?",
+   "A": "0,25 J",
+   "B": "1 J",
+   "C": "0,5 J",
+   "D": "2 J",
+   "kalit": "C",
+   "izoh": "W = LI²/2 = 1·1/2 = 0,5 J; 1 J — 1/2 ko‘paytuvchi unutilgan.",
+   "manba_bet": "617",
+   "tekshiruv": "1*1**2/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Massasi 2 kg, tezligi 3 m/s bo‘lgan jismning kinetik energiyasi 9 J. Induktivligi 2 H g‘altakda shunday energiya qanday tokda bo‘ladi?",
+   "A": "4,5 A",
+   "B": "1,5 A",
+   "C": "9 A",
+   "D": "3 A",
+   "kalit": "D",
+   "izoh": "LI²/2 = 9 J ⇒ I = √(2·9/2) = 3 A — L = m bo‘lgani uchun I = v; 4,5 A — 9/2 olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "sqrt(2*9/2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 1,5 marta oshirildi. Uning magnit maydon energiyasi qanday o‘zgaradi?",
+   "A": "2,25 marta ortadi",
+   "B": "1,5 marta ortadi",
+   "C": "2,25 marta kamayadi",
+   "D": "3 marta ortadi",
+   "kalit": "A",
+   "izoh": "W ∼ I²: 1,5² = 2,25 marta ortadi.",
+   "manba_bet": "617",
+   "tekshiruv": "1.5**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tok o‘zgarmas qolib, g‘altak induktivligi 3 marta oshirildi. Maydon energiyasi qanday o‘zgaradi?",
+   "A": "3 marta ortadi",
+   "B": "3 marta kamayadi",
+   "C": "9 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "W = LI²/2: I o‘zgarmasa, W ∼ L — 3 marta ortadi.",
+   "manba_bet": "617",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 6 V bo‘lgan manbaga L = 0,5 H, R = 3 Ω g‘altak ulangan. Tok o‘rnatilgach maydon energiyasi qanday?",
+   "A": "9 J",
+   "B": "2 J",
+   "C": "0,5 J",
+   "D": "1 J",
+   "kalit": "D",
+   "izoh": "I = E/R = 2 A, W = LI²/2 = 0,5·4/2 = 1 J; 9 J — I = 6 A deb olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.5*(6/3)**2/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Havodagi solenoidda 200 ta o‘ram, uzunligi 0,2 m, kesim yuzasi 10 sm², tok 5 A. Maydon energiyasi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "6,3 mJ",
+   "B": "0,63 mJ",
+   "C": "3,1 mJ",
+   "D": "1,3 mJ",
+   "kalit": "C",
+   "izoh": "L = μ0N²S/l ≈ 2,5·10⁻⁴ H, W = LI²/2 ≈ 2,5·10⁻⁴·25/2 ≈ 3,1·10⁻³ J; 6,3 mJ — 2 ga bo‘linmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "4*pi*1e-7*200**2*10e-4/0.2*5**2/2*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Havodagi solenoid ichida induksiya 0,1 T, solenoid hajmi 2·10⁻⁴ m³. Maydon energiyasi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "0,8 J",
+   "B": "1,6 J",
+   "C": "0,08 J",
+   "D": "4 000 J",
+   "kalit": "A",
+   "izoh": "w = B²/(2μ0) ≈ 3,98·10³ J/m³, W = wV ≈ 0,8 J; 4 000 J — zichlik energiya deb olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.1**2/(2*4*pi*1e-7)*2e-4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 2 A bo‘lganda maydon energiyasi 0,4 J. Tokni 6 A gacha oshirish uchun manba qanday qo‘shimcha ish bajarishi kerak?",
+   "A": "3,2 J",
+   "B": "3,6 J",
+   "C": "0,8 J",
+   "D": "1,2 J",
+   "kalit": "A",
+   "izoh": "W ∼ I²: W2 = 0,4·9 = 3,6 J, A = W2 − W1 = 3,2 J; 3,6 J — boshlang‘ich energiya ayirilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.4*9-0.4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 12 V bo‘lgan manbaga L = 0,6 H, R = 4 Ω g‘altak ulangan, tok o‘rnatilgan. Manba uzilgach g‘altakda qancha issiqlik ajraladi?",
+   "A": "2,7 J",
+   "B": "5,4 J",
+   "C": "43,2 J",
+   "D": "1,8 J",
+   "kalit": "A",
+   "izoh": "I = 12/4 = 3 A, Q = LI²/2 = 0,6·9/2 = 2,7 J; 43,2 J — I = 12 A olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.6*(12/4)**2/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,25 H bo‘lgan g‘altakning maydon energiyasi 0,5 J. G‘altak orqali to‘la magnit oqimi qanday?",
+   "A": "0,125 Wb",
+   "B": "0,5 Wb",
+   "C": "2 Wb",
+   "D": "0,25 Wb",
+   "kalit": "B",
+   "izoh": "W = Φ²/(2L) ⇒ Φ = √(2WL) = √(0,25) = 0,5 Wb; 0,25 Wb — ildiz chiqarilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "sqrt(2*0.5*0.25)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "G‘altakdagi tok o‘zgarmas saqlangan holda undan μ = 300 temir o‘zak chiqarib olindi. Maydon energiyasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "300 marta ortadi",
+   "C": "90 000 marta kamayadi",
+   "D": "300 marta kamayadi",
+   "kalit": "D",
+   "izoh": "L = μL0: o‘zak chiqarilsa L 300 marta kamayadi, I o‘zgarmasa W ∼ L — 300 marta kamayadi.",
+   "manba_bet": "616",
+   "tekshiruv": "300"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Solenoid uzunligi o‘zgarmay, o‘ramlar soni 2 marta oshirildi, tok o‘sha. Maydon energiyasi qanday o‘zgaradi?",
+   "A": "8 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "16 marta ortadi",
+   "D": "4 marta ortadi",
+   "kalit": "D",
+   "izoh": "L ∼ N² — 4 marta ortadi, I o‘zgarmasa W ∼ L — 4 marta; 16 — N⁴ deb olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Solenoidning uzunlik birligidagi o‘ramlar soni 2 marta, hajmi ham 2 marta oshirildi, tok o‘sha. Maydon energiyasi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "8 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "16 marta ortadi",
+   "kalit": "B",
+   "izoh": "L = μμ0n²V: n² — 4 marta, V — 2 marta, jami 8 marta; W ∼ L.",
+   "manba_bet": "617",
+   "tekshiruv": "2**2*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Havodagi va μ = 100 o‘zakli ikki solenoid ichida magnit induksiyasi bir xil. O‘zakli solenoiddagi energiya zichligi qanday?",
+   "A": "100 marta katta",
+   "B": "100 marta kichik",
+   "C": "10 marta kichik",
+   "D": "Teng",
+   "kalit": "B",
+   "izoh": "w = B²/(2μμ0): B bir xil bo‘lsa, w μ ga teskari proporsional — 100 marta kichik.",
+   "manba_bet": "617",
+   "tekshiruv": "100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi 0,2 H bo‘lgan g‘altakdagi tokning vaqtga bog‘lanishi ko‘rsatilgan. t = 0,45 s paytda maydon energiyasi qanday?",
+   "A": "1,6 J",
+   "B": "0,625 J",
+   "C": "0,1 J",
+   "D": "0,25 J",
+   "kalit": "B",
+   "izoh": "0,4–0,5 s da tok 4 A dan 1 A gacha tekis kamayadi: t = 0,45 s da I = 2,5 A, W = 0,2·6,25/2 = 0,625 J; 1,6 J — I = 4 A olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.2*2.5**2/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 0.5,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 0.1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        4
+       ],
+       [
+        0.4,
+        4
+       ],
+       [
+        0.5,
+        1
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivlik o‘zgarmay, g‘altak orqali to‘la magnit oqimi 2 marta oshirildi. Maydon energiyasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "2 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "2 marta kamayadi",
+   "kalit": "C",
+   "izoh": "W = Φ²/(2L) ∼ Φ²: 2² = 4 marta ortadi (tok ham 2 marta ortadi).",
+   "manba_bet": "617",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki g‘altakda maydon energiyalari teng, birinchisi orqali to‘la oqim ikkinchisinikidan 2 marta katta. L₁/L₂ nisbat qanday?",
+   "A": "0,25",
+   "B": "0,5",
+   "C": "2",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "Φ₁²/L₁ = Φ₂²/L₂ ⇒ L₁/L₂ = (Φ₁/Φ₂)² = 4.",
+   "manba_bet": "617",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H bo‘lgan g‘altakdagi tok 0,2 s da 1 A dan 3 A gacha tekis ortdi. Shu vaqtda manba o‘zinduksiya EYK iga qarshi qanday o‘rtacha quvvat sarflagan?",
+   "A": "1,6 W",
+   "B": "16 W",
+   "C": "4 W",
+   "D": "8 W",
+   "kalit": "D",
+   "izoh": "ΔW = L(I2² − I1²)/2 = 0,4·8/2 = 1,6 J, P = ΔW/Δt = 1,6/0,2 = 8 W; 1,6 W — energiya quvvat deb olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.4*(3**2-1**2)/2/0.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda havoda maydon induksiyasi va energiya zichligi berilgan. B = 0,3 T bo‘lganda energiya zichligi qanday?",
+   "A": "35 800 J/m³",
+   "B": "27 860 J/m³",
+   "C": "47 760 J/m³",
+   "D": "11 940 J/m³",
+   "kalit": "A",
+   "izoh": "w ∼ B²: 0,3 T da 9·3 980 ≈ 35 800 J/m³; 11 940 — chiziqli bog‘lanish deb olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "9*3980",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "B, T",
+     "0,1",
+     "0,2",
+     "0,3"
+    ],
+    "qatorlar": [
+     [
+      "w, J/m³",
+      "3 980",
+      "15 920",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 2 A bo‘lganda maydon energiyasi 0,6 J. Tok 5 A ga yetganda energiya qanday bo‘ladi?",
+   "A": "1,5 J",
+   "B": "15 J",
+   "C": "3,75 J",
+   "D": "2,1 J",
+   "kalit": "C",
+   "izoh": "W ∼ I²: W2 = 0,6·(5/2)² = 3,75 J; 1,5 J — W ∼ I deb olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.6*(5/2)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Induktivligi katta g‘altak zanjiri uzilganda chulg‘amlar qiziydi. Bu issiqlik qaysi energiya hisobiga ajraladi?",
+   "A": "Kalitning mexanik energiyasi hisobiga",
+   "B": "Manbaning uzilgandan keyingi ishi hisobiga",
+   "C": "G‘altak magnit maydonida jamg‘arilgan energiya hisobiga",
+   "D": "Atrof-muhitdan olingan issiqlik hisobiga",
+   "kalit": "C",
+   "izoh": "Zanjir uzilganda maydon energiyasi LI²/2 o‘zinduksiya toki orqali issiqlikka aylanadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tok noldan I gacha oshirilganda manba o‘zinduksiya EYK iga qarshi 2 J ish bajardi. G‘altak induktivligi 1 H bo‘lsa, I qanday?",
+   "A": "4 A",
+   "B": "1,41 A",
+   "C": "1 A",
+   "D": "2 A",
+   "kalit": "D",
+   "izoh": "A = W = LI²/2 ⇒ I = √(2A/L) = √4 = 2 A; 4 A — ildiz chiqarilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "sqrt(2*2/1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "W = Φ²/(2L) formulasi elektr maydon energiyasining qaysi formulasiga o‘xshaydi?",
+   "A": "W = q²/(2C)",
+   "B": "W = qU/2",
+   "C": "W = εε0E²/2",
+   "D": "W = CU²/2",
+   "kalit": "A",
+   "izoh": "Φ = LI va q = CU o‘xshash: Φ²/(2L) ↔ q²/(2C); εε0E²/2 — energiya zichligi, energiya emas.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "G‘altakdan 3 A tok o‘tganda to‘la oqim 0,6 Wb. G‘altak induktivligi va maydon energiyasi qanday?",
+   "A": "1,8 H va 0,9 J",
+   "B": "0,2 H va 0,9 J",
+   "C": "0,2 H va 1,8 J",
+   "D": "5 H va 0,9 J",
+   "kalit": "B",
+   "izoh": "L = Φ/I = 0,2 H, W = ΦI/2 = 0,9 J; 1,8 J — 2 ga bo‘linmagan, 5 H — I/Φ olingan.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,8 H bo‘lgan g‘altakdagi tok 4 A dan 2 A gacha kamaydi. Qancha issiqlik ajraladi?",
+   "A": "6,4 J",
+   "B": "3,2 J",
+   "C": "4,8 J",
+   "D": "1,6 J",
+   "kalit": "C",
+   "izoh": "Q = L(I1² − I2²)/2 = 0,8·12/2 = 4,8 J; 1,6 J — L(I1 − I2)²/2 xatosi.",
+   "manba_bet": "619",
+   "tekshiruv": "0.8*(4**2-2**2)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiligi 4 Ω, induktivligi 2 H bo‘lgan g‘altakka 12 Ω lampa parallel ulangan, g‘altakdagi tok 0,3 A. Kalit uzilgach lampada qancha issiqlik ajraladi?",
+   "A": "22,5 mJ",
+   "B": "67,5 mJ",
+   "C": "90 mJ",
+   "D": "30 mJ",
+   "kalit": "B",
+   "izoh": "W = 2·0,09/2 = 90 mJ; lampa va g‘altakdan bir xil tok oqadi, issiqlik R ga proporsional bo‘linadi: lampaga 12/16 qism — 67,5 mJ.",
+   "manba_bet": "618",
+   "tekshiruv": "2*0.3**2/2*12/16*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Havodagi solenoid ichida induksiya 0,5 T, uzunligi 0,4 m, kesim yuzasi 25 sm². Maydon energiyasi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "9,9 J",
+   "B": "199 J",
+   "C": "99 J",
+   "D": "0,99 J",
+   "kalit": "C",
+   "izoh": "V = lS = 10⁻³ m³, w = B²/(2μ0) ≈ 9,9·10⁴ J/m³, W = wV ≈ 99 J; 199 J — 2 ga bo‘linmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.5**2/(2*4*pi*1e-7)*0.4*25e-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki uzun havodagi solenoiddan bir xil tok o‘tadi, birinchisining uzunlik birligidagi o‘ramlar soni 2 marta katta. Energiya zichliklari nisbati w₁/w₂ qanday?",
+   "A": "4",
+   "B": "2",
+   "C": "8",
+   "D": "1",
+   "kalit": "A",
+   "izoh": "B = μ0nI ∼ n, w ∼ B²: (2)² = 4; 8 — hajm ham hisobga olingan deb chalkashtirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "E = 10 V, R = 5 Ω, L = 1 H zanjir manbaga ulandi. t = τ paytida maydon energiyasi taxminan qanday?",
+   "A": "1,26 J",
+   "B": "0,4 J",
+   "C": "2 J",
+   "D": "0,8 J",
+   "kalit": "D",
+   "izoh": "Imax = 2 A, τ da I ≈ 0,63·2 = 1,26 A, W = 1·1,26²/2 ≈ 0,8 J; 1,26 J — 0,63Wmax olingan (W ∼ I²).",
+   "manba_bet": "617",
+   "tekshiruv": "1*(2*(1-exp(-1)))**2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi 0,2 H bo‘lgan g‘altakdagi tokning vaqtga bog‘lanishi ko‘rsatilgan. O‘zinduksiya EYK moduli va t = 0,3 s dagi maydon energiyasi qanday?",
+   "A": "2 V va 0,9 J",
+   "B": "0,2 V va 0,3 J",
+   "C": "0,6 V va 0,9 J",
+   "D": "2 V va 1,8 J",
+   "kalit": "A",
+   "izoh": "ΔI/Δt = 10 A/s, |Eis| = 0,2·10 = 2 V; W = 0,2·9/2 = 0,9 J; 1,8 J — 2 ga bo‘linmagan.",
+   "manba_bet": "616",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 0.3,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 0.1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.1,
+        1
+       ],
+       [
+        0.2,
+        2
+       ],
+       [
+        0.3,
+        3
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda g‘altak orqali to‘la oqimning tok kuchiga bog‘lanishi ko‘rsatilgan. Tok 5 A bo‘lganda maydon energiyasi qanday?",
+   "A": "2,5 J",
+   "B": "0,05 J",
+   "C": "0,5 J",
+   "D": "1,25 J",
+   "kalit": "D",
+   "izoh": "W = ΦI/2 — Φ(I) grafigi ostidagi uchburchak yuzasi: 0,5·5/2 = 1,25 J; 2,5 J — to‘rtburchak yuzasi olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.5*5/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "Φ, Wb",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 0.6,
+    "qadam_x": 1,
+    "qadam_y": 0.1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.1
+       ],
+       [
+        3,
+        0.3
+       ],
+       [
+        5,
+        0.5
+       ]
+      ],
+      "nom": "Φ(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "μ = 500 o‘zakli solenoidda uzunlik birligidagi o‘ramlar soni 1 000 1/m, tok 0,5 A. Maydon energiyasi zichligi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "78,5 J/m³",
+   "B": "0,157 J/m³",
+   "C": "157 J/m³",
+   "D": "39,3 J/m³",
+   "kalit": "A",
+   "izoh": "H = nI = 500 A/m, w = μμ0H²/2 = 500·4π·10⁻⁷·2,5·10⁵/2 ≈ 78,5 J/m³; 0,157 J/m³ — μ hisobga olinmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "500*4*pi*1e-7*500**2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H bo‘lgan g‘altakdagi tok 5 A dan 2 A gacha kamaydi. Qancha issiqlik ajraladi?",
+   "A": "0,8 J",
+   "B": "4,2 J",
+   "C": "5 J",
+   "D": "1,8 J",
+   "kalit": "B",
+   "izoh": "Q = L(I1² − I2²)/2 = 0,4·21/2 = 4,2 J; 1,8 J — L(I1 − I2)²/2 xatosi.",
+   "manba_bet": "619",
+   "tekshiruv": "0.4*(25-4)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "W = ΦI/2 formulasidagi 1/2 ko‘paytuvchi nimani anglatadi?",
+   "A": "Tok noldan ortganda Φ ham chiziqli ortadi, shuning uchun ish o‘rtacha qiymat bilan topiladi",
+   "B": "G‘altak o‘ramlarining faqat yarmi maydon hosil qiladi",
+   "C": "Maydon g‘altakning faqat yarmini egallaydi",
+   "D": "Energiyaning yarmi har doim issiqlikka aylanadi",
+   "kalit": "A",
+   "izoh": "Manba ishi Φ(I) grafigi ostidagi uchburchak yuzasiga teng: ΦI/2; boshqa variantlar formulaning ma’nosiga mos emas.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda g‘altakdagi tok va maydon energiyasi berilgan. Tok 6 A bo‘lganda g‘altak orqali to‘la oqim qanday?",
+   "A": "0,6 Wb",
+   "B": "1,2 Wb",
+   "C": "21,6 Wb",
+   "D": "0,2 Wb",
+   "kalit": "B",
+   "izoh": "L = 2W/I² = 0,2 H, Φ = LI = 1,2 Wb (yoki Φ = 2W/I = 7,2/6); 0,6 Wb — W/I olingan, 0,2 — L ning o‘zi.",
+   "manba_bet": "617",
+   "tekshiruv": "2*3.6/6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "I, A",
+     "2",
+     "4",
+     "6"
+    ],
+    "qatorlar": [
+     [
+      "W, J",
+      "0,4",
+      "1,6",
+      "3,6"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "G‘altakdan 4 A tok o‘tganda maydon energiyasi 2 J. Tok 0,1 s da nolgacha tekis kamaysa, o‘zinduksiya EYK moduli qanday?",
+   "A": "20 V",
+   "B": "10 V",
+   "C": "40 V",
+   "D": "5 V",
+   "kalit": "B",
+   "izoh": "L = 2W/I² = 4/16 = 0,25 H, |Eis| = LΔI/Δt = 0,25·4/0,1 = 10 V; 20 V — W/Δt olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "2*2/4**2*4/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "μ = 1 000 temir o‘zak ichida induksiya 1 T. Maydon energiyasi zichligi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "398 J/m³",
+   "B": "0,63 J/m³",
+   "C": "796 J/m³",
+   "D": "3,98·10⁵ J/m³",
+   "kalit": "A",
+   "izoh": "w = B²/(2μμ0) = 1/(2·1 000·4π·10⁻⁷) ≈ 398 J/m³; 3,98·10⁵ — μ hisobga olinmagan (havodagi qiymat).",
+   "manba_bet": "617",
+   "tekshiruv": "1/(2*1000*4*pi*1e-7)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "500 o‘ramli g‘altakning har bir o‘rami orqali 0,2 mWb oqim o‘tadi, tok 2 A. Maydon energiyasi qanday?",
+   "A": "0,05 J",
+   "B": "0,2 J",
+   "C": "0,1 J",
+   "D": "0,2 mJ",
+   "kalit": "C",
+   "izoh": "To‘la oqim Φ = NΦ1 = 0,1 Wb, W = ΦI/2 = 0,1 J; 0,2 mJ — bitta o‘ram oqimi olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "500*0.2e-3*2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 12 V, ichki qarshiligi 1 Ω manbaga qarshiligi 3 Ω, induktivligi 0,8 H g‘altak ulangan. Tok o‘rnatilgach maydon energiyasi qanday?",
+   "A": "57,6 J",
+   "B": "6,4 J",
+   "C": "3,6 J",
+   "D": "1,8 J",
+   "kalit": "C",
+   "izoh": "I = E/(R + r) = 3 A, W = 0,8·9/2 = 3,6 J; 6,4 J — ichki qarshilik hisobga olinmagan (I = 4 A).",
+   "manba_bet": "617",
+   "tekshiruv": "0.8*(12/4)**2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 0,5 s da 0 dan 4 A gacha tekis ortib, 8 V o‘zinduksiya EYK hosil qildi. Oxirida maydon energiyasi qanday?",
+   "A": "2 J",
+   "B": "4 J",
+   "C": "16 J",
+   "D": "8 J",
+   "kalit": "D",
+   "izoh": "L = |Eis|Δt/ΔI = 8·0,5/4 = 1 H, W = LI²/2 = 1·16/2 = 8 J; 16 J — 2 ga bo‘linmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "8*0.5/4*4**2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "μ = 200 o‘zakli solenoidda n = 500 1/m, tok 1 A, hajmi 10⁻³ m³. Maydon energiyasi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "6,28 mJ",
+   "B": "62,8 mJ",
+   "C": "31,4 mJ",
+   "D": "0,157 mJ",
+   "kalit": "C",
+   "izoh": "L = μμ0n²V = 200·4π·10⁻⁷·2,5·10⁵·10⁻³ ≈ 0,063 H, W = LI²/2 ≈ 31,4 mJ; 0,157 mJ — μ hisobga olinmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "200*4*pi*1e-7*500**2*1e-3/2*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki g‘altak uzildi: L₁ = 3L₂, boshlang‘ich toklar I₁ = I₂/2. Ajralgan issiqliklar nisbati Q₁/Q₂ qanday?",
+   "A": "6",
+   "B": "12",
+   "C": "1,5",
+   "D": "0,75",
+   "kalit": "D",
+   "izoh": "Q = LI²/2: Q₁/Q₂ = 3·(1/2)² = 0,75; 1,5 — tok kvadratga ko‘tarilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "3*0.25"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Solenoiddagi tok kamayib, ichidagi magnit induksiya 2 marta kamaydi. Dastlabki maydon energiyasi 8 J edi. Qancha issiqlik ajralgan?",
+   "A": "8 J",
+   "B": "2 J",
+   "C": "4 J",
+   "D": "6 J",
+   "kalit": "D",
+   "izoh": "W ∼ B²: W2 = 8/4 = 2 J, Q = 8 − 2 = 6 J; 4 J — W ∼ B deb olingan, 2 J — oxirgi energiya.",
+   "manba_bet": "617",
+   "tekshiruv": "8-8/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Solenoid ichida energiya zichligi 500 J/m³, uzunligi 0,5 m, kesim yuzasi 40 sm². Maydon energiyasi qanday?",
+   "A": "0,1 J",
+   "B": "10 J",
+   "C": "1 J",
+   "D": "100 J",
+   "kalit": "C",
+   "izoh": "V = lS = 0,5·4·10⁻³ = 2·10⁻³ m³, W = wV = 1 J; 100 J — sm² ni m² ga o‘tkazmaslik.",
+   "manba_bet": "617",
+   "tekshiruv": "500*0.5*40e-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil n va tokli ikki uzun havodagi solenoidning uzunligi teng, ikkinchisining radiusi 2 marta katta. Energiya zichliklari va energiyalari qanday nisbatda (2-si/1-si)?",
+   "A": "w va W 4 martadan katta",
+   "B": "w teng, W 4 marta katta",
+   "C": "w teng, W 2 marta katta",
+   "D": "w 2 marta, W 4 marta katta",
+   "kalit": "B",
+   "izoh": "B = μ0nI bir xil — w ham bir xil; hajm πr²l 4 marta katta, W = wV — 4 marta katta.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Vakuumda qanday magnit induksiyada energiya zichligi 3·10⁶ V/m kuchlanganlikli elektr maydonnikiga teng bo‘ladi (ε0 = 8,85·10⁻¹² F/m, μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "0,001 T",
+   "B": "1 T",
+   "C": "0,01 T",
+   "D": "0,1 T",
+   "kalit": "C",
+   "izoh": "ε0E²/2 = B²/(2μ0) ⇒ B = E√(ε0μ0) = E/c = 3·10⁶/3·10⁸ = 0,01 T.",
+   "manba_bet": "617",
+   "tekshiruv": "3e6*sqrt(8.85e-12*4*pi*1e-7)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda g‘altak maydon energiyasining tok kuchiga bog‘lanishi ko‘rsatilgan. Tok 3 A bo‘lganda to‘la magnit oqimi qanday?",
+   "A": "0,45 Wb",
+   "B": "0,9 Wb",
+   "C": "4,05 Wb",
+   "D": "0,3 Wb",
+   "kalit": "B",
+   "izoh": "L = 2W/I² = 2·0,15/1 = 0,3 H, Φ = LI = 0,9 Wb (Φ = 2W/I = 2,7/3); 0,45 Wb — W/I olingan, 0,3 — L.",
+   "manba_bet": "617",
+   "tekshiruv": "2*1.35/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "W, J",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.15
+       ],
+       [
+        2,
+        0.6
+       ],
+       [
+        3,
+        1.35
+       ],
+       [
+        4,
+        2.4
+       ]
+      ],
+      "nom": "W(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Solenoid uzunligi 2 marta cho‘zildi (N, S va tok o‘sha). Maydon energiyasi W va energiya zichligi w qanday o‘zgaradi?",
+   "A": "W 2 marta, w 4 marta kamayadi",
+   "B": "W o‘zgarmaydi, w 4 marta kamayadi",
+   "C": "W va w 2 martadan kamayadi",
+   "D": "W 4 marta, w 2 marta kamayadi",
+   "kalit": "A",
+   "izoh": "L ∼ 1/l — W 2 marta kamayadi; B = μ0NI/l 2 marta kamayadi, w ∼ B² — 4 marta; hajm 2 marta ortgani uchun W = wV mos keladi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H g‘altakdagi 3 A tok yo‘nalishini teskariga o‘zgartirib, yana 3 A bo‘ldi. Maydon energiyasi qanchaga o‘zgardi?",
+   "A": "1,8 J",
+   "B": "3,6 J",
+   "C": "7,2 J",
+   "D": "0 J",
+   "kalit": "D",
+   "izoh": "W ∼ I² tok yo‘nalishiga bog‘liq emas: boshida ham, oxirida ham 1,8 J; 3,6 J — L(ΔI)²/2 xatosi (ΔI = 6 A deb).",
+   "manba_bet": "619",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "E = 12 V, R = 6 Ω, L = 2 H zanjir manbaga ulandi. O‘zinduksiya EYK moduli 6 V bo‘lgan paytda maydon energiyasi qanday?",
+   "A": "0,5 J",
+   "B": "4 J",
+   "C": "1 J",
+   "D": "2 J",
+   "kalit": "C",
+   "izoh": "E = IR + |Eis| ⇒ IR = 6 V, I = 1 A, W = 2·1/2 = 1 J; 4 J — o‘rnatilgan tok (2 A) olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "2*((12-6)/6)**2/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi uzun solenoidda n = 2 000 1/m, tok 4 A. Uning ichidagi energiya zichligi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "0,01 J/m³",
+   "B": "80 J/m³",
+   "C": "10 J/m³",
+   "D": "40 J/m³",
+   "kalit": "D",
+   "izoh": "B = μ0nI ≈ 0,01 T, w = B²/(2μ0) = μ0n²I²/2 ≈ 40,2 J/m³; 0,01 — B ning o‘zi olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "4*pi*1e-7*2000**2*4**2/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Fikrlar: I) W ∼ I²; II) zanjir uzilganda maydon energiyasi izsiz yo‘qoladi; III) w = B²/(2μμ0) faqat bir jinsli maydon uchun o‘rinli; IV) Φ o‘zgarmasa W ∼ 1/L. Qaysilari to‘g‘ri?",
+   "A": "I va IV",
+   "B": "I, III va IV",
+   "C": "II va III",
+   "D": "I va II",
+   "kalit": "A",
+   "izoh": "II noto‘g‘ri — energiya issiqlikka aylanadi; III noto‘g‘ri — formula bir jinsli bo‘lmagan maydon uchun ham o‘rinli.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qarshiligi 3 Ω, induktivligi 0,6 H g‘altakka 15 Ω lampa parallel ulangan, E = 9 V. Kalit uzilgach lampada qancha issiqlik ajraladi?",
+   "A": "2,7 J",
+   "B": "2,25 J",
+   "C": "0,45 J",
+   "D": "0,03 J",
+   "kalit": "B",
+   "izoh": "G‘altak toki 9/3 = 3 A, W = 0,6·9/2 = 2,7 J; uzilgach bir xil tok lampa va g‘altakdan oqadi: lampaga 15/18 qism — 2,25 J.",
+   "manba_bet": "618",
+   "tekshiruv": "0.6*3**2/2*15/18"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir jinsli magnetik ichidagi induksiya va energiya zichligi berilgan. Moddaning magnit singdiruvchanligi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "500",
+   "B": "250",
+   "C": "0,002",
+   "D": "1 000",
+   "kalit": "A",
+   "izoh": "μ = B²/(2μ0w) = 0,25/(2·4π·10⁻⁷·199) ≈ 500; 1 000 — 2 ga bo‘linmagan, 0,002 — nisbat teskari olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.25/(2*4*pi*1e-7*199)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "B, T",
+     "0,1",
+     "0,3",
+     "0,5"
+    ],
+    "qatorlar": [
+     [
+      "w, J/m³",
+      "7,96",
+      "71,6",
+      "199"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Solenoiddagi tok 2 marta oshirilib, uzunlik birligidagi o‘ramlar soni 2 marta kamaytirildi (hajm o‘sha). Maydon energiyasi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta kamayadi",
+   "kalit": "C",
+   "izoh": "B = μμ0nI o‘zgarmaydi, W = B²V/(2μμ0) ham o‘zgarmaydi; LI²/2 da L 4 marta kamayadi, I² 4 marta ortadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda manbasiz g‘altak zanjiridagi tokning vaqtga bog‘lanishi ko‘rsatilgan, L = 0,4 H. 0–0,6 s davomida qancha issiqlik ajraladi?",
+   "A": "3,2 J",
+   "B": "2 J",
+   "C": "5 J",
+   "D": "1,8 J",
+   "kalit": "C",
+   "izoh": "Q = W1 − W2 = 0,4·25/2 − 0 = 5 J: 0–0,2 s da 3,2 J, 0,4–0,6 s da 1,8 J; 2 J — L(ΔI)²/2 xatosi.",
+   "manba_bet": "617",
+   "tekshiruv": "0.4*5**2/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 0.6,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 0.1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        5
+       ],
+       [
+        0.2,
+        3
+       ],
+       [
+        0.4,
+        3
+       ],
+       [
+        0.6,
+        0
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "L₂ = 4L₁ bo‘lgan ikki g‘altak. Toklar bir xil bo‘lsa W₂/W₁ qanday, to‘la oqimlar bir xil bo‘lsa W₂/W₁ qanday?",
+   "A": "4 va 4",
+   "B": "0,25 va 4",
+   "C": "4 va 0,25",
+   "D": "16 va 0,25",
+   "kalit": "C",
+   "izoh": "Tok bir xil: W = LI²/2 ∼ L — 4; oqim bir xil: W = Φ²/(2L) ∼ 1/L — 0,25.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi solenoid ichida energiya zichligi 4·10⁴ J/m³ dan oshmasligi kerak. Ichidagi induksiya ko‘pi bilan qanday bo‘lishi mumkin (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "0,05 T",
+   "B": "0,32 T",
+   "C": "0,1 T",
+   "D": "0,22 T",
+   "kalit": "B",
+   "izoh": "B = √(2μ0w) = √(2·4π·10⁻⁷·4·10⁴) ≈ 0,32 T; 0,22 T — 2 ko‘paytuvchi unutilgan.",
+   "manba_bet": "617",
+   "tekshiruv": "sqrt(2*4*pi*1e-7*4e4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 10 H bo‘lgan g‘altakdagi 20 A tok to‘xtatilganda ajralgan issiqlik 10 g suvga to‘liq berildi. Suv qancha isiydi (c = 4 200 J/(kg·°C))?",
+   "A": "≈ 95 °C",
+   "B": "≈ 24 °C",
+   "C": "≈ 4,8 °C",
+   "D": "≈ 48 °C",
+   "kalit": "D",
+   "izoh": "Q = LI²/2 = 10·400/2 = 2 000 J, Δt = Q/(cm) = 2 000/(4 200·0,01) ≈ 48 °C; 95 °C — 2 ga bo‘linmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "10*400/2/(4200*0.01)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Manbadan uzilgan RL zanjirda t = τ paytida g‘altakda boshlang‘ich maydon energiyasining qancha qismi qoladi?",
+   "A": "≈ 0,63 qismi",
+   "B": "≈ 0,37 qismi",
+   "C": "≈ 0,5 qismi",
+   "D": "≈ 0,135 qismi",
+   "kalit": "D",
+   "izoh": "τ da tok 0,37·I0 ga tushadi, W ∼ I²: 0,37² ≈ 0,135; 0,37 — tok va energiya bir xil kamayadi deb o‘ylash.",
+   "manba_bet": "617",
+   "tekshiruv": "exp(-2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Havodagi va μ o‘zakli solenoidlar taqqoslanmoqda. Tok (H) bir xil bo‘lsa va B bir xil bo‘lsa, o‘zakli solenoiddagi energiya zichligi qanday bo‘ladi?",
+   "A": "H bir xil: μ marta katta; B bir xil: μ marta kichik",
+   "B": "Ikkala holda ham teng",
+   "C": "Ikkala holda ham μ marta katta",
+   "D": "H bir xil: μ marta kichik; B bir xil: μ marta katta",
+   "kalit": "A",
+   "izoh": "w = μμ0H²/2 — H bir xil bo‘lsa μ ga proporsional; w = B²/(2μμ0) — B bir xil bo‘lsa μ ga teskari proporsional.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,2 H g‘altakdagi tok 10 A/s o‘zgarmas tezlik bilan noldan ortmoqda. 0,5 s o‘tgach maydon energiyasi qanday tezlik bilan ortmoqda?",
+   "A": "20 W",
+   "B": "5 W",
+   "C": "2,5 W",
+   "D": "10 W",
+   "kalit": "D",
+   "izoh": "I = 5 A, |Eis| = LΔI/Δt = 2 V, energiya ortish tezligi P = |Eis|·I = 10 W; 2,5 W — W = 2,5 J energiya bilan chalkashtirilgan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.2*10*5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal manbaga (E = 8 V) induktivliklari 0,4 H dan bo‘lgan ikki g‘altak parallel ulangan, qarshiliklari 2 Ω va 4 Ω. Tok o‘rnatilgach W₁/W₂ qanday?",
+   "A": "2",
+   "B": "4",
+   "C": "1",
+   "D": "0,5",
+   "kalit": "B",
+   "izoh": "I₁ = 8/2 = 4 A, I₂ = 8/4 = 2 A; L bir xil, W ∼ I²: (4/2)² = 4; 2 — tok nisbati.",
+   "manba_bet": "617",
+   "tekshiruv": "(8/2)**2/(8/4)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havoda 1 sm³ hajmda induksiyasi 2 T bo‘lgan bir jinsli maydon bor. Shu hajmdagi maydon energiyasi taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "3,2 J",
+   "B": "1,6 J",
+   "C": "1,6·10⁶ J",
+   "D": "0,8 J",
+   "kalit": "B",
+   "izoh": "w = B²/(2μ0) ≈ 1,6·10⁶ J/m³, W = wV = 1,6·10⁶·10⁻⁶ ≈ 1,6 J; 1,6·10⁶ J — sm³ ni m³ ga o‘tkazmaslik.",
+   "manba_bet": "617",
+   "tekshiruv": "2**2/(2*4*pi*1e-7)*1e-6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "G‘altakdagi tokni 1 A dan 3 A gacha oshirish uchun manba ishi 3 A dan 5 A gacha oshirishdagidan necha marta kam?",
+   "A": "2 marta",
+   "B": "4 marta",
+   "C": "3 marta",
+   "D": "1 marta (teng)",
+   "kalit": "A",
+   "izoh": "A ∼ I2² − I1²: (9 − 1) = 8 va (25 − 9) = 16; nisbat 2. Teng degan javob — L(ΔI)²/2 xatosi.",
+   "manba_bet": "619",
+   "tekshiruv": "16/8"
+  }
+ ]
+}

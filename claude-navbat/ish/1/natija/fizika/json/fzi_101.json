@@ -1,0 +1,1609 @@
+{
+ "mavzu_id": 779,
+ "mavzu_kodi": "fzi_101",
+ "mavzu": "Suyuqliklarda elektr toki",
+ "bolim": "TURLI MUHITLARDA ELEKTR TOKI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 13.2 (563–567: elektrolit, anod/katod, kation/anion, elektrolitik dissotsiatsiya va rekombinatsiya, dissotsiatsiya darajasi α, I = I+ + |I−|, j = q+n+v+ + q−n−v−, ion tezligi, elektroliz, ikkinchi tur o‘tkazgich, Faradeyning I va II qonunlari, m = kIt, k = M/(Fn), F = eNA ≈ 96 500 C/mol, qoplama qalinligi d = kIt/(ρS), e = F/NA, m(q) grafigi, galvanostegiya, galvanoplastika, rafinlash, kulonometr, «Adashmang»); 12.2 va 12.5 (Om qonuni), 12.6 (A = qU)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Quyidagilardan qaysi biri elektrolit hisoblanadi?",
+   "A": "Osh tuzining suvdagi eritmasi",
+   "B": "Quruq osh tuzi kristali",
+   "C": "Mis sim",
+   "D": "Distillangan suv",
+   "kalit": "A",
+   "izoh": "Elektrolit — erituvchida ionlarga ajraladigan va tok o‘tkazadigan modda; quruq tuz kristali va distillangan suv tok o‘tkazmaydi.",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektrolitda katodga tomon harakatlanadigan ionlar qanday ataladi?",
+   "A": "Elektronlar",
+   "B": "Kationlar",
+   "C": "Anionlar",
+   "D": "Neytral molekulalar",
+   "kalit": "B",
+   "izoh": "Katodga boruvchi musbat ionlar — kationlar, anodga boruvchi manfiy ionlar — anionlar.",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Anionlar qanday zaryadli va qaysi elektrodga harakatlanadi?",
+   "A": "Manfiy zaryadli, anodga",
+   "B": "Manfiy zaryadli, katodga",
+   "C": "Musbat zaryadli, katodga",
+   "D": "Musbat zaryadli, anodga",
+   "kalit": "A",
+   "izoh": "Anion — manfiy ion, u musbat qutbga ulangan anodga boradi.",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrolitik vannada anod manbaning qaysi qutbiga ulanadi?",
+   "A": "Istalgan qutbiga",
+   "B": "Manfiy qutbiga",
+   "C": "Yerga ulanadi",
+   "D": "Musbat qutbiga",
+   "kalit": "D",
+   "izoh": "Musbat qutbga ulangan elektrod — anod (A), manfiy qutbga ulangani — katod (K).",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektroliz deb nimaga aytiladi?",
+   "A": "Qarama-qarshi ishorali ionlarning neytral molekula hosil qilishiga",
+   "B": "Elektrolitdan tok o‘tganda uning tarkibiy qismlarining elektrodlarda ajralib chiqishiga",
+   "C": "Modda eriganda molekulalarning ionlarga ajralishiga",
+   "D": "Metall sirtiga zanglashga qarshi bo‘yoq surtishga",
+   "kalit": "B",
+   "izoh": "Elektroliz — tok o‘tganda elektrolit tarkibiy qismlarining elektrodlarda ajralishi; ionlarga ajralish — dissotsiatsiya, qayta birikish — rekombinatsiya.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Faradeyning birinchi qonuni qaysi formula bilan ifodalanadi?",
+   "A": "m = kI/t",
+   "B": "m = k/(It)",
+   "C": "m = It/k",
+   "D": "m = kIt",
+   "kalit": "D",
+   "izoh": "Ajralgan massa o‘tgan zaryadga proporsional: m = kq = kIt.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Moddaning elektrokimyoviy ekvivalenti nimani bildiradi?",
+   "A": "Elektrolitdagi ionlarning o‘rtacha tezligini",
+   "B": "Elektrolitdan 1 C zaryad o‘tganda elektrodda ajralgan modda massasini",
+   "C": "1 mol modda ajralishi uchun kerak bo‘lgan zaryadni",
+   "D": "1 A tok o‘tganda elektrodda 1 soatda ajralgan modda massasini",
+   "kalit": "B",
+   "izoh": "k — 1 C zaryad o‘tganda elektrodda ajralgan massa (m = kq). 1 mol uchun zaryad bilan Faradey doimiysi bog‘liq.",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrolizda katodda doim qanday modda ajraladi?",
+   "A": "Kislota qoldig‘i",
+   "B": "Faqat xlor",
+   "C": "Faqat kislorod",
+   "D": "Metall yoki vodorod",
+   "kalit": "D",
+   "izoh": "Katodga musbat ionlar — metall va vodorod ionlari keladi, shuning uchun katodda doim metall yoki vodorod ajraladi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrolitlar o‘tkazgichlarning qaysi turiga kiradi?",
+   "A": "Ikkinchi tur o‘tkazgichlarga",
+   "B": "O‘ta o‘tkazgichlarga",
+   "C": "Yarimo‘tkazgichlarga",
+   "D": "Birinchi tur o‘tkazgichlarga",
+   "kalit": "A",
+   "izoh": "Elektrolitda tok bilan birga modda ham ko‘chadi, shu sababli ular ikkinchi tur o‘tkazgichlar deyiladi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Galvanostegiya nima?",
+   "A": "Rudadan toza metall ajratib olish",
+   "B": "Relyefli buyumning metall nusxasini olish",
+   "C": "Elektrolit qarshiligini o‘lchash",
+   "D": "Buyumni boshqa metallning yupqa qatlami bilan elektroliz yordamida qoplash",
+   "kalit": "D",
+   "izoh": "Galvanostegiya — nikellash, xromlash, kumushlash kabi qoplash; relyefli buyum nusxasini olish — galvanoplastika.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Galvanoplastikani kim va qachon kashf etgan?",
+   "A": "M. Faradey, 1836-yilda",
+   "B": "V. Petrov, 1802-yilda",
+   "C": "B. Yakobi, 1836-yilda",
+   "D": "B. Yakobi, 1802-yilda",
+   "kalit": "C",
+   "izoh": "Galvanoplastikani 1836-yilda B. Yakobi kashf etgan; V. Petrov 1802-yilda elektr yoyini kashf etgan.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Dissotsiatsiya darajasi α ≈ 1 bo‘lgan elektrolit qanday ataladi?",
+   "A": "Neytral elektrolit",
+   "B": "Ikkinchi tur elektrolit",
+   "C": "Kuchli elektrolit",
+   "D": "Kuchsiz elektrolit",
+   "kalit": "C",
+   "izoh": "α ≈ 1 — deyarli barcha molekulalar ionlarga ajralgan, bu kuchli elektrolit; α nolga yaqin bo‘lsa — kuchsiz.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kumushning elektrokimyoviy ekvivalenti qancha?",
+   "A": "0,01045 mg/C",
+   "B": "108 mg/C",
+   "C": "1,118 mg/C",
+   "D": "0,33 mg/C",
+   "kalit": "C",
+   "izoh": "Jadvalga ko‘ra: kumush 1,118 mg/C, mis ≈0,33 mg/C, vodorod 0,01045 mg/C.",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Misning elektrokimyoviy ekvivalenti taxminan qancha?",
+   "A": "0,01045 mg/C",
+   "B": "1,118 mg/C",
+   "C": "0,33 mg/C",
+   "D": "63,5 mg/C",
+   "kalit": "C",
+   "izoh": "Mis uchun k = 0,3294 mg/C ≈ 0,33 mg/C ≈ 3,3 · 10⁻⁷ kg/C.",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Alyuminiy elektroliz yordamida qaysi xomashyodan olinadi?",
+   "A": "Osh tuzi eritmasidan",
+   "B": "Boksitdan (eritilgan rudadan)",
+   "C": "Mis kuporosidan",
+   "D": "Kumush nitratdan",
+   "kalit": "B",
+   "izoh": "Elektrometallurgiyada eritilgan rudalardan — alyuminiy boksitdan, shuningdek natriy va magniy ajratiladi.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Buyumni elektr ta’sirida silliqlashda buyum qaysi elektrod qilinadi?",
+   "A": "Elektrodlar orasidagi to‘r",
+   "B": "Katod",
+   "C": "Elektrolitdan tashqarida qoldiriladi",
+   "D": "Anod",
+   "kalit": "D",
+   "izoh": "Silliqlashda buyum anod qilinadi: uning do‘ng joylaridan modda ko‘proq eriydi.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Kulonometr qanday maqsadda ishlatiladi?",
+   "A": "Ionlar tezligini o‘lchash uchun",
+   "B": "Elektroliz yordamida o‘tgan zaryadni o‘lchash uchun",
+   "C": "Dissotsiatsiya darajasini o‘lchash uchun",
+   "D": "Elektrolit temperaturasini o‘lchash uchun",
+   "kalit": "B",
+   "izoh": "Kulonometrda ajralgan massa bo‘yicha (q = m/k) o‘tgan zaryad aniqlanadi.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrolitik dissotsiatsiyada metall va vodorod ionlari qanday ishorali bo‘ladi?",
+   "A": "Manfiy",
+   "B": "Eritmaga qarab har xil",
+   "C": "Musbat",
+   "D": "Neytral",
+   "kalit": "C",
+   "izoh": "Metallar va vodorod ionlari musbat, kislota qoldiqlari va gidroksil ionlari manfiy.",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektrolitik dissotsiatsiya qachon ro‘y beradi?",
+   "A": "Modda eriganda, erituvchi molekulalari ta’sirida",
+   "B": "Faqat eritmadan tok o‘tganda",
+   "C": "Elektrodlar manbaga ulanganda",
+   "D": "Faqat eritma qaynaganda",
+   "kalit": "A",
+   "izoh": "Dissotsiatsiya tok tufayli emas — erish paytidayoq, erituvchi (suv) molekulalari ta’sirida ro‘y beradi.",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Galvanostegiyada qoplanadigan buyum qaysi elektrod qilib eritmaga tushiriladi?",
+   "A": "Katod",
+   "B": "Ikkala elektrod ham buyumning o‘zi",
+   "C": "Anod",
+   "D": "Elektrod qilinmaydi, eritmaga shunchaki botiriladi",
+   "kalit": "A",
+   "izoh": "Buyum katod qilinadi: qoplovchi metall kationlari katodga kelib, buyum sirtiga o‘tiradi.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kumush tuzi eritmasidan 200 C zaryad o‘tdi. Katodda qancha kumush ajraladi? k = 1,118 mg/C.",
+   "A": "≈224 mg",
+   "B": "≈2,24 mg",
+   "C": "≈179 mg",
+   "D": "≈66 mg",
+   "kalit": "A",
+   "izoh": "m = kq = 1,118 · 200 ≈ 224 mg. 66 mg — misning k si olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "1.118*200"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Mis kuporosi eritmasidan 5 minut davomida 2 A tok o‘tdi. Katodda qancha mis ajraladi? k = 0,33 mg/C.",
+   "A": "3,3 mg",
+   "B": "30 mg",
+   "C": "0,198 mg",
+   "D": "198 mg",
+   "kalit": "D",
+   "izoh": "t = 5 min = 300 s; m = kIt = 0,33 · 2 · 300 = 198 mg. 3,3 mg — vaqt minutda qoldirilgan.",
+   "manba_bet": "567",
+   "tekshiruv": "0.33*2*300"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektrolitda musbat ionlar toki 0,8 A. Manfiy ionlar ham shuncha zaryadni teskari tomonga olib o‘tadi. Tashqi zanjirdagi tok kuchi qancha?",
+   "A": "1,6 A",
+   "B": "0,8 A",
+   "C": "0 A",
+   "D": "0,4 A",
+   "kalit": "A",
+   "izoh": "I = I+ + |I−| = 2I+ = 1,6 A. Ion toklari qarama-qarshi ishorali bo‘lsa ham, umumiy tok nol emas.",
+   "manba_bet": "567",
+   "tekshiruv": "2*0.8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Quruq osh tuzi kristali tok o‘tkazmaydi, uning suvdagi eritmasi esa o‘tkazadi. Buning sababi nima?",
+   "A": "Suvning o‘zi yaxshi o‘tkazgich bo‘lgani uchun",
+   "B": "Eritmada tuz ionlarga ajralib, ionlar erkin harakatlana oladi",
+   "C": "Tuz kristali suvda metallga aylanadi",
+   "D": "Eritmada erkin elektronlar paydo bo‘ladi",
+   "kalit": "B",
+   "izoh": "Erishda tuz molekulalari ionlarga ajraladi va ionlar eritmada erkin ko‘chadi; distillangan suv tok o‘tkazmaydi, kristallda ionlar qo‘zg‘almas.",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektroliz paytida eritmadan 2000 C zaryad o‘tib, katodda 0,66 g modda ajraldi. Moddaning elektrokimyoviy ekvivalenti qancha?",
+   "A": "3,3 · 10⁻⁷ kg/C",
+   "B": "3 · 10⁶ kg/C",
+   "C": "3,3 · 10⁻⁴ kg/C",
+   "D": "1,32 · 10⁻³ kg/C",
+   "kalit": "A",
+   "izoh": "k = m/q = 0,66 · 10⁻³ / 2000 = 3,3 · 10⁻⁷ kg/C. 3,3 · 10⁻⁴ — massa grammda qoldirilgan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.66e-3/2000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kulonometr katodida 1,118 g kumush ajraldi. Eritmadan qancha zaryad o‘tgan? k = 1,118 mg/C.",
+   "A": "1 C",
+   "B": "1250 C",
+   "C": "1,25 C",
+   "D": "1000 C",
+   "kalit": "D",
+   "izoh": "q = m/k = 1118 mg / 1,118 mg/C = 1000 C. 1 C — gramm milligrammga o‘tkazilmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "1118/1.118"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Har xil elektrolitli vannalar ketma-ket ulangan. Ularning hammasi uchun qaysi kattalik bir xil?",
+   "A": "Elektrokimyoviy ekvivalent",
+   "B": "Vannalardan o‘tgan zaryad",
+   "C": "Vannalardagi kuchlanish",
+   "D": "Katodlarda ajralgan massa",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulanganda hamma vannadan bir xil tok, demak bir xil q o‘tadi; ajralgan massalar esa M/n ga proporsional — har xil.",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Elektrolizda tok kuchi 3 marta oshirildi, vaqt esa 2 marta qisqartirildi. Ajralgan modda massasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "6 marta ortadi",
+   "C": "1,5 marta kamayadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "m = kIt ∼ It: 3 · (1/2) = 1,5 marta ortadi.",
+   "manba_bet": "564",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Moddaning elektrokimyoviy ekvivalenti nimaga bog‘liq?",
+   "A": "Tok kuchiga",
+   "B": "Faqat moddaning turiga",
+   "C": "Elektrodlar orasidagi masofaga",
+   "D": "Elektrolit temperaturasiga",
+   "kalit": "B",
+   "izoh": "k faqat modda turiga bog‘liq; elektrod shakli, masofa, tok kuchi va temperaturaga bog‘liq emas.",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Mis elektrodli CuSO₄ eritmasida elektroliz bormoqda. Elektrolit tarkibi qanday o‘zgaradi?",
+   "A": "Eritmada kislota qoldig‘i yo‘qoladi",
+   "B": "Mis ionlari ko‘payib, eritma quyuqlashadi",
+   "C": "O‘zgarmaydi: anod eriydi, katodga shuncha mis o‘tiradi",
+   "D": "Mis ionlari kamayib, eritma rangsizlanadi",
+   "kalit": "C",
+   "izoh": "Mis anod eriydi, katodga mis o‘tiradi — eritmadagi mis ionlari soni saqlanadi, elektrolit tarkibi o‘zgarmaydi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Misning elektrokimyoviy ekvivalenti 0,33 mg/C. Uni SI birligida ifodalang.",
+   "A": "3,3 · 10⁻⁶ kg/C",
+   "B": "3,3 · 10⁻¹⁰ kg/C",
+   "C": "3,3 · 10⁻⁷ kg/C",
+   "D": "3,3 · 10⁻⁴ kg/C",
+   "kalit": "C",
+   "izoh": "1 mg/C = 10⁻⁶ kg/C ⇒ 0,33 mg/C = 3,3 · 10⁻⁷ kg/C. 10⁻⁴ — mg grammga o‘tkazilgan xolos.",
+   "manba_bet": "565",
+   "tekshiruv": "0.33e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kumush tuzi eritmasidan 20 minut davomida 1,5 A tok o‘tdi. Katodda qancha kumush ajraladi? k = 1,118 mg/C.",
+   "A": "≈2,01 g",
+   "B": "≈20,1 g",
+   "C": "≈0,59 g",
+   "D": "≈33,5 mg",
+   "kalit": "A",
+   "izoh": "q = It = 1,5 · 1200 = 1800 C; m = 1,118 · 1800 ≈ 2012 mg ≈ 2,01 g. 33,5 mg — vaqt minutda olingan.",
+   "manba_bet": "567",
+   "tekshiruv": "1.118*1.5*1200/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "CuSO₄ eritmasida elektroliz bormoqda. Anod tomon qaysi ionlar harakatlanadi?",
+   "A": "Na⁺",
+   "B": "Cu²⁺",
+   "C": "H⁺",
+   "D": "SO₄²⁻",
+   "kalit": "D",
+   "izoh": "Manfiy ionlar — anionlar anodga boradi: CuSO₄ ⇄ Cu²⁺ + SO₄²⁻; Cu²⁺ kationlar katodga harakatlanadi.",
+   "manba_bet": "563",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Elektrolizda katodga kelgan Cu²⁺ ioni bilan nima sodir bo‘ladi?",
+   "A": "Ikkita elektron berib, neytral mis atomiga aylanadi",
+   "B": "Bitta elektron olib, Cu⁺ holida eritmaga qaytadi",
+   "C": "Ikkita elektron olib, neytral mis atomiga aylanadi",
+   "D": "Katodga yopishib, ion holida qoladi",
+   "kalit": "C",
+   "izoh": "Kation katoddan yetishmagan elektronlarni oladi: Cu²⁺ + 2e → Cu, mis atomi katodga o‘tiradi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Elektroliz paytida ajralgan massaning o‘tgan zaryadga bog‘liqlik grafigi m(q) to‘g‘ri chiziq. Bu to‘g‘ri chiziqning qiyaligi nimaga teng?",
+   "A": "Tok kuchiga",
+   "B": "Moddaning elektrokimyoviy ekvivalentiga",
+   "C": "Moddaning molyar massasiga",
+   "D": "Faradey doimiysiga",
+   "kalit": "B",
+   "izoh": "m = kq — koordinata boshidan o‘tuvchi to‘g‘ri chiziq, qiyaligi k.",
+   "manba_bet": "566",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buyum sirtining yuzi 40 sm², undan o‘tayotgan tok 2 A. Tok zichligi qancha?",
+   "A": "5 A/m²",
+   "B": "0,05 A/m²",
+   "C": "500 A/m²",
+   "D": "80 A/m²",
+   "kalit": "C",
+   "izoh": "j = I/S = 2 / 40 · 10⁻⁴ = 500 A/m². 0,05 — sm² metr kvadratga o‘tkazilmagan (2/40).",
+   "manba_bet": "565",
+   "tekshiruv": "2/40e-4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Elektrolitdagi ionlarning tartibli harakat tezligi qanday?",
+   "A": "Juda kichik: E = 10² V/m da vodorod ionlari uchun ≈3,3 · 10⁻⁵ m/s",
+   "B": "Taxminan tovush tezligiga teng, ≈340 m/s",
+   "C": "Juda katta: yorug‘lik tezligiga yaqin",
+   "D": "Elektronlarning issiqlik harakat tezligiga teng, ≈10⁵ m/s",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra ionlar tezligi juda kichik — E = 10² V/m da vodorod ionlari uchun ≈3,3 · 10⁻⁵ m/s.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektrolitdan 96 500 C zaryad o‘tdi. Katodda qancha ikki valentli mis ajraladi? M = 63,5 g/mol.",
+   "A": "15,9 g",
+   "B": "31,75 g",
+   "C": "63,5 g",
+   "D": "127 g",
+   "kalit": "B",
+   "izoh": "q = F bo‘lsa, ajralgan massa son jihatdan M/n ga teng: 63,5/2 = 31,75 g. 63,5 g — valentlik hisobga olinmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "63.5/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektroliz paytida katodga 6 ta Cu²⁺ ioni yetib keldi. Ularni neytrallash uchun katoddan nechta elektron o‘tishi kerak?",
+   "A": "24 ta",
+   "B": "6 ta",
+   "C": "3 ta",
+   "D": "12 ta",
+   "kalit": "D",
+   "izoh": "Har bir ion valentligiga karrali zaryad olib keladi: Cu²⁺ uchun 2 ta elektron, 6 · 2 = 12 ta.",
+   "manba_bet": "566",
+   "tekshiruv": "6*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Osh tuzi eritmasi elektrolizida anodga kelgan xlor ionlari bilan nima sodir bo‘ladi?",
+   "A": "Anoddan elektron olib, natriy atomiga aylanadi",
+   "B": "Katodga qaytib, vodorod hosil qiladi",
+   "C": "Ortiqcha elektronlarini anodga berib, xlor molekulasini hosil qiladi",
+   "D": "Anodga yopishib, ion holida qoladi",
+   "kalit": "C",
+   "izoh": "Anion anodga ortiqcha elektronlarini beradi: 2Cl⁻ − 2e → Cl₂↑.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suvga 5 · 10²⁰ ta osh tuzi (NaCl) molekulasi eritildi, dissotsiatsiya darajasi 0,6. Eritmada jami nechta ion bor?",
+   "A": "6 · 10²⁰ ta",
+   "B": "10²¹ ta",
+   "C": "3 · 10²⁰ ta",
+   "D": "8,3 · 10²⁰ ta",
+   "kalit": "A",
+   "izoh": "Ionlarga 0,6 · 5 · 10²⁰ = 3 · 10²⁰ molekula ajralgan; har biri 2 ta ion (Na⁺ va Cl⁻) beradi: 6 · 10²⁰. 3 · 10²⁰ — ajralgan molekulalar soni.",
+   "manba_bet": "564",
+   "tekshiruv": "2*0.6*5e20"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun temperatura ko‘tarilganda elektrolitning qarshiligi kamayadi?",
+   "A": "Eritmada erkin elektronlar paydo bo‘ladi",
+   "B": "Elektrokimyoviy ekvivalent ortadi",
+   "C": "Ionlar soni va ularning harakatchanligi ortadi",
+   "D": "Ionlar rekombinatsiyalanib, neytral molekulalar ko‘payadi",
+   "kalit": "C",
+   "izoh": "Qizdirilganda dissotsiatsiya darajasi va ionlar harakatchanligi ortadi — qarshilik kamayadi (metallarda aksincha ortadi).",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Metall o‘tkazgich va elektrolit qizdirildi. Ularning qarshiligi qanday o‘zgaradi?",
+   "A": "Metallniki ortadi, elektrolitniki kamayadi",
+   "B": "Ikkalasiniki ham ortadi",
+   "C": "Ikkalasiniki ham kamayadi",
+   "D": "Metallniki kamayadi, elektrolitniki ortadi",
+   "kalit": "A",
+   "izoh": "Metallda qizishda ionlar tebranishi elektronlarga ko‘proq to‘sqinlik qiladi; elektrolitda ionlar soni va harakatchanligi ortadi — qarshilik kamayadi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Metallarda va elektrolitlarda tokni qanday zarralar tashiydi va qaysi birida tok bilan birga modda ko‘chadi?",
+   "A": "Metallda — erkin elektronlar, elektrolitda — ionlar; modda ikkalasida ham ko‘chadi",
+   "B": "Metallda — erkin elektronlar, elektrolitda — ionlar; modda elektrolitda ko‘chadi",
+   "C": "Metallda — ionlar, elektrolitda — elektronlar; modda metallda ko‘chadi",
+   "D": "Ikkalasida ham elektronlar; modda ikkalasida ham ko‘chmaydi",
+   "kalit": "B",
+   "izoh": "Elektrolitda tokni ionlar tashiydi va elektrodlarda modda ajraladi (ikkinchi tur); metallda erkin elektronlar tashiydi, modda ko‘chmaydi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kumushning molyar massasi 0,108 kg/mol, valentligi 1. Uning elektrokimyoviy ekvivalentini toping. F = 96 500 C/mol.",
+   "A": "≈1,12 · 10⁻⁶ kg/C",
+   "B": "≈1,12 · 10⁻³ kg/C",
+   "C": "≈1,04 · 10⁷ kg/C",
+   "D": "≈5,6 · 10⁻⁷ kg/C",
+   "kalit": "A",
+   "izoh": "k = M/(Fn) = 0,108 / 96 500 ≈ 1,12 · 10⁻⁶ kg/C — jadvaldagi 1,118 mg/C ga mos. 1,04 · 10⁷ — kasr ag‘darilgan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.108/96500"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki valentli ruxning molyar massasi 65 g/mol. Ruxning elektrokimyoviy ekvivalenti qancha? F = 96 500 C/mol.",
+   "A": "≈6,74 · 10⁻⁷ kg/C",
+   "B": "≈3,37 · 10⁻⁴ kg/C",
+   "C": "≈3,37 · 10⁻⁷ kg/C",
+   "D": "≈1,68 · 10⁻⁷ kg/C",
+   "kalit": "C",
+   "izoh": "k = M/(Fn) = 0,065 / (96 500 · 2) ≈ 3,37 · 10⁻⁷ kg/C. 6,74 · 10⁻⁷ — valentlik hisobga olinmagan, 10⁻⁴ — M grammda qoldirilgan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.065/(96500*2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Faradey doimiysi 96 500 C/mol, Avogadro doimiysi 6,02 · 10²³ mol⁻¹. Shulardan elementar zaryadni hisoblang.",
+   "A": "≈5,8 · 10²⁸ C",
+   "B": "≈1,6 · 10⁻¹⁹ C",
+   "C": "≈1,6 · 10⁻¹⁸ C",
+   "D": "≈6,2 · 10¹⁸ C",
+   "kalit": "B",
+   "izoh": "e = F/NA = 96 500 / 6,02 · 10²³ ≈ 1,6 · 10⁻¹⁹ C. 5,8 · 10²⁸ — doimiylar ko‘paytirilgan.",
+   "manba_bet": "566",
+   "tekshiruv": "96500/6.02e23"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "CuSO₄ eritmasidan 5 A tok 1930 s davomida o‘tdi. Katodda qancha mis ajraladi? M = 0,0635 kg/mol, n = 2, F = 96 500 C/mol.",
+   "A": "≈1,59 g",
+   "B": "≈6,35 g",
+   "C": "≈0,64 g",
+   "D": "≈3,18 g",
+   "kalit": "D",
+   "izoh": "m = MIt/(Fn) = 0,0635 · 5 · 1930 / (96 500 · 2) ≈ 3,18 · 10⁻³ kg. 6,35 g — valentlik hisobga olinmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.0635*5*1930/(96500*2)*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 100 sm² bo‘lgan buyum 1 A tok bilan 1 soat davomida mislandi. Mis qatlamining qalinligi qancha? k = 3,3 · 10⁻⁷ kg/C, ρ = 8900 kg/m³.",
+   "A": "≈133 µm",
+   "B": "≈1,33 µm",
+   "C": "≈0,22 µm",
+   "D": "≈13,3 µm",
+   "kalit": "D",
+   "izoh": "d = kIt/(ρS) = 3,3 · 10⁻⁷ · 3600 / (8900 · 0,01) ≈ 1,33 · 10⁻⁵ m. 0,22 µm — vaqt minutda (60 s) olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "3.3e-7*3600/(8900*0.01)*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Mis kuporosi va kislotali suv solingan vannalar ketma-ket ulangan. Birinchi vannada 3,3 g mis ajraldi. Ikkinchi vannada qancha vodorod ajraladi? kCu = 0,33 mg/C, kH = 0,01045 mg/C.",
+   "A": "≈0,033 g",
+   "B": "≈1,05 g",
+   "C": "≈104 g",
+   "D": "≈0,105 g",
+   "kalit": "D",
+   "izoh": "Ketma-ket vannalardan bir xil q = 3300/0,33 = 10 000 C o‘tadi; mH = 0,01045 · 10 000 ≈ 104,5 mg ≈ 0,105 g.",
+   "manba_bet": "565",
+   "tekshiruv": "3.3*0.01045/0.33"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektrodlar orasidagi kuchlanish 6 V. Katodda 0,33 g mis ajratish uchun elektr toki qancha ish bajaradi? k = 0,33 mg/C.",
+   "A": "0,6 kJ",
+   "B": "60 kJ",
+   "C": "2 J",
+   "D": "6 kJ",
+   "kalit": "D",
+   "izoh": "q = m/k = 330 mg / 0,33 mg/C = 1000 C; A = qU = 1000 · 6 = 6000 J = 6 kJ.",
+   "manba_bet": "567",
+   "tekshiruv": "330/0.33*6/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektrolitda maydon kuchlanganligi 10² V/m, vodorod ionlarining tezligi 3,3 · 10⁻⁵ m/s. Vodorod ioni 1 sm masofani qancha vaqtda o‘tadi?",
+   "A": "≈3,3 · 10⁻⁷ s",
+   "B": "≈3 · 10⁴ s",
+   "C": "≈303 s",
+   "D": "≈3 s",
+   "kalit": "C",
+   "izoh": "t = s/v = 0,01 / 3,3 · 10⁻⁵ ≈ 303 s ≈ 5 min — ionlar juda sekin harakatlanadi. 3 · 10⁴ — 1 sm metrga o‘tkazilmagan.",
+   "manba_bet": "564",
+   "tekshiruv": "0.01/3.3e-5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kumush va mis uchun ajralgan massaning o‘tgan zaryadga bog‘liqligi berilgan. 400 C zaryad o‘tganda qancha mis ajraladi?",
+   "A": "165 mg",
+   "B": "447 mg",
+   "C": "132 mg",
+   "D": "206 mg",
+   "kalit": "C",
+   "izoh": "Mis grafigi qiyaligi k = 165/500 = 0,33 mg/C; m = 0,33 · 400 = 132 mg. 447 mg — kumush grafigidan olingan.",
+   "manba_bet": "566",
+   "tekshiruv": "165/500*400",
+   "rasm": {
+    "tur": "grafik",
+    "x": "q, C",
+    "y": "m, mg",
+    "x_min": 0,
+    "x_max": 500,
+    "y_min": 0,
+    "y_max": 600,
+    "qadam_x": 100,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        559
+       ]
+      ],
+      "nom": "Ag"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        165
+       ]
+      ],
+      "nom": "Cu"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil konsentratsiyali ikki eritmada dissotsiatsiya darajalari α₁ ≈ 0,95 va α₂ ≈ 0,02. Bir xil sharoitda ular tokni qanday o‘tkazadi?",
+   "A": "Ikkalasi ham tok o‘tkazmaydi, chunki α birdan kichik",
+   "B": "Birinchisi (kuchli elektrolit) yaxshi, ikkinchisi (kuchsiz elektrolit) yomon o‘tkazadi",
+   "C": "Birinchisi (kuchsiz elektrolit) yomon, ikkinchisi (kuchli elektrolit) yaxshi o‘tkazadi",
+   "D": "Ikkalasi bir xil o‘tkazadi, chunki konsentratsiyalar teng",
+   "kalit": "B",
+   "izoh": "α qancha katta bo‘lsa, ionlar shuncha ko‘p: α ≈ 1 — kuchli elektrolit, α nolga yaqin — kuchsiz elektrolit, unda zaryad tashuvchilar kam.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Faradey qonunlari elektr zaryadining diskret (ulushli) tabiatini ko‘rsatdi. Bunga asos nima?",
+   "A": "Elektrolitdagi ionlar tezligi juda kichik",
+   "B": "Temperatura ortsa elektrolit qarshiligi kamayadi",
+   "C": "Har bir ion valentligiga karrali zaryad olib o‘tadi, eng kichik ulush — elementar zaryad",
+   "D": "Ajralgan massa tok kuchiga bog‘liq emas",
+   "kalit": "C",
+   "izoh": "Ion zaryadi q = ne — elementar zaryadga karrali; F ni NA ga bo‘lib e topiladi.",
+   "manba_bet": "566",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Mis elektrodli CuSO₄ vannasida elektroliz bormoqda. Elektrodlar massasi qanday o‘zgaradi?",
+   "A": "Anod massasi kamayadi, katod massasi shuncha ortadi",
+   "B": "Faqat katod massasi ortadi, anod o‘zgarmaydi",
+   "C": "Anod massasi ortadi, katod massasi kamayadi",
+   "D": "Ikkala elektrod massasi ham ortadi",
+   "kalit": "A",
+   "izoh": "Mis anod eriydi va katodga mis o‘tiradi; eritma tarkibi o‘zgarmagani uchun anoddan ketgan mis katodga o‘tgan misga teng.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Misni rafinlashda (tozalashda) xom mis plastina qaysi elektrod qilinadi va aralashmalar qayerga ketadi?",
+   "A": "Katod; aralashmalar bug‘lanib chiqadi",
+   "B": "Anod; aralashmalar vanna tubiga cho‘kadi",
+   "C": "Anod; aralashmalar katodga o‘tiradi",
+   "D": "Katod; aralashmalar anodga o‘tiradi",
+   "kalit": "B",
+   "izoh": "Xom mis anod qilinadi va eriydi, toza mis katodga o‘tiradi, aralashmalar tubga cho‘kadi.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kumushlashda katodda 2,236 g kumush to‘planishi kerak. Tok kuchi 2 A. Elektroliz qancha davom etadi? k = 1,118 mg/C.",
+   "A": "1000 s",
+   "B": "2000 s",
+   "C": "1 s",
+   "D": "4000 s",
+   "kalit": "A",
+   "izoh": "t = m/(kI) = 2236 / (1,118 · 2) = 1000 s. 2000 s — tok kuchiga bo‘linmagan (bu q ning qiymati).",
+   "manba_bet": "565",
+   "tekshiruv": "2236/(1.118*2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Mislash vannasida 1 soatda katodda 1,98 g mis ajraldi. Elektrolizdagi tok kuchi qancha? k = 3,3 · 10⁻⁷ kg/C.",
+   "A": "≈100 A",
+   "B": "≈6 · 10³ A",
+   "C": "≈0,6 A",
+   "D": "≈1,67 A",
+   "kalit": "D",
+   "izoh": "I = m/(kt) = 1,98 · 10⁻³ / (3,3 · 10⁻⁷ · 3600) ≈ 1,67 A. 100 A — vaqt minutda olingan (60 s).",
+   "manba_bet": "565",
+   "tekshiruv": "1.98e-3/(3.3e-7*3600)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 250 sm² bo‘lgan buyumni mislashda tok zichligi 200 A/m². 1 soatda qancha mis ajraladi? k = 0,33 mg/C.",
+   "A": "≈1,65 g",
+   "B": "≈5,94 g",
+   "C": "≈23,8 g",
+   "D": "≈0,099 g",
+   "kalit": "B",
+   "izoh": "I = jS = 200 · 0,025 = 5 A; m = kIt = 0,33 · 5 · 3600 = 5940 mg ≈ 5,94 g. 1,65 g — vaqt 1000 s deb olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.33*200*0.025*3600/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ba’zi moddalarning elektrokimyoviy ekvivalenti berilgan. Noma’lum tuz eritmasidan 0,5 A tok 20 minut o‘tib, katodda 671 mg metall ajraldi. Qaysi metall ajralgan?",
+   "A": "Mis",
+   "B": "Vodorod",
+   "C": "Jadvalda yo‘q boshqa metall",
+   "D": "Kumush",
+   "kalit": "D",
+   "izoh": "k = m/(It) = 671 / (0,5 · 1200) ≈ 1,118 mg/C — kumush. Vaqtni minutda olsa, k ≈ 67 mg/C chiqib, «jadvalda yo‘q metall» degan xato xulosa chiqadi.",
+   "manba_bet": "565",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Modda",
+     "k, mg/C"
+    ],
+    "qatorlar": [
+     [
+      "kumush",
+      1.118
+     ],
+     [
+      "mis",
+      0.33
+     ],
+     [
+      "vodorod",
+      0.01045
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda mis kuporosi vannasi katodida ajralgan mis massasining vaqtga bog‘liqligi berilgan. Vannadan qanday tok o‘tgan? k = 0,33 mg/C.",
+   "A": "2 A",
+   "B": "60 A",
+   "C": "1 A",
+   "D": "0,6 A",
+   "kalit": "C",
+   "izoh": "Masalan, 10 minutda (600 s) 198 mg: I = m/(kt) = 198 / (0,33 · 600) = 1 A. 60 A — vaqt minutda olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "198/(0.33*600)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "m, mg",
+    "x_min": 0,
+    "x_max": 15,
+    "y_min": 0,
+    "y_max": 300,
+    "qadam_x": 5,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        99
+       ],
+       [
+        10,
+        198
+       ],
+       [
+        15,
+        297
+       ]
+      ],
+      "nom": "m(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda mis kuporosi vannasidan o‘tgan tokning vaqtga bog‘liqligi berilgan. 30 minutda katodda qancha mis ajraladi? k = 0,33 mg/C.",
+   "A": "13,2 mg",
+   "B": "594 mg",
+   "C": "792 mg",
+   "D": "1188 mg",
+   "kalit": "C",
+   "izoh": "q — grafik ostidagi yuza: 2 · 600 + 1 · 1200 = 2400 C; m = 0,33 · 2400 = 792 mg. 594 mg — o‘rtacha tok (1,5 A) olingan.",
+   "manba_bet": "564",
+   "tekshiruv": "0.33*(2*600+1*1200)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 5,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        10,
+        2
+       ],
+       [
+        10,
+        1
+       ],
+       [
+        30,
+        1
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kumush tuzi eritmasidan o‘tgan tokning vaqtga bog‘liqligi berilgan. 20 minutda katodda qancha kumush ajraladi? k = 1,118 mg/C.",
+   "A": "≈4,02 g",
+   "B": "≈1,34 g",
+   "C": "≈2,01 g",
+   "D": "≈0,034 g",
+   "kalit": "C",
+   "izoh": "q — uchburchak yuzasi: 3 · 1200/2 = 1800 C; m = 1,118 · 1800 ≈ 2012 mg. 4,02 g — oxirgi tok (3 A) butun vaqt uchun olingan.",
+   "manba_bet": "564",
+   "tekshiruv": "1.118*0.5*3*1200/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 20,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        3
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki valentli noma’lum metall uchun o‘tgan zaryad va ajralgan massa berilgan. Metallning molyar massasi qancha? F = 96 500 C/mol.",
+   "A": "≈130 g/mol",
+   "B": "≈32,5 g/mol",
+   "C": "≈3,4 g/mol",
+   "D": "≈65 g/mol",
+   "kalit": "D",
+   "izoh": "k = m/q = 0,337 mg/C = 3,37 · 10⁻⁷ kg/C; M = kFn = 3,37 · 10⁻⁷ · 96 500 · 2 ≈ 0,065 kg/mol (rux). 32,5 — valentlik hisobga olinmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.337e-6*96500*2*1000",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "q, C",
+     "m, mg"
+    ],
+    "qatorlar": [
+     [
+      100,
+      33.7
+     ],
+     [
+      200,
+      67.4
+     ],
+     [
+      300,
+      101.1
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki o‘tkazgich qarshiligining temperaturaga bog‘liqligi berilgan. Ulardan biri — metall sim, ikkinchisi — elektrolitik vanna. Qaysi xulosa to‘g‘ri?",
+   "A": "Ikkalasi ham elektrolit, chunki qarshiliklari 20 °C da teng",
+   "B": "2-o‘tkazgich — elektrolit: qizishda ionlar soni va harakatchanligi ortadi",
+   "C": "1-o‘tkazgich — elektrolit: qizishda ionlar rekombinatsiyalanadi",
+   "D": "2-o‘tkazgich — metall: qizishda erkin elektronlar ko‘payadi",
+   "kalit": "B",
+   "izoh": "Temperatura ortsa elektrolit qarshiligi kamayadi (R₂), metallniki ortadi (R₁).",
+   "manba_bet": "564",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "R₁, Ω",
+     "R₂, Ω"
+    ],
+    "qatorlar": [
+     [
+      20,
+      10,
+      10
+     ],
+     [
+      40,
+      10.8,
+      8
+     ],
+     [
+      60,
+      11.6,
+      6.5
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yuzi 50 sm² bo‘lgan qoshiq 0,5 A tok bilan 30 minut kumushlandi. Kumush qatlamining qalinligi qancha? k = 1,118 · 10⁻⁶ kg/C, ρ = 10 500 kg/m³.",
+   "A": "≈0,64 µm",
+   "B": "≈1,92 µm",
+   "C": "≈38,3 µm",
+   "D": "≈19,2 µm",
+   "kalit": "D",
+   "izoh": "d = kIt/(ρS) = 1,118 · 10⁻⁶ · 0,5 · 1800 / (10 500 · 0,005) ≈ 1,92 · 10⁻⁵ m. 0,64 µm — vaqt minutda olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "1.118e-6*0.5*1800/(10500*0.005)*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "CuSO₄ (Cu²⁺) va AlCl₃ (Al³⁺) eritmali vannalar ketma-ket ulangan. Mis vannasida ajralgan massa alyuminiy vannasidagidan necha marta ko‘p? MCu = 63,5 g/mol, MAl = 27 g/mol.",
+   "A": "≈3,53 marta",
+   "B": "≈2,35 marta",
+   "C": "≈0,64 marta",
+   "D": "≈1,57 marta",
+   "kalit": "A",
+   "izoh": "Bir xil q da m ∼ M/n: (63,5/2) / (27/3) = 31,75/9 ≈ 3,53. 2,35 — valentliklar hisobga olinmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "(63.5/2)/(27/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Misni rafinlashda vanna kuchlanishi 0,4 V. 1 kg toza mis olish uchun qancha elektr energiyasi sarflanadi? k = 3,3 · 10⁻⁷ kg/C.",
+   "A": "≈0,84 kW·soat",
+   "B": "≈0,34 kW·soat",
+   "C": "≈337 kW·soat",
+   "D": "≈1,32 · 10⁻⁷ kW·soat",
+   "kalit": "B",
+   "izoh": "q = m/k ≈ 3,03 · 10⁶ C; W = qU ≈ 1,21 · 10⁶ J ≈ 0,34 kW·soat (1 kW·soat = 3,6 · 10⁶ J).",
+   "manba_bet": "567",
+   "tekshiruv": "1/3.3e-7*0.4/3.6e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektrolizda katodda 0,635 g mis ajraldi. Katodga nechta Cu²⁺ ioni yetib kelgan? M = 63,5 g/mol, NA = 6,02 · 10²³ mol⁻¹.",
+   "A": "≈6,02 · 10²¹ ta",
+   "B": "≈6,02 · 10²³ ta",
+   "C": "≈3,01 · 10²¹ ta",
+   "D": "≈1,2 · 10²² ta",
+   "kalit": "A",
+   "izoh": "ν = 0,635/63,5 = 0,01 mol; N = νNA ≈ 6,02 · 10²¹. 1,2 · 10²² — katoddan o‘tgan elektronlar soni (har ionga 2 ta).",
+   "manba_bet": "565",
+   "tekshiruv": "0.635/63.5*6.02e23"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tajribada 1 C zaryad o‘tganda katodda 1,118 mg kumush ajraldi. Kumush bir valentli, M = 0,108 kg/mol, NA = 6,02 · 10²³ mol⁻¹. Shundan elementar zaryadni hisoblang.",
+   "A": "≈6,2 · 10¹⁸ C",
+   "B": "≈1,6 · 10⁻¹⁹ C",
+   "C": "≈3,2 · 10⁻¹⁹ C",
+   "D": "≈1,8 · 10⁻²⁰ C",
+   "kalit": "B",
+   "izoh": "F = M/(kn) = 0,108 / 1,118 · 10⁻⁶ ≈ 96 600 C/mol; e = F/NA ≈ 1,6 · 10⁻¹⁹ C.",
+   "manba_bet": "566",
+   "tekshiruv": "0.108/1.118e-6/6.02e23"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun Faradey qonunlari metall o‘tkazgichlarga qo‘llanmaydi?",
+   "A": "Metallda tok juda kichik bo‘lgani uchun",
+   "B": "Metallda zaryadni erkin elektronlar tashiydi, tok bilan modda ko‘chmaydi",
+   "C": "Metall o‘tkazgichlar Om qonuniga bo‘ysunmaydi",
+   "D": "Metallda elektrokimyoviy ekvivalent nolga teng emas, cheksiz katta",
+   "kalit": "B",
+   "izoh": "Faradey qonunlari elektrodlarda ajralgan moddaga oid; metallda (birinchi tur o‘tkazgich) tok modda ko‘chishi bilan bog‘liq emas.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yuzi 100 sm² bo‘lgan plastinkaning bir tomoniga 5 µm qalinlikda mis qoplash kerak. Tok kuchi 0,5 A. Mislash qancha davom etadi? k = 3,3 · 10⁻⁷ kg/C, ρ = 8900 kg/m³.",
+   "A": "≈22,5 min",
+   "B": "≈0,75 min",
+   "C": "≈45 min",
+   "D": "≈90 min",
+   "kalit": "C",
+   "izoh": "m = ρdS = 8900 · 5 · 10⁻⁶ · 0,01 = 4,45 · 10⁻⁴ kg; t = m/(kI) ≈ 2700 s ≈ 45 min. 22,5 min — tok kuchiga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "565",
+   "tekshiruv": "8900*5e-6*0.01/(3.3e-7*0.5)/60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kumushlashda tok zichligi 100 A/m². Kumush qatlami 1 soatda qanchaga qalinlashadi? k = 1,118 · 10⁻⁶ kg/C, ρ = 10 500 kg/m³.",
+   "A": "≈38 µm",
+   "B": "≈3,8 mm",
+   "C": "≈10,6 µm",
+   "D": "≈0,64 µm",
+   "kalit": "A",
+   "izoh": "d = jkt/ρ = 100 · 1,118 · 10⁻⁶ · 3600 / 10 500 ≈ 3,8 · 10⁻⁵ m. 0,64 µm — 1 minut olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "100*1.118e-6*3600/10500*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "NaCl eritmasida Na⁺ va Cl⁻ ionlarining konsentratsiyalari 10²⁵ m⁻³ dan, tezliklari 5 · 10⁻⁶ m/s va 3 · 10⁻⁶ m/s. Tok zichligi qancha? e = 1,6 · 10⁻¹⁹ C.",
+   "A": "4,8 A/m²",
+   "B": "8 A/m²",
+   "C": "3,2 A/m²",
+   "D": "12,8 A/m²",
+   "kalit": "D",
+   "izoh": "j = q+n+v+ + q−n−v− = 1,6 · 10⁻¹⁹ · 10²⁵ · (5 + 3) · 10⁻⁶ = 12,8 A/m². 3,2 — tezliklar ayirmasi olingan, 8 — faqat Na⁺ toki.",
+   "manba_bet": "564",
+   "tekshiruv": "1.6e-19*1e25*8e-6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki vanna ketma-ket ulangan: birida mis Cu⁺ ionlari holida, ikkinchisida Cu²⁺ ionlari holida. Qaysi vannada ko‘proq mis ajraladi?",
+   "A": "Cu⁺ li vannada, 2 marta ko‘p",
+   "B": "Ikkalasida bir xil, chunki modda bir xil",
+   "C": "Cu⁺ li vannada, 4 marta ko‘p",
+   "D": "Cu²⁺ li vannada, 2 marta ko‘p",
+   "kalit": "A",
+   "izoh": "Bir xil q da m ∼ M/n: n = 1 bo‘lsa, bitta atom uchun bitta elektron yetadi — 2 marta ko‘p mis ajraladi.",
+   "manba_bet": "566",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kumush kulonometr katodining massasi 10 minutda 0,559 g ga ortdi. Zanjirdagi o‘rtacha tok kuchi qancha? k = 1,118 mg/C.",
+   "A": "≈50 A",
+   "B": "≈0,83 A",
+   "C": "≈0,05 A",
+   "D": "≈1,2 A",
+   "kalit": "B",
+   "izoh": "q = m/k = 559/1,118 = 500 C; I = q/t = 500/600 ≈ 0,83 A. 50 A — vaqt minutda olingan.",
+   "manba_bet": "567",
+   "tekshiruv": "559/1.118/600"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kislotali suv elektrolizida 1 g vodorod olindi. Vanna kuchlanishi 2 V. Qancha elektr energiyasi sarflangan? kH = 1,045 · 10⁻⁸ kg/C.",
+   "A": "≈1,9 · 10⁵ J",
+   "B": "≈9,6 · 10⁴ J",
+   "C": "≈2,1 · 10⁻⁸ J",
+   "D": "≈1,9 · 10⁸ J",
+   "kalit": "A",
+   "izoh": "q = m/k = 10⁻³ / 1,045 · 10⁻⁸ ≈ 9,57 · 10⁴ C; W = qU ≈ 1,9 · 10⁵ J. 9,6 · 10⁴ — bu zaryad, kuchlanishga ko‘paytirilmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "1e-3/1.045e-8*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun ketma-ket ulangan har xil elektrolitli vannalarda ajralgan massalar M/n ga proporsional?",
+   "A": "Valentligi katta ionlar tezroq harakatlanadi",
+   "B": "Molyar massasi katta moddalar kuchliroq dissotsiatsiyalanadi",
+   "C": "Ionlar soni q/(ne) ga, bitta ion massasi M/NA ga teng; ko‘paytmasi M/n ga proporsional",
+   "D": "Har bir vannada tok kuchi M/n ga proporsional bo‘ladi",
+   "kalit": "C",
+   "izoh": "Ketma-ket vannalarda q bir xil; ajralgan ionlar soni q/(ne), massa (q/(ne)) · (M/NA) = qM/(Fn) ∼ M/n.",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kumush nitrat eritmasidan 3,2 A tok o‘tmoqda. Katodga har sekundda nechta Ag⁺ ioni yetib keladi? e = 1,6 · 10⁻¹⁹ C.",
+   "A": "4 · 10¹⁹ ta",
+   "B": "10¹⁹ ta",
+   "C": "5,1 · 10⁻¹⁹ ta",
+   "D": "2 · 10¹⁹ ta",
+   "kalit": "D",
+   "izoh": "Ag⁺ bir valentli: N/t = I/e = 3,2 / 1,6 · 10⁻¹⁹ = 2 · 10¹⁹. 10¹⁹ — valentlik 2 deb olingan.",
+   "manba_bet": "564",
+   "tekshiruv": "3.2/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 kg alyuminiyni elektroliz bilan olishda vanna kuchlanishi 5 V. Qancha elektr energiyasi sarflanadi? M = 0,027 kg/mol, n = 3, F = 96 500 C/mol.",
+   "A": "≈2,98 kW·soat",
+   "B": "≈14,9 kW·soat",
+   "C": "≈5 kW·soat",
+   "D": "≈44,7 kW·soat",
+   "kalit": "B",
+   "izoh": "q = mFn/M = 1 · 96 500 · 3 / 0,027 ≈ 1,07 · 10⁷ C; W = qU ≈ 5,36 · 10⁷ J ≈ 14,9 kW·soat. 5 kW·soat — valentlik hisobga olinmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "96500*3/0.027*5/3.6e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda mis kuporosi vannasidan o‘tgan tokning vaqtga bog‘liqligi berilgan. Katodda qancha mis ajraladi? k = 0,33 mg/C.",
+   "A": "≈0,02 g",
+   "B": "≈0,59 g",
+   "C": "≈1,19 g",
+   "D": "≈2,38 g",
+   "kalit": "C",
+   "izoh": "q — uchburchak yuzasi: 4 · 1800/2 = 3600 C; m = 0,33 · 3600 = 1188 mg. 2,38 g — boshlang‘ich tok butun vaqt davomida o‘tgan deb olingan.",
+   "manba_bet": "564",
+   "tekshiruv": "0.33*0.5*4*1800/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        4
+       ],
+       [
+        30,
+        0
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYuK 12 V, ichki qarshiligi 1 Ω bo‘lgan manbaga qarshiligi 5 Ω bo‘lgan mis kuporosi vannasi ulandi. 16 min 5 s da katodda qancha mis ajraladi? M = 63,5 g/mol, n = 2, F = 96 500 C/mol.",
+   "A": "≈1,27 g",
+   "B": "≈0,04 g",
+   "C": "≈0,762 g",
+   "D": "≈0,635 g",
+   "kalit": "D",
+   "izoh": "I = E/(R + r) = 12/6 = 2 A; q = 2 · 965 = 1930 C; m = MIt/(Fn) = 63,5 · 1930 / 193 000 = 0,635 g. 0,762 g — ichki qarshilik hisobga olinmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "63.5*2*965/(96500*2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kumush va mis vannalari ketma-ket ulangan. 500 s da ikkala katodda jami 1,448 g metall ajraldi. Zanjirdagi tok kuchi qancha? kAg = 1,118 mg/C, kCu = 0,33 mg/C.",
+   "A": "2,6 A",
+   "B": "1 A",
+   "C": "2 A",
+   "D": "8,8 A",
+   "kalit": "C",
+   "izoh": "q(kAg + kCu) = 1448 mg ⇒ q = 1448/1,448 = 1000 C; I = q/t = 2 A. 2,6 A — butun massa kumush deb olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "1448/1.448/500"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qarshiliklari teng kumush va mis vannalari parallel ulangan, umumiy tok 4 A. 10 minutda kumush vannada misnikidan qancha ko‘p metall ajraladi? kAg = 1,118 mg/C, kCu = 0,33 mg/C.",
+   "A": "≈0,95 g",
+   "B": "≈0,47 g",
+   "C": "≈1,34 g",
+   "D": "≈1,89 g",
+   "kalit": "A",
+   "izoh": "Har vannadan 2 A, q = 1200 C; Δm = (1,118 − 0,33) · 1200 ≈ 946 mg. 1,89 g — har vannadan 4 A o‘tadi deb olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "(1.118-0.33)*1200/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Mis elektrodli CuSO₄ vannasida 1 soatda katod massasi 1,188 g ga ortdi. Tok kuchi va anod massasining o‘zgarishi qanday? k = 0,33 mg/C.",
+   "A": "1 A; anod 1,188 g ga yengillashgan",
+   "B": "1 A; anod massasi o‘zgarmagan",
+   "C": "60 A; anod 1,188 g ga yengillashgan",
+   "D": "0,5 A; anod 2,376 g ga yengillashgan",
+   "kalit": "A",
+   "izoh": "I = m/(kt) = 1188 / (0,33 · 3600) = 1 A. Mis anod eriydi — undan katodga o‘tgan mis miqdoricha kamayadi.",
+   "manba_bet": "564",
+   "tekshiruv": "1188/(0.33*3600)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Fikrlardan to‘g‘rilarini tanlang. 1) dissotsiatsiya eritmadan tok o‘tgani tufayli ro‘y beradi; 2) temperatura ortsa elektrolit qarshiligi kamayadi; 3) I+ = 1,2 A, I− = −1,2 A bo‘lsa, umumiy tok nolga teng; 4) k elektrodlar shakliga bog‘liq emas.",
+   "A": "1 va 2",
+   "B": "2, 3 va 4",
+   "C": "2 va 4",
+   "D": "1 va 3",
+   "kalit": "C",
+   "izoh": "Dissotsiatsiya erish paytida ro‘y beradi (1 — xato); umumiy tok ion toklari modullarining yig‘indisi: 2,4 A (3 — xato).",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda mis kuporosi vannasi bilan o‘tkazilgan to‘rtta tajriba natijasi berilgan. Qaysi tajribada massa noto‘g‘ri yozilgan? k = 0,33 mg/C.",
+   "A": "4-tajribada",
+   "B": "2-tajribada",
+   "C": "3-tajribada",
+   "D": "1-tajribada",
+   "kalit": "C",
+   "izoh": "Hammasida q = It = 600 C, demak m = 0,33 · 600 = 198 mg bo‘lishi kerak; 3-tajribada 99 mg yozilgan — xato.",
+   "manba_bet": "564",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Tajriba",
+     "I, A",
+     "t, s",
+     "m, mg"
+    ],
+    "qatorlar": [
+     [
+      1,
+      1,
+      600,
+      198
+     ],
+     [
+      2,
+      2,
+      300,
+      198
+     ],
+     [
+      3,
+      0.5,
+      1200,
+      99
+     ],
+     [
+      4,
+      1.5,
+      400,
+      198
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kumush va ikki valentli noma’lum X metall uchun m(q) bog‘lanishlar berilgan. X metallning molyar massasi qancha? F = 96 500 C/mol.",
+   "A": "≈63,7 g/mol",
+   "B": "≈127 g/mol",
+   "C": "≈31,8 g/mol",
+   "D": "≈216 g/mol",
+   "kalit": "A",
+   "izoh": "k = 165/500 = 0,33 mg/C = 3,3 · 10⁻⁷ kg/C; M = kFn = 3,3 · 10⁻⁷ · 96 500 · 2 ≈ 0,0637 kg/mol (mis). 216 — kumush grafigi olingan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.33e-6*96500*2*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "q, C",
+    "y": "m, mg",
+    "x_min": 0,
+    "x_max": 500,
+    "y_min": 0,
+    "y_max": 600,
+    "qadam_x": 100,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        559
+       ]
+      ],
+      "nom": "Ag"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        165
+       ]
+      ],
+      "nom": "X"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Katodda 1 mg kumush ajralishi uchun zanjirdan nechta elektron o‘tishi kerak? k = 1,118 mg/C, e = 1,6 · 10⁻¹⁹ C.",
+   "A": "≈7 · 10¹⁸ ta",
+   "B": "≈5,6 · 10¹⁸ ta",
+   "C": "≈1,1 · 10¹⁹ ta",
+   "D": "≈1,8 · 10⁻¹⁹ ta",
+   "kalit": "B",
+   "izoh": "q = m/k = 1/1,118 ≈ 0,894 C; N = q/e ≈ 5,6 · 10¹⁸. 7 · 10¹⁸ — k ga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "566",
+   "tekshiruv": "1/1.118/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "AgNO₃, CuSO₄ va AlCl₃ eritmali uchta vanna ketma-ket ulangan. Kumush vannada 1,08 g kumush ajraldi. Alyuminiy vannada qancha alyuminiy ajraladi? MAg = 108, MCu = 63,5, MAl = 27 g/mol.",
+   "A": "0,32 g",
+   "B": "0,09 g",
+   "C": "0,135 g",
+   "D": "0,27 g",
+   "kalit": "B",
+   "izoh": "q bir xil, m ∼ M/n: mAl = 1,08 · (27/3)/(108/1) = 0,09 g. 0,27 g — Al valentligi hisobga olinmagan, 0,32 g — mis uchun javob.",
+   "manba_bet": "565",
+   "tekshiruv": "1.08*9/108"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "CuSO₄ va AgNO₃ eritmali vannalar ketma-ket ulangan. Mis vannasida 0,05 mol mis ajraldi. Kumush vannasida necha mol kumush ajraladi?",
+   "A": "0,17 mol",
+   "B": "0,025 mol",
+   "C": "0,05 mol",
+   "D": "0,1 mol",
+   "kalit": "D",
+   "izoh": "O‘tgan zaryad q = 2 · 0,05 · F = 0,1F; Ag⁺ bir valentli — 0,1 mol. 0,05 mol — ionlar valentligi hisobga olinmagan.",
+   "manba_bet": "565",
+   "tekshiruv": "0.05*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Elektrolitik vanna o‘zgarmas kuchlanishli manbaga ulangan. Eritma qizdirildi. Katodda vaqt birligida ajralayotgan massa qanday o‘zgaradi?",
+   "A": "Ortadi: elektrokimyoviy ekvivalent temperatura bilan ortadi",
+   "B": "O‘zgarmaydi: k temperaturaga bog‘liq emas",
+   "C": "Ortadi: elektrolit qarshiligi kamayib, tok ortadi",
+   "D": "Kamayadi: elektrolit qarshiligi ortib, tok kamayadi",
+   "kalit": "C",
+   "izoh": "k temperaturaga bog‘liq emas, lekin qizishda elektrolit qarshiligi kamayadi, U o‘zgarmas bo‘lsa I = U/R ortadi, m/t = kI ham ortadi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Vannadagi tok kuchi o‘zgarmas saqlanadi. Qaysi o‘zgarish katodda vaqt birligida ajralayotgan massani o‘zgartirmaydi?",
+   "A": "Elektrodlar orasidagi masofani oshirish",
+   "B": "Kumush tuzi eritmasini kislotali suv bilan almashtirish",
+   "C": "Bir valentli mis ionlari o‘rniga ikki valentli ionli tuz olish",
+   "D": "Kumush tuzini mis tuzi bilan almashtirish",
+   "kalit": "A",
+   "izoh": "m/t = kI: tok o‘zgarmasa, faqat modda turi (k) ta’sir qiladi; masofa k ga ham, I ga ham ta’sir qilmaydi (shart bo‘yicha I saqlanadi).",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Moslang: 1) galvanostegiya; 2) galvanoplastika; 3) elektr ta’sirida silliqlash. a) relyefli buyumning metall nusxasini olish; b) buyumni yupqa metall qatlam bilan qoplash; c) buyum anod qilinib, do‘ng joylari eritiladi.",
+   "A": "1b, 2a, 3c",
+   "B": "1a, 2b, 3c",
+   "C": "1b, 2c, 3a",
+   "D": "1c, 2a, 3b",
+   "kalit": "A",
+   "izoh": "Galvanostegiya — qoplash, galvanoplastika — nusxa olish (Yakobi, 1836), silliqlashda buyum anod qilinadi.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Osh tuzi eritmasida dissotsiatsiya darajasi 0,2, eritmada jami 4 · 10²⁰ ta ion bor. Eritmaga nechta NaCl molekulasi solingan?",
+   "A": "8 · 10¹⁹ ta",
+   "B": "2 · 10²⁰ ta",
+   "C": "2 · 10²¹ ta",
+   "D": "10²¹ ta",
+   "kalit": "D",
+   "izoh": "Ionlarga ajralgan molekulalar 4 · 10²⁰ / 2 = 2 · 10²⁰; α = n₀/n ⇒ n = 2 · 10²⁰ / 0,2 = 10²¹. 2 · 10²¹ — har molekula 2 ta ion berishi unutilgan.",
+   "manba_bet": "564",
+   "tekshiruv": "4e20/2/0.2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "5 sm × 4 sm o‘lchamli plastinkaning ikkala tomoni 8,9 µm qalinlikda mislanmoqda. Tok kuchi 0,8 A. Mislash qancha davom etadi? k = 3,3 · 10⁻⁷ kg/C, ρ = 8900 kg/m³.",
+   "A": "≈40 min",
+   "B": "≈20 min",
+   "C": "≈12,8 min",
+   "D": "≈10 min",
+   "kalit": "B",
+   "izoh": "S = 2 · 20 sm² = 0,004 m²; m = ρdS ≈ 3,17 · 10⁻⁴ kg; t = m/(kI) ≈ 1200 s = 20 min. 10 min — faqat bir tomon hisoblangan.",
+   "manba_bet": "565",
+   "tekshiruv": "8900*8.9e-6*0.004/(3.3e-7*0.8)/60"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "CuSO₄ eritmasining kesimidan har sekundda 3 · 10¹⁸ ta Cu²⁺ ioni bir tomonga va shuncha SO₄²⁻ ioni qarama-qarshi tomonga o‘tadi. Zanjirdagi tok kuchi qancha? e = 1,6 · 10⁻¹⁹ C.",
+   "A": "0,48 A",
+   "B": "1,92 A",
+   "C": "0,96 A",
+   "D": "0 A",
+   "kalit": "B",
+   "izoh": "Har ion zaryadi 2e: I+ = 2 · 1,6 · 10⁻¹⁹ · 3 · 10¹⁸ = 0,96 A; I = I+ + |I−| = 1,92 A. 0,96 A — faqat bitta ishorali ionlar hisobga olingan.",
+   "manba_bet": "564",
+   "tekshiruv": "2*2*1.6e-19*3e18"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil kuchlanishda 1 g mis olish uchun 1 g kumush olishdagiga qaraganda necha marta ko‘p elektr energiyasi kerak? kAg = 1,118 mg/C, kCu = 0,33 mg/C.",
+   "A": "≈1,7 marta",
+   "B": "Bir xil, chunki massalar teng",
+   "C": "≈0,3 marta",
+   "D": "≈3,4 marta",
+   "kalit": "D",
+   "izoh": "W = qU = mU/k ⇒ WCu/WAg = kAg/kCu = 1,118/0,33 ≈ 3,4. Bir gramm mis uchun ko‘proq zaryad kerak, chunki k kichik.",
+   "manba_bet": "565",
+   "tekshiruv": "1.118/0.33"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Elektrolitlar haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Kuchli elektrolitda dissotsiatsiya darajasi birga yaqin",
+   "B": "Dissotsiatsiya va rekombinatsiya bir vaqtda borib, dinamik muvozanat qaror topadi",
+   "C": "Elektrolitda umumiy tok ikkala ishorali ion toklari modullarining yig‘indisi",
+   "D": "Mis elektrodli CuSO₄ vannasida elektroliz davomida eritmadagi mis ionlari kamayib boradi",
+   "kalit": "D",
+   "izoh": "Mis anod eriydi va katodga shuncha mis o‘tiradi — eritma tarkibi o‘zgarmaydi; qolgan fikrlar qo‘llanmaga mos.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  }
+ ]
+}

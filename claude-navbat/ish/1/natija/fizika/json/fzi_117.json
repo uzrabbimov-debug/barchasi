@@ -1,0 +1,2774 @@
+{
+ "mavzu_id": 795,
+ "mavzu_kodi": "fzi_117",
+ "mavzu": "O‘zgaruvchan tok zanjirida kondensator",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.3 (634–638: sig‘im qarshilik XC = 1/(ωC) = 1/(2πνC), Im = ωCUm, u = Um sin ωt, i = Im sin(ωt + π/2), tok kuchlanishdan π/2 oldinda, o‘zgarmas tokda XC = ∞, XC(ν) giperbola, birlik, reaktiv qarshilik issiqlik ajratmaydi, qo‘llanilishi); 16.2 (ta’sir etuvchi qiymat); 11.7–11.9 (C = εε₀S/d, ulash, CU²/2)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatorning sig‘im qarshiligi qaysi formula bilan topiladi?",
+   "A": "XC = 1/(ωC)",
+   "B": "XC = ω/C",
+   "C": "XC = ωC",
+   "D": "XC = C/ω",
+   "kalit": "A",
+   "izoh": "Sig‘im qarshilik siklik chastota va sig‘imga teskari proporsional: XC = 1/(ωC).",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sig‘im qarshilik chastota ν orqali qanday ifodalanadi?",
+   "A": "XC = 1/(2πνC)",
+   "B": "XC = 2πνC",
+   "C": "XC = 2π/(νC)",
+   "D": "XC = 1/(νC)",
+   "kalit": "A",
+   "izoh": "ω = 2πν bo‘lgani uchun XC = 1/(2πνC); ν ni to‘g‘ridan-to‘g‘ri qo‘yish — tipik xato.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tok zanjiriga ulangan kondensatorda tok va kuchlanish fazalari qanday bog‘langan?",
+   "A": "Tok va kuchlanish bir fazada",
+   "B": "Tok kuchlanishdan π/2 oldinda",
+   "C": "Kuchlanish tokdan π/2 oldinda",
+   "D": "Tok kuchlanishdan π oldinda",
+   "kalit": "B",
+   "izoh": "q = Cu, tok esa zaryadning o‘zgarish tezligi — u kuchlanishdan chorak davr oldin maksimumga erishadi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun o‘zgarmas tok kondensatordan o‘tmaydi?",
+   "A": "Kondensatorda o‘zinduksiya EYK hosil bo‘ladi",
+   "B": "Kondensator magnit maydon hosil qiladi",
+   "C": "Qoplamalari juda katta qarshilikka ega",
+   "D": "Qoplamalari dielektrik bilan ajratilgan",
+   "kalit": "D",
+   "izoh": "Qoplamalar orasida erkin zaryad tashuvchilar yo‘q; o‘zgarmas kuchlanishda kondensator zaryadlanib bo‘lgach tok to‘xtaydi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgarmas tokda (ω = 0) kondensatorning sig‘im qarshiligi qanday bo‘ladi?",
+   "A": "Aktiv qarshilikka teng",
+   "B": "Cheksiz katta",
+   "C": "Nolga teng",
+   "D": "1 Om ga teng",
+   "kalit": "B",
+   "izoh": "XC = 1/(ωC) da ω → 0 bo‘lsa, XC → ∞: o‘zgarmas tok o‘tmaydi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Sig‘im qarshilik qarshilikning qaysi turiga kiradi?",
+   "A": "Ichki qarshilikka",
+   "B": "Solishtirma qarshilikka",
+   "C": "Reaktiv qarshilikka",
+   "D": "Aktiv qarshilikka",
+   "kalit": "C",
+   "izoh": "Induktiv va sig‘im qarshiliklar — reaktiv: ular faza siljishini hosil qiladi va issiqlik ajratmaydi.",
+   "manba_bet": "634",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sig‘im qarshilik qanday birlikda o‘lchanadi?",
+   "A": "Genri",
+   "B": "Farad",
+   "C": "Om",
+   "D": "Gers",
+   "kalit": "C",
+   "izoh": "[XC] = 1/([C][ω]) = s/F = V/A = Om; farad — sig‘im birligi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatordagi tok amplitudasi kuchlanish amplitudasi orqali qanday ifodalanadi?",
+   "A": "Im = CUm/ω",
+   "B": "Im = Um/(ωC)",
+   "C": "Im = ωCUm",
+   "D": "Im = ωUm/C",
+   "kalit": "C",
+   "izoh": "Im = Um/XC = ωCUm; Um/(ωC) — XC ni ωC deb olish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatordagi kuchlanish u = Um sin ωt bo‘lsa, tok kuchi qanday o‘zgaradi?",
+   "A": "i = Im cos(ωt + π/2)",
+   "B": "i = Im sin(ωt + π/2)",
+   "C": "i = Im sin ωt",
+   "D": "i = Im sin(ωt + π)",
+   "kalit": "B",
+   "izoh": "Kondensatorda tok kuchlanishdan π/2 oldinda: i = Im sin(ωt + π/2) = Im cos ωt.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "O‘zgaruvchan tok chastotasi ortsa, kondensatorning sig‘im qarshiligi qanday o‘zgaradi?",
+   "A": "Ortadi",
+   "B": "Avval ortib, keyin kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Kamayadi",
+   "kalit": "D",
+   "izoh": "XC = 1/(2πνC) — chastotaga teskari proporsional.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sig‘im qarshilikning chastotaga bog‘liqlik grafigi qanday chiziq?",
+   "A": "Gorizontal to‘g‘ri chiziq",
+   "B": "Koordinata boshidan o‘tuvchi to‘g‘ri chiziq",
+   "C": "Parabola",
+   "D": "Giperbola",
+   "kalit": "D",
+   "izoh": "XC ∼ 1/ν — teskari proporsionallik grafigi giperbola; to‘g‘ri chiziq — XL(ν), gorizontal chiziq — R(ν).",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal kondensatorli o‘zgaruvchan tok zanjirida Joul–Lens issiqligi qanday?",
+   "A": "Rezistordagidek ajraladi",
+   "B": "Ajralmaydi",
+   "C": "Faqat yuqori chastotada ajraladi",
+   "D": "Kuchlanish kvadratiga proporsional ajraladi",
+   "kalit": "B",
+   "izoh": "Kondensator elektr maydoni olgan energiya davriy ravishda zanjirga qaytadi; energiya faqat aktiv qarshilikda ajraladi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kondensator ulangan o‘zgaruvchan tok zanjirida zaryadlar qanday harakatlanadi?",
+   "A": "Simlarda dam bir, dam ikkinchi yo‘nalishda oqadi, qoplamalar orasidan o‘tmaydi",
+   "B": "Umuman harakatlanmaydi",
+   "C": "Qoplamalar orasidagi dielektrik orqali o‘tadi",
+   "D": "Faqat bir yo‘nalishda oqadi",
+   "kalit": "A",
+   "izoh": "Qoplamalar davriy zaryadlanib-razryadlanib turadi; zaryad dielektrikdan o‘tmaydi, tok simlarda oqadi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kondensator sig‘imi ortsa, uning sig‘im qarshiligi qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Ortadi",
+   "D": "Sig‘imga to‘g‘ri proporsional ortadi",
+   "kalit": "A",
+   "izoh": "C qancha katta bo‘lsa, vaqt birligida shuncha ko‘p zaryad ko‘chadi — tok katta, XC kichik.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatorda kuchlanish tokka nisbatan qancha vaqtga orqada qoladi?",
+   "A": "Sakkizdan bir davrga",
+   "B": "Yarim davrga",
+   "C": "Chorak davrga",
+   "D": "Bir davrga",
+   "kalit": "C",
+   "izoh": "π/2 faza farqi T/4 vaqtga mos keladi.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensator zaryadi uning kuchlanishi bilan qanday bog‘langan?",
+   "A": "q = C/u",
+   "B": "q = Cu²/2",
+   "C": "q = u/C",
+   "D": "q = Cu",
+   "kalit": "D",
+   "izoh": "q = Cu; Cu²/2 — kondensator energiyasi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensator sig‘imi qanday birlikda o‘lchanadi?",
+   "A": "F",
+   "B": "H",
+   "C": "Ω",
+   "D": "Wb",
+   "kalit": "A",
+   "izoh": "Sig‘im birligi — farad (F); Ω — qarshilik, H — induktivlik, Wb — magnit oqimi birligi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kondensatordagi kuchlanish u = Um sin ωt. t = 0 paytda (kondensator zaryadsiz) tok qanday bo‘ladi?",
+   "A": "Amplitudaning yarmiga teng",
+   "B": "Ta’sir etuvchi qiymatga teng",
+   "C": "Eng katta",
+   "D": "Nolga teng",
+   "kalit": "C",
+   "izoh": "Tok kuchlanishdan π/2 oldinda: u = 0 bo‘lgan paytda i = Im.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kondensatordan tokning o‘zgarmas va o‘zgaruvchan qismlarini ajratishda qanday foydalaniladi?",
+   "A": "U ikkala tokni ham bir xil o‘tkazadi",
+   "B": "U o‘zgarmas tokni o‘tkazmaydi, o‘zgaruvchan tokni o‘tkazadi",
+   "C": "U ikkala tokni ham o‘tkazmaydi",
+   "D": "U o‘zgaruvchan tokni o‘tkazmaydi, o‘zgarmas tokni o‘tkazadi",
+   "kalit": "B",
+   "izoh": "O‘zgarmas tokda XC = ∞, o‘zgaruvchan tokda XC chekli — kondensator o‘zgarmas qismni to‘sib qoladi.",
+   "manba_bet": "638",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kondensatorli zanjirning vektor diagrammasida Im va Um vektorlari qanday joylashadi?",
+   "A": "Bir yo‘nalishda",
+   "B": "O‘zaro perpendikulyar, Um oldinda",
+   "C": "Qarama-qarshi yo‘nalishda",
+   "D": "O‘zaro perpendikulyar, Im oldinda",
+   "kalit": "D",
+   "izoh": "Faza farqi π/2: tok vektori kuchlanish vektoridan 90° oldinda.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 mkF bo‘lgan kondensator 50 Hz chastotali tok zanjiriga ulangan. Uning sig‘im qarshiligi qancha?",
+   "A": "≈ 318 Ω",
+   "B": "≈ 3,1·10⁻³ Ω",
+   "C": "≈ 31,4 Ω",
+   "D": "2 000 Ω",
+   "kalit": "A",
+   "izoh": "XC = 1/(2πνC) = 1/(2π·50·10⁻⁵) ≈ 318 Ω; 2 000 Ω — 2π ni tashlab yuborish xatosi.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(2*pi*50*10e-6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 50 mkF bo‘lgan kondensator siklik chastotasi 200 rad/s bo‘lgan zanjirga ulangan. Sig‘im qarshilik qancha?",
+   "A": "628 Ω",
+   "B": "0,01 Ω",
+   "C": "16 Ω",
+   "D": "100 Ω",
+   "kalit": "D",
+   "izoh": "XC = 1/(ωC) = 1/(200·5·10⁻⁵) = 100 Ω; 16 Ω — ω ni yana 2π ga ko‘paytirish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "1/(200*50e-6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kondensatorning sig‘im qarshiligi 50 Ω, undagi kuchlanish amplitudasi 100 V. Tok amplitudasi qancha?",
+   "A": "5 000 A",
+   "B": "0,5 A",
+   "C": "2 A",
+   "D": "1,41 A",
+   "kalit": "C",
+   "izoh": "Im = Um/XC = 100/50 = 2 A; 1,41 A — ta’sir etuvchi qiymat.",
+   "manba_bet": "635",
+   "tekshiruv": "100/50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tok chastotasi 3 marta oshirildi. Kondensatorning sig‘im qarshiligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "9 marta kamayadi",
+   "C": "3 marta kamayadi",
+   "D": "3 marta ortadi",
+   "kalit": "C",
+   "izoh": "XC = 1/(ωC) — chastotaga teskari proporsional.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kondensator sig‘imi 4 marta oshirildi, chastota o‘zgarmadi. Sig‘im qarshilik qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "4 marta kamayadi",
+   "C": "4 marta ortadi",
+   "D": "16 marta kamayadi",
+   "kalit": "B",
+   "izoh": "XC ∼ 1/C: sig‘im 4 marta ortsa, qarshilik 4 marta kamayadi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 20 mkF bo‘lgan kondensatordagi kuchlanish u = 50 sin 1 000t (V). Tok amplitudasi qancha?",
+   "A": "2,5 A",
+   "B": "1 A",
+   "C": "0,71 A",
+   "D": "0,4 A",
+   "kalit": "B",
+   "izoh": "Im = ωCUm = 1 000·2·10⁻⁵·50 = 1 A; 2,5 A — Um/(ωC) ni hisoblash xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "1000*20e-6*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kondensatorga ulangan voltmetr 120 V, kondensatorning sig‘im qarshiligi 60 Ω. Ampermetr qancha ko‘rsatadi?",
+   "A": "7 200 A",
+   "B": "2,83 A",
+   "C": "2 A",
+   "D": "0,5 A",
+   "kalit": "C",
+   "izoh": "Om qonuni ta’sir etuvchi qiymatlar uchun ham bajariladi: I = U/XC = 2 A.",
+   "manba_bet": "636",
+   "tekshiruv": "120/60"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Lampa va kondensator ketma-ket ulanib, 12 V li o‘zgarmas tok manbaiga ulandi. Lampa qanday holatda bo‘ladi?",
+   "A": "Yonmaydi, chunki o‘zgarmas tok kondensatordan o‘tmaydi",
+   "B": "Lipillab yonadi, chunki kondensator davriy razryadlanadi",
+   "C": "Xira yonadi, chunki kondensator tokni qisman o‘tkazadi",
+   "D": "To‘liq yonadi, chunki kondensator qarshilik ko‘rsatmaydi",
+   "kalit": "A",
+   "izoh": "O‘zgarmas tokda XC = ∞: kondensator zaryadlanib bo‘lgach zanjirda tok bo‘lmaydi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘zgaruvchan tok zanjiriga ulangan element kuchlanishi va tok kuchining vaqtga bog‘liqligi berilgan (u — V da, i — A da). Bu qanday element?",
+   "A": "Lampa tolasi",
+   "B": "Rezistor",
+   "C": "G‘altak",
+   "D": "Kondensator",
+   "kalit": "D",
+   "izoh": "t = 0 da u = 0, i esa maksimal: tok kuchlanishdan chorak davr (5 ms) oldin maksimumga erishadi — bu kondensatorga xos.",
+   "manba_bet": "637",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "u, V; i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -6,
+    "y_max": 6,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        1.2941
+       ],
+       [
+        1.6667,
+        2.5
+       ],
+       [
+        2.5,
+        3.5355
+       ],
+       [
+        3.3333,
+        4.3301
+       ],
+       [
+        4.1667,
+        4.8296
+       ],
+       [
+        5.0,
+        5.0
+       ],
+       [
+        5.8333,
+        4.8296
+       ],
+       [
+        6.6667,
+        4.3301
+       ],
+       [
+        7.5,
+        3.5355
+       ],
+       [
+        8.3333,
+        2.5
+       ],
+       [
+        9.1667,
+        1.2941
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -1.2941
+       ],
+       [
+        11.6667,
+        -2.5
+       ],
+       [
+        12.5,
+        -3.5355
+       ],
+       [
+        13.3333,
+        -4.3301
+       ],
+       [
+        14.1667,
+        -4.8296
+       ],
+       [
+        15.0,
+        -5.0
+       ],
+       [
+        15.8333,
+        -4.8296
+       ],
+       [
+        16.6667,
+        -4.3301
+       ],
+       [
+        17.5,
+        -3.5355
+       ],
+       [
+        18.3333,
+        -2.5
+       ],
+       [
+        19.1667,
+        -1.2941
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        1.2941
+       ],
+       [
+        21.6667,
+        2.5
+       ],
+       [
+        22.5,
+        3.5355
+       ],
+       [
+        23.3333,
+        4.3301
+       ],
+       [
+        24.1667,
+        4.8296
+       ],
+       [
+        25.0,
+        5.0
+       ],
+       [
+        25.8333,
+        4.8296
+       ],
+       [
+        26.6667,
+        4.3301
+       ],
+       [
+        27.5,
+        3.5355
+       ],
+       [
+        28.3333,
+        2.5
+       ],
+       [
+        29.1667,
+        1.2941
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -1.2941
+       ],
+       [
+        31.6667,
+        -2.5
+       ],
+       [
+        32.5,
+        -3.5355
+       ],
+       [
+        33.3333,
+        -4.3301
+       ],
+       [
+        34.1667,
+        -4.8296
+       ],
+       [
+        35.0,
+        -5.0
+       ],
+       [
+        35.8333,
+        -4.8296
+       ],
+       [
+        36.6667,
+        -4.3301
+       ],
+       [
+        37.5,
+        -3.5355
+       ],
+       [
+        38.3333,
+        -2.5
+       ],
+       [
+        39.1667,
+        -1.2941
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "u"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        2.0
+       ],
+       [
+        0.8333,
+        1.9318
+       ],
+       [
+        1.6667,
+        1.732
+       ],
+       [
+        2.5,
+        1.4142
+       ],
+       [
+        3.3333,
+        1.0
+       ],
+       [
+        4.1667,
+        0.5176
+       ],
+       [
+        5.0,
+        -0.0
+       ],
+       [
+        5.8333,
+        -0.5176
+       ],
+       [
+        6.6667,
+        -1.0
+       ],
+       [
+        7.5,
+        -1.4142
+       ],
+       [
+        8.3333,
+        -1.7321
+       ],
+       [
+        9.1667,
+        -1.9319
+       ],
+       [
+        10.0,
+        -2.0
+       ],
+       [
+        10.8333,
+        -1.9318
+       ],
+       [
+        11.6667,
+        -1.732
+       ],
+       [
+        12.5,
+        -1.4142
+       ],
+       [
+        13.3333,
+        -1.0
+       ],
+       [
+        14.1667,
+        -0.5176
+       ],
+       [
+        15.0,
+        0.0
+       ],
+       [
+        15.8333,
+        0.5176
+       ],
+       [
+        16.6667,
+        1.0
+       ],
+       [
+        17.5,
+        1.4142
+       ],
+       [
+        18.3333,
+        1.7321
+       ],
+       [
+        19.1667,
+        1.9319
+       ],
+       [
+        20.0,
+        2.0
+       ],
+       [
+        20.8333,
+        1.9318
+       ],
+       [
+        21.6667,
+        1.732
+       ],
+       [
+        22.5,
+        1.4142
+       ],
+       [
+        23.3333,
+        1.0
+       ],
+       [
+        24.1667,
+        0.5176
+       ],
+       [
+        25.0,
+        -0.0
+       ],
+       [
+        25.8333,
+        -0.5176
+       ],
+       [
+        26.6667,
+        -1.0
+       ],
+       [
+        27.5,
+        -1.4142
+       ],
+       [
+        28.3333,
+        -1.7321
+       ],
+       [
+        29.1667,
+        -1.9319
+       ],
+       [
+        30.0,
+        -2.0
+       ],
+       [
+        30.8333,
+        -1.9318
+       ],
+       [
+        31.6667,
+        -1.732
+       ],
+       [
+        32.5,
+        -1.4142
+       ],
+       [
+        33.3333,
+        -1.0
+       ],
+       [
+        34.1667,
+        -0.5176
+       ],
+       [
+        35.0,
+        0.0
+       ],
+       [
+        35.8333,
+        0.5176
+       ],
+       [
+        36.6667,
+        1.0
+       ],
+       [
+        37.5,
+        1.4142
+       ],
+       [
+        38.3333,
+        1.7321
+       ],
+       [
+        39.1667,
+        1.9319
+       ],
+       [
+        40.0,
+        2.0
+       ]
+      ],
+      "nom": "i"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 1 mkF bo‘lgan kondensator 1 kHz chastotali tok zanjiriga ulangan. Sig‘im qarshilik qancha?",
+   "A": "≈ 159 Ω",
+   "B": "≈ 1 590 Ω",
+   "C": "≈ 6,3·10⁻³ Ω",
+   "D": "1 000 Ω",
+   "kalit": "A",
+   "izoh": "XC = 1/(2π·10³·10⁻⁶) ≈ 159 Ω; 1 000 Ω — 2π ni hisobga olmaslik xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "1/(2*pi*1000*1e-6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ideal kondensatorda bir davrdagi o‘rtacha quvvat qancha?",
+   "A": "ImUm ga teng",
+   "B": "ImUm/2 ga teng",
+   "C": "I²XC ga teng",
+   "D": "Nolga teng",
+   "kalit": "D",
+   "izoh": "Kondensator chorak davrda energiya oladi, keyingi chorakda uni zanjirga qaytaradi — o‘rtacha quvvat nol.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kondensatorning sig‘im qarshiligi 2 marta ortishi uchun tok chastotasini qanday o‘zgartirish kerak?",
+   "A": "4 marta kamaytirish",
+   "B": "1,41 marta kamaytirish",
+   "C": "2 marta kamaytirish",
+   "D": "2 marta oshirish",
+   "kalit": "C",
+   "izoh": "XC ∼ 1/ν — qarshilikni oshirish uchun chastotani shuncha marta kamaytirish kerak.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kondensatorli zanjirdagi ampermetr 0,5 A ni ko‘rsatmoqda, sig‘im qarshilik 440 Ω. Kondensatorga ulangan voltmetr qancha ko‘rsatadi?",
+   "A": "311 V",
+   "B": "220 V",
+   "C": "156 V",
+   "D": "880 V",
+   "kalit": "B",
+   "izoh": "U = IXC = 0,5·440 = 220 V; ikkala asbob ham ta’sir etuvchi qiymatni ko‘rsatadi.",
+   "manba_bet": "636",
+   "tekshiruv": "0.5*440"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kondensatordagi kuchlanish u = Um sin ωt. t = T/4 paytda kuchlanish va tok qanday bo‘ladi?",
+   "A": "u = 0, i = 0",
+   "B": "u = Um, i = Im",
+   "C": "u = Um, i = 0",
+   "D": "u = 0, i = Im",
+   "kalit": "C",
+   "izoh": "T/4 da kuchlanish maksimal (kondensator to‘la zaryadlangan), tok esa nolga tushadi va yo‘nalishini o‘zgartiradi.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Siklik chastota 400 rad/s bo‘lganda kondensatorning sig‘im qarshiligi 50 Ω. Kondensator sig‘imi qancha?",
+   "A": "50 mkF",
+   "B": "0,05 mkF",
+   "C": "8 mkF",
+   "D": "20 mF",
+   "kalit": "A",
+   "izoh": "C = 1/(ωXC) = 1/(400·50) = 5·10⁻⁵ F = 50 mkF.",
+   "manba_bet": "635",
+   "tekshiruv": "1/(400*50)*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanish va chastota o‘zgarmagan holda kondensator sig‘imi 3 marta oshirildi. Zanjirdagi tok kuchi qanday o‘zgaradi?",
+   "A": "9 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "3 marta kamayadi",
+   "D": "3 marta ortadi",
+   "kalit": "D",
+   "izoh": "I = U/XC = UωC — sig‘imga to‘g‘ri proporsional.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Har birining sig‘im qarshiligi XC bo‘lgan ikki bir xil kondensator ketma-ket ulandi. Ularning umumiy sig‘im qarshiligi qancha?",
+   "A": "XC/2",
+   "B": "2XC",
+   "C": "XC",
+   "D": "4XC",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulashda umumiy sig‘im C/2, demak XC umumiy = 1/(ω·C/2) = 2XC.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Har birining sig‘im qarshiligi XC bo‘lgan ikki bir xil kondensator parallel ulandi. Umumiy sig‘im qarshilik qancha?",
+   "A": "2XC",
+   "B": "XC",
+   "C": "XC/4",
+   "D": "XC/2",
+   "kalit": "D",
+   "izoh": "Parallel ulashda sig‘im 2C, qarshilik 1/(2ωC) = XC/2.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kondensatorning elektr maydoni chorak davrda olgan energiya keyin nima bo‘ladi?",
+   "A": "Kondensatorda doim to‘planib boradi",
+   "B": "Keyingi chorak davrda zanjirga qaytadi",
+   "C": "Magnit maydon energiyasiga aylanib, yo‘qoladi",
+   "D": "Issiqlikka aylanadi",
+   "kalit": "B",
+   "izoh": "Reaktiv qarshiliklarda energiya davriy ravishda zanjirga qaytadi, shuning uchun issiqlik ajralmaydi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "50 Hz chastotada kondensatorning sig‘im qarshiligi 100 Ω. Kondensator sig‘imi qancha?",
+   "A": "≈ 31,8 mkF",
+   "B": "200 mkF",
+   "C": "≈ 3,18 mkF",
+   "D": "≈ 318 mkF",
+   "kalit": "A",
+   "izoh": "C = 1/(2πνXC) = 1/(2π·50·100) ≈ 3,18·10⁻⁵ F = 31,8 mkF; 200 mkF — 2π ni hisobga olmaslik.",
+   "manba_bet": "635",
+   "tekshiruv": "1/(2*pi*50*100)*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 4 mkF bo‘lgan kondensator 220 V, 50 Hz tarmoqqa ulangan. Ampermetr qancha ko‘rsatadi?",
+   "A": "≈ 0,04 A",
+   "B": "≈ 0,20 A",
+   "C": "≈ 0,28 A",
+   "D": "≈ 0,39 A",
+   "kalit": "C",
+   "izoh": "XC = 1/(2π·50·4·10⁻⁶) ≈ 796 Ω, I = 220/796 ≈ 0,28 A; 0,39 A — amplituda qiymati.",
+   "manba_bet": "635",
+   "tekshiruv": "220*2*pi*50*4e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kondensatorning sig‘im qarshiligi chastotaga bog‘liqligi berilgan. Kondensator sig‘imi qancha?",
+   "A": "≈ 15,9 mkF",
+   "B": "≈ 50 mkF",
+   "C": "≈ 1,59 mkF",
+   "D": "100 mkF",
+   "kalit": "A",
+   "izoh": "Grafikdan ν = 100 Hz da XC = 100 Ω: C = 1/(2πνXC) = 1/(2π·10⁴) ≈ 15,9 mkF. 100 mkF — 2π ni tashlab yuborish.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(2*pi*100*100)*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "XC, Ω",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 500,
+    "qadam_x": 50,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        25,
+        400
+       ],
+       [
+        40,
+        250
+       ],
+       [
+        50,
+        200
+       ],
+       [
+        75,
+        133.3
+       ],
+       [
+        100,
+        100
+       ],
+       [
+        125,
+        80
+       ],
+       [
+        150,
+        66.7
+       ],
+       [
+        200,
+        50
+       ],
+       [
+        250,
+        40
+       ],
+       [
+        300,
+        33.3
+       ],
+       [
+        400,
+        25
+       ]
+      ],
+      "nom": "XC(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 5 mkF bo‘lgan kondensator zaryadi q = 2·10⁻⁴ cos 1 000t (C) qonun bo‘yicha o‘zgaradi. Kondensatordagi kuchlanish amplitudasi qancha?",
+   "A": "1·10⁻⁹ V",
+   "B": "40 V",
+   "C": "200 V",
+   "D": "0,2 V",
+   "kalit": "B",
+   "izoh": "Um = qm/C = 2·10⁻⁴/5·10⁻⁶ = 40 V; 0,2 — bu tok amplitudasi qm·ω (A).",
+   "manba_bet": "635",
+   "tekshiruv": "2e-4/5e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 40 mkF bo‘lgan kondensatordagi kuchlanish u = 60 sin 500t (V). Tok kuchi qaysi tenglama bilan ifodalanadi?",
+   "A": "i = 3 cos 500t (A)",
+   "B": "i = 1,2 sin(500t − π/2) (A)",
+   "C": "i = 1,2 cos 500t (A)",
+   "D": "i = 1,2 sin 500t (A)",
+   "kalit": "C",
+   "izoh": "Im = ωCUm = 500·4·10⁻⁵·60 = 1,2 A; tok π/2 oldinda: sin(ωt + π/2) = cos ωt. 3 A — Um/(ωC) xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "500*40e-6*60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kondensator ulangan zanjirda kuchlanishning ta’sir etuvchi qiymati o‘zgarmay, chastota 50 Hz dan 200 Hz ga oshirildi. Ampermetr ko‘rsatishi qanday o‘zgaradi?",
+   "A": "16 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "4 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "D",
+   "izoh": "I = UωC — chastotaga to‘g‘ri proporsional: 200/50 = 4.",
+   "manba_bet": "635",
+   "tekshiruv": "200/50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kondensator sig‘imi 2 marta, tok chastotasi 3 marta oshirildi. Sig‘im qarshilik qanday o‘zgaradi?",
+   "A": "1,5 marta ortadi",
+   "B": "6 marta kamayadi",
+   "C": "1,5 marta kamayadi",
+   "D": "6 marta ortadi",
+   "kalit": "B",
+   "izoh": "XC = 1/(ωC): 1/(2·3) = 1/6 — 6 marta kamayadi.",
+   "manba_bet": "635",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kondensatordagi kuchlanish u = Um sin ωt, tok amplitudasi 2 A. t = T/8 paytdagi tok kuchi qancha?",
+   "A": "≈ 1,41 A",
+   "B": "2 A",
+   "C": "1 A",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "i = Im cos ωt; ωt = 45°, i = 2·0,707 ≈ 1,41 A.",
+   "manba_bet": "635",
+   "tekshiruv": "2*cos(pi/4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda kondensatorga ta’sir etuvchi qiymati 10 V bo‘lgan kuchlanish berilganda tokning chastotaga bog‘liqligi keltirilgan. Kondensator sig‘imi qancha?",
+   "A": "0,16 mkF",
+   "B": "6,28 mkF",
+   "C": "1 mkF",
+   "D": "10 mkF",
+   "kalit": "C",
+   "izoh": "I = 2πνCU, I/ν = 2πCU: 6,28·10⁻³/100 = 2π·C·10 → C = 10⁻⁶ F. 6,28 mkF — 2π ni hisobga olmaslik.",
+   "manba_bet": "635",
+   "tekshiruv": "6.28e-3/(2*pi*100*10)*1e6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, Hz",
+     "100",
+     "200",
+     "400",
+     "800"
+    ],
+    "qatorlar": [
+     [
+      "I, mA",
+      "6,28",
+      "12,6",
+      "25,1",
+      "50,3"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun ideal kondensatorda tok o‘tsa ham issiqlik ajralmaydi?",
+   "A": "Kondensator sig‘imi chastotaga bog‘liq",
+   "B": "Kondensatordagi kuchlanish doim nolga teng",
+   "C": "Kondensatordan tok umuman o‘tmaydi",
+   "D": "Olgan energiyasini elektr maydonda to‘playdi va keyin zanjirga qaytaradi",
+   "kalit": "D",
+   "izoh": "Reaktiv qarshilikda energiya maydonda to‘planib davriy ravishda qaytadi; issiqlikka faqat aktiv qarshilikda aylanadi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "1 kHz chastotada kondensatorning sig‘im qarshiligi 1 kΩ. 50 Hz chastotada uning sig‘im qarshiligi qancha?",
+   "A": "20 kΩ",
+   "B": "400 kΩ",
+   "C": "1 kΩ",
+   "D": "50 Ω",
+   "kalit": "A",
+   "izoh": "XC ∼ 1/ν: chastota 20 marta kamaysa, qarshilik 20 marta ortadi.",
+   "manba_bet": "637",
+   "tekshiruv": "1*1000/50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Faqat kondensatorli zanjirda kondensator qoplamalari orasiga ε = 4 bo‘lgan dielektrik kiritildi. Ta’sir etuvchi kuchlanish va chastota o‘zgarmasa, tok qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 marta kamayadi",
+   "kalit": "B",
+   "izoh": "C ∼ ε — sig‘im 4 marta ortadi, XC 4 marta kamayadi, I = U/XC 4 marta ortadi.",
+   "manba_bet": "636",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Faqat kondensatorli zanjirda kondensator qoplamalari orasidagi masofa 2 marta oshirildi. Tok kuchi qanday o‘zgaradi (U va ν o‘zgarmas)?",
+   "A": "2 marta ortadi",
+   "B": "4 marta kamayadi",
+   "C": "2 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "C = εε₀S/d — masofa ortsa sig‘im kamayadi, XC ortadi: tok 2 marta kamayadi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kondensatordagi kuchlanish va tok kuchining vaqtga bog‘liqligi berilgan (u — V da; tok 100 marta kattalashtirilgan: i·100 — A da). Kondensator sig‘imi qancha?",
+   "A": "≈ 64 mkF",
+   "B": "40 mkF",
+   "C": "≈ 1,3 mkF",
+   "D": "≈ 6,4 mkF",
+   "kalit": "D",
+   "izoh": "Grafikdan Um = 100 V, Im = 20/100 = 0,2 A (i 100 marta kattalashtirilgan), T = 20 ms → ω = 314 rad/s; C = Im/(ωUm) ≈ 6,4 mkF.",
+   "manba_bet": "637",
+   "tekshiruv": "0.2/(2*pi/0.02*100)*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "u, V; i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -120,
+    "y_max": 120,
+    "qadam_x": 5,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        25.8819
+       ],
+       [
+        1.6667,
+        50.0
+       ],
+       [
+        2.5,
+        70.7107
+       ],
+       [
+        3.3333,
+        86.6025
+       ],
+       [
+        4.1667,
+        96.5926
+       ],
+       [
+        5.0,
+        100.0
+       ],
+       [
+        5.8333,
+        96.5926
+       ],
+       [
+        6.6667,
+        86.6025
+       ],
+       [
+        7.5,
+        70.7107
+       ],
+       [
+        8.3333,
+        50.0
+       ],
+       [
+        9.1667,
+        25.8819
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -25.8819
+       ],
+       [
+        11.6667,
+        -50.0
+       ],
+       [
+        12.5,
+        -70.7107
+       ],
+       [
+        13.3333,
+        -86.6025
+       ],
+       [
+        14.1667,
+        -96.5926
+       ],
+       [
+        15.0,
+        -100.0
+       ],
+       [
+        15.8333,
+        -96.5926
+       ],
+       [
+        16.6667,
+        -86.6025
+       ],
+       [
+        17.5,
+        -70.7107
+       ],
+       [
+        18.3333,
+        -50.0
+       ],
+       [
+        19.1667,
+        -25.8819
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        25.8819
+       ],
+       [
+        21.6667,
+        50.0
+       ],
+       [
+        22.5,
+        70.7107
+       ],
+       [
+        23.3333,
+        86.6025
+       ],
+       [
+        24.1667,
+        96.5926
+       ],
+       [
+        25.0,
+        100.0
+       ],
+       [
+        25.8333,
+        96.5926
+       ],
+       [
+        26.6667,
+        86.6025
+       ],
+       [
+        27.5,
+        70.7107
+       ],
+       [
+        28.3333,
+        50.0
+       ],
+       [
+        29.1667,
+        25.8819
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -25.8819
+       ],
+       [
+        31.6667,
+        -50.0
+       ],
+       [
+        32.5,
+        -70.7107
+       ],
+       [
+        33.3333,
+        -86.6025
+       ],
+       [
+        34.1667,
+        -96.5926
+       ],
+       [
+        35.0,
+        -100.0
+       ],
+       [
+        35.8333,
+        -96.5926
+       ],
+       [
+        36.6667,
+        -86.6025
+       ],
+       [
+        37.5,
+        -70.7107
+       ],
+       [
+        38.3333,
+        -50.0
+       ],
+       [
+        39.1667,
+        -25.8819
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "u"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        20.0
+       ],
+       [
+        0.8333,
+        19.3185
+       ],
+       [
+        1.6667,
+        17.3205
+       ],
+       [
+        2.5,
+        14.1421
+       ],
+       [
+        3.3333,
+        9.9999
+       ],
+       [
+        4.1667,
+        5.1763
+       ],
+       [
+        5.0,
+        -0.0001
+       ],
+       [
+        5.8333,
+        -5.1765
+       ],
+       [
+        6.6667,
+        -10.0001
+       ],
+       [
+        7.5,
+        -14.1422
+       ],
+       [
+        8.3333,
+        -17.3205
+       ],
+       [
+        9.1667,
+        -19.3185
+       ],
+       [
+        10.0,
+        -20.0
+       ],
+       [
+        10.8333,
+        -19.3185
+       ],
+       [
+        11.6667,
+        -17.3205
+       ],
+       [
+        12.5,
+        -14.1421
+       ],
+       [
+        13.3333,
+        -9.9999
+       ],
+       [
+        14.1667,
+        -5.1763
+       ],
+       [
+        15.0,
+        0.0001
+       ],
+       [
+        15.8333,
+        5.1765
+       ],
+       [
+        16.6667,
+        10.0001
+       ],
+       [
+        17.5,
+        14.1422
+       ],
+       [
+        18.3333,
+        17.3205
+       ],
+       [
+        19.1667,
+        19.3185
+       ],
+       [
+        20.0,
+        20.0
+       ],
+       [
+        20.8333,
+        19.3185
+       ],
+       [
+        21.6667,
+        17.3205
+       ],
+       [
+        22.5,
+        14.1421
+       ],
+       [
+        23.3333,
+        9.9999
+       ],
+       [
+        24.1667,
+        5.1763
+       ],
+       [
+        25.0,
+        -0.0001
+       ],
+       [
+        25.8333,
+        -5.1765
+       ],
+       [
+        26.6667,
+        -10.0001
+       ],
+       [
+        27.5,
+        -14.1422
+       ],
+       [
+        28.3333,
+        -17.3205
+       ],
+       [
+        29.1667,
+        -19.3185
+       ],
+       [
+        30.0,
+        -20.0
+       ],
+       [
+        30.8333,
+        -19.3185
+       ],
+       [
+        31.6667,
+        -17.3205
+       ],
+       [
+        32.5,
+        -14.1421
+       ],
+       [
+        33.3333,
+        -9.9999
+       ],
+       [
+        34.1667,
+        -5.1763
+       ],
+       [
+        35.0,
+        0.0001
+       ],
+       [
+        35.8333,
+        5.1765
+       ],
+       [
+        36.6667,
+        10.0001
+       ],
+       [
+        37.5,
+        14.1422
+       ],
+       [
+        38.3333,
+        17.3205
+       ],
+       [
+        39.1667,
+        19.3185
+       ],
+       [
+        40.0,
+        20.0
+       ]
+      ],
+      "nom": "i·100"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kondensatordagi kuchlanish u = Um sin ωt, tok amplitudasi 4 A. Kuchlanish Um/2 ga teng bo‘lgan paytda tok moduli qancha?",
+   "A": "≈ 3,46 A",
+   "B": "4 A",
+   "C": "2 A",
+   "D": "≈ 2,83 A",
+   "kalit": "A",
+   "izoh": "sin ωt = 0,5 → |cos ωt| = √3/2: |i| = Im·0,866 ≈ 3,46 A. 2 A — tokni kuchlanish bilan bir fazada deb o‘ylash xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "4*(3**0.5)/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 3 mkF va 6 mkF bo‘lgan kondensatorlar ketma-ket ulanib, 50 Hz tarmoqqa ulandi. Umumiy sig‘im qarshilik qancha?",
+   "A": "≈ 1 060 Ω",
+   "B": "≈ 1 590 Ω",
+   "C": "≈ 354 Ω",
+   "D": "≈ 530 Ω",
+   "kalit": "B",
+   "izoh": "Cum = 3·6/9 = 2 mkF, XC = 1/(2π·50·2·10⁻⁶) ≈ 1 590 Ω; 354 Ω — kondensatorlarni parallel deb hisoblash xatosi.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(2*pi*50*2e-6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 3 mkF va 7 mkF bo‘lgan kondensatorlar parallel ulanib, siklik chastotasi 1 000 rad/s bo‘lgan zanjirga ulandi. Umumiy sig‘im qarshilik qancha?",
+   "A": "1 000 Ω",
+   "B": "≈ 476 Ω",
+   "C": "≈ 16 Ω",
+   "D": "100 Ω",
+   "kalit": "D",
+   "izoh": "Cum = 10 mkF, XC = 1/(10³·10⁻⁵) = 100 Ω; 476 Ω — ketma-ket ulash formulasi.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(1000*10e-6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘zgaruvchan tok davri 2 ms, kondensator sig‘imi 1 mkF. Sig‘im qarshilik qancha?",
+   "A": "≈ 0,003 Ω",
+   "B": "2 000 Ω",
+   "C": "≈ 159 Ω",
+   "D": "≈ 318 Ω",
+   "kalit": "D",
+   "izoh": "XC = T/(2πC) = 0,002/(6,28·10⁻⁶) ≈ 318 Ω; 2 000 Ω — 2π ni hisobga olmaslik.",
+   "manba_bet": "635",
+   "tekshiruv": "0.002/(2*pi*1e-6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Tok chastotasi oshirilsa, rezistor va kondensatorning qarshiligi qanday o‘zgaradi?",
+   "A": "Rezistorniki o‘zgarmaydi, kondensatorniki kamayadi",
+   "B": "Rezistorniki ortadi, kondensatorniki kamayadi",
+   "C": "Rezistorniki o‘zgarmaydi, kondensatorniki ortadi",
+   "D": "Ikkalasiniki ham kamayadi",
+   "kalit": "A",
+   "izoh": "Aktiv qarshilik chastotaga bog‘liq emas, XC = 1/(2πνC) esa chastota ortishi bilan kamayadi.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 15,9 mkF bo‘lgan kondensator ta’sir etuvchi kuchlanishi 100 V, chastotasi 50 Hz bo‘lgan manbaga ulangan. Ampermetr qancha ko‘rsatadi?",
+   "A": "2 A",
+   "B": "0,08 A",
+   "C": "0,5 A",
+   "D": "0,71 A",
+   "kalit": "C",
+   "izoh": "XC = 1/(2π·50·15,9·10⁻⁶) ≈ 200 Ω, I = 100/200 = 0,5 A; 0,71 A — amplituda, 0,08 A — 2π ni tashlab yuborish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "100*2*pi*50*15.9e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "50 Hz chastotada kondensatorning sig‘im qarshiligi 64 Ω. Qanday chastotada u 16 Ω bo‘ladi?",
+   "A": "100 Hz",
+   "B": "200 Hz",
+   "C": "800 Hz",
+   "D": "12,5 Hz",
+   "kalit": "B",
+   "izoh": "XC ∼ 1/ν: qarshilik 4 marta kamayishi uchun chastota 4 marta oshishi kerak — 200 Hz.",
+   "manba_bet": "637",
+   "tekshiruv": "50*64/16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kondensatordan o‘tayotgan tok ta’sir etuvchi qiymatining chastotaga bog‘liqligi berilgan; kuchlanishning ta’sir etuvchi qiymati 50 V o‘zgarmas. Kondensator sig‘imi qancha?",
+   "A": "0,2 mkF",
+   "B": "2 mkF",
+   "C": "6,3 mkF",
+   "D": "12,6 mkF",
+   "kalit": "B",
+   "izoh": "I = 2πνCU: C = I/(2πνU) = 0,314/(2π·500·50) = 2·10⁻⁶ F. To‘g‘ri chiziq — tok chastotaga proporsional.",
+   "manba_bet": "637",
+   "tekshiruv": "0.314/(2*pi*500*50)*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 500,
+    "y_min": 0,
+    "y_max": 0.35,
+    "qadam_x": 50,
+    "qadam_y": 0.05,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        0.314
+       ]
+      ],
+      "nom": "I(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kondensatordagi kuchlanish amplitudasi 100 V, tok amplitudasi 2 A. Kondensatordagi oniy quvvatning eng katta qiymati qancha?",
+   "A": "0",
+   "B": "200 W",
+   "C": "50 W",
+   "D": "100 W",
+   "kalit": "D",
+   "izoh": "p = ui = UmIm sin ωt cos ωt = (UmIm/2) sin 2ωt; eng katta qiymati UmIm/2 = 100 W, o‘rtachasi esa nol.",
+   "manba_bet": "636",
+   "tekshiruv": "100*2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 mkF va 8 mkF bo‘lgan kondensatorlar parallel ulanib, 220 V, 50 Hz tarmoqqa ulandi. Tarmoqdagi tok qancha?",
+   "A": "≈ 0,98 A",
+   "B": "≈ 0,69 A",
+   "C": "≈ 0,11 A",
+   "D": "≈ 0,14 A",
+   "kalit": "B",
+   "izoh": "Cum = 10 mkF, I = UωC = 220·314·10⁻⁵ ≈ 0,69 A; 0,11 A — ketma-ket ulash (1,6 mkF).",
+   "manba_bet": "637",
+   "tekshiruv": "220*2*pi*50*10e-6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Kondensatorli zanjirga avval o‘zgarmas 50 V li manba, keyin ta’sir etuvchi kuchlanishi 50 V bo‘lgan o‘zgaruvchan manba ulandi. Ampermetr ko‘rsatishi qanday o‘zgaradi?",
+   "A": "Avval tok bor edi, endi nol ko‘rsatadi",
+   "B": "O‘zgarmaydi, chunki kuchlanishlar teng",
+   "C": "Ikkala holda ham nol bo‘ladi",
+   "D": "Avval nol edi, endi noldan farqli tokni ko‘rsatadi",
+   "kalit": "D",
+   "izoh": "O‘zgarmas tokda XC = ∞ (tok nol), o‘zgaruvchan tokda XC chekli — tok paydo bo‘ladi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kondensatordagi kuchlanish u = 100 sin 100πt (V), sig‘imi 31,8 mkF. t = 1/300 s paytdagi tok kuchi qancha?",
+   "A": "0",
+   "B": "1 A",
+   "C": "0,87 A",
+   "D": "0,5 A",
+   "kalit": "D",
+   "izoh": "XC = 1/(100π·31,8·10⁻⁶) ≈ 100 Ω, Im = 1 A; i = Im cos(100π/300) = cos 60° = 0,5 A. 0,87 A — sinus bilan hisoblash xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "100*100*pi*31.8e-6*cos(pi/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kondensator 50 Hz li tarmoqdan 60 Hz li tarmoqqa (ta’sir etuvchi kuchlanish bir xil) ulandi. Tok qanday o‘zgaradi?",
+   "A": "1,2 marta ortadi",
+   "B": "1,44 marta ortadi",
+   "C": "1,2 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "I = UωC ∼ ν: 60/50 = 1,2.",
+   "manba_bet": "635",
+   "tekshiruv": "60/50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch elementning ikki chastotadagi qarshiligi berilgan. Kondensator qaysi biri va uning sig‘imi qancha?",
+   "A": "3-element, ≈ 8 mkF",
+   "B": "1-element, ≈ 32 mkF",
+   "C": "2-element, ≈ 8 mkF",
+   "D": "2-element, ≈ 4 mkF",
+   "kalit": "C",
+   "izoh": "Chastota 2 marta ortganda qarshiligi 2 marta kamaygan element — kondensator; C = 1/(2π·50·400) ≈ 7,96 mkF. 3-element — g‘altak, 1-element — rezistor.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(2*pi*50*400)*1e6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Element",
+     "50 Hz da, Ω",
+     "100 Hz da, Ω"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "100",
+      "100"
+     ],
+     [
+      "2",
+      "400",
+      "200"
+     ],
+     [
+      "3",
+      "100",
+      "200"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kondensator zaryadining vaqtga bog‘liqligi berilgan. Zanjirdagi tok amplitudasi qancha?",
+   "A": "2 A",
+   "B": "0,5 A",
+   "C": "≈ 0,79 A",
+   "D": "≈ 3,14 A",
+   "kalit": "D",
+   "izoh": "qm = 2·10⁻³ C, T = 4 ms → ω = 2π/0,004 ≈ 1 571 rad/s; Im = qmω ≈ 3,14 A. 0,5 A — qm/T xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "2e-3*2*pi/0.004",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "q, mC",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": -2.5,
+    "y_max": 2.5,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.1667,
+        0.5176
+       ],
+       [
+        0.3333,
+        1.0
+       ],
+       [
+        0.5,
+        1.4142
+       ],
+       [
+        0.6667,
+        1.7321
+       ],
+       [
+        0.8333,
+        1.9319
+       ],
+       [
+        1.0,
+        2.0
+       ],
+       [
+        1.1667,
+        1.9319
+       ],
+       [
+        1.3333,
+        1.7321
+       ],
+       [
+        1.5,
+        1.4142
+       ],
+       [
+        1.6667,
+        1.0
+       ],
+       [
+        1.8333,
+        0.5176
+       ],
+       [
+        2.0,
+        0.0
+       ],
+       [
+        2.1667,
+        -0.5176
+       ],
+       [
+        2.3333,
+        -1.0
+       ],
+       [
+        2.5,
+        -1.4142
+       ],
+       [
+        2.6667,
+        -1.7321
+       ],
+       [
+        2.8333,
+        -1.9319
+       ],
+       [
+        3.0,
+        -2.0
+       ],
+       [
+        3.1667,
+        -1.9319
+       ],
+       [
+        3.3333,
+        -1.7321
+       ],
+       [
+        3.5,
+        -1.4142
+       ],
+       [
+        3.6667,
+        -1.0
+       ],
+       [
+        3.8333,
+        -0.5176
+       ],
+       [
+        4.0,
+        -0.0
+       ],
+       [
+        4.1667,
+        0.5176
+       ],
+       [
+        4.3333,
+        1.0
+       ],
+       [
+        4.5,
+        1.4142
+       ],
+       [
+        4.6667,
+        1.7321
+       ],
+       [
+        4.8333,
+        1.9319
+       ],
+       [
+        5.0,
+        2.0
+       ],
+       [
+        5.1667,
+        1.9319
+       ],
+       [
+        5.3333,
+        1.7321
+       ],
+       [
+        5.5,
+        1.4142
+       ],
+       [
+        5.6667,
+        1.0
+       ],
+       [
+        5.8333,
+        0.5176
+       ],
+       [
+        6.0,
+        0.0
+       ],
+       [
+        6.1667,
+        -0.5176
+       ],
+       [
+        6.3333,
+        -1.0
+       ],
+       [
+        6.5,
+        -1.4142
+       ],
+       [
+        6.6667,
+        -1.7321
+       ],
+       [
+        6.8333,
+        -1.9319
+       ],
+       [
+        7.0,
+        -2.0
+       ],
+       [
+        7.1667,
+        -1.9319
+       ],
+       [
+        7.3333,
+        -1.7321
+       ],
+       [
+        7.5,
+        -1.4142
+       ],
+       [
+        7.6667,
+        -1.0
+       ],
+       [
+        7.8333,
+        -0.5176
+       ],
+       [
+        8.0,
+        -0.0
+       ]
+      ],
+      "nom": "q(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Sig‘im qarshilik birligining keltirib chiqarilishida qaysi tenglik to‘g‘ri?",
+   "A": "[XC] = F·s = V·A = Om",
+   "B": "[XC] = s/F = V/A = Om",
+   "C": "[XC] = F/s = A/V = Om",
+   "D": "[XC] = s/F = A/V = Om",
+   "kalit": "B",
+   "izoh": "1/([C][ω]) = 1/(F·s⁻¹) = s/F = s/(C/V) = V/A = Om.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 mkF bo‘lgan kondensatorning sig‘im qarshiligi 100 Ω li rezistor qarshiligiga qanday chastotada teng bo‘ladi?",
+   "A": "≈ 159 Hz",
+   "B": "≈ 6 280 Hz",
+   "C": "1 000 Hz",
+   "D": "≈ 50 Hz",
+   "kalit": "A",
+   "izoh": "1/(2πνC) = R → ν = 1/(2πRC) = 1/(2π·10⁻³) ≈ 159 Hz; 1 000 Hz — bu siklik chastota (rad/s).",
+   "manba_bet": "637",
+   "tekshiruv": "1/(2*pi*100*10e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kondensator qoplamalarining yuzi 2 marta oshirildi, orasidagi masofa 2 marta kamaytirildi, chastota 2 marta kamaytirildi. Ta’sir etuvchi kuchlanish o‘zgarmasa, tok qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "8 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "4 marta ortadi",
+   "kalit": "C",
+   "izoh": "C = εε₀S/d — 4 marta ortadi; I = UωC: 4·(1/2) = 2 marta ortadi.",
+   "manba_bet": "636",
+   "tekshiruv": "2*2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Zanjirdagi tok o‘zgarmas va o‘zgaruvchan tashkil etuvchilardan iborat. Yuklamaga faqat o‘zgaruvchan tashkil etuvchini o‘tkazish uchun unga ketma-ket nima ulash kerak?",
+   "A": "Ampermetr",
+   "B": "Kondensator",
+   "C": "Rezistor",
+   "D": "G‘altak",
+   "kalit": "B",
+   "izoh": "Kondensator o‘zgarmas tokni o‘tkazmaydi (XC = ∞), o‘zgaruvchanini o‘tkazadi; g‘altak esa aksincha — o‘zgarmas tokka deyarli qarshilik ko‘rsatmaydi.",
+   "manba_bet": "638",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 20 mkF bo‘lgan kondensator ta’sir etuvchi 220 V tarmoqqa ulangan. Kondensator elektr maydon energiyasining eng katta qiymati qancha?",
+   "A": "≈ 2,2·10⁻³ J",
+   "B": "≈ 0,97 J",
+   "C": "≈ 1,94 J",
+   "D": "≈ 0,48 J",
+   "kalit": "B",
+   "izoh": "Kondensator Um ≈ 311 V gacha zaryadlanadi: W = CUm²/2 = 2·10⁻⁵·311²/2 ≈ 0,97 J. 0,48 J — 220 V ni amplituda deb olish xatosi.",
+   "manba_bet": "636",
+   "tekshiruv": "20e-6*(220*2**0.5)**2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kondensator ulangan zanjirda chastota 2 marta oshirildi, sig‘im 2 marta kamaytirildi. Ta’sir etuvchi kuchlanish o‘zgarmasa, tok qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "4 marta ortadi",
+   "C": "4 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "A",
+   "izoh": "I = UωC: 2·(1/2) = 1 — sig‘im qarshilik o‘zgarmaydi, tok ham.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 50 mkF bo‘lgan kondensatordan i = 3 sin(400t + π/3) (A) tok o‘tmoqda. Kondensatordagi kuchlanish qanday o‘zgaradi?",
+   "A": "u = 0,06 sin(400t − π/6) (V)",
+   "B": "u = 150 sin(400t + π/3) (V)",
+   "C": "u = 150 sin(400t + 5π/6) (V)",
+   "D": "u = 150 sin(400t − π/6) (V)",
+   "kalit": "D",
+   "izoh": "XC = 1/(400·5·10⁻⁵) = 50 Ω, Um = ImXC = 150 V; kuchlanish tokdan π/2 orqada: π/3 − π/2 = −π/6. 5π/6 — kuchlanishni oldinga surish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "3/(400*50e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kondensatordagi kuchlanish u = Um sin 100πt. t = 0 dan keyin tok birinchi marta nolga teng bo‘ladigan payt qachon?",
+   "A": "20 ms",
+   "B": "10 ms",
+   "C": "5 ms",
+   "D": "2,5 ms",
+   "kalit": "C",
+   "izoh": "i = Im cos ωt — birinchi nol ωt = π/2 da: t = T/4 = 5 ms (kuchlanish shu paytda maksimal).",
+   "manba_bet": "637",
+   "tekshiruv": "1000*0.02/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Kondensatorli zanjirda ampermetr tokni ko‘rsatadi, lekin o‘rtacha quvvat nolga teng. Buning sababi nima?",
+   "A": "Tok va kuchlanish bir fazada tebranadi",
+   "B": "Kondensatordan tok aslida o‘tmaydi, ampermetr xato ko‘rsatadi",
+   "C": "Kondensator chorak davrda olgan energiyani keyingi chorakda manbaga qaytaradi",
+   "D": "Kondensatordagi kuchlanish doim nolga teng",
+   "kalit": "C",
+   "izoh": "p = (UmIm/2) sin 2ωt — davrning yarmida musbat, yarmida manfiy; energiya almashinadi, lekin sarflanmaydi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 mkF bo‘lgan kondensator ta’sir etuvchi 220 V tarmoqqa ulanganda ampermetr 1 A ni ko‘rsatishi uchun tok chastotasi qancha bo‘lishi kerak?",
+   "A": "≈ 455 Hz",
+   "B": "≈ 51 Hz",
+   "C": "≈ 72 Hz",
+   "D": "≈ 7,2 Hz",
+   "kalit": "C",
+   "izoh": "I = 2πνCU → ν = I/(2πCU) = 1/(2π·10⁻⁵·220) ≈ 72 Hz; 455 — siklik chastota (rad/s).",
+   "manba_bet": "635",
+   "tekshiruv": "1/(2*pi*10e-6*220)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Kondensatorning sig‘im qarshiligi XC ning 1/ν ga bog‘liqlik grafigi qanday bo‘ladi?",
+   "A": "Koordinata boshidan o‘tuvchi to‘g‘ri chiziq",
+   "B": "Gorizontal to‘g‘ri chiziq",
+   "C": "Giperbola",
+   "D": "Parabola",
+   "kalit": "A",
+   "izoh": "XC = (1/2πC)·(1/ν) — 1/ν ga to‘g‘ri proporsional; XC(ν) esa giperbola.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 mkF bo‘lgan kondensatordagi kuchlanish u = 220√2 sin 100πt (V). Kondensator zaryadining amplitudasi qancha?",
+   "A": "≈ 3,11 mC",
+   "B": "2,2 mC",
+   "C": "≈ 0,98 mC",
+   "D": "≈ 6,22 mC",
+   "kalit": "A",
+   "izoh": "qm = CUm = 10⁻⁵·311 ≈ 3,11·10⁻³ C; 2,2 mC — ta’sir etuvchi kuchlanishni olish xatosi.",
+   "manba_bet": "636",
+   "tekshiruv": "10e-6*220*2**0.5*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 mkF va 6 mkF bo‘lgan kondensatorlar ketma-ket ulanib, 220 V, 50 Hz tarmoqqa ulangan. 2 mkF li kondensatordagi voltmetr qancha ko‘rsatadi?",
+   "A": "165 V",
+   "B": "233 V",
+   "C": "110 V",
+   "D": "55 V",
+   "kalit": "A",
+   "izoh": "Tok bir xil, U ∼ XC ∼ 1/C: U₁ = U·C₂/(C₁ + C₂) = 220·6/8 = 165 V. 55 V — kuchlanishni sig‘imga proporsional taqsimlash xatosi.",
+   "manba_bet": "637",
+   "tekshiruv": "220*6/8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki kondensatorning sig‘im qarshiligi chastotaga bog‘liqligi berilgan. Ular parallel ulansa, 100 Hz chastotada umumiy sig‘im qarshilik qancha bo‘ladi?",
+   "A": "100 Ω",
+   "B": "450 Ω",
+   "C": "50 Ω",
+   "D": "225 Ω",
+   "kalit": "A",
+   "izoh": "100 Hz da XC₁ = 150 Ω, XC₂ = 300 Ω. Parallelda sig‘imlar qo‘shiladi, demak 1/X = 1/150 + 1/300 → X = 100 Ω. 450 Ω — qarshiliklarni qo‘shish (ketma-ket) xatosi.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(1/150+1/300)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "XC, Ω",
+    "x_min": 0,
+    "x_max": 200,
+    "y_min": 0,
+    "y_max": 700,
+    "qadam_x": 25,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        25,
+        600
+       ],
+       [
+        30,
+        500
+       ],
+       [
+        50,
+        300
+       ],
+       [
+        75,
+        200
+       ],
+       [
+        100,
+        150
+       ],
+       [
+        150,
+        100
+       ],
+       [
+        200,
+        75
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        50,
+        600
+       ],
+       [
+        60,
+        500
+       ],
+       [
+        75,
+        400
+       ],
+       [
+        100,
+        300
+       ],
+       [
+        150,
+        200
+       ],
+       [
+        200,
+        150
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensatorli zanjirda chastota 50 Hz dan 150 Hz ga oshirildi, kondensator esa sig‘imi 2 marta kichigiga almashtirildi. Ta’sir etuvchi kuchlanish o‘zgarmasa, tok qanday o‘zgaradi?",
+   "A": "1,5 marta kamayadi",
+   "B": "3 marta ortadi",
+   "C": "6 marta ortadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "I ∼ νC: 3·(1/2) = 1,5.",
+   "manba_bet": "635",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensatordagi kuchlanish u = Um sin 100πt. t = 0 dan keyin oniy quvvat birinchi marta eng katta qiymatga erishadigan payt qachon?",
+   "A": "2,5 ms",
+   "B": "5 ms",
+   "C": "1,25 ms",
+   "D": "10 ms",
+   "kalit": "A",
+   "izoh": "p = (UmIm/2) sin 2ωt; sin 2ωt = 1 → ωt = π/4, t = T/8 = 2,5 ms. 5 ms — bu paytda u maksimal, lekin i = 0 va p = 0.",
+   "manba_bet": "637",
+   "tekshiruv": "1000*0.02/8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensator 50 Hz chastotali tarmoqqa ulangan. Bir sekundda kondensatordagi zaryad necha marta eng katta modulga (|q| = qm) erishadi?",
+   "A": "200 marta",
+   "B": "25 marta",
+   "C": "100 marta",
+   "D": "50 marta",
+   "kalit": "C",
+   "izoh": "q = Cu: |u| = Um har davrda 2 marta (+Um va −Um) — 2·50 = 100 marta.",
+   "manba_bet": "637",
+   "tekshiruv": "2*50"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Kondensatorli zanjir haqidagi fikrlardan qaysilari to‘g‘ri? I. Tok kuchlanishdan π/2 oldinda. II. XC chastotaga teskari proporsional. III. Kondensatorda Joul–Lens issiqligi ajraladi. IV. O‘zgarmas tokda XC = 0.",
+   "A": "II va IV",
+   "B": "I va IV",
+   "C": "I va II",
+   "D": "I, II va III",
+   "kalit": "C",
+   "izoh": "Ideal kondensatorda issiqlik ajralmaydi, o‘zgarmas tokda XC = ∞ (nol emas).",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 mkF bo‘lgan kondensator 220 V, 50 Hz tarmoqqa ulangan. Tok 0,5 A bo‘lishi uchun unga ketma-ket sig‘imi qancha bo‘lgan kondensator ulash kerak?",
+   "A": "≈ 7,2 mkF",
+   "B": "≈ 26 mkF",
+   "C": "≈ 17 mkF",
+   "D": "≈ 2,8 mkF",
+   "kalit": "B",
+   "izoh": "Kerakli Cum = I/(ωU) = 0,5/(314·220) ≈ 7,23 mkF; 1/C₂ = 1/7,23 − 1/10 → C₂ ≈ 26 mkF. 7,2 mkF — umumiy sig‘imni javob deb olish xatosi.",
+   "manba_bet": "637",
+   "tekshiruv": "1/(1/(0.5/(2*pi*50*220)*1e6)-1/10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sig‘imi 5 mkF bo‘lgan kondensatordagi kuchlanishning vaqtga bog‘liqligi berilgan. Tok kuchi qaysi tenglama bilan ifodalanadi?",
+   "A": "i = 0,31 cos 100πt (A)",
+   "B": "i = 0,63 sin 200πt (A)",
+   "C": "i = 0,63 cos 200πt (A)",
+   "D": "i = 0,63 cos 100πt (A)",
+   "kalit": "C",
+   "izoh": "Um = 200 V, T = 10 ms → ω = 200π; Im = ωCUm = 628·5·10⁻⁶·200 ≈ 0,63 A; tok π/2 oldinda — kosinus.",
+   "manba_bet": "635",
+   "tekshiruv": "200*pi*5e-6*200",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "u, V",
+    "x_min": 0,
+    "x_max": 20,
+    "y_min": -250,
+    "y_max": 250,
+    "qadam_x": 2.5,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.4167,
+        51.7638
+       ],
+       [
+        0.8333,
+        100.0
+       ],
+       [
+        1.25,
+        141.4214
+       ],
+       [
+        1.6667,
+        173.2051
+       ],
+       [
+        2.0833,
+        193.1852
+       ],
+       [
+        2.5,
+        200.0
+       ],
+       [
+        2.9167,
+        193.1852
+       ],
+       [
+        3.3333,
+        173.2051
+       ],
+       [
+        3.75,
+        141.4214
+       ],
+       [
+        4.1667,
+        100.0
+       ],
+       [
+        4.5833,
+        51.7638
+       ],
+       [
+        5.0,
+        0.0
+       ],
+       [
+        5.4167,
+        -51.7638
+       ],
+       [
+        5.8333,
+        -100.0
+       ],
+       [
+        6.25,
+        -141.4214
+       ],
+       [
+        6.6667,
+        -173.2051
+       ],
+       [
+        7.0833,
+        -193.1852
+       ],
+       [
+        7.5,
+        -200.0
+       ],
+       [
+        7.9167,
+        -193.1852
+       ],
+       [
+        8.3333,
+        -173.2051
+       ],
+       [
+        8.75,
+        -141.4214
+       ],
+       [
+        9.1667,
+        -100.0
+       ],
+       [
+        9.5833,
+        -51.7638
+       ],
+       [
+        10.0,
+        -0.0
+       ],
+       [
+        10.4167,
+        51.7638
+       ],
+       [
+        10.8333,
+        100.0
+       ],
+       [
+        11.25,
+        141.4214
+       ],
+       [
+        11.6667,
+        173.2051
+       ],
+       [
+        12.0833,
+        193.1852
+       ],
+       [
+        12.5,
+        200.0
+       ],
+       [
+        12.9167,
+        193.1852
+       ],
+       [
+        13.3333,
+        173.2051
+       ],
+       [
+        13.75,
+        141.4214
+       ],
+       [
+        14.1667,
+        100.0
+       ],
+       [
+        14.5833,
+        51.7638
+       ],
+       [
+        15.0,
+        0.0
+       ],
+       [
+        15.4167,
+        -51.7638
+       ],
+       [
+        15.8333,
+        -100.0
+       ],
+       [
+        16.25,
+        -141.4214
+       ],
+       [
+        16.6667,
+        -173.2051
+       ],
+       [
+        17.0833,
+        -193.1852
+       ],
+       [
+        17.5,
+        -200.0
+       ],
+       [
+        17.9167,
+        -193.1852
+       ],
+       [
+        18.3333,
+        -173.2051
+       ],
+       [
+        18.75,
+        -141.4214
+       ],
+       [
+        19.1667,
+        -100.0
+       ],
+       [
+        19.5833,
+        -51.7638
+       ],
+       [
+        20.0,
+        -0.0
+       ]
+      ],
+      "nom": "u(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensator qoplamalari orasiga ε = 3 dielektrik kiritildi, chastota 2 marta kamaytirildi, kuchlanish 1,5 marta oshirildi. Tok kuchi qanday o‘zgaradi?",
+   "A": "1 marta (o‘zgarmaydi)",
+   "B": "2,25 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "9 marta ortadi",
+   "kalit": "B",
+   "izoh": "I = UωC: 1,5·(1/2)·3 = 2,25.",
+   "manba_bet": "636",
+   "tekshiruv": "1.5*0.5*3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Ikki bir xil kondensatordan biri 220 V, 50 Hz tarmoqqa, ikkinchisi ta’sir etuvchi kuchlanishi 11 V, chastotasi 1 kHz bo‘lgan manbaga ulandi. Toklar qanday nisbatda?",
+   "A": "Ikkinchisida 20 marta katta",
+   "B": "Birinchisida 20 marta katta",
+   "C": "Birinchisida 400 marta katta",
+   "D": "Toklar teng",
+   "kalit": "D",
+   "izoh": "I = 2πνCU ∼ νU: 50·220 = 11 000 va 1 000·11 = 11 000 — teng.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 mkF bo‘lgan kondensatordagi kuchlanish u = 100 sin 1 000t (V). Kuchlanish ortib borib 60 V ga yetgan paytdagi tok kuchi qancha?",
+   "A": "0,6 A",
+   "B": "0,36 A",
+   "C": "0,8 A",
+   "D": "1 A",
+   "kalit": "C",
+   "izoh": "Im = ωCUm = 1 A; sin ωt = 0,6 → cos ωt = 0,8 (kuchlanish ortayotgani uchun musbat): i = 0,8 A. 0,6 A — tokni bir fazada deb olish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "1000*10e-6*100*0.8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki kondensatorning birinchisi 1 mkF bo‘lib 1 kHz chastotada, ikkinchisi 100 mkF bo‘lib 50 Hz chastotada ishlaydi. Kuchlanishlar teng bo‘lsa, toklar nisbati I₂/I₁ qancha?",
+   "A": "20",
+   "B": "0,2",
+   "C": "100",
+   "D": "5",
+   "kalit": "D",
+   "izoh": "I ∼ νC: (50·100)/(1 000·1) = 5. XC₁ ≈ 159 Ω, XC₂ ≈ 31,8 Ω.",
+   "manba_bet": "635",
+   "tekshiruv": "(50*100)/(1000*1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensatorli zanjirda voltmetr 100 V, ampermetr 0,5 A ni ko‘rsatmoqda. Kondensatordagi oniy quvvatning eng katta qiymati qancha?",
+   "A": "0",
+   "B": "50 W",
+   "C": "25 W",
+   "D": "100 W",
+   "kalit": "B",
+   "izoh": "pmax = UmIm/2 = (√2U)(√2I)/2 = UI = 50 W. 100 W — UmIm; 0 — o‘rtacha quvvat.",
+   "manba_bet": "636",
+   "tekshiruv": "100*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensatordagi kuchlanish amplitudasi 100 V, sig‘imi 4 mkF. Yarim davr davomida zanjir simlaridan qancha zaryad o‘tadi?",
+   "A": "0,4 mC",
+   "B": "0,8 mC",
+   "C": "1,6 mC",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "Yarim davrda kondensator +qm dan −qm gacha qayta zaryadlanadi: Δq = 2CUm = 2·4·10⁻⁶·100 = 8·10⁻⁴ C. 0,4 mC — faqat qm ni olish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "2*4e-6*100*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Faqat kondensatorli zanjirda qoplamalar orasidagi masofa 3 marta, yuzi 2 marta kamaytirildi. Ta’sir etuvchi kuchlanish va chastota o‘zgarmasa, tok qanday o‘zgaradi?",
+   "A": "1,5 marta ortadi",
+   "B": "6 marta kamayadi",
+   "C": "1,5 marta kamayadi",
+   "D": "6 marta ortadi",
+   "kalit": "A",
+   "izoh": "C ∼ S/d: (1/2)/(1/3) = 1,5 — sig‘im, demak tok ham 1,5 marta ortadi.",
+   "manba_bet": "636",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensatorning sig‘im qarshiligi 300 Ω edi. U ikki shunday kondensatorning ketma-ket ulanishi bilan almashtirildi va chastota 4 marta oshirildi. Endi sig‘im qarshilik qancha?",
+   "A": "2 400 Ω",
+   "B": "150 Ω",
+   "C": "37,5 Ω",
+   "D": "600 Ω",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulashda C/2 → XC 2 marta ortadi; chastota 4 marta ortsa — 4 marta kamayadi: 300·2/4 = 150 Ω.",
+   "manba_bet": "637",
+   "tekshiruv": "300*2/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘im qarshiligi 1 kΩ bo‘lgan kondensator ta’sir etuvchi 220 V tarmoqqa ulangan. Kondensatordagi kuchlanish nolga teng bo‘lgan paytda tok moduli qancha?",
+   "A": "≈ 0,16 A",
+   "B": "0",
+   "C": "0,22 A",
+   "D": "≈ 0,31 A",
+   "kalit": "D",
+   "izoh": "u = 0 da tok eng katta: Im = √2·U/XC ≈ 0,31 A. Nol — tokni kuchlanish bilan bir fazada deb olish, 0,22 A — ta’sir etuvchi qiymat.",
+   "manba_bet": "637",
+   "tekshiruv": "220*2**0.5/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensatorli zanjirda kuchlanishning bir davri davomida kondensator energiyani manbaga necha marta qaytaradi (qayta zaryadlanish sikllarini hisoblang)?",
+   "A": "4 marta",
+   "B": "Hech qachon",
+   "C": "2 marta",
+   "D": "1 marta",
+   "kalit": "C",
+   "izoh": "Bir davrda kondensator ikki marta zaryadlanadi (|u| ortadi) va ikki marta razryadlanib energiyani qaytaradi: p = (UmIm/2) sin 2ωt davrda 2 marta manfiy bo‘ladi.",
+   "manba_bet": "636",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "50 Hz chastotada kondensatorning sig‘im qarshiligi 3 180 Ω. Siklik chastota 2 000 rad/s bo‘lganda uning sig‘im qarshiligi qancha?",
+   "A": "500 Ω",
+   "B": "79,5 Ω",
+   "C": "20 kΩ",
+   "D": "3 180 Ω",
+   "kalit": "A",
+   "izoh": "C = 1/(2π·50·3 180) ≈ 1 mkF; XC = 1/(2 000·10⁻⁶) = 500 Ω. 79,5 Ω — 2 000 ni Hz deb olish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "1/(2000/(2*pi*50*3180))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 25 mkF bo‘lgan kondensatordan i = 0,5 sin(1 000t + π/2) (A) tok o‘tmoqda. Kondensatorga ulangan voltmetr qancha ko‘rsatadi?",
+   "A": "20 V",
+   "B": "≈ 0,0088 V",
+   "C": "10 V",
+   "D": "≈ 14,1 V",
+   "kalit": "D",
+   "izoh": "XC = 1/(10³·2,5·10⁻⁵) = 40 Ω, Um = 0,5·40 = 20 V; voltmetr U = Um/√2 ≈ 14,1 V.",
+   "manba_bet": "635",
+   "tekshiruv": "0.5/(1000*25e-6)/2**0.5"
+  }
+ ]
+}

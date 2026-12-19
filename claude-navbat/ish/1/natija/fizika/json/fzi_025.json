@@ -1,0 +1,1665 @@
+{
+ "mavzu_id": 703,
+ "mavzu_kodi": "fzi_025",
+ "mavzu": "Gorizontga nisbatan burchak ostida otilgan jismning harakati",
+ "bolim": "DINAMIKA ASOSLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 1.11-mavzu «Gorizontga qiya otilgan jism harakati» (57–61-betlar)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Havo qarshiligi bo‘lmasa, gorizontga burchak ostida otilgan jismga uchish davomida qanday kuch ta’sir qiladi?",
+   "A": "Hech qanday kuch ta’sir qilmaydi",
+   "B": "Faqat og‘irlik kuchi",
+   "C": "Faqat otish kuchi",
+   "D": "Og‘irlik kuchi va otish kuchi",
+   "kalit": "B",
+   "izoh": "Otilgandan keyin jismga faqat og‘irlik kuchi ta’sir qiladi. «Otish kuchi» jism qo‘ldan chiqqanda yo‘qoladi — bu tipik xato.",
+   "manba_bet": "57",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontga α burchak ostida v₀ tezlik bilan otilgan jism boshlang‘ich tezligining gorizontal tashkil etuvchisi qaysi formula bilan topiladi?",
+   "A": "v₀x = v₀ ctg α",
+   "B": "v₀x = v₀ sin α",
+   "C": "v₀x = v₀ cos α",
+   "D": "v₀x = v₀ tg α",
+   "kalit": "C",
+   "izoh": "Gorizontal proyeksiya v₀ cos α, vertikal proyeksiya v₀ sin α. Ularni almashtirish — eng ko‘p uchraydigan xato.",
+   "manba_bet": "58",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontga α burchak ostida otilgan jism tezligining vertikal tashkil etuvchisi t paytda qaysi formula bilan topiladi?",
+   "A": "vy = v₀ sin α − gt",
+   "B": "vy = gt",
+   "C": "vy = v₀ sin α − gt²/2",
+   "D": "vy = v₀ cos α − gt",
+   "kalit": "A",
+   "izoh": "Vertikal bo‘yicha harakat g tezlanishli tekis o‘zgaruvchan: vy = v₀ sin α − gt. gt²/2 — ko‘chishga tegishli had.",
+   "manba_bet": "58",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontga α burchak ostida otilgan jismning ko‘tarilish vaqti qaysi formula bilan topiladi?",
+   "A": "tk = 2v₀ sin α/g",
+   "B": "tk = v₀ cos α/g",
+   "C": "tk = v₀² sin α/g",
+   "D": "tk = v₀ sin α/g",
+   "kalit": "D",
+   "izoh": "Eng yuqori nuqtada vy = 0: v₀ sin α − gtk = 0. 2v₀ sin α/g — butun uchish vaqti.",
+   "manba_bet": "58",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontga α burchak ostida otilgan jismning maksimal ko‘tarilish balandligi qaysi formula bilan topiladi?",
+   "A": "hmax = v₀² sin α/(2g)",
+   "B": "hmax = v₀ sin α/(2g)",
+   "C": "hmax = v₀² sin²α/(2g)",
+   "D": "hmax = v₀² sin²α/g",
+   "kalit": "C",
+   "izoh": "Balandlikni faqat vertikal tashkil etuvchi v₀ sin α belgilaydi: hmax = (v₀ sin α)²/(2g).",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yer sirtidan gorizontga α burchak ostida otilgan jismning uchish uzoqligi qaysi formula bilan topiladi?",
+   "A": "l = v₀² sin 2α/g",
+   "B": "l = v₀² sin α/g",
+   "C": "l = v₀² sin 2α/(2g)",
+   "D": "l = 2v₀ sin α/g",
+   "kalit": "A",
+   "izoh": "l = vx·tuch = v₀ cos α · 2v₀ sin α/g = v₀² sin 2α/g. 2v₀ sin α/g — bu uchish vaqti.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir xil tezlik bilan otilganda (otilgan sathga qaytib tushsa) qaysi burchakda uchish uzoqligi eng katta bo‘ladi?",
+   "A": "90°",
+   "B": "45°",
+   "C": "30°",
+   "D": "60°",
+   "kalit": "B",
+   "izoh": "sin 2α eng katta qiymatga (1) 2α = 90°, ya’ni α = 45° da erishadi.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "v₀ tezlik bilan otilgan jismning eng katta uchish uzoqligi qaysi formula bilan topiladi?",
+   "A": "lmax = v₀²/(2g)",
+   "B": "lmax = 2v₀²/g",
+   "C": "lmax = v₀/g",
+   "D": "lmax = v₀²/g",
+   "kalit": "D",
+   "izoh": "α = 45° da sin 2α = 1, shuning uchun lmax = v₀²/g. v₀²/(2g) — tik otilgandagi ko‘tarilish balandligi.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontga α burchak ostida otilgan jismning traektoriyaning eng yuqori nuqtasidagi tezligi qanday?",
+   "A": "v₀ sin α ga teng, gorizontal yo‘nalgan",
+   "B": "v₀ ga teng, gorizontal yo‘nalgan",
+   "C": "v₀ cos α ga teng, gorizontal yo‘nalgan",
+   "D": "Nolga teng",
+   "kalit": "C",
+   "izoh": "Eng yuqori nuqtada faqat vy = 0, gorizontal tashkil etuvchi esa o‘zgarmaydi: v = vx = v₀ cos α. «Nolga teng» — eng ko‘p uchraydigan xato.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontga burchak ostida otilgan jism tezligining qaysi tashkil etuvchisi butun uchish davomida o‘zgarmaydi?",
+   "A": "Ikkalasi ham o‘zgaradi",
+   "B": "Gorizontal tashkil etuvchisi",
+   "C": "Ikkala tashkil etuvchisi ham",
+   "D": "Vertikal tashkil etuvchisi",
+   "kalit": "B",
+   "izoh": "Gorizontal yo‘nalishda tezlikni o‘zgartiruvchi kuch yo‘q: vx = v₀ cos α = const. vy esa har sekundda g ga kamayadi.",
+   "manba_bet": "58",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yer sirtidan qiya otilgan jism yerga qanday tezlik va burchak bilan tushadi?",
+   "A": "Kichikroq tezlik bilan, lekin kattaroq burchak ostida",
+   "B": "Otilgandagidan kattaroq tezlik bilan",
+   "C": "Otilgandagi tezlik bilan, lekin 90° burchak ostida",
+   "D": "Otilgandagi tezlik moduli va burchak bilan",
+   "kalit": "D",
+   "izoh": "Tushish ko‘tarilishning «teskari kinosi»: jism qanday tezlik va burchak bilan otilsa, shunday tezlik va burchak bilan yerga tushadi.",
+   "manba_bet": "57",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Maksimal ko‘tarilish balandligini uchish vaqti orqali ifodalovchi formula qaysi?",
+   "A": "hmax = g·tuch/8",
+   "B": "hmax = g·tuch²/8",
+   "C": "hmax = g·tuch²/4",
+   "D": "hmax = g·tuch²/2",
+   "kalit": "B",
+   "izoh": "tk = tuch/2 bo‘lgani uchun hmax = g·tk²/2 = g·tuch²/8. g·tuch²/2 — butun uchish vaqtini ko‘tarilish vaqti deb olish.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yer sirtidan otilgan jismning uchish uzoqligi l va maksimal ko‘tarilish balandligi hmax orasidagi bog‘lanish qaysi?",
+   "A": "l = 2hmax·ctg α",
+   "B": "l = 4hmax·tg α",
+   "C": "l = hmax·ctg α",
+   "D": "l = 4hmax·ctg α",
+   "kalit": "D",
+   "izoh": "Qo‘llanmadagi bog‘lanish: l = 4hmax ctg α. Masalan, 45° da ctg α = 1 va l = 4hmax.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil tezlik bilan 30° va 60° burchak ostida otilgan jismlarning uchish uzoqliklari qanday?",
+   "A": "60° da 3 marta katta",
+   "B": "30° da 2 marta katta",
+   "C": "Teng",
+   "D": "60° da 2 marta katta",
+   "kalit": "C",
+   "izoh": "45° ga nisbatan simmetrik burchaklar (45° − φ va 45° + φ) ostida otilganda sin 2α bir xil, demak uzoqliklar teng.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontga qiya otilgan jism harakatida α = 0° bo‘lsa, u qanday harakatga aylanadi?",
+   "A": "Gorizontal otilgan jism harakatiga",
+   "B": "To‘g‘ri chiziqli tekis harakatga",
+   "C": "Tik yuqoriga otilgan jism harakatiga",
+   "D": "Boshlang‘ich tezliksiz erkin tushishga",
+   "kalit": "A",
+   "izoh": "Gorizontal otish — qiya otishning xususiy holi (α = 0), tik yuqoriga otish esa α = 90° holi.",
+   "manba_bet": "60",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qiya otilgan jism bir xil balandlikdan ko‘tarilishda va tushishda o‘tadi. Shu ikki paytdagi tezlik modullari qanday?",
+   "A": "Tushishdagisi katta",
+   "B": "Teng",
+   "C": "Otilish burchagiga qarab har xil",
+   "D": "Ko‘tarilishdagisi katta",
+   "kalit": "B",
+   "izoh": "Tezlik moduli faqat balandlikka bog‘liq: v = √(v₀² − 2gh), ko‘tarilishda ham, tushishda ham bir xil.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Quyidagi harakatlardan qaysi biri gorizontga qiya otilgan jism harakatiga misol bo‘ladi?",
+   "A": "Gorizontal yo‘lda tekis ketayotgan avtomobil",
+   "B": "Tik yuqoriga otilgan to‘pning harakati",
+   "C": "Nayza uloqtirish",
+   "D": "Ipga osilgan yukning tebranishi",
+   "kalit": "C",
+   "izoh": "Yadro, nayza, disk uloqtirish, to‘p tepish — hammasi qiya otilgan jism harakati. Tik otilgan to‘p — α = 90° bo‘lgan alohida hol.",
+   "manba_bet": "60",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uzunlikka sakragan sportchining og‘irlik markazi havoda qanday chiziq chizadi (havo qarshiligisiz)?",
+   "A": "Parabola",
+   "B": "To‘g‘ri chiziq",
+   "C": "Siniq chiziq",
+   "D": "Aylana yoyi",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra uzunlikka sakragan sportchining og‘irlik markazi parabola chizadi — bu qiya otilgan jism harakati.",
+   "manba_bet": "60",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yer sirtidan qiya otilgan jism traektoriyasining tenglamasi qaysi?",
+   "A": "y = x·tg α − gx/(2v₀ cos α)",
+   "B": "y = x·tg α − gx²/(2v₀² sin²α)",
+   "C": "y = x·ctg α − gx²/(2v₀² cos²α)",
+   "D": "y = x·tg α − gx²/(2v₀² cos²α)",
+   "kalit": "D",
+   "izoh": "x = v₀t cos α dan t ni topib, y = v₀t sin α − gt²/2 ga qo‘yamiz: y = x·tg α − gx²/(2v₀² cos²α) — shoxlari pastga qaragan parabola.",
+   "manba_bet": "58",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontga α burchak ostida otilgan jismning t vaqtdagi gorizontal koordinatasi qaysi formula bilan topiladi?",
+   "A": "x = v₀t cos α",
+   "B": "x = v₀t sin α",
+   "C": "x = v₀t cos α − gt²/2",
+   "D": "x = v₀ cos α/t",
+   "kalit": "A",
+   "izoh": "Gorizontal bo‘yicha tekis harakat: x = vx·t = v₀t cos α. gt²/2 hadi faqat vertikal koordinatada bo‘ladi.",
+   "manba_bet": "58",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 60° burchak ostida 10 m/s tezlik bilan otildi. Boshlang‘ich tezlikning gorizontal tashkil etuvchisi qancha?",
+   "A": "2,5 m/s",
+   "B": "5 m/s",
+   "C": "10 m/s",
+   "D": "8,7 m/s",
+   "kalit": "B",
+   "izoh": "v₀x = v₀ cos 60° = 10·0,5 = 5 m/s. 8,7 m/s — sin 60° ni olish (bu vertikal tashkil etuvchi).",
+   "manba_bet": "58",
+   "tekshiruv": "10*cos(radians(60))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 30° burchak ostida 40 m/s tezlik bilan otildi. Uning ko‘tarilish vaqti qancha (g = 10 m/s²)?",
+   "A": "3,5 s",
+   "B": "2 s",
+   "C": "1 s",
+   "D": "4 s",
+   "kalit": "B",
+   "izoh": "tk = v₀ sin α/g = 40·0,5/10 = 2 s. 4 s — uchish vaqti, 3,5 s — cos 30° ni olish.",
+   "manba_bet": "58",
+   "tekshiruv": "40*sin(radians(30))/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 37° burchak ostida 50 m/s tezlik bilan otildi (sin 37° = 0,6). Uchish vaqti qancha (g = 10 m/s²)?",
+   "A": "3 s",
+   "B": "10 s",
+   "C": "8 s",
+   "D": "6 s",
+   "kalit": "D",
+   "izoh": "tuch = 2v₀ sin α/g = 2·50·0,6/10 = 6 s. 3 s — ko‘tarilish vaqti, 8 s — cos 37° = 0,8 ni olish.",
+   "manba_bet": "58",
+   "tekshiruv": "2*50*0.6/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 45° burchak ostida 20 m/s tezlik bilan otildi. U qanday maksimal balandlikka ko‘tariladi (g = 10 m/s²)?",
+   "A": "10 m",
+   "B": "20 m",
+   "C": "14,1 m",
+   "D": "40 m",
+   "kalit": "A",
+   "izoh": "hmax = v₀² sin²α/(2g) = 400·0,5/20 = 10 m. 20 m — sin² o‘rniga sin 2α = 1 ni olish, 40 m — bu uchish uzoqligi.",
+   "manba_bet": "59",
+   "tekshiruv": "20**2*sin(radians(45))**2/20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yadro 30 m/s tezlik bilan gorizontga 45° burchak ostida uloqtirildi. Uchish uzoqligi qancha (g = 10 m/s², otilgan sathga tushadi)?",
+   "A": "180 m",
+   "B": "63,6 m",
+   "C": "45 m",
+   "D": "90 m",
+   "kalit": "D",
+   "izoh": "l = v₀² sin 2α/g = 900·1/10 = 90 m. 45 m — 2g ga bo‘lish xatosi.",
+   "manba_bet": "59",
+   "tekshiruv": "30**2/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 53° burchak ostida 25 m/s tezlik bilan otildi (cos 53° = 0,6). Traektoriyaning eng yuqori nuqtasida uning tezligi qancha?",
+   "A": "0",
+   "B": "15 m/s",
+   "C": "25 m/s",
+   "D": "20 m/s",
+   "kalit": "B",
+   "izoh": "Eng yuqori nuqtada vy = 0, v = v₀ cos α = 25·0,6 = 15 m/s. 20 m/s — v₀ sin α ni olish.",
+   "manba_bet": "59",
+   "tekshiruv": "25*0.6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 37° burchak ostida 50 m/s tezlik bilan otildi (sin 37° = 0,6). 2 s dan keyin uning tezligining vertikal tashkil etuvchisi qancha (g = 10 m/s²)?",
+   "A": "20 m/s",
+   "B": "10 m/s",
+   "C": "50 m/s",
+   "D": "30 m/s",
+   "kalit": "B",
+   "izoh": "vy = v₀ sin α − gt = 30 − 20 = 10 m/s. 30 m/s — boshlang‘ich vertikal tezlik, 20 m/s — gt ning o‘zi.",
+   "manba_bet": "58",
+   "tekshiruv": "50*0.6-10*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 37° burchak ostida 50 m/s tezlik bilan otildi (cos 37° = 0,8). 3 s dan keyin uning tezligining gorizontal tashkil etuvchisi qancha?",
+   "A": "40 m/s",
+   "B": "50 m/s",
+   "C": "10 m/s",
+   "D": "30 m/s",
+   "kalit": "A",
+   "izoh": "Gorizontal tashkil etuvchi o‘zgarmaydi: vx = v₀ cos α = 40 m/s, vaqtga bog‘liq emas.",
+   "manba_bet": "58",
+   "tekshiruv": "50*0.8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 60° burchak ostida 20 m/s tezlik bilan otildi. 2 s dan keyin u gorizontal bo‘yicha qancha masofaga ko‘chadi?",
+   "A": "40 m",
+   "B": "34,6 m",
+   "C": "10 m",
+   "D": "20 m",
+   "kalit": "D",
+   "izoh": "x = v₀t cos α = 20·2·0,5 = 20 m. 34,6 m — sin 60° ni olish, 40 m — burchakni hisobga olmaslik.",
+   "manba_bet": "58",
+   "tekshiruv": "20*cos(radians(60))*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 30° burchak ostida 20 m/s tezlik bilan otildi. 1,5 s dan keyin u qanday balandlikda bo‘ladi (g = 10 m/s²)?",
+   "A": "26,25 m",
+   "B": "11,25 m",
+   "C": "15 m",
+   "D": "3,75 m",
+   "kalit": "D",
+   "izoh": "y = v₀t sin α − gt²/2 = 15 − 11,25 = 3,75 m. 15 m — g ni hisobga olmaslik, 26,25 m — ishorani adashtirish.",
+   "manba_bet": "58",
+   "tekshiruv": "20*0.5*1.5-5*1.5**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 53° burchak ostida 10 m/s tezlik bilan otildi (sin 53° = 0,8; cos 53° = 0,6). Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "9,6 m",
+   "B": "10 m",
+   "C": "8 m",
+   "D": "4,8 m",
+   "kalit": "A",
+   "izoh": "l = v₀² sin 2α/g = 100·2·0,8·0,6/10 = 9,6 m. 10 m — burchakni 45° deb olish, 4,8 m — 2 ni unutish.",
+   "manba_bet": "59",
+   "tekshiruv": "100*2*0.8*0.6/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 20 m/s tezlik bilan gorizontga burchak ostida otildi. 15 m balandlikda uning tezlik moduli qancha (g = 10 m/s²)?",
+   "A": "14,1 m/s",
+   "B": "5 m/s",
+   "C": "10 m/s",
+   "D": "17,3 m/s",
+   "kalit": "C",
+   "izoh": "Tezlik moduli faqat balandlikka bog‘liq: v = √(v₀² − 2gh) = √(400 − 300) = 10 m/s.",
+   "manba_bet": "59",
+   "tekshiruv": "(20**2-2*10*15)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "To‘p 25 m/s tezlik bilan tepildi. U yerda eng ko‘pi bilan qancha uzoqlikka tushishi mumkin (g = 10 m/s²)?",
+   "A": "2,5 m",
+   "B": "125 m",
+   "C": "62,5 m",
+   "D": "31,25 m",
+   "kalit": "C",
+   "izoh": "Eng katta uzoqlik 45° da: lmax = v₀²/g = 625/10 = 62,5 m. 31,25 m — tik otilgandagi ko‘tarilish balandligi (v₀²/2g).",
+   "manba_bet": "59",
+   "tekshiruv": "25**2/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yer sirtidan 15 m/s tezlik bilan gorizontga 40° burchak ostida otilgan tosh yerga qanday tezlik bilan tushadi?",
+   "A": "0",
+   "B": "11,5 m/s",
+   "C": "15 m/s",
+   "D": "30 m/s",
+   "kalit": "C",
+   "izoh": "Yer sirtidan otilgan jism qanday tezlik bilan otilsa, shunday tezlik bilan tushadi. 11,5 m/s — v₀ cos α, bu eng yuqori nuqtadagi tezlik.",
+   "manba_bet": "57",
+   "tekshiruv": "15"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontga burchak ostida otilgan jism 2 s da eng yuqori nuqtaga ko‘tarildi. Boshlang‘ich tezligining vertikal tashkil etuvchisi qancha (g = 10 m/s²)?",
+   "A": "10 m/s",
+   "B": "20 m/s",
+   "C": "5 m/s",
+   "D": "40 m/s",
+   "kalit": "B",
+   "izoh": "Eng yuqori nuqtada vy = 0: v₀ sin α = g·tk = 20 m/s. 40 m/s — natijani asossiz ikkilantirish, 10 m/s — 2 s ni uchish vaqti deb olish.",
+   "manba_bet": "58",
+   "tekshiruv": "10*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Otilish paytida jism tezligining gorizontal tashkil etuvchisi 9 m/s, vertikal tashkil etuvchisi 12 m/s. Boshlang‘ich tezlik moduli qancha?",
+   "A": "15 m/s",
+   "B": "10,5 m/s",
+   "C": "3 m/s",
+   "D": "21 m/s",
+   "kalit": "A",
+   "izoh": "v₀ = √(9² + 12²) = 15 m/s. 21 m/s — proyeksiyalarni oddiy qo‘shish, 10,5 — o‘rta arifmetik.",
+   "manba_bet": "58",
+   "tekshiruv": "(9**2+12**2)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Boshlang‘ich tezlikning gorizontal va vertikal tashkil etuvchilari 10 m/s dan. Jism gorizontga qanday burchak ostida otilgan?",
+   "A": "45°",
+   "B": "90°",
+   "C": "30°",
+   "D": "60°",
+   "kalit": "A",
+   "izoh": "tg α = v₀y/v₀x = 1, demak α = 45°.",
+   "manba_bet": "58",
+   "tekshiruv": "degrees(atan(10/10))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil burchak ostida otilgan jismning boshlang‘ich tezligi 2 marta oshirilsa, uchish uzoqligi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "8 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "l = v₀² sin 2α/g — tezlik kvadratiga proporsional: 2² = 4 marta.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qiya otilgan jism 2,5 s ko‘tarildi. U necha sekund uchgan?",
+   "A": "10 s",
+   "B": "2,5 s",
+   "C": "3,75 s",
+   "D": "5 s",
+   "kalit": "D",
+   "izoh": "Yer sirtidan otilganda tushish vaqti ko‘tarilish vaqtiga teng: tuch = 2tk = 5 s.",
+   "manba_bet": "58",
+   "tekshiruv": "2*2.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 30° burchak ostida 10 m/s tezlik bilan otildi. Boshlang‘ich tezlikning vertikal tashkil etuvchisi qancha?",
+   "A": "10 m/s",
+   "B": "2,5 m/s",
+   "C": "5 m/s",
+   "D": "8,7 m/s",
+   "kalit": "C",
+   "izoh": "v₀y = v₀ sin 30° = 10·0,5 = 5 m/s. 8,7 m/s — cos 30° ni olish (bu gorizontal tashkil etuvchi).",
+   "manba_bet": "58",
+   "tekshiruv": "10*sin(radians(30))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil tezlik bilan 30° va 60° burchak ostida otilgan jismlarning maksimal ko‘tarilish balandliklarini taqqoslang.",
+   "A": "60° da 2 marta katta",
+   "B": "60° da 1,7 marta katta",
+   "C": "Teng",
+   "D": "60° da 3 marta katta",
+   "kalit": "D",
+   "izoh": "hmax ~ sin²α: (sin 60°/sin 30°)² = (√3)² = 3. 1,7 marta — kvadratga ko‘tarishni unutish; «teng» — uzoqlik bilan adashtirish.",
+   "manba_bet": "59",
+   "tekshiruv": "(sin(radians(60))/sin(radians(30)))**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontga 60° burchak ostida otilgan jism 15 m maksimal balandlikka ko‘tarildi. Uning uchish uzoqligi qancha?",
+   "A": "17,3 m",
+   "B": "103,9 m",
+   "C": "34,6 m",
+   "D": "60 m",
+   "kalit": "C",
+   "izoh": "l = 4hmax·ctg α = 60·ctg 60° = 60·0,577 ≈ 34,6 m. 103,9 m — ctg o‘rniga tg ni olish.",
+   "manba_bet": "59",
+   "tekshiruv": "4*15/tan(radians(60))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Snaryad gorizontga 37° burchak ostida otildi va 4,8 s uchdi (sin 37° = 0,6; cos 37° = 0,8). Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "153,6 m",
+   "B": "76,8 m",
+   "C": "115,2 m",
+   "D": "192 m",
+   "kalit": "A",
+   "izoh": "v₀ sin α = g·tuch/2 = 24 m/s, v₀ = 40 m/s, vx = 32 m/s; l = 32·4,8 = 153,6 m. 115,2 m — sin va cos ni almashtirish.",
+   "manba_bet": "59",
+   "tekshiruv": "24/0.6*0.8*4.8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 60° burchak ostida 20 m/s tezlik bilan otildi. 1 s dan keyin uning tezlik moduli qancha (g = 10 m/s²)?",
+   "A": "10 m/s",
+   "B": "17,3 m/s",
+   "C": "12,4 m/s",
+   "D": "27,3 m/s",
+   "kalit": "C",
+   "izoh": "vx = 10 m/s, vy = 17,3 − 10 = 7,3 m/s; v = √(100 + 53,6) ≈ 12,4 m/s. 10 m/s — eng yuqori nuqtadagi tezlik.",
+   "manba_bet": "58",
+   "tekshiruv": "((20*0.5)**2+(20*sin(radians(60))-10)**2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tosh gorizontga 53° burchak ostida 25 m/s tezlik bilan otildi (sin 53° = 0,8). 1 s dan keyin u qanday balandlikda bo‘ladi (g = 10 m/s²)?",
+   "A": "15 m",
+   "B": "25 m",
+   "C": "20 m",
+   "D": "10 m",
+   "kalit": "A",
+   "izoh": "y = v₀t sin α − gt²/2 = 20 − 5 = 15 m. 20 m — g ni hisobga olmaslik, 10 m — cos 53° = 0,6 ni olish.",
+   "manba_bet": "58",
+   "tekshiruv": "25*0.8*1-5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘p gorizontga 37° burchak ostida 25 m/s tezlik bilan tepildi (sin 37° = 0,6; cos 37° = 0,8). 30 m naridagi devorga u qanday balandlikda tegadi (g = 10 m/s²)?",
+   "A": "33,75 m",
+   "B": "11,25 m",
+   "C": "22,5 m",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "vx = 20 m/s, devorgacha t = 1,5 s; y = 15·1,5 − 5·1,5² = 22,5 − 11,25 = 11,25 m. 22,5 m — g ni hisobga olmaslik.",
+   "manba_bet": "58",
+   "tekshiruv": "25*0.6*1.5-5*1.5**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yer sirtidan otilgan jismning uchish uzoqligi 34,64 m, maksimal ko‘tarilish balandligi 5 m. Jism qanday burchak ostida otilgan?",
+   "A": "45°",
+   "B": "30°",
+   "C": "15°",
+   "D": "60°",
+   "kalit": "B",
+   "izoh": "l = 4hmax ctg α dan ctg α = 34,64/20 ≈ 1,73, demak α = 30°. 60° — tg va ctg ni almashtirish.",
+   "manba_bet": "59",
+   "tekshiruv": "degrees(atan(4*5/34.64))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 20 m/s tezlik bilan gorizontga 15° burchak ostida otildi. Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "40 m",
+   "B": "10 m",
+   "C": "20 m",
+   "D": "34,6 m",
+   "kalit": "C",
+   "izoh": "l = v₀² sin 2α/g = 400·sin 30°/10 = 20 m. 10 m — sin 2α o‘rniga sin α ≈ 0,26 ni olish yoki 2g ga bo‘lish.",
+   "manba_bet": "59",
+   "tekshiruv": "400*sin(radians(30))/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘p 30 m/s tezlik bilan gorizontga 30° burchak ostida tepildi. U qancha masofaga borib tushadi (g = 10 m/s², otilgan sathga)?",
+   "A": "77,9 m",
+   "B": "45 m",
+   "C": "90 m",
+   "D": "39 m",
+   "kalit": "A",
+   "izoh": "l = v₀² sin 60°/g = 900·0,866/10 ≈ 77,9 m. 45 m — sin 30° ni olish, 90 m — lmax.",
+   "manba_bet": "59",
+   "tekshiruv": "900*sin(radians(60))/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "20 m balandlikdagi minoradan jism 10 m/s tezlik bilan gorizontga 30° burchak ostida yuqoriga otildi. U yerga qanday tezlik bilan tushadi (g = 10 m/s²)?",
+   "A": "30 m/s",
+   "B": "20 m/s",
+   "C": "10 m/s",
+   "D": "22,4 m/s",
+   "kalit": "D",
+   "izoh": "Yerga tushish tezligi burchakka bog‘liq emas: v = √(v₀² + 2gh) = √(100 + 400) ≈ 22,4 m/s. 30 m/s — tezliklarni oddiy qo‘shish.",
+   "manba_bet": "59",
+   "tekshiruv": "(10**2+2*10*20)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "15 m balandlikdan jism 20 m/s tezlik bilan gorizontga 30° burchak ostida yuqoriga otildi. U yerdan qanday maksimal balandlikka ko‘tariladi (g = 10 m/s²)?",
+   "A": "35 m",
+   "B": "20 m",
+   "C": "5 m",
+   "D": "40 m",
+   "kalit": "B",
+   "izoh": "hmax = h + v₀² sin²α/(2g) = 15 + 100/20 = 20 m. 5 m — otilish nuqtasidan hisoblangan ko‘tarilish, 35 m — burchakni hisobga olmay v₀²/(2g) = 20 m ni qo‘shish.",
+   "manba_bet": "60",
+   "tekshiruv": "15+(20*0.5)**2/20"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil tezlik bilan 45° va 30° burchak ostida otilgan jismlarning uchish uzoqliklarini taqqoslang.",
+   "A": "30° da 1,15 marta katta",
+   "B": "45° da 1,15 marta katta",
+   "C": "45° da 1,5 marta katta",
+   "D": "Teng",
+   "kalit": "B",
+   "izoh": "l45/l30 = sin 90°/sin 60° = 1/0,866 ≈ 1,15. 1,5 marta — burchaklar nisbatini olish.",
+   "manba_bet": "59",
+   "tekshiruv": "1/sin(radians(60))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yer sirtidan 30 m/s tezlik bilan gorizontga 53° burchak ostida otilgan jism (sin 53° = 0,8) yerga tushish paytida qanday vertikal tezlikka ega bo‘ladi?",
+   "A": "24 m/s, yuqoriga yo‘nalgan",
+   "B": "24 m/s, pastga yo‘nalgan",
+   "C": "18 m/s, pastga yo‘nalgan",
+   "D": "0, chunki tezlik gorizontal",
+   "kalit": "B",
+   "izoh": "Tushish ko‘tarilishga simmetrik: vy = −v₀ sin α = −24 m/s, ya’ni pastga. 18 m/s — cos 53° = 0,6 ni olish.",
+   "manba_bet": "57",
+   "tekshiruv": "30*0.8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 20 m/s tezlik bilan gorizontga burchak ostida otildi. Traektoriyaning eng yuqori nuqtasida uning tezligi 12 m/s bo‘ldi. Otilish burchagi qancha?",
+   "A": "37°",
+   "B": "60°",
+   "C": "31°",
+   "D": "53°",
+   "kalit": "D",
+   "izoh": "Eng yuqori nuqtada v = v₀ cos α: cos α = 12/20 = 0,6, α ≈ 53°. 37° — sin α = 0,6 deb olish.",
+   "manba_bet": "59",
+   "tekshiruv": "degrees(acos(12/20))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Basketbolchi to‘pni 10 m/s tezlik bilan gorizontga 60° burchak ostida otdi. To‘p otilgan nuqtadan qancha balandlikka ko‘tariladi (g = 10 m/s²)?",
+   "A": "5 m",
+   "B": "1,25 m",
+   "C": "3,75 m",
+   "D": "4,33 m",
+   "kalit": "C",
+   "izoh": "hmax = v₀² sin²α/(2g) = 100·0,75/20 = 3,75 m. 1,25 m — cos 60° ni olish, 4,33 m — sin² o‘rniga sin 2α.",
+   "manba_bet": "59",
+   "tekshiruv": "100*0.75/20"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil tezlik bilan 30° va 60° burchak ostida otilgan jismlarning uchish vaqtlarini taqqoslang.",
+   "A": "60° da 2 marta katta",
+   "B": "30° da 1,73 marta katta",
+   "C": "60° da 1,73 marta katta",
+   "D": "Teng",
+   "kalit": "C",
+   "izoh": "tuch ~ sin α: sin 60°/sin 30° = √3 ≈ 1,73. «Teng» — uchish uzoqligi bilan adashtirish, 2 marta — burchaklar nisbatini olish.",
+   "manba_bet": "58",
+   "tekshiruv": "3**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘p 2 s uchib, otilgan nuqtadan 30 m uzoqlikka tushdi. Traektoriyaning eng yuqori nuqtasida to‘pning tezligi qancha?",
+   "A": "0",
+   "B": "30 m/s",
+   "C": "10 m/s",
+   "D": "15 m/s",
+   "kalit": "D",
+   "izoh": "Eng yuqori nuqtada tezlik vx ga teng; vx = l/tuch = 30/2 = 15 m/s. 10 m/s — vertikal boshlang‘ich tezlik (g·tuch/2).",
+   "manba_bet": "59",
+   "tekshiruv": "30/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qiya otilgan jism 5 m maksimal balandlikka ko‘tarildi, tezligining gorizontal tashkil etuvchisi 10 m/s. Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "20 m",
+   "B": "10 m",
+   "C": "5 m",
+   "D": "40 m",
+   "kalit": "A",
+   "izoh": "tk = √(2hmax/g) = 1 s, tuch = 2 s, l = vx·tuch = 20 m. 10 m — faqat ko‘tarilish vaqtini olish.",
+   "manba_bet": "59",
+   "tekshiruv": "10*2*(2*5/10)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 60° burchak ostida 30 m/s tezlik bilan otildi. Uning ko‘tarilish vaqti qancha (g = 10 m/s²)?",
+   "A": "5,2 s",
+   "B": "3 s",
+   "C": "1,5 s",
+   "D": "2,6 s",
+   "kalit": "D",
+   "izoh": "tk = v₀ sin α/g = 30·0,866/10 ≈ 2,6 s. 1,5 s — cos 60° ni olish, 5,2 s — uchish vaqti.",
+   "manba_bet": "58",
+   "tekshiruv": "30*sin(radians(60))/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yadro 45° burchak ostida uloqtirildi va otilgan sathda 20 m uzoqlikka tushdi. U qanday tezlik bilan uloqtirilgan (g = 10 m/s²)?",
+   "A": "14,1 m/s",
+   "B": "20 m/s",
+   "C": "10 m/s",
+   "D": "200 m/s",
+   "kalit": "A",
+   "izoh": "45° da l = v₀²/g, v₀ = √(lg) = √200 ≈ 14,1 m/s. 200 — ildiz chiqarishni unutish.",
+   "manba_bet": "59",
+   "tekshiruv": "(20*10)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qiya otilgan jism tezlik proyeksiyalarining vaqtga bog‘liqligi berilgan. Jism qanday tezlik bilan va qanday burchak ostida otilgan?",
+   "A": "27,3 m/s, 30° ostida",
+   "B": "17,3 m/s, 0° ostida",
+   "C": "20 m/s, 30° ostida",
+   "D": "20 m/s, 60° ostida",
+   "kalit": "C",
+   "izoh": "Grafikdan v₀x = 17,3 m/s, v₀y = 10 m/s: v₀ = √(17,3² + 10²) ≈ 20 m/s, tg α = 10/17,3 ≈ 0,58, α = 30°. 27,3 — proyeksiyalarni oddiy qo‘shish.",
+   "manba_bet": "60",
+   "tekshiruv": "(17.32**2+10**2)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 2,
+    "y_min": -10,
+    "y_max": 20,
+    "qadam_x": 0.5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        17.3
+       ],
+       [
+        2,
+        17.3
+       ]
+      ],
+      "nom": "vₓ"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        2,
+        -10
+       ]
+      ],
+      "nom": "vᵧ"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yer sirtidan qiya otilgan jism traektoriyasi berilgan. Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "28,3 m/s",
+   "B": "40 m/s",
+   "C": "20 m/s",
+   "D": "14,1 m/s",
+   "kalit": "C",
+   "izoh": "Grafikdan l = 40 m, hmax = 10 m: ctg α = l/(4hmax) = 1, α = 45°; 45° da l = v₀²/g, v₀ = √400 = 20 m/s. 14,1 m/s — faqat hmax dan √(2ghmax).",
+   "manba_bet": "60",
+   "tekshiruv": "(40*10)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "y, m",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        4.375
+       ],
+       [
+        10,
+        7.5
+       ],
+       [
+        15,
+        9.375
+       ],
+       [
+        20,
+        10
+       ],
+       [
+        25,
+        9.375
+       ],
+       [
+        30,
+        7.5
+       ],
+       [
+        35,
+        4.375
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "nom": "traektoriya"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir nuqtadan bir xil tezlik bilan turli burchaklar ostida otilgan 1 va 2 jismlar traektoriyalari berilgan. 2-jismning uchish vaqti 1-jismnikidan necha marta katta?",
+   "A": "3 marta",
+   "B": "1,73 marta",
+   "C": "9 marta",
+   "D": "1 marta (teng)",
+   "kalit": "B",
+   "izoh": "hmax = g·tuch²/8, demak tuch ~ √hmax: √(15/5) = √3 ≈ 1,73. «Teng» — uzoqliklar tengligidan noto‘g‘ri xulosa.",
+   "manba_bet": "60",
+   "tekshiruv": "(15/5)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "y, m",
+    "x_min": 0,
+    "x_max": 35,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8.66,
+        3.75
+       ],
+       [
+        17.32,
+        5
+       ],
+       [
+        25.98,
+        3.75
+       ],
+       [
+        34.64,
+        0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8.66,
+        11.25
+       ],
+       [
+        17.32,
+        15
+       ],
+       [
+        25.98,
+        11.25
+       ],
+       [
+        34.64,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda yer sirtidan qiya otilgan jism koordinatalari keltirilgan (g = 10 m/s²). Jism qanday uzoqlikka borib tushadi?",
+   "A": "48 m",
+   "B": "36 m",
+   "C": "19,2 m",
+   "D": "38,4 m",
+   "kalit": "D",
+   "izoh": "x dan vx = 12 m/s; y = v₀y·t − 5t² dan v₀y = 16 m/s; tuch = 2·16/10 = 3,2 s, l = 12·3,2 = 38,4 m. 36 m — 3 s dagi x ni oxirgi deb olish.",
+   "manba_bet": "58",
+   "tekshiruv": "12*2*16/10",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "x, m",
+     "y, m"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      12,
+      11
+     ],
+     [
+      2,
+      24,
+      12
+     ],
+     [
+      3,
+      36,
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yer sirtidan qiya otilgan jism tezlik proyeksiyalarining vaqtga bog‘liqligi berilgan. Jismning maksimal ko‘tarilish balandligi qancha?",
+   "A": "11,25 m",
+   "B": "45 m",
+   "C": "30 m",
+   "D": "22,5 m",
+   "kalit": "A",
+   "izoh": "hmax — vy grafigi ostidagi 0–1,5 s dagi uchburchak yuzi: 15·1,5/2 = 11,25 m. 30 m — vx grafigi ostidagi yuz (1,5 s gacha), 22,5 m — yarmini olmaslik.",
+   "manba_bet": "60",
+   "tekshiruv": "15*1.5/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": -15,
+    "y_max": 25,
+    "qadam_x": 0.5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        20
+       ],
+       [
+        3,
+        20
+       ]
+      ],
+      "nom": "vₓ"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        15
+       ],
+       [
+        3,
+        -15
+       ]
+      ],
+      "nom": "vᵧ"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yer sirtidan qiya otilgan jism tezlik proyeksiyalarining vaqtga bog‘liqligi berilgan. Uchish uzoqligi qancha?",
+   "A": "9,6 m",
+   "B": "4,8 m",
+   "C": "12 m",
+   "D": "7,2 m",
+   "kalit": "A",
+   "izoh": "Uchish uzoqligi — vx grafigi ostidagi yuz: 8·1,2 = 9,6 m. 4,8 m — faqat ko‘tarilish vaqtini olish, 7,2 m — vy ni ishlatish.",
+   "manba_bet": "60",
+   "tekshiruv": "8*1.2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 1.2,
+    "y_min": -6,
+    "y_max": 10,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        8
+       ],
+       [
+        1.2,
+        8
+       ]
+      ],
+      "nom": "vₓ"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        1.2,
+        -6
+       ]
+      ],
+      "nom": "vᵧ"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil tezlik bilan turli burchaklar ostida otilgan jismning uchish uzoqligi keltirilgan (g = 10 m/s²). 75° burchak ostida otilganda uchish uzoqligi qancha bo‘ladi?",
+   "A": "10 m",
+   "B": "26,8 m",
+   "C": "5 m",
+   "D": "20 m",
+   "kalit": "A",
+   "izoh": "75° va 15° burchaklar 45° ga nisbatan simmetrik: sin 150° = sin 30°, demak l(75°) = l(15°) = 10 m. 26,8 m — jadvaldagi o‘sishni chiziqli davom ettirish.",
+   "manba_bet": "59",
+   "tekshiruv": "20*sin(radians(150))",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "α",
+     "l, m"
+    ],
+    "qatorlar": [
+     [
+      "15°",
+      10
+     ],
+     [
+      "30°",
+      17.3
+     ],
+     [
+      "45°",
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "To‘p 20 m/s tezlik bilan gorizontga 45° burchak ostida tepildi. 30 m naridagi devorga u qanday balandlikda tegadi (g = 10 m/s²)?",
+   "A": "30 m",
+   "B": "10 m",
+   "C": "7,5 m",
+   "D": "22,5 m",
+   "kalit": "C",
+   "izoh": "y = x·tg α − gx²/(2v₀² cos²α) = 30 − 10·900/400 = 30 − 22,5 = 7,5 m. 10 m — hmax, to‘p cho‘qqidan o‘tib bo‘lgan.",
+   "manba_bet": "58",
+   "tekshiruv": "30-10*30**2/(2*20**2*0.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "45 m balandlikdagi jarlikdan tosh 20 m/s tezlik bilan gorizontga 30° burchak ostida yuqoriga otildi. U necha sekund uchadi (g = 10 m/s²)?",
+   "A": "5,16 s",
+   "B": "4,16 s",
+   "C": "3 s",
+   "D": "2 s",
+   "kalit": "B",
+   "izoh": "tuch = (v₀ sin α + √(v₀² sin²α + 2gh))/g = (10 + √1000)/10 ≈ 4,16 s. 2 s — tuch = 2tk formulasini balandlikdan otishda qo‘llash xatosi.",
+   "manba_bet": "60",
+   "tekshiruv": "(10+(100+900)**0.5)/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "15 m balandlikdan jism 10 m/s tezlik bilan gorizontga 30° burchak ostida yuqoriga otildi. Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "8,7 m",
+   "B": "17,3 m",
+   "C": "25 m",
+   "D": "19,9 m",
+   "kalit": "D",
+   "izoh": "tuch = (5 + √(25 + 300))/10 ≈ 2,30 s, l = v₀ cos α·tuch = 8,66·2,30 ≈ 19,9 m. 8,7 m — yer sathidan otilgandek l = v₀² sin 2α/g.",
+   "manba_bet": "60",
+   "tekshiruv": "10*cos(radians(30))*(5+(25+300)**0.5)/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qiya otilgan jism t = 0,5 s va t = 2,5 s paytlarda bir xil balandlikda bo‘ldi. Uning maksimal ko‘tarilish balandligi qancha (g = 10 m/s²)?",
+   "A": "6,25 m",
+   "B": "5 m",
+   "C": "45 m",
+   "D": "11,25 m",
+   "kalit": "D",
+   "izoh": "Simmetriyadan tk = (0,5 + 2,5)/2 = 1,5 s, hmax = g·tk²/2 = 11,25 m. 45 m — 3 s ni ko‘tarilish vaqti deb olish.",
+   "manba_bet": "59",
+   "tekshiruv": "10*1.5**2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism gorizontga 53° burchak ostida 25 m/s tezlik bilan otildi (sin 53° = 0,8; cos 53° = 0,6). 2 s dan keyin uning otilish nuqtasidan ko‘chish moduli qancha (g = 10 m/s²)?",
+   "A": "36,1 m",
+   "B": "20 m",
+   "C": "50 m",
+   "D": "30 m",
+   "kalit": "A",
+   "izoh": "x = 15·2 = 30 m, y = 20·2 − 5·4 = 20 m, ko‘chish √(30² + 20²) ≈ 36,1 m. 50 m — v₀t, g ni hisobga olmaslik.",
+   "manba_bet": "58",
+   "tekshiruv": "(30**2+20**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir xil tezlik bilan 37° va 53° burchak ostida otilgan jismlar 9 m va 16 m maksimal balandlikka ko‘tarildi. Ular qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "25 m/s",
+   "B": "22,4 m/s",
+   "C": "17,9 m/s",
+   "D": "31,6 m/s",
+   "kalit": "B",
+   "izoh": "sin²37° + sin²53° = sin²37° + cos²37° = 1, demak h₁ + h₂ = v₀²/(2g) = 25 m va v₀ = √500 ≈ 22,4 m/s. 17,9 m/s — faqat 16 m dan √(2gh).",
+   "manba_bet": "59",
+   "tekshiruv": "(2*10*(9+16))**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirtidan otilgan jismning uchish uzoqligi maksimal ko‘tarilish balandligiga teng bo‘lishi uchun u qanday burchak ostida otilishi kerak?",
+   "A": "63,4°",
+   "B": "45°",
+   "C": "76°",
+   "D": "14°",
+   "kalit": "C",
+   "izoh": "l = 4hmax ctg α = hmax bo‘lsa, ctg α = 1/4, tg α = 4, α ≈ 76°. 14° — tg α = 1/4 deb olish.",
+   "manba_bet": "59",
+   "tekshiruv": "degrees(atan(4))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qiya otilgan jismning tezlik moduli 1 s dan keyin eng kichik qiymatga erishdi va 12 m/s ga teng bo‘ldi. Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "12 m/s",
+   "B": "22 m/s",
+   "C": "10 m/s",
+   "D": "15,6 m/s",
+   "kalit": "D",
+   "izoh": "Eng kichik tezlik eng yuqori nuqtada: vx = 12 m/s, tk = 1 s dan v₀y = 10 m/s; v₀ = √(144 + 100) ≈ 15,6 m/s. 22 m/s — proyeksiyalarni oddiy qo‘shish.",
+   "manba_bet": "59",
+   "tekshiruv": "(12**2+10**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Uzunlikka sakrovchi 9 m/s tezlik bilan gorizontga 30° burchak ostida depsindi. Og‘irlik markazi bir sathga qaytadi deb hisoblab, sakrash uzoqligini toping (g = 10 m/s²).",
+   "A": "4 m",
+   "B": "8,1 m",
+   "C": "7 m",
+   "D": "3,5 m",
+   "kalit": "C",
+   "izoh": "l = v₀² sin 60°/g = 81·0,866/10 ≈ 7 m. 8,1 m — 45° dagi lmax, 4 m — sin 30° ni olish.",
+   "manba_bet": "60",
+   "tekshiruv": "81*sin(radians(60))/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "O‘t o‘chirish shlangidan suv 20 m/s tezlik bilan chiqmoqda. Shlang uchi sathidagi 30 m uzoqlikdagi o‘choqqa suv yetishi uchun shlangni gorizontga qanday burchak ostida tutish kerak (g = 10 m/s²)?",
+   "A": "48,6°",
+   "B": "24,3° yoki 65,7°",
+   "C": "Faqat 45°",
+   "D": "24,3° yoki 41,4°",
+   "kalit": "B",
+   "izoh": "sin 2α = lg/v₀² = 0,75: 2α ≈ 48,6° yoki 131,4°, ya’ni α ≈ 24,3° yoki 65,7° (45° ga nisbatan simmetrik). 48,6° — 2α ni α deb olish.",
+   "manba_bet": "60",
+   "tekshiruv": "degrees(asin(0.75))/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yer sirtidan qiya otilgan jism balandligining vaqtga bog‘liqligi berilgan. Tezlikning gorizontal tashkil etuvchisi 10 m/s bo‘lsa, uchish uzoqligi qancha?",
+   "A": "45 m",
+   "B": "11,25 m",
+   "C": "15 m",
+   "D": "30 m",
+   "kalit": "D",
+   "izoh": "Grafikdan tuch = 3 s, l = vx·tuch = 30 m. 15 m — faqat ko‘tarilish vaqtini olish, 11,25 — bu hmax.",
+   "manba_bet": "58",
+   "tekshiruv": "10*3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "y, m",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 0.5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        6.25
+       ],
+       [
+        1,
+        10
+       ],
+       [
+        1.5,
+        11.25
+       ],
+       [
+        2,
+        10
+       ],
+       [
+        2.5,
+        6.25
+       ],
+       [
+        3,
+        0
+       ]
+      ],
+      "nom": "y"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Snaryad gorizontga 37° burchak ostida 100 m/s tezlik bilan otildi (sin 37° = 0,6; cos 37° = 0,8). 8 s dan keyin uning tezlik moduli qancha (g = 10 m/s²)?",
+   "A": "100 m/s",
+   "B": "82,5 m/s",
+   "C": "60 m/s",
+   "D": "80 m/s",
+   "kalit": "B",
+   "izoh": "vx = 80 m/s, vy = 60 − 80 = −20 m/s (snaryad tushmoqda); v = √(6400 + 400) ≈ 82,5 m/s. 80 m/s — faqat vx.",
+   "manba_bet": "58",
+   "tekshiruv": "(80**2+20**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qiya otilgan jismning otilish nuqtasidan 10 m balandlikdagi tezlik moduli 10 m/s. Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "17,3 m/s",
+   "B": "14,1 m/s",
+   "C": "20 m/s",
+   "D": "24,5 m/s",
+   "kalit": "A",
+   "izoh": "v = √(v₀² − 2gh) dan v₀ = √(v² + 2gh) = √(100 + 200) ≈ 17,3 m/s. 20 m/s — tezliklarni oddiy qo‘shish (10 + 10).",
+   "manba_bet": "59",
+   "tekshiruv": "(100+2*10*10)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qiya otilgan jism tezligi t = 1 s va t = 3 s paytlarda gorizont bilan 45° burchak hosil qildi (birinchisida yuqoriga, ikkinchisida pastga). Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "28,3 m/s",
+   "B": "20 m/s",
+   "C": "22,4 m/s",
+   "D": "14,1 m/s",
+   "kalit": "C",
+   "izoh": "Simmetriyadan tk = 2 s, v₀y = 20 m/s; t = 1 s da vy = 10 m/s = vx. v₀ = √(10² + 20²) ≈ 22,4 m/s. 20 m/s — faqat vertikal tashkil etuvchi.",
+   "manba_bet": "58",
+   "tekshiruv": "(10**2+20**2)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Snaryad gorizontga 37° burchak ostida 50 m/s tezlik bilan otildi (sin 37° = 0,6; cos 37° = 0,8) va 160 m naridagi minora uchiga tegdi. Minora balandligi qancha (g = 10 m/s²)?",
+   "A": "45 m",
+   "B": "80 m",
+   "C": "40 m",
+   "D": "120 m",
+   "kalit": "C",
+   "izoh": "vx = 40 m/s, t = 160/40 = 4 s; y = 30·4 − 5·16 = 40 m. 120 m — g ni hisobga olmaslik, 45 m — hmax (snaryad cho‘qqidan o‘tib bo‘lgan).",
+   "manba_bet": "58",
+   "tekshiruv": "30*4-5*16"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir xil tezlik bilan ikki xil burchak ostida otilgan ikki jism 40 m uzoqlikdagi bir nuqtaga tushdi. Ularning uchish vaqtlari ko‘paytmasi qancha (g = 10 m/s²)?",
+   "A": "2 s²",
+   "B": "4 s²",
+   "C": "16 s²",
+   "D": "8 s²",
+   "kalit": "D",
+   "izoh": "Burchaklar α va 90° − α: t₁t₂ = (2v₀ sin α/g)(2v₀ cos α/g) = 2v₀² sin 2α/g² = 2l/g = 8 s².",
+   "manba_bet": "59",
+   "tekshiruv": "2*40/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Havo qarshiligi bo‘lmasa, qiya otilgan jism haqida qaysi fikr NOTO‘G‘RI?",
+   "A": "Eng yuqori nuqtada tezlik v₀ cos α ga teng",
+   "B": "Har qanday balandlikdan otilganda ham uchish uzoqligi 45° da eng katta bo‘ladi",
+   "C": "Tezlanish butun harakat davomida g ga teng va pastga yo‘nalgan",
+   "D": "Balandlikdan otilganda yerga tushish tezligi otish burchagiga bog‘liq emas",
+   "kalit": "B",
+   "izoh": "«45° da eng uzoq» va tuch = 2tk faqat jism otilgan sathga qaytib tushganda o‘rinli; balandlikdan otilganda alohida formulalar ishlatiladi.",
+   "manba_bet": "60",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirtidan 25 m/s tezlik bilan 37° burchak ostida otilgan jismning (cos 37° = 0,8) butun uchish davomidagi o‘rtacha tezligi (ko‘chish/vaqt) qancha?",
+   "A": "25 m/s",
+   "B": "22,5 m/s",
+   "C": "12,5 m/s",
+   "D": "20 m/s",
+   "kalit": "D",
+   "izoh": "Ko‘chish — uchish uzoqligi l = vx·tuch, shuning uchun o‘rtacha tezlik l/tuch = vx = 25·0,8 = 20 m/s. 25 m/s — tezlik moduli o‘zgarmaydi deb o‘ylash.",
+   "manba_bet": "59",
+   "tekshiruv": "25*0.8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qiya otilgan jismning eng yuqori nuqtadagi tezligi otilish tezligidan 2 marta kichik. Uchish uzoqligi maksimal ko‘tarilish balandligidan necha marta katta?",
+   "A": "2,31 marta",
+   "B": "1,15 marta",
+   "C": "4 marta",
+   "D": "6,93 marta",
+   "kalit": "A",
+   "izoh": "cos α = 0,5, α = 60°; l/hmax = 4 ctg 60° ≈ 2,31. 6,93 — ctg o‘rniga tg ni olish, 4 — 45° holi.",
+   "manba_bet": "59",
+   "tekshiruv": "4/tan(radians(60))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qiya otilgan jism uchish vaqtining to‘rtdan biri o‘tganda qanday balandlikda bo‘ladi?",
+   "A": "0,25·hmax",
+   "B": "0,56·hmax",
+   "C": "0,5·hmax",
+   "D": "0,75·hmax",
+   "kalit": "D",
+   "izoh": "t = tk/2 da y = v₀y·tk/2 − g·tk²/8 = g·tk²/2 − g·tk²/8 = (3/4)·g·tk²/2 = 0,75·hmax. 0,5 — balandlikni vaqtga proporsional deb o‘ylash.",
+   "manba_bet": "59",
+   "tekshiruv": "0.75"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "30 m balandlikdagi jarlikdan bir xil 20 m/s tezlik bilan turli burchaklar ostida (yuqoriga, gorizontal, pastga) toshlar otildi. Ularning yerga tushish tezliklari haqida qaysi fikr to‘g‘ri (g = 10 m/s²)?",
+   "A": "Tik yuqoriga otilganiniki eng katta — 44,7 m/s",
+   "B": "Hammasiniki 31,6 m/s ga teng",
+   "C": "Tik pastga otilganiniki eng katta — 50 m/s",
+   "D": "Gorizontal otilganiniki eng katta — 31,6 m/s",
+   "kalit": "B",
+   "izoh": "Yerga tushish tezligi otish burchagiga bog‘liq emas: v = √(v₀² + 2gh) = √(400 + 600) ≈ 31,6 m/s. 50 m/s — tezliklarni oddiy qo‘shish.",
+   "manba_bet": "60",
+   "tekshiruv": "(400+600)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirtidan 45° burchak ostida otilgan jism traektoriyaning eng yuqori nuqtasida. Otilish nuqtasini shu nuqta bilan tutashtiruvchi to‘g‘ri chiziq gorizont bilan qanday burchak hosil qiladi?",
+   "A": "26,6°",
+   "B": "45°",
+   "C": "63,4°",
+   "D": "22,5°",
+   "kalit": "A",
+   "izoh": "tg β = hmax/(l/2) = 2hmax/l = tg α/2 = 0,5, β ≈ 26,6°. 22,5° — burchakni ikkiga bo‘lish xatosi.",
+   "manba_bet": "59",
+   "tekshiruv": "degrees(atan(0.5))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Futbolchi to‘pni 20 m/s tezlik bilan gorizontga 45° burchak ostida tepdi. 25 m naridagi darvoza chizig‘idan to‘p qanday balandlikda o‘tadi (g = 10 m/s²)?",
+   "A": "15,6 m",
+   "B": "9,4 m",
+   "C": "25 m",
+   "D": "2,5 m",
+   "kalit": "B",
+   "izoh": "y = x·tg α − gx²/(2v₀² cos²α) = 25 − 10·625/400 ≈ 25 − 15,6 = 9,4 m. 15,6 m — faqat ayiriladigan had.",
+   "manba_bet": "58",
+   "tekshiruv": "25-10*25**2/(2*20**2*0.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir xil 20 m/s tezlik bilan ikki jism otildi: biri 30°, ikkinchisi 60° burchak ostida. Birinchisi yerga tushgan paytda ikkinchisi qanday balandlikda bo‘ladi (g = 10 m/s²)?",
+   "A": "15 m",
+   "B": "14,6 m",
+   "C": "0",
+   "D": "5 m",
+   "kalit": "B",
+   "izoh": "Birinchisi tuch = 2·10/10 = 2 s uchadi. Shu paytda ikkinchisining balandligi y = 17,32·2 − 5·4 ≈ 14,6 m. 15 m — ikkinchisining hmax (u 1,73 s da bo‘lgan).",
+   "manba_bet": "58",
+   "tekshiruv": "20*sin(radians(60))*2-5*4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "25 m balandlikdan jism 20 m/s tezlik bilan gorizontga 30° burchak ostida yuqoriga otildi. Traektoriyaning eng yuqori nuqtasidan yerga tushguncha qancha vaqt o‘tadi (g = 10 m/s²)?",
+   "A": "1 s",
+   "B": "3,45 s",
+   "C": "2,45 s",
+   "D": "2,24 s",
+   "kalit": "C",
+   "izoh": "Eng yuqori nuqta yerdan 25 + 5 = 30 m balandda; undan tushish vaqti √(2·30/10) ≈ 2,45 s. 1 s — tushish ko‘tarilishga teng deb o‘ylash (bu faqat bir sathda o‘rinli), 3,45 s — butun uchish vaqti.",
+   "manba_bet": "60",
+   "tekshiruv": "(2*30/10)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Yer sirtidan qiya otilgan jism tezlik moduli vaqt o‘tishi bilan qanday o‘zgaradi?",
+   "A": "tk da nolga tushadi, so‘ng ortadi",
+   "B": "Butun harakat davomida o‘zgarmaydi",
+   "C": "Butun harakat davomida chiziqli kamayadi",
+   "D": "tk gacha kamayib, v₀ cos α gacha tushadi, so‘ng yana ortadi",
+   "kalit": "D",
+   "izoh": "vx o‘zgarmaydi, |vy| esa avval kamayib, tk da nolga tushadi, so‘ng ortadi; shuning uchun v eng yuqori nuqtada eng kichik va v₀ cos α ga teng.",
+   "manba_bet": "59",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "40 m naridagi 15 m balandlikda turgan nishonga tegish uchun to‘pni gorizontga 45° burchak ostida qanday tezlik bilan otish kerak (g = 10 m/s²)?",
+   "A": "25,3 m/s",
+   "B": "22,4 m/s",
+   "C": "28,3 m/s",
+   "D": "20 m/s",
+   "kalit": "A",
+   "izoh": "y = x − gx²/v₀² (45° da 2cos²α = 1): 15 = 40 − 16 000/v₀², v₀² = 640, v₀ ≈ 25,3 m/s. 20 m/s — nishon balandligini hisobga olmay √(lg).",
+   "manba_bet": "58",
+   "tekshiruv": "(10*40**2/(40-15))**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirtidan 20 m/s tezlik bilan 30° burchak ostida otilgan jismning otilish va yerga tushish paytlaridagi tezlik vektorlari ayirmasi qanday?",
+   "A": "20 m/s, pastga yo‘nalgan",
+   "B": "40 m/s, pastga yo‘nalgan",
+   "C": "0, chunki modullar teng",
+   "D": "34,6 m/s, gorizontal yo‘nalgan",
+   "kalit": "A",
+   "izoh": "vx o‘zgarmaydi, vy esa +10 m/s dan −10 m/s gacha o‘zgaradi: Δv = 2v₀ sin α = 20 m/s, pastga (g·tuch = 10·2). «0» — vektorni modul bilan adashtirish.",
+   "manba_bet": "59",
+   "tekshiruv": "2*20*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qiya otilgan jism 2 s dan keyin eng yuqori nuqtaga yetdi, shu paytda uning tezligi otilish tezligidan 2 marta kichik edi. Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "80 m",
+   "B": "92,4 m",
+   "C": "23,1 m",
+   "D": "46,2 m",
+   "kalit": "D",
+   "izoh": "v₀y = g·tk = 20 m/s, cos α = 0,5 bo‘lgani uchun α = 60° va vx = 20/√3 ≈ 11,55 m/s; l = vx·4 ≈ 46,2 m. 23,1 m — faqat ko‘tarilish vaqtini olish.",
+   "manba_bet": "59",
+   "tekshiruv": "20/3**0.5*4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirtidan 25 m/s tezlik bilan 53° burchak ostida otilgan jismning (sin 53° = 0,8; cos 53° = 0,6) ko‘tarilishning oxirgi sekundidagi ko‘chish moduli qancha (g = 10 m/s²)?",
+   "A": "20 m",
+   "B": "15 m",
+   "C": "15,8 m",
+   "D": "5 m",
+   "kalit": "C",
+   "izoh": "Oxirgi sekundda vertikal ko‘chish g/2 = 5 m (simmetriya), gorizontal ko‘chish vx·1 = 15 m; √(15² + 5²) ≈ 15,8 m. 5 m — faqat vertikal ko‘chish.",
+   "manba_bet": "58",
+   "tekshiruv": "(15**2+5**2)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir xil 30 m/s tezlik bilan 37° va 53° burchak ostida otilgan jismlarning maksimal ko‘tarilish balandliklari farqi qancha (sin 37° = 0,6; sin 53° = 0,8; g = 10 m/s²)?",
+   "A": "0",
+   "B": "6,3 m",
+   "C": "12,6 m",
+   "D": "45 m",
+   "kalit": "C",
+   "izoh": "h₁ = 900·0,36/20 = 16,2 m, h₂ = 900·0,64/20 = 28,8 m; farq 12,6 m. «0» — uchish uzoqliklari tengligi bilan adashtirish.",
+   "manba_bet": "59",
+   "tekshiruv": "900*(0.64-0.36)/20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sathidan qiya otilgan jism bo‘yi 10 m bo‘lgan uyning tekis tomiga traektoriyaning eng yuqori nuqtasida, tezligi gorizontal yo‘nalgan holda tushdi. Jism 20 m/s tezlik bilan otilgan bo‘lsa, otilish burchagi qancha (g = 10 m/s²)?",
+   "A": "60°",
+   "B": "45°",
+   "C": "26,6°",
+   "D": "30°",
+   "kalit": "B",
+   "izoh": "hmax = 10 m: v₀ sin α = √(2gh) = √200 ≈ 14,1 m/s, sin α = 0,707, α = 45°. 30° — sin α = 0,5 deb taxmin qilish.",
+   "manba_bet": "59",
+   "tekshiruv": "degrees(asin((2*10*10)**0.5/20))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda yer sirtidan qiya otilgan jism tezligining moduli keltirilgan (g = 10 m/s²). Jismning maksimal ko‘tarilish balandligi qancha?",
+   "A": "80 m",
+   "B": "45 m",
+   "C": "125 m",
+   "D": "40 m",
+   "kalit": "A",
+   "izoh": "Tezlik moduli simmetrik: tuch = 8 s, tk = 4 s, v₀y = 40 m/s; hmax = 40²/20 = 80 m. 125 m — v₀²/(2g), tik otilgan deb hisoblash.",
+   "manba_bet": "59",
+   "tekshiruv": "40**2/20",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "v, m/s"
+    ],
+    "qatorlar": [
+     [
+      0,
+      50
+     ],
+     [
+      2,
+      36.1
+     ],
+     [
+      6,
+      36.1
+     ],
+     [
+      8,
+      50
+     ]
+    ]
+   }
+  }
+ ]
+}

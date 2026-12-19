@@ -1,0 +1,1676 @@
+{
+ "mavzu_id": 689,
+ "mavzu_kodi": "fzi_011",
+ "mavzu": "Egri chiziqli harakatda tezlanish",
+ "bolim": "KINEMATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 1.8-mavzu (42–46-betlar), 1.10-mavzu (54–55-betlar), 2.7-mavzu (99-bet)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aylana bo‘ylab tekis harakatlanayotgan jism tezlanishga egami?",
+   "A": "Faqat aylana radiusi o‘zgarganda tezlanish oladi",
+   "B": "Ha, tezlanishi har onda tezlik bo‘ylab yo‘nalgan",
+   "C": "Yo‘q, tezlik moduli o‘zgarmagani uchun tezlanish nolga teng",
+   "D": "Ha, tezlik yo‘nalishi o‘zgargani uchun markazga intilma tezlanish oladi",
+   "kalit": "D",
+   "izoh": "Tekis aylanma harakatda tezlik moduli o‘zgarmaydi, lekin yo‘nalishi uzluksiz o‘zgaradi, shuning uchun a_n = v²/R markazga yo‘nalgan tezlanish bor.",
+   "manba_bet": "42",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aylana bo‘ylab tekis harakatda markazga intilma tezlanish qayerga yo‘nalgan?",
+   "A": "Aylanaga urinma bo‘ylab, tezlik tomonga",
+   "B": "Tezlikka qarama-qarshi tomonga",
+   "C": "Aylana markaziga",
+   "D": "Radius bo‘ylab markazdan tashqariga",
+   "kalit": "C",
+   "izoh": "Markazga intilma (normal) tezlanish har onda aylana markaziga yo‘nalgan. Urinma bo‘ylab tezlik yo‘nalgan.",
+   "manba_bet": "44",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Markazga intilma tezlanish chiziqli tezlik va aylana radiusi orqali qanday ifodalanadi?",
+   "A": "a_n = vR",
+   "B": "a_n = v²/R",
+   "C": "a_n = v²R",
+   "D": "a_n = v/R",
+   "kalit": "B",
+   "izoh": "Qo‘llanmadagi formula: a_n = v²/R. v/R — burchak tezlik, vR va v²R ning birligi m/s² emas.",
+   "manba_bet": "44",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Markazga intilma tezlanishning SI dagi birligi qaysi?",
+   "A": "s⁻¹",
+   "B": "m/s²",
+   "C": "m/s",
+   "D": "rad/s",
+   "kalit": "B",
+   "izoh": "[a_n] = 1 m/s². m/s — tezlik, rad/s — burchak tezlik, s⁻¹ — chastota birligi.",
+   "manba_bet": "45",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aylana bo‘ylab tekis harakatda chiziqli tezlik bilan markazga intilma tezlanish orasidagi burchak qancha?",
+   "A": "90°",
+   "B": "180°",
+   "C": "45°",
+   "D": "0°",
+   "kalit": "A",
+   "izoh": "Tezlik aylanaga urinma, a_n esa radius bo‘ylab markazga yo‘nalgan, shuning uchun ular o‘zaro perpendikulyar (90°).",
+   "manba_bet": "44",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Egri chiziqli harakatda tezlanishning tangensial tashkil etuvchisi tezlikning nimasini o‘zgartiradi?",
+   "A": "Burchak tezlik yo‘nalishini",
+   "B": "Tezlik yo‘nalishini",
+   "C": "Tezlik modulini",
+   "D": "Tezlik moduli bilan yo‘nalishini birga",
+   "kalit": "C",
+   "izoh": "Tangensial (urinma) tashkil etuvchi tezlik modulini, normal tashkil etuvchi esa tezlik yo‘nalishini o‘zgartiradi.",
+   "manba_bet": "99",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Egri chiziqli harakatda normal (markazga intilma) tezlanish tezlikning nimasini o‘zgartiradi?",
+   "A": "Tezlik modulini",
+   "B": "Traektoriya radiusini",
+   "C": "Tezlik yo‘nalishini",
+   "D": "Aylanish davrini",
+   "kalit": "C",
+   "izoh": "Normal tashkil etuvchi traektoriyaga perpendikulyar, u faqat tezlik yo‘nalishini o‘zgartiradi; modulni tangensial tashkil etuvchi o‘zgartiradi.",
+   "manba_bet": "99",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tangensial (urinma) tezlanish qanday yo‘nalgan?",
+   "A": "Traektoriyaga perpendikulyar",
+   "B": "Traektoriyaga urinma bo‘ylab",
+   "C": "Egrilik markaziga",
+   "D": "Doimo vertikal pastga",
+   "kalit": "B",
+   "izoh": "Tangensial tezlanish traektoriya bo‘ylab, ya’ni urinma bo‘ylab yo‘naladi; egrilik markaziga normal tezlanish yo‘nalgan.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "To‘la tezlanish moduli tangensial (a_t) va normal (a_n) tezlanishlar orqali qanday topiladi?",
+   "A": "a_t va a_n kvadratlari yig‘indisidan olingan kvadrat ildizga teng",
+   "B": "a_t va a_n ning ko‘paytmasiga teng",
+   "C": "a_t va a_n ning ayirmasiga teng",
+   "D": "a_t va a_n ning oddiy yig‘indisiga teng",
+   "kalit": "A",
+   "izoh": "a_t va a_n o‘zaro perpendikulyar, shuning uchun a = √(a_t² + a_n²). Oddiy qo‘shish faqat bir yo‘nalishdagi vektorlar uchun to‘g‘ri.",
+   "manba_bet": "55",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Egri chiziqli harakatda jism tezligining moduli ham, yo‘nalishi ham o‘zgarmoqda. Uning tezlanishi qanday tashkil etuvchilarga ega?",
+   "A": "Tezlanishning tashkil etuvchilari nolga teng",
+   "B": "Faqat tangensial tashkil etuvchiga",
+   "C": "Faqat normal tashkil etuvchiga",
+   "D": "Tangensial va normal tashkil etuvchilarga",
+   "kalit": "D",
+   "izoh": "Modul o‘zgarishini tangensial, yo‘nalish o‘zgarishini normal tashkil etuvchi beradi; ikkalasi ham o‘zgarsa, ikkala tashkil etuvchi ham noldan farqli.",
+   "manba_bet": "99",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aylana bo‘ylab tekis harakatda markazga intilma tezlanishning moduli qanday bo‘ladi?",
+   "A": "Vaqt o‘tishi bilan ortib boradi",
+   "B": "O‘zgarmaydi",
+   "C": "Vaqt o‘tishi bilan kamayib boradi",
+   "D": "Har yarim aylanishda nolga tushadi",
+   "kalit": "B",
+   "izoh": "Tekis aylanma harakatda v va R o‘zgarmaydi, demak a_n = v²/R moduli ham o‘zgarmaydi; faqat yo‘nalishi markazga qarab burilib boradi.",
+   "manba_bet": "44",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nuqta Δφ burchakka burilganda tezlik o‘zgarishi moduli qaysi formula bilan topiladi (tezlik moduli v o‘zgarmas)?",
+   "A": "|Δv| = v(1 − cos Δφ)",
+   "B": "|Δv| = 2v·cos Δφ",
+   "C": "|Δv| = v·Δφ",
+   "D": "|Δv| = v√(2(1 − cos Δφ))",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada |Δv| = v√(2(1 − cos Δφ)) berilgan. Δφ = 0 da u nolga, Δφ = π da 2v ga teng bo‘ladi.",
+   "manba_bet": "45",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Markazga intilma tezlanish aylanish davri T orqali qanday ifodalanadi?",
+   "A": "a_n = 2πR/T²",
+   "B": "a_n = 4π²R²/T",
+   "C": "a_n = 4π²R/T²",
+   "D": "a_n = 2πR/T",
+   "kalit": "C",
+   "izoh": "a_n = ω²R va ω = 2π/T dan a_n = 4π²R/T². 2πR/T — chiziqli tezlik formulasi.",
+   "manba_bet": "44",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aylana bo‘ylab tekis harakatda teng ta’sir etuvchi kuchning qaysi tashkil etuvchisi nolga teng?",
+   "A": "Og‘irlik kuchi",
+   "B": "Tangensial tashkil etuvchisi",
+   "C": "Markazga intilma kuch",
+   "D": "Normal tashkil etuvchisi",
+   "kalit": "B",
+   "izoh": "Tekis aylanma harakatda tezlik moduli o‘zgarmaydi, shuning uchun F_t = ma_t = 0; faqat markazga yo‘nalgan normal tashkil etuvchi qoladi.",
+   "manba_bet": "99",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Traektoriyaning egrilik radiusi tezlik va normal tezlanish orqali qanday topiladi?",
+   "A": "R = v/a_n",
+   "B": "R = a_n/v",
+   "C": "R = v²/a_n",
+   "D": "R = a_n/v²",
+   "kalit": "C",
+   "izoh": "a_n = v²/R dan R = v²/a_n. Qolgan ifodalarning birligi metrga to‘g‘ri kelmaydi.",
+   "manba_bet": "55",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jism harakatining istalgan nuqtasida to‘la tezlanish nimaga teng (havo qarshiligi hisobga olinmaydi)?",
+   "A": "Nolga",
+   "B": "g dan katta bo‘lib, tushgan sari ortadi",
+   "C": "v₀²/R ga, u vaqt o‘tishi bilan ortadi",
+   "D": "Erkin tushish tezlanishi g ga",
+   "kalit": "D",
+   "izoh": "Bunday jismga faqat og‘irlik kuchi ta’sir qiladi, to‘la tezlanish doim g ga teng. Uning tangensial va normal tashkil etuvchilari esa o‘zgaradi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jismning otilish paytidagi (t = 0) tangensial tezlanishi nimaga teng?",
+   "A": "g",
+   "B": "g/2",
+   "C": "2g",
+   "D": "0",
+   "kalit": "D",
+   "izoh": "Otilish paytida tezlik gorizontal, g esa unga perpendikulyar: a_t = 0, a_n = g.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aylanayotgan diskning nuqtalari aylanish o‘qidan uzoqlashgan sari ularning markazga intilma tezlanishi qanday o‘zgaradi?",
+   "A": "Ortadi",
+   "B": "Kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Avval ortib, keyin kamayadi",
+   "kalit": "A",
+   "izoh": "Diskning barcha nuqtalarida ω bir xil, a_n = ω²R esa R ga proporsional — markazdan uzoqlashgan sari ortadi.",
+   "manba_bet": "46",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Grafik/jadval",
+   "savol": "Radius o‘zgarmas bo‘lganda markazga intilma tezlanishning chiziqli tezlikka bog‘lanishi a_n(v) qanday chiziq bilan ifodalanadi?",
+   "A": "Parabola",
+   "B": "Giperbola",
+   "C": "Gorizontal to‘g‘ri chiziq",
+   "D": "Koordinata boshidan o‘tuvchi to‘g‘ri chiziq",
+   "kalit": "A",
+   "izoh": "a_n = v²/R — kvadratik bog‘lanish, grafigi parabola: tezlik 2 marta ortsa, a_n 4 marta ortadi.",
+   "manba_bet": "45",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Markazga intilma tezlanish yana qanday nom bilan ataladi?",
+   "A": "Normal tezlanish",
+   "B": "To‘la tezlanish",
+   "C": "Tangensial tezlanish",
+   "D": "Urinma tezlanish",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada markazga intilma tezlanish normal tezlanish deb ham ataladi; tangensial va urinma — bitta tashkil etuvchining ikki nomi.",
+   "manba_bet": "44",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqta radiusi 4 m bo‘lgan aylana bo‘ylab 6 m/s tezlik bilan tekis harakatlanmoqda. Uning markazga intilma tezlanishi qancha?",
+   "A": "36 m/s²",
+   "B": "9 m/s²",
+   "C": "24 m/s²",
+   "D": "1,5 m/s²",
+   "kalit": "B",
+   "izoh": "a_n = v²/R = 36/4 = 9 m/s². 1,5 — v/R, 24 — vR, 36 — radiusga bo‘linmagan v².",
+   "manba_bet": "44",
+   "tekshiruv": "6**2/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Disk 3 rad/s burchak tezlik bilan aylanmoqda. O‘qdan 2 m uzoqlikdagi nuqtaning markazga intilma tezlanishi qancha?",
+   "A": "12 m/s²",
+   "B": "4,5 m/s²",
+   "C": "6 m/s²",
+   "D": "18 m/s²",
+   "kalit": "D",
+   "izoh": "a_n = ω²R = 9·2 = 18 m/s². 6 — bu ωR, ya’ni chiziqli tezlik; 4,5 — ω²/R.",
+   "manba_bet": "44",
+   "tekshiruv": "3**2*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqtaning burchak tezligi 4 rad/s, chiziqli tezligi 5 m/s. Markazga intilma tezlanish qancha?",
+   "A": "1,25 m/s²",
+   "B": "20 m/s²",
+   "C": "0,8 m/s²",
+   "D": "80 m/s²",
+   "kalit": "B",
+   "izoh": "a_n = ωv = 4·5 = 20 m/s². 1,25 — v/ω (bu radius), 80 — ω²v.",
+   "manba_bet": "44",
+   "tekshiruv": "4*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiusi 2 m bo‘lgan aylana bo‘ylab tekis harakatlanayotgan nuqtaning markazga intilma tezlanishi 8 m/s². Nuqtaning chiziqli tezligi qancha?",
+   "A": "0,25 m/s",
+   "B": "16 m/s",
+   "C": "2 m/s",
+   "D": "4 m/s",
+   "kalit": "D",
+   "izoh": "v = √(a_nR) = √16 = 4 m/s. 16 — ildiz chiqarilmagan qiymat, 2 — √(a_n/R).",
+   "manba_bet": "44",
+   "tekshiruv": "(8*2)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 8 m/s tezlik bilan harakatlanib, traektoriyaning egri qismida 4 m/s² normal tezlanish oldi. Traektoriyaning egrilik radiusi qancha?",
+   "A": "16 m",
+   "B": "32 m",
+   "C": "2 m",
+   "D": "0,5 m",
+   "kalit": "A",
+   "izoh": "R = v²/a_n = 64/4 = 16 m. 2 — v/a_n, 32 — v·a_n.",
+   "manba_bet": "55",
+   "tekshiruv": "8**2/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Avtomobil radiusi 100 m bo‘lgan burilishda 72 km/soat tezlik bilan tekis harakatlanmoqda. Uning markazga intilma tezlanishi qancha?",
+   "A": "4 m/s²",
+   "B": "0,72 m/s²",
+   "C": "0,2 m/s²",
+   "D": "51,84 m/s²",
+   "kalit": "A",
+   "izoh": "72 km/soat = 20 m/s; a_n = 400/100 = 4 m/s². 51,84 — tezlik m/s ga o‘tkazilmagan, 0,2 — v/R.",
+   "manba_bet": "44",
+   "tekshiruv": "(72/3.6)**2/100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismning tangensial tezlanishi 9 m/s², normal tezlanishi 12 m/s². To‘la tezlanish moduli qancha?",
+   "A": "15 m/s²",
+   "B": "3 m/s²",
+   "C": "21 m/s²",
+   "D": "10,5 m/s²",
+   "kalit": "A",
+   "izoh": "a = √(a_t² + a_n²) = √(81 + 144) = 15 m/s². 21 — oddiy yig‘indi, 3 — ayirma; tashkil etuvchilar perpendikulyar.",
+   "manba_bet": "55",
+   "tekshiruv": "(9**2+12**2)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqta 4 m/s tezlik bilan aylana bo‘ylab tekis harakatlanib, aylananing chorak qismini bosib o‘tdi. Tezlik o‘zgarishi moduli |Δv| qancha?",
+   "A": "4 m/s",
+   "B": "8 m/s",
+   "C": "5,7 m/s",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Chorakda Δφ = 90°, |Δv| = v√2 ≈ 5,7 m/s. 8 m/s yarim aylanishga, 0 to‘liq aylanishga tegishli.",
+   "manba_bet": "45",
+   "tekshiruv": "4*2**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tekis aylanayotgan nuqtaning tezligi 3 m/s. U aylananing yarmini bosib o‘tganda tezlik o‘zgarishi moduli qancha bo‘ladi?",
+   "A": "0",
+   "B": "3 m/s",
+   "C": "6 m/s",
+   "D": "4,2 m/s",
+   "kalit": "C",
+   "izoh": "Yarim aylanishda tezlik qarama-qarshi tomonga buriladi: |Δv| = 2v = 6 m/s. 4,2 m/s — chorak uchun (v√2).",
+   "manba_bet": "45",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Nuqta 5 m/s tezlik bilan aylana bo‘ylab tekis harakatlanib, bir marta to‘liq aylanib chiqdi. Tezlik o‘zgarishi moduli qancha?",
+   "A": "0",
+   "B": "5 m/s",
+   "C": "31,4 m/s",
+   "D": "10 m/s",
+   "kalit": "A",
+   "izoh": "To‘liq aylanishdan keyin tezlik vektori dastlabki holatiga qaytadi, Δv = 0. 10 m/s — yarim aylanishdagi qiymat.",
+   "manba_bet": "45",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Aylana radiusi o‘zgarmagan holda nuqtaning burchak tezligi 3 marta ortdi. Markazga intilma tezlanish qanday o‘zgaradi?",
+   "A": "9 marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "3 marta ortadi",
+   "D": "9 marta ortadi",
+   "kalit": "D",
+   "izoh": "a_n = ω²R; ω 3 marta ortsa, a_n 3² = 9 marta ortadi.",
+   "manba_bet": "44",
+   "tekshiruv": "3**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqta radiusi 1 m bo‘lgan aylanani 2 s davr bilan tekis aylanib chiqadi. Uning markazga intilma tezlanishi qancha (π² = 10)?",
+   "A": "3,14 m/s²",
+   "B": "5 m/s²",
+   "C": "10 m/s²",
+   "D": "20 m/s²",
+   "kalit": "C",
+   "izoh": "a_n = 4π²R/T² = 4·10·1/4 = 10 m/s². 3,14 m/s — bu chiziqli tezlik 2πR/T, 20 — T² o‘rniga T olingan.",
+   "manba_bet": "44",
+   "tekshiruv": "4*10*1/2**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiusi 0,5 m bo‘lgan disk 1 s⁻¹ chastota bilan aylanmoqda. Disk chekkasidagi nuqtaning markazga intilma tezlanishi qancha (π² = 10)?",
+   "A": "40 m/s²",
+   "B": "20 m/s²",
+   "C": "10 m/s²",
+   "D": "3,14 m/s²",
+   "kalit": "B",
+   "izoh": "a_n = 4π²ν²R = 4·10·1·0,5 = 20 m/s². 3,14 — 2πνR (chiziqli tezlik), 10 — 4 o‘rniga 2 olingan.",
+   "manba_bet": "44",
+   "tekshiruv": "4*10*1**2*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism gorizontal yo‘nalishda 10 m/s tezlik bilan otildi. Otilish nuqtasida traektoriyaning egrilik radiusi qancha (g = 10 m/s²)?",
+   "A": "20 m",
+   "B": "1 m",
+   "C": "100 m",
+   "D": "10 m",
+   "kalit": "D",
+   "izoh": "Otilish paytida a_n = g, shuning uchun R = v₀²/g = 100/10 = 10 m. 100 — g ga bo‘linmagan v₀².",
+   "manba_bet": "55",
+   "tekshiruv": "10**2/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Aylanayotgan diskning A nuqtasi o‘qdan B nuqtaga qaraganda 3 marta uzoqda. A nuqtaning markazga intilma tezlanishi B nikiga nisbatan qanday?",
+   "A": "3 marta kichik",
+   "B": "9 marta katta",
+   "C": "3 marta katta",
+   "D": "Teng",
+   "kalit": "C",
+   "izoh": "Bir diskda ω bir xil, a_n = ω²R — R ga to‘g‘ri proporsional, demak 3 marta katta. 9 — a_n = v²/R ni noto‘g‘ri qo‘llash natijasi.",
+   "manba_bet": "46",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Avtomobil yo‘lning burilishida tezligini oshirmoqda. Uning to‘la tezlanishi qanday yo‘nalgan?",
+   "A": "Aniq egrilik markaziga",
+   "B": "Tezlik bilan o‘tkir burchak hosil qilib, burilish ichkarisiga og‘gan",
+   "C": "Tezlik bilan o‘tmas burchak hosil qilib",
+   "D": "Aniq tezlik yo‘nalishida",
+   "kalit": "B",
+   "izoh": "Tezlik ortgani uchun a_t tezlik bo‘ylab, burilgani uchun a_n markazga yo‘nalgan; yig‘indisi tezlik bilan o‘tkir burchak hosil qiladi. O‘tmas burchak sekinlanishda bo‘ladi.",
+   "manba_bet": "99",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiusi 0,5 m bo‘lgan aylana bo‘ylab nuqta 2 m/s tezlik bilan tekis harakatlanmoqda. Markazga intilma tezlanish qancha?",
+   "A": "2 m/s²",
+   "B": "1 m/s²",
+   "C": "4 m/s²",
+   "D": "8 m/s²",
+   "kalit": "D",
+   "izoh": "a_n = v²/R = 4/0,5 = 8 m/s². 4 — v/R, 1 — vR, 2 — v²R.",
+   "manba_bet": "44",
+   "tekshiruv": "2**2/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismning to‘la tezlanishi 13 m/s², normal tezlanishi 12 m/s². Tangensial tezlanish qancha?",
+   "A": "5 m/s²",
+   "B": "1 m/s²",
+   "C": "25 m/s²",
+   "D": "17,7 m/s²",
+   "kalit": "A",
+   "izoh": "a_t = √(a² − a_n²) = √(169 − 144) = 5 m/s². 1 — oddiy ayirma, 25 — ildiz chiqarilmagan.",
+   "manba_bet": "55",
+   "tekshiruv": "(13**2-12**2)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiusi 0,2 m bo‘lgan disk 10 rad/s burchak tezlik bilan aylanmoqda. Disk chekkasidagi nuqtaning markazga intilma tezlanishi qancha?",
+   "A": "0,4 m/s²",
+   "B": "20 m/s²",
+   "C": "2 m/s²",
+   "D": "50 m/s²",
+   "kalit": "B",
+   "izoh": "a_n = ω²R = 100·0,2 = 20 m/s². 2 m/s — chiziqli tezlik ωR, 50 — ω/R.",
+   "manba_bet": "44",
+   "tekshiruv": "10**2*0.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda aylana bo‘ylab tekis harakatlanayotgan nuqta markazga intilma tezlanishining chiziqli tezlikka bog‘lanishi tasvirlangan. Aylana radiusi qancha?",
+   "A": "0,25 m",
+   "B": "2 m",
+   "C": "4 m",
+   "D": "16 m",
+   "kalit": "C",
+   "izoh": "Grafikdan v = 8 m/s da a_n = 16 m/s², R = v²/a_n = 64/16 = 4 m. 0,25 — teskari nisbat, 2 — v/a_n.",
+   "manba_bet": "45",
+   "tekshiruv": "8**2/16",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v, m/s",
+    "y": "a_n, m/s²",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.25
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        2.25
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        6.25
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        7,
+        12.25
+       ],
+       [
+        8,
+        16
+       ]
+      ],
+      "nom": "a_n(v)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil radiusi 25 m bo‘lgan burilishdan 36 km/soat tezlik bilan o‘tmoqda. Uning markazga intilma tezlanishi qancha?",
+   "A": "4 m/s²",
+   "B": "51,84 m/s²",
+   "C": "16 m/s²",
+   "D": "0,4 m/s²",
+   "kalit": "A",
+   "izoh": "36 km/soat = 10 m/s, a_n = 100/25 = 4 m/s². 51,84 — km/soat m/s ga o‘tkazilmagan, 0,4 — v/R.",
+   "manba_bet": "44",
+   "tekshiruv": "(36/3.6)**2/25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Val minutiga 600 marta aylanadi. Val o‘qidan 10 cm uzoqlikdagi nuqtaning markazga intilma tezlanishi qancha (π = 3,14)?",
+   "A": "394 m/s²",
+   "B": "36 000 m/s²",
+   "C": "39,4 m/s²",
+   "D": "6,28 m/s²",
+   "kalit": "A",
+   "izoh": "ν = 600/60 = 10 s⁻¹, ω = 62,8 rad/s, a_n = ω²R ≈ 394 m/s². 6,28 — chiziqli tezlik, 36 000 — ayl/min o‘tkazilmagan.",
+   "manba_bet": "46",
+   "tekshiruv": "(2*3.14*600/60)**2*0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Disk 0,5 s davr bilan aylanmoqda. O‘qdan 20 cm uzoqlikdagi nuqtaning markazga intilma tezlanishi qancha (π² = 10)?",
+   "A": "8 m/s²",
+   "B": "2,5 m/s²",
+   "C": "32 m/s²",
+   "D": "16 m/s²",
+   "kalit": "C",
+   "izoh": "a_n = 4π²R/T² = 4·10·0,2/0,25 = 32 m/s². 16 — T² o‘rniga T olingan, 2,5 — chiziqli tezlik 2πR/T.",
+   "manba_bet": "44",
+   "tekshiruv": "4*10*0.2/0.5**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqta 6,28 s davr bilan aylana bo‘ylab 10 m/s tezlik bilan tekis harakatlanmoqda. Markazga intilma tezlanish qancha?",
+   "A": "10 m/s²",
+   "B": "100 m/s²",
+   "C": "1,59 m/s²",
+   "D": "62,8 m/s²",
+   "kalit": "A",
+   "izoh": "ω = 2π/T = 1 rad/s, a_n = ωv = 10 m/s². 62,8 — vT ko‘paytma, 100 — v² ni radiusga bo‘lmaslik.",
+   "manba_bet": "44",
+   "tekshiruv": "2*3.14/6.28*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil radiusi 50 m bo‘lgan burilishda 10 m/s tezlikka erishgan paytda tezligini 1,5 m/s² tezlanish bilan oshirmoqda. Shu paytdagi to‘la tezlanish qancha?",
+   "A": "2 m/s²",
+   "B": "2,5 m/s²",
+   "C": "3,5 m/s²",
+   "D": "0,5 m/s²",
+   "kalit": "B",
+   "izoh": "a_n = 100/50 = 2 m/s², a_t = 1,5 m/s², a = √(2² + 1,5²) = 2,5 m/s². 3,5 — oddiy yig‘indi, 2 — faqat a_n.",
+   "manba_bet": "55",
+   "tekshiruv": "((10**2/50)**2+1.5**2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki nuqta bir xil chiziqli tezlik bilan radiuslari 0,5 m va 2 m bo‘lgan aylanalar bo‘ylab harakatlanmoqda. Ularning markazga intilma tezlanishlari nisbati a₁/a₂ qancha?",
+   "A": "16",
+   "B": "4",
+   "C": "0,25",
+   "D": "2",
+   "kalit": "B",
+   "izoh": "v bir xil bo‘lsa, a_n = v²/R radiusga teskari proporsional: a₁/a₂ = R₂/R₁ = 4. 0,25 — nisbat teskari olingan.",
+   "manba_bet": "44",
+   "tekshiruv": "2/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqta 8 m/s tezlik bilan aylana bo‘ylab tekis harakatlanib, aylananing oltidan bir qismini (60°) bosib o‘tdi. Tezlik o‘zgarishi moduli qancha?",
+   "A": "0",
+   "B": "4 m/s",
+   "C": "8 m/s",
+   "D": "16 m/s",
+   "kalit": "C",
+   "izoh": "|Δv| = v√(2(1 − cos 60°)) = v√1 = 8 m/s. Tezlik vektorlari va Δv teng tomonli uchburchak hosil qiladi.",
+   "manba_bet": "45",
+   "tekshiruv": "8*(2*(1-0.5))**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiusi 1 m bo‘lgan aylana bo‘ylab tekis harakatlanayotgan nuqtaning markazga intilma tezlanishi 16 m/s². Uning burchak tezligi qancha?",
+   "A": "0,25 rad/s",
+   "B": "4 rad/s",
+   "C": "2 rad/s",
+   "D": "16 rad/s",
+   "kalit": "B",
+   "izoh": "a_n = ω²R dan ω = √(a_n/R) = 4 rad/s. 16 — ildiz chiqarilmagan, 0,25 — teskari qiymat.",
+   "manba_bet": "44",
+   "tekshiruv": "(16/1)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtaning chiziqli tezligi 2 marta ortdi, aylana radiusi esa 2 marta kamaydi. Markazga intilma tezlanish qanday o‘zgardi?",
+   "A": "16 marta ortdi",
+   "B": "4 marta ortdi",
+   "C": "8 marta ortdi",
+   "D": "2 marta ortdi",
+   "kalit": "C",
+   "izoh": "a_n = v²/R: v² 4 marta ortadi, R 2 marta kamayadi — jami 4·2 = 8 marta.",
+   "manba_bet": "44",
+   "tekshiruv": "2**2/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Aylana radiusi o‘zgarmay, nuqtaning aylanish davri 2 marta kamaydi. Markazga intilma tezlanish qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "2 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "4 marta kamayadi",
+   "kalit": "C",
+   "izoh": "a_n = 4π²R/T²; T 2 marta kamaysa, T² 4 marta kamayadi, a_n 4 marta ortadi.",
+   "manba_bet": "44",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Aylanish chastotasi 3 marta ortib, aylana radiusi 3 marta kamaydi. Markazga intilma tezlanish qanday o‘zgaradi?",
+   "A": "3 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "9 marta ortadi",
+   "D": "27 marta ortadi",
+   "kalit": "A",
+   "izoh": "a_n = 4π²ν²R: ν² 9 marta ortadi, R 3 marta kamayadi — 9/3 = 3 marta ortadi.",
+   "manba_bet": "44",
+   "tekshiruv": "3**2/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Aylanayotgan diskda o‘qdan 5 cm va 15 cm uzoqlikda ikki nuqta bor. Ikkinchi nuqtaning chiziqli tezligi va markazga intilma tezlanishi birinchinikiga nisbatan qanday?",
+   "A": "v bir xil, a_n 3 marta katta",
+   "B": "v 3 marta katta, a_n bir xil",
+   "C": "v ham, a_n ham 3 marta katta",
+   "D": "v 3 marta, a_n 9 marta katta",
+   "kalit": "C",
+   "izoh": "Diskda ω bir xil: v = ωR va a_n = ω²R ikkalasi ham R ga proporsional — 3 marta katta. 9 marta deyish ω umumiyligini unutishdan kelib chiqadi.",
+   "manba_bet": "46",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Jismning normal tezlanishi doimo nolga teng, tangensial tezlanishi esa noldan farqli. Jism qanday harakat qilmoqda?",
+   "A": "Aylana bo‘ylab tekis harakat",
+   "B": "To‘g‘ri chiziqli tekis harakat",
+   "C": "Egri chiziqli tekis harakat",
+   "D": "To‘g‘ri chiziqli o‘zgaruvchan harakat",
+   "kalit": "D",
+   "izoh": "a_n = 0 — tezlik yo‘nalishi o‘zgarmaydi (to‘g‘ri chiziq), a_t ≠ 0 — modul o‘zgaradi. Demak, to‘g‘ri chiziqli o‘zgaruvchan harakat.",
+   "manba_bet": "99",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda radiusi o‘zgarmas aylana bo‘ylab harakatlanayotgan nuqtaning chiziqli tezligi va markazga intilma tezlanishi keltirilgan. v = 5 m/s bo‘lganda a_n qancha bo‘ladi?",
+   "A": "12,5 m/s²",
+   "B": "50 m/s²",
+   "C": "32 m/s²",
+   "D": "30 m/s²",
+   "kalit": "B",
+   "izoh": "Jadvaldan R = v²/a_n = 0,5 m; v = 5 m/s da a_n = 25/0,5 = 50 m/s². 30 — bog‘lanishni chiziqli deb o‘ylash, 12,5 — R = 2 m deb olingan (v²/2).",
+   "manba_bet": "45",
+   "tekshiruv": "5**2/(3**2/18)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v, m/s",
+     "a_n, m/s²"
+    ],
+    "qatorlar": [
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      18
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqta radiusi 0,8 m bo‘lgan aylananing chorak qismini 0,5 s da tekis bosib o‘tdi. Uning markazga intilma tezlanishi qancha (π = 3,14)?",
+   "A": "31,6 m/s²",
+   "B": "126 m/s²",
+   "C": "2,5 m/s²",
+   "D": "7,9 m/s²",
+   "kalit": "D",
+   "izoh": "Chorak 0,5 s bo‘lsa, T = 2 s; a_n = 4π²R/T² = 4·9,86·0,8/4 ≈ 7,9 m/s². 126 — T = 0,5 s deb olingan, 2,5 — chiziqli tezlik.",
+   "manba_bet": "44",
+   "tekshiruv": "4*3.14**2*0.8/2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtaning burchak koordinatasi φ = 2 + 3t (rad), aylana radiusi 0,5 m. Markazga intilma tezlanish qancha?",
+   "A": "9 m/s²",
+   "B": "4,5 m/s²",
+   "C": "12,5 m/s²",
+   "D": "1,5 m/s²",
+   "kalit": "B",
+   "izoh": "φ = φ₀ + ωt dan ω = 3 rad/s, a_n = ω²R = 9·0,5 = 4,5 m/s². 1,5 — ωR, 12,5 — ω o‘rniga t = 1 s dagi φ = 5 olingan.",
+   "manba_bet": "44",
+   "tekshiruv": "3**2*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtaning markazga intilma tezlanishi 2 m/s², burchak tezligi 0,5 rad/s. Uning chiziqli tezligi qancha?",
+   "A": "8 m/s",
+   "B": "1 m/s",
+   "C": "0,25 m/s",
+   "D": "4 m/s",
+   "kalit": "D",
+   "izoh": "a_n = ωv dan v = a_n/ω = 4 m/s. 1 — a_n·ω, 8 — bu radius R = a_n/ω² (metrda).",
+   "manba_bet": "44",
+   "tekshiruv": "2/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqta aylana bo‘ylab 5 m/s tezlik bilan tekis harakatlanmoqda, markazga intilma tezlanishi 10 m/s². U aylananing yarmini qancha vaqtda bosib o‘tadi?",
+   "A": "3,14 s",
+   "B": "0,5 s",
+   "C": "0,79 s",
+   "D": "1,57 s",
+   "kalit": "D",
+   "izoh": "R = v²/a_n = 2,5 m, yarim aylana uzunligi πR ≈ 7,85 m, t = 7,85/5 ≈ 1,57 s. 3,14 s — to‘liq davr.",
+   "manba_bet": "44",
+   "tekshiruv": "3.14*(5**2/10)/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Gorizontal otilgan jism pastga tushgan sari tangensial tezlanish, normal tezlanish va traektoriyaning egrilik radiusi qanday o‘zgaradi?",
+   "A": "a_t kamayadi, a_n ortadi, egrilik radiusi kamayadi",
+   "B": "a_t va a_n o‘zgarmaydi, egrilik radiusi ortadi",
+   "C": "a_t ham, a_n ham ortadi, egrilik radiusi kamayadi",
+   "D": "a_t ortadi, a_n kamayadi, egrilik radiusi ortadi",
+   "kalit": "D",
+   "izoh": "Tezlik vertikalga yaqinlashgan sari g ning tezlik bo‘ylab tashkil etuvchisi (a_t) ortadi, perpendikulyar qismi (a_n) kamayadi; R = v²/a_n kattalashadi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Karusel 10 s da bir marta aylanadi. O‘qdan 5 m uzoqlikda o‘tirgan bolaning markazga intilma tezlanishi qancha (π = 3,14)?",
+   "A": "1,97 m/s²",
+   "B": "19,7 m/s²",
+   "C": "0,31 m/s²",
+   "D": "3,14 m/s²",
+   "kalit": "A",
+   "izoh": "a_n = 4π²R/T² = 4·9,86·5/100 ≈ 1,97 m/s². 3,14 m/s — chiziqli tezlik 2πR/T, 19,7 — T² o‘rniga T olingan.",
+   "manba_bet": "46",
+   "tekshiruv": "4*3.14**2*5/10**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda radiusi 8 m bo‘lgan aylana bo‘ylab harakatlanayotgan nuqta tezligining vaqtga bog‘lanishi tasvirlangan. t = 2 s paytdagi to‘la tezlanish qancha?",
+   "A": "2,8 m/s²",
+   "B": "0,5 m/s²",
+   "C": "2 m/s²",
+   "D": "4 m/s²",
+   "kalit": "A",
+   "izoh": "a_t = 8/4 = 2 m/s²; t = 2 s da v = 4 m/s, a_n = 16/8 = 2 m/s²; a = √(4 + 4) ≈ 2,8 m/s². 4 — oddiy yig‘indi, 2 — faqat bitta tashkil etuvchi.",
+   "manba_bet": "55",
+   "tekshiruv": "(2**2+(4**2/8)**2)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "nom": "v(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism gorizontal yo‘nalishda 10 m/s tezlik bilan otildi. Otilgandan 1 s o‘tgach uning normal tezlanishi qancha (g = 10 m/s²)?",
+   "A": "7,1 m/s²",
+   "B": "5 m/s²",
+   "C": "0",
+   "D": "10 m/s²",
+   "kalit": "A",
+   "izoh": "v_y = gt = 10 m/s, v = 10√2 m/s; a_n = gv₀/v = 100/14,1 ≈ 7,1 m/s². 10 m/s² — to‘la tezlanish g, normal tashkil etuvchi emas.",
+   "manba_bet": "55",
+   "tekshiruv": "10*10/(10**2+10**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism gorizontal yo‘nalishda 15 m/s tezlik bilan otildi. Otilgandan 2 s o‘tgach uning tangensial tezlanishi qancha (g = 10 m/s²)?",
+   "A": "10 m/s²",
+   "B": "8 m/s²",
+   "C": "20 m/s²",
+   "D": "6 m/s²",
+   "kalit": "B",
+   "izoh": "v_y = 20 m/s, v = 25 m/s; a_t = g·v_y/v = 10·20/25 = 8 m/s². 6 — bu a_n = gv₀/v.",
+   "manba_bet": "55",
+   "tekshiruv": "10*20/(15**2+20**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta nuqtaning aylana radiusi va aylanish davri keltirilgan. Qaysi nuqtaning markazga intilma tezlanishi eng katta?",
+   "A": "4-nuqta",
+   "B": "2-nuqta",
+   "C": "1-nuqta",
+   "D": "3-nuqta",
+   "kalit": "D",
+   "izoh": "a_n = 4π²R/T², ya’ni R/T² ga proporsional: 1; 0,5; 3; 1. Eng kattasi — 3-nuqta. 4-nuqtaning radiusi katta, ammo davri ham katta.",
+   "manba_bet": "44",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Nuqta",
+     "R, m",
+     "T, s"
+    ],
+    "qatorlar": [
+     [
+      "1-nuqta",
+      1,
+      1
+     ],
+     [
+      "2-nuqta",
+      2,
+      2
+     ],
+     [
+      "3-nuqta",
+      3,
+      1
+     ],
+     [
+      "4-nuqta",
+      4,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqta radiusi 2 m bo‘lgan aylana bo‘ylab 4 m/s tezlik bilan tekis harakatlanmoqda. Aylananing chorak qismini bosib o‘tish vaqtidagi o‘rtacha tezlanish moduli qancha?",
+   "A": "5,1 m/s²",
+   "B": "8 m/s²",
+   "C": "7,2 m/s²",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "|Δv| = v√2 ≈ 5,66 m/s, Δt = (πR/2)/v ≈ 0,785 s, o‘rtacha tezlanish ≈ 7,2 m/s². 8 m/s² — oniy a_n, 5,1 — Δv o‘rniga v olingan.",
+   "manba_bet": "45",
+   "tekshiruv": "4*2**0.5/((3.14159*2/2)/4)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda radiusi 0,5 m bo‘lgan aylana bo‘ylab tekis harakatlanayotgan nuqta burchak koordinatasining vaqtga bog‘lanishi tasvirlangan. Markazga intilma tezlanish qancha?",
+   "A": "2 m/s²",
+   "B": "8 m/s²",
+   "C": "4 m/s²",
+   "D": "1 m/s²",
+   "kalit": "A",
+   "izoh": "Grafik qiyaligi ω = 8/4 = 2 rad/s, a_n = ω²R = 4·0,5 = 2 m/s². 1 — ωR (chiziqli tezlik), 4 — R ga ko‘paytirilmagan ω².",
+   "manba_bet": "44",
+   "tekshiruv": "(8/4)**2*0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "φ, rad",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "nom": "φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ventilyator minutiga 1 200 marta aylanadi, parragining uzunligi 15 cm. Parrak uchining markazga intilma tezlanishi qancha?",
+   "A": "18,8 m/s²",
+   "B": "2 370 m/s²",
+   "C": "8,5·10⁶ m/s²",
+   "D": "237 m/s²",
+   "kalit": "B",
+   "izoh": "ν = 20 s⁻¹, a_n = 4π²ν²R = 4·9,87·400·0,15 ≈ 2 370 m/s². 18,8 m/s — chiziqli tezlik, 8,5·10⁶ — ayl/min s⁻¹ ga o‘tkazilmagan.",
+   "manba_bet": "46",
+   "tekshiruv": "4*pi**2*20**2*0.15"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Aylana radiusi o‘zgarmay, nuqtaning chiziqli tezligi 20 % ga ortdi. Markazga intilma tezlanish necha foizga ortadi?",
+   "A": "21 %",
+   "B": "40 %",
+   "C": "44 %",
+   "D": "20 %",
+   "kalit": "C",
+   "izoh": "a_n ∝ v²: 1,2² = 1,44, ya’ni 44 % ga ortadi. 40 % — 20 % ni ikkiga ko‘paytirish xatosi.",
+   "manba_bet": "44",
+   "tekshiruv": "(1.2**2-1)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqta radiusi 1 m bo‘lgan aylana bo‘ylab tinch holatdan 2 m/s² tangensial tezlanish bilan harakatlana boshladi. Qancha vaqtdan keyin normal tezlanish tangensial tezlanishga tenglashadi?",
+   "A": "2 s",
+   "B": "1 s",
+   "C": "0,71 s",
+   "D": "0,5 s",
+   "kalit": "C",
+   "izoh": "v = a_t·t, a_n = v²/R = 4t² = 2 → t = √0,5 ≈ 0,71 s. 0,5 s — ildiz chiqarilmagan qiymat.",
+   "manba_bet": "55",
+   "tekshiruv": "(2*1)**0.5/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Egri chiziqli harakatda tangensial va normal tezlanishlar teng bo‘lgan paytda to‘la tezlanish tezlik bilan qanday burchak hosil qiladi?",
+   "A": "90°",
+   "B": "45°",
+   "C": "0°",
+   "D": "60°",
+   "kalit": "B",
+   "izoh": "a_t tezlik bo‘ylab, a_n unga perpendikulyar; ular teng bo‘lsa, to‘la tezlanish ular orasidagi to‘g‘ri burchakni teng ikkiga bo‘ladi — 45°.",
+   "manba_bet": "55",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki aylana bo‘ylab harakatlanayotgan nuqtalar markazga intilma tezlanishining chiziqli tezlikka bog‘lanishi tasvirlangan. Aylanalar radiuslari nisbati R₂/R₁ qancha?",
+   "A": "2",
+   "B": "16",
+   "C": "0,25",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "v = 4 m/s da a₁ = 16, a₂ = 4 m/s²; R = v²/a_n: R₁ = 1 m, R₂ = 4 m, nisbat 4. 0,25 — tezlanishlar nisbati bilan adashtirish.",
+   "manba_bet": "45",
+   "tekshiruv": "(4**2/4)/(4**2/16)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v, m/s",
+    "y": "a_n, m/s²",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        0.25
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1.5,
+        2.25
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2.5,
+        6.25
+       ],
+       [
+        3,
+        9
+       ],
+       [
+        3.5,
+        12.25
+       ],
+       [
+        4,
+        16
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.25
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        2.25
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tekis aylanayotgan nuqtaning tezligi 6 m/s. U aylananing uchdan bir qismini (120°) bosib o‘tganda tezlik o‘zgarishi moduli qancha?",
+   "A": "6 m/s",
+   "B": "12 m/s",
+   "C": "10,4 m/s",
+   "D": "3 m/s",
+   "kalit": "C",
+   "izoh": "|Δv| = v√(2(1 − cos 120°)) = v√3 ≈ 10,4 m/s. 6 m/s — 60° ga, 12 m/s — yarim aylanishga tegishli.",
+   "manba_bet": "45",
+   "tekshiruv": "6*(2*(1+0.5))**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘zgarmas tezlik bilan turli aylanalar bo‘ylab harakatlanayotgan nuqta markazga intilma tezlanishining aylana radiusiga bog‘lanishi tasvirlangan. Nuqtaning tezligi qancha?",
+   "A": "16 m/s",
+   "B": "2 m/s",
+   "C": "4 m/s",
+   "D": "8 m/s",
+   "kalit": "C",
+   "izoh": "Istalgan nuqtadan: R = 2 m da a_n = 8 m/s², v = √(a_nR) = 4 m/s. 16 — ildiz chiqarilmagan a_nR, 8 — bitta qiymatni o‘qib qolish.",
+   "manba_bet": "44",
+   "tekshiruv": "(8*2)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "R, m",
+    "y": "a_n, m/s²",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        16
+       ],
+       [
+        1.5,
+        10.67
+       ],
+       [
+        2,
+        8
+       ],
+       [
+        3,
+        5.33
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        3.2
+       ],
+       [
+        6,
+        2.67
+       ],
+       [
+        8,
+        2
+       ]
+      ],
+      "nom": "a_n(R)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Avtomobil radiusi 50 m bo‘lgan burilishda tezligini 5 s da 10 m/s dan 20 m/s gacha tekis oshirdi. Shu vaqt oxiridagi to‘la tezlanish qancha?",
+   "A": "2 m/s²",
+   "B": "8,2 m/s²",
+   "C": "6 m/s²",
+   "D": "10 m/s²",
+   "kalit": "B",
+   "izoh": "a_t = 10/5 = 2 m/s², oxirida a_n = 400/50 = 8 m/s², a = √(4 + 64) ≈ 8,2 m/s². 10 — oddiy yig‘indi, 6 — ayirma.",
+   "manba_bet": "55",
+   "tekshiruv": "(2**2+(20**2/50)**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqtaning markazga intilma tezlanishi o‘zgarmagan holda aylana radiusi 4 marta oshirildi. Aylanish davri qanday o‘zgargan?",
+   "A": "O‘zgarmagan",
+   "B": "2 marta ortgan",
+   "C": "4 marta ortgan",
+   "D": "2 marta kamaygan",
+   "kalit": "B",
+   "izoh": "a_n = 4π²R/T² o‘zgarmasa, T² ∝ R, ya’ni T ∝ √R: davr √4 = 2 marta ortgan.",
+   "manba_bet": "44",
+   "tekshiruv": "4**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 0,2 m bo‘lgan g‘ildirak 10 s da 25 marta tekis aylandi. G‘ildirak gardishidagi nuqtaning markazga intilma tezlanishi qancha?",
+   "A": "49,3 m/s²",
+   "B": "3,14 m/s²",
+   "C": "24,7 m/s²",
+   "D": "197 m/s²",
+   "kalit": "A",
+   "izoh": "ν = 25/10 = 2,5 s⁻¹, a_n = 4π²ν²R = 4·9,87·6,25·0,2 ≈ 49,3 m/s². 197 — ν = 5 s⁻¹ deb olingan, 3,14 m/s — chiziqli tezlik.",
+   "manba_bet": "46",
+   "tekshiruv": "4*pi**2*2.5**2*0.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism gorizontal yo‘nalishda 15 m/s tezlik bilan otildi. Qancha vaqtdan keyin uning tangensial va normal tezlanishlari tenglashadi (g = 10 m/s²)?",
+   "A": "1 s",
+   "B": "2,1 s",
+   "C": "3 s",
+   "D": "1,5 s",
+   "kalit": "D",
+   "izoh": "a_t = a_n bo‘lishi uchun tezlik gorizontga 45° og‘ishi, ya’ni v_y = v₀ bo‘lishi kerak: t = v₀/g = 1,5 s.",
+   "manba_bet": "55",
+   "tekshiruv": "15/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqta aylana bo‘ylab 3 m/s tezlik bilan tekis harakatlanib, 2 s da 1 rad burchakka burildi. Markazga intilma tezlanish qancha?",
+   "A": "4,5 m/s²",
+   "B": "0,75 m/s²",
+   "C": "6 m/s²",
+   "D": "1,5 m/s²",
+   "kalit": "D",
+   "izoh": "ω = Δφ/Δt = 0,5 rad/s, a_n = ωv = 1,5 m/s². 6 — ω o‘rniga 2 rad/s (Δt/Δφ) olingan, 4,5 — v²/2.",
+   "manba_bet": "44",
+   "tekshiruv": "1/2*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki nuqta bir xil davr bilan aylanmoqda, birinchisining markazga intilma tezlanishi ikkinchisinikidan 4 marta katta. Ularning chiziqli tezliklari nisbati v₁/v₂ qancha?",
+   "A": "4",
+   "B": "1",
+   "C": "16",
+   "D": "2",
+   "kalit": "A",
+   "izoh": "T bir xil — ω bir xil; a_n = ωv dan v ∝ a_n, nisbat 4. 2 — a_n = v²/R dan R ni bir xil deb olish xatosi.",
+   "manba_bet": "44",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 0,5 m bo‘lgan aylana bo‘ylab harakatlanayotgan nuqtaning tezligi 2 m/s dan 4 m/s gacha ortdi. Markazga intilma tezlanish qanchaga ortdi?",
+   "A": "4 m/s²",
+   "B": "8 m/s²",
+   "C": "16 m/s²",
+   "D": "24 m/s²",
+   "kalit": "D",
+   "izoh": "a₁ = 4/0,5 = 8 m/s², a₂ = 16/0,5 = 32 m/s², farq 24 m/s². 8 — (Δv)²/R, 4 — Δv/R, 16 — R ga bo‘linmagan v₂².",
+   "manba_bet": "44",
+   "tekshiruv": "4**2/0.5-2**2/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism gorizontal yo‘nalishda 10 m/s tezlik bilan otildi. Otilgandan 1 s o‘tgach traektoriyaning egrilik radiusi qancha (g = 10 m/s²)?",
+   "A": "20 m",
+   "B": "10 m",
+   "C": "14,1 m",
+   "D": "28,3 m",
+   "kalit": "D",
+   "izoh": "v² = 200 m²/s², a_n = gv₀/v ≈ 7,07 m/s², R = v²/a_n ≈ 28,3 m. 20 — a_n o‘rniga g olingan, 10 — otilish nuqtasidagi radius.",
+   "manba_bet": "55",
+   "tekshiruv": "200/(10*10/200**0.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism gorizontal yo‘nalishda 20 m/s tezlik bilan otildi. Qancha vaqtdan keyin traektoriyaning egrilik radiusi otilish nuqtasidagiga qaraganda 8 marta ortadi (g = 10 m/s²)?",
+   "A": "2 s",
+   "B": "4 s",
+   "C": "3,46 s",
+   "D": "1,73 s",
+   "kalit": "C",
+   "izoh": "R = v³/(v₀g), R₀ = v₀²/g, nisbat (v/v₀)³ = 8 → v = 2v₀, v_y = √3·v₀ ≈ 34,6 m/s, t ≈ 3,46 s. 4 s — nisbatni (v/v₀)² deb olish natijasi.",
+   "manba_bet": "55",
+   "tekshiruv": "3**0.5*20/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqta aylana bo‘ylab tekis harakatlanmoqda. Aylananing yarmini bosib o‘tish vaqtidagi o‘rtacha tezlanish modulining markazga intilma tezlanishga nisbati qancha?",
+   "A": "0,5",
+   "B": "1",
+   "C": "0",
+   "D": "0,64",
+   "kalit": "D",
+   "izoh": "|Δv| = 2v, Δt = πR/v, o‘rtacha tezlanish 2v²/(πR) = (2/π)·a_n ≈ 0,64·a_n. 0 — Δv ni nol deb olish (u to‘liq aylanishga tegishli).",
+   "manba_bet": "45",
+   "tekshiruv": "2/pi"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqta radiusi 2 m bo‘lgan aylana bo‘ylab tinch holatdan 1 m/s² tangensial tezlanish bilan harakatlana boshladi. Birinchi to‘liq aylanish oxirida a_n/a_t nisbat qancha?",
+   "A": "1",
+   "B": "25,1",
+   "C": "6,3",
+   "D": "12,6",
+   "kalit": "D",
+   "izoh": "v² = 2a_t·2πR, a_n = v²/R = 4πa_t, nisbat 4π ≈ 12,6. 6,3 — v² = a_t·s deb olingan, 25,1 — yo‘l o‘rniga 2s olingan.",
+   "manba_bet": "55",
+   "tekshiruv": "4*pi"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqta aylana bo‘ylab tinch holatdan o‘zgarmas tangensial tezlanish bilan harakatlana boshladi. Radius qanday burchakka burilganda to‘la tezlanish tezlik bilan 45° burchak hosil qiladi?",
+   "A": "0,5 rad",
+   "B": "2 rad",
+   "C": "1 rad",
+   "D": "π/4 rad",
+   "kalit": "A",
+   "izoh": "45° bo‘lishi uchun a_n = a_t: v²/R = a_t, v² = 2a_tRφ dan 2φ = 1, φ = 0,5 rad. π/4 — burchaklarni chalkashtirish.",
+   "manba_bet": "55",
+   "tekshiruv": "0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Aylanayotgan disk chekkasidagi nuqtaning tezligi 6 m/s, chekkadan markazga 10 cm yaqinroq nuqtaning tezligi 4 m/s. Disk chekkasidagi nuqtaning markazga intilma tezlanishi qancha?",
+   "A": "360 m/s²",
+   "B": "53,3 m/s²",
+   "C": "120 m/s²",
+   "D": "80 m/s²",
+   "kalit": "C",
+   "izoh": "ω bir xil: 6/R = 4/(R − 0,1) → R = 0,3 m, a_n = 36/0,3 = 120 m/s². 360 — R = 0,1 m deb olingan, 80 — ichki nuqtaning tezlanishi (16/0,2).",
+   "manba_bet": "46",
+   "tekshiruv": "6**2/0.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda radiusi 2 m bo‘lgan aylana bo‘ylab harakatlanayotgan nuqta tezligining vaqtga bog‘lanishi tasvirlangan. t = 1 s va t = 4 s paytlardagi to‘la tezlanishlar mos ravishda qancha?",
+   "A": "2,8 m/s² va 8 m/s²",
+   "B": "2,8 m/s² va 0",
+   "C": "2 m/s² va 8 m/s²",
+   "D": "2 m/s² va 0",
+   "kalit": "A",
+   "izoh": "t = 1 s: v = 2 m/s, a_n = 2, a_t = 2, a ≈ 2,8 m/s². t = 4 s: tezlik o‘zgarmas, a_t = 0, lekin a_n = 16/2 = 8 m/s² — nol emas.",
+   "manba_bet": "55",
+   "tekshiruv": "(2**2+(2**2/2)**2)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        4
+       ]
+      ],
+      "nom": "v(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis aylanayotgan nuqtaning radiusi qanday burchakka burilganda tezlik o‘zgarishi moduli tezlik moduliga teng bo‘ladi?",
+   "A": "45°",
+   "B": "90°",
+   "C": "60°",
+   "D": "30°",
+   "kalit": "C",
+   "izoh": "v√(2(1 − cos Δφ)) = v → 1 − cos Δφ = 0,5 → Δφ = 60°. 90° da |Δv| = v√2 bo‘ladi.",
+   "manba_bet": "45",
+   "tekshiruv": "60"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Egri chiziqli harakat haqidagi qaysi tasdiq **noto‘g‘ri**?",
+   "A": "Tekis aylanma harakatda tezlik moduli o‘zgarmagani uchun tezlanish nolga teng",
+   "B": "Bir diskda markazga intilma tezlanish o‘qdan uzoqlashgan sari ortadi",
+   "C": "Tekis aylanma harakatda a_n chiziqli tezlikka perpendikulyar",
+   "D": "To‘liq aylanishdan keyin tezlik o‘zgarishi nolga teng",
+   "kalit": "A",
+   "izoh": "Tezlik yo‘nalishi o‘zgargani uchun a_n = v²/R ≠ 0 — bu qo‘llanmadagi «Adashmang!» ogohlantirishi. Qolgan tasdiqlar to‘g‘ri.",
+   "manba_bet": "46",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Velosipedchi radiusi 40 m bo‘lgan yoy bo‘ylab 10 m/s tezlik bilan harakatlanib, tormozlay boshladi: tangensial tezlanish 1,5 m/s². Qancha vaqtdan keyin to‘la tezlanish 2,5 m/s² ga teng bo‘ladi?",
+   "A": "0,35 s",
+   "B": "1,33 s",
+   "C": "2,45 s",
+   "D": "0,70 s",
+   "kalit": "D",
+   "izoh": "a_n = √(2,5² − 1,5²) = 2 m/s², v = √(a_nR) = √80 ≈ 8,94 m/s, t = (10 − 8,94)/1,5 ≈ 0,70 s. 2,45 s — a_n = 1 m/s² deb olingan.",
+   "manba_bet": "55",
+   "tekshiruv": "(10-80**0.5)/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism gorizontal yo‘nalishda 10 m/s tezlik bilan otildi. Qancha vaqtdan keyin uning tangensial tezlanishi 0,6g ga teng bo‘ladi (g = 10 m/s²)?",
+   "A": "0,45 s",
+   "B": "0,75 s",
+   "C": "0,6 s",
+   "D": "1,33 s",
+   "kalit": "B",
+   "izoh": "a_t = g·v_y/v = 0,6g → v_y/v = 0,6, v₀/v = 0,8 → v = 12,5 m/s, v_y = 7,5 m/s, t = 0,75 s. 0,6 s — v_y = 0,6v₀ deb olish xatosi.",
+   "manba_bet": "55",
+   "tekshiruv": "0.75*10/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda radiusi 5 m bo‘lgan aylana bo‘ylab harakatlanayotgan nuqta tezligining vaqtga bog‘lanishi keltirilgan. t = 2 s paytdagi to‘la tezlanish qancha?",
+   "A": "2 m/s²",
+   "B": "7,2 m/s²",
+   "C": "9,2 m/s²",
+   "D": "7,5 m/s²",
+   "kalit": "D",
+   "izoh": "a_t = 2 m/s², t = 2 s da a_n = 36/5 = 7,2 m/s², a = √(4 + 51,84) ≈ 7,5 m/s². 7,2 — faqat a_n, 9,2 — oddiy yig‘indi.",
+   "manba_bet": "55",
+   "tekshiruv": "(2**2+(6**2/5)**2)**0.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "v, m/s"
+    ],
+    "qatorlar": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqtaning markazga intilma tezlanishi 2 marta ortdi, chiziqli tezligi esa 2 marta kamaydi. Aylana radiusi qanday o‘zgargan?",
+   "A": "8 marta ortgan",
+   "B": "8 marta kamaygan",
+   "C": "4 marta kamaygan",
+   "D": "2 marta kamaygan",
+   "kalit": "B",
+   "izoh": "R = v²/a_n: v² 4 marta kamayadi, a_n 2 marta ortadi — R 4·2 = 8 marta kamaygan.",
+   "manba_bet": "44",
+   "tekshiruv": "2*2**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda radiusi 18 m bo‘lgan aylana bo‘ylab tormozlanayotgan nuqta tezligining vaqtga bog‘lanishi tasvirlangan. Qaysi paytda tangensial va normal tezlanishlar modullari tenglashadi?",
+   "A": "3 s",
+   "B": "4,5 s",
+   "C": "1,5 s",
+   "D": "6 s",
+   "kalit": "A",
+   "izoh": "a_t = 12/6 = 2 m/s²; a_n = v²/18 = 2 → v = 6 m/s, grafikdan bu t = 3 s. 6 s da v = 0, a_n = 0.",
+   "manba_bet": "55",
+   "tekshiruv": "(12-(2*18)**0.5)/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        12
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "v(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Aylanayotgan diskda o‘qdan 20 cm uzoqlikdagi nuqtaning markazga intilma tezlanishi 8 m/s². O‘qdan 50 cm uzoqlikdagi nuqtaning chiziqli tezligi qancha?",
+   "A": "3,2 m/s",
+   "B": "20 m/s",
+   "C": "6,3 m/s",
+   "D": "1,3 m/s",
+   "kalit": "A",
+   "izoh": "ω² = 8/0,2 = 40, ω ≈ 6,32 rad/s, v = ω·0,5 ≈ 3,2 m/s. 1,3 — birinchi nuqtaning tezligi, 20 — ikkinchi nuqtaning a_n qiymati.",
+   "manba_bet": "46",
+   "tekshiruv": "(8/0.2)**0.5*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism 20 m balandlikdan gorizontal yo‘nalishda 10 m/s tezlik bilan otildi. Yerga tushish paytida uning normal tezlanishi qancha (g = 10 m/s²)?",
+   "A": "10 m/s²",
+   "B": "4,5 m/s²",
+   "C": "2,2 m/s²",
+   "D": "8,9 m/s²",
+   "kalit": "B",
+   "izoh": "v_y = √(2gh) = 20 m/s, v = √500 ≈ 22,4 m/s, a_n = gv₀/v ≈ 4,5 m/s². 8,9 — bu a_t = gv_y/v.",
+   "manba_bet": "55",
+   "tekshiruv": "10*10/(10**2+2*10*20)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism 45 m balandlikdan gorizontal yo‘nalishda 15 m/s tezlik bilan otildi. Yerga tushish paytida tangensial tezlanishning normal tezlanishga nisbati qancha (g = 10 m/s²)?",
+   "A": "0,5",
+   "B": "4",
+   "C": "2",
+   "D": "1",
+   "kalit": "C",
+   "izoh": "a_t/a_n = v_y/v₀ = tg α; v_y = √(2gh) = 30 m/s, nisbat 30/15 = 2. 0,5 — nisbat teskari olingan.",
+   "manba_bet": "55",
+   "tekshiruv": "(2*10*45)**0.5/15"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis aylanayotgan nuqtaning tezlik vektori 0,5 s da 90° ga burildi, shu vaqtdagi tezlik o‘zgarishi moduli 2,83 m/s. Markazga intilma tezlanish qancha?",
+   "A": "4 m/s²",
+   "B": "6,28 m/s²",
+   "C": "5,66 m/s²",
+   "D": "12,6 m/s²",
+   "kalit": "B",
+   "izoh": "|Δv| = v√2 → v = 2 m/s; ω = (π/2)/0,5 = π rad/s; a_n = ωv ≈ 6,28 m/s². 5,66 — o‘rtacha tezlanish Δv/Δt, oniy a_n emas.",
+   "manba_bet": "44",
+   "tekshiruv": "pi*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil uchun ruxsat etilgan markazga intilma tezlanish 4 m/s². Radiuslari 40 m va 90 m bo‘lgan ikki burilishdagi eng katta ruxsat etilgan tezliklar farqi qancha?",
+   "A": "14,1 m/s",
+   "B": "19,0 m/s",
+   "C": "6,3 m/s",
+   "D": "2,5 m/s",
+   "kalit": "C",
+   "izoh": "v = √(a_nR): √160 ≈ 12,65 m/s va √360 ≈ 18,97 m/s, farq ≈ 6,3 m/s. 14,1 — radiuslar farqidan hisoblangan √(4·50), 19,0 — faqat ikkinchi tezlik.",
+   "manba_bet": "44",
+   "tekshiruv": "(4*90)**0.5-(4*40)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Birinchi nuqta radiusi 1 m bo‘lgan aylana bo‘ylab 2 m/s tezlik bilan, ikkinchisi radiusi 4 m bo‘lgan aylana bo‘ylab xuddi shunday davr bilan tekis harakatlanmoqda. Ikkinchi nuqtaning markazga intilma tezlanishi qancha?",
+   "A": "1 m/s²",
+   "B": "16 m/s²",
+   "C": "4 m/s²",
+   "D": "64 m/s²",
+   "kalit": "B",
+   "izoh": "Davr bir xil — ω bir xil: ω = 2/1 = 2 rad/s, a₂ = ω²R₂ = 16 m/s². 1 — tezlikni bir xil deb olish (v²/R₂), 64 — R₂ ni kvadratga oshirish.",
+   "manba_bet": "44",
+   "tekshiruv": "(2/1)**2*4"
+  }
+ ]
+}

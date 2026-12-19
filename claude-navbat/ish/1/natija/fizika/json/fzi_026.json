@@ -1,0 +1,1677 @@
+{
+ "mavzu_id": 704,
+ "mavzu_kodi": "fzi_026",
+ "mavzu": "Yerning sun’iy yo‘ldoshlari",
+ "bolim": "DINAMIKA ASOSLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 2.6-mavzu «Sun’iy yo‘ldoshlar. Birinchi va ikkinchi kosmik tezliklar» (92–96-betlar)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday tezliklar kosmik tezliklar deyiladi?",
+   "A": "Yorug‘lik tezligiga yaqin bo‘lgan barcha tezliklar",
+   "B": "Jism orbita bo‘ylab harakatlana boshlaydigan tezlikdan boshlab unga beriladigan tezliklar",
+   "C": "Jism Yer sirtiga qaytib tushadigan barcha tezliklar",
+   "D": "Raketa atmosferadan chiqqan paytdagi har qanday tezliklar",
+   "kalit": "B",
+   "izoh": "Qo‘llanmadagi ta’rifga ko‘ra, jism Yer atrofida orbita bo‘ylab harakatlana boshlaydigan tezlikdan boshlab beriladigan tezliklar kosmik tezliklar deyiladi. Qolgan variantlarda bu chegara yo‘q.",
+   "manba_bet": "92",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aylana orbitadagi sun’iy yo‘ldoshni orbitada qanday kuch ushlab turadi?",
+   "A": "Havoning qarshilik kuchi",
+   "B": "Raketa dvigatelining tortish kuchi",
+   "C": "Faqat Yerning tortishish kuchi",
+   "D": "Yo‘ldoshning og‘irlik kuchiga teskari markazdan qochma kuch",
+   "kalit": "C",
+   "izoh": "Yo‘ldoshga faqat Yerning tortishish kuchi ta’sir qiladi va u markazga intilma tezlanish beradi. Dvigatel orbitada ishlamaydi, atmosfera esa deyarli yo‘q.",
+   "manba_bet": "92",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Planeta atrofida r radiusli aylana orbita bo‘ylab harakatlanayotgan yo‘ldoshning tezligi qaysi formula bilan topiladi?",
+   "A": "v = √(GMr)",
+   "B": "v = √(2GM/r)",
+   "C": "v = √(G/(Mr))",
+   "D": "v = √(GM/r)",
+   "kalit": "D",
+   "izoh": "mv²/r = GMm/r² tenglikdan v = √(GM/r). √(2GM/r) — ikkinchi kosmik tezlik; qolgan ikkitasi o‘lcham jihatidan ham tezlik bermaydi.",
+   "manba_bet": "93",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Birinchi kosmik tezlik planeta sirtidagi erkin tushish tezlanishi g va planeta radiusi R orqali qanday ifodalanadi?",
+   "A": "v₁ = √(2gR)",
+   "B": "v₁ = √(g/R)",
+   "C": "v₁ = √(gR)",
+   "D": "v₁ = √(R/g)",
+   "kalit": "C",
+   "izoh": "Sirt yaqinida markazga intilma tezlanish g ga teng: v₁²/R = g, bundan v₁ = √(gR). √(2gR) — ikkinchi kosmik tezlik.",
+   "manba_bet": "93",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikkinchi kosmik tezlik planeta massasi M va radiusi R orqali qaysi formula bilan topiladi?",
+   "A": "v₂ = 2√(GM/R)",
+   "B": "v₂ = √(2GM/R)",
+   "C": "v₂ = √(GM/R)",
+   "D": "v₂ = √(GM/2R)",
+   "kalit": "B",
+   "izoh": "mv₂²/2 = GMm/R shartidan v₂ = √(2GM/R). √(GM/R) — birinchi kosmik tezlik, 2√(GM/R) esa «ikki marta katta» degan xatodan kelib chiqadi.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikkinchi kosmik tezlik yana qanday nom bilan ataladi?",
+   "A": "Parabolik tezlik",
+   "B": "Aylanma tezlik",
+   "C": "Giperbolik tezlik",
+   "D": "Elliptik tezlik",
+   "kalit": "A",
+   "izoh": "Ikkinchi kosmik tezlikda jism parabola bo‘ylab harakatlanadi, shuning uchun u parabolik tezlik ham deyiladi.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Jism Quyoshning tortishish maydonini ham yengib, Quyosh sistemasini tark etishi uchun Yerda berilishi zarur bo‘lgan eng kichik tezlik qanday ataladi?",
+   "A": "Ikkinchi kosmik tezlik",
+   "B": "Parabolik tezlik",
+   "C": "Uchinchi kosmik tezlik",
+   "D": "Birinchi kosmik tezlik",
+   "kalit": "C",
+   "izoh": "Quyosh sistemasini tark etish uchun uchinchi kosmik tezlik (≈ 16,7 km/s) kerak. Ikkinchi kosmik tezlik faqat Yerning tortishish maydonini yengishga yetadi.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yer sirti yaqinidagi nuqtadan gorizontal yo‘nalishda aynan birinchi kosmik tezlik bilan uchirilgan jism qanday traektoriya bo‘ylab harakatlanadi?",
+   "A": "Yer fokusida bo‘lgan ellips",
+   "B": "Markazida Yer bo‘lgan aylana",
+   "C": "Parabola",
+   "D": "Giperbola",
+   "kalit": "B",
+   "izoh": "v = v₁ bo‘lsa, jism markazi Yerda bo‘lgan aylana orbita bo‘ylab harakatlanadi. Ellips v₁ < v < v₂ da hosil bo‘ladi.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yer yaqinidan gorizontal uchirilgan jism tezligi birinchi kosmik tezlikdan katta, ikkinchisidan kichik bo‘lsa, uning traektoriyasi qanday bo‘ladi?",
+   "A": "Ellips, Yer uning bitta fokusida",
+   "B": "Parabola, jism Yerdan uzoqlashadi",
+   "C": "Jism Yerga qaytib tushadi",
+   "D": "Aylana, markazida Yer",
+   "kalit": "A",
+   "izoh": "v₁ < v < v₂ bo‘lsa, traektoriya ellips, Yer uning fokuslaridan birida yotadi; jism Yerga tushmaydi.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yer yaqinidan uchirilgan jism tezligi ikkinchi kosmik tezlikdan katta bo‘lsa, u qanday traektoriya bo‘ylab harakatlanadi?",
+   "A": "Giperbola",
+   "B": "Parabola",
+   "C": "Ellips",
+   "D": "Aylana",
+   "kalit": "A",
+   "izoh": "v > v₂ da traektoriya giperbola. Parabola faqat v aynan v₂ ga teng bo‘lganda hosil bo‘ladi.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yer sirtidan h balandlikda aylanayotgan yo‘ldosh orbitasining radiusi nimaga teng?",
+   "A": "Faqat Yer radiusiga",
+   "B": "Faqat yo‘ldoshning balandligiga",
+   "C": "Yer radiusi bilan balandlik yig‘indisiga",
+   "D": "Yer radiusi bilan balandlik ayirmasiga",
+   "kalit": "C",
+   "izoh": "Orbita radiusi Yer markazidan o‘lchanadi: r = R + h. Faqat h ni olish — qo‘llanma ogohlantirgan tipik xato.",
+   "manba_bet": "93",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "h balandlikda vₕ tezlik bilan aylanayotgan yo‘ldoshning aylanish davri qaysi formula bilan topiladi?",
+   "A": "T = 2π(R + h)/vₕ",
+   "B": "T = π(R + h)/vₕ",
+   "C": "T = 2πh/vₕ",
+   "D": "T = vₕ/(2π(R + h))",
+   "kalit": "A",
+   "izoh": "Davr — orbitani bir marta aylanib chiqish vaqti: aylana uzunligi 2π(R + h) ni tezlikka bo‘lamiz. 2πh/vₕ da orbita radiusi noto‘g‘ri olingan.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yo‘ldoshning aylanish chastotasi ν ning SI dagi birligi qaysi?",
+   "A": "rad·s",
+   "B": "m/s",
+   "C": "s",
+   "D": "1/s",
+   "kalit": "D",
+   "izoh": "Chastota davrga teskari kattalik: ν = 1/T, birligi 1/s. Sekund — davrning birligi.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yu. Gagarin «Vostok» kosmik kemasida birinchi bo‘lib Yer atrofini qachon aylanib chiqqan?",
+   "A": "1961-yil 2-yanvarda",
+   "B": "1959-yil 2-yanvarda",
+   "C": "1961-yil 12-aprelda",
+   "D": "1957-yil 4-oktabrda",
+   "kalit": "C",
+   "izoh": "Qo‘llanmada 1961-yil 12-aprel ko‘rsatilgan. 1959-yil 2-yanvar — ikkinchi kosmik tezlikka birinchi marta erishilgan sana.",
+   "manba_bet": "96",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikkinchi kosmik tezlikka birinchi marta qachon erishilgan?",
+   "A": "1969-yil 2-yanvarda",
+   "B": "1961-yil 12-aprelda",
+   "C": "1957-yil 12-aprelda",
+   "D": "1959-yil 2-yanvarda",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra ikkinchi kosmik tezlikka 1959-yil 2-yanvarda erishilgan. 1961-yil 12-aprel — Gagarin parvozi sanasi.",
+   "manba_bet": "96",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Aylana orbitadagi yo‘ldoshning tezligi qaysi kattalikka bog‘liq emas?",
+   "A": "Yo‘ldoshning balandligiga",
+   "B": "Orbita radiusiga",
+   "C": "Planetaning massasiga",
+   "D": "Yo‘ldoshning massasiga",
+   "kalit": "D",
+   "izoh": "v = √(GM/r) formulasida yo‘ldosh massasi yo‘q: tezlik faqat planeta massasi va orbita radiusiga bog‘liq.",
+   "manba_bet": "96",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bitta planeta atrofidagi ikki yo‘ldoshdan uzoqroq orbitadagisi haqida qaysi fikr to‘g‘ri?",
+   "A": "U sekinroq harakatlanadi, davri kattaroq",
+   "B": "U tezroq harakatlanadi, davri kattaroq",
+   "C": "U sekinroq harakatlanadi, davri kichikroq",
+   "D": "Uning tezligi va davri yaqinroqdagisi bilan bir xil",
+   "kalit": "A",
+   "izoh": "v ∝ 1/√r va T ∝ √(r³): radius ortsa, tezlik kamayadi, davr ortadi.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gravitatsion doimiy G ning qiymati qaysi javobda to‘g‘ri berilgan?",
+   "A": "6,37·10⁶ N·m²/kg²",
+   "B": "6,67·10⁻¹¹ N·m²/kg²",
+   "C": "9,8 N·m²/kg²",
+   "D": "6,67·10¹¹ N·m²/kg²",
+   "kalit": "B",
+   "izoh": "G = 6,67·10⁻¹¹ N·m²/kg². 9,8 — erkin tushish tezlanishi qiymati, 6,37·10⁶ m — Yer radiusi.",
+   "manba_bet": "93",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikkinchi kosmik tezlik birinchi kosmik tezlikdan necha marta katta?",
+   "A": "2 marta",
+   "B": "≈ 1,41 marta",
+   "C": "4 marta",
+   "D": "≈ 1,73 marta",
+   "kalit": "B",
+   "izoh": "v₂ = √2·v₁ ≈ 1,41·v₁. Qo‘llanma ogohlantiradi: «ikki marta emas».",
+   "manba_bet": "96",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bitta planetaning ikki yo‘ldoshi uchun Keplerning uchinchi qonuni qanday ifodalanadi?",
+   "A": "Davrlar nisbati orbita radiuslari nisbatiga teng",
+   "B": "Davrlar nisbati tezliklar nisbatiga teng",
+   "C": "Davrlar kublarining nisbati orbita radiuslari kvadratlarining nisbatiga teng",
+   "D": "Davrlar kvadratlarining nisbati orbita radiuslari kublarining nisbatiga teng",
+   "kalit": "D",
+   "izoh": "(T_B/T_A)² = (r_B/r_A)³. Darajalarni almashtirib yuborish — keng tarqalgan xato.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Planeta sirtida erkin tushish tezlanishi 4 m/s², radiusi 3600 km. Bu planeta uchun birinchi kosmik tezlikni toping.",
+   "A": "120 km/s",
+   "B": "5,4 km/s",
+   "C": "3,8 km/s",
+   "D": "14,4 km/s",
+   "kalit": "C",
+   "izoh": "v₁ = √(gR) = √(4·3,6·10⁶) ≈ 3,8·10³ m/s. 5,4 km/s — √(2gR), ya’ni ikkinchi kosmik tezlik.",
+   "manba_bet": "93",
+   "tekshiruv": "(4*3.6e6)**0.5/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Planeta uchun birinchi kosmik tezlik 5 km/s. Shu planeta uchun ikkinchi kosmik tezlik qancha?",
+   "A": "25 km/s",
+   "B": "10 km/s",
+   "C": "7,07 km/s",
+   "D": "3,54 km/s",
+   "kalit": "C",
+   "izoh": "v₂ = √2·v₁ = 1,414·5 ≈ 7,07 km/s. 10 km/s — «ikki marta katta» degan xato.",
+   "manba_bet": "94",
+   "tekshiruv": "2**0.5*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Planeta uchun GM = 4·10¹⁴ m³/s². Planeta markazidan 1·10⁷ m masofada aylanayotgan yo‘ldoshning tezligi qancha?",
+   "A": "2 km/s",
+   "B": "8,9 km/s",
+   "C": "40 km/s",
+   "D": "6,3 km/s",
+   "kalit": "D",
+   "izoh": "v = √(GM/r) = √(4·10⁷) ≈ 6,3·10³ m/s. 8,9 km/s — 2 ko‘paytuvchi qo‘shilgan (ikkinchi kosmik tezlik formulasi).",
+   "manba_bet": "93",
+   "tekshiruv": "(4e14/1e7)**0.5/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Atmosferadan tashqaridagi Yer yaqinidagi nuqtadan jismga gorizontal yo‘nalishda 9 km/s tezlik berildi (v₁ = 7,9 km/s, v₂ = 11,2 km/s). Jism qanday harakatlanadi?",
+   "A": "Yerga qaytib tushadi",
+   "B": "Parabola bo‘ylab Yerdan uzoqlashadi",
+   "C": "Aylana bo‘ylab",
+   "D": "Ellips bo‘ylab, Yerga tushmaydi",
+   "kalit": "D",
+   "izoh": "7,9 < 9 < 11,2 km/s, demak traektoriya ellips. Aylana uchun tezlik aynan 7,9 km/s bo‘lishi kerak.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yer yaqinidan gorizontal yo‘nalishda 12 km/s tezlik bilan uchirilgan jism qanday traektoriya bo‘ylab harakatlanadi (v₂ = 11,2 km/s)?",
+   "A": "Giperbola",
+   "B": "Parabola",
+   "C": "Aylana",
+   "D": "Ellips",
+   "kalit": "A",
+   "izoh": "12 km/s > v₂ = 11,2 km/s, shuning uchun giperbola. Parabola faqat tezlik aynan 11,2 km/s bo‘lganda.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yer yaqinidagi nuqtadan gorizontal yo‘nalishda 6 km/s tezlik bilan otilgan jism bilan nima sodir bo‘ladi (v₁ = 7,9 km/s)?",
+   "A": "Aylana orbitaga chiqadi",
+   "B": "Yerdan butunlay uzoqlashadi",
+   "C": "Yerga qaytib tushadi",
+   "D": "Ellips bo‘ylab harakatlanadi",
+   "kalit": "C",
+   "izoh": "v < v₁ bo‘lsa, jism Yerga qaytib tushadi. Orbitaga chiqish uchun kamida birinchi kosmik tezlik kerak.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yer yaqinidan uchirilgan jismning to‘la mexanik energiyasi nolga teng bo‘lsa, uning traektoriyasi qanday bo‘ladi?",
+   "A": "Aylana",
+   "B": "Parabola",
+   "C": "Ellips",
+   "D": "Giperbola",
+   "kalit": "B",
+   "izoh": "v = v₂ da W = 0 va traektoriya parabola. Giperbolada W musbat, aylana va ellipsda manfiy.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yo‘ldosh radiusi 7000 km bo‘lgan aylana orbita bo‘ylab 7,5 km/s tezlik bilan harakatlanmoqda. Uning aylanish davrini toping.",
+   "A": "≈ 36 800 s",
+   "B": "≈ 2930 s",
+   "C": "≈ 933 s",
+   "D": "≈ 5860 s",
+   "kalit": "D",
+   "izoh": "T = 2πr/v = 2π·7·10⁶/7500 ≈ 5860 s. 933 s — 2π ga ko‘paytirmaslik, 2930 s — 2π o‘rniga π olish.",
+   "manba_bet": "94",
+   "tekshiruv": "2*pi*7e6/7500"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yo‘ldoshning aylanish davri 90 min. Uning aylanish chastotasini toping.",
+   "A": "≈ 1,85·10⁻⁴ 1/s",
+   "B": "≈ 3,3·10⁻³ 1/s",
+   "C": "≈ 1,1·10⁻² 1/s",
+   "D": "5400 1/s",
+   "kalit": "A",
+   "izoh": "T = 90·60 = 5400 s, ν = 1/T ≈ 1,85·10⁻⁴ 1/s. 1,1·10⁻² — minutni sekundga o‘tkazmaslik (1/90).",
+   "manba_bet": "94",
+   "tekshiruv": "1/5400"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Planeta uchun GM = 4·10¹⁴ m³/s², radiusi 6400 km. Sirtdan 600 km balandlikda aylanayotgan yo‘ldosh tezligini toping.",
+   "A": "≈ 7,6 km/s",
+   "B": "≈ 10,7 km/s",
+   "C": "≈ 25,8 km/s",
+   "D": "≈ 7,9 km/s",
+   "kalit": "A",
+   "izoh": "r = R + h = 7·10⁶ m, v = √(GM/r) ≈ 7,6·10³ m/s. 25,8 km/s — r o‘rniga faqat h olingan.",
+   "manba_bet": "93",
+   "tekshiruv": "(4e14/7e6)**0.5/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yer sirti yaqinida aylana orbita bo‘ylab harakatlanayotgan yo‘ldoshning markazga intilma tezlanishi taxminan qancha?",
+   "A": "7,9 m/s²",
+   "B": "4,9 m/s²",
+   "C": "0",
+   "D": "9,8 m/s²",
+   "kalit": "D",
+   "izoh": "Sirt yaqinida yo‘ldosh tezlanishini faqat tortishish kuchi beradi: a = v₁²/R = g ≈ 9,8 m/s². Yo‘ldosh vaznsiz, lekin tezlanishi nol emas.",
+   "manba_bet": "93",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bitta planetaning ikki yo‘ldoshidan ikkinchisining orbita radiusi birinchisinikidan 4 marta katta. Ikkinchi yo‘ldoshning tezligi birinchisinikidan qanday farq qiladi?",
+   "A": "2 marta kichik",
+   "B": "4 marta kichik",
+   "C": "2 marta katta",
+   "D": "16 marta kichik",
+   "kalit": "A",
+   "izoh": "v_B/v_A = √(r_A/r_B) = √(1/4) = 1/2. 4 marta — ildizni unutish, «katta» — uzoqdagi yo‘ldosh sekinroq ekanini unutish.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Oy sirti yaqinida birinchi kosmik tezlik ≈ 1,68 km/s. Oy uchun ikkinchi kosmik tezlik qancha?",
+   "A": "≈ 1,19 km/s",
+   "B": "≈ 3,36 km/s",
+   "C": "≈ 2,82 km/s",
+   "D": "≈ 2,37 km/s",
+   "kalit": "D",
+   "izoh": "v₂ = √2·v₁ ≈ 1,41·1,68 ≈ 2,37 km/s. 3,36 km/s — 2 ga ko‘paytirish, 1,19 km/s — √2 ga bo‘lish xatosi.",
+   "manba_bet": "96",
+   "tekshiruv": "2**0.5*1.68"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiusi 2000 km bo‘lgan planeta uchun birinchi kosmik tezlik 3 km/s. Planeta sirtidagi erkin tushish tezlanishini toping.",
+   "A": "2,25 m/s²",
+   "B": "4,5 m/s²",
+   "C": "6 m/s²",
+   "D": "1,5 m/s²",
+   "kalit": "B",
+   "izoh": "v₁² = gR → g = (3·10³)²/(2·10⁶) = 4,5 m/s². 1,5 m/s² — tezlikni kvadratga ko‘tarmaslik.",
+   "manba_bet": "93",
+   "tekshiruv": "9e6/2e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiusi 1600 km bo‘lgan planeta uchun birinchi kosmik tezlik 2 km/s. Planeta massasini toping (G = 6,67·10⁻¹¹ N·m²/kg²).",
+   "A": "≈ 1,9·10²³ kg",
+   "B": "≈ 9,6·10²² kg",
+   "C": "≈ 4,8·10¹⁹ kg",
+   "D": "≈ 4,8·10²² kg",
+   "kalit": "B",
+   "izoh": "v₁² = GM/R → M = v₁²R/G = 4·10⁶·1,6·10⁶/6,67·10⁻¹¹ ≈ 9,6·10²² kg. 4,8·10²² kg — ikkinchi kosmik tezlik formulasidan olingan.",
+   "manba_bet": "93",
+   "tekshiruv": "4e6*1.6e6/6.67e-11"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Aylana orbitadagi yo‘ldoshga ta’sir etuvchi tortishish kuchi qayerga yo‘nalgan?",
+   "A": "Orbitaga urinma bo‘ylab",
+   "B": "Planeta markaziga",
+   "C": "Yo‘ldosh tezligi yo‘nalishida",
+   "D": "Planeta markazidan tashqariga",
+   "kalit": "B",
+   "izoh": "Tortishish kuchi doim planeta markaziga yo‘nalgan va markazga intilma tezlanish beradi. Orbitaga urinma — tezlikning yo‘nalishi.",
+   "manba_bet": "92",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yer yaqinidan uchirilgan jismning to‘la mexanik energiyasi musbat (W > 0) bo‘lsa, traektoriyasi qanday?",
+   "A": "Ellips",
+   "B": "Parabola",
+   "C": "Giperbola",
+   "D": "Aylana",
+   "kalit": "C",
+   "izoh": "W > 0 hol v > v₂ ga mos: jism giperbola bo‘ylab Yerdan cheksiz uzoqlashadi. Parabolada W = 0.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Jism Yerning tortishish maydonini yengib chiqib ketishi uchun uning kinetik energiyasi qanday shartni qanoatlantirishi kerak?",
+   "A": "Og‘irlik kuchining ishiga teng bo‘lishi",
+   "B": "Tortishish potensial energiyasining moduliga teng bo‘lishi",
+   "C": "mgh ga teng bo‘lishi",
+   "D": "Tortishish potensial energiyasining yarmiga teng bo‘lishi",
+   "kalit": "B",
+   "izoh": "Ikkinchi kosmik tezlik sharti: mv₂²/2 = GMm/R, ya’ni kinetik energiya potensial energiya moduliga teng.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yo‘ldosh aylana orbita bo‘ylab 7 km/s tezlik bilan harakatlanib, uni 100 min da bir marta aylanib chiqadi. Orbita uzunligini toping.",
+   "A": "4,2·10⁶ km",
+   "B": "700 km",
+   "C": "42 000 km",
+   "D": "6685 km",
+   "kalit": "C",
+   "izoh": "L = vT = 7·10³·6000 = 4,2·10⁷ m = 42 000 km. 700 km — minutni sekundga o‘tkazmaslik, 6685 km — uzunlik o‘rniga radiusni topish.",
+   "manba_bet": "94",
+   "tekshiruv": "7*6000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yerdan uchirilgan jism Quyosh sistemasini tark etishi uchun unga ikkinchi kosmik tezlikka qaraganda kamida qancha ko‘p tezlik berish kerak?",
+   "A": "5,5 km/s",
+   "B": "8,8 km/s",
+   "C": "3,3 km/s",
+   "D": "16,7 km/s",
+   "kalit": "A",
+   "izoh": "v₃ − v₂ ≈ 16,7 − 11,2 = 5,5 km/s. 8,8 km/s — v₁ dan ayirish, 16,7 km/s — uchinchi kosmik tezlikning o‘zi.",
+   "manba_bet": "95",
+   "tekshiruv": "16.7-11.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Planetaning massasi Yernikidan 3 marta, radiusi esa 12 marta katta. Yer uchun v₁ = 7,9 km/s bo‘lsa, shu planeta uchun birinchi kosmik tezlik qancha?",
+   "A": "≈ 1,98 km/s",
+   "B": "≈ 3,95 km/s",
+   "C": "≈ 2,0 km/s",
+   "D": "≈ 15,8 km/s",
+   "kalit": "B",
+   "izoh": "v₁ ∝ √(M/R): √(3/12) = 1/2, v₁ ≈ 3,95 km/s. 1,98 km/s — ildizni unutish (3/12 = 1/4).",
+   "manba_bet": "93",
+   "tekshiruv": "7.9*(3/12)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Planeta sirtidagi erkin tushish tezlanishi Yernikidan 2 marta kichik, radiusi esa 2 marta katta. Yer uchun v₁ = 7,9 km/s bo‘lsa, planeta uchun v₁ qancha?",
+   "A": "15,8 km/s",
+   "B": "11,2 km/s",
+   "C": "3,95 km/s",
+   "D": "7,9 km/s",
+   "kalit": "D",
+   "izoh": "v₁ = √(gR): g·R ko‘paytma o‘zgarmagan (½·2 = 1), demak birinchi kosmik tezlik Yerdagidek.",
+   "manba_bet": "93",
+   "tekshiruv": "7.9*(0.5*2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Planetaning massasi 6,4·10²³ kg, radiusi 3400 km. Shu planeta uchun ikkinchi kosmik tezlikni toping (G = 6,67·10⁻¹¹ N·m²/kg²).",
+   "A": "≈ 7,1 km/s",
+   "B": "≈ 5,0 km/s",
+   "C": "≈ 25 km/s",
+   "D": "≈ 3,5 km/s",
+   "kalit": "B",
+   "izoh": "v₂ = √(2GM/R) = √(2·6,67·10⁻¹¹·6,4·10²³/3,4·10⁶) ≈ 5,0·10³ m/s. 3,5 km/s — birinchi kosmik tezlik.",
+   "manba_bet": "94",
+   "tekshiruv": "(2*6.67e-11*6.4e23/3.4e6)**0.5/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yer sirti yaqinida aylanayotgan yo‘ldoshning aylanish davrini toping (v₁ = 7,9 km/s, R = 6400 km).",
+   "A": "≈ 170 min",
+   "B": "≈ 85 min",
+   "C": "≈ 14 min",
+   "D": "≈ 42 min",
+   "kalit": "B",
+   "izoh": "T = 2πR/v₁ = 2π·6,4·10⁶/7900 ≈ 5090 s ≈ 85 min. 14 min — 2π ga ko‘paytirmaslik, 42 min — π olish.",
+   "manba_bet": "94",
+   "tekshiruv": "2*pi*6.4e6/7900/60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Planeta uchun GM = 4·10¹⁴ m³/s². Planeta markazidan 8000 km masofada aylanayotgan yo‘ldoshning davrini toping.",
+   "A": "≈ 1130 s",
+   "B": "≈ 44 700 s",
+   "C": "≈ 7100 s",
+   "D": "≈ 3550 s",
+   "kalit": "C",
+   "izoh": "T = 2π√(r³/GM) = 2π√(5,12·10²⁰/4·10¹⁴) ≈ 7,1·10³ s. 1130 s — 2π ni unutish, 44 700 s — 2π o‘rniga 4π² ga ko‘paytirish.",
+   "manba_bet": "94",
+   "tekshiruv": "2*pi*(8e6**3/4e14)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bitta planetaning ikki yo‘ldoshidan ikkinchisining aylanish davri birinchisinikidan 8 marta katta. Birinchi yo‘ldosh tezligi ikkinchisinikidan necha marta katta?",
+   "A": "4 marta",
+   "B": "2 marta",
+   "C": "8 marta",
+   "D": "≈ 2,83 marta",
+   "kalit": "B",
+   "izoh": "(T_B/T_A)² = (r_B/r_A)³ → r_B/r_A = 64^(1/3) = 4; v_A/v_B = √(r_B/r_A) = 2. 4 marta — radiuslar nisbati.",
+   "manba_bet": "94",
+   "tekshiruv": "(8**(2/3))**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yer sirtida ikkinchi kosmik tezlik 11,2 km/s. Yer sirtidan 3R balandlikda (R — Yer radiusi) ikkinchi kosmik tezlik qancha?",
+   "A": "6,5 km/s",
+   "B": "3,7 km/s",
+   "C": "5,6 km/s",
+   "D": "2,8 km/s",
+   "kalit": "C",
+   "izoh": "v₂ₕ = v₂√(R/(R + h)) = 11,2·√(1/4) = 5,6 km/s. 6,5 km/s — R + h o‘rniga h olingan (√(1/3)).",
+   "manba_bet": "94",
+   "tekshiruv": "11.2*(1/4)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qanday balandlikdagi aylana orbitada yo‘ldosh tezligi birinchi kosmik tezlikning 0,8 qismiga teng bo‘ladi (R = 6400 km)?",
+   "A": "1280 km",
+   "B": "1600 km",
+   "C": "10 000 km",
+   "D": "3600 km",
+   "kalit": "D",
+   "izoh": "vₕ/v₁ = √(R/(R + h)) = 0,8 → R + h = R/0,64 = 10 000 km, h = 3600 km. 10 000 km — orbita radiusi, balandlik emas.",
+   "manba_bet": "93",
+   "tekshiruv": "6400/0.64-6400"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Yer sirtidan h balandlikda ikkinchi kosmik tezlik v₂ₕ shu balandlikdagi aylana orbita tezligi vₕ dan necha marta katta?",
+   "A": "h ortsa, nisbat ortadi",
+   "B": "h ortsa, nisbat kamayadi",
+   "C": "h ga bog‘liq bo‘lmagan holda ≈ 1,41 marta",
+   "D": "h ga bog‘liq bo‘lmagan holda 2 marta",
+   "kalit": "C",
+   "izoh": "v₂ₕ = √(2GM/(R + h)), vₕ = √(GM/(R + h)): nisbat har qanday balandlikda √2 ≈ 1,41.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Oy uchun birinchi kosmik tezlik ≈ 1,68 km/s, Oy radiusi 1700 km. Oy sirtidagi erkin tushish tezlanishini toping.",
+   "A": "≈ 3,32 m/s²",
+   "B": "≈ 0,99 m/s²",
+   "C": "≈ 1,66 m/s²",
+   "D": "≈ 0,83 m/s²",
+   "kalit": "C",
+   "izoh": "g = v₁²/R = (1680)²/1,7·10⁶ ≈ 1,66 m/s². 0,99 — tezlikni kvadratga ko‘tarmaslik, 0,83 — v₂ formulasidan.",
+   "manba_bet": "96",
+   "tekshiruv": "1680**2/1.7e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Planeta sirtidagi erkin tushish tezlanishi Yernikidek, radiusi esa Yernikidan 4 marta kichik. Yer uchun v₁ = 7,9 km/s bo‘lsa, planeta uchun v₁ qancha?",
+   "A": "≈ 1,98 km/s",
+   "B": "≈ 3,95 km/s",
+   "C": "7,9 km/s",
+   "D": "≈ 15,8 km/s",
+   "kalit": "B",
+   "izoh": "v₁ = √(gR) ∝ √R: √(1/4) = 1/2, v₁ ≈ 3,95 km/s. 1,98 km/s — ildizni unutish, 7,9 km/s — g bir xil bo‘lsa, v₁ ham bir xil degan xato.",
+   "manba_bet": "93",
+   "tekshiruv": "7.9/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 100 kg bo‘lgan yo‘ldoshga Yer sirti yaqinidagi orbitada (v₁ = 7,9 km/s) qancha kinetik energiya kerak?",
+   "A": "≈ 7,9·10⁵ J",
+   "B": "≈ 6,2·10⁹ J",
+   "C": "≈ 3,1·10⁹ J",
+   "D": "≈ 3,9·10⁵ J",
+   "kalit": "C",
+   "izoh": "E = mv₁²/2 = 100·(7,9·10³)²/2 ≈ 3,1·10⁹ J. 3,9·10⁵ J — km/s ni m/s ga o‘tkazmaslik, 6,2·10⁹ J — 2 ga bo‘lmaslik.",
+   "manba_bet": "93",
+   "tekshiruv": "0.5*100*7900**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Jismga Yer sirtida ikkinchi kosmik tezlik berish uchun kerakli kinetik energiya birinchi kosmik tezlik berish uchun kerakli energiyadan necha marta katta?",
+   "A": "≈ 1,41 marta",
+   "B": "8 marta",
+   "C": "4 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "v₂ = √2·v₁, energiya tezlik kvadratiga proporsional: (√2)² = 2. 1,41 — tezliklar nisbatini energiya nisbati deb olish.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yer sirtidan h = R balandlikdagi aylana orbitada yo‘ldoshning markazga intilma tezlanishi qancha (g = 10 m/s²)?",
+   "A": "7,1 m/s²",
+   "B": "10 m/s²",
+   "C": "5 m/s²",
+   "D": "2,5 m/s²",
+   "kalit": "D",
+   "izoh": "a = GM/(R + h)² = g·(R/2R)² = g/4 = 2,5 m/s². 5 m/s² — masofa kvadratini hisobga olmaslik.",
+   "manba_bet": "93",
+   "tekshiruv": "10/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Atmosferaning siyrak qatlamida qarshilik tufayli yo‘ldosh asta-sekin pastroq aylana orbitaga o‘tadi. Uning tezligi va davri qanday o‘zgaradi?",
+   "A": "Tezligi ortadi, davri kamayadi",
+   "B": "Tezligi ortadi, davri ortadi",
+   "C": "Tezligi kamayadi, davri kamayadi",
+   "D": "Tezligi kamayadi, davri ortadi",
+   "kalit": "A",
+   "izoh": "vₕ = √(GM/(R + h)) — h kamaysa tezlik ortadi; T ∝ √((R + h)³) — davr kamayadi. «Qarshilik sekinlashtiradi» degan fikr bu yerda tuzoq.",
+   "manba_bet": "94",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bitta planeta atrofidagi A yo‘ldoshning tezligi 6 km/s. B yo‘ldoshning orbita radiusi A nikidan 1,44 marta katta. B yo‘ldoshning tezligi qancha?",
+   "A": "5 km/s",
+   "B": "8,64 km/s",
+   "C": "4,17 km/s",
+   "D": "7,2 km/s",
+   "kalit": "A",
+   "izoh": "v_B = v_A·√(r_A/r_B) = 6/√1,44 = 6/1,2 = 5 km/s. 4,17 km/s — ildizni unutish, 7,2 km/s — ko‘paytirish.",
+   "manba_bet": "94",
+   "tekshiruv": "6/1.44**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yo‘ldosh radiusi 7200 km bo‘lgan aylana orbitani 100 min da aylanib chiqadi. Uning tezligini toping.",
+   "A": "≈ 7,5 km/s",
+   "B": "≈ 1,2 km/s",
+   "C": "≈ 452 km/s",
+   "D": "≈ 3,8 km/s",
+   "kalit": "A",
+   "izoh": "v = 2πr/T = 2π·7,2·10⁶/6000 ≈ 7,5·10³ m/s. 1,2 km/s — 2π ni unutish, 452 km/s — minutni sekundga o‘tkazmaslik.",
+   "manba_bet": "94",
+   "tekshiruv": "2*pi*7.2e6/6000/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Planeta sirtidagi erkin tushish tezlanishi 6 m/s², radiusi 3000 km. Shu planeta uchun ikkinchi kosmik tezlik qancha?",
+   "A": "6 km/s",
+   "B": "8,5 km/s",
+   "C": "4,24 km/s",
+   "D": "3 km/s",
+   "kalit": "A",
+   "izoh": "v₂ = √(2gR) = √(2·6·3·10⁶) = 6·10³ m/s. 4,24 km/s — birinchi kosmik tezlik √(gR).",
+   "manba_bet": "94",
+   "tekshiruv": "(2*6*3e6)**0.5/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Yer yaqinidan gorizontal yo‘nalishda 10 km/s tezlik bilan uchirilgan jismning to‘la mexanik energiyasi va traektoriyasi qanday (v₁ = 7,9 km/s, v₂ = 11,2 km/s)?",
+   "A": "Energiya musbat, traektoriya ellips",
+   "B": "Energiya musbat, traektoriya giperbola",
+   "C": "Energiya nolga teng, traektoriya parabola",
+   "D": "Energiya manfiy, traektoriya ellips",
+   "kalit": "D",
+   "izoh": "v₁ < 10 < v₂, demak ellips; aylana va ellipsda to‘la mexanik energiya manfiy (W < 0) — jism Yer bilan bog‘langan.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiusi 2000 km bo‘lgan planeta uchun ikkinchi kosmik tezlik 2 km/s. Planeta massasini toping (G = 6,67·10⁻¹¹ N·m²/kg²).",
+   "A": "≈ 6,0·10²² kg",
+   "B": "≈ 6,0·10¹⁹ kg",
+   "C": "≈ 3,0·10¹⁹ kg",
+   "D": "≈ 1,2·10²³ kg",
+   "kalit": "A",
+   "izoh": "v₂² = 2GM/R → M = v₂²R/(2G) = 4·10⁶·2·10⁶/(2·6,67·10⁻¹¹) ≈ 6,0·10²² kg. 1,2·10²³ — 2 ga bo‘lmaslik (v₁ formulasi), 10¹⁹ tartibi — km ni metrga o‘tkazmaslik.",
+   "manba_bet": "94",
+   "tekshiruv": "4e6*2e6/(2*6.67e-11)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Yer sirtidan h balandlikdagi aylana orbita tezligi (1) va shu balandlikdagi ikkinchi kosmik tezlik (2) berilgan. Qanday balandlikda ikkinchi kosmik tezlik Yer sirtidagi birinchi kosmik tezlikka (7,9 km/s) teng?",
+   "A": "3200 km",
+   "B": "6400 km",
+   "C": "19 200 km",
+   "D": "12 800 km",
+   "kalit": "B",
+   "izoh": "2-chiziq 7,9 km/s qiymatini h = 6,4 ming km da oladi: h = R da v₂ₕ = √2·v₁·√(1/2) = v₁. 19 200 km da 1-chiziq v₁/2 ga teng.",
+   "manba_bet": "95",
+   "tekshiruv": "6400",
+   "rasm": {
+    "tur": "grafik",
+    "x": "h, ming km",
+    "y": "v, km/s",
+    "x_min": 0,
+    "x_max": 19.2,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 3.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        7.9
+       ],
+       [
+        3.2,
+        6.45
+       ],
+       [
+        6.4,
+        5.59
+       ],
+       [
+        9.6,
+        5.0
+       ],
+       [
+        12.8,
+        4.56
+       ],
+       [
+        16,
+        4.23
+       ],
+       [
+        19.2,
+        3.95
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        11.17
+       ],
+       [
+        3.2,
+        9.12
+       ],
+       [
+        6.4,
+        7.9
+       ],
+       [
+        9.6,
+        7.07
+       ],
+       [
+        12.8,
+        6.45
+       ],
+       [
+        16,
+        5.97
+       ],
+       [
+        19.2,
+        5.59
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Yer sirtidan h balandlikdagi aylana orbita tezligi (1) va ikkinchi kosmik tezlik (2) berilgan. h = 19 200 km dagi orbita tezligi Yer sirti yaqinidagi orbita tezligidan necha marta kichik?",
+   "A": "4 marta",
+   "B": "≈ 1,41 marta",
+   "C": "3 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "Grafikdan: h = 0 da 7,9 km/s, h = 19,2 ming km = 3R da 3,95 km/s — 2 marta kichik (√(R/4R) = 1/2). 3 marta — h/R ni to‘g‘ridan-to‘g‘ri olish.",
+   "manba_bet": "95",
+   "tekshiruv": "7.9/3.95",
+   "rasm": {
+    "tur": "grafik",
+    "x": "h, ming km",
+    "y": "v, km/s",
+    "x_min": 0,
+    "x_max": 19.2,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 3.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        7.9
+       ],
+       [
+        3.2,
+        6.45
+       ],
+       [
+        6.4,
+        5.59
+       ],
+       [
+        9.6,
+        5.0
+       ],
+       [
+        12.8,
+        4.56
+       ],
+       [
+        16,
+        4.23
+       ],
+       [
+        19.2,
+        3.95
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        11.17
+       ],
+       [
+        3.2,
+        9.12
+       ],
+       [
+        6.4,
+        7.9
+       ],
+       [
+        9.6,
+        7.07
+       ],
+       [
+        12.8,
+        6.45
+       ],
+       [
+        16,
+        5.97
+       ],
+       [
+        19.2,
+        5.59
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda Yer sirtidan h balandlikdagi aylana orbita tezligi berilgan (R = 6400 km). Grafikdan foydalanib, h = 9600 km balandlikdagi yo‘ldoshning aylanish davrini toping.",
+   "A": "≈ 1,8 soat",
+   "B": "≈ 3,4 soat",
+   "C": "≈ 5,6 soat",
+   "D": "≈ 0,9 soat",
+   "kalit": "C",
+   "izoh": "Grafikdan vₕ = 5 km/s, r = R + h = 16 000 km; T = 2πr/v ≈ 2,0·10⁴ s ≈ 5,6 soat. 3,4 soat — r o‘rniga faqat h olingan.",
+   "manba_bet": "95",
+   "tekshiruv": "2*pi*16e6/5000/3600",
+   "rasm": {
+    "tur": "grafik",
+    "x": "h, ming km",
+    "y": "vₕ, km/s",
+    "x_min": 0,
+    "x_max": 19.2,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 3.2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        7.9
+       ],
+       [
+        3.2,
+        6.45
+       ],
+       [
+        6.4,
+        5.59
+       ],
+       [
+        9.6,
+        5.0
+       ],
+       [
+        12.8,
+        4.56
+       ],
+       [
+        16,
+        4.23
+       ],
+       [
+        19.2,
+        3.95
+       ]
+      ],
+      "nom": "vₕ"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt planeta sirtidagi erkin tushish tezlanishi va planeta radiusi berilgan. Qaysi planeta uchun birinchi kosmik tezlik eng katta?",
+   "A": "1-planeta",
+   "B": "3-planeta",
+   "C": "2-planeta",
+   "D": "4-planeta",
+   "kalit": "A",
+   "izoh": "v₁ = √(gR): 1) √(4·9·10⁶) = 6 km/s; 2) ≈ 4,7; 3) ≈ 5,1; 4) 5 km/s. Eng katta g li 4-planetani tanlash — R ni hisobga olmaslik xatosi.",
+   "manba_bet": "93",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Planeta",
+     "g, m/s²",
+     "R, km"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      4,
+      9000
+     ],
+     [
+      "2",
+      9,
+      2500
+     ],
+     [
+      "3",
+      16,
+      1600
+     ],
+     [
+      "4",
+      25,
+      1000
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta planetaning ikki yo‘ldoshi haqida ma’lumot berilgan. B yo‘ldoshning aylanish davri qancha?",
+   "A": "5,06 soat",
+   "B": "6,75 soat",
+   "C": "4,5 soat",
+   "D": "3 soat",
+   "kalit": "B",
+   "izoh": "T_B = T_A·(r_B/r_A)^(3/2) = 2·(2,25)^1,5 = 2·3,375 = 6,75 soat. 4,5 soat — davrni radiusga to‘g‘ri proporsional deb olish.",
+   "manba_bet": "94",
+   "tekshiruv": "2*(18/8)**1.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Yo‘ldosh",
+     "Orbita radiusi, km",
+     "Davri, soat"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      8000,
+      2
+     ],
+     [
+      "B",
+      18000,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda Yer yaqinidagi nuqtadan to‘rt jismga gorizontal yo‘nalishda berilgan tezliklar keltirilgan (v₁ = 7,9 km/s, v₂ = 11,2 km/s). Qaysi jismlar Yerga qaytib tushmaydi, lekin to‘la mexanik energiyasi manfiy bo‘ladi?",
+   "A": "3 va 4",
+   "B": "2 va 3",
+   "C": "Faqat 3",
+   "D": "2, 3 va 4",
+   "kalit": "B",
+   "izoh": "2-jism aylana, 3-jism ellips bo‘ylab harakatlanadi — ikkalasida W < 0. 4-jism (v = v₂) parabola bo‘ylab ketadi, W = 0; 1-jism Yerga tushadi.",
+   "manba_bet": "95",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Jism",
+     "v, km/s"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      7.0
+     ],
+     [
+      "2",
+      7.9
+     ],
+     [
+      "3",
+      10.5
+     ],
+     [
+      "4",
+      11.2
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta planeta atrofidagi uch yo‘ldoshning orbita radiusi va tezligi berilgan. Planetaning massasini toping (G = 6,67·10⁻¹¹ N·m²/kg²).",
+   "A": "≈ 2,7·10²⁴ kg",
+   "B": "≈ 9,0·10¹⁷ kg",
+   "C": "≈ 5,4·10²¹ kg",
+   "D": "≈ 5,4·10²⁴ kg",
+   "kalit": "D",
+   "izoh": "Har qatorda v²r = 3,6·10¹⁴ m³/s² = GM, M ≈ 5,4·10²⁴ kg. 5,4·10²¹ — km ni metrga o‘tkazmaslik, 9,0·10¹⁷ — v ni kvadratga ko‘tarmaslik.",
+   "manba_bet": "93",
+   "tekshiruv": "6000**2*1e7/6.67e-11",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "r, ming km",
+     "v, km/s"
+    ],
+    "qatorlar": [
+     [
+      10,
+      6
+     ],
+     [
+      40,
+      3
+     ],
+     [
+      90,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yo‘ldosh planeta markazidan 8000 km masofada aylana orbita bo‘ylab 2 soatda bir marta aylanadi. Planetaning massasini toping (G = 6,67·10⁻¹¹ N·m²/kg²).",
+   "A": "≈ 9,3·10²³ kg",
+   "B": "≈ 1,5·10²⁴ kg",
+   "C": "≈ 5,8·10²⁴ kg",
+   "D": "≈ 7,6·10³¹ kg",
+   "kalit": "C",
+   "izoh": "T = 2π√(r³/GM) → M = 4π²r³/(GT²) ≈ 5,8·10²⁴ kg. 7,6·10³¹ — soatni sekundga o‘tkazmaslik, 1,5·10²⁴ — 4π² o‘rniga π² olish, 9,3·10²³ — 2π olish.",
+   "manba_bet": "94",
+   "tekshiruv": "4*pi**2*8e6**3/(6.67e-11*7200**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 3000 km, o‘rtacha zichligi 3000 kg/m³ bo‘lgan planeta uchun ikkinchi kosmik tezlikni toping (G = 6,67·10⁻¹¹ N·m²/kg², shar hajmi V = 4πR³/3).",
+   "A": "≈ 15,1 km/s",
+   "B": "≈ 2,7 km/s",
+   "C": "≈ 3,9 km/s",
+   "D": "≈ 5,5 km/s",
+   "kalit": "C",
+   "izoh": "M = ρ·4πR³/3, v₂ = √(2GM/R) = R√(8πGρ/3) ≈ 3,9 km/s. 2,7 km/s — birinchi kosmik tezlik.",
+   "manba_bet": "93",
+   "tekshiruv": "2**0.5*3e6*(4*pi*6.67e-11*3000/3)**0.5/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1000 kg bo‘lgan yo‘ldosh Yer sirtidan h = R balandlikda aylana orbita bo‘ylab harakatlanmoqda (v₁ = 7,9 km/s). Uning kinetik energiyasi qancha?",
+   "A": "≈ 7,8·10⁹ J",
+   "B": "≈ 1,56·10¹⁰ J",
+   "C": "≈ 6,24·10¹⁰ J",
+   "D": "≈ 3,12·10¹⁰ J",
+   "kalit": "B",
+   "izoh": "vₕ = v₁/√2 ≈ 5,59 km/s, E = mvₕ²/2 = mv₁²/4 ≈ 1,56·10¹⁰ J. 3,12·10¹⁰ J — tezlikni Yer sirtidagidek olish.",
+   "manba_bet": "93",
+   "tekshiruv": "1000*7900**2/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Davri 24 soat bo‘lgan aylana orbita Yer sirtidan qanday balandlikda joylashgan (GM = 4·10¹⁴ m³/s², R = 6400 km)?",
+   "A": "≈ 35 900 km",
+   "B": "≈ 13 400 km",
+   "C": "≈ 42 300 km",
+   "D": "≈ 2700 km",
+   "kalit": "A",
+   "izoh": "r = ∛(GMT²/4π²) ≈ 42 300 km, h = r − R ≈ 35 900 km. 42 300 km — orbita radiusini balandlik deb olish.",
+   "manba_bet": "94",
+   "tekshiruv": "(4e14*86400**2/(4*pi**2))**(1/3)/1000-6400"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bitta planetaning ikki yo‘ldoshidan ikkinchisining tezligi birinchisinikidan 2 marta kichik. Ikkinchi yo‘ldoshning aylanish davri birinchisinikidan necha marta katta?",
+   "A": "8 marta",
+   "B": "≈ 2,83 marta",
+   "C": "4 marta",
+   "D": "2 marta",
+   "kalit": "A",
+   "izoh": "v ∝ 1/√r → r 4 marta katta; T ∝ r^(3/2) = 4^1,5 = 8. 4 marta — radiuslar nisbatini davr deb olish.",
+   "manba_bet": "94",
+   "tekshiruv": "4**1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qandaydir balandlikda yo‘ldoshning aylana orbita tezligi 4 km/s. Shu balandlikda ikkinchi kosmik tezlik qancha?",
+   "A": "8 km/s",
+   "B": "≈ 5,66 km/s",
+   "C": "11,2 km/s",
+   "D": "≈ 2,83 km/s",
+   "kalit": "B",
+   "izoh": "Har qanday balandlikda v₂ₕ = √2·vₕ ≈ 5,66 km/s. 11,2 km/s — Yer sirtidagi qiymat, balandlik hisobga olinmagan.",
+   "manba_bet": "94",
+   "tekshiruv": "2**0.5*4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Planeta uchun ikkinchi kosmik tezlik 6 km/s, radiusi 4500 km. Planeta sirtidagi erkin tushish tezlanishini toping.",
+   "A": "1,33 m/s²",
+   "B": "8 m/s²",
+   "C": "2 m/s²",
+   "D": "4 m/s²",
+   "kalit": "D",
+   "izoh": "v₂² = 2gR → g = v₂²/(2R) = 36·10⁶/9·10⁶ = 4 m/s². 8 m/s² — 2 ga bo‘lishni unutish.",
+   "manba_bet": "94",
+   "tekshiruv": "36e6/(2*4.5e6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qanday balandlikda yo‘ldoshning markazga intilma tezlanishi g/9 ga teng bo‘ladi va u yerdagi orbita tezligi qancha (R = 6400 km, v₁ = 7,9 km/s)?",
+   "A": "57 600 km; ≈ 4,56 km/s",
+   "B": "12 800 km; ≈ 2,63 km/s",
+   "C": "12 800 km; ≈ 4,56 km/s",
+   "D": "19 200 km; ≈ 2,63 km/s",
+   "kalit": "C",
+   "izoh": "g(R/r)² = g/9 → r = 3R, h = 2R = 12 800 km; vₕ = v₁/√3 ≈ 4,56 km/s. 2,63 km/s — v₁/3, ildizni unutish.",
+   "manba_bet": "93",
+   "tekshiruv": "7.9/3**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirti yaqinidagi aylana orbitada (v₁ = 7,9 km/s) harakatlanayotgan kosmik kema Yerning tortishish maydonini tark etishi uchun tezligini kamida qanchaga oshirishi kerak?",
+   "A": "≈ 5,6 km/s",
+   "B": "7,9 km/s",
+   "C": "11,2 km/s",
+   "D": "≈ 3,3 km/s",
+   "kalit": "D",
+   "izoh": "Kerakli tezlik v₂ = √2·v₁ ≈ 11,2 km/s; qo‘shimcha: 11,2 − 7,9 ≈ 3,3 km/s. 7,9 km/s — v₂ = 2v₁ degan xato, 11,2 — kemaning bor tezligini hisobga olmaslik.",
+   "manba_bet": "94",
+   "tekshiruv": "(2**0.5-1)*7.9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirti yaqinidagi yo‘ldosh bir sutkada necha marta to‘liq aylanadi (v₁ = 7,9 km/s, R = 6400 km)?",
+   "A": "≈ 107 marta",
+   "B": "≈ 34 marta",
+   "C": "≈ 17 marta",
+   "D": "≈ 1 marta",
+   "kalit": "C",
+   "izoh": "T = 2πR/v₁ ≈ 5090 s; 86 400/5090 ≈ 17. 107 — 2π ga ko‘paytirmaslik, 34 — π olish.",
+   "manba_bet": "94",
+   "tekshiruv": "86400/(2*pi*6.4e6/7900)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Planeta uchun birinchi kosmik tezlik 4 km/s, sirtidagi erkin tushish tezlanishi 5 m/s². Planeta radiusini toping.",
+   "A": "6400 km",
+   "B": "1600 km",
+   "C": "800 km",
+   "D": "3200 km",
+   "kalit": "D",
+   "izoh": "v₁² = gR → R = 16·10⁶/5 = 3,2·10⁶ m. 800 km — tezlikni kvadratga ko‘tarmaslik, 1600 km — v₂ formulasidan.",
+   "manba_bet": "93",
+   "tekshiruv": "16e6/5/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Massasi m va 3m bo‘lgan ikki yo‘ldosh bitta aylana orbitada harakatlanmoqda. Ularning tezliklari va tezlanishlari haqida qaysi fikr to‘g‘ri?",
+   "A": "Tezliklari ham, tezlanishlari ham teng",
+   "B": "Tezliklari teng, og‘irrog‘ining tezlanishi 3 marta katta",
+   "C": "Og‘irrog‘ining tezligi √3 marta kichik",
+   "D": "Og‘irrog‘ining tezlanishi 3 marta kichik",
+   "kalit": "A",
+   "izoh": "v = √(GM/r), a = GM/r² — ikkalasida ham yo‘ldosh massasi yo‘q. Og‘irrog‘iga tortish kuchi 3 marta katta, lekin massasi ham 3 marta katta.",
+   "manba_bet": "92",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer sirtidan qanday balandlikda aylana orbita tezligi Yer sirtidagi birinchi kosmik tezlikdan 2,5 marta kichik bo‘ladi (R = 6400 km)?",
+   "A": "33 600 km",
+   "B": "9600 km",
+   "C": "40 000 km",
+   "D": "16 000 km",
+   "kalit": "A",
+   "izoh": "√(R/(R + h)) = 1/2,5 → R + h = 6,25R = 40 000 km, h = 33 600 km. 40 000 km — orbita radiusi, 9600 km — ildizni unutish (R + h = 2,5R).",
+   "manba_bet": "93",
+   "tekshiruv": "6.25*6400-6400"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bitta planeta yo‘ldoshlarining aylanish davri kvadrati T² ning orbita radiusi kubi r³ ga bog‘liqligi berilgan. Planetaning massasini toping (G = 6,67·10⁻¹¹ N·m²/kg²).",
+   "A": "≈ 1,5·10²³ kg",
+   "B": "≈ 9,4·10²³ kg",
+   "C": "≈ 1,5·10²⁴ kg",
+   "D": "≈ 5,9·10²⁴ kg",
+   "kalit": "D",
+   "izoh": "T² = 4π²r³/(GM): og‘ish 10⁸/10²¹ = 10⁻¹³ s²/m³, GM = 4π²·10¹³ ≈ 3,95·10¹⁴, M ≈ 5,9·10²⁴ kg. 1,5·10²³ — 4π² ni unutish, 1,5·10²⁴ — π² olish, 9,4·10²³ — 2π olish.",
+   "manba_bet": "94",
+   "tekshiruv": "4*pi**2*1e13/6.67e-11",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r³, 10²¹ m³",
+    "y": "T², 10⁸ s²",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "nom": "T²(r³)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda Yer sirtidan h balandlikdagi nuqtalardan to‘rt jismga gorizontal yo‘nalishda berilgan tezliklar keltirilgan (v₁ = 7,9 km/s, R — Yer radiusi, atmosfera yo‘q). Nechta jism Yerdan cheksiz uzoqlashadi?",
+   "A": "3 ta",
+   "B": "4 ta",
+   "C": "2 ta",
+   "D": "1 ta",
+   "kalit": "C",
+   "izoh": "v₂ₕ = 11,2·√(R/(R + h)): 1) h = 0 da 10 < 11,2 — ellips; 2) h = R da v₂ₕ = 7,9 — parabola; 3) h = 3R da v₂ₕ = 5,6 < 6 — giperbola; 4) vₕ = 3,95 — aylana. Uzoqlashadi: 2 va 3.",
+   "manba_bet": "95",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Jism",
+     "h",
+     "v, km/s"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "0",
+      10
+     ],
+     [
+      "2",
+      "R",
+      7.9
+     ],
+     [
+      "3",
+      "3R",
+      6
+     ],
+     [
+      "4",
+      "3R",
+      3.95
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zichligi Yernikidek, radiusi esa Yernikidan 3 marta katta planeta sirti yaqinidagi yo‘ldoshning aylanish davri Yer sirti yaqinidagi yo‘ldosh davridan qanday farq qiladi?",
+   "A": "3 marta kichik",
+   "B": "≈ 1,73 marta katta",
+   "C": "Bir xil",
+   "D": "3 marta katta",
+   "kalit": "C",
+   "izoh": "M ∝ ρR³, v₁ = √(GM/R) ∝ R√ρ, T = 2πR/v₁ ∝ 1/√ρ — radiusga bog‘liq emas. «Planeta katta — davr katta» degan fikr tuzoq.",
+   "manba_bet": "93",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yo‘ldosh Yer sirtidan 3R balandlikda aylana orbita bo‘ylab harakatlanmoqda (v₁ = 7,9 km/s). Yerning tortishish maydonini tark etishi uchun yo‘ldosh tezligini kamida qanchaga oshirish kerak?",
+   "A": "≈ 3,3 km/s",
+   "B": "≈ 1,64 km/s",
+   "C": "≈ 7,25 km/s",
+   "D": "≈ 3,95 km/s",
+   "kalit": "B",
+   "izoh": "vₕ = v₁/2 ≈ 3,95 km/s, v₂ₕ = √2·vₕ ≈ 5,59 km/s; farqi ≈ 1,64 km/s. 7,25 km/s — Yer sirtidagi v₂ dan ayirish, 3,3 km/s — sirt yaqinidagi orbita uchun javob.",
+   "manba_bet": "94",
+   "tekshiruv": "(2**0.5-1)*7.9/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Yer sirtidan 3R balandlikdagi nuqtadan jismga gorizontal yo‘nalishda 5 km/s tezlik berildi (v₁ = 7,9 km/s, atmosfera yo‘q). Jism qanday harakatlanadi?",
+   "A": "Yerga qaytib tushadi, chunki 5 km/s < v₁",
+   "B": "Aylana bo‘ylab",
+   "C": "Ellips bo‘ylab, Yerga tushmaydi",
+   "D": "Giperbola bo‘ylab uzoqlashadi",
+   "kalit": "C",
+   "izoh": "Shu balandlikda vₕ = 3,95 km/s, v₂ₕ ≈ 5,59 km/s; 3,95 < 5 < 5,59 — ellips. Sirtdagi v₁ bilan solishtirish — tuzoq.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Planeta uchun birinchi kosmik tezlik 4 km/s, sirtidagi erkin tushish tezlanishi 5 m/s². Shu planeta sirtidan h = R balandlikdagi aylana orbitada yo‘ldoshning davri qancha?",
+   "A": "≈ 2,79 soat",
+   "B": "≈ 1,98 soat",
+   "C": "≈ 1,40 soat",
+   "D": "≈ 3,95 soat",
+   "kalit": "D",
+   "izoh": "R = v₁²/g = 3200 km, r = 2R, vₕ = v₁/√2 ≈ 2,83 km/s; T = 2πr/vₕ ≈ 14 200 s ≈ 3,95 soat. 2,79 soat — tezlikni v₁ deb olish, 1,40 soat — sirt yaqinidagi davr.",
+   "manba_bet": "94",
+   "tekshiruv": "2*pi*6.4e6/(4000/2**0.5)/3600"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zichligi Yernikidek, massasi esa Yernikidan 8 marta katta planeta uchun birinchi kosmik tezlik Yernikidan necha marta katta?",
+   "A": "4 marta",
+   "B": "8 marta",
+   "C": "≈ 2,83 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "ρ bir xil: R ∝ M^(1/3) = 2, v₁ = √(GM/R) ∝ √(8/2) = 2. 2,83 — radius o‘zgarishini hisobga olmaslik (√8).",
+   "manba_bet": "93",
+   "tekshiruv": "(8/8**(1/3))**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Planeta sirtidagi ikkinchi kosmik tezlik Yer sirtidagi birinchi kosmik tezlikka teng, planeta radiusi esa Yer radiusidan 2 marta kichik. Planeta massasi Yer massasidan necha marta kichik?",
+   "A": "2 marta",
+   "B": "8 marta",
+   "C": "≈ 1,41 marta",
+   "D": "4 marta",
+   "kalit": "D",
+   "izoh": "2GMₚ/(R/2) = GM/R → 4Mₚ = M, Mₚ = M/4. 2 marta — v₂ dagi 2 ko‘paytuvchini unutish, 8 marta — radius nisbatini teskari olish.",
+   "manba_bet": "94",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bitta planetaning ikki yo‘ldoshidan B ning davri A nikidan 3√3 ≈ 5,2 marta katta. B yo‘ldosh tezligining A yo‘ldosh tezligiga nisbati qancha?",
+   "A": "≈ 0,19",
+   "B": "≈ 0,58",
+   "C": "≈ 0,33",
+   "D": "≈ 1,73",
+   "kalit": "B",
+   "izoh": "(T_B/T_A)² = 27 = (r_B/r_A)³ → r_B/r_A = 3; v_B/v_A = √(1/3) ≈ 0,58. 0,33 — ildizni unutish, 1,73 — uzoqdagi yo‘ldoshni tezroq deb olish.",
+   "manba_bet": "94",
+   "tekshiruv": "(1/3)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Massasi m bo‘lgan A yo‘ldosh r radiusli, massasi 2m bo‘lgan B yo‘ldosh 2r radiusli aylana orbitada bitta planeta atrofida aylanmoqda. Ularning kinetik energiyalari qanday nisbatda?",
+   "A": "Kinetik energiyalari teng",
+   "B": "B niki 2 marta kichik",
+   "C": "B niki 2 marta katta",
+   "D": "B niki 4 marta katta",
+   "kalit": "A",
+   "izoh": "E = mv²/2 = GMm/(2r): E_A = GMm/(2r), E_B = GM·2m/(2·2r) — teng. B ning massasi 2 marta katta, lekin v² 2 marta kichik.",
+   "manba_bet": "93",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Planeta sirti yaqinidagi aylana orbitada yo‘ldoshning davri 2 soat. Planetaning o‘rtacha zichligini toping (G = 6,67·10⁻¹¹ N·m²/kg², shar hajmi V = 4πR³/3).",
+   "A": "≈ 2,7·10³ kg/m³",
+   "B": "≈ 9,1·10² kg/m³",
+   "C": "≈ 3,5·10¹⁰ kg/m³",
+   "D": "≈ 3,6·10³ kg/m³",
+   "kalit": "A",
+   "izoh": "T = 2πR/√(GM/R), M = ρ·4πR³/3 → ρ = 3π/(GT²) ≈ 2,7·10³ kg/m³. 3,5·10¹⁰ — soatni sekundga o‘tkazmaslik, 9,1·10² — 3π o‘rniga π, 3,6·10³ — 4π olish.",
+   "manba_bet": "94",
+   "tekshiruv": "3*pi/(6.67e-11*7200**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Oy sirtidan Oy radiusiga teng balandlikda (R = 1700 km) aylanayotgan yo‘ldoshning davri qancha? Oy sirti yaqinida v₁ ≈ 1,68 km/s.",
+   "A": "≈ 5 soat",
+   "B": "≈ 2,5 soat",
+   "C": "≈ 1,8 soat",
+   "D": "≈ 3,5 soat",
+   "kalit": "A",
+   "izoh": "vₕ = v₁/√2 ≈ 1,19 km/s, r = 2R = 3400 km; T = 2πr/vₕ ≈ 18 000 s ≈ 5 soat. 3,5 soat — tezlikni v₁ deb olish, 2,5 soat — r = R olish.",
+   "manba_bet": "96",
+   "tekshiruv": "2*pi*3.4e6/(1680/2**0.5)/3600"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Sun’iy yo‘ldoshlar haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Orbita radiusi 4 marta ortsa, yo‘ldosh davri 8 marta ortadi",
+   "B": "v = v₂ da jismning to‘la mexanik energiyasi nolga teng",
+   "C": "Aylana orbita tezligi yo‘ldosh massasiga bog‘liq emas",
+   "D": "Har qanday balandlikda ikkinchi kosmik tezlik orbita tezligidan 2 marta katta",
+   "kalit": "D",
+   "izoh": "v₂ₕ = √2·vₕ ≈ 1,41·vₕ, 2 marta emas — fikr noto‘g‘ri. Qolgan uchtasi qo‘llanmadagi qoidalarga mos.",
+   "manba_bet": "96",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kosmik kema planeta sirtidan h = R balandlikda (R — planeta radiusi) aylana orbita bo‘ylab 3 km/s tezlik bilan harakatlanmoqda. Shu planeta sirtidagi ikkinchi kosmik tezlik qancha?",
+   "A": "4,24 km/s",
+   "B": "6 km/s",
+   "C": "8,49 km/s",
+   "D": "3 km/s",
+   "kalit": "B",
+   "izoh": "v₁ = vₕ·√2 ≈ 4,24 km/s, v₂ = √2·v₁ = 2vₕ = 6 km/s. 4,24 km/s — sirtdagi v₁, 8,49 km/s — v₁ ni 2 ga ko‘paytirish.",
+   "manba_bet": "94",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yo‘ldosh Yer sirtidan qanday balandlikda aylansa, uning aylana orbita tezligi Yer sirtidagi ikkinchi kosmik tezlikdan 2 marta kichik bo‘ladi (R = 6400 km)?",
+   "A": "6400 km",
+   "B": "25 600 km",
+   "C": "12 800 km",
+   "D": "19 200 km",
+   "kalit": "A",
+   "izoh": "vₕ = v₁√(R/r) = v₂/2 = v₁/√2 → r = 2R, h = R = 6400 km. 19 200 km — v₂ ni 2v₁ deb olish (r = 4R).",
+   "manba_bet": "93",
+   "tekshiruv": "6400"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Yer sirti yaqinidagi nuqtadan gorizontal uchirilayotgan jism tezligi 7,9 km/s dan 11,2 km/s gacha asta oshirib borilsa, traektoriyalar qanday ketma-ketlikda almashadi?",
+   "A": "Ellips → aylana → giperbola",
+   "B": "Aylana → cho‘ziqroq ellipslar → parabola",
+   "C": "Aylana → giperbola → parabola",
+   "D": "Aylana → parabola → ellips",
+   "kalit": "B",
+   "izoh": "v = v₁ — aylana, v₁ < v < v₂ — tobora cho‘ziq ellipslar, v = v₂ — parabola. Giperbola faqat v > v₂ da.",
+   "manba_bet": "95",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki planetaning radiuslari bir xil, birinchisining zichligi ikkinchisinikidan 4 marta katta. Birinchi planeta sirti yaqinidagi yo‘ldoshning davri ikkinchisinikidan necha marta farq qiladi?",
+   "A": "4 marta kichik",
+   "B": "2 marta kichik",
+   "C": "2 marta katta",
+   "D": "16 marta kichik",
+   "kalit": "B",
+   "izoh": "T = √(3π/(Gρ)) ∝ 1/√ρ: √4 = 2 marta kichik. 4 marta — ildizni unutish, «katta» — bog‘lanishni teskari olish.",
+   "manba_bet": "93",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Planeta atrofida A yo‘ldosh 4R, B yo‘ldosh 9R radiusli orbitalarda aylanmoqda (R — planeta radiusi). B yo‘ldoshning davri A nikidan, tezligi esa qanday farq qiladi?",
+   "A": "Davri 1,5 marta katta, tezligi 1,5 marta kichik",
+   "B": "Davri 2,25 marta katta, tezligi 1,5 marta kichik",
+   "C": "Davri ≈ 3,4 marta katta, tezligi 1,5 marta kichik",
+   "D": "Davri ≈ 3,4 marta katta, tezligi 2,25 marta kichik",
+   "kalit": "C",
+   "izoh": "T_B/T_A = (9/4)^(3/2) = 27/8 ≈ 3,4; v_A/v_B = √(9/4) = 1,5. 2,25 — radiuslar nisbatini davr yoki tezlik nisbati deb olish.",
+   "manba_bet": "94",
+   "tekshiruv": "(9/4)**1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yer sirti yaqinidagi yo‘ldoshning aylanish davri ≈ 85 min. Yer sirtidan Yer radiusiga teng balandlikda aylanayotgan yo‘ldoshning davri qancha?",
+   "A": "≈ 4 soat",
+   "B": "≈ 2 soat",
+   "C": "≈ 2,8 soat",
+   "D": "≈ 5,7 soat",
+   "kalit": "A",
+   "izoh": "T ∝ r^(3/2): r 2 marta ortsa, davr 2√2 ≈ 2,83 marta ortadi: 85·2,83 ≈ 240 min = 4 soat. 2,8 soat — davrni radiusga proporsional deb olish, 5,7 soat — 4 marta deb olish.",
+   "manba_bet": "94",
+   "tekshiruv": "85*2**1.5/60"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Oy sirti yaqinidan (atmosfera yo‘q) jismga gorizontal yo‘nalishda 2,5 km/s tezlik berildi. Oy uchun v₁ ≈ 1,68 km/s, v₂ ≈ 2,37 km/s. Jism qanday harakatlanadi?",
+   "A": "Oyga qaytib tushadi, chunki 2,5 km/s < 7,9 km/s",
+   "B": "Oy atrofida ellips bo‘ylab aylanadi",
+   "C": "Giperbola bo‘ylab Oydan cheksiz uzoqlashadi",
+   "D": "Oy atrofida aylana orbita bo‘ylab aylanadi",
+   "kalit": "C",
+   "izoh": "2,5 km/s > v₂ = 2,37 km/s, demak jism giperbola bo‘ylab ketadi. Yerdagi 7,9 km/s bilan solishtirish — tuzoq: formulalar har bir osmon jismi uchun o‘zining g va R qiymatlari bilan ishlaydi.",
+   "manba_bet": "96",
+   "tekshiruv": null
+  }
+ ]
+}

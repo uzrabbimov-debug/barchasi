@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yangi yil archasi</title>
+<!--OG-->
+<meta name="theme-color" content="#0C112F">
+<script src="https://telegram.org/js/telegram-web-app.js" async></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>
+@font-face{font-family:I;src:url(/static/Inter-Medium.woff2);font-weight:500}
+@font-face{font-family:I;src:url(/static/Inter-SemiBold.woff2);font-weight:600}
+@font-face{font-family:I;src:url(/static/InterDisplay-Bold.woff2);font-weight:700}
+@font-face{font-family:I;src:url(/static/InterDisplay-Black.woff2);font-weight:900}
+:root{--navy:#0C112F;--gold:#D9962E;--a:#D9962E;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--navy);color:#fff;font-family:I,system-ui,sans-serif;min-height:100%}
+body{display:flex;justify-content:center}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+.app{position:relative;z-index:1;width:100%;max-width:440px;min-height:100vh;padding:18px 18px 40px;
+ background:radial-gradient(120% 60% at 50% 0%,#1b2a66 0%,rgba(12,17,47,0) 70%)}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.12em;font-size:14px}
+.logo b{width:28px;height:28px;border-radius:8px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:900;letter-spacing:0}
+.moon{width:34px;height:34px;border-radius:50%;box-shadow:inset -9px -3px 0 0 #f6e7b4;transform:rotate(-20deg)}
+h1{font-weight:900;font-size:34px;line-height:1.08;letter-spacing:-.02em}
+h1 span{color:var(--gold)}
+.sub{color:#c9d2ea;font-size:16px;line-height:1.45;margin:10px 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin-bottom:12px;backdrop-filter:blur(8px)}
+.mode{display:flex;gap:14px;align-items:center;cursor:pointer;transition:transform .15s,border-color .15s}
+.mode:active{transform:scale(.98)}
+.mode .ic{font-size:30px;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.08);flex:none}
+.mode h3{font-size:18px;font-weight:700;margin-bottom:3px}.mode p{color:#b9c3de;font-size:14px;line-height:1.35}
+.steps{display:grid;gap:10px;margin:22px 0}
+.step{display:flex;gap:12px;align-items:flex-start;color:#d5dcf0;font-size:15px;line-height:1.4}
+.step i{font-style:normal;flex:none;width:28px;height:28px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:14px}
+.muted{color:#9aa6c7;font-size:13px;text-align:center;margin-top:14px}
+label{display:block;font-weight:600;font-size:14px;color:#c9d2ea;margin:16px 0 8px}
+input{width:100%;font:600 18px I;padding:15px 16px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;outline:none}
+input:focus{border-color:var(--a)}
+.fans{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fan{padding:14px 10px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.05);font-weight:700;text-align:center;cursor:pointer;font-size:15px}
+.fan.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 22%,transparent)}
+.fan[disabled]{opacity:.35;pointer-events:none}
+.btn{display:block;width:100%;border:0;border-radius:18px;padding:17px;font:700 18px I;cursor:pointer;text-align:center;text-decoration:none;color:var(--navy);background:var(--gold);margin-top:12px;transition:transform .12s,opacity .2s}
+.btn:active{transform:scale(.98)}.btn[disabled]{opacity:.4}
+.btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid var(--line)}
+.btn.tg{background:#2AABEE;color:#fff}
+.back{background:none;border:0;color:#b9c3de;font:600 15px I;cursor:pointer;padding:4px 0}
+.prog{height:8px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden;margin:6px 0 18px}
+.prog div{height:100%;background:var(--a);transition:width .3s}
+.qh{display:flex;justify-content:space-between;color:#b9c3de;font-weight:600;font-size:14px}
+.q{font-size:21px;font-weight:700;line-height:1.35;margin-bottom:18px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;border-radius:16px;padding:15px;font:600 16px I;margin-bottom:10px;cursor:pointer;line-height:1.35}
+.opt b{flex:none;width:30px;height:30px;border-radius:10px;background:rgba(255,255,255,.1);display:grid;place-items:center}
+.opt.on{border-color:var(--a);background:color-mix(in srgb,var(--a) 20%,transparent)}
+.opt.ok{border-color:#22c55e;background:rgba(34,197,94,.15)}.opt.no{border-color:#ef4444;background:rgba(239,68,68,.15)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:5px 10px;border-radius:20px;background:rgba(255,255,255,.08);color:#c9d2ea;margin-bottom:12px}
+.ribbon{display:block;margin:6px auto 0;width:max-content;max-width:100%;background:linear-gradient(#e0484e,#b8262d);padding:10px 22px;border-radius:12px;font-weight:900;font-size:19px;box-shadow:0 8px 20px rgba(0,0,0,.35);text-align:center}
+.tree{display:block;width:100%;max-width:360px;margin:0 auto}
+.lead{margin-top:8px}
+.row{display:flex;align-items:center;gap:12px;background:#fff7e8;color:#1f2433;border-radius:16px;padding:12px 14px;margin-bottom:8px;font-weight:700}
+.row .m{width:26px;text-align:center;font-size:18px}.row .n{flex:1}.row .s{color:#15803d}
+.row.me{outline:3px solid var(--a)}
+.big{font-size:56px;font-weight:900;text-align:center;line-height:1;margin-top:6px}
+.big small{font-size:24px;color:#b9c3de}
+.center{text-align:center}
+.weak{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.weak span{background:rgba(255,255,255,.08);border-radius:12px;padding:8px 10px;font-size:14px;font-weight:600}
+.rev{border-top:1px solid var(--line);padding:14px 0}.rev:first-child{border:0}
+.rev p{font-weight:700;margin-bottom:8px;line-height:1.35}.rev .iz{color:#b9c3de;font-size:14px;line-height:1.45;margin-top:6px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:#fff;color:var(--navy);padding:12px 18px;border-radius:14px;font-weight:700;z-index:9;opacity:0;transition:.25s}
+.toast.on{opacity:1}
+.err{color:#fca5a5;font-weight:600;font-size:14px;margin-top:10px;min-height:18px}
+.pq{margin-bottom:16px}.pq p{font-weight:700;margin-bottom:8px}
+.pqo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pqo button{border:1px solid var(--line);background:rgba(255,255,255,.06);color:#fff;border-radius:14px;padding:11px 8px;font:600 14px I;cursor:pointer}
+.pqo button.on{border-color:var(--a);background:color-mix(in srgb,var(--a) 22%,transparent)}
+.chip{font-size:13px;color:#b9c3de}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+.pop{animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
+.rs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 18px}
+.rsc{position:relative;overflow:hidden;border-radius:20px;padding:14px 14px 12px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 30%,#0C112F),#0C112F 85%);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);cursor:pointer;text-decoration:none;color:#fff}
+.rsc:active{transform:scale(.98)}
+.rsc b{display:block;font-size:16px;font-weight:800;margin-top:6px}.rsc small{display:block;color:#c9d2ea;font-size:12px;margin-top:3px}
+.rsc .e{font-size:22px}.rsc .t{position:absolute;right:-6px;top:-8px;font-size:54px;opacity:.18}
+.rsh{display:flex;justify-content:space-between;align-items:baseline;margin:4px 0 10px}.rsh h3{font-size:17px}.rsh span{color:#9aa6c7;font-size:12px}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas>
+<div class="app" id="app"></div>
+<div class="toast" id="toast"></div>
+<script>
+const $=s=>document.querySelector(s), app=$('#app');
+const TG=()=>window.Telegram&&Telegram.WebApp&&Telegram.WebApp.initDataUnsafe?Telegram.WebApp:null;
+let META=null, ST={};const MEM={};
+const LSg=k=>{try{return localStorage.getItem(k)}catch(e){return MEM[k]??null}};
+const LSs=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){MEM[k]=v}};
+const URLNM=(new URLSearchParams(location.search).get('nm')||'').slice(0,20);
+const pid=(()=>{let p=LSg('pid');if(!p){p=crypto.getRandomValues(new Uint32Array(4)).join('').slice(0,24);LSs('pid',p)}return p})();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function och(u){const W=window.Telegram&&Telegram.WebApp;if(W&&W.initData){try{/^https:\/\/t\.me\//.test(u)?W.openTelegramLink(u):W.openLink(u);return}catch(e){}}if(window.parent!==window){try{parent.postMessage({archa:'och',url:u},'*');return}catch(e){}}window.open(u,'_blank')}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),2200)}
+async function api(u,b){const r=await fetch(u,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.detail||'Xatolik, qayta urinib ko‘ring');return j}
+function tgName(){try{return TG()?.initDataUnsafe?.user?.first_name||URLNM}catch(e){return URLNM}}
+function hdr(back){return `<div class="top">${back?`<button class="back" onclick="${back}">← Orqaga</button>`:`<div class="logo"><b>Z</b>UZZEHN</div>`}<div class="moon"></div></div>`}
+function setA(c){document.documentElement.style.setProperty('--a',c||'#D9962E')}
+
+/* ---------- qor ---------- */
+(()=>{const c=$('#snow'),x=c.getContext('2d');let W,H,F=[];const R=()=>{W=c.width=innerWidth;H=c.height=innerHeight};R();addEventListener('resize',R);
+for(let i=0;i<70;i++)F.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.6,s:Math.random()*.6+.25,d:Math.random()*6});
+(function f(){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';for(const p of F){p.y+=p.s;p.x+=Math.sin((p.y+p.d*40)/40)*.3;if(p.y>H){p.y=-5;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}requestAnimationFrame(f)})()})();
+
+/* ---------- archa SVG ---------- */
+function treeSVG(list,me){
+ const cols=['#e5484d','#f5a524','#3b82f6','#10b981','#a855f7','#ec4899','#f59e0b','#06b6d4'];
+ let s=`<svg class="tree" viewBox="0 0 360 430"><defs><radialGradient id="g"><stop offset="0" stop-color="#ffe08a" stop-opacity=".9"/><stop offset="1" stop-color="#ffe08a" stop-opacity="0"/></radialGradient></defs>
+ <circle cx="180" cy="42" r="48" fill="url(#g)"/>`;
+ const L=[[60,140,70],[100,190,100],[140,240,130],[180,290,160],[220,345,185]];
+ L.forEach(([t,b,hw],i)=>{s+=`<path d="M180 ${t} L${180-hw} ${b} Q180 ${b+14} ${180+hw} ${b} Z" fill="${i%2?'#1f7a4a':'#25915a'}"/>`;
+  for(let k=0;k<9;k++){const x=180-hw*.82+k*hw*1.64/8,y=b-6+Math.abs(k-4)*2;s+=`<circle cx="${x}" cy="${y}" r="3" fill="#ffd77a"><animate attributeName="opacity" values="1;.35;1" dur="${1.4+((k+i)%4)*.3}s" repeatCount="indefinite"/></circle>`}});
+ s+=`<rect x="160" y="352" width="40" height="34" rx="4" fill="#9b2c2c"/><rect x="150" y="380" width="60" height="12" rx="3" fill="#7a1f1f"/>`;
+ s+=`<path d="M180 18 l8 17 18 2-13 12 4 18-17-9-17 9 4-18-13-12 18-2z" fill="#ffcf4a" stroke="#fff3c4" stroke-width="1.5"/>`;
+ const pos=[[180,95],[150,150],[212,165],[132,210],[226,222],[160,262],[118,300],[244,290],[200,318],[148,334]];
+ list.slice(0,10).forEach((p,i)=>{const [x,y]=pos[i],c=cols[i%cols.length],n=p.name.length>8?p.name.slice(0,7)+'…':p.name;
+  s+=`<g class="pop" style="animation-delay:${.08*i}s;transform-origin:${x}px ${y}px"><line x1="${x}" y1="${y-24}" x2="${x}" y2="${y-15}" stroke="#ffd77a" stroke-width="2"/>
+  <circle cx="${x}" cy="${y}" r="17" fill="${c}" stroke="${p.name===me?'#fff':'rgba(255,255,255,.5)'}" stroke-width="${p.name===me?3:1.5}"/>
+  <circle cx="${x-5}" cy="${y-6}" r="4" fill="rgba(255,255,255,.45)"/>
+  <text x="${x}" y="${y+31}" text-anchor="middle" font-family="I" font-weight="700" font-size="11" fill="#fff" stroke="#0C112F" stroke-width="3" paint-order="stroke">${esc(n)}</text></g>`});
+ return s+'</svg>'}
+function board(list,me){const md=['🥇','🥈','🥉'];return list.slice(0,10).map((p,i)=>`<div class="row ${p.name===me?'me':''}"><span class="m">${md[i]||i+1}</span><span class="n">${esc(p.name)}</span><span class="s">${p.score}/${p.total}</span></div>`).join('')||`<p class="muted">Hali hech kim o‘ynamadi — birinchi bo‘ling!</p>`}
+
+/* ---------- bosh menyu ---------- */
+function home(){setA('#D9962E');history.replaceState(null,'','/');
+ app.innerHTML=hdr()+`<h1>Yangi yil<br><span>archasi</span> 🎄</h1>
+ <p class="sub">Do‘stlaring seni qanchalik yaxshi biladi — fanni-chi? Archa yarat, havolani yubor va kim tepaga chiqishini ko‘r.</p>
+ <div id="rasmiy"></div><div class="rsh"><h3>O‘z archangni yarat</h3></div>
+ <div class="card mode" onclick="create('bilim')"><div class="ic">🧠</div><div><h3>Bilim archasi</h3><p>Fan bo‘yicha 10 ta savol. Do‘stlaringdan kim ko‘proq biladi?</p></div></div>
+ <div class="card mode" onclick="create('shaxsiy')"><div class="ic">💬</div><div><h3>Meni qanchalik bilasan?</h3><p>7 ta savol sen haqingda va 3 ta fandan. Kim seni yaxshi taniydi?</p></div></div>
+ <div class="card mode" onclick="create('sinf')"><div class="ic">🏫</div><div><h3>Sinf archasi</h3><p>Butun sinf bitta archada bellashadi. O‘qituvchi xato mavzularni ko‘radi.</p></div></div>
+ <div class="steps"><div class="step"><i>1</i>Archa yarat — 1 daqiqa</div><div class="step"><i>2</i>Havolani do‘stlaringga yoki guruhga yubor</div><div class="step"><i>3</i>Eng ko‘p to‘g‘ri javob bergan archa tepasiga chiqadi</div></div>
+ ${META&&META.oynadi?`<p class="muted">${META.oynadi.toLocaleString('ru')} kishi o‘ynadi</p>`:''}
+ <p class="muted">Savollar Milliy sertifikat va maktab darsliklari asosida · @uzzehn_bot</p>`;rasmiyChiz()}
+
+async function rasmiyChiz(){const el=document.getElementById('rasmiy');if(!el)return;
+ try{const P=await api('/api/panel');if(!P.archalar.length)return;const E={history:'📜',physics:'⚛️',geography:'🌍',math:'📐',biology:'🧬'};
+ el.innerHTML=`<div class="rsh"><h3>🏆 Fanlar archalari</h3><span>hamma uchun bitta archa</span></div><div class="rs">${P.archalar.map(a=>`<a class="rsc" style="--c:${a.rang}" href="/a/${a.code}"><span class="t">🎄</span><span class="e">${E[a.fan]||'🎄'}</span><b>${esc(a.fan_nom)}</b><small>${a.top[0]?'Tepada: '+esc(a.top[0].name)+' · '+a.top[0].score+'/'+a.top[0].total:'Birinchi bo‘ling!'}</small><small>${a.count?a.count+' kishi o‘ynadi':'10 ta savol · 2 daqiqa'}</small></a>`).join('')}</div>`}catch(e){}}
+/* ---------- yaratish ---------- */
+function create(mode){ST={mode,fan:null,sh:{}};setA('#D9962E');
+ const t={bilim:['🧠 Bilim archasi','Fanni tanla — 10 ta savolni tizim o‘zi tanlaydi. Avval o‘zing javob berasan.'],shaxsiy:['💬 Meni qanchalik bilasan?','7 ta savolga o‘zing haqingda javob ber — do‘stlaring topishga harakat qiladi. Oxiriga fandan 3 ta savol qo‘shiladi.'],sinf:['🏫 Sinf archasi','Sinf nomini yoz va fanni tanla. Havolani sinf guruhiga tashlaysiz.']}[mode];
+ const fans=Object.entries(META.fanlar).filter(([k,f])=>f.bor).map(([k,f])=>`<div class="fan" style="--c:${f.rang}" data-f="${k}" onclick="pickFan('${k}')">${f.nom}</div>`).join('');
+ let extra='';
+ if(mode==='sinf')extra=`<label>Sinf nomi</label><input id="sinf" maxlength="24" placeholder="Masalan: 11-B sinf">`;
+ if(mode==='shaxsiy'){ST.pick=META.shaxsiy.map((_,i)=>i).sort(()=>Math.random()-.5).slice(0,7).sort((a,b)=>a-b);
+  extra=`<label>O‘zing haqingda 7 ta savol</label>`+ST.pick.map(i=>{const q=META.shaxsiy[i];return `<div class="pq"><p>${esc(q.q)}</p><div class="pqo">${q.o.map((o,j)=>`<button data-q="${i}" data-a="${'ABCD'[j]}" onclick="pickSh(${i},'${'ABCD'[j]}',this)">${esc(o)}</button>`).join('')}</div></div>`}).join('')}
+ app.innerHTML=hdr('home()')+`<h1 style="font-size:28px">${t[0]}</h1><p class="sub">${t[1]}</p>
+ <label>${mode==='sinf'?'Sizning ismingiz (o‘qituvchi yoki sardor)':'Ismingiz'}</label><input id="nm" maxlength="20" placeholder="Masalan: Javohir" value="${esc(tgName())}">
+ ${mode==='sinf'?extra:''}<label>${mode==='shaxsiy'?'Qo‘shimcha 3 ta savol qaysi fandan bo‘lsin?':'Fan'}</label><div class="fans">${fans}</div>${mode==='shaxsiy'?extra:''}
+ <button class="btn" id="go" onclick="doCreate()">Archani yaratish</button><div class="err" id="err"></div>`;scrollTo(0,0)}
+function pickFan(k){ST.fan=k;document.querySelectorAll('.fan').forEach(e=>e.classList.toggle('on',e.dataset.f===k));setA(META.fanlar[k].rang)}
+function pickSh(i,a,el){ST.sh[i]=a;el.parentNode.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===el))}
+async function doCreate(){const err=$('#err');err.textContent='';
+ const b={mode:ST.mode,fan:ST.fan,name:$('#nm').value.trim()};
+ if(!b.name)return err.textContent='Ismingizni yozing';if(!b.fan)return err.textContent='Fanni tanlang';
+ if(ST.mode==='sinf'){b.sinf=$('#sinf').value.trim();if(!b.sinf)return err.textContent='Sinf nomini yozing'}
+ if(ST.mode==='shaxsiy'){if(Object.keys(ST.sh).length<7)return err.textContent='Hamma 7 ta savolga javob bering';b.shaxsiy=ST.pick.map(i=>({i,a:ST.sh[i]}))}
+ $('#go').disabled=true;
+ try{const r=await api('/api/create',b);LSs('ck_'+r.code,r.ckey);if(r.teacher)LSs('tk_'+r.code,r.teacher);
+  LSs('nm',b.name);
+  location.href='/a/'+r.code+(ST.mode==='shaxsiy'?'?yangi=1':'?men=1')}
+ catch(e){err.textContent=e.message;$('#go').disabled=false}}
+
+/* ---------- archa sahifasi ---------- */
+async function archa(code){
+ const q=new URLSearchParams(location.search);const k=q.get('k')||'';
+ let A;try{A=await api(`/api/archa/${code}?pid=${pid}&k=${encodeURIComponent(k)}`)}catch(e){app.innerHTML=hdr('home()')+`<div class="card center"><h3>Archa topilmadi</h3><p class="sub">Havolani tekshiring yoki o‘z archangizni yarating.</p><button class="btn" onclick="home()">Archa yaratish</button></div>`;return}
+ ST.A=A;setA(A.rang);
+ const ck=LSg('ck_'+code);
+ if(A.teacher)return teacherView(A);
+ if(A.me)return view(A,A.me.name);
+ if(ck&&A.mode==='shaxsiy')return view(A,null,true);
+ const own=ck&&q.get('men');
+ app.innerHTML=hdr('home()')+`<span class="ribbon">${esc(A.title)}</span>${treeSVG(A.reyting)}
+ <div class="card"><span class="tag">${A.mode==='shaxsiy'?'7 ta shaxsiy + 3 ta '+esc(A.fan_nom):esc(A.fan_nom)+' · '+A.savollar.length+' ta savol'}</span>
+ <h3 style="font-size:20px;margin-bottom:6px">${own?'Avval o‘zingiz javob bering':A.mode==='shaxsiy'?`${esc(A.creator)}ni qanchalik yaxshi bilasiz?`:'Archa tepasiga chiqing!'}</h3>
+ <p class="sub" style="margin:0 0 6px">${own?'Natijangiz archada ko‘rinadi, keyin havolani do‘stlaringizga yuborasiz.':'10 ta savol, taxminan 2 daqiqa. Javoblar oxirida ko‘rsatiladi.'}</p>
+ ${own?'':`<label>Ismingiz</label><input id="nm" maxlength="20" placeholder="Ismingiz" value="${esc(LSg('nm')||tgName())}">`}
+ <button class="btn" onclick="start(${own?1:0})">Boshlash</button><div class="err" id="err"></div></div>
+ <div class="lead">${board(A.reyting)}</div>`}
+function start(own){let nm='';if(!own){nm=$('#nm').value.trim();if(nm.length<2)return $('#err').textContent='Ismingizni yozing';LSs('nm',nm)}
+ ST.play={i:0,jav:{},nm,own};quiz()}
+function quiz(){const A=ST.A,P=ST.play,s=A.savollar[P.i],n=A.savollar.length;
+ app.innerHTML=hdr()+`<div class="qh"><span>${P.i+1} / ${n}</span><span>${s.shaxsiy?esc(A.creator)+' haqida':esc(A.fan_nom)}</span></div><div class="prog"><div style="width:${P.i/n*100}%"></div></div>
+ <span class="tag">${esc(s.mavzu)}${s.dar?' · '+s.dar:''}</span><p class="q">${esc(s.q)}</p>
+ ${s.o.map(o=>`<button class="opt" onclick="ans('${o.id}',this)"><b>${o.id}</b><span>${esc(o.text)}</span></button>`).join('')}`;scrollTo(0,0)}
+function ans(id,el){const A=ST.A,P=ST.play;el.classList.add('on');document.querySelectorAll('.opt').forEach(b=>b.disabled=true);
+ P.jav[A.savollar[P.i].id]=id;setTimeout(()=>{P.i++;P.i<A.savollar.length?quiz():finish()},260)}
+async function finish(){const A=ST.A,P=ST.play;app.innerHTML=hdr()+`<p class="center sub" style="margin-top:40%">Natija hisoblanmoqda…</p>`;
+ try{const r=await api(`/api/archa/${A.code}/answer`,{pid,name:P.nm,javoblar:P.jav,ckey:P.own?LSg('ck_'+A.code):null});
+  const B=await api(`/api/archa/${A.code}?pid=${pid}`);ST.A=B;view(B,B.me.name,false,r)}
+ catch(e){app.innerHTML=hdr('home()')+`<div class="card center"><p class="sub">${esc(e.message)}</p><button class="btn" onclick="location.reload()">Archani ko‘rish</button></div>`}}
+function shareBox(A){const u=A.share||A.url,t=A.mode==='sinf'?`${A.title}: 10 ta savol — kim tepaga chiqadi? 🎄`:A.mode==='shaxsiy'?`Meni qanchalik yaxshi bilasan? Archamda tepaga chiq 🎄`:`${A.title}: meni yengib ko‘r! 🎄`;
+ const s='https://t.me/share/url?url='+encodeURIComponent(u)+'&text='+encodeURIComponent(t);
+ return `<button class="btn tg" onclick="och('${s}')">Do‘stlarga yuborish</button>
+ <button class="btn ghost" onclick="navigator.clipboard.writeText('${u}').then(()=>toast('Havola nusxalandi'))">Havolani nusxalash</button>
+ <button class="btn ghost" onclick="och('${location.origin}/story/${A.code}.png')">Story uchun rasm</button>`}
+function view(A,me,ownerOnly,r){
+ const ck=LSg('ck_'+A.code),owner=!!ck,tk=LSg('tk_'+A.code);
+ let h=hdr('home()')+`<span class="ribbon">${esc(A.title)}</span>${treeSVG(A.reyting,me)}`;
+ if(r){const p=Math.round(r.score/r.total*100);
+  h+=`<div class="card center pop"><div class="big">${r.score}<small>/${r.total}</small></div><p class="sub" style="margin:8px 0 0">${r.orin===1?'Siz archa tepasidasiz! 🌟':`Archada ${r.orin}-o‘rindasiz`}${p>=80?' · Ajoyib natija!':p>=50?' · Yaxshi!':''}</p></div>`;
+  if(owner)h+=`<h3 style="margin:18px 0 0">Endi do‘stlaringizni chaqiring</h3>`+shareBox(A);
+  else h+=`<a class="btn" href="/">🎄 O‘z archangni yarat</a>`;
+  if(r.xato_mavzular.length)h+=`<div class="card" style="margin-top:14px"><b>Takrorlash kerak bo‘lgan mavzular:</b><div class="weak">${r.xato_mavzular.map(m=>`<span>${esc(m)}</span>`).join('')}</div></div>`;
+  h+=`<button class="btn ghost" onclick="och('${location.origin}/go/kanal?a=${A.code}&f=${A.fan}')">📢 ${esc(A.fan_nom)} kanaliga obuna bo‘ling</button>`;
+  if(A.namuna)h+=`<button class="btn ghost" onclick="och('${location.origin}/go/namuna?a=${A.code}&f=${A.fan}')">📘 Bepul namuna: eng qiyin 2 mavzu</button>`;
+  h+=`<button class="btn ghost" onclick="och('${location.origin}/go/bot?a=${A.code}')">✅ Bepul testlar — @uzzehn_bot</button>`;
+  h+=`<div class="card" style="margin-top:14px"><b>Javoblaringiz</b>${r.natija.map((x,i)=>`<div class="rev"><p>${i+1}. ${esc(x.q)}</p>${x.o.map(o=>`<div class="opt ${o.id===x.togri?'ok':o.id===x.tanlov?'no':''}" style="cursor:default"><b>${o.id}</b><span>${esc(o.text)}</span></div>`).join('')}${x.izoh?`<div class="iz">${esc(x.izoh)}</div>`:''}</div>`).join('')}</div>`;
+  if(!owner)h+=`<h3 style="margin:18px 0 0">Do‘stlaringizni ham chaqiring</h3>`+shareBox(A)}
+ else{
+  if(owner||ownerOnly){h+=`<div class="card center"><h3>Archa tayyor! 🎉</h3><p class="sub" style="margin:8px 0 0">Havolani do‘stlaringizga yuboring — ular javob bergan sari archa bezanadi.</p></div>`+shareBox(A);
+   if(tk)h+=`<a class="btn ghost" href="${tk}">🏫 O‘qituvchi ko‘rinishi (faqat sizga)</a>`}
+  else{h+=`<a class="btn" href="/">🎄 O‘z archangni yarat</a>`}}
+ h+=`<h3 style="margin:22px 0 10px">Kim tepada? · ${A.count} kishi</h3><div class="lead">${board(A.reyting,me)}</div>`;
+ app.innerHTML=h;scrollTo(0,0);
+ clearInterval(ST.t);ST.t=setInterval(async()=>{try{const B=await api(`/api/archa/${A.code}?pid=${pid}`);if(B.count!==ST.A.count){ST.A=B;const l=document.querySelector('.lead');if(l)l.innerHTML=board(B.reyting,me);const t=document.querySelector('.tree');if(t)t.outerHTML=treeSVG(B.reyting,me)}}catch(e){}},15000)}
+function teacherView(A){const T=A.teacher;
+ app.innerHTML=hdr('home()')+`<span class="ribbon">${esc(A.title)}</span><h2 style="margin:18px 0 6px">O‘qituvchi ko‘rinishi</h2>
+ <p class="sub" style="margin:0 0 12px">${T.oquvchilar} o‘quvchi qatnashdi. Savollar eng qiyinidan boshlab:</p>
+ ${T.savollar.map(s=>`<div class="card"><span class="tag">${esc(s.mavzu)} · ${s.foiz===null?'hali javob yo‘q':s.foiz+'% to‘g‘ri'}</span><p style="font-weight:600;line-height:1.4">${esc(s.q)}</p></div>`).join('')}
+ ${shareBox(A)}<h3 style="margin:22px 0 10px">Reyting</h3><div class="lead">${board(A.reyting)}</div>`}
+
+/* ---------- formulalar ---------- */
+new MutationObserver(()=>{if(window.renderMathInElement){try{renderMathInElement(app,{delimiters:[{left:'$',right:'$',display:false}],macros:{'\\tg':'\\operatorname{tg}','\\ctg':'\\operatorname{ctg}'},throwOnError:false})}catch(e){}}}).observe(app,{childList:true});
+/* ---------- ishga tushirish ---------- */
+(async()=>{try{TG()&&Telegram.WebApp.ready();TG()&&Telegram.WebApp.expand()}catch(e){}
+ META=await api('/api/meta');const m=location.pathname.match(/^\/a\/([A-Za-z0-9]{6})/);m?archa(m[1].toUpperCase()):home()})();
+</script>
+</body>
+</html>

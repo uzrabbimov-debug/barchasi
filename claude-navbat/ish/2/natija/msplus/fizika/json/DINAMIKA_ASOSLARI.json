@@ -1,0 +1,571 @@
+{
+ "mavzu_id": null,
+ "mavzu_idlar": [
+  692,
+  693,
+  694,
+  695,
+  696,
+  697,
+  698,
+  699,
+  700,
+  701,
+  702,
+  703,
+  704,
+  705,
+  706,
+  707
+ ],
+ "mavzu_kodi": "MSP_02",
+ "mavzu": "DINAMIKA ASOSLARI — MS+ masalalar",
+ "bolim": "DINAMIKA ASOSLARI",
+ "bolim_no": 2,
+ "manba": "UZZEHN Fizika Premium qo‘llanma",
+ "testlar": [
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gorizontal stol ustidagi 2 kg massali brusok blok orqali o‘tgan ip bilan osilib turgan 3 kg massali yukka bog‘langan. Brusok va stol orasidagi ishqalanish koeffitsiyenti 0,2. Ipning taranglik kuchini toping (g = 10 m/s², ip va blok vaznsiz).",
+   "A": "10,4 N",
+   "B": "14,4 N",
+   "C": "26 N",
+   "D": "30 N",
+   "kalit": "B",
+   "izoh": "Tizim tezlanishi a = (m₂g − μm₁g)/(m₁ + m₂) = (30 − 4)/5 = 5,2 m/s². Osilgan yuk uchun m₂g − T = m₂a, bundan T = 3·(10 − 5,2) = 14,4 N. 30 N javobi tizim tezlanayotganini unutib, ipni yuk og‘irligiga teng deb olishdan kelib chiqadi. 10,4 N esa brusokni tezlatuvchi kuchni ishqalanishsiz deb olishdir.",
+   "manba_bet": "131–138",
+   "tekshiruv": "3*(10-(3*10-0.2*2*10)/5)",
+   "mavzular": [
+    "fzi_029",
+    "fzi_028"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Qiyalik burchagi 30° bo‘lgan tekislik bo‘ylab brusokka yuqoriga 10 m/s tezlik berildi. Ishqalanish koeffitsiyenti 0,3. Brusok qancha vaqtdan keyin boshlang‘ich nuqtaga qaytib keladi? g = 10 m/s².",
+   "A": "2,34 s",
+   "B": "2,63 s",
+   "C": "3,66 s",
+   "D": "4 s",
+   "kalit": "C",
+   "izoh": "Ko‘tarilishda ishqalanish og‘irlik tashkil etuvchisiga qo‘shiladi: a₁ = g(sin α + μ cos α) ≈ 7,6 m/s², t₁ ≈ 1,32 s, yo‘l ≈ 6,58 m. Tushishda ishqalanish yo‘nalishi o‘zgaradi: a₂ = g(sin α − μ cos α) ≈ 2,4 m/s², t₂ = √(2s/a₂) ≈ 2,34 s. Jami ≈ 3,66 s. Ko‘tarilish va tushish vaqtini teng deb olish (2,63 s) — ishqalanish yo‘nalishi almashganini unutishdir.",
+   "manba_bet": "124–130",
+   "tekshiruv": "10/(10*(0.5+0.3*cos(radians(30))))+(2*(100/(2*10*(0.5+0.3*cos(radians(30)))))/(10*(0.5-0.3*cos(radians(30)))))**0.5",
+   "mavzular": [
+    "fzi_028",
+    "fzi_029"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Uzunligi 1 m bo‘lgan ipga osilgan sharcha gorizontal tekislikda aylana chizmoqda, ip vertikal bilan 60° burchak hosil qiladi (konus mayatnik). Aylanish davrini toping. g = 10 m/s².",
+   "A": "1,4 s",
+   "B": "1,85 s",
+   "C": "1,99 s",
+   "D": "2,81 s",
+   "kalit": "A",
+   "izoh": "Ip taranglik kuchi va og‘irlik kuchining teng ta’sir etuvchisi mg·tg α markazga intilma kuch vazifasini bajaradi. mg tg α = mω²L sin α dan ω² = g/(L cos α). Davr T = 2π√(L cos α/g) = 2π√0,05 ≈ 1,40 s. Matematik mayatnik davri formulasini qo‘llash (1,99 s) bu yerda noto‘g‘ri.",
+   "manba_bet": "98–102",
+   "tekshiruv": "2*pi*(1*cos(radians(60))/10)**0.5",
+   "mavzular": [
+    "fzi_029",
+    "fzi_016"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Radiusi 100 m bo‘lgan burilishda yo‘l gorizontga 15° burchak ostida qiya qilib qurilgan. Avtomobil qanday tezlik bilan harakatlansa, burilishda ishqalanish kuchi kerak bo‘lmaydi? g = 10 m/s².",
+   "A": "16,4 km/soat",
+   "B": "58,9 km/soat",
+   "C": "114 km/soat",
+   "D": "220 km/soat",
+   "kalit": "B",
+   "izoh": "Ishqalanishsiz holatda reaksiya kuchi va og‘irlik kuchining yig‘indisi markazga yo‘nalgan mg tg α ga teng bo‘ladi. mv²/R = mg tg α dan v = √(gR tg α) ≈ 16,4 m/s. Bu 16,4·3,6 ≈ 58,9 km/soat. 16,4 km/soat javobi m/s ni km/soat ga o‘tkazmaslik xatosi.",
+   "manba_bet": "98–102",
+   "tekshiruv": "(10*100*tan(radians(15)))**0.5*3.6",
+   "mavzular": [
+    "fzi_029",
+    "fzi_027"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Oyning Yer atrofida aylanish davri 27,3 sutka, orbita radiusi 3,84·10⁵ km. Shu ma’lumotlar asosida Yer massasini baholang. G = 6,67·10⁻¹¹ N·m²/kg².",
+   "A": "1,53·10²³ kg",
+   "B": "9,59·10²³ kg",
+   "C": "6,02·10²⁴ kg",
+   "D": "7,81·10²⁵ kg",
+   "kalit": "C",
+   "izoh": "Oyni Yer tortish kuchi markazga intilma tezlanish bilan aylantiradi: GM/r² = 4π²r/T². Bundan M = 4π²r³/(GT²); r = 3,84·10⁸ m, T = 27,3·86 400 s qo‘yilsa, M ≈ 6,0·10²⁴ kg. 4π² ko‘paytuvchisini tushirib qoldirish natijani taxminan 40 marta kamaytiradi. Birliklarni XBS ga o‘tkazmaslik ham qo‘pol xatoga olib keladi.",
+   "manba_bet": "85–91",
+   "tekshiruv": "4*pi**2*(3.84e8)**3/(6.67e-11*(27.3*86400)**2)",
+   "mavzular": [
+    "fzi_018",
+    "fzi_026"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Massasi 60 kg bo‘lgan odam yuqoriga 4 m/s tezlik bilan ko‘tarilayotgan liftda tarozida turibdi. Lift tekis sekinlana boshlagach, tarozi 480 N ni ko‘rsatdi. Lift to‘xtaguncha yana qancha masofa o‘tadi? g = 10 m/s².",
+   "A": "0,8 m",
+   "B": "1 m",
+   "C": "4 m",
+   "D": "8 m",
+   "kalit": "C",
+   "izoh": "Odam vazni P = m(g − a) = 480 N, bundan tezlanish a = 2 m/s² pastga yo‘nalgan. Yuqoriga harakatda bu sekinlanish: to‘xtash yo‘li v²/(2a) = 16/4 = 4 m. Formulada 2 ni unutish 8 m beradi. 0,8 m javobi tezlanishni g ga teng deb olishdan kelib chiqadi.",
+   "manba_bet": "117–123",
+   "tekshiruv": "4**2/(2*(10-480/60))",
+   "mavzular": [
+    "fzi_021",
+    "fzi_016"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Avtomobil radiusi 90 m bo‘lgan qavariq ko‘prik ustidan o‘tmoqda. Avtomobil qanday tezlikda bo‘lsa, ko‘prikning eng yuqori nuqtasida uning ko‘prikka bosim kuchi tinch turgandagidan 4 marta kichik bo‘ladi? g = 10 m/s².",
+   "A": "54 km/soat",
+   "B": "93,5 km/soat",
+   "C": "108 km/soat",
+   "D": "121 km/soat",
+   "kalit": "B",
+   "izoh": "Eng yuqori nuqtada N = m(g − v²/R). N = mg/4 shartidan v² = 0,75gR = 675 m²/s², v ≈ 26 m/s ≈ 93,5 km/soat. √(gR) — to‘liq vaznsizlik tezligi (108 km/soat). √(1,25gR) botiq ko‘prik uchun ishorani almashtirib yuborishdan chiqadi.",
+   "manba_bet": "117–123",
+   "tekshiruv": "(0.75*10*90)**0.5*3.6",
+   "mavzular": [
+    "fzi_022",
+    "fzi_021"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bikrliklari 200 N/m va 300 N/m bo‘lgan ikki prujina ketma-ket ulanib, ularga 3 kg massali yuk osildi. Tizimning umumiy cho‘zilishini toping. g = 10 m/s².",
+   "A": "6 sm",
+   "B": "10 sm",
+   "C": "15 sm",
+   "D": "25 sm",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulanganda ikkala prujinada bir xil kuch 30 N ta’sir qiladi. Cho‘zilishlar 30/200 = 15 sm va 30/300 = 10 sm, yig‘indisi 25 sm. Bikrliklarni qo‘shish (6 sm) parallel ulash formulasidir. Ketma-ket ulashda umumiy bikrlik har bir prujinanikidan kichik bo‘ladi.",
+   "manba_bet": "103–109",
+   "tekshiruv": "3*10*(1/200+1/300)*100",
+   "mavzular": [
+    "fzi_020"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bikrligi 400 N/m bo‘lgan prujina uzunliklari 1 : 3 nisbatda bo‘ladigan ikki bo‘lakka kesildi va bo‘laklar parallel ulandi. Hosil bo‘lgan tizim bikrligini toping.",
+   "A": "100 N/m",
+   "B": "400 N/m",
+   "C": "800 N/m",
+   "D": "2 130 N/m",
+   "kalit": "D",
+   "izoh": "Prujina bikrligi uzunlikka teskari proporsional: 1/4 qismning bikrligi 1600 N/m, 3/4 qismniki 533 N/m. Parallel ulashda bikrliklar qo‘shiladi: 1600 + 533 ≈ 2130 N/m. «Kesish bikrlikni o‘zgartirmaydi» degan fikr 400 yoki 800 N/m javobiga olib keladi. Aslida kalta prujina bir xil kuchda kamroq cho‘ziladi.",
+   "manba_bet": "103–109",
+   "tekshiruv": "400*4+400*4/3",
+   "mavzular": [
+    "fzi_020"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gorizontal polda turgan 10 kg massali yashikni siljitish kerak; ishqalanish koeffitsiyenti 0,5. Kuchni gorizontga burchak ostida qo‘yish mumkin. Yashikni siljitish uchun eng kichik kuch qancha? g = 10 m/s².",
+   "A": "40 N",
+   "B": "44,7 N",
+   "C": "50 N",
+   "D": "55,9 N",
+   "kalit": "B",
+   "izoh": "F burchak α ostida yuqoriga qo‘yilsa, F cos α = μ(mg − F sin α), ya’ni F = μmg/(cos α + μ sin α). Maxraj tg α = μ bo‘lganda eng katta qiymati √(1 + μ²) ga erishadi. Demak F_min = 50/√1,25 ≈ 44,7 N. Gorizontal tortish 50 N talab qiladi — u eng kichik kuch emas.",
+   "manba_bet": "110–116",
+   "tekshiruv": "0.5*10*10/(1+0.5**2)**0.5",
+   "mavzular": [
+    "fzi_027",
+    "fzi_029"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Silliq polda 3 kg massali taxta, uning ustida 1 kg massali brusok yotibdi; brusok va taxta orasidagi ishqalanish koeffitsiyenti 0,4. Brusokka gorizontal kuch qo‘yildi. Brusok taxtaga nisbatan sirpanmasligi uchun kuch ko‘pi bilan qancha bo‘lishi mumkin? g = 10 m/s².",
+   "A": "3 N",
+   "B": "4 N",
+   "C": "5,33 N",
+   "D": "16 N",
+   "kalit": "C",
+   "izoh": "Taxtani faqat ishqalanish kuchi tezlatadi, uning eng katta qiymati μmg = 4 N, demak a_max = 4/3 m/s². Butun tizim shu tezlanish bilan harakatlanishi uchun F = (M + m)a_max = 4·4/3 ≈ 5,33 N. 4 N javobi taxtaning ham tezlanishi kerakligini unutishdir. 16 N kuch taxtaga qo‘yilgan holat uchun to‘g‘ri bo‘lardi.",
+   "manba_bet": "110–116",
+   "tekshiruv": "0.4*1*10*(3+1)/3",
+   "mavzular": [
+    "fzi_027",
+    "fzi_017",
+    "fzi_029"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yer va Oy markazlari orasidagi masofa 3,84·10⁵ km, Yer massasi Oy massasidan 81 marta katta. Yer markazidan qanday masofada jismga ta’sir etuvchi Yer va Oyning tortish kuchlari tenglashadi?",
+   "A": "38 400 km",
+   "B": "1,92·10⁵ km",
+   "C": "3,46·10⁵ km",
+   "D": "3,79·10⁵ km",
+   "kalit": "C",
+   "izoh": "GM/x² = G(M/81)/(d − x)² tenglikdan (d − x)/x = 1/9. Demak x = 0,9d ≈ 3,46·10⁵ km. Massalar nisbatini masofalar nisbatiga to‘g‘ridan to‘g‘ri tenglash (81/82 ulush) kuchning masofa kvadratiga teskari bog‘liqligini unutishdir. 3,84·10⁴ km — shu nuqtaning Yerdan emas, Oy markazidan masofasi.",
+   "manba_bet": "85–91",
+   "tekshiruv": "3.84e5*9/10",
+   "mavzular": [
+    "fzi_018"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yer sirtidan qanday balandlikda erkin tushish tezlanishi sirtdagidan 19 % kichik bo‘ladi? Yer radiusi 6400 km.",
+   "A": "608 km",
+   "B": "711 km",
+   "C": "1 220 km",
+   "D": "1 500 km",
+   "kalit": "B",
+   "izoh": "g ∝ 1/(R + h)², demak (R/(R + h))² = 0,81 va R/(R + h) = 0,9. Bundan h = R/9 ≈ 711 km. Kamayishni balandlikka proporsional deb olish 1216 km beradi. 1501 km esa ildiz chiqarishni unutish xatosi.",
+   "manba_bet": "85–91",
+   "tekshiruv": "6400/9",
+   "mavzular": [
+    "fzi_019"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yerni bir jinsli shar deb hisoblang (radiusi 6400 km). Qanday chuqurlikda erkin tushish tezlanishi Yer sirtidan 6400 km balandlikdagi bilan bir xil bo‘ladi?",
+   "A": "1 600 km",
+   "B": "3 200 km",
+   "C": "4 800 km",
+   "D": "6 400 km",
+   "kalit": "C",
+   "izoh": "Balandlik h = R bo‘lganda g₁ = g/4. Bir jinsli shar ichida g chuqurlik bilan chiziqli kamayadi: g(1 − d/R). g(1 − d/R) = g/4 dan d = 3R/4 = 4800 km. Ichkarida ham g ni masofa kvadratiga teskari deb olish noto‘g‘ri — ichki qatlamlar tortmaydi.",
+   "manba_bet": "85–91",
+   "tekshiruv": "6400*3/4",
+   "mavzular": [
+    "fzi_019"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "5 m balandlikdan to‘p 4 m uzoqlikdagi vertikal devorga qarab gorizontal yo‘nalishda 10 m/s tezlik bilan otildi. Devordan elastik qaytgan to‘p yerga devordan qancha masofada tushadi? g = 10 m/s².",
+   "A": "10 m",
+   "B": "6 m",
+   "C": "4 m",
+   "D": "2 m",
+   "kalit": "B",
+   "izoh": "Elastik urilishda tezlikning gorizontal tashkil etuvchisi teskarisiga almashadi, tik tashkil etuvchisi o‘zgarmaydi. Shuning uchun tushish vaqti devorsiz holdagidek: t = √(2h/g) = 1 s. Gorizontal bo‘yicha jami 10 m yo‘l bosiladi, 4 m devorgacha, 6 m qaytishda. Demak to‘p devordan 6 m uzoqlikka tushadi; 10 m javobi devorni hisobga olmaydi.",
+   "manba_bet": "52–56",
+   "tekshiruv": "10*(2*5/10)**0.5-4",
+   "mavzular": [
+    "fzi_024"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bitta nuqtadan ikki tosh bir xil 20 m/s tezlik bilan gorizontga 30° va 60° burchak ostida otildi. Ular bir joyga tushadi. Toshlarning yerga tushish vaqtlari farqini toping. g = 10 m/s².",
+   "A": "0 s",
+   "B": "1,46 s",
+   "C": "2,93 s",
+   "D": "3,46 s",
+   "kalit": "B",
+   "izoh": "Uchish uzoqligi sin 2α ga bog‘liq bo‘lgani uchun 30° va 60° da masofa bir xil. Uchish vaqti esa t = 2v₀ sin α/g: 2 s va 3,46 s. Farq ≈ 1,46 s. «Masofa teng — vaqt ham teng» degan xulosa noto‘g‘ri: tik otilgan tosh balandroq ko‘tariladi.",
+   "manba_bet": "57–62",
+   "tekshiruv": "2*20*(sin(radians(60))-sin(radians(30)))/10",
+   "mavzular": [
+    "fzi_025"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sayyora radiusi Yernikidan 2 marta katta, o‘rtacha zichligi esa Yernikiga teng. Sayyora uchun birinchi kosmik tezlikni toping (Yer uchun 7,9 km/s).",
+   "A": "7,9 km/s",
+   "B": "11,2 km/s",
+   "C": "15,8 km/s",
+   "D": "31,6 km/s",
+   "kalit": "C",
+   "izoh": "Birinchi kosmik tezlik v = √(GM/R), massa esa M = ρ·(4/3)πR³. Demak v = R√(4πGρ/3), ya’ni zichlik bir xil bo‘lsa, v radiusga proporsional. Radius 2 marta katta — tezlik 15,8 km/s. √2 marta oshadi degan javob massaning ham o‘zgarishini hisobga olmaydi.",
+   "manba_bet": "92–97",
+   "tekshiruv": "7.9*2",
+   "mavzular": [
+    "fzi_026",
+    "fzi_018"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sun’iy yo‘ldosh Yer sirtidan Yer radiusiga teng balandlikda doiraviy orbita bo‘ylab aylanmoqda. Uning aylanish davrini toping (R = 6400 km, g = 10 m/s²).",
+   "A": "1,4 soat",
+   "B": "2,79 soat",
+   "C": "3,95 soat",
+   "D": "5,59 soat",
+   "kalit": "C",
+   "izoh": "Sirt yonidagi orbita davri T₀ = 2π√(R/g) ≈ 5030 s ≈ 1,4 soat. Kepler qonuniga ko‘ra T ∝ r^(3/2); radius 2R bo‘lsa, davr 2√2 marta oshadi. T ≈ 1,4·2,83 ≈ 3,95 soat. Davrni radiusga proporsional deb olish 2,8 soat beradi.",
+   "manba_bet": "92–97",
+   "tekshiruv": "2*pi*(6.4e6/10)**0.5*2**1.5/3600",
+   "mavzular": [
+    "fzi_026"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gorizontal sirtda bir-biriga tegib turgan 1 kg va 2 kg massali ikki brusokdan birinchisiga 12 N gorizontal kuch qo‘yildi. Har ikki brusok uchun ishqalanish koeffitsiyenti 0,2. Brusoklarning o‘zaro ta’sir kuchini toping. g = 10 m/s².",
+   "A": "4 N",
+   "B": "8 N",
+   "C": "10 N",
+   "D": "12 N",
+   "kalit": "B",
+   "izoh": "Tezlanish a = (12 − 0,2·30)/3 = 2 m/s². Ikkinchi brusok uchun N − μm₂g = m₂a, bundan N = 4 + 4 = 8 N. Koeffitsiyentlar bir xil bo‘lsa, javob ishqalanishsiz holdagidek F·m₂/(m₁ + m₂) bo‘ladi. Nyutonning uchinchi qonuniga ko‘ra birinchi brusokka ham 8 N teskari kuch ta’sir qiladi.",
+   "manba_bet": "81–84",
+   "tekshiruv": "12*2/3",
+   "mavzular": [
+    "fzi_017",
+    "fzi_016"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Silliq gorizontal sirtda yotgan bir jinsli arqonning bir uchidan 20 N gorizontal kuch bilan tortishmoqda. Kuch qo‘yilgan uchdan arqon uzunligining to‘rtdan bir qismi uzoqlikdagi kesimda taranglik kuchi qancha?",
+   "A": "15 N",
+   "B": "5 N",
+   "C": "10 N",
+   "D": "20 N",
+   "kalit": "A",
+   "izoh": "Arqonning barcha qismlari bir xil a = F/m tezlanish bilan harakatlanadi. Kesimdan orqadagi bo‘lak massasi 3m/4, uni shu kesimdagi taranglik tezlatadi: T = (3m/4)·a = 3F/4 = 15 N. Taranglikni hamma joyda F ga teng deb olish faqat vaznsiz arqonga to‘g‘ri keladi. 5 N — kuch qo‘yilgan uchdagi bo‘lakni tezlatuvchi kuchlar farqi.",
+   "manba_bet": "75–80",
+   "tekshiruv": "20*3/4",
+   "mavzular": [
+    "fzi_016"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Qo‘zg‘almas blokdan o‘tgan ipning bir uchiga 4 kg massali yuk osilgan, ikkinchi uchi esa 4 kg massali yuk osilgan ko‘char blokni ushlab turadi (ipning ikkinchi uchi shiftga mahkamlangan). Birinchi yukning tezlanishini toping. g = 10 m/s², bloklar va iplar vaznsiz.",
+   "A": "4 m/s²",
+   "B": "0 m/s²",
+   "C": "2 m/s²",
+   "D": "5 m/s²",
+   "kalit": "A",
+   "izoh": "Ko‘char blok qo‘zg‘almas blokdagi yukka nisbatan ikki marta sekin harakatlanadi: a₂ = a₁/2. Tenglamalar: m₁g − T = m₁a₁ va 2T − m₂g = m₂a₁/2. Ularni yechsak a₁ = (m₁ − m₂/2)g/(m₁ + m₂/4) = 20/5 = 4 m/s². Massalar teng bo‘lgani uchun muvozanat deb o‘ylash (0) ko‘char blokning kuchni ikki baravar oshirishini unutishdir.",
+   "manba_bet": "131–138",
+   "tekshiruv": "(4*10-4*10/2)/(4+4/4)",
+   "mavzular": [
+    "fzi_029",
+    "fzi_016"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Avtomobil radiusi 50 m bo‘lgan gorizontal burilishda 3 m/s² urinma tezlanish bilan tezlanmoqda. Shinalar va yo‘l orasidagi ishqalanish koeffitsiyenti 0,5. Avtomobil sirpanib ketmasdan erisha oladigan eng katta tezlik qancha? g = 10 m/s².",
+   "A": "10 m/s",
+   "B": "15,8 m/s",
+   "C": "20 m/s",
+   "D": "14,1 m/s",
+   "kalit": "D",
+   "izoh": "Ishqalanish kuchi ham urinma, ham normal tezlanishni ta’minlaydi: √(aₙ² + aₜ²) ≤ μg = 5 m/s². aₜ = 3 m/s² bo‘lsa, aₙ ≤ 4 m/s², ya’ni v² ≤ aₙR = 200 m²/s². Demak v_max = √200 ≈ 14,1 m/s. Urinma tezlanishni hisobga olmaslik 15,8 m/s beradi — bunda avtomobil sirpanib ketadi.",
+   "manba_bet": "110–116",
+   "tekshiruv": "(((0.5*10)**2-3**2)**0.5*50)**0.5",
+   "mavzular": [
+    "fzi_028",
+    "fzi_029"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yerning o‘z o‘qi atrofida aylanish davri qancha bo‘lganda ekvatordagi jismlar vaznsiz bo‘lib qolar edi? R = 6400 km, g = 10 m/s².",
+   "A": "83,8 min",
+   "B": "13,3 min",
+   "C": "41,9 min",
+   "D": "168 min",
+   "kalit": "A",
+   "izoh": "Ekvatorda vazn P = m(g − ω²R); vaznsizlik uchun ω²R = g. Davr T = 2π√(R/g) = 2π·800 ≈ 5030 s ≈ 83,8 min. Bu sirt yonidagi sun’iy yo‘ldosh davriga teng — ekvatordagi jism «orbitada» bo‘lib qoladi. 13,3 min javobi 2π ko‘paytuvchisini unutishdan kelib chiqadi.",
+   "manba_bet": "117–123",
+   "tekshiruv": "2*pi*(6.4e6/10)**0.5/60",
+   "mavzular": [
+    "fzi_022",
+    "fzi_026"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch turgan 2 kg massali jismga gorizontal kuch ta’sir qila boshladi; kuchning vaqtga bog‘liqlik grafigi berilgan. Ishqalanish yo‘q. Jismning 0–9 s davomidagi ko‘chishini toping.",
+   "A": "21 m",
+   "B": "29 m",
+   "C": "45 m",
+   "D": "37 m",
+   "kalit": "D",
+   "izoh": "0–3 s: a = 2 m/s², tezlik 6 m/s gacha oshadi, ko‘chish 9 m. 3–5 s: kuch yo‘q, jism 6 m/s tezlik bilan tekis harakatlanib 12 m o‘tadi (Nyutonning birinchi qonuni). 5–9 s: a = −1 m/s², tezlik 2 m/s gacha kamayadi, ko‘chish (6 + 2)/2·4 = 16 m. Jami 37 m; kuch yo‘q oraliqda jism to‘xtaydi deb o‘ylash qo‘pol xato.",
+   "manba_bet": "75–80",
+   "tekshiruv": "0.5*2*3**2+6*2+(6+2)/2*4",
+   "mavzular": [
+    "fzi_016",
+    "fzi_014"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "F, N",
+    "x_min": 0,
+    "x_max": 9,
+    "y_min": -3,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        4
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        -2
+       ],
+       [
+        9,
+        -2
+       ]
+      ],
+      "nom": "F"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Qiyalik burchagi 30° bo‘lgan tekislikda 10 kg massali yukni gorizontal kuch bilan tekis yuqoriga surish kerak. Ishqalanish koeffitsiyenti 0,2. Bu kuch qancha bo‘lishi kerak? g = 10 m/s².",
+   "A": "87,9 N",
+   "B": "57,7 N",
+   "C": "67,3 N",
+   "D": "100 N",
+   "kalit": "A",
+   "izoh": "Gorizontal kuchning qiyalik bo‘ylab tashkil etuvchisi F cos α, tekislikka bosuvchi tashkil etuvchisi F sin α. Normal bosim N = mg cos α + F sin α, shuning uchun F cos α = mg sin α + μ(mg cos α + F sin α). Bundan F = mg(sin α + μ cos α)/(cos α − μ sin α) ≈ 87,9 N. 67,3 N — kuch qiyalik bo‘ylab qo‘yilgandagi qiymat; gorizontal kuch ishqalanishni ham oshiradi.",
+   "manba_bet": "124–130",
+   "tekshiruv": "100*(0.5+0.2*cos(radians(30)))/(cos(radians(30))-0.2*0.5)",
+   "mavzular": [
+    "fzi_028",
+    "fzi_029"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sayyora radiusi Yernikidan 2 marta kichik, massasi esa 8 marta kichik. Shu sayyorada jism tik yuqoriga 20 m/s tezlik bilan otildi. Jism qanday balandlikka ko‘tariladi? Yerda g = 10 m/s².",
+   "A": "20 m",
+   "B": "80 m",
+   "C": "160 m",
+   "D": "40 m",
+   "kalit": "D",
+   "izoh": "g = GM/R² bo‘lgani uchun sayyorada g₁ = 10·(1/8)/(1/4) = 5 m/s². Ko‘tarilish balandligi h = v₀²/(2g₁) = 400/10 = 40 m. Radius kvadratini emas, radiusning o‘zini olish 80 m beradi. 20 m — Yerdagi javob.",
+   "manba_bet": "85–91",
+   "tekshiruv": "20**2/(2*10*(1/8)/(1/2)**2)",
+   "mavzular": [
+    "fzi_018",
+    "fzi_023"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gorizontal 4 m/s² tezlanish bilan harakatlanayotgan vagon shiftiga bikrligi 100 N/m bo‘lgan prujina orqali 0,5 kg massali yuk osilgan; yuk vagonga nisbatan tinch. Prujina cho‘zilishini toping. g = 10 m/s².",
+   "A": "5,39 sm",
+   "B": "2 sm",
+   "C": "5 sm",
+   "D": "7 sm",
+   "kalit": "A",
+   "izoh": "Yuk vagon bilan birga a tezlanish oladi, shuning uchun prujina kuchi og‘irlikni ham muvozanatlashi, ham ma’lum gorizontal tezlanish berishi kerak. F = m√(g² + a²) = 0,5·10,77 ≈ 5,39 N. Cho‘zilish x = F/k ≈ 5,4 sm, prujina esa vertikaldan og‘adi. Tezlanishlarni arifmetik qo‘shish (7 sm) vektor tabiatni e’tiborsiz qoldiradi.",
+   "manba_bet": "103–109",
+   "tekshiruv": "0.5*(10**2+4**2)**0.5/100*100",
+   "mavzular": [
+    "fzi_020",
+    "fzi_016"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Oltin va kumush qotishmasidan yasalgan buyumning massasi 400 g, zichligi 14 g/sm³. Oltin zichligi 19,3 g/sm³, kumushniki 10,5 g/sm³. Buyumdagi oltin massasini toping (qotishmada hajm o‘zgarmaydi).",
+   "A": "159 g",
+   "B": "181 g",
+   "C": "200 g",
+   "D": "219 g",
+   "kalit": "D",
+   "izoh": "Umumiy hajm V = 400/14 ≈ 28,57 sm³ va m_o/19,3 + (400 − m_o)/10,5 = V. Bu tenglamadan m_o ≈ 219 g. (14 − 10,5)/(19,3 − 10,5) ≈ 0,4 — oltinning hajm ulushi, massa ulushi emas; uni 400 g ga ko‘paytirish 159 g beradi. 181 g — kumush massasi.",
+   "manba_bet": "63–69",
+   "tekshiruv": "(400/10.5-400/14)/(1/10.5-1/19.3)",
+   "mavzular": [
+    "fzi_015"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sayyora o‘z o‘qi atrofida 4 soatda bir marta aylanadi. Uning ekvatorida jismlar og‘irligi qutbdagidan 2 marta kichik. Sayyoraning o‘rtacha zichligini toping. G = 6,67·10⁻¹¹ N·m²/kg².",
+   "A": "1 360 kg/m³",
+   "B": "227 kg/m³",
+   "C": "681 kg/m³",
+   "D": "2 730 kg/m³",
+   "kalit": "A",
+   "izoh": "Ekvatorda P = m(g − ω²R), shart bo‘yicha ω²R = g/2. Bir jinsli shar uchun g = (4/3)πGρR, bundan ω² = (2/3)πGρ va ρ = 6π/(GT²). T = 14 400 s qo‘yilsa, ρ ≈ 1360 kg/m³. 3π/(GT²) formulasi to‘liq vaznsizlik holatiga tegishli, bu yerda og‘irlik faqat yarmiga kamaygan.",
+   "manba_bet": "117–123",
+   "tekshiruv": "6*pi/(6.67e-11*(4*3600)**2)",
+   "mavzular": [
+    "fzi_022",
+    "fzi_018",
+    "fzi_015"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gorizontal yo‘nalishda 10 m/s tezlik bilan otilgan sharcha qiyalik burchagi 30° bo‘lgan tekislikka perpendikulyar urildi. Sharcha qancha vaqt uchgan? g = 10 m/s².",
+   "A": "0,577 s",
+   "B": "1 s",
+   "C": "1,15 s",
+   "D": "1,73 s",
+   "kalit": "D",
+   "izoh": "Tezlik qiyalikka perpendikulyar bo‘lishi uchun u gorizont bilan 90° − 30° = 60° burchak hosil qilishi kerak. Demak v_y = v₀ tg 60° ≈ 17,3 m/s va t = v_y/g ≈ 1,73 s. 1,15 s — qiyalik cho‘qqisidan otilib, qiyalikka tushish vaqti; bu boshqa shart. 0,58 s javobi burchakni noto‘g‘ri tanlashdan kelib chiqadi.",
+   "manba_bet": "52–56",
+   "tekshiruv": "10*tan(radians(60))/10",
+   "mavzular": [
+    "fzi_024"
+   ]
+  }
+ ]
+}

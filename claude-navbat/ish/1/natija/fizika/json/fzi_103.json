@@ -1,0 +1,1654 @@
+{
+ "mavzu_id": 781,
+ "mavzu_kodi": "fzi_103",
+ "mavzu": "Aralash masalalar",
+ "bolim": "TURLI MUHITLARDA ELEKTR TOKI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 13.1 (556–561: erkin elektronlar, Rikke va Styuart–Tolmen, dreyf tezligi, Drude, R = R0(1 + αt), α ≈ 1/273, o‘ta o‘tkazuvchanlik, qarshilik termometri), 13.2 (563–567: elektrolit, dissotsiatsiya darajasi, I = 2I+, m = kIt, k = M/(Fn), qoplama qalinligi, e = F/NA, galvanoplastika), 13.3 (568–572: gaz razryadi, zarb bilan ionlashish, yoy, plazma, chiqish ishi, vakuumli diod, a = eU/(md), v = √(2eU/m), A = NeU, Utor), 13.4 (573–577: yarimo‘tkazgich, teshik, σ = e(ne·be + np·bp), donor/akseptor, p-n o‘tish, diod VAX, termistor, fotorezistor); 12.5–12.6 (Om qonuni, P = UI)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Metallarda elektr tokini qanday zarralar tashiydi?",
+   "A": "Erkin elektronlar",
+   "B": "Musbat va manfiy ionlar",
+   "C": "Elektronlar, musbat va manfiy ionlar",
+   "D": "Elektronlar va teshiklar",
+   "kalit": "A",
+   "izoh": "Metallda tok — erkin elektronlarning tartibli harakati; ionlar panjara tugunlarida qo‘zg‘almas turadi. Qolgan javoblar elektrolit, yarimo‘tkazgich va gazga tegishli.",
+   "manba_bet": "556",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Vakuumda elektr tokini qanday zarralar tashiydi?",
+   "A": "Faqat elektronlar",
+   "B": "Elektronlar va teshiklar",
+   "C": "Elektronlar va musbat ionlar",
+   "D": "Musbat va manfiy ionlar",
+   "kalit": "A",
+   "izoh": "Vakuumda boshqa zarra yo‘q: tokni faqat qizdirilgan katoddan chiqqan elektronlar tashiydi.",
+   "manba_bet": "572",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Elektrolit eritmalarida tokni qanday zarralar tashiydi?",
+   "A": "Faqat musbat ionlar",
+   "B": "Elektronlar va teshiklar",
+   "C": "Musbat va manfiy ionlar",
+   "D": "Faqat erkin elektronlar",
+   "kalit": "C",
+   "izoh": "Elektrolitda kationlar katodga, anionlar anodga boradi — tokni ikkala ishorali ionlar olib o‘tadi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Ionlashgan gazda tokni qanday zarralar tashiydi?",
+   "A": "Elektronlar va teshiklar",
+   "B": "Elektronlar, musbat va manfiy ionlar",
+   "C": "Faqat erkin elektronlar",
+   "D": "Faqat musbat ionlar",
+   "kalit": "B",
+   "izoh": "Gazda ionlashishda musbat ion va elektron hosil bo‘ladi, elektron neytral molekulaga birikib manfiy ion ham beradi.",
+   "manba_bet": "568",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Yarimo‘tkazgichlarda tokni qanday zaryad tashuvchilar hosil qiladi?",
+   "A": "Musbat va manfiy ionlar",
+   "B": "Erkin elektronlar va teshiklar",
+   "C": "Faqat musbat ionlar",
+   "D": "Faqat teshiklar",
+   "kalit": "B",
+   "izoh": "Yarimo‘tkazgichda bog‘dan uzilgan erkin elektronlar va ular ketgan bo‘sh o‘rinlar — teshiklar tok hosil qiladi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi o‘tkazgichning qarshiligi qizdirilganda ortadi?",
+   "A": "Termistorning",
+   "B": "Metall simning",
+   "C": "Elektrolit eritmasining",
+   "D": "Sof germaniy plastinkaning",
+   "kalit": "B",
+   "izoh": "Metallda qizdirilganda ionlar kuchliroq tebranadi, to‘qnashishlar ko‘payadi — qarshilik ortadi. Elektrolit va yarimo‘tkazgichniki kamayadi.",
+   "manba_bet": "559",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi o‘tkazgichlar ikkinchi tur o‘tkazgichlar deyiladi?",
+   "A": "Elektrolitlar",
+   "B": "Yarimo‘tkazgichlar",
+   "C": "Metallar",
+   "D": "O‘ta o‘tkazgichlar",
+   "kalit": "A",
+   "izoh": "Elektrolitdan tok o‘tganda modda ko‘chadi, shuning uchun ular ikkinchi tur o‘tkazgichlar; metall va yarimo‘tkazgich — birinchi tur.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Faradeyning elektroliz qonuni qaysi muhitdagi tok uchun o‘rinli?",
+   "A": "Metall o‘tkazgichdagi",
+   "B": "Vakuumli dioddagi",
+   "C": "Elektrolit eritmasidagi",
+   "D": "Ionlashgan gazdagi",
+   "kalit": "C",
+   "izoh": "Faradey qonuni elektrodda modda ajralishini ifodalaydi; gazda ionlar neytrallanib gazga qaytadi, modda ajralmaydi.",
+   "manba_bet": "568",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "O‘ta o‘tkazuvchanlikni kim va qachon kashf qilgan?",
+   "A": "V. V. Petrov, 1802-yil",
+   "B": "B. Yakobi, 1836-yil",
+   "C": "Rikke, 1901-yil",
+   "D": "Kamerling-Onnes, 1911-yil",
+   "kalit": "D",
+   "izoh": "1911-yilda Kamerling-Onnes simobni suyuq geliyda sovitib, ≈ 4,2 K da qarshilik nolga tushganini aniqlagan.",
+   "manba_bet": "559",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Elektr yoyini kim kashf qilgan?",
+   "A": "P. Drude (1900)",
+   "B": "Kamerling-Onnes (1911)",
+   "C": "V. V. Petrov (1802)",
+   "D": "B. Yakobi (1836)",
+   "kalit": "C",
+   "izoh": "Elektr yoyi 1802-yilda V. V. Petrov tomonidan topilgan; Yakobi galvanoplastikani, Drude elektron nazariyani yaratgan.",
+   "manba_bet": "569",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Galvanoplastikani kim va qachon kashf etgan?",
+   "A": "Kamerling-Onnes, 1911-yil",
+   "B": "X. Lorens, 1904-yil",
+   "C": "B. Yakobi, 1836-yil",
+   "D": "V. V. Petrov, 1802-yil",
+   "kalit": "C",
+   "izoh": "Relyefli buyumlarning metall nusxasini olish usuli — galvanoplastikani 1836-yilda B. Yakobi kashf etgan.",
+   "manba_bet": "567",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Termoelektron emissiya nima?",
+   "A": "Kuchli maydon ta’sirida sovuq metalldan elektron chiqishi",
+   "B": "Yoritilgan metalldan elektronlarning chiqishi",
+   "C": "Eritmada molekulalarning ionlarga ajralishi",
+   "D": "Qizdirilgan metalldan elektronlarning chiqishi",
+   "kalit": "D",
+   "izoh": "Emissiya turi qanday ta’sir bilan chiqarilishiga qarab nomlanadi: qizdirib — termoelektron, yoritib — fotoelektron, kuchli maydon bilan — avtoelektron.",
+   "manba_bet": "569",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Germaniy yoki kremniyda donor aralashma bo‘la oladigan elementlar qaysi guruhdan?",
+   "A": "I guruh (Na, K)",
+   "B": "III guruh (In, Ga, B)",
+   "C": "V guruh (As, P, Sb)",
+   "D": "IV guruh (C, Sn)",
+   "kalit": "C",
+   "izoh": "Besh valentli atomning beshinchi elektroni bog‘da qatnashmaydi va erkin elektronga aylanadi — bu donor aralashma.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Moddaning to‘rtinchi holati deb nimani atashadi?",
+   "A": "Plazmani",
+   "B": "O‘ta o‘tkazgichni",
+   "C": "Vakuumni",
+   "D": "Elektrolit eritmasini",
+   "kalit": "A",
+   "izoh": "Kuchli ionlashgan, elektroneytral gaz — plazma moddaning to‘rtinchi holati deyiladi.",
+   "manba_bet": "569",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qarshilikning temperatura koeffitsiyenti α qanday birlikda o‘lchanadi?",
+   "A": "Ω·m",
+   "B": "J/K",
+   "C": "Ω/K",
+   "D": "K⁻¹",
+   "kalit": "D",
+   "izoh": "α = (R − R0)/(R0t) — nisbiy o‘zgarishning temperaturaga nisbati, birligi K⁻¹ (= 1/°C).",
+   "manba_bet": "558",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Faradey doimiysi taxminan nimaga teng?",
+   "A": "8,31 J/(mol·K)",
+   "B": "96 500 C/mol",
+   "C": "6,02·10²³ mol⁻¹",
+   "D": "1,6·10⁻¹⁹ C",
+   "kalit": "B",
+   "izoh": "F = eNA ≈ 96 500 C/mol; qolgan sonlar Avogadro doimiysi, elementar zaryad va gaz doimiysi.",
+   "manba_bet": "565",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Rikke tajribasi (1901) qanday xulosaga olib kelgan?",
+   "A": "Metallarda tokni musbat ionlar tashiydi",
+   "B": "Metallarda zaryadni ionlar emas, barcha metallarda bor zarralar tashiydi",
+   "C": "Metall qarshiligi temperaturaga bog‘liq emas",
+   "D": "Metallarda tok o‘tganda atomlar bir metalldan ikkinchisiga o‘tadi",
+   "kalit": "B",
+   "izoh": "Mis–aluminiy–mis silindrlardan bir yil tok o‘tkazilsa ham modda ko‘chmagan; demak, tok tashuvchilar hamma metallda bir xil zarralar — elektronlar.",
+   "manba_bet": "557",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Qaysi o‘tkazgich uchun o‘zgarmas temperaturada Om qonuni (I ∼ U) bajariladi?",
+   "A": "Metall sim",
+   "B": "Vakuumli diod",
+   "C": "Yarimo‘tkazgichli diod",
+   "D": "Gaz razryadi nayi",
+   "kalit": "A",
+   "izoh": "Diodlar va gaz razryadining volt-amper xarakteristikasi chiziqli emas; metall simda temperatura o‘zgarmasa I ∼ U.",
+   "manba_bet": "517",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Metallarda erkin elektronlar konsentratsiyasi qanday tartibda?",
+   "A": "10³⁸…10³⁹ m⁻³",
+   "B": "10¹⁶…10¹⁷ m⁻³",
+   "C": "10²²…10²³ m⁻³",
+   "D": "10²⁸…10²⁹ m⁻³",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada metallar uchun n ≈ 10²⁸…10²⁹ m⁻³ berilgan; u temperaturaga bog‘liq emas.",
+   "manba_bet": "557",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Panjara tugunlarida musbat ionlar, ular orasida tartibsiz harakatlanuvchi erkin elektronlar — bu qaysi o‘tkazgichning tuzilishi?",
+   "A": "Elektrolit eritmasining",
+   "B": "Ionlashgan gazning",
+   "C": "Sof yarimo‘tkazgichning",
+   "D": "Metallning",
+   "kalit": "D",
+   "izoh": "Metall kristalida valent elektronlar atomdan ajralib «elektron gaz» hosil qiladi, tugunlarda musbat ionlar qoladi.",
+   "manba_bet": "556",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Mis simning qarshiligi 0 °C da 20 Ω. α = 0,004 K⁻¹ bo‘lsa, 50 °C da qarshiligi qancha?",
+   "A": "24 Ω",
+   "B": "20,2 Ω",
+   "C": "16 Ω",
+   "D": "40 Ω",
+   "kalit": "A",
+   "izoh": "R = R0(1 + αt) = 20·(1 + 0,004·50) = 24 Ω. 20,2 Ω — αt ni R0 ga ko‘paytirmay qo‘shish xatosi.",
+   "manba_bet": "558",
+   "tekshiruv": "20*(1+0.004*50)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kumush uchun k = 1,118 mg/C. Elektrolitdan 200 C zaryad o‘tsa, katodda qancha kumush ajraladi?",
+   "A": "111,8 mg",
+   "B": "223,6 mg",
+   "C": "2 236 mg",
+   "D": "178,9 mg",
+   "kalit": "B",
+   "izoh": "m = kq = 1,118·200 = 223,6 mg. 178,9 mg — q/k ni hisoblash xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "1.118*200"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumli diodda tinch holatdan 100 V kuchlanishda tezlashgan elektron qancha kinetik energiya oladi?",
+   "A": "1,6·10⁻¹⁷ J",
+   "B": "1,6·10⁻²¹ J",
+   "C": "6,25·10²⁰ J",
+   "D": "1,6·10⁻¹⁹ J",
+   "kalit": "A",
+   "izoh": "Maydon ishi kinetik energiyaga aylanadi: E = eU = 1,6·10⁻¹⁹·100 = 1,6·10⁻¹⁷ J (100 eV).",
+   "manba_bet": "570",
+   "tekshiruv": "1.6e-19*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektrolitda musbat ionlar toki 0,8 A, manfiy ionlar toki moduli ham 0,8 A. Zanjirdagi umumiy tok kuchi qancha?",
+   "A": "0,4 A",
+   "B": "1,6 A",
+   "C": "0 A",
+   "D": "0,8 A",
+   "kalit": "B",
+   "izoh": "Umumiy tok ion toklari modullarining yig‘indisi: I = I+ + |I−| = 1,6 A; ishoralar qarama-qarshi bo‘lgani bilan tok nolga teng emas.",
+   "manba_bet": "564",
+   "tekshiruv": "2*0.8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Germaniyga juda oz miqdorda indiy qo‘shildi. Qanday yarimo‘tkazgich hosil bo‘ladi?",
+   "A": "p-tip, asosiy tashuvchilari elektronlar",
+   "B": "Xususiy o‘tkazuvchanlikka ega yarimo‘tkazgich",
+   "C": "n-tip, asosiy tashuvchilari elektronlar",
+   "D": "p-tip, asosiy tashuvchilari teshiklar",
+   "kalit": "D",
+   "izoh": "Indiy uch valentli (III guruh) — akseptor; to‘rtinchi bog‘ga elektron yetmaydi va teshik hosil bo‘ladi, p-tip yuzaga keladi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Fotorezistorning ishlashi yarimo‘tkazgichning qaysi xossasiga asoslangan?",
+   "A": "Qizdirilganda qarshiligi ortishiga",
+   "B": "Ichida modda ko‘chishiga",
+   "C": "Tokni bir tomonga o‘tkazishiga",
+   "D": "Yoritilganda o‘tkazuvchanligi ortishiga",
+   "kalit": "D",
+   "izoh": "Yorug‘lik yarimo‘tkazgichda qo‘shimcha zaryad tashuvchilar hosil qiladi, o‘tkazuvchanlik ortadi — fotorezistor shunga asoslangan.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Cho‘g‘lanma lampa yoqilgan zahoti undagi tok ish rejimidagidan katta bo‘ladi. Buning sababi nima?",
+   "A": "Qizigan spiralda termoelektron emissiya tokni orttiradi",
+   "B": "Sovuq spiralning qarshiligi qizigan spiralnikidan kichik",
+   "C": "Sovuq spiralda erkin elektronlar ko‘proq",
+   "D": "Lampa yoqilganda manba kuchlanishi ortadi",
+   "kalit": "B",
+   "izoh": "Metall spiral qiziganda R = R0(1 + αt) bo‘yicha qarshiligi ortadi; U o‘zgarmasa tok kamayadi, shuning uchun boshlang‘ich tok katta.",
+   "manba_bet": "561",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Qarshilik termometri uchun qaysi material qo‘llanmada tavsiya qilingan?",
+   "A": "Sof germaniy plastinka",
+   "B": "Toza platina sim",
+   "C": "Mis kuporosi eritmasi",
+   "D": "Neon to‘ldirilgan nay",
+   "kalit": "B",
+   "izoh": "Qarshilik termometrida toza platina, nikel yoki temir sim ishlatiladi: ularning qarshiligi temperaturaga chiziqli bog‘liq.",
+   "manba_bet": "561",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yarimo‘tkazgichli diod tok o‘tkazishi uchun manba qanday ulanadi?",
+   "A": "Musbat qutb p-sohaga, manfiy qutb n-sohaga",
+   "B": "Musbat qutb n-sohaga, manfiy qutb p-sohaga",
+   "C": "Ikkala qutb n-sohaga",
+   "D": "Ikkala qutb p-sohaga",
+   "kalit": "A",
+   "izoh": "To‘g‘ri ulanishda tashqi maydon ichki maydonga qarshi yo‘naladi, berkituvchi qatlam torayadi va tok p dan n ga o‘tadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "To‘yinish toki gaz razryadida va vakuumli diodda mos ravishda nimaga bog‘liq?",
+   "A": "Gaz bosimiga; anod–katod masofasiga",
+   "B": "Katod temperaturasiga; ionlagich quvvatiga",
+   "C": "Ionlagich quvvatiga; katod temperaturasiga",
+   "D": "Elektrodlar kuchlanishiga; anod kuchlanishiga",
+   "kalit": "C",
+   "izoh": "To‘yinish toki kuchlanishga bog‘liq emas: gazda u ionlagich hosil qilgan ionlar soniga, diodda katod chiqargan elektronlar soniga bog‘liq.",
+   "manba_bet": "572",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Mis kuporosi eritmasidan 10 min davomida 3 A tok o‘tdi. Katodda qancha mis ajraladi (k = 0,33 mg/C)?",
+   "A": "5 940 mg",
+   "B": "594 mg",
+   "C": "99 mg",
+   "D": "9,9 mg",
+   "kalit": "B",
+   "izoh": "m = kIt = 0,33·3·600 = 594 mg. 9,9 mg — vaqtni minutda olish xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "0.33*3*600"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Xona temperaturasida metalldagi erkin elektronlarning issiqlik harakati tezligi tartibli (dreyf) tezligidan taxminan necha marta katta?",
+   "A": "≈ 10⁴ marta",
+   "B": "≈ 10² marta",
+   "C": "≈ 10¹⁶ marta",
+   "D": "≈ 10⁸ marta",
+   "kalit": "D",
+   "izoh": "Issiqlik tezligi ≈ 10⁵ m/s, tartibli tezlik ≈ 10⁻³ m/s dan oshmaydi — farq ≈ 10⁸ marta.",
+   "manba_bet": "557",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Plazmaning elektroneytralligi nimani bildiradi?",
+   "A": "U tok o‘tkazmaydi",
+   "B": "Unda zaryadlangan zarralar yo‘q",
+   "C": "Undagi hajmiy zaryad nolga teng",
+   "D": "Unda faqat neytral atomlar bor",
+   "kalit": "C",
+   "izoh": "Plazmada elektronlar va musbat ionlar konsentratsiyasi taxminan teng, shuning uchun umumiy zaryad nolga teng; ammo u tokni yaxshi o‘tkazadi.",
+   "manba_bet": "569",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Elektrolit qizdirilganda uning qarshiligi nima uchun kamayadi?",
+   "A": "Erkin elektronlar konsentratsiyasi ortadi",
+   "B": "Eritmadagi teshiklar soni ortadi",
+   "C": "Ionlarning panjara bilan to‘qnashishi kamayadi",
+   "D": "Ionlar soni va harakatchanligi ortadi",
+   "kalit": "D",
+   "izoh": "Temperatura ortsa dissotsiatsiya darajasi oshadi, ionlar ko‘payadi va tezroq harakatlanadi — elektrolit qarshiligi kamayadi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Sof kremniy qizdirilganda qarshiligi nima uchun keskin kamayadi?",
+   "A": "Elektronlarning erkin yugurish yo‘li cheksiz ortadi",
+   "B": "Kristall panjara ionlarining tebranishi susayadi",
+   "C": "Erkin zaryad tashuvchilar soni keskin ortadi",
+   "D": "Kremniy atomlari ionlarga ajralib, modda ko‘chadi",
+   "kalit": "C",
+   "izoh": "Isitilganda ko‘p valent elektronlar bog‘dan uziladi, elektron va teshiklar soni keskin ortadi — qarshilik kamayadi.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Elektrolizda katodda doim nima ajraladi?",
+   "A": "Faqat kislorod",
+   "B": "Gidroksil guruhi",
+   "C": "Kislota qoldig‘i",
+   "D": "Metall yoki vodorod",
+   "kalit": "D",
+   "izoh": "Katodga musbat ionlar — metall yoki vodorod ionlari boradi; kislota qoldiqlari va gidroksil ionlari anodga boradi.",
+   "manba_bet": "564",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Rikke tajribasida silindrlardan bir yil (365 sutka) davomida 0,1 A tok o‘tgan. Qancha zaryad o‘tgan?",
+   "A": "≈ 8,76·10² C",
+   "B": "≈ 36,5 C",
+   "C": "≈ 3,15·10⁶ C",
+   "D": "≈ 5,26·10⁴ C",
+   "kalit": "C",
+   "izoh": "q = It = 0,1·365·24·3 600 ≈ 3,15·10⁶ C. 876 C — vaqtni soatda olish xatosi.",
+   "manba_bet": "557",
+   "tekshiruv": "0.1*365*24*3600"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Metallning chiqish ishi 2 eV. Uni joulda ifodalang.",
+   "A": "3,2·10⁻¹⁹ J",
+   "B": "3,2·10⁻¹⁶ J",
+   "C": "1,6·10⁻¹⁹ J",
+   "D": "1,25·10¹⁹ J",
+   "kalit": "A",
+   "izoh": "1 eV = 1,6·10⁻¹⁹ J, shuning uchun 2 eV = 3,2·10⁻¹⁹ J.",
+   "manba_bet": "570",
+   "tekshiruv": "2*1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Toza metall uchun α ≈ 1/273 K⁻¹, ya’ni R ∼ T. Sim 300 K da 10 Ω bo‘lsa, 450 K da qarshiligi qancha?",
+   "A": "15 Ω",
+   "B": "11,5 Ω",
+   "C": "6,7 Ω",
+   "D": "25 Ω",
+   "kalit": "A",
+   "izoh": "R ∼ T bo‘lgani uchun R₂ = 10·450/300 = 15 Ω. 6,7 Ω — teskari proporsiya xatosi.",
+   "manba_bet": "558",
+   "tekshiruv": "10*450/300"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Kremniyga fosfor qo‘shilsa, hosil bo‘lgan yarimo‘tkazgichda asosiy zaryad tashuvchilar qaysilar?",
+   "A": "Manfiy ionlar",
+   "B": "Musbat ionlar",
+   "C": "Erkin elektronlar",
+   "D": "Teshiklar",
+   "kalit": "C",
+   "izoh": "Fosfor besh valentli donor aralashma: beshinchi elektron erkin bo‘ladi, n-tip hosil bo‘ladi, asosiy tashuvchilar — elektronlar.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Mis simning qarshiligi 20 °C da 44 Ω, α = 0,004 K⁻¹. 120 °C da qarshiligi qancha?",
+   "A": "≈ 61,6 Ω",
+   "B": "≈ 60,3 Ω",
+   "C": "≈ 65,1 Ω",
+   "D": "≈ 40,7 Ω",
+   "kalit": "B",
+   "izoh": "Avval R0 = 44/1,08 ≈ 40,7 Ω, so‘ng R = 40,7·1,48 ≈ 60,3 Ω. 65,1 Ω — 44 Ω ni R0 deb olish xatosi.",
+   "manba_bet": "558",
+   "tekshiruv": "44/1.08*1.48"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Isitgich spiralining qarshiligi 0 °C dagiga nisbatan 10 marta ortdi. α = 0,005 K⁻¹ bo‘lsa, spiral temperaturasi qancha?",
+   "A": "1 527 °C",
+   "B": "1 800 °C",
+   "C": "2 000 °C",
+   "D": "200 °C",
+   "kalit": "B",
+   "izoh": "1 + αt = 10 dan t = (10 − 1)/0,005 = 1 800 °C. 2 000 °C — k − 1 o‘rniga k ni olish xatosi.",
+   "manba_bet": "558",
+   "tekshiruv": "(10-1)/0.005"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Lampa spirali 0 °C dan ish temperaturasi 2 000 °C gacha qiziydi (α = 0,0045 K⁻¹). Kuchlanish o‘zgarmasa, ish rejimidagi tok sovuq holatdagidan necha marta kichik?",
+   "A": "4,5 marta",
+   "B": "9 marta",
+   "C": "10 marta",
+   "D": "2 000 marta",
+   "kalit": "C",
+   "izoh": "R/R0 = 1 + 0,0045·2 000 = 10; U o‘zgarmasa tok qarshilikka teskari proporsional — 10 marta kamayadi.",
+   "manba_bet": "558",
+   "tekshiruv": "1+0.0045*2000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ruxning molyar massasi 0,065 kg/mol, valentligi 2. Uning elektrokimyoviy ekvivalenti qancha (F = 96 500 C/mol)?",
+   "A": "≈ 6,74·10⁻⁷ kg/C",
+   "B": "≈ 1,68·10⁻⁷ kg/C",
+   "C": "≈ 3,37·10⁻⁷ kg/C",
+   "D": "≈ 2,97·10⁶ kg/C",
+   "kalit": "C",
+   "izoh": "k = M/(Fn) = 0,065/(96 500·2) ≈ 3,37·10⁻⁷ kg/C. 6,74·10⁻⁷ — valentlikni hisobga olmaslik xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "0.065/(96500*2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suvni elektroliz qilib 1 g vodorod olish uchun eritmadan qancha zaryad o‘tishi kerak (k = 0,01045 mg/C)?",
+   "A": "≈ 10,45 C",
+   "B": "≈ 95,7 C",
+   "C": "≈ 9,57·10⁴ C",
+   "D": "≈ 1,05·10⁻² C",
+   "kalit": "C",
+   "izoh": "q = m/k = 1 000 mg / 0,01045 mg/C ≈ 9,57·10⁴ C; grammni milligrammga o‘tkazmaslik 95,7 C xatoni beradi.",
+   "manba_bet": "565",
+   "tekshiruv": "1000/0.01045"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektron tinch holatdan 500 V potensiallar farqini o‘tdi. Uning tezligi qancha (e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg)?",
+   "A": "≈ 4,19·10⁶ m/s",
+   "B": "≈ 9,4·10⁶ m/s",
+   "C": "≈ 1,76·10¹⁴ m/s",
+   "D": "≈ 1,33·10⁷ m/s",
+   "kalit": "D",
+   "izoh": "eU = mv²/2 dan v = √(2eU/m) ≈ 1,33·10⁷ m/s. 9,4·10⁶ — formuladagi 2 ni unutish xatosi.",
+   "manba_bet": "570",
+   "tekshiruv": "(2*1.6e-19*500/9.1e-31)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumli diodning to‘yinish toki 8 mA. Katoddan har sekundda nechta elektron chiqadi?",
+   "A": "5·10¹³",
+   "B": "5·10¹⁶",
+   "C": "1,28·10⁻²¹",
+   "D": "2·10¹⁶",
+   "kalit": "B",
+   "izoh": "Ito‘y = Ne/t dan N/t = 8·10⁻³/1,6·10⁻¹⁹ = 5·10¹⁶ s⁻¹. 5·10¹³ — milliamperni amperga o‘tkazmaslik xatosi.",
+   "manba_bet": "570",
+   "tekshiruv": "8e-3/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gazda elektronning erkin yugurish yo‘li 2,5 mkm, atomning ionlashish ishi 10 eV. Zarb bilan ionlashish boshlanishi uchun eng kichik maydon kuchlanganligi qancha?",
+   "A": "4·10⁶ V/m",
+   "B": "4·10⁵ V/m",
+   "C": "4·10⁹ V/m",
+   "D": "2,5·10⁻⁷ V/m",
+   "kalit": "A",
+   "izoh": "eEλ ≥ Ai dan E = Ai/(eλ) = 10 V / 2,5·10⁻⁶ m = 4·10⁶ V/m (eV ni e ga bo‘lsak volt chiqadi).",
+   "manba_bet": "569",
+   "tekshiruv": "10/2.5e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sof yarimo‘tkazgichda elektronlar harakatchanligi teshiklarnikidan 3 marta katta. Umumiy tokning qancha qismini teshiklar hosil qiladi?",
+   "A": "75 %",
+   "B": "25 %",
+   "C": "50 %",
+   "D": "33 %",
+   "kalit": "B",
+   "izoh": "ne = np, shuning uchun toklar harakatchanliklarga proporsional: bp/(be + bp) = 1/4 = 25 %. 50 % — sonlar teng bo‘lgani uchun toklar ham teng deb o‘ylash xatosi.",
+   "manba_bet": "574",
+   "tekshiruv": "1/(1+3)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Eritmaga 2·10²⁰ ta tuz molekulasi solindi, ulardan 1,5·10²⁰ tasi ionlarga ajraldi. Dissotsiatsiya darajasi qancha?",
+   "A": "1,33",
+   "B": "0,75",
+   "C": "0,25",
+   "D": "1,5",
+   "kalit": "B",
+   "izoh": "α = n0/n = 1,5·10²⁰/2·10²⁰ = 0,75; α hech qachon 1 dan katta bo‘lmaydi.",
+   "manba_bet": "564",
+   "tekshiruv": "1.5/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil sharoitda metall sim va sof germaniy plastinka 20 °C dan 80 °C gacha qizdirildi. Ularning qarshiligi qanday o‘zgaradi?",
+   "A": "Ikkalasiniki ortadi",
+   "B": "Simniki kamayadi, germaniyniki ortadi",
+   "C": "Ikkalasiniki kamayadi",
+   "D": "Simniki ortadi, germaniyniki kamayadi",
+   "kalit": "D",
+   "izoh": "Metallda to‘qnashishlar ko‘payadi — R ortadi; yarimo‘tkazgichda zaryad tashuvchilar soni keskin ortadi — R kamayadi.",
+   "manba_bet": "559",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 1 mm² mis simdan 2 A tok o‘tmoqda. Erkin elektronlar konsentratsiyasi 8,5·10²⁸ m⁻³. Elektronlarning tartibli harakat tezligi qancha?",
+   "A": "≈ 1,5·10⁻⁴ m/s",
+   "B": "≈ 1,5·10⁻¹⁰ m/s",
+   "C": "≈ 1,5·10² m/s",
+   "D": "≈ 7,4·10⁻⁵ m/s",
+   "kalit": "A",
+   "izoh": "vdr = I/(enS) = 2/(1,6·10⁻¹⁹·8,5·10²⁸·10⁻⁶) ≈ 1,5·10⁻⁴ m/s. 1,5·10⁻¹⁰ — mm² ni m² ga o‘tkazmaslik xatosi.",
+   "manba_bet": "557",
+   "tekshiruv": "2/(1.6e-19*8.5e28*1e-6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 50 sm² buyum 1 soat davomida 2 A tok bilan mislandi (k = 0,33 mg/C, ρ = 8 900 kg/m³). Mis qatlamining qalinligi qancha?",
+   "A": "≈ 5,3 mm",
+   "B": "≈ 0,9 mkm",
+   "C": "≈ 53 mkm",
+   "D": "≈ 2,4 mkm",
+   "kalit": "C",
+   "izoh": "m = kIt ≈ 2,38·10⁻³ kg, d = m/(ρS) = 2,38·10⁻³/(8 900·5·10⁻³) ≈ 5,3·10⁻⁵ m = 53 mkm. 0,9 mkm — vaqtni minutda olish xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "0.33e-6*2*3600/(8900*50e-4)*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Uch o‘tkazgich bor: 1) mis sim; 2) termistor; 3) osh tuzi eritmasi. Qizdirilganda qaysilarining qarshiligi kamayadi?",
+   "A": "2 va 3",
+   "B": "1 va 3",
+   "C": "Faqat 1",
+   "D": "1 va 2",
+   "kalit": "A",
+   "izoh": "Termistor (yarimo‘tkazgich) va elektrolitda qizdirilganda zaryad tashuvchilar ko‘payadi, qarshilik kamayadi; mis simniki esa ortadi.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumli diodda anod kuchlanishi 200 V. Katoddan anodga 10¹⁸ ta elektron ko‘chganda maydon qancha ish bajaradi?",
+   "A": "320 J",
+   "B": "3,2 J",
+   "C": "0,16 J",
+   "D": "32 J",
+   "kalit": "D",
+   "izoh": "A = NeU = 10¹⁸·1,6·10⁻¹⁹·200 = 32 J. 3,2 J — kuchlanishni 20 V deb olish yoki darajada adashish xatosi.",
+   "manba_bet": "570",
+   "tekshiruv": "1e18*1.6e-19*200"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Diodda anod va katod orasidagi masofa 1 sm, kuchlanish 91 V, maydon bir jinsli. Elektron tezlanishi qancha (m = 9,1·10⁻³¹ kg)?",
+   "A": "1,6·10¹⁵ m/s²",
+   "B": "1,6·10¹⁷ m/s²",
+   "C": "1,6·10¹³ m/s²",
+   "D": "1,6·10¹¹ m/s²",
+   "kalit": "A",
+   "izoh": "a = eU/(md) = 1,6·10⁻¹⁹·91/(9,1·10⁻³¹·0,01) = 1,6·10¹⁵ m/s². 1,6·10¹³ — sm ni m ga o‘tkazmaslik xatosi.",
+   "manba_bet": "570",
+   "tekshiruv": "1.6e-19*91/(9.1e-31*0.01)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Katoddan chiqqan eng tez elektronlarning tezligi 10⁶ m/s. Anod tokini to‘xtatish uchun qanday tormozlovchi kuchlanish kerak (m = 9,1·10⁻³¹ kg)?",
+   "A": "≈ 1,42 V",
+   "B": "≈ 2,84·10⁻⁶ V",
+   "C": "≈ 5,69 V",
+   "D": "≈ 2,84 V",
+   "kalit": "D",
+   "izoh": "mv²max/2 = eUtor dan Utor = mv²/(2e) ≈ 2,84 V. 5,69 V — 2 ga bo‘lishni unutish xatosi.",
+   "manba_bet": "570",
+   "tekshiruv": "9.1e-31*1e12/(2*1.6e-19)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kumushning elektrokimyoviy ekvivalenti 1,118 mg/C, valentligi 1. Faradey doimiysi 96 500 C/mol bo‘lsa, kumushning molyar massasi qancha?",
+   "A": "≈ 216 g/mol",
+   "B": "≈ 54 g/mol",
+   "C": "≈ 108 g/mol",
+   "D": "≈ 86 g/mol",
+   "kalit": "C",
+   "izoh": "k = M/(Fn) dan M = kFn = 1,118·10⁻⁶·96 500 ≈ 0,108 kg/mol = 108 g/mol.",
+   "manba_bet": "565",
+   "tekshiruv": "1.118e-6*96500*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Toza metall uchun α = 1/273 K⁻¹. Sim 0 °C da 5,46 Ω bo‘lsa, 100 °C da qarshiligi qancha?",
+   "A": "7,46 Ω",
+   "B": "546 Ω",
+   "C": "5,48 Ω",
+   "D": "3,46 Ω",
+   "kalit": "A",
+   "izoh": "R = R0(1 + t/273) = 5,46·(1 + 100/273) = 5,46 + 2 = 7,46 Ω.",
+   "manba_bet": "558",
+   "tekshiruv": "5.46*(1+100/273)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "E = 10² V/m maydonda vodorod ionining tartibli tezligi ≈ 3,3·10⁻⁵ m/s. Ion elektrodlar orasidagi 2 sm masofani qancha vaqtda o‘tadi?",
+   "A": "≈ 6 s",
+   "B": "≈ 1 soat",
+   "C": "≈ 0,6 s",
+   "D": "≈ 10 min",
+   "kalit": "D",
+   "izoh": "t = l/v = 0,02/3,3·10⁻⁵ ≈ 606 s ≈ 10 min. Ionlarning tezligi juda kichik.",
+   "manba_bet": "564",
+   "tekshiruv": "0.02/3.3e-5/60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki metall sim qarshiligining temperaturaga bog‘liqligi berilgan. Qaysi simning qarshilik temperatura koeffitsiyenti katta?",
+   "A": "2-simniki, chunki qarshiligi katta",
+   "B": "Ikkalasiniki teng",
+   "C": "2-simniki, chunki chizig‘i tikroq",
+   "D": "1-simniki, chunki R0 kichik",
+   "kalit": "B",
+   "izoh": "α = ΔR/(R0Δt): 1-sim 8/(20·100) = 0,004 K⁻¹, 2-sim 12/(30·100) = 0,004 K⁻¹. Og‘malik αR0 ga teng, faqat α ga emas.",
+   "manba_bet": "560",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, °C",
+    "y": "R, Ω",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 0,
+    "y_max": 50,
+    "qadam_x": 20,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        20
+       ],
+       [
+        100,
+        28
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        30
+       ],
+       [
+        100,
+        42
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda elektroliz vaqtida katodda ajralgan massaning vaqtga bog‘liqligi berilgan, tok kuchi 2 A. Moddaning elektrokimyoviy ekvivalenti qancha?",
+   "A": "1,32 mg/C",
+   "B": "0,33 mg/C",
+   "C": "0,66 mg/C",
+   "D": "0,165 mg/C",
+   "kalit": "B",
+   "izoh": "m = kIt dan k = m/(It) = 198/(2·300) = 0,33 mg/C — bu mis. 0,66 — tok kuchini hisobga olmaslik xatosi.",
+   "manba_bet": "566",
+   "tekshiruv": "198/(2*300)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "m, mg",
+    "x_min": 0,
+    "x_max": 300,
+    "y_min": 0,
+    "y_max": 220,
+    "qadam_x": 50,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        300,
+        198
+       ]
+      ],
+      "nom": "m(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumli diodning ikki katod temperaturasidagi VAX berilgan. Yuqori temperaturada katoddan sekundiga nechta elektron chiqadi?",
+   "A": "6,25·10¹³",
+   "B": "1,6·10⁻¹⁸",
+   "C": "6,25·10¹⁶",
+   "D": "2,5·10¹⁶",
+   "kalit": "C",
+   "izoh": "Yuqori temperaturada to‘yinish toki katta — 10 mA; N/t = I/e = 10⁻²/1,6·10⁻¹⁹ = 6,25·10¹⁶ s⁻¹. 2,5·10¹⁶ — past temperaturadagi 4 mA dan.",
+   "manba_bet": "571",
+   "tekshiruv": "10e-3/1.6e-19",
+   "rasm": {
+    "tur": "grafik",
+    "x": "Ua, V",
+    "y": "Ia, mA",
+    "x_min": -10,
+    "x_max": 200,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 20,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -5,
+        0
+       ],
+       [
+        0,
+        0.4
+       ],
+       [
+        40,
+        2.5
+       ],
+       [
+        80,
+        3.8
+       ],
+       [
+        100,
+        4
+       ],
+       [
+        200,
+        4
+       ]
+      ],
+      "nom": "T₁"
+     },
+     {
+      "nuqtalar": [
+       [
+        -5,
+        0
+       ],
+       [
+        0,
+        0.6
+       ],
+       [
+        40,
+        4
+       ],
+       [
+        100,
+        8
+       ],
+       [
+        140,
+        9.8
+       ],
+       [
+        160,
+        10
+       ],
+       [
+        200,
+        10
+       ]
+      ],
+      "nom": "T₂"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch namunaning solishtirma qarshiligi (nisbiy birliklarda) temperaturaga qarab berilgan. Namunalar qanday moddalar?",
+   "A": "X — metall, Y — o‘ta o‘tkazgich, Z — yarimo‘tkazgich",
+   "B": "X — o‘ta o‘tkazgich, Y — yarimo‘tkazgich, Z — metall",
+   "C": "X — yarimo‘tkazgich, Y — metall, Z — o‘ta o‘tkazgich",
+   "D": "X — metall, Y — yarimo‘tkazgich, Z — o‘ta o‘tkazgich",
+   "kalit": "D",
+   "izoh": "X ning ρ temperaturaga deyarli proporsional — metall; Y ning ρ qizdirilganda keskin kamayadi — yarimo‘tkazgich; Z da past temperaturada ρ = 0 — o‘ta o‘tkazgich.",
+   "manba_bet": "559",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "T, K",
+     "X",
+     "Y",
+     "Z"
+    ],
+    "qatorlar": [
+     [
+      "3",
+      "0,02",
+      "juda katta",
+      "0"
+     ],
+     [
+      "100",
+      "1,0",
+      "10⁶",
+      "0,6"
+     ],
+     [
+      "200",
+      "2,0",
+      "10³",
+      "1,3"
+     ],
+     [
+      "300",
+      "3,0",
+      "1",
+      "2,0"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gaz razryadining VAX berilgan. To‘yinish toki va mustaqil razryad boshlanadigan kuchlanish qancha?",
+   "A": "4 mkA; ≈ 2 kV",
+   "B": "6 mkA; ≈ 4 kV",
+   "C": "14 mkA; ≈ 9,5 kV",
+   "D": "6 mkA; ≈ 8 kV",
+   "kalit": "D",
+   "izoh": "Gorizontal qism (4–8 kV) — to‘yinish toki 6 mkA; 8 kV dan keyin zarb bilan ionlashish boshlanib, tok keskin ortadi — razryad mustaqilga o‘tadi.",
+   "manba_bet": "571",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, kV",
+    "y": "I, mkA",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        6
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        8,
+        6
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        9.5,
+        14
+       ]
+      ],
+      "nom": "I(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Metall simning qarshiligi 20 °C da 30 Ω, 70 °C da 36 Ω. Qarshilikning temperatura koeffitsiyenti qancha?",
+   "A": "≈ 5,7·10⁻³ K⁻¹",
+   "B": "≈ 4,35·10⁻³ K⁻¹",
+   "C": "≈ 3,33·10⁻³ K⁻¹",
+   "D": "4,0·10⁻³ K⁻¹",
+   "kalit": "B",
+   "izoh": "30 = R0(1 + 20α), 36 = R0(1 + 70α) dan α = 6/(30·70 − 36·20) ≈ 4,35·10⁻³ K⁻¹. 4,0·10⁻³ — 30 Ω ni R0 deb olish xatosi.",
+   "manba_bet": "558",
+   "tekshiruv": "6/(30*70-36*20)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYuK 6 V, ichki qarshiligi 1 Ω bo‘lgan manbaga qarshiligi 2 Ω mis kuporosli vanna ulandi. 30 min da katodda qancha mis ajraladi (k = 0,33 mg/C)?",
+   "A": "≈ 3,56 g",
+   "B": "≈ 0,02 g",
+   "C": "≈ 1,19 g",
+   "D": "≈ 1,78 g",
+   "kalit": "C",
+   "izoh": "I = E/(R + r) = 6/3 = 2 A; m = kIt = 0,33·2·1 800 ≈ 1 188 mg ≈ 1,19 g. 1,78 g — ichki qarshilikni hisobga olmaslik xatosi (I = 3 A).",
+   "manba_bet": "565",
+   "tekshiruv": "0.33*6/(2+1)*1800/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Mis 4 V kuchlanishda elektroliz bilan olinadi (k = 0,33 mg/C). 1 kg mis olish uchun qancha elektr energiya sarflanadi?",
+   "A": "≈ 1,21·10⁷ J",
+   "B": "≈ 1,32·10⁻⁶ J",
+   "C": "≈ 1,21·10⁴ J",
+   "D": "≈ 3,03·10⁶ J",
+   "kalit": "A",
+   "izoh": "q = m/k = 1/(0,33·10⁻⁶) ≈ 3,03·10⁶ C; W = qU ≈ 1,21·10⁷ J. 3,03·10⁶ — zaryadni energiya deb olish xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "4/0.33e-6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Lampa 220 V da 100 W quvvat oladi, spiral ish temperaturasi 2 500 °C, α = 0,0045 K⁻¹. Spiral 0 °C da bo‘lsa, ulangan zahoti tok qancha?",
+   "A": "≈ 5,6 A",
+   "B": "≈ 0,45 A",
+   "C": "≈ 0,04 A",
+   "D": "≈ 2,5 A",
+   "kalit": "A",
+   "izoh": "Ish rejimida R = U²/P = 484 Ω, R0 = 484/(1 + 11,25) ≈ 39,5 Ω; I = 220/39,5 ≈ 5,6 A. 0,45 A — ish rejimidagi tok.",
+   "manba_bet": "561",
+   "tekshiruv": "220/(484/(1+0.0045*2500))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Diodda anod–katod masofasi 2 sm, kuchlanish 200 V, maydon bir jinsli. Elektron katoddan anodgacha qancha vaqtda yetadi (boshlang‘ich tezligi nol)?",
+   "A": "≈ 4,8·10⁻⁷ s",
+   "B": "≈ 8,4·10⁻⁹ s",
+   "C": "≈ 4,8·10⁻⁹ s",
+   "D": "≈ 2,4·10⁻⁹ s",
+   "kalit": "C",
+   "izoh": "v = √(2eU/m) ≈ 8,4·10⁶ m/s; tekis tezlanuvchan harakatda t = 2d/v ≈ 4,8·10⁻⁹ s. 2,4·10⁻⁹ — t = d/v deb olish xatosi.",
+   "manba_bet": "570",
+   "tekshiruv": "2*0.02/(2*1.6e-19*200/9.1e-31)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Lampa va ikki yarimo‘tkazgichli diod manbaga ketma-ket ulangan: birinchi diodning p-sohasi manbaning musbat qutbi tomonida, ikkinchisiniki — n-sohasi. Lampa yonadimi?",
+   "A": "Yonadi: birinchi diod to‘g‘ri ulangan",
+   "B": "Yonmaydi: ikkinchi diod teskari ulangan",
+   "C": "Yonmaydi: ikkala diod teskari ulangan",
+   "D": "Yonadi, lekin yarim quvvatda",
+   "kalit": "B",
+   "izoh": "Ketma-ket zanjirda tok hamma elementdan o‘tishi kerak; ikkinchi diodda berkituvchi qatlam kengayadi va u tokni deyarli o‘tkazmaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Atomning ionlashish ishi 16 eV. Zarb bilan ionlashtirishi uchun elektron to‘qnashish oldidan kamida qanday tezlikka ega bo‘lishi kerak (m = 9,1·10⁻³¹ kg)?",
+   "A": "≈ 1,7·10⁶ m/s",
+   "B": "≈ 2,4·10³ m/s",
+   "C": "≈ 5,6·10¹² m/s",
+   "D": "≈ 2,4·10⁶ m/s",
+   "kalit": "D",
+   "izoh": "mv²/2 ≥ Ai dan v = √(2Ai/m) = √(2·16·1,6·10⁻¹⁹/9,1·10⁻³¹) ≈ 2,4·10⁶ m/s. 1,7·10⁶ — 2 ni unutish xatosi.",
+   "manba_bet": "569",
+   "tekshiruv": "(2*16*1.6e-19/9.1e-31)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sof kremniyda ne = np = 1,5·10¹⁶ m⁻³, be = 0,15 m²/(V·s), bp = 0,05 m²/(V·s). Solishtirma qarshiligi qancha?",
+   "A": "≈ 2,1·10³ Ω·m",
+   "B": "≈ 2,8·10³ Ω·m",
+   "C": "≈ 1,0·10³ Ω·m",
+   "D": "≈ 4,8·10⁻⁴ Ω·m",
+   "kalit": "A",
+   "izoh": "σ = e·n(be + bp) = 1,6·10⁻¹⁹·1,5·10¹⁶·0,2 = 4,8·10⁻⁴ Ω⁻¹·m⁻¹, ρ = 1/σ ≈ 2,1·10³ Ω·m. 2,8·10³ — teshiklar hissasini tashlab yuborish xatosi.",
+   "manba_bet": "574",
+   "tekshiruv": "1/(1.6e-19*1.5e16*0.2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kumush nitrat eritmasidan o‘tgan tok kuchining vaqtga bog‘liqligi berilgan. Katodda qancha kumush ajraladi (k = 1,118 mg/C)?",
+   "A": "≈ 2,68 g",
+   "B": "≈ 8,05 g",
+   "C": "≈ 5,37 g",
+   "D": "≈ 0,09 g",
+   "kalit": "C",
+   "izoh": "q = 3·1 200 + 1·1 200 = 4 800 C (grafik ostidagi yuza), m = kq ≈ 5 366 mg ≈ 5,37 g. 0,09 g — minutni sekundga o‘tkazmaslik xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "1.118*(3*1200+1*1200)/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 10,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        3
+       ],
+       [
+        20,
+        3
+       ],
+       [
+        20,
+        1
+       ],
+       [
+        40,
+        1
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Plita spirali 20 °C da 20 Ω, α = 0,005 K⁻¹, ish temperaturasi 420 °C. 220 V tarmoqda plita qanday quvvat oladi?",
+   "A": "≈ 859 W",
+   "B": "≈ 781 W",
+   "C": "≈ 1 210 W",
+   "D": "≈ 2 420 W",
+   "kalit": "A",
+   "izoh": "R0 = 20/1,1 ≈ 18,2 Ω, R = 18,2·3,1 ≈ 56,4 Ω; P = U²/R ≈ 859 W. 781 W — 20 Ω ni R0 deb olish, 2 420 W — qizishni hisobga olmaslik.",
+   "manba_bet": "558",
+   "tekshiruv": "220**2/(20*(1+0.005*420)/(1+0.005*20))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Mis kuporosi (Cu²⁺, 64 g/mol) va kumush nitrat (Ag⁺, 108 g/mol) eritmali vannalar ketma-ket ulangan. Kumush massasi misnikidan necha marta katta?",
+   "A": "≈ 6,75 marta",
+   "B": "≈ 1,7 marta",
+   "C": "≈ 3,4 marta",
+   "D": "≈ 0,59 marta",
+   "kalit": "C",
+   "izoh": "Ikkalasidan bir xil q o‘tadi, m ∼ M/n: (108/1)/(64/2) = 3,375. 1,7 — valentlikni hisobga olmaslik xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "108/(64/2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron-nurli trubkada elektronlar 1 kV kuchlanishda tezlatiladi, dasta toki 2 mA. Dasta ekranga sekundiga qancha energiya olib keladi?",
+   "A": "2 W",
+   "B": "2 000 W",
+   "C": "2·10⁻⁶ W",
+   "D": "0,5 W",
+   "kalit": "A",
+   "izoh": "Har sekundda N/t = I/e elektron, har biri eU energiya oladi: P = (I/e)·eU = IU = 2·10⁻³·10³ = 2 W.",
+   "manba_bet": "570",
+   "tekshiruv": "1000*2e-3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda yarimo‘tkazgichli diodning to‘g‘ri ulanishdagi VAX berilgan. 0,6 V dagi U/I nisbati 0,9 V dagisidan necha marta katta?",
+   "A": "4 marta",
+   "B": "≈ 2,7 marta",
+   "C": "U/I o‘zgarmaydi",
+   "D": "1,5 marta",
+   "kalit": "B",
+   "izoh": "0,6/5·10⁻³ = 120 Ω, 0,9/20·10⁻³ = 45 Ω; 120/45 ≈ 2,7. Diod uchun Om qonuni bajarilmaydi, U/I kuchlanish ortishi bilan kamayadi.",
+   "manba_bet": "575",
+   "tekshiruv": "(0.6/5)/(0.9/20)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "U, V",
+     "0",
+     "0,3",
+     "0,6",
+     "0,9"
+    ],
+    "qatorlar": [
+     [
+      "I, mA",
+      "0",
+      "1",
+      "5",
+      "20"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Toza metalldan yasalgan sim (α ≈ 1/273 K⁻¹) 27 °C da 30 Ω. −73 °C da uning qarshiligi qancha?",
+   "A": "45 Ω",
+   "B": "−81 Ω",
+   "C": "22,1 Ω",
+   "D": "20 Ω",
+   "kalit": "D",
+   "izoh": "R ∼ T: T₁ = 300 K, T₂ = 200 K, R₂ = 30·200/300 = 20 Ω. 45 Ω — teskari proporsiya xatosi.",
+   "manba_bet": "558",
+   "tekshiruv": "30*200/300"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Plazmaning o‘tkazuvchanligi temperatura ortishi bilan yaxshilanadi, metallniki esa yomonlashadi. Bu farqning sababi nima?",
+   "A": "Plazmada ionlar tebranishi susayadi; metallda elektronlar soni kamayadi",
+   "B": "Plazmada Faradey qonuni bajariladi; metallda bajarilmaydi",
+   "C": "Plazmada elektronlar yo‘q; metallda esa ionlar ko‘chadi",
+   "D": "Plazmada ionlashish kuchayib tashuvchilar ko‘payadi; metallda n o‘zgarmay, to‘qnashishlar ortadi",
+   "kalit": "D",
+   "izoh": "Metallda erkin elektronlar konsentratsiyasi temperaturaga bog‘liq emas, lekin qizdirilganda to‘qnashishlar ko‘payadi; plazmada esa ionlashish darajasi ortadi.",
+   "manba_bet": "569",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "A sim: R0 = 30 Ω, α = 0,004 K⁻¹; B sim: R0 = 20 Ω, α = 0,006 K⁻¹. Qanday temperaturada ularning qarshiliklari tenglashadi?",
+   "A": "1 000 °C da",
+   "B": "500 °C da",
+   "C": "Hech qanday temperaturada tenglashmaydi",
+   "D": "250 °C da",
+   "kalit": "C",
+   "izoh": "30 + 0,12t = 20 + 0,12t — og‘maliklar αR0 bir xil (0,12 Ω/K), chiziqlar parallel; farq doim 10 Ω.",
+   "manba_bet": "558",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qarshiligi 10 Ω, α = 0,004 K⁻¹ metall rezistorga α = −0,002 K⁻¹ bo‘lgan elektrolitik rezistor ketma-ket ulandi. Umumiy qarshilik temperaturaga bog‘liq bo‘lmasligi uchun ikkinchisining R0 qancha bo‘lishi kerak?",
+   "A": "5 Ω",
+   "B": "40 Ω",
+   "C": "20 Ω",
+   "D": "10 Ω",
+   "kalit": "C",
+   "izoh": "R = R01(1 + α₁t) + R02(1 + α₂t); t li hadlar yo‘qolishi uchun R01α₁ + R02α₂ = 0, R02 = 10·0,004/0,002 = 20 Ω.",
+   "manba_bet": "559",
+   "tekshiruv": "10*0.004/0.002"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Mis kuporosli (2 Ω) va kumush nitratli (4 Ω) vannalar parallel ulangan, umumiy tok 3 A. 10 min da kumush vannada qancha kumush ajraladi (k = 1,118 mg/C)?",
+   "A": "≈ 671 mg",
+   "B": "≈ 396 mg",
+   "C": "≈ 2 012 mg",
+   "D": "≈ 1 341 mg",
+   "kalit": "A",
+   "izoh": "Parallelda tok qarshilikka teskari taqsimlanadi: IAg = 3·2/(2 + 4) = 1 A; m = 1,118·1·600 ≈ 671 mg. 2 012 mg — umumiy tokni olish xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "1.118*1*600"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Vakuumli diodda anod kuchlanishi 4 marta oshirildi, anod–katod masofasi 2 marta oshirildi. Elektronning tezlanishi va anodga yetgan tezligi qanday o‘zgaradi?",
+   "A": "Tezlanish 2 marta ortadi, tezlik o‘zgarmaydi",
+   "B": "Tezlanish 2 marta, tezlik 4 marta ortadi",
+   "C": "Tezlanish 4 marta, tezlik 2 marta ortadi",
+   "D": "Tezlanish 2 marta, tezlik 2 marta ortadi",
+   "kalit": "D",
+   "izoh": "a = eU/(md) ∼ U/d — 4/2 = 2 marta; v = √(2eU/m) masofaga bog‘liq emas, √4 = 2 marta ortadi.",
+   "manba_bet": "570",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Katoddan chiqqan eng tez elektronlar energiyasi 1,5 eV. Anodga −1 V tormozlovchi kuchlanish berildi. Anodga yetgan eng tez elektron energiyasi qancha?",
+   "A": "2,5 eV",
+   "B": "0,5 eV",
+   "C": "1,5 eV",
+   "D": "Elektronlar anodga yetmaydi",
+   "kalit": "B",
+   "izoh": "Tormozlovchi maydon 1 eV energiyani oladi: 1,5 − 1 = 0,5 eV; tok faqat Utor = 1,5 V da to‘xtaydi.",
+   "manba_bet": "570",
+   "tekshiruv": "1.5-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Mis 6 V kuchlanishda 5 A tok bilan 1 soat elektroliz qilindi (k = 0,33 mg/C). Har 1 g misga qancha elektr energiya sarflangan?",
+   "A": "≈ 18,2 kJ",
+   "B": "≈ 108 kJ",
+   "C": "≈ 5,94 kJ",
+   "D": "≈ 3,6 kJ",
+   "kalit": "A",
+   "izoh": "W/m = UIt/(kIt) = U/k = 6/(0,33·10⁻³ g/C) ≈ 18 200 J/g; tok va vaqt qisqarib ketadi. 108 kJ — butun energiya.",
+   "manba_bet": "565",
+   "tekshiruv": "6/0.33e-3/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda mis kuporosi eritmasidan o‘tgan tok kuchining vaqtga bog‘liqligi berilgan. Katodda qancha mis ajraladi (k = 0,33 mg/C)?",
+   "A": "396 mg",
+   "B": "198 mg",
+   "C": "6,6 mg",
+   "D": "792 mg",
+   "kalit": "A",
+   "izoh": "q — grafik ostidagi uchburchak yuzasi: q = ½·4·600 = 1 200 C, m = kq = 396 mg. 792 mg — tok doim 4 A deb olish xatosi.",
+   "manba_bet": "565",
+   "tekshiruv": "0.33*0.5*4*600",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda metall sim qarshiligining 20–100 °C oralig‘idagi o‘zgarishi berilgan. Qarshilikning temperatura koeffitsiyenti qancha?",
+   "A": "≈ 3,85·10⁻³ K⁻¹",
+   "B": "≈ 2,78·10⁻³ K⁻¹",
+   "C": "≈ 3,57·10⁻³ K⁻¹",
+   "D": "0,15 K⁻¹",
+   "kalit": "A",
+   "izoh": "Og‘malik ΔR/Δt = 12/80 = 0,15 Ω/K = αR0; R0 = 42 − 20·0,15 = 39 Ω, α = 0,15/39 ≈ 3,85·10⁻³ K⁻¹. 3,57·10⁻³ — 42 Ω ni R0 deb olish xatosi.",
+   "manba_bet": "560",
+   "tekshiruv": "0.15/39",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, °C",
+    "y": "R, Ω",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 30,
+    "y_max": 60,
+    "qadam_x": 20,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        20,
+        42
+       ],
+       [
+        100,
+        54
+       ]
+      ],
+      "nom": "R(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kesim yuzi 1 mm², uzunligi 1 m mis simdan 1 A tok o‘tmoqda (n = 8,5·10²⁸ m⁻³). Erkin elektron simning bir uchidan ikkinchisiga taxminan qancha vaqtda yetadi?",
+   "A": "≈ 3,8 min",
+   "B": "≈ 3,8 soat",
+   "C": "≈ 3,3·10⁻⁹ s",
+   "D": "≈ 13,6 s",
+   "kalit": "B",
+   "izoh": "vdr = I/(enS) ≈ 7,4·10⁻⁵ m/s, t = l/vdr ≈ 13 600 s ≈ 3,8 soat. Lampa bir zumda yonadi, chunki maydon yorug‘lik tezligiga yaqin tarqaladi.",
+   "manba_bet": "557",
+   "tekshiruv": "1*1.6e-19*8.5e28*1e-6/1/3600"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Misning solishtirma qarshiligi 1,7·10⁻⁸ Ω·m, n = 8,5·10²⁸ m⁻³. Klassik nazariya bo‘yicha elektronning ikki to‘qnashishi orasidagi o‘rtacha vaqt qancha (me = 9,1·10⁻³¹ kg)?",
+   "A": "≈ 1,5·10⁻⁹ s",
+   "B": "≈ 4,0·10⁻²⁷ s",
+   "C": "≈ 3,9·10⁻⁶ s",
+   "D": "≈ 2,5·10⁻¹⁴ s",
+   "kalit": "D",
+   "izoh": "ρ = me/(e²nτ) dan τ = me/(e²nρ) = 9,1·10⁻³¹/(2,56·10⁻³⁸·8,5·10²⁸·1,7·10⁻⁸) ≈ 2,5·10⁻¹⁴ s.",
+   "manba_bet": "558",
+   "tekshiruv": "9.1e-31/(1.6e-19**2*8.5e28*1.7e-8)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz to‘ldirilgan nayda elektrodlar orasi 1 sm, maydon bir jinsli. Elektronning erkin yugurish yo‘li 1 mkm, ionlashish ishi 12 eV. Zarb bilan ionlashish uchun eng kichik kuchlanish qancha?",
+   "A": "1,2 kV",
+   "B": "12 kV",
+   "C": "120 kV",
+   "D": "12 V",
+   "kalit": "C",
+   "izoh": "E = Ai/(eλ) = 12/10⁻⁶ = 1,2·10⁷ V/m; U = Ed = 1,2·10⁷·0,01 = 1,2·10⁵ V = 120 kV. 12 V — λ va d ni hisobga olmaslik.",
+   "manba_bet": "569",
+   "tekshiruv": "12/1e-6*0.01/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvaldagi VAXga ega diod 100 Ω rezistor bilan ketma-ket 1,7 V manbaga to‘g‘ri ulangan. Zanjirdagi tok qancha?",
+   "A": "17 mA",
+   "B": "5 mA",
+   "C": "10 mA",
+   "D": "20 mA",
+   "kalit": "C",
+   "izoh": "Shart Ud + IR = 1,7 V: I = 10 mA da 0,7 + 0,01·100 = 1,7 V — mos keladi. 17 mA — diodni hisobga olmaslik xatosi.",
+   "manba_bet": "575",
+   "tekshiruv": "(1.7-0.7)/100*1000",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "U, V",
+     "0,4",
+     "0,6",
+     "0,7",
+     "0,8"
+    ],
+    "qatorlar": [
+     [
+      "I, mA",
+      "1",
+      "5",
+      "10",
+      "20"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "1,7 V manbaga 100 Ω rezistor bilan ketma-ket ulangan yarimo‘tkazgichli diod teskari ulandi. Diod uchlaridagi kuchlanish taxminan qancha?",
+   "A": "≈ 0,7 V",
+   "B": "≈ 0 V",
+   "C": "≈ 0,85 V",
+   "D": "≈ 1,7 V",
+   "kalit": "D",
+   "izoh": "Teskari ulanishda tok deyarli nolga teng, rezistorda kuchlanish tushmaydi (IR ≈ 0) — manba kuchlanishi to‘liq diodga tushadi.",
+   "manba_bet": "575",
+   "tekshiruv": "1.7"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 C zaryad o‘tganda 1,118 mg kumush (Ag⁺, M = 108 g/mol) ajraladi. NA = 6,02·10²³ mol⁻¹ bo‘lsa, shu ma’lumotdan elementar zaryad qancha chiqadi?",
+   "A": "≈ 3,2·10⁻¹⁹ C",
+   "B": "≈ 9,65·10⁴ C",
+   "C": "≈ 1,6·10⁻²² C",
+   "D": "≈ 1,6·10⁻¹⁹ C",
+   "kalit": "D",
+   "izoh": "1 C da ajralgan ionlar soni N = mNA/M ≈ 6,23·10¹⁸; e = 1/N ≈ 1,6·10⁻¹⁹ C. 1,6·10⁻²² — grammni kilogrammga o‘tkazmaslik xatosi.",
+   "manba_bet": "566",
+   "tekshiruv": "0.108/(1.118e-6*6.02e23)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "O‘ta o‘tkazgich halqada T < Tk da uyg‘otilgan tok so‘nmay oqmoqda. Halqa kritik qiymatdan kuchli magnit maydonga kiritilsa nima bo‘ladi?",
+   "A": "Halqa elektrolitga aylanib, modda ko‘chadi",
+   "B": "O‘ta o‘tkazuvchanlik buziladi, qarshilik paydo bo‘lib tok so‘nadi",
+   "C": "Qarshilik nolligicha qoladi, faqat Tk ortadi",
+   "D": "Tok kuchayib, cheksiz ortadi",
+   "kalit": "B",
+   "izoh": "Kritik qiymatdan kuchli maydon o‘ta o‘tkazuvchanlikni buzadi; qarshilik paydo bo‘lgach tok issiqlik ajratib so‘nadi.",
+   "manba_bet": "559",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Tasdiqlar: 1) metalldan tok o‘tganda modda ko‘chmaydi; 2) gazdagi tok uchun Faradey qonuni bajariladi; 3) vakuumda tokni ionlar ham tashiydi; 4) dissotsiatsiya tok ta’sirida ro‘y beradi; 5) p-n o‘tishdagi teskari tokni noasosiy tashuvchilar hosil qiladi. Qaysilari to‘g‘ri?",
+   "A": "1, 2 va 5",
+   "B": "1, 4 va 5",
+   "C": "1 va 5",
+   "D": "3 va 4",
+   "kalit": "C",
+   "izoh": "Gazda modda ajralmaydi (2 xato), vakuumda faqat elektronlar (3 xato), dissotsiatsiya erish paytida erituvchi ta’sirida (4 xato).",
+   "manba_bet": "572",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Tasdiqlar: 1) sof yarimo‘tkazgichda teshikli tok umumiy tokning yarmiga teng; 2) n-tip yarimo‘tkazgich manfiy zaryadlangan; 3) elektr yoyining asosiy sababi — katodning termoelektron emissiyasi; 4) plazma elektroneytral; 5) elektrolit qizdirilsa qarshiligi ortadi. Qaysilari to‘g‘ri?",
+   "A": "3 va 4",
+   "B": "2 va 4",
+   "C": "3, 4 va 5",
+   "D": "1, 3 va 4",
+   "kalit": "A",
+   "izoh": "Elektronlar harakatchanroq — teshikli tok yarmidan kam (1 xato); n-tip butunicha neytral (2 xato); elektrolit qarshiligi qizdirilganda kamayadi (5 xato).",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Diodda anod kuchlanishi 500 V, anod toki 20 mA. Elektronlar energiyasi anodni isitadi; anod massasi 10 g, c = 460 J/(kg·K). Issiqlik yo‘qotilmasa, anod temperaturasi sekundiga necha kelvinga ortadi?",
+   "A": "≈ 217 K",
+   "B": "≈ 2,2 K",
+   "C": "≈ 1,1 K",
+   "D": "≈ 0,02 K",
+   "kalit": "B",
+   "izoh": "P = IU = 0,02·500 = 10 W; ΔT/Δt = P/(mc) = 10/(0,01·460) ≈ 2,2 K/s. 0,02 K — massani grammda olish xatosi.",
+   "manba_bet": "570",
+   "tekshiruv": "0.02*500/(0.01*460)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Platina termometrning qarshiligi 20 °C da 107,8 Ω (α = 0,0039 K⁻¹). Suyuqlikka tushirilganda 127,3 Ω ko‘rsatdi. Suyuqlik temperaturasi qancha?",
+   "A": "≈ 50 °C",
+   "B": "≈ 70 °C",
+   "C": "≈ 66 °C",
+   "D": "≈ 46 °C",
+   "kalit": "B",
+   "izoh": "R0 = 107,8/1,078 = 100 Ω; t = (127,3/100 − 1)/0,0039 ≈ 70 °C. 46 °C — 107,8 Ω ni R0 deb olish xatosi.",
+   "manba_bet": "561",
+   "tekshiruv": "(127.3/(107.8/(1+0.0039*20))-1)/0.0039"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Styuart–Tolmen tajribasida mis uchun q/m = 1,6·10¹¹ C/kg chiqdi. Agar tokni Cu²⁺ ionlari (M = 0,0635 kg/mol) tashiganda, q/m necha marta kichik bo‘lardi (NA = 6,02·10²³ mol⁻¹)?",
+   "A": "≈ 3,0·10⁶ marta",
+   "B": "≈ 2,6·10⁴ marta",
+   "C": "≈ 1,05·10⁵ marta",
+   "D": "≈ 5,3·10⁴ marta",
+   "kalit": "D",
+   "izoh": "Cu²⁺ uchun q/m = 2e·NA/M ≈ 3,0·10⁶ C/kg; 1,6·10¹¹/3,0·10⁶ ≈ 5,3·10⁴. 1,05·10⁵ — ion zaryadini e deb olish xatosi.",
+   "manba_bet": "557",
+   "tekshiruv": "1.6e11/(2*1.6e-19/(0.0635/6.02e23))"
+  }
+ ]
+}

@@ -1,0 +1,1506 @@
+{
+ "mavzu_id": 707,
+ "mavzu_kodi": "fzi_029",
+ "mavzu": "Bir necha kuch ta’siridagi harakat",
+ "bolim": "DINAMIKA ASOSLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 2.12-mavzu «Bir necha kuch va bog‘langan jismlar harakati (bloklar, arqonlar)» (131–137-betlar), 2.11-mavzu «Qiya tekislikda jism harakati» (126–127-betlar)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Teng ta’sir etuvchi kuch deb qanday kuchga aytiladi?",
+   "A": "Jismga ta’sir etayotgan kuchlar modullarining o‘rtacha qiymati",
+   "B": "Jismga ta’sir etayotgan bir nechta kuchni ta’sir natijasi bo‘yicha almashtira oladigan bitta kuch",
+   "C": "Ta’sirga javoban jismning boshqa jismga ko‘rsatadigan aks ta’sir kuchi",
+   "D": "Jismga ta’sir etayotgan kuchlardan eng kattasi",
+   "kalit": "B",
+   "izoh": "Teng ta’sir etuvchi (natijaviy) kuch bir nechta kuchni ta’sir natijasi bo‘yicha almashtiradi. U kuchlarning vektor yig‘indisiga teng, eng katta kuch yoki o‘rtacha qiymat emas.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Burchak ostida ta’sir qilayotgan ikki kuchning teng ta’sir etuvchisi qanday topiladi?",
+   "A": "Kuchlar modullarini o‘zaro ko‘paytirib",
+   "B": "Katta kuchdan kichigini ayirib",
+   "C": "Shu kuchlarga qurilgan parallelogramm diagonali sifatida",
+   "D": "Kuchlar modullarini oddiy qo‘shib",
+   "kalit": "C",
+   "izoh": "Kuch vektor kattalik, shuning uchun kuchlar vektorlar kabi qo‘shiladi: teng ta’sir etuvchi parallelogramm diagonaliga teng. Oddiy qo‘shish faqat bir tomonga yo‘nalgan kuchlarga to‘g‘ri keladi.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir to‘g‘ri chiziq bo‘ylab bir tomonga yo‘nalgan F₁ va F₂ kuchlarning teng ta’sir etuvchisi qaysi formula bilan topiladi?",
+   "A": "Kuchlar yig‘indisi: R = F₁ + F₂",
+   "B": "Ayirmaning moduli: R = |F₁ − F₂|",
+   "C": "R = F₁·F₂/(F₁ + F₂)",
+   "D": "Kvadratlar yig‘indisidan ildiz: R = √(F₁² + F₂²)",
+   "kalit": "A",
+   "izoh": "Bir tomonga yo‘nalgan kuchlar qo‘shiladi: R = F₁ + F₂. Ayirma qarama-qarshi kuchlarga, ildizli ifoda tik kuchlarga tegishli.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir to‘g‘ri chiziq bo‘ylab qarama-qarshi yo‘nalgan F₁ va F₂ kuchlarning teng ta’sir etuvchisi nimaga teng?",
+   "A": "Kuchlar ayirmasining moduliga: R = |F₁ − F₂|",
+   "B": "Har doim nolga",
+   "C": "Kuchlar yig‘indisiga: R = F₁ + F₂",
+   "D": "Kuchlar yig‘indisining yarmiga",
+   "kalit": "A",
+   "izoh": "Qarama-qarshi yo‘nalgan kuchlar ayiriladi, teng ta’sir etuvchi katta kuch tomonga yo‘naladi. U faqat kuchlar teng bo‘lganda nolga aylanadi.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ip bilan bog‘langan jismlar masalasini «kesish usuli» bilan yechishda ip o‘rniga nima qo‘yiladi?",
+   "A": "Tayanchning reaksiya kuchi",
+   "B": "Ishqalanish kuchi",
+   "C": "Jismning og‘irlik kuchi",
+   "D": "Ipning taranglik kuchi T",
+   "kalit": "D",
+   "izoh": "Kesish usulida ip xayolan kesiladi va uning o‘rniga ikkinchi qismining ta’siri — taranglik kuchi T qo‘yiladi. Qolgan kuchlar jismga ip bo‘lmasa ham ta’sir qiladi.",
+   "manba_bet": "131",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ipning taranglik kuchi jismga nisbatan qanday yo‘naladi?",
+   "A": "Har doim vertikal yuqoriga",
+   "B": "Ip bo‘ylab, jismdan ip tomonga",
+   "C": "Jism tezligi yo‘nalishida",
+   "D": "Ip bo‘ylab, ipdan jism tomonga",
+   "kalit": "B",
+   "izoh": "Taranglik kuchi doim ip bo‘ylab va jismdan ip tomonga yo‘naladi — ip jismni faqat tortadi, itara olmaydi. U har doim ham vertikal yoki tezlik bo‘ylab bo‘lmaydi.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bitta ip bilan bog‘langan ikki jism uchun qaysi fikr to‘g‘ri (ip vaznsiz va cho‘zilmaydi)?",
+   "A": "Ipning ikkala uchida taranglik kuchi bir xil, jismlar bir xil tezlanish bilan harakatlanadi",
+   "B": "Jismlar tezlanishi ularning massalariga teskari proporsional bo‘ladi",
+   "C": "Taranglik kuchi har doim jismlar og‘irliklari yig‘indisiga teng",
+   "D": "Og‘ir jism tomondagi uchida taranglik kuchi katta bo‘ladi",
+   "kalit": "A",
+   "izoh": "Ip bitta bo‘lsa, unda bitta taranglik kuchi bo‘ladi: T₁ = T₂ = T. Cho‘zilmaydigan ip bilan bog‘langan jismlar bir xil tezlanish oladi.",
+   "manba_bet": "131",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kuchlar ta’sirining mustaqillik prinsipi nimani bildiradi?",
+   "A": "Har bir kuch boshqalari yo‘qdek o‘z tezlanishini beradi, natijaviy tezlanish ularning vektor yig‘indisi",
+   "B": "Kuchlar ta’sirida jism massasi o‘zgarmaydi",
+   "C": "Har bir ta’sirga teng va qarama-qarshi aks ta’sir bo‘ladi",
+   "D": "Jismga bir vaqtda faqat bitta kuch ta’sir qila oladi",
+   "kalit": "A",
+   "izoh": "Mustaqillik prinsipiga ko‘ra har bir kuch go‘yo yolg‘iz ta’sir qilgandek tezlanish beradi, natijaviy tezlanish a = a₁ + a₂ + … (vektor yig‘indi). Ta’sir va aks ta’sir — Nyutonning 3-qonuni.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Dustmuratov darsligida kuchlar ta’sirining mustaqillik prinsipi qanday nomlanadi?",
+   "A": "Kuchlar momentlari qoidasi",
+   "B": "Dinamikaning to‘rtinchi qonuni",
+   "C": "Galileyning nisbiylik prinsipi",
+   "D": "Nyutonning birinchi qonuni",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada aytilishicha, Dustmuratovda mustaqillik prinsipi «dinamikaning to‘rtinchi qonuni» deb ataladi. Qolgan nomlar boshqa qonun va qoidalarga tegishli.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Jismga bir nechta kuch ta’sir qilsa, Nyutonning ikkinchi qonunida F o‘rniga qaysi kuch olinadi?",
+   "A": "Faqat og‘irlik kuchi",
+   "B": "Faqat tortish kuchi",
+   "C": "Eng katta kuch",
+   "D": "Barcha kuchlarning teng ta’sir etuvchisi",
+   "kalit": "D",
+   "izoh": "Bir nechta kuch ta’sirida ma = F₁ + F₂ + … + Fₙ, ya’ni ikkinchi qonunga teng ta’sir etuvchi kuch qo‘yiladi. Kuchlardan birinigina olish — tipik xato.",
+   "manba_bet": "131",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal sirtdagi jismni gorizontga α burchak ostida yuqoriga tortishda kuchning F sin α tashkil etuvchisi nima qiladi?",
+   "A": "Jismni gorizontal yo‘nalishda tortadi",
+   "B": "Jismni ko‘taradi va sirtga bosimni, demak, ishqalanishni kamaytiradi",
+   "C": "Sirtga bosimni va ishqalanishni oshiradi",
+   "D": "Jism harakatiga hech qanday ta’sir qilmaydi",
+   "kalit": "B",
+   "izoh": "Vertikal tashkil etuvchi F_K = F sin α jismni ko‘taradi: N = mg − F sin α kamayadi, ishqalanish ham kamayadi. Gorizontal tortuvchi tashkil etuvchi — F cos α.",
+   "manba_bet": "133",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘zg‘almas blokka osilgan m₁ va m₂ (m₂ > m₁) yuklar tezlanishi qaysi formula bilan topiladi?",
+   "A": "a = (m₂ − m₁)g/(m₁ + m₂)",
+   "B": "a = (m₁ + m₂)g/(m₂ − m₁)",
+   "C": "a = (m₂ − m₁)g/m₂",
+   "D": "a = m₂g/(m₁ + m₂)",
+   "kalit": "A",
+   "izoh": "Harakatlantiruvchi kuch (m₂ − m₁)g, u ikkala yukka birga tezlanish beradi, shuning uchun maxrajda m₁ + m₂ turadi. m₂g/(m₁ + m₂) — stoldagi ishqalanishsiz jism holi.",
+   "manba_bet": "133",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal stoldagi m₁ jism (ishqalanish koeffitsiyenti μ) blok orqali osilgan m₂ yuk bilan bog‘langan. Harakat qaysi shartda boshlanadi?",
+   "A": "m₁ > μm₂",
+   "B": "m₂ > μ(m₁ + m₂)",
+   "C": "m₂ > μm₁",
+   "D": "m₂ > m₁",
+   "kalit": "C",
+   "izoh": "Osilgan yukning og‘irligi m₂g stoldagi jismga ta’sir qiladigan eng katta ishqalanish kuchi μm₁g dan katta bo‘lsagina harakat boshlanadi. m₂ ning m₁ dan katta bo‘lishi shart emas.",
+   "manba_bet": "133",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qiya tekislikdagi m₁ jism tekislik uchidagi blok orqali osilgan m₂ yuk bilan bog‘langan. m₁ yuqoriga harakatlana boshlashi sharti qaysi?",
+   "A": "m₂ > μm₁ cos α",
+   "B": "m₂ massa m₁ sin α va μm₁ cos α ning ayirmasidan katta",
+   "C": "m₂ massa m₁ sin α va μm₁ cos α ning yig‘indisidan katta",
+   "D": "m₂ > m₁",
+   "kalit": "C",
+   "izoh": "Yuqoriga harakatda m₁ ga pastga F₁ = m₁g sin α ham, ishqalanish μm₁g cos α ham ta’sir qiladi, m₂g ikkalasini yengishi kerak. Minus ishorasi ishqalanish yo‘nalishini noto‘g‘ri olishdan chiqadi.",
+   "manba_bet": "134",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Stoldagi jismga ikki chetdagi bloklar orqali ikkita yuk osilgan. Taranglik kuchlari haqida qaysi fikr to‘g‘ri?",
+   "A": "Taranglik kuchlari faqat jismlar tinch turganda farq qiladi",
+   "B": "Ip uzilmagani uchun ikkala ipda taranglik kuchi bir xil",
+   "C": "Ikkala ipning taranglik kuchi stoldagi jism og‘irligiga teng",
+   "D": "Iplar ikkita, shuning uchun ularning taranglik kuchlari T₁ va T₂ har xil",
+   "kalit": "D",
+   "izoh": "Bitta ipda taranglik bir xil, bu yerda esa iplar ikkita — T₁ ≠ T₂. Ularning farqi o‘rtadagi jismga tezlanish beradi va ishqalanishni yengadi.",
+   "manba_bet": "134",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "α burchakli qiya tekislikda o‘zi sirpanadigan jismni tutib turish uchun qiyalik bo‘ylab yuqoriga qanday kuch kerak?",
+   "A": "Faqat ishqalanish kuchi: μmg cos α",
+   "B": "Ishqalanish kuchidan F₁ ayirmasi: mg(μ cos α − sin α)",
+   "C": "F₁ va ishqalanish kuchi yig‘indisi: mg(sin α + μ cos α)",
+   "D": "F₁ dan ishqalanish kuchi ayirmasi: mg(sin α − μ cos α)",
+   "kalit": "D",
+   "izoh": "Tutib turishda ishqalanish yordam beradi (yuqoriga yo‘nalgan): F_tut = F₁ − F_ishq. Plyus ishorali ifoda — jismni yuqoriga tekis tortish kuchi.",
+   "manba_bet": "127",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qiya tekislikning foydali ish koeffitsiyenti qaysi ifoda bilan topiladi?",
+   "A": "η = tg α/(1 + μ)",
+   "B": "η = μ/(tg α + μ)",
+   "C": "η = sin α + μ cos α",
+   "D": "η = tg α/(tg α + μ)",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada η = sin α/(sin α + μ cos α) = tg α/(tg α + μ). μ = 0 bo‘lsa η = 1 bo‘ladi, ikkinchi ifoda bu shartni bajarmaydi.",
+   "manba_bet": "127",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bog‘langan jismlar tezlanishi formulasining maxrajida nima turadi?",
+   "A": "Faqat osilgan yuk massasi",
+   "B": "Bog‘langan barcha jismlar massalari yig‘indisi",
+   "C": "Faqat eng og‘ir jism massasi",
+   "D": "Jismlar massalarining ayirmasi",
+   "kalit": "B",
+   "izoh": "Harakatlantiruvchi kuch barcha bog‘langan jismlarga birga tezlanish beradi, shuning uchun maxrajda m₁ + m₂ (uch jismda m₁ + m + m₂). Suratda kuchlar ayirmasi turadi.",
+   "manba_bet": "137",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Jism qiya tekislik bo‘ylab yuqoriga tortilmoqda. F₁ = mg sin α va ishqalanish kuchi qanday yo‘nalgan?",
+   "A": "Ikkalasi ham sirtga tik",
+   "B": "F₁ yuqoriga, ishqalanish kuchi pastga",
+   "C": "Ikkalasi ham qiyalik bo‘ylab pastga",
+   "D": "F₁ pastga, ishqalanish kuchi yuqoriga",
+   "kalit": "C",
+   "izoh": "Yuqoriga harakatda F₁ ham, harakatga qarshi bo‘lgan ishqalanish ham pastga yo‘naladi, tortuvchi kuch ikkalasini yengadi. Ishqalanish yuqoriga faqat jism pastga harakatlanganda yo‘naladi.",
+   "manba_bet": "126",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal sirtdagi jism gorizontga α burchak ostida yo‘nalgan F kuch bilan tortilmoqda. Jism qaysi shartda harakatga keladi?",
+   "A": "F sin α > μN",
+   "B": "F cos α > mg",
+   "C": "F cos α > μN",
+   "D": "F > mg",
+   "kalit": "C",
+   "izoh": "Jismni gorizontal tashkil etuvchi F cos α tortadi, u eng katta ishqalanish kuchi μN dan oshsagina harakat boshlanadi. Aks holda jism tinch turadi va F_ishq = F cos α.",
+   "manba_bet": "132",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismga bir tomonga yo‘nalgan 18 N va 7 N kuchlar ta’sir qilmoqda. Teng ta’sir etuvchi kuch qancha?",
+   "A": "19,3 N",
+   "B": "126 N",
+   "C": "11 N",
+   "D": "25 N",
+   "kalit": "D",
+   "izoh": "Bir tomonga yo‘nalgan kuchlar qo‘shiladi: R = 18 + 7 = 25 N. 11 N — qarama-qarshi kuchlar uchun, 19,3 N — tik kuchlar uchun javob.",
+   "manba_bet": "132",
+   "tekshiruv": "18+7"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismga qarama-qarshi yo‘nalgan 50 N va 35 N kuchlar ta’sir qilmoqda. Teng ta’sir etuvchi kuch qancha?",
+   "A": "61 N",
+   "B": "15 N",
+   "C": "85 N",
+   "D": "42,5 N",
+   "kalit": "B",
+   "izoh": "Qarama-qarshi kuchlar ayiriladi: R = 50 − 35 = 15 N, u 50 N li kuch tomonga yo‘nalgan. 85 N — yo‘nalishni hisobga olmay qo‘shish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "50-35"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismga o‘zaro tik yo‘nalgan 12 N va 5 N kuchlar ta’sir qilmoqda. Teng ta’sir etuvchi kuch qancha?",
+   "A": "13 N",
+   "B": "8,5 N",
+   "C": "17 N",
+   "D": "7 N",
+   "kalit": "A",
+   "izoh": "γ = 90° da cos γ = 0, R = √(F₁² + F₂²) = √(144 + 25) = 13 N. 17 N va 7 N — kuchlarni bir chiziqda deb olish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "sqrt(12**2+5**2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Arqon tortish musobaqasida ikki kishi arqonni ikki uchidan qarama-qarshi tomonga 150 N dan kuch bilan tortib, arqon qimirlamay turibdi. Arqonning taranglik kuchi qancha?",
+   "A": "0 N",
+   "B": "300 N",
+   "C": "75 N",
+   "D": "150 N",
+   "kalit": "D",
+   "izoh": "Arqon bitta, uning taranglik kuchi bir kishining tortish kuchiga teng — 150 N. Kuchlarni qo‘shib 300 N olish yoki teng ta’sir etuvchi nol deb taranglikni nol deyish — tipik xato.",
+   "manba_bet": "132",
+   "tekshiruv": "150"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir uchi devorga mahkamlangan arqonni ikki kishi bir tomonga, har biri 100 N kuch bilan tortmoqda. Arqonning taranglik kuchi qancha?",
+   "A": "50 N",
+   "B": "100 N",
+   "C": "200 N",
+   "D": "400 N",
+   "kalit": "C",
+   "izoh": "Ikki kishining kuchi bir tomonga yo‘nalgan, ular qo‘shiladi: arqonni 200 N kuch tortadi, devor ham 200 N bilan ushlab turadi. Taranglik 200 N.",
+   "manba_bet": "132",
+   "tekshiruv": "100+100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismga ta’sir qilayotgan ikki kuchdan biri unga yolg‘iz o‘zi 3 m/s², ikkinchisi 4 m/s² tezlanish beradi. Kuchlar o‘zaro tik bo‘lsa, jism qanday tezlanish oladi?",
+   "A": "5 m/s²",
+   "B": "7 m/s²",
+   "C": "3,5 m/s²",
+   "D": "1 m/s²",
+   "kalit": "A",
+   "izoh": "Mustaqillik prinsipiga ko‘ra tezlanishlar vektor kabi qo‘shiladi: a = √(3² + 4²) = 5 m/s². 7 m/s² — tezlanishlarni oddiy qo‘shish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "sqrt(3**2+4**2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka osilgan 2 kg va 8 kg massali yuklar qanday tezlanish bilan harakatlanadi (g = 10 m/s²)?",
+   "A": "6 m/s²",
+   "B": "3 m/s²",
+   "C": "8 m/s²",
+   "D": "7,5 m/s²",
+   "kalit": "A",
+   "izoh": "a = (m₂ − m₁)g/(m₁ + m₂) = 6·10/10 = 6 m/s². 7,5 m/s² — maxrajga faqat og‘ir yuk massasini qo‘yish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(8-2)*10/(2+8)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka osilgan har biri 2 kg massali ikki yuk tinch turibdi (g = 10 m/s²). Ipning taranglik kuchi qancha?",
+   "A": "0 N",
+   "B": "20 N",
+   "C": "10 N",
+   "D": "40 N",
+   "kalit": "B",
+   "izoh": "Yuklar tinch, demak har bir yuk uchun T = mg = 20 N. 40 N — ikkala yuk og‘irligini qo‘shish xatosi: ipning ikki uchida bitta T bor.",
+   "manba_bet": "137",
+   "tekshiruv": "2*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Silliq gorizontal stoldagi 3 kg massali jism stol chetidagi blok orqali osilgan 2 kg massali yuk bilan bog‘langan (g = 10 m/s²). Sistema tezlanishi qancha?",
+   "A": "2 m/s²",
+   "B": "4 m/s²",
+   "C": "10 m/s²",
+   "D": "6,7 m/s²",
+   "kalit": "B",
+   "izoh": "Ishqalanish yo‘q: a = m₂g/(m₁ + m₂) = 20/5 = 4 m/s². 6,7 m/s² — maxrajga faqat m₁ ni qo‘yish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "2*10/(3+2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 4 kg massali jismga gorizontal 20 N kuch ta’sir qilmoqda, μ = 0,25, g = 10 m/s². Jism tezlanishi qancha?",
+   "A": "2,5 m/s²",
+   "B": "1,25 m/s²",
+   "C": "5 m/s²",
+   "D": "7,5 m/s²",
+   "kalit": "A",
+   "izoh": "a = (F − μmg)/m = (20 − 10)/4 = 2,5 m/s². 5 m/s² — ishqalanishni hisobga olmaslik xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(20-0.25*4*10)/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi jismni gorizontga 60° burchak ostida yuqoriga yo‘nalgan 50 N kuch bilan tortishmoqda. Kuchning jismni gorizontal tortuvchi tashkil etuvchisi qancha?",
+   "A": "43 N",
+   "B": "50 N",
+   "C": "25 N",
+   "D": "12,5 N",
+   "kalit": "C",
+   "izoh": "Tortuvchi tashkil etuvchi F_T = F cos α = 50·0,5 = 25 N. 43 N — F sin 60°, ya’ni ko‘taruvchi tashkil etuvchi.",
+   "manba_bet": "132",
+   "tekshiruv": "50*cos(radians(60))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi jismni gorizontga 30° burchak ostida yuqoriga yo‘nalgan 40 N kuch bilan tortishmoqda. Kuchning jismni ko‘taruvchi tashkil etuvchisi qancha?",
+   "A": "40 N",
+   "B": "34,6 N",
+   "C": "10 N",
+   "D": "20 N",
+   "kalit": "D",
+   "izoh": "Ko‘taruvchi tashkil etuvchi F_K = F sin α = 40·0,5 = 20 N. 34,6 N — F cos 30°, gorizontal tashkil etuvchi.",
+   "manba_bet": "132",
+   "tekshiruv": "40*sin(radians(30))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 10 kg massali jismni gorizontga 30° burchak ostida yuqoriga yo‘nalgan 40 N kuch bilan tortishmoqda (g = 10 m/s²). Sirtning normal reaksiya kuchi qancha?",
+   "A": "100 N",
+   "B": "80 N",
+   "C": "65 N",
+   "D": "120 N",
+   "kalit": "B",
+   "izoh": "N = mg − F sin α = 100 − 20 = 80 N. 100 N — kuchning ko‘taruvchi ta’sirini unutish, 120 N — uni noto‘g‘ri ishora bilan qo‘shish.",
+   "manba_bet": "133",
+   "tekshiruv": "10*10-40*sin(radians(30))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "4 kg massali jismni qiyalik burchagi 30° bo‘lgan silliq qiya tekislik bo‘ylab yuqoriga tekis tortish uchun qiyalik bo‘ylab qancha kuch kerak (g = 10 m/s²)?",
+   "A": "10 N",
+   "B": "40 N",
+   "C": "20 N",
+   "D": "34,6 N",
+   "kalit": "C",
+   "izoh": "Ishqalanishsiz tekis harakatda F_tor = mg sin α = 40·0,5 = 20 N. 40 N — jismni tik ko‘tarish kuchi, 34,6 N — mg cos α.",
+   "manba_bet": "126",
+   "tekshiruv": "4*10*sin(radians(30))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "10 kg massali jism qiya tekislikda turibdi: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s². Uni tutib turish uchun qiyalik bo‘ylab yuqoriga qancha kuch kerak?",
+   "A": "20 N",
+   "B": "40 N",
+   "C": "100 N",
+   "D": "60 N",
+   "kalit": "A",
+   "izoh": "F_tut = mg(sin α − μ cos α) = 100·(0,6 − 0,4) = 20 N. 60 N — ishqalanish yordamini unutish, 100 N — tortish kuchi mg(sin α + μ cos α).",
+   "manba_bet": "127",
+   "tekshiruv": "10*10*(0.6-0.5*0.8)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qiya tekislikning qiyaligi tg α = 0,75, ishqalanish koeffitsiyenti μ = 0,25. Qiya tekislikning FIK qancha?",
+   "A": "50 %",
+   "B": "25 %",
+   "C": "60 %",
+   "D": "75 %",
+   "kalit": "D",
+   "izoh": "η = tg α/(tg α + μ) = 0,75/1 = 0,75, ya’ni 75 %. 60 % — formulada tg α o‘rniga sin α = 0,6 ni olish xatosi.",
+   "manba_bet": "127",
+   "tekshiruv": "100*0.75/(0.75+0.25)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Stoldagi 5 kg massali jism (μ = 0,3) blok orqali osilgan 1 kg massali yuk bilan bog‘langan va dastlab tinch turibdi. Qo‘yib yuborilsa, nima bo‘ladi?",
+   "A": "Osilgan yuk erkin tushadi",
+   "B": "Stoldagi jism blok tomon tekis harakatlanadi",
+   "C": "Sistema 1,7 m/s² tezlanish bilan harakatlanadi",
+   "D": "Sistema tinch qoladi, chunki m₂ < μm₁",
+   "kalit": "D",
+   "izoh": "Harakat sharti m₂ > μm₁ bajarilmaydi: 1 kg < 0,3·5 = 1,5 kg. Ishqalanishsiz deb hisoblangan 1,7 m/s² bu yerda noto‘g‘ri.",
+   "manba_bet": "133",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Qo‘zg‘almas blokka osilgan ikki yuk tezlanish bilan harakatlanmoqda. Yuqoriga ko‘tarilayotgan yengil yuk uchun ipning taranglik kuchi T va og‘irlik kuchi mg qanday munosabatda?",
+   "A": "T = 0 — ip bo‘shashgan",
+   "B": "T < mg — taranglik og‘irlikdan kichik",
+   "C": "T > mg — taranglik og‘irlikdan katta",
+   "D": "T = mg — ular teng",
+   "kalit": "C",
+   "izoh": "Yengil yuk yuqoriga tezlanish bilan ko‘tariladi: T = m(g + a) > mg. T = mg faqat tinch yoki tekis harakatda bo‘ladi.",
+   "manba_bet": "137",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Blokdan o‘tkazilgan ipga osilgan 3 kg massali yuk 2 m/s² tezlanish bilan pastga tushmoqda (g = 10 m/s²). Ipning taranglik kuchi qancha?",
+   "A": "30 N",
+   "B": "24 N",
+   "C": "36 N",
+   "D": "6 N",
+   "kalit": "B",
+   "izoh": "Tushayotgan yuk uchun T = m(g − a) = 3·8 = 24 N. 36 N — ko‘tarilayotgan yuk formulasi m(g + a), 30 N — tezlanishni unutish.",
+   "manba_bet": "133",
+   "tekshiruv": "3*(10-2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Blokdan o‘tkazilgan ipga osilgan 2 kg massali yuk 3 m/s² tezlanish bilan yuqoriga ko‘tarilmoqda (g = 10 m/s²). Ipning taranglik kuchi qancha?",
+   "A": "6 N",
+   "B": "14 N",
+   "C": "26 N",
+   "D": "20 N",
+   "kalit": "C",
+   "izoh": "Ko‘tarilayotgan yuk uchun T = m(g + a) = 2·13 = 26 N. 14 N — tushayotgan yuk formulasini qo‘llash xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "2*(10+3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka 1 kg va 3 kg massali yuklar osilgan (g = 10 m/s²). Ipning taranglik kuchi qancha?",
+   "A": "20 N",
+   "B": "15 N",
+   "C": "10 N",
+   "D": "30 N",
+   "kalit": "B",
+   "izoh": "a = (3 − 1)·10/4 = 5 m/s², T = m₁(g + a) = 1·15 = 15 N. 30 N va 10 N — yuklar og‘irligi; harakatda T ular orasida bo‘ladi.",
+   "manba_bet": "133",
+   "tekshiruv": "2*1*3*10/(1+3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka 3 kg va 7 kg massali yuklar osilgan va tinch holatdan qo‘yib yuborilgan (g = 10 m/s²). 1,5 s dan keyin yuklar tezligi qancha?",
+   "A": "6 m/s",
+   "B": "15 m/s",
+   "C": "3 m/s",
+   "D": "4 m/s",
+   "kalit": "A",
+   "izoh": "a = (7 − 3)·10/10 = 4 m/s², v = at = 4·1,5 = 6 m/s. 15 m/s — yukni erkin tushyapti deb olish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(7-3)*10/(3+7)*1.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka 1 kg va 1,5 kg massali yuklar osilgan va tinch holatdan qo‘yib yuborilgan (g = 10 m/s²). Og‘ir yuk 3 s da qancha masofaga tushadi?",
+   "A": "9 m",
+   "B": "18 m",
+   "C": "45 m",
+   "D": "6 m",
+   "kalit": "A",
+   "izoh": "a = 0,5·10/2,5 = 2 m/s², s = at²/2 = 2·9/2 = 9 m. 18 m — at² ni ikkiga bo‘lmaslik, 45 m — erkin tushish deb hisoblash xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(1.5-1)*10/2.5*3**2/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Stoldagi 4 kg massali jism (μ = 0,1) stol chetidagi blok orqali osilgan 1 kg massali yuk bilan bog‘langan (g = 10 m/s²). Sistema tezlanishi qancha?",
+   "A": "2 m/s²",
+   "B": "1,5 m/s²",
+   "C": "6 m/s²",
+   "D": "1,2 m/s²",
+   "kalit": "D",
+   "izoh": "a = (m₂ − μm₁)g/(m₁ + m₂) = (1 − 0,4)·10/5 = 1,2 m/s². 2 m/s² — ishqalanishni hisobga olmaslik, 1,5 m/s² — maxrajga faqat m₁ ni qo‘yish.",
+   "manba_bet": "133",
+   "tekshiruv": "(1-0.1*4)*10/(4+1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Stoldagi 3 kg massali jism (μ = 0,2) stol chetidagi blok orqali osilgan 2 kg massali yuk bilan bog‘langan (g = 10 m/s²). Ipning taranglik kuchi qancha?",
+   "A": "5,6 N",
+   "B": "12 N",
+   "C": "20 N",
+   "D": "14,4 N",
+   "kalit": "D",
+   "izoh": "a = (2 − 0,6)·10/5 = 2,8 m/s², T = m₂(g − a) = 2·7,2 = 14,4 N. 20 N — yuk og‘irligi; tezlanish bilan tushayotgan yukda T < m₂g.",
+   "manba_bet": "133",
+   "tekshiruv": "(1+0.2)*3*2*10/(3+2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qiyalik burchagi 30° bo‘lgan silliq qiya tekislikdagi 2 kg massali jism tekislik uchidagi blok orqali osilgan 3 kg massali yuk bilan bog‘langan (g = 10 m/s²). Sistema tezlanishi qancha?",
+   "A": "6 m/s²",
+   "B": "2 m/s²",
+   "C": "5 m/s²",
+   "D": "4 m/s²",
+   "kalit": "D",
+   "izoh": "a = (m₂ − m₁ sin α)g/(m₁ + m₂) = (3 − 1)·10/5 = 4 m/s². 6 m/s² — m₁ ning pastga tortuvchi kuchini unutish, 2 m/s² — sin α o‘rniga 1 olish.",
+   "manba_bet": "134",
+   "tekshiruv": "(3-2*0.5)*10/(2+3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 kg massali jismga o‘zaro tik yo‘nalgan 5 N va 12 N kuchlar ta’sir qilmoqda. Jism tezlanishi qancha?",
+   "A": "6,5 m/s²",
+   "B": "13 m/s²",
+   "C": "8,5 m/s²",
+   "D": "3,5 m/s²",
+   "kalit": "A",
+   "izoh": "R = √(5² + 12²) = 13 N, a = R/m = 6,5 m/s². 8,5 m/s² — kuchlarni oddiy qo‘shish, 13 m/s² — massaga bo‘lishni unutish.",
+   "manba_bet": "132",
+   "tekshiruv": "sqrt(5**2+12**2)/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Har biri 10 N bo‘lgan ikki kuch orasidagi burchak 60°. Ularning teng ta’sir etuvchisi qancha?",
+   "A": "17,3 N",
+   "B": "10 N",
+   "C": "14,1 N",
+   "D": "20 N",
+   "kalit": "A",
+   "izoh": "R = √(F₁² + F₂² + 2F₁F₂ cos γ) = √(100 + 100 + 100) = 10√3 ≈ 17,3 N. 14,1 N — γ = 90° deb olish, 20 N — kuchlar bir tomonga yo‘nalgan holi.",
+   "manba_bet": "132",
+   "tekshiruv": "sqrt(100+100+2*100*cos(radians(60)))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Har biri 20 N bo‘lgan ikki kuch orasidagi burchak 120°. Ularning teng ta’sir etuvchisi qancha?",
+   "A": "40 N",
+   "B": "20 N",
+   "C": "0 N",
+   "D": "34,6 N",
+   "kalit": "B",
+   "izoh": "cos 120° = −0,5: R = √(400 + 400 − 400) = 20 N. 34,6 N — cos 120° ni +0,5 deb olish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "sqrt(400+400+2*400*cos(radians(120)))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Silliq gorizontal sirtdagi 5 kg massali jismni gorizontga 60° burchak ostida yuqoriga yo‘nalgan 20 N kuch bilan tortishmoqda. Jism tezlanishi qancha?",
+   "A": "4 m/s²",
+   "B": "2 m/s²",
+   "C": "3,5 m/s²",
+   "D": "1 m/s²",
+   "kalit": "B",
+   "izoh": "Ishqalanish yo‘q, jismni faqat gorizontal tashkil etuvchi tezlatadi: a = F cos α/m = 10/5 = 2 m/s². 4 m/s² — butun kuchni gorizontal deb olish, 3,5 m/s² — sin 60° ni olish.",
+   "manba_bet": "133",
+   "tekshiruv": "20*cos(radians(60))/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 10 kg massali jismga 1 m/s² tezlanish berish uchun qancha gorizontal kuch kerak (μ = 0,2, g = 10 m/s²)?",
+   "A": "20 N",
+   "B": "30 N",
+   "C": "12 N",
+   "D": "10 N",
+   "kalit": "B",
+   "izoh": "F = m(a + μg) = 10·(1 + 2) = 30 N. 10 N — ishqalanishni unutish, 20 N — faqat ishqalanish kuchi (tekis harakat uchun).",
+   "manba_bet": "133",
+   "tekshiruv": "10*(1+0.2*10)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "3 kg massali jismni qiya tekislik bo‘ylab yuqoriga tekis tortish uchun qancha kuch kerak: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s²?",
+   "A": "18 N",
+   "B": "6 N",
+   "C": "30 N",
+   "D": "33 N",
+   "kalit": "C",
+   "izoh": "F_tor = mg(sin α + μ cos α) = 30·(0,6 + 0,4) = 30 N. 6 N — ishqalanishni noto‘g‘ri ishora bilan olish (tutib turish kuchi), 18 N — ishqalanishni unutish.",
+   "manba_bet": "126",
+   "tekshiruv": "3*10*(0.6+0.5*0.8)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qiya tekislikda 5 kg massali jism o‘zi sirpanmay turibdi: sin α = 0,6, cos α = 0,8, μ = 0,9, g = 10 m/s². Uni qiyalik bo‘ylab pastga tekis tortish uchun qancha kuch kerak?",
+   "A": "6 N",
+   "B": "36 N",
+   "C": "66 N",
+   "D": "30 N",
+   "kalit": "A",
+   "izoh": "Pastga harakatda F₁ yordam beradi: F_tor = mg(μ cos α − sin α) = 50·(0,72 − 0,6) = 6 N. 66 N — yuqoriga tortish formulasi, 36 N — F₁ yordamini hisobga olmaslik.",
+   "manba_bet": "126",
+   "tekshiruv": "5*10*(0.9*0.8-0.6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "1 kg massali jism qiya tekislikda o‘zi sirpanadi: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s². Uni qiya sirtga tik qancha kuch bilan bosib tursak, sirpanmaydi?",
+   "A": "2 N",
+   "B": "8 N",
+   "C": "4 N",
+   "D": "12 N",
+   "kalit": "C",
+   "izoh": "F_bos = mg(sin α − μ cos α)/μ = 10·0,2/0,5 = 4 N. 2 N — μ ga bo‘lmaslik, ya’ni bu qiyalik bo‘ylab tutib turuvchi kuch.",
+   "manba_bet": "127",
+   "tekshiruv": "1*10*(0.6-0.5*0.8)/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qiyalik burchagi 45° bo‘lgan qiya tekislikda ishqalanish koeffitsiyenti μ = 0,25. Qiya tekislikning FIK qancha?",
+   "A": "25 %",
+   "B": "100 %",
+   "C": "80 %",
+   "D": "75 %",
+   "kalit": "C",
+   "izoh": "tg 45° = 1: η = 1/(1 + 0,25) = 0,8, ya’ni 80 %. 75 % — 1 − μ deb hisoblash xatosi; 100 % faqat ishqalanish bo‘lmaganda.",
+   "manba_bet": "127",
+   "tekshiruv": "100*1/(1+0.25)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Silliq gorizontal stoldagi 2 kg va 3 kg massali brusoklar ip bilan bog‘langan. 3 kg li brusokka gorizontal 15 N kuch qo‘yilgan. Ipning taranglik kuchi qancha?",
+   "A": "9 N",
+   "B": "7,5 N",
+   "C": "6 N",
+   "D": "15 N",
+   "kalit": "C",
+   "izoh": "a = F/(m₁ + m₂) = 3 m/s², ip faqat 2 kg li brusokni tortadi: T = 2·3 = 6 N. 9 N — kuch qo‘yilgan brusok massasini olish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "2*15/(2+3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka 1 kg va 4 kg massali yuklar osilgan (g = 10 m/s²). Tezlanish bilan harakatlanayotgan yuklarni tutgan ipning taranglik kuchi qancha?",
+   "A": "10 N",
+   "B": "25 N",
+   "C": "40 N",
+   "D": "16 N",
+   "kalit": "D",
+   "izoh": "a = 3·10/5 = 6 m/s², T = m₁(g + a) = 16 N; tekshiruv: m₂(g − a) = 4·4 = 16 N. 40 N va 10 N — yuklar og‘irligi, 25 N — ularning o‘rtachasi.",
+   "manba_bet": "133",
+   "tekshiruv": "2*1*4*10/(1+4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 kg massali jismni qiyalik burchagi 30° bo‘lgan silliq qiya tekislik bo‘ylab yuqoriga 1 m/s² tezlanish bilan tortish uchun qancha kuch kerak (g = 10 m/s²)?",
+   "A": "22 N",
+   "B": "10 N",
+   "C": "2 N",
+   "D": "12 N",
+   "kalit": "D",
+   "izoh": "F = m(g sin α + a) = 2·(5 + 1) = 12 N. 10 N — tekis tortish kuchi, 22 N — sin α ni hisobga olmaslik.",
+   "manba_bet": "126",
+   "tekshiruv": "2*(10*0.5+1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Silliq stoldagi 2 kg massali jismga ikki chetdagi bloklar orqali 1 kg va 3 kg massali yuklar osilgan (g = 10 m/s²). Sistema tezlanishi qancha?",
+   "A": "6,7 m/s²",
+   "B": "5 m/s²",
+   "C": "3,3 m/s²",
+   "D": "7,5 m/s²",
+   "kalit": "C",
+   "izoh": "a = (m₂ − m₁)g/(m₁ + m + m₂) = 2·10/6 ≈ 3,3 m/s². 5 m/s² — o‘rtadagi jism massasini maxrajga qo‘shmaslik xatosi.",
+   "manba_bet": "134",
+   "tekshiruv": "(3-1)*10/(1+2+3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qiya tekislikdagi 5 kg massali jism blok orqali osilgan yuk bilan bog‘langan: sin α = 0,6, cos α = 0,8, μ = 0,25. Jism yuqoriga harakatlana boshlashi uchun osilgan yuk massasi qanday qiymatdan katta bo‘lishi kerak?",
+   "A": "3 kg",
+   "B": "4 kg",
+   "C": "2 kg",
+   "D": "5 kg",
+   "kalit": "B",
+   "izoh": "m₂ > m₁(sin α + μ cos α) = 5·(0,6 + 0,2) = 4 kg. 2 kg — ishqalanishni ayirish, 3 kg — uni umuman hisobga olmaslik xatosi.",
+   "manba_bet": "134",
+   "tekshiruv": "5*(0.6+0.25*0.8)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qo‘zg‘almas blokka osilgan yuklardan yengilining (m₁ = 3 kg) tezligi vaqtga bog‘liq ravishda berilgan (g = 10 m/s²). Og‘ir yukning massasi qancha?",
+   "A": "4,5 kg",
+   "B": "5 kg",
+   "C": "7 kg",
+   "D": "12 kg",
+   "kalit": "C",
+   "izoh": "Grafikdan a = 8/2 = 4 m/s²; (m₂ − 3)/(m₂ + 3) = 0,4 dan m₂ = 7 kg. 5 kg — maxrajga faqat m₂ ni qo‘yish (a = (m₂ − m₁)g/m₂) xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(10+4)*3/(10-4)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        8
+       ]
+      ],
+      "nom": "m₁"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda silliq stoldagi jism blok orqali osilgan turli massali yuklar bilan bog‘langandagi sistema tezlanishi berilgan (g = 10 m/s²). m₂ = 6 kg bo‘lsa, tezlanish qancha?",
+   "A": "6 m/s²",
+   "B": "12 m/s²",
+   "C": "7 m/s²",
+   "D": "6,5 m/s²",
+   "kalit": "A",
+   "izoh": "a = m₂g/(m₁ + m₂): 1-qatordan 2 = 10/(m₁ + 1), m₁ = 4 kg; a = 60/10 = 6 m/s². 7 m/s² — jadvaldagi sonlarni chiziqli davom ettirish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "6*10/(4+6)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "m₂, kg",
+     "a, m/s²"
+    ],
+    "qatorlar": [
+     [
+      1,
+      2
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda stoldagi 2 kg massali jismning tezligi berilgan; jism blok orqali osilgan 2 kg massali yuk bilan bog‘langan, g = 10 m/s². Stol bilan jism orasidagi ishqalanish koeffitsiyenti qancha?",
+   "A": "0,8",
+   "B": "0,4",
+   "C": "0,6",
+   "D": "0,2",
+   "kalit": "C",
+   "izoh": "a = 6/3 = 2 m/s²; a = (m₂ − μm₁)g/(m₁ + m₂) dan 2·4 = (2 − 2μ)·10, μ = 0,6. 0,8 — maxrajga faqat m₁ ni qo‘yish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(2*10-2*(2+2))/(2*10)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        6
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki kuch teng ta’sir etuvchisining ular orasidagi γ burchakka bog‘liqligi berilgan. γ = 90° bo‘lganda teng ta’sir etuvchi qancha?",
+   "A": "8 N",
+   "B": "10 N",
+   "C": "12 N",
+   "D": "14 N",
+   "kalit": "B",
+   "izoh": "R(0°) = F₁ + F₂ = 14, R(180°) = F₁ − F₂ = 2, demak F₁ = 8 N, F₂ = 6 N; R(90°) = √(64 + 36) = 10 N. 8 N — 14 va 2 ning o‘rtachasini olish.",
+   "manba_bet": "132",
+   "tekshiruv": "sqrt(8**2+6**2)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "γ",
+     "R, N"
+    ],
+    "qatorlar": [
+     [
+      "0°",
+      14
+     ],
+     [
+      "180°",
+      2
+     ],
+     [
+      "90°",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Silliq stolda ip bilan bog‘langan ikki brusokning oldingisiga gorizontal F kuch qo‘yilgan. Grafikda ipning taranglik kuchi T ning F ga bog‘liqligi berilgan. Brusoklar massalari yig‘indisi 5 kg. Orqadagi brusok massasi qancha?",
+   "A": "2 kg",
+   "B": "0,4 kg",
+   "C": "3 kg",
+   "D": "2,5 kg",
+   "kalit": "A",
+   "izoh": "Ip faqat orqadagi brusokni tortadi: T = m₁F/(m₁ + m₂). Grafikdan T/F = 0,4, m₁ = 0,4·5 = 2 kg. 3 kg — oldingi brusok massasi.",
+   "manba_bet": "132",
+   "tekshiruv": "4/10*5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "F, N",
+    "y": "T, N",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "nom": "T"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka osilgan yuklar massalari yig‘indisi 5 kg. Tinch holatdan qo‘yib yuborilgan yuklarning har biri 2 s da 4 m o‘tdi (g = 10 m/s²). Ipning taranglik kuchi qancha?",
+   "A": "20 N",
+   "B": "36 N",
+   "C": "24 N",
+   "D": "25 N",
+   "kalit": "C",
+   "izoh": "a = 2s/t² = 2 m/s²; (m₂ − m₁)·10 = 2·5 dan m₂ − m₁ = 1, m₁ = 2 kg, m₂ = 3 kg; T = m₁(g + a) = 24 N. 36 N — m₂(g + a) deb noto‘g‘ri ishora olish.",
+   "manba_bet": "133",
+   "tekshiruv": "2*(10+2*4/2**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qiya tekislikdagi 2 kg massali jism blok orqali osilgan 2 kg massali yuk bilan bog‘langan: sin α = 0,6, cos α = 0,8, μ = 0,25, g = 10 m/s². Ipning taranglik kuchi qancha?",
+   "A": "22 N",
+   "B": "20 N",
+   "C": "18 N",
+   "D": "16 N",
+   "kalit": "C",
+   "izoh": "a = (2 − 2·0,8)·10/4 = 1 m/s², yuk pastga tushadi: T = m₂(g − a) = 2·9 = 18 N. 20 N — tezlanishni hisobga olmaslik, 16 N — jismni tekis tortish kuchi.",
+   "manba_bet": "134",
+   "tekshiruv": "2*(10-(2-2*(0.6+0.25*0.8))*10/4)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Stoldagi 3 kg massali jismga (μ = 0,2) ikki chetdagi bloklar orqali 1 kg va 4 kg massali yuklar osilgan (g = 10 m/s²). Yengil yuk osilgan ipning taranglik kuchi qancha?",
+   "A": "13 N",
+   "B": "7 N",
+   "C": "28 N",
+   "D": "10 N",
+   "kalit": "A",
+   "izoh": "a = (4 − 1 − 0,6)·10/8 = 3 m/s², yengil yuk ko‘tariladi: T₁ = m₁(g + a) = 13 N. 28 N — og‘ir yuk ipining tarangligi T₂ = m₂(g − a).",
+   "manba_bet": "134",
+   "tekshiruv": "1*(10+(4-1-0.2*3)*10/(1+3+4))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 8 kg massali yashik gorizontga burchak ostida yuqoriga yo‘nalgan 40 N kuch bilan tortilmoqda: sin α = 0,6, cos α = 0,8, μ = 0,25, g = 10 m/s². Yashik tezlanishi qancha?",
+   "A": "1,25 m/s²",
+   "B": "2,25 m/s²",
+   "C": "1,5 m/s²",
+   "D": "4 m/s²",
+   "kalit": "B",
+   "izoh": "N = mg − F sin α = 80 − 24 = 56 N, F_ishq = 14 N, a = (32 − 14)/8 = 2,25 m/s². 1,5 m/s² — N = mg deb olish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(40*0.8-0.25*(80-40*0.6))/8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtda tinch turgan 10 kg massali jismga gorizontal 30 N kuch ta’sir qila boshladi, μ = 0,4, g = 10 m/s². Jismga ta’sir qilayotgan ishqalanish kuchi qancha?",
+   "A": "10 N",
+   "B": "30 N",
+   "C": "40 N",
+   "D": "0 N",
+   "kalit": "B",
+   "izoh": "Eng katta ishqalanish μmg = 40 N, 30 N kuch uni yenga olmaydi — jism tinch turadi va F_ishq = F = 30 N. 40 N ni yozish — tinchlikdagi ishqalanishni μN deb olish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "30"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "5 kg massali jismni qiya tekislik bo‘ylab yuqoriga 2 m/s² tezlanish bilan tortish uchun qancha kuch kerak: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s²?",
+   "A": "20 N",
+   "B": "40 N",
+   "C": "50 N",
+   "D": "60 N",
+   "kalit": "D",
+   "izoh": "F = m(g sin α + μg cos α + a) = 5·(6 + 4 + 2) = 60 N. 50 N — tekis tortish kuchi, 40 N — ishqalanishni hisobga olmaslik.",
+   "manba_bet": "126",
+   "tekshiruv": "5*(10*0.6+0.5*10*0.8+2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 kg massali jism qiya tekislikda tinch turibdi: sin α = 0,6, cos α = 0,8, μ = 0,9, g = 10 m/s². Jismga ta’sir qilayotgan ishqalanish kuchi qancha?",
+   "A": "18 N",
+   "B": "12 N",
+   "C": "16 N",
+   "D": "14,4 N",
+   "kalit": "B",
+   "izoh": "Jism tinch, ishqalanish tinchlikdagi: F_ishq = mg sin α = 12 N. 14,4 N = μmg cos α — bu faqat sirpanishdagi yoki chegaraviy holdagi qiymat.",
+   "manba_bet": "125",
+   "tekshiruv": "2*10*0.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunligi 5 m, balandligi 3 m bo‘lgan qiya tekislikda ishqalanish koeffitsiyenti 0,5. Qiya tekislikning FIK qancha?",
+   "A": "55 %",
+   "B": "50 %",
+   "C": "75 %",
+   "D": "60 %",
+   "kalit": "D",
+   "izoh": "sin α = 0,6, cos α = 0,8, tg α = 0,75; η = 0,75/(0,75 + 0,5) = 0,6, ya’ni 60 %. 55 % — tg α o‘rniga sin α ni qo‘yish xatosi.",
+   "manba_bet": "127",
+   "tekshiruv": "100*0.75/(0.75+0.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda qo‘zg‘almas blokka osilgan og‘ir yukning (m₂ = 6 kg) tinch holatdan boshlab bosib o‘tgan yo‘li berilgan (g = 10 m/s²). Yengil yuk massasi qancha?",
+   "A": "4 kg",
+   "B": "5,4 kg",
+   "C": "5 kg",
+   "D": "4,8 kg",
+   "kalit": "A",
+   "izoh": "s = at²/2 = t², demak a = 2 m/s². (6 − m₁)/(6 + m₁) = 0,2 dan m₁ = 4 kg. 5 kg — jadvaldan a = 1 m/s² deb olish (2 ga ko‘paytirmaslik) xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "6*(10-2)/(10+2)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "s, m"
+    ],
+    "qatorlar": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ip ko‘pi bilan 30 N taranglikka chidaydi. U qo‘zg‘almas blokdan o‘tkazilib, bir uchiga 2 kg massali yuk osilgan (g = 10 m/s²). Ip uzilmasligi uchun ikkinchi uchiga osiladigan yuk massasi ko‘pi bilan qancha bo‘lishi mumkin?",
+   "A": "1 kg",
+   "B": "4 kg",
+   "C": "6 kg",
+   "D": "3 kg",
+   "kalit": "C",
+   "izoh": "T = 2m₁m₂g/(m₁ + m₂) = 30 dan 40m₂ = 60 + 30m₂, m₂ = 6 kg. 3 kg — harakatda T = m₂g deb olish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "30*2/(2*2*10-30)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Silliq stolda 1 kg, 2 kg va 3 kg massali brusoklar shu tartibda iplar bilan ketma-ket bog‘langan. 3 kg li brusokka gorizontal 30 N kuch qo‘yilgan. 2 kg va 3 kg li brusoklar orasidagi ipning taranglik kuchi qancha?",
+   "A": "10 N",
+   "B": "25 N",
+   "C": "5 N",
+   "D": "15 N",
+   "kalit": "D",
+   "izoh": "a = 30/6 = 5 m/s², bu ip orqadagi 1 kg va 2 kg li brusoklarni tortadi: T = 3·5 = 15 N. 5 N — 1 va 2 kg li brusoklar orasidagi ip tarangligi.",
+   "manba_bet": "132",
+   "tekshiruv": "(1+2)*30/6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Stoldagi 2 kg massali jism (μ = 0,2) blok orqali osilgan 0,5 kg massali yuk bilan bog‘langan (g = 10 m/s²). Sistema tezlanishi qancha?",
+   "A": "0,4 m/s²",
+   "B": "0 m/s²",
+   "C": "0,5 m/s²",
+   "D": "2 m/s²",
+   "kalit": "A",
+   "izoh": "m₂ = 0,5 kg > μm₁ = 0,4 kg — harakat bor: a = (0,5 − 0,4)·10/2,5 = 0,4 m/s². 2 m/s² — ishqalanishni unutish, 0,5 m/s² — maxrajga faqat m₁ ni qo‘yish.",
+   "manba_bet": "133",
+   "tekshiruv": "(0.5-0.2*2)*10/2.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "4 kg massali jism qiya tekislikda o‘zi sirpanmaydi: sin α = 0,6, cos α = 0,8, μ = 0,9, g = 10 m/s². Uni qiyalik bo‘ylab pastga 1 m/s² tezlanish bilan tortish uchun qancha kuch kerak?",
+   "A": "28,8 N",
+   "B": "8,8 N",
+   "C": "4,8 N",
+   "D": "32,8 N",
+   "kalit": "B",
+   "izoh": "F = m(μg cos α − g sin α + a) = 4·(7,2 − 6 + 1) = 8,8 N. 4,8 N — tekis tortish kuchi, 32,8 N — F₁ ning yordamini unutish.",
+   "manba_bet": "127",
+   "tekshiruv": "4*(0.9*10*0.8-10*0.6+1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Silliq stoldagi 4 kg massali jismga ikki chetdagi bloklar orqali 2 kg va 4 kg massali yuklar osilgan (g = 10 m/s²). Og‘ir yuk osilgan ipning taranglik kuchi qancha?",
+   "A": "26,7 N",
+   "B": "40 N",
+   "C": "24 N",
+   "D": "32 N",
+   "kalit": "D",
+   "izoh": "a = (4 − 2)·10/10 = 2 m/s², og‘ir yuk tushadi: T₂ = m₂(g − a) = 32 N. 24 N — yengil yuk ipining tarangligi T₁ = m₁(g + a).",
+   "manba_bet": "134",
+   "tekshiruv": "4*(10-(4-2)*10/(2+4+4))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 kg massali jismga uchta gorizontal kuch ta’sir qilmoqda: sharqqa 3 N, g‘arbga 7 N va shimolga 3 N. Jism tezlanishi qancha?",
+   "A": "6,5 m/s²",
+   "B": "3,5 m/s²",
+   "C": "1,5 m/s²",
+   "D": "2,5 m/s²",
+   "kalit": "D",
+   "izoh": "Sharq–g‘arb bo‘ylab 7 − 3 = 4 N, shimolga 3 N: R = √(16 + 9) = 5 N, a = 2,5 m/s². 6,5 m/s² — barcha kuchlarni qo‘shish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "sqrt((7-3)**2+3**2)/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda jismni qiya tekislik bo‘ylab yuqoriga tortuvchi kuchning jism tezlanishiga bog‘liqligi berilgan: sin α = 0,6, cos α = 0,8, g = 10 m/s². Ishqalanish koeffitsiyenti qancha?",
+   "A": "0,2",
+   "B": "0,5",
+   "C": "0,4",
+   "D": "0,25",
+   "kalit": "D",
+   "izoh": "F = m(g sin α + μg cos α + a): og‘ish m = 8/4 = 2 kg, a = 0 da 16 = 20·(0,6 + 0,8μ), μ = 0,25. 0,2 — 0,8 ga bo‘lmaslik, 0,4 — m = 1 kg deb olish xatosi.",
+   "manba_bet": "126",
+   "tekshiruv": "(16/2/10-0.6)/0.8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "a, m/s²",
+    "y": "F, N",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        16
+       ],
+       [
+        4,
+        24
+       ]
+      ],
+      "nom": "F"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka 2 kg va 3 kg massali yuklar osilgan. Og‘ir yuk poldan 1 m balandlikda, yengili polda; ular qo‘yib yuborildi (g = 10 m/s²). Yengil yuk poldan eng ko‘pi bilan qanday balandlikka ko‘tariladi?",
+   "A": "1,2 m",
+   "B": "1 m",
+   "C": "1,4 m",
+   "D": "2 m",
+   "kalit": "A",
+   "izoh": "a = 2 m/s², og‘ir yuk polga v = √(2·2·1) = 2 m/s tezlik bilan tegadi. Shundan keyin ip bo‘shaydi, yengil yuk inersiyasi bilan yana v²/(2g) = 0,2 m ko‘tariladi: jami 1,2 m.",
+   "manba_bet": "133",
+   "tekshiruv": "1+(2*2*1)/(2*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Stoldagi 4 kg massali jism blok orqali osilgan 1 kg massali yuk bilan bog‘langan va sistema tekis harakatlanmoqda. Osilgan yuk massasi 2 kg ga yetkazilsa, sistema qanday tezlanish oladi (g = 10 m/s²)?",
+   "A": "2,5 m/s²",
+   "B": "1,7 m/s²",
+   "C": "2 m/s²",
+   "D": "3,3 m/s²",
+   "kalit": "B",
+   "izoh": "Tekis harakatdan μ = m₂/m₁ = 0,25. Yangi holda a = (2 − 0,25·4)·10/(4 + 2) ≈ 1,7 m/s². 2 m/s² — maxrajda eski massani (5 kg) qoldirish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(2-0.25*4)*10/(4+2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qiya tekislikdagi 4 kg massali jism blok orqali osilgan 1 kg massali yuk bilan bog‘langan: sin α = 0,6, cos α = 0,8, μ = 0,25, g = 10 m/s². Qo‘yib yuborilgan sistema qanday harakatlanadi?",
+   "A": "Sistema tinch turadi",
+   "B": "1,2 m/s² tezlanish bilan; m₁ qiyalik bo‘ylab yuqoriga chiqadi",
+   "C": "1,2 m/s² tezlanish bilan; m₁ qiyalik bo‘ylab pastga sirpanadi",
+   "D": "2,8 m/s² tezlanish bilan; m₁ qiyalik bo‘ylab pastga sirpanadi",
+   "kalit": "C",
+   "izoh": "Yuqoriga harakat sharti bajarilmaydi (1 < 3,2), lekin pastga m₁g(sin α − μ cos α) = 16 N > m₂g = 10 N: a = (16 − 10)/5 = 1,2 m/s². 2,8 m/s² — ishqalanishni unutish.",
+   "manba_bet": "134",
+   "tekshiruv": "(4*10*(0.6-0.25*0.8)-1*10)/(4+1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qiya tekislikdagi 5 kg massali jism blok orqali osilgan 3 kg massali yuk bilan bog‘langan va tinch turibdi: sin α = 0,6, cos α = 0,8, μ = 0,5, g = 10 m/s². Jismga ta’sir qilayotgan ishqalanish kuchi qancha?",
+   "A": "10 N",
+   "B": "30 N",
+   "C": "0 N",
+   "D": "20 N",
+   "kalit": "C",
+   "izoh": "Ip tarangligi T = m₂g = 30 N, F₁ = m₁g sin α = 30 N — ular o‘zaro muvozanatlashadi, jism sirtga nisbatan harakatga intilmaydi, ishqalanish nolga teng. 20 N = μm₁g cos α — faqat sirpanish yoki chegaraviy holat qiymati.",
+   "manba_bet": "134",
+   "tekshiruv": "3*10-5*10*0.6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal sirtdagi 10 kg massali jismni gorizontal kuch bilan tekis tortish uchun 50 N kerak. Uni gorizontga burchak ostida yuqoriga (sin α = 0,6, cos α = 0,8) tekis tortish uchun qancha kuch kerak (g = 10 m/s²)?",
+   "A": "50 N",
+   "B": "≈ 45 N",
+   "C": "≈ 38 N",
+   "D": "62,5 N",
+   "kalit": "B",
+   "izoh": "μ = 50/100 = 0,5; F cos α = μ(mg − F sin α) dan F = μmg/(cos α + μ sin α) = 50/1,1 ≈ 45 N. 62,5 N — F sin α ning bosimni kamaytirishini unutish (50/0,8).",
+   "manba_bet": "133",
+   "tekshiruv": "0.5*100/(0.8+0.5*0.6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Stoldagi 5 kg massali jismga (μ = 0,5) ikki chetdagi bloklar orqali 2 kg va 4 kg massali yuklar osilgan, g = 10 m/s². Qo‘yib yuborilgan sistema tezlanishi qancha?",
+   "A": "0 — sistema tinch turadi",
+   "B": "0,45 m/s²",
+   "C": "1,8 m/s²",
+   "D": "1,4 m/s²",
+   "kalit": "A",
+   "izoh": "Harakat sharti m₂ > m₁ + μm bajarilmaydi: 4 < 2 + 2,5 = 4,5. Formula manfiy son beradi, demak sistema tinch turadi. 1,8 m/s² — ishqalanishni unutish xatosi.",
+   "manba_bet": "134",
+   "tekshiruv": "max(0,(4-2-0.5*5)*10/11)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "2 kg massali jismga bir tekislikda yotgan, o‘zaro 120° burchak hosil qiluvchi uchta 10 N li kuch ta’sir qilmoqda. Kuchlardan biri olib tashlansa, jism qanday tezlanish oladi?",
+   "A": "5 m/s²",
+   "B": "0",
+   "C": "10 m/s²",
+   "D": "8,7 m/s²",
+   "kalit": "A",
+   "izoh": "Uch kuch muvozanatda edi, qolgan ikkitasining teng ta’sir etuvchisi olib tashlangan kuchga teng va qarama-qarshi: R = 10 N, a = 5 m/s². 10 m/s² — qolgan kuchlarni oddiy qo‘shish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "10/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Qo‘zg‘almas blokka osilgan yuklardan yengilining tezlik grafigi berilgan (yuqoriga yo‘nalish musbat, g = 10 m/s²). t = 2 s da ip uzilgan. Og‘ir va yengil yuk massalari nisbati m₂/m₁ qancha?",
+   "A": "2",
+   "B": "1,5",
+   "C": "1,2",
+   "D": "5",
+   "kalit": "B",
+   "izoh": "Uzilishgacha a = 4/2 = 2 m/s² = 0,2g, (m₂ − m₁)/(m₂ + m₁) = 0,2 dan m₂/m₁ = 1,5. Uzilgandan keyingi qism faqat yuk g bilan sekinlashganini ko‘rsatadi; 5 — tezlanishlar nisbati 10/2 ni olish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(10+2)/(10-2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 0.5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        2.4,
+        0
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Qiyalik burchagi 45° bo‘lgan qiya tekislikning FIK 50 % ga teng. Shu tekislikka qo‘yilgan jism haqida qaysi fikr to‘g‘ri?",
+   "A": "μ = 0,5: jism tinch turadi, turtib yuborilsa to‘xtaydi",
+   "B": "μ = 2: jismni pastga tushirish uchun ham kuch kerak",
+   "C": "μ = 1 = tg α: jism tinch turadi, turtib yuborilsa tekis sirpanadi",
+   "D": "μ = 0,5: jism tezlanish bilan sirpanib tushadi",
+   "kalit": "C",
+   "izoh": "η = 1/(1 + μ ctg α) = 0,5 dan μ ctg 45° = 1, μ = 1 = tg α — tekis sirpanish sharti. μ = 0,5 — η ni 1 − μ deb hisoblash xatosi.",
+   "manba_bet": "127",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qiya tekislikda o‘zi sirpanadigan jismni ikki usulda ushlab turish mumkin: qiyalik bo‘ylab yuqoriga F_tut kuch bilan yoki sirtga tik F_bos kuch bilan bosib. μ = 0,25 bo‘lsa, F_bos/F_tut nisbati qancha?",
+   "A": "4",
+   "B": "0,25",
+   "C": "2",
+   "D": "1",
+   "kalit": "A",
+   "izoh": "F_tut = mg(sin α − μ cos α), F_bos = mg(sin α − μ cos α)/μ, demak F_bos/F_tut = 1/μ = 4 va u qiyalik burchagiga bog‘liq emas. Sirtga bosish samarasiz: ishqalanishning faqat μ ulushi ishlaydi.",
+   "manba_bet": "127",
+   "tekshiruv": "1/0.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Silliq stoldagi jism blok orqali osilgan yuk bilan bog‘langan. Harakat vaqtida ipning taranglik kuchi osilgan yuk og‘irligining 0,8 qismiga teng. Stoldagi jism massasi osilgan yuk massasidan necha marta katta?",
+   "A": "1,25",
+   "B": "5",
+   "C": "0,8",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "T = m₂(g − a) = 0,8m₂g dan a = 0,2g; a = m₂g/(m₁ + m₂) = 0,2g dan m₁ + m₂ = 5m₂, m₁ = 4m₂. 5 — m₁ + m₂ ni m₁ deb olish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "1/0.2-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal stolda 2 kg va 3 kg massali brusoklar ip bilan bog‘langan, μ = 0,2. 3 kg li brusokka gorizontal 20 N kuch qo‘yilgan (g = 10 m/s²). Ipning taranglik kuchi qancha?",
+   "A": "4 N",
+   "B": "12 N",
+   "C": "10 N",
+   "D": "8 N",
+   "kalit": "D",
+   "izoh": "a = (20 − 0,2·50)/5 = 2 m/s², T = m₁(a + μg) = 2·4 = 8 N. 4 N — orqadagi brusokka ishqalanish ta’sirini unutish; T = m₁F/(m₁ + m₂) natija μ ga bog‘liq emas.",
+   "manba_bet": "133",
+   "tekshiruv": "2*((20-0.2*5*10)/5+0.2*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka har biri 3 kg massali ikki yuk osilgan. Ulardan birining ustiga 1 kg massali qo‘shimcha yuk qo‘yildi (g = 10 m/s²). Harakat vaqtida qo‘shimcha yuk o‘zi yotgan yukka qancha kuch bilan bosadi?",
+   "A": "11,4 N",
+   "B": "1,4 N",
+   "C": "10 N",
+   "D": "8,6 N",
+   "kalit": "D",
+   "izoh": "a = 1·10/7 ≈ 1,43 m/s², qo‘shimcha yuk ham shu tezlanish bilan tushadi: N = m(g − a) ≈ 8,6 N. 10 N — tezlanishni hisobga olmaslik, 11,4 N — m(g + a) ishorasi xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "1*(10-10/7)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Silliq qiya tekislikdagi 4 kg massali jism tekislik uchidagi blok orqali osilgan 2 kg massali yuk bilan bog‘langan va tinch turibdi. Qiyalik burchagi qancha?",
+   "A": "60°",
+   "B": "45°",
+   "C": "30°",
+   "D": "27°",
+   "kalit": "C",
+   "izoh": "Muvozanatda m₂g = m₁g sin α, sin α = 2/4 = 0,5, α = 30°. 60° — cos α = 0,5 deb olish, 27° — tg α = 0,5 deb olish xatosi.",
+   "manba_bet": "134",
+   "tekshiruv": "degrees(asin(2/4))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ip bilan bog‘langan ikki yuk osib qo‘yilgan: yuqoridagisi 2 kg, pastdagisi 3 kg. Yuqoridagi yukka bog‘langan boshqa ipni 75 N kuch bilan tik yuqoriga tortishmoqda (g = 10 m/s²). Yuklar orasidagi ipning taranglik kuchi qancha?",
+   "A": "75 N",
+   "B": "45 N",
+   "C": "25 N",
+   "D": "30 N",
+   "kalit": "B",
+   "izoh": "a = (75 − 50)/5 = 5 m/s², pastki yuk uchun T = m₂(g + a) = 3·15 = 45 N. 30 N — pastki yuk og‘irligi; tezlanish bilan ko‘tarilganda T > mg.",
+   "manba_bet": "132",
+   "tekshiruv": "3*(10+(75-50)/5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Stoldagi 2 kg massali jism blok orqali osilgan 2 kg massali yuk bilan bog‘langan. Harakat vaqtida ipning taranglik kuchi 15 N ga teng (g = 10 m/s²). Stol bilan jism orasidagi ishqalanish koeffitsiyenti qancha?",
+   "A": "0,35",
+   "B": "0,25",
+   "C": "0,5",
+   "D": "0,75",
+   "kalit": "C",
+   "izoh": "Yuk uchun a = g − T/m₂ = 2,5 m/s²; jism uchun T = m₁(μg + a) dan 7,5 = 10μ + 2,5, μ = 0,5. 0,75 — tezlanishni hisobga olmay μ = T/(m₁g) deb olish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "(15/2-(10-15/2))/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Modullari teng ikki kuchning teng ta’sir etuvchisi har bir kuchning moduliga teng bo‘lsa, kuchlar orasidagi burchak qancha?",
+   "A": "60°",
+   "B": "120°",
+   "C": "90°",
+   "D": "180°",
+   "kalit": "B",
+   "izoh": "R² = 2F² + 2F² cos γ = F² dan cos γ = −0,5, γ = 120°. 60° da R = F√3 bo‘ladi — cos ishorasini adashtirish xatosi.",
+   "manba_bet": "132",
+   "tekshiruv": "degrees(acos(-0.5))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qo‘zg‘almas blokka 2 kg va 3 kg massali yuklar bir xil balandlikda tinch holatdan qo‘yib yuborildi (g = 10 m/s²). Qancha vaqtdan keyin ular orasidagi balandliklar farqi 1 m bo‘ladi?",
+   "A": "1 s",
+   "B": "0,5 s",
+   "C": "≈ 1,4 s",
+   "D": "≈ 0,71 s",
+   "kalit": "D",
+   "izoh": "a = 2 m/s²; biri ko‘tarilib, ikkinchisi tushgani uchun farq 2·at²/2 = at² = 1 m, t = √0,5 ≈ 0,71 s. 1 s — har bir yuk 1 m o‘tadi deb olish xatosi.",
+   "manba_bet": "133",
+   "tekshiruv": "sqrt(1/2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "2 kg massali jismni qiya tekislik bo‘ylab yuqoriga tekis tortish uchun 16 N kuch kerak: sin α = 0,6, cos α = 0,8, g = 10 m/s². Jism qo‘yib yuborilsa, qanday tezlanish bilan sirpanib tushadi?",
+   "A": "4 m/s²",
+   "B": "2 m/s²",
+   "C": "6 m/s²",
+   "D": "8 m/s²",
+   "kalit": "A",
+   "izoh": "16 = 20·(0,6 + 0,8μ) dan μ = 0,25; a = g(sin α − μ cos α) = 10·(0,6 − 0,2) = 4 m/s². 6 m/s² — ishqalanishsiz holat, 8 m/s² — tortish kuchini massaga bo‘lish xatosi.",
+   "manba_bet": "126",
+   "tekshiruv": "10*(0.6-0.25*0.8)"
+  }
+ ]
+}

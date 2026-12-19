@@ -1,0 +1,1732 @@
+{
+ "mavzu_id": 777,
+ "mavzu_kodi": "fzi_099",
+ "mavzu": "Yarimo‘tkazgichlarda elektr toki",
+ "bolim": "TURLI MUHITLARDA ELEKTR TOKI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 13.4 (573–577: yarimo‘tkazgich ta’rifi, Ge, Si, Se, temperatura va yorug‘lik ta’siri, 3–5 %/°C, Si: 10³ → 10⁻³ Ω·m, xususiy o‘tkazuvchanlik, elektron va teshik, ne = np, σ = e(ne·be + np·bp), donor (As, P, Sb) va akseptor (In, Ga, B) aralashmalar, asosiy/noasosiy tashuvchilar, 0,001–0,01 %, p-n o‘tish, diffuziya va dreyf toklari, qatlam 10⁻⁷ m va 0,1 V, to‘g‘ri/teskari ulanish, diod, VAX, to‘g‘rilash, tranzistor, termistor, fotorezistor, quyosh batareyasi, «Adashmang»); 12.3 (R = ρl/S), 12.6 (P), 11.5 (E = U/d), 3.9 (FIK)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday modda yarimo‘tkazgich deyiladi?",
+   "A": "Erkin zaryad tashuvchilari umuman bo‘lmagan modda",
+   "B": "Faqat bir yo‘nalishda tok o‘tkazadigan har qanday metall",
+   "C": "Elektr o‘tkazuvchanligi metallar bilan izolatorlar orasida turadigan modda",
+   "D": "Elektr o‘tkazuvchanligi metallarnikidan katta bo‘lgan modda",
+   "kalit": "C",
+   "izoh": "Yarimo‘tkazgichning solishtirma qarshiligi metallar bilan dielektriklar orasidagi oraliq holatni egallaydi.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Eng muhim yarimo‘tkazgichlar — germaniy va kremniy necha valentli?",
+   "A": "To‘rt valentli",
+   "B": "Uch valentli",
+   "C": "Ikki valentli",
+   "D": "Besh valentli",
+   "kalit": "A",
+   "izoh": "Eng muhim yarimo‘tkazgichlar — to‘rt valentli germaniy va kremniy.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yarimo‘tkazgichdagi teshik (kovak) nima?",
+   "A": "Aralashma atomining ortiqcha elektroni",
+   "B": "Valent bog‘dan elektron ketgan bo‘sh o‘rin",
+   "C": "Kristalldagi musbat zaryadli alohida zarra",
+   "D": "Kristall panjarasidagi mexanik nuqson",
+   "kalit": "B",
+   "izoh": "Teshik — elektron ketgan bo‘sh o‘rin; alohida musbat zarra emas, lekin +e zaryad kabi o‘zini tutadi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Teshik o‘zini qanday zaryad kabi tutadi?",
+   "A": "Elektron zaryadidan ikki marta katta musbat zaryad kabi",
+   "B": "Kattaligi elektron zaryadiga teng musbat zaryad kabi",
+   "C": "Neytral zarra kabi",
+   "D": "Kattaligi elektron zaryadiga teng manfiy zaryad kabi",
+   "kalit": "B",
+   "izoh": "Teshik kattaligi elektron zaryadiga teng musbat zaryad (+e) kabi o‘zini tutadi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektron beruvchi aralashma qanday ataladi?",
+   "A": "Neytral aralashma",
+   "B": "Donor aralashma",
+   "C": "Xususiy aralashma",
+   "D": "Akseptor aralashma",
+   "kalit": "B",
+   "izoh": "Besh valentli aralashma atomi o‘z elektronini beradi — u donor aralashma deyiladi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektron qabul qiluvchi aralashma qanday ataladi?",
+   "A": "Ionli aralashma",
+   "B": "Xususiy aralashma",
+   "C": "Akseptor aralashma",
+   "D": "Donor aralashma",
+   "kalit": "C",
+   "izoh": "Uch valentli aralashma atomiga to‘rtinchi bog‘ uchun elektron yetishmaydi, u elektron qabul qiladi — akseptor aralashma.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "«n-tip yarimo‘tkazgich» nomidagi «n» harfi qaysi so‘zdan olingan?",
+   "A": "number — «son»",
+   "B": "normal — «oddiy»",
+   "C": "negative — «manfiy»",
+   "D": "neutral — «neytral»",
+   "kalit": "C",
+   "izoh": "n — negative («manfiy») so‘zidan: n-tipda asosiy tashuvchilar manfiy zaryadli elektronlar.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "p-n o‘tish boshqacha qanday ataladi?",
+   "A": "Berkituvchi qatlam",
+   "B": "Elektrolit qatlami",
+   "C": "Diffuziya qatlami",
+   "D": "O‘ta o‘tkazuvchi qatlam",
+   "kalit": "A",
+   "izoh": "Zaryad tashuvchilari kam bo‘lgan, o‘zini dielektrikdek tutadigan yupqa qatlam berkituvchi (yopuvchi) qatlam deyiladi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "p-n o‘tishni to‘g‘ri (o‘tkazuvchi) ulashda manbaning musbat qutbi qaysi sohaga ulanadi?",
+   "A": "Ikkala sohaga baravar",
+   "B": "Berkituvchi qatlamning o‘rtasiga",
+   "C": "n-sohaga",
+   "D": "p-sohaga",
+   "kalit": "D",
+   "izoh": "To‘g‘ri ulanishda musbat qutb p-sohaga, manfiy qutb n-sohaga ulanadi («p — plus» deb eslab qolish mumkin).",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yarimo‘tkazgichli diod tokni qaysi yo‘nalishda o‘tkazadi?",
+   "A": "p-sohadan n-sohaga",
+   "B": "Ikkala yo‘nalishda bir xil",
+   "C": "n-sohadan p-sohaga",
+   "D": "Hech qaysi yo‘nalishda",
+   "kalit": "A",
+   "izoh": "Diod tokni p-sohadan n-sohaga o‘tkazadi va teskari yo‘nalishda deyarli o‘tkazmaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tranzistor nechta p-n o‘tishga ega?",
+   "A": "To‘rtta",
+   "B": "Uchta",
+   "C": "Ikkita",
+   "D": "Bitta",
+   "kalit": "C",
+   "izoh": "Tranzistor (yarimo‘tkazgichli triod) — ikkita p-n o‘tishli, p-n-p yoki n-p-n tuzilishli asbob; diodda esa bitta p-n o‘tish bor.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Yoritilganda o‘tkazuvchanligi ortishiga asoslangan yarimo‘tkazgichli asbob qanday ataladi?",
+   "A": "Reostat",
+   "B": "Tranzistor",
+   "C": "Termistor",
+   "D": "Fotorezistor",
+   "kalit": "D",
+   "izoh": "Yorug‘lik qo‘shimcha zaryad tashuvchilar hosil qiladi; shunga asoslangan asbob — fotorezistor, temperaturaga sezgiri esa termistor.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Termistorning ishlashi yarimo‘tkazgichning qaysi xossasiga asoslangan?",
+   "A": "Tokni bir yo‘nalishda o‘tkazishiga",
+   "B": "Qarshiligi temperaturaga kuchli bog‘liqligiga",
+   "C": "Yorug‘likda o‘tkazuvchanligi ortishiga",
+   "D": "Magnit maydonni ichiga kiritmasligiga",
+   "kalit": "B",
+   "izoh": "Termistorlar yarimo‘tkazgichning temperaturaga sezgirligiga asoslangan va temperaturani juda aniq o‘lchaydi.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Quyosh batareyasida qanday energiya aylanishi sodir bo‘ladi?",
+   "A": "Elektr energiyasi yorug‘lik energiyasiga aylanadi",
+   "B": "Yorug‘lik energiyasi elektr energiyasiga aylanadi",
+   "C": "Issiqlik energiyasi mexanik energiyaga aylanadi",
+   "D": "Kimyoviy energiya elektr energiyasiga aylanadi",
+   "kalit": "B",
+   "izoh": "Quyosh batareyalari yarimo‘tkazgichlarda yorug‘lik energiyasini elektr energiyasiga aylantiradi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yarimo‘tkazgichlar qaysi jins o‘tkazgichlarga kiradi?",
+   "A": "O‘ta o‘tkazgichlarga",
+   "B": "Dielektriklarga",
+   "C": "Birinchi jins o‘tkazgichlarga",
+   "D": "Ikkinchi jins o‘tkazgichlarga",
+   "kalit": "C",
+   "izoh": "Yarimo‘tkazgichlardan tok o‘tganda kimyoviy o‘zgarish bo‘lmaydi — ular birinchi jins o‘tkazgichlar.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Absolut nolga yaqin temperaturada yarimo‘tkazgich o‘zini qanday tutadi?",
+   "A": "Elektrolitdek, chunki ionlarga ajraladi",
+   "B": "O‘ta o‘tkazgichdek, chunki qarshiligi nolga tushadi",
+   "C": "Metalldek, chunki erkin elektronlar ko‘payadi",
+   "D": "Dielektrikdek, chunki unda erkin zaryad tashuvchi yo‘q",
+   "kalit": "D",
+   "izoh": "Juda past temperaturada yarimo‘tkazgichda erkin zaryad tashuvchi bo‘lmaydi va u dielektrikdek bo‘ladi.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Berkituvchi qatlamning qalinligi taxminan qancha?",
+   "A": "≈ 10⁻⁷ m",
+   "B": "≈ 10⁻¹² m",
+   "C": "≈ 10⁻³ m",
+   "D": "≈ 1 m",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra qatlam qalinligi taxminan 10⁻⁵ sm, ya’ni 10⁻⁷ m.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Muvozanatdagi berkituvchi qatlamdagi potensiallar farqi taxminan qancha?",
+   "A": "0,001 V atrofida",
+   "B": "220 V atrofida",
+   "C": "10 V atrofida",
+   "D": "0,1 V atrofida",
+   "kalit": "D",
+   "izoh": "Berkituvchi qatlamdagi potensiallar farqi 0,1 V atrofida bo‘ladi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Diod, tranzistor va rezistorlar yupqa plastinkada birlashtirilib nima yasaladi?",
+   "A": "Kondensator",
+   "B": "Akkumulyator",
+   "C": "Galvanik element",
+   "D": "Mikrosxema",
+   "kalit": "D",
+   "izoh": "Diod, tranzistor va rezistorlar yupqa plastinkada birlashtirilib mikrosxemalar yasaladi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Diodning volt-amper xarakteristikasi (VAX) nimani ifodalaydi?",
+   "A": "Tok kuchining kuchlanishga bog‘liqligini",
+   "B": "Quvvatning tok kuchiga bog‘liqligini",
+   "C": "Qarshilikning temperaturaga bog‘liqligini",
+   "D": "Kuchlanishning vaqtga bog‘liqligini",
+   "kalit": "A",
+   "izoh": "VAX — diod orqali o‘tgan tok kuchining kuchlanishga bog‘liqligi; u to‘g‘ri chiziq emas.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sof (aralashmasiz) yarimo‘tkazgichda erkin elektronlar va teshiklar konsentratsiyalari qanday munosabatda?",
+   "A": "Teshiklar ko‘p: np ≫ ne",
+   "B": "Teshiklar umuman yo‘q",
+   "C": "Teng: ne = np",
+   "D": "Elektronlar ko‘p: ne ≫ np",
+   "kalit": "C",
+   "izoh": "Sof yarimo‘tkazgichda har bir uzilgan bog‘ bitta erkin elektron va bitta teshik beradi, shuning uchun ne = np.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Elektr maydonda yarimo‘tkazgichdagi teshiklar qaysi yo‘nalishda harakatlanadi?",
+   "A": "Maydon kuchlanganligiga qarshi",
+   "B": "Harakatlanmaydi",
+   "C": "Maydon kuchlanganligi bo‘ylab",
+   "D": "Maydonga tik yo‘nalishda",
+   "kalit": "C",
+   "izoh": "Erkin elektronlar maydonga qarshi, teshiklar esa maydon bo‘ylab (elektronlarga teskari) harakatlanadi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "p-tip yarimo‘tkazgichda noasosiy zaryad tashuvchilar qaysilar?",
+   "A": "Manfiy ionlar",
+   "B": "Musbat ionlar",
+   "C": "Erkin elektronlar",
+   "D": "Teshiklar",
+   "kalit": "C",
+   "izoh": "p-tipda teshiklar — asosiy, elektronlar — noasosiy zaryad tashuvchilar.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Kremniyga juda oz miqdorda bor (B) kiritildi. Bu qanday aralashma va qanday yarimo‘tkazgich hosil bo‘ladi?",
+   "A": "Donor aralashma, p-tip yarimo‘tkazgich",
+   "B": "Akseptor aralashma, p-tip yarimo‘tkazgich",
+   "C": "Akseptor aralashma, n-tip yarimo‘tkazgich",
+   "D": "Donor aralashma, n-tip yarimo‘tkazgich",
+   "kalit": "B",
+   "izoh": "Bor — uch valentli (III guruh) element, akseptor; u teshiklar hosil qilib, p-tip yarimo‘tkazgich beradi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Germaniyga kiritilgan besh valentli aralashma atomining beshinchi elektroni bilan nima bo‘ladi?",
+   "A": "Bog‘da qatnashmaydi va osongina erkin elektronga aylanadi, teshik hosil bo‘lmaydi",
+   "B": "Atomdan ajralib, yarimo‘tkazgichni manfiy zaryadlaydi",
+   "C": "Qo‘shni atom bilan beshinchi bog‘ hosil qiladi",
+   "D": "Teshikka aylanib, p-tip o‘tkazuvchanlik beradi",
+   "kalit": "A",
+   "izoh": "Donor atom to‘rtta elektroni bilan bog‘lanadi; beshinchisi kuchsiz bog‘langan va erkin elektronga aylanadi, bunda teshik hosil bo‘lmaydi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Muvozanatdagi p-n o‘tishda ichki maydon qaysi yo‘nalishda yo‘nalgan?",
+   "A": "Ichki maydon yo‘q",
+   "B": "p-sohadan n-sohaga",
+   "C": "Chegara bo‘ylab",
+   "D": "n-sohadan p-sohaga",
+   "kalit": "D",
+   "izoh": "n-tomonda musbat, p-tomonda manfiy ionlar qoladi, shuning uchun ichki maydon n-sohadan p-sohaga yo‘nalgan.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "p-n o‘tish teskari ulanganda berkituvchi qatlam bilan nima bo‘ladi?",
+   "A": "O‘zgarmaydi",
+   "B": "Kengayadi va qarshiligi ortadi",
+   "C": "Butunlay yo‘qoladi",
+   "D": "Torayadi va qarshiligi kamayadi",
+   "kalit": "B",
+   "izoh": "Teskari ulanishda tashqi maydon tashuvchilarni chegaradan uzoqlashtiradi, qatlam kengayadi, qarshiligi ortadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "p-n o‘tish to‘g‘ri ulanganda tashqi maydon ichki maydonga nisbatan qanday yo‘naladi?",
+   "A": "Bir xil yo‘naladi",
+   "B": "Tik yo‘naladi",
+   "C": "Tashqi maydon nolga teng bo‘ladi",
+   "D": "Qarama-qarshi yo‘naladi",
+   "kalit": "D",
+   "izoh": "To‘g‘ri ulanishda tashqi maydon ichki maydonga qarshi yo‘naladi, berkituvchi qatlam torayadi va tok o‘tadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "n-tip yarimo‘tkazgich namunasi butunicha qanday zaryadga ega?",
+   "A": "Neytral",
+   "B": "Manfiy zaryadlangan",
+   "C": "Zaryadi aralashma miqdoriga qarab manfiy",
+   "D": "Musbat zaryadlangan",
+   "kalit": "A",
+   "izoh": "n-tip yarimo‘tkazgich butunicha neytral; «n» faqat asosiy tashuvchi elektron ekanini bildiradi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Yarimo‘tkazgichli asboblarning lampali asboblarga nisbatan afzalligi nimada?",
+   "A": "Ishlashi uchun doimo qizdirilishi kerak",
+   "B": "Mexanik mustahkam, o‘lchami kichik, cho‘g‘lantirishni talab qilmaydi",
+   "C": "Faqat yuqori temperaturada ishlaydi",
+   "D": "O‘lchami katta, lekin ko‘p energiya sarflaydi",
+   "kalit": "B",
+   "izoh": "Yarimo‘tkazgichli asboblar mexanik mustahkam, juda kichik, qizdirishni talab qilmaydi va uzoq ishlaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Yarimo‘tkazgich 1 °C ga isiganda uning qarshiligi o‘rtacha qanchaga o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "0,4 % ga ortadi",
+   "C": "3–5 % ga ortadi",
+   "D": "3–5 % ga kamayadi",
+   "kalit": "D",
+   "izoh": "Yarimo‘tkazgich qarshiligi chiziqli bo‘lmagan holda kamayadi — 1 °C ga isiganda o‘rtacha 3–5 % ga; 0,4 % ga ortish metallarga xos.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun yoritilganda yarimo‘tkazgichning o‘tkazuvchanligi ortadi?",
+   "A": "Yorug‘lik ionlarni panjaradan ajratib, ularni tok tashuvchiga aylantiradi",
+   "B": "Yorug‘lik aralashma atomlarini chiqarib yuboradi",
+   "C": "Yorug‘lik kristallni sovitadi",
+   "D": "Yorug‘lik qo‘shimcha zaryad tashuvchilar hosil qiladi",
+   "kalit": "D",
+   "izoh": "Yorug‘lik energiyasi valent elektronlarni bog‘dan uzib, qo‘shimcha elektron va teshiklar hosil qiladi.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Aralashmali yarimo‘tkazgichda qaysi temperaturalarda aralashmali, qaysilarida xususiy o‘tkazuvchanlik asosiy bo‘ladi?",
+   "A": "Hamma temperaturada faqat xususiy",
+   "B": "Hamma temperaturada faqat aralashmali",
+   "C": "Pastda — xususiy, yuqorida — aralashmali",
+   "D": "Pastda — aralashmali, yuqorida — xususiy",
+   "kalit": "D",
+   "izoh": "Past temperaturalarda aralashmali, yuqori temperaturalarda xususiy o‘tkazuvchanlik asosiy rol o‘ynaydi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Umumiy atomlar sonining atigi 0,001–0,01 % ini tashkil etuvchi aralashma yarimo‘tkazgich o‘tkazuvchanligini qanchaga o‘zgartiradi?",
+   "A": "Bir necha foizga oshiradi",
+   "B": "O‘n minglab marta oshiradi",
+   "C": "O‘n minglab marta kamaytiradi",
+   "D": "Deyarli o‘zgartirmaydi",
+   "kalit": "B",
+   "izoh": "Aralashmaning ta’siri juda kuchli: 0,001–0,01 % aralashma o‘tkazuvchanlikni o‘n minglab marta oshiradi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yarimo‘tkazgichli diodning volt-amper xarakteristikasi berilgan. To‘g‘ri yo‘nalishdagi 0,6 V kuchlanishda diod orqali qancha tok o‘tadi?",
+   "A": "14 mA",
+   "B": "2 mA",
+   "C": "6 mA",
+   "D": "0,6 mA",
+   "kalit": "C",
+   "izoh": "Grafikdan U = 0,6 V ga I = 6 mA mos keladi; 2 mA — 0,4 V dagi, 14 mA — 0,8 V dagi qiymat.",
+   "manba_bet": "575",
+   "tekshiruv": "6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, mA",
+    "x_min": -2,
+    "x_max": 1,
+    "y_min": -2,
+    "y_max": 28,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -2,
+        -0.02
+       ],
+       [
+        -1,
+        -0.01
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.5
+       ],
+       [
+        0.4,
+        2
+       ],
+       [
+        0.6,
+        6
+       ],
+       [
+        0.8,
+        14
+       ],
+       [
+        1,
+        26
+       ]
+      ],
+      "nom": "I(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir namuna qarshiligining temperaturaga bog‘liqligi berilgan. Namuna qanday moddadan yasalgan bo‘lishi mumkin?",
+   "A": "Yarimo‘tkazgichdan (termistor)",
+   "B": "Metall qotishmadan",
+   "C": "Toza metalldan",
+   "D": "O‘ta o‘tkazgichdan",
+   "kalit": "A",
+   "izoh": "Qizdirilganda qarshilik keskin kamaymoqda — bu yarimo‘tkazgichga xos; metallarning qarshiligi qizdirilganda ortadi.",
+   "manba_bet": "573",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "R, Ω"
+    ],
+    "qatorlar": [
+     [
+      20,
+      1000
+     ],
+     [
+      40,
+      450
+     ],
+     [
+      60,
+      220
+     ],
+     [
+      80,
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "p-n o‘tishdan o‘tadigan teskari tok to‘g‘ri tokka nisbatan qanday?",
+   "A": "Taxminan teng",
+   "B": "Ming martalab kichik",
+   "C": "Ming martalab katta",
+   "D": "Ikki marta kichik",
+   "kalit": "B",
+   "izoh": "Teskari tokni faqat noasosiy tashuvchilar hosil qiladi, u to‘g‘ri tokdan ming martalab kichik — p-n o‘tish ventilli o‘tkazuvchanlikka ega.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yarimo‘tkazgichli diod uchun Om qonuni bajariladimi?",
+   "A": "Faqat teskari ulanishda bajariladi",
+   "B": "Faqat juda katta kuchlanishlarda bajariladi",
+   "C": "Yo‘q, uning VAX i to‘g‘ri chiziq emas",
+   "D": "Ha, uning VAX i koordinata boshidan o‘tuvchi to‘g‘ri chiziq",
+   "kalit": "C",
+   "izoh": "Diodning VAX i to‘g‘ri chiziq emas: to‘g‘ri yo‘nalishda tok keskin ortadi, teskari yo‘nalishda juda kichik — Om qonuni bajarilmaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "p- va n-tip yarimo‘tkazgichlar tutashtirilganda diffuziya toki qanday hosil bo‘ladi?",
+   "A": "Elektronlar n dan p ga, teshiklar p dan n ga diffuziyalanadi",
+   "B": "Faqat musbat ionlar n dan p ga ko‘chadi",
+   "C": "Elektronlar p dan n ga, teshiklar n dan p ga diffuziyalanadi",
+   "D": "Faqat teshiklar n dan p ga ko‘chadi",
+   "kalit": "A",
+   "izoh": "Konsentratsiyalar farqi tufayli n-sohadan p-sohaga elektronlar, p-sohadan n-sohaga teshiklar diffuziyalanadi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Tranzistorda kollektor tokini nima boshqaradi?",
+   "A": "Baza–emitter kuchlanishi",
+   "B": "Kollektorning temperaturasi",
+   "C": "Emitter–kollektor masofasi",
+   "D": "Yorug‘lik oqimi",
+   "kalit": "A",
+   "izoh": "Baza–emitter kuchlanishi kollektor tokini boshqaradi, shuning uchun tranzistor kuchaytirgich va generator sifatida ishlatiladi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda sof kremniyning ikki temperaturadagi solishtirma qarshiligi berilgan. Qizdirilganda solishtirma qarshilik necha marta kamaygan?",
+   "A": "Ming (10³) marta",
+   "B": "Ikki marta",
+   "C": "Million (10⁶) marta",
+   "D": "Milliard (10⁹) marta",
+   "kalit": "C",
+   "izoh": "10³/10⁻³ = 10⁶ — elektronlar konsentratsiyasi million martadan ko‘proq ortgani uchun ρ million marta kamayadi; ming marta — ko‘rsatkichlar ayirilmay olingan.",
+   "manba_bet": "573",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Temperatura",
+     "ρ, Ω·m"
+    ],
+    "qatorlar": [
+     [
+      "uy temperaturasi",
+      "10³"
+     ],
+     [
+      "700 °C",
+      "10⁻³"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda diod orqali o‘zgaruvchan kuchlanish manbaiga ulangan zanjirdagi kirish kuchlanishi u va tok I ning vaqtga bog‘liqligi berilgan. Tok chastotasi 50 Hz bo‘lsa, 1 s davomida diod jami qancha vaqt tok o‘tkazadi?",
+   "A": "0,25 s",
+   "B": "1 s",
+   "C": "0,5 s",
+   "D": "0,02 s",
+   "kalit": "C",
+   "izoh": "Diod faqat musbat yarim davrlarda tok o‘tkazadi — har davrning yarmida; 1 s ning yarmi 0,5 s. 0,02 s — bitta davr.",
+   "manba_bet": "575",
+   "tekshiruv": "1/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t/T",
+    "y": "u, I (shartli)",
+    "x_min": 0,
+    "x_max": 2,
+    "y_min": -1.2,
+    "y_max": 1.2,
+    "qadam_x": 0.25,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.125,
+        0.71
+       ],
+       [
+        0.25,
+        1
+       ],
+       [
+        0.375,
+        0.71
+       ],
+       [
+        0.5,
+        0
+       ],
+       [
+        0.625,
+        -0.71
+       ],
+       [
+        0.75,
+        -1
+       ],
+       [
+        0.875,
+        -0.71
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1.125,
+        0.71
+       ],
+       [
+        1.25,
+        1
+       ],
+       [
+        1.375,
+        0.71
+       ],
+       [
+        1.5,
+        0
+       ],
+       [
+        1.625,
+        -0.71
+       ],
+       [
+        1.75,
+        -1
+       ],
+       [
+        1.875,
+        -0.71
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "nom": "u(t)"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.125,
+        0.71
+       ],
+       [
+        0.25,
+        1
+       ],
+       [
+        0.375,
+        0.71
+       ],
+       [
+        0.5,
+        0
+       ],
+       [
+        1,
+        0
+       ],
+       [
+        1.125,
+        0.71
+       ],
+       [
+        1.25,
+        1
+       ],
+       [
+        1.375,
+        0.71
+       ],
+       [
+        1.5,
+        0
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda doimiy tok manbai, lampa va diodlardan tuzilgan to‘rt zanjir tavsiflangan. Qaysi zanjirlarda lampa yonadi?",
+   "A": "Faqat 1",
+   "B": "1 va 3",
+   "C": "1 va 4",
+   "D": "2 va 3",
+   "kalit": "B",
+   "izoh": "Diod faqat to‘g‘ri ulanishda (+ qutb p ga) tok o‘tkazadi; ketma-ket zanjirda bitta teskari diod butun zanjirni berkitadi (4), 2-zanjirda diod teskari.",
+   "manba_bet": "575",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Zanjir",
+     "Diodlarning ulanishi"
+    ],
+    "qatorlar": [
+     [
+      1,
+      "bitta diod, manba «+» qutbi p-sohaga"
+     ],
+     [
+      2,
+      "bitta diod, manba «+» qutbi n-sohaga"
+     ],
+     [
+      3,
+      "ikki diod ketma-ket, ikkalasi to‘g‘ri ulangan"
+     ],
+     [
+      4,
+      "ikki diod ketma-ket, biri teskari ulangan"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sof germaniyda ne = np = 2,5 · 10¹⁹ m⁻³, elektronlar harakatchanligi be = 0,39 m²/(V·s), teshiklarniki bp = 0,19 m²/(V·s), e = 1,6 · 10⁻¹⁹ C. Solishtirma o‘tkazuvchanlik σ = e(ne·be + np·bp) qancha?",
+   "A": "≈ 0,8 Ω⁻¹·m⁻¹",
+   "B": "≈ 0,43 Ω⁻¹·m⁻¹",
+   "C": "≈ 1,6 Ω⁻¹·m⁻¹",
+   "D": "≈ 2,3 Ω⁻¹·m⁻¹",
+   "kalit": "D",
+   "izoh": "σ = 1,6 · 10⁻¹⁹ · 2,5 · 10¹⁹ · (0,39 + 0,19) ≈ 2,3 Ω⁻¹·m⁻¹; 1,6 — faqat elektronlar hisobga olingan, 0,43 — bu ρ ning qiymati (Ω·m).",
+   "manba_bet": "574",
+   "tekshiruv": "1.6e-19*2.5e19*(0.39+0.19)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Germaniyda atomlar konsentratsiyasi 4,4 · 10²⁸ m⁻³. Unga atomlar sonining 0,001 % i miqdorida mishyak kiritildi. Har bir mishyak atomi bitta erkin elektron bersa, erkin elektronlar konsentratsiyasi qancha bo‘ladi?",
+   "A": "4,4 · 10²⁶ m⁻³",
+   "B": "4,4 · 10²⁵ m⁻³",
+   "C": "4,4 · 10²⁰ m⁻³",
+   "D": "4,4 · 10²³ m⁻³",
+   "kalit": "D",
+   "izoh": "0,001 % = 10⁻⁵ ulush: n = 4,4 · 10²⁸ · 10⁻⁵ = 4,4 · 10²³ m⁻³; 4,4 · 10²⁵ — foiz 100 ga bo‘linmagan.",
+   "manba_bet": "574",
+   "tekshiruv": "4.4e28*1e-5/1e23"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Berkituvchi qatlamning qalinligi 10⁻⁷ m, undagi potensiallar farqi 0,1 V. Qatlamdagi ichki maydon kuchlanganligi qancha?",
+   "A": "10³ V/m",
+   "B": "10⁻⁸ V/m",
+   "C": "10⁶ V/m",
+   "D": "10⁸ V/m",
+   "kalit": "C",
+   "izoh": "E = U/d = 0,1/10⁻⁷ = 10⁶ V/m; 10⁻⁸ — U va d ko‘paytirilgan.",
+   "manba_bet": "575",
+   "tekshiruv": "0.1/1e-7"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Doimiy tok manbai va lampa bilan ketma-ket ikki diod bir-biriga qarama-qarshi yo‘nalishda ulangan. Lampa yonadimi?",
+   "A": "Ha, lekin faqat manba qutblari almashtirilganda",
+   "B": "Yo‘q, manba qutbiga qarab bitta diod doimo teskari ulangan bo‘ladi",
+   "C": "Ha, diodlar bir-birining ta’sirini yo‘qqa chiqaradi",
+   "D": "Faqat diodlar qizib ketgandan keyin yonadi",
+   "kalit": "B",
+   "izoh": "Ketma-ket zanjirda diodlardan biri doim teskari (berkituvchi) ulangan bo‘ladi va zanjirni uzadi — tok deyarli o‘tmaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil sharoitda ikki namuna 20 °C dan 80 °C gacha qizdirildi: 1-namunaning qarshiligi ortdi, 2-sining qarshiligi keskin kamaydi. Namunalar qanday moddalardan?",
+   "A": "1-si metall, 2-si yarimo‘tkazgich",
+   "B": "Ikkalasi ham yarimo‘tkazgich",
+   "C": "1-si yarimo‘tkazgich, 2-si metall",
+   "D": "Ikkalasi ham metall",
+   "kalit": "A",
+   "izoh": "Qizdirilganda metall qarshiligi ortadi, yarimo‘tkazgichniki esa kamayadi — bu ularni ajratadigan asosiy belgi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun teshik elektronlar harakatiga teskari tomonga ko‘chadi?",
+   "A": "Teshikni panjaradagi musbat ionlar itaradi",
+   "B": "Teshik musbat zarra bo‘lib, elektronlardan qochadi",
+   "C": "Qo‘shni bog‘dagi elektron bo‘sh o‘ringa sakrab o‘tadi va bo‘sh o‘rin uning eski joyiga ko‘chadi",
+   "D": "Teshik elektronlardan og‘ir bo‘lgani uchun",
+   "kalit": "C",
+   "izoh": "Qo‘shni bog‘ elektroni bo‘sh o‘ringa o‘tganda bo‘sh o‘rin elektron kelgan tomonga ko‘chadi — teshik elektronlarga teskari harakatlanadi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Muvozanatdagi p-n o‘tish chegarasi yaqinida qanday zaryadlar qoladi?",
+   "A": "Ikkala tomonda teshiklar",
+   "B": "n-tomonda qo‘zg‘almas musbat ionlar, p-tomonda manfiy ionlar",
+   "C": "Ikkala tomonda erkin elektronlar",
+   "D": "n-tomonda manfiy ionlar, p-tomonda musbat ionlar",
+   "kalit": "B",
+   "izoh": "Elektron va teshiklar chegarada bir-birini neytrallaydi; n-tomonda musbat, p-tomonda manfiy qo‘zg‘almas ionlar qolib, qo‘sh elektr qatlami hosil bo‘ladi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "p-n o‘tishda dinamik muvozanat qachon qaror topadi?",
+   "A": "Diffuziya va dreyf toklari tenglashganda",
+   "B": "Teshiklar butunlay yo‘qolganda",
+   "C": "Barcha elektronlar p-sohaga o‘tganda",
+   "D": "Ichki maydon nolga tenglashganda",
+   "kalit": "A",
+   "izoh": "Ichki maydon asosiy tashuvchilar diffuziyasini to‘xtatadi, noasosiylarni o‘tkazadi; diffuziya va dreyf toklari tenglashganda muvozanat qaror topadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "p-n o‘tishning ichki maydoni qaysi zaryad tashuvchilarni o‘tkazib, dreyf tokini hosil qiladi?",
+   "A": "Asosiy zaryad tashuvchilarni",
+   "B": "Qo‘zg‘almas ionlarni",
+   "C": "Aralashma atomlarini",
+   "D": "Noasosiy zaryad tashuvchilarni",
+   "kalit": "D",
+   "izoh": "Ichki maydon asosiy tashuvchilarga potensial to‘siq bo‘ladi, noasosiy tashuvchilarni esa o‘tkazadi — bu dreyf toki.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Yarimo‘tkazgichga aralashma tanlab kiritish orqali nimani o‘zgartirish mumkin?",
+   "A": "O‘tkazuvchanlikning kattaligini va hatto turini",
+   "B": "Faqat kristall massasini",
+   "C": "Faqat erish temperaturasini",
+   "D": "Faqat yarimo‘tkazgichning rangini",
+   "kalit": "A",
+   "izoh": "Aralashma tanlab, o‘tkazuvchanlikning kattaligini va hatto turini (n yoki p) o‘zgartirish mumkin.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Termistorning 20 °C dagi qarshiligi 10 kΩ. Qarshilik 1 °C ga isiganda 4 % ga kamaysa, 21 °C da qarshilik qancha bo‘ladi?",
+   "A": "6 kΩ",
+   "B": "9,6 kΩ",
+   "C": "9,96 kΩ",
+   "D": "10,4 kΩ",
+   "kalit": "B",
+   "izoh": "4 % ga kamayish: 10 · (1 − 0,04) = 9,6 kΩ; 10,4 kΩ — metalldagidek ortadi deb olingan.",
+   "manba_bet": "573",
+   "tekshiruv": "10*(1-0.04)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Barcha kosmik kemalar yarimo‘tkazgichli qaysi qurilmalar bilan jihozlangan?",
+   "A": "Quyosh batareyalari",
+   "B": "Cho‘g‘lanma lampalar",
+   "C": "Kriotronlar",
+   "D": "Termistorli isitgichlar",
+   "kalit": "A",
+   "izoh": "Quyosh batareyalari yarimo‘tkazgichlarda yorug‘lik energiyasini elektr energiyasiga aylantiradi, barcha kosmik kemalar ular bilan jihozlangan.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "p-n o‘tishning «ventilli» o‘tkazuvchanligi nimani anglatadi?",
+   "A": "Tokni ikkala yo‘nalishda bir xil o‘tkazishini",
+   "B": "Faqat qizdirilganda tok o‘tkazishini",
+   "C": "Faqat yoritilganda tok o‘tkazishini",
+   "D": "Tokni faqat bir yo‘nalishda yaxshi o‘tkazishini",
+   "kalit": "D",
+   "izoh": "To‘g‘ri tok teskari tokdan ming martalab katta — p-n o‘tish bir tomonlama (ventilli) o‘tkazuvchanlikka ega.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Yarimo‘tkazgichli diod VAX ining to‘g‘ri tavsifi qaysi?",
+   "A": "Ikkala yo‘nalishda tok nolga teng",
+   "B": "To‘g‘ri yo‘nalishda tok keskin ortadi, teskari yo‘nalishda juda kichik",
+   "C": "Ikkala yo‘nalishda tok kuchlanishga to‘g‘ri proporsional",
+   "D": "To‘g‘ri yo‘nalishda tok o‘zgarmaydi, teskari yo‘nalishda keskin ortadi",
+   "kalit": "B",
+   "izoh": "To‘g‘ri yo‘nalishda tok kuchlanish bilan keskin (chiziqli emas) ortadi, teskari yo‘nalishda juda zaif bo‘lib, deyarli o‘zgarmaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Fakt",
+   "savol": "Sof germaniyda har bir atom qo‘shni atomlar bilan qanday bog‘ hosil qiladi?",
+   "A": "Beshta qo‘shni atom bilan bir elektronli bog‘",
+   "B": "Uchta qo‘shni atom bilan ionli bog‘",
+   "C": "Ikkita qo‘shni atom bilan to‘rt elektronli bog‘",
+   "D": "To‘rtta qo‘shni atom bilan ikki elektronli kovalent bog‘",
+   "kalit": "D",
+   "izoh": "Har bir Ge atomi qo‘shni to‘rtta atom bilan ikki elektronli kovalent bog‘ hosil qiladi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Sof yarimo‘tkazgichga isitish yoki yoritish orqali qo‘shimcha energiya berilsa, nima sodir bo‘ladi?",
+   "A": "Ba’zi valent elektronlar bog‘dan uzilib, erkin elektron va teshik juftlari hosil bo‘ladi",
+   "B": "Faqat teshiklar hosil bo‘lib, elektronlar soni o‘zgarmaydi",
+   "C": "Barcha bog‘lar uzilib, modda metallga aylanadi",
+   "D": "Musbat ionlar erkin harakatlana boshlaydi",
+   "kalit": "A",
+   "izoh": "Ionlanish energiyasi olgan valent elektron bog‘dan uzilib erkin elektronga aylanadi, uning o‘rnida teshik qoladi — juftlar hosil bo‘ladi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Radiosignallarni ajratishda diod qanday asbob sifatida ishlatiladi?",
+   "A": "Kuchaytirgich sifatida",
+   "B": "Termometr sifatida",
+   "C": "Detektor sifatida",
+   "D": "Generator sifatida",
+   "kalit": "C",
+   "izoh": "Diod tokni bir yo‘nalishda o‘tkazgani uchun to‘g‘rilagich va radiosignallarni ajratuvchi detektor sifatida ishlatiladi; kuchaytirgich va generator — tranzistor vazifasi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda diodning volt-amper xarakteristikasi berilgan. To‘g‘ri yo‘nalishda 0,4 V dagi diod qarshiligi 0,8 V dagidan necha marta katta?",
+   "A": "0,29 marta",
+   "B": "7 marta",
+   "C": "3,5 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "R1 = 0,4/0,002 = 200 Ω, R2 = 0,8/0,014 ≈ 57 Ω, nisbat 3,5; 7 marta — faqat toklar nisbati olingan, kuchlanish farqi unutilgan.",
+   "manba_bet": "575",
+   "tekshiruv": "(0.4/0.002)/(0.8/0.014)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, mA",
+    "x_min": -2,
+    "x_max": 1,
+    "y_min": -2,
+    "y_max": 28,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -2,
+        -0.02
+       ],
+       [
+        -1,
+        -0.01
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.5
+       ],
+       [
+        0.4,
+        2
+       ],
+       [
+        0.6,
+        6
+       ],
+       [
+        0.8,
+        14
+       ],
+       [
+        1,
+        26
+       ]
+      ],
+      "nom": "I(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda diodning volt-amper xarakteristikasi berilgan. Teskari yo‘nalishdagi 1 V kuchlanishda diod qarshiligi to‘g‘ri yo‘nalishdagi 1 V dagidan necha marta katta?",
+   "A": "260 marta",
+   "B": "1 marta",
+   "C": "2 600 marta",
+   "D": "26 marta",
+   "kalit": "C",
+   "izoh": "To‘g‘ri yo‘nalishda R = 1/0,026 ≈ 38 Ω, teskarida R = 1/0,00001 = 100 kΩ; nisbat 26/0,01 = 2 600 — ventilli o‘tkazuvchanlik.",
+   "manba_bet": "575",
+   "tekshiruv": "26/0.01",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, mA",
+    "x_min": -2,
+    "x_max": 1,
+    "y_min": -2,
+    "y_max": 28,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -2,
+        -0.02
+       ],
+       [
+        -1,
+        -0.01
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.5
+       ],
+       [
+        0.4,
+        2
+       ],
+       [
+        0.6,
+        6
+       ],
+       [
+        0.8,
+        14
+       ],
+       [
+        1,
+        26
+       ]
+      ],
+      "nom": "I(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sof germaniyda be = 0,39 m²/(V·s), bp = 0,19 m²/(V·s). Elektron va teshiklar konsentratsiyasi teng bo‘lsa, umumiy tokning qancha qismini teshiklar hosil qiladi?",
+   "A": "≈ 67 %",
+   "B": "50 %",
+   "C": "≈ 49 %",
+   "D": "≈ 33 %",
+   "kalit": "D",
+   "izoh": "Toklar harakatchanliklarga proporsional: bp/(be + bp) = 0,19/0,58 ≈ 0,33; 50 % — konsentratsiyalar teng bo‘lgani uchun toklar ham teng deb o‘ylangan.",
+   "manba_bet": "574",
+   "tekshiruv": "0.19/0.58*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Sof kremniy uy temperaturasidan 700 °C gacha qizdirilganda solishtirma qarshiligi million martaga yaqin kamayadi. Asosiy sabab nima?",
+   "A": "Elektronlarning ionlar bilan to‘qnashishi to‘xtaydi",
+   "B": "Erkin zaryad tashuvchilar konsentratsiyasi keskin ortadi",
+   "C": "Ionlarning tebranishi kuchayadi",
+   "D": "Kristallning o‘lchamlari keskin ortadi",
+   "kalit": "B",
+   "izoh": "Yarimo‘tkazgichda qizdirilganda elektronlar konsentratsiyasi million martadan ko‘proq ortadi; ionlar tebranishining kuchayishi metallarga xos sabab.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Germaniyga donor aralashma kiritilib, erkin elektronlar konsentratsiyasi 10²² m⁻³ ga yetkazildi; be = 0,39 m²/(V·s), e = 1,6 · 10⁻¹⁹ C. Teshiklar hissasini hisobga olmasdan σ ni toping.",
+   "A": "≈ 6,2 · 10⁴ Ω⁻¹·m⁻¹",
+   "B": "≈ 6,2 · 10² Ω⁻¹·m⁻¹",
+   "C": "≈ 2,4 · 10⁻³ Ω⁻¹·m⁻¹",
+   "D": "≈ 1,6 · 10³ Ω⁻¹·m⁻¹",
+   "kalit": "B",
+   "izoh": "σ = e·ne·be = 1,6 · 10⁻¹⁹ · 10²² · 0,39 ≈ 624 Ω⁻¹·m⁻¹; 1,6 · 10³ — harakatchanlik unutilgan.",
+   "manba_bet": "574",
+   "tekshiruv": "1.6e-19*1e22*0.39/100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "n-tip kremniyda ne = 5 · 10²¹ m⁻³, be = 0,13 m²/(V·s), e = 1,6 · 10⁻¹⁹ C. Teshiklar hissasini hisobga olmasdan solishtirma qarshilikni toping.",
+   "A": "≈ 1,25 · 10⁻³ Ω·m",
+   "B": "≈ 0,96 Ω·m",
+   "C": "≈ 104 Ω·m",
+   "D": "≈ 9,6 · 10⁻³ Ω·m",
+   "kalit": "D",
+   "izoh": "σ = 1,6 · 10⁻¹⁹ · 5 · 10²¹ · 0,13 = 104 Ω⁻¹·m⁻¹, ρ = 1/σ ≈ 9,6 · 10⁻³ Ω·m; 104 — σ ning o‘zi.",
+   "manba_bet": "574",
+   "tekshiruv": "1/(1.6e-19*5e21*0.13)*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunligi 1 sm, kesim yuzi 1 mm² bo‘lgan yarimo‘tkazgich namunaning solishtirma qarshiligi 0,5 Ω·m. Unga 10 V kuchlanish berilsa, qancha tok o‘tadi?",
+   "A": "0,2 mA",
+   "B": "2 mA",
+   "C": "20 A",
+   "D": "20 mA",
+   "kalit": "B",
+   "izoh": "R = ρl/S = 0,5 · 0,01/10⁻⁶ = 5 000 Ω, I = 10/5 000 = 2 mA; 0,2 mA — uzunlik 10 sm deb olingan.",
+   "manba_bet": "573",
+   "tekshiruv": "10/(0.5*0.01/1e-6)*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "O‘zgaruvchan kuchlanishga ikki lampa parallel ulangan; har bir lampa bilan ketma-ket bittadan diod ulangan, diodlar qarama-qarshi yo‘nalishda. Lampalar qanday yonadi?",
+   "A": "Navbatma-navbat: har yarim davrda faqat bittasi yonadi",
+   "B": "Ikkalasi ham doimo yonadi",
+   "C": "Faqat bittasi doim yonadi, ikkinchisi yonmaydi",
+   "D": "Ikkalasi ham yonmaydi",
+   "kalit": "A",
+   "izoh": "Har yarim davrda manba qutblari almashadi: musbat yarim davrda bir diod, manfiysida ikkinchisi to‘g‘ri ulangan bo‘ladi — lampalar navbat bilan yonadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Chastotasi 50 Hz bo‘lgan o‘zgaruvchan kuchlanish manbaiga diod orqali rezistor ulangan. 1 s davomida rezistordan nechta bir yo‘nalishli tok impulsi o‘tadi?",
+   "A": "50 ta",
+   "B": "25 ta",
+   "C": "100 ta",
+   "D": "1 ta",
+   "kalit": "A",
+   "izoh": "Diod har davrda faqat musbat yarim davrda tok o‘tkazadi — davr boshiga bitta impuls, 1 s da 50 ta; 100 ta — ikkala yarim davr sanalgan.",
+   "manba_bet": "575",
+   "tekshiruv": "50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun p-n o‘tish teskari ulanganda berkituvchi qatlam kengayadi?",
+   "A": "Teskari ulanishda yangi aralashma atomlari hosil bo‘ladi",
+   "B": "Tashqi maydon ichki maydonga qarshi yo‘nalib, tashuvchilarni chegaraga yaqinlashtiradi",
+   "C": "Tashqi maydon ichki maydon bilan bir xil yo‘nalib, tashuvchilarni chegaradan uzoqlashtiradi",
+   "D": "Teskari ulanishda kristall qizib, kengayadi",
+   "kalit": "C",
+   "izoh": "Teskari ulanishda tashqi maydon ichki maydonni kuchaytiradi, elektron va teshiklar chegaradan uzoqlashadi — qatlam kengayadi, qarshilik ortadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "20 °C da qarshiligi 100 Ω bo‘lgan metall sim (α = 0,004 K⁻¹) va 100 Ω li termistor (1 °C ga 4 % kamayadi) ketma-ket ulangan. 1 °C ga isitilsa, umumiy qarshilik taxminan qancha bo‘ladi?",
+   "A": "≈ 200 Ω",
+   "B": "≈ 204,4 Ω",
+   "C": "≈ 195,6 Ω",
+   "D": "≈ 196,4 Ω",
+   "kalit": "D",
+   "izoh": "Metall: 100 · (1 + 0,004 · 21)/(1 + 0,004 · 20) ≈ 100,37 Ω; termistor: 96 Ω; jami ≈ 196,4 Ω. 204,4 Ω — termistor qarshiligi ham ortadi deb olingan.",
+   "manba_bet": "573",
+   "tekshiruv": "100*(1+0.004*21)/(1+0.004*20)+96"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "n-tip yarimo‘tkazgichdagi noasosiy zaryad tashuvchilar qayerdan paydo bo‘ladi?",
+   "A": "Akseptor atomlarining ortiqcha elektronlari",
+   "B": "Issiqlik harakati tufayli uzilgan bog‘lardan hosil bo‘lgan teshiklar",
+   "C": "Tashqi manbadan kirgan musbat ionlar",
+   "D": "Donor atomlari bergan teshiklar",
+   "kalit": "B",
+   "izoh": "n-tipda elektronlar — asosiy, issiqlik harakati tufayli paydo bo‘lgan teshiklar — noasosiy tashuvchilar; donor atomi teshik hosil qilmaydi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kremniyning har 100 000 atomiga bittadan fosfor atomi kiritildi. Aralashma ulushi necha foiz va qanday yarimo‘tkazgich hosil bo‘ladi?",
+   "A": "0,01 %, n-tip",
+   "B": "0,001 %, p-tip",
+   "C": "0,001 %, n-tip",
+   "D": "0,1 %, p-tip",
+   "kalit": "C",
+   "izoh": "1/100 000 = 10⁻⁵ = 0,001 %; fosfor — besh valentli donor, n-tip yarimo‘tkazgich hosil qiladi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal diod va 100 Ω li rezistor ketma-ket ulanib, 5 V li doimiy tok manbaiga avval to‘g‘ri, keyin teskari ulandi. Ikki holdagi toklar qanday?",
+   "A": "Deyarli 0 va ≈ 50 mA",
+   "B": "≈ 50 mA va deyarli 0",
+   "C": "≈ 25 mA va ≈ 25 mA",
+   "D": "≈ 50 mA va ≈ 50 mA",
+   "kalit": "B",
+   "izoh": "To‘g‘ri ulanishda diod qarshiligi juda kichik: I ≈ 5/100 = 50 mA; teskari ulanishda diod tokni deyarli o‘tkazmaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Sof yarimo‘tkazgichda elektron va teshiklar soni teng bo‘lsa ham, teshikli tok umumiy tokning yarmiga teng bo‘lmaydi. Buning sababi nima?",
+   "A": "Elektronlar teshiklarga qaraganda harakatchanroq",
+   "B": "Teshiklarning zaryadi elektronnikidan katta",
+   "C": "Teshiklar elektronlardan ko‘p bo‘ladi",
+   "D": "Teshiklar maydonga qarshi harakatlanadi",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra elektronlar harakatchanroq, shuning uchun bir xil konsentratsiyada ular ko‘proq tok hosil qiladi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Aralashma kiritilib, yarimo‘tkazgichdagi erkin elektronlar konsentratsiyasi 10⁴ marta oshirildi (harakatchanlik o‘zgarmas, teshiklar hissasi juda kichik). Solishtirma qarshilik qanday o‘zgaradi?",
+   "A": "O‘n ming marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "O‘n ming marta ortadi",
+   "D": "Yuz marta kamayadi",
+   "kalit": "A",
+   "izoh": "σ = e·n·be ∼ n, ρ = 1/σ: n o‘n ming marta ortsa, ρ o‘n ming marta kamayadi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "n-tip yarimo‘tkazgich juda yuqori temperaturagacha qizdirildi. O‘tkazuvchanlik xarakteri qanday o‘zgaradi?",
+   "A": "Xususiy o‘tkazuvchanlik asosiy bo‘lib qoladi",
+   "B": "U o‘ta o‘tkazgichga aylanadi",
+   "C": "Aralashmali o‘tkazuvchanlik yanada ustun bo‘ladi",
+   "D": "U p-tip yarimo‘tkazgichga aylanadi",
+   "kalit": "A",
+   "izoh": "Yuqori temperaturalarda bog‘lar ko‘p uziladi va xususiy o‘tkazuvchanlik asosiy rol o‘ynaydi; past temperaturada esa aralashmali o‘tkazuvchanlik ustun.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "n-tip yarimo‘tkazgichda erkin elektronlar va teshiklar konsentratsiyalari qanday munosabatda?",
+   "A": "Teshiklar umuman yo‘q, elektronlar ham juda kam",
+   "B": "Ular teng",
+   "C": "Teshiklar elektronlardan ancha ko‘p",
+   "D": "Elektronlar teshiklardan ancha ko‘p",
+   "kalit": "D",
+   "izoh": "Donor aralashma faqat erkin elektronlar beradi, teshiklar faqat issiqlik harakatidan paydo bo‘ladi — elektronlar asosiy, ancha ko‘p.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun p-n o‘tish to‘g‘ri ulanganda u orqali kuchli tok o‘tadi?",
+   "A": "To‘g‘ri ulanishda faqat noasosiy tashuvchilar harakatlanadi",
+   "B": "Tashuvchilar chegaradan uzoqlashadi va qatlam kengayadi",
+   "C": "To‘g‘ri ulanishda yangi aralashma atomlari hosil bo‘ladi",
+   "D": "Tashuvchilar chegaraga harakatlanib rekombinatsiyalanadi, qatlam torayib qarshiligi kamayadi",
+   "kalit": "D",
+   "izoh": "Tashqi maydon ichki maydonga qarshi bo‘lib, elektronlar va teshiklarni chegaraga yo‘naltiradi; qatlam torayadi, qarshiligi kamayadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Bitta diodli to‘g‘rilagichda diod teskari burab ulansa, rezistordan o‘tadigan tok qanday o‘zgaradi?",
+   "A": "Tok o‘zgarmaydi",
+   "B": "Tok umuman o‘tmay qoladi",
+   "C": "Tok impulslari manfiy yarim davrlarda va teskari yo‘nalishda o‘tadi",
+   "D": "Tok ikkala yarim davrda o‘tadi",
+   "kalit": "C",
+   "izoh": "Diod endi kirish kuchlanishining manfiy yarim davrlarida to‘g‘ri ulangan bo‘ladi — impulslar o‘sha yarim davrlarda, teskari yo‘nalishda o‘tadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda diodning volt-amper xarakteristikasi berilgan. Diod 100 Ω li rezistor bilan ketma-ket ulanib, EYK i 2,2 V bo‘lgan ideal manbaga to‘g‘ri yo‘nalishda ulandi. Zanjirdagi tok qancha?",
+   "A": "22 mA",
+   "B": "14 mA",
+   "C": "26 mA",
+   "D": "6 mA",
+   "kalit": "B",
+   "izoh": "Ud + IR = 2,2 V shartini grafikdagi nuqta qanoatlantiradi: U = 0,8 V, I = 14 mA (0,8 + 0,014 · 100 = 2,2). 22 mA — diod kuchlanishi hisobga olinmagan.",
+   "manba_bet": "575",
+   "tekshiruv": "(2.2-0.8)/100*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, mA",
+    "x_min": -2,
+    "x_max": 1,
+    "y_min": -2,
+    "y_max": 28,
+    "qadam_x": 0.2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -2,
+        -0.02
+       ],
+       [
+        -1,
+        -0.01
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.5
+       ],
+       [
+        0.4,
+        2
+       ],
+       [
+        0.6,
+        6
+       ],
+       [
+        0.8,
+        14
+       ],
+       [
+        1,
+        26
+       ]
+      ],
+      "nom": "I(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sof germaniy namunasidan 3 mA tok o‘tmoqda; be = 0,39 m²/(V·s), bp = 0,19 m²/(V·s). Tokning elektronlar hosil qilgan qismi qancha?",
+   "A": "≈ 2 mA",
+   "B": "3 mA",
+   "C": "1,5 mA",
+   "D": "≈ 1 mA",
+   "kalit": "A",
+   "izoh": "ne = np bo‘lgani uchun toklar harakatchanliklarga proporsional: Ie = 3 · 0,39/0,58 ≈ 2 mA; 1,5 mA — tok teng bo‘linadi deb olingan, 1 mA — teshiklar ulushi.",
+   "manba_bet": "574",
+   "tekshiruv": "3*0.39/0.58"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 2 sm, kesim yuzi 4 mm² sof kremniy namuna uy temperaturasida (ρ = 10³ Ω·m) va 700 °C da (ρ = 10⁻³ Ω·m). 700 °C da namunaning qarshiligi qancha?",
+   "A": "50 Ω",
+   "B": "0,5 Ω",
+   "C": "5 Ω",
+   "D": "5 MΩ",
+   "kalit": "C",
+   "izoh": "R = ρl/S = 10⁻³ · 0,02/(4 · 10⁻⁶) = 5 Ω; uy temperaturasida esa 5 MΩ — qarshilik million marta kamaygan.",
+   "manba_bet": "573",
+   "tekshiruv": "1e-3*0.02/4e-6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kremniyda atomlar konsentratsiyasi 5 · 10²⁸ m⁻³. Unga 0,01 % fosfor kiritildi, har bir fosfor atomi bitta erkin elektron beradi; be = 0,13 m²/(V·s), e = 1,6 · 10⁻¹⁹ C. Solishtirma o‘tkazuvchanlik qancha?",
+   "A": "≈ 8 · 10⁵ Ω⁻¹·m⁻¹",
+   "B": "≈ 1,04 · 10⁷ Ω⁻¹·m⁻¹",
+   "C": "≈ 1,04 · 10³ Ω⁻¹·m⁻¹",
+   "D": "≈ 1,04 · 10⁵ Ω⁻¹·m⁻¹",
+   "kalit": "D",
+   "izoh": "ne = 5 · 10²⁸ · 10⁻⁴ = 5 · 10²⁴ m⁻³, σ = 1,6 · 10⁻¹⁹ · 5 · 10²⁴ · 0,13 ≈ 1,04 · 10⁵ Ω⁻¹·m⁻¹; 10⁷ — foiz 100 ga bo‘linmagan.",
+   "manba_bet": "574",
+   "tekshiruv": "1.6e-19*5e28*1e-4*0.13"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Doimiy tok manbaiga lampa ulangan, lampaga parallel ravishda ideal diod to‘g‘ri yo‘nalishda ulandi. Lampa bilan nima bo‘ladi?",
+   "A": "Avvalgidek yonadi, diod ta’sir qilmaydi",
+   "B": "Faqat diod qizigandan keyin yonadi",
+   "C": "Deyarli yonmaydi: tok qarshiligi juda kichik diod orqali o‘tadi",
+   "D": "Ikki marta yorqinroq yonadi",
+   "kalit": "C",
+   "izoh": "To‘g‘ri ulangan diod qarshiligi juda kichik, u lampani qisqa tutashtiradi; diod teskari ulansa, lampa yonib qolaverardi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "O‘zgaruvchan kuchlanish manbaiga lampa ketma-ket ulangan; zanjirga bir-biriga qarama-qarshi yo‘nalishda parallel ulangan ikki diod juftligi qo‘shildi. Lampa qanday yonadi?",
+   "A": "Umuman yonmaydi",
+   "B": "Faqat musbat yarim davrda yonadi",
+   "C": "Faqat manfiy yarim davrda yonadi",
+   "D": "Ikkala yarim davrda ham tok o‘tadi, lampa yonadi",
+   "kalit": "D",
+   "izoh": "Har yarim davrda diodlardan biri to‘g‘ri ulangan bo‘ladi, shuning uchun tok ikkala yarim davrda ham (navbat bilan turli dioddan) o‘tadi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Yarimo‘tkazgichlar haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "n-tip yarimo‘tkazgich manfiy zaryadlangan bo‘ladi",
+   "B": "Teshik — alohida musbat zarra emas, elektron ketgan bo‘sh o‘rin",
+   "C": "Sof yarimo‘tkazgichda elektronlar va teshiklar soni teng",
+   "D": "Qizdirilganda yarimo‘tkazgich qarshiligi kamayadi",
+   "kalit": "A",
+   "izoh": "n-tip yarimo‘tkazgich butunicha neytral — «n» faqat asosiy tashuvchi elektron ekanini bildiradi; qolgan fikrlar to‘g‘ri.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda diod uchun to‘g‘ri yo‘nalishda o‘lchangan qiymatlar berilgan. 0,6 V dagi diod qarshiligi 0,2 V dagidan necha marta kichik va bundan qanday xulosa chiqadi?",
+   "A": "4 marta; Om qonuni bajariladi",
+   "B": "3 marta; Om qonuni bajariladi",
+   "C": "4 marta; Om qonuni bajarilmaydi",
+   "D": "12 marta; Om qonuni bajarilmaydi",
+   "kalit": "C",
+   "izoh": "R1 = 0,2/0,0005 = 400 Ω, R3 = 0,6/0,006 = 100 Ω — 4 marta kichik; qarshilik o‘zgargani uchun VAX to‘g‘ri chiziq emas, Om qonuni bajarilmaydi. 12 — faqat toklar nisbati.",
+   "manba_bet": "575",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "U, V",
+     "I, mA"
+    ],
+    "qatorlar": [
+     [
+      0.2,
+      0.5
+     ],
+     [
+      0.4,
+      2
+     ],
+     [
+      0.6,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron berkituvchi qatlamni ichki maydonga qarshi kesib o‘tib, 0,1 V potensiallar farqini yengadi. U qancha energiya sarflaydi? e = 1,6 · 10⁻¹⁹ C.",
+   "A": "1,6 · 10⁻¹⁹ J",
+   "B": "6,25 · 10¹⁷ J",
+   "C": "1,6 · 10⁻¹⁸ J",
+   "D": "1,6 · 10⁻²⁰ J",
+   "kalit": "D",
+   "izoh": "A = eU = 1,6 · 10⁻¹⁹ · 0,1 = 1,6 · 10⁻²⁰ J; 6,25 · 10¹⁷ — U/e olingan.",
+   "manba_bet": "575",
+   "tekshiruv": "1.6e-19*0.1/1e-20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qalinligi 10⁻⁷ m bo‘lgan berkituvchi qatlamdagi potensiallar farqi 0,1 V. Qatlamdagi elektronga ichki maydon tomonidan qancha kuch ta’sir qiladi? e = 1,6 · 10⁻¹⁹ C.",
+   "A": "1,6 · 10⁻¹³ N",
+   "B": "1,6 · 10⁻¹⁹ N",
+   "C": "1,6 · 10⁻²⁷ N",
+   "D": "1,6 · 10⁻²⁰ N",
+   "kalit": "A",
+   "izoh": "E = U/d = 10⁶ V/m, F = eE = 1,6 · 10⁻¹⁹ · 10⁶ = 1,6 · 10⁻¹³ N; 1,6 · 10⁻²⁰ — eU, ya’ni energiya.",
+   "manba_bet": "575",
+   "tekshiruv": "1.6e-19*0.1/1e-7/1e-13"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kremniyda atomlar konsentratsiyasi 5 · 10²⁸ m⁻³. Unga 0,002 % bor kiritildi, har bir bor atomi bitta teshik hosil qiladi; bp = 0,05 m²/(V·s), e = 1,6 · 10⁻¹⁹ C. Solishtirma qarshilik qancha?",
+   "A": "8 · 10³ Ω·m",
+   "B": "1,25 · 10⁻² Ω·m",
+   "C": "1,25 · 10⁻⁴ Ω·m",
+   "D": "1,25 · 10⁻⁶ Ω·m",
+   "kalit": "C",
+   "izoh": "np = 5 · 10²⁸ · 2 · 10⁻⁵ = 10²⁴ m⁻³, σ = 1,6 · 10⁻¹⁹ · 10²⁴ · 0,05 = 8 000 Ω⁻¹·m⁻¹, ρ = 1,25 · 10⁻⁴ Ω·m; 8 · 10³ — σ ning qiymati.",
+   "manba_bet": "574",
+   "tekshiruv": "1/(1.6e-19*5e28*2e-5*0.05)/1e-4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "60 W li cho‘g‘lanma lampa o‘zgaruvchan tok tarmog‘iga ideal diod orqali ketma-ket ulandi. Lampa qarshiligi o‘zgarmas deb, uning o‘rtacha quvvatini toping.",
+   "A": "42 W",
+   "B": "30 W",
+   "C": "15 W",
+   "D": "60 W",
+   "kalit": "B",
+   "izoh": "Tok faqat yarim davrlarda, avvalgi oniy qiymatlar bilan o‘tadi — energiya yarmiga kamayadi: 30 W; 15 W — tok ikki marta kamayadi deb P = I²R bilan hisoblangan.",
+   "manba_bet": "575",
+   "tekshiruv": "60/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Germaniyda atomlar konsentratsiyasi 4,4 · 10²⁸ m⁻³, uy temperaturasida erkin elektronlar konsentratsiyasi 2,5 · 10¹⁹ m⁻³. Atomlarning qancha ulushida bog‘ uzilgan va bu nimani ko‘rsatadi?",
+   "A": "≈ 6 · 10⁻¹⁰; sof yarimo‘tkazgichda tashuvchilar metallnikidek ko‘p",
+   "B": "≈ 6 · 10⁻¹⁰; sof yarimo‘tkazgichda tashuvchilar juda kam",
+   "C": "≈ 0,6; atomlarning yarmidan ko‘pi ionlashgan",
+   "D": "≈ 1,8 · 10⁹; har bir atomda ko‘p erkin elektron bor",
+   "kalit": "B",
+   "izoh": "2,5 · 10¹⁹/4,4 · 10²⁸ ≈ 5,7 · 10⁻¹⁰ — taxminan har 1,8 mlrd atomdan bittasida; shu sababli oz aralashma ham o‘tkazuvchanlikni keskin oshiradi.",
+   "manba_bet": "574",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Platina termometr (α = 0,004 K⁻¹) va termistor (1 °C ga 4 % o‘zgaradi) bor. 1 °C ga isiganda termistor qarshiligining nisbiy o‘zgarishi platinanikidan necha marta katta va qarshiliklari qanday o‘zgaradi?",
+   "A": "1 marta; ikkalasiniki ham kamayadi",
+   "B": "10 marta; ikkalasiniki ham ortadi",
+   "C": "100 marta; platinaniki kamayadi, termistorniki ortadi",
+   "D": "10 marta; platinaniki ortadi, termistorniki kamayadi",
+   "kalit": "D",
+   "izoh": "4 %/0,4 % = 10; metall qizdirilganda qarshiligi ortadi, yarimo‘tkazgichniki kamayadi — termistor ancha sezgir.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun tranzistor kuchaytirgich sifatida ishlatila oladi?",
+   "A": "Baza–emitter kuchlanishining kichik o‘zgarishi kollektor tokini boshqaradi",
+   "B": "U tokni faqat bir yo‘nalishda o‘tkazadi",
+   "C": "Uning qarshiligi temperaturaga bog‘liq emas",
+   "D": "U yorug‘lik energiyasini elektr energiyasiga aylantiradi",
+   "kalit": "A",
+   "izoh": "Tranzistorda baza–emitter kuchlanishi kollektor tokini boshqaradi — shunga ko‘ra u kuchaytirgich va generator bo‘ladi; bir yo‘nalishli o‘tkazish — diod xossasi.",
+   "manba_bet": "577",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qorong‘ida qarshiligi 12 kΩ, yoritilganda 2 kΩ bo‘lgan fotorezistor 4 kΩ li rezistor bilan ketma-ket 12 V manbaga ulangan. Yoritilganda zanjirdagi tok necha marta ortadi?",
+   "A": "6 marta",
+   "B": "≈ 2,7 marta",
+   "C": "≈ 1,7 marta",
+   "D": "3 marta",
+   "kalit": "B",
+   "izoh": "Qorong‘ida I = 12/16 = 0,75 mA, yorug‘da I = 12/6 = 2 mA, nisbat ≈ 2,67; 6 marta — faqat fotorezistor qarshiliklari nisbati.",
+   "manba_bet": "573",
+   "tekshiruv": "(12/6)/(12/16)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Termistor va doimiy rezistor manbaga ketma-ket ulangan. Termistor isiganda doimiy rezistordagi kuchlanish qanday o‘zgaradi?",
+   "A": "Kamayadi, chunki tok kamayadi",
+   "B": "Ortadi, chunki termistor qarshiligi kamayib, zanjirdagi tok ortadi",
+   "C": "O‘zgarmaydi, chunki manba kuchlanishi o‘zgarmas",
+   "D": "Kamayadi, chunki termistor qarshiligi ortadi",
+   "kalit": "B",
+   "izoh": "Isiganda termistor qarshiligi kamayadi, umumiy qarshilik kamayib, tok ortadi va doimiy rezistordagi U = IR ortadi.",
+   "manba_bet": "573",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kosmik kemadagi quyosh batareyasining yuzasi 4 m², unga tushayotgan yorug‘lik quvvati 1,4 kW/m², batareyaning FIK i 12 %. Batareya qanday elektr quvvat beradi?",
+   "A": "5,6 kW",
+   "B": "≈ 47 W",
+   "C": "≈ 670 W",
+   "D": "≈ 170 W",
+   "kalit": "C",
+   "izoh": "Tushayotgan quvvat 4 · 1 400 = 5 600 W, foydali quvvat 0,12 · 5 600 = 672 W; 170 W — yuza hisobga olinmagan.",
+   "manba_bet": "577",
+   "tekshiruv": "4*1400*0.12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Diodga berilgan teskari kuchlanish 2 marta oshirildi (buzilishgacha). Teskari tok qanday o‘zgaradi?",
+   "A": "Keskin ortib, to‘g‘ri tokka tenglashadi",
+   "B": "2 marta ortadi, chunki Om qonuni bajariladi",
+   "C": "4 marta ortadi",
+   "D": "Deyarli o‘zgarmaydi va juda kichikligicha qoladi",
+   "kalit": "D",
+   "izoh": "Teskari tokni faqat noasosiy tashuvchilar hosil qiladi; VAX ga ko‘ra kuchlanish ortsa ham u deyarli o‘zgarmaydi.",
+   "manba_bet": "575",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Diod to‘g‘ri yo‘nalishda 0,8 V kuchlanishda 14 mA, teskari yo‘nalishda 1 V kuchlanishda 10 μA tok o‘tkazadi. To‘g‘ri ulanishda diodda ajraladigan quvvat teskari ulanishdagidan necha marta katta?",
+   "A": "≈ 1 100 marta",
+   "B": "≈ 11 marta",
+   "C": "80 marta",
+   "D": "1 400 marta",
+   "kalit": "A",
+   "izoh": "P₁ = 0,8 · 0,014 = 11,2 mW, P₂ = 1 · 10⁻⁵ W = 0,01 mW, nisbat ≈ 1 120; 1 400 — faqat toklar nisbati olingan.",
+   "manba_bet": "575",
+   "tekshiruv": "0.8*0.014/(1*1e-5)"
+  }
+ ]
+}

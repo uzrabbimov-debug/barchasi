@@ -1,0 +1,2638 @@
+{
+ "mavzu_id": 762,
+ "mavzu_kodi": "fzi_084",
+ "mavzu": "Ekvipotensial sirtlar",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.4 (471, 474–475: ekvipotensial sirt ta’rifi, sirt bo‘ylab ish nol, kuchlanganlik chiziqlari sirtga tik va potensial kamayadigan tomonga, nuqtaviy zaryad — konsentrik sferalar, tekislik — tekisliklar, o‘tkazgich sirti); 11.5 (478, 481–482: bir jinsli maydonda kuch chiziqlariga tik parallel tekisliklar, A = 0, U = 0); 11.6 (485: maydondagi o‘tkazgich, φ = const, Faradey qafasi)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada ekvipotensial sirt qavs ichida yana qanday nomlangan?",
+   "A": "Teng potensialli sirt",
+   "B": "Teng kuchlanganlikli sirt",
+   "C": "Neytral sirt",
+   "D": "Zaryadsiz sirt",
+   "kalit": "A",
+   "izoh": "Potensiallari bir xil nuqtalarning geometrik o‘rni ekvipotensial (teng potensialli) sirt deyiladi.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir ekvipotensial sirtdagi ikki nuqta orasidagi kuchlanish nimaga teng?",
+   "A": "Nuqtalar orasidagi masofaga proporsional qiymatga",
+   "B": "Sirtning potensialiga",
+   "C": "Nolga",
+   "D": "Shu nuqtalardagi kuchlanganlikka",
+   "kalit": "C",
+   "izoh": "Sirtning barcha nuqtalarida φ bir xil, demak U = φ₁ − φ₂ = 0.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ekvipotensial sirtlarga tik bo‘lgan kuchlanganlik vektori qaysi tomonga yo‘nalgan?",
+   "A": "Sirtga urinma bo‘ylab",
+   "B": "Potensial ortadigan tomonga",
+   "C": "Potensial kamayadigan tomonga",
+   "D": "Doim manfiy zaryaddan musbat zaryad tomonga",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra, kuchlanganlik chiziqlari ekvipotensial sirtlarga tik va potensial kamayadigan tomonga yo‘nalgan.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zaryadlangan tekislik maydonining ekvipotensial sirtlari qanday shaklda?",
+   "A": "Koaksial silindrlar",
+   "B": "Shu tekislikka parallel tekisliklar",
+   "C": "Konsentrik sferalar",
+   "D": "Tekislikka tik tekisliklar",
+   "kalit": "B",
+   "izoh": "Zaryadlangan tekislik maydoni bir jinsli, ekvipotensial sirtlari unga parallel tekisliklar.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydondagi o‘tkazgich ichidagi nuqtalar potensiali sirtdagi potensialga nisbatan qanday?",
+   "A": "Katta",
+   "B": "Kichik",
+   "C": "Nolga teng",
+   "D": "Teng",
+   "kalit": "D",
+   "izoh": "Muvozanatda o‘tkazgich ichida E = 0, shuning uchun hamma nuqtalari bir xil potensialda (φ = const).",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tashqi elektr maydon kuch chiziqlari o‘tkazgich sirtiga qanday burchak ostida tushadi?",
+   "A": "Sirtga urinma bo‘ylab",
+   "B": "Sirtga perpendikulyar",
+   "C": "Sirtga 45° burchak ostida",
+   "D": "Sirtga parallel",
+   "kalit": "B",
+   "izoh": "O‘tkazgich sirti ekvipotensial, kuch chiziqlari esa ekvipotensial sirtga tik.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Zaryad ekvipotensial sirt bo‘ylab ko‘chganda elektr kuchi bilan ko‘chish orasidagi burchak qancha?",
+   "A": "0°",
+   "B": "45°",
+   "C": "90°",
+   "D": "180°",
+   "kalit": "C",
+   "izoh": "Sirt bo‘ylab ish nol, A = Fs cos α = 0 bo‘lishi uchun α = 90°.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Zaryadni bir ekvipotensial sirtning istalgan nuqtasidan ikkinchisining istalgan nuqtasiga ko‘chirishdagi ish nimaga bog‘liq?",
+   "A": "Tanlangan nuqtalar orasidagi masofaga",
+   "B": "Trayektoriya uzunligiga",
+   "C": "Zaryad va sirtlar potensiallari farqiga",
+   "D": "Sirtlarning shakliga",
+   "kalit": "C",
+   "izoh": "A = q(φ₁ − φ₂): sirtning har bir nuqtasida potensial bir xil, nuqta tanlash va yo‘l ahamiyatsiz.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Hajm bo‘yicha tekis zaryadlangan shar tashqarisidagi ekvipotensial sirtlar qanday shaklda?",
+   "A": "Shar bilan markazdosh (konsentrik) sferalar",
+   "B": "Sharni kesib o‘tuvchi tekisliklar",
+   "C": "Parallel tekisliklar",
+   "D": "Shar o‘qi bo‘ylab joylashgan silindrlar",
+   "kalit": "A",
+   "izoh": "Shar tashqarisida potensial nuqtaviy zaryadnikidek, φ faqat r ga bog‘liq, demak sirtlar — konsentrik sferalar.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nuqtaviy zaryadning ekvipotensial sferalari markazi qayerda joylashgan?",
+   "A": "Har bir sferaning markazi har xil joyda",
+   "B": "Zaryad turgan nuqtada",
+   "C": "Eng katta sferaning sirtida",
+   "D": "Zaryaddan cheksiz uzoqda",
+   "kalit": "B",
+   "izoh": "Nuqtaviy zaryad potensiali faqat zaryadgacha masofaga bog‘liq, sirtlar zaryad atrofidagi konsentrik sferalar.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Musbat zaryad faqat maydon kuchlari ta’sirida bir ekvipotensial sirtdan ikkinchisiga o‘tdi. Qaysi sirtning potensiali katta?",
+   "A": "Oxirgi sirtniki",
+   "B": "Boshlang‘ich sirtniki",
+   "C": "Zaryad kattaligiga qarab har xil",
+   "D": "Potensiallar teng",
+   "kalit": "B",
+   "izoh": "Musbat zaryad maydon ta’sirida potensiali katta joydan kichik joyga harakatlanadi.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanma rasmlarida ekvipotensial sirtlar kesimi qanday chiziqlar bilan tasvirlangan?",
+   "A": "Tutash qalin chiziqlar bilan",
+   "B": "To‘lqinsimon chiziqlar bilan",
+   "C": "Strelkali chiziqlar bilan",
+   "D": "Punktir chiziqlar bilan",
+   "kalit": "D",
+   "izoh": "Rasm izohlarida «Punktir aylanalar — ekvipotensial sirtlar» deyilgan; tutash strelkali chiziqlar — kuchlanganlik chiziqlari.",
+   "manba_bet": "471",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zaryadlangan sim to‘r qafas (Faradey qafasi) ichida elektr maydon qanday?",
+   "A": "Tashqaridagidan kuchli",
+   "B": "Faqat qafas markazida bor",
+   "C": "Tashqaridagiga teng",
+   "D": "Maydon yo‘q",
+   "kalit": "D",
+   "izoh": "Faradey tajribasida faqat tashqi bargchalar ko‘tariladi: qafas ichida maydon yo‘q, potensial bir xil.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tashqi maydonga kiritilgan o‘tkazgich ichida muvozanatda natijaviy kuchlanganlik qanday?",
+   "A": "Nolga teng",
+   "B": "2E₀ ga teng",
+   "C": "E₀/2 ga teng",
+   "D": "Tashqi E₀ ga teng",
+   "kalit": "A",
+   "izoh": "Induksiyalangan zaryadlar maydoni E′ = −E₀, ichkarida E₀ + E′ = 0.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yerga ulangan o‘tkazgich sirti potensiali qanday ekvipotensial sirt hisoblanadi?",
+   "A": "Potensiali nolga teng sirt",
+   "B": "Potensiali cheksiz katta sirt",
+   "C": "Potensiali eng katta musbat sirt",
+   "D": "Ekvipotensial sirt bo‘la olmaydi",
+   "kalit": "A",
+   "izoh": "Yer potensiali nol deb olinadi, Yerga ulangan o‘tkazgich ham shu potensialda bo‘ladi.",
+   "manba_bet": "476",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Manfiy nuqtaviy zaryad atrofidagi ekvipotensial sferalarning potensiali qanday ishorali?",
+   "A": "Manfiy",
+   "B": "Nolga teng",
+   "C": "Musbat",
+   "D": "Ichkisi musbat, tashqisi manfiy",
+   "kalit": "A",
+   "izoh": "φ = kq/r, q < 0 bo‘lgani uchun barcha sferalarda φ < 0.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ekvipotensial sirtning barcha nuqtalarida qaysi kattalik albatta bir xil?",
+   "A": "Kuchlanganlik yo‘nalishi",
+   "B": "Zaryadning sirt zichligi",
+   "C": "Kuchlanganlik moduli",
+   "D": "Potensial",
+   "kalit": "D",
+   "izoh": "Ta’rifga ko‘ra potensial bir xil. Kuchlanganlik moduli faqat ayrim hollarda (masalan, nuqtaviy zaryad sferasida) bir xil bo‘ladi.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kuchlanganlik vektori yo‘nalishida harakatlanganda ekvipotensial sirtlarning potensiali qanday o‘zgaradi?",
+   "A": "Avval ortib, keyin kamayadi",
+   "B": "Ortib boradi",
+   "C": "Kamayib boradi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "E potensial kamayadigan tomonga yo‘nalgan, demak E bo‘ylab har keyingi sirt potensiali kichikroq.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kovak o‘tkazgichga berilgan zaryad qayerda joylashadi?",
+   "A": "Faqat ichki sirtida",
+   "B": "Faqat tashqi sirtida",
+   "C": "Butun hajmi bo‘ylab",
+   "D": "Ichki va tashqi sirtlarida teng",
+   "kalit": "B",
+   "izoh": "Zaryad hajm bo‘yicha emas, faqat tashqi sirt bo‘yicha taqsimlanadi — kovak o‘tkazgichda ham.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yassi qoplamalar orasidagi bir jinsli maydonda ekvipotensial sirtlar qanday joylashgan?",
+   "A": "Qoplamalarga tik silindrlar",
+   "B": "Qoplamalar atrofida konsentrik sferalar",
+   "C": "Kuch chiziqlariga parallel tekisliklar",
+   "D": "Kuch chiziqlariga tik, qoplamalarga parallel tekisliklar",
+   "kalit": "D",
+   "izoh": "Bir jinsli maydonda ekvipotensial sirtlar kuch chiziqlariga tik parallel tekisliklar.",
+   "manba_bet": "481",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "4 nC zaryad potensiali 80 V bo‘lgan ekvipotensial sirtdan potensiali 30 V bo‘lgan sirtga ko‘chdi. Maydon qancha ish bajardi?",
+   "A": "0,44 μJ",
+   "B": "0,12 μJ",
+   "C": "0,2 μJ",
+   "D": "0,32 μJ",
+   "kalit": "C",
+   "izoh": "A = q(φ₁ − φ₂) = 4·10⁻⁹ · 50 = 2·10⁻⁷ J. 0,44 μJ — potensiallar qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "4e-9*50*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "5 nC zaryad potensiali 120 V bo‘lgan ekvipotensial sirtning bir nuqtasidan shu sirtning boshqa nuqtasiga ko‘chirildi. Maydon qancha ish bajardi?",
+   "A": "0,6 μJ",
+   "B": "1,2 μJ",
+   "C": "24 nJ",
+   "D": "0",
+   "kalit": "D",
+   "izoh": "Sirt bo‘ylab φ₁ = φ₂, demak A = q · 0 = 0. 0,6 μJ — sirt potensiali kuchlanish deb olingan.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumdagi 4 nC nuqtaviy zaryadning potensiali 180 V bo‘lgan ekvipotensial sferasi radiusi qancha? k = 9·10⁹ N·m²/C².",
+   "A": "2 sm",
+   "B": "44,7 sm",
+   "C": "20 sm",
+   "D": "5 sm",
+   "kalit": "C",
+   "izoh": "r = kq/φ = 36/180 = 0,2 m. 44,7 sm — potensial r² ga teskari deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "9e9*4e-9/180*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektron potensiali 20 V bo‘lgan ekvipotensial sirtdan potensiali 70 V bo‘lgan sirtga o‘tdi. Uning kinetik energiyasi qanday o‘zgardi (faqat elektr kuchi ta’sir qiladi)?",
+   "A": "90 eV ga ortdi",
+   "B": "50 eV ga kamaydi",
+   "C": "50 eV ga ortdi",
+   "D": "O‘zgarmadi",
+   "kalit": "C",
+   "izoh": "A = q(φ₁ − φ₂) = (−e)(20 − 70) = 50 eV > 0 — kinetik energiya ortadi. Elektron potensial ortadigan tomonga tezlanadi.",
+   "manba_bet": "479",
+   "tekshiruv": "50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "2 nC zaryad potensiali 200 V bo‘lgan ekvipotensial sirtdan potensiali −100 V bo‘lgan sirtga ko‘chdi. Maydon qancha ish bajardi?",
+   "A": "1,2 μJ",
+   "B": "0,4 μJ",
+   "C": "0,2 μJ",
+   "D": "0,6 μJ",
+   "kalit": "D",
+   "izoh": "A = q(φ₁ − φ₂) = 2·10⁻⁹ · 300 = 6·10⁻⁷ J. 0,2 μJ — ishora hisobga olinmay 200 − 100 olingan.",
+   "manba_bet": "474",
+   "tekshiruv": "2e-9*300*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryadning radiusi 3 sm bo‘lgan ekvipotensial sferasi potensiali 600 V. Radiusi 9 sm bo‘lgan ekvipotensial sfera potensiali qancha?",
+   "A": "1 800 V",
+   "B": "200 V",
+   "C": "66,7 V",
+   "D": "300 V",
+   "kalit": "B",
+   "izoh": "φ ~ 1/r: 600 · 3/9 = 200 V. 66,7 V — r² ga teskari proporsional deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "600*3/9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda potensiallari 50 V, 45 V, 40 V, … bo‘lgan ekvipotensial tekisliklar bir-biridan 2 sm masofada joylashgan. 50 V va 35 V tekisliklar orasidagi masofa qancha?",
+   "A": "6 sm",
+   "B": "4 sm",
+   "C": "2 sm",
+   "D": "8 sm",
+   "kalit": "A",
+   "izoh": "50 → 45 → 40 → 35: uchta oraliq, 3 · 2 = 6 sm.",
+   "manba_bet": "478",
+   "tekshiruv": "3*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "3 nC zaryad potensiali 500 V bo‘lgan ekvipotensial sirtdan boshqa sirtga ko‘chganda maydon 0,9 μJ ish bajardi. Ikkinchi sirt potensiali qancha?",
+   "A": "200 V",
+   "B": "0,3 V",
+   "C": "300 V",
+   "D": "800 V",
+   "kalit": "A",
+   "izoh": "U = A/q = 300 V, φ₂ = φ₁ − U = 200 V. 800 V — kuchlanish qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "500-0.9e-6/3e-9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Potensiali −50 V bo‘lgan ekvipotensial sirtda turgan 6 nC zaryadning potensial energiyasi qancha?",
+   "A": "−0,3 μJ",
+   "B": "−8,3 nJ",
+   "C": "−0,12 μJ",
+   "D": "−3 μJ",
+   "kalit": "A",
+   "izoh": "W = qφ = 6·10⁻⁹ · (−50) = −3·10⁻⁷ J. −8,3 nJ — q φ ga bo‘lingan.",
+   "manba_bet": "473",
+   "tekshiruv": "-50*6e-9*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tashqi elektr maydonga kiritilgan metall brusokning bir uchidagi potensial 40 V. Muvozanatdan keyin ikkinchi uchidagi potensial qancha?",
+   "A": "80 V",
+   "B": "20 V",
+   "C": "0",
+   "D": "40 V",
+   "kalit": "D",
+   "izoh": "O‘tkazgichning hamma nuqtalari bir xil potensialda: φ = const.",
+   "manba_bet": "485",
+   "tekshiruv": "40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonning uchta ekvipotensial chizig‘i va ularning potensiallari berilgan. Kuchlanganlik vektori qaysi tomonga yo‘nalgan?",
+   "A": "Ox o‘qi bo‘ylab (x ortadigan tomonga)",
+   "B": "Ox o‘qiga qarshi (x kamayadigan tomonga)",
+   "C": "Oy o‘qi bo‘ylab",
+   "D": "Oy o‘qiga qarshi",
+   "kalit": "A",
+   "izoh": "E ekvipotensial chiziqlarga tik va potensial kamayadigan tomonga — 60 V dan 20 V tomon, ya’ni x ortadigan tomonga.",
+   "manba_bet": "478",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        4
+       ]
+      ],
+      "nom": "60 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "nom": "40 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        4
+       ]
+      ],
+      "nom": "20 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "5 nC zaryad potensiali 150 V bo‘lgan ekvipotensial sirt bo‘ylab 30 sm yo‘l o‘tdi, so‘ng potensiali 50 V bo‘lgan sirtga o‘tdi. Maydon qancha ish bajardi?",
+   "A": "1 μJ",
+   "B": "0,5 μJ",
+   "C": "0,75 μJ",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "Sirt bo‘ylab ish nol, keyin A = q(150 − 50) = 5·10⁻⁹ · 100 = 5·10⁻⁷ J. 0,75 μJ — 150 V sirt potensiali kuchlanish deb olingan.",
+   "manba_bet": "474",
+   "tekshiruv": "5e-9*100*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Musbat nuqtaviy zaryad atrofida radiuslari 2 sm va 5 sm bo‘lgan ekvipotensial sferalar bor. Qaysi sferaning potensiali katta?",
+   "A": "Potensiallar teng",
+   "B": "Zaryad kattaligiga qarab har xil",
+   "C": "Radiusi 2 sm bo‘lgan sferaniki",
+   "D": "Radiusi 5 sm bo‘lgan sferaniki",
+   "kalit": "C",
+   "izoh": "q > 0 da φ = kq/r, kichik radiusli sferada potensial katta.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Proton potensiali 300 V bo‘lgan ekvipotensial sirtdan potensiali 100 V bo‘lgan sirtga o‘tdi. Uning kinetik energiyasi qanchaga ortdi?",
+   "A": "300 eV",
+   "B": "200 eV",
+   "C": "100 eV",
+   "D": "400 eV",
+   "kalit": "B",
+   "izoh": "ΔEk = e(φ₁ − φ₂) = 200 eV. 400 eV — potensiallar qo‘shilgan.",
+   "manba_bet": "479",
+   "tekshiruv": "300-100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ekvipotensial sirtda turgan 2 nC zaryadning potensial energiyasi 1 μJ. Sirtning potensiali qancha?",
+   "A": "2 mV",
+   "B": "500 V",
+   "C": "0,5 V",
+   "D": "2 kV",
+   "kalit": "B",
+   "izoh": "φ = W/q = 10⁻⁶ / 2·10⁻⁹ = 500 V. 2 kV — nisbat teskari olingan.",
+   "manba_bet": "474",
+   "tekshiruv": "1e-6/2e-9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ekvipotensial sirtlar potensiallari 70 V va 40 V. Tashqi kuch 1 nC zaryadni 40 V sirtdan 70 V sirtga sekin ko‘chirdi. Tashqi kuch qanday ish bajardi?",
+   "A": "30 nJ, manfiy ish",
+   "B": "30 nJ, musbat ish",
+   "C": "70 nJ, musbat ish",
+   "D": "110 nJ, musbat ish",
+   "kalit": "B",
+   "izoh": "Maydon ishi A = q(40 − 70) = −30 nJ; tashqi kuch teskari ishorali: +30 nJ.",
+   "manba_bet": "474",
+   "tekshiruv": "30"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kinetik energiyasi 30 eV bo‘lgan elektron potensiali 0 bo‘lgan ekvipotensial sirtdan potensiali −20 V bo‘lgan sirtga o‘tdi. Endi uning kinetik energiyasi qancha?",
+   "A": "30 eV",
+   "B": "50 eV",
+   "C": "20 eV",
+   "D": "10 eV",
+   "kalit": "D",
+   "izoh": "A = (−e)(0 − (−20 V)) = −20 eV, Ek = 30 − 20 = 10 eV. Elektron potensial kamayadigan tomonda sekinlashadi.",
+   "manba_bet": "479",
+   "tekshiruv": "30-20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda kuchlanganlik yo‘nalishida sanalganda qo‘shni ekvipotensial tekisliklar potensiali 5 V dan farq qiladi. 1-tekislik potensiali 100 V. 7-tekislik potensiali qancha?",
+   "A": "65 V",
+   "B": "75 V",
+   "C": "70 V",
+   "D": "135 V",
+   "kalit": "C",
+   "izoh": "1-dan 7-gacha oltita oraliq: 100 − 6 · 5 = 70 V. 65 V — yettita oraliq sanalgan.",
+   "manba_bet": "478",
+   "tekshiruv": "100-6*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Sezgir o‘lchov asbobini tashqi elektr maydondan himoya qilish uchun nima qilinadi?",
+   "A": "Asbob zaryadlab qo‘yiladi",
+   "B": "Asbob parafin bilan qoplanadi",
+   "C": "Asbob shisha idishga solinadi",
+   "D": "Asbob metall quti yoki sim to‘r ichiga qo‘yiladi",
+   "kalit": "D",
+   "izoh": "O‘tkazgich ichida maydon bo‘lmaydi — elektrostatik himoya (Faradey qafasi) shunga asoslangan.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda A nuqta potensiali 12 V bo‘lgan, B nuqta potensiali 4 V bo‘lgan ekvipotensial tekislikda yotadi. A va B orasidagi masofa 50 sm. Nuqtalar orasidagi kuchlanish qancha?",
+   "A": "8 V",
+   "B": "4 V",
+   "C": "0,16 V",
+   "D": "16 V",
+   "kalit": "A",
+   "izoh": "U = φA − φB = 8 V — nuqtalar orasidagi masofaga bog‘liq emas. 0,16 V — kuchlanish masofaga bo‘lingan.",
+   "manba_bet": "478",
+   "tekshiruv": "12-4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumdagi nuqtaviy zaryad (koordinata boshida) ekvipotensial sirtlarining kesimi va ularning potensiallari berilgan. Zaryad qancha? k = 9·10⁹ N·m²/C².",
+   "A": "20 nC",
+   "B": "0,2 nC",
+   "C": "2 nC",
+   "D": "0,02 nC",
+   "kalit": "B",
+   "izoh": "Radiusi 1 sm aylanada 180 V: q = φr/k = 180 · 0,01 / 9·10⁹ = 2·10⁻¹⁰ C. 20 nC — santimetr metrga o‘tkazilmagan.",
+   "manba_bet": "473",
+   "tekshiruv": "180*0.01/9e9*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -4,
+    "x_max": 4,
+    "y_min": -4,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1.0,
+        0.0
+       ],
+       [
+        0.966,
+        0.259
+       ],
+       [
+        0.866,
+        0.5
+       ],
+       [
+        0.707,
+        0.707
+       ],
+       [
+        0.5,
+        0.866
+       ],
+       [
+        0.259,
+        0.966
+       ],
+       [
+        0.0,
+        1.0
+       ],
+       [
+        -0.259,
+        0.966
+       ],
+       [
+        -0.5,
+        0.866
+       ],
+       [
+        -0.707,
+        0.707
+       ],
+       [
+        -0.866,
+        0.5
+       ],
+       [
+        -0.966,
+        0.259
+       ],
+       [
+        -1.0,
+        0.0
+       ],
+       [
+        -0.966,
+        -0.259
+       ],
+       [
+        -0.866,
+        -0.5
+       ],
+       [
+        -0.707,
+        -0.707
+       ],
+       [
+        -0.5,
+        -0.866
+       ],
+       [
+        -0.259,
+        -0.966
+       ],
+       [
+        -0.0,
+        -1.0
+       ],
+       [
+        0.259,
+        -0.966
+       ],
+       [
+        0.5,
+        -0.866
+       ],
+       [
+        0.707,
+        -0.707
+       ],
+       [
+        0.866,
+        -0.5
+       ],
+       [
+        0.966,
+        -0.259
+       ],
+       [
+        1.0,
+        -0.0
+       ]
+      ],
+      "nom": "180 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        2.0,
+        0.0
+       ],
+       [
+        1.932,
+        0.518
+       ],
+       [
+        1.732,
+        1.0
+       ],
+       [
+        1.414,
+        1.414
+       ],
+       [
+        1.0,
+        1.732
+       ],
+       [
+        0.518,
+        1.932
+       ],
+       [
+        0.0,
+        2.0
+       ],
+       [
+        -0.518,
+        1.932
+       ],
+       [
+        -1.0,
+        1.732
+       ],
+       [
+        -1.414,
+        1.414
+       ],
+       [
+        -1.732,
+        1.0
+       ],
+       [
+        -1.932,
+        0.518
+       ],
+       [
+        -2.0,
+        0.0
+       ],
+       [
+        -1.932,
+        -0.518
+       ],
+       [
+        -1.732,
+        -1.0
+       ],
+       [
+        -1.414,
+        -1.414
+       ],
+       [
+        -1.0,
+        -1.732
+       ],
+       [
+        -0.518,
+        -1.932
+       ],
+       [
+        -0.0,
+        -2.0
+       ],
+       [
+        0.518,
+        -1.932
+       ],
+       [
+        1.0,
+        -1.732
+       ],
+       [
+        1.414,
+        -1.414
+       ],
+       [
+        1.732,
+        -1.0
+       ],
+       [
+        1.932,
+        -0.518
+       ],
+       [
+        2.0,
+        -0.0
+       ]
+      ],
+      "nom": "90 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        3.0,
+        0.0
+       ],
+       [
+        2.898,
+        0.776
+       ],
+       [
+        2.598,
+        1.5
+       ],
+       [
+        2.121,
+        2.121
+       ],
+       [
+        1.5,
+        2.598
+       ],
+       [
+        0.776,
+        2.898
+       ],
+       [
+        0.0,
+        3.0
+       ],
+       [
+        -0.776,
+        2.898
+       ],
+       [
+        -1.5,
+        2.598
+       ],
+       [
+        -2.121,
+        2.121
+       ],
+       [
+        -2.598,
+        1.5
+       ],
+       [
+        -2.898,
+        0.776
+       ],
+       [
+        -3.0,
+        0.0
+       ],
+       [
+        -2.898,
+        -0.776
+       ],
+       [
+        -2.598,
+        -1.5
+       ],
+       [
+        -2.121,
+        -2.121
+       ],
+       [
+        -1.5,
+        -2.598
+       ],
+       [
+        -0.776,
+        -2.898
+       ],
+       [
+        -0.0,
+        -3.0
+       ],
+       [
+        0.776,
+        -2.898
+       ],
+       [
+        1.5,
+        -2.598
+       ],
+       [
+        2.121,
+        -2.121
+       ],
+       [
+        2.598,
+        -1.5
+       ],
+       [
+        2.898,
+        -0.776
+       ],
+       [
+        3.0,
+        -0.0
+       ]
+      ],
+      "nom": "60 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi 8 nC nuqtaviy zaryadning potensiallari 360 V va 120 V bo‘lgan ekvipotensial sferalari orasidagi masofa qancha? k = 9·10⁹ N·m²/C².",
+   "A": "40 sm",
+   "B": "60 sm",
+   "C": "20 sm",
+   "D": "80 sm",
+   "kalit": "A",
+   "izoh": "r₁ = kq/φ₁ = 72/360 = 0,2 m, r₂ = 72/120 = 0,6 m, oraliq 0,4 m. 20 sm va 60 sm — sferalar radiuslari.",
+   "manba_bet": "473",
+   "tekshiruv": "9e9*8e-9*(1/120-1/360)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda potensiallari 100 V, 80 V va 60 V bo‘lgan ekvipotensial tekisliklar bor. 60 V tekislikda elektron tinch holda qo‘yib yuborildi. 100 V tekislikka yetganda kinetik energiyasi qancha bo‘ladi?",
+   "A": "160 eV",
+   "B": "20 eV",
+   "C": "40 eV",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Elektron potensial ortadigan tomonga tezlanadi: Ek = e(100 − 60) = 40 eV. «0» — elektron potensial kamayadigan tomonga harakatlanadi deb o‘ylash xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "100-60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonning ekvipotensial chiziqlari berilgan. 2 nC zaryadni A (0; 3) nuqtadan B (4; 0) nuqtaga ko‘chirishda maydon qancha ish bajaradi?",
+   "A": "80 nJ",
+   "B": "120 nJ",
+   "C": "20 nJ",
+   "D": "100 nJ",
+   "kalit": "A",
+   "izoh": "A 50 V chiziqda, B 10 V chiziqda: A = q(50 − 10) = 2·10⁻⁹ · 40 = 8·10⁻⁸ J. Yo‘l uzunligi (5 sm) ahamiyatsiz.",
+   "manba_bet": "478",
+   "tekshiruv": "2e-9*40*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "nom": "50 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        0
+       ],
+       [
+        2,
+        4
+       ]
+      ],
+      "nom": "30 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        4,
+        0
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "nom": "10 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Ekvipotensial sirtda tinch turgan musbat zaryad qo‘yib yuborildi. U qaysi yo‘nalishda harakatlana boshlaydi?",
+   "A": "Sirt bo‘ylab",
+   "B": "Sirtga 45° burchak ostida",
+   "C": "Sirtga tik, potensial kamayadigan tomonga",
+   "D": "Sirtga tik, potensial ortadigan tomonga",
+   "kalit": "C",
+   "izoh": "Kuch qE kuchlanganlik bilan bir yo‘nalishda, E esa sirtga tik va potensial kamayadigan tomonga qaragan.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "4 nC zaryad potensiali 300 V bo‘lgan sirtdagi A nuqtadan shu sirtdagi B nuqtaga, so‘ng potensiali 100 V bo‘lgan sirtdagi C nuqtaga ko‘chdi. A→B va A→B→C yo‘llardagi ishlar qancha?",
+   "A": "A→B: 0; A→B→C: 0,8 μJ",
+   "B": "A→B: 0; A→B→C: 1,6 μJ",
+   "C": "A→B: 0; A→B→C: 0,4 μJ",
+   "D": "A→B: 1,2 μJ; A→B→C: 1,6 μJ",
+   "kalit": "A",
+   "izoh": "Sirt bo‘ylab ish nol; B→C da A = q(300 − 100) = 0,8 μJ. 1,6 μJ — potensiallar qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "4e-9*200*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryad atrofidagi potensiallari 120 V, 60 V va 40 V bo‘lgan ekvipotensial sferalar radiuslari nisbati qanday?",
+   "A": "3 : 2 : 1",
+   "B": "1 : 2 : 3",
+   "C": "1 : 4 : 9",
+   "D": "1 : 1,4 : 1,7",
+   "kalit": "B",
+   "izoh": "r = kq/φ: radiuslar potensiallarga teskari proporsional — 1/120 : 1/60 : 1/40 = 1 : 2 : 3. 1 : 1,4 : 1,7 — φ ~ 1/r² deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun kuchlanganlik chiziqlari ekvipotensial sirtlarga tik bo‘ladi?",
+   "A": "Kuch chiziqlari doim sferik bo‘lgani uchun",
+   "B": "Sirt bo‘ylab ko‘chishda ish nol, demak kuchning sirt bo‘ylab tashkil etuvchisi yo‘q",
+   "C": "Ekvipotensial sirtda zaryad bo‘lmagani uchun",
+   "D": "Ekvipotensial sirt potensiali doim nolga teng bo‘lgani uchun",
+   "kalit": "B",
+   "izoh": "A = Fs cos α = 0 har qanday sirt bo‘ylab ko‘chishda bajarilishi uchun F sirtga tik bo‘lishi kerak.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Potensiallari bir xil qadam bilan o‘zgaradigan ekvipotensial sirtlar oralig‘i bir jinsli maydonda va nuqtaviy zaryad maydonida qanday?",
+   "A": "Bir jinsli maydonda oraliqlar kuch chizig‘i bo‘ylab ortadi",
+   "B": "Ikkala maydonda ham oraliqlar teng",
+   "C": "Nuqtaviy zaryadda zaryaddan uzoqlashgan sari kamayadi",
+   "D": "Bir jinsli maydonda oraliqlar teng, nuqtaviy zaryadda zaryaddan uzoqlashgan sari ortadi",
+   "kalit": "D",
+   "izoh": "Bir jinsli maydonda Δφ = EΔx, oraliqlar teng; nuqtaviy zaryadda φ ~ 1/r, katta r da bir xil Δφ uchun katta Δr kerak.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kinetik energiyasi 100 eV bo‘lgan proton potensiali 0 bo‘lgan ekvipotensial sirtdan potensiali 150 V bo‘lgan sirt tomon ularga tik harakatlanmoqda. Proton 150 V sirtga yetadimi?",
+   "A": "Ha, 50 eV energiya bilan yetadi",
+   "B": "Ha, 250 eV energiya bilan yetadi",
+   "C": "Yo‘q, potensiali 50 V bo‘lgan sirtda to‘xtaydi",
+   "D": "Yo‘q, potensiali 100 V bo‘lgan sirtda to‘xtaydi",
+   "kalit": "D",
+   "izoh": "Proton potensial ortadigan tomonda sekinlashadi: 100 eV energiya 100 V potensiallar farqini yengishga yetadi xolos.",
+   "manba_bet": "479",
+   "tekshiruv": "100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 nC zaryadni 1-ekvipotensial sirtdan 2-siga ko‘chirishda maydon 6 μJ, 2-sirtdan 3-siga −2 μJ ish bajardi. 1-sirt potensiali 1 000 V. 3-sirt potensiali qancha?",
+   "A": "−3 000 V",
+   "B": "−500 V",
+   "C": "−2 000 V",
+   "D": "−1 000 V",
+   "kalit": "D",
+   "izoh": "U₁₃ = (6 − 2)·10⁻⁶ / 2·10⁻⁹ = 2 000 V, φ₃ = 1 000 − 2 000 = −1 000 V. −3 000 V — ishlar ishorasiz qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "1000-(6e-6-2e-6)/2e-9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiusi 5 sm bo‘lgan metall sharga 2 nC zaryad berildi. Potensiali 120 V bo‘lgan ekvipotensial sirt shar markazidan qancha uzoqda? k = 9·10⁹ N·m²/C².",
+   "A": "Markazdan 20 sm",
+   "B": "Markazdan 10 sm",
+   "C": "Markazdan 15 sm",
+   "D": "Markazdan 7,5 sm",
+   "kalit": "C",
+   "izoh": "Tashqarida φ = kQ/r: r = 18/120 = 0,15 m. 10 sm — sirtdan hisoblangan masofa, markazdan emas.",
+   "manba_bet": "474",
+   "tekshiruv": "9e9*2e-9/120*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda ekvipotensial tekisliklar 1 sm oraliqda, qo‘shnilarining potensiali 4 V dan farq qiladi. 5 nC zaryad kuchlanganlik bilan 60° burchak hosil qilib 10 sm ko‘chdi. Maydon ishi qancha?",
+   "A": "0,17 μJ",
+   "B": "0,05 μJ",
+   "C": "0,2 μJ",
+   "D": "0,1 μJ",
+   "kalit": "D",
+   "izoh": "E bo‘ylab proyeksiya 10 · cos 60° = 5 sm, ya’ni 5 oraliq — U = 20 V; A = 5·10⁻⁹ · 20 = 10⁻⁷ J. 0,2 μJ — burchak hisobga olinmagan.",
+   "manba_bet": "478",
+   "tekshiruv": "5e-9*20*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Proton va elektron potensiali φ₁ bo‘lgan sirtdan potensiali φ₂ < φ₁ bo‘lgan sirtga ko‘chirildi. Maydon ishlari haqida qaysi fikr to‘g‘ri?",
+   "A": "Proton uchun musbat, elektron uchun manfiy, modullari teng",
+   "B": "Proton massasi katta bo‘lgani uchun uning ishi moduli katta",
+   "C": "Ikkalasi uchun ham musbat",
+   "D": "Ikkalasi uchun ham nolga teng",
+   "kalit": "A",
+   "izoh": "A = q(φ₁ − φ₂): zaryad modullari teng, ishoralari qarama-qarshi.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Bir jinsli maydonning ekvipotensial tekisliklari y = 1 sm (10 V), y = 3 sm (30 V) va y = 5 sm (50 V) da joylashgan. Bu maydonda elektronga ta’sir qiluvchi kuch qaysi tomonga yo‘nalgan?",
+   "A": "Oy o‘qi bo‘ylab (y ortadigan tomonga)",
+   "B": "Ox o‘qiga qarshi",
+   "C": "Oy o‘qiga qarshi (y kamayadigan tomonga)",
+   "D": "Ox o‘qi bo‘ylab",
+   "kalit": "A",
+   "izoh": "E potensial kamayadigan tomonga — y kamayadigan tomonga; manfiy elektronga kuch E ga qarama-qarshi, ya’ni y ortadigan tomonga.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi −6 nC nuqtaviy zaryadning potensiali −270 V bo‘lgan ekvipotensial sferasi radiusi qancha? k = 9·10⁹ N·m²/C².",
+   "A": "2 sm",
+   "B": "14,1 sm",
+   "C": "5 sm",
+   "D": "20 sm",
+   "kalit": "D",
+   "izoh": "r = kq/φ = (−54)/(−270) = 0,2 m. 14,1 sm — r² = kq/φ deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "9e9*6e-9/270*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Nuqtaviy zaryadning ekvipotensial sferasi bo‘ylab kuchlanganlik vektori qanday?",
+   "A": "Moduli har xil, yo‘nalishi sferaga urinma",
+   "B": "Hamma nuqtada nolga teng",
+   "C": "Moduli bir xil, yo‘nalishi har bir nuqtada radius bo‘ylab",
+   "D": "Moduli ham, yo‘nalishi ham bir xil",
+   "kalit": "C",
+   "izoh": "Sferaning barcha nuqtalari zaryaddan bir xil masofada — E = kq/r² bir xil; yo‘nalishi sferaga tik, ya’ni radius bo‘ylab, har nuqtada har xil.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Zaryadlangan kovak metall sharning ichki sirtiga tekkizilgan sinash shari elektroskopni zaryadlamaydi. Bu nimani bildiradi?",
+   "A": "Sinash shari izolyator bo‘lgan",
+   "B": "Zaryad faqat tashqi sirtda, ichki sirtda zaryad yo‘q",
+   "C": "Ichki sirt potensiali nolga teng",
+   "D": "Shar ichida maydon juda kuchli",
+   "kalit": "B",
+   "izoh": "O‘tkazgich zaryadi faqat tashqi sirtda taqsimlanadi; ichkarida maydon yo‘q, potensial bir xil.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki ekvipotensial sirt orasida 2 nC zaryad ko‘chganda maydon 0,1 μJ ish bajaradi. Shu sirtlar orasida 5 nC zaryad ko‘chsa, ish qancha bo‘ladi?",
+   "A": "0,04 μJ",
+   "B": "0,5 μJ",
+   "C": "0,25 μJ",
+   "D": "0,1 μJ",
+   "kalit": "C",
+   "izoh": "U = A/q = 50 V, A′ = 5·10⁻⁹ · 50 = 2,5·10⁻⁷ J. 0,1 μJ — ish zaryadga bog‘liq emas deb o‘ylash xatosi.",
+   "manba_bet": "474",
+   "tekshiruv": "0.1e-6/2e-9*5e-9*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryadning radiusi 6 sm bo‘lgan ekvipotensial sferasi potensiali 300 V. 4 nC zaryadni shu sferadan radiusi 18 sm bo‘lgan sferaga ko‘chirishda maydon qancha ish bajaradi?",
+   "A": "1,6 μJ",
+   "B": "0,8 μJ",
+   "C": "0,4 μJ",
+   "D": "1,2 μJ",
+   "kalit": "B",
+   "izoh": "φ₂ = 300 · 6/18 = 100 V, A = 4·10⁻⁹ · 200 = 8·10⁻⁷ J. 1,2 μJ — faqat 300 V olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "4e-9*200*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda ekvipotensial tekisliklar 4 sm oraliqda, qo‘shnilarining potensiali 20 V dan farq qiladi. 2 nC zaryad tekisliklarga 30° burchak ostida 16 sm ko‘chdi. Maydon ishi qancha (potensial kamayadigan tomonga)?",
+   "A": "160 nJ",
+   "B": "80 nJ",
+   "C": "40 nJ",
+   "D": "139 nJ",
+   "kalit": "B",
+   "izoh": "Tekisliklarga tik proyeksiya 16 · sin 30° = 8 sm — 2 oraliq, U = 40 V; A = 2·10⁻⁹ · 40 = 8·10⁻⁸ J. 139 nJ — kosinus olingan.",
+   "manba_bet": "478",
+   "tekshiruv": "2e-9*40*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nuqtaviy zaryad (koordinata boshida) ekvipotensial sirtlarining kesimi berilgan. 3 nC zaryadni 270 V aylanadan 90 V aylanaga ko‘chirishdagi maydon ishi va zaryad Q qancha? k = 9·10⁹ N·m²/C².",
+   "A": "0,81 μJ; Q = 0,6 nC",
+   "B": "0,27 μJ; Q = 0,6 nC",
+   "C": "0,54 μJ; Q = 60 nC",
+   "D": "0,54 μJ; Q = 0,6 nC",
+   "kalit": "D",
+   "izoh": "A = q(270 − 90) = 3·10⁻⁹ · 180 = 5,4·10⁻⁷ J; Q = φr/k = 270 · 0,02 / 9·10⁹ = 6·10⁻¹⁰ C. 0,81 μJ — faqat 270 V olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "3e-9*180*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -7,
+    "x_max": 7,
+    "y_min": -7,
+    "y_max": 7,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2.0,
+        0.0
+       ],
+       [
+        1.932,
+        0.518
+       ],
+       [
+        1.732,
+        1.0
+       ],
+       [
+        1.414,
+        1.414
+       ],
+       [
+        1.0,
+        1.732
+       ],
+       [
+        0.518,
+        1.932
+       ],
+       [
+        0.0,
+        2.0
+       ],
+       [
+        -0.518,
+        1.932
+       ],
+       [
+        -1.0,
+        1.732
+       ],
+       [
+        -1.414,
+        1.414
+       ],
+       [
+        -1.732,
+        1.0
+       ],
+       [
+        -1.932,
+        0.518
+       ],
+       [
+        -2.0,
+        0.0
+       ],
+       [
+        -1.932,
+        -0.518
+       ],
+       [
+        -1.732,
+        -1.0
+       ],
+       [
+        -1.414,
+        -1.414
+       ],
+       [
+        -1.0,
+        -1.732
+       ],
+       [
+        -0.518,
+        -1.932
+       ],
+       [
+        -0.0,
+        -2.0
+       ],
+       [
+        0.518,
+        -1.932
+       ],
+       [
+        1.0,
+        -1.732
+       ],
+       [
+        1.414,
+        -1.414
+       ],
+       [
+        1.732,
+        -1.0
+       ],
+       [
+        1.932,
+        -0.518
+       ],
+       [
+        2.0,
+        -0.0
+       ]
+      ],
+      "nom": "270 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        3.0,
+        0.0
+       ],
+       [
+        2.898,
+        0.776
+       ],
+       [
+        2.598,
+        1.5
+       ],
+       [
+        2.121,
+        2.121
+       ],
+       [
+        1.5,
+        2.598
+       ],
+       [
+        0.776,
+        2.898
+       ],
+       [
+        0.0,
+        3.0
+       ],
+       [
+        -0.776,
+        2.898
+       ],
+       [
+        -1.5,
+        2.598
+       ],
+       [
+        -2.121,
+        2.121
+       ],
+       [
+        -2.598,
+        1.5
+       ],
+       [
+        -2.898,
+        0.776
+       ],
+       [
+        -3.0,
+        0.0
+       ],
+       [
+        -2.898,
+        -0.776
+       ],
+       [
+        -2.598,
+        -1.5
+       ],
+       [
+        -2.121,
+        -2.121
+       ],
+       [
+        -1.5,
+        -2.598
+       ],
+       [
+        -0.776,
+        -2.898
+       ],
+       [
+        -0.0,
+        -3.0
+       ],
+       [
+        0.776,
+        -2.898
+       ],
+       [
+        1.5,
+        -2.598
+       ],
+       [
+        2.121,
+        -2.121
+       ],
+       [
+        2.598,
+        -1.5
+       ],
+       [
+        2.898,
+        -0.776
+       ],
+       [
+        3.0,
+        -0.0
+       ]
+      ],
+      "nom": "180 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        6.0,
+        0.0
+       ],
+       [
+        5.796,
+        1.553
+       ],
+       [
+        5.196,
+        3.0
+       ],
+       [
+        4.243,
+        4.243
+       ],
+       [
+        3.0,
+        5.196
+       ],
+       [
+        1.553,
+        5.796
+       ],
+       [
+        0.0,
+        6.0
+       ],
+       [
+        -1.553,
+        5.796
+       ],
+       [
+        -3.0,
+        5.196
+       ],
+       [
+        -4.243,
+        4.243
+       ],
+       [
+        -5.196,
+        3.0
+       ],
+       [
+        -5.796,
+        1.553
+       ],
+       [
+        -6.0,
+        0.0
+       ],
+       [
+        -5.796,
+        -1.553
+       ],
+       [
+        -5.196,
+        -3.0
+       ],
+       [
+        -4.243,
+        -4.243
+       ],
+       [
+        -3.0,
+        -5.196
+       ],
+       [
+        -1.553,
+        -5.796
+       ],
+       [
+        -0.0,
+        -6.0
+       ],
+       [
+        1.553,
+        -5.796
+       ],
+       [
+        3.0,
+        -5.196
+       ],
+       [
+        4.243,
+        -4.243
+       ],
+       [
+        5.196,
+        -3.0
+       ],
+       [
+        5.796,
+        -1.553
+       ],
+       [
+        6.0,
+        -0.0
+       ]
+      ],
+      "nom": "90 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonning ekvipotensial chiziqlari berilgan. A (1; 2) nuqtada elektron tinch holda qo‘yib yuborildi. U 40 V chiziqqa yetganda kinetik energiyasi qancha bo‘ladi?",
+   "A": "0",
+   "B": "40 eV",
+   "C": "20 eV",
+   "D": "60 eV",
+   "kalit": "D",
+   "izoh": "Elektron potensial ortadigan tomonga tezlanadi: Ek = e(40 − (−20)) = 60 eV. 40 eV — boshlang‘ich potensial nol deb olingan.",
+   "manba_bet": "479",
+   "tekshiruv": "40-(-20)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0
+       ],
+       [
+        1,
+        4
+       ]
+      ],
+      "nom": "−20 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "nom": "0 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        5,
+        0
+       ],
+       [
+        5,
+        4
+       ]
+      ],
+      "nom": "20 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        7,
+        0
+       ],
+       [
+        7,
+        4
+       ]
+      ],
+      "nom": "40 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda maydonning to‘rt nuqtasidagi potensiallar berilgan. 3 nC zaryadning qaysi ko‘chishida maydon 0,18 μJ ish bajaradi?",
+   "A": "A dan B ga",
+   "B": "C dan D ga",
+   "C": "D dan C ga",
+   "D": "A dan D ga",
+   "kalit": "B",
+   "izoh": "U = A/q = 0,18·10⁻⁶ / 3·10⁻⁹ = 60 V: φC − φD = 20 − (−40) = 60 V. D→C da ish −0,18 μJ, A→D da 0,27 μJ, A va B bitta ekvipotensial sirtda.",
+   "manba_bet": "474",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Nuqta",
+     "φ, V"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "50"
+     ],
+     [
+      "B",
+      "50"
+     ],
+     [
+      "C",
+      "20"
+     ],
+     [
+      "D",
+      "−40"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Ekvipotensial sirtlar haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Ekvipotensial sirt bo‘ylab ko‘chirishda ish nolga teng",
+   "B": "Muvozanatdagi o‘tkazgich sirti ekvipotensial sirt",
+   "C": "Kuchlanganlik vektori ekvipotensial sirtga tik",
+   "D": "Ekvipotensial sirtning barcha nuqtalarida kuchlanganlik moduli albatta bir xil",
+   "kalit": "D",
+   "izoh": "Sirtda potensial bir xil, kuchlanganlik moduli esa har xil bo‘lishi mumkin (masalan, egri o‘tkazgich uchida E katta).",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Proton potensiali 500 V bo‘lgan ekvipotensial sirtni 2·10⁵ m/s tezlik bilan kesib o‘tdi. Potensiali 300 V bo‘lgan sirtda uning tezligi qancha? mp = 1,67·10⁻²⁷ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 1,96·10⁵ m/s",
+   "B": "2·10⁵ m/s",
+   "C": "≈ 2,8·10⁵ m/s",
+   "D": "≈ 3,96·10⁵ m/s",
+   "kalit": "C",
+   "izoh": "Ek₀ ≈ 3,34·10⁻¹⁷ J, maydon ishi e · 200 = 3,2·10⁻¹⁷ J; Ek ≈ 6,54·10⁻¹⁷ J, v ≈ 2,8·10⁵ m/s. 3,96·10⁵ — tezliklar qo‘shilgan.",
+   "manba_bet": "479",
+   "tekshiruv": "sqrt((0.5*1.67e-27*4e10+1.6e-19*200)*2/1.67e-27)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryadning radiuslari 5 sm va 15 sm bo‘lgan ekvipotensial sferalari orasidagi kuchlanish 240 V. Zaryad qancha? k = 9·10⁹ N·m²/C².",
+   "A": "0,2 nC",
+   "B": "1,33 nC",
+   "C": "2 nC",
+   "D": "4 nC",
+   "kalit": "C",
+   "izoh": "kQ(1/0,05 − 1/0,15) = 240, kQ = 18 V·m, Q = 2·10⁻⁹ C. 1,33 nC — faqat ichki sfera bo‘yicha hisoblangan.",
+   "manba_bet": "473",
+   "tekshiruv": "240/(1/0.05-1/0.15)/9e9*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun muvozanatdagi o‘tkazgichning barcha nuqtalari bir xil potensialga ega?",
+   "A": "Ichida E = 0, shuning uchun istalgan ikki nuqta orasida φ₁ − φ₂ = Ed = 0",
+   "B": "Tashqi maydon o‘tkazgich sirtida yo‘qoladi",
+   "C": "O‘tkazgichda erkin zaryadlar yo‘q",
+   "D": "O‘tkazgichdagi elektronlar harakatsiz bog‘langan",
+   "kalit": "A",
+   "izoh": "Induksiyalangan zaryadlar maydoni tashqi maydonni ichkarida to‘liq yo‘qotadi, E = 0 bo‘lgani uchun potensiallar farqi ham nol.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonning ekvipotensial chiziqlari berilgan. Kuchlanganlik vektori Ox o‘qi bilan qanday burchak hosil qiladi va qaysi tomonga yo‘nalgan?",
+   "A": "135°, chiziqlar bo‘ylab",
+   "B": "45°, koordinata boshidan uzoqlashuvchi tomonga",
+   "C": "0°, Ox o‘qi bo‘ylab",
+   "D": "45°, koordinata boshi tomonga",
+   "kalit": "B",
+   "izoh": "Chiziqlar y = −x + c ko‘rinishida, ularga tik yo‘nalish 45°; potensial boshdan uzoqlashgan sari kamayadi, E shu tomonga.",
+   "manba_bet": "474",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        2,
+        0
+       ]
+      ],
+      "nom": "40 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        4
+       ],
+       [
+        4,
+        0
+       ]
+      ],
+      "nom": "30 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "20 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron potensiali −30 V bo‘lgan ekvipotensial sirtda tinch holda qo‘yib yuborildi. Potensiali 0 bo‘lgan sirtda uning tezligi qancha? me = 9,1·10⁻³¹ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "0",
+   "B": "≈ 2,3·10⁶ m/s",
+   "C": "≈ 3,25·10⁶ m/s",
+   "D": "≈ 1,05·10¹³ m/s",
+   "kalit": "C",
+   "izoh": "eU = mv²/2: v = √(2 · 1,6·10⁻¹⁹ · 30 / 9,1·10⁻³¹) ≈ 3,25·10⁶ m/s. 2,3·10⁶ — 2 ko‘paytuvchi unutilgan, 1,05·10¹³ — ildiz olinmagan.",
+   "manba_bet": "479",
+   "tekshiruv": "sqrt(2*1.6e-19*30/9.1e-31)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 3 sm bo‘lgan zaryadlangan sharning potensiali 600 V. Potensiallari 200 V va 100 V bo‘lgan ekvipotensial sirtlar orasidagi masofa qancha?",
+   "A": "18 sm",
+   "B": "9 sm",
+   "C": "3 sm",
+   "D": "6 sm",
+   "kalit": "B",
+   "izoh": "Tashqarida r = φ₀R/φ: 200 V da 9 sm, 100 V da 18 sm; oraliq 9 sm. 18 sm — ikkinchi sirt radiusi.",
+   "manba_bet": "474",
+   "tekshiruv": "600*3/100-600*3/200"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1 mg, zaryadi 5 nC bo‘lgan zarra potensiali 400 V bo‘lgan ekvipotensial sirtda tinch holda qo‘yib yuborildi. Potensiali 100 V bo‘lgan sirtda uning tezligi qancha? Og‘irlik kuchini hisobga olmang.",
+   "A": "≈ 1,7 m/s",
+   "B": "1,5 m/s",
+   "C": "≈ 2,2 m/s",
+   "D": "3 m/s",
+   "kalit": "A",
+   "izoh": "qU = 5·10⁻⁹ · 300 = 1,5·10⁻⁶ J = mv²/2, v = √3 ≈ 1,73 m/s. 1,5 m/s — energiya tezlik bilan adashtirilgan, 2,2 — 500 V olingan.",
+   "manba_bet": "474",
+   "tekshiruv": "sqrt(2*5e-9*300/1e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Bir jinsli tashqi maydonga zaryadsiz metall shar kiritildi. Shar yaqinida ekvipotensial sirtlar va kuch chiziqlari qanday bo‘ladi?",
+   "A": "Shar ichida ham potensial nuqtadan nuqtaga o‘zgaradi",
+   "B": "Ekvipotensial tekisliklar o‘zgarmay shar ichidan o‘tadi",
+   "C": "Shar sirti ham ekvipotensial, yaqindagi sirtlar egiladi, kuch chiziqlari shar sirtiga tik tushadi",
+   "D": "Kuch chiziqlari shar sirtiga urinma bo‘lib aylanib o‘tadi",
+   "kalit": "C",
+   "izoh": "O‘tkazgich sirti ekvipotensial, tashqi kuch chiziqlari unga perpendikulyar; ichida E = 0.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumdagi 9 nC nuqtaviy zaryadning potensiali 450 V bo‘lgan ekvipotensial sferasi radiusi va unda turgan 2 nC zaryadning potensial energiyasi qancha? k = 9·10⁹ N·m²/C².",
+   "A": "18 sm; 0,9 μJ",
+   "B": "42 sm; 0,9 μJ",
+   "C": "4,5 sm; 0,9 μJ",
+   "D": "18 sm; 0,45 μJ",
+   "kalit": "A",
+   "izoh": "r = kq/φ = 81/450 = 0,18 m; W = qφ = 2·10⁻⁹ · 450 = 9·10⁻⁷ J. 42 sm — r² = kq/φ deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "2e-9*450*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda tashqi maydonda potensialning x koordinataga bog‘liqligi berilgan. 2 sm dan 4 sm gacha oraliqda nima joylashgan bo‘lishi mumkin?",
+   "A": "Metall plastinka (ichida E = 0, potensial o‘zgarmas)",
+   "B": "Potensial nolga teng bo‘lgan soha",
+   "C": "Manfiy zaryadlangan nuqtaviy jism",
+   "D": "Kuchlanganligi eng katta bo‘lgan soha",
+   "kalit": "A",
+   "izoh": "Bu oraliqda φ = const, ya’ni E = 0 — bu muvozanatdagi o‘tkazgichga xos: uning hajmi bitta ekvipotensial soha.",
+   "manba_bet": "485",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 1,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        100
+       ],
+       [
+        2,
+        60
+       ],
+       [
+        4,
+        60
+       ],
+       [
+        6,
+        20
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 nC zaryad potensiali 40 V bo‘lgan ekvipotensial sirtdan avval 10 V sirtga, so‘ng 70 V sirtga o‘tdi. Butun yo‘lda maydon qanday ish bajardi?",
+   "A": "180 nJ, manfiy ish",
+   "B": "0",
+   "C": "60 nJ, musbat ish",
+   "D": "60 nJ, manfiy ish",
+   "kalit": "D",
+   "izoh": "Ish faqat boshlang‘ich va oxirgi sirtga bog‘liq: A = q(40 − 70) = −60 nJ. 180 nJ — bo‘laklar ishlari modullari qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "2e-9*30*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 2 mg, zaryadi 4 nC zarra potensiali 100 V bo‘lgan ekvipotensial sirtdan 3 m/s tezlik bilan potensiali 250 V bo‘lgan sirt tomon tik harakatlanmoqda. 250 V sirtda uning tezligi qancha? Og‘irlik kuchini hisobga olmang.",
+   "A": "≈ 2,9 m/s",
+   "B": "0",
+   "C": "≈ 3,1 m/s",
+   "D": "≈ 2,4 m/s",
+   "kalit": "A",
+   "izoh": "Ek₀ = 9·10⁻⁶ J, maydon ishi −q · 150 = −6·10⁻⁷ J; Ek = 8,4·10⁻⁶ J, v ≈ 2,9 m/s. 3,1 m/s — ish ishorasi xato olingan.",
+   "manba_bet": "474",
+   "tekshiruv": "sqrt(2*(9e-6-6e-7)/2e-6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumdagi manfiy nuqtaviy zaryad (koordinata boshida) ekvipotensial sirtlari kesimi berilgan. Radiusi 2 sm aylanada tinch qo‘yib yuborilgan elektron cheksiz uzoqlashganda qanday kinetik energiyaga ega bo‘ladi?",
+   "A": "90 eV",
+   "B": "180 eV",
+   "C": "0",
+   "D": "360 eV",
+   "kalit": "B",
+   "izoh": "Elektron manfiy zaryaddan itariladi: A = (−e)(−180 V − 0) = 180 eV. «0» — elektron zaryadga tortiladi deb o‘ylash xatosi.",
+   "manba_bet": "474",
+   "tekshiruv": "180",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -5,
+    "x_max": 5,
+    "y_min": -5,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1.0,
+        0.0
+       ],
+       [
+        0.966,
+        0.259
+       ],
+       [
+        0.866,
+        0.5
+       ],
+       [
+        0.707,
+        0.707
+       ],
+       [
+        0.5,
+        0.866
+       ],
+       [
+        0.259,
+        0.966
+       ],
+       [
+        0.0,
+        1.0
+       ],
+       [
+        -0.259,
+        0.966
+       ],
+       [
+        -0.5,
+        0.866
+       ],
+       [
+        -0.707,
+        0.707
+       ],
+       [
+        -0.866,
+        0.5
+       ],
+       [
+        -0.966,
+        0.259
+       ],
+       [
+        -1.0,
+        0.0
+       ],
+       [
+        -0.966,
+        -0.259
+       ],
+       [
+        -0.866,
+        -0.5
+       ],
+       [
+        -0.707,
+        -0.707
+       ],
+       [
+        -0.5,
+        -0.866
+       ],
+       [
+        -0.259,
+        -0.966
+       ],
+       [
+        -0.0,
+        -1.0
+       ],
+       [
+        0.259,
+        -0.966
+       ],
+       [
+        0.5,
+        -0.866
+       ],
+       [
+        0.707,
+        -0.707
+       ],
+       [
+        0.866,
+        -0.5
+       ],
+       [
+        0.966,
+        -0.259
+       ],
+       [
+        1.0,
+        -0.0
+       ]
+      ],
+      "nom": "−360 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        2.0,
+        0.0
+       ],
+       [
+        1.932,
+        0.518
+       ],
+       [
+        1.732,
+        1.0
+       ],
+       [
+        1.414,
+        1.414
+       ],
+       [
+        1.0,
+        1.732
+       ],
+       [
+        0.518,
+        1.932
+       ],
+       [
+        0.0,
+        2.0
+       ],
+       [
+        -0.518,
+        1.932
+       ],
+       [
+        -1.0,
+        1.732
+       ],
+       [
+        -1.414,
+        1.414
+       ],
+       [
+        -1.732,
+        1.0
+       ],
+       [
+        -1.932,
+        0.518
+       ],
+       [
+        -2.0,
+        0.0
+       ],
+       [
+        -1.932,
+        -0.518
+       ],
+       [
+        -1.732,
+        -1.0
+       ],
+       [
+        -1.414,
+        -1.414
+       ],
+       [
+        -1.0,
+        -1.732
+       ],
+       [
+        -0.518,
+        -1.932
+       ],
+       [
+        -0.0,
+        -2.0
+       ],
+       [
+        0.518,
+        -1.932
+       ],
+       [
+        1.0,
+        -1.732
+       ],
+       [
+        1.414,
+        -1.414
+       ],
+       [
+        1.732,
+        -1.0
+       ],
+       [
+        1.932,
+        -0.518
+       ],
+       [
+        2.0,
+        -0.0
+       ]
+      ],
+      "nom": "−180 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        4.0,
+        0.0
+       ],
+       [
+        3.864,
+        1.035
+       ],
+       [
+        3.464,
+        2.0
+       ],
+       [
+        2.828,
+        2.828
+       ],
+       [
+        2.0,
+        3.464
+       ],
+       [
+        1.035,
+        3.864
+       ],
+       [
+        0.0,
+        4.0
+       ],
+       [
+        -1.035,
+        3.864
+       ],
+       [
+        -2.0,
+        3.464
+       ],
+       [
+        -2.828,
+        2.828
+       ],
+       [
+        -3.464,
+        2.0
+       ],
+       [
+        -3.864,
+        1.035
+       ],
+       [
+        -4.0,
+        0.0
+       ],
+       [
+        -3.864,
+        -1.035
+       ],
+       [
+        -3.464,
+        -2.0
+       ],
+       [
+        -2.828,
+        -2.828
+       ],
+       [
+        -2.0,
+        -3.464
+       ],
+       [
+        -1.035,
+        -3.864
+       ],
+       [
+        -0.0,
+        -4.0
+       ],
+       [
+        1.035,
+        -3.864
+       ],
+       [
+        2.0,
+        -3.464
+       ],
+       [
+        2.828,
+        -2.828
+       ],
+       [
+        3.464,
+        -2.0
+       ],
+       [
+        3.864,
+        -1.035
+       ],
+       [
+        4.0,
+        -0.0
+       ]
+      ],
+      "nom": "−90 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonning qo‘shni ekvipotensial tekisliklari potensiali 6 V dan farq qiladi. Proton 1-tekislikdan 5-tekislikkacha (potensial kamayadigan tomonga) o‘tdi. Uning kinetik energiyasi qanchaga ortdi?",
+   "A": "48 eV",
+   "B": "30 eV",
+   "C": "24 eV",
+   "D": "12 eV",
+   "kalit": "C",
+   "izoh": "1-dan 5-gacha to‘rtta oraliq: U = 4 · 6 = 24 V, ΔEk = 24 eV. 30 eV — tekisliklar soni oraliqlar soni deb olingan.",
+   "manba_bet": "479",
+   "tekshiruv": "4*6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "A va B nuqtalar bitta ekvipotensial sirtda, C nuqta boshqa sirtda. U_AC va U_BC kuchlanishlar qanday bog‘langan?",
+   "A": "Ikkalasi ham nolga teng",
+   "B": "A nuqta C ga yaqin bo‘lsa, U_AC > U_BC",
+   "C": "U_AC > U_BC har doim",
+   "D": "U_AC = U_BC",
+   "kalit": "D",
+   "izoh": "φA = φB bo‘lgani uchun φA − φC = φB − φC; nuqtalar orasidagi masofa ahamiyatsiz.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda 2 nC zaryad radiusi 10 sm bo‘lgan sferaning markazida turibdi. 1 nC zaryadni sferadagi A nuqtadan markazdan 5 sm uzoqlikdagi B nuqtaga, so‘ng sferadagi C nuqtaga ko‘chirildi. A→B va A→B→C ishlari qancha?",
+   "A": "A→B: 0,18 μJ, manfiy; A→B→C: 0,36 μJ, manfiy",
+   "B": "A→B: 0,18 μJ, musbat; A→B→C: 0",
+   "C": "A→B: 0; A→B→C: 0",
+   "D": "A→B: 0,18 μJ, manfiy; A→B→C: 0",
+   "kalit": "D",
+   "izoh": "φA = 180 V, φB = 360 V: A_AB = 10⁻⁹(180 − 360) = −0,18 μJ. A va C bitta ekvipotensial sferada, jami ish nol.",
+   "manba_bet": "473",
+   "tekshiruv": "1e-9*(9e9*2e-9/0.05-9e9*2e-9/0.1)*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda proton potensiali 0 bo‘lgan ekvipotensial tekislikni sirt normaliga 60° burchak ostida 100 eV energiya bilan kesib o‘tib, potensial ortadigan tomonga uchmoqda. U eng ko‘pi bilan qanday potensialli tekislikkacha boradi?",
+   "A": "100 V",
+   "B": "50 V",
+   "C": "75 V",
+   "D": "25 V",
+   "kalit": "D",
+   "izoh": "Tekisliklarga parallel tezlik o‘zgarmaydi; normal bo‘ylab energiya 100 · cos²60° = 25 eV. 50 V — cos 60° kvadratga oshirilmagan.",
+   "manba_bet": "479",
+   "tekshiruv": "100*cos(pi/3)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryadning radiuslari r va 3r bo‘lgan ekvipotensial sferalari orasidagi kuchlanish 120 V. Radiusi 2r bo‘lgan sferaning potensiali qancha?",
+   "A": "45 V",
+   "B": "60 V",
+   "C": "120 V",
+   "D": "90 V",
+   "kalit": "D",
+   "izoh": "kq/r − kq/(3r) = (2/3)kq/r = 120 V, kq/r = 180 V; φ(2r) = 90 V. 120 V — potensial r ga chiziqli bog‘liq deb o‘rtacha olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "120*1.5/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryad atrofida potensiallari 100 V, 80 V, 60 V va 40 V bo‘lgan ekvipotensial sferalar bor; 100 V sfera radiusi 4 sm. 60 V va 40 V sferalar orasidagi masofa qancha?",
+   "A": "6 sm",
+   "B": "2 sm",
+   "C": "≈ 3,3 sm",
+   "D": "1 sm",
+   "kalit": "C",
+   "izoh": "r = 400/φ (sm): r₆₀ ≈ 6,67 sm, r₄₀ = 10 sm, oraliq ≈ 3,3 sm. 1 sm — 100 V va 80 V oralig‘i, oraliqlar teng deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "400/40-400/60"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Fikrlar: 1) E ekvipotensial sirtga tik; 2) sirt bo‘ylab ko‘chishda ish nol; 3) sirtda E moduli doim bir xil; 4) o‘tkazgich sirti ekvipotensial; 5) E potensial ortadigan tomonga yo‘nalgan. Qaysilari to‘g‘ri?",
+   "A": "1, 2, 4",
+   "B": "1, 2, 3, 4",
+   "C": "2, 4, 5",
+   "D": "1, 4",
+   "kalit": "A",
+   "izoh": "3-fikr faqat ayrim hollarda to‘g‘ri, 5-fikr teskari: E potensial kamayadigan tomonga yo‘nalgan.",
+   "manba_bet": "474",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal ekvipotensial tekisliklardan yuqorisining potensiali 300 V, 10 sm pastdagisiniki 100 V. Massasi 1 g, zaryadi 5 μC sharcha yuqori tekislikda tinch qo‘yib yuborildi. Pastki tekislikda uning tezligi qancha? g = 10 m/s².",
+   "A": "0",
+   "B": "2 m/s",
+   "C": "≈ 2,8 m/s",
+   "D": "≈ 1,4 m/s",
+   "kalit": "B",
+   "izoh": "mgh + qU = 10⁻³ + 5·10⁻⁶ · 200 = 2·10⁻³ J = mv²/2, v = 2 m/s. 1,4 m/s — elektr kuchi ishi unutilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "sqrt(2*(1e-3*10*0.1+5e-6*200)/1e-3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron potensiali 10 V bo‘lgan ekvipotensial sirtdan 5·10⁶ m/s tezlik bilan potensial kamayadigan tomonga, sirtlarga tik uchdi. Qanday potensialli sirtda u to‘xtaydi? me = 9,1·10⁻³¹ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 81 V",
+   "B": "≈ −61 V",
+   "C": "≈ −71 V",
+   "D": "≈ −132 V",
+   "kalit": "B",
+   "izoh": "Ek = mv²/2 ≈ 1,14·10⁻¹⁷ J ≈ 71 eV; elektron potensial kamayadigan tomonda sekinlashadi: φ = 10 − 71 ≈ −61 V. 81 V — ishora xatosi, −71 V — boshlang‘ich 10 V unutilgan.",
+   "manba_bet": "479",
+   "tekshiruv": "10-0.5*9.1e-31*25e12/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonning ekvipotensial chiziqlari berilgan. 2 nC zaryad A (0; 1) nuqtadan B (6; 5) nuqtaga, so‘ng C (3; 0) nuqtaga ko‘chdi. Butun yo‘lda maydon qancha ish bajardi?",
+   "A": "180 nJ",
+   "B": "60 nJ",
+   "C": "0",
+   "D": "120 nJ",
+   "kalit": "B",
+   "izoh": "Ish faqat A (90 V) va C (60 V) ga bog‘liq: A = 2·10⁻⁹ · 30 = 6·10⁻⁸ J. 120 nJ — faqat A→B bo‘lagi, 180 nJ — bo‘laklar modullari qo‘shilgan.",
+   "manba_bet": "474",
+   "tekshiruv": "2e-9*30*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": 0,
+    "x_max": 9,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        6
+       ]
+      ],
+      "nom": "90 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        6
+       ]
+      ],
+      "nom": "60 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        6,
+        0
+       ],
+       [
+        6,
+        6
+       ]
+      ],
+      "nom": "30 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        9,
+        0
+       ],
+       [
+        9,
+        6
+       ]
+      ],
+      "nom": "0 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radiuslari 1 sm va 4 sm bo‘lgan uzoqdagi metall sharlar ingichka sim bilan tutashtirilgan, umumiy zaryadi 10 nC. Sharlar va sim yagona ekvipotensial o‘tkazgich hosil qiladi. Uning potensiali qancha? k = 9·10⁹ N·m²/C².",
+   "A": "3,6 kV",
+   "B": "2,25 kV",
+   "C": "1,8 kV",
+   "D": "9 kV",
+   "kalit": "C",
+   "izoh": "φ = kQ/(R₁ + R₂) = 90/0,05 = 1 800 V (q₁ = 2 nC, q₂ = 8 nC). 9 kV — butun zaryad kichik sharda deb olingan.",
+   "manba_bet": "474",
+   "tekshiruv": "9e9*10e-9/0.05/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir jinsli maydonda A va B nuqtalar bitta ekvipotensial tekislikda, oralig‘i 10 sm; C nuqta boshqa tekislikda, A dan kuch chizig‘i bo‘ylab 2 sm uzoqda. Musbat zaryadni ko‘chirishdagi ishlarni taqqoslang.",
+   "A": "Uchala ko‘chishda ham ish bir xil",
+   "B": "A→B da ish eng katta, chunki masofa katta",
+   "C": "A→C va B→C ishlari teng, A→B da ish nol",
+   "D": "B→C da ish A→C dagidan katta",
+   "kalit": "C",
+   "izoh": "A va B bir xil potensialda: A_AB = 0, A_AC = A_BC = q(φA − φC). Masofa emas, potensiallar farqi muhim.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumdagi −8 nC nuqtaviy zaryad atrofida 1 nC zaryad radiusi 12 sm bo‘lgan ekvipotensial sferadan radiusi 6 sm bo‘lgan sferaga ko‘chirildi. Zaryadning potensial energiyasi qanday o‘zgardi? k = 9·10⁹ N·m²/C².",
+   "A": "1,8 μJ ga kamaydi",
+   "B": "0,6 μJ ga ortdi",
+   "C": "0,6 μJ ga kamaydi",
+   "D": "1,2 μJ ga kamaydi",
+   "kalit": "C",
+   "izoh": "φ₁ = −600 V, φ₂ = −1 200 V; ΔW = q(φ₂ − φ₁) = −0,6 μJ — tortishuvchi zaryadlar yaqinlashganda energiya kamayadi. 1,8 μJ — potensiallar qo‘shilgan.",
+   "manba_bet": "473",
+   "tekshiruv": "1e-9*600*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun yassi kondensator qoplamalari orasidagi ekvipotensial sirtlar teng oraliqli parallel tekisliklar bo‘ladi?",
+   "A": "Maydon bir jinsli: potensial kuch chizig‘i bo‘ylab masofaga chiziqli o‘zgaradi",
+   "B": "Potensial qoplamalardan uzoqlashgan sari 1/r qonun bilan kamayadi",
+   "C": "Qoplamalar orasida zaryad tekis taqsimlangan",
+   "D": "Qoplamalar orasida maydon yo‘q",
+   "kalit": "A",
+   "izoh": "Bir jinsli maydonda Δφ = EΔx: teng Δφ ga teng Δx to‘g‘ri keladi, sirtlar kuch chiziqlariga tik tekisliklar.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 3 kV/m bo‘lgan bir jinsli maydonga uning chiziqlariga tik qilib qalinligi 2 sm metall plastinka kiritildi. Plastinka ichidagi kuchlanganlik va uning sirtlari orasidagi kuchlanish qanday?",
+   "A": "3 kV/m va 60 V",
+   "B": "1,5 kV/m va 30 V",
+   "C": "0 va 0",
+   "D": "0 va 60 V",
+   "kalit": "C",
+   "izoh": "Muvozanatda o‘tkazgich ichida E = 0, butun plastinka bitta potensialda — U = 0. 60 V — plastinka o‘rnida maydon bor deb hisoblangan.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda potensial x = 0 tekislikda 0, x = 8 sm tekislikda −40 V. Elektron x = 0 dan 30 eV energiya bilan Ox bo‘ylab uchdi. U qayerda to‘xtaydi?",
+   "A": "x = 6 sm da",
+   "B": "x = 8 sm da",
+   "C": "x = 2 sm da",
+   "D": "To‘xtamaydi, energiyasi ortadi",
+   "kalit": "A",
+   "izoh": "Elektron potensial kamayadigan tomonda sekinlashadi: −30 V tekislikda to‘xtaydi, x = 30/40 · 8 = 6 sm.",
+   "manba_bet": "479",
+   "tekshiruv": "30/40*8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Faradey tajribasida sim to‘r qafasning ichi va tashqarisiga qog‘oz bargchalar osilgan. Qafas zaryadlansa nima kuzatiladi?",
+   "A": "Ichki va tashqi bargchalar bir xil ko‘tariladi",
+   "B": "Faqat ichki bargchalar ko‘tariladi",
+   "C": "Bargchalarning birortasi ham ko‘tarilmaydi",
+   "D": "Faqat tashqi bargchalar ko‘tariladi",
+   "kalit": "D",
+   "izoh": "Qafas ichida maydon yo‘q — u bitta ekvipotensial soha, zaryad tashqi sirtda.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumdagi nuqtaviy zaryadning potensiallari 180 V va 60 V bo‘lgan ekvipotensial sferalari orasidagi masofa 20 sm. Zaryad qancha? k = 9·10⁹ N·m²/C².",
+   "A": "4 nC",
+   "B": "2 nC",
+   "C": "1,33 nC",
+   "D": "1 nC",
+   "kalit": "B",
+   "izoh": "kQ(1/60 − 1/180) = 0,2 m, kQ = 18 V·m, Q = 2·10⁻⁹ C (sferalar radiuslari 10 va 30 sm). 1,33 nC — 20 sm 60 V sferaning radiusi deb olingan.",
+   "manba_bet": "473",
+   "tekshiruv": "0.2/(1/60-1/180)/9e9*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kuchlanganlik yo‘nalishida har 5 sm da ekvipotensial tekisliklar potensiali 15 V ga kamayadi. 1 nC zaryad kuchlanganlik bilan 120° burchak hosil qilib 20 sm ko‘chdi. Maydon qanday ish bajardi?",
+   "A": "30 nJ, manfiy ish",
+   "B": "30 nJ, musbat ish",
+   "C": "52 nJ, manfiy ish",
+   "D": "60 nJ, manfiy ish",
+   "kalit": "A",
+   "izoh": "E bo‘ylab proyeksiya 20 · cos 120° = −10 sm, ya’ni potensial 30 V ga ortadi: A = 10⁻⁹ · (−30) = −30 nJ. 52 nJ — sinus olingan.",
+   "manba_bet": "478",
+   "tekshiruv": "1e-9*30*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Tinch turgan elektron va proton (har biri o‘z zaryadiga mos yo‘nalishda) bir xil ikki ekvipotensial sirt orasidan o‘tdi. Tezliklar nisbati v_e/v_p qancha? me = 9,1·10⁻³¹ kg, mp = 1,67·10⁻²⁷ kg.",
+   "A": "1",
+   "B": "≈ 43",
+   "C": "≈ 1 840",
+   "D": "≈ 0,023",
+   "kalit": "B",
+   "izoh": "Energiyalari teng (eU), v ~ 1/√m: v_e/v_p = √(mp/me) ≈ 43. 1 840 — ildiz olinmagan.",
+   "manba_bet": "479",
+   "tekshiruv": "sqrt(1.67e-27/9.1e-31)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "2 nC zaryadni 1-ekvipotensial sirtdan 2-siga ko‘chirishda maydon 0,4 μJ, 2-sirtdan 3-siga ko‘chirishda −0,1 μJ ish bajardi. 1- va 3-sirtlar orasidagi kuchlanish qancha va qaysi sirt potensiali eng kichik?",
+   "A": "150 V; 2-sirtniki eng kichik",
+   "B": "250 V; 2-sirtniki eng kichik",
+   "C": "50 V; 2-sirtniki eng katta",
+   "D": "150 V; 3-sirtniki eng kichik",
+   "kalit": "A",
+   "izoh": "U₁₂ = 200 V, U₂₃ = −50 V: φ₂ eng kichik, U₁₃ = 150 V. «3-sirt eng kichik» — ishlar ketma-ket kamayadi deb o‘ylash xatosi.",
+   "manba_bet": "474",
+   "tekshiruv": "(0.4e-6-0.1e-6)/2e-9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Tashqi maydonga kiritilgan o‘tkazgichda induksiyalangan zaryadlar siljishi nima sababdan to‘xtaydi?",
+   "A": "Panjara ionlari siljib, elektronlarni to‘xtatadi",
+   "B": "Tashqi maydon o‘tkazgich atrofida yo‘qoladi",
+   "C": "O‘tkazgichdagi erkin elektronlar tugaydi",
+   "D": "Ichkaridagi natijaviy maydon nolga tenglashadi, o‘tkazgich ekvipotensial bo‘ladi",
+   "kalit": "D",
+   "izoh": "Siljish E′ = −E₀ bo‘lguncha davom etadi; shundan keyin ichkarida E = 0 va barcha nuqtalar bir xil potensialda.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  }
+ ]
+}

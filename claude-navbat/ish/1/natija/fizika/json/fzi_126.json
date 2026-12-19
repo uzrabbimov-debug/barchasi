@@ -1,0 +1,1654 @@
+{
+ "mavzu_id": 804,
+ "mavzu_kodi": "fzi_126",
+ "mavzu": "To‘la ichki qaytish",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 17.4 (677–681: to‘liq ichki qaytish, chegaraviy burchak sin α0 = n2/n1 = 1/n, R = H tg α0, β(α) grafigi, nur tolasi, nurni burish, sarob, «Adashmang»), 17.4 (678: n = c/v, λ = λ0/n), 18.3 (712–713: dispersiya)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "To‘liq ichki qaytish deb nimaga aytiladi?",
+   "A": "Nurning muhit ichida butunlay yutilib, so‘nib qolishiga",
+   "B": "Nurning chegaradan bir qismi qaytib, qolgan qismi sinib o‘tishiga",
+   "C": "Nurning ko‘zgu sirtidan tushish burchagiga teng burchak ostida qaytishiga",
+   "D": "Tushish burchagi chegaraviydan katta bo‘lganda nurning ikkinchi muhitga o‘tmay, butunlay qaytishiga",
+   "kalit": "D",
+   "izoh": "α > α0 da nur ikkinchi muhitga o‘tmaydi, chegara ko‘zguga aylanadi va butun energiya qaytadi. Qisman qaytish har qanday chegarada bo‘ladi, u to‘liq ichki qaytish emas.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Chegaraviy burchak α0 qanday burchak?",
+   "A": "Singan nur normal bo‘ylab ketadigan tushish burchagi",
+   "B": "Qaytish burchagi 90° ga teng bo‘ladigan tushish burchagi",
+   "C": "Sinish burchagi 90° ga teng bo‘ladigan tushish burchagi",
+   "D": "Sinish burchagi tushish burchagiga teng bo‘ladigan burchak",
+   "kalit": "C",
+   "izoh": "α = α0 da β = 90° bo‘ladi — singan nur chegara bo‘ylab ketadi. Qaytish burchagi doim tushish burchagiga teng, u 90° bo‘lmaydi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nur absolyut sindirish ko‘rsatkichi n bo‘lgan muhitdan havoga chiqmoqda. Chegaraviy burchak qaysi ifodadan topiladi?",
+   "A": "cos α0 = 1/n",
+   "B": "sin α0 = 1/n",
+   "C": "tg α0 = 1/n",
+   "D": "sin α0 = n",
+   "kalit": "B",
+   "izoh": "Havoga chiqishda n2 = 1, shuning uchun sin α0 = n2/n1 = 1/n. Sinus 1 dan katta bo‘lolmaydi, demak sin α0 = n bo‘lishi mumkin emas.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Quyidagi o‘tishlarning qaysi birida to‘liq ichki qaytish ro‘y berishi mumkin?",
+   "A": "Nur havodan suvga o‘tganda",
+   "B": "Nur shishadan havoga o‘tganda",
+   "C": "Nur vakuumdan shishaga o‘tganda",
+   "D": "Nur havodan shishaga o‘tganda",
+   "kalit": "B",
+   "izoh": "To‘liq ichki qaytish faqat optik zichroq muhitdan siyrakroq muhitga o‘tishda bo‘ladi. Havodan suvga yoki shishaga o‘tishda u hech qachon ro‘y bermaydi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tushish burchagi chegaraviy burchakka teng bo‘lganda singan nur qayerga ketadi?",
+   "A": "Ikki muhit chegarasi bo‘ylab ketadi",
+   "B": "Normal bo‘ylab ikkinchi muhitga kiradi",
+   "C": "Yo‘nalishini o‘zgartirmay ikkinchi muhitga o‘tadi",
+   "D": "Birinchi muhitga normal bo‘ylab qaytadi",
+   "kalit": "A",
+   "izoh": "α = α0 da β = 90°, ya’ni singan nur chegara bo‘ylab sirpanib ketadi. Normal bo‘ylab o‘tish α = 0° holiga tegishli.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Zich muhitdan siyrak muhitga o‘tayotgan nurning tushish burchagi chegaraviy burchakdan katta bo‘lsa, muhitlar chegarasi o‘zini qanday tutadi?",
+   "A": "Ko‘zgu kabi — butun energiya birinchi muhitga qaytadi",
+   "B": "Linza kabi — nurlar bir nuqtaga yig‘iladi",
+   "C": "Shaffof oyna kabi — nur sinmay o‘tib ketadi",
+   "D": "Qora jism kabi — nur butunlay yutiladi",
+   "kalit": "A",
+   "izoh": "α > α0 da chegara ko‘zguga aylanadi va butun energiya qaytadi. Nur ikkinchi muhitga umuman o‘tmaydi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tolali optika (nur tolasi) qayerda qo‘llaniladi?",
+   "A": "Aloqa kabellarida va tibbiy endoskoplarda",
+   "B": "Elektr dvigatellarining chulg‘amlarida",
+   "C": "Elektr tokini uzatuvchi mis simlarda",
+   "D": "Simobli termometr va barometrlarda",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra nur tolasi aloqa kabellarida va tibbiy endoskoplarda ishlatiladi. Unda yorug‘lik to‘liq ichki qaytish tufayli yo‘qotishsiz uzatiladi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sarob va issiq kunda uzoqdan yaltirab ko‘rinadigan asfalt qaysi hodisa bilan tushuntiriladi?",
+   "A": "Havo qatlamlarida yorug‘likning difraksiyasi bilan",
+   "B": "Qizigan asfaltning o‘zi yorug‘lik chiqarishi bilan",
+   "C": "Qizigan havo qatlami chegarasida nurning to‘liq ichki qaytishi bilan",
+   "D": "Asfalt sirtidan yorug‘likning qutblanishi bilan",
+   "kalit": "C",
+   "izoh": "Yerga yaqin qizigan havo va yuqoridagi sovuq havoning sindirish ko‘rsatkichlari farq qiladi, shu sababli nur to‘liq ichki qaytadi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Nur havodan suvga o‘tmoqda. To‘liq ichki qaytish haqidagi qaysi fikr to‘g‘ri?",
+   "A": "Tushish burchagi 48,6° dan katta bo‘lsa, to‘liq ichki qaytish ro‘y beradi",
+   "B": "To‘liq ichki qaytish faqat qizil nur uchun ro‘y beradi",
+   "C": "Tushish burchagi 90° ga yaqinlashganda to‘liq ichki qaytish ro‘y beradi",
+   "D": "Tushish burchagi qanday bo‘lmasin, to‘liq ichki qaytish ro‘y bermaydi",
+   "kalit": "D",
+   "izoh": "Havodan suvga o‘tishda nur siyrak muhitdan zichga o‘tadi va normalga yaqinlashadi, sinish burchagi 90° ga yetmaydi. 48,6° — suvdan havoga chiqishdagi chegaraviy burchak.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Zich muhitdan siyrak muhitga o‘tayotgan nurning tushish burchagi chegaraviy burchakka yaqinlashib borsa, singan va qaytgan nurlar qanday o‘zgaradi?",
+   "A": "Singan nur xiralashadi, qaytgan nur kuchayadi",
+   "B": "Ikkala nur ham bir xilda kuchayadi",
+   "C": "Ikkala nurning ham yorqinligi o‘zgarmaydi",
+   "D": "Singan nur kuchayadi, qaytgan nur xiralashadi",
+   "kalit": "A",
+   "izoh": "α0 ga yaqinlashgan sari singan nur xiralashadi, qaytgan nur kuchayadi; α > α0 da butun energiya qaytadi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suyuqlikda H chuqurlikdagi nuqtaviy manba nurlari sirtdan faqat R radiusli doira orqali havoga chiqadi. R qaysi formula bilan topiladi?",
+   "A": "R = H ctg α0",
+   "B": "R = H sin α0",
+   "C": "R = H tg α0",
+   "D": "R = H cos α0",
+   "kalit": "C",
+   "izoh": "Doira chetiga chegaraviy burchak ostida tushgan nur boradi, shuning uchun R/H = tg α0. Sinus va kosinus bu yerda katetlar nisbatini bermaydi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Shisha uchun n = 1,5 bo‘lsa, shishadan havoga chiqishdagi chegaraviy burchak qancha?",
+   "A": "30°",
+   "B": "48,6°",
+   "C": "56,3°",
+   "D": "41,8°",
+   "kalit": "D",
+   "izoh": "sin α0 = 1/1,5 ≈ 0,667, bundan α0 ≈ 41,8°. 48,6° — suv uchun chegaraviy burchak.",
+   "manba_bet": "680",
+   "tekshiruv": "degrees(asin(1/1.5))"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Chegaraviy burchak qaysi chiziqdan hisoblanadi?",
+   "A": "Tushish nuqtasiga o‘tkazilgan normaldan",
+   "B": "Qaytgan nurning yo‘nalishidan",
+   "C": "Ikki muhitni ajratuvchi chegara sirtidan",
+   "D": "Gorizontal chiziqdan",
+   "kalit": "A",
+   "izoh": "Qo‘llanmadagi «Adashmang» bandiga ko‘ra barcha burchaklar normaldan o‘lchanadi, chegaradan emas.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "To‘liq ichki qaytishdan texnikada nima maqsadda foydalaniladi?",
+   "A": "Yorug‘likni qutblash va uning tebranish tekisligini burish uchun",
+   "B": "Parallel nurlar dastasini bir nuqtaga yig‘ish uchun",
+   "C": "Yorug‘lik chastotasini oshirib, rangini o‘zgartirish uchun",
+   "D": "Nurni kerakli yo‘nalishga burish va nurlar dastasi o‘rnini almashtirish uchun",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada to‘liq ichki qaytish nurni kerakli yo‘nalishga burish va dasta o‘rnini almashtirish uchun ishlatilishi aytilgan. Nurlarni bir nuqtaga yig‘ish — linzaning vazifasi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "To‘liq ichki qaytishda tushgan yorug‘lik energiyasining qancha qismi birinchi muhitga qaytadi?",
+   "A": "Faqat yarmi qaytadi",
+   "B": "Butun energiya qaytadi",
+   "C": "Hech qancha qaytmaydi, hammasi yutiladi",
+   "D": "Juda kichik qismi qaytadi, qolgani o‘tadi",
+   "kalit": "B",
+   "izoh": "α > α0 da nur ikkinchi muhitga o‘tmaydi va butun energiya qaytadi — shuning uchun hodisa «to‘liq» qaytish deyiladi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun nur faqat zich muhitdan siyrak muhitga o‘tganda chegaraviy burchak mavjud bo‘ladi?",
+   "A": "Bunda qaytish burchagi tushish burchagidan katta bo‘ladi",
+   "B": "Bunda sinish burchagi doim tushish burchagidan kichik bo‘ladi",
+   "C": "Bunda sinish burchagi tushish burchagidan katta bo‘lib, avvalroq 90° ga yetadi",
+   "D": "Siyrak muhitda yorug‘lik tezligi kamayib ketadi",
+   "kalit": "C",
+   "izoh": "Siyrak muhitga o‘tgan nur normaldan uzoqlashadi (β > α), shuning uchun α < 90° bo‘lganida β = 90° ga yetadi. Siyrak muhitda tezlik kamaymaydi, aksincha ortadi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nur shishadan havoga sinib chiqqanda qaysi kattalik o‘zgarmaydi?",
+   "A": "Yorug‘likning to‘lqin uzunligi",
+   "B": "Yorug‘likning chastotasi (rangi)",
+   "C": "Nurning tarqalish yo‘nalishi",
+   "D": "Yorug‘likning tarqalish tezligi",
+   "kalit": "B",
+   "izoh": "Muhitga o‘tganda chastota (rang) saqlanadi, tezlik va to‘lqin uzunligi esa o‘zgaradi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tibbiy endoskopda yorug‘lik egilgan tola bo‘ylab qanday uzatiladi?",
+   "A": "Tola ichida faqat to‘g‘ri chiziq bo‘ylab",
+   "B": "Tola devorlaridan ko‘p marta to‘liq ichki qaytib",
+   "C": "Tola devorlarida yutilib, qayta nurlanib",
+   "D": "Tola devorlaridan sinib, tashqaridan aylanib",
+   "kalit": "B",
+   "izoh": "Nur tolasida yorug‘lik devorlardan ko‘p marta to‘liq ichki qaytib, egri yo‘l bo‘ylab yo‘qotishsiz uzatiladi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Nur suvdan (n = 4/3) havoga chiqmoqda. Chegaraviy burchak sinusi nimaga teng?",
+   "A": "1,33",
+   "B": "0,25",
+   "C": "0,75",
+   "D": "0,57",
+   "kalit": "C",
+   "izoh": "sin α0 = 1/n = 3/4 = 0,75. 1,33 — n ning o‘zi; sinus 1 dan katta bo‘lolmaydi.",
+   "manba_bet": "678",
+   "tekshiruv": "3/4"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Suv ostidagi chiroq nurlari sirtdagi yorug‘ doiradan tashqariga tushganda nima bo‘ladi?",
+   "A": "Suv sirtida butunlay yutiladi",
+   "B": "Suv sirti bo‘ylab sirpanib ketadi",
+   "C": "Sinib havoga chiqadi",
+   "D": "To‘liq ichki qaytib, suvga qaytadi",
+   "kalit": "D",
+   "izoh": "Doira tashqarisida nurlar sirtga α > α0 burchak ostida tushadi va to‘liq ichki qaytadi. Chegara bo‘ylab faqat α = α0 dagi nur ketadi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 2,4 bo‘lgan olmosdan havoga chiqishdagi chegaraviy burchakni toping.",
+   "A": "41,8°",
+   "B": "22,6°",
+   "C": "65,4°",
+   "D": "24,6°",
+   "kalit": "D",
+   "izoh": "sin α0 = 1/2,4 ≈ 0,417, α0 ≈ 24,6°. 65,4° — 90° dan ayirib, normal o‘rniga sirtdan o‘lchash xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(1/2.4))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shaffof muhitdan havoga chiqishdagi chegaraviy burchak sinusi 0,8 ga teng. Muhitning sindirish ko‘rsatkichi qancha?",
+   "A": "1,6",
+   "B": "1,33",
+   "C": "0,8",
+   "D": "1,25",
+   "kalit": "D",
+   "izoh": "sin α0 = 1/n, bundan n = 1/0,8 = 1,25. 0,8 ni n deb olish — sinusni ko‘rsatkich bilan adashtirish.",
+   "manba_bet": "679",
+   "tekshiruv": "1/0.8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shaffof muhitdan vakuumga chiqishdagi chegaraviy burchak 30° ga teng. Shu muhitda yorug‘lik tezligi qancha? c = 3·10⁸ m/s.",
+   "A": "6·10⁸ m/s",
+   "B": "1·10⁸ m/s",
+   "C": "1,5·10⁸ m/s",
+   "D": "2,6·10⁸ m/s",
+   "kalit": "C",
+   "izoh": "n = 1/sin 30° = 2, v = c/n = 1,5·10⁸ m/s. 2,6·10⁸ m/s — sin o‘rniga cos 30° olingan.",
+   "manba_bet": "678",
+   "tekshiruv": "3e8*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nur sindirish ko‘rsatkichi 1,6 bo‘lgan shishadan sindirish ko‘rsatkichi 1,2 bo‘lgan suyuqlikka o‘tmoqda. Chegaraviy burchakni toping.",
+   "A": "36,9°",
+   "B": "38,7°",
+   "C": "48,6°",
+   "D": "41,4°",
+   "kalit": "C",
+   "izoh": "sin α0 = n2/n1 = 1,2/1,6 = 0,75, α0 ≈ 48,6°. 38,7° — shishadan havoga chiqishdagi burchak.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(1.2/1.6))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Shisha (n = 1,5) ichidagi nur shisha–havo chegarasiga 45° tushish burchagi ostida tushdi. Nur bilan nima bo‘ladi?",
+   "A": "Chegara bo‘ylab sirpanib ketadi",
+   "B": "Sinib havoga chiqadi, chunki 45° burchak 90° dan kichik",
+   "C": "To‘liq ichki qaytadi, chunki 45° chegaraviy 41,8° dan katta",
+   "D": "Yarmi qaytib, yarmi sinib chiqadi",
+   "kalit": "C",
+   "izoh": "Shisha uchun α0 ≈ 41,8°. α = 45° > α0 bo‘lgani uchun singan nur yo‘q — to‘liq ichki qaytish.",
+   "manba_bet": "680",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Suv (n = 4/3) ichidagi nur suv–havo chegarasiga 45° tushish burchagi ostida tushdi. Nur bilan nima bo‘ladi?",
+   "A": "Sinmay, 45° burchak ostida havoga chiqadi",
+   "B": "Sinib havoga chiqadi, sinish burchagi 45° dan katta bo‘ladi",
+   "C": "To‘liq ichki qaytib, suvga qaytadi",
+   "D": "Chegara bo‘ylab sirpanib ketadi",
+   "kalit": "B",
+   "izoh": "Suv uchun α0 ≈ 48,6°. 45° < α0, demak nur chiqadi va normaldan uzoqlashadi (β > α).",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi moddadan havoga chiqishda chegaraviy burchak eng kichik? Suv — 1,33; muz — 1,31; shisha — 1,5; olmos — 2,4.",
+   "A": "Olmosda",
+   "B": "Shishada",
+   "C": "Muzda",
+   "D": "Suvda",
+   "kalit": "A",
+   "izoh": "sin α0 = 1/n: n qancha katta bo‘lsa, chegaraviy burchak shuncha kichik. Eng katta n olmosda.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Suyuqlikda 2 m chuqurlikdagi nuqtaviy manba nurlari sirtdan R radiusli doira orqali chiqadi. Chegaraviy burchak 45° bo‘lsa, R qancha?",
+   "A": "2 m",
+   "B": "1 m",
+   "C": "4 m",
+   "D": "1,41 m",
+   "kalit": "A",
+   "izoh": "R = H tg α0 = 2·tg 45° = 2 m. 4 m — doira diametri; 1,41 m — sin bilan hisoblangan.",
+   "manba_bet": "679",
+   "tekshiruv": "2*tan(radians(45))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Shisha ichidagi nur havoga emas, suvga chiqadigan bo‘lsa, chegaraviy burchak qanday o‘zgaradi?",
+   "A": "Ortadi",
+   "B": "Kamayadi",
+   "C": "Nolga teng bo‘lib qoladi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "sin α0 = n2/n1: ikkinchi muhit ko‘rsatkichi 1 dan 1,33 ga ortsa, sin α0 ham ortadi. Shishadan suvga α0 ≈ 62,7°, havoga esa 41,8°.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘likning birinchi muhitdagi tezligi 2·10⁸ m/s, ikkinchi muhitdagi tezligi 2,5·10⁸ m/s. Birinchi muhitdan ikkinchisiga o‘tishdagi chegaraviy burchakni toping.",
+   "A": "51°",
+   "B": "53°",
+   "C": "39°",
+   "D": "37°",
+   "kalit": "B",
+   "izoh": "sin α0 = n2/n1 = v1/v2 = 0,8, α0 ≈ 53°. 37° — tezliklar nisbatini teskari olib, sinusni kosinus bilan adashtirish natijasi.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(0.8))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nur sindirish ko‘rsatkichi 1,5 bo‘lgan shishadan suyuqlikka o‘tganda sin α0 = 0,9. Suyuqlikning sindirish ko‘rsatkichini toping.",
+   "A": "1,35",
+   "B": "0,6",
+   "C": "1,5",
+   "D": "1,67",
+   "kalit": "A",
+   "izoh": "sin α0 = n2/n1, bundan n2 = 1,5·0,9 = 1,35. 1,67 — 1,5 ni 0,9 ga bo‘lish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "1.5*0.9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Suv (n = 1,33) bilan shisha (n = 1,5) chegarasida to‘liq ichki qaytish qachon bo‘lishi mumkin?",
+   "A": "Hech qaysi yo‘nalishda bo‘lmaydi",
+   "B": "Nur shishadan suvga o‘tayotganda",
+   "C": "Nur suvdan shishaga o‘tayotganda",
+   "D": "Nur har ikki yo‘nalishda o‘tayotganda",
+   "kalit": "B",
+   "izoh": "To‘liq ichki qaytish zichroq muhitdan siyrakroq muhitga o‘tishda bo‘ladi. Shisha suvga nisbatan optik zichroq.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi √3 bo‘lgan muhitdan havoga chiqishdagi chegaraviy burchakni toping.",
+   "A": "35,3°",
+   "B": "54,7°",
+   "C": "60°",
+   "D": "30°",
+   "kalit": "A",
+   "izoh": "sin α0 = 1/√3 ≈ 0,577, α0 ≈ 35,3°. 60° ni tg 60° = √3 dan olish — formulani adashtirish.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(1/sqrt(3)))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Sarob hosil bo‘lganda nur qaysi o‘tishda to‘liq ichki qaytadi?",
+   "A": "Havodan qizigan asfalt yoki qum sirtiga o‘tishda",
+   "B": "Yuqoridagi sovuqroq havodan yerga yaqin qizigan havo qatlamiga o‘tishda",
+   "C": "Bulutlardan pastdagi sovuq havoga o‘tishda",
+   "D": "Yerga yaqin qizigan havodan yuqoridagi sovuq havoga o‘tishda",
+   "kalit": "B",
+   "izoh": "Qizigan havoning sindirish ko‘rsatkichi kichikroq, u optik siyrakroq. Nur sovuq (zichroq) havodan qizigan qatlamga katta burchakda tushib, to‘liq qaytadi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 1,7 bo‘lgan shishadan havoga chiqishdagi chegaraviy burchakni toping.",
+   "A": "41,8°",
+   "B": "59,5°",
+   "C": "54°",
+   "D": "36°",
+   "kalit": "D",
+   "izoh": "sin α0 = 1/1,7 ≈ 0,588, α0 ≈ 36°. 54° — burchakni sirtdan o‘lchash xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(1/1.7))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki muhitning absolyut sindirish ko‘rsatkichlari teng bo‘lsa, chegaraviy burchak haqida nima deyish mumkin?",
+   "A": "α0 = 0° — har qanday nur to‘liq qaytadi",
+   "B": "α0 = 45° — nurning yarmi qaytadi",
+   "C": "sin α0 = 1, ya’ni α0 = 90° — to‘liq ichki qaytish kuzatilmaydi",
+   "D": "α0 = 60° — qiya nurlar to‘liq qaytadi",
+   "kalit": "C",
+   "izoh": "sin α0 = n2/n1 = 1, α0 = 90°. Ko‘rsatkichlar teng bo‘lsa nur sinmaydi, to‘liq qaytish ham bo‘lmaydi.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(1))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shaffof muhitdan vakuumga chiqishdagi chegaraviy burchak sinusi 0,75 ga teng. Shu muhitda yorug‘lik tezligini toping. c = 3·10⁸ m/s.",
+   "A": "1,33·10⁸ m/s",
+   "B": "4·10⁸ m/s",
+   "C": "2,25·10⁸ m/s",
+   "D": "1,98·10⁸ m/s",
+   "kalit": "C",
+   "izoh": "v = c/n = c·sin α0 = 3·10⁸·0,75 = 2,25·10⁸ m/s. 4·10⁸ m/s c dan katta — bo‘lishi mumkin emas.",
+   "manba_bet": "678",
+   "tekshiruv": "3e8*0.75"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nurning shaffof muhitdan havoga o‘tishidagi sinish burchagi β ning tushish burchagi α ga bog‘liqligi berilgan. Nur shu muhitdan chegaraga 40° tushish burchagi ostida tushsa, u bilan nima bo‘ladi?",
+   "A": "Sinib havoga chiqadi, sinish burchagi taxminan 80° bo‘ladi",
+   "B": "To‘liq ichki qaytadi, chunki 40° chegaraviy 30° dan katta",
+   "C": "Chegara bo‘ylab sirpanib ketadi",
+   "D": "Sinmasdan, 40° burchak ostida o‘tadi",
+   "kalit": "B",
+   "izoh": "Grafikda β = 90° ga α0 = 30° da yetadi. 40° > 30° bo‘lgani uchun singan nur yo‘q — to‘liq ichki qaytish.",
+   "manba_bet": "680",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "β, °",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 90,
+    "qadam_x": 10,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        20.3
+       ],
+       [
+        20,
+        43.2
+       ],
+       [
+        25,
+        57.7
+       ],
+       [
+        30,
+        90
+       ]
+      ],
+      "nom": "β(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch moddadan havoga chiqishdagi chegaraviy burchaklar berilgan. Qaysi moddada yorug‘lik eng sekin tarqaladi?",
+   "A": "2-moddada",
+   "B": "Uchalasida bir xil tezlikda",
+   "C": "1-moddada",
+   "D": "3-moddada",
+   "kalit": "D",
+   "izoh": "sin α0 = 1/n = v/c, ya’ni v = c·sin α0. Chegaraviy burchak eng kichik bo‘lgan 3-moddada tezlik ham eng kichik.",
+   "manba_bet": "679",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Modda",
+     "α0"
+    ],
+    "qatorlar": [
+     [
+      "1-modda",
+      "48,6°"
+     ],
+     [
+      "2-modda",
+      "41,8°"
+     ],
+     [
+      "3-modda",
+      "24,4°"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Suv ostidagi chiroq chuqurroqqa tushirilsa, sirtdagi yorug‘ doira radiusi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi — radius faqat n ga bog‘liq",
+   "B": "Avval ortadi, keyin kamayadi",
+   "C": "Kamayadi — radius chuqurlikka teskari proporsional",
+   "D": "Ortadi — radius chuqurlikka to‘g‘ri proporsional",
+   "kalit": "D",
+   "izoh": "R = H tg α0, α0 esa faqat suvning n iga bog‘liq. Demak H ortsa, R ham shuncha marta ortadi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 1,25 bo‘lgan suyuqlikda 3 m chuqurlikda nuqtaviy manba bor. Nurlar sirtdan qanday radiusli doira orqali chiqadi?",
+   "A": "5 m",
+   "B": "2,25 m",
+   "C": "2,4 m",
+   "D": "4 m",
+   "kalit": "D",
+   "izoh": "sin α0 = 0,8, cos α0 = 0,6, tg α0 = 4/3; R = H tg α0 = 4 m. 2,25 m — ctg α0 bilan, 2,4 m — sin α0 bilan hisoblangan.",
+   "manba_bet": "679",
+   "tekshiruv": "3*tan(asin(0.8))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Shisha (n = 1,5) ichidagi nur shisha sirti bilan 50° burchak hosil qilib, shisha–havo chegarasiga tushdi. Nur bilan nima bo‘ladi?",
+   "A": "Havoga chiqadi, chunki tushish burchagi 40° chegaraviy 41,8° dan kichik",
+   "B": "Normal bo‘ylab sinmasdan chiqadi",
+   "C": "Chegara bo‘ylab sirpanib ketadi",
+   "D": "To‘liq qaytadi, chunki 50° chegaraviy 41,8° dan katta",
+   "kalit": "A",
+   "izoh": "Tushish burchagi normaldan o‘lchanadi: α = 90° − 50° = 40° < 41,8°. 50° ni tushish burchagi deb olish — «Adashmang» bandidagi xato.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Suv (n = 4/3) ichidagi nur suv sirti bilan 30° burchak hosil qilib, sirtga tushdi. Nur bilan nima bo‘ladi?",
+   "A": "Havoga 30° sinish burchagi bilan chiqadi",
+   "B": "To‘liq ichki qaytadi, chunki tushish burchagi 60° chegaraviy 48,6° dan katta",
+   "C": "Chegara bo‘ylab sirpanib ketadi",
+   "D": "Havoga chiqadi, chunki 30° chegaraviy 48,6° dan kichik",
+   "kalit": "B",
+   "izoh": "α = 90° − 30° = 60° > 48,6°, shuning uchun nur to‘liq qaytadi. 30° — sirt bilan burchak, uni tushish burchagi deb olish xato.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shaffof muhitdan havoga chiqishdagi chegaraviy burchak 45°. Vakuumda to‘lqin uzunligi 600 nm bo‘lgan nurning shu muhitdagi to‘lqin uzunligini toping.",
+   "A": "600 nm",
+   "B": "849 nm",
+   "C": "300 nm",
+   "D": "424 nm",
+   "kalit": "D",
+   "izoh": "n = 1/sin 45° = √2, λ = λ0/n = 600/1,41 ≈ 424 nm. 849 nm — n ga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "678",
+   "tekshiruv": "600*sin(radians(45))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suyuqlikda yorug‘lik tezligi 2,25·10⁸ m/s. Shu suyuqlikdan havoga chiqishdagi chegaraviy burchakni toping. c = 3·10⁸ m/s.",
+   "A": "41,4°",
+   "B": "36,9°",
+   "C": "48,6°",
+   "D": "53,1°",
+   "kalit": "C",
+   "izoh": "sin α0 = v/c = 0,75, α0 ≈ 48,6°. 41,4° — kosinusi 0,75 bo‘lgan burchak.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(2.25/3))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Teng yonli to‘g‘ri burchakli shisha prizmaning katet yog‘iga nur tik tushib, gipotenuza yog‘iga yetadi. Nur gipotenuza yog‘ida to‘liq qaytishi uchun shishaning sindirish ko‘rsatkichi kamida qancha bo‘lishi kerak?",
+   "A": "1,41",
+   "B": "1,5",
+   "C": "2",
+   "D": "1,15",
+   "kalit": "A",
+   "izoh": "Gipotenuzaga tushish burchagi 45°, shart: sin 45° ≥ 1/n, ya’ni n ≥ √2 ≈ 1,41. 2 — sin 30° bilan adashtirish.",
+   "manba_bet": "681",
+   "tekshiruv": "sqrt(2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 5/3 bo‘lgan suyuqlikda 0,6 m chuqurlikda nuqtaviy manba bor. Nur chiqadigan doiraning diametri qancha?",
+   "A": "1,6 m",
+   "B": "0,9 m",
+   "C": "0,8 m",
+   "D": "0,45 m",
+   "kalit": "B",
+   "izoh": "sin α0 = 0,6, tg α0 = 0,75; R = 0,6·0,75 = 0,45 m, diametr 0,9 m. 0,45 m — radiusning o‘zi.",
+   "manba_bet": "679",
+   "tekshiruv": "2*0.6*tan(asin(0.6))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suyuqlikda 1 m chuqurlikdagi manba nurlari sirtdan radiusi 1 m bo‘lgan doira orqali chiqadi. Suyuqlikning sindirish ko‘rsatkichini toping.",
+   "A": "1,73",
+   "B": "1",
+   "C": "2",
+   "D": "1,41",
+   "kalit": "D",
+   "izoh": "tg α0 = R/H = 1, α0 = 45°, n = 1/sin 45° ≈ 1,41. 1 — tg α0 ni n deb olish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "1/sin(atan(1))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nurning shaffof muhitdan havoga o‘tishidagi sin β ning sin α ga bog‘liqligi berilgan. Shu muhitda yorug‘lik tezligini toping. c = 3·10⁸ m/s.",
+   "A": "1,6·10⁸ m/s",
+   "B": "4,8·10⁸ m/s",
+   "C": "2,25·10⁸ m/s",
+   "D": "1,875·10⁸ m/s",
+   "kalit": "D",
+   "izoh": "sin β/sin α = n = 1,6 (grafik sin α = 0,625 da tugaydi — chegaraviy burchak). v = c/n = 1,875·10⁸ m/s.",
+   "manba_bet": "678",
+   "tekshiruv": "3e8/1.6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "sin α",
+    "y": "sin β",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 0.125,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        0.4
+       ],
+       [
+        0.5,
+        0.8
+       ],
+       [
+        0.625,
+        1
+       ]
+      ],
+      "nom": "sin β(sin α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shisha (n = 1,5) va suv (n = 4/3) chegarasida to‘liq ichki qaytishning chegaraviy burchagini toping.",
+   "A": "62,7°",
+   "B": "41,8°",
+   "C": "48,6°",
+   "D": "27,3°",
+   "kalit": "A",
+   "izoh": "sin α0 = (4/3)/1,5 ≈ 0,889, α0 ≈ 62,7°. 41,8° va 48,6° — shisha va suvdan havoga chiqishdagi burchaklar.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin((4/3)/1.5))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur birinchi muhitdan ikkinchisiga o‘tganda chegaraviy burchak 30°. Birinchi muhitda yorug‘lik tezligi 1,2·10⁸ m/s bo‘lsa, ikkinchi muhitdagi tezlikni toping.",
+   "A": "2,4·10⁸ m/s",
+   "B": "0,6·10⁸ m/s",
+   "C": "1,04·10⁸ m/s",
+   "D": "1,39·10⁸ m/s",
+   "kalit": "A",
+   "izoh": "sin α0 = n2/n1 = v1/v2, v2 = v1/sin 30° = 2,4·10⁸ m/s. 0,6·10⁸ m/s — sinusga ko‘paytirish xatosi (siyrak muhitda tezlik katta bo‘lishi kerak).",
+   "manba_bet": "678",
+   "tekshiruv": "1.2e8/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Teng yonli to‘g‘ri burchakli shisha prizmaning (n = 1,5) katet yog‘iga nur tik tushadi. Prizmadan chiqqan nur dastlabki yo‘nalishiga nisbatan qancha burchakka buriladi?",
+   "A": "45°",
+   "B": "180°",
+   "C": "90°",
+   "D": "0°",
+   "kalit": "C",
+   "izoh": "Nur gipotenuzaga 45° > 41,8° tushib, to‘liq qaytadi va ikkinchi katetdan tik chiqadi — yo‘nalish 90° ga buriladi.",
+   "manba_bet": "681",
+   "tekshiruv": "180-2*45"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suv (n = 4/3) tubidagi chiroq nurlari sirtdan radiusi 3 m bo‘lgan doira orqali chiqadi. Suvning chuqurligini toping.",
+   "A": "2,65 m",
+   "B": "4 m",
+   "C": "2,25 m",
+   "D": "3,4 m",
+   "kalit": "A",
+   "izoh": "tg α0 = tg 48,6° ≈ 1,134, H = R/tg α0 ≈ 2,65 m. 3,4 m — tangensga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "679",
+   "tekshiruv": "3/tan(asin(0.75))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda suyuqlikdagi nuqtaviy manba nurlari chiqadigan doira radiusi R ning manba chuqurligi H ga bog‘liqligi berilgan. Suyuqlikning sindirish ko‘rsatkichini toping.",
+   "A": "0,75",
+   "B": "1,25",
+   "C": "1,67",
+   "D": "1,33",
+   "kalit": "C",
+   "izoh": "tg α0 = R/H = 0,75, demak sin α0 = 0,6 va n = 1/0,6 ≈ 1,67. 1,33 — 1/tg α0 ni n deb olish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "1/sin(atan(0.75))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "H, m",
+    "y": "R, m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        1.5
+       ],
+       [
+        4,
+        3
+       ]
+      ],
+      "nom": "R(H)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda nurning shishadan havoga o‘tishidagi tushish va sinish burchaklari berilgan. Shishaning sindirish ko‘rsatkichini toping.",
+   "A": "0,67",
+   "B": "1,33",
+   "C": "1,8",
+   "D": "1,5",
+   "kalit": "D",
+   "izoh": "n = sin β/sin α = sin 48,6°/sin 30° = 0,75/0,5 = 1,5. 0,67 — nisbatni teskari olish xatosi; 45° da to‘liq qaytish ham α0 ≈ 41,8° ga mos.",
+   "manba_bet": "680",
+   "tekshiruv": "sin(radians(48.6))/sin(radians(30))",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "α",
+     "20°",
+     "30°",
+     "40°",
+     "45°"
+    ],
+    "qatorlar": [
+     [
+      "β",
+      "30,9°",
+      "48,6°",
+      "74,6°",
+      "singan nur yo‘q"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nurning vakuumdagi to‘lqin uzunligi 600 nm, shaffof muhitdagi to‘lqin uzunligi 450 nm. Shu muhitdan vakuumga chiqishdagi chegaraviy burchakni toping.",
+   "A": "53,1°",
+   "B": "48,6°",
+   "C": "41,4°",
+   "D": "36,9°",
+   "kalit": "B",
+   "izoh": "n = λ0/λ = 4/3, sin α0 = 1/n = 0,75, α0 ≈ 48,6°. 41,4° — kosinusni sinus bilan adashtirish.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(450/600))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nur tolasi egilganda ham yorug‘lik undan tashqariga chiqib ketmasligi uchun qaysi shart bajarilishi kerak?",
+   "A": "Tola tashqi muhitga nisbatan optik siyrakroq bo‘lishi",
+   "B": "Nurning tola devoriga tushish burchagi chegaraviy burchakdan katta bo‘lib qolishi",
+   "C": "Nur tola devoriga normal bo‘ylab tushishi",
+   "D": "Nurning tola devoriga tushish burchagi chegaraviy burchakdan kichik bo‘lishi",
+   "kalit": "B",
+   "izoh": "Nur devordan to‘liq qaytishi uchun α > α0 va tola tashqi muhitdan optik zichroq bo‘lishi kerak. Tik tushgan nur esa sinib chiqib ketadi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur sindirish ko‘rsatkichi 2,4 bo‘lgan olmosdan suvga (n = 4/3) o‘tmoqda. Chegaraviy burchakni toping.",
+   "A": "48,6°",
+   "B": "56,3°",
+   "C": "33,7°",
+   "D": "24,6°",
+   "kalit": "C",
+   "izoh": "sin α0 = (4/3)/2,4 ≈ 0,556, α0 ≈ 33,7°. 24,6° — olmosdan havoga chiqishdagi burchak.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin((4/3)/2.4))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki suyuqlikdan havoga chiqishdagi chegaraviy burchaklar 45° va 60°. Qaysi suyuqlikda yorug‘lik tezroq tarqaladi va necha marta?",
+   "A": "Chegaraviy burchagi 45° bo‘lganida, 1,22 marta",
+   "B": "Chegaraviy burchagi 60° bo‘lganida, 1,22 marta",
+   "C": "Chegaraviy burchagi 60° bo‘lganida, 1,33 marta",
+   "D": "Chegaraviy burchagi 45° bo‘lganida, 1,33 marta",
+   "kalit": "B",
+   "izoh": "v = c·sin α0, demak v2/v1 = sin 60°/sin 45° ≈ 1,22. 1,33 — burchaklarning o‘zini bo‘lish (60/45) xatosi.",
+   "manba_bet": "678",
+   "tekshiruv": "sin(radians(60))/sin(radians(45))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Shisha (n = 1,5) ichidagi nur shisha–suv (n = 4/3) chegarasiga 60° tushish burchagi ostida tushdi. Nur bilan nima bo‘ladi?",
+   "A": "Shisha–suv chegarasi bo‘ylab sirpanib ketadi",
+   "B": "To‘liq qaytadi, chunki 60° suv–havo uchun 48,6° dan katta",
+   "C": "Sinib suvga o‘tadi, chunki 60° chegaraviy 62,7° dan kichik",
+   "D": "To‘liq qaytadi, chunki 60° shisha–havo uchun 41,8° dan katta",
+   "kalit": "C",
+   "izoh": "Shisha–suv uchun sin α0 = (4/3)/1,5 ≈ 0,889, α0 ≈ 62,7°. 60° < 62,7°, shuning uchun nur suvga o‘tadi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 1,25 bo‘lgan suyuqlikda 4 m chuqurlikda nuqtaviy manba bor. Sirtdagi yorug‘ doiraning yuzasini toping.",
+   "A": "28,3 m²",
+   "B": "28,4 m²",
+   "C": "89,4 m²",
+   "D": "50,3 m²",
+   "kalit": "C",
+   "izoh": "sin α0 = 0,8, tg α0 = 4/3, R = 16/3 m; S = πR² ≈ 89,4 m². 28,4 m² — R² o‘rniga 2πR olish, 50,3 m² — R = H deb olish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "pi*(4*4/3)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Birinchi muhitdan havoga chiqishdagi chegaraviy burchak 30°, ikkinchi muhitdan havoga chiqishdagi chegaraviy burchak 45°. Nur birinchi muhitdan ikkinchisiga o‘tishidagi chegaraviy burchakni toping.",
+   "A": "75°",
+   "B": "45°",
+   "C": "15°",
+   "D": "30°",
+   "kalit": "B",
+   "izoh": "n1 = 1/sin 30° = 2, n2 = 1/sin 45° = √2; sin α0 = n2/n1 = √2/2, α0 = 45°. 15° — burchaklar ayirmasi, bu xato usul.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(0.5/sin(radians(45))))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Teng yonli to‘g‘ri burchakli shisha prizmaning (n = 1,5) gipotenuza yog‘iga nur tik tushadi. Nur prizmadan chiqqanda dastlabki yo‘nalishiga nisbatan qancha burchakka buriladi?",
+   "A": "180°",
+   "B": "90°",
+   "C": "45°",
+   "D": "0°",
+   "kalit": "A",
+   "izoh": "Nur ikki katet yog‘iga navbat bilan 45° > 41,8° tushib, ikki marta to‘liq qaytadi va gipotenuzadan teskari yo‘nalishda chiqadi.",
+   "manba_bet": "681",
+   "tekshiruv": "180"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Suv ostidagi baliq suv sirtidan yuqoridagi butun manzarani uchi ko‘zida bo‘lgan konus ichida ko‘radi. Suv uchun n = 4/3 bo‘lsa, konus uchidagi burchak qancha?",
+   "A": "131,4°",
+   "B": "82,8°",
+   "C": "97,2°",
+   "D": "48,6°",
+   "kalit": "C",
+   "izoh": "Havodan sirtga deyarli 90° ostida tushgan nur suvda α0 = 48,6° bilan sinadi, shuning uchun konus burchagi 2α0 ≈ 97,2°. 48,6° — konusning yarim burchagi.",
+   "manba_bet": "679",
+   "tekshiruv": "2*degrees(asin(0.75))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Suvda (n = 4/3) 1,2 m chuqurlikda chiroq bor. Chiroq tepasidagi suv sirtiga uni yuqoridan butunlay berkitish uchun qanday eng kichik radiusli xira disk qo‘yish kerak?",
+   "A": "1,36 m",
+   "B": "1,8 m",
+   "C": "1,06 m",
+   "D": "0,9 m",
+   "kalit": "A",
+   "izoh": "Disk nur chiqadigan doirani to‘liq yopishi kerak: R = H tg α0 = 1,2·1,134 ≈ 1,36 m. 1,06 m — ctg α0 bilan, 0,9 m — 1,2·sin α0.",
+   "manba_bet": "679",
+   "tekshiruv": "1.2*tan(asin(0.75))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Sindirish ko‘rsatkichi 1,25 bo‘lgan suyuqlikda manba tekis botmoqda. Grafikda sirtdagi yorug‘ doira radiusining vaqtga bog‘liqligi berilgan. Manba qanday tezlik bilan botmoqda?",
+   "A": "0,5 m/s",
+   "B": "0,3 m/s",
+   "C": "0,4 m/s",
+   "D": "0,53 m/s",
+   "kalit": "B",
+   "izoh": "R = H tg α0, tg α0 = 4/3. Radius tezligi 4/10 = 0,4 m/s, chuqurlik tezligi 0,4·3/4 = 0,3 m/s. 0,4 m/s — radius tezligining o‘zi.",
+   "manba_bet": "679",
+   "tekshiruv": "0.4*3/4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "R, m",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        10,
+        5
+       ]
+      ],
+      "nom": "R(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda suyuqlikdagi nuqtaviy manba chuqurligi H va sirtdan nur chiqadigan doira radiusi R berilgan. Suyuqlikning sindirish ko‘rsatkichini toping.",
+   "A": "1,33",
+   "B": "1,67",
+   "C": "0,8",
+   "D": "1,25",
+   "kalit": "D",
+   "izoh": "tg α0 = R/H = 4/3, sin α0 = 0,8, n = 1/0,8 = 1,25. 1,33 — tg α0 ni n deb olish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "1/sin(atan(4/3))",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "H, m",
+     "1,5",
+     "3",
+     "4,5"
+    ],
+    "qatorlar": [
+     [
+      "R, m",
+      "2",
+      "4",
+      "6"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Shisha ichidagi oq yorug‘lik dastasining shisha–havo chegarasiga tushish burchagi asta oshirilmoqda. Qaysi rangli nur birinchi bo‘lib to‘liq qaytadi?",
+   "A": "Qizil, chunki uning uchun n eng katta va α0 eng kichik",
+   "B": "Qizil, chunki u shishada eng tez tarqaladi",
+   "C": "Barcha ranglar bir vaqtda, chunki α0 rangga bog‘liq emas",
+   "D": "Binafsha, chunki uning uchun n eng katta va α0 eng kichik",
+   "kalit": "D",
+   "izoh": "Shaffof muhitda binafsha nur eng sekin, ya’ni uning n i eng katta. sin α0 = 1/n bo‘lgani uchun binafsha nurning chegaraviy burchagi eng kichik.",
+   "manba_bet": "712–713",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Havoda nurni 90° ga buradigan teng yonli to‘g‘ri burchakli shisha prizma (n = 1,5) suvga (n = 4/3) botirildi. Katet yog‘iga tik tushgan nur gipotenuza yog‘ida qanday bo‘ladi?",
+   "A": "To‘liq qaytadi, chunki suv havodan zichroq",
+   "B": "Gipotenuza bo‘ylab sirpanib ketadi",
+   "C": "Sinib suvga chiqadi, chunki 45° chegaraviy 62,7° dan kichik",
+   "D": "Avvalgidek to‘liq qaytadi, chunki 45° chegaraviy 41,8° dan katta",
+   "kalit": "C",
+   "izoh": "Shisha–suv chegarasida sin α0 = (4/3)/1,5 ≈ 0,889, α0 ≈ 62,7°. 45° < 62,7°, shuning uchun to‘liq qaytish yo‘qoladi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Teng yonli to‘g‘ri burchakli prizma sindirish ko‘rsatkichi 1,2 bo‘lgan suyuqlikka botirilgan. Katet yog‘iga tik tushgan nur gipotenuza yog‘ida to‘liq qaytishi uchun prizma moddasining sindirish ko‘rsatkichi kamida qancha bo‘lishi kerak?",
+   "A": "0,85",
+   "B": "1,41",
+   "C": "1,70",
+   "D": "1,2",
+   "kalit": "C",
+   "izoh": "Shart: sin 45° ≥ n2/n1, ya’ni n1 ≥ 1,2·√2 ≈ 1,70. 1,41 — havodagi prizma uchun javob.",
+   "manba_bet": "679",
+   "tekshiruv": "1.2*sqrt(2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Suvdan havoga chiqishdagi chegaraviy burchak 48,6°, shishadan havoga — 41,8°, olmosdan havoga — 24,6°. Nur olmosdan shishaga o‘tishidagi chegaraviy burchakni toping.",
+   "A": "17,2°",
+   "B": "33,7°",
+   "C": "62,7°",
+   "D": "38,7°",
+   "kalit": "D",
+   "izoh": "sin α0 = n2/n1 = sin 24,6°/sin 41,8° ≈ 0,416/0,667 ≈ 0,625, α0 ≈ 38,7°. 17,2° — burchaklar ayirmasi; 33,7° — olmosdan suvga o‘tish.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(sin(radians(24.6))/sin(radians(41.8))))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Shisha (n = 1,5) ichidagi nur shisha sirti bilan 60° burchak hosil qilib, havoga chiqdi. Singan nur shisha sirti bilan qanday burchak hosil qiladi?",
+   "A": "48,6°",
+   "B": "60°",
+   "C": "19,5°",
+   "D": "41,4°",
+   "kalit": "D",
+   "izoh": "α = 90° − 60° = 30°, sin β = 1,5·0,5 = 0,75, β ≈ 48,6°; singan nur sirt bilan 90° − 48,6° ≈ 41,4° hosil qiladi. 48,6° — normal bilan burchak.",
+   "manba_bet": "681",
+   "tekshiruv": "90-degrees(asin(1.5*0.5))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nurning shaffof muhitdan havoga o‘tishidagi sinish burchagi β ning tushish burchagi α ga bog‘liqligi berilgan. Shu muhitda yorug‘lik tezligini toping. c = 3·10⁸ m/s.",
+   "A": "2,25·10⁸ m/s",
+   "B": "1,98·10⁸ m/s",
+   "C": "4·10⁸ m/s",
+   "D": "1,5·10⁸ m/s",
+   "kalit": "A",
+   "izoh": "β = 90° bo‘ladigan α0 ≈ 48,6°, sin α0 = 0,75. v = c·sin α0 = 2,25·10⁸ m/s. 1,98·10⁸ m/s — kosinus bilan hisoblangan.",
+   "manba_bet": "680",
+   "tekshiruv": "3e8*sin(radians(48.6))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "β, °",
+    "x_min": 0,
+    "x_max": 50,
+    "y_min": 0,
+    "y_max": 90,
+    "qadam_x": 10,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        13.4
+       ],
+       [
+        20,
+        27.1
+       ],
+       [
+        30,
+        41.8
+       ],
+       [
+        40,
+        59.0
+       ],
+       [
+        45,
+        70.5
+       ],
+       [
+        48.6,
+        90
+       ]
+      ],
+      "nom": "β(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur birinchi suyuqlikdan havoga chiqishdagi chegaraviy burchak 30°, ikkinchi suyuqlikdan — 53° (sin 53° = 0,8). Ikkinchi suyuqlikdagi yorug‘lik tezligi birinchisidagidan necha marta katta?",
+   "A": "1,77 marta",
+   "B": "1,6 marta",
+   "C": "0,625 marta",
+   "D": "1,25 marta",
+   "kalit": "B",
+   "izoh": "v = c·sin α0, demak v2/v1 = 0,8/0,5 = 1,6. 1,77 — burchaklarni bevosita bo‘lish (53/30) xatosi.",
+   "manba_bet": "678",
+   "tekshiruv": "0.8/0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Havodagi egilgan shisha tola (n = 1,5) suvga (n = 4/3) botirildi. Tola egilgan joylarda yorug‘likning tashqariga chiqib ketish ehtimoli qanday o‘zgaradi va nega?",
+   "A": "O‘zgarmaydi, chunki α0 faqat shishaga bog‘liq",
+   "B": "Ortadi, chunki chegaraviy burchak 41,8° dan 62,7° gacha ortadi",
+   "C": "Kamayadi, chunki chegaraviy burchak 41,8° dan 27,3° gacha kamayadi",
+   "D": "Kamayadi, chunki suv yorug‘likni qaytaradi",
+   "kalit": "B",
+   "izoh": "sin α0 = n2/n1 ortadi: shisha–suv uchun α0 ≈ 62,7°. To‘liq qaytish uchun kattaroq tushish burchagi kerak, shuning uchun ko‘proq nur chiqib ketadi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Suv (n = 4/3) sirtida radiusi 1,5 m bo‘lgan xira disk suzib yuribdi. Disk markazi ostidagi chiroq qanday chuqurlikdan sayozroqda bo‘lsa, uning nuri suvdan havoga chiqmaydi?",
+   "A": "1,13 m",
+   "B": "2 m",
+   "C": "1,32 m",
+   "D": "1,7 m",
+   "kalit": "C",
+   "izoh": "Disk yorug‘ doirani yopishi uchun H tg α0 ≤ 1,5 m, ya’ni H ≤ 1,5/1,134 ≈ 1,32 m. 1,7 m — tangensga ko‘paytirish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "1.5/tan(asin(0.75))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur birinchi muhitdan ikkinchisiga o‘tganda to‘lqin uzunligi 500 nm dan 625 nm ga ortdi. Shu ikki muhit chegarasidagi chegaraviy burchakni toping.",
+   "A": "53,1°",
+   "B": "38,7°",
+   "C": "36,9°",
+   "D": "51,3°",
+   "kalit": "A",
+   "izoh": "λ1/λ2 = v1/v2 = n2/n1 = 0,8, sin α0 = 0,8, α0 ≈ 53,1°. 38,7° — nisbat teskari olib, arcsin(0,625) hisoblangan.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(500/625))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki muhitdan havoga o‘tishdagi sin β ning sin α ga bog‘liqligi berilgan. Qaysi muhitdan havoga chiqishda chegaraviy burchak katta va u nechaga teng?",
+   "A": "2-muhitda, 30°",
+   "B": "1-muhitda, 53,1°",
+   "C": "1-muhitda, 38,7°",
+   "D": "2-muhitda, 53,1°",
+   "kalit": "B",
+   "izoh": "1-chiziq sin α = 0,8 da sin β = 1 ga yetadi: α0 = arcsin 0,8 ≈ 53,1°. 2-muhitda α0 = 30° — kichikroq. 38,7° — arcsin(1/1,6), qiyalikni noto‘g‘ri o‘qish.",
+   "manba_bet": "680",
+   "tekshiruv": "degrees(asin(0.8))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "sin α",
+    "y": "sin β",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 0.1,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.4,
+        0.5
+       ],
+       [
+        0.8,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        0.5
+       ],
+       [
+        0.5,
+        1
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Havodan yassi parallel shisha plastinkaga (n = 1,5) tushgan nur pastki sirtda nega hech qachon to‘liq qaytmaydi?",
+   "A": "Shishaning qalinligi to‘liq qaytish uchun yetarli emas",
+   "B": "Pastki sirtda nur shishadan havoga emas, havodan shishaga o‘tadi",
+   "C": "Pastki sirtga nur doim normal bo‘ylab tushadi",
+   "D": "Pastki sirtga tushish burchagi yuqoridagi sinish burchagiga teng va u 41,8° dan oshmaydi",
+   "kalit": "D",
+   "izoh": "Havodan shishaga α = 90° da ham β = 41,8° = α0. Sirtlar parallel, shuning uchun pastki sirtga tushish burchagi β ≤ α0 va nur chiqib ketadi.",
+   "manba_bet": "680",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil chuqurlikdagi ikki chiroqdan biri suvda (n = 4/3), ikkinchisi sindirish ko‘rsatkichi 1,47 bo‘lgan glitserinda. Qaysi suyuqlik sirtidagi yorug‘ doira radiusi katta va necha marta?",
+   "A": "Suvdagi, 1,22 marta",
+   "B": "Glitserindagi, 1,22 marta",
+   "C": "Glitserindagi, 1,1 marta",
+   "D": "Suvdagi, 1,1 marta",
+   "kalit": "A",
+   "izoh": "R = H tg α0: suvda tg 48,6° ≈ 1,134, glitserinda tg 42,9° ≈ 0,928; nisbat ≈ 1,22. 1,1 — n lar nisbati (1,47/1,33), bu xato.",
+   "manba_bet": "679",
+   "tekshiruv": "tan(asin(0.75))/tan(asin(1/1.47))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shisha plastinka (n = 1,5) ustida suv qatlami (n = 4/3), uning ustida havo bor; chegaralar parallel. Shisha ichidagi nur shisha–suv chegarasiga 45° ostida tushdi. Nur qayerda to‘liq qaytadi?",
+   "A": "Ikkala chegarada ham",
+   "B": "Shisha–suv chegarasida",
+   "C": "Suv–havo chegarasida",
+   "D": "Hech qayerda qaytmay, havoga chiqadi",
+   "kalit": "C",
+   "izoh": "n sin α saqlanadi: 1,5·sin 45° ≈ 1,06. Shisha–suv chegarasida α0 = 62,7° > 45° — nur suvga o‘tadi; suv–havo chegarasida 1,06 > 1 — sin β > 1 bo‘lgani uchun to‘liq qaytadi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Suvda (n = 4/3) 0,9 m chuqurlikda chiroq bor, suv ustida qalinligi 0,1 m bo‘lgan shisha qatlami (n = 1,5) yotibdi. Nurlar shishaning yuqori sirtidan qanday radiusli doira orqali havoga chiqadi?",
+   "A": "1,11 m",
+   "B": "1,02 m",
+   "C": "1,13 m",
+   "D": "0,98 m",
+   "kalit": "A",
+   "izoh": "n sin α = 1 sharti ikkala qatlamga tegishli: suvda tg 48,6° ≈ 1,134, shishada tg 41,8° ≈ 0,894. R = 0,9·1,134 + 0,1·0,894 ≈ 1,11 m. 1,13 m — hammasini suv deb olish.",
+   "manba_bet": "679",
+   "tekshiruv": "0.9*tan(asin(0.75))+0.1*tan(asin(1/1.5))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Havoda turgan to‘g‘ri shisha tolaning (n = 1,5) yassi uchiga nur tushadi. Tushish burchagi qanday bo‘lsa, tolaga kirgan nur yon devorda to‘liq qaytadi?",
+   "A": "Faqat 41,8° dan kichik burchaklarda",
+   "B": "Faqat 41,8° dan katta burchaklarda",
+   "C": "Istalgan tushish burchagida",
+   "D": "Faqat 48,2° dan kichik burchaklarda",
+   "kalit": "C",
+   "izoh": "Uchida sin β ≤ 1/1,5, yon devorga tushish burchagi 90° − β ≥ 48,2° > 41,8°. Demak 90° gacha har qanday tushish burchagida nur to‘liq qaytadi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi to‘g‘ri tolaning yassi uchiga istalgan burchak ostida tushgan nur yon devorda to‘liq qaytishi uchun tola moddasining sindirish ko‘rsatkichi kamida qancha bo‘lishi kerak?",
+   "A": "2",
+   "B": "1,41",
+   "C": "1,5",
+   "D": "1,15",
+   "kalit": "B",
+   "izoh": "Sirpanuvchi nur uchun sin β = 1/n, yon devorda sin(90° − β) = cos β ≥ 1/n. Bundan 1 − 1/n² ≥ 1/n², n ≥ √2 ≈ 1,41.",
+   "manba_bet": "679",
+   "tekshiruv": "sqrt(2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi teng yonli to‘g‘ri burchakli shisha prizmaning (n = 1,5) katet yog‘iga nur tik emas, gipotenuzaga tushish burchagi kichrayadigan tomonga og‘ib tushadi. Nur gipotenuzada hali to‘liq qaytishi uchun katetga tushish burchagi ko‘pi bilan qancha?",
+   "A": "45°",
+   "B": "3,2°",
+   "C": "41,8°",
+   "D": "4,8°",
+   "kalit": "D",
+   "izoh": "Gipotenuzaga tushish burchagi 45° − β ≥ 41,8°, ya’ni β ≤ 3,2°. Katetda sin α = 1,5·sin 3,2° ≈ 0,083, α ≈ 4,8°. 3,2° — prizma ichidagi burchak.",
+   "manba_bet": "681",
+   "tekshiruv": "degrees(asin(1.5*sin(radians(45-degrees(asin(1/1.5))))))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Shisha uchun qizil nurda n = 1,51, binafsha nurda n = 1,53. Oq nur dastasi shisha ichidan shisha–havo chegarasiga 41° tushish burchagi ostida tushdi. Nima kuzatiladi?",
+   "A": "Ikkala nur ham to‘liq qaytadi",
+   "B": "Binafsha nur to‘liq qaytadi, qizil nur havoga chiqadi",
+   "C": "Qizil nur to‘liq qaytadi, binafsha nur havoga chiqadi",
+   "D": "Ikkala nur ham havoga chiqadi",
+   "kalit": "B",
+   "izoh": "Qizil uchun α0 = arcsin(1/1,51) ≈ 41,5°, binafsha uchun arcsin(1/1,53) ≈ 40,8°. 41° binafsha uchun chegaraviydan katta, qizil uchun kichik.",
+   "manba_bet": "712–713",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Suv (n = 4/3) tubidagi chiroq nurlari sirtdan radiusi 2,27 m bo‘lgan doira orqali chiqadi. Idish tubi tepadan tik qaralganda qanday chuqurlikda ko‘rinadi?",
+   "A": "2,67 m",
+   "B": "1,13 m",
+   "C": "2 m",
+   "D": "1,5 m",
+   "kalit": "D",
+   "izoh": "H = R/tg α0 = 2,27/1,134 ≈ 2 m, ko‘rinma chuqurlik h1 = H/n = 1,5 m. 2 m — haqiqiy chuqurlik, 2,67 m — n ga ko‘paytirish xatosi.",
+   "manba_bet": "680",
+   "tekshiruv": "2.268/tan(asin(0.75))*3/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Suv (n = 4/3) tubidagi chiroqdan sirtdagi yorug‘ doira radiusi 1,7 m. Suv bug‘lanib, sath 0,3 m pasaysa, doira radiusi qancha bo‘ladi?",
+   "A": "1,48 m",
+   "B": "1,36 m",
+   "C": "1,4 m",
+   "D": "1,3 m",
+   "kalit": "B",
+   "izoh": "R = H tg α0, shuning uchun ΔR = 0,3·tg 48,6° ≈ 0,34 m va R ≈ 1,36 m. 1,4 m — radiusdan sath o‘zgarishini to‘g‘ridan ayirish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "1.7-0.3*tan(asin(0.75))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nurning 1 va 2-muhitdan havoga o‘tishidagi sinish burchagi β ning tushish burchagi α ga bog‘liqligi berilgan. Nur 1-muhitdan 2-muhitga o‘tishidagi chegaraviy burchakni toping.",
+   "A": "41,8°",
+   "B": "48,6°",
+   "C": "30°",
+   "D": "18,6°",
+   "kalit": "A",
+   "izoh": "Grafikdan 1-muhitda α0 = 30° (n1 = 2), 2-muhitda α0 = 48,6° (n2 = 4/3). sin α0 = n2/n1 = 2/3, α0 ≈ 41,8°. 18,6° — burchaklar ayirmasi.",
+   "manba_bet": "680",
+   "tekshiruv": "degrees(asin((4/3)/2))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "β, °",
+    "x_min": 0,
+    "x_max": 50,
+    "y_min": 0,
+    "y_max": 90,
+    "qadam_x": 10,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        20.3
+       ],
+       [
+        20,
+        43.2
+       ],
+       [
+        25,
+        57.7
+       ],
+       [
+        30,
+        90
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        13.4
+       ],
+       [
+        20,
+        27.1
+       ],
+       [
+        30,
+        41.8
+       ],
+       [
+        40,
+        59.0
+       ],
+       [
+        48.6,
+        90
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Sindirish ko‘rsatkichlari: A — 1,8; B — 1,5; C — 1,33; D — 1,6. Nur A muhitdan boshqa muhit chegarasiga 60° tushish burchagi ostida tushadi. Qaysi muhitlarga o‘tishda nur to‘liq qaytadi?",
+   "A": "Faqat C muhitga",
+   "B": "Faqat D muhitga",
+   "C": "B, C va D muhitlarga",
+   "D": "B va C muhitlarga",
+   "kalit": "D",
+   "izoh": "To‘liq qaytish sharti: n2/1,8 < sin 60° ≈ 0,866, ya’ni n2 < 1,56. B (1,5) va C (1,33) mos keladi, D (1,6) uchun α0 ≈ 62,7° > 60°.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Sarobda sovuq va qizigan havo qatlamlarining sindirish ko‘rsatkichlari juda kam farq qiladi. Shunga qaramay to‘liq ichki qaytish ro‘y berishining sababi nima?",
+   "A": "Nur qizigan qatlamga deyarli tik — normalga yaqin burchak ostida tushadi",
+   "B": "Nur qizigan qatlamga deyarli yerga parallel — 90° ga yaqin burchak ostida tushadi",
+   "C": "Sarobda nur asfalt sirtidan ko‘zgudagi kabi qaytadi",
+   "D": "Qizigan havoning sindirish ko‘rsatkichi sovuq havonikidan katta",
+   "kalit": "B",
+   "izoh": "n2/n1 birga juda yaqin, demak α0 ham 90° ga juda yaqin. To‘liq qaytish faqat qatlamga sirpanib tushadigan nurlar uchun bo‘ladi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yerga yaqin qizigan havoning sindirish ko‘rsatkichi 1,000250, yuqoridagi sovuq havoniki 1,000300. Nur qizigan qatlam bilan qanday eng katta burchak hosil qilganda to‘liq qaytadi?",
+   "A": "0,0029°",
+   "B": "0,57°",
+   "C": "89,43°",
+   "D": "5,7°",
+   "kalit": "B",
+   "izoh": "sin α0 = 1,000250/1,000300 ≈ 0,99995, α0 ≈ 89,43°. Nur qatlam bilan 90° − 89,43° ≈ 0,57° dan kichik burchak hosil qilishi kerak. 89,43° — normal bilan burchak.",
+   "manba_bet": "679",
+   "tekshiruv": "90-degrees(asin(1.000250/1.000300))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 10 m bo‘lgan to‘g‘ri shisha tolada (n = 1,5) nur yon devorlarga aynan chegaraviy burchak ostida tushib boradi. Nur tolaning bir uchidan ikkinchisigacha qancha vaqtda yetadi? c = 3·10⁸ m/s.",
+   "A": "56 ns",
+   "B": "50 ns",
+   "C": "75 ns",
+   "D": "33 ns",
+   "kalit": "C",
+   "izoh": "Nur yo‘li L/sin α0 = 10·1,5 = 15 m, tezlik c/n = 2·10⁸ m/s, t = 75 ns. 50 ns — yo‘lni tola uzunligiga teng deb olish xatosi.",
+   "manba_bet": "681",
+   "tekshiruv": "10/(1/1.5)/(3e8/1.5)*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nur 1-muhitdan havoga chiqishdagi chegaraviy burchak 30°, 1-muhitdan 2-muhitga o‘tishdagi chegaraviy burchak 60°. 2-muhitning sindirish ko‘rsatkichini toping.",
+   "A": "1,73",
+   "B": "1,15",
+   "C": "1",
+   "D": "2,31",
+   "kalit": "A",
+   "izoh": "n1 = 1/sin 30° = 2, n2 = n1 sin 60° = 2·0,866 ≈ 1,73. 2,31 — sin 60° ga bo‘lish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "sin(radians(60))/sin(radians(30))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shisha tola (n = 1,5) to‘liq suvga (n = 4/3) botirilgan. Suvdan tolaning yassi uchiga tushgan nur yon devorda to‘liq qaytishi uchun tushish burchagi ko‘pi bilan qancha bo‘lishi kerak?",
+   "A": "62,7°",
+   "B": "43,4°",
+   "C": "31,0°",
+   "D": "27,3°",
+   "kalit": "C",
+   "izoh": "Yon devorda cos β ≥ (4/3)/1,5; uchida (4/3) sin α = 1,5 sin β. Bundan sin α ≤ √(1,5² − (4/3)²)/(4/3) ≈ 0,515, α ≈ 31,0°. 43,4° — nur havodan kiradi deb olish xatosi.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(sqrt(1.5**2-(4/3)**2)/(4/3)))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qirrasi 4 sm bo‘lgan shisha kub (n = 1,5) markazida nuqtaviy manba bor. Har bir yog‘da nur havoga chiqadigan doiraning radiusini toping.",
+   "A": "1,79 sm",
+   "B": "2,24 sm",
+   "C": "1,49 sm",
+   "D": "3,58 sm",
+   "kalit": "A",
+   "izoh": "Markazdan yoqqacha masofa 2 sm, R = 2·tg 41,8° ≈ 1,79 sm (yoq ichiga sig‘adi). 3,58 sm — diametr; 1,49 sm — 2·sin 41,8° dan.",
+   "manba_bet": "679",
+   "tekshiruv": "2*tan(asin(1/1.5))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Shisha (n = 1,6) ichidagi nur shisha–suyuqlik chegarasiga 50° tushganda to‘liq qaytadi, 45° tushganda esa suyuqlikka o‘tadi. Suyuqlikning sindirish ko‘rsatkichi qaysi bo‘lishi mumkin?",
+   "A": "1,2",
+   "B": "1,25",
+   "C": "1,1",
+   "D": "1,3",
+   "kalit": "A",
+   "izoh": "To‘liq qaytish sharti n2 < 1,6·sin 50° ≈ 1,23, o‘tish sharti n2 > 1,6·sin 45° ≈ 1,13. Bu oraliqqa faqat 1,2 kiradi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shisha prizma (n = 1,6) suvga (n = 4/3) botirilgan. Nur prizmaning bir yog‘iga tik tushadi. Ikkinchi yog‘dan suvga chiqmasligi uchun prizmaning sindiruvchi burchagi kamida qancha bo‘lishi kerak?",
+   "A": "38,7°",
+   "B": "33,6°",
+   "C": "48,6°",
+   "D": "56,4°",
+   "kalit": "D",
+   "izoh": "Tik kirgan nur ikkinchi yoqqa φ burchak ostida tushadi; shart sin φ ≥ (4/3)/1,6 ≈ 0,833, φ ≥ 56,4°. 38,7° — prizma havoda bo‘lgandagi javob.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin((4/3)/1.6))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Fikrlar: 1) sin α0 = n2/n1; 2) α0 ga yaqinlashganda singan nur xiralashadi; 3) havodan suvga 90° ga yaqin burchakda tushgan nur to‘liq qaytadi; 4) nur tolasida yorug‘lik egri yo‘l bo‘ylab uzatiladi. Qaysilari to‘g‘ri?",
+   "A": "1, 2 va 3",
+   "B": "2, 3 va 4",
+   "C": "1 va 3",
+   "D": "1, 2 va 4",
+   "kalit": "D",
+   "izoh": "3-fikr noto‘g‘ri: havodan suvga o‘tishda to‘liq ichki qaytish hech qachon ro‘y bermaydi. Qolgan uchta fikr qo‘llanmadagi qoidalarga mos.",
+   "manba_bet": "679–681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Suyuqlikdagi nuqtaviy manbadan sirtdagi yorug‘ doira haqida fikrlar: 1) radius manba chuqurligiga proporsional; 2) n kattaroq suyuqlikda radius kattaroq; 3) doira yuzasi chuqurlik kvadratiga proporsional; 4) manba ko‘tarilsa doira kichrayadi. Qaysilari to‘g‘ri?",
+   "A": "1, 2 va 3",
+   "B": "2 va 4",
+   "C": "1, 3 va 4",
+   "D": "1 va 2",
+   "kalit": "C",
+   "izoh": "R = H tg α0: R ∼ H, S = πR² ∼ H². n ortsa α0 kamayadi va radius kichrayadi, shuning uchun 2-fikr noto‘g‘ri.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  }
+ ]
+}

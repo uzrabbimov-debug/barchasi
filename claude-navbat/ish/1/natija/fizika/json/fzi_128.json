@@ -1,0 +1,1587 @@
+{
+ "mavzu_id": 806,
+ "mavzu_kodi": "fzi_128",
+ "mavzu": "Linza formulasi",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 17.6 (688–693: yupqa linza formulasi 1/F = 1/d + 1/f, ishoralar, modulli uch hol, chiziqli kattalashtirish K = H/h = f/d, K orqali d va f, D = 1/F, dioptriya, D = (n − 1)(1/R1 + 1/R2), muhitdagi linza, linzalar sistemasi D = D1 + D2 (− lD1D2), f(d) va K(d) grafiklari, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yupqa linza formulasi qaysi?",
+   "A": "1/F = 1/d + 1/f",
+   "B": "1/F = 1/(d·f)",
+   "C": "F = d + f",
+   "D": "F = 1/d + 1/f",
+   "kalit": "A",
+   "izoh": "Fokus masofasi, buyum va tasvir masofalari 1/F = 1/d + 1/f bilan bog‘langan; kattaliklar ishorasi bilan qo‘yiladi.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 dioptriya qanday linzaning optik kuchi?",
+   "A": "Egrilik radiusi 1 mm bo‘lgan linzaning",
+   "B": "Diametri 1 m bo‘lgan linzaning",
+   "C": "Fokus masofasi 1 sm bo‘lgan linzaning",
+   "D": "Fokus masofasi 1 m bo‘lgan linzaning",
+   "kalit": "D",
+   "izoh": "1 dptr — fokus masofasi 1 m bo‘lgan linzaning optik kuchi: 1 dptr = 1 m⁻¹.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Linzaning chiziqli kattalashtirishi deb nimaga aytiladi?",
+   "A": "Fokus masofasining buyum masofasiga nisbatiga",
+   "B": "Tasvir chiziqli o‘lchamining buyum chiziqli o‘lchamiga nisbatiga",
+   "C": "Buyum o‘lchamining tasvir o‘lchamiga nisbatiga",
+   "D": "Tasvir yuzining buyum yuziga nisbatiga",
+   "kalit": "B",
+   "izoh": "K = H/h — tasvir chiziqli o‘lchamining buyum chiziqli o‘lchamiga nisbati. K > 1 — kattalashgan, K < 1 — kichiklashgan.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Linza formulasida fokus masofasining ishorasi qanday olinadi?",
+   "A": "Har ikki linzada ham musbat",
+   "B": "Yig‘uvchi linzada musbat, sochuvchi linzada manfiy",
+   "C": "Tasvir haqiqiy bo‘lsa musbat, mavhum bo‘lsa manfiy",
+   "D": "Yig‘uvchi linzada manfiy, sochuvchi linzada musbat",
+   "kalit": "B",
+   "izoh": "Yig‘uvchi linzada F > 0, sochuvchida F < 0. Haqiqiy/mavhum tasvirga qarab ishora f ga qo‘yiladi, F ga emas.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Linza formulasida tasvir masofasi f qachon manfiy olinadi?",
+   "A": "Tasvir kattalashgan bo‘lganda",
+   "B": "Linza yig‘uvchi bo‘lganda",
+   "C": "Tasvir haqiqiy bo‘lganda",
+   "D": "Tasvir mavhum bo‘lganda",
+   "kalit": "D",
+   "izoh": "Haqiqiy tasvirda f > 0, mavhum tasvirda f < 0.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sochuvchi linzaning optik kuchi qanday bo‘ladi?",
+   "A": "Buyum masofasiga qarab musbat yoki manfiy",
+   "B": "Manfiy",
+   "C": "Nolga teng",
+   "D": "Musbat",
+   "kalit": "B",
+   "izoh": "D = 1/F, sochuvchi linzada F < 0, demak D < 0. Optik kuch buyum joyiga bog‘liq emas.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Linzaning chiziqli kattalashtirishi K = 0,25 ga teng. Tasvir qanday?",
+   "A": "Buyumdan 4 marta kichik",
+   "B": "Buyumdan 0,25 marta katta va teskari",
+   "C": "Buyumdan 4 marta katta",
+   "D": "Buyumga teng",
+   "kalit": "A",
+   "izoh": "K < 1 — tasvir kichiklashgan; tasvir n marta kichik bo‘lsa K = 1/n, ya’ni 1/0,25 = 4 marta kichik.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir-biriga yonma-yon turgan yupqa linzalar sistemasining optik kuchi qanday topiladi?",
+   "A": "Linzalar optik kuchlarining ko‘paytmasiga teng",
+   "B": "Eng katta optik kuchga teng",
+   "C": "Linzalar optik kuchlarining algebraik yig‘indisiga teng",
+   "D": "Linzalar fokus masofalarining yig‘indisiga teskari",
+   "kalit": "C",
+   "izoh": "Yonma-yon turgan linzalar uchun D = D1 + D2 (sochuvchiniki minus ishora bilan).",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Havodagi yupqa linzaning optik kuchi nimalarga bog‘liq?",
+   "A": "Buyum va tasvir masofalariga",
+   "B": "Linza moddasining sindirish ko‘rsatkichiga va sirtlarining egrilik radiuslariga",
+   "C": "Linzaning massasi va rangiga",
+   "D": "Faqat linzaning diametriga",
+   "kalit": "B",
+   "izoh": "D = (n − 1)(1/R1 + 1/R2): optik kuch material va sirt radiuslariga bog‘liq, buyum joyiga bog‘liq emas.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Optik kuch formulasida linzaning yassi sirti uchun egrilik radiusi qanday olinadi?",
+   "A": "R linza diametriga teng",
+   "B": "R = 1 m",
+   "C": "R = 0",
+   "D": "R = ∞, ya’ni 1/R = 0",
+   "kalit": "D",
+   "izoh": "Yassi sirtda R = ∞ (1/R = 0), shuning uchun yassi-qavariq linzada D = (n − 1)/R.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Optik kuch formulasida botiq sirtning egrilik radiusi qanday ishora bilan olinadi?",
+   "A": "Nolga teng deb olinadi",
+   "B": "Ishorasi linzaning qalinligiga bog‘liq",
+   "C": "Musbat",
+   "D": "Manfiy",
+   "kalit": "D",
+   "izoh": "Qavariq sirt radiusi musbat, botiq sirtniki manfiy (R < 0), yassi sirtda R = ∞.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 40 sm bo‘lgan yig‘uvchi linzaning optik kuchi qancha?",
+   "A": "0,025 dptr",
+   "B": "25 dptr",
+   "C": "40 dptr",
+   "D": "2,5 dptr",
+   "kalit": "D",
+   "izoh": "D = 1/F, F metrda olinadi: 1/0,4 = 2,5 dptr. 0,025 — santimetrda hisoblash xatosi.",
+   "manba_bet": "693",
+   "tekshiruv": "1/0.4"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘aniyev va Avliyoqulov darsligida buyum masofasi, tasvir masofasi va fokus masofasi qanday harflar bilan belgilanadi?",
+   "A": "a, b va f",
+   "B": "d, a va f",
+   "C": "b, a va f",
+   "D": "d, f va F",
+   "kalit": "A",
+   "izoh": "«Adashmang» bandiga ko‘ra bu darslikda buyum masofasi a, tasvir masofasi b, fokus masofasi f; formula 1/a + 1/b = 1/f — mazmuni bir xil.",
+   "manba_bet": "693",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yupqa linza formulasi qanday keltirib chiqariladi?",
+   "A": "To‘liq ichki qaytish shartidan",
+   "B": "Energiyaning saqlanish qonunidan",
+   "C": "Tasvir yasash chizmasidagi o‘xshash uchburchaklardan",
+   "D": "Yorug‘lik tezligining muhitdagi qiymatidan",
+   "kalit": "C",
+   "izoh": "Formula tasvir yasash chizmasidagi o‘xshash uchburchaklardan keltirib chiqariladi.",
+   "manba_bet": "688",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Chiziqli kattalashtirish qaysi masofalar nisbatiga teng?",
+   "A": "Buyum masofasining tasvir masofasiga nisbatiga (d/f)",
+   "B": "Buyum masofasining fokus masofasiga nisbatiga (d/F)",
+   "C": "Tasvir masofasining buyum masofasiga nisbatiga (f/d)",
+   "D": "Fokus masofasining tasvir masofasiga nisbatiga (F/f)",
+   "kalit": "C",
+   "izoh": "O‘xshash uchburchaklardan K = H/h = f/d kelib chiqadi.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Uzoqdan ko‘rar ko‘zga beriladigan ko‘zoynak linzasining optik kuchi qanday ishorali bo‘ladi?",
+   "A": "Nolga teng — yassi oyna",
+   "B": "Manfiy — yig‘uvchi linza",
+   "C": "Musbat — yig‘uvchi linza",
+   "D": "Manfiy — sochuvchi linza",
+   "kalit": "C",
+   "izoh": "Uzoqdan ko‘rar ko‘zga D > 0 (yig‘uvchi), yaqindan ko‘rar ko‘zga D < 0 (sochuvchi) ko‘zoynak beriladi.",
+   "manba_bet": "692",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Shisha linza havodan suvga o‘tkazilsa, uning fokus masofasi va optik kuchi qanday o‘zgaradi?",
+   "A": "Fokus masofasi ortadi, optik kuchi kamayadi",
+   "B": "Ikkalasi ham o‘zgarmaydi",
+   "C": "Fokus masofasi kamayadi, optik kuchi ortadi",
+   "D": "Ikkalasi ham ortadi",
+   "kalit": "A",
+   "izoh": "Muhitda n o‘rniga n/nm olinadi; suvda bu nisbat kichrayadi, shuning uchun D kamayadi, F ortadi.",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Egrilik radiuslari teng (R1 = R2 = R) bo‘lgan simmetrik qavariq linzaning optik kuchi qaysi formula bilan topiladi?",
+   "A": "D = (n − 1)/R",
+   "B": "D = (n − 1)/(2R)",
+   "C": "D = 2(n − 1)/R",
+   "D": "D = 2n/R",
+   "kalit": "C",
+   "izoh": "D = (n − 1)(1/R + 1/R) = 2(n − 1)/R. (n − 1)/R — yassi-qavariq linza uchun.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Optik kuchlari D1 va D2 bo‘lgan linzalar orasida l masofa bo‘lsa, sistemaning optik kuchi qanday?",
+   "A": "D = D1 + D2 − l·D1·D2",
+   "B": "D = D1·D2/(D1 + D2)",
+   "C": "D = D1 + D2",
+   "D": "D = D1 + D2 + l",
+   "kalit": "A",
+   "izoh": "Linzalar orasida l masofa bo‘lsa, yig‘indiga −lD1D2 hadi qo‘shiladi; D1 + D2 faqat yonma-yon linzalar uchun.",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Linza formulasiga ko‘ra yig‘uvchi linzada d = F bo‘lsa, tasvir masofasi f qanday bo‘ladi?",
+   "A": "f = 0",
+   "B": "Cheksiz katta — tasvir hosil bo‘lmaydi",
+   "C": "f = F",
+   "D": "f = 2F",
+   "kalit": "B",
+   "izoh": "1/f = 1/F − 1/d = 0, demak f → ∞: singan nurlar parallel ketadi, tasvir hosil bo‘lmaydi.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buyum yig‘uvchi linzadan 30 sm uzoqda, uning haqiqiy tasviri linzadan 60 sm uzoqda hosil bo‘ldi. Linzaning fokus masofasi qancha?",
+   "A": "30 sm",
+   "B": "20 sm",
+   "C": "90 sm",
+   "D": "45 sm",
+   "kalit": "B",
+   "izoh": "1/F = 1/30 + 1/60 = 3/60, F = 20 sm. 90 sm — masofalarni qo‘shish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/30+1/60)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buyum yig‘uvchi linzadan 60 sm uzoqda, haqiqiy tasviri linzadan 20 sm uzoqda. Linzaning fokus masofasi qancha?",
+   "A": "15 sm",
+   "B": "40 sm",
+   "C": "30 sm",
+   "D": "80 sm",
+   "kalit": "A",
+   "izoh": "1/F = 1/60 + 1/20 = 4/60, F = 15 sm. 30 sm — 1/F = 1/20 − 1/60 deb ayirish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/60+1/20)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linzadan 50 sm uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "70 sm",
+   "B": "33,3 sm",
+   "C": "30 sm",
+   "D": "14,3 sm",
+   "kalit": "B",
+   "izoh": "1/f = 1/20 − 1/50 = 3/100, f ≈ 33,3 sm. 14,3 sm — kasrlarni qo‘shish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/20-1/50)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linzadan 14 sm uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "35 sm",
+   "B": "4 sm",
+   "C": "5,8 sm",
+   "D": "24 sm",
+   "kalit": "A",
+   "izoh": "1/f = 1/10 − 1/14 = 4/140, f = 35 sm. 5,8 sm — 1/f = 1/10 + 1/14 deb qo‘shish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/10-1/14)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buyum linzadan 20 sm uzoqda, uning haqiqiy tasviri linzadan 60 sm uzoqda. Linzaning chiziqli kattalashtirishi qancha?",
+   "A": "3",
+   "B": "0,33",
+   "C": "1,5",
+   "D": "40",
+   "kalit": "A",
+   "izoh": "K = f/d = 60/20 = 3. 0,33 — nisbatni teskari olish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "60/20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Balandligi 8 sm bo‘lgan buyum linzadan 40 sm uzoqda, uning tasviri linzadan 10 sm uzoqda hosil bo‘ldi. Tasvir balandligi qancha?",
+   "A": "0,5 sm",
+   "B": "4 sm",
+   "C": "2 sm",
+   "D": "32 sm",
+   "kalit": "C",
+   "izoh": "H = h·f/d = 8·10/40 = 2 sm. 32 sm — f/d o‘rniga d/f olingan.",
+   "manba_bet": "689",
+   "tekshiruv": "8*10/40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 50 sm bo‘lgan sochuvchi linzaning optik kuchi qancha?",
+   "A": "−0,5 dptr",
+   "B": "−2 dptr",
+   "C": "−0,02 dptr",
+   "D": "−50 dptr",
+   "kalit": "B",
+   "izoh": "D = 1/F = 1/(−0,5 m) = −2 dptr. Sochuvchi linzada optik kuch manfiy.",
+   "manba_bet": "690",
+   "tekshiruv": "-1/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Linzaning optik kuchi 5 dptr. Uning fokus masofasi qancha?",
+   "A": "20 sm",
+   "B": "50 sm",
+   "C": "5 sm",
+   "D": "2 sm",
+   "kalit": "A",
+   "izoh": "F = 1/D = 1/5 m = 0,2 m = 20 sm. 5 sm — D ni F deb olish xatosi.",
+   "manba_bet": "690",
+   "tekshiruv": "100/5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi va fokus masofasi 50 sm bo‘lgan sochuvchi linzalar yonma-yon turibdi. Sistemaning optik kuchi qancha?",
+   "A": "7 dptr",
+   "B": "1,43 dptr",
+   "C": "3 dptr",
+   "D": "0,3 dptr",
+   "kalit": "C",
+   "izoh": "D1 = 5 dptr, D2 = −2 dptr, D = 5 − 2 = 3 dptr. 7 dptr — sochuvchi linza ishorasini unutish, 1,43 dptr — fokus masofalarini qo‘shish xatosi.",
+   "manba_bet": "691",
+   "tekshiruv": "1/0.2-1/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 12 sm bo‘lgan yig‘uvchi linzadan 8 sm uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "24 sm, linza orqasida (haqiqiy)",
+   "B": "4,8 sm, linza orqasida (haqiqiy)",
+   "C": "24 sm, buyum tomonda (mavhum)",
+   "D": "4,8 sm, buyum tomonda (mavhum)",
+   "kalit": "C",
+   "izoh": "1/f = 1/12 − 1/8 = −1/24, f = −24 sm: minus ishora tasvir mavhum va buyum tomonda ekanini bildiradi.",
+   "manba_bet": "689",
+   "tekshiruv": "abs(1/(1/12-1/8))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan sochuvchi linzadan 30 sm uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "10 sm",
+   "B": "60 sm",
+   "C": "50 sm",
+   "D": "12 sm",
+   "kalit": "D",
+   "izoh": "−1/20 = 1/30 + 1/f, 1/f = −5/60, |f| = 12 sm (mavhum). 60 sm — sochuvchi linzani yig‘uvchi deb hisoblash.",
+   "manba_bet": "689",
+   "tekshiruv": "abs(1/(-1/20-1/30))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Simmetrik ikki yoqlama qavariq shisha linza (n = 1,5) sirtlarining egrilik radiuslari 20 sm dan. Linzaning optik kuchi qancha?",
+   "A": "2,5 dptr",
+   "B": "7,5 dptr",
+   "C": "10 dptr",
+   "D": "5 dptr",
+   "kalit": "D",
+   "izoh": "D = 2(n − 1)/R = 2·0,5/0,2 = 5 dptr. 2,5 dptr — bitta sirtni hisobga olish xatosi.",
+   "manba_bet": "690",
+   "tekshiruv": "2*0.5/0.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yassi-qavariq shisha linzaning (n = 1,5) qavariq sirti egrilik radiusi 25 sm. Linzaning optik kuchi qancha?",
+   "A": "2 dptr",
+   "B": "6 dptr",
+   "C": "4 dptr",
+   "D": "0,02 dptr",
+   "kalit": "A",
+   "izoh": "Yassi sirtda 1/R = 0, D = (n − 1)/R = 0,5/0,25 = 2 dptr. 4 dptr — yassi sirtni ham qavariq deb olish.",
+   "manba_bet": "690",
+   "tekshiruv": "0.5/0.25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 8 sm bo‘lgan yig‘uvchi linzadan 10 sm uzoqda buyum turibdi. Linzaning chiziqli kattalashtirishi qancha?",
+   "A": "0,8",
+   "B": "1,25",
+   "C": "0,25",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "K = F/(d − F) = 8/2 = 4 (yoki f = 40 sm, K = f/d = 4). 1,25 — d/F nisbati.",
+   "manba_bet": "689",
+   "tekshiruv": "8/(10-8)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buyum linzadan 15 sm uzoqda, uning mavhum tasviri linzadan 30 sm uzoqda, buyum tomonda hosil bo‘ldi. Linzaning fokus masofasi qancha?",
+   "A": "10 sm",
+   "B": "30 sm",
+   "C": "45 sm",
+   "D": "15 sm",
+   "kalit": "B",
+   "izoh": "Mavhum tasvirda f = −30 sm: 1/F = 1/15 − 1/30 = 1/30, F = 30 sm. 10 sm — f ni musbat deb olish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/15-1/30)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofalari 10 sm va 40 sm bo‘lgan ikki yig‘uvchi linza yonma-yon turibdi. Sistemaning fokus masofasi qancha?",
+   "A": "25 sm",
+   "B": "50 sm",
+   "C": "30 sm",
+   "D": "8 sm",
+   "kalit": "D",
+   "izoh": "F = F1F2/(F1 + F2) = 400/50 = 8 sm. 50 sm — fokus masofalarini qo‘shish xatosi.",
+   "manba_bet": "691",
+   "tekshiruv": "10*40/(10+40)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Balandligi 3 sm bo‘lgan buyumning tasviri 12 sm, tasvir linzadan 60 sm uzoqda. Buyum linzadan qanday masofada?",
+   "A": "48 sm",
+   "B": "240 sm",
+   "C": "15 sm",
+   "D": "20 sm",
+   "kalit": "C",
+   "izoh": "K = H/h = 4, d = f/K = 60/4 = 15 sm. 240 sm — K ga ko‘paytirish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "60/(12/3)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buyum linzadan 25 sm, haqiqiy tasviri linzadan 1 m uzoqda. Linzaning optik kuchi qancha?",
+   "A": "0,8 dptr",
+   "B": "5 dptr",
+   "C": "3 dptr",
+   "D": "125 dptr",
+   "kalit": "B",
+   "izoh": "D = 1/d + 1/f = 1/0,25 + 1/1 = 4 + 1 = 5 dptr. Masofalar metrda olinadi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/0.25+1/1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 50 mm bo‘lgan ob’ektivning optik kuchi qancha?",
+   "A": "2 dptr",
+   "B": "0,02 dptr",
+   "C": "20 dptr",
+   "D": "50 dptr",
+   "kalit": "C",
+   "izoh": "F = 50 mm = 0,05 m, D = 1/0,05 = 20 dptr. 0,02 — millimetrda hisoblash xatosi.",
+   "manba_bet": "693",
+   "tekshiruv": "1/0.05"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linza 3 marta kattalashgan haqiqiy tasvir beradi. Linzadan tasvirgacha masofa qancha?",
+   "A": "30 sm",
+   "B": "13,3 sm",
+   "C": "20 sm",
+   "D": "40 sm",
+   "kalit": "D",
+   "izoh": "f = (K + 1)F = 4·10 = 40 sm. 13,3 sm — buyum masofasi d = f/K.",
+   "manba_bet": "690",
+   "tekshiruv": "(3+1)*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 15 sm bo‘lgan yig‘uvchi linzadan 25 sm uzoqda balandligi 4 sm bo‘lgan buyum turibdi. Tasvir balandligi qancha?",
+   "A": "4 sm",
+   "B": "6 sm",
+   "C": "10 sm",
+   "D": "2,7 sm",
+   "kalit": "B",
+   "izoh": "f = 1/(1/15 − 1/25) = 37,5 sm, K = 37,5/25 = 1,5, H = 6 sm. 2,7 sm — K ni teskari olish.",
+   "manba_bet": "689",
+   "tekshiruv": "4*(1/(1/15-1/25))/25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Optik kuchi 4 dptr bo‘lgan yig‘uvchi linzadan 35 sm uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "87,5 sm",
+   "B": "60 sm",
+   "C": "14,6 sm",
+   "D": "25 sm",
+   "kalit": "A",
+   "izoh": "F = 25 sm, 1/f = 1/25 − 1/35 = 10/875, f = 87,5 sm. 14,6 sm — kasrlarni qo‘shish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/25-1/35)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Optik kuchi −5 dptr bo‘lgan sochuvchi linzadan 60 sm uzoqda buyum turibdi. Linzaning chiziqli kattalashtirishi qancha?",
+   "A": "0,25",
+   "B": "0,33",
+   "C": "4",
+   "D": "0,5",
+   "kalit": "A",
+   "izoh": "F = −0,2 m: 1/f = −5 − 1/0,6 ≈ −6,67, |f| = 15 sm; K = 15/60 = 0,25. 0,33 — K = |F|/d deb olish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "abs(1/(-5-1/0.6))/0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Lupa buyumning 5 marta kattalashgan mavhum tasvirini beradi; buyum bilan tasvir orasidagi masofa 20 sm. Lupaning fokus masofasi qancha?",
+   "A": "4,17 sm",
+   "B": "25 sm",
+   "C": "5 sm",
+   "D": "6,25 sm",
+   "kalit": "D",
+   "izoh": "f = 5d (buyum tomonda), f − d = 4d = 20 sm, d = 5 sm, f = 25 sm. 1/F = 1/5 − 1/25 = 4/25, F = 6,25 sm.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/5-1/25)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linza 4 marta kattalashgan mavhum tasvir beradi. Buyum linzadan qanday masofada?",
+   "A": "7,5 sm",
+   "B": "12,5 sm",
+   "C": "40 sm",
+   "D": "2,5 sm",
+   "kalit": "A",
+   "izoh": "Mavhum tasvirda d = (K − 1)F/K = 3·10/4 = 7,5 sm. 12,5 sm — haqiqiy tasvir formulasi (K + 1)F/K bilan.",
+   "manba_bet": "690",
+   "tekshiruv": "3*10/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 30 sm bo‘lgan sochuvchi linza 4 marta kichiklashgan tasvir beradi. Buyum linzadan qanday masofada?",
+   "A": "22,5 sm",
+   "B": "37,5 sm",
+   "C": "90 sm",
+   "D": "120 sm",
+   "kalit": "C",
+   "izoh": "Sochuvchi linzada d = (1 − K)F/K, K = 0,25: d = 0,75·30/0,25 = 90 sm. 120 sm — 4F deb olish.",
+   "manba_bet": "690",
+   "tekshiruv": "0.75*30/0.25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Optik kuchlari 10 dptr va −4 dptr bo‘lgan linzalar yonma-yon turibdi. Sistemadan 50 sm uzoqdagi buyumning tasviri qanday masofada hosil bo‘ladi?",
+   "A": "16,7 sm",
+   "B": "25 sm",
+   "C": "7,1 sm",
+   "D": "12,5 sm",
+   "kalit": "B",
+   "izoh": "D = 6 dptr; 1/f = 6 − 1/0,5 = 4 dptr, f = 0,25 m = 25 sm. 16,7 sm — sistemaning fokus masofasi.",
+   "manba_bet": "691",
+   "tekshiruv": "1/(10-4-1/0.5)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Optik kuchlari 5 dptr dan bo‘lgan ikki yig‘uvchi linza orasidagi masofa 10 sm. Sistemaning optik kuchi qancha?",
+   "A": "2,5 dptr",
+   "B": "12,5 dptr",
+   "C": "7,5 dptr",
+   "D": "10 dptr",
+   "kalit": "C",
+   "izoh": "D = D1 + D2 − lD1D2 = 10 − 0,1·25 = 7,5 dptr. 10 dptr — linzalar orasidagi masofani hisobga olmaslik.",
+   "manba_bet": "691",
+   "tekshiruv": "5+5-0.1*25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi-qavariq linzaning qavariq sirti egrilik radiusi 12 sm, fokus masofasi 20 sm. Linza moddasining sindirish ko‘rsatkichini toping.",
+   "A": "0,6",
+   "B": "1,67",
+   "C": "1,3",
+   "D": "1,6",
+   "kalit": "D",
+   "izoh": "D = (n − 1)/R, n − 1 = R/F = 12/20 = 0,6, n = 1,6. 0,6 — 1 ni qo‘shishni unutish.",
+   "manba_bet": "690",
+   "tekshiruv": "1+12/20"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Botiq-qavariq shisha linzaning (n = 1,5) qavariq sirti radiusi 10 sm, botiq sirti radiusi 20 sm. Linzaning fokus masofasi qancha?",
+   "A": "20 sm",
+   "B": "6,7 sm",
+   "C": "13,3 sm",
+   "D": "40 sm",
+   "kalit": "D",
+   "izoh": "Botiq sirt radiusi manfiy: D = 0,5·(1/0,1 − 1/0,2) = 2,5 dptr, F = 40 sm. 13,3 sm — botiq sirtni ham musbat deb olish.",
+   "manba_bet": "690",
+   "tekshiruv": "1/(0.5*(1/0.1-1/0.2))*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Havodagi fokus masofasi 20 sm bo‘lgan shisha linza (n = 1,5) suvga (nm = 4/3) botirildi. Suvdagi fokus masofasini toping.",
+   "A": "26,7 sm",
+   "B": "40 sm",
+   "C": "15 sm",
+   "D": "80 sm",
+   "kalit": "D",
+   "izoh": "F2 = F1(n − 1)/(n/nm − 1) = 20·0,5/0,125 = 80 sm. 26,7 sm — F1 ni nm ga ko‘paytirish xatosi.",
+   "manba_bet": "691",
+   "tekshiruv": "20*0.5/(1.5/(4/3)-1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yig‘uvchi linza bergan tasvir masofasining buyum masofasiga bog‘liqligi berilgan. Buyum linzadan 50 sm uzoqda bo‘lsa, tasvir qanday masofada hosil bo‘ladi?",
+   "A": "33,3 sm",
+   "B": "50 sm",
+   "C": "35 sm",
+   "D": "28,6 sm",
+   "kalit": "A",
+   "izoh": "Grafikdagi (40; 40) nuqta d = f = 2F, ya’ni F = 20 sm. 1/f = 1/20 − 1/50, f ≈ 33,3 sm. 35 sm — qo‘shni nuqtalar o‘rtachasi, bu xato.",
+   "manba_bet": "692",
+   "tekshiruv": "1/(1/20-1/50)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "d, sm",
+    "y": "f, sm",
+    "x_min": 20,
+    "x_max": 100,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 10,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        25,
+        100
+       ],
+       [
+        30,
+        60
+       ],
+       [
+        40,
+        40
+       ],
+       [
+        60,
+        30
+       ],
+       [
+        100,
+        25
+       ]
+      ],
+      "nom": "f(d)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta yig‘uvchi linza bilan o‘tkazilgan tajriba natijalari berilgan. Linzaning optik kuchi qancha?",
+   "A": "15 dptr",
+   "B": "10 dptr",
+   "C": "0,1 dptr",
+   "D": "5 dptr",
+   "kalit": "B",
+   "izoh": "1/F = 1/12 + 1/60 = 1/10, F = 10 sm = 0,1 m, D = 10 dptr. 0,1 — santimetrdagi fokus masofasini D deb olish.",
+   "manba_bet": "689",
+   "tekshiruv": "1/0.1",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "d, sm",
+     "12",
+     "15",
+     "30"
+    ],
+    "qatorlar": [
+     [
+      "f, sm",
+      "60",
+      "30",
+      "15"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linza buyumning mavhum tasvirini linzadan 60 sm uzoqda hosil qildi. Buyum linzadan qanday masofada?",
+   "A": "15 sm",
+   "B": "12 sm",
+   "C": "30 sm",
+   "D": "40 sm",
+   "kalit": "A",
+   "izoh": "f = −60 sm: 1/d = 1/20 + 1/60 = 4/60, d = 15 sm. 30 sm — f ni haqiqiy deb olish (1/20 − 1/60).",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/20+1/60)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linza buyumning haqiqiy tasvirini linzadan 50 sm uzoqda hosil qildi. Kattalashtirish qancha?",
+   "A": "5",
+   "B": "4",
+   "C": "0,25",
+   "D": "6",
+   "kalit": "B",
+   "izoh": "K = (f − F)/F = 40/10 = 4. 5 — f/F nisbati, bu xato.",
+   "manba_bet": "689",
+   "tekshiruv": "(50-10)/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Buyum sochuvchi linzadan 40 sm uzoqda, tasviri linzadan 10 sm uzoqda. Linzaning optik kuchi qancha?",
+   "A": "12,5 dptr",
+   "B": "−10 dptr",
+   "C": "−2,5 dptr",
+   "D": "−7,5 dptr",
+   "kalit": "D",
+   "izoh": "f = −0,1 m: D = 1/0,4 − 1/0,1 = 2,5 − 10 = −7,5 dptr. 12,5 dptr — tasvirni haqiqiy deb olish; −10 dptr — faqat 1/f ni hisobga olish.",
+   "manba_bet": "689",
+   "tekshiruv": "1/0.4-1/0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Optik kuchi 10 dptr bo‘lgan linza 3 marta kattalashgan haqiqiy tasvir beradi. Buyum linzadan qanday masofada?",
+   "A": "30 sm",
+   "B": "40 sm",
+   "C": "13,3 sm",
+   "D": "6,7 sm",
+   "kalit": "C",
+   "izoh": "F = 10 sm, d = (K + 1)F/K = 4·10/3 ≈ 13,3 sm. 6,7 sm — mavhum tasvir formulasi; 40 sm — tasvir masofasi.",
+   "manba_bet": "690",
+   "tekshiruv": "4*10/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Linzadan 30 sm uzoqdagi buyumning tasviri linzadan 60 sm uzoqda, buyum tomonda hosil bo‘ldi. Linzaning optik kuchi qancha?",
+   "A": "5 dptr",
+   "B": "3,33 dptr",
+   "C": "1,67 dptr",
+   "D": "0,6 dptr",
+   "kalit": "C",
+   "izoh": "f = −0,6 m: D = 1/0,3 − 1/0,6 ≈ 1,67 dptr — linza yig‘uvchi. 5 dptr — f ni musbat deb olish.",
+   "manba_bet": "689",
+   "tekshiruv": "1/0.3-1/0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ko‘zoynak linzasining optik kuchi −2,5 dptr. Bu qanday linza va fokus masofasining moduli qancha?",
+   "A": "Sochuvchi, 2,5 sm",
+   "B": "Sochuvchi, 40 sm",
+   "C": "Sochuvchi, 25 sm",
+   "D": "Yig‘uvchi, 40 sm",
+   "kalit": "B",
+   "izoh": "D < 0 — sochuvchi linza, |F| = 1/2,5 m = 0,4 m = 40 sm. Bunday ko‘zoynak yaqindan ko‘rar ko‘zga beriladi.",
+   "manba_bet": "692",
+   "tekshiruv": "100/2.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Optik kuchi 2,5 dptr bo‘lgan linzadan 2 m uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "40 sm",
+   "B": "33 sm",
+   "C": "50 sm",
+   "D": "2 m",
+   "kalit": "C",
+   "izoh": "1/f = D − 1/d = 2,5 − 0,5 = 2 dptr, f = 0,5 m. 33 sm — 1/d ni qo‘shish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(2.5-0.5)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yig‘uvchi linza uchun 1/f ning 1/d ga bog‘liqligi berilgan. Linzaning fokus masofasi qancha?",
+   "A": "20 sm",
+   "B": "5 sm",
+   "C": "40 sm",
+   "D": "10 sm",
+   "kalit": "A",
+   "izoh": "1/f = D − 1/d — to‘g‘ri chiziq, 1/d = 0 da 1/f = D = 5 dptr. F = 1/5 m = 20 sm. 5 sm — D ni santimetr deb olish.",
+   "manba_bet": "689",
+   "tekshiruv": "100/5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "1/d, m⁻¹",
+    "y": "1/f, m⁻¹",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        0
+       ]
+      ],
+      "nom": "1/f(1/d)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yig‘uvchi linzaning chiziqli kattalashtirishi K ning buyum masofasi d ga bog‘liqligi berilgan (haqiqiy tasvir). Buyum linzadan 16 sm uzoqda bo‘lsa, tasvir linzadan qanday masofada?",
+   "A": "48 sm",
+   "B": "16 sm",
+   "C": "5,3 sm",
+   "D": "24 sm",
+   "kalit": "A",
+   "izoh": "K = 1 da d = 2F = 24 sm, F = 12 sm. d = 16 sm da grafikdan K = 3, f = Kd = 48 sm. 5,3 sm — d/K.",
+   "manba_bet": "692",
+   "tekshiruv": "16*12/(16-12)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "d, sm",
+    "y": "K",
+    "x_min": 10,
+    "x_max": 50,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 5,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        16,
+        3
+       ],
+       [
+        18,
+        2
+       ],
+       [
+        24,
+        1
+       ],
+       [
+        36,
+        0.5
+       ],
+       [
+        48,
+        0.333
+       ]
+      ],
+      "nom": "K(d)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linzadan 60 sm uzoqdagi buyumning tasviri ekranda olingan. Buyum linzaga 30 sm yaqinlashtirildi. Ekranni qancha surish kerak?",
+   "A": "30 sm, linzaga yaqinlashtirib",
+   "B": "15 sm, linzadan uzoqlashtirib",
+   "C": "60 sm, linzadan uzoqlashtirib",
+   "D": "30 sm, linzadan uzoqlashtirib",
+   "kalit": "D",
+   "izoh": "Avval f1 = 1/(1/20 − 1/60) = 30 sm, keyin d = 30 sm da f2 = 60 sm. Ekran 30 sm uzoqlashtiriladi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/20-1/30)-1/(1/20-1/60)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 12 sm bo‘lgan yig‘uvchi linzadan 20 sm uzoqdagi buyum linzaga 4 sm yaqinlashtirildi. Haqiqiy tasvir necha marta kattalashdi?",
+   "A": "1,5 marta",
+   "B": "2 marta",
+   "C": "1,25 marta",
+   "D": "4 marta",
+   "kalit": "B",
+   "izoh": "K = F/(d − F): avval 12/8 = 1,5, keyin 12/4 = 3. Nisbat 3/1,5 = 2. 1,25 — masofalar nisbati 20/16.",
+   "manba_bet": "689",
+   "tekshiruv": "(12/4)/(12/8)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofalari 20 sm dan bo‘lgan ikki yig‘uvchi linza orasidagi masofa 10 sm. Sistemaning fokus masofasi qancha?",
+   "A": "40 sm",
+   "B": "20 sm",
+   "C": "10 sm",
+   "D": "13,3 sm",
+   "kalit": "D",
+   "izoh": "F = F1F2/(F1 + F2 − l) = 400/30 ≈ 13,3 sm. 10 sm — yonma-yon linzalar formulasi.",
+   "manba_bet": "691",
+   "tekshiruv": "20*20/(20+20-10)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Havodagi fokus masofasi 10 sm bo‘lgan shisha linza (n = 1,5) sindirish ko‘rsatkichi 1,6 bo‘lgan suyuqlikka botirildi. Suyuqlikdagi fokus masofasi qancha?",
+   "A": "−80 sm (sochuvchi)",
+   "B": "13,3 sm (yig‘uvchi)",
+   "C": "80 sm (yig‘uvchi)",
+   "D": "−16 sm (sochuvchi)",
+   "kalit": "A",
+   "izoh": "F2 = F1(n − 1)/(n/nm − 1) = 10·0,5/(−0,0625) = −80 sm: nm > n, yig‘uvchi linza sochuvchiga aylanadi.",
+   "manba_bet": "691",
+   "tekshiruv": "10*0.5/(1.5/1.6-1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Balandligi 10 sm bo‘lgan buyumning fokus masofasi 20 sm bo‘lgan sochuvchi linzadagi tasviri 4 sm. Buyum linzadan qanday masofada?",
+   "A": "8 sm",
+   "B": "12 sm",
+   "C": "30 sm",
+   "D": "50 sm",
+   "kalit": "C",
+   "izoh": "K = 0,4, sochuvchi linzada d = (1 − K)|F|/K = 0,6·20/0,4 = 30 sm. 12 sm — tasvir masofasi f = (1 − K)|F|.",
+   "manba_bet": "690",
+   "tekshiruv": "0.6*20/0.4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linzaga yonma-yon sochuvchi linza qo‘yilganda sistemaning fokus masofasi 15 sm bo‘ldi. Sochuvchi linzaning fokus masofasi moduli qancha?",
+   "A": "25 sm",
+   "B": "6 sm",
+   "C": "30 sm",
+   "D": "5 sm",
+   "kalit": "C",
+   "izoh": "D = 1/0,15 ≈ 6,67 dptr, D2 = 6,67 − 10 = −3,33 dptr, |F2| = 30 sm. 5 sm — fokus masofalari ayirmasi.",
+   "manba_bet": "691",
+   "tekshiruv": "1/(1/0.1-1/0.15)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Simmetrik ikki yoqlama botiq linza (n = 1,6) sirtlarining egrilik radiuslari 30 sm dan. Linzaning optik kuchi qancha?",
+   "A": "−2 dptr",
+   "B": "−5,3 dptr",
+   "C": "−6,7 dptr",
+   "D": "−4 dptr",
+   "kalit": "D",
+   "izoh": "Botiq sirtlar radiusi manfiy: D = 0,6·(−1/0,3 − 1/0,3) = −4 dptr. −2 dptr — bitta sirtni hisobga olish.",
+   "manba_bet": "690",
+   "tekshiruv": "0.6*(-2/0.3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Shisha linza (n = 1,5) havodan suvga (nm = 4/3) botirildi. Optik kuchi necha marta kamayadi?",
+   "A": "1,33 marta",
+   "B": "2 marta",
+   "C": "1,125 marta",
+   "D": "4 marta",
+   "kalit": "D",
+   "izoh": "D2/D1 = (n/nm − 1)/(n − 1) = 0,125/0,5 = 1/4 — optik kuch 4 marta kamayadi. 1,33 — nm ning o‘zi.",
+   "manba_bet": "691",
+   "tekshiruv": "0.5/(1.5/(4/3)-1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta yig‘uvchi linza uchun buyum masofasi d va balandligi 2 sm bo‘lgan buyum tasvirining balandligi H berilgan. Buyum linzadan 16 sm uzoqda bo‘lsa, tasvir balandligi qancha bo‘ladi?",
+   "A": "3,75 sm",
+   "B": "4 sm",
+   "C": "2,5 sm",
+   "D": "6 sm",
+   "kalit": "D",
+   "izoh": "d = 20 sm da K = 1,5, f = 30 sm, F = 12 sm (36 sm da f = 18, K = 0,5 ham mos). d = 16 sm da f = 48 sm, K = 3, H = 6 sm.",
+   "manba_bet": "689",
+   "tekshiruv": "2*12/(16-12)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "d, sm",
+     "20",
+     "36"
+    ],
+    "qatorlar": [
+     [
+      "H, sm",
+      "3",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Buyum bilan ekran orasidagi masofa 100 sm, fokus masofasi 16 sm bo‘lgan linza ular orasida surilmoqda. Linza buyumdan qanday masofalarda turganda ekranda aniq tasvir hosil bo‘ladi?",
+   "A": "Faqat 50 sm da",
+   "B": "32 sm va 68 sm",
+   "C": "20 sm va 80 sm",
+   "D": "25 sm va 75 sm",
+   "kalit": "C",
+   "izoh": "d + f = 100 va 1/d + 1/f = 1/16 dan d² − 100d + 1 600 = 0, d = 20 sm yoki 80 sm. 50 sm — teng tasvir faqat 4F = 64 sm da bo‘lar edi.",
+   "manba_bet": "689",
+   "tekshiruv": "(100-sqrt(100**2-4*1600))/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linza 2,5 marta kattalashgan mavhum tasvir beradi. Tasvir linzadan qanday masofada?",
+   "A": "30 sm",
+   "B": "70 sm",
+   "C": "12 sm",
+   "D": "50 sm",
+   "kalit": "A",
+   "izoh": "Mavhum tasvirda f = (K − 1)F = 1,5·20 = 30 sm. 70 sm — haqiqiy tasvir formulasi (K + 1)F; 12 sm — buyum masofasi.",
+   "manba_bet": "690",
+   "tekshiruv": "1.5*20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sochuvchi linza bergan mavhum tasvir masofasi |f| ning buyum masofasi d ga bog‘liqligi berilgan. Linzaning fokus masofasi moduli qancha?",
+   "A": "7,5 sm dan 12 sm gacha o‘zgaradi",
+   "B": "15 sm",
+   "C": "20 sm",
+   "D": "7,5 sm",
+   "kalit": "B",
+   "izoh": "Sochuvchi linzada 1/|f| = 1/|F| + 1/d: (30; 10) nuqtadan 1/|F| = 1/10 − 1/30, |F| = 15 sm. d = |F| da |f| = |F|/2 = 7,5 sm ham mos.",
+   "manba_bet": "692",
+   "tekshiruv": "1/(1/10-1/30)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "d, sm",
+    "y": "|f|, sm",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 0,
+    "y_max": 15,
+    "qadam_x": 10,
+    "qadam_y": 2.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        15,
+        7.5
+       ],
+       [
+        30,
+        10
+       ],
+       [
+        45,
+        11.25
+       ],
+       [
+        60,
+        12
+       ]
+      ],
+      "nom": "|f|(d)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Buyum bilan ekran orasidagi masofa 72 sm. Fokus masofasi 16 sm bo‘lgan yig‘uvchi linzani ular orasida surib, nechta holatda aniq tasvir olish mumkin?",
+   "A": "Birorta ham holatda emas",
+   "B": "Bitta holatda",
+   "C": "Ikki holatda",
+   "D": "Cheksiz ko‘p holatda",
+   "kalit": "C",
+   "izoh": "4F = 64 sm < 72 sm, shuning uchun d² − 72d + 1 152 = 0 tenglamaning ikki ildizi bor (24 sm va 48 sm) — ikki holat.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ekranda buyumning 3 marta kattalashgan tasviri olindi; buyum linzadan 20 sm uzoqda. Linzaning optik kuchi qancha?",
+   "A": "1,67 dptr",
+   "B": "6,67 dptr",
+   "C": "15 dptr",
+   "D": "3,33 dptr",
+   "kalit": "B",
+   "izoh": "f = Kd = 60 sm, D = 1/0,2 + 1/0,6 ≈ 6,67 dptr. 3,33 dptr — 1/f ni ayirish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/0.2+1/0.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Optik kuchi −2,5 dptr bo‘lgan linza buyumning tasvirini linzadan 20 sm uzoqda hosil qildi. Buyum linzadan qanday masofada?",
+   "A": "13,3 sm",
+   "B": "40 sm",
+   "C": "60 sm",
+   "D": "20 sm",
+   "kalit": "B",
+   "izoh": "Sochuvchi linzada tasvir mavhum, f = −0,2 m: 1/d = D − 1/f = −2,5 + 5 = 2,5, d = 0,4 m. 13,3 sm — f ishorasini unutish.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(-2.5+5)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linzadan 40 sm uzoqdagi buyumning 4 marta kichiklashgan haqiqiy tasviri olindi. Linzaning optik kuchi qancha?",
+   "A": "12,5 dptr",
+   "B": "10 dptr",
+   "C": "7,5 dptr",
+   "D": "2,5 dptr",
+   "kalit": "A",
+   "izoh": "f = d/4 = 10 sm, D = 1/0,4 + 1/0,1 = 12,5 dptr. 7,5 dptr — 1/d ni ayirish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/0.4+1/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linzadan 30 sm uzoqdagi buyum linzaga 10 sm yaqinlashtirildi. Tasvir qancha siljiydi?",
+   "A": "5 sm, linzaga yaqinlashadi",
+   "B": "5 sm, linzadan uzoqlashadi",
+   "C": "10 sm, linzadan uzoqlashadi",
+   "D": "10 sm, linzaga yaqinlashadi",
+   "kalit": "B",
+   "izoh": "f1 = 1/(1/10 − 1/30) = 15 sm, f2 = 1/(1/10 − 1/20) = 20 sm. Tasvir 5 sm uzoqlashadi.",
+   "manba_bet": "689",
+   "tekshiruv": "20-15"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 15 sm bo‘lgan yig‘uvchi linza tasvirni linzadan 45 sm uzoqda hosil qildi. Buyum balandligi 3 sm bo‘lsa, tasvir balandligi qancha?",
+   "A": "4,5 sm",
+   "B": "1,5 sm",
+   "C": "6 sm",
+   "D": "9 sm",
+   "kalit": "C",
+   "izoh": "K = (f − F)/F = 30/15 = 2, H = 6 sm. 9 sm — K = f/F deb olish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "3*(45-15)/15"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Buyum bilan ekran orasidagi masofa 100 sm. Fokus masofasi 21 sm bo‘lgan linza ular orasida surilganda ikki holatda aniq tasvir olinadi. Birinchi holatdagi tasvir ikkinchisidan necha marta katta?",
+   "A": "5,44 marta",
+   "B": "4 marta",
+   "C": "2,33 marta",
+   "D": "1 marta",
+   "kalit": "A",
+   "izoh": "d² − 100d + 2 100 = 0, d1 = 30 sm, d2 = 70 sm. K1 = 70/30, K2 = 30/70, nisbat (70/30)² ≈ 5,44. 2,33 — bitta K ning o‘zi.",
+   "manba_bet": "689",
+   "tekshiruv": "(70/30)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Optik kuchlari 6 dptr va −2 dptr bo‘lgan linzalar yonma-yon turibdi. Buyum sistemadan 25 sm uzoqda. Tasvir qayerda hosil bo‘ladi?",
+   "A": "Tasvir hosil bo‘lmaydi — buyum sistemaning fokusida",
+   "B": "Sistemadan 12,5 sm uzoqda, mavhum",
+   "C": "Sistemadan 25 sm uzoqda, haqiqiy",
+   "D": "Sistemadan 50 sm uzoqda, haqiqiy",
+   "kalit": "A",
+   "izoh": "D = 4 dptr, F = 25 sm = d. 1/f = 4 − 4 = 0 — singan nurlar parallel, tasvir yo‘q. 50 sm — sochuvchi linzani hisobga olmaslik.",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi va fokus masofasi 10 sm bo‘lgan sochuvchi linza orasidagi masofa 5 sm. Sistemaning fokus masofasi qancha?",
+   "A": "Cheksiz katta",
+   "B": "10 sm",
+   "C": "5 sm",
+   "D": "20 sm",
+   "kalit": "D",
+   "izoh": "D = 10 − 10 − 0,05·10·(−10) = 5 dptr, F = 20 sm. Cheksiz — linzalarni yonma-yon deb olish (D = 0).",
+   "manba_bet": "691",
+   "tekshiruv": "100/(10-10-0.05*10*(-10))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi fokus masofasi 20 sm bo‘lgan shisha linza (n = 1,5) suvga (nm = 4/3) botirildi. Suvda linzadan 1 m uzoqdagi buyumning tasviri qanday masofada hosil bo‘ladi?",
+   "A": "80 sm",
+   "B": "44 sm",
+   "C": "4 m",
+   "D": "25 sm",
+   "kalit": "C",
+   "izoh": "Suvda F = 20·0,5/0,125 = 80 sm, 1/f = 1/80 − 1/100 = 1/400, f = 4 m. 25 sm — havodagi F bilan hisoblash.",
+   "manba_bet": "691",
+   "tekshiruv": "1/(1/0.8-1/1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linzadan 30 sm uzoqda buyum, linza orqasida 40 sm uzoqda fokus masofasi 20 sm bo‘lgan sochuvchi linza bor. Buyumning yakuniy tasviri qayerda?",
+   "A": "Sochuvchi linzadan 10 sm uzoqda, mavhum",
+   "B": "Yig‘uvchi linzadan 60 sm uzoqda, haqiqiy",
+   "C": "Sochuvchi linzadan 20 sm uzoqda, haqiqiy",
+   "D": "Hosil bo‘lmaydi — sochuvchi linzadan nurlar parallel chiqadi",
+   "kalit": "D",
+   "izoh": "Birinchi linza tasvirni 60 sm da, ya’ni sochuvchidan 20 sm orqada beradi — sochuvchi uchun mavhum buyum d = −20 sm. 1/f = −1/20 + 1/20 = 0 — nurlar parallel.",
+   "manba_bet": "689",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fokus masofalari 10 sm dan bo‘lgan ikki yig‘uvchi linza orasidagi masofa 50 sm. Buyum birinchi linzadan 15 sm uzoqda. Yakuniy tasvir qanday?",
+   "A": "Mavhum, to‘g‘ri, 2 marta kattalashgan",
+   "B": "Haqiqiy, teskari, 2 marta kattalashgan",
+   "C": "Haqiqiy, to‘g‘ri, 2 marta kattalashgan",
+   "D": "Haqiqiy, to‘g‘ri, 4 marta kattalashgan",
+   "kalit": "C",
+   "izoh": "f1 = 30 sm, K1 = 2 (teskari); ikkinchi linza uchun d2 = 20 sm, f2 = 20 sm, K2 = 1 (yana teskari). Ikki marta to‘nkarilgan — to‘g‘ri, K = 2.",
+   "manba_bet": "689",
+   "tekshiruv": "(30/15)*(20/20)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki yupqa linza uchun 1/f ning 1/d ga bog‘liqligi berilgan. Shu linzalar yonma-yon qo‘yilsa, sistemaning fokus masofasi qancha bo‘ladi?",
+   "A": "12,5 sm",
+   "B": "2 sm",
+   "C": "53,3 sm",
+   "D": "8 sm",
+   "kalit": "A",
+   "izoh": "Grafiklardan D1 = 5 dptr, D2 = 3 dptr; D = 8 dptr, F = 12,5 sm. 53,3 sm — fokus masofalarini (20 + 33,3) qo‘shish xatosi.",
+   "manba_bet": "691",
+   "tekshiruv": "100/8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "1/d, m⁻¹",
+    "y": "1/f, m⁻¹",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        5
+       ],
+       [
+        5,
+        0
+       ]
+      ],
+      "nom": "1-linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        0
+       ]
+      ],
+      "nom": "2-linza"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linza buyumning 3 marta kattalashgan haqiqiy tasvirini berdi. Buyum linzaga 8 sm yaqinlashtirilganda 3 marta kattalashgan mavhum tasvir hosil bo‘ldi. Linzaning fokus masofasi qancha?",
+   "A": "8 sm",
+   "B": "24 sm",
+   "C": "16 sm",
+   "D": "12 sm",
+   "kalit": "D",
+   "izoh": "Haqiqiy tasvirda d1 = (K + 1)F/K = 4F/3, mavhumda d2 = (K − 1)F/K = 2F/3. Farq 2F/3 = 8 sm, F = 12 sm.",
+   "manba_bet": "690",
+   "tekshiruv": "8*3/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Botiq-qavariq linza (n = 1,6) qavariq sirtining radiusi 20 sm, botiq sirtining radiusi 30 sm. Buyum linzadan 1,5 m uzoqda. Tasvir qayerda hosil bo‘ladi?",
+   "A": "Linza orqasida 3 m da",
+   "B": "Buyum tomonda 3 m da",
+   "C": "Linza orqasida 1 m da",
+   "D": "Linza orqasida 23 sm da",
+   "kalit": "A",
+   "izoh": "D = 0,6·(1/0,2 − 1/0,3) = 1 dptr, F = 1 m; 1/f = 1 − 1/1,5 = 1/3, f = 3 m. 23 sm — botiq sirtni musbat deb olish (D = 5 dptr) natijasi.",
+   "manba_bet": "690",
+   "tekshiruv": "1/(0.6*(1/0.2-1/0.3)-1/1.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Fikrlar: 1) D = D1 + D2 faqat yonma-yon linzalar uchun; 2) F = 20 sm bo‘lsa D = 20 dptr; 3) sochuvchi linzada D < 0; 4) ishorali formulaga masofalar moduli qo‘yiladi. Qaysilari to‘g‘ri?",
+   "A": "2 va 4",
+   "B": "1 va 3",
+   "C": "3 va 4",
+   "D": "1, 2 va 3",
+   "kalit": "B",
+   "izoh": "F metrda olinadi: 20 sm → 5 dptr (2 — xato). Ishorali formulaga F < 0, f < 0 qiymatlar ishorasi bilan qo‘yiladi (4 — xato).",
+   "manba_bet": "689–693",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi shisha linza (n = 1,5) sindirish ko‘rsatkichi 1,65 bo‘lgan suyuqlikka botirildi. Linza qanday bo‘ladi va fokus masofasining moduli necha marta o‘zgaradi?",
+   "A": "Yig‘uvchi qoladi, F 5,5 marta ortadi",
+   "B": "Yig‘uvchi qoladi, F 3,3 marta kamayadi",
+   "C": "Sochuvchiga aylanadi, |F| 1,1 marta ortadi",
+   "D": "Sochuvchiga aylanadi, |F| 5,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "F2/F1 = (n − 1)/(n/nm − 1) = 0,5/(−0,0909) = −5,5: ishora o‘zgardi — linza sochuvchi, modul 5,5 marta katta.",
+   "manba_bet": "691",
+   "tekshiruv": "-0.5/(1.5/1.65-1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yig‘uvchi linza uchun tasvir masofasi f ning buyum masofasi d ga bog‘liqligi (ishorali) berilgan. Buyum linzadan 8 sm uzoqda bo‘lsa, tasvir qayerda?",
+   "A": "Linza orqasida 40 sm da (haqiqiy)",
+   "B": "Buyum tomonda 16 sm da (mavhum)",
+   "C": "Buyum tomonda 4,4 sm da (mavhum)",
+   "D": "Buyum tomonda 40 sm da (mavhum)",
+   "kalit": "D",
+   "izoh": "(20; 20) nuqtadan F = 10 sm. d = 8 sm da f = Fd/(d − F) = 80/(−2) = −40 sm — minus ishora tasvir mavhum, buyum tomonda ekanini bildiradi.",
+   "manba_bet": "692",
+   "tekshiruv": "abs(10*8/(8-10))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "d, sm",
+    "y": "f, sm",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -30,
+    "y_max": 30,
+    "qadam_x": 5,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        -2.5
+       ],
+       [
+        5,
+        -10
+       ],
+       [
+        7.5,
+        -30
+       ]
+      ],
+      "nom": "mavhum"
+     },
+     {
+      "nuqtalar": [
+       [
+        15,
+        30
+       ],
+       [
+        20,
+        20
+       ],
+       [
+        30,
+        15
+       ],
+       [
+        40,
+        13.33
+       ]
+      ],
+      "nom": "haqiqiy"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda A linza va yonma-yon qo‘yilgan A va B linzalar sistemasi bilan o‘tkazilgan tajriba natijalari berilgan. B linzaning fokus masofasi qancha?",
+   "A": "−60 sm",
+   "B": "−15 sm",
+   "C": "−30 sm",
+   "D": "−20 sm",
+   "kalit": "C",
+   "izoh": "DA = 1/0,3 + 1/0,6 = 5 dptr; sistema: D = 1/0,3 − 1/0,6 ≈ 1,67 dptr. DB = 1,67 − 5 = −3,33 dptr, FB = −30 sm (sochuvchi).",
+   "manba_bet": "691",
+   "tekshiruv": "1/(1/0.3-1/0.6-5)*100",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Linzalar",
+     "d, sm",
+     "f, sm"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "30",
+      "60"
+     ],
+     [
+      "A va B yonma-yon",
+      "30",
+      "−60 (mavhum)"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fotoapparat ob’ektivining fokus masofasi 5 sm. Bo‘yi 1,7 m bo‘lgan odam ob’ektivdan 3 m uzoqda turibdi. Matritsadagi tasvir balandligi qancha?",
+   "A": "5,1 sm",
+   "B": "2,9 sm",
+   "C": "1,7 sm",
+   "D": "2,8 sm",
+   "kalit": "B",
+   "izoh": "f = 1/(1/5 − 1/300) ≈ 5,085 sm, H = 170·5,085/300 ≈ 2,88 sm. 2,8 sm — f ≈ F deb yaxlitlash xatosi (ikki raqam aniqlikda farq qiladi).",
+   "manba_bet": "689",
+   "tekshiruv": "170*(1/(1/5-1/300))/300"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Proyektor 24 mm balandlikdagi kadrning ekranda 1,2 m balandlikdagi tasvirini beradi; ekran ob’ektivdan 5 m uzoqda. Ob’ektivning fokus masofasi qancha?",
+   "A": "5 sm",
+   "B": "10,2 sm",
+   "C": "9,8 sm",
+   "D": "10 sm",
+   "kalit": "C",
+   "izoh": "K = 1 200/24 = 50, d = f/K = 10 sm, 1/F = 1/10 + 1/500, F ≈ 9,8 sm. 10 sm — buyum masofasi, 10,2 sm — 1/F ni ayirish xatosi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/10+1/500)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Simmetrik ikki yoqlama qavariq shisha linza (n = 1,5) sirtlarining egrilik radiuslari 20 sm dan. Buyum linzadan 30 sm uzoqda. Tasvir masofasi va kattalashtirish qancha?",
+   "A": "60 sm, 0,5 marta",
+   "B": "20 sm, 0,67 marta",
+   "C": "60 sm, 2 marta",
+   "D": "12 sm, 0,4 marta",
+   "kalit": "C",
+   "izoh": "D = 2·0,5/0,2 = 5 dptr, F = 20 sm; f = 1/(1/20 − 1/30) = 60 sm, K = 60/30 = 2. 12 sm — 1/F = 1/d + 1/f da qo‘shish xatosi.",
+   "manba_bet": "690",
+   "tekshiruv": "1/(1/20-1/30)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linza 4 marta kattalashgan haqiqiy tasvir berdi; tasvir masofasi buyum masofasidan 30 sm katta. Linzaning fokus masofasi qancha?",
+   "A": "10 sm",
+   "B": "8 sm",
+   "C": "6 sm",
+   "D": "12,5 sm",
+   "kalit": "B",
+   "izoh": "f = 4d, f − d = 3d = 30 sm, d = 10 sm, f = 40 sm. 1/F = 1/10 + 1/40, F = 8 sm. 10 sm — buyum masofasi.",
+   "manba_bet": "689",
+   "tekshiruv": "1/(1/10+1/40)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi va 15 sm bo‘lgan sochuvchi linza yonma-yon turibdi. Buyum sistemadan 45 sm uzoqda. Tasvirning kattalashtirishi qancha?",
+   "A": "1,5",
+   "B": "2",
+   "C": "0,5",
+   "D": "0,15",
+   "kalit": "B",
+   "izoh": "D = 10 − 6,67 ≈ 3,33 dptr, F = 30 sm; f = 1/(1/30 − 1/45) = 90 sm, K = 90/45 = 2. 0,15 — sochuvchi linza ishorasini unutib, D = 16,7 dptr bilan hisoblash.",
+   "manba_bet": "691",
+   "tekshiruv": "1/(1/0.3-1/0.45)/0.45"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Optik kuchi 10 dptr bo‘lgan linza buyumdan 20 sm uzoqda turib, ekranda tasvir bermoqda. Linzaga yonma-yon −2 dptr li linza qo‘yildi. Aniq tasvir uchun ekranni qancha surish kerak?",
+   "A": "13,3 sm, linzadan uzoqlashtirib",
+   "B": "5 sm, linzadan uzoqlashtirib",
+   "C": "13,3 sm, linzaga yaqinlashtirib",
+   "D": "30 sm, linzadan uzoqlashtirib",
+   "kalit": "A",
+   "izoh": "Avval 1/f = 10 − 5 = 5, f = 20 sm; keyin D = 8, 1/f = 8 − 5 = 3, f ≈ 33,3 sm. Ekran 13,3 sm uzoqlashtiriladi.",
+   "manba_bet": "691",
+   "tekshiruv": "100/3-20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yassi-botiq shisha linzaning (n = 1,5) botiq sirti radiusi 25 sm. Linzadan 50 sm uzoqdagi buyumning tasviri qayerda hosil bo‘ladi?",
+   "A": "Linza orqasida 25 sm da",
+   "B": "Buyum tomonda 25 sm da",
+   "C": "Buyum tomonda 16,7 sm da",
+   "D": "Buyum tomonda 50 sm da",
+   "kalit": "B",
+   "izoh": "D = 0,5·(−1/0,25) = −2 dptr; 1/f = −2 − 2 = −4, |f| = 25 sm, mavhum. 16,7 sm — 1/f = −2 − 4 deb olish xatosi.",
+   "manba_bet": "690",
+   "tekshiruv": "abs(1/(-2-2))*100"
+  }
+ ]
+}

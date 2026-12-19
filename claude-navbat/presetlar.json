@@ -1,0 +1,27 @@
+{
+ "test_fizika": {
+  "nom": "Fizika testlari — 143 mavzu × 100 (5 daraja)",
+  "max_urinish": 800,
+  "matn": "Fizika fanidan mavzulashtirilgan YANGI testlar tuz.\n\n1. Avval yo‘riqnomani to‘liq o‘qi: /opt/claude-navbat/manba/test/TEST_SPEC.md — unga qat’iy amal qil.\n2. Mavzular: `python3 /opt/claude-navbat/manba/test/mavzular.py fizika` (fzi_ kodli 143 mavzu, berilgan tartibda).\n3. Manba: /opt/claude-navbat/manba/kitob/fizika_premium_qollanma.txt (ROYXAT.md ga qara). Atama, formula, birliklar — shu qo‘llanmadagidek.\n4. Har mavzuga 100 ta test: 5 daraja × 20. Masala turidagi savollarda `tekshiruv` ifodasi majburiy, javobni Python bilan hisoblab tekshir.\n5. Har ishga tushishda 2–3 mavzuni to‘liq tayyorla (tekshir.py → OK), HOLAT.md va progress.json ni yangila.\n6. Har 10 mavzuda va oxirida yig.py bilan Excel yig‘. Hamma 143 mavzu tayyor bo‘lgach TUGADI ga hisobot yoz."
+ },
+ "test_tarix": {
+  "nom": "Tarix testlari — 341 mavzu × 100 (5 daraja)",
+  "max_urinish": 1800,
+  "matn": "Tarix fanidan mavzulashtirilgan YANGI testlar tuz.\n\n1. Avval yo‘riqnomani to‘liq o‘qi: /opt/claude-navbat/manba/test/TEST_SPEC.md — unga qat’iy amal qil.\n2. Mavzular: `python3 /opt/claude-navbat/manba/test/mavzular.py tarix` (trd_ kodli 6–11-sinf darslik mavzulari; bolim_no: 61 = 6-sinf, 71/72 = 7-sinf O‘zbekiston/Jahon tarixi va h.k.).\n3. Manba: mos sinf kitobi — /opt/claude-navbat/manba/kitob/ROYXAT.md. Matni kam kitoblarni PDF dan Read bilan sahifalab o‘qi. Sana, shaxs, joy nomlari — kitobdagi yozilishda; kitobda yo‘q faktni to‘qima.\n4. Har mavzuga 100 ta test: 5 daraja × 20.\n5. Har ishga tushishda 2–3 mavzuni to‘liq tayyorla (tekshir.py → OK), HOLAT.md va progress.json ni yangila.\n6. Har 10 mavzuda va oxirida yig.py bilan Excel yig‘. Hamma mavzular tayyor bo‘lgach TUGADI ga hisobot yoz."
+ },
+ "mock_fizika": {
+  "nom": "Fizika mock · 5 variant (MS formati)",
+  "max_urinish": 200,
+  "matn": "Fizika: Milliy sertifikat formatida 5 ta YANGI mock variant tuz.\n\n1. Avval ko‘nikmalarni yukla: mock-tuzuvchi, fizika-fan-doktori, test-tuzish-mutaxassisi, uzbek-til-mutaxassisi.\n2. Formatni bazadagi eng yangi nashr qilingan fizika mocklaridan o‘rgan (mock_tests, mock_test_items, subject_id=4): slotlar, Y-1/Y-2/O turlari, har slot bali, vaqt, jami ball. Taxmin qilma — sanab chiq.\n3. Mavzular: `python3 /opt/claude-navbat/manba/test/mavzular.py fizika`; manba: /opt/claude-navbat/manba/kitob/fizika_premium_qollanma.txt. Bazadagi mavjud savollarni takrorlama.\n4. Har variant: natija/mock/fizika/json/variant_NN.json — TEST_SPEC.md dagi JSON shakli + har testda `slot`, `test_kind`, `ball`; ochiq javobda `kalit` = to‘g‘ri javob, izohda birlik va ruxsat etilgan xatolik. tekshir.py ni ishlatma (u mavzu testlari uchun); o‘zing tekshir: topshiriqlar soni, ballar yig‘indisi, har sonli javob Python bilan.\n5. Har variantdan keyin: `bash /opt/claude-navbat/manba/test/chiz.sh pdf <shu vazifa papkasi>/natija/mock/fizika`.\n6. HOLAT.md va progress.json ni yangilab bor; 5 variant tugagach TUGADI ga hisobot yoz."
+ },
+ "msplus_fizika": {
+  "nom": "Fizika MS+ · olimpiada darajasi",
+  "max_urinish": 300,
+  "matn": "Fizika: har bo‘lim uchun 30 tadan MS+ (Milliy sertifikatdan yuqori — olimpiada va DTM murakkab darajasi) masala tuz.\n\n1. Ko‘nikmalar: fizika-fan-doktori, test-tuzish-mutaxassisi, uzbek-til-mutaxassisi.\n2. Bo‘limlar — `python3 /opt/claude-navbat/manba/test/mavzular.py fizika` dagi `bolim` qiymatlari; manba — fizika qo‘llanmasi.\n3. Har masala: nostandart vaziyat yoki bir nechta mavzu kesishmasi; 4 variant (adashtiruvchilar — tipik xatolar), kalit, 3–6 jumlali yechim izohi, `tekshiruv` Python ifodasi MAJBURIY. Grafik kerak bo‘lsa `rasm` maydoni (TEST_SPEC.md).\n4. JSON: natija/msplus/fizika/json/<bolim>.json — TEST_SPEC shakli, `daraja` = 6, `tur` = «MS+». tekshir.py ni ishlatma; har javobni Python bilan o‘zing hisobla.\n5. Har bo‘limdan keyin: `bash /opt/claude-navbat/manba/test/chiz.sh pdf <shu vazifa papkasi>/natija/msplus/fizika`.\n6. HOLAT.md va progress.json ni yangilab bor; hamma bo‘limlar tugagach TUGADI."
+ },
+ "video_tarix8": {
+  "nom": "🎬 8-sinf tarix video · navbatdagi qism",
+  "max_urinish": 60,
+  "matn": "8-sinf O‘zbekiston tarixi seriyasining navbatdagi qismini yasa (9:16 qisqa video).\n\n1. Avval yo‘riqnomani to‘liq o‘qi: /opt/claude-navbat/manba/video/TARIX8_VIDEO.md — unga qat’iy amal qil.\n2. /opt/uzzehn-video/tarix8/build.py bo‘lmasa — hech narsa yaratma, TUGADI ga «kod o‘rnatilmagan» deb yoz.\n3. Mavzu va qism: shu matn oxirida «Mavzu:» berilgan bo‘lsa — o‘sha; bo‘lmasa episodes/ dagi oxirgi qismdan keyingisi.\n4. Ssenariy → rasmlar tekshiruvi → --preview (Read bilan ko‘r) → render → QA PASS.\n5. natija/ ga: mp4, preview.png, 4–6 kalit kadr, post.txt. Hech qayerga joylama.\n6. HOLAT.md va progress.json ni yangilab bor; oxirida TUGADI ga yo‘riqnomadagi 6-bo‘lim bo‘yicha hisobot.\n\nMavzu: "
+ }
+}

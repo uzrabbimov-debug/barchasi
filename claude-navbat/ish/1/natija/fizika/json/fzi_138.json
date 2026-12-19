@@ -1,0 +1,1755 @@
+{
+ "mavzu_id": 816,
+ "mavzu_kodi": "fzi_138",
+ "mavzu": "Fotoeffekt",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 20.2 «Fotoeffekt. Eynshteyn tenglamasi» (747–751: ta’rif, Gers 1887, Stoletov 1890, Eynshteyn 1905, Lenard va Tomson 1898, Ioffe 1908, tashqi va ichki fotoeffekt, VAX, It = Ne/t = kΦ, Ut, vmax ≈ 5,93·10⁵√Ut, to‘rt qonun, hν = Ach + eUt, h = e(Ut2 − Ut1)/(ν2 − ν1), chiqish ishlari jadvali, qizil chegara, Ek(ν) grafigi, ko‘p fotonli fotoeffekt, qo‘llanilishi, «Adashmang»); bog‘liq: 20.1 (743–744: N = Pλ/(hc)), 14.3 (591–594: Lorens kuchi, r = mv/(qB))",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Fotoeffekt deb qanday hodisaga aytiladi?",
+   "A": "Yorug‘likning modda sirtidan qaytishiga",
+   "B": "Yorug‘lik ta’sirida moddadan elektronlarning ajralib chiqishiga",
+   "C": "Elektronlar moddaga urilib yorug‘lik chiqarishiga",
+   "D": "Qizdirilgan metalldan elektronlarning chiqishiga",
+   "kalit": "B",
+   "izoh": "Fotoeffekt — yorug‘lik ta’sirida moddadan elektronlarning ajralib chiqishi. Qizdirilgan metalldan elektron chiqishi — termoelektron emissiya.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Fotoeffektni birinchi bo‘lib kim va qachon kuzatgan?",
+   "A": "G. Gers, 1887-yil",
+   "B": "A. G. Stoletov, 1890-yil",
+   "C": "A. Eynshteyn, 1905-yil",
+   "D": "A. Ioffe, 1908-yil",
+   "kalit": "A",
+   "izoh": "Fotoeffektni 1887-yilda G. Gers kuzatgan. Stoletov uni miqdoriy tekshirgan, Eynshteyn nazariyasini bergan, Ioffe ichki fotoeffektni o‘rgangan.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Fotoeffektni miqdoriy tekshirishlarni kim bajargan?",
+   "A": "M. Plank",
+   "B": "A. Ioffe",
+   "C": "G. Gers",
+   "D": "A. G. Stoletov",
+   "kalit": "D",
+   "izoh": "Fotoeffektni 1890-yilda A. G. Stoletov miqdoriy tekshirgan; Gers faqat hodisani kuzatgan.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Eynshteyn Plank gipotezasini rivojlantirib, fotoeffekt nazariyasini qaysi yilda yaratgan?",
+   "A": "1890-yilda",
+   "B": "1905-yilda",
+   "C": "1887-yilda",
+   "D": "1898-yilda",
+   "kalit": "B",
+   "izoh": "Eynshteyn 1905-yilda yorug‘lik kvantlar tarzida nurlanadi, tarqaladi va yutiladi degan g‘oyani ilgari surdi. 1887 — Gers, 1890 — Stoletov, 1898 — Lenard va Tomson.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Fotoeffektda chiqqan zarralar elektron ekanini qaysi o‘lchov ko‘rsatgan?",
+   "A": "Zarralar tezligini sekundomer bilan o‘lchash",
+   "B": "Zarralarning rangini aniqlash",
+   "C": "Zarralar massasini tarozida tortish",
+   "D": "Solishtirma zaryad e/m = 1,76·10¹¹ C/kg ni o‘lchash",
+   "kalit": "D",
+   "izoh": "Lenard va Tomson (1898) zarralarning e/m = 1,76·10¹¹ C/kg ekanini aniqlab, ular elektron ekanini ko‘rsatdi.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ichki fotoeffektni kim o‘rgangan?",
+   "A": "A. G. Stoletov (1890)",
+   "B": "G. Gers (1887)",
+   "C": "A. Eynshteyn (1905)",
+   "D": "A. Ioffe (1908)",
+   "kalit": "D",
+   "izoh": "Ichki fotoeffekt yarimo‘tkazgich va dielektriklarda kuzatiladi; uni A. Ioffe 1908-yilda o‘rgangan.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Fotoelektronlar zanjirda hosil qilgan tok qanday ataladi?",
+   "A": "Siljish toki",
+   "B": "Induksion tok",
+   "C": "Fototok",
+   "D": "Termotok",
+   "kalit": "C",
+   "izoh": "Yorug‘lik ta’sirida chiqqan elektronlar fotoelektronlar, ular hosil qilgan tok fototok deyiladi.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Katoddan chiqqan barcha elektronlar anodga yetganda fototok qanday ataladi?",
+   "A": "Qoldiq tok",
+   "B": "To‘yinish toki",
+   "C": "To‘xtatuvchi tok",
+   "D": "Qisqa tutashuv toki",
+   "kalit": "B",
+   "izoh": "Tezlatuvchi kuchlanish ortib, barcha elektronlar anodga yetganda tok o‘zgarmay qoladi — bu to‘yinish toki It.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "To‘xtatuvchi (tutuvchi) kuchlanish deb qanday kuchlanishga aytiladi?",
+   "A": "Fototok eng katta bo‘ladigan kuchlanishga",
+   "B": "Katodni qizdirish uchun beriladigan kuchlanishga",
+   "C": "Fototok to‘yinishga yetadigan tezlatuvchi kuchlanishga",
+   "D": "Eng tez elektron ham anodga yetmay, fototok nolga teng bo‘ladigan teskari kuchlanishga",
+   "kalit": "D",
+   "izoh": "Teskari kuchlanishda maydon elektronlarni tormozlaydi; tok nolga teng bo‘lgan kuchlanish to‘xtatuvchi kuchlanish Ut deyiladi.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Fotoeffektning qizil chegarasi nima?",
+   "A": "Fotoeffekt boshlanadigan eng katta chastota",
+   "B": "Fotoeffekt boshlanadigan eng kichik chastota",
+   "C": "Fototok to‘yinadigan eng kichik kuchlanish",
+   "D": "Fotoeffekt boshlanadigan eng kichik to‘lqin uzunligi",
+   "kalit": "B",
+   "izoh": "Qizil chegara — eng kichik chastota νq, unga eng katta to‘lqin uzunligi λq mos keladi. Uchinchi variant — tipik adashish.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Chiqish ishi qaysi qatorda to‘g‘ri ta’riflangan?",
+   "A": "Fotonning to‘liq energiyasi",
+   "B": "Elektronni anodgacha tezlatish ishi",
+   "C": "Elektronni metalldan chiqarish uchun eng kichik ish",
+   "D": "Elektronning metall ichidagi kinetik energiyasi",
+   "kalit": "C",
+   "izoh": "Chiqish ishi Ach — elektronni metalldan chiqarish uchun bajariladigan eng kichik ish; u bir necha eV bo‘lib, faqat metall turiga va sirt holatiga bog‘liq.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik tushishi bilan elektron chiqishi orasida qancha vaqt o‘tadi?",
+   "A": "Taxminan 10⁻³ s",
+   "B": "Taxminan 1 s",
+   "C": "Taxminan 10⁻⁹ s",
+   "D": "Bir necha soat",
+   "kalit": "C",
+   "izoh": "Fotoeffekt inersiyasiz: kechikish taxminan 10⁻⁹ s. To‘lqin nazariyasi zaif yorug‘likda soatlab kutishni bashorat qilgan edi.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Fotoeffekt yorug‘likning qaysi tabiatini tasdiqlaydi?",
+   "A": "Kvant (korpuskular) tabiatini",
+   "B": "Mexanik to‘lqin ekanini",
+   "C": "Ko‘ndalang to‘lqin ekanini",
+   "D": "Faqat to‘lqin tabiatini",
+   "kalit": "A",
+   "izoh": "Fotoeffekt qonunlarini faqat kvant nazariyasi tushuntiradi, shuning uchun u yorug‘likning kvant (korpuskular) tabiatini tasdiqlaydi.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Berilgan metallardan qaysi birining chiqish ishi eng kichik?",
+   "A": "Rux",
+   "B": "Platina",
+   "C": "Natriy",
+   "D": "Seziy",
+   "kalit": "D",
+   "izoh": "Jadvalga ko‘ra: seziy 1,97 eV, natriy 2,3 eV, rux 4,2 eV, platina 5,29 eV.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "To‘xtatuvchi kuchlanish va fotoelektronning eng katta tezligi qaysi formula bilan bog‘langan?",
+   "A": "Ut = mv²max/2",
+   "B": "eUt = mvmax",
+   "C": "eUt = mv²max/2",
+   "D": "eUt = mv²max",
+   "kalit": "C",
+   "izoh": "To‘xtatuvchi maydon ishi eng katta kinetik energiyaga teng: eUt = mv²max/2. Uchinchi variantda zaryad, to‘rtinchisida 1/2 tushib qolgan.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vakuumli fotoelementning katodi qanday modda bilan qoplanadi?",
+   "A": "Yarimo‘tkazgichli p–n qatlam bilan",
+   "B": "Chiqish ishi katta platina qatlami bilan",
+   "C": "Chiqish ishi kichik ishqoriy metall qatlami bilan",
+   "D": "Dielektrik lak qatlami bilan",
+   "kalit": "C",
+   "izoh": "Vakuumli fotoelementda kolba ichi chiqish ishi kichik (ishqoriy) metall qatlami bilan qoplanadi — ko‘rinadigan yorug‘likda ham ishlashi uchun.",
+   "manba_bet": "751",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kosmik kemalarning quyosh batareyalari qaysi hodisaga asoslangan?",
+   "A": "Tashqi fotoeffektga (vakuumli fotoelementlar)",
+   "B": "Ichki fotoeffektga (p–n o‘tishli fotogalvanik elementlar)",
+   "C": "Termoelektron emissiyaga",
+   "D": "Elektromagnit induksiyaga",
+   "kalit": "B",
+   "izoh": "To‘siqli (p–n) fotogalvanik elementlar ichki fotoeffekt asosida yorug‘lik energiyasini bevosita elektr energiyasiga aylantiradi.",
+   "manba_bet": "751",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Metroga kirishni nazorat qilishda qaysi qurilmadan foydalaniladi?",
+   "A": "Fotoreledan",
+   "B": "Elektroliz vannasidan",
+   "C": "Termoparadan",
+   "D": "Transformatordan",
+   "kalit": "A",
+   "izoh": "Fotorele yorug‘lik tushganda yoki to‘xtaganda ishlaydi: sanovchi qurilmalar, metroga kirish nazorati, ko‘cha yoritishni yoqish.",
+   "manba_bet": "751",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Ichki fotoeffekt natijasida yarimo‘tkazgichda nima o‘zgaradi?",
+   "A": "Erkin elektron va teshiklar ko‘payib, o‘tkazuvchanlik ortadi",
+   "B": "Elektronlar moddadan tashqariga uchib chiqadi",
+   "C": "O‘tkazuvchanlik kamayib, qarshilik ortadi",
+   "D": "Modda temperaturasi keskin pasayadi",
+   "kalit": "A",
+   "izoh": "Ichki fotoeffektda ajralgan elektron modda ichida erkin qoladi; erkin elektron va teshiklar ko‘payadi — fotoo‘tkazuvchanlik.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yorug‘likning to‘lqin nazariyasi fotoeffektning qaysi qonunini tushuntira oladi?",
+   "A": "To‘yinish toki yorug‘lik oqimiga proporsionalligini",
+   "B": "Qizil chegara mavjudligini",
+   "C": "Ek ning intensivlikka bog‘liq emasligini",
+   "D": "Fotoeffektning inersiyasizligini",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra to‘lqin nazariyasi faqat birinchi qonunni tushuntiradi; qolgan qonunlar uni inkor etdi.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Natriyning chiqish ishi 2,3 eV. Uni joulda ifodalang. 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "3,68·10⁻¹⁹ J",
+   "B": "1,44·10¹⁹ J",
+   "C": "6,96·10⁻²⁰ J",
+   "D": "2,3·10⁻¹⁹ J",
+   "kalit": "A",
+   "izoh": "2,3 · 1,6·10⁻¹⁹ = 3,68·10⁻¹⁹ J. 1,44·10¹⁹ — bo‘lib yuborish, 2,3·10⁻¹⁹ — ko‘paytuvchini unutish.",
+   "manba_bet": "749",
+   "tekshiruv": "2.3*1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fotoelektronlar uchun to‘xtatuvchi kuchlanish 1,5 V. Ularning eng katta kinetik energiyasi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "1,07·10⁻¹⁹ J",
+   "B": "1,2·10⁻¹⁹ J",
+   "C": "9,4·10¹⁸ J",
+   "D": "2,4·10⁻¹⁹ J",
+   "kalit": "D",
+   "izoh": "Ek = eUt = 1,6·10⁻¹⁹ · 1,5 = 2,4·10⁻¹⁹ J. 1,2·10⁻¹⁹ — eUt/2 olish xatosi, 9,4·10¹⁸ — Ut/e.",
+   "manba_bet": "748",
+   "tekshiruv": "1.6e-19*1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fotoelektronlarning eng katta kinetik energiyasi 3,2·10⁻¹⁹ J. To‘xtatuvchi kuchlanish qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "2 V",
+   "B": "4 V",
+   "C": "1 V",
+   "D": "0,5 V",
+   "kalit": "A",
+   "izoh": "Ut = Ek/e = 3,2·10⁻¹⁹ : 1,6·10⁻¹⁹ = 2 V. 1 V — Ek = 2eUt deb olish natijasi.",
+   "manba_bet": "748",
+   "tekshiruv": "3.2e-19/1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Energiyasi 4 eV bo‘lgan fotonlar rux sirtiga tushmoqda (Ach = 4,2 eV). Nima kuzatiladi?",
+   "A": "Elektronlar 0,2 eV energiya bilan chiqadi",
+   "B": "Fotoeffekt bo‘lmaydi",
+   "C": "Elektronlar 4 eV energiya bilan chiqadi",
+   "D": "Intensivlik oshirilsa, fotoeffekt boshlanadi",
+   "kalit": "B",
+   "izoh": "hν < Ach — foton elektronni chiqara olmaydi. Qizil chegaradan past chastotada intensivlik qanchalik katta bo‘lmasin, fotoeffekt bo‘lmaydi.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Energiyasi 3 eV bo‘lgan fotonlar kaliy sirtiga tushmoqda (Ach = 2,2 eV). Fotoelektronlarning eng katta kinetik energiyasi qancha?",
+   "A": "5,2 eV",
+   "B": "0,8 eV",
+   "C": "2,2 eV",
+   "D": "3 eV",
+   "kalit": "B",
+   "izoh": "Ek = hν − Ach = 3 − 2,2 = 0,8 eV. 5,2 eV — ayirish o‘rniga qo‘shish xatosi.",
+   "manba_bet": "749",
+   "tekshiruv": "3-2.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Magniy katodga (Ach = 3,46 eV) energiyasi 5 eV bo‘lgan fotonlar tushmoqda. To‘xtatuvchi kuchlanish qancha?",
+   "A": "3,46 V",
+   "B": "1,54 V",
+   "C": "5 V",
+   "D": "8,46 V",
+   "kalit": "B",
+   "izoh": "eUt = hν − Ach = 1,54 eV, demak Ut = 1,54 V (Ek eV da son jihatdan Ut ga teng). 8,46 — qo‘shib yuborish.",
+   "manba_bet": "749",
+   "tekshiruv": "5-3.46"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Katoddan har sekundda 5·10¹³ ta fotoelektron chiqib, barchasi anodga yetmoqda. To‘yinish toki qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "3,2·10⁻⁶ A",
+   "B": "8·10⁻⁶ A",
+   "C": "8·10⁻³ A",
+   "D": "3,1·10³² A",
+   "kalit": "B",
+   "izoh": "It = Ne/t = 5·10¹³ · 1,6·10⁻¹⁹ = 8·10⁻⁶ A. 3,1·10³² — N/e, 8·10⁻³ — daraja ko‘rsatkichini noto‘g‘ri qo‘shish.",
+   "manba_bet": "748",
+   "tekshiruv": "5e13*1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Katodga 0,5 W yorug‘lik oqimi tushganda to‘yinish toki 4 mA bo‘ldi. Katodning yorug‘lik sezgirligi qancha?",
+   "A": "8·10⁻³ A/W",
+   "B": "2·10⁻³ A/W",
+   "C": "8 A/W",
+   "D": "125 A/W",
+   "kalit": "A",
+   "izoh": "k = It/Φ = 4·10⁻³ : 0,5 = 8·10⁻³ A/W. 2·10⁻³ — ko‘paytirish, 8 A/W — milliamperni o‘tkazmaslik.",
+   "manba_bet": "748",
+   "tekshiruv": "4e-3/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Natriy (Ach = 2,3 eV) va rux (Ach = 4,2 eV) uchun qizil chegara chastotalari qanday munosabatda?",
+   "A": "Ruxniki kichik",
+   "B": "Ikkalasi bir xil",
+   "C": "Natriyniki kichik",
+   "D": "Yorug‘lik intensivligiga qarab o‘zgaradi",
+   "kalit": "C",
+   "izoh": "νq = Ach/h — chiqish ishi kichik bo‘lsa, qizil chegara chastotasi ham kichik. Natriyda 5,55·10¹⁴ Hz, ruxda 10,1·10¹⁴ Hz.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Natriy uchun qizil chegara λq ≈ 0,54 μm. Qaysi to‘lqin uzunligidagi yorug‘lik natriyda fotoeffekt hosil qiladi?",
+   "A": "0,60 μm",
+   "B": "0,65 μm",
+   "C": "0,45 μm",
+   "D": "0,70 μm",
+   "kalit": "C",
+   "izoh": "Fotoeffekt λ < λq bo‘lganda kuzatiladi: faqat 0,45 μm < 0,54 μm. Qolgan to‘lqinlar uzunroq — foton energiyasi yetmaydi.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fotoelektronlar uchun to‘xtatuvchi kuchlanish 4 V. Ularning eng katta tezligi qancha? vmax ≈ 5,93·10⁵√Ut m/s.",
+   "A": "≈ 2,37·10⁶ m/s",
+   "B": "≈ 9,5·10⁶ m/s",
+   "C": "≈ 5,93·10⁵ m/s",
+   "D": "≈ 1,19·10⁶ m/s",
+   "kalit": "D",
+   "izoh": "vmax ≈ 5,93·10⁵ · √4 = 1,19·10⁶ m/s. 2,37·10⁶ — ildiz olmasdan 4 ga ko‘paytirish.",
+   "manba_bet": "748",
+   "tekshiruv": "5.93e5*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Litiyning chiqish ishi 2,4 eV. Litiy uchun qizil chegara chastotasi qancha? h = 6,63·10⁻³⁴ J·s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 1,7·10⁻¹⁵ Hz",
+   "B": "≈ 3,6·10¹⁵ Hz",
+   "C": "≈ 5,8·10¹¹ Hz",
+   "D": "≈ 5,8·10¹⁴ Hz",
+   "kalit": "D",
+   "izoh": "νq = Ach/h = 2,4 · 1,6·10⁻¹⁹ : 6,63·10⁻³⁴ ≈ 5,8·10¹⁴ Hz. 1,7·10⁻¹⁵ — teskari nisbat.",
+   "manba_bet": "749",
+   "tekshiruv": "2.4*1.6e-19/6.63e-34"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Energiyasi 3,5 eV bo‘lgan fotonlar metallga tushganda fotoelektronlarning eng katta kinetik energiyasi 1,5 eV bo‘ldi. Metallning chiqish ishi qancha?",
+   "A": "3,5 eV",
+   "B": "5 eV",
+   "C": "2 eV",
+   "D": "1,5 eV",
+   "kalit": "C",
+   "izoh": "Ach = hν − Ek = 3,5 − 1,5 = 2 eV. 5 eV — energiyalarni qo‘shish.",
+   "manba_bet": "749",
+   "tekshiruv": "3.5-1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun fotoelement katodiga chiqish ishi kichik metall tanlanadi?",
+   "A": "Katod tezroq qizishi uchun",
+   "B": "Qizil chegarasi past bo‘lib, ko‘rinadigan yorug‘likda ham ishlashi uchun",
+   "C": "To‘xtatuvchi kuchlanish nolga teng bo‘lishi uchun",
+   "D": "Fotoelektronlar sekinroq chiqishi uchun",
+   "kalit": "B",
+   "izoh": "Ach kichik bo‘lsa, νq kichik, λq katta — fotoeffekt uzun to‘lqinli (ko‘rinadigan) yorug‘likda ham kuzatiladi.",
+   "manba_bet": "751",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Fotoelektronlarning eng katta kinetik energiyasi 2,7 eV. To‘xtatuvchi kuchlanish qancha?",
+   "A": "1,35 V",
+   "B": "4,32 V",
+   "C": "1,69 V",
+   "D": "2,7 V",
+   "kalit": "D",
+   "izoh": "1 eV — elektron 1 V dan o‘tganda oladigan energiya, shuning uchun Ek (eV) son jihatdan Ut (V) ga teng. 4,32 — 2,7 · 1,6 ko‘paytma.",
+   "manba_bet": "749",
+   "tekshiruv": "2.7"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Volframning chiqish ishi 4,5 eV. Volfram uchun qizil chegara to‘lqin uzunligi qancha? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 2,76·10⁻⁷ m",
+   "B": "≈ 3,6·10⁶ m",
+   "C": "≈ 2,76·10⁻⁴ m",
+   "D": "≈ 4,4·10⁻⁸ m",
+   "kalit": "A",
+   "izoh": "λq = hc/Ach = 1,99·10⁻²⁵ : 7,2·10⁻¹⁹ ≈ 2,76·10⁻⁷ m. 4,4·10⁻⁸ — chiqish ishini joulga o‘tkazmasdan bo‘lish.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/(4.5*1.6e-19)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun anod va katod orasidagi kuchlanish U = 0 bo‘lganda ham fototok mavjud?",
+   "A": "Anod elektronlarni o‘ziga tortadi",
+   "B": "Katod qizib, elektronlar o‘z-o‘zidan chiqadi",
+   "C": "Elektronlar katoddan kinetik energiya bilan chiqadi",
+   "D": "Ballonda havo bo‘lgani uchun",
+   "kalit": "C",
+   "izoh": "Fotoelektronlar ma’lum kinetik energiya bilan chiqadi, shuning uchun ularning bir qismi maydonsiz ham anodga yetadi.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Fototokni to‘xtatish uchun anodga qanday potensial berish kerak?",
+   "A": "Katod potensialiga teng",
+   "B": "Ishorasi ahamiyatsiz, faqat qiymati muhim",
+   "C": "Katodga nisbatan musbat",
+   "D": "Katodga nisbatan manfiy",
+   "kalit": "D",
+   "izoh": "Anod manfiy bo‘lsa, maydon elektronlarni tormozlaydi; yetarli teskari kuchlanishda eng tez elektron ham anodga yetmaydi.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Gazli fotoelementda kolbaga ozroq gaz nima uchun kiritiladi?",
+   "A": "Elektronlar gazni ionlashtirib, tokni kuchaytiradi",
+   "B": "Gaz fotoelektronlarni tormozlab, Ut ni oshiradi",
+   "C": "Gaz yorug‘likni yutib, katodni himoya qiladi",
+   "D": "Gaz katodni sovitib, chiqish ishini kamaytiradi",
+   "kalit": "A",
+   "izoh": "Sezgirlikni oshirish uchun kolbaga ozroq gaz kiritiladi: fotoelektronlar gaz atomlarini urib ionlashtiradi va tok kuchayadi.",
+   "manba_bet": "751",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Televideniyada tasvirni elektr signaliga aylantiruvchi ikonoskop nimadan iborat?",
+   "A": "Bitta katta fotoqarshilikdan",
+   "B": "Bir nechta termoparadan",
+   "C": "Juda ko‘p mitti fotoelementlardan",
+   "D": "Quyosh batareyalari to‘plamidan",
+   "kalit": "C",
+   "izoh": "Ikonoskop juda ko‘p mitti fotoelementlardan iborat bo‘lib, tasvirni elektr signaliga aylantiradi.",
+   "manba_bet": "751",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Natriy katodga (Ach = 2,3 eV) to‘lqin uzunligi 400 nm bo‘lgan yorug‘lik tushmoqda. Fotoelektronlarning eng katta kinetik energiyasi qancha? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 5,41 eV",
+   "B": "≈ 1,55 eV",
+   "C": "≈ 3,11 eV",
+   "D": "≈ 0,81 eV",
+   "kalit": "D",
+   "izoh": "hc/λ = 1,99·10⁻²⁵ : 4·10⁻⁷ ≈ 4,98·10⁻¹⁹ J ≈ 3,11 eV; Ek = 3,11 − 2,3 ≈ 0,81 eV. 3,11 — foton energiyasining o‘zi.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/4e-7/1.6e-19-2.3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kaliy katodga (Ach = 2,2 eV) to‘lqin uzunligi 300 nm bo‘lgan yorug‘lik tushmoqda. To‘xtatuvchi kuchlanish qancha? hc ≈ 1,99·10⁻²⁵ J·m, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 1,95 V",
+   "B": "≈ 6,35 V",
+   "C": "≈ 0,98 V",
+   "D": "≈ 4,15 V",
+   "kalit": "A",
+   "izoh": "hc/λ ≈ 6,63·10⁻¹⁹ J ≈ 4,15 eV; eUt = 4,15 − 2,2 ≈ 1,95 eV, Ut ≈ 1,95 V. 0,98 — natijani ikkiga bo‘lish.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/3e-7/1.6e-19-2.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rux katodga (Ach = 4,2 eV) chastotasi 1,3·10¹⁵ Hz bo‘lgan yorug‘lik tushmoqda. Fotoelektronlarning eng katta kinetik energiyasi qancha? h = 6,63·10⁻³⁴ J·s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 4,2 eV",
+   "B": "≈ 5,39 eV",
+   "C": "≈ 9,59 eV",
+   "D": "≈ 1,19 eV",
+   "kalit": "D",
+   "izoh": "hν = 6,63·10⁻³⁴ · 1,3·10¹⁵ ≈ 8,62·10⁻¹⁹ J ≈ 5,39 eV; Ek = 5,39 − 4,2 ≈ 1,19 eV.",
+   "manba_bet": "749",
+   "tekshiruv": "6.63e-34*1.3e15/1.6e-19-4.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘xtatuvchi kuchlanish 2,25 V. Fotoelektronlarning eng katta tezligi qancha? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "≈ 7,9·10¹¹ m/s",
+   "B": "≈ 6,3·10⁵ m/s",
+   "C": "≈ 1,3·10⁶ m/s",
+   "D": "≈ 8,9·10⁵ m/s",
+   "kalit": "D",
+   "izoh": "vmax = √(2eUt/m) = √(2 · 1,6·10⁻¹⁹ · 2,25 : 9,1·10⁻³¹) ≈ 8,9·10⁵ m/s. 7,9·10¹¹ — ildiz olmaslik, 6,3·10⁵ — 2 ni unutish.",
+   "manba_bet": "748",
+   "tekshiruv": "(2*1.6e-19*2.25/9.1e-31)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Metall 6·10¹⁴ Hz chastotali yorug‘lik bilan yoritilganda Ut1 = 0,5 V, 9·10¹⁴ Hz da Ut2 = 1,74 V bo‘ldi. Bu tajribadan Plank doimiysi qancha chiqadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 2,6·10⁻³⁴ J·s",
+   "B": "≈ 4,1·10⁻¹⁵ J·s",
+   "C": "≈ 6,6·10⁻³¹ J·s",
+   "D": "≈ 6,6·10⁻³⁴ J·s",
+   "kalit": "D",
+   "izoh": "h = e(Ut2 − Ut1)/(ν2 − ν1) = 1,6·10⁻¹⁹ · 1,24 : 3·10¹⁴ ≈ 6,6·10⁻³⁴ J·s. 4,1·10⁻¹⁵ — e ga ko‘paytirmaslik (eV·s dagi qiymat).",
+   "manba_bet": "749",
+   "tekshiruv": "1.6e-19*1.24/3e14"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Metall uchun qizil chegara to‘lqin uzunligi 0,5 μm. Chiqish ishi necha elektronvolt? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 24,9 eV",
+   "B": "≈ 2,49 eV",
+   "C": "≈ 0,40 eV",
+   "D": "≈ 3,98 eV",
+   "kalit": "B",
+   "izoh": "Ach = hc/λq = 1,99·10⁻²⁵ : 5·10⁻⁷ ≈ 3,98·10⁻¹⁹ J ≈ 2,49 eV. 3,98 — joulda olingan sonni eV deb yozish.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/5e-7/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Volfram katoddan (Ach = 4,5 eV) eng katta kinetik energiyasi 3 eV bo‘lgan elektronlar chiqishi uchun qanday to‘lqin uzunligidagi yorug‘lik kerak? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 2,76·10⁻⁷ m",
+   "B": "≈ 1,66·10⁻⁷ m",
+   "C": "≈ 8,3·10⁻⁷ m",
+   "D": "≈ 4,1·10⁻⁷ m",
+   "kalit": "B",
+   "izoh": "hc/λ = 4,5 + 3 = 7,5 eV = 1,2·10⁻¹⁸ J, λ ≈ 1,66·10⁻⁷ m. 8,3·10⁻⁷ — faqat 1,5 eV farqdan hisoblash, 2,76·10⁻⁷ — qizil chegaraning o‘zi.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/(7.5*1.6e-19)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Magniyning chiqish ishi 3,46 eV. Magniy uchun qizil chegara chastotasi qancha? h = 6,63·10⁻³⁴ J·s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 8,35·10¹⁴ Hz",
+   "B": "≈ 5,2·10¹⁵ Hz",
+   "C": "≈ 3,6·10⁻⁷ Hz",
+   "D": "≈ 8,35·10¹¹ Hz",
+   "kalit": "A",
+   "izoh": "νq = Ach/h = 3,46 · 1,6·10⁻¹⁹ : 6,63·10⁻³⁴ ≈ 8,35·10¹⁴ Hz. 5,2·10¹⁵ — eV ni joulga o‘tkazmasdan bo‘lish.",
+   "manba_bet": "749",
+   "tekshiruv": "3.46*1.6e-19/6.63e-34"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Platinaning chiqish ishi 5,29 eV. Uning qizil chegara to‘lqin uzunligi qancha va bu qaysi nurlar sohasiga to‘g‘ri keladi? hc ≈ 1,99·10⁻²⁵ J·m.",
+   "A": "≈ 2,35·10⁻⁷ m, ultrabinafsha",
+   "B": "≈ 5,35·10⁻⁷ m, ko‘rinadigan",
+   "C": "≈ 2,35·10⁻⁶ m, infraqizil",
+   "D": "≈ 2,35·10⁻⁷ m, ko‘rinadigan",
+   "kalit": "A",
+   "izoh": "λq = 1,99·10⁻²⁵ : (5,29 · 1,6·10⁻¹⁹) ≈ 2,35·10⁻⁷ m < 4·10⁻⁷ m — ultrabinafsha. Shuning uchun platinada ko‘rinadigan yorug‘lik fotoeffekt bermaydi.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/(5.29*1.6e-19)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Metall to‘lqin uzunligi λq/2 bo‘lgan yorug‘lik bilan yoritildi (λq — qizil chegara). Fotoelektronlarning eng katta kinetik energiyasi nimaga teng?",
+   "A": "Chiqish ishiga",
+   "B": "Nolga",
+   "C": "Chiqish ishining ikki baravariga",
+   "D": "Chiqish ishining yarmiga",
+   "kalit": "A",
+   "izoh": "hc/(λq/2) = 2Ach, Ek = 2Ach − Ach = Ach. «2Ach» — chiqish ishini ayirishni unutish.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Natriy katodga (νq ≈ 5,55·10¹⁴ Hz) chastotasi 5·10¹⁴ Hz bo‘lgan yorug‘lik tushmoqda; uning intensivligi 10 marta oshirildi. Nima kuzatiladi?",
+   "A": "To‘yinish toki paydo bo‘ladi",
+   "B": "Fotoelektronlar energiyasi 10 marta ortadi",
+   "C": "Fotoeffekt bo‘lmaydi",
+   "D": "Fotoelektronlar soni 10 marta ortadi",
+   "kalit": "C",
+   "izoh": "ν < νq — bitta foton energiyasi chiqish ishiga yetmaydi; intensivlik faqat fotonlar sonini oshiradi, fotoeffekt boshlanmaydi.",
+   "manba_bet": "749",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fotoelementdagi to‘yinish toki 3,2 μA. Katoddan har sekundda nechta elektron chiqmoqda? e = 1,6·10⁻¹⁹ C.",
+   "A": "2·10¹⁶ ta",
+   "B": "2·10¹⁰ ta",
+   "C": "2·10¹³ ta",
+   "D": "5,1·10⁻²⁵ ta",
+   "kalit": "C",
+   "izoh": "N = Itt/e = 3,2·10⁻⁶ : 1,6·10⁻¹⁹ = 2·10¹³. 2·10¹⁶ — mikroamperni milliamper deb olish, 5,1·10⁻²⁵ — ko‘paytirish.",
+   "manba_bet": "748",
+   "tekshiruv": "3.2e-6/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Chiqish ishi 2 eV bo‘lgan metallga energiyasi 3 eV bo‘lgan fotonlar tushmoqda. Fotoelektronlarning eng katta tezligi qancha? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "≈ 4,2·10⁵ m/s",
+   "B": "≈ 1,3·10⁶ m/s",
+   "C": "≈ 5,9·10⁵ m/s",
+   "D": "≈ 1,0·10⁶ m/s",
+   "kalit": "C",
+   "izoh": "Ek = 1 eV = 1,6·10⁻¹⁹ J; v = √(2Ek/m) ≈ 5,93·10⁵ m/s. 1,3·10⁶ — Ek ni 5 eV deb olish, 4,2·10⁵ — 2 ni unutish.",
+   "manba_bet": "748",
+   "tekshiruv": "(2*1.6e-19/9.1e-31)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fotoelektronlarning eng katta tezligi 1,2·10⁶ m/s. To‘xtatuvchi kuchlanish qancha? vmax ≈ 5,93·10⁵√Ut m/s.",
+   "A": "≈ 4,1 V",
+   "B": "≈ 2,0 V",
+   "C": "≈ 0,49 V",
+   "D": "≈ 16,4 V",
+   "kalit": "A",
+   "izoh": "√Ut = 1,2·10⁶ : 5,93·10⁵ ≈ 2,02; Ut ≈ 4,1 V. 2,0 V — kvadratga ko‘tarishni unutish.",
+   "manba_bet": "748",
+   "tekshiruv": "(1.2e6/5.93e5)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yarimo‘tkazgichda ichki fotoeffekt uchun foton energiyasi taqiqlangan zona kengligidan (1,1 eV) katta bo‘lishi kerak. Fotoeffekt kuzatiladigan eng katta to‘lqin uzunligi qancha? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 1,13·10⁻⁷ m",
+   "B": "≈ 1,13·10⁻⁶ m",
+   "C": "≈ 5,7·10⁻⁷ m",
+   "D": "≈ 1,8·10⁻⁶ m",
+   "kalit": "B",
+   "izoh": "λ = hc/E = 1,99·10⁻²⁵ : 1,76·10⁻¹⁹ ≈ 1,13·10⁻⁶ m — infraqizil soha. 5,7·10⁻⁷ — energiyani 2 marta katta olish.",
+   "manba_bet": "747",
+   "tekshiruv": "1.99e-25/(1.1*1.6e-19)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Katodning yorug‘lik sezgirligi 0,02 A/W. Katodga 0,15 W yorug‘lik oqimi tushsa, to‘yinish toki qancha bo‘ladi?",
+   "A": "30 mA",
+   "B": "0,13 mA",
+   "C": "7,5 A",
+   "D": "3 mA",
+   "kalit": "D",
+   "izoh": "It = kΦ = 0,02 · 0,15 = 3·10⁻³ A. 7,5 A — Φ/k, 0,13 mA — k/Φ ning mingdan biri.",
+   "manba_bet": "748",
+   "tekshiruv": "0.02*0.15*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Juda intensiv yorug‘likda elektron bir vaqtda ikki foton yutishi mumkin. Bunda qizil chegara qanday siljiydi?",
+   "A": "Katta chastotalar tomon",
+   "B": "Kichik chastotalar tomon",
+   "C": "Siljimaydi",
+   "D": "Faqat intensivlik kamayganda siljiydi",
+   "kalit": "B",
+   "izoh": "Ikki foton energiyasi qo‘shiladi, shuning uchun chiqish ishi kichikroq chastotali fotonlar bilan ham bajariladi — qizil chegara kichik chastotalar tomon siljiydi.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Eynshteyn nazariyasiga ko‘ra yorug‘lik intensivligi nimani xarakterlaydi?",
+   "A": "Bitta foton energiyasini",
+   "B": "Foton tezligini",
+   "C": "Fotonlar sonini",
+   "D": "Chiqish ishini",
+   "kalit": "C",
+   "izoh": "Eynshteyn bo‘yicha intensivlik fotonlar sonini xarakterlaydi; bitta foton energiyasi hν faqat chastotaga bog‘liq.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Metallga 250 nm li yorug‘lik tushganda to‘xtatuvchi kuchlanish 2 V bo‘ldi. Chiqish ishi necha joul? hc ≈ 1,99·10⁻²⁵ J·m, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 7,96·10⁻¹⁹ J",
+   "B": "≈ 4,76·10⁻¹⁹ J",
+   "C": "≈ 3,2·10⁻¹⁹ J",
+   "D": "≈ 1,12·10⁻¹⁸ J",
+   "kalit": "B",
+   "izoh": "Ach = hc/λ − eUt = 7,96·10⁻¹⁹ − 3,2·10⁻¹⁹ ≈ 4,76·10⁻¹⁹ J. 1,12·10⁻¹⁸ — qo‘shish, 3,2·10⁻¹⁹ — eUt ning o‘zi.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/2.5e-7-1.6e-19*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Fotoqarshilik yoritilganda uning qarshiligi qanday o‘zgaradi?",
+   "A": "Ortadi, chunki elektronlar moddadan uchib chiqadi",
+   "B": "O‘zgarmaydi, chunki tashqi fotoeffekt bo‘lmaydi",
+   "C": "Kamayadi, chunki ichki fotoeffektda erkin zaryad tashuvchilar ko‘payadi",
+   "D": "Ortadi, chunki yarimo‘tkazgich qiziydi",
+   "kalit": "C",
+   "izoh": "Fotoqarshilik — qarshiligi yoritilganlikka bog‘liq yarimo‘tkazgich: ichki fotoeffektda elektron va teshiklar ko‘payib, o‘tkazuvchanlik ortadi, qarshilik kamayadi.",
+   "manba_bet": "751",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda fotoelektronlar eng katta kinetik energiyasining yorug‘lik chastotasiga bog‘liqligi berilgan. Chastota 1,1·10¹⁵ Hz bo‘lsa, to‘xtatuvchi kuchlanish qancha bo‘ladi?",
+   "A": "≈ 2,49 V",
+   "B": "≈ 4,56 V",
+   "C": "≈ 1,66 V",
+   "D": "≈ 2,07 V",
+   "kalit": "D",
+   "izoh": "Grafik bo‘yicha har 2·10¹⁴ Hz da Ek 0,83 eV ga ortadi: 11·10¹⁴ Hz da Ek ≈ 1,66 + 0,415 ≈ 2,07 eV, demak Ut ≈ 2,07 V. 4,56 — hν ning o‘zini olish.",
+   "manba_bet": "750",
+   "tekshiruv": "0.83*(11-6)/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, 10¹⁴ Hz",
+    "y": "Ek, eV",
+    "x_min": 4,
+    "x_max": 14,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        6,
+        0
+       ],
+       [
+        8,
+        0.83
+       ],
+       [
+        10,
+        1.66
+       ],
+       [
+        12,
+        2.49
+       ],
+       [
+        14,
+        3.32
+       ]
+      ],
+      "nom": "Ek(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil chastotali yorug‘lik bilan ikki holatda olingan fotoelement volt-amper xarakteristikalari berilgan. Qaysi xulosa to‘g‘ri?",
+   "A": "2-holatda yorug‘lik oqimi 1,5 marta katta, Ut ikkalasida 1,5 V",
+   "B": "2-holatda chastota katta, chunki tok katta",
+   "C": "2-holatda Ut katta, chunki to‘yinish toki katta",
+   "D": "2-holatda yorug‘lik oqimi 2 marta katta",
+   "kalit": "A",
+   "izoh": "It ∼ Φ: 6 : 4 = 1,5. To‘xtatuvchi kuchlanish (1,5 V) oqimga bog‘liq emas — ikkala chiziq ham −1,5 V da boshlanadi.",
+   "manba_bet": "750",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, μA",
+    "x_min": -2,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -1.5,
+        0
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3.5
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        -1.5,
+        0
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        1,
+        5.25
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda katodga chastotasi 1,2·10¹⁵ Hz bo‘lgan yorug‘lik tushgandagi volt-amper xarakteristika berilgan. Katod qaysi metalldan? Chiqish ishlari (eV): kaliy 2,2; litiy 2,4; magniy 3,46; rux 4,2. h = 6,63·10⁻³⁴ J·s.",
+   "A": "Magniy",
+   "B": "Litiy",
+   "C": "Kaliy",
+   "D": "Rux",
+   "kalit": "A",
+   "izoh": "Grafikdan Ut = 1,5 V. hν = 6,63·10⁻³⁴ · 1,2·10¹⁵ : 1,6·10⁻¹⁹ ≈ 4,97 eV; Ach = 4,97 − 1,5 ≈ 3,47 eV — magniy.",
+   "manba_bet": "749",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, μA",
+    "x_min": -2,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 0.5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -1.5,
+        0
+       ],
+       [
+        -1,
+        0.8
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3.2
+       ],
+       [
+        3,
+        3.2
+       ]
+      ],
+      "nom": "I(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda katodni turli chastotali yorug‘lik bilan yoritgandagi to‘xtatuvchi kuchlanishlar berilgan. Jadvaldan Plank doimiysini toping. e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 1,8·10⁻³⁴ J·s",
+   "B": "≈ 3,3·10⁻³⁴ J·s",
+   "C": "≈ 6,6·10⁻³⁴ J·s",
+   "D": "≈ 4,1·10⁻¹⁵ J·s",
+   "kalit": "C",
+   "izoh": "h = eΔUt/Δν = 1,6·10⁻¹⁹ · (2,57 − 0,92) : 4·10¹⁴ ≈ 6,6·10⁻³⁴ J·s. 1,8·10⁻³⁴ — eUt/ν nisbatni bir nuqtadan olish, 4,1·10⁻¹⁵ — e ga ko‘paytirmaslik.",
+   "manba_bet": "749",
+   "tekshiruv": "1.6e-19*(2.57-0.92)/4e14",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, 10¹⁴ Hz",
+     "8",
+     "10",
+     "12"
+    ],
+    "qatorlar": [
+     [
+      "Ut, V",
+      "0,92",
+      "1,74",
+      "2,57"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda noma’lum katod uchun yorug‘lik chastotasi va to‘xtatuvchi kuchlanish berilgan. Katod qaysi metalldan? Chiqish ishlari (eV): seziy 1,97; kaliy 2,2; natriy 2,3; litiy 2,4. h = 6,63·10⁻³⁴ J·s.",
+   "A": "Natriy",
+   "B": "Seziy",
+   "C": "Litiy",
+   "D": "Kaliy",
+   "kalit": "D",
+   "izoh": "Masalan, 6·10¹⁴ Hz da hν ≈ 2,49 eV; Ach = 2,49 − 0,29 ≈ 2,2 eV — kaliy. Boshqa ustunlar ham shu natijani beradi.",
+   "manba_bet": "749",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, 10¹⁴ Hz",
+     "6",
+     "7",
+     "8"
+    ],
+    "qatorlar": [
+     [
+      "Ut, V",
+      "0,29",
+      "0,70",
+      "1,12"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda natriy va rux uchun fotoelektronlar eng katta kinetik energiyasining chastotaga bog‘liqligi berilgan. 1,4·10¹⁵ Hz chastotada ularning Ek lari qanchaga farq qiladi?",
+   "A": "0,95 eV",
+   "B": "1,9 eV",
+   "C": "3,5 eV",
+   "D": "1,6 eV",
+   "kalit": "B",
+   "izoh": "Chiziqlar parallel (qiyalik h), shuning uchun farq istalgan chastotada chiqish ishlari farqiga teng: 3,5 − 1,6 = 4,2 − 2,3 = 1,9 eV.",
+   "manba_bet": "750",
+   "tekshiruv": "3.5-1.6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, 10¹⁴ Hz",
+    "y": "Ek, eV",
+    "x_min": 4,
+    "x_max": 16,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        5.55,
+        0
+       ],
+       [
+        8,
+        1.02
+       ],
+       [
+        10,
+        1.84
+       ],
+       [
+        12,
+        2.67
+       ],
+       [
+        14,
+        3.5
+       ]
+      ],
+      "nom": "natriy"
+     },
+     {
+      "nuqtalar": [
+       [
+        10.13,
+        0
+       ],
+       [
+        12,
+        0.77
+       ],
+       [
+        14,
+        1.6
+       ],
+       [
+        16,
+        2.43
+       ]
+      ],
+      "nom": "rux"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda noma’lum metall uchun to‘xtatuvchi kuchlanishning chastotaga bog‘liqligi berilgan. Chastota 1,5·10¹⁵ Hz bo‘lsa, Ut qancha bo‘ladi?",
+   "A": "≈ 2,43 V",
+   "B": "≈ 6,22 V",
+   "C": "≈ 2,02 V",
+   "D": "≈ 1,6 V",
+   "kalit": "C",
+   "izoh": "Grafikdan har 10¹⁴ Hz da Ut ≈ 0,415 V ga ortadi: 14·10¹⁴ Hz da 1,6 V, 15·10¹⁴ Hz da ≈ 2,02 V. 6,22 — hν/e ning o‘zi.",
+   "manba_bet": "749",
+   "tekshiruv": "1.6+0.415",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, 10¹⁴ Hz",
+    "y": "Ut, V",
+    "x_min": 8,
+    "x_max": 16,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        10.13,
+        0
+       ],
+       [
+        12,
+        0.77
+       ],
+       [
+        14,
+        1.6
+       ],
+       [
+        16,
+        2.43
+       ]
+      ],
+      "nom": "Ut(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Natriy katodga (Ach = 2,3 eV) to‘lqin uzunligi qizil chegaradan 3 marta kichik bo‘lgan yorug‘lik tushmoqda. Fotoelektronlarning eng katta kinetik energiyasi qancha?",
+   "A": "0,77 eV",
+   "B": "4,6 eV",
+   "C": "2,3 eV",
+   "D": "6,9 eV",
+   "kalit": "B",
+   "izoh": "λ = λq/3 da hν = 3Ach = 6,9 eV; Ek = 6,9 − 2,3 = 4,6 eV. 6,9 — chiqish ishini ayirishni unutish.",
+   "manba_bet": "749",
+   "tekshiruv": "2*2.3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Quvvati 2 mW, to‘lqin uzunligi 400 nm bo‘lgan yorug‘lik katodga tushmoqda; har 100 ta fotondan bittasi elektron urib chiqaradi. To‘yinish toki qancha? hc ≈ 1,99·10⁻²⁵ J·m, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 6,4 μA",
+   "B": "≈ 6,4 mA",
+   "C": "≈ 0,64 mA",
+   "D": "≈ 64 nA",
+   "kalit": "A",
+   "izoh": "N = Pλ/(hc) ≈ 4,02·10¹⁵ s⁻¹; elektronlar 4,02·10¹³ s⁻¹; It = Ne ≈ 6,4·10⁻⁶ A. 0,64 mA — 1 % ni hisobga olmaslik.",
+   "manba_bet": "744",
+   "tekshiruv": "2e-3*4e-7/1.99e-25/100*1.6e-19*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Seziy katodga (Ach = 1,97 eV) to‘lqin uzunligi 310 nm bo‘lgan yorug‘lik tushmoqda. Fotoelektronlarning eng katta tezligi qancha? hc ≈ 1,99·10⁻²⁵ J·m, vmax ≈ 5,93·10⁵√Ut m/s.",
+   "A": "≈ 8,5·10⁵ m/s",
+   "B": "≈ 6,0·10⁵ m/s",
+   "C": "≈ 1,2·10⁶ m/s",
+   "D": "≈ 7,2·10⁵ m/s",
+   "kalit": "A",
+   "izoh": "hc/λ ≈ 4,01 eV, Ek ≈ 2,04 eV, Ut ≈ 2,04 V; vmax ≈ 5,93·10⁵ · √2,04 ≈ 8,5·10⁵ m/s. 1,2·10⁶ — Ek o‘rniga hν olish.",
+   "manba_bet": "748",
+   "tekshiruv": "5.93e5*(1.99e-25/3.1e-7/1.6e-19-1.97)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Katodga tushayotgan yorug‘lik to‘lqin uzunligi 400 nm dan 300 nm gacha kamaytirildi. To‘xtatuvchi kuchlanish qanchaga ortadi? hc ≈ 1,99·10⁻²⁵ J·m, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 0,31 V",
+   "B": "≈ 1,04 V",
+   "C": "Katod metalli berilmagani uchun topib bo‘lmaydi",
+   "D": "≈ 4,15 V",
+   "kalit": "B",
+   "izoh": "eΔUt = hc(1/λ2 − 1/λ1) — chiqish ishi qisqarib ketadi: ΔUt = 1,99·10⁻²⁵ · 8,33·10⁵ : 1,6·10⁻¹⁹ ≈ 1,04 V.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/1.6e-19*(1/3e-7-1/4e-7)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rux katoddan (Ach = 4,2 eV) chiqqan fotoelektronlarni to‘xtatish uchun 1,3 V teskari kuchlanish kerak. Yorug‘lik to‘lqin uzunligi qancha? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 2,26·10⁻⁷ m",
+   "B": "≈ 2,74·10⁻⁷ m",
+   "C": "≈ 4,3·10⁻⁷ m",
+   "D": "≈ 9,6·10⁻⁷ m",
+   "kalit": "A",
+   "izoh": "hc/λ = 4,2 + 1,3 = 5,5 eV = 8,8·10⁻¹⁹ J; λ ≈ 2,26·10⁻⁷ m. 4,3·10⁻⁷ — faqat 2,9 eV (4,2 − 1,3) dan hisoblash.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/(5.5*1.6e-19)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Quvvati 1 mW, to‘lqin uzunligi 500 nm bo‘lgan yorug‘lik katodga tushganda to‘yinish toki 1,6 μA bo‘ldi. Tushgan fotonlarning necha foizi elektron urib chiqargan? hc ≈ 1,99·10⁻²⁵ J·m, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 0,04 %",
+   "B": "≈ 4 %",
+   "C": "≈ 40 %",
+   "D": "≈ 0,4 %",
+   "kalit": "D",
+   "izoh": "Fotonlar soni Pλ/(hc) ≈ 2,5·10¹⁵ s⁻¹, elektronlar It/e = 10¹³ s⁻¹; nisbat ≈ 0,004 = 0,4 %.",
+   "manba_bet": "744",
+   "tekshiruv": "1.6e-6/1.6e-19/(1e-3*5e-7/1.99e-25)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Seziy (Ach = 1,97 eV) va volfram (Ach = 4,5 eV) katodlar bir xil 250 nm li yorug‘lik bilan yoritildi. Ularning to‘xtatuvchi kuchlanishlari qanday farq qiladi?",
+   "A": "Seziyniki 2,3 marta katta",
+   "B": "Ikkalasiniki bir xil, chunki yorug‘lik bir xil",
+   "C": "Volframniki 2,53 V ga katta",
+   "D": "Seziyniki 2,53 V ga katta",
+   "kalit": "D",
+   "izoh": "eUt = hν − Ach; hν bir xil bo‘lgani uchun Ut farqi chiqish ishlari farqiga teng: 4,5 − 1,97 = 2,53 V, chiqish ishi kichik seziyda Ut katta.",
+   "manba_bet": "749",
+   "tekshiruv": "4.5-1.97"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Natriy katodga (Ach = 2,3 eV) to‘lqin uzunligi 200 nm bo‘lgan ultrabinafsha nur tushmoqda. Fotoelektronlarning eng katta tezligi qancha? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J, m = 9,1·10⁻³¹ kg.",
+   "A": "≈ 1,48·10⁶ m/s",
+   "B": "≈ 1,38·10¹² m/s",
+   "C": "≈ 1,17·10⁶ m/s",
+   "D": "≈ 8,3·10⁵ m/s",
+   "kalit": "C",
+   "izoh": "hc/λ ≈ 9,95·10⁻¹⁹ J; Ek = 9,95·10⁻¹⁹ − 3,68·10⁻¹⁹ ≈ 6,27·10⁻¹⁹ J; v = √(2Ek/m) ≈ 1,17·10⁶ m/s. 1,48·10⁶ — chiqish ishini ayirmaslik.",
+   "manba_bet": "748",
+   "tekshiruv": "(2*(1.99e-25/2e-7-2.3*1.6e-19)/9.1e-31)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Natriy katodga (Ach = 2,3 eV) 400 nm li yorug‘lik tushmoqda, anodga katodga nisbatan +3 V tezlatuvchi kuchlanish berilgan. Anodga yetgan elektronlarning eng katta kinetik energiyasi qancha? hc ≈ 1,99·10⁻²⁵ J·m.",
+   "A": "≈ 2,2 eV",
+   "B": "≈ 0,81 eV",
+   "C": "≈ 3,8 eV",
+   "D": "≈ 6,1 eV",
+   "kalit": "C",
+   "izoh": "Katoddan chiqishda Ek ≈ 3,11 − 2,3 = 0,81 eV; maydon yana 3 eV qo‘shadi: ≈ 3,81 eV. 2,2 eV — kuchlanishni tormozlovchi deb olish.",
+   "manba_bet": "748",
+   "tekshiruv": "1.99e-25/4e-7/1.6e-19-2.3+3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Katodning yorug‘lik sezgirligi 30 mA/W. Unga 0,1 W yorug‘lik oqimi tushganda katoddan har sekundda nechta elektron chiqadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 1,9·10¹⁹ ta",
+   "B": "≈ 2·10¹⁸ ta",
+   "C": "≈ 4,8·10⁻²² ta",
+   "D": "≈ 1,9·10¹⁶ ta",
+   "kalit": "D",
+   "izoh": "It = kΦ = 0,03 · 0,1 = 3·10⁻³ A; N = It/e ≈ 1,9·10¹⁶ s⁻¹. 1,9·10¹⁹ — mA/W ni A/W deb olish.",
+   "manba_bet": "748",
+   "tekshiruv": "0.03*0.1/1.6e-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fotoelementda to‘yinish toki 5 μA, to‘xtatuvchi kuchlanish 2 V. Katoddan chiqqan elektronlar har sekundda eng ko‘pi bilan qancha kinetik energiya olib chiqadi?",
+   "A": "2,5·10⁻⁶ J",
+   "B": "10⁻⁵ J",
+   "C": "5·10⁻⁶ J",
+   "D": "4·10⁵ J",
+   "kalit": "B",
+   "izoh": "N = It/e, har bir elektron energiyasi eng ko‘pi bilan eUt: N·eUt = ItUt = 5·10⁻⁶ · 2 = 10⁻⁵ J. 5·10⁻⁶ — Ek = eUt/2 deb olish.",
+   "manba_bet": "748",
+   "tekshiruv": "5e-6*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Natriy katoddan (Ach = 2,3 eV) chiqqan fotoelektronlar uchun to‘xtatuvchi kuchlanish kamida 1 V bo‘lishi kerak. Yorug‘likning eng katta to‘lqin uzunligi qancha bo‘lishi mumkin? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 9,5·10⁻⁷ m",
+   "B": "≈ 3,77·10⁻⁷ m",
+   "C": "≈ 5,41·10⁻⁷ m",
+   "D": "≈ 1,24·10⁻⁶ m",
+   "kalit": "B",
+   "izoh": "hc/λ ≥ 2,3 + 1 = 3,3 eV, λ ≤ 1,99·10⁻²⁵ : 5,28·10⁻¹⁹ ≈ 3,77·10⁻⁷ m. 5,41·10⁻⁷ — qizil chegara, 9,5·10⁻⁷ — 1,3 eV dan hisoblash.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/(3.3*1.6e-19)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Natriy katodga (Ach = 2,3 eV) avval 8·10¹⁴ Hz, keyin 10¹⁵ Hz chastotali yorug‘lik tushirildi. Fotoelektronlarning eng katta kinetik energiyasi necha marta ortadi? h = 6,63·10⁻³⁴ J·s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 3,3 marta",
+   "B": "1,25 marta",
+   "C": "≈ 1,82 marta",
+   "D": "≈ 1,56 marta",
+   "kalit": "C",
+   "izoh": "Ek1 ≈ 3,32 − 2,3 ≈ 1,02 eV, Ek2 ≈ 4,14 − 2,3 ≈ 1,84 eV; nisbat ≈ 1,82. 1,25 — Ek ∼ ν deb olish (Ek = hν − Ach chiziqli, lekin proporsional emas).",
+   "manba_bet": "749",
+   "tekshiruv": "(6.63e-34*1e15/1.6e-19-2.3)/(6.63e-34*8e14/1.6e-19-2.3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Metall 350 nm li yorug‘lik bilan yoritilganda to‘xtatuvchi kuchlanish U, 250 nm li yorug‘likda esa 2U bo‘ldi. Metallning chiqish ishi qancha? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 2,13 eV",
+   "B": "≈ 3,55 eV",
+   "C": "≈ 4,98 eV",
+   "D": "≈ 1,42 eV",
+   "kalit": "A",
+   "izoh": "E1 ≈ 3,55 eV, E2 ≈ 4,98 eV; E2 − A = 2(E1 − A) dan A = 2E1 − E2 ≈ 2,13 eV. 1,42 — E2 − E1 ayirma, 3,55 — E1 ning o‘zi.",
+   "manba_bet": "749",
+   "tekshiruv": "2*1.99e-25/3.5e-7/1.6e-19-1.99e-25/2.5e-7/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "To‘xtatuvchi kuchlanish 2,25 V bo‘lgan eng tez fotoelektron induksiyasi 1 mT bo‘lgan bir jinsli magnit maydonga induksiya chiziqlariga tik uchib kirdi. U qanday radiusli aylana chizadi? vmax ≈ 5,93·10⁵√Ut m/s, m = 9,1·10⁻³¹ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 5,1 mm",
+   "B": "≈ 5,1 m",
+   "C": "≈ 7,6 mm",
+   "D": "≈ 2,5 mm",
+   "kalit": "A",
+   "izoh": "v ≈ 5,93·10⁵ · 1,5 ≈ 8,9·10⁵ m/s; r = mv/(eB) ≈ 5,1·10⁻³ m. 7,6 mm — √Ut o‘rniga Ut olish, 5,1 m — milliteslani teslaga o‘tkazmaslik, 2,5 mm — r = mv/(2eB).",
+   "manba_bet": "593",
+   "tekshiruv": "9.1e-31*5.93e5*1.5/(1.6e-19*1e-3)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda natriy va rux uchun fotoelektronlar eng katta kinetik energiyasining chastotaga bog‘liqligi berilgan. Ikkala katod 1,2·10¹⁵ Hz li yorug‘lik bilan yoritildi. Natriydan chiqqan eng tez elektron tezligi ruxdagidan necha marta katta?",
+   "A": "≈ 1,83 marta",
+   "B": "≈ 3,47 marta",
+   "C": "≈ 1,86 marta",
+   "D": "≈ 1,27 marta",
+   "kalit": "C",
+   "izoh": "Grafikdan 12·10¹⁴ Hz da Ek(Na) ≈ 2,67 eV, Ek(Zn) ≈ 0,77 eV; v ∼ √Ek: √(2,67/0,77) ≈ 1,86. 3,47 — energiyalar nisbati, 1,83 — chiqish ishlari nisbati.",
+   "manba_bet": "750",
+   "tekshiruv": "(2.67/0.77)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, 10¹⁴ Hz",
+    "y": "Ek, eV",
+    "x_min": 4,
+    "x_max": 16,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        5.55,
+        0
+       ],
+       [
+        8,
+        1.02
+       ],
+       [
+        10,
+        1.84
+       ],
+       [
+        12,
+        2.67
+       ],
+       [
+        14,
+        3.5
+       ]
+      ],
+      "nom": "natriy"
+     },
+     {
+      "nuqtalar": [
+       [
+        10.13,
+        0
+       ],
+       [
+        12,
+        0.77
+       ],
+       [
+        14,
+        1.6
+       ],
+       [
+        16,
+        2.43
+       ]
+      ],
+      "nom": "rux"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Juda intensiv lazer nurida (λ = 500 nm) rux katoddagi (Ach = 4,2 eV) elektron bir vaqtda ikki foton yutdi. Chiqqan elektronning eng katta kinetik energiyasi qancha? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 0,78 eV",
+   "B": "Fotoeffekt bo‘lmaydi",
+   "C": "≈ 2,49 eV",
+   "D": "≈ 5,77 eV",
+   "kalit": "A",
+   "izoh": "Bitta foton 2,49 eV — chiqish ishiga yetmaydi; ikki foton 4,98 eV beradi: Ek ≈ 4,98 − 4,2 ≈ 0,78 eV. Ko‘p fotonli fotoeffektda qizil chegara past chastotalarga siljiydi.",
+   "manba_bet": "748",
+   "tekshiruv": "2*1.99e-25/5e-7/1.6e-19-4.2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yakkalangan natriy plastinka (Ach = 2,3 eV) 300 nm li yorug‘lik bilan uzoq vaqt yoritildi. Elektronlar chiqib ketishi natijasida plastinka qanday eng katta potensialgacha zaryadlanadi? hc ≈ 1,99·10⁻²⁵ J·m.",
+   "A": "Cheksiz zaryadlanaveradi",
+   "B": "≈ +2,3 V",
+   "C": "≈ +1,84 V",
+   "D": "≈ +4,14 V",
+   "kalit": "C",
+   "izoh": "Plastinka musbat zaryadlanib, chiqqan elektronlarni orqaga torta boshlaydi; eng tez elektron ham qaytganda jarayon to‘xtaydi: φ = Ut = 4,14 − 2,3 ≈ 1,84 V.",
+   "manba_bet": "748",
+   "tekshiruv": "1.99e-25/3e-7/1.6e-19-2.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir katodning ikki tajribadagi volt-amper xarakteristikalari berilgan. Qaysi xulosa to‘g‘ri?",
+   "A": "2-tajribada chastota katta, sekundiga chiqadigan elektronlar soni teng",
+   "B": "1-tajribada chastota katta, elektronlar soni teng",
+   "C": "2-tajribada chastota ham, elektronlar soni ham katta",
+   "D": "2-tajribada yorug‘lik oqimi katta, chastota teng",
+   "kalit": "A",
+   "izoh": "Ut (2 V > 1 V) chastotaga bog‘liq — 2-tajribada chastota katta. To‘yinish toki (4 μA) teng, demak It = Ne/t bo‘yicha sekundiga chiqadigan elektronlar soni bir xil.",
+   "manba_bet": "750",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, μA",
+    "x_min": -3,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -1,
+        0
+       ],
+       [
+        -0.5,
+        1.5
+       ],
+       [
+        0,
+        2.5
+       ],
+       [
+        1,
+        3.8
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        -2,
+        0
+       ],
+       [
+        -1,
+        1.5
+       ],
+       [
+        0,
+        2.8
+       ],
+       [
+        1,
+        3.8
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Fotoeffekt tajribasida yorug‘lik intensivligi 2 marta oshirildi va bir vaqtda to‘lqin uzunligi kamaytirildi (ν > νq). Qaysi fikrlar to‘g‘ri? I. Ut ortadi. II. Ut faqat intensivlik hisobiga ortadi. III. Ek ortishiga faqat to‘lqin uzunligining kamayishi sabab.",
+   "A": "Faqat II",
+   "B": "I, II va III",
+   "C": "Faqat I va III",
+   "D": "Faqat I va II",
+   "kalit": "C",
+   "izoh": "Ek va Ut ni faqat chastota (to‘lqin uzunligi) o‘zgartiradi; intensivlik faqat elektronlar sonini va to‘yinish tokini o‘zgartiradi. Shuning uchun II xato.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Natriy katodga (Ach = 2,3 eV) 258 nm li yorug‘lik tushmoqda; anodga 1 V tormozlovchi (teskari) kuchlanish berilgan. Anodga yetgan eng tez elektronning kinetik energiyasi qancha? hc ≈ 1,99·10⁻²⁵ J·m.",
+   "A": "≈ 2,52 eV",
+   "B": "Elektronlar anodga yetmaydi",
+   "C": "≈ 3,52 eV",
+   "D": "≈ 1,52 eV",
+   "kalit": "D",
+   "izoh": "hc/λ ≈ 4,82 eV; chiqishda Ek ≈ 2,52 eV; tormozlovchi maydon 1 eV oladi: ≈ 1,52 eV. 3,52 — kuchlanishni tezlatuvchi deb olish.",
+   "manba_bet": "748",
+   "tekshiruv": "1.99e-25/2.58e-7/1.6e-19-2.3-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Metallda 6·10¹⁴ Hz da Ut = 0, 1,4·10¹⁵ Hz da Ut = 3,32 V. Plank doimiysi va qizil chegara to‘lqin uzunligini toping. e = 1,6·10⁻¹⁹ C, c = 3·10⁸ m/s.",
+   "A": "≈ 3,79·10⁻³⁴ J·s; 2,1·10⁻⁷ m",
+   "B": "≈ 6,64·10⁻³⁴ J·s; 5·10⁻⁷ m",
+   "C": "≈ 6,64·10⁻³⁴ J·s; 2,1·10⁻⁷ m",
+   "D": "≈ 3,79·10⁻³⁴ J·s; 5·10⁻⁷ m",
+   "kalit": "B",
+   "izoh": "Ut = 0 bo‘lgan chastota qizil chegara: λq = c/νq = 5·10⁻⁷ m. h = eΔUt/Δν = 1,6·10⁻¹⁹ · 3,32 : 8·10¹⁴ ≈ 6,64·10⁻³⁴. 3,79 — Δν o‘rniga 1,4·10¹⁵ olish, 2,1·10⁻⁷ — c/1,4·10¹⁵.",
+   "manba_bet": "749",
+   "tekshiruv": "1.6e-19*3.32/8e14"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Quvvati 1 mW, to‘lqin uzunligi 400 nm bo‘lgan yorug‘lik seziy katodga (Ach = 1,97 eV) tushmoqda; fotonlarning 1 % i elektron urib chiqaradi. To‘yinish toki va to‘xtatuvchi kuchlanishni toping. hc ≈ 1,99·10⁻²⁵ J·m, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 0,32 μA; ≈ 5,08 V",
+   "B": "≈ 3,2 μA; ≈ 1,14 V",
+   "C": "≈ 320 μA; ≈ 1,14 V",
+   "D": "≈ 3,2 μA; ≈ 3,11 V",
+   "kalit": "B",
+   "izoh": "N = Pλ/(hc) ≈ 2·10¹⁵ s⁻¹; 1 % i — 2·10¹³ s⁻¹; It ≈ 3,2·10⁻⁶ A. Ut = 3,11 − 1,97 ≈ 1,14 V (quvvatga bog‘liq emas).",
+   "manba_bet": "744",
+   "tekshiruv": "1e-3*4e-7/1.99e-25*0.01*1.6e-19*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fotoelektronlarning eng katta tezligi v ga teng bo‘lishi uchun metallni λq/2 to‘lqinli yorug‘lik bilan yoritish kerak (λq — qizil chegara). λq/5 to‘lqinli yorug‘likda eng katta tezlik necha marta ortadi?",
+   "A": "2,5 marta",
+   "B": "4 marta",
+   "C": "≈ 1,58 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "λq/2 da Ek1 = 2A − A = A, λq/5 da Ek2 = 5A − A = 4A. v ∼ √Ek: √4 = 2. 2,5 — to‘lqin uzunliklari nisbati, 1,58 — uning ildizi, 4 — energiyalar nisbati.",
+   "manba_bet": "749",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Yarimo‘tkazgichning taqiqlangan zona kengligi 1,12 eV. Unga 1,2 μm li infraqizil nur tushirildi. Nima kuzatiladi? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "Tashqi fotoeffekt bo‘ladi, elektronlar uchib chiqadi",
+   "B": "Ichki fotoeffekt bo‘lmaydi: foton energiyasi ≈ 1,04 eV",
+   "C": "Ichki fotoeffekt bo‘ladi: foton energiyasi ≈ 1,04 eV yetarli",
+   "D": "Intensivlik oshirilsa, albatta fotoo‘tkazuvchanlik paydo bo‘ladi",
+   "kalit": "B",
+   "izoh": "E = hc/λ ≈ 1,04 eV < 1,12 eV — elektron o‘tkazish zonasiga o‘ta olmaydi. Bitta fotonli jarayonda intensivlik bu shartni o‘zgartirmaydi.",
+   "manba_bet": "747",
+   "tekshiruv": "1.99e-25/1.2e-6/1.6e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Platina katodga (Ach = 5,29 eV) 200 nm li yorug‘lik tushmoqda. To‘lqin uzunligi 220 nm gacha oshirilsa, fotoelektronlarning eng katta tezligi necha marta kamayadi? hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 2,57 marta",
+   "B": "≈ 1,1 marta",
+   "C": "≈ 1,6 marta",
+   "D": "≈ 1,05 marta",
+   "kalit": "C",
+   "izoh": "Ek1 ≈ 6,22 − 5,29 ≈ 0,93 eV, Ek2 ≈ 5,65 − 5,29 ≈ 0,36 eV; v1/v2 = √(0,93/0,36) ≈ 1,6. 1,1 — faqat to‘lqin uzunliklari nisbati, 2,57 — energiyalar nisbati.",
+   "manba_bet": "748",
+   "tekshiruv": "((1.99e-25/2e-7/1.6e-19-5.29)/(1.99e-25/2.2e-7/1.6e-19-5.29))**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Seziy katodga (Ach = 1,97 eV) 500 nm li yorug‘lik tushmoqda. Keyin yorug‘lik intensivligi 4 marta oshirilib, to‘lqin uzunligi 250 nm ga kamaytirildi. Yangi to‘xtatuvchi kuchlanish qancha? hc ≈ 1,99·10⁻²⁵ J·m.",
+   "A": "≈ 0,52 V",
+   "B": "≈ 1,04 V",
+   "C": "≈ 3,0 V",
+   "D": "≈ 12 V",
+   "kalit": "C",
+   "izoh": "Ut faqat chastotaga bog‘liq: hc/λ ≈ 4,98 eV, Ut ≈ 4,98 − 1,97 ≈ 3,0 V. 12 V — intensivlik bo‘yicha 4 marta oshirish, 1,04 — oldingi Ut ni 2 marta oshirish.",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/2.5e-7/1.6e-19-1.97"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda natriy katod uchun to‘xtatuvchi kuchlanishning yorug‘lik to‘lqin uzunligiga bog‘liqligi berilgan. Grafikdagi λ = 400 nm nuqtasidan foydalanib, chiqish ishini toping. hc ≈ 1,99·10⁻²⁵ J·m, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "≈ 0,81 eV",
+   "B": "≈ 2,3 eV",
+   "C": "≈ 3,9 eV",
+   "D": "≈ 3,1 eV",
+   "kalit": "B",
+   "izoh": "hc/λ ≈ 3,11 eV, grafikdan Ut ≈ 0,81 V: Ach = 3,11 − 0,81 ≈ 2,3 eV. 3,9 eV — qo‘shib yuborish; grafik λ ≈ 540 nm da nolga tushadi (qizil chegara).",
+   "manba_bet": "749",
+   "tekshiruv": "1.99e-25/4e-7/1.6e-19-0.81",
+   "rasm": {
+    "tur": "grafik",
+    "x": "λ, nm",
+    "y": "Ut, V",
+    "x_min": 200,
+    "x_max": 600,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 50,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        250,
+        2.67
+       ],
+       [
+        300,
+        1.84
+       ],
+       [
+        350,
+        1.25
+       ],
+       [
+        400,
+        0.81
+       ],
+       [
+        450,
+        0.46
+       ],
+       [
+        500,
+        0.19
+       ],
+       [
+        540,
+        0
+       ]
+      ],
+      "nom": "Ut(λ)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Bir xil foton yutgan elektronlardan nega faqat bir qismi eng katta kinetik energiya bilan chiqadi?",
+   "A": "Ichkaridagi elektronlar panjara atomlari bilan to‘qnashib energiya yo‘qotadi",
+   "B": "Chiqish ishi har bir elektron uchun tasodifiy o‘zgaradi",
+   "C": "Ba’zi elektronlar ikki foton yutadi",
+   "D": "Fotonlar energiyasi elektronlar orasida teng bo‘linadi",
+   "kalit": "A",
+   "izoh": "Eng katta Ek sirtdagi elektronlarga xos; chuqurroqdagilar panjara atomlari bilan to‘qnashib qo‘shimcha energiya yo‘qotadi. Foton energiyasi bitta elektronga to‘liq beriladi.",
+   "manba_bet": "748",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Turli metallar uchun Ek(ν) grafiklari haqidagi fikrlardan qaysilari to‘g‘ri? I. Chiziqlar parallel, qiyaligi h ga teng. II. Chiziq ν o‘qini νq da kesadi. III. Chiziq davomi Ek o‘qini +Ach da kesadi.",
+   "A": "Faqat I va III",
+   "B": "Faqat II va III",
+   "C": "I, II va III",
+   "D": "Faqat I va II",
+   "kalit": "D",
+   "izoh": "Ek = hν − Ach: qiyalik har qanday metall uchun h, ν o‘qini νq da, davomi esa energiya o‘qini −Ach da (manfiy qiymatda) kesadi. III ishorasi xato.",
+   "manba_bet": "750",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Natriy katoddan (Ach = 2,3 eV) chiqqan fotoelektronlarning eng katta kinetik energiyasi 1 eV. Ularning eng katta tezligini 2 marta oshirish uchun yorug‘lik chastotasini necha marta oshirish kerak?",
+   "A": "≈ 1,41 marta",
+   "B": "4 marta",
+   "C": "2 marta",
+   "D": "≈ 1,91 marta",
+   "kalit": "D",
+   "izoh": "v 2 marta → Ek 4 marta: 4 eV. hν1 = 3,3 eV, hν2 = 6,3 eV; ν2/ν1 ≈ 1,91. 4 marta — Ek ∼ ν deb o‘ylash (Ek chastotaga to‘g‘ri proporsional emas).",
+   "manba_bet": "749",
+   "tekshiruv": "6.3/3.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi tajriba natijalari yorug‘likning to‘lqin nazariyasiga zid? I. Zaif yorug‘likda ham elektron 10⁻⁹ s da chiqadi. II. Ek intensivlikka bog‘liq emas. III. To‘yinish toki oqimga proporsional.",
+   "A": "I, II va III",
+   "B": "Faqat I va II",
+   "C": "Faqat II va III",
+   "D": "Faqat III",
+   "kalit": "B",
+   "izoh": "To‘lqin nazariyasi zaif yorug‘likda soatlab kechikishni va Ek ning intensivlik bilan ortishini bashorat qilgan; tajriba buni inkor etdi. To‘yinish tokining oqimga proporsionalligini u tushuntira oladi.",
+   "manba_bet": "747",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Seziy katodga (Ach = 1,97 eV) 400 nm li foton tushib, elektronni eng katta energiya bilan urib chiqardi. Elektron impulsi yutilgan foton impulsidan taxminan necha marta katta? hc ≈ 1,99·10⁻²⁵ J·m, h = 6,63·10⁻³⁴ J·s, m = 9,1·10⁻³¹ kg.",
+   "A": "1 marta (teng)",
+   "B": "≈ 750 marta",
+   "C": "≈ 0,003 marta",
+   "D": "≈ 350 marta",
+   "kalit": "D",
+   "izoh": "Ek ≈ (3,11 − 1,97) eV ≈ 1,82·10⁻¹⁹ J, pₑ = √(2mEk) ≈ 5,8·10⁻²⁵; pf = h/λ ≈ 1,66·10⁻²⁷ kg·m/s; nisbat ≈ 350. Impulsning ortig‘ini metall panjarasi qabul qiladi.",
+   "manba_bet": "743",
+   "tekshiruv": "(2*9.1e-31*(1.99e-25/4e-7-1.97*1.6e-19))**0.5/(6.63e-34/4e-7)"
+  }
+ ]
+}

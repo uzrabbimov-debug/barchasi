@@ -1,0 +1,1835 @@
+{
+ "mavzu_id": 739,
+ "mavzu_kodi": "fzi_061",
+ "mavzu": "Ideal gaz holatining tenglamasi",
+ "bolim": "MOLEKULYAR KINETIK NAZARIYA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 7.1-mavzu «Ideal gaz holat tenglamasi (Mendeleyev–Klapeyron)» (310–314-betlar); 4.4, 4.6 (bosim, manometr), 4.7 (Arximed kuchi), 6.1 (Avogadro doimiysi)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gazning holat parametrlari deb qaysi kattaliklarga aytiladi?",
+   "A": "Bosim, hajm va absolyut temperatura",
+   "B": "Massa, molyar massa va modda miqdori",
+   "C": "Bosim, zichlik va molekulalar konsentratsiyasi",
+   "D": "Hajm, modda miqdori va gaz doimiysi",
+   "kalit": "A",
+   "izoh": "Gazning holati uchta makroskopik parametr — p, V va T bilan aniqlanadi; m, M, ν holat parametri emas, gaz miqdorini tavsiflaydi.",
+   "manba_bet": "311",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Holat tenglamasini 1 mol gaz uchun yozib, molyar gaz doimiysi R ni kiritgan olim kim?",
+   "A": "D. I. Mendeleyev",
+   "B": "L. Bolsman",
+   "C": "B. Klapeyron",
+   "D": "A. Avogadro",
+   "kalit": "A",
+   "izoh": "Klapeyron berilgan massali gaz uchun pV/T = const ni topgan, Mendeleyev esa tenglamani 1 mol uchun yozib, R ni kiritgan.",
+   "manba_bet": "310",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gaz qonunlarini birlashtirib, berilgan massali gaz uchun pV/T = const ekanini topgan olim kim?",
+   "A": "Rus olimi D. I. Mendeleyev",
+   "B": "Fransuz fizigi B. Klapeyron",
+   "C": "Avstriya fizigi L. Bolsman",
+   "D": "Italyan olimi A. Avogadro",
+   "kalit": "B",
+   "izoh": "pV/T = const munosabatini fransuz fizigi B. Klapeyron topgan; Mendeleyev uni 1 mol gaz uchun umumlashtirgan.",
+   "manba_bet": "310",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ideal gaz holat tenglamasida temperatura qaysi birlikda olinadi?",
+   "A": "Farengeyt gradusida",
+   "B": "Kelvinda",
+   "C": "Joulda",
+   "D": "Selsiy gradusida",
+   "kalit": "B",
+   "izoh": "Holat tenglamasida faqat absolyut temperatura ishlatiladi: T = t + 273,15; Selsiyda qo‘yilsa javob butunlay xato chiqadi.",
+   "manba_bet": "311",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Molyar (universal) gaz doimiysi R ning qiymati qaysi javobda to‘g‘ri berilgan?",
+   "A": "6,02·10²³ mol⁻¹",
+   "B": "22,4 l/mol",
+   "C": "8,31 J/(mol·K)",
+   "D": "1,38·10⁻²³ J/K",
+   "kalit": "C",
+   "izoh": "R = 8,31 J/(mol·K); 1,38·10⁻²³ J/K — Bolsman doimiysi, 6,02·10²³ mol⁻¹ — Avogadro doimiysi, 22,4 l — normal sharoitdagi molyar hajm.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bolsman doimiysi k ning qiymati qaysi javobda to‘g‘ri berilgan?",
+   "A": "1,013·10⁵ Pa",
+   "B": "6,02·10²³ mol⁻¹",
+   "C": "1,38·10⁻²³ J/K",
+   "D": "8,31 J/(mol·K)",
+   "kalit": "C",
+   "izoh": "k = R/N_A = 1,38·10⁻²³ J/K — bitta molekulaga to‘g‘ri keladigan gaz doimiysi.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Molyar gaz doimiysi R bilan Bolsman doimiysi k qanday bog‘langan?",
+   "A": "R Bolsman doimiysini Avogadro doimiysiga bo‘lganiga teng",
+   "B": "R Avogadro doimiysini Bolsman doimiysiga bo‘lganiga teng",
+   "C": "R Bolsman doimiysi bilan normal bosimning ko‘paytmasiga teng",
+   "D": "R Bolsman doimiysi bilan Avogadro doimiysining ko‘paytmasiga teng",
+   "kalit": "D",
+   "izoh": "R = kN_A, ya’ni k = R/N_A; boshqa bog‘lanishlarning birligi ham J/(mol·K) chiqmaydi.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Normal sharoitda istalgan ideal gazning 1 moli taxminan qancha hajmni egallaydi?",
+   "A": "224 l",
+   "B": "22,4 l",
+   "C": "2,24 l",
+   "D": "1 m³",
+   "kalit": "B",
+   "izoh": "V₀ = RT₀/p₀ = 8,31·273/101325 ≈ 0,0224 m³ = 22,4 l; bu Avogadro qonuniga mos keladi.",
+   "manba_bet": "313",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi sharoit normal sharoit deyiladi?",
+   "A": "273 °C temperatura va 101325 Pa bosim",
+   "B": "0 °C temperatura va 10⁶ Pa bosim",
+   "C": "0 °C temperatura va 101325 Pa bosim",
+   "D": "20 °C temperatura va 101325 Pa bosim",
+   "kalit": "C",
+   "izoh": "Normal sharoit — 0 °C (273 K) va dengiz sathidagi 760 mm sim. ust. (101325 Pa) bosim; 273 °C emas, 273 K.",
+   "manba_bet": "313",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gazning modda miqdori ν uning massasi m va molyar massasi M orqali qanday topiladi?",
+   "A": "Massani molyar massaga bo‘lib",
+   "B": "Massani molyar massaga ko‘paytirib",
+   "C": "Massani Avogadro doimiysiga bo‘lib",
+   "D": "Molyar massani massaga bo‘lib",
+   "kalit": "A",
+   "izoh": "ν = m/M; masalan, 64 g kislorod (M = 32 g/mol) — 2 mol.",
+   "manba_bet": "311",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "p = nkT tenglamasida n harfi qaysi kattalikni bildiradi?",
+   "A": "Birlik hajmdagi molekulalar soni (konsentratsiya)",
+   "B": "Gazning molyar hajmi",
+   "C": "Gazning modda miqdori",
+   "D": "Idishdagi molekulalarning umumiy soni",
+   "kalit": "A",
+   "izoh": "n = N/V — molekulalar konsentratsiyasi; ν — modda miqdori, N — umumiy molekulalar soni.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Molekulalar konsentratsiyasining SI dagi birligi qaysi?",
+   "A": "mol/kg",
+   "B": "kg/m³",
+   "C": "mol",
+   "D": "m⁻³",
+   "kalit": "D",
+   "izoh": "n = N/V, N — o‘lchamsiz son, shuning uchun n ning birligi 1/m³ = m⁻³; kg/m³ — zichlik birligi.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Molyar hajm V_m ning SI dagi birligi qaysi?",
+   "A": "mol/m³",
+   "B": "m³/mol",
+   "C": "m³",
+   "D": "J/(mol·K)",
+   "kalit": "B",
+   "izoh": "Molyar hajm — 1 mol gaz egallagan hajm, birligi m³/mol; J/(mol·K) — R ning birligi.",
+   "manba_bet": "311",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Holat tenglamasida molyar massa M qaysi birlikda qo‘yiladi?",
+   "A": "kg/mol",
+   "B": "kg",
+   "C": "mol/kg",
+   "D": "g/mol",
+   "kalit": "A",
+   "izoh": "SI da M ning birligi kg/mol; jadvaldagi g/mol qiymatni 1000 ga bo‘lish kerak, aks holda javob 1000 marta xato chiqadi.",
+   "manba_bet": "311",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Holat tenglamasiga qo‘yish uchun 27 °C temperaturani kelvinga o‘tkazing (T = t + 273 deb oling).",
+   "A": "573 K",
+   "B": "27 K",
+   "C": "300 K",
+   "D": "246 K",
+   "kalit": "C",
+   "izoh": "T = 27 + 273 = 300 K; 246 K — 273 dan ayirish xatosi, 27 K — Selsiyni o‘zgartirmay qo‘yish xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "27+273"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Holat tenglamasida turli gazlarni bir-biridan farqlaydigan kattalik qaysi?",
+   "A": "Avogadro doimiysi N_A",
+   "B": "Bolsman doimiysi k",
+   "C": "Molyar gaz doimiysi R",
+   "D": "Molyar massa M",
+   "kalit": "D",
+   "izoh": "R, k, N_A barcha gazlar uchun bir xil; gazlar faqat molyar massasi bilan farqlanadi.",
+   "manba_bet": "314",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir xil bosim, hajm va temperaturadagi turli ideal gazlarning qaysi kattaligi teng bo‘ladi?",
+   "A": "Molyar massasi",
+   "B": "Massasi",
+   "C": "Zichligi",
+   "D": "Modda miqdori",
+   "kalit": "D",
+   "izoh": "ν = pV/(RT) gaz turiga bog‘liq emas, shuning uchun mollar soni (va molekulalar soni) teng; massa va zichlik M ga bog‘liq.",
+   "manba_bet": "314",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Temperatura va molyar massa o‘zgarmas bo‘lsa, gaz zichligi bosimga qanday bog‘liq?",
+   "A": "Bosimning kvadratiga to‘g‘ri proporsional",
+   "B": "Bosimga to‘g‘ri proporsional",
+   "C": "Bosimga bog‘liq emas",
+   "D": "Bosimga teskari proporsional",
+   "kalit": "B",
+   "izoh": "ρ = pM/(RT): T va M o‘zgarmasa, bosim necha marta ortsa, zichlik ham shuncha marta ortadi.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Hajm birligini SI ga o‘tkazishda 1 litr necha kubometrga teng?",
+   "A": "10⁻² m³",
+   "B": "10³ m³",
+   "C": "10⁻⁶ m³",
+   "D": "10⁻³ m³",
+   "kalit": "D",
+   "izoh": "1 l = 1 dm³ = 10⁻³ m³; 10⁻⁶ m³ — 1 sm³.",
+   "manba_bet": "314",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vodorodning (H₂) molyar massasi SI da qanday yoziladi?",
+   "A": "0,0002 kg/mol",
+   "B": "2 kg/mol",
+   "C": "0,002 kg/mol",
+   "D": "0,02 kg/mol",
+   "kalit": "C",
+   "izoh": "Vodorod uchun M = 2 g/mol = 0,002 kg/mol; g/mol ni kg/mol ga o‘tkazmaslik — tipik xato.",
+   "manba_bet": "314",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hajmi 0,0831 m³ bo‘lgan idishda 400 K temperaturada 3 mol ideal gaz bor. Gaz bosimini toping (R = 8,31 J/(mol·K)).",
+   "A": "40 kPa",
+   "B": "120 kPa",
+   "C": "12 kPa",
+   "D": "1 200 kPa",
+   "kalit": "B",
+   "izoh": "p = νRT/V = 3·8,31·400/0,0831 = 120 000 Pa = 120 kPa; 40 kPa — mollar sonini hisobga olmaslik xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "3*8.31*400/0.0831/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hajmi 30 l bo‘lgan idishda 300 K temperaturada gaz bosimi 166,2 kPa. Idishda necha mol gaz bor?",
+   "A": "2 mol",
+   "B": "2 000 mol",
+   "C": "20 mol",
+   "D": "0,2 mol",
+   "kalit": "A",
+   "izoh": "ν = pV/(RT) = 166 200·0,03/(8,31·300) = 2 mol; 2 000 mol — litrni m³ ga o‘tkazmaslik xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "166200*0.03/(8.31*300)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "0,5 mol gaz 15 l hajmda 83,1 kPa bosim hosil qiladi. Gaz temperaturasini toping.",
+   "A": "300 K",
+   "B": "150 K",
+   "C": "600 K",
+   "D": "0,3 K",
+   "kalit": "A",
+   "izoh": "T = pV/(νR) = 83 100·0,015/(0,5·8,31) = 300 K; 150 K — ν ga bo‘lish o‘rniga ko‘paytirish xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "83100*0.015/(0.5*8.31)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "4 mol gaz 250 K temperaturada 166,2 kPa bosimga ega. Gaz qanday hajmni egallaydi?",
+   "A": "50 l",
+   "B": "500 l",
+   "C": "0,5 l",
+   "D": "5 l",
+   "kalit": "A",
+   "izoh": "V = νRT/p = 4·8,31·250/166 200 = 0,05 m³ = 50 l.",
+   "manba_bet": "311",
+   "tekshiruv": "4*8.31*250/166200*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gaz bosimi 138 kPa, temperaturasi 500 K. Molekulalar konsentratsiyasini toping (k = 1,38·10⁻²³ J/K).",
+   "A": "5·10²⁵ m⁻³",
+   "B": "2·10²² m⁻³",
+   "C": "2·10²⁵ m⁻³",
+   "D": "2·10²⁸ m⁻³",
+   "kalit": "C",
+   "izoh": "n = p/(kT) = 138 000/(1,38·10⁻²³·500) = 2·10²⁵ m⁻³; 2·10²² — kPa ni Pa ga o‘tkazmaslik xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "138000/(1.38e-23*500)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Molekulalar konsentratsiyasi 3·10²⁵ m⁻³ bo‘lgan gaz 200 K temperaturada qanday bosim hosil qiladi?",
+   "A": "41,4 kPa",
+   "B": "82,8 kPa",
+   "C": "828 kPa",
+   "D": "8,28 kPa",
+   "kalit": "B",
+   "izoh": "p = nkT = 3·10²⁵·1,38·10⁻²³·200 = 82 800 Pa ≈ 82,8 kPa.",
+   "manba_bet": "312",
+   "tekshiruv": "3e25*1.38e-23*200/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Normal sharoitda 3 mol ideal gaz qanday hajmni egallaydi?",
+   "A": "6,72 l",
+   "B": "67,2 l",
+   "C": "22,4 l",
+   "D": "7,47 l",
+   "kalit": "B",
+   "izoh": "Normal sharoitda 1 mol gaz 22,4 l egallaydi, 3 mol esa 3·22,4 = 67,2 l.",
+   "manba_bet": "313",
+   "tekshiruv": "3*22.4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "300 K temperaturadagi 2 mol ideal gaz uchun pV ko‘paytmasi nimaga teng?",
+   "A": "≈ 4 986 J",
+   "B": "≈ 9 972 J",
+   "C": "≈ 2 493 J",
+   "D": "≈ 4 986 Pa",
+   "kalit": "A",
+   "izoh": "pV = νRT = 2·8,31·300 ≈ 4 986 J; pV ning birligi Pa·m³ = J, Pa emas.",
+   "manba_bet": "311",
+   "tekshiruv": "2*8.31*300"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Azotning (M = 28 g/mol) 400 K temperatura va 166,2 kPa bosimdagi zichligini toping.",
+   "A": "1,4 kg/m³",
+   "B": "2,8 kg/m³",
+   "C": "1 400 kg/m³",
+   "D": "0,7 kg/m³",
+   "kalit": "A",
+   "izoh": "ρ = pM/(RT) = 166 200·0,028/(8,31·400) = 1,4 kg/m³; 1 400 — g/mol ni kg/mol ga o‘tkazmaslik xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "166200*0.028/(8.31*400)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "16 g gaz 400 K temperaturada 10 l hajmda 166,2 kPa bosim hosil qiladi. Gazning molyar massasini toping.",
+   "A": "64 g/mol",
+   "B": "2 g/mol",
+   "C": "32 g/mol",
+   "D": "16 g/mol",
+   "kalit": "C",
+   "izoh": "M = mRT/(pV) = 0,016·8,31·400/(166 200·0,01) = 0,032 kg/mol = 32 g/mol (kislorod).",
+   "manba_bet": "312",
+   "tekshiruv": "0.016*8.31*400/(166200*0.01)*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "R = 8,31 J/(mol·K) va N_A = 6,02·10²³ mol⁻¹ bo‘yicha Bolsman doimiysini hisoblang.",
+   "A": "1,38·10⁻²⁰ J/K",
+   "B": "1,38·10⁻²³ J/K",
+   "C": "5,0·10²⁴ J/K",
+   "D": "7,2·10²² J/K",
+   "kalit": "B",
+   "izoh": "k = R/N_A = 8,31/6,02·10²³ ≈ 1,38·10⁻²³ J/K; 5,0·10²⁴ — R ni N_A ga ko‘paytirish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "8.31/6.02e23"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "290 K temperatura va 100 kPa bosimdagi 1 l gazda nechta molekula bor?",
+   "A": "2,5·10¹⁹ ta",
+   "B": "6,0·10²³ ta",
+   "C": "2,5·10²⁵ ta",
+   "D": "2,5·10²² ta",
+   "kalit": "D",
+   "izoh": "N = pV/(kT) = 10⁵·10⁻³/(1,38·10⁻²³·290) ≈ 2,5·10²²; 2,5·10²⁵ — konsentratsiya, ya’ni 1 m³ dagi son.",
+   "manba_bet": "312",
+   "tekshiruv": "1e5*1e-3/(1.38e-23*290)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "1 mol ideal gaz temperaturasi 1 K ga ko‘tarilganda pV ko‘paytmasi qanchaga ortadi?",
+   "A": "22,4 J ga",
+   "B": "273 J ga",
+   "C": "1,38·10⁻²³ J ga",
+   "D": "8,31 J ga",
+   "kalit": "D",
+   "izoh": "1 mol uchun pV = RT, demak T har 1 K ga ortganda pV ko‘paytmasi R = 8,31 J ga ortadi.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hajmi 0,0831 m³ bo‘lgan idishda 27 °C temperaturadagi 2 mol gaz bor. Gaz bosimini toping.",
+   "A": "5,4 kPa",
+   "B": "120 kPa",
+   "C": "6 kPa",
+   "D": "60 kPa",
+   "kalit": "D",
+   "izoh": "T = 27 + 273 = 300 K, p = νRT/V = 2·8,31·300/0,0831 = 60 kPa; 5,4 kPa — temperaturani Selsiyda qo‘yish xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "2*8.31*300/0.0831/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil hajm va temperaturadagi ikki idishning birida 1 mol, ikkinchisida 3 mol gaz bor. Ikkinchi idishdagi bosim birinchisidagiga nisbatan qanday?",
+   "A": "3 marta kichik",
+   "B": "3 marta katta",
+   "C": "9 marta katta",
+   "D": "Teng",
+   "kalit": "B",
+   "izoh": "V va T bir xil bo‘lsa, p = νRT/V modda miqdoriga to‘g‘ri proporsional: 3 mol gaz 3 marta katta bosim beradi.",
+   "manba_bet": "313",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda T = 300 K dagi ikki gaz namunasi uchun p(V) bog‘lanish berilgan. 1-chiziq 1 mol gazga tegishli. 2-chiziq necha mol gazga tegishli?",
+   "A": "2 mol",
+   "B": "1/3 mol",
+   "C": "3 mol",
+   "D": "6 mol",
+   "kalit": "C",
+   "izoh": "V = 10 l da 1-chiziq ≈ 249 kPa, 2-chiziq ≈ 748 kPa: bir xil V va T da bosim 3 marta katta, demak ν = 3 mol.",
+   "manba_bet": "313",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 800,
+    "qadam_x": 5,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        3.2,
+        779.1
+       ],
+       [
+        4,
+        623.2
+       ],
+       [
+        5,
+        498.6
+       ],
+       [
+        6,
+        415.5
+       ],
+       [
+        7,
+        356.1
+       ],
+       [
+        8,
+        311.6
+       ],
+       [
+        10,
+        249.3
+       ],
+       [
+        12,
+        207.8
+       ],
+       [
+        15,
+        166.2
+       ],
+       [
+        20,
+        124.7
+       ],
+       [
+        25,
+        99.7
+       ],
+       [
+        30,
+        83.1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        10,
+        747.9
+       ],
+       [
+        11,
+        679.9
+       ],
+       [
+        12,
+        623.2
+       ],
+       [
+        13,
+        575.3
+       ],
+       [
+        15,
+        498.6
+       ],
+       [
+        17,
+        439.9
+       ],
+       [
+        20,
+        373.9
+       ],
+       [
+        25,
+        299.2
+       ],
+       [
+        30,
+        249.3
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Idishda 1,204·10²⁴ ta gaz molekulasi bor. Gazning modda miqdorini toping (N_A = 6,02·10²³ mol⁻¹).",
+   "A": "7,2·10⁴⁷ mol",
+   "B": "20 mol",
+   "C": "0,5 mol",
+   "D": "2 mol",
+   "kalit": "D",
+   "izoh": "ν = N/N_A = 1,204·10²⁴/6,02·10²³ = 2 mol; 0,5 mol — nisbatni teskari olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "1.204e24/6.02e23"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Bosim o‘zgarmas bo‘lsa, temperatura ko‘tarilganda havoning zichligi qanday o‘zgaradi?",
+   "A": "Ortadi, chunki molekulalar tezroq harakatlanadi",
+   "B": "Ortadi, chunki zichlik temperaturaga to‘g‘ri proporsional",
+   "C": "Kamayadi, chunki zichlik absolyut temperaturaga teskari proporsional",
+   "D": "O‘zgarmaydi, chunki havoning massasi o‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "ρ = pM/(RT): p o‘zgarmasa, T ortishi bilan zichlik kamayadi — havo kengayadi.",
+   "manba_bet": "314",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Normal sharoitda p₀ = 1,013·10⁵ Pa, T₀ = 273,15 K, V_m = 22,41·10⁻³ m³/mol. Shu ma’lumotlardan R ni hisoblang.",
+   "A": "6,2·10⁵ J/(mol·K)",
+   "B": "83,1 J/(mol·K)",
+   "C": "0,12 J/(mol·K)",
+   "D": "8,31 J/(mol·K)",
+   "kalit": "D",
+   "izoh": "R = p₀V_m/T₀ = 1,013·10⁵·22,41·10⁻³/273,15 ≈ 8,31 J/(mol·K); 0,12 — nisbatni teskari olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "1.013e5*22.41e-3/273.15"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "3 mol ideal gaz uchun pV/T nisbati nimaga teng?",
+   "A": "8,31 J/K",
+   "B": "4,14·10⁻²³ J/K",
+   "C": "24,93 J/K",
+   "D": "2,77 J/K",
+   "kalit": "C",
+   "izoh": "pV = νRT ⇒ pV/T = νR = 3·8,31 = 24,93 J/K; 8,31 — 1 mol uchun qiymat.",
+   "manba_bet": "311",
+   "tekshiruv": "3*8.31"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hajmi 10 l bo‘lgan ballonda 250 K temperaturada 831 kPa bosimli azot bor (M = 28 g/mol). Azot massasini toping.",
+   "A": "56 g",
+   "B": "112 g",
+   "C": "4 g",
+   "D": "11,2 g",
+   "kalit": "B",
+   "izoh": "ν = pV/(RT) = 831 000·0,01/(8,31·250) = 4 mol, m = νM = 4·28 = 112 g; 4 g — mollar sonini massa deb olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "831000*0.01/(8.31*250)*28"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "27 °C temperatura va 200 kPa bosimdagi karbonat angidridning (M = 44 g/mol) zichligini toping.",
+   "A": "3,53 kg/m³",
+   "B": "1,76 kg/m³",
+   "C": "0,35 kg/m³",
+   "D": "39,2 kg/m³",
+   "kalit": "A",
+   "izoh": "ρ = pM/(RT) = 2·10⁵·0,044/(8,31·300) ≈ 3,53 kg/m³; 39,2 — temperaturani Selsiyda qo‘yish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "2e5*0.044/(8.31*300)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hajmi 40 l bo‘lgan ballonda 15 °C temperaturada 2,4 MPa bosimli kislorod (M = 32 g/mol) bor. Kislorod massasini toping.",
+   "A": "1,12 kg",
+   "B": "1,28 kg",
+   "C": "0,64 kg",
+   "D": "24,6 kg",
+   "kalit": "B",
+   "izoh": "m = pVM/(RT) = 2,4·10⁶·0,04·0,032/(8,31·288) ≈ 1,28 kg; 0,64 kg — kislorodni atomar (M = 16 g/mol) deb olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "2.4e6*0.04*0.032/(8.31*288)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "300 K temperatura va 100 kPa bosimda gaz zichligi 0,16 kg/m³. Gazning molyar massasini toping.",
+   "A": "40 g/mol",
+   "B": "16 g/mol",
+   "C": "4 g/mol",
+   "D": "2 g/mol",
+   "kalit": "C",
+   "izoh": "M = ρRT/p = 0,16·8,31·300/10⁵ ≈ 0,004 kg/mol = 4 g/mol (geliy).",
+   "manba_bet": "312",
+   "tekshiruv": "0.16*8.31*300/1e5*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuum idishda gaz bosimi 1,38·10⁻³ Pa, temperaturasi 250 K. Idishning har 1 sm³ hajmida nechta molekula bor?",
+   "A": "4·10¹⁷ ta",
+   "B": "4·10¹¹ ta",
+   "C": "4·10⁵ ta",
+   "D": "4·10⁸ ta",
+   "kalit": "B",
+   "izoh": "n = p/(kT) = 1,38·10⁻³/(1,38·10⁻²³·250) = 4·10¹⁷ m⁻³; 1 sm³ = 10⁻⁶ m³ da 4·10¹¹ ta molekula bor.",
+   "manba_bet": "312",
+   "tekshiruv": "1.38e-3/(1.38e-23*250)*1e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hajmi 2 l bo‘lgan idishda 77 °C temperaturadagi 6,4 g kislorod (M = 32 g/mol) bor. Kislorod bosimini toping.",
+   "A": "≈ 145 kPa",
+   "B": "≈ 64 kPa",
+   "C": "≈ 29,1 kPa",
+   "D": "≈ 291 kPa",
+   "kalit": "D",
+   "izoh": "ν = 6,4/32 = 0,2 mol, T = 350 K, p = νRT/V = 0,2·8,31·350/0,002 ≈ 291 kPa; 64 kPa — t ni kelvinga o‘tkazmaslik xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "0.2*8.31*350/0.002/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "14 g azot (M = 28 g/mol) 8 l hajmda 150 kPa bosim hosil qiladi. Azot temperaturasi Selsiy shkalasida qancha?",
+   "A": "≈ 16 °C",
+   "B": "≈ 144 °C",
+   "C": "≈ 289 °C",
+   "D": "≈ 562 °C",
+   "kalit": "A",
+   "izoh": "ν = 0,5 mol, T = pV/(νR) = 1,5·10⁵·0,008/(0,5·8,31) ≈ 289 K, t = 289 − 273 ≈ 16 °C; 289 °C — kelvinni Selsiy deb yozish xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "1.5e5*0.008/(0.5*8.31)-273"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "3,2 kg kislorod (M = 32 g/mol) 27 °C temperatura va 0,8 MPa bosimda qanday hajmni egallaydi?",
+   "A": "≈ 0,031 m³",
+   "B": "≈ 3,1 m³",
+   "C": "≈ 0,62 m³",
+   "D": "≈ 0,31 m³",
+   "kalit": "D",
+   "izoh": "ν = 3,2/0,032 = 100 mol, V = νRT/p = 100·8,31·300/8·10⁵ ≈ 0,31 m³.",
+   "manba_bet": "311",
+   "tekshiruv": "100*8.31*300/8e5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki idishdagi gazlarning bosimi bir xil, temperaturalari 300 K va 450 K. Birinchi idishdagi molekulalar konsentratsiyasi ikkinchisidagidan necha marta katta?",
+   "A": "0,67 marta",
+   "B": "2,25 marta",
+   "C": "1,5 marta",
+   "D": "3 marta",
+   "kalit": "C",
+   "izoh": "p = nkT ⇒ p bir xil bo‘lsa n ∼ 1/T: n₁/n₂ = T₂/T₁ = 450/300 = 1,5.",
+   "manba_bet": "312",
+   "tekshiruv": "450/300"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tajribada 0,5 mol gaz 300 K temperaturada 12,5 l hajmni egallab, 99,7 kPa bosim hosil qildi. Shu natijalardan R ni hisoblang.",
+   "A": "≈ 4,15 J/(mol·K)",
+   "B": "≈ 8,31 J/(mol·K)",
+   "C": "≈ 0,0083 J/(mol·K)",
+   "D": "≈ 16,6 J/(mol·K)",
+   "kalit": "B",
+   "izoh": "R = pV/(νT) = 99 700·0,0125/(0,5·300) ≈ 8,31 J/(mol·K); 4,15 — ν ga bo‘lmasdan ko‘paytirish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "99700*0.0125/(0.5*300)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hajmi 2 l bo‘lgan kolbadagi gaz bosimi 4,14 kPa, temperaturasi 27 °C. Kolbada nechta molekula bor?",
+   "A": "2·10²⁴ ta",
+   "B": "2·10¹⁸ ta",
+   "C": "2,2·10²² ta",
+   "D": "2·10²¹ ta",
+   "kalit": "D",
+   "izoh": "N = pV/(kT) = 4 140·0,002/(1,38·10⁻²³·300) = 2·10²¹; 2,2·10²² — temperaturani Selsiyda qo‘yish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "4140*0.002/(1.38e-23*300)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "−23 °C temperatura va 100 kPa bosimdagi havoning (M = 29 g/mol) zichligini toping.",
+   "A": "≈ 1 396 kg/m³",
+   "B": "≈ 1,16 kg/m³",
+   "C": "≈ 1,40 kg/m³",
+   "D": "≈ 0,70 kg/m³",
+   "kalit": "C",
+   "izoh": "T = −23 + 273 = 250 K, ρ = pM/(RT) = 10⁵·0,029/(8,31·250) ≈ 1,40 kg/m³; 1,16 kg/m³ — 300 K dagi zichlik.",
+   "manba_bet": "312",
+   "tekshiruv": "1e5*0.029/(8.31*250)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Gazning absolyut temperaturasi 2 marta, bosimi 3 marta ortdi. Molekulalar konsentratsiyasi qanday o‘zgardi?",
+   "A": "1,5 marta kamaydi",
+   "B": "6 marta kamaydi",
+   "C": "1,5 marta ortdi",
+   "D": "6 marta ortdi",
+   "kalit": "C",
+   "izoh": "n = p/(kT) = 3/2 = 1,5 marta ortadi; bosim va temperaturani ko‘paytirib yuborish — tipik xato.",
+   "manba_bet": "312",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Hajmi 5 l bo‘lgan idishda 400 K temperaturada 2 mol gaz bor. Temperaturani o‘zgartirmay, idishga yana 0,5 mol shu gaz qo‘shildi. Bosim qanchaga ortdi?",
+   "A": "≈ 3,3 kPa",
+   "B": "≈ 1 330 kPa",
+   "C": "≈ 1 662 kPa",
+   "D": "≈ 332 kPa",
+   "kalit": "D",
+   "izoh": "Δp = ΔνRT/V = 0,5·8,31·400/0,005 ≈ 332 kPa; 1 662 kPa — oxirgi bosim, ortish emas.",
+   "manba_bet": "311",
+   "tekshiruv": "0.5*8.31*400/0.005/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bosim o‘zgarmas bo‘lgandagi gaz molekulalari konsentratsiyasining temperaturaga bog‘liqligi berilgan. Gaz bosimi qancha?",
+   "A": "≈ 124 kPa",
+   "B": "≈ 41 kPa",
+   "C": "≈ 12,4 kPa",
+   "D": "≈ 1 242 kPa",
+   "kalit": "A",
+   "izoh": "Grafikdan T = 300 K da n = 3·10²⁵ m⁻³; p = nkT = 3·10²⁵·1,38·10⁻²³·300 ≈ 124 kPa.",
+   "manba_bet": "312",
+   "tekshiruv": "3e25*1.38e-23*300/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "n, 10²⁵ m⁻³",
+    "x_min": 0,
+    "x_max": 600,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 100,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        130,
+        6.92
+       ],
+       [
+        150,
+        6.0
+       ],
+       [
+        175,
+        5.14
+       ],
+       [
+        200,
+        4.5
+       ],
+       [
+        250,
+        3.6
+       ],
+       [
+        300,
+        3.0
+       ],
+       [
+        350,
+        2.57
+       ],
+       [
+        400,
+        2.25
+       ],
+       [
+        450,
+        2.0
+       ],
+       [
+        500,
+        1.8
+       ],
+       [
+        600,
+        1.5
+       ]
+      ],
+      "nom": "p = const"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gaz molekulalarining konsentratsiyasi 2·10²⁵ m⁻³, bosimi 69 kPa. Gaz temperaturasini toping.",
+   "A": "250 K",
+   "B": "25 K",
+   "C": "2,5 K",
+   "D": "400 K",
+   "kalit": "A",
+   "izoh": "T = p/(nk) = 69 000/(2·10²⁵·1,38·10⁻²³) = 250 K; 2,5 K — kPa ni Pa ga o‘tkazmaslik xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "69000/(2e25*1.38e-23)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Yopiq idishdagi gaz 27 °C dan 327 °C gacha qizdirildi. Bosim necha marta ortdi?",
+   "A": "2 marta",
+   "B": "4 marta",
+   "C": "1,5 marta",
+   "D": "12,1 marta",
+   "kalit": "A",
+   "izoh": "V va ν o‘zgarmasa p ∼ T: T₁ = 300 K, T₂ = 600 K, p₂/p₁ = 2; 12,1 marta — 327/27 nisbat, ya’ni Selsiyda hisoblash xatosi.",
+   "manba_bet": "314",
+   "tekshiruv": "600/300"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 831 sm³ bo‘lgan po‘lat idishda 500 K temperaturada 2 mol gaz bor. Gaz bosimini toping.",
+   "A": "10 kPa",
+   "B": "10 MPa",
+   "C": "1 MPa",
+   "D": "100 MPa",
+   "kalit": "B",
+   "izoh": "V = 831 sm³ = 8,31·10⁻⁴ m³, p = νRT/V = 2·8,31·500/8,31·10⁻⁴ = 10⁷ Pa = 10 MPa; 10 kPa — sm³ ni litr deb olish xatosi.",
+   "manba_bet": "314",
+   "tekshiruv": "2*8.31*500/8.31e-4/1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ma’lum bosim va temperaturada 1 l azotning (M = 28 g/mol) massasi 1,25 g. Xuddi shu sharoitda 1 l metanning (M = 16 g/mol) massasi qancha?",
+   "A": "≈ 2,19 g",
+   "B": "≈ 1,25 g",
+   "C": "≈ 0,71 g",
+   "D": "≈ 0,36 g",
+   "kalit": "C",
+   "izoh": "Bir xil p, V, T da mollar soni teng, shuning uchun massa M ga proporsional: 1,25·16/28 ≈ 0,71 g.",
+   "manba_bet": "312",
+   "tekshiruv": "1.25*16/28"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Odam bir nafas olganda 0,5 l havo yutadi. Havo bosimi 100 kPa, temperaturasi 27 °C bo‘lsa, bir nafasda o‘pkaga nechta molekula kiradi?",
+   "A": "≈ 1,3·10²³ ta",
+   "B": "≈ 1,2·10²⁵ ta",
+   "C": "≈ 2,4·10²² ta",
+   "D": "≈ 1,2·10²² ta",
+   "kalit": "D",
+   "izoh": "N = pV/(kT) = 10⁵·5·10⁻⁴/(1,38·10⁻²³·300) ≈ 1,2·10²²; 1,3·10²³ — temperaturani 27 K deb olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "1e5*5e-4/(1.38e-23*300)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "100 kPa bosim va 290 K temperaturadagi gazda molekulalar orasidagi o‘rtacha masofani baholang (har bir molekulaga kub shaklidagi hajm to‘g‘ri keladi deb hisoblang).",
+   "A": "≈ 3,4·10⁻¹⁰ m",
+   "B": "≈ 3,4·10⁻⁹ m",
+   "C": "≈ 4,0·10⁻²⁶ m",
+   "D": "≈ 2,0·10⁻¹³ m",
+   "kalit": "B",
+   "izoh": "Bitta molekulaga hajm 1/n = kT/p ≈ 4,0·10⁻²⁶ m³, masofa uning kub ildizi: ≈ 3,4·10⁻⁹ m; 4,0·10⁻²⁶ — hajmni masofa deb olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "(1.38e-23*290/1e5)**(1/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta ballondagi gazning bosimi, hajmi va temperaturasi berilgan. Qaysi ballonda gazning modda miqdori eng katta?",
+   "A": "3-ballonda",
+   "B": "2-ballonda",
+   "C": "1-ballonda",
+   "D": "4-ballonda",
+   "kalit": "A",
+   "izoh": "ν = pV/(RT): pV/T nisbatlari 10; 12; ≈ 12,9; ≈ 6,7 J/K — eng kattasi 3-ballonda; 4-ballonda bosim eng katta, lekin temperatura ham yuqori.",
+   "manba_bet": "312",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Ballon",
+     "p, kPa",
+     "V, l",
+     "T, K"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "200",
+      "20",
+      "400"
+     ],
+     [
+      "2",
+      "300",
+      "10",
+      "250"
+     ],
+     [
+      "3",
+      "150",
+      "30",
+      "350"
+     ],
+     [
+      "4",
+      "500",
+      "8",
+      "600"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda hajmi 20 l bo‘lgan ballondagi azotning (M = 28 g/mol) bosimi temperaturaga bog‘liqligi berilgan. Ballondagi azot massasi qancha?",
+   "A": "≈ 28 g",
+   "B": "≈ 56 g",
+   "C": "≈ 112 g",
+   "D": "≈ 2 g",
+   "kalit": "B",
+   "izoh": "Grafikdan T = 300 K da p ≈ 249 kPa; ν = pV/(RT) = 249 300·0,02/(8,31·300) = 2 mol, m = 2·28 = 56 g; 2 g — mollar sonini massa deb olish.",
+   "manba_bet": "311",
+   "tekshiruv": "249300*0.02/(8.31*300)*28",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 400,
+    "qadam_x": 50,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        83.1
+       ],
+       [
+        200,
+        166.2
+       ],
+       [
+        300,
+        249.3
+       ],
+       [
+        400,
+        332.4
+       ]
+      ],
+      "nom": "V = 20 l"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Hajmi 10 l bo‘lgan idishga 300 K temperaturada 4 g geliy (M = 4 g/mol) va 32 g kislorod (M = 32 g/mol) solindi. Aralashmaning bosimini toping.",
+   "A": "≈ 2 244 kPa",
+   "B": "≈ 499 kPa",
+   "C": "≈ 249 kPa",
+   "D": "≈ 280 kPa",
+   "kalit": "B",
+   "izoh": "ν = 4/4 + 32/32 = 2 mol, p = νRT/V = 2·8,31·300/0,01 ≈ 499 kPa; 280 va 2 244 kPa — umumiy 36 g massani bitta gazning M iga bo‘lish xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "2*8.31*300/0.01/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Hajmi 50 l bo‘lgan kislorod ballonidagi bosim 15 MPa dan oshmasligi kerak. Ballon 47 °C gacha qizishi mumkin. Ballonga ko‘pi bilan qancha kislorod (M = 32 g/mol) solish mumkin?",
+   "A": "≈ 4,5 kg",
+   "B": "≈ 61 kg",
+   "C": "≈ 9,0 kg",
+   "D": "≈ 9,6 kg",
+   "kalit": "C",
+   "izoh": "Eng xavfli holat — eng yuqori temperatura (320 K): m = pVM/(RT) = 15·10⁶·0,05·0,032/(8,31·320) ≈ 9,0 kg; 9,6 kg — 300 K bo‘yicha hisob, qizishda bosim ruxsatdan oshadi.",
+   "manba_bet": "312",
+   "tekshiruv": "15e6*0.05*0.032/(8.31*320)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘zgarmas miqdordagi gaz uchun ikki xil temperaturadagi p(V) bog‘lanish berilgan. 1-chiziq 300 K ga mos. 2-chiziq qanday temperaturaga mos?",
+   "A": "900 K",
+   "B": "450 K",
+   "C": "200 K",
+   "D": "600 K",
+   "kalit": "B",
+   "izoh": "pV = νRT: V = 4 l da 1-chiziq 150 kPa, 2-chiziq 225 kPa — pV 1,5 marta katta, demak T₂ = 1,5·300 = 450 K; 200 K — nisbatni teskari olish.",
+   "manba_bet": "313",
+   "tekshiruv": "300*225/150",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 450,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        300.0
+       ],
+       [
+        2.5,
+        240.0
+       ],
+       [
+        3,
+        200.0
+       ],
+       [
+        4,
+        150.0
+       ],
+       [
+        5,
+        120.0
+       ],
+       [
+        6,
+        100.0
+       ],
+       [
+        8,
+        75.0
+       ],
+       [
+        10,
+        60.0
+       ],
+       [
+        12,
+        50.0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        450.0
+       ],
+       [
+        2.5,
+        360.0
+       ],
+       [
+        3,
+        300.0
+       ],
+       [
+        4,
+        225.0
+       ],
+       [
+        5,
+        180.0
+       ],
+       [
+        6,
+        150.0
+       ],
+       [
+        8,
+        112.5
+       ],
+       [
+        10,
+        90.0
+       ],
+       [
+        12,
+        75.0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Issiq havo sharining ichidagi havo 77 °C gacha qizdirilgan, tashqi havo 17 °C. Bosimlar teng. Shar ichidagi havo zichligi tashqi havo zichligidan necha foiz kam?",
+   "A": "≈ 21 %",
+   "B": "≈ 78 %",
+   "C": "≈ 17 %",
+   "D": "≈ 83 %",
+   "kalit": "C",
+   "izoh": "ρ ∼ 1/T: ρ_ich/ρ_tash = 290/350 ≈ 0,83, ya’ni zichlik ≈ 17 % kam; 78 % — Selsiyda hisoblash, 21 % — nisbatni teskari olish xatosi.",
+   "manba_bet": "314",
+   "tekshiruv": "(1-290/350)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tik silindrdagi 0,1 mol gaz 300 K temperaturada massasi 10 kg, yuzi 50 sm² bo‘lgan porshen ostida turibdi. Atmosfera bosimi 100 kPa, g = 10 m/s². Gaz hajmini toping (ishqalanish yo‘q).",
+   "A": "≈ 0,21 l",
+   "B": "≈ 2,49 l",
+   "C": "≈ 12,5 l",
+   "D": "≈ 2,08 l",
+   "kalit": "D",
+   "izoh": "p = p_atm + mg/S = 10⁵ + 100/0,005 = 1,2·10⁵ Pa, V = νRT/p ≈ 2,08·10⁻³ m³; 2,49 l — porshen og‘irligini, 12,5 l — atmosfera bosimini hisobga olmaslik.",
+   "manba_bet": "312",
+   "tekshiruv": "0.1*8.31*300/(1e5+10*10/0.005)*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Biror balandlikda havo bosimi 50 kPa, temperaturasi −53 °C. Shu balandlikdagi havo zichligini toping (M = 29 g/mol).",
+   "A": "≈ 0,58 kg/m³",
+   "B": "≈ 3,29 kg/m³",
+   "C": "≈ 1,16 kg/m³",
+   "D": "≈ 0,79 kg/m³",
+   "kalit": "D",
+   "izoh": "T = 220 K, ρ = pM/(RT) = 5·10⁴·0,029/(8,31·220) ≈ 0,79 kg/m³; 0,58 — temperatura pasayishini hisobga olmay zichlikni ikki marta kamaytirish.",
+   "manba_bet": "312",
+   "tekshiruv": "5e4*0.029/(8.31*220)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 300 K temperaturadagi noma’lum gazning turli bosimlardagi zichligi berilgan. Gazning molyar massasini toping.",
+   "A": "≈ 0,016 g/mol",
+   "B": "≈ 32 g/mol",
+   "C": "≈ 16 g/mol",
+   "D": "≈ 4 g/mol",
+   "kalit": "C",
+   "izoh": "ρ = pM/(RT) ⇒ M = ρRT/p = 0,642·8,31·300/10⁵ ≈ 0,016 kg/mol = 16 g/mol (metan); 0,016 g/mol — kg/mol ni g/mol deb yozish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "0.642*8.31*300/1e5*1000",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "p, kPa",
+     "50",
+     "100",
+     "150"
+    ],
+    "qatorlar": [
+     [
+      "ρ, kg/m³",
+      "0,321",
+      "0,642",
+      "0,963"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil temperaturadagi ikki gaz zichligining bosimga bog‘liqligi berilgan. 2-chiziq azotga (M = 28 g/mol) tegishli. 1-chiziq qaysi gazga tegishli?",
+   "A": "Kislorod (M = 32 g/mol)",
+   "B": "Metan (M = 16 g/mol)",
+   "C": "Karbonat angidrid (M = 44 g/mol)",
+   "D": "Geliy (M = 4 g/mol)",
+   "kalit": "A",
+   "izoh": "ρ ∼ M: p = 400 kPa da ρ₁ ≈ 5,13 kg/m³, ρ₂ ≈ 4,49 kg/m³, nisbat ≈ 1,14 = 32/28 — kislorod; CO₂ uchun nisbat 1,57 bo‘lardi.",
+   "manba_bet": "312",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "p, kPa",
+    "y": "ρ, kg/m³",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 50,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        400,
+        5.134
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        400,
+        4.493
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gaz zichligi 1,2 kg/m³, molekulalar konsentratsiyasi 2,5·10²⁵ m⁻³. Gazning molyar massasini toping (N_A = 6,02·10²³ mol⁻¹).",
+   "A": "≈ 4,8 g/mol",
+   "B": "≈ 29 g/mol",
+   "C": "≈ 32 g/mol",
+   "D": "≈ 18 g/mol",
+   "kalit": "B",
+   "izoh": "Molekula massasi m₀ = ρ/n = 4,8·10⁻²⁶ kg, M = m₀N_A ≈ 0,029 kg/mol = 29 g/mol; 4,8 — m₀ ning mantissasini javob deb olish.",
+   "manba_bet": "312",
+   "tekshiruv": "1.2/2.5e25*6.02e23*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kislorodning (M = 32 g/mol) T = 400 K dagi p(V) bog‘lanishi berilgan. Kislorod massasi qancha?",
+   "A": "1,5 g",
+   "B": "64 g",
+   "C": "24 g",
+   "D": "48 g",
+   "kalit": "D",
+   "izoh": "Grafikdan V = 10 l da p ≈ 499 kPa, ν = pV/(RT) = 4 986/(8,31·400) = 1,5 mol, m = 1,5·32 = 48 g; 64 g — T = 300 K deb hisoblash.",
+   "manba_bet": "311",
+   "tekshiruv": "498600*0.01/(8.31*400)*32",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 25,
+    "y_min": 0,
+    "y_max": 900,
+    "qadam_x": 5,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        6,
+        831.0
+       ],
+       [
+        7,
+        712.3
+       ],
+       [
+        8,
+        623.2
+       ],
+       [
+        10,
+        498.6
+       ],
+       [
+        12,
+        415.5
+       ],
+       [
+        15,
+        332.4
+       ],
+       [
+        18,
+        277.0
+       ],
+       [
+        20,
+        249.3
+       ],
+       [
+        25,
+        199.4
+       ]
+      ],
+      "nom": "T = 400 K"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Ikki idishdagi gazlarning molekulalar konsentratsiyasi va temperaturasi bir xil, lekin zichliklari har xil. Bundan qanday xulosa chiqadi?",
+   "A": "Zichligi katta gazning bosimi ham katta",
+   "B": "Bosimlar ham, molyar massalari ham teng",
+   "C": "Bosimlar har xil, molyar massalari teng",
+   "D": "Bosimlar teng, gazlarning molyar massalari har xil",
+   "kalit": "D",
+   "izoh": "p = nkT faqat n va T ga bog‘liq — bosimlar teng; ρ = nm₀, demak zichliklar farqi molekula massasi (M) farqidan.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Hajmlari teng ikki idishdan birida gaz bosimi 200 kPa, temperaturasi 400 K; ikkinchisida bosim 100 kPa, temperatura 200 K. Qaysi idishda molekulalar ko‘p?",
+   "A": "Birinchisida 4 marta ko‘p",
+   "B": "Birinchisida 2 marta ko‘p",
+   "C": "Molekulalar soni teng",
+   "D": "Ikkinchisida 2 marta ko‘p",
+   "kalit": "C",
+   "izoh": "N = pV/(kT): p/T nisbati ikkala idishda 0,5 kPa/K, hajm teng — molekulalar soni ham teng; faqat bosimga qarab xulosa chiqarish xato.",
+   "manba_bet": "312",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Hajmi 2 l bo‘lgan kolbadagi havo to‘liq so‘rib olinganda kolba massasi 2,32 g ga kamaydi. Havo temperaturasi 300 K, M = 29 g/mol. Kolbadagi havo bosimi qancha bo‘lgan?",
+   "A": "≈ 9,0 kPa",
+   "B": "≈ 50 kPa",
+   "C": "≈ 100 kPa",
+   "D": "≈ 0,1 kPa",
+   "kalit": "C",
+   "izoh": "p = mRT/(MV) = 0,00232·8,31·300/(0,029·0,002) ≈ 10⁵ Pa; 0,1 kPa — massani grammda qoldirib M ni kg/mol da olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "0.00232*8.31*300/(0.029*0.002)/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Yopiq idishdagi gaz hajmi 1,5 marta kichraytirildi va bir vaqtda absolyut temperaturasi 2 marta oshirildi. Molekulalar konsentratsiyasi qanday o‘zgardi?",
+   "A": "1,5 marta ortdi",
+   "B": "O‘zgarmadi",
+   "C": "3 marta ortdi",
+   "D": "1,33 marta kamaydi",
+   "kalit": "A",
+   "izoh": "n = N/V: molekulalar soni o‘zgarmaydi, hajm 1,5 marta kichik — n 1,5 marta ortadi; temperatura konsentratsiyaga ta’sir qilmaydi, u bosimni o‘zgartiradi.",
+   "manba_bet": "312",
+   "tekshiruv": "1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda azot (M = 28 g/mol) namunalari uchun o‘lchash natijalari berilgan. Qaysi qatorda massa xato yozilgan?",
+   "A": "1-qatorda",
+   "B": "3-qatorda",
+   "C": "4-qatorda",
+   "D": "2-qatorda",
+   "kalit": "D",
+   "izoh": "m = pVM/(RT): 1-qator 28 g, 2-qator 28 g (56 g emas), 3-qator 14 g, 4-qator 28 g — xato 2-qatorda.",
+   "manba_bet": "312",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Qator",
+     "p, kPa",
+     "V, l",
+     "T, K",
+     "m, g"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "100",
+      "24,93",
+      "300",
+      "28"
+     ],
+     [
+      "2",
+      "200",
+      "12,465",
+      "300",
+      "56"
+     ],
+     [
+      "3",
+      "50",
+      "49,86",
+      "600",
+      "14"
+     ],
+     [
+      "4",
+      "831",
+      "3",
+      "300",
+      "28"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Idishdagi gaz molekulalari soni 2 marta, absolyut temperaturasi 1,5 marta orttirildi, hajmi esa 3 marta kichraytirildi. Gaz bosimi qanday o‘zgardi?",
+   "A": "9 marta ortdi",
+   "B": "O‘zgarmadi",
+   "C": "4 marta ortdi",
+   "D": "2,25 marta ortdi",
+   "kalit": "A",
+   "izoh": "pV = NkT ⇒ p = NkT/V: 2·1,5·3 = 9 marta ortadi; 1 marta — hajm kamayishini ko‘paytirish o‘rniga bo‘lish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "2*1.5*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kislorod ballonining to‘ldirilgandagi massasi 63,2 kg, havosi so‘rib olingandagi massasi 60 kg. Hajmi 40 l, temperatura 27 °C, M = 32 g/mol. Ballondagi bosim qancha?",
+   "A": "≈ 6,2 MPa",
+   "B": "≈ 0,56 MPa",
+   "C": "≈ 12,5 MPa",
+   "D": "≈ 123 MPa",
+   "kalit": "A",
+   "izoh": "Gaz massasi 3,2 kg (100 mol), p = νRT/V = 100·8,31·300/0,04 ≈ 6,2 MPa; 123 MPa — ballonning to‘la massasini gaz massasi deb olish.",
+   "manba_bet": "312",
+   "tekshiruv": "100*8.31*300/0.04/1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Hajmi 500 m³ bo‘lgan issiq havo sharidagi havo 77 °C gacha qizdirilgan, tashqi havo 17 °C, bosim 100 kPa (M = 29 g/mol, g = 10 m/s²). Qobiq og‘irligi hisobga olinmasa, sharning ko‘tarish kuchi qancha?",
+   "A": "≈ 10,3 kN",
+   "B": "≈ 1,03 kN",
+   "C": "≈ 4,99 kN",
+   "D": "≈ 6,02 kN",
+   "kalit": "B",
+   "izoh": "F = (ρ_tash − ρ_ich)Vg = pMVg/R·(1/290 − 1/350) ≈ 1 031 N; 6,02 kN — siqib chiqarilgan havo og‘irligi, ichki havo og‘irligi ayirilmagan.",
+   "manba_bet": "314",
+   "tekshiruv": "1e5*0.029*500*10/8.31*(1/290-1/350)/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki gaz uchun pV ko‘paytmaning absolyut temperaturaga bog‘liqligi berilgan: 1-chiziq vodorodga (M = 2 g/mol), 2-chiziq kislorodga (M = 32 g/mol) tegishli. Kislorod massasi vodorod massasidan necha marta katta?",
+   "A": "2 marta",
+   "B": "32 marta",
+   "C": "8 marta",
+   "D": "16 marta",
+   "kalit": "C",
+   "izoh": "pV = νRT: qiyalik ν ga proporsional, ν_v = 2ν_k. m_k/m_v = ν_k·32/(2ν_k·2) = 8; 16 marta — mollar sonini teng deb olish xatosi.",
+   "manba_bet": "311",
+   "tekshiruv": "32/(2*2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "pV, J",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 9000,
+    "qadam_x": 50,
+    "qadam_y": 1000,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        400,
+        8000
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        400,
+        4000
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Hajmi 0,4 l bo‘lgan elektr lampa 27 °C da 80 kPa bosimli argon (M = 40 g/mol) bilan to‘ldirilgan. Lampadagi argon massasi va lampa ishlab, gaz 327 °C gacha qizigandagi bosim qancha?",
+   "A": "≈ 5,1 g; 160 kPa",
+   "B": "≈ 0,51 g; 80 kPa",
+   "C": "≈ 0,51 g; 160 kPa",
+   "D": "≈ 0,51 g; 970 kPa",
+   "kalit": "C",
+   "izoh": "m = pVM/(RT) = 8·10⁴·4·10⁻⁴·0,04/(8,31·300) ≈ 0,51 g; V o‘zgarmas, p ∼ T: 80·600/300 = 160 kPa; 970 kPa — Selsiyda nisbat olish.",
+   "manba_bet": "312",
+   "tekshiruv": "8e4*4e-4*0.04/(8.31*300)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil shinasining hajmi 25 l, manometr 200 kPa ortiqcha bosimni ko‘rsatadi, atmosfera bosimi 100 kPa. Havo temperaturasi 27 °C, M = 29 g/mol. Shinadagi havo massasi qancha?",
+   "A": "≈ 58 g",
+   "B": "≈ 87 g",
+   "C": "≈ 29 g",
+   "D": "≈ 803 g",
+   "kalit": "B",
+   "izoh": "Manometr ortiqcha bosimni ko‘rsatadi, gaz bosimi p = 200 + 100 = 300 kPa: m = pVM/(RT) ≈ 87 g; 58 g — manometr ko‘rsatishini to‘la bosim deb olish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "3e5*0.025*0.029/(8.31*300)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Atmosferaning yuqori qatlamida bosim 1 kPa, temperatura 220 K; Yer sirtida bosim 100 kPa, temperatura 300 K. Yuqori qatlamda molekulalar konsentratsiyasi Yer sirtidagidan necha marta kichik?",
+   "A": "≈ 1,4 marta",
+   "B": "≈ 136 marta",
+   "C": "100 marta",
+   "D": "≈ 73 marta",
+   "kalit": "D",
+   "izoh": "n = p/(kT): n₀/n = (100/1)·(220/300) ≈ 73; 136 — temperaturalar nisbatini teskari olish, 100 — temperatura farqini hisobga olmaslik.",
+   "manba_bet": "312",
+   "tekshiruv": "100*220/300"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 60 sm bo‘lgan yopiq gorizontal silindrni erkin porshen ikki qismga ajratgan: birida 2 g vodorod (M = 2 g/mol), ikkinchisida 16 g kislorod (M = 32 g/mol), temperaturalar bir xil. Porshen vodorodli uchidan qancha masofada turadi?",
+   "A": "6,7 sm",
+   "B": "30 sm",
+   "C": "20 sm",
+   "D": "40 sm",
+   "kalit": "D",
+   "izoh": "Muvozanatda bosimlar teng, T bir xil ⇒ V ∼ ν: 1 mol va 0,5 mol, ya’ni 2 : 1; vodorod qismi 40 sm; 6,7 sm — hajmlarni massaga proporsional deb olish.",
+   "manba_bet": "312",
+   "tekshiruv": "60*1/(1+0.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Pastki uchi ochiq tik silindrda gaz porshen ustida qamalgan, porshen gaz ostida osilib turibdi. Porshen massasi 10 kg, yuzi 50 sm²; gaz — 300 K li 0,1 mol. Atmosfera bosimi 100 kPa, g = 10 m/s². Gaz hajmi qancha?",
+   "A": "≈ 12,5 l",
+   "B": "≈ 2,08 l",
+   "C": "≈ 3,12 l",
+   "D": "≈ 2,49 l",
+   "kalit": "C",
+   "izoh": "Porshen osilib turibdi: p + mg/S = p_atm, p = 10⁵ − 2·10⁴ = 8·10⁴ Pa, V = νRT/p ≈ 3,12 l; 2,08 l — porshen og‘irligini qo‘shib yuborish xatosi.",
+   "manba_bet": "312",
+   "tekshiruv": "0.1*8.31*300/(1e5-10*10/0.005)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil temperaturada vodorodning (M = 2 g/mol) zichligi kislorodning (M = 32 g/mol) zichligidan 2 marta kichik. Vodorod bosimi kislorod bosimiga nisbatan qanday?",
+   "A": "8 marta kichik",
+   "B": "8 marta katta",
+   "C": "16 marta katta",
+   "D": "2 marta kichik",
+   "kalit": "B",
+   "izoh": "p = ρRT/M ⇒ p_v/p_k = (ρ_v/ρ_k)·(M_k/M_v) = 0,5·16 = 8; zichlik kichik bo‘lsa ham, M 16 marta kichik bo‘lgani uchun bosim katta.",
+   "manba_bet": "312",
+   "tekshiruv": "0.5*16"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gaz bosimi 100 kPa, molekulalar konsentratsiyasi 2,415·10²⁵ m⁻³, zichligi 0,16 kg/m³. Bu qaysi gaz va uning temperaturasi qancha?",
+   "A": "Vodorod, ≈ 300 K",
+   "B": "Geliy, ≈ 600 K",
+   "C": "Vodorod, ≈ 150 K",
+   "D": "Geliy, ≈ 300 K",
+   "kalit": "D",
+   "izoh": "T = p/(nk) ≈ 300 K; M = ρRT/p ≈ 0,004 kg/mol — geliy; 2 g/mol (vodorod) T ni noto‘g‘ri topganda chiqadi.",
+   "manba_bet": "312",
+   "tekshiruv": "1e5/(2.415e25*1.38e-23)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bosim bir xil bo‘lsa, vodorod (M = 2 g/mol) qanday temperaturada 0 °C dagi geliy (M = 4 g/mol) zichligiga teng zichlikka ega bo‘ladi?",
+   "A": "≈ 68 K",
+   "B": "≈ 137 K",
+   "C": "≈ 546 K",
+   "D": "273 K",
+   "kalit": "B",
+   "izoh": "ρ = pM/(RT): M_v/T_v = M_g/T_g ⇒ T_v = 273·2/4 ≈ 137 K; 546 K — molyar massalar nisbatini teskari olish.",
+   "manba_bet": "312",
+   "tekshiruv": "273*2/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ikki ideal gaz namunasi uchun pV ko‘paytmasi 2 marta farq qiladi. Qaysi xulosa albatta to‘g‘ri?",
+   "A": "νT ko‘paytmasi ham 2 marta farq qiladi",
+   "B": "Temperaturalar 2 marta farq qiladi",
+   "C": "Molyar massalar 2 marta farq qiladi",
+   "D": "Gaz miqdori 2 marta farq qiladi",
+   "kalit": "A",
+   "izoh": "pV = νRT: farq faqat νT ko‘paytmasida; u ν hisobiga ham, T hisobiga ham bo‘lishi mumkin, M esa tenglamaga bevosita kirmaydi.",
+   "manba_bet": "311",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Geliy (M = 4 g/mol) bilan to‘ldirilgan shar qobig‘ining massasi 10 kg. Havo (M = 29 g/mol) va geliy bosimi 100 kPa, temperaturasi 300 K. Shar ko‘tarila boshlashi uchun hajmi kamida qancha bo‘lishi kerak?",
+   "A": "≈ 10 m³",
+   "B": "≈ 62 m³",
+   "C": "≈ 8,6 m³",
+   "D": "≈ 1,0 m³",
+   "kalit": "A",
+   "izoh": "(ρ_h − ρ_g)V = m ⇒ V = mRT/(p(M_h − M_g)) = 10·8,31·300/(10⁵·0,025) ≈ 10 m³; 8,6 m³ — geliy massasini hisobga olmaslik xatosi.",
+   "manba_bet": "314",
+   "tekshiruv": "10*8.31*300/(1e5*0.025)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Qishda havo temperaturasi −23 °C, bosimi 102 kPa; yozda temperatura 27 °C, bosim 99 kPa. Qishki havo zichligi yozgisidan necha marta katta?",
+   "A": "≈ 1,24 marta",
+   "B": "≈ 1,03 marta",
+   "C": "≈ 1,20 marta",
+   "D": "≈ 0,81 marta",
+   "kalit": "A",
+   "izoh": "ρ ∼ p/T: (102/99)·(300/250) ≈ 1,24; 1,20 — faqat temperatura, 1,03 — faqat bosim hisobga olingan.",
+   "manba_bet": "312",
+   "tekshiruv": "(102/99)*(300/250)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Temperatura o‘zgarmas holda gaz bosimi 27 marta oshirildi. Molekulalar orasidagi o‘rtacha masofa qanday o‘zgaradi?",
+   "A": "3 marta kamayadi",
+   "B": "27 marta kamayadi",
+   "C": "≈ 5,2 marta kamayadi",
+   "D": "9 marta kamayadi",
+   "kalit": "A",
+   "izoh": "p = nkT ⇒ n 27 marta ortadi; bitta molekulaga to‘g‘ri keladigan hajm 27 marta, masofa esa ∛27 = 3 marta kamayadi.",
+   "manba_bet": "312",
+   "tekshiruv": "27**(1/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Idishdagi geliyga (M = 4 g/mol) xuddi shuncha massali vodorod (M = 2 g/mol) qo‘shildi. Hajm va temperatura o‘zgarmadi. Idishdagi bosim qanday o‘zgardi?",
+   "A": "2 marta ortdi",
+   "B": "1,33 marta ortdi",
+   "C": "3 marta ortdi",
+   "D": "1,5 marta ortdi",
+   "kalit": "C",
+   "izoh": "m massali vodorodda mollar soni geliynikidan 2 marta ko‘p: ν = ν_g + 2ν_g = 3ν_g, p ∼ ν — 3 marta ortadi; 2 marta — massa ikki marta ortdi deb hisoblash.",
+   "manba_bet": "312",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yopiq tik silindrda og‘ir porshen ustida ham, ostida ham 300 K li 0,1 mol gaz bor. Yuqoridagi gaz hajmi 3 l, pastdagisi 1 l, porshen yuzi 10 sm², g = 10 m/s². Porshen massasi qancha?",
+   "A": "≈ 16,6 kg",
+   "B": "≈ 8,3 kg",
+   "C": "≈ 24,9 kg",
+   "D": "≈ 33,2 kg",
+   "kalit": "A",
+   "izoh": "p_past = 249,3 kPa, p_yuqori = 83,1 kPa; porshen muvozanatda: mg = (p_past − p_yuqori)S ⇒ m ≈ 16,6 kg; 24,9 kg — yuqoridagi gaz bosimini hisobga olmaslik.",
+   "manba_bet": "312",
+   "tekshiruv": "(0.1*8.31*300/0.001-0.1*8.31*300/0.003)*0.001/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Ikki bir xil ballonning birida 27 °C da 5 kg kislorod (M = 32 g/mol), ikkinchisida 127 °C da 0,5 kg vodorod (M = 2 g/mol) bor. Vodorod bosimi kislorod bosimidan necha marta katta?",
+   "A": "≈ 7,53 marta",
+   "B": "1,6 marta",
+   "C": "≈ 0,47 marta",
+   "D": "≈ 2,13 marta",
+   "kalit": "D",
+   "izoh": "p ∼ νT: ν_k = 156,25 mol, ν_v = 250 mol; (250·400)/(156,25·300) ≈ 2,13; 1,6 — temperaturani hisobga olmaslik, 7,53 — Selsiyda hisoblash.",
+   "manba_bet": "312",
+   "tekshiruv": "(250*400)/(156.25*300)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Hajmi 10 l bo‘lgan idishda 300 K temperaturada vodorod (M = 2 g/mol) va geliy (M = 4 g/mol) aralashmasi bor. Aralashma massasi 8 g, bosimi 747,9 kPa. Aralashmadagi vodorod massasi qancha?",
+   "A": "6 g",
+   "B": "2 g",
+   "C": "3 g",
+   "D": "4 g",
+   "kalit": "D",
+   "izoh": "ν = pV/(RT) = 3 mol; x/2 + (8 − x)/4 = 3 ⇒ x = 4 g vodorod va 4 g geliy.",
+   "manba_bet": "312",
+   "tekshiruv": "4*(747900*0.01/(8.31*300))-8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 90 sm bo‘lgan yopiq gorizontal silindr o‘rtasida erkin porshen turibdi, ikkala qismda 300 K li bir xil miqdordagi gaz bor. Chap qism 450 K gacha qizdirilib, o‘ng qism 300 K da saqlansa, porshen qancha siljiydi?",
+   "A": "15 sm",
+   "B": "9 sm",
+   "C": "4,5 sm",
+   "D": "22,5 sm",
+   "kalit": "B",
+   "izoh": "Bosimlar teng, ν bir xil ⇒ V₁/V₂ = T₁/T₂ = 1,5: chap qism 54 sm, o‘ng 36 sm, siljish 54 − 45 = 9 sm; 22,5 sm — faqat chap qism kengayadi deb hisoblash.",
+   "manba_bet": "312",
+   "tekshiruv": "90*1.5/2.5-45"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Biror sayyora atmosferasi karbonat angidriddan (M = 44 g/mol) iborat, bosimi 600 Pa, temperaturasi 210 K. Yer sirtida havo (M = 29 g/mol) bosimi 100 kPa, temperaturasi 290 K. Sayyora atmosferasining zichligi Yernikidan necha marta kichik?",
+   "A": "≈ 121 marta",
+   "B": "≈ 110 marta",
+   "C": "≈ 80 marta",
+   "D": "≈ 167 marta",
+   "kalit": "C",
+   "izoh": "ρ = pM/(RT): (10⁵·29/290)/(600·44/210) ≈ 80; 167 — faqat bosim, 121 — molyar massani, 110 — temperaturani hisobga olmaslik.",
+   "manba_bet": "312",
+   "tekshiruv": "(1e5*29/290)/(600*44/210)"
+  }
+ ]
+}

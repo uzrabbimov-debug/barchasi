@@ -1,0 +1,871 @@
+mavzu_id: 808
+mavzu_kodi: fzi_130
+mavzu: Interferensiya
+bolim: OPTIKA
+manba: UZZEHN Fizika Premium qo'llanma, 18.1 (701–705: interferensiya ta'rifi, kogerentlik, I = I1 + I2 + 2√(I1I2) cos Δφ, optik yo'l L = nl, δ = kλ va (2k + 1)λ/2, Δφ = 2πδ/λ, Yung tajribasi: δ = dx/ℓ, xk, Δx = λℓ/d, kmax = d/λ, N = 2kmax + 1, yupqa parda δ = 2d√(n² − sin²α) + λ/2, pona Δx = λ/(2nα), Nyuton halqalari rk = √(kRλ), √((2k − 1)Rλ/2), muhitda √(kRλ/n), qo'llanilishi, «Adashmang»)
+
+# 1 Tushuncha 701
+S: Yorug'lik interferensiyasida yorug'lik oqimi bilan nima sodir bo'ladi?
++ Fazoda qayta taqsimlanadi: ba'zi joyda maksimum, ba'zi joyda minimum
+- Muhitda to'liq yutiladi
+- Bir tekislikda tebranadigan bo'lib qoladi
+- Turli rangdagi nurlarga ajraladi
+I: Interferensiya — kogerent to'lqinlar qo'shilganda yorug'lik oqimining fazoda qayta taqsimlanishi. Rangli nurlarga ajralish — dispersiya, bir tekislikda tebranish — qutblanish.
+
+# 1 Fakt 702
+S: Interferensiya maksimumining sharti qaysi?
++ δ = kλ
+- δ = (2k + 1)λ/2
+- δ = kλ/4
+- δ = (2k + 1)λ
+I: Maksimumda yo'llar farqi butun sondagi to'lqin uzunligiga (yarim to'lqinning juft soniga) teng: δ = kλ. (2k + 1)λ/2 — minimum sharti.
+
+# 1 Fakt 702
+S: Optik yo'llar farqi yarim to'lqinning qanday soniga teng bo'lsa, interferensiya minimumi kuzatiladi?
++ Toq soniga
+- Juft soniga
+- Istalgan butun soniga
+- Faqat bittasiga
+I: Minimum sharti δ = (2k + 1)λ/2 — yarim to'lqinning toq soni. Juft soni (kλ) — maksimum.
+
+# 1 Fakt 702
+S: Optik yo'l uzunligi qaysi formula bilan topiladi?
++ L = nl
+- L = l/n
+- L = n/l
+- L = nλ
+I: Sindirish ko'rsatkichi n bo'lgan muhitda l masofaning optik yo'li L = nl — shu vaqtda yorug'lik vakuumda bosib o'tadigan yo'l.
+
+# 1 Fakt 702
+S: Yung tajribasida qo'shni maksimumlar orasidagi masofa qaysi formula bilan topiladi?
++ Δx = λℓ/d
+- Δx = dℓ/λ
+- Δx = λd/ℓ
+- Δx = λ/(ℓd)
+I: Δx = λℓ/d: polosa kengligi to'lqin uzunligi va ekrangacha masofaga to'g'ri, tirqishlar orasidagi masofaga teskari proporsional.
+
+# 1 Fakt 703
+S: Nyuton halqalari qaytgan yorug'likda kuzatilganda markazda nima ko'rinadi?
++ Qora dog'
+- Yorug' dog'
+- Rangli dog'
+- Eng keng yorug' halqa
+I: Qaytgan yorug'likda markazda qora dog' bo'ladi: havo qatlami qalinligi nolga yaqin, qaytishdagi λ/2 tufayli minimum. O'tgan yorug'likda markaz yorug'.
+
+# 1 Fakt 701
+S: Yorug'lik interferensiyasini qaysi nazariya tushuntiradi?
++ To'lqin nazariyasi
+- Korpuskulyar nazariya
+- Geometrik optika qonunlari
+- Molekulyar kinetik nazariya
+I: Qo'llanmaga ko'ra, to'lqinlarning bir-birini kuchaytirishi va susaytirishini faqat to'lqin nazariyasi tushuntiradi.
+
+# 1 Fakt 702
+S: Ko'zga ko'rinadigan yorug'likning to'lqin uzunligi taxminan qanday oraliqda yotadi?
++ 390–800 nm
+- 390–800 mkm
+- 39–80 nm
+- 3,9–8 mm
+I: Ko'rinadigan yorug'lik taxminan 390–800 nm (1 nm = 10⁻⁹ m) oralig'ida yotadi.
+
+# 1 Fakt 702
+S: 1 nanometr necha metrga teng?
++ 10⁻⁹ m
+- 10⁻⁶ m
+- 10⁻¹² m
+- 10⁻³ m
+I: 1 nm = 10⁻⁹ m. 10⁻⁶ m — mikrometr, 10⁻³ m — millimetr.
+
+# 1 Fakt 705
+S: Maykelson interferometri uzunlikni qanday aniqlikkacha o'lchay oladi?
++ 10⁻⁷ m gacha
+- 10⁻³ m gacha
+- 10⁻⁵ m gacha
+- 10⁻¹ m gacha
+I: Maykelson interferometri uzunlikni 10⁻⁷ m gacha aniqlikda o'lchaydi; u bilan metr etaloni to'lqin uzunligi bilan solishtirilgan.
+
+# 1 Fakt 705
+S: Suv yuzidagi moy pardasining rang-barang tovlanishi qaysi hodisa bilan tushuntiriladi?
++ Yupqa parda interferensiyasi
+- Yorug'lik dispersiyasi
+- Yorug'lik qutblanishi
+- To'liq ichki qaytish
+I: Moy pardasi va sovun pufagining tovlanishi — yupqa parda interferensiyasi: parda sirtlaridan qaytgan kogerent nurlar qo'shiladi.
+
+# 1 Fakt 703
+S: Nyuton halqalarini kuzatish qurilmasi nimadan iborat?
++ Yassi plastinka va uning ustidagi egrilik radiusi katta yassi-qavariq linzadan
+- Bir-biriga burchak ostida turgan ikki yassi ko'zgudan
+- Ikki tirqishli to'siq va ekrandan
+- Uchburchakli prizma va ekrandan
+I: Nyuton halqalari yassi plastinka bilan katta R li yassi-qavariq linza orasidagi havo qatlamidan qaytgan to'lqinlar qo'shilishidan hosil bo'ladi.
+
+# 1 Fakt 703
+S: Yorug'lik optik zichroq muhitdan qaytganda tebranish fazasi qanday o'zgaradi?
++ π ga o'zgaradi
+- π/2 ga o'zgaradi
+- 2π ga o'zgaradi
+- O'zgarmaydi
+I: Optik zichroq muhitdan qaytishda faza π ga o'zgaradi, bu yo'l farqiga λ/2 qo'shilishiga teng.
+
+# 1 Fakt 702
+S: Fazalar farqi bilan optik yo'llar farqi qanday bog'langan?
++ Δφ = 2πδ/λ
+- Δφ = 2πλ/δ
+- Δφ = πδ/λ
+- Δφ = δ/(2πλ)
+I: Δφ = 2πδ/λ: yo'l farqi λ ga teng bo'lsa, fazalar farqi 2π.
+
+# 1 Fakt 703
+S: Qaytgan yorug'likda Nyuton halqalarining k-qorong'u halqasi radiusi qaysi formula bilan topiladi?
++ r = √(kRλ)
+- r = √(kR/λ)
+- r = √(2kRλ)
+- r = √(Rλ/k)
+I: Qorong'u halqalar radiusi rk = √(kRλ): k va λ ortsa, radius ortadi.
+
+# 1 Fakt 705
+S: Refraktometr nimani tekshiradi?
++ Moddaning sindirish ko'rsatkichini
+- Sirtning sayqalligini
+- Yorug'lik manbaining quvvatini
+- Linzaning egrilik radiusini
+I: Refraktometr sindirish ko'rsatkichini, mikrointerferometr esa sirt sayqalligini tekshiradi.
+
+# 1 Fakt 701
+S: Interferensiya manzarasi oq yorug'likda qanday ko'rinadi?
++ Rang-barang
+- Faqat oq va qora polosalar
+- Faqat qizil polosalar
+- Manzara umuman hosil bo'lmaydi
+I: Oq yorug'likda har bir rang maksimumi o'z joyida bo'ladi, shuning uchun manzara rang-barang ko'rinadi.
+
+# 1 Fakt 702
+S: Yung tajribasida ekran markazida (x = 0) nima kuzatiladi?
++ Nolinchi maksimum
+- Birinchi minimum
+- Nolinchi minimum
+- Birinchi maksimum
+I: Markazda ikki tirqishdan yo'llar farqi nol, shuning uchun u yerda nolinchi (k = 0) maksimum turadi.
+
+# 1 Tushuncha 701
+S: Quyidagilardan qaysi biri kogerent to'lqinlar olish usuli emas?
++ Ikki alohida lampochkani yoqish
+- Yung usuli (ikki tirqish)
+- Frenel biprizmasi
+- Yupqa parda sirtlaridan qaytish
+I: Kogerent to'lqinlar olish uchun bitta manba yorug'ligi ikkiga ajratiladi. Ikki alohida lampochka kogerent emas — atomlar mustaqil nurlanadi.
+
+# 1 Fakt 702
+S: Interferensiya tartibi k qanday qiymatlar qabul qiladi?
++ Butun sonlar: 0, 1, 2, …
+- Faqat kasr sonlar
+- Faqat 0 va 1
+- Istalgan haqiqiy son
+I: k — interferensiya tartibi, butun son: k = 0, 1, 2, … Maksimum δ = kλ, minimum δ = (2k + 1)λ/2.
+
+# 2 Masala 702
+S: Yung tajribasida λ = 500 nm, tirqishlardan ekrangacha masofa 2 m, tirqishlar orasidagi masofa 0,5 mm. Qo'shni maksimumlar orasidagi masofa qancha?
++ 2 mm
+- 0,2 mm
+- 20 mm
+- 0,5 mm
+I: Δx = λℓ/d = 5·10⁻⁷·2/5·10⁻⁴ = 2·10⁻³ m = 2 mm.
+T: 5e-7*2/5e-4*1000
+
+# 2 Masala 702
+S: Shisha (n = 1,5) qatlamining qalinligi 4 sm. Undagi optik yo'l uzunligi qancha?
++ 6 sm
+- 2,67 sm
+- 4 sm
+- 5,5 sm
+I: L = nl = 1,5·4 = 6 sm. 2,67 sm — l/n, 5,5 sm — n + l.
+T: 1.5*4
+
+# 2 Masala 702
+S: Ikki kogerent nurning optik yo'llar farqi 1,2 mkm, to'lqin uzunligi 400 nm. Shu nuqtada nima kuzatiladi?
++ Yorug' polosa (maksimum)
+- Qorong'u polosa (minimum)
+- Yarim yorug' oraliq holat
+- Manzara kuzatilmaydi
+I: δ/λ = 1200/400 = 3 — butun son, ya'ni yarim to'lqinning juft soni (6 ta): maksimum.
+
+# 2 Masala 702
+S: Ikki kogerent to'lqinning optik yo'llar farqi 3λ/4. Fazalar farqi qancha?
++ 3π/2 ≈ 4,71 rad
+- π/2 ≈ 1,57 rad
+- 3π/4 ≈ 2,36 rad
+- 3π ≈ 9,42 rad
+I: Δφ = 2πδ/λ = 2π·3/4 = 3π/2. 3π/4 — 2 ko'paytuvchini unutish.
+T: 3*pi/2
+
+# 2 Masala 703
+S: Nyuton halqalari qaytgan yorug'likda kuzatilmoqda: λ = 500 nm, linzaning egrilik radiusi 2 m. 4-qorong'u halqa radiusi qancha?
++ 2 mm
+- 4 mm
+- 1 mm
+- 0,2 mm
+I: r4 = √(kRλ) = √(4·2·5·10⁻⁷) = 2·10⁻³ m. 4 mm — ildiz olmaslik (kRλ ni mm² da 4 deb olish).
+T: (4*2*5e-7)**0.5*1000
+
+# 2 Masala 702
+S: Ikki tirqish orasidagi masofa 2 mkm, to'lqin uzunligi 500 nm. Eng yuqori maksimum tartibi qancha?
++ 4
+- 9
+- 0,25
+- 40
+I: kmax = d/λ = 2000/500 = 4. 9 — ekrandagi maksimumlar soni N = 2kmax + 1.
+T: 2000/500
+
+# 2 Qo'llash 705
+S: Yung tajribasida yashil nur qizil nur bilan almashtirildi. Polosalar kengligi qanday o'zgaradi?
++ Kengayadi
+- Torayadi
+- O'zgarmaydi
+- Polosalar yo'qoladi
+I: Δx ∼ λ, qizil nurning to'lqin uzunligi kattaroq, shuning uchun polosalar kengayadi.
+
+# 2 Qo'llash 705
+S: Yung tajribasida tirqishlar orasidagi masofa oshirildi. Polosalar qanday o'zgaradi?
++ Torayadi
+- Kengayadi
+- O'zgarmaydi
+- Rang-barang bo'lib qoladi
+I: Δx = λℓ/d, d ortsa polosalar torayadi («Adashmang»).
+
+# 2 Qo'llash 703
+S: Nyuton halqalari qurilmasida linza va plastinka orasidagi havo sindirish ko'rsatkichi n > 1 bo'lgan suyuqlik bilan almashtirildi. Halqalar qanday o'zgaradi?
++ Kichrayadi
+- Kattalashadi
+- O'zgarmaydi
+- Yo'qoladi
+I: Muhitda rk = √(kRλ/n), n > 1 bo'lgani uchun halqalar kichrayadi.
+
+# 2 Tushuncha 703
+S: Nyuton halqalari radiusi yorug'likning to'lqin uzunligiga qanday bog'liq?
++ λ ning kvadrat ildiziga proporsional
+- λ ga proporsional
+- λ ga teskari proporsional
+- λ ga bog'liq emas
+I: rk = √(kRλ), ya'ni rk ∼ √λ: qizil nurda halqalar kattaroq.
+
+# 2 Taqqoslash 703
+S: Nyuton halqalari qaytgan va o'tgan yorug'likda kuzatildi. Markazdagi dog' haqida qaysi fikr to'g'ri?
++ Qaytgan yorug'likda qora, o'tgan yorug'likda yorug'
+- Qaytgan yorug'likda yorug', o'tgan yorug'likda qora
+- Ikkala holatda ham qora
+- Ikkala holatda ham yorug'
+I: Qaytgan yorug'likda qo'shimcha λ/2 tufayli markaz qora; o'tgan yorug'likda yorug' va qorong'u halqalar o'rin almashadi, markaz yorug'.
+
+# 2 Masala 702
+S: Yung tajribasida qo'shni maksimumlar oralig'i 1,5 mm, ekrangacha masofa 1,2 m, tirqishlar orasidagi masofa 0,4 mm. Yorug'likning to'lqin uzunligi qancha?
++ 500 nm
+- 450 nm
+- 800 nm
+- 5 000 nm
+I: λ = Δx·d/ℓ = 1,5·10⁻³·4·10⁻⁴/1,2 = 5·10⁻⁷ m = 500 nm.
+T: 1.5e-3*4e-4/1.2*1e9
+
+# 2 Masala 702
+S: Yung tajribasida qo'shni maksimumlar oralig'i 1,6 mm. Birinchi minimum ekran markazidan qancha masofada?
++ 0,8 mm
+- 1,6 mm
+- 2,4 mm
+- 0,4 mm
+I: x1 min = (2·1 − 1)/2 · Δx = Δx/2 = 0,8 mm. 2,4 mm — 1,5Δx, ya'ni 2-minimum.
+T: 1.6/2
+
+# 2 Masala 702
+S: Ikki kogerent to'lqinning fazalar farqi 4π. Shu nuqtada nima kuzatiladi?
++ Maksimum, chunki yo'l farqi 2λ
+- Minimum, chunki yo'l farqi 2λ
+- Minimum, chunki yo'l farqi 4λ
+- Maksimum, chunki yo'l farqi 4λ
+I: δ = Δφλ/(2π) = 2λ — butun son, demak to'lqinlar bir xil fazada uchrashadi: maksimum.
+
+# 2 Qo'llash 705
+S: Yorishtirilgan optikada optik asbob sirtiga yupqa parda surtishdan maqsad nima?
++ Qaytgan yorug'likni susaytirish
+- Yorug'likni qutblash
+- Yorug'likni spektrga ajratish
+- Linzaning fokus masofasini oshirish
+I: Optik asboblar sirtiga yupqa parda surtib, qaytgan yorug'lik interferensiya yordamida susaytiriladi (yoki ko'zgularda kuchaytiriladi).
+
+# 2 Sabab-oqibat 703
+S: Yupqa parda va Nyuton halqalari formulalarida yo'l farqiga nima uchun λ/2 qo'shiladi?
++ Optik zichroq muhitdan qaytishda faza π ga o'zgargani uchun
+- Pardaning sindirish ko'rsatkichi 2 ga yaqin bo'lgani uchun
+- Nur pardada ikki marta sinib o'tgani uchun
+- Yorug'lik pardada yarim marta sekinlashgani uchun
+I: Optik zichroq muhitdan qaytishda faza π ga o'zgaradi — bu yo'l farqiga λ/2 qo'shilishiga teng.
+
+# 2 Sabab-oqibat 703
+S: Yupqa pardaning ustki va ostki sirtlaridan qaytgan 1- va 2-nurlar nima uchun kogerent?
++ Ikkalasi bitta nurdan hosil bo'lgani uchun
+- Ikkalasi bir xil burchak ostida qaytgani uchun
+- Parda shaffof bo'lgani uchun
+- Ikkalasi bir xil intensivlikka ega bo'lgani uchun
+I: Tushgan nur ustki sirtda qisman qaytadi, qisman sinib ostki sirtdan qaytadi — ikkalasi bitta nurdan hosil bo'lgani uchun kogerent.
+
+# 2 Qo'llash 703
+S: Ponasimon parda tik yoritilganda pona burchagi kamaytirildi. Polosalar qanday o'zgaradi?
++ Kengayadi
+- Torayadi
+- O'zgarmaydi
+- Konsentrik halqalarga aylanadi
+I: Ponada Δx = λ/(2nα), α kichraygan sari polosalar kengayadi.
+
+# 2 Tushuncha 702
+S: Yung tajribasida ekrandagi polosalar qanday joylashadi?
++ Bir xil kenglikda va teng oraliqda
+- Markazdan uzoqlashgan sari zichlashadi
+- Markazdan uzoqlashgan sari kengayadi
+- Konsentrik halqalar shaklida
+I: Yung tajribasida xk max = kλℓ/d, ya'ni polosalar bir xil kenglikda va teng oraliqda. Zichlashuvchi halqalar — Nyuton halqalari.
+
+# 2 Masala 702
+S: Yorug'lik suvda (n = 4/3) 0,6 mkm masofani o'tdi. Shu yo'lning optik uzunligi qancha?
++ 0,8 mkm
+- 0,45 mkm
+- 0,6 mkm
+- 1,93 mkm
+I: L = nl = 4/3·0,6 = 0,8 mkm — shu vaqtda yorug'lik vakuumda 0,8 mkm yo'l bosadi. 0,45 mkm — l/n.
+T: 4/3*0.6
+
+# 3 Masala 705
+S: Ikki kogerent nurning optik yo'llar farqi 3 mkm, to'lqin uzunligi 600 nm. Yo'l farqiga nechta yarim to'lqin sig'adi va nima kuzatiladi?
++ 10 ta, maksimum
+- 5 ta, minimum
+- 10 ta, minimum
+- 5 ta, maksimum
+I: δ/(λ/2) = 3000/300 = 10 — juft son, demak maksimum (δ = 5λ). 5 — yarim to'lqinlar emas, to'lqinlar soni.
+T: 3000/300
+
+# 3 Masala 702
+S: Ikki tirqish orasidagi masofa 3 mkm, to'lqin uzunligi 600 nm. Ekranda nechta maksimum kuzatiladi?
++ 11
+- 5
+- 6
+- 10
+I: kmax = d/λ = 5, N = 2kmax + 1 = 11 (markazdagi nolinchi va ikki tomonda 5 tadan). 10 — nolinchi maksimumni unutish.
+T: 2*3000/600+1
+
+# 3 Masala 702
+S: Yung tajribasida λ = 600 nm, ekrangacha masofa 1 m, tirqishlar orasidagi masofa 0,4 mm. 3-maksimum ekran markazidan qancha uzoqda?
++ 4,5 mm
+- 1,5 mm
+- 3,75 mm
+- 6 mm
+I: Δx = λℓ/d = 1,5 mm, x3 max = 3Δx = 4,5 mm. 3,75 mm — 3-minimum (2,5Δx), ya'ni minimum formulasini qo'llash.
+T: 3*6e-7*1/4e-4*1000
+
+# 3 Masala 703
+S: Shisha (n = 1,5) pona tik yoritilmoqda: λ = 600 nm, pona burchagi 2·10⁻⁴ rad. Qo'shni polosalar oralig'i qancha?
++ 1 mm
+- 1,5 mm
+- 2 mm
+- 0,5 mm
+I: Δx = λ/(2nα) = 6·10⁻⁷/(2·1,5·2·10⁻⁴) = 10⁻³ m. 1,5 mm — n ga ko'paytirish, 2 mm — 2 ni unutish.
+T: 6e-7/(2*1.5*2e-4)*1000
+
+# 3 Masala 703
+S: Qalinligi 100 nm, sindirish ko'rsatkichi 1,5 bo'lgan parda 600 nm li nur bilan tik yoritildi. Qaytgan yorug'likda nima kuzatiladi?
++ Maksimum, chunki δ = 2dn + λ/2 = λ
+- Minimum, chunki δ = 2dn = λ/2
+- Minimum, chunki δ = 2dn + λ/2 = 3λ/2
+- Maksimum, chunki δ = 2dn = λ
+I: δ = 2·100·1,5 + 300 = 600 nm = λ — maksimum. λ/2 ni hisobga olmasa, minimum chiqib qoladi.
+
+# 3 Masala 701
+S: Intensivligi 3 W/m² dan bo'lgan ikki kogerent to'lqin fazalar farqi π/2 bo'lgan nuqtada uchrashdi. Natijaviy intensivlik qancha?
++ 6 W/m²
+- 12 W/m²
+- 0
+- 9 W/m²
+I: I = I1 + I2 + 2√(I1I2) cos(π/2) = 3 + 3 + 0 = 6 W/m². 12 W/m² — maksimum (4I0).
+T: 3+3+2*3*cos(pi/2)
+
+# 3 Masala 701
+S: Intensivliklari 9 W/m² va 4 W/m² bo'lgan ikki kogerent to'lqin uchrashadi. Maksimumdagi intensivlik qancha?
++ 25 W/m²
+- 13 W/m²
+- 36 W/m²
+- 1 W/m²
+I: Imax = I1 + I2 + 2√(I1I2) = 9 + 4 + 12 = 25 W/m². 13 — intensivliklarni oddiy qo'shish, 1 — minimum.
+T: 9+4+2*(9*4)**0.5
+
+# 3 Masala 703
+S: Nyuton halqalarida havoda 5-qorong'u halqa radiusi 2 mm edi. Oraliq suv (n = 4/3) bilan to'ldirilsa, shu halqa radiusi qancha bo'ladi?
++ ≈ 1,73 mm
+- 1,5 mm
+- ≈ 2,31 mm
+- 2,67 mm
+I: rk = √(kRλ/n), radius √n marta kichrayadi: 2/√(4/3) ≈ 1,73 mm. 1,5 mm — n marta kamaytirish.
+T: 2/(4/3)**0.5
+
+# 3 Masala 703
+S: Nyuton halqalarida 4-qorong'u halqa radiusi 1-qorong'u halqa radiusidan necha marta katta?
++ 2
+- 4
+- 16
+- 1,41
+I: rk ∼ √k: r4/r1 = √4 = 2. 4 — radiusni k ga proporsional deb olish.
+T: 4**0.5
+
+# 3 Masala 702
+S: Yung tajribasida tirqishlar orasidagi masofa 2 marta, ekrangacha masofa 3 marta oshirildi. Polosalar kengligi qanday o'zgaradi?
++ 1,5 marta ortadi
+- 6 marta ortadi
+- 1,5 marta kamayadi
+- 6 marta kamayadi
+I: Δx = λℓ/d: 3/2 = 1,5 marta ortadi. 6 — d va ℓ ni ko'paytirish.
+T: 3/2
+
+# 3 Masala 703
+S: Sovun pardasi (n = 1,32) 660 nm li nur bilan tik yoritilganda qaytgan yorug'likda yorug' ko'rinishi uchun eng kichik qalinlik qancha bo'lishi kerak?
++ 125 nm
+- 250 nm
+- 165 nm
+- 500 nm
+I: 2dn + λ/2 = λ (k = 1) → d = λ/(4n) = 660/5,28 = 125 nm. 250 nm — λ/2 ni hisobga olmay 2dn = λ deb olish.
+T: 660/(4*1.32)
+
+# 3 Taqqoslash 703
+S: Bir xil to'lqin uzunligida Nyuton halqalarining k-qorong'u halqasi va k-yorug' halqasi (qaytgan yorug'likda) radiuslarini solishtiring.
++ Yorug' halqa radiusi kichikroq: √((2k − 1)/2) < √k
+- Yorug' halqa radiusi kattaroq
+- Ular teng
+- Taqqoslab bo'lmaydi, R ga bog'liq
+I: rk yor = √((2k − 1)Rλ/2), rk qor = √(kRλ). (2k − 1)/2 < k bo'lgani uchun k-yorug' halqa k-qorong'u halqadan ichkarida joylashadi.
+
+# 3 Masala 702
+S: Yung tajribasida qo'shni maksimumlar oralig'i 2 mm. 2-minimum ekran markazidan qancha uzoqda?
++ 3 mm
+- 4 mm
+- 1 mm
+- 5 mm
+I: xk min = (2k − 1)/2 · Δx = 1,5·2 = 3 mm. 4 mm — 2-maksimum.
+T: (2*2-1)/2*2
+
+# 3 Masala 702
+S: Yung tajribasida λ = 500 nm, ekrangacha masofa 1,5 m, qo'shni maksimumlar oralig'i 1,5 mm. Tirqishlar orasidagi masofa qancha?
++ 0,5 mm
+- 0,05 mm
+- 5 mm
+- 2 mm
+I: d = λℓ/Δx = 5·10⁻⁷·1,5/1,5·10⁻³ = 5·10⁻⁴ m = 0,5 mm.
+T: 5e-7*1.5/1.5e-3*1000
+
+# 3 Masala 703
+S: Nyuton halqalari 500 nm li nurda qaytgan yorug'likda kuzatilmoqda. 3-qorong'u halqa radiusi 1,5 mm. Linzaning egrilik radiusi qancha?
++ 1,5 m
+- 4,5 m
+- 0,5 m
+- 3 m
+I: R = r²/(kλ) = (1,5·10⁻³)²/(3·5·10⁻⁷) = 1,5 m. 4,5 m — k ga bo'lmaslik.
+T: (1.5e-3)**2/(3*5e-7)
+
+# 3 Grafik/jadval 704
+S: Grafikda Yung tajribasida ekrandagi intensivlik taqsimoti berilgan (I1 = I2 = I0). λ = 600 nm, ekrangacha masofa 2 m. Tirqishlar orasidagi masofa qancha?
+R: {"tur":"grafik","x":"x, mm","y":"I/I0","x_min":-2,"x_max":2,"y_min":0,"y_max":4,"qadam_x":0.5,"qadam_y":1,"chiziqlar":[{"nuqtalar":[[-2,4],[-1.5,2],[-1,0],[-0.5,2],[0,4],[0.5,2],[1,0],[1.5,2],[2,4]],"nom":"I(x)"}]}
++ 0,6 mm
+- 1,2 mm
+- 0,3 mm
+- 2,4 mm
+I: Grafikdan qo'shni maksimumlar oralig'i Δx = 2 mm (x = 0 va x = 2 mm). d = λℓ/Δx = 6·10⁻⁷·2/2·10⁻³ = 0,6 mm. 1,2 mm — maksimum va minimum orasini (1 mm) Δx deb olish.
+T: 6e-7*2/2e-3*1000
+
+# 3 Grafik/jadval 705
+S: Jadvalda bitta Yung qurilmasida turli nurlar uchun polosalar kengligi berilgan. 700 nm li nur uchun polosa kengligi qancha?
+R: {"tur":"jadval","ustunlar":["λ, nm","400","500","700"],"qatorlar":[["Δx, mm","1,6","2,0","?"]]}
++ 2,8 mm
+- 2,4 mm
+- 1,1 mm
+- 3,5 mm
+I: Δx ∼ λ: Δx/λ = 1,6/400 = 0,004 mm/nm, 700 nm da 2,8 mm. 2,4 mm — farqni (0,4 mm) qo'shib borish.
+T: 1.6/400*700
+
+# 3 Sabab-oqibat 703
+S: Nyuton halqalari markazdan tashqariga qarab nima uchun zichlashadi?
++ Halqa radiusi tartib raqamining kvadrat ildiziga proporsional
+- Halqa radiusi tartib raqamiga teskari proporsional
+- Chetlarda yorug'lik kuchliroq sinadi
+- Chetlarda havo qatlami yupqalashadi
+I: rk ∼ √k, shuning uchun qo'shni halqalar oralig'i √(k + 1) − √k kamayib boradi. Havo qatlami chetga qarab yupqalashmaydi, aksincha qalinlashadi.
+
+# 3 Masala 702
+S: Ikki kogerent nurning optik yo'llar farqi 0,9 mkm, to'lqin uzunligi 600 nm. Fazalar farqi qancha va nima kuzatiladi?
++ 3π, minimum
+- 3π, maksimum
+- 1,5π, minimum
+- 1,5π, maksimum
+I: Δφ = 2πδ/λ = 2π·1,5 = 3π — qarama-qarshi fazada uchrashadi: minimum. 1,5π — 2 ko'paytuvchini unutish.
+T: 2*0.9/0.6
+
+# 3 Sabab-oqibat 701
+S: Teng intensivlikli ikki kogerent to'lqin maksimumda 4I0, minimumda 0 intensivlik beradi. Bunda energiya saqlanish qonuni buziladimi?
++ Yo'q, energiya faqat fazoda qayta taqsimlanadi, o'rtacha 2I0
+- Ha, maksimumlarda energiya yo'qdan paydo bo'ladi
+- Ha, minimumlarda energiya yo'qoladi
+- Yo'q, chunki maksimumdagi intensivlik aslida 2I0
+I: Interferensiya — yorug'lik oqimining qayta taqsimlanishi: maksimumlardagi ortiqcha energiya minimumlardagi kamomadga teng, o'rtacha intensivlik 2I0.
+
+# 4 Grafik/jadval 703
+S: Grafikda Nyuton halqalari (qaytgan yorug'lik) radiusi kvadratining qorong'u halqa tartibiga bog'liqligi berilgan. λ = 500 nm. Linzaning egrilik radiusi qancha?
+R: {"tur":"grafik","x":"k","y":"r², mm²","x_min":0,"x_max":5,"y_min":0,"y_max":3,"qadam_x":1,"qadam_y":0.5,"chiziqlar":[{"nuqtalar":[[1,0.6],[2,1.2],[3,1.8],[4,2.4],[5,3]],"nom":"r²(k)"}]}
++ 1,2 m
+- 0,6 m
+- 6 m
+- 0,12 m
+I: r² = kRλ, og'ish Rλ = 0,6 mm² = 6·10⁻⁷ m². R = 6·10⁻⁷/5·10⁻⁷ = 1,2 m. 0,6 m — og'ishni R deb olish.
+T: 6e-7/5e-7
+
+# 4 Grafik/jadval 702
+S: Grafikda Yung tajribasida polosalar kengligining ekrangacha bo'lgan masofaga bog'liqligi berilgan. Tirqishlar orasidagi masofa 0,4 mm. To'lqin uzunligi qancha?
+R: {"tur":"grafik","x":"ℓ, m","y":"Δx, mm","x_min":0,"x_max":2.4,"y_min":0,"y_max":3,"qadam_x":0.4,"qadam_y":0.5,"chiziqlar":[{"nuqtalar":[[0,0],[0.8,1],[1.6,2],[2.4,3]],"nom":"Δx(ℓ)"}]}
++ 500 nm
+- 320 nm
+- 800 nm
+- 625 nm
+I: Og'ish Δx/ℓ = λ/d = 1,25·10⁻³. λ = 1,25·10⁻³·4·10⁻⁴ = 5·10⁻⁷ m. 800 nm — og'ishni teskari olish (ℓ/Δx · d).
+T: 1/0.8*1e-3*4e-4*1e9
+
+# 4 Grafik/jadval 703
+S: Jadvalda havo ponasi (n = 1) tik 600 nm li nur bilan yoritilganda polosalarning pona qirrasidan masofalari berilgan. Pona burchagi qancha?
+R: {"tur":"jadval","ustunlar":["Polosa raqami","1","2","3","4"],"qatorlar":[["x, mm","2","4","6","8"]]}
++ 1,5·10⁻⁴ rad
+- 3·10⁻⁴ rad
+- 7,5·10⁻⁵ rad
+- 1,5·10⁻³ rad
+I: Jadvaldan Δx = 2 mm. α = λ/(2nΔx) = 6·10⁻⁷/(2·2·10⁻³) = 1,5·10⁻⁴ rad. 3·10⁻⁴ — 2 ni unutish.
+T: 6e-7/(2*2e-3)
+
+# 4 Grafik/jadval 703
+S: Jadvalda Nyuton halqalari qurilmasida oraliq havo va suyuqlik bilan to'ldirilganda 5-qorong'u halqa radiusi berilgan. Suyuqlikning sindirish ko'rsatkichi qancha?
+R: {"tur":"jadval","ustunlar":["Oraliqdagi muhit","havo","suyuqlik"],"qatorlar":[["r5, mm","2,4","2,0"]]}
++ 1,44
+- 1,2
+- 1,1
+- 0,83
+I: rk ∼ 1/√n: n = (r_havo/r_suyuq)² = (2,4/2)² = 1,44. 1,2 — kvadratga ko'tarmaslik.
+T: (2.4/2)**2
+
+# 4 Masala 702
+S: Ikki tirqish orasidagi masofa 1,5 mkm, to'lqin uzunligi 600 nm. Ekranda nechta maksimum kuzatiladi?
++ 5
+- 6
+- 2
+- 3
+I: d/λ = 2,5, kmax — butun qismi, ya'ni 2. N = 2·2 + 1 = 5. 6 — kasr qiymatni (2,5) formulaga qo'yish.
+T: 2*floor(1.5/0.6)+1
+
+# 4 Masala 703
+S: Nyuton halqalarida 600 nm li nurdagi 4-qorong'u halqa radiusi boshqa nurdagi 6-qorong'u halqa radiusiga teng. Ikkinchi nurning to'lqin uzunligi qancha?
++ 400 nm
+- 900 nm
+- 490 nm
+- 267 nm
+I: kλ = const: 4·600 = 6λ2, λ2 = 400 nm. 900 nm — nisbatni teskari olish; 490 nm — √ ni saqlab qolish.
+T: 4*600/6
+
+# 4 Masala 702
+S: Yung tajribasida 1- va 6-maksimumlar orasidagi masofa 6 mm, tirqishlar orasidagi masofa 0,3 mm, ekrangacha masofa 0,6 m. To'lqin uzunligi qancha?
++ 600 nm
+- 500 nm
+- 720 nm
+- 1 200 nm
+I: Ular orasida 5 ta oraliq: Δx = 6/5 = 1,2 mm. λ = Δx·d/ℓ = 1,2·10⁻³·3·10⁻⁴/0,6 = 600 nm. 500 nm — 6 ta oraliq deb olish.
+T: 6/5*1e-3*3e-4/0.6*1e9
+
+# 4 Masala 703
+S: Sindirish ko'rsatkichi 1,25 bo'lgan parda 500 nm li nur bilan tik yoritilgan. Qaytgan yorug'likda qorong'u ko'rinishi uchun eng kichik nolmas qalinlik qancha?
++ 200 nm
+- 100 nm
+- 400 nm
+- 250 nm
+I: Minimum: 2dn + λ/2 = (2k + 1)λ/2 → 2dn = kλ; k = 1 da d = λ/(2n) = 200 nm. 100 nm — maksimum sharti (λ/4n).
+T: 500/(2*1.25)
+
+# 4 Masala 701
+S: Intensivliklari 16 W/m² va 4 W/m² bo'lgan ikki kogerent to'lqin interferensiyasida maksimum va minimum intensivliklar nisbati qancha?
++ 9
+- 4
+- 3
+- 5
+I: Imax = (√16 + √4)² = 36, Imin = (√16 − √4)² = 4. Nisbat 9. 4 — intensivliklar nisbati, 3 — amplitudalar yig'indisi va ayirmasi nisbati.
+T: ((16**0.5+4**0.5)/(16**0.5-4**0.5))**2
+
+# 4 Masala 702
+S: Yung tajribasida tirqishlar orasidagi masofa 0,5 mm, ekrangacha masofa 1 m, λ = 500 nm. Ekran markazidan 3 mm uzoqdagi nuqtada nima kuzatiladi?
++ 3-tartibli maksimum
+- 3-tartibli minimum
+- 6-tartibli maksimum
+- 2-tartibli minimum
+I: δ = dx/ℓ = 5·10⁻⁴·3·10⁻³/1 = 1,5 mkm = 3λ — 3-tartibli maksimum. 6 — yarim to'lqinlar sonini tartib deb olish.
+T: 5e-4*3e-3/1/5e-7
+
+# 4 Masala 703
+S: Nyuton halqalari qaytgan yorug'likda kuzatilmoqda: λ = 640 nm, R = 1 m. 3-yorug' halqa radiusi qancha?
++ ≈ 1,26 mm
+- ≈ 1,39 mm
+- ≈ 1,13 mm
+- ≈ 1,6 mm
+I: rk yor = √((2k − 1)Rλ/2) = √(2,5·6,4·10⁻⁷) ≈ 1,26 mm. 1,39 mm — qorong'u halqa formulasi √(kRλ).
+T: (2.5*6.4e-7)**0.5*1000
+
+# 4 Masala 703
+S: Ponasimon havo qatlamida qo'shni polosalar oralig'i 1,5 mm edi. Qatlam suyuqlik bilan to'ldirilganda oraliq 1,2 mm bo'ldi. Suyuqlikning sindirish ko'rsatkichi qancha?
++ 1,25
+- 1,56
+- 0,8
+- 1,12
+I: Δx = λ/(2nα) ∼ 1/n: n = 1,5/1,2 = 1,25. 1,56 — kvadratga ko'tarish (Nyuton halqalaridagi kabi).
+T: 1.5/1.2
+
+# 4 Masala 701
+S: Intensivligi I0 dan bo'lgan ikki kogerent to'lqin fazalar farqi 2π/3 bo'lgan nuqtada uchrashdi. Natijaviy intensivlik qancha?
++ I0
+- 2I0
+- 3I0
+- 0
+I: I = I0 + I0 + 2I0 cos 120° = 2I0 − I0 = I0. 3I0 — cos 120° ni +0,5 deb olish.
+
+# 4 Masala 702
+S: Yung tajribasida tirqishlardan biri oldiga qalinligi 2 mkm, sindirish ko'rsatkichi 1,5 bo'lgan shisha plastinka qo'yildi, λ = 500 nm. Ekran markazida nima kuzatiladi?
++ Maksimum, chunki qo'shimcha optik yo'l 2λ
+- Minimum, chunki qo'shimcha optik yo'l 1,5λ
+- Maksimum, chunki qo'shimcha optik yo'l 6λ
+- Minimum, chunki qo'shimcha optik yo'l 2,5λ
+I: Plastinka optik yo'lni (n − 1)l = 0,5·2 = 1 mkm ga oshiradi, bu 2λ — maksimum. 6λ — nl ni to'liq olish (3 mkm).
+T: 0.5*2/0.5
+
+# 4 Sabab-oqibat 705
+S: Qaytgan yorug'likda Nyuton halqalari markazi nima uchun qora bo'ladi?
++ Qalinlik d ≈ 0 da yo'l farqi faqat qaytishdagi λ/2 dan iborat — minimum
+- Markazda linza yorug'likni to'liq yutadi
+- Markazda yorug'lik to'liq ichki qaytadi
+- Markazda havo qatlami eng qalin bo'ladi
+I: Linza plastinkaga tegib turgan joyda d ≈ 0, δ = 2d + λ/2 ≈ λ/2 — minimum sharti. O'tgan yorug'likda bu qo'shimcha yo'q, markaz yorug'.
+
+# 4 Tushuncha 705
+S: Yung tajribasi haqidagi fikrlardan qaysilari to'g'ri? 1) Δx ∼ λ; 2) d ortsa polosalar kengayadi; 3) ℓ ortsa polosalar kengayadi; 4) markazda minimum turadi; 5) polosalar teng oraliqda joylashadi.
++ 1, 3 va 5
+- 1, 2 va 3
+- 2, 4 va 5
+- 1, 3 va 4
+I: Δx = λℓ/d: λ va ℓ ortsa kengayadi, d ortsa torayadi (2 noto'g'ri); markazda nolinchi maksimum (4 noto'g'ri).
+
+# 4 Masala 702
+S: Yung tajribasida λ = 480 nm, ekrangacha masofa 1,25 m, tirqishlar orasidagi masofa 0,5 mm. Markazdan 4,2 mm uzoqdagi nuqtada nima kuzatiladi?
++ 4-tartibli minimum
+- 3-tartibli minimum
+- 4-tartibli maksimum
+- 3-tartibli maksimum
+I: Δx = 1,2 mm, x = 3,5Δx. (2k − 1)/2 = 3,5 → k = 4: 4-minimum (1-minimum 0,5Δx da).
+T: (4.2/1.2*2+1)/2
+
+# 4 Masala 702
+S: Yung tajribasida λ = 500 nm, tirqishlar orasidagi masofa 1 mm, ekrangacha masofa 2 m. Markazi ekran markazida bo'lgan 11 mm kenglikdagi sohada nechta maksimum bor?
++ 11
+- 10
+- 5
+- 22
+I: Δx = 1 mm. Soha −5,5 mm dan +5,5 mm gacha: maksimumlar 0, ±1, …, ±5 mm — 11 ta. 10 — nolinchi maksimumni unutish.
+T: 2*floor(5.5/1)+1
+
+# 4 Masala 702
+S: Ikki kogerent nur suvda (n = 4/3) tarqaladi, ularning geometrik yo'llar farqi 0,9 mkm, vakuumdagi to'lqin uzunligi 600 nm. Uchrashgan nuqtada nima kuzatiladi?
++ Maksimum, chunki optik yo'l farqi 2λ
+- Minimum, chunki yo'l farqi 1,5λ
+- Minimum, chunki optik yo'l farqi 2,5λ
+- Maksimum, chunki yo'l farqi λ
+I: Muhitda optik yo'l hisoblanadi: δ = nΔl = 4/3·0,9 = 1,2 mkm = 2λ — maksimum. 1,5λ — geometrik farqni olish xatosi («Adashmang»).
+T: 4/3*0.9/0.6
+
+# 4 Masala 703
+S: Qalinligi 300 nm, sindirish ko'rsatkichi 1,33 bo'lgan suv pardasi oq yorug'lik bilan tik yoritilgan. Qaytgan yorug'likda ko'rinadigan diapazondagi qaysi to'lqin uzunlik kuchayadi?
++ 532 nm
+- 798 nm
+- 399 nm
+- 266 nm
+I: 2dn = 798 nm = (k − 1/2)λ: k = 2 da λ = 532 nm (k = 1 da 1 596 nm — ko'rinmaydi). 798 va 399 nm — λ/2 ni unutib, maksimumni 2dn = kλ deb olish (aslida minimumlar).
+T: 2*300*1.33/1.5
+
+# 5 Grafik/jadval 701
+S: Grafikda ikki kogerent to'lqin interferensiyasida ekrandagi intensivlik taqsimoti berilgan. Har bir to'lqinning alohida intensivligi qancha?
+R: {"tur":"grafik","x":"x, mm","y":"I, W/m²","x_min":-2,"x_max":2,"y_min":0,"y_max":10,"qadam_x":0.5,"qadam_y":1,"chiziqlar":[{"nuqtalar":[[-2,9],[-1.5,5],[-1,1],[-0.5,5],[0,9],[0.5,5],[1,1],[1.5,5],[2,9]],"nom":"I(x)"}]}
++ 4 W/m² va 1 W/m²
+- 5 W/m² va 4 W/m²
+- 9 W/m² va 1 W/m²
+- 4,5 W/m² va 4,5 W/m²
+I: Imax = (√I1 + √I2)² = 9, Imin = (√I1 − √I2)² = 1: √I1 + √I2 = 3, √I1 − √I2 = 1 → I1 = 4, I2 = 1 W/m². 9 va 1 — grafikdagi qiymatlarni o'zini olish.
+T: ((9**0.5+1)/2)**2
+
+# 5 Grafik/jadval 703
+S: Qalinligi 400 nm, sindirish ko'rsatkichi 1,5 bo'lgan parda oq yorug'lik bilan tik yoritilgan. Jadvaldagi to'lqin uzunliklardan qaysilari qaytgan yorug'likda kuchayadi?
+R: {"tur":"jadval","ustunlar":["Nur","1","2","3","4"],"qatorlar":[["λ, nm","400","480","600","800"]]}
++ 480 va 800 nm
+- 400 va 600 nm
+- Faqat 600 nm
+- 480, 600 va 800 nm
+I: 2dn = 1 200 nm. Maksimum: 2dn = (k − 1/2)λ → λ = 800 nm (k = 2), 480 nm (k = 3). 400 va 600 nm uchun 2dn = kλ — minimum.
+
+# 5 Masala 702
+S: Yung tajribasida tirqishlardan biri oldiga qalinligi 6 mkm, sindirish ko'rsatkichi 1,5 bo'lgan plastinka qo'yildi, λ = 600 nm. Interferensiya manzarasi necha polosaga siljiydi?
++ 5
+- 15
+- 10
+- 2,5
+I: Qo'shimcha optik yo'l (n − 1)l = 0,5·6 = 3 mkm = 5λ, manzara 5 ta polosaga siljiydi. 15 — nl = 9 mkm ni olish.
+T: 0.5*6/0.6
+
+# 5 Masala 702
+S: Yung tajribasida tirqishlar 600 nm va 400 nm li nurlar bilan bir vaqtda yoritilgan: d = 0,5 mm, ℓ = 1 m. Markazdan eng yaqin qayerda ikki nurning maksimumlari birinchi marta ustma-ust tushadi?
++ 2,4 mm
+- 1,2 mm
+- 0,8 mm
+- 4,8 mm
+I: k1·600 = k2·400 → eng kichik k1 = 2, k2 = 3: δ = 1 200 nm. x = δℓ/d = 1,2·10⁻⁶·1/5·10⁻⁴ = 2,4 mm. 1,2 mm — faqat 600 nm ning 1-maksimumi.
+T: 1.2e-6*1/5e-4*1000
+
+# 5 Masala 703
+S: Nyuton halqalarida (R = 1 m, qaytgan yorug'lik) 20- va 5-qorong'u halqalar radiuslari farqi 1,58 mm. Yorug'likning to'lqin uzunligi qancha?
++ 500 nm
+- 167 nm
+- 250 nm
+- 2 500 nm
+I: r20 − r5 = √(Rλ)(√20 − √5) = 2,236√(Rλ) → √(Rλ) = 0,707 mm, λ = 5·10⁻⁷ m. 167 nm — radiuslarni k ga proporsional deb olish (1,58²/15).
+T: (1.58e-3/(20**0.5-5**0.5))**2/1*1e9
+
+# 5 Masala 703
+S: Ikki shisha plastinka bir chetidan tegib, ikkinchi chetidan ingichka sim bilan ajratilgan; plastinka uzunligi 10 sm. Tik tushgan 600 nm li nurda polosalar oralig'i 0,5 mm. Simning diametri qancha?
++ 60 mkm
+- 120 mkm
+- 30 mkm
+- 6 mkm
+I: Havo ponasi: α = λ/(2Δx) = 6·10⁻⁷/10⁻³ = 6·10⁻⁴ rad; D = αL = 6·10⁻⁴·0,1 = 6·10⁻⁵ m. 120 mkm — 2 ga bo'lmaslik.
+T: 6e-7/(2*0.5e-3)*0.1*1e6
+
+# 5 Masala 703
+S: Qalinligi 0,25 mkm, sindirish ko'rsatkichi 1,3 bo'lgan pardaga oq yorug'lik 30° burchak ostida tushmoqda. Qaytgan yorug'likda ko'rinadigan diapazondagi qaysi to'lqin uzunlik kuchayadi?
++ 400 nm
+- 600 nm
+- 433 nm
+- 650 nm
+I: δ = 2d√(n² − sin²α) + λ/2 = 2·0,25·1,2 + λ/2 = 0,6 mkm + λ/2. Maksimum: 0,6 = (k − 1/2)λ → λ = 400 nm (k = 2). 433 nm — burchakni hisobga olmay 2dn = 0,65 mkm deb olish.
+T: 2*0.25*(1.3**2-0.25)**0.5/1.5*1000
+
+# 5 Masala 701
+S: Intensivligi I0 dan bo'lgan ikki kogerent to'lqin uchrashgan nuqtada natijaviy intensivlik 3I0. Fazalar farqining eng kichik qiymati qancha?
++ π/3 ≈ 1,05 rad
+- π/6 ≈ 0,52 rad
+- 2π/3 ≈ 2,09 rad
+- π/4 ≈ 0,79 rad
+I: 2I0 + 2I0 cos Δφ = 3I0 → cos Δφ = 0,5, Δφ = π/3. 2π/3 da cos = −0,5 va I = I0 bo'lardi.
+T: pi/3
+
+# 5 Tushuncha 703
+S: Qaysi fikrlar to'g'ri? 1) qaytgan yorug'likda Nyuton halqalari markazi qora; 2) rk ∼ √λ; 3) oraliq suyuqlik bilan to'ldirilsa halqalar kattalashadi; 4) pona burchagi kichraysa polosalar torayadi; 5) parda sirtlaridan qaytgan nurlar kogerent.
++ 1, 2 va 5
+- 1, 3 va 4
+- 2, 3 va 5
+- 1, 2 va 4
+I: Muhitda rk = √(kRλ/n) — halqalar kichrayadi (3 noto'g'ri); Δx = λ/(2nα) — α kichraysa polosalar kengayadi (4 noto'g'ri).
+
+# 5 Masala 702
+S: Yung tajribasida λ = 500 nm, d = 0,25 mm, ℓ = 1 m. Markazdan bir tomondagi 3-minimum va ikkinchi tomondagi 2-maksimum orasidagi masofa qancha?
++ 9 mm
+- 1 mm
+- 10 mm
+- 2 mm
+I: Δx = 2 mm. x3 min = 2,5Δx = 5 mm, x2 max = 2Δx = 4 mm; ular qarama-qarshi tomonda: 5 + 4 = 9 mm. 1 mm — bir tomonda deb ayirish.
+T: 2.5*2+2*2
+
+# 5 Masala 703
+S: Nyuton halqalari qurilmasida havodagi 5-qorong'u halqa radiusi o'lchandi. Oraliq n = 1,6 bo'lgan suyuqlik bilan to'ldirilgach, xuddi shu radiusda nechanchi qorong'u halqa joylashadi?
++ 8-halqa
+- 3-halqa
+- 6-halqa
+- 4-halqa
+I: kRλ = k′Rλ/n → k′ = kn = 5·1,6 = 8. 3 — n ga bo'lish (aslida halqalar kichrayib, shu radiusga ko'proq halqa sig'adi).
+T: 5*1.6
+
+# 5 Grafik/jadval 703
+S: Grafikda bitta Nyuton qurilmasida ikki nur uchun qorong'u halqa radiusi kvadratining tartibga bog'liqligi berilgan. 1-nurning to'lqin uzunligi 600 nm. 2-nurning to'lqin uzunligi qancha?
+R: {"tur":"grafik","x":"k","y":"r², mm²","x_min":0,"x_max":4,"y_min":0,"y_max":2.5,"qadam_x":1,"qadam_y":0.5,"chiziqlar":[{"nuqtalar":[[1,0.6],[2,1.2],[3,1.8],[4,2.4]],"nom":"1-nur"},{"nuqtalar":[[1,0.45],[2,0.9],[3,1.35],[4,1.8]],"nom":"2-nur"}]}
++ 450 nm
+- 800 nm
+- 520 nm
+- 337,5 nm
+I: r² = kRλ, og'ishlar nisbati λ2/λ1 = 0,45/0,6 = 0,75, λ2 = 450 nm. 520 nm — radiuslar nisbatini (√0,75) olish; 800 nm — nisbatni teskari olish.
+T: 600*0.45/0.6
+
+# 5 Masala 702
+S: Bir xil fazada chiqqan ikki nurdan biri havoda 3 mkm, ikkinchisi shishada (n = 1,5) 2 mkm yo'l bosib uchrashdi, λ = 400 nm. Nima kuzatiladi?
++ Maksimum, chunki optik yo'llar teng (δ = 0)
+- Minimum, chunki yo'l farqi 2,5λ
+- Minimum, chunki optik yo'l farqi 1,5λ
+- Maksimum, chunki yo'l farqi 2λ
+I: Optik yo'llar: 1·3 = 3 mkm va 1,5·2 = 3 mkm, δ = 0 — maksimum. Geometrik farq 1 mkm = 2,5λ minimum beradi, lekin bu xato.
+
+# 5 Masala 703
+S: Nyuton halqalari o'tgan yorug'likda kuzatilmoqda: R = 1 m, λ = 500 nm. 3-qorong'u halqa radiusi qancha?
++ ≈ 1,12 mm
+- ≈ 1,22 mm
+- ≈ 0,87 mm
+- ≈ 1,58 mm
+I: O'tgan yorug'likda yorug' va qorong'u halqalar o'rin almashadi: qorong'u halqalar radiusi √((2k − 1)Rλ/2) = √(2,5·5·10⁻⁷) ≈ 1,12 mm. 1,22 mm — qaytgan yorug'lik formulasi √(kRλ).
+T: (2.5*5e-7)**0.5*1000
+
+# 5 Masala 702
+S: Yung tajribasida λ = 600 nm, d = 0,3 mm, ℓ = 1,5 m. Markazi ekran markazida bo'lgan 1 sm kenglikdagi sohada nechta qorong'u polosa bor?
++ 4
+- 3
+- 6
+- 2
+I: Δx = 3 mm. Minimumlar ±1,5 va ±4,5 mm da (±7,5 mm sohadan tashqarida): 4 ta. 3 — maksimumlar soni (0, ±3 mm).
+T: 4
+
+# 5 Masala 701
+S: Atom yorug'likni taxminan 10⁻⁸ s davomida chiqaradi. Shu vaqtda chiqqan to'lqin qatoriga 600 nm li to'lqinlardan nechtasi sig'adi?
++ 5·10⁶
+- 5·10⁻⁶
+- 3·10⁸
+- 10⁷
+I: Qator uzunligi cτ = 3·10⁸·10⁻⁸ = 3 m; 3/6·10⁻⁷ = 5·10⁶ ta to'lqin. 10⁷ — to'lqinlar emas, yarim to'lqinlar soni.
+T: 3e8*1e-8/6e-7
+
+# 5 Masala 702
+S: Yung tajribasida tirqishlar orasidagi masofa o'zgartirilgach, 1-minimum avvalgi 1-maksimum turgan joyga tushdi. Tirqishlar orasidagi masofa qanday o'zgartirilgan?
++ 2 marta kamaytirilgan
+- 2 marta oshirilgan
+- 1,5 marta kamaytirilgan
+- 4 marta kamaytirilgan
+I: x1 min′ = Δx′/2 = Δx → Δx′ = 2Δx. Δx ∼ 1/d, demak d 2 marta kamaygan.
+T: 2
+
+# 5 Masala 702
+S: Ikki kogerent oq nurning optik yo'llar farqi 1,8 mkm. Ko'rinadigan diapazondagi (390–800 nm) qaysi to'lqin uzunliklar shu nuqtada maksimum beradi?
++ 600 va 450 nm
+- 600, 450 va 360 nm
+- 900 va 600 nm
+- 720, 514 va 400 nm
+I: λ = δ/k = 1 800/k: 900, 600, 450, 360 nm — diapazonda 600 va 450 nm. 720, 514, 400 nm — minimumlar (δ = (2k + 1)λ/2).
+
+# 5 Masala 702
+S: Yung tajribasi oq yorug'likda o'tkazildi: d = 0,5 mm, ℓ = 1 m. Birinchi tartibli spektrda qizil (760 nm) va binafsha (400 nm) chiziqlari orasidagi masofa qancha?
++ 0,72 mm
+- 1,52 mm
+- 0,8 mm
+- 0,36 mm
+I: x1 = λℓ/d: qizil 1,52 mm, binafsha 0,8 mm; farq (760 − 400)·10⁻⁹·1/5·10⁻⁴ = 0,72 mm. 0,36 mm — d ni 1 mm deb olish.
+T: 360e-9*1/5e-4*1000
+
+# 5 Masala 703
+S: Havodagi parda (n = 1,5) tik yoritilganda qaytgan yorug'likda 600 nm va 480 nm li nurlar uchun qorong'u, ular orasidagi to'lqin uzunliklarda boshqa minimum yo'q. Parda qalinligi qancha?
++ 800 nm
+- 400 nm
+- 1 600 nm
+- 960 nm
+I: Minimum: 2dn = kλ. k·600 = (k + 1)·480 → k = 4, 2dn = 2 400 nm, d = 2 400/3 = 800 nm. 1 600 nm — n ga bo'lmaslik.
+T: 4*600/(2*1.5)

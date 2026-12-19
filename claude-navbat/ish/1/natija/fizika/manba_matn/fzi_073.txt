@@ -1,0 +1,884 @@
+mavzu_id: 751
+mavzu_kodi: fzi_073
+mavzu: Issiqlik miqdori
+bolim: TERMODINAMIKA ASOSLARI
+manba: UZZEHN Fizika Premium qo'llanma, 8.3 (358–362: issiqlik miqdori, issiqlik sig'imi, solishtirma va molyar issiqlik sig'imi, c′V va c′p); 9.1 (391–395: issiqlik uzatish usullari, issiqlik balansi tenglamasi, kalorimetr, mexanik va elektr energiya hisobiga isish); 9.2 (397–401: erish va qotish, Q = λm); 9.6 (418–422: yonish issiqligi, isitkich va dvigatel FIK)
+
+# 1 Fakt 359
+S: Issiqlik miqdori qaysi harf bilan belgilanadi va SI da qaysi birlikda o'lchanadi?
++ Q, joul (J)
+- Q, vatt (W)
+- C, J/K
+- c, J/(kg·K)
+I: Issiqlik miqdori Q bilan belgilanadi va ish hamda energiya kabi joulda o'lchanadi. J/K — issiqlik sig'imining, W — quvvatning birligi.
+
+# 1 Tushuncha 359
+S: Issiqlik miqdori deb nimaga aytiladi?
++ Issiqlik almashinuvida ish bajarilmasdan jism olgan yoki bergan energiyaga
+- Jism barcha molekulalari kinetik energiyalarining yig'indisiga
+- Jism molekulalari o'rtacha kinetik energiyasining o'lchoviga
+- Gaz kengayganda tashqi kuchlarga qarshi bajargan ishiga
+I: Issiqlik miqdori — issiqlik almashinuvida mexanik ish bajarilmasdan uzatilgan energiya. Molekulalar energiyasi — ichki energiya, uning o'lchovi esa temperatura.
+
+# 1 Fakt 359
+S: 1 kaloriya taxminan necha joulga teng?
++ 4,19 J
+- 1 J
+- 0,24 J
+- 4 190 J
+I: 1 kal ≈ 4,19 J (masalalarda ko'pincha 4,2 J). 0,24 — teskari nisbat (1 J ≈ 0,24 kal), 4 190 J esa 1 kkal ga to'g'ri keladi.
+
+# 1 Fakt 359
+S: Jismning issiqlik sig'imi C qaysi birlikda o'lchanadi?
++ J/K
+- J/(kg·K)
+- J/(mol·K)
+- J/kg
+I: C = Q/ΔT bo'lgani uchun [C] = J/K. J/(kg·K) — solishtirma, J/(mol·K) — molyar issiqlik sig'imining birligi.
+
+# 1 Tushuncha 359
+S: Moddaning solishtirma issiqlik sig'imi deb nimaga aytiladi?
++ 1 kg moddani 1 K ga isitish uchun kerak bo'lgan issiqlik miqdoriga
+- Butun jismni 1 K ga isitish uchun kerak bo'lgan issiqlik miqdoriga
+- 1 mol moddani 1 K ga isitish uchun kerak bo'lgan issiqlik miqdoriga
+- 1 kg moddani to'la eritish uchun kerak bo'lgan issiqlik miqdoriga
+I: Solishtirma issiqlik sig'imi c 1 kg modda uchun olinadi. Butun jism uchun — issiqlik sig'imi C, 1 mol uchun — molyar issiqlik sig'imi c′.
+
+# 1 Fakt 360
+S: m massali jismni Δt ga isitish uchun kerak bo'lgan issiqlik qaysi formula bilan hisoblanadi?
++ Q = cmΔt
+- Q = λm
+- Q = qm
+- Q = cm/Δt
+I: Isitish (sovitish) issiqligi Q = cmΔt. λm — erish, qm — yonish issiqligi.
+
+# 1 Fakt 360
+S: Quyidagi moddalardan qaysi birining solishtirma issiqlik sig'imi eng katta?
++ Suv
+- Alyuminiy
+- Simob
+- Muz
+I: Suvning solishtirma issiqlik sig'imi (4200 J/(kg·K)) oddiy moddalar orasida eng katta; muzniki ikki baravar kichik — 2100 J/(kg·K).
+
+# 1 Fakt 359
+S: Muzning solishtirma issiqlik sig'imi qancha?
++ 2100 J/(kg·K)
+- 4200 J/(kg·K)
+- 880 J/(kg·K)
+- 460 J/(kg·K)
+I: c moddaning agregat holatiga bog'liq: muz uchun 2100, suv uchun 4200 J/(kg·K). 880 — alyuminiy, 460 — temirniki.
+
+# 1 Fakt 361
+S: Molyar issiqlik sig'imi c′ ning SI dagi birligini ko'rsating.
++ J/(mol·K)
+- J/(kg·K)
+- J/K
+- mol/(J·K)
+I: c′ = Q/(νΔT): issiqlik joulda, modda miqdori molda, temperatura farqi kelvinda — J/(mol·K).
+
+# 1 Fakt 391
+S: Issiqlik qanday uch usulda uzatiladi?
++ Issiqlik o'tkazuvchanlik, konveksiya va nurlanish
+- Erish, bug'lanish va sublimatsiya
+- Ish bajarish, konveksiya va diffuziya
+- Konveksiya, kondensatsiya va nurlanish
+I: Qo'llanmada issiqlik uzatishning uch usuli: issiqlik o'tkazuvchanlik, konveksiya va nurlanish. Erish, bug'lanish — agregat holat o'zgarishlari.
+
+# 1 Tushuncha 392
+S: Quyoshdan Yerga energiya qaysi usulda yetib keladi?
++ Nurlanish orqali
+- Konveksiya orqali
+- Issiqlik o'tkazuvchanlik orqali
+- Havo oqimlari orqali
+I: Nurlanish jismlar tegib turmasa ham, hatto vakuumda ham yuz beradi. Konveksiya va issiqlik o'tkazuvchanlik uchun modda kerak.
+
+# 1 Fakt 392
+S: Issiqlik balansi tenglamasini kalorimetrik tajribalar asosida kim aniqlagan?
++ Peterburglik akademik G. V. Rixman
+- Ingliz fizigi J. Joul
+- Fransuz muhandisi S. Karno
+- Nemis fizigi R. Klauzius
+I: Qo'llanmaga ko'ra issiqlik balansi tenglamasini peterburglik akademik G. V. Rixman aniqlagan.
+
+# 1 Tushuncha 397
+S: Moddaning qattiq holatdan suyuq holatga o'tishi qanday ataladi?
++ Erish
+- Qotish (kristallanish)
+- Sublimatsiya
+- Kondensatsiya
+I: Qattiq → suyuq — erish; suyuq → qattiq — qotish; qattiq → bug' — sublimatsiya; bug' → suyuq — kondensatsiya.
+
+# 1 Fakt 398
+S: Solishtirma erish issiqligi λ ning birligini ko'rsating.
++ J/kg
+- J/(kg·K)
+- J/K
+- J/mol
+I: λ = Q/m, shuning uchun [λ] = J/kg. Erishda temperatura o'zgarmaydi, birlikda kelvin qatnashmaydi.
+
+# 1 Fakt 401
+S: Cho'g'lanma lampa tolasi volframdan yasaladi. Volframning erish temperaturasi qancha?
++ 3410 °C
+- 1539 °C
+- 1083 °C
+- 659 °C
+I: Volfram 3410 °C da eriydi — shuning uchun lampa tolasiga ishlatiladi. 1539 °C — temir, 1083 °C — mis, 659 °C — alyuminiyning erish temperaturasi.
+
+# 1 Fakt 419
+S: Yonilg'i to'la yonganda ajraladigan issiqlik qaysi formula bilan hisoblanadi?
++ Q = qm
+- Q = λm
+- Q = cmΔt
+- Q = q/m
+I: Ajralgan issiqlik yonilg'i massasiga to'g'ri proporsional: Q = qm, q — solishtirma yonish issiqligi.
+
+# 1 Fakt 419
+S: Benzinning solishtirma yonish issiqligi qancha?
++ 46 MJ/kg
+- 10 MJ/kg
+- 27,1 MJ/kg
+- 3 MJ/kg
+I: Benzin uchun q = 46 MJ/kg = 4,6·10⁷ J/kg. 10 MJ/kg — quruq yog'och, 27,1 — etil spirti, 3 MJ/kg — porox.
+
+# 1 Tushuncha 398
+S: Quyidagilardan qaysi biri amorf jism?
++ Shisha
+- Osh tuzi
+- Muz
+- Mis
+I: Shisha va plastmassa — amorf jismlar, aniq erish temperaturasiga ega emas. Osh tuzi, muz va metallar — kristall jismlar.
+
+# 1 Tushuncha 399
+S: Sublimatsiya (vozgonka) nima?
++ Qattiq jismning suyuq holatga o'tmasdan bug'ga aylanishi
+- Suyuqlikning bug'ga aylanishi
+- Bug'ning qattiq holatga o'tishi
+- Suyuqlikning kristallanish temperaturasidan past sovishi
+I: Sublimatsiya — qattiq jismning to'g'ridan-to'g'ri bug'ga aylanishi (naftalin, yod, quruq muz); teskarisi — desublimatsiya.
+
+# 1 Fakt 360
+S: Molyar issiqlik sig'imi c′ solishtirma issiqlik sig'imi c bilan qanday bog'langan? (M — molyar massa)
++ c′ = cM
+- c′ = c/M
+- c′ = cν (ν — modda miqdori)
+- c′ = M/c
+I: 1 mol massasi M ga teng, shuning uchun c′ = cM. Molyar issiqlik sig'imi modda miqdoriga bog'liq emas.
+
+# 2 Masala 360
+S: 3 kg alyuminiyni 10 °C ga isitish uchun qancha issiqlik kerak? Alyuminiy uchun c = 880 J/(kg·K).
++ 26,4 kJ
+- 2,64 kJ
+- 8,8 kJ
+- 264 kJ
+I: Q = cmΔt = 880·3·10 = 26 400 J = 26,4 kJ. 8,8 kJ — massa hisobga olinmagan.
+T: 880*3*10/1000
+
+# 2 Masala 359
+S: Jismning issiqlik sig'imi 500 J/K. Uni 6 °C ga isitish uchun qancha issiqlik kerak?
++ 3 000 J
+- 83 J
+- 500 J
+- 30 000 J
+I: Q = CΔt = 500·6 = 3 000 J. 83 J — C ni Δt ga bo'lish xatosi.
+T: 500*6
+
+# 2 Masala 359
+S: Kalorimetrga 1,2 kJ issiqlik berilganda uning temperaturasi 4 K ga ko'tarildi. Kalorimetrning issiqlik sig'imi qancha?
++ 300 J/K
+- 4 800 J/K
+- 30 J/K
+- 120 J/K
+I: C = Q/ΔT = 1200/4 = 300 J/K. 4 800 J/K — Q ni ΔT ga ko'paytirish xatosi.
+T: 1200/4
+
+# 2 Masala 359
+S: Massasi 0,5 kg bo'lgan mis bo'lagining issiqlik sig'imi qancha? Mis uchun c = 380 J/(kg·K).
++ 190 J/K
+- 760 J/K
+- 380 J/K
+- 95 J/K
+I: C = cm = 380·0,5 = 190 J/K. 760 J/K — c ni massaga bo'lish xatosi, 380 — massa hisobga olinmagan.
+T: 380*0.5
+
+# 2 Masala 360
+S: Suvning solishtirma issiqlik sig'imi 4200 J/(kg·K), molyar massasi 0,018 kg/mol. Suvning molyar issiqlik sig'imi qancha?
++ 75,6 J/(mol·K)
+- 233 333 J/(mol·K)
+- 4 200 J/(mol·K)
+- 7,56 J/(mol·K)
+I: c′ = cM = 4200·0,018 = 75,6 J/(mol·K). 233 333 — c ni M ga bo'lish xatosi.
+T: 4200*0.018
+
+# 2 Masala 360
+S: 0,5 kg suv 30 °C dan 10 °C gacha soviganda qancha issiqlik ajraladi? c = 4200 J/(kg·K).
++ 42 kJ
+- 84 kJ
+- 21 kJ
+- 63 kJ
+I: Q = cm(t₁ − t₂) = 4200·0,5·20 = 42 000 J. 63 kJ — Δt o'rniga boshlang'ich temperatura (30 °C) olingan.
+T: 4200*0.5*20/1000
+
+# 2 Masala 360
+S: Massasi 800 g bo'lgan shisha idishga 16 kJ issiqlik berildi. Idish temperaturasi necha gradusga ko'tariladi? Shisha uchun c = 800 J/(kg·K).
++ 25 °C
+- 20 °C
+- 12,8 °C
+- 2,5 °C
+I: Δt = Q/(cm) = 16 000/(800·0,8) = 25 °C. 20 °C — massa 1 kg deb olingan.
+T: 16000/(800*0.8)
+
+# 2 Tushuncha 362
+S: Suv 15 °C ga isidi. Temperaturaning bu o'zgarishi kelvinda qancha?
++ 15 K
+- 288 K
+- 258 K
+- 273 K
+I: Temperatura farqi gradusda ham, kelvinda ham bir xil: ΔT = Δt. Farqqa 273 qo'shilmaydi.
+T: 15
+
+# 2 Masala 398
+S: Erish temperaturasida turgan 4 kg muzni to'la eritish uchun qancha issiqlik kerak? λ = 330 kJ/kg.
++ 1,32 MJ
+- 8,4 kJ
+- 82,5 kJ
+- 132 kJ
+I: Q = λm = 330·4 = 1 320 kJ = 1,32 MJ. 82,5 kJ — λ ni massaga bo'lish xatosi.
+T: 330*4/1000
+
+# 2 Masala 398
+S: Erish temperaturasida turgan 500 g alyuminiyni to'la eritish uchun qancha issiqlik kerak? Alyuminiy uchun λ = 380 kJ/kg.
++ 190 kJ
+- 760 kJ
+- 380 kJ
+- 19 kJ
+I: Q = λm = 380·0,5 = 190 kJ. 760 kJ — λ ni massaga bo'lish xatosi.
+T: 380*0.5
+
+# 2 Masala 398
+S: Erish temperaturasida turgan qalay bo'lagini to'la eritish uchun 29 kJ issiqlik sarflandi. Qalayning massasi qancha? λ = 58 kJ/kg.
++ 0,5 kg
+- 2 kg
+- 0,05 kg
+- 5 kg
+I: m = Q/λ = 29/58 = 0,5 kg. 2 kg — nisbat teskari olingan.
+T: 29/58
+
+# 2 Masala 398
+S: Erish temperaturasida turgan 3 kg suyuq mis qotdi. Bu jarayonda qancha issiqlik yutiladi yoki ajraladi? Mis uchun λ = 180 kJ/kg.
++ 540 kJ issiqlik ajraladi
+- 540 kJ issiqlik yutiladi
+- 60 kJ issiqlik ajraladi
+- 60 kJ issiqlik yutiladi
+I: Qotishda erishda yutilgan issiqlikka teng issiqlik ajraladi: Q = λm = 180·3 = 540 kJ.
+T: 180*3
+
+# 2 Masala 419
+S: 3 kg quruq yog'och to'la yonganda qancha issiqlik ajraladi? q = 10 MJ/kg.
++ 30 MJ
+- 3,3 MJ
+- 10 MJ
+- 300 MJ
+I: Q = qm = 10·3 = 30 MJ. 3,3 MJ — q ni massaga bo'lish xatosi.
+T: 10*3
+
+# 2 Masala 419
+S: 50 g benzin to'la yonganda qancha issiqlik ajraladi? q = 46 MJ/kg.
++ 2,3 MJ
+- 2 300 MJ
+- 0,92 MJ
+- 23 MJ
+I: Q = qm = 46·0,05 = 2,3 MJ. 2 300 MJ — massa grammda qoldirilgan.
+T: 46*0.05
+
+# 2 Masala 419
+S: 5,8 MJ issiqlik olish uchun necha gramm toshko'mirni to'la yoqish kerak? q = 29 MJ/kg.
++ 200 g
+- 20 g
+- 5 000 g
+- 2 000 g
+I: m = Q/q = 5,8/29 = 0,2 kg = 200 g. 5 000 g — nisbat teskari olingan (q/Q ≈ 5 kg).
+T: 5.8/29*1000
+
+# 2 Grafik/jadval 362
+S: Grafikda massasi 1 kg bo'lgan jism temperaturasining unga berilgan issiqlik miqdoriga bog'liqligi berilgan. Jism moddasining solishtirma issiqlik sig'imi qancha?
+R: {"tur":"grafik","x":"Q, kJ","y":"t, °C","x_min":0,"x_max":40,"y_min":0,"y_max":80,"qadam_x":4,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,20],[36,60]],"nom":"jism"}]}
++ 900 J/(kg·K)
+- 600 J/(kg·K)
+- 1 800 J/(kg·K)
+- 450 J/(kg·K)
+I: Grafikdan Q = 36 kJ da jism 20 °C dan 60 °C gacha, ya'ni 40 °C ga isigan: c = 36 000/(1·40) = 900 J/(kg·K). 600 — oxirgi temperatura (60 °C) Δt deb olingan.
+T: 36000/(1*40)
+
+# 2 Grafik/jadval 421
+S: Grafikda yonilg'i to'la yonganda ajralgan issiqlikning yongan yonilg'i massasiga bog'liqligi berilgan. Shu yonilg'ining solishtirma yonish issiqligi qancha?
+R: {"tur":"grafik","x":"m, kg","y":"Q, MJ","x_min":0,"x_max":1,"y_min":0,"y_max":30,"qadam_x":0.2,"qadam_y":6,"chiziqlar":[{"nuqtalar":[[0,0],[0.8,24]],"nom":"yonilg'i"}]}
++ 30 MJ/kg
+- 24 MJ/kg
+- 19,2 MJ/kg
+- 3,3 MJ/kg
+I: Q = qm chizig'i koordinata boshidan o'tadi, qiyaligi q ga teng: q = 24/0,8 = 30 MJ/kg. 24 MJ/kg — massaga bo'linmagan.
+T: 24/0.8
+
+# 2 Sabab-oqibat 362
+S: Avtomobil dvigatellarini va isitish tizimlarini sovitishda nima uchun suv ishlatiladi?
++ Suvning solishtirma issiqlik sig'imi katta, u ko'p issiqlik olib ham kam isiydi
+- Suvning zichligi kichik, u tez oqib o'tadi
+- Suv issiqlikni umuman o'tkazmaydi
+- Suvning qaynash temperaturasi juda past
+I: Suvning c si oddiy moddalar orasida eng katta, shuning uchun u sekin isiydi va ko'p issiqlik tashiydi.
+
+# 2 Tushuncha 392
+S: Choynakdagi suvni pastdan isitganda u butun hajmi bo'ylab tez isiydi. Bunda issiqlik asosan qaysi usulda uzatiladi?
++ Konveksiya
+- Nurlanish
+- Issiqlik o'tkazuvchanlik
+- Sublimatsiya
+I: Pastda isigan qatlam yengillashib yuqoriga ko'tariladi, sovuq qatlam pastga tushadi — bu konveksiya.
+
+# 2 Taqqoslash 361
+S: Ideal gazning o'zgarmas bosimdagi (cp) va o'zgarmas hajmdagi (cV) issiqlik sig'imlari qanday munosabatda?
++ cp > cV, chunki o'zgarmas bosimda gaz kengayib ish ham bajaradi
+- cp < cV, chunki o'zgarmas bosimda gaz ish bajarmaydi
+- cp = cV, chunki ikkalasi bir xil gazga tegishli
+- cp > cV, chunki o'zgarmas bosimda molekulalar soni ortadi
+I: Izoxorik isitishda issiqlik faqat ichki energiyaga ketadi, izobarik isitishda gaz kengayib ish ham bajaradi — shuning uchun cp > cV.
+
+# 3 Masala 360
+S: 300 g suvni 15 °C dan 75 °C gacha isitish uchun qancha issiqlik kerak? c = 4200 J/(kg·K).
++ 75,6 kJ
+- 94,5 kJ
+- 18,9 kJ
+- 75 600 kJ
+I: Q = cm(t₂ − t₁) = 4200·0,3·60 = 75 600 J = 75,6 kJ. 94,5 kJ — Δt o'rniga oxirgi temperatura olingan, 75 600 kJ — J kJ ga o'tkazilmagan.
+T: 4200*0.3*60/1000
+
+# 3 Masala 360
+S: 20 °C temperaturadagi 2 kg mis bo'lagiga 57 kJ issiqlik berildi. Misning oxirgi temperaturasi qancha bo'ladi? c = 380 J/(kg·K).
++ 95 °C
+- 75 °C
+- 55 °C
+- 112,5 °C
+I: Δt = Q/(cm) = 57 000/760 = 75 °C, t₂ = 20 + 75 = 95 °C. 75 °C — temperatura o'zgarishining o'zi.
+T: 20+57000/(380*2)
+
+# 3 Qo'llash 360
+S: 400 g metall bo'lagini 25 °C dan 75 °C gacha isitish uchun 9,2 kJ issiqlik kerak bo'ldi. Jadvaldagi qiymatlarga ko'ra bu qaysi metall?
++ Temir (c = 460 J/(kg·K))
+- Alyuminiy (c = 880 J/(kg·K))
+- Mis (c = 380 J/(kg·K))
+- Qo'rg'oshin (c = 120 J/(kg·K))
+I: c = Q/(mΔt) = 9200/(0,4·50) = 460 J/(kg·K) — temir. Δt o'rniga 75 °C olinsa ≈ 307, massa grammda olinsa juda kichik qiymat chiqadi.
+T: 9200/(0.4*50)
+
+# 3 Taqqoslash 358
+S: Teng massali suv va alyuminiyga bir xil issiqlik berildi. Alyuminiyning temperaturasi suvnikiga qaraganda necha marta ko'p ko'tariladi? c(suv) = 4200, c(Al) = 880 J/(kg·K).
++ ≈ 4,8 marta
+- ≈ 0,21 marta
+- 2 marta
+- Bir xil ko'tariladi
+I: Δt = Q/(cm), demak Δt c ga teskari proporsional: 4200/880 ≈ 4,8. 0,21 — nisbat teskari olingan.
+T: 4200/880
+
+# 3 Masala 362
+S: Quvvati 2 kW, FIK 84 % bo'lgan elektr choynakda 1,5 l suv 20 °C dan 100 °C gacha necha minutda isiydi? c = 4200 J/(kg·K).
++ 5 min
+- 4,2 min
+- 6 min
+- 3 min
+I: cmΔt = ηPt: t = 4200·1,5·80/(0,84·2000) = 300 s = 5 min. 4,2 min — FIK hisobga olinmagan.
+T: 4200*1.5*80/(0.84*2000)/60
+
+# 3 Masala 393
+S: 380 m/s tezlikda uchayotgan mis o'q to'siqqa urilib to'xtadi. Kinetik energiyaning 50 % o'qni isitishga ketsa, o'q necha kelvinga isiydi? Mis uchun c = 380 J/(kg·K).
++ 95 K
+- 190 K
+- 47,5 K
+- 9,5 K
+I: cmΔt = η·mv²/2 → Δt = ηv²/(2c) = 0,5·380²/760 = 95 K; massa qisqaradi. 190 K — FIK hisobga olinmagan.
+T: 0.5*380**2/(2*380)
+
+# 3 Masala 393
+S: Suv 63 m balandlikdan sharshara bo'lib tushadi. Potensial energiyaning 50 % suvni isitishga ketsa, suv necha kelvinga isiydi? g = 10 m/s², c = 4200 J/(kg·K).
++ 0,075 K
+- 0,15 K
+- 0,0375 K
+- 7,5 K
+I: cmΔt = ηmgh → Δt = ηgh/c = 0,5·10·63/4200 = 0,075 K. 0,15 K — FIK hisobga olinmagan.
+T: 0.5*10*63/4200
+
+# 3 Masala 393
+S: 15 °C li 3 l suvga 65 °C li 2 l suv qo'shildi. Aralashma temperaturasi qancha bo'ladi? Issiqlik yo'qotilmaydi.
++ 35 °C
+- 40 °C
+- 45 °C
+- 30 °C
+I: Bir xil modda uchun hajmlar bilan hisoblash mumkin: θ = (3·15 + 2·65)/5 = 35 °C. 40 °C — temperaturalarning oddiy o'rtachasi.
+T: (3*15+2*65)/5
+
+# 3 Masala 392
+S: 85 °C li 5 kg suvni 35 °C gacha sovitish uchun unga 15 °C li necha kilogramm suv qo'shish kerak? Issiqlik yo'qotilmaydi.
++ 12,5 kg
+- 2 kg
+- 7,1 kg
+- 5 kg
+I: 5·(85 − 35) = m·(35 − 15) → m = 250/20 = 12,5 kg. 2 kg — nisbat teskari olingan.
+T: 5*50/20
+
+# 3 Masala 393
+S: Sovuq va issiq suv aralashtirildi. 4 kg sovuq suv 12 °C ga isidi. Issiq suvning massasi 1,5 kg bo'lsa, u necha gradusga sovigan? Issiqlik yo'qotilmaydi.
++ 32 °C
+- 4,5 °C
+- 12 °C
+- 20 °C
+I: cm₁Δt₁ = cm₂Δt₂ → Δt₂ = (m₁/m₂)Δt₁ = (4/1,5)·12 = 32 °C. Massasi kichik qism ko'proq o'zgaradi.
+T: 4/1.5*12
+
+# 3 Masala 398
+S: −10 °C temperaturadagi 2 kg muzni 0 °C li suvga aylantirish uchun qancha issiqlik kerak? c(muz) = 2100 J/(kg·K), λ = 330 kJ/kg.
++ 702 kJ
+- 660 kJ
+- 744 kJ
+- 42 kJ
+I: Q = c(muz)mΔt + λm = 2100·2·10 + 330 000·2 = 42 000 + 660 000 = 702 kJ. 744 kJ — muz uchun suvning c si olingan.
+T: (2100*2*10+330000*2)/1000
+
+# 3 Masala 398
+S: 27 °C temperaturadagi 0,4 kg qo'rg'oshinni to'la eritish uchun qancha issiqlik kerak? Qo'rg'oshin uchun c = 120 J/(kg·K), λ = 25 kJ/kg, erish temperaturasi 327 °C.
++ 24,4 kJ
+- 14,4 kJ
+- 10 kJ
+- 25,7 kJ
+I: Q = cm(t_er − t₁) + λm = 120·0,4·300 + 25 000·0,4 = 14 400 + 10 000 = 24 400 J. 14,4 va 10 kJ — bosqichlardan biri unutilgan.
+T: (120*0.4*300+25000*0.4)/1000
+
+# 3 Masala 420
+S: FIK 40 % bo'lgan kerosinli isitkichda 2 kg suvni 20 °C dan 70 °C gacha isitish uchun necha gramm kerosin yoqish kerak? c = 4200 J/(kg·K), q = 46 MJ/kg.
++ ≈ 22,8 g
+- ≈ 9,1 g
+- ≈ 3,7 g
+- ≈ 228 g
+I: cmΔt = ηqm_yon → m_yon = 4200·2·50/(0,4·46·10⁶) ≈ 0,0228 kg. 9,1 g — FIK hisobga olinmagan, 3,7 g — FIK ga bo'lish o'rniga ko'paytirilgan.
+T: 4200*2*50/(0.4*46e6)*1000
+
+# 3 Masala 420
+S: Dvigatel 2 soat davomida 20 kW foydali quvvat bilan ishlab, 16 kg dizel yonilg'isi sarfladi. Dvigatelning FIK qancha? q = 42 MJ/kg.
++ ≈ 21,4 %
+- ≈ 10,7 %
+- ≈ 42,9 %
+- 30 %
+I: η = Nt/(qm) = 20 000·7200/(42·10⁶·16) ≈ 0,214. 10,7 % — vaqt 1 soat deb olingan.
+T: 20000*7200/(16*42e6)*100
+
+# 3 Grafik/jadval 362
+S: Grafikda massasi 2 kg dan bo'lgan A va B jismlar temperaturasining berilgan issiqlikka bog'liqligi berilgan. B jism moddasining solishtirma issiqlik sig'imi qancha?
+R: {"tur":"grafik","x":"Q, kJ","y":"t, °C","x_min":0,"x_max":50,"y_min":0,"y_max":80,"qadam_x":10,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,20],[40,70]],"nom":"A"},{"nuqtalar":[[0,20],[40,40]],"nom":"B"}]}
++ 1 000 J/(kg·K)
+- 400 J/(kg·K)
+- 2 000 J/(kg·K)
+- 500 J/(kg·K)
+I: B uchun Q = 40 kJ da Δt = 40 − 20 = 20 °C: c = 40 000/(2·20) = 1 000 J/(kg·K). 400 — A jismniki, 2 000 — massa hisobga olinmagan.
+T: 40000/(2*20)
+
+# 3 Grafik/jadval 399
+S: Grafikda −20 °C dagi muzni isitib, eritib, so'ng hosil bo'lgan suvni isitish jarayoni berilgan. Muzning massasi qancha? λ = 330 kJ/kg.
+R: {"tur":"grafik","x":"Q, kJ","y":"t, °C","x_min":0,"x_max":100,"y_min":-20,"y_max":20,"qadam_x":10,"qadam_y":5,"chiziqlar":[{"nuqtalar":[[0,-20],[8.4,0],[74.4,0],[91.2,20]],"nom":"muz → suv"}]}
++ 0,2 kg
+- ≈ 0,23 kg
+- 0,4 kg
+- ≈ 0,28 kg
+I: Gorizontal qism — erish: Q = 74,4 − 8,4 = 66 kJ, m = 66/330 = 0,2 kg. ≈ 0,23 kg — gorizontal qism oxiridagi 74,4 kJ olingan.
+T: 66/330
+
+# 3 Sabab-oqibat 401
+S: Kristall jism erish davomida issiqlik olib tursa ham, uning temperaturasi nima uchun o'zgarmaydi?
++ Olingan issiqlik kristall panjarani buzishga, ya'ni ichki energiyaning potensial qismini oshirishga sarflanadi
+- Olingan issiqlik to'liq atrofga chiqib ketadi
+- Erish davomida jismning ichki energiyasi o'zgarmaydi
+- Erish davomida jism issiqlik olmaydi
+I: Erishda issiqlik molekulalar kinetik energiyasini emas, panjarani buzishni oshiradi; ichki energiya ortadi, temperatura esa o'zgarmaydi.
+
+# 3 Taqqoslash 399
+S: Ko'pchilik moddalar eriganda hajmi ortadi. Qaysi moddalar bundan mustasno — eriganda hajmi kamayadi?
++ Muz, vismut, cho'yan
+- Mis, alyuminiy, qo'rg'oshin
+- Muz, mis, kumush
+- Parafin, shisha, vismut
+I: Qo'llanmaga ko'ra muz, vismut va cho'yan eriganda hajmi kamayadi, zichligi ortadi; qotganda hajmi ortadi.
+
+# 3 Masala 361
+S: Ikki atomli ideal gazning o'zgarmas bosimdagi molyar issiqlik sig'imi c′p qancha? R = 8,31 J/(mol·K).
++ 7R/2 ≈ 29,1 J/(mol·K)
+- 5R/2 ≈ 20,8 J/(mol·K)
+- 3R/2 ≈ 12,5 J/(mol·K)
+- 4R ≈ 33,2 J/(mol·K)
+I: Ikki atomli gazda i = 5: c′p = (i + 2)R/2 = 7R/2 ≈ 29,1 J/(mol·K). 5R/2 — shu gazning c′V si.
+T: 3.5*8.31
+
+# 3 Masala 361
+S: Geliyning (bir atomli gaz, M = 0,004 kg/mol) o'zgarmas hajmdagi solishtirma issiqlik sig'imi cV qancha? R = 8,31 J/(mol·K).
++ ≈ 3 116 J/(kg·K)
+- ≈ 5 194 J/(kg·K)
+- ≈ 12,5 J/(kg·K)
+- ≈ 2 077 J/(kg·K)
+I: cV = (i/2)·R/M = 1,5·8,31/0,004 ≈ 3 116 J/(kg·K). 5 194 — cp, 12,5 — molyar c′V.
+T: 1.5*8.31/0.004
+
+# 4 Grafik/jadval 394
+S: Grafikda sovuq va issiq suv aralashtirilganda ularning temperaturasi uzatilgan issiqlikka qarab o'zgarishi berilgan. Issiq suvning massasi qancha? c = 4200 J/(kg·K).
+R: {"tur":"grafik","x":"Q, kJ","y":"t, °C","x_min":0,"x_max":400,"y_min":0,"y_max":90,"qadam_x":50,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,85],[378,40]],"nom":"issiq suv"},{"nuqtalar":[[0,10],[378,40]],"nom":"sovuq suv"}]}
++ 2 kg
+- 3 kg
+- 1,5 kg
+- ≈ 2,25 kg
+I: Issiq suv 378 kJ berib 85 °C dan 40 °C gacha sovigan: m = 378 000/(4200·45) = 2 kg. 3 kg — sovuq suvning massasi, 2,25 kg — Δt = 40 °C deb olingan.
+T: 378000/(4200*45)
+
+# 4 Masala 393
+S: Alyuminiy kalorimetrda (100 g, c = 880 J/(kg·K)) 20 °C li 200 g suv bor. Unga 100 °C gacha qizdirilgan 150 g metall tushirildi va 25 °C temperatura qaror topdi. Metallning solishtirma issiqlik sig'imi qancha?
++ ≈ 412 J/(kg·K)
+- ≈ 373 J/(kg·K)
+- ≈ 309 J/(kg·K)
+- ≈ 619 J/(kg·K)
+I: c_j·0,15·75 = (4200·0,2 + 880·0,1)·5 → c_j = 4640/11,25 ≈ 412. 373 — kalorimetr stakani hisobga olinmagan, 309 — (t_j − θ) o'rniga t_j olingan.
+T: (4200*0.2+880*0.1)*5/(0.15*75)
+
+# 4 Masala 393
+S: Issiqlik sig'imi 150 J/K bo'lgan kalorimetrda 15 °C li 0,3 kg suv bor. Unga 100 °C li 0,5 kg temir bo'lagi tushirildi. Qanday temperatura qaror topadi? c(suv) = 4200, c(temir) = 460 J/(kg·K).
++ ≈ 26,9 °C
+- ≈ 28,1 °C
+- ≈ 46,9 °C
+- ≈ 22,1 °C
+I: (150 + 1260)(θ − 15) = 230(100 − θ) → θ = (1410·15 + 230·100)/1640 ≈ 26,9 °C. 28,1 °C — kalorimetr hisobga olinmagan.
+T: (1410*15+230*100)/1640
+
+# 4 Masala 362
+S: Quvvati 1 kW bo'lgan elektr choynakda 25 °C li 0,8 l suv 5 minutda qaynadi. Choynakning FIK qancha? c = 4200 J/(kg·K).
++ 84 %
+- 67 %
+- 70 %
+- 119 %
+I: η = cmΔt/(Pt) = 4200·0,8·75/(1000·300) = 252 000/300 000 = 0,84. 119 % — nisbat teskari olingan, 67 % — Δt = 60 °C olingan.
+T: 4200*0.8*75/(1000*300)*100
+
+# 4 Masala 393
+S: Qarshiligi 40 Ω bo'lgan qizdirgichdan 5 A tok o'tmoqda. Qizdirgich ajratgan issiqlikning 70 % 2 kg suvga o'tsa, 10 minutda suv necha gradusga isiydi? c = 4200 J/(kg·K).
++ 50 °C
+- ≈ 71,4 °C
+- 35 °C
+- ≈ 0,83 °C
+I: cmΔt = ηI²Rt → Δt = 0,7·25·40·600/(4200·2) = 420 000/8400 = 50 °C. 71,4 °C — FIK hisobga olinmagan, 0,83 °C — vaqt minutda qoldirilgan.
+T: 0.7*25*40*600/(4200*2)
+
+# 4 Masala 398
+S: 60 °C li 2 kg suvga 0 °C li 0,5 kg muz solindi. Muz to'la erigach qanday temperatura qaror topadi? c = 4200 J/(kg·K), λ = 330 kJ/kg. Issiqlik yo'qotilmaydi.
++ ≈ 32,3 °C
+- 48 °C
+- ≈ 40,4 °C
+- ≈ 24,0 °C
+I: 4200·2(60 − θ) = 330 000·0,5 + 4200·0,5·θ → θ = 339 000/10 500 ≈ 32,3 °C. 48 °C — erish issiqligi unutilgan, 40,4 °C — muzdan hosil bo'lgan suv isitilmagan.
+T: 339000/10500
+
+# 4 Masala 398
+S: 40 °C li 0,5 kg suvga 0 °C li 1 kg muz solindi. Qancha muz eriydi? c = 4200 J/(kg·K), λ = 330 kJ/kg. Issiqlik yo'qotilmaydi.
++ ≈ 255 g
+- 1 000 g
+- ≈ 509 g
+- ≈ 127 g
+I: Suv 0 °C gacha sovib 4200·0,5·40 = 84 kJ beradi, bu muzning hammasini eritishga (330 kJ) yetmaydi: m = 84/330 ≈ 0,255 kg; 0 °C qaror topadi.
+T: 84000/330000*1000
+
+# 4 Masala 420
+S: FIK 35 % bo'lgan spirt lampada 10 g spirt yondi. Lampa ustidagi 0,5 kg suvning boshlang'ich temperaturasi 20 °C bo'lsa, oxirgisi qancha bo'ladi? q = 27 MJ/kg, c = 4200 J/(kg·K).
++ 65 °C
+- 45 °C
+- ≈ 148,6 °C
+- ≈ 35,8 °C
+I: Δt = ηqm/(cm_s) = 0,35·27·10⁶·0,01/(4200·0,5) = 45 °C, t = 20 + 45 = 65 °C. 45 °C — faqat o'zgarish, 148,6 °C — FIK hisobga olinmagan.
+T: 20+0.35*27e6*0.01/(4200*0.5)
+
+# 4 Masala 421
+S: Dvigatel quvvati 25 kW bo'lgan avtomobil 90 km/soat o'zgarmas tezlik bilan ketmoqda. Dvigatel FIK 30 %. 8 kg benzin bilan avtomobil qancha yo'l bosadi? q = 46 MJ/kg.
++ 110,4 km
+- 368 km
+- ≈ 397 km
+- 11,04 km
+I: S = ηqmv/N = 0,3·46·10⁶·8·25/25 000 = 110 400 m. 368 km — FIK hisobga olinmagan, 397 km — tezlik km/soatda qoldirilgan.
+T: 0.3*46e6*8*25/25000/1000
+
+# 4 Masala 393
+S: Qo'rg'oshin shar 30 m balandlikdan tushib, yerga urilib to'xtadi. Energiyaning 60 % shar isishiga ketsa, u necha kelvinga isiydi? g = 10 m/s², c = 120 J/(kg·K).
++ 1,5 K
+- 2,5 K
+- 0,9 K
+- 15 K
+I: cmΔt = ηmgh → Δt = 0,6·10·30/120 = 1,5 K; massa qisqaradi. 2,5 K — FIK hisobga olinmagan.
+T: 0.6*10*30/120
+
+# 4 Grafik/jadval 399
+S: Jadvalda suyuq metall sovitilganda uning temperaturasi vaqtga qarab o'zgarishi berilgan. Bu qaysi metall va qotish necha minut davom etgan?
+R: {"tur":"jadval","ustunlar":["τ, min","0","2","4","6","8","10","12"],"qatorlar":[["t, °C",380,354,327,327,327,300,270]]}
++ Qo'rg'oshin, 4 min
+- Qo'rg'oshin, 12 min
+- Rux, 4 min
+- Qo'rg'oshin, 6 min
+I: Temperatura 4- dan 8-minutgacha 327 °C da o'zgarmagan — bu qo'rg'oshinning qotish (erish) temperaturasi, qotish 8 − 4 = 4 min davom etgan. Rux 419 °C da qotadi.
+T: 8-4
+
+# 4 Grafik/jadval 399
+S: Grafikda 0,5 kg kristall modda temperaturasining unga berilgan issiqlikka bog'liqligi berilgan. Moddaning solishtirma erish issiqligi qancha?
+R: {"tur":"grafik","x":"Q, kJ","y":"t, °C","x_min":0,"x_max":140,"y_min":0,"y_max":140,"qadam_x":20,"qadam_y":20,"chiziqlar":[{"nuqtalar":[[0,20],[40,80],[100,80],[130,120]],"nom":"modda"}]}
++ 120 kJ/kg
+- 200 kJ/kg
+- 30 kJ/kg
+- 60 kJ/kg
+I: Gorizontal qism (erish) 40 kJ dan 100 kJ gacha: Q = 60 kJ, λ = 60/0,5 = 120 kJ/kg. 200 kJ/kg — gorizontal qism oxiri (100 kJ) olingan, 60 — massaga bo'linmagan.
+T: 60/0.5
+
+# 4 Grafik/jadval 360
+S: Jadvaldagi jismlardan qaysi birini ko'rsatilgan Δt ga isitish uchun eng ko'p issiqlik kerak? c (J/(kg·K)): suv 4200, alyuminiy 880, temir 460, mis 380.
+R: {"tur":"jadval","ustunlar":["Modda","m, kg","Δt, °C"],"qatorlar":[["suv",0.2,10],["alyuminiy",1,10],["temir",2,10],["mis",2,12]]}
++ Temir
+- Suv
+- Alyuminiy
+- Mis
+I: Q = cmΔt: suv 8,4 kJ, alyuminiy 8,8 kJ, temir 9,2 kJ, mis 9,12 kJ. c i katta suv massasi kichik bo'lgani uchun kam issiqlik oladi.
+
+# 4 Masala 392
+S: 150 l suv bilan 38 °C li vanna tayyorlash kerak. Vodoprovod suvi 14 °C, issiq suv 74 °C. Necha litr issiq suv kerak? Issiqlik yo'qotilmaydi.
++ 60 l
+- 90 l
+- 75 l
+- ≈ 48,6 l
+I: V_i(74 − 38) = (150 − V_i)(38 − 14) → 36V_i = 3600 − 24V_i → V_i = 60 l. 90 l — sovuq suv hajmi.
+T: 150*24/60
+
+# 4 Masala 361
+S: 2 mol azotni (ikki atomli gaz) o'zgarmas bosimda 50 K ga isitish uchun qancha issiqlik kerak? R = 8,31 J/(mol·K).
++ ≈ 2,9 kJ
+- ≈ 2,08 kJ
+- ≈ 1,45 kJ
+- ≈ 5,0 kJ
+I: Q = νc′pΔT = 2·(7/2)·8,31·50 ≈ 2 909 J. 2,08 kJ — c′V olingan, 1,45 kJ — modda miqdori 1 mol deb olingan.
+T: 2*3.5*8.31*50/1000
+
+# 4 Taqqoslash 361
+S: Bir xil miqdordagi ikki atomli gazni bir xil ΔT ga avval o'zgarmas bosimda, so'ng o'zgarmas hajmda isitildi. Birinchi holda berilgan issiqlik ikkinchisidan necha marta ko'p?
++ 1,4 marta
+- ≈ 1,67 marta
+- 1 marta
+- ≈ 0,71 marta
+I: Q_p/Q_V = c′p/c′V = (7R/2)/(5R/2) = 1,4. 1,67 — bir atomli gaz uchun nisbat, 0,71 — teskari nisbat.
+T: 7/5
+
+# 4 Masala 420
+S: FIK 60 % bo'lgan qozonda 50 l suvni 10 °C dan 90 °C gacha isitish uchun qancha toshko'mir yoqish kerak? q = 29 MJ/kg, c = 4200 J/(kg·K).
++ ≈ 0,97 kg
+- ≈ 0,58 kg
+- ≈ 0,35 kg
+- ≈ 1,6 kg
+I: m = cm_sΔt/(ηq) = 4200·50·80/(0,6·29·10⁶) ≈ 0,97 kg. 0,58 kg — FIK hisobga olinmagan, 0,35 kg — FIK ga bo'lish o'rniga ko'paytirilgan.
+T: 4200*50*80/(0.6*29e6)
+
+# 4 Sabab-oqibat 401
+S: Qattiq qishda ham ko'l va dengizlar tubigacha muzlab qolmaydi. Buning sababi qaysi javobda to'g'ri ko'rsatilgan?
++ Muz suvdan yengil bo'lib yuzada qoladi, qotishda ajralgan issiqlik esa suvni isitadi
+- Muz suvdan og'ir bo'lib tubga cho'kadi va u yerda eriydi
+- Suv qotganda issiqlik yutadi va atrofni sovitadi
+- Suvning solishtirma issiqlik sig'imi muznikidan kichik
+I: Qotganda muzning hajmi ortadi, u suv yuzida suzib ostki qatlamlarni himoya qiladi; λ katta (330 kJ/kg) bo'lgani uchun qotishda ko'p issiqlik ajraladi.
+
+# 4 Masala 392
+S: 1 kg 20 °C li suvga 100 °C gacha qizdirilgan 3 kg mis bo'lagi tushirildi. Qanday temperatura qaror topadi? c(suv) = 4200, c(mis) = 380 J/(kg·K). Issiqlik yo'qotilmaydi.
++ ≈ 37,1 °C
+- 80 °C
+- 60 °C
+- ≈ 25,3 °C
+I: θ = (c₁m₁t₁ + c₂m₂t₂)/(c₁m₁ + c₂m₂) = (84 000 + 114 000)/5340 ≈ 37,1 °C. 80 °C — c hisobga olinmay faqat massalar bo'yicha o'rtacha olingan.
+T: (4200*20+1140*100)/5340
+
+# 4 Sabab-oqibat 392
+S: Suyuqlikni pastdan isitganda konveksiya qanday zanjir bo'yicha yuz beradi?
++ Pastki qatlam isiydi → kengayib zichligi kamayadi → Arximed kuchi uni ko'taradi → sovuq qatlam pastga tushadi
+- Pastki qatlam isiydi → zichligi ortadi → pastda qoladi → issiqlik nurlanish bilan tarqaladi
+- Yuqori qatlam isiydi → zichligi kamayadi → pastga tushadi → pastki qatlam ko'tariladi
+- Pastki qatlam isiydi → molekulalar soni ortadi → bosim kuchi ularni ko'taradi
+I: Konveksiyada isigan qatlam kengayib yengillashadi va Arximed kuchi ta'sirida yuqoriga ko'tariladi, sovuqroq og'ir qatlam pastga tushadi.
+
+# 5 Grafik/jadval 399
+S: Grafikda massalari 1 kg dan bo'lgan A va B kristall moddalar temperaturasining berilgan issiqlikka bog'liqligi berilgan. Qaysi xulosa to'g'ri?
+R: {"tur":"grafik","x":"Q, kJ","y":"t, °C","x_min":0,"x_max":120,"y_min":0,"y_max":80,"qadam_x":20,"qadam_y":10,"chiziqlar":[{"nuqtalar":[[0,20],[20,60],[60,60]],"nom":"A"},{"nuqtalar":[[0,20],[40,60],[100,60]],"nom":"B"}]}
++ c(B) = 2c(A), λ(B) = 1,5λ(A)
+- c(A) = 2c(B), λ(B) = 1,5λ(A)
+- c(B) = 2c(A), λ(B) = 2,5λ(A)
+- c(B) = 2c(A), λ(A) = λ(B)
+I: A: c = 20 000/40 = 500, λ = 60 − 20 = 40 kJ/kg; B: c = 40 000/40 = 1000, λ = 100 − 40 = 60 kJ/kg. 2,5 marta — gorizontal qism oxirlari (100 va 40) solishtirilgan.
+
+# 5 Grafik/jadval 362
+S: Quvvati 1,5 kW bo'lgan choynakda 1,2 kg suv isitildi, o'lchash natijalari jadvalda. Choynak FIK va 20 °C dan qaynashgacha (100 °C) ketadigan vaqt qancha? c = 4200 J/(kg·K).
+R: {"tur":"jadval","ustunlar":["τ, min","0","1","2","3"],"qatorlar":[["t, °C",20,32,44,56]]}
++ ≈ 67 %; ≈ 6,7 min
+- ≈ 67 %; ≈ 8,3 min
+- ≈ 84 %; ≈ 6,7 min
+- ≈ 67 %; ≈ 4,7 min
+I: Har minutda Δt = 12 °C: η = 4200·1,2·12/(1500·60) ≈ 0,672; vaqt (100 − 20)/12 ≈ 6,7 min. 8,3 min — 100 °C to'g'ridan-to'g'ri 12 ga bo'lingan.
+T: 4200*1.2*12/(1500*60)*100
+
+# 5 Masala 398
+S: −20 °C li 1 kg muzga 50 °C li 0,5 kg suv quyildi. Issiqlik muvozanati qaror topgach, idishda qancha muz qoladi? c(muz) = 2100, c(suv) = 4200 J/(kg·K), λ = 330 kJ/kg.
++ ≈ 0,81 kg
+- ≈ 0,68 kg
+- 1 kg
+- 0 kg
+I: Suv 0 °C gacha sovib 105 kJ beradi; 42 kJ muzni 0 °C gacha isitadi, qolgan 63 kJ 63/330 ≈ 0,19 kg muzni eritadi: 1 − 0,19 ≈ 0,81 kg. 0,68 kg — muzni isitish unutilgan.
+T: 1-63/330
+
+# 5 Masala 398
+S: Elektr plitkada −20 °C li muzni 0 °C gacha isitishga 2 min ketdi. Plitka quvvati o'zgarmas, yo'qotishlar yo'q. Shundan keyin muz to'la erib, hosil bo'lgan suv qaynashi uchun yana necha minut kerak? c(muz) = 2100, c(suv) = 4200 J/(kg·K), λ = 330 kJ/kg.
++ ≈ 35,7 min
+- ≈ 15,7 min
+- 20 min
+- ≈ 37,7 min
+I: 1 kg uchun 2 minutda 42 kJ, ya'ni 21 kJ/min. Erish 330 kJ va isitish 420 kJ: 750/21 ≈ 35,7 min. 15,7 min — faqat erish, 37,7 — dastlabki 2 min ham qo'shilgan.
+T: (330000+420000)/21000
+
+# 5 Masala 393
+S: 12 m/s tezlikda harakatlanayotgan qo'rg'oshin shar tinch turgan xuddi shunday sharga urilib, unga yopishib qoldi. Yo'qotilgan kinetik energiya sharlarni teng isitsa, ular necha kelvinga isiydi? c = 120 J/(kg·K).
++ 0,15 K
+- 0,6 K
+- 0,3 K
+- 0,075 K
+I: Noelastik urilishda u = v/2, yo'qotilgan energiya mv²/4, u 2m massani isitadi: Δt = v²/(8c) = 144/960 = 0,15 K. 0,6 K — butun energiya bitta sharga berilgan.
+T: 12**2/(8*120)
+
+# 5 Masala 421
+S: Yuk mashinasi 54 km/soat tezlikda 15 kW quvvat bilan ishlaydi, dvigatel FIK 30 %. 100 km yo'lga necha litr dizel yonilg'isi ketadi? q = 42 MJ/kg, yonilg'i zichligi 0,84 kg/l.
++ ≈ 9,45 l
+- ≈ 7,94 l
+- ≈ 2,62 l
+- ≈ 2,83 l
+I: m = NS/(ηqv) = 15 000·10⁵/(0,3·42·10⁶·15) ≈ 7,94 kg, V = 7,94/0,84 ≈ 9,45 l. 7,94 — massa litr deb olingan, 2,62 l — tezlik km/soatda qoldirilgan.
+T: 15000*1e5/(0.3*42e6*15)/0.84
+
+# 5 Taqqoslash 361
+S: Teng massali geliy (bir atomli, M = 4 g/mol) va kislorod (ikki atomli, M = 32 g/mol) o'zgarmas hajmda bir xil ΔT ga isitildi. Geliyga kislorodga qaraganda necha marta ko'p issiqlik kerak?
++ 4,8 marta
+- 0,6 marta
+- 8 marta
+- ≈ 0,21 marta
+I: Q = (i/2)(m/M)RΔT: (3/2 : 4)/(5/2 : 32) = 375/78,125 = 4,8. 8 — faqat molyar massalar, 0,6 — faqat erkinlik darajalari solishtirilgan.
+T: (1.5/0.004)/(2.5/0.032)
+
+# 5 Qo'llash 361
+S: Noma'lum ikki atomli gaz uchun cp = 1040 J/(kg·K), cV = 743 J/(kg·K) o'lchandi. Bu qaysi gaz bo'lishi mumkin? R = 8,31 J/(mol·K).
++ Azot (M = 28 g/mol)
+- Kislorod (M = 32 g/mol)
+- Geliy (M = 4 g/mol)
+- Vodorod (M = 2 g/mol)
+I: cp − cV = R/M → M = 8,31/297 ≈ 0,028 kg/mol — azot. Geliy bir atomli, kislorod uchun farq ≈ 260 bo'lardi.
+T: 8.31/(1040-743)*1000
+
+# 5 Masala 392
+S: Idishga 10 °C li 2 l va 30 °C li 3 l suv quyildi. 40 °C li aralashma hosil qilish uchun unga 80 °C li necha litr suv qo'shish kerak? Issiqlik yo'qotilmaydi.
++ 2,25 l
+- 3 l
+- 1,5 l
+- 4,5 l
+I: 2·10 + 3·30 + 80V = 40(5 + V) → 40V = 90 → V = 2,25 l. 1,5 l — faqat ikkinchi qism (30 °C) hisobga olingan.
+T: 90/40
+
+# 5 Masala 393
+S: Kalorimetrdagi 20 °C li 200 g suvga 80 °C li 100 g suv quyildi va 38 °C temperatura qaror topdi. Kalorimetrning issiqlik sig'imi qancha? c = 4200 J/(kg·K).
++ 140 J/K
+- 980 J/K
+- 280 J/K
+- 70 J/K
+I: Issiq suv 4200·0,1·42 = 17 640 J berdi, sovuq suv 4200·0,2·18 = 15 120 J oldi, qolgan 2 520 J kalorimetrga: C = 2520/18 = 140 J/K.
+T: 2520/18
+
+# 5 Masala 398
+S: Toza suv −8 °C gacha o'ta sovitildi. Bir zarracha tushishi bilan u kristallana boshladi. Issiqlik almashinuvi bo'lmasa, 1 kg suvning qancha qismi muzga aylanadi? c(suv) = 4200 J/(kg·K), λ = 330 kJ/kg.
++ ≈ 102 g
+- ≈ 51 g
+- 1 000 g
+- ≈ 9,8 g
+I: Kristallanishda ajralgan issiqlik suvni 0 °C gacha isitadi: λm = c·1·8 → m = 33 600/330 000 ≈ 0,102 kg. 51 g — suv uchun muzning c si olingan.
+T: 4200*8/330000*1000
+
+# 5 Tushuncha 401
+S: Erish va qotish haqidagi qaysi fikr noto'g'ri?
++ Erish davomida temperatura o'zgarmagani uchun jismning ichki energiyasi ham o'zgarmaydi
+- Amorf jismlar aniq erish temperaturasiga ega emas, ular asta-sekin yumshaydi
+- Ko'pchilik moddalarning erish temperaturasi tashqi bosim ortishi bilan ortadi
+- Qotishda ajraladigan issiqlik erishda yutilgan issiqlikka teng
+I: Erishda temperatura o'zgarmasa ham ichki energiya ortadi (panjara buziladi), qotishda kamayadi. Qolgan uch fikr qo'llanmada keltirilgan.
+
+# 5 Masala 393
+S: Massasi 1,5 t bo'lgan avtomobil 72 km/soat tezlikdan tormozlanib to'xtadi. Kinetik energiyaning 60 % massasi 5 kg dan bo'lgan to'rtta po'lat tormoz diskini teng isitdi. Disklar necha kelvinga isiydi? c = 460 J/(kg·K).
++ ≈ 19,6 K
+- ≈ 32,6 K
+- ≈ 78,3 K
+- ≈ 4,9 K
+I: Q = 0,6·1500·20²/2 = 180 000 J, Δt = 180 000/(4·5·460) ≈ 19,6 K. 32,6 K — FIK hisobga olinmagan, 78,3 K — hamma issiqlik bitta diskka berilgan.
+T: 0.6*0.5*1500*20**2/(4*5*460)
+
+# 5 Masala 420
+S: FIK 75 % bo'lgan qozonxonada 2 m³ suvni 15 °C dan 75 °C gacha isitish uchun qancha dizel yonilg'isi kerak? q = 42 MJ/kg, c = 4200 J/(kg·K).
++ 16 kg
+- 12 kg
+- 9 kg
+- ≈ 21,3 kg
+I: m = cmΔt/(ηq) = 4200·2000·60/(0,75·42·10⁶) = 16 kg. 12 kg — FIK hisobga olinmagan, 21,3 kg — Δt o'rniga 80 °C (oxirgi + 5) olingan.
+T: 4200*2000*60/(0.75*42e6)
+
+# 5 Masala 393
+S: Kalorimetrdagi suvga qizdirilgan temir bo'lagi tushirildi. Temir 60 °C ga sovidi, suv esa 4 °C ga isidi. Suvning massasi temirnikidan necha marta katta? c(suv) = 4200, c(temir) = 460 J/(kg·K); kalorimetr va yo'qotishlar hisobga olinmasin.
++ ≈ 1,64 marta
+- 15 marta
+- ≈ 0,61 marta
+- ≈ 9,1 marta
+I: c_t m_t·60 = c_s m_s·4 → m_s/m_t = 460·60/(4200·4) ≈ 1,64. 15 — faqat temperatura o'zgarishlari nisbati, 9,1 — faqat c lar nisbati olingan.
+T: 460*60/(4200*4)
+
+# 5 Masala 362
+S: 500 W isitgich 1 kg suvni 20 °C dan 30 °C gacha 120 s da isitdi. Issiqlik yo'qotish quvvati o'zgarmas deb, 1000 W isitgich shu suvni shuncha gradusga necha sekundda isitadi? c = 4200 J/(kg·K).
++ ≈ 49,4 s
+- 60 s
+- 42 s
+- ≈ 70,6 s
+I: 500·120 = 60 kJ, suvga 42 kJ, yo'qotish 18 kJ/120 s = 150 W. Yangi isitgichda suvga 850 W: t = 42 000/850 ≈ 49,4 s. 60 s — yo'qotishlar ham ikki baravar kamaydi deb olingan.
+T: 42000/850
+
+# 5 Masala 393
+S: Po'lat shar 46 m balandlikdan tushib, yerga urildi va 23 m ga sakrab ko'tarildi. Yo'qotilgan mexanik energiya to'liq sharni isitgan bo'lsa, u necha kelvinga isigan? g = 10 m/s², c = 460 J/(kg·K).
++ 0,5 K
+- 1 K
+- 0,25 K
+- 2 K
+I: Yo'qotilgan energiya mg(46 − 23): Δt = 10·23/460 = 0,5 K. 1 K — butun balandlik olingan (sakrash hisobga olinmagan).
+T: 10*23/460
+
+# 5 Masala 360
+S: Alyuminiy (c = 880 J/(kg·K), M = 27 g/mol) va mis (c = 380 J/(kg·K), M = 64 g/mol) olingan. 1 mol alyuminiyni 1 K ga isitish uchun kerak bo'lgan issiqlik 1 mol misnikiga nisbatan qanday?
++ ≈ 0,98 marta
+- ≈ 2,32 marta
+- ≈ 0,42 marta
+- ≈ 5,5 marta
+I: c′ = cM: Al 880·0,027 ≈ 23,8, Cu 380·0,064 ≈ 24,3 J/(mol·K); nisbat ≈ 0,98. 2,32 — solishtirma issiqlik sig'imlari nisbati, 0,42 — molyar massalar nisbati.
+T: 880*0.027/(380*0.064)
+
+# 5 Sabab-oqibat 395
+S: Kalorimetrda metallning solishtirma issiqlik sig'imini o'lchashda atrofga issiqlik sezilarli chiqib ketdi, hisobda esa bu inobatga olinmadi. Topilgan c qanday chiqadi?
++ Haqiqiydan kichik, chunki θ pasayadi va suv olgan issiqlik jism berganidan kam bo'ladi
+- Haqiqiydan katta, chunki θ ortib ketadi
+- Haqiqiysiga teng, chunki yo'qotish formulaga kirmaydi
+- Haqiqiydan katta, chunki suv olgan issiqlik ortadi
+I: c_j = c_s m_s(θ − t_s)/(m_j(t_j − θ)); yo'qotishda θ pasayadi — surat kamayadi, maxraj ortadi, natija kichik chiqadi.
+
+# 5 Masala 421
+S: Benzin yonishidan ajralgan issiqlikning 24–28 % mexanik energiyaga aylanadi. 5 kg benzin yonganda dvigatel qancha foydali ish bajaradi? q = 46 MJ/kg.
++ 55,2–64,4 MJ
+- 230 MJ
+- 69–92 MJ
+- 11,0–12,9 MJ
+I: A_f = ηqm: 0,24·230 = 55,2 MJ va 0,28·230 = 64,4 MJ. 230 MJ — butun issiqlik, 69–92 MJ — dizel uchun 30–40 % olingan, 11–12,9 MJ — 1 kg uchun.
+T: 0.24*46*5

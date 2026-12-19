@@ -1,0 +1,5240 @@
+{
+ "mavzu_id": 800,
+ "mavzu_kodi": "fzi_122",
+ "mavzu": "Radioaloqa. Radiolokatsiya",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.6 (655–658: Popov 1895-yil 7-may, radioaloqa prinsipi, rezonans, tovush va radiochastotalar, eltuvchi tebranish, amplituda va chastota modulatsiyasi, i = I0(1 + m cos 2πνt t) sin 2πνe t, ν = ν0 + Δν sin 2πνt t, radiopriyomnik va detektorlash, radioto‘lqinlar diapazoni, televideniye, Toshkent teleminorasi, Grabovskiy va Belyanskiy, radiolokatsiya R = cτ/2, Rmax = cTi/2 = ct/2N, qo‘llanilishi); 16.6 (λ = 2πc√(LC))",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Birinchi radiopriyomnikni kim namoyish qilgan?",
+   "A": "G. Gers",
+   "B": "J. Maksvell",
+   "C": "A. S. Popov",
+   "D": "B. Grabovskiy",
+   "kalit": "C",
+   "izoh": "1895-yil 7-mayda A. S. Popov birinchi radiopriyomnikni namoyish qildi; Gers to‘lqinlarni hosil qilgan, Maksvell nazariyasini yaratgan.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Radio kuni sifatida nishonlanadigan sana — Popov radiopriyomnikni namoyish qilgan kun qaysi?",
+   "A": "1888-yil 7-may",
+   "B": "1895-yil 7-may",
+   "C": "1895-yil 7-noyabr",
+   "D": "1928-yil 7-may",
+   "kalit": "B",
+   "izoh": "Popov birinchi radiopriyomnikni 1895-yil 7-mayda namoyish qildi — bu kun radio kuni. 1888-yil — Gers tajribasi, 1928-yil — Toshkentdagi televizion namoyish.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Radioaloqada modulatsiya deb nimaga aytiladi?",
+   "A": "Radiosignalni antennada kuchaytirishga",
+   "B": "Priyomnik konturini stansiya chastotasiga sozlashga",
+   "C": "Yuqori chastotali eltuvchi tebranishni tovush tebranishiga mos o‘zgartirishga",
+   "D": "Modulatsiyalangan tebranishdan tovush tebranishini ajratib olishga",
+   "kalit": "C",
+   "izoh": "Eltuvchi tebranish tovush (modulatsiyalovchi) tebranishiga mos o‘zgartiriladi — bu modulatsiya; ajratib olish esa detektorlash.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Detektorlash deb nimaga aytiladi?",
+   "A": "Eltuvchi tebranishni tovush tebranishiga mos o‘zgartirishga",
+   "B": "Radioto‘lqinni nishondan qaytarishga",
+   "C": "Yuqori chastotali tebranishni hosil qilishga",
+   "D": "Modulatsiyalangan tebranishdan past chastotali tovush tebranishini ajratib olishga",
+   "kalit": "D",
+   "izoh": "Detektorlash — modulatsiyaga teskari jarayon: radiosignaldan tovush chastotali tebranish ajratib olinadi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radiopriyomnikda detektor vazifasini qanday asbob bajaradi?",
+   "A": "Radiokarnay",
+   "B": "O‘zgaruvchan sig‘imli kondensator",
+   "C": "Induktiv g‘altak",
+   "D": "Tokni bir tomonga o‘tkazuvchi diod",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra detektor — tokni bir tomonga o‘tkazuvchi diod; kondensator konturni sozlash va yuqori chastotali tokni o‘tkazib yuborish uchun xizmat qiladi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Amplituda modulatsiyasida eltuvchi tebranishning qaysi kattaligi o‘zgaradi?",
+   "A": "Davri",
+   "B": "Tarqalish tezligi",
+   "C": "Amplitudasi",
+   "D": "Chastotasi",
+   "kalit": "C",
+   "izoh": "Amplituda modulatsiyasida eltuvchi tebranishning amplitudasi tovush tebranishiga mos o‘zgaradi, chastotasi esa o‘zgarmaydi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Chastota modulatsiyasida eltuvchi tebranishning qaysi kattaligi o‘zgaradi?",
+   "A": "Faqat boshlang‘ich fazasi",
+   "B": "Tarqalish tezligi",
+   "C": "Chastotasi",
+   "D": "Amplitudasi",
+   "kalit": "C",
+   "izoh": "Chastota modulatsiyasida eltuvchi tebranish amplitudasi o‘zgarmaydi, chastotasi tovush signaliga mos o‘zgaradi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Radiolokatsiya deb nimaga aytiladi?",
+   "A": "Radioto‘lqinlar yordamida jism joyini va ungacha masofani aniqlashga",
+   "B": "Osmon jismlarining radionurlanishini o‘rganishga",
+   "C": "Tovushni radioto‘lqin orqali uzoqqa uzatishga",
+   "D": "Harakatdagi tasvirni radioto‘lqin bilan uzatishga",
+   "kalit": "A",
+   "izoh": "Radiolokatsiya — radioto‘lqinlar yordamida jism joyini va ungacha masofani aniqlash; osmon jismlari radionurlanishini radioastronomiya o‘rganadi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radiolokatsiya qanday to‘lqinlarni qayd etishga asoslangan?",
+   "A": "Jism o‘zi chiqaradigan infraqizil nurlarni",
+   "B": "Jismdan qaytgan uzun to‘lqinlarni",
+   "C": "Jismdan qaytgan ultraqisqa (detsimetrli) to‘lqinlarni",
+   "D": "Jismdan qaytgan tovush to‘lqinlarini",
+   "kalit": "C",
+   "izoh": "Radiolokatsiya jismdan qaytgan ultraqisqa (detsimetrli) to‘lqinlarni qayd etishga asoslangan.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tovush tebranishlari qaysi chastotalar oralig‘ida bo‘ladi?",
+   "A": "2 – 2 000 Hz",
+   "B": "20 – 20 000 Hz",
+   "C": "20 000 – 10⁶ Hz",
+   "D": "10⁴ – 10¹¹ Hz",
+   "kalit": "B",
+   "izoh": "Tovush chastotalari 20 – 20 000 Hz; radiochastotalar esa 10⁴ – 10¹¹ Hz oralig‘ida.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radiochastotalar qanday oraliqni egallaydi?",
+   "A": "10¹² – 10¹⁶ Hz",
+   "B": "10⁴ – 10¹¹ Hz",
+   "C": "10¹⁷ – 10²⁰ Hz",
+   "D": "20 – 20 000 Hz",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra radiochastotalar 10⁴ – 10¹¹ Hz oralig‘ida — tovush chastotalaridan ancha yuqori.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Teleko‘rsatuvda sekundiga nechta kadr uzatiladi?",
+   "A": "50 ta",
+   "B": "25 ta",
+   "C": "16 ta",
+   "D": "100 ta",
+   "kalit": "B",
+   "izoh": "Teleko‘rsatuvda eltuvchi tebranish tasvir signali bilan modulatsiyalanadi, sekundiga 25 kadr uzatiladi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Toshkent teleminorasining balandligi qancha?",
+   "A": "375 m",
+   "B": "450 m",
+   "C": "540 m",
+   "D": "300 m",
+   "kalit": "A",
+   "izoh": "Toshkent teleminorasi 375 m — signal 100 km gacha yetadi; 540 m — Ostankino minorasi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1928-yilda Toshkentda harakatdagi tasvirni elektron nur yordamida uzatib-qabul qiladigan apparatni kimlar namoyish qilgan?",
+   "A": "J. Maksvell va M. Faradey",
+   "B": "B. Grabovskiy va I. Belyanskiy",
+   "C": "A. S. Popov va G. Gers",
+   "D": "A. G‘aniyev va A. Avliyoqulov",
+   "kalit": "B",
+   "izoh": "1928-yilda toshkentlik B. Grabovskiy va I. Belyanskiy shunday apparatni namoyish qilishgan — Toshkent televideniye vatani hisoblanadi.",
+   "manba_bet": "658",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘ta uzun radioto‘lqinlarning uzunligi qanday?",
+   "A": "10 km dan katta",
+   "B": "10 m – 1 mm",
+   "C": "1 km – 100 m",
+   "D": "10 – 1 km",
+   "kalit": "A",
+   "izoh": "O‘ta uzun to‘lqinlar λ > 10 km; 10 – 1 km — uzun, 1 km – 100 m — o‘rta, 10 m – 1 mm — ultraqisqa to‘lqinlar.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radar yuboradigan impulslarning davomiyligi taxminan qancha?",
+   "A": "∼ 1 s",
+   "B": "∼ 10⁻¹² s",
+   "C": "∼ 10⁻³ s",
+   "D": "∼ 10⁻⁶ s",
+   "kalit": "D",
+   "izoh": "Radar ∼ 10⁻⁶ s li impulslar yuboradi va oraliqda (∼ 10⁻³ s) qaytgan signalni qabul qiladi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Radiopriyomnikda kerakli stansiyani tanlash qaysi qism yordamida amalga oshadi?",
+   "A": "Kuchaytirgich",
+   "B": "Detektor (diod)",
+   "C": "Radiokarnay",
+   "D": "O‘zgaruvchan sig‘imli kondensatorli tebranish konturi",
+   "kalit": "D",
+   "izoh": "Kontur chastotasi o‘zgaruvchan sig‘imli kondensator bilan kerakli stansiya chastotasiga tenglashtiriladi — rezonans ro‘y beradi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Modulatsiya va detektorlash radioaloqaning qaysi qismlarida bajariladi?",
+   "A": "Modulatsiya — priyomnikda, detektorlash — uzatkichda",
+   "B": "Ikkalasi ham priyomnikda",
+   "C": "Ikkalasi ham uzatkichda",
+   "D": "Modulatsiya — uzatkichda, detektorlash — priyomnikda",
+   "kalit": "D",
+   "izoh": "«Adashmang» bandiga ko‘ra modulatsiya uzatkichda, detektorlash esa priyomnikda bajariladi.",
+   "manba_bet": "658",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Radioaloqada radiosignal deb nimaga aytiladi?",
+   "A": "Modulatsiyalangan yuqori chastotali tebranishga",
+   "B": "Radiokarnaydan chiqqan tovushga",
+   "C": "Generator hosil qilgan modulatsiyalanmagan tebranishga",
+   "D": "Mikrofondagi tovush chastotali tebranishga",
+   "kalit": "A",
+   "izoh": "Eltuvchi tebranish tovush tebranishiga mos o‘zgartiriladi; modulatsiyaning natijasi — radiosignal.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radioteleskoplar yordamida osmon jismlarining radionurlanishini o‘rganadigan soha qanday ataladi?",
+   "A": "Radioastronomiya",
+   "B": "Televideniye",
+   "C": "Radiolokatsiya",
+   "D": "Radiofizika",
+   "kalit": "A",
+   "izoh": "Radioastronomiya radioteleskoplar bilan osmon jismlari (kvazarlar, pulsarlar) radionurlanishini o‘rganadi.",
+   "manba_bet": "658",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radar yuborgan signal nishondan qaytib, 0,8 ms dan keyin qabul qilindi. Nishongacha masofa qancha?",
+   "A": "60 km",
+   "B": "240 km",
+   "C": "2 400 km",
+   "D": "120 km",
+   "kalit": "D",
+   "izoh": "R = cτ/2 = 3·10⁸ · 8·10⁻⁴/2 = 1,2·10⁵ m = 120 km; 240 km — ikkiga bo‘lishni unutish (cτ).",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*0.8e-3/2/1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radar impulslari orasidagi vaqt 2 ms. Radar bir qiymatli o‘lchay oladigan eng katta masofa qancha?",
+   "A": "600 km",
+   "B": "150 km",
+   "C": "300 km",
+   "D": "3 000 km",
+   "kalit": "C",
+   "izoh": "Rmax = cTi/2 = 3·10⁸ · 2·10⁻³/2 = 3·10⁵ m = 300 km; 600 km — 2 ga bo‘lmaslik xatosi.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*2e-3/2/1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radar 15 km uzoqlikdagi nishonni kuzatmoqda. Yuborilgan impuls necha mikrosekunddan keyin qaytib keladi?",
+   "A": "200 mks",
+   "B": "50 mks",
+   "C": "100 mks",
+   "D": "10 mks",
+   "kalit": "C",
+   "izoh": "τ = 2R/c = 2 · 1,5·10⁴/(3·10⁸) = 10⁻⁴ s = 100 mks; 50 mks — faqat borish vaqti.",
+   "manba_bet": "656",
+   "tekshiruv": "2*15e3/3e8*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun tovush to‘g‘ridan-to‘g‘ri emas, yuqori chastotali eltuvchi tebranish yordamida uzatiladi?",
+   "A": "Tovush tebranishi vakuumda tezroq tarqaladi",
+   "B": "Tovush chastotalari juda yuqori va havoda yutiladi",
+   "C": "Eltuvchi tebranish tovush chastotasini oshiradi",
+   "D": "Tovush chastotalari past va deyarli nurlanmaydi",
+   "kalit": "D",
+   "izoh": "Tovush (20 – 20 000 Hz) radiochastotalardan ancha past va deyarli nurlanmaydi; shuning uchun yuqori chastotali eltuvchi tebranish modulatsiyalanadi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun teleko‘rsatuv antennalari baland minoralarga o‘rnatiladi?",
+   "A": "Minora antennaning chastotasini oshiradi",
+   "B": "Ultraqisqa to‘lqinlar ionosferadan qaytib, ufqdan nariga yetadi",
+   "C": "Balandda havo kam bo‘lib, to‘lqin tezligi ortadi",
+   "D": "Ultraqisqa to‘lqinlar faqat ko‘rinish chegarasida ishlaydi",
+   "kalit": "D",
+   "izoh": "Teleko‘rsatuv ultraqisqa to‘lqinlarda uzatiladi; ular Yer sirtida yutiladi, ionosferadan o‘tib ketadi va faqat ko‘rinish chegarasida ishlaydi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Uzun va o‘rta radioto‘lqinlar qanday qilib ufqdan nariga yetadi?",
+   "A": "Yer sirtida yutilib, qayta nurlanib",
+   "B": "Ionosferadan o‘tib, kosmosdan aylanib",
+   "C": "To‘g‘ri chiziq bo‘ylab Yer ichidan o‘tib",
+   "D": "Yer sirti va ionosferadan ko‘p marta qaytib",
+   "kalit": "D",
+   "izoh": "Uzun va o‘rta to‘lqinlar Yer sirti va ionosferadan ko‘p marta qaytib, ufqdan nariga yetadi; ultraqisqa to‘lqinlar esa ionosferadan o‘tib ketadi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Vakuumdagi uzunligi 25 m bo‘lgan radioto‘lqin qaysi diapazonga kiradi?",
+   "A": "Qisqa to‘lqinlarga",
+   "B": "O‘rta to‘lqinlarga",
+   "C": "Ultraqisqa to‘lqinlarga",
+   "D": "Uzun to‘lqinlarga",
+   "kalit": "A",
+   "izoh": "Qisqa to‘lqinlar 100 – 10 m oralig‘ida; 25 m shu oraliqqa kiradi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiostansiya 150 kHz chastotada ishlaydi. Uning to‘lqini qaysi diapazonga kiradi?",
+   "A": "Qisqa to‘lqinlar (λ = 20 m)",
+   "B": "Uzun to‘lqinlar (λ = 2 km)",
+   "C": "O‘ta uzun to‘lqinlar (λ = 20 km)",
+   "D": "O‘rta to‘lqinlar (λ = 200 m)",
+   "kalit": "B",
+   "izoh": "λ = c/ν = 3·10⁸/(1,5·10⁵) = 2 000 m = 2 km — uzun to‘lqinlar (10 – 1 km).",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/150e3/1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Priyomnik konturi kerakli stansiyaga sozlanganda qanday shart bajariladi?",
+   "A": "Kontur xususiy chastotasi stansiya chastotasiga teng bo‘ladi",
+   "B": "Kontur chastotasi stansiya chastotasidan ikki marta katta bo‘ladi",
+   "C": "Kontur sig‘imi nolga teng bo‘ladi",
+   "D": "Kontur chastotasi tovush chastotasiga teng bo‘ladi",
+   "kalit": "A",
+   "izoh": "Uzatkich va priyomnik konturlari bir chastotaga sozlanganda rezonans ro‘y beradi — priyomnik shu stansiyani qabul qiladi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Radiouzatkichda generator qanday vazifani bajaradi?",
+   "A": "Radiosignaldan tovushni ajratib oladi",
+   "B": "Tovush chastotali tokni karnayga beradi",
+   "C": "Yuqori chastotali eltuvchi tebranish hosil qiladi",
+   "D": "Tovushni elektr tebranishiga aylantiradi",
+   "kalit": "C",
+   "izoh": "Uzatkichda generator eltuvchi tebranishni, mikrofon tovush tebranishini modulatorga beradi.",
+   "manba_bet": "657",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Radiouzatkich sxemasida mikrofon qanday vazifani bajaradi?",
+   "A": "Kerakli stansiyani tanlaydi",
+   "B": "Eltuvchi tebranishni hosil qiladi",
+   "C": "Modulatsiyalangan tebranishni nurlaydi",
+   "D": "Tovush tebranishini modulatorga elektr tebranish sifatida beradi",
+   "kalit": "D",
+   "izoh": "Mikrofon tovushni elektr tebranishiga aylantirib modulatorga beradi; eltuvchini generator hosil qiladi, nurlashni antenna bajaradi.",
+   "manba_bet": "657",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Radarda keyingi impuls qachon yuborilishi kerak?",
+   "A": "Oldingi impuls nishonga yetib borgan zahoti",
+   "B": "Oldingi impuls nishondan qaytib kelgandan keyin",
+   "C": "Oldingi impuls yuborilishi bilan bir vaqtda",
+   "D": "Nishon harakatini to‘xtatgandan keyin",
+   "kalit": "B",
+   "izoh": "Impuls masofani ikki marta bosadi; keyingi impuls oldingisi qaytgach yuborilishi kerak, aks holda signallar chalkashadi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Toshkent (375 m) va Ostankino (540 m) teleminoralari haqida qaysi fikr to‘g‘ri?",
+   "A": "Ostankino signali 100 km gacha, Toshkentniki 130 km gacha yetadi",
+   "B": "Toshkent minorasi signali uzoqroqqa — 130 km gacha yetadi",
+   "C": "Ostankino signali uzoqroqqa — 130 km gacha yetadi",
+   "D": "Ikkala minora signali bir xil — 100 km gacha yetadi",
+   "kalit": "C",
+   "izoh": "Toshkent teleminorasi signali 100 km gacha, balandroq Ostankino minorasiniki 130 km gacha yetadi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Quyidagilardan qaysi biri radiolokatsiyaning qo‘llanilishiga kirmaydi?",
+   "A": "Tumanda kema va aysberglarni topish",
+   "B": "Tovushni mikrofondan karnayga uzatish",
+   "C": "Bulut, bo‘ron va yog‘ingarchilikni oldindan aytish",
+   "D": "Sayyoralargacha masofani o‘lchash",
+   "kalit": "B",
+   "izoh": "Radiolokatsiya kemalar, aysberglar, bulutlarni topish va sayyoralargacha masofani o‘lchashda qo‘llanadi; tovushni uzatish — radioeshittirish vazifasi.",
+   "manba_bet": "658",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Radioto‘lqinlar orqali uzoq masofaga aloqani nima ta’minlaydi?",
+   "A": "Kondensatorlar va g‘altaklar",
+   "B": "Detektorlar va diodlar",
+   "C": "Retranslyatorlar va aloqa yo‘ldoshlari",
+   "D": "Mikrofon va radiokarnaylar",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra uzoq masofaga signalni retranslyator va aloqa yo‘ldoshlari uzatadi.",
+   "manba_bet": "658",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Amplituda modulatsiyasidagi i = I0(1 + m cos 2πνt t) sin 2πνe t ifodada νe nimani bildiradi?",
+   "A": "Eltuvchi tebranish chastotasini",
+   "B": "Tok amplitudasini",
+   "C": "Tovush chastotasini",
+   "D": "Modulatsiya chuqurligini",
+   "kalit": "A",
+   "izoh": "νe — eltuvchi (yuqori) chastota, νt — tovush chastotasi, m — modulatsiya chuqurligi, I0 — tok amplitudasi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiopriyomnik 200 m li to‘lqinga sozlangan. U qanday chastotali stansiyani qabul qiladi?",
+   "A": "1,5 MHz",
+   "B": "6 MHz",
+   "C": "0,67 MHz",
+   "D": "15 MHz",
+   "kalit": "A",
+   "izoh": "ν = c/λ = 3·10⁸/200 = 1,5·10⁶ Hz = 1,5 MHz; 0,67 MHz — nisbatni teskari olish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "3e8/200/1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Ultraqisqa radioto‘lqinlar qanday turlarga bo‘linadi?",
+   "A": "Infraqizil, yorug‘lik, ultrabinafsha",
+   "B": "Metrli, detsimetrli, santimetrli, millimetrli",
+   "C": "Uzun, o‘rta, qisqa, o‘ta qisqa",
+   "D": "Kilometrli, gektometrli, metrli",
+   "kalit": "B",
+   "izoh": "Ultraqisqa to‘lqinlar (10 m – 1 mm) metrli, detsimetrli, santimetrli va millimetrli turlarga bo‘linadi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Uzatuvchi antennadagi tok chastotasi 2 MHz. Qabul antennasida qanday chastotali tok hosil bo‘ladi?",
+   "A": "4 MHz",
+   "B": "2 MHz",
+   "C": "Tovush chastotasidagi tok",
+   "D": "1 MHz",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra to‘lqin qabul antennasida xuddi shu chastotali tok hosil qiladi; tovush chastotasi faqat detektorlashdan keyin ajratiladi.",
+   "manba_bet": "655",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Radiopriyomnik qanday asosiy qismlardan iborat?",
+   "A": "Antenna, tebranish konturi, kuchaytirgich, detektor, radiokarnay",
+   "B": "Antenna, generator, detektor, mikrofon",
+   "C": "Mikrofon, generator, modulator, kuchaytirgich, antenna",
+   "D": "Tebranish konturi, modulator, mikrofon, radiokarnay",
+   "kalit": "A",
+   "izoh": "Priyomnik antenna, tebranish konturi, kuchaytirgich, detektor va radiokarnaydan iborat; mikrofon, generator va modulator — uzatkich qismlari.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Oyga yuborilgan radiosignal 2,56 s dan keyin qaytib keldi. Yerdan Oygacha masofa qancha?",
+   "A": "768 000 km",
+   "B": "384 000 km",
+   "C": "38 400 km",
+   "D": "192 000 km",
+   "kalit": "B",
+   "izoh": "R = cτ/2 = 3·10⁸ · 2,56/2 = 3,84·10⁸ m = 384 000 km; 768 000 km — 2 ga bo‘lishni unutish.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*2.56/2/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radar 1 s da 400 ta impuls yuboradi. U kuzata oladigan eng katta masofa qancha?",
+   "A": "375 km",
+   "B": "187,5 km",
+   "C": "120 km",
+   "D": "750 km",
+   "kalit": "A",
+   "izoh": "Ti = 1/400 = 2,5 ms, Rmax = cTi/2 = ct/2N = 3·10⁸/(2 · 400) = 3,75·10⁵ m = 375 km.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/(2*400)/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radar impulslari orasidagi vaqt qo‘llanmada keltirilgan taxminiy qiymatga (∼ 10⁻³ s) teng. Radar kuzata oladigan eng katta masofa qancha?",
+   "A": "15 km",
+   "B": "300 km",
+   "C": "1 500 km",
+   "D": "150 km",
+   "kalit": "D",
+   "izoh": "Rmax = cTi/2 = 3·10⁸ · 10⁻³/2 = 1,5·10⁵ m = 150 km; 300 km — 2 ga bo‘lmaslik xatosi.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*1e-3/2/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 50 mkH bo‘lgan priyomnik konturini 1 MHz chastotali stansiyaga sozlash uchun sig‘im qancha bo‘lishi kerak?",
+   "A": "≈ 507 pF",
+   "B": "≈ 50,7 pF",
+   "C": "≈ 3,2 pF",
+   "D": "≈ 5 070 pF",
+   "kalit": "A",
+   "izoh": "C = 1/(4π²ν²L) = 1/(39,5 · 10¹² · 5·10⁻⁵) ≈ 5,07·10⁻¹⁰ F = 507 pF.",
+   "manba_bet": "655",
+   "tekshiruv": "1/(4*pi**2*1e12*50e-6)*1e12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Amplituda modulatsiyasida tok i = I0(1 + 0,5 cos 2πνt t) sin 2πνe t qonun bilan o‘zgaradi. Tebranish amplitudasining eng katta qiymati eng kichigidan necha marta katta?",
+   "A": "4 marta",
+   "B": "2 marta",
+   "C": "1,5 marta",
+   "D": "3 marta",
+   "kalit": "D",
+   "izoh": "Amplituda I0(1 + 0,5) = 1,5I0 dan I0(1 − 0,5) = 0,5I0 gacha o‘zgaradi; nisbat 3. 1,5 — eng kattasini I0 ga nisbatlash.",
+   "manba_bet": "656",
+   "tekshiruv": "1.5/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Eltuvchi tebranish chastotasi 1 MHz, tovush chastotasi 1 kHz. Tovush tebranishining bir davrida nechta eltuvchi tebranish sodir bo‘ladi?",
+   "A": "10 000",
+   "B": "100",
+   "C": "1 000",
+   "D": "1 000 000",
+   "kalit": "C",
+   "izoh": "N = νe/νt = 10⁶/10³ = 1 000; qo‘llanmaga ko‘ra eltuvchi chastota tovushnikidan ming-million marta katta bo‘ladi.",
+   "manba_bet": "656",
+   "tekshiruv": "1e6/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Chastota modulatsiyasida oniy chastota ν = ν0 + Δν sin 2πνt t. ν0 = 100 MHz, Δν = 50 kHz bo‘lsa, oniy chastotaning eng katta qiymati qancha?",
+   "A": "100,05 MHz",
+   "B": "100,5 MHz",
+   "C": "150 MHz",
+   "D": "100 MHz",
+   "kalit": "A",
+   "izoh": "νmax = ν0 + Δν = 100 MHz + 0,05 MHz = 100,05 MHz; 150 MHz — kHz ni MHz deb olish xatosi.",
+   "manba_bet": "656",
+   "tekshiruv": "100+0.05"
+  },
+  {
+   "daraja": 3,
+   "tur": "Xronologiya",
+   "savol": "Radiouzatkichda tovush qanday tartibda antennagacha yetadi?",
+   "A": "Mikrofon → detektor → kuchaytirgich → antenna",
+   "B": "Modulator → mikrofon → antenna → kuchaytirgich",
+   "C": "Mikrofon → modulator → kuchaytirgich → antenna",
+   "D": "Kuchaytirgich → mikrofon → modulator → antenna",
+   "kalit": "C",
+   "izoh": "Mikrofon tovushni modulatorga beradi, modulatsiyalangan tebranish kuchaytirilib antennadan nurlanadi. Detektor — priyomnik qismi.",
+   "manba_bet": "657",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radar 10 sm li to‘lqinda ishlaydi. Uning chastotasi va to‘lqin turi qaysi javobda to‘g‘ri?",
+   "A": "30 GHz, millimetrli to‘lqin",
+   "B": "300 MHz, metrli to‘lqin",
+   "C": "3 GHz, detsimetrli to‘lqin",
+   "D": "3 GHz, santimetrli to‘lqin",
+   "kalit": "D",
+   "izoh": "ν = c/λ = 3·10⁸/0,1 = 3·10⁹ Hz = 3 GHz; 10 sm uzunlik santimetrli ultraqisqa to‘lqinlarga kiradi.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/0.1/1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Priyomnik konturidagi o‘zgaruvchan kondensator sig‘imi orttirildi. Natijada qanday stansiya qabul qilinadi?",
+   "A": "Avvalgi stansiya, faqat ovozi balandroq",
+   "B": "Yuqoriroq chastotali (qisqaroq to‘lqinli) stansiya",
+   "C": "Hech qanday stansiya qabul qilinmaydi",
+   "D": "Pastroq chastotali (uzunroq to‘lqinli) stansiya",
+   "kalit": "D",
+   "izoh": "ν = 1/(2π√(LC)), C ortsa kontur chastotasi kamayadi va λ ortadi — rezonans pastroq chastotali stansiya bilan ro‘y beradi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun radar uzluksiz emas, qisqa impulslar bilan ishlaydi?",
+   "A": "Impulslar to‘lqin tezligini oshiradi",
+   "B": "Uzluksiz to‘lqin nishondan qaytmaydi",
+   "C": "Uzatkich va priyomnik umumiy antennaga ega, oraliqda qaytgan signal qabul qilinadi",
+   "D": "Uzluksiz to‘lqin ionosferadan o‘tib ketadi",
+   "kalit": "C",
+   "izoh": "Radar umumiy antennali uzatkich va priyomnikdan iborat: ∼ 10⁻⁶ s li impuls yuboradi va oraliqda (∼ 10⁻³ s) qaytgan signalni qabul qiladi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radar ∼ 10⁻⁶ s li impulslarni ∼ 10⁻³ s oraliq bilan yuboradi. Radar vaqtining qancha qismida nurlaydi?",
+   "A": "1 %",
+   "B": "0,1 %",
+   "C": "0,01 %",
+   "D": "10 %",
+   "kalit": "B",
+   "izoh": "Nurlanish ulushi 10⁻⁶/10⁻³ = 10⁻³ = 0,1 %; qolgan vaqtda radar qaytgan signalni qabul qiladi.",
+   "manba_bet": "656",
+   "tekshiruv": "1e-6/1e-3*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Teleko‘rsatuv kanali 200 MHz chastotada uzatiladi. Bu to‘lqin qaysi turga kiradi?",
+   "A": "Ultraqisqa, detsimetrli (λ = 0,15 m)",
+   "B": "Ultraqisqa, metrli (λ = 1,5 m)",
+   "C": "O‘rta (λ = 150 m)",
+   "D": "Qisqa (λ = 15 m)",
+   "kalit": "B",
+   "izoh": "λ = c/ν = 3·10⁸/(2·10⁸) = 1,5 m — ultraqisqa to‘lqinlarning metrli turi; televideniye aynan ultraqisqa to‘lqinlarda uzatiladi.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/200e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Xronologiya",
+   "savol": "Kashfiyotlarni vaqt bo‘yicha tartiblang: Popov radiopriyomnigi, Maksvell nazariyasi, Grabovskiy va Belyanskiy apparati, Gers tajribasi.",
+   "A": "Maksvell nazariyasi → Gers tajribasi → Popov radiopriyomnigi → Grabovskiy va Belyanskiy apparati",
+   "B": "Maksvell nazariyasi → Popov radiopriyomnigi → Gers tajribasi → Grabovskiy va Belyanskiy apparati",
+   "C": "Popov radiopriyomnigi → Gers tajribasi → Maksvell nazariyasi → Grabovskiy va Belyanskiy apparati",
+   "D": "Gers tajribasi → Maksvell nazariyasi → Popov radiopriyomnigi → Grabovskiy va Belyanskiy apparati",
+   "kalit": "A",
+   "izoh": "Maksvell nazariyasi — XIX asrning 60-yillari, Gers tajribasi — 1888-yil, Popov — 1895-yil, Grabovskiy va Belyanskiy — 1928-yil.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda eltuvchi tebranishning nisbiy birliklardagi oniy qiymati tasvirlangan (t — tovush davri ulushida). Bu qanday signal?",
+   "A": "Modulatsiyalanmagan eltuvchi tebranish",
+   "B": "Detektorlangan tovush signali",
+   "C": "Amplitudasi modulatsiyalangan signal",
+   "D": "Chastotasi modulatsiyalangan signal",
+   "kalit": "D",
+   "izoh": "Amplituda o‘zgarmaydi, tebranishlar esa goh zichlashib, goh siyraklashadi — chastota modulatsiyasi. Amplituda modulatsiyasida o‘rovchi o‘zgaradi.",
+   "manba_bet": "656",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t/T",
+    "y": "i (nisbiy)",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": -1.2,
+    "y_max": 1.2,
+    "qadam_x": 0.25,
+    "qadam_y": 0.4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.9589
+       ],
+       [
+        0.0042,
+        0.9997
+       ],
+       [
+        0.0083,
+        0.9707
+       ],
+       [
+        0.0125,
+        0.8712
+       ],
+       [
+        0.0167,
+        0.706
+       ],
+       [
+        0.0208,
+        0.4852
+       ],
+       [
+        0.025,
+        0.2241
+       ],
+       [
+        0.0292,
+        -0.0579
+       ],
+       [
+        0.0333,
+        -0.3384
+       ],
+       [
+        0.0375,
+        -0.5939
+       ],
+       [
+        0.0417,
+        -0.8016
+       ],
+       [
+        0.0458,
+        -0.9416
+       ],
+       [
+        0.05,
+        -0.9991
+       ],
+       [
+        0.0542,
+        -0.9661
+       ],
+       [
+        0.0583,
+        -0.8429
+       ],
+       [
+        0.0625,
+        -0.6384
+       ],
+       [
+        0.0667,
+        -0.3699
+       ],
+       [
+        0.0708,
+        -0.0623
+       ],
+       [
+        0.075,
+        0.2545
+       ],
+       [
+        0.0792,
+        0.5481
+       ],
+       [
+        0.0833,
+        0.787
+       ],
+       [
+        0.0875,
+        0.944
+       ],
+       [
+        0.0917,
+        1.0
+       ],
+       [
+        0.0958,
+        0.9461
+       ],
+       [
+        0.1,
+        0.7855
+       ],
+       [
+        0.1042,
+        0.534
+       ],
+       [
+        0.1083,
+        0.2188
+       ],
+       [
+        0.1125,
+        -0.1246
+       ],
+       [
+        0.1167,
+        -0.4556
+       ],
+       [
+        0.1208,
+        -0.7337
+       ],
+       [
+        0.125,
+        -0.9234
+       ],
+       [
+        0.1292,
+        -0.9993
+       ],
+       [
+        0.1333,
+        -0.9494
+       ],
+       [
+        0.1375,
+        -0.7777
+       ],
+       [
+        0.1417,
+        -0.5043
+       ],
+       [
+        0.1458,
+        -0.1633
+       ],
+       [
+        0.15,
+        0.2013
+       ],
+       [
+        0.1542,
+        0.5408
+       ],
+       [
+        0.1583,
+        0.8087
+       ],
+       [
+        0.1625,
+        0.9673
+       ],
+       [
+        0.1667,
+        0.993
+       ],
+       [
+        0.1708,
+        0.8804
+       ],
+       [
+        0.175,
+        0.6436
+       ],
+       [
+        0.1792,
+        0.3145
+       ],
+       [
+        0.1833,
+        -0.0607
+       ],
+       [
+        0.1875,
+        -0.4285
+       ],
+       [
+        0.1917,
+        -0.7353
+       ],
+       [
+        0.1958,
+        -0.9359
+       ],
+       [
+        0.2,
+        -0.9997
+       ],
+       [
+        0.2042,
+        -0.9161
+       ],
+       [
+        0.2083,
+        -0.6965
+       ],
+       [
+        0.2125,
+        -0.3726
+       ],
+       [
+        0.2167,
+        0.0076
+       ],
+       [
+        0.2208,
+        0.3874
+       ],
+       [
+        0.225,
+        0.7094
+       ],
+       [
+        0.2292,
+        0.9246
+       ],
+       [
+        0.2333,
+        1.0
+       ],
+       [
+        0.2375,
+        0.9237
+       ],
+       [
+        0.2417,
+        0.707
+       ],
+       [
+        0.2458,
+        0.3827
+       ],
+       [
+        0.25,
+        0.0
+       ],
+       [
+        0.2542,
+        -0.3827
+       ],
+       [
+        0.2583,
+        -0.707
+       ],
+       [
+        0.2625,
+        -0.9237
+       ],
+       [
+        0.2667,
+        -1.0
+       ],
+       [
+        0.2708,
+        -0.9246
+       ],
+       [
+        0.275,
+        -0.7094
+       ],
+       [
+        0.2792,
+        -0.3874
+       ],
+       [
+        0.2833,
+        -0.0076
+       ],
+       [
+        0.2875,
+        0.3726
+       ],
+       [
+        0.2917,
+        0.6965
+       ],
+       [
+        0.2958,
+        0.9161
+       ],
+       [
+        0.3,
+        0.9997
+       ],
+       [
+        0.3042,
+        0.9359
+       ],
+       [
+        0.3083,
+        0.7353
+       ],
+       [
+        0.3125,
+        0.4285
+       ],
+       [
+        0.3167,
+        0.0607
+       ],
+       [
+        0.3208,
+        -0.3145
+       ],
+       [
+        0.325,
+        -0.6436
+       ],
+       [
+        0.3292,
+        -0.8804
+       ],
+       [
+        0.3333,
+        -0.993
+       ],
+       [
+        0.3375,
+        -0.9673
+       ],
+       [
+        0.3417,
+        -0.8087
+       ],
+       [
+        0.3458,
+        -0.5408
+       ],
+       [
+        0.35,
+        -0.2013
+       ],
+       [
+        0.3542,
+        0.1633
+       ],
+       [
+        0.3583,
+        0.5043
+       ],
+       [
+        0.3625,
+        0.7777
+       ],
+       [
+        0.3667,
+        0.9494
+       ],
+       [
+        0.3708,
+        0.9993
+       ],
+       [
+        0.375,
+        0.9234
+       ],
+       [
+        0.3792,
+        0.7337
+       ],
+       [
+        0.3833,
+        0.4556
+       ],
+       [
+        0.3875,
+        0.1246
+       ],
+       [
+        0.3917,
+        -0.2188
+       ],
+       [
+        0.3958,
+        -0.534
+       ],
+       [
+        0.4,
+        -0.7855
+       ],
+       [
+        0.4042,
+        -0.9461
+       ],
+       [
+        0.4083,
+        -1.0
+       ],
+       [
+        0.4125,
+        -0.944
+       ],
+       [
+        0.4167,
+        -0.787
+       ],
+       [
+        0.4208,
+        -0.5481
+       ],
+       [
+        0.425,
+        -0.2545
+       ],
+       [
+        0.4292,
+        0.0623
+       ],
+       [
+        0.4333,
+        0.3699
+       ],
+       [
+        0.4375,
+        0.6384
+       ],
+       [
+        0.4417,
+        0.8429
+       ],
+       [
+        0.4458,
+        0.9661
+       ],
+       [
+        0.45,
+        0.9991
+       ],
+       [
+        0.4542,
+        0.9416
+       ],
+       [
+        0.4583,
+        0.8016
+       ],
+       [
+        0.4625,
+        0.5939
+       ],
+       [
+        0.4667,
+        0.3384
+       ],
+       [
+        0.4708,
+        0.0579
+       ],
+       [
+        0.475,
+        -0.2241
+       ],
+       [
+        0.4792,
+        -0.4852
+       ],
+       [
+        0.4833,
+        -0.706
+       ],
+       [
+        0.4875,
+        -0.8712
+       ],
+       [
+        0.4917,
+        -0.9707
+       ],
+       [
+        0.4958,
+        -0.9997
+       ],
+       [
+        0.5,
+        -0.9589
+       ],
+       [
+        0.5042,
+        -0.8537
+       ],
+       [
+        0.5083,
+        -0.6936
+       ],
+       [
+        0.5125,
+        -0.491
+       ],
+       [
+        0.5167,
+        -0.2603
+       ],
+       [
+        0.5208,
+        -0.017
+       ],
+       [
+        0.525,
+        0.2241
+       ],
+       [
+        0.5292,
+        0.449
+       ],
+       [
+        0.5333,
+        0.6457
+       ],
+       [
+        0.5375,
+        0.8045
+       ],
+       [
+        0.5417,
+        0.9186
+       ],
+       [
+        0.5458,
+        0.9838
+       ],
+       [
+        0.55,
+        0.9991
+       ],
+       [
+        0.5542,
+        0.9657
+       ],
+       [
+        0.5583,
+        0.8874
+       ],
+       [
+        0.5625,
+        0.7697
+       ],
+       [
+        0.5667,
+        0.6196
+       ],
+       [
+        0.5708,
+        0.4451
+       ],
+       [
+        0.575,
+        0.2545
+       ],
+       [
+        0.5792,
+        0.0565
+       ],
+       [
+        0.5833,
+        -0.1409
+       ],
+       [
+        0.5875,
+        -0.3299
+       ],
+       [
+        0.5917,
+        -0.5039
+       ],
+       [
+        0.5958,
+        -0.6573
+       ],
+       [
+        0.6,
+        -0.7855
+       ],
+       [
+        0.6042,
+        -0.8852
+       ],
+       [
+        0.6083,
+        -0.9544
+       ],
+       [
+        0.6125,
+        -0.9922
+       ],
+       [
+        0.6167,
+        -0.9987
+       ],
+       [
+        0.6208,
+        -0.9751
+       ],
+       [
+        0.625,
+        -0.9234
+       ],
+       [
+        0.6292,
+        -0.8462
+       ],
+       [
+        0.6333,
+        -0.7467
+       ],
+       [
+        0.6375,
+        -0.6286
+       ],
+       [
+        0.6417,
+        -0.4957
+       ],
+       [
+        0.6458,
+        -0.3519
+       ],
+       [
+        0.65,
+        -0.2013
+       ],
+       [
+        0.6542,
+        -0.0477
+       ],
+       [
+        0.6583,
+        0.105
+       ],
+       [
+        0.6625,
+        0.2535
+       ],
+       [
+        0.6667,
+        0.3946
+       ],
+       [
+        0.6708,
+        0.5254
+       ],
+       [
+        0.675,
+        0.6436
+       ],
+       [
+        0.6792,
+        0.747
+       ],
+       [
+        0.6833,
+        0.8341
+       ],
+       [
+        0.6875,
+        0.9036
+       ],
+       [
+        0.6917,
+        0.9546
+       ],
+       [
+        0.6958,
+        0.9867
+       ],
+       [
+        0.7,
+        0.9997
+       ],
+       [
+        0.7042,
+        0.9938
+       ],
+       [
+        0.7083,
+        0.9697
+       ],
+       [
+        0.7125,
+        0.928
+       ],
+       [
+        0.7167,
+        0.8698
+       ],
+       [
+        0.7208,
+        0.7965
+       ],
+       [
+        0.725,
+        0.7094
+       ],
+       [
+        0.7292,
+        0.6102
+       ],
+       [
+        0.7333,
+        0.5008
+       ],
+       [
+        0.7375,
+        0.3831
+       ],
+       [
+        0.7417,
+        0.2589
+       ],
+       [
+        0.7458,
+        0.1305
+       ],
+       [
+        0.75,
+        0.0
+       ],
+       [
+        0.7542,
+        -0.1305
+       ],
+       [
+        0.7583,
+        -0.2589
+       ],
+       [
+        0.7625,
+        -0.3831
+       ],
+       [
+        0.7667,
+        -0.5008
+       ],
+       [
+        0.7708,
+        -0.6102
+       ],
+       [
+        0.775,
+        -0.7094
+       ],
+       [
+        0.7792,
+        -0.7965
+       ],
+       [
+        0.7833,
+        -0.8698
+       ],
+       [
+        0.7875,
+        -0.928
+       ],
+       [
+        0.7917,
+        -0.9697
+       ],
+       [
+        0.7958,
+        -0.9938
+       ],
+       [
+        0.8,
+        -0.9997
+       ],
+       [
+        0.8042,
+        -0.9867
+       ],
+       [
+        0.8083,
+        -0.9546
+       ],
+       [
+        0.8125,
+        -0.9036
+       ],
+       [
+        0.8167,
+        -0.8341
+       ],
+       [
+        0.8208,
+        -0.747
+       ],
+       [
+        0.825,
+        -0.6436
+       ],
+       [
+        0.8292,
+        -0.5254
+       ],
+       [
+        0.8333,
+        -0.3946
+       ],
+       [
+        0.8375,
+        -0.2535
+       ],
+       [
+        0.8417,
+        -0.105
+       ],
+       [
+        0.8458,
+        0.0477
+       ],
+       [
+        0.85,
+        0.2013
+       ],
+       [
+        0.8542,
+        0.3519
+       ],
+       [
+        0.8583,
+        0.4957
+       ],
+       [
+        0.8625,
+        0.6286
+       ],
+       [
+        0.8667,
+        0.7467
+       ],
+       [
+        0.8708,
+        0.8462
+       ],
+       [
+        0.875,
+        0.9234
+       ],
+       [
+        0.8792,
+        0.9751
+       ],
+       [
+        0.8833,
+        0.9987
+       ],
+       [
+        0.8875,
+        0.9922
+       ],
+       [
+        0.8917,
+        0.9544
+       ],
+       [
+        0.8958,
+        0.8852
+       ],
+       [
+        0.9,
+        0.7855
+       ],
+       [
+        0.9042,
+        0.6573
+       ],
+       [
+        0.9083,
+        0.5039
+       ],
+       [
+        0.9125,
+        0.3299
+       ],
+       [
+        0.9167,
+        0.1409
+       ],
+       [
+        0.9208,
+        -0.0565
+       ],
+       [
+        0.925,
+        -0.2545
+       ],
+       [
+        0.9292,
+        -0.4451
+       ],
+       [
+        0.9333,
+        -0.6196
+       ],
+       [
+        0.9375,
+        -0.7697
+       ],
+       [
+        0.9417,
+        -0.8874
+       ],
+       [
+        0.9458,
+        -0.9657
+       ],
+       [
+        0.95,
+        -0.9991
+       ],
+       [
+        0.9542,
+        -0.9838
+       ],
+       [
+        0.9583,
+        -0.9186
+       ],
+       [
+        0.9625,
+        -0.8045
+       ],
+       [
+        0.9667,
+        -0.6457
+       ],
+       [
+        0.9708,
+        -0.449
+       ],
+       [
+        0.975,
+        -0.2241
+       ],
+       [
+        0.9792,
+        0.017
+       ],
+       [
+        0.9833,
+        0.2603
+       ],
+       [
+        0.9875,
+        0.491
+       ],
+       [
+        0.9917,
+        0.6936
+       ],
+       [
+        0.9958,
+        0.8537
+       ],
+       [
+        1.0,
+        0.9589
+       ]
+      ],
+      "nom": "i(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yerdan 36 000 km balandlikdagi aloqa yo‘ldoshiga yuborilgan radiosignal unga qancha vaqtda yetib boradi?",
+   "A": "1,2 s",
+   "B": "0,24 s",
+   "C": "0,12 s",
+   "D": "0,06 s",
+   "kalit": "C",
+   "izoh": "t = h/c = 3,6·10⁷/(3·10⁸) = 0,12 s; 0,24 s — signal yo‘ldoshdan Yerga qaytishini ham qo‘shish.",
+   "manba_bet": "655",
+   "tekshiruv": "3.6e7/3e8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Qisqa to‘lqinlar diapazonidagi stansiya 7,5 MHz da ishlaydi. Uning to‘lqin uzunligi qancha?",
+   "A": "25 m",
+   "B": "40 m",
+   "C": "4 m",
+   "D": "400 m",
+   "kalit": "B",
+   "izoh": "λ = c/ν = 3·10⁸/(7,5·10⁶) = 40 m — qisqa to‘lqinlar (100 – 10 m) oralig‘ida.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/7.5e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Antennaga ko‘plab stansiyalar signali keladi. Nima uchun priyomnik ulardan faqat bittasini qabul qiladi?",
+   "A": "Kontur faqat o‘z xususiy chastotasidagi signalga rezonans bilan javob beradi",
+   "B": "Antenna faqat bitta stansiya to‘lqinini o‘tkazadi",
+   "C": "Boshqa stansiyalar to‘lqini antennagacha yetmaydi",
+   "D": "Detektor boshqa stansiyalarni so‘ndiradi",
+   "kalit": "A",
+   "izoh": "Konturdagi tebranishlar faqat uning xususiy chastotasiga teng chastotali signalda rezonans tufayli kuchli bo‘ladi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ultraqisqa radioto‘lqinlar (10 m – 1 mm) qanday chastotalar oralig‘iga mos keladi?",
+   "A": "300 MHz – 3 000 GHz",
+   "B": "30 MHz – 300 GHz",
+   "C": "3 MHz – 30 GHz",
+   "D": "30 kHz – 300 MHz",
+   "kalit": "B",
+   "izoh": "ν = c/λ: 3·10⁸/10 = 3·10⁷ Hz = 30 MHz va 3·10⁸/10⁻³ = 3·10¹¹ Hz = 300 GHz.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/10/1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Radar 1 s da 1 000 ta impuls yuboradi, nishon 120 km uzoqlikda. Bu radar nishongacha masofani bir qiymatli o‘lchay oladimi?",
+   "A": "Yo‘q: aks-sado 1,6 ms da qaytadi, keyingi impuls esa 1 ms da yuboriladi",
+   "B": "Ha: aks-sado 0,4 ms da qaytadi, keyingi impuls 1 ms da yuboriladi",
+   "C": "Ha: aks-sado 0,8 ms da qaytadi, keyingi impuls esa 1 ms da yuboriladi",
+   "D": "Yo‘q: aks-sado 0,4 ms da qaytadi, bu juda tez",
+   "kalit": "C",
+   "izoh": "τ = 2R/c = 2,4·10⁵/(3·10⁸) = 0,8 ms < Ti = 1 ms, demak signal keyingi impulsgacha qaytadi. 0,4 ms — faqat borish vaqti.",
+   "manba_bet": "656",
+   "tekshiruv": "2*120e3/3e8*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda amplitudasi modulatsiyalangan tebranish tasvirlangan (t — tovush davri ulushida). Eltuvchi chastota tovush chastotasidan necha marta katta?",
+   "A": "2 marta",
+   "B": "16 marta",
+   "C": "8 marta",
+   "D": "4 marta",
+   "kalit": "C",
+   "izoh": "O‘rovchining bir davrida (t/T = 0 dan 1 gacha) 8 ta eltuvchi tebranish bor, demak νe/νt = 8. 16 — grafikdagi ikkita tovush davrini birga sanash xatosi.",
+   "manba_bet": "656",
+   "tekshiruv": "8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t/T",
+    "y": "i (nisbiy)",
+    "x_min": 0,
+    "x_max": 2,
+    "y_min": -1.6,
+    "y_max": 1.6,
+    "qadam_x": 0.25,
+    "qadam_y": 0.4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0104,
+        0.7495
+       ],
+       [
+        0.0208,
+        1.2953
+       ],
+       [
+        0.0312,
+        1.4904
+       ],
+       [
+        0.0417,
+        1.2843
+       ],
+       [
+        0.0521,
+        0.7367
+       ],
+       [
+        0.0625,
+        0.0
+       ],
+       [
+        0.0729,
+        -0.7242
+       ],
+       [
+        0.0833,
+        -1.241
+       ],
+       [
+        0.0938,
+        -1.4157
+       ],
+       [
+        0.1042,
+        -1.2096
+       ],
+       [
+        0.1146,
+        -0.688
+       ],
+       [
+        0.125,
+        0.0
+       ],
+       [
+        0.1354,
+        0.6648
+       ],
+       [
+        0.1458,
+        1.1296
+       ],
+       [
+        0.1562,
+        1.2778
+       ],
+       [
+        0.1667,
+        1.0825
+       ],
+       [
+        0.1771,
+        0.6106
+       ],
+       [
+        0.1875,
+        0.0
+       ],
+       [
+        0.1979,
+        -0.5804
+       ],
+       [
+        0.2083,
+        -0.9781
+       ],
+       [
+        0.2188,
+        -1.0975
+       ],
+       [
+        0.2292,
+        -0.9225
+       ],
+       [
+        0.2396,
+        -0.5164
+       ],
+       [
+        0.25,
+        0.0
+       ],
+       [
+        0.2604,
+        0.4836
+       ],
+       [
+        0.2708,
+        0.8095
+       ],
+       [
+        0.2812,
+        0.9025
+       ],
+       [
+        0.2917,
+        0.754
+       ],
+       [
+        0.3021,
+        0.4196
+       ],
+       [
+        0.3125,
+        0.0
+       ],
+       [
+        0.3229,
+        -0.3894
+       ],
+       [
+        0.3333,
+        -0.6495
+       ],
+       [
+        0.3438,
+        -0.7222
+       ],
+       [
+        0.3542,
+        -0.6024
+       ],
+       [
+        0.3646,
+        -0.3352
+       ],
+       [
+        0.375,
+        0.0
+       ],
+       [
+        0.3854,
+        0.312
+       ],
+       [
+        0.3958,
+        0.5225
+       ],
+       [
+        0.4062,
+        0.5843
+       ],
+       [
+        0.4167,
+        0.491
+       ],
+       [
+        0.4271,
+        0.2758
+       ],
+       [
+        0.4375,
+        0.0
+       ],
+       [
+        0.4479,
+        -0.2633
+       ],
+       [
+        0.4583,
+        -0.4478
+       ],
+       [
+        0.4688,
+        -0.5096
+       ],
+       [
+        0.4792,
+        -0.4367
+       ],
+       [
+        0.4896,
+        -0.2505
+       ],
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.5104,
+        0.2505
+       ],
+       [
+        0.5208,
+        0.4367
+       ],
+       [
+        0.5312,
+        0.5096
+       ],
+       [
+        0.5417,
+        0.4478
+       ],
+       [
+        0.5521,
+        0.2633
+       ],
+       [
+        0.5625,
+        0.0
+       ],
+       [
+        0.5729,
+        -0.2758
+       ],
+       [
+        0.5833,
+        -0.491
+       ],
+       [
+        0.5938,
+        -0.5843
+       ],
+       [
+        0.6042,
+        -0.5225
+       ],
+       [
+        0.6146,
+        -0.312
+       ],
+       [
+        0.625,
+        0.0
+       ],
+       [
+        0.6354,
+        0.3352
+       ],
+       [
+        0.6458,
+        0.6024
+       ],
+       [
+        0.6562,
+        0.7222
+       ],
+       [
+        0.6667,
+        0.6495
+       ],
+       [
+        0.6771,
+        0.3894
+       ],
+       [
+        0.6875,
+        0.0
+       ],
+       [
+        0.6979,
+        -0.4196
+       ],
+       [
+        0.7083,
+        -0.754
+       ],
+       [
+        0.7188,
+        -0.9025
+       ],
+       [
+        0.7292,
+        -0.8095
+       ],
+       [
+        0.7396,
+        -0.4836
+       ],
+       [
+        0.75,
+        0.0
+       ],
+       [
+        0.7604,
+        0.5164
+       ],
+       [
+        0.7708,
+        0.9225
+       ],
+       [
+        0.7812,
+        1.0975
+       ],
+       [
+        0.7917,
+        0.9781
+       ],
+       [
+        0.8021,
+        0.5804
+       ],
+       [
+        0.8125,
+        0.0
+       ],
+       [
+        0.8229,
+        -0.6106
+       ],
+       [
+        0.8333,
+        -1.0825
+       ],
+       [
+        0.8438,
+        -1.2778
+       ],
+       [
+        0.8542,
+        -1.1296
+       ],
+       [
+        0.8646,
+        -0.6648
+       ],
+       [
+        0.875,
+        0.0
+       ],
+       [
+        0.8854,
+        0.688
+       ],
+       [
+        0.8958,
+        1.2096
+       ],
+       [
+        0.9062,
+        1.4157
+       ],
+       [
+        0.9167,
+        1.241
+       ],
+       [
+        0.9271,
+        0.7242
+       ],
+       [
+        0.9375,
+        0.0
+       ],
+       [
+        0.9479,
+        -0.7367
+       ],
+       [
+        0.9583,
+        -1.2843
+       ],
+       [
+        0.9688,
+        -1.4904
+       ],
+       [
+        0.9792,
+        -1.2953
+       ],
+       [
+        0.9896,
+        -0.7495
+       ],
+       [
+        1.0,
+        0.0
+       ],
+       [
+        1.0104,
+        0.7495
+       ],
+       [
+        1.0208,
+        1.2953
+       ],
+       [
+        1.0312,
+        1.4904
+       ],
+       [
+        1.0417,
+        1.2843
+       ],
+       [
+        1.0521,
+        0.7367
+       ],
+       [
+        1.0625,
+        0.0
+       ],
+       [
+        1.0729,
+        -0.7242
+       ],
+       [
+        1.0833,
+        -1.241
+       ],
+       [
+        1.0938,
+        -1.4157
+       ],
+       [
+        1.1042,
+        -1.2096
+       ],
+       [
+        1.1146,
+        -0.688
+       ],
+       [
+        1.125,
+        0.0
+       ],
+       [
+        1.1354,
+        0.6648
+       ],
+       [
+        1.1458,
+        1.1296
+       ],
+       [
+        1.1562,
+        1.2778
+       ],
+       [
+        1.1667,
+        1.0825
+       ],
+       [
+        1.1771,
+        0.6106
+       ],
+       [
+        1.1875,
+        0.0
+       ],
+       [
+        1.1979,
+        -0.5804
+       ],
+       [
+        1.2083,
+        -0.9781
+       ],
+       [
+        1.2188,
+        -1.0975
+       ],
+       [
+        1.2292,
+        -0.9225
+       ],
+       [
+        1.2396,
+        -0.5164
+       ],
+       [
+        1.25,
+        0.0
+       ],
+       [
+        1.2604,
+        0.4836
+       ],
+       [
+        1.2708,
+        0.8095
+       ],
+       [
+        1.2812,
+        0.9025
+       ],
+       [
+        1.2917,
+        0.754
+       ],
+       [
+        1.3021,
+        0.4196
+       ],
+       [
+        1.3125,
+        0.0
+       ],
+       [
+        1.3229,
+        -0.3894
+       ],
+       [
+        1.3333,
+        -0.6495
+       ],
+       [
+        1.3438,
+        -0.7222
+       ],
+       [
+        1.3542,
+        -0.6024
+       ],
+       [
+        1.3646,
+        -0.3352
+       ],
+       [
+        1.375,
+        0.0
+       ],
+       [
+        1.3854,
+        0.312
+       ],
+       [
+        1.3958,
+        0.5225
+       ],
+       [
+        1.4062,
+        0.5843
+       ],
+       [
+        1.4167,
+        0.491
+       ],
+       [
+        1.4271,
+        0.2758
+       ],
+       [
+        1.4375,
+        0.0
+       ],
+       [
+        1.4479,
+        -0.2633
+       ],
+       [
+        1.4583,
+        -0.4478
+       ],
+       [
+        1.4688,
+        -0.5096
+       ],
+       [
+        1.4792,
+        -0.4367
+       ],
+       [
+        1.4896,
+        -0.2505
+       ],
+       [
+        1.5,
+        0.0
+       ],
+       [
+        1.5104,
+        0.2505
+       ],
+       [
+        1.5208,
+        0.4367
+       ],
+       [
+        1.5312,
+        0.5096
+       ],
+       [
+        1.5417,
+        0.4478
+       ],
+       [
+        1.5521,
+        0.2633
+       ],
+       [
+        1.5625,
+        0.0
+       ],
+       [
+        1.5729,
+        -0.2758
+       ],
+       [
+        1.5833,
+        -0.491
+       ],
+       [
+        1.5938,
+        -0.5843
+       ],
+       [
+        1.6042,
+        -0.5225
+       ],
+       [
+        1.6146,
+        -0.312
+       ],
+       [
+        1.625,
+        0.0
+       ],
+       [
+        1.6354,
+        0.3352
+       ],
+       [
+        1.6458,
+        0.6024
+       ],
+       [
+        1.6562,
+        0.7222
+       ],
+       [
+        1.6667,
+        0.6495
+       ],
+       [
+        1.6771,
+        0.3894
+       ],
+       [
+        1.6875,
+        0.0
+       ],
+       [
+        1.6979,
+        -0.4196
+       ],
+       [
+        1.7083,
+        -0.754
+       ],
+       [
+        1.7188,
+        -0.9025
+       ],
+       [
+        1.7292,
+        -0.8095
+       ],
+       [
+        1.7396,
+        -0.4836
+       ],
+       [
+        1.75,
+        0.0
+       ],
+       [
+        1.7604,
+        0.5164
+       ],
+       [
+        1.7708,
+        0.9225
+       ],
+       [
+        1.7812,
+        1.0975
+       ],
+       [
+        1.7917,
+        0.9781
+       ],
+       [
+        1.8021,
+        0.5804
+       ],
+       [
+        1.8125,
+        0.0
+       ],
+       [
+        1.8229,
+        -0.6106
+       ],
+       [
+        1.8333,
+        -1.0825
+       ],
+       [
+        1.8438,
+        -1.2778
+       ],
+       [
+        1.8542,
+        -1.1296
+       ],
+       [
+        1.8646,
+        -0.6648
+       ],
+       [
+        1.875,
+        0.0
+       ],
+       [
+        1.8854,
+        0.688
+       ],
+       [
+        1.8958,
+        1.2096
+       ],
+       [
+        1.9062,
+        1.4157
+       ],
+       [
+        1.9167,
+        1.241
+       ],
+       [
+        1.9271,
+        0.7242
+       ],
+       [
+        1.9375,
+        0.0
+       ],
+       [
+        1.9479,
+        -0.7367
+       ],
+       [
+        1.9583,
+        -1.2843
+       ],
+       [
+        1.9688,
+        -1.4904
+       ],
+       [
+        1.9792,
+        -1.2953
+       ],
+       [
+        1.9896,
+        -0.7495
+       ],
+       [
+        2.0,
+        0.0
+       ]
+      ],
+      "nom": "i(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda radar ekranidagi signal tasvirlangan: 0 da yuborilgan impuls va ikki nishondan qaytgan signallar. Nishonlar orasidagi masofa qancha?",
+   "A": "48 km",
+   "B": "39 km",
+   "C": "24 km",
+   "D": "15 km",
+   "kalit": "C",
+   "izoh": "R1 = c · 100 mks/2 = 15 km, R2 = c · 260 mks/2 = 39 km, farq 24 km. 48 km — ikkiga bo‘lishni unutish.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*(260-100)*1e-6/2/1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, mks",
+    "y": "U (nisbiy)",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 1.2,
+    "qadam_x": 50,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        4,
+        1
+       ],
+       [
+        4,
+        0
+       ],
+       [
+        100,
+        0
+       ],
+       [
+        100,
+        0.5
+       ],
+       [
+        104,
+        0.5
+       ],
+       [
+        104,
+        0
+       ],
+       [
+        260,
+        0
+       ],
+       [
+        260,
+        0.3
+       ],
+       [
+        264,
+        0.3
+       ],
+       [
+        264,
+        0
+       ],
+       [
+        400,
+        0
+       ]
+      ],
+      "nom": "U(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda radar signalining samolyotgacha borib-kelish vaqti τ ning kuzatish vaqtiga bog‘liqligi berilgan. Samolyot tezligi va harakat yo‘nalishi qanday?",
+   "A": "300 m/s, radarga yaqinlashmoqda",
+   "B": "150 m/s, radarga yaqinlashmoqda",
+   "C": "600 m/s, radarga yaqinlashmoqda",
+   "D": "300 m/s, radardan uzoqlashmoqda",
+   "kalit": "A",
+   "izoh": "5 s da τ 10 mks ga kamaydi: ΔR = cΔτ/2 = 1,5 km, v = 1 500/5 = 300 m/s; τ kamaygani — yaqinlashish. 600 m/s — 2 ga bo‘lmaslik.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*10e-6/2/5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "0",
+     "5",
+     "10"
+    ],
+    "qatorlar": [
+     [
+      "τ, mks",
+      "400",
+      "390",
+      "380"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt radiostansiyaning chastotasi berilgan. Qaysi stansiya signali ufqdan nariga yetmaydi, faqat ko‘rinish chegarasida qabul qilinadi?",
+   "A": "4-stansiya",
+   "B": "2-stansiya",
+   "C": "1-stansiya",
+   "D": "3-stansiya",
+   "kalit": "A",
+   "izoh": "λ = c/ν: 1500 m (uzun), 333 m (o‘rta), 43 m (qisqa), 3 m — ultraqisqa; ultraqisqa to‘lqinlar ionosferadan o‘tib ketadi va faqat ko‘rinish chegarasida ishlaydi.",
+   "manba_bet": "656",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Stansiya",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "qatorlar": [
+     [
+      "ν",
+      "200 kHz",
+      "900 kHz",
+      "7 MHz",
+      "100 MHz"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda chastotasi modulatsiyalangan signal oniy chastotasining vaqtga bog‘liqligi tasvirlangan (ν = ν0 + Δν sin 2πνt t). Tovush chastotasi νt qancha?",
+   "A": "1 kHz",
+   "B": "50 kHz",
+   "C": "2 kHz",
+   "D": "100 MHz",
+   "kalit": "A",
+   "izoh": "Oniy chastota 1 ms davr bilan tebranadi, demak νt = 1/1 ms = 1 kHz; 50 kHz — chastota og‘ishi Δν, 100 MHz — eltuvchi chastota ν0.",
+   "manba_bet": "656",
+   "tekshiruv": "1/1e-3/1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "ν, MHz",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": 99.94,
+    "y_max": 100.06,
+    "qadam_x": 0.5,
+    "qadam_y": 0.02,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        100.0
+       ],
+       [
+        0.0417,
+        100.0129
+       ],
+       [
+        0.0833,
+        100.025
+       ],
+       [
+        0.125,
+        100.0354
+       ],
+       [
+        0.1667,
+        100.0433
+       ],
+       [
+        0.2083,
+        100.0483
+       ],
+       [
+        0.25,
+        100.05
+       ],
+       [
+        0.2917,
+        100.0483
+       ],
+       [
+        0.3333,
+        100.0433
+       ],
+       [
+        0.375,
+        100.0354
+       ],
+       [
+        0.4167,
+        100.025
+       ],
+       [
+        0.4583,
+        100.0129
+       ],
+       [
+        0.5,
+        100.0
+       ],
+       [
+        0.5417,
+        99.9871
+       ],
+       [
+        0.5833,
+        99.975
+       ],
+       [
+        0.625,
+        99.9646
+       ],
+       [
+        0.6667,
+        99.9567
+       ],
+       [
+        0.7083,
+        99.9517
+       ],
+       [
+        0.75,
+        99.95
+       ],
+       [
+        0.7917,
+        99.9517
+       ],
+       [
+        0.8333,
+        99.9567
+       ],
+       [
+        0.875,
+        99.9646
+       ],
+       [
+        0.9167,
+        99.975
+       ],
+       [
+        0.9583,
+        99.9871
+       ],
+       [
+        1.0,
+        100.0
+       ],
+       [
+        1.0417,
+        100.0129
+       ],
+       [
+        1.0833,
+        100.025
+       ],
+       [
+        1.125,
+        100.0354
+       ],
+       [
+        1.1667,
+        100.0433
+       ],
+       [
+        1.2083,
+        100.0483
+       ],
+       [
+        1.25,
+        100.05
+       ],
+       [
+        1.2917,
+        100.0483
+       ],
+       [
+        1.3333,
+        100.0433
+       ],
+       [
+        1.375,
+        100.0354
+       ],
+       [
+        1.4167,
+        100.025
+       ],
+       [
+        1.4583,
+        100.0129
+       ],
+       [
+        1.5,
+        100.0
+       ],
+       [
+        1.5417,
+        99.9871
+       ],
+       [
+        1.5833,
+        99.975
+       ],
+       [
+        1.625,
+        99.9646
+       ],
+       [
+        1.6667,
+        99.9567
+       ],
+       [
+        1.7083,
+        99.9517
+       ],
+       [
+        1.75,
+        99.95
+       ],
+       [
+        1.7917,
+        99.9517
+       ],
+       [
+        1.8333,
+        99.9567
+       ],
+       [
+        1.875,
+        99.9646
+       ],
+       [
+        1.9167,
+        99.975
+       ],
+       [
+        1.9583,
+        99.9871
+       ],
+       [
+        2.0,
+        100.0
+       ],
+       [
+        2.0417,
+        100.0129
+       ],
+       [
+        2.0833,
+        100.025
+       ],
+       [
+        2.125,
+        100.0354
+       ],
+       [
+        2.1667,
+        100.0433
+       ],
+       [
+        2.2083,
+        100.0483
+       ],
+       [
+        2.25,
+        100.05
+       ],
+       [
+        2.2917,
+        100.0483
+       ],
+       [
+        2.3333,
+        100.0433
+       ],
+       [
+        2.375,
+        100.0354
+       ],
+       [
+        2.4167,
+        100.025
+       ],
+       [
+        2.4583,
+        100.0129
+       ],
+       [
+        2.5,
+        100.0
+       ],
+       [
+        2.5417,
+        99.9871
+       ],
+       [
+        2.5833,
+        99.975
+       ],
+       [
+        2.625,
+        99.9646
+       ],
+       [
+        2.6667,
+        99.9567
+       ],
+       [
+        2.7083,
+        99.9517
+       ],
+       [
+        2.75,
+        99.95
+       ],
+       [
+        2.7917,
+        99.9517
+       ],
+       [
+        2.8333,
+        99.9567
+       ],
+       [
+        2.875,
+        99.9646
+       ],
+       [
+        2.9167,
+        99.975
+       ],
+       [
+        2.9583,
+        99.9871
+       ],
+       [
+        3.0,
+        100.0
+       ]
+      ],
+      "nom": "ν(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda priyomnikning bir qismidagi tok tasvirlangan (t — tovush davri ulushida). Bu tok priyomnikning qaysi joyida kuzatiladi?",
+   "A": "Uzatkichning modulatoridan keyin",
+   "B": "Detektor diodidan keyin, kondensatorgacha",
+   "C": "Antenna va konturda, detektorgacha",
+   "D": "Kondensatordan keyin, telefonda",
+   "kalit": "B",
+   "izoh": "Tok faqat bir yo‘nalishda — diod uni to‘g‘rilagan, lekin yuqori chastotali impulslar hali bor; kondensator ularni o‘tkazib yuborgach, telefonda silliq tovush toki qoladi.",
+   "manba_bet": "655",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t/T",
+    "y": "i (nisbiy)",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": -0.4,
+    "y_max": 1.8,
+    "qadam_x": 0.25,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0083,
+        0.7996
+       ],
+       [
+        0.0167,
+        1.3828
+       ],
+       [
+        0.025,
+        1.5926
+       ],
+       [
+        0.0333,
+        1.3743
+       ],
+       [
+        0.0417,
+        0.7898
+       ],
+       [
+        0.05,
+        0.0
+       ],
+       [
+        0.0583,
+        0.0
+       ],
+       [
+        0.0667,
+        0.0
+       ],
+       [
+        0.075,
+        0.0
+       ],
+       [
+        0.0833,
+        0.0
+       ],
+       [
+        0.0917,
+        0.0
+       ],
+       [
+        0.1,
+        0.0
+       ],
+       [
+        0.1083,
+        0.7331
+       ],
+       [
+        0.1167,
+        1.2522
+       ],
+       [
+        0.125,
+        1.4243
+       ],
+       [
+        0.1333,
+        1.2137
+       ],
+       [
+        0.1417,
+        0.6888
+       ],
+       [
+        0.15,
+        0.0
+       ],
+       [
+        0.1583,
+        0.0
+       ],
+       [
+        0.1667,
+        0.0
+       ],
+       [
+        0.175,
+        0.0
+       ],
+       [
+        0.1833,
+        0.0
+       ],
+       [
+        0.1917,
+        0.0
+       ],
+       [
+        0.2,
+        0.0
+       ],
+       [
+        0.2083,
+        0.5776
+       ],
+       [
+        0.2167,
+        0.9741
+       ],
+       [
+        0.225,
+        1.0939
+       ],
+       [
+        0.2333,
+        0.9203
+       ],
+       [
+        0.2417,
+        0.5157
+       ],
+       [
+        0.25,
+        0.0
+       ],
+       [
+        0.2583,
+        0.0
+       ],
+       [
+        0.2667,
+        0.0
+       ],
+       [
+        0.275,
+        0.0
+       ],
+       [
+        0.2833,
+        0.0
+       ],
+       [
+        0.2917,
+        0.0
+       ],
+       [
+        0.3,
+        0.0
+       ],
+       [
+        0.3083,
+        0.3925
+       ],
+       [
+        0.3167,
+        0.6547
+       ],
+       [
+        0.325,
+        0.7276
+       ],
+       [
+        0.3333,
+        0.6062
+       ],
+       [
+        0.3417,
+        0.3366
+       ],
+       [
+        0.35,
+        0.0
+       ],
+       [
+        0.3583,
+        0.0
+       ],
+       [
+        0.3667,
+        0.0
+       ],
+       [
+        0.375,
+        0.0
+       ],
+       [
+        0.3833,
+        0.0
+       ],
+       [
+        0.3917,
+        0.0
+       ],
+       [
+        0.4,
+        0.0
+       ],
+       [
+        0.4083,
+        0.2484
+       ],
+       [
+        0.4167,
+        0.416
+       ],
+       [
+        0.425,
+        0.4654
+       ],
+       [
+        0.4333,
+        0.3913
+       ],
+       [
+        0.4417,
+        0.2199
+       ],
+       [
+        0.45,
+        0.0
+       ],
+       [
+        0.4583,
+        0.0
+       ],
+       [
+        0.4667,
+        0.0
+       ],
+       [
+        0.475,
+        0.0
+       ],
+       [
+        0.4833,
+        0.0
+       ],
+       [
+        0.4917,
+        0.0
+       ],
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.5083,
+        0.2004
+       ],
+       [
+        0.5167,
+        0.3493
+       ],
+       [
+        0.525,
+        0.4074
+       ],
+       [
+        0.5333,
+        0.3578
+       ],
+       [
+        0.5417,
+        0.2102
+       ],
+       [
+        0.55,
+        0.0
+       ],
+       [
+        0.5583,
+        0.0
+       ],
+       [
+        0.5667,
+        0.0
+       ],
+       [
+        0.575,
+        0.0
+       ],
+       [
+        0.5833,
+        0.0
+       ],
+       [
+        0.5917,
+        0.0
+       ],
+       [
+        0.6,
+        0.0
+       ],
+       [
+        0.6083,
+        0.2669
+       ],
+       [
+        0.6167,
+        0.4799
+       ],
+       [
+        0.625,
+        0.5757
+       ],
+       [
+        0.6333,
+        0.5183
+       ],
+       [
+        0.6417,
+        0.3112
+       ],
+       [
+        0.65,
+        0.0
+       ],
+       [
+        0.6583,
+        0.0
+       ],
+       [
+        0.6667,
+        0.0
+       ],
+       [
+        0.675,
+        0.0
+       ],
+       [
+        0.6833,
+        0.0
+       ],
+       [
+        0.6917,
+        0.0
+       ],
+       [
+        0.7,
+        0.0
+       ],
+       [
+        0.7083,
+        0.4224
+       ],
+       [
+        0.7167,
+        0.758
+       ],
+       [
+        0.725,
+        0.9061
+       ],
+       [
+        0.7333,
+        0.8117
+       ],
+       [
+        0.7417,
+        0.4843
+       ],
+       [
+        0.75,
+        0.0
+       ],
+       [
+        0.7583,
+        0.0
+       ],
+       [
+        0.7667,
+        0.0
+       ],
+       [
+        0.775,
+        0.0
+       ],
+       [
+        0.7833,
+        0.0
+       ],
+       [
+        0.7917,
+        0.0
+       ],
+       [
+        0.8,
+        0.0
+       ],
+       [
+        0.8083,
+        0.6075
+       ],
+       [
+        0.8167,
+        1.0774
+       ],
+       [
+        0.825,
+        1.2724
+       ],
+       [
+        0.8333,
+        1.1258
+       ],
+       [
+        0.8417,
+        0.6634
+       ],
+       [
+        0.85,
+        0.0
+       ],
+       [
+        0.8583,
+        0.0
+       ],
+       [
+        0.8667,
+        0.0
+       ],
+       [
+        0.875,
+        0.0
+       ],
+       [
+        0.8833,
+        0.0
+       ],
+       [
+        0.8917,
+        0.0
+       ],
+       [
+        0.9,
+        0.0
+       ],
+       [
+        0.9083,
+        0.7516
+       ],
+       [
+        0.9167,
+        1.316
+       ],
+       [
+        0.925,
+        1.5346
+       ],
+       [
+        0.9333,
+        1.3407
+       ],
+       [
+        0.9417,
+        0.7801
+       ],
+       [
+        0.95,
+        0.0
+       ],
+       [
+        0.9583,
+        0.0
+       ],
+       [
+        0.9667,
+        0.0
+       ],
+       [
+        0.975,
+        0.0
+       ],
+       [
+        0.9833,
+        0.0
+       ],
+       [
+        0.9917,
+        0.0
+       ],
+       [
+        1.0,
+        0.0
+       ]
+      ],
+      "nom": "i(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radar impulsining davomiyligi 10⁻⁶ s. Impuls qaytib kelguncha yuborilib bo‘lishi kerak bo‘lsa, radar ko‘ra oladigan eng yaqin nishon qancha masofada bo‘ladi?",
+   "A": "300 m",
+   "B": "75 m",
+   "C": "1,5 km",
+   "D": "150 m",
+   "kalit": "D",
+   "izoh": "Qaytish vaqti impuls davomiyligidan kam bo‘lmasligi kerak: Rmin = cτimp/2 = 3·10⁸ · 10⁻⁶/2 = 150 m; 300 m — impulsning fazodagi uzunligi.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*1e-6/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Priyomnik 600 kHz li stansiyadan 1,5 MHz li stansiyaga qayta sozlandi, induktivlik o‘zgarmadi. Kondensator sig‘imi qanday o‘zgardi?",
+   "A": "2,5 marta ortdi",
+   "B": "6,25 marta ortdi",
+   "C": "6,25 marta kamaydi",
+   "D": "2,5 marta kamaydi",
+   "kalit": "C",
+   "izoh": "C ∼ 1/ν², shuning uchun C1/C2 = (1,5/0,6)² = 6,25 — sig‘im 6,25 marta kamaydi. 2,5 — kvadratga ko‘tarishni unutish.",
+   "manba_bet": "655",
+   "tekshiruv": "(1.5/0.6)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Priyomnik konturining induktivligi 0,2 mH, kondensator sig‘imi 50 pF dan 450 pF gacha o‘zgaradi. Priyomnik qaysi diapazonni qabul qiladi?",
+   "A": "Qisqa to‘lqinlarni (≈ 19 – 57 m)",
+   "B": "O‘rta to‘lqinlarni (≈ 188 – 565 m)",
+   "C": "Uzun to‘lqinlarni (≈ 1,9 – 5,7 km)",
+   "D": "Ultraqisqa to‘lqinlarni (≈ 1,9 – 5,7 m)",
+   "kalit": "B",
+   "izoh": "λ = 2πc√(LC): √(0,2·10⁻³ · 50·10⁻¹²) = 10⁻⁷ s, λmin ≈ 188 m; C 9 marta katta bo‘lganda λmax ≈ 565 m — o‘rta to‘lqinlar (1 km – 100 m).",
+   "manba_bet": "656",
+   "tekshiruv": "2*pi*3e8*sqrt(0.2e-3*50e-12)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Amplitudasi modulatsiyalangan tok amplitudasi 5 mA dan 15 mA gacha o‘zgaradi. i = I0(1 + m cos 2πνt t) sin 2πνe t ifodadagi m qancha?",
+   "A": "0,33",
+   "B": "1",
+   "C": "3",
+   "D": "0,5",
+   "kalit": "D",
+   "izoh": "I0(1 + m) = 15, I0(1 − m) = 5 dan I0 = 10 mA va m = 0,5; 0,33 — min/max nisbatini m deb olish.",
+   "manba_bet": "656",
+   "tekshiruv": "(15-5)/(15+5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Priyomnikda detektordan keyin ulangan kondensator va telefon (qarshilik) qanday vazifani bajaradi?",
+   "A": "Yuqori chastotali tok kondensatordan, tovush chastotali tok telefondan o‘tadi",
+   "B": "Tovush chastotali tok kondensatordan, yuqori chastotali tok telefondan o‘tadi",
+   "C": "Kondensator tokni bir tomonga o‘tkazadi, telefon konturni sozlaydi",
+   "D": "Ikkalasi eltuvchi tebranishni kuchaytiradi",
+   "kalit": "A",
+   "izoh": "Detektordan keyin kondensator yuqori chastotali tokni o‘tkazib yuboradi, tovush chastotali tok esa telefon orqali o‘tib, tovush hosil qiladi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radar 240 km uzoqlikdagi nishonni kuzatadi. Bir qiymatli o‘lchash uchun radar 1 s da ko‘pi bilan nechta impuls yuborishi mumkin?",
+   "A": "625 ta",
+   "B": "312 ta",
+   "C": "1 600 ta",
+   "D": "1 250 ta",
+   "kalit": "A",
+   "izoh": "Ti ≥ 2R/c = 1,6 ms, N ≤ 1/Ti = 625; 1 250 — Ti = R/c deb olish xatosi.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/(2*240e3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Venera tomon yuborilgan radiosignal 4 min 40 s dan keyin qaytib keldi. Yerdan Veneragacha masofa qancha?",
+   "A": "6·10⁶ km",
+   "B": "4,2·10⁷ km",
+   "C": "4,2·10⁴ km",
+   "D": "8,4·10⁷ km",
+   "kalit": "B",
+   "izoh": "τ = 280 s, R = cτ/2 = 3·10⁸ · 280/2 = 4,2·10¹⁰ m = 4,2·10⁷ km; 8,4·10⁷ km — 2 ga bo‘lmaslik, 6·10⁶ km — faqat 40 s ni hisobga olish.",
+   "manba_bet": "658",
+   "tekshiruv": "3e8*280/2/1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Televizor konturining induktivligi 0,1 mkH. 1,5 m li teleko‘rsatuv kanalini qabul qilish uchun sig‘im qancha bo‘lishi kerak?",
+   "A": "≈ 0,63 pF",
+   "B": "≈ 63 pF",
+   "C": "≈ 4,2 pF",
+   "D": "≈ 6,3 pF",
+   "kalit": "D",
+   "izoh": "C = λ²/(4π²c²L) = 2,25/(3,55·10¹⁸ · 10⁻⁷) ≈ 6,3·10⁻¹² F; 4,2 pF — λ ni kvadratga ko‘tarmaslik xatosi.",
+   "manba_bet": "656",
+   "tekshiruv": "1.5**2/(4*pi**2*9e16*0.1e-6)*1e12"
+  },
+  {
+   "daraja": 4,
+   "tur": "Xronologiya",
+   "savol": "Radiopriyomnikda energiya qanday ketma-ketlikda aylanadi?",
+   "A": "Tovush → tovush chastotali tok → yuqori chastotali tok → elektromagnit to‘lqin",
+   "B": "Yuqori chastotali tok → elektromagnit to‘lqin → tovush → tovush chastotali tok",
+   "C": "Elektromagnit to‘lqin → tovush chastotali tok → yuqori chastotali tok → tovush",
+   "D": "Elektromagnit to‘lqin → yuqori chastotali tok → tovush chastotali tok → tovush",
+   "kalit": "D",
+   "izoh": "Antennada to‘lqin yuqori chastotali tok hosil qiladi, detektor undan tovush chastotali tokni ajratadi, radiokarnay esa uni tovushga aylantiradi. Teskari tartib — uzatkichda.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Toshkent teleminorasi signali 100 km, Ostankino minorasiniki 130 km gacha yetadi. Ostankino qamrab oladigan doira yuzasi Toshkentnikidan necha marta katta?",
+   "A": "2,6 marta",
+   "B": "1,69 marta",
+   "C": "1,3 marta",
+   "D": "1,44 marta",
+   "kalit": "B",
+   "izoh": "S ∼ R², demak (130/100)² = 1,69; 1,3 — radiuslar nisbati, 1,44 — minora balandliklari nisbati (540/375).",
+   "manba_bet": "656",
+   "tekshiruv": "(130/100)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Toshkentdan Moskvaga telefon qo‘ng‘irog‘i 36 000 km balandlikdagi yo‘ldosh orqali uzatiladi. Savol aytilgach, javobni eshitish uchun kamida qancha vaqt o‘tadi?",
+   "A": "0,24 s",
+   "B": "0,12 s",
+   "C": "0,48 s",
+   "D": "0,96 s",
+   "kalit": "C",
+   "izoh": "Bir tomonga signal Yer–yo‘ldosh–Yer: 7,2·10⁷ m, 0,24 s; javob ham shuncha qaytadi — jami 0,48 s. 0,24 s — faqat bir tomon.",
+   "manba_bet": "655",
+   "tekshiruv": "4*3.6e7/3e8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki radiostansiya orasidagi masofa 800 km. Signal 300 km balandlikdagi ionosferadan bir marta qaytib boradi. Signal qancha vaqtda yetib boradi?",
+   "A": "≈ 4,7 ms",
+   "B": "≈ 3,3 ms",
+   "C": "≈ 6,7 ms",
+   "D": "≈ 2,7 ms",
+   "kalit": "B",
+   "izoh": "Yo‘l — ikki gipotenuza: 2√(400² + 300²) = 1 000 km, t = 10⁶/(3·10⁸) ≈ 3,3 ms; 2,7 ms — to‘g‘ri chiziq bo‘ylab 800 km.",
+   "manba_bet": "656",
+   "tekshiruv": "2*sqrt(400e3**2+300e3**2)/3e8*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Amplitudasi modulatsiyalangan tok i = 2(1 + 0,4 cos 2π·500 t) sin 2π·10⁶ t (A). Tok amplitudasining eng katta qiymati qancha?",
+   "A": "2 A",
+   "B": "1,2 A",
+   "C": "2,4 A",
+   "D": "2,8 A",
+   "kalit": "D",
+   "izoh": "Amplituda I0(1 + m) = 2 · 1,4 = 2,8 A; 1,2 A — eng kichik qiymat I0(1 − m), 2 A — modulatsiyasiz amplituda.",
+   "manba_bet": "656",
+   "tekshiruv": "2*(1+0.4)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radar 36 km uzoqlikda kuchli yomg‘irli bulutni aniqladi. Bulut radarga 72 km/soat tezlik bilan yaqinlashmoqda. Bulut necha minutdan keyin radar ustida bo‘ladi?",
+   "A": "50 min",
+   "B": "1,8 min",
+   "C": "30 min",
+   "D": "18 min",
+   "kalit": "C",
+   "izoh": "v = 72 km/soat = 1,2 km/min, t = 36/1,2 = 30 min. 1,8 min — 36 ni 20 m/s ga bo‘lib, natijani minut deb olish xatosi.",
+   "manba_bet": "656",
+   "tekshiruv": "36/72*60"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda amplitudasi modulatsiyalangan tok va uning o‘rovchilari tasvirlangan. i = I0(1 + m cos 2πνt t) sin 2πνe t ifodadagi I0 va m ni toping.",
+   "A": "I0 = 5 mA, m = 0,25",
+   "B": "I0 = 8 mA, m = 0,25",
+   "C": "I0 = 5 mA, m = 0,6",
+   "D": "I0 = 8 mA, m = 0,6",
+   "kalit": "C",
+   "izoh": "O‘rovchi 8 mA dan 2 mA gacha: I0(1 + m) = 8, I0(1 − m) = 2, demak I0 = 5 mA, m = 0,6. 0,25 — min/max nisbati, 8 mA — eng katta amplituda.",
+   "manba_bet": "656",
+   "tekshiruv": "(8-2)/(8+2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t/T",
+    "y": "i, mA",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": -9,
+    "y_max": 9,
+    "qadam_x": 0.25,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.005,
+        2.4717
+       ],
+       [
+        0.01,
+        4.6988
+       ],
+       [
+        0.015,
+        6.4614
+       ],
+       [
+        0.02,
+        7.586
+       ],
+       [
+        0.025,
+        7.9631
+       ],
+       [
+        0.03,
+        7.5579
+       ],
+       [
+        0.035,
+        6.4137
+       ],
+       [
+        0.04,
+        4.6469
+       ],
+       [
+        0.045,
+        2.4353
+       ],
+       [
+        0.05,
+        0.0
+       ],
+       [
+        0.055,
+        -2.4173
+       ],
+       [
+        0.06,
+        -4.5785
+       ],
+       [
+        0.065,
+        -6.2725
+       ],
+       [
+        0.07,
+        -7.3369
+       ],
+       [
+        0.075,
+        -7.673
+       ],
+       [
+        0.08,
+        -7.2555
+       ],
+       [
+        0.085,
+        -6.1341
+       ],
+       [
+        0.09,
+        -4.4278
+       ],
+       [
+        0.095,
+        -2.3118
+       ],
+       [
+        0.1,
+        0.0
+       ],
+       [
+        0.105,
+        2.2776
+       ],
+       [
+        0.11,
+        4.2976
+       ],
+       [
+        0.115,
+        5.8656
+       ],
+       [
+        0.12,
+        6.8352
+       ],
+       [
+        0.125,
+        7.1213
+       ],
+       [
+        0.13,
+        6.7084
+       ],
+       [
+        0.135,
+        5.6501
+       ],
+       [
+        0.14,
+        4.0629
+       ],
+       [
+        0.145,
+        2.1133
+       ],
+       [
+        0.15,
+        0.0
+       ],
+       [
+        0.155,
+        -2.0662
+       ],
+       [
+        0.16,
+        -3.8838
+       ],
+       [
+        0.165,
+        -5.2806
+       ],
+       [
+        0.17,
+        -6.1298
+       ],
+       [
+        0.175,
+        -6.362
+       ],
+       [
+        0.18,
+        -5.9701
+       ],
+       [
+        0.185,
+        -5.009
+       ],
+       [
+        0.19,
+        -3.5881
+       ],
+       [
+        0.195,
+        -1.8591
+       ],
+       [
+        0.2,
+        0.0
+       ],
+       [
+        0.205,
+        1.8037
+       ],
+       [
+        0.21,
+        3.3775
+       ],
+       [
+        0.215,
+        4.5745
+       ],
+       [
+        0.22,
+        5.2899
+       ],
+       [
+        0.225,
+        5.4693
+       ],
+       [
+        0.23,
+        5.1129
+       ],
+       [
+        0.235,
+        4.2735
+       ],
+       [
+        0.24,
+        3.0496
+       ],
+       [
+        0.245,
+        1.5742
+       ],
+       [
+        0.25,
+        0.0
+       ],
+       [
+        0.255,
+        -1.516
+       ],
+       [
+        0.26,
+        -2.8282
+       ],
+       [
+        0.265,
+        -3.8167
+       ],
+       [
+        0.27,
+        -4.3977
+       ],
+       [
+        0.275,
+        -4.5307
+       ],
+       [
+        0.28,
+        -4.2207
+       ],
+       [
+        0.285,
+        -3.5156
+       ],
+       [
+        0.29,
+        -2.5004
+       ],
+       [
+        0.295,
+        -1.2864
+       ],
+       [
+        0.3,
+        0.0
+       ],
+       [
+        0.305,
+        1.2311
+       ],
+       [
+        0.31,
+        2.2898
+       ],
+       [
+        0.315,
+        3.0812
+       ],
+       [
+        0.32,
+        3.5405
+       ],
+       [
+        0.325,
+        3.638
+       ],
+       [
+        0.33,
+        3.3808
+       ],
+       [
+        0.335,
+        2.8096
+       ],
+       [
+        0.34,
+        1.9941
+       ],
+       [
+        0.345,
+        1.024
+       ],
+       [
+        0.35,
+        0.0
+       ],
+       [
+        0.355,
+        -0.9769
+       ],
+       [
+        0.36,
+        -1.8149
+       ],
+       [
+        0.365,
+        -2.44
+       ],
+       [
+        0.37,
+        -2.8022
+       ],
+       [
+        0.375,
+        -2.8787
+       ],
+       [
+        0.38,
+        -2.6754
+       ],
+       [
+        0.385,
+        -2.2245
+       ],
+       [
+        0.39,
+        -1.5802
+       ],
+       [
+        0.395,
+        -0.8126
+       ],
+       [
+        0.4,
+        0.0
+       ],
+       [
+        0.405,
+        0.7783
+       ],
+       [
+        0.41,
+        1.4501
+       ],
+       [
+        0.415,
+        1.956
+       ],
+       [
+        0.42,
+        2.255
+       ],
+       [
+        0.425,
+        2.327
+       ],
+       [
+        0.43,
+        2.1737
+       ],
+       [
+        0.435,
+        1.8176
+       ],
+       [
+        0.44,
+        1.2994
+       ],
+       [
+        0.445,
+        0.6728
+       ],
+       [
+        0.45,
+        0.0
+       ],
+       [
+        0.455,
+        -0.6548
+       ],
+       [
+        0.46,
+        -1.231
+       ],
+       [
+        0.465,
+        -1.6765
+       ],
+       [
+        0.47,
+        -1.9527
+       ],
+       [
+        0.475,
+        -2.0369
+       ],
+       [
+        0.48,
+        -1.9246
+       ],
+       [
+        0.485,
+        -1.6288
+       ],
+       [
+        0.49,
+        -1.1791
+       ],
+       [
+        0.495,
+        -0.6185
+       ],
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.505,
+        0.6185
+       ],
+       [
+        0.51,
+        1.1791
+       ],
+       [
+        0.515,
+        1.6288
+       ],
+       [
+        0.52,
+        1.9246
+       ],
+       [
+        0.525,
+        2.0369
+       ],
+       [
+        0.53,
+        1.9527
+       ],
+       [
+        0.535,
+        1.6765
+       ],
+       [
+        0.54,
+        1.231
+       ],
+       [
+        0.545,
+        0.6548
+       ],
+       [
+        0.55,
+        0.0
+       ],
+       [
+        0.555,
+        -0.6728
+       ],
+       [
+        0.56,
+        -1.2994
+       ],
+       [
+        0.565,
+        -1.8176
+       ],
+       [
+        0.57,
+        -2.1737
+       ],
+       [
+        0.575,
+        -2.327
+       ],
+       [
+        0.58,
+        -2.255
+       ],
+       [
+        0.585,
+        -1.956
+       ],
+       [
+        0.59,
+        -1.4501
+       ],
+       [
+        0.595,
+        -0.7783
+       ],
+       [
+        0.6,
+        0.0
+       ],
+       [
+        0.605,
+        0.8126
+       ],
+       [
+        0.61,
+        1.5802
+       ],
+       [
+        0.615,
+        2.2245
+       ],
+       [
+        0.62,
+        2.6754
+       ],
+       [
+        0.625,
+        2.8787
+       ],
+       [
+        0.63,
+        2.8022
+       ],
+       [
+        0.635,
+        2.44
+       ],
+       [
+        0.64,
+        1.8149
+       ],
+       [
+        0.645,
+        0.9769
+       ],
+       [
+        0.65,
+        0.0
+       ],
+       [
+        0.655,
+        -1.024
+       ],
+       [
+        0.66,
+        -1.9941
+       ],
+       [
+        0.665,
+        -2.8096
+       ],
+       [
+        0.67,
+        -3.3808
+       ],
+       [
+        0.675,
+        -3.638
+       ],
+       [
+        0.68,
+        -3.5405
+       ],
+       [
+        0.685,
+        -3.0812
+       ],
+       [
+        0.69,
+        -2.2898
+       ],
+       [
+        0.695,
+        -1.2311
+       ],
+       [
+        0.7,
+        0.0
+       ],
+       [
+        0.705,
+        1.2864
+       ],
+       [
+        0.71,
+        2.5004
+       ],
+       [
+        0.715,
+        3.5156
+       ],
+       [
+        0.72,
+        4.2207
+       ],
+       [
+        0.725,
+        4.5307
+       ],
+       [
+        0.73,
+        4.3977
+       ],
+       [
+        0.735,
+        3.8167
+       ],
+       [
+        0.74,
+        2.8282
+       ],
+       [
+        0.745,
+        1.516
+       ],
+       [
+        0.75,
+        0.0
+       ],
+       [
+        0.755,
+        -1.5742
+       ],
+       [
+        0.76,
+        -3.0496
+       ],
+       [
+        0.765,
+        -4.2735
+       ],
+       [
+        0.77,
+        -5.1129
+       ],
+       [
+        0.775,
+        -5.4693
+       ],
+       [
+        0.78,
+        -5.2899
+       ],
+       [
+        0.785,
+        -4.5745
+       ],
+       [
+        0.79,
+        -3.3775
+       ],
+       [
+        0.795,
+        -1.8037
+       ],
+       [
+        0.8,
+        0.0
+       ],
+       [
+        0.805,
+        1.8591
+       ],
+       [
+        0.81,
+        3.5881
+       ],
+       [
+        0.815,
+        5.009
+       ],
+       [
+        0.82,
+        5.9701
+       ],
+       [
+        0.825,
+        6.362
+       ],
+       [
+        0.83,
+        6.1298
+       ],
+       [
+        0.835,
+        5.2806
+       ],
+       [
+        0.84,
+        3.8838
+       ],
+       [
+        0.845,
+        2.0662
+       ],
+       [
+        0.85,
+        0.0
+       ],
+       [
+        0.855,
+        -2.1133
+       ],
+       [
+        0.86,
+        -4.0629
+       ],
+       [
+        0.865,
+        -5.6501
+       ],
+       [
+        0.87,
+        -6.7084
+       ],
+       [
+        0.875,
+        -7.1213
+       ],
+       [
+        0.88,
+        -6.8352
+       ],
+       [
+        0.885,
+        -5.8656
+       ],
+       [
+        0.89,
+        -4.2976
+       ],
+       [
+        0.895,
+        -2.2776
+       ],
+       [
+        0.9,
+        0.0
+       ],
+       [
+        0.905,
+        2.3118
+       ],
+       [
+        0.91,
+        4.4278
+       ],
+       [
+        0.915,
+        6.1341
+       ],
+       [
+        0.92,
+        7.2555
+       ],
+       [
+        0.925,
+        7.673
+       ],
+       [
+        0.93,
+        7.3369
+       ],
+       [
+        0.935,
+        6.2725
+       ],
+       [
+        0.94,
+        4.5785
+       ],
+       [
+        0.945,
+        2.4173
+       ],
+       [
+        0.95,
+        0.0
+       ],
+       [
+        0.955,
+        -2.4353
+       ],
+       [
+        0.96,
+        -4.6469
+       ],
+       [
+        0.965,
+        -6.4137
+       ],
+       [
+        0.97,
+        -7.5579
+       ],
+       [
+        0.975,
+        -7.9631
+       ],
+       [
+        0.98,
+        -7.586
+       ],
+       [
+        0.985,
+        -6.4614
+       ],
+       [
+        0.99,
+        -4.6988
+       ],
+       [
+        0.995,
+        -2.4717
+       ],
+       [
+        1.0,
+        0.0
+       ]
+      ],
+      "nom": "i(t)"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        8.0
+       ],
+       [
+        0.0208,
+        7.9743
+       ],
+       [
+        0.0417,
+        7.8978
+       ],
+       [
+        0.0625,
+        7.7716
+       ],
+       [
+        0.0833,
+        7.5981
+       ],
+       [
+        0.1042,
+        7.3801
+       ],
+       [
+        0.125,
+        7.1213
+       ],
+       [
+        0.1458,
+        6.8263
+       ],
+       [
+        0.1667,
+        6.5
+       ],
+       [
+        0.1875,
+        6.1481
+       ],
+       [
+        0.2083,
+        5.7765
+       ],
+       [
+        0.2292,
+        5.3916
+       ],
+       [
+        0.25,
+        5.0
+       ],
+       [
+        0.2708,
+        4.6084
+       ],
+       [
+        0.2917,
+        4.2235
+       ],
+       [
+        0.3125,
+        3.8519
+       ],
+       [
+        0.3333,
+        3.5
+       ],
+       [
+        0.3542,
+        3.1737
+       ],
+       [
+        0.375,
+        2.8787
+       ],
+       [
+        0.3958,
+        2.6199
+       ],
+       [
+        0.4167,
+        2.4019
+       ],
+       [
+        0.4375,
+        2.2284
+       ],
+       [
+        0.4583,
+        2.1022
+       ],
+       [
+        0.4792,
+        2.0257
+       ],
+       [
+        0.5,
+        2.0
+       ],
+       [
+        0.5208,
+        2.0257
+       ],
+       [
+        0.5417,
+        2.1022
+       ],
+       [
+        0.5625,
+        2.2284
+       ],
+       [
+        0.5833,
+        2.4019
+       ],
+       [
+        0.6042,
+        2.6199
+       ],
+       [
+        0.625,
+        2.8787
+       ],
+       [
+        0.6458,
+        3.1737
+       ],
+       [
+        0.6667,
+        3.5
+       ],
+       [
+        0.6875,
+        3.8519
+       ],
+       [
+        0.7083,
+        4.2235
+       ],
+       [
+        0.7292,
+        4.6084
+       ],
+       [
+        0.75,
+        5.0
+       ],
+       [
+        0.7708,
+        5.3916
+       ],
+       [
+        0.7917,
+        5.7765
+       ],
+       [
+        0.8125,
+        6.1481
+       ],
+       [
+        0.8333,
+        6.5
+       ],
+       [
+        0.8542,
+        6.8263
+       ],
+       [
+        0.875,
+        7.1213
+       ],
+       [
+        0.8958,
+        7.3801
+       ],
+       [
+        0.9167,
+        7.5981
+       ],
+       [
+        0.9375,
+        7.7716
+       ],
+       [
+        0.9583,
+        7.8978
+       ],
+       [
+        0.9792,
+        7.9743
+       ],
+       [
+        1.0,
+        8.0
+       ]
+      ],
+      "nom": "o‘rovchi"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        -8.0
+       ],
+       [
+        0.0208,
+        -7.9743
+       ],
+       [
+        0.0417,
+        -7.8978
+       ],
+       [
+        0.0625,
+        -7.7716
+       ],
+       [
+        0.0833,
+        -7.5981
+       ],
+       [
+        0.1042,
+        -7.3801
+       ],
+       [
+        0.125,
+        -7.1213
+       ],
+       [
+        0.1458,
+        -6.8263
+       ],
+       [
+        0.1667,
+        -6.5
+       ],
+       [
+        0.1875,
+        -6.1481
+       ],
+       [
+        0.2083,
+        -5.7765
+       ],
+       [
+        0.2292,
+        -5.3916
+       ],
+       [
+        0.25,
+        -5.0
+       ],
+       [
+        0.2708,
+        -4.6084
+       ],
+       [
+        0.2917,
+        -4.2235
+       ],
+       [
+        0.3125,
+        -3.8519
+       ],
+       [
+        0.3333,
+        -3.5
+       ],
+       [
+        0.3542,
+        -3.1737
+       ],
+       [
+        0.375,
+        -2.8787
+       ],
+       [
+        0.3958,
+        -2.6199
+       ],
+       [
+        0.4167,
+        -2.4019
+       ],
+       [
+        0.4375,
+        -2.2284
+       ],
+       [
+        0.4583,
+        -2.1022
+       ],
+       [
+        0.4792,
+        -2.0257
+       ],
+       [
+        0.5,
+        -2.0
+       ],
+       [
+        0.5208,
+        -2.0257
+       ],
+       [
+        0.5417,
+        -2.1022
+       ],
+       [
+        0.5625,
+        -2.2284
+       ],
+       [
+        0.5833,
+        -2.4019
+       ],
+       [
+        0.6042,
+        -2.6199
+       ],
+       [
+        0.625,
+        -2.8787
+       ],
+       [
+        0.6458,
+        -3.1737
+       ],
+       [
+        0.6667,
+        -3.5
+       ],
+       [
+        0.6875,
+        -3.8519
+       ],
+       [
+        0.7083,
+        -4.2235
+       ],
+       [
+        0.7292,
+        -4.6084
+       ],
+       [
+        0.75,
+        -5.0
+       ],
+       [
+        0.7708,
+        -5.3916
+       ],
+       [
+        0.7917,
+        -5.7765
+       ],
+       [
+        0.8125,
+        -6.1481
+       ],
+       [
+        0.8333,
+        -6.5
+       ],
+       [
+        0.8542,
+        -6.8263
+       ],
+       [
+        0.875,
+        -7.1213
+       ],
+       [
+        0.8958,
+        -7.3801
+       ],
+       [
+        0.9167,
+        -7.5981
+       ],
+       [
+        0.9375,
+        -7.7716
+       ],
+       [
+        0.9583,
+        -7.8978
+       ],
+       [
+        0.9792,
+        -7.9743
+       ],
+       [
+        1.0,
+        -8.0
+       ]
+      ],
+      "nom": "o‘rovchi"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radar 1 s da 2 000 ta impuls yuboradi. Nishon aslida 90 km uzoqlikda. Radar uni qanday masofada «ko‘radi»?",
+   "A": "75 km",
+   "B": "90 km",
+   "C": "15 km",
+   "D": "45 km",
+   "kalit": "C",
+   "izoh": "Rmax = c/(2N) = 75 km; signal 600 mks da qaytadi, bu vaqtda keyingi impuls 500 mks da ketgan — aks-sado unga nisbatan 100 mks da keladi: R = 15 km.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*(2*90e3/3e8-1/2000)/2/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radar impulslari orasidagi vaqt 1 ms. Aks-sado har impulsdan 0,4 ms keyin keladi, lekin nishon 150 km dan uzoqda ekani ma’lum (300 km dan yaqin). Nishongacha haqiqiy masofa qancha?",
+   "A": "60 km",
+   "B": "150 km",
+   "C": "360 km",
+   "D": "210 km",
+   "kalit": "D",
+   "izoh": "Aks-sado oldingi impulsga tegishli: τ = 1 + 0,4 = 1,4 ms, R = cτ/2 = 210 km; 60 km — oxirgi impulsga nisbatan hisoblash.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*1.4e-3/2/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Priyomnik 50 m li to‘lqinga sozlangan. 10 MHz li stansiyani qabul qilish uchun kondensator sig‘imini qanday o‘zgartirish kerak (L o‘zgarmaydi)?",
+   "A": "≈ 1,67 marta kamaytirish",
+   "B": "≈ 2,78 marta orttirish",
+   "C": "5 marta kamaytirish",
+   "D": "≈ 2,78 marta kamaytirish",
+   "kalit": "D",
+   "izoh": "Yangi λ = c/ν = 30 m; C ∼ λ², C1/C2 = (50/30)² ≈ 2,78 — kamaytirish kerak. 1,67 — kvadratga ko‘tarishni unutish.",
+   "manba_bet": "655",
+   "tekshiruv": "(50/(3e8/10e6))**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Radioaloqa haqidagi fikrlardan qaysilari to‘g‘ri? 1) modulatsiya uzatkichda bajariladi; 2) detektor priyomnikda tovush chastotali tebranishni ajratadi; 3) chastota modulatsiyasida amplituda o‘zgaradi; 4) tovush tebranishi antennadan to‘g‘ridan-to‘g‘ri yaxshi nurlanadi.",
+   "A": "1 va 2",
+   "B": "1, 2 va 4",
+   "C": "1 va 3",
+   "D": "2 va 4",
+   "kalit": "A",
+   "izoh": "Modulatsiya — uzatkichda, detektorlash — priyomnikda; chastota modulatsiyasida amplituda o‘zgarmaydi, tovush tebranishi esa deyarli nurlanmaydi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Samolyot radarga 720 km/soat tezlik bilan yaqinlashmoqda. Har 1 s da signalning borib-kelish vaqti τ qanchaga kamayadi?",
+   "A": "≈ 2,4 mks",
+   "B": "≈ 0,67 mks",
+   "C": "≈ 1,33 mks",
+   "D": "≈ 4,8 mks",
+   "kalit": "C",
+   "izoh": "v = 200 m/s, 1 s da R 200 m ga kamayadi; Δτ = 2ΔR/c = 400/(3·10⁸) ≈ 1,33 mks. 0,67 mks — 2 ni unutish.",
+   "manba_bet": "656",
+   "tekshiruv": "2*200/3e8*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radar 10⁻⁶ s li 100 kW quvvatli impulslarni 1 ms oraliq bilan yuboradi. Radarning o‘rtacha nurlanish quvvati qancha?",
+   "A": "100 kW",
+   "B": "100 W",
+   "C": "10 W",
+   "D": "1 kW",
+   "kalit": "B",
+   "izoh": "Bir impuls energiyasi 10⁵ · 10⁻⁶ = 0,1 J; 1 ms da bitta impuls: o‘rtacha quvvat 0,1/10⁻³ = 100 W. 100 kW — impulsdagi quvvatni o‘rtacha deb olish.",
+   "manba_bet": "656",
+   "tekshiruv": "1e5*1e-6/1e-3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Priyomnik konturining induktivligi 2 mkH, sig‘imi 10 pF dan 90 pF gacha o‘zgaradi. Priyomnik qaysi diapazonlarda ishlaydi?",
+   "A": "O‘rta va qisqa to‘lqinlarda (≈ 84 – 250 m)",
+   "B": "Faqat qisqa to‘lqinlarda (≈ 25 – 75 m)",
+   "C": "Faqat ultraqisqa to‘lqinlarda (≈ 0,8 – 2,5 m)",
+   "D": "Ultraqisqa (metrli) va qisqa to‘lqinlarda (≈ 8,4 – 25 m)",
+   "kalit": "D",
+   "izoh": "λmin = 2πc√(2·10⁻⁶ · 10⁻¹¹) ≈ 8,4 m (< 10 m — ultraqisqa, metrli), λmax = 3λmin ≈ 25 m — qisqa to‘lqinlar.",
+   "manba_bet": "656",
+   "tekshiruv": "2*pi*3e8*sqrt(2e-6*10e-12)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Priyomnikda detektor (diod) bo‘lmasa, konturdagi amplitudasi modulatsiyalangan tok to‘g‘ridan-to‘g‘ri telefonga berilsa, nima eshitiladi?",
+   "A": "Hech narsa — har davrda tokning o‘rtacha qiymati nolga teng",
+   "B": "Eltuvchi chastotadagi baland ovoz",
+   "C": "Tovush, faqat chastotasi ikki marta yuqoriroq",
+   "D": "Tovush, faqat ovozi pastroq",
+   "kalit": "A",
+   "izoh": "Modulatsiyalangan tok har davrda yo‘nalishini o‘zgartiradi, o‘rtachasi nol; telefon membranasi yuqori chastotaga ulgurmaydi. Diod tokni bir tomonga o‘tkazib, o‘rovchini ajratadi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chastota modulatsiyasida ν = 100·10⁶ + 5·10⁴ sin(2π·2·10³ t) (Hz). t = 0,125 ms paytda oniy chastota qancha?",
+   "A": "100 MHz",
+   "B": "100,025 MHz",
+   "C": "100,05 MHz",
+   "D": "99,95 MHz",
+   "kalit": "C",
+   "izoh": "2π · 2·10³ · 1,25·10⁻⁴ = π/2, sin(π/2) = 1: ν = 100 MHz + 50 kHz = 100,05 MHz. 99,95 MHz — sinusni −1 deb olish.",
+   "manba_bet": "656",
+   "tekshiruv": "(100e6+5e4*sin(2*pi*2e3*0.125e-3))/1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Oygacha masofani (3,84·10⁸ m) radar bilan bir qiymatli o‘lchash uchun impulslar orasidagi vaqt kamida qancha bo‘lishi kerak?",
+   "A": "1,28 s",
+   "B": "2,56 s",
+   "C": "5,12 s",
+   "D": "0,39 s",
+   "kalit": "B",
+   "izoh": "Ti ≥ 2R/c = 7,68·10⁸/(3·10⁸) = 2,56 s; 1,28 s — signal faqat borish vaqti, 0,39 — 1 s dagi impulslar soni.",
+   "manba_bet": "656",
+   "tekshiruv": "2*3.84e8/3e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Radioto‘lqinlar tarqalishi haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Televideniye ultraqisqa to‘lqinlarda uzatiladi",
+   "B": "Ultraqisqa to‘lqinlar Yer sirtida yutiladi",
+   "C": "Uzun to‘lqinlar Yer sirti va ionosferadan qaytib, ufqdan nariga yetadi",
+   "D": "Ultraqisqa to‘lqinlar ionosferadan qaytib, ufqdan nariga yetadi",
+   "kalit": "D",
+   "izoh": "Ultraqisqa to‘lqinlar ionosferadan o‘tib ketadi va faqat ko‘rinish chegarasida ishlaydi; qolgan fikrlar to‘g‘ri.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radar vaqtni ±0,1 mks aniqlik bilan o‘lchaydi. Nishongacha masofani qanday aniqlik bilan aniqlash mumkin?",
+   "A": "±30 m",
+   "B": "±150 m",
+   "C": "±7,5 m",
+   "D": "±15 m",
+   "kalit": "D",
+   "izoh": "ΔR = cΔτ/2 = 3·10⁸ · 10⁻⁷/2 = 15 m; 30 m — 2 ga bo‘lishni unutish.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8*0.1e-6/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzatkich antennasida amplitudasi modulatsiyalangan tok: I0 = 5 A, m = 0,6. Tok amplitudasi eng katta va eng kichik bo‘lgan paytlardagi nurlanish quvvatlari nisbati qancha (P ∼ I²)?",
+   "A": "2,56",
+   "B": "16",
+   "C": "4",
+   "D": "8",
+   "kalit": "B",
+   "izoh": "Imax = 5 · 1,6 = 8 A, Imin = 5 · 0,4 = 2 A; quvvat I² ga proporsional: (8/2)² = 16. 4 — amplitudalar nisbati.",
+   "manba_bet": "656",
+   "tekshiruv": "(1.6/0.4)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chastota modulatsiyasida eltuvchi chastota ν0 = 10νt, chastota og‘ishi Δν = 5νt. Oniy chastotaning eng katta qiymati eng kichigidan necha marta katta?",
+   "A": "3 marta",
+   "B": "2 marta",
+   "C": "5 marta",
+   "D": "1,5 marta",
+   "kalit": "A",
+   "izoh": "νmax = 15νt, νmin = 5νt, nisbat 3; 1,5 — eng kattasini ν0 ga nisbatlash, 2 — eng kichigini ν0 ga nisbatlash.",
+   "manba_bet": "656",
+   "tekshiruv": "15/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch radarning 1 s dagi impulslar soni berilgan. 200 km uzoqlikdagi nishongacha masofani qaysi radar(lar) bir qiymatli o‘lchay oladi?",
+   "A": "Uchala radar",
+   "B": "Faqat 1-radar",
+   "C": "Faqat 3-radar",
+   "D": "1 va 2-radarlar",
+   "kalit": "B",
+   "izoh": "Rmax = c/(2N): 300 km, 150 km, 60 km. Faqat 1-radarning Rmax qiymati 200 km dan katta; «Faqat 3-radar» — N kattaligini afzallik deb o‘ylash.",
+   "manba_bet": "656",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Radar",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "N, 1/s",
+      "500",
+      "1000",
+      "2500"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radar 10 sm li to‘lqinda ishlaydi va impuls davomiyligi 10⁻⁶ s. Bitta impulsda nechta tebranish bo‘ladi?",
+   "A": "30 000",
+   "B": "1 000",
+   "C": "3 000",
+   "D": "300",
+   "kalit": "C",
+   "izoh": "ν = c/λ = 3·10⁹ Hz, N = ντ = 3·10⁹ · 10⁻⁶ = 3 000; 300 — impulsning fazodagi uzunligi (m) bilan adashtirish.",
+   "manba_bet": "656",
+   "tekshiruv": "3e8/0.1*1e-6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun eltuvchi chastota tovush chastotasidan ko‘p marta katta olinadi?",
+   "A": "O‘rovchi tovush shaklini aniq takrorlashi va signal nurlanishi uchun",
+   "B": "Tovushni tezroq uzatish uchun",
+   "C": "Radioto‘lqin ionosferadan o‘tib ketmasligi uchun",
+   "D": "Detektorni ishlatmaslik uchun",
+   "kalit": "A",
+   "izoh": "Eltuvchi chastota tovushnikidan ming-million marta katta: tovushning bir davrida ko‘p tebranish bo‘lgani uchun o‘rovchi tovush shaklini takrorlaydi va yuqori chastotali to‘lqin yaxshi nurlanadi.",
+   "manba_bet": "656",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,5 mH bo‘lgan priyomnik o‘rta to‘lqinlarni (100 m – 1 km) to‘liq qabul qilishi uchun kondensatorning eng katta sig‘imi qancha bo‘lishi kerak?",
+   "A": "≈ 56 pF",
+   "B": "≈ 563 pF",
+   "C": "≈ 1 126 pF",
+   "D": "≈ 5,6 pF",
+   "kalit": "B",
+   "izoh": "C = λ²/(4π²c²L) = 10⁶/(3,55·10¹⁸ · 5·10⁻⁴) ≈ 5,63·10⁻¹⁰ F; 5,6 pF — eng kichik sig‘im (100 m uchun).",
+   "manba_bet": "655",
+   "tekshiruv": "1000**2/(4*pi**2*9e16*0.5e-3)*1e12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzatkich 1 MHz li eltuvchini 1 kHz li tovush bilan modulatsiyalaydi. Induktivligi 0,25 mH bo‘lgan priyomnik konturining sig‘imi qancha bo‘lsa, signal qabul qilinadi?",
+   "A": "≈ 101 pF",
+   "B": "≈ 0,1 pF",
+   "C": "≈ 101 mkF",
+   "D": "≈ 50,5 pF",
+   "kalit": "A",
+   "izoh": "Kontur eltuvchi chastotaga sozlanadi: C = 1/(4π²ν²L) = 1/(39,5·10¹² · 2,5·10⁻⁴) ≈ 1,01·10⁻¹⁰ F. 101 mkF — tovush chastotasiga sozlash xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "1/(4*pi**2*1e12*0.25e-3)*1e12"
+  }
+ ]
+}

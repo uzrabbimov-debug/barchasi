@@ -1,0 +1,1621 @@
+{
+ "mavzu_id": 685,
+ "mavzu_kodi": "fzi_007",
+ "mavzu": "Tekis o‘zgaruvchan harakatda ko‘chish",
+ "bolim": "KINEMATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 1.5–1.6-mavzular",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Boshlang‘ich tezligi v₀ va tezlanishi a bo‘lgan jismning t vaqtdagi ko‘chishi qaysi formula bilan topiladi?",
+   "A": "s = v₀t + at",
+   "B": "s = v₀t + at²",
+   "C": "s = v₀ + at",
+   "D": "s = v₀t + at²/2",
+   "kalit": "D",
+   "izoh": "Tekis o‘zgaruvchan harakatda s = v₀t + at²/2. v₀ + at — oniy tezlik formulasi, at² da esa 2 ga bo‘lish unutilgan.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "x = x₀ + v₀t + at²/2 harakat tenglamasida x₀ nimani bildiradi?",
+   "A": "Jismning t paytdagi koordinatasini",
+   "B": "Jismning boshlang‘ich koordinatasini",
+   "C": "Jism t vaqtda bosgan yo‘lni",
+   "D": "Jismning boshlang‘ich tezligini",
+   "kalit": "B",
+   "izoh": "Harakat tenglamasi istalgan paytdagi koordinatani beradi, x₀ esa t = 0 paytdagi (boshlang‘ich) koordinata.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tinch holatdan boshlangan tekis tezlanuvchan harakatda ko‘chish qanday topiladi?",
+   "A": "s = a/(2t²)",
+   "B": "s = at²",
+   "C": "s = at²/2",
+   "D": "s = at",
+   "kalit": "C",
+   "izoh": "v₀ = 0 bo‘lsa, s = v₀t + at²/2 formulasi s = at²/2 ko‘rinishini oladi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis o‘zgaruvchan harakatda v(t) grafigi bilan vaqt o‘qi orasidagi shaklning yuzasi son jihatdan nimaga teng?",
+   "A": "Boshlang‘ich koordinataga",
+   "B": "Oxirgi tezlikka",
+   "C": "Tezlanishga",
+   "D": "O‘tilgan yo‘lga (ko‘chishga)",
+   "kalit": "D",
+   "izoh": "v(t) grafigi ostidagi yuza o‘tilgan yo‘lni beradi, grafikning qiyaligi esa tezlanishni.",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Boshlang‘ich tezlik noldan farqli bo‘lsa, tekis tezlanuvchan harakatning v(t) grafigi ostidagi shakl qanday bo‘ladi?",
+   "A": "Uchburchak",
+   "B": "Parabola segmenti",
+   "C": "Trapetsiya",
+   "D": "To‘g‘ri to‘rtburchak",
+   "kalit": "C",
+   "izoh": "v₀ ≠ 0 da grafik ostidagi shakl trapetsiya — to‘g‘ri to‘rtburchak (v₀t) va uchburchak (at²/2) yig‘indisi. v₀ = 0 da u uchburchak bo‘ladi.",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis o‘zgaruvchan harakatda koordinataning vaqtga bog‘liqlik grafigi x(t) qanday chiziq bo‘ladi?",
+   "A": "Vaqt o‘qiga parallel to‘g‘ri chiziq",
+   "B": "Giperbola",
+   "C": "Og‘ma to‘g‘ri chiziq",
+   "D": "Parabola",
+   "kalit": "D",
+   "izoh": "Harakat tenglamasi vaqtga nisbatan kvadrat tenglama, shuning uchun x(t) — parabola. Og‘ma to‘g‘ri chiziq — v(t) grafigi.",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Boshlang‘ich va oxirgi tezliklar hamda vaqt ma’lum bo‘lsa, ko‘chish qaysi formula bilan topiladi?",
+   "A": "s = (v − v₀)t/2",
+   "B": "s = (v₀ + v)t",
+   "C": "s = (v₀ + v)t/2",
+   "D": "s = (v₀ + v)/(2t)",
+   "kalit": "C",
+   "izoh": "Tekis o‘zgaruvchan harakatda o‘rtacha tezlik (v₀ + v)/2, ko‘chish esa o‘rtacha tezlikning vaqtga ko‘paytmasi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vaqt berilmagan masalada ko‘chish qaysi formula bilan topiladi?",
+   "A": "s = (v² − v₀²)/(2a) — tezliklar kvadratlarining ayirmasi",
+   "B": "s = 2a/(v² − v₀²) — teskari nisbat",
+   "C": "s = (v − v₀)/(2a) — tezliklarning ayirmasi",
+   "D": "s = (v² + v₀²)/(2a) — tezliklar kvadratlarining yig‘indisi",
+   "kalit": "A",
+   "izoh": "Vaqtsiz formula v² − v₀² = 2as dan s = (v² − v₀²)/(2a).",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tezlanish grafigi a(t) ostidagi yuza qaysi kattalikka teng?",
+   "A": "Boshlang‘ich tezlikka",
+   "B": "Tezlik o‘zgarishiga",
+   "C": "O‘tilgan yo‘lga",
+   "D": "Koordinataga",
+   "kalit": "B",
+   "izoh": "Δv = at — a(t) grafigi ostidagi yuza tezlik o‘zgarishini beradi. Yo‘l esa v(t) grafigi ostidagi yuzadan topiladi.",
+   "manba_bet": "33",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tezlanish koordinatadan vaqt bo‘yicha olingan qanday hosila?",
+   "A": "Uchinchi tartibli hosila",
+   "B": "Birinchi tartibli hosila",
+   "C": "Ikkinchi tartibli hosila",
+   "D": "Tezlanish koordinatadan olingan hosila emas",
+   "kalit": "C",
+   "izoh": "Tezlik koordinatadan birinchi, tezlanish esa ikkinchi tartibli hosila: a = v̇ = ẍ.",
+   "manba_bet": "33",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis o‘zgaruvchan harakatda x(t) grafigi parabola bo‘lsa, jismning trayektoriyasi qanday?",
+   "A": "Siniq chiziq",
+   "B": "To‘g‘ri chiziq",
+   "C": "Parabola",
+   "D": "Aylana yoyi",
+   "kalit": "B",
+   "izoh": "Parabola faqat koordinataning vaqtga bog‘liqligini ko‘rsatadi; to‘g‘ri chiziqli harakatda jism to‘g‘ri chiziq bo‘ylab yuradi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis sekinlanuvchan harakatda x(t) grafigi to‘xtash paytiga yaqinlashganda qanday o‘zgaradi?",
+   "A": "Yotiqlashib, to‘xtash paytida gorizontal bo‘lib qoladi",
+   "B": "To‘g‘ri chiziqqa aylanadi",
+   "C": "Vertikal chiziqqa aylanadi",
+   "D": "Tobora tiklashib boradi",
+   "kalit": "A",
+   "izoh": "Tezlik kamaygan sari x(t) grafigining tikligi ham kamayadi; v = 0 bo‘lganda grafikka urinma gorizontal bo‘ladi.",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis tezlanuvchan harakatda x(t) grafigining tikligi vaqt o‘tishi bilan qanday o‘zgaradi?",
+   "A": "Ortadi — grafik tobora tiklashadi",
+   "B": "Kamayadi — grafik yotiqlashadi",
+   "C": "Avval ortib, keyin kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "x(t) grafigi qanchalik tik bo‘lsa, tezlik shuncha katta; tezlanuvchan harakatda tezlik ortgani uchun grafik tiklashib boradi.",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "v(t) grafigida vertikal o‘q m/s da, gorizontal o‘q s da bo‘lsa, grafik ostidagi yuza qanday birlikda chiqadi?",
+   "A": "m²/s",
+   "B": "m/s²",
+   "C": "m/s",
+   "D": "m",
+   "kalit": "D",
+   "izoh": "1 (m/s) × 1 s = 1 m — yuza yo‘l birligida chiqadi.",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatda n ta teng vaqt oralig‘ida o‘tilgan umumiy yo‘l nimaga proporsional?",
+   "A": "n ning kvadrat ildiziga",
+   "B": "n² ga",
+   "C": "(2n − 1) ga",
+   "D": "n ga",
+   "kalit": "B",
+   "izoh": "s = at²/2, shuning uchun umumiy yo‘l vaqt kvadratiga, ya’ni n² ga proporsional. (2n − 1) — n-oraliqning o‘zidagi yo‘lga mos.",
+   "manba_bet": "27",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ox o‘qi bo‘ylab tekis sekinlanuvchan harakatlanayotgan jismning harakat tenglamasi qanday yoziladi (v₀ > 0)?",
+   "A": "x = x₀ − |a|t (tekis harakat ko‘rinishida)",
+   "B": "x = x₀ + v₀t + |a|t²/2 (oxirgi had plyus bilan)",
+   "C": "x = x₀ + v₀t − |a|t²/2 (oxirgi had minus bilan)",
+   "D": "x = x₀ − v₀t + |a|t²/2 (ishoralar almashgan)",
+   "kalit": "C",
+   "izoh": "Sekinlanuvchan harakatda tezlanish proyeksiyasi manfiy, shuning uchun oxirgi had minus ishora bilan olinadi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Xalqaro birliklar tizimida ko‘chish qanday birlikda o‘lchanadi?",
+   "A": "Metrda",
+   "B": "Sekundda",
+   "C": "m/s da",
+   "D": "m/s² da",
+   "kalit": "A",
+   "izoh": "Ko‘chish — uzunlik o‘lchamli vektor kattalik, uning birligi metr.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Avtomobilning tormozlanish yo‘li sekinlanuvchan harakatning v(t) grafigida qaysi shaklning yuzasiga teng?",
+   "A": "Uchburchakning",
+   "B": "To‘g‘ri to‘rtburchakning",
+   "C": "Trapetsiyaning",
+   "D": "Doiraning",
+   "kalit": "A",
+   "izoh": "Tormozlanishda tezlik v₀ dan 0 gacha tekis kamayadi — grafik ostidagi shakl uchburchak: s = v₀t/2.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki jismning uchrashish joyi va vaqti qanday aniqlanadi?",
+   "A": "Yo‘llarni qo‘shib, umumiy vaqtga bo‘lib",
+   "B": "v(t) grafiklarining kesishish nuqtasidan",
+   "C": "Tezlanishlarni tenglashtirib",
+   "D": "x(t) tenglamalari sistemasini yechib — grafiklarning kesishish nuqtasidan",
+   "kalit": "D",
+   "izoh": "Uchrashuvda jismlarning koordinatalari teng: x₁(t) = x₂(t). v(t) grafiklarining kesishishi faqat tezliklar teng bo‘lgan paytni beradi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "s = v₀t + at²/2 formulasidagi at²/2 had v(t) grafigida qaysi shakl yuzasiga mos keladi?",
+   "A": "Butun trapetsiya yuzasiga",
+   "B": "Uchburchak yuzasiga",
+   "C": "Grafikdan yuqoridagi yuzaga",
+   "D": "To‘g‘ri to‘rtburchak yuzasiga",
+   "kalit": "B",
+   "izoh": "Trapetsiya yuzasi to‘g‘ri to‘rtburchak (v₀t) va uchburchak (at²/2) yuzalari yig‘indisidan iborat.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism tinch holatdan 3 m/s² tezlanish bilan harakatlana boshladi. 4 s da u qancha ko‘chadi?",
+   "A": "24 m",
+   "B": "48 m",
+   "C": "12 m",
+   "D": "6 m",
+   "kalit": "A",
+   "izoh": "s = at²/2 = 3 · 16/2 = 24 m. 48 m — 2 ga bo‘lishni unutish, 12 m — at natijasi.",
+   "manba_bet": "26",
+   "tekshiruv": "3*16/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Boshlang‘ich tezligi 2 m/s bo‘lgan jism 4 m/s² tezlanish bilan 3 s harakatlandi. Uning ko‘chishi qancha?",
+   "A": "42 m",
+   "B": "18 m",
+   "C": "14 m",
+   "D": "24 m",
+   "kalit": "D",
+   "izoh": "s = v₀t + at²/2 = 6 + 18 = 24 m. 42 m — at² ni 2 ga bo‘lmaslik, 18 m — v₀t ni hisobga olmaslik.",
+   "manba_bet": "26",
+   "tekshiruv": "2*3+4*9/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Jism x = 4 + 3t + t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Boshlang‘ich koordinata, boshlang‘ich tezlik va tezlanishni toping.",
+   "A": "x₀ = 0, v₀ = 4 m/s, a = 3 m/s²",
+   "B": "x₀ = 4 m, v₀ = 3 m/s, a = 2 m/s²",
+   "C": "x₀ = 4 m, v₀ = 3 m/s, a = 1 m/s²",
+   "D": "x₀ = 3 m, v₀ = 4 m/s, a = 2 m/s²",
+   "kalit": "B",
+   "izoh": "x = x₀ + v₀t + at²/2 bilan solishtirsak: x₀ = 4 m, v₀ = 3 m/s, a/2 = 1, ya’ni a = 2 m/s². 1 m/s² — t² oldidagi koeffitsiyentni tezlanish deb olish.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Jism koordinatasi x = 10 − 6t + 2t² qonun bo‘yicha o‘zgaradi (SI birliklarida). Tezlik proyeksiyasining vaqtga bog‘liqligi qanday?",
+   "A": "vₓ = −6 + 4t",
+   "B": "vₓ = 10 − 6t",
+   "C": "vₓ = 4 − 6t",
+   "D": "vₓ = −6 + 2t",
+   "kalit": "A",
+   "izoh": "x₀ = 10 m, v₀ₓ = −6 m/s, a/2 = 2, a = 4 m/s²; vₓ = −6 + 4t. −6 + 2t — t² koeffitsiyentini tezlanish deb olish xatosi.",
+   "manba_bet": "33",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tekis tezlanuvchan harakatlangan jismning tezligi 6 s ichida 4 m/s dan 10 m/s gacha oshdi. Shu vaqtda u qancha ko‘chgan?",
+   "A": "60 m",
+   "B": "84 m",
+   "C": "18 m",
+   "D": "42 m",
+   "kalit": "D",
+   "izoh": "s = (v₀ + v)t/2 = (4 + 10) · 6/2 = 42 m. 60 m — oxirgi tezlikni vaqtga ko‘paytirish, 84 m — 2 ga bo‘lmaslik.",
+   "manba_bet": "26",
+   "tekshiruv": "(4+10)/2*6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 2 m/s² tezlanish bilan harakatlanib, tezligini 3 m/s dan 7 m/s gacha oshirdi. U qancha yo‘l bosgan?",
+   "A": "10 m",
+   "B": "1 m",
+   "C": "4 m",
+   "D": "20 m",
+   "kalit": "A",
+   "izoh": "s = (v² − v₀²)/(2a) = (49 − 9)/4 = 10 m. 1 m — tezliklarni kvadratga oshirmaslik (4/4), 20 m — 2 ni unutish.",
+   "manba_bet": "26",
+   "tekshiruv": "(49-9)/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda jism tezligining vaqtga bog‘liqligi berilgan. Jism 6 s da qancha yo‘l bosgan?",
+   "A": "2 m",
+   "B": "12 m",
+   "C": "72 m",
+   "D": "36 m",
+   "kalit": "D",
+   "izoh": "Yo‘l — grafik ostidagi uchburchak yuzasi: 0,5 · 6 · 12 = 36 m. 72 m — to‘g‘ri to‘rtburchak yuzasi deb olish, 2 — qiyalik (tezlanish).",
+   "manba_bet": "32",
+   "tekshiruv": "0.5*6*12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        12
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "6 m/s tezlik bilan harakatlanayotgan jism 1 m/s² sekinlanish bilan tormozlanmoqda. Dastlabki 4 s da u qancha yo‘l bosadi?",
+   "A": "32 m",
+   "B": "24 m",
+   "C": "16 m",
+   "D": "18 m",
+   "kalit": "C",
+   "izoh": "s = v₀t − |a|t²/2 = 24 − 8 = 16 m (jism hali to‘xtamagan: to‘xtash vaqti 6 s). 32 m — sekinlanish ishorasini musbat olish.",
+   "manba_bet": "26",
+   "tekshiruv": "6*4-16/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatlangan jism birinchi sekundda 1,5 m yo‘l bosdi. Dastlabki 3 s da u qancha yo‘l bosadi?",
+   "A": "4,5 m",
+   "B": "9 m",
+   "C": "13,5 m",
+   "D": "7,5 m",
+   "kalit": "C",
+   "izoh": "Umumiy yo‘l vaqt kvadratiga proporsional: 3² · 1,5 = 13,5 m. 4,5 m — yo‘lni vaqtga proporsional deb olish, 7,5 m — uchinchi sekundning o‘zidagi yo‘l.",
+   "manba_bet": "27",
+   "tekshiruv": "1.5*9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "10 m/s tezlik bilan ketayotgan avtomobil tekis sekinlanib, 5 s da to‘xtadi. Tormozlanish yo‘li qancha?",
+   "A": "2 m",
+   "B": "25 m",
+   "C": "12,5 m",
+   "D": "50 m",
+   "kalit": "B",
+   "izoh": "s = v₀t/2 = 10 · 5/2 = 25 m. 50 m — harakatni tekis deb hisoblash, 2 — tezlanish moduli.",
+   "manba_bet": "35",
+   "tekshiruv": "10*5/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda jism tezlanishining vaqtga bog‘liqligi berilgan. Jismning boshlang‘ich tezligi 3 m/s bo‘lsa, 5 s dan keyin tezligi qancha bo‘ladi?",
+   "A": "10 m/s",
+   "B": "13 m/s",
+   "C": "25 m/s",
+   "D": "7 m/s",
+   "kalit": "B",
+   "izoh": "a(t) grafigi ostidagi yuza Δv = 2 · 5 = 10 m/s; v = 3 + 10 = 13 m/s. 10 m/s — boshlang‘ich tezlikni qo‘shmaslik, 25 — yuzani yo‘l deb olish (at²/2).",
+   "manba_bet": "33",
+   "tekshiruv": "3+2*5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "a, m/s²",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        5,
+        2
+       ]
+      ],
+      "nom": "a"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism x = 2t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). t = 3 s paytda uning koordinatasi qancha?",
+   "A": "18 m",
+   "B": "36 m",
+   "C": "6 m",
+   "D": "12 m",
+   "kalit": "A",
+   "izoh": "x = 2 · 3² = 18 m. 12 m — vaqtni kvadratga oshirmaslik, 36 m — t² koeffitsiyentini ikkilantirish.",
+   "manba_bet": "26",
+   "tekshiruv": "2*9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Jism x = 20 + 5t − t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Boshlang‘ich koordinata va tezlanish proyeksiyasi qancha?",
+   "A": "x₀ = 5 m, aₓ = −2 m/s²",
+   "B": "x₀ = 20 m, aₓ = 5 m/s²",
+   "C": "x₀ = 20 m, aₓ = −1 m/s²",
+   "D": "x₀ = 20 m, aₓ = −2 m/s²",
+   "kalit": "D",
+   "izoh": "at²/2 = −t², demak aₓ = −2 m/s²; x₀ = 20 m. −1 m/s² — t² koeffitsiyentini 2 ga ko‘paytirmaslik.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatlangan jism dastlabki 4 ta teng vaqt oralig‘ida bosgan umumiy yo‘l birinchi oraliqdagi yo‘ldan necha marta katta?",
+   "A": "4 marta",
+   "B": "16 marta",
+   "C": "8 marta",
+   "D": "7 marta",
+   "kalit": "B",
+   "izoh": "n ta oraliqdagi umumiy yo‘l n² ga proporsional: 4² = 16. 7 marta — to‘rtinchi oraliqning o‘zidagi yo‘l (2n − 1).",
+   "manba_bet": "27",
+   "tekshiruv": "4**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ikki jism tinch holatdan bir vaqtda harakatlana boshladi. Birinchisining tezlanishi ikkinchisinikidan 2 marta katta. Bir xil vaqtda ular bosgan yo‘llar qanday nisbatda?",
+   "A": "Birinchisi 4 marta ko‘p yo‘l bosadi",
+   "B": "Birinchisi 2 marta ko‘p yo‘l bosadi",
+   "C": "Birinchisi taxminan 1,4 marta ko‘p yo‘l bosadi",
+   "D": "Ikkalasi teng yo‘l bosadi",
+   "kalit": "B",
+   "izoh": "s = at²/2 — bir xil vaqtda yo‘l tezlanishga to‘g‘ri proporsional, shuning uchun 2 marta ko‘p.",
+   "manba_bet": "26",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism tinch holatdan 0,5 m/s² tezlanish bilan harakatlanmoqda. 100 m yo‘lni u qancha vaqtda bosadi?",
+   "A": "400 s",
+   "B": "200 s",
+   "C": "20 s",
+   "D": "10 s",
+   "kalit": "C",
+   "izoh": "t = √(2s/a) = √(400) = 20 s. 400 s — ildiz chiqarishni unutish, 10 s — 2 ko‘paytuvchini tashlab yuborish.",
+   "manba_bet": "26",
+   "tekshiruv": "sqrt(2*100/0.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Velosipedchi 2 m/s tezlik bilan ketayotib, 0,4 m/s² tezlanish bilan tezlana boshladi. 10 s da u qancha yo‘l bosadi?",
+   "A": "24 m",
+   "B": "60 m",
+   "C": "22 m",
+   "D": "40 m",
+   "kalit": "D",
+   "izoh": "s = v₀t + at²/2 = 20 + 20 = 40 m. 60 m — oxirgi tezlikni (6 m/s) vaqtga ko‘paytirish xatosi.",
+   "manba_bet": "26",
+   "tekshiruv": "2*10+0.4*100/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "8 m/s tezlik bilan harakatlanayotgan jism 2 m/s² sekinlanish bilan tormozlanmoqda. 3 s da u qancha yo‘l bosadi?",
+   "A": "33 m",
+   "B": "16 m",
+   "C": "15 m",
+   "D": "6 m",
+   "kalit": "C",
+   "izoh": "s = v₀t − |a|t²/2 = 24 − 9 = 15 m (jism 4 s da to‘xtaydi, 3 s < 4 s). 16 m — to‘liq tormozlanish yo‘li, 33 m — sekinlanishni tezlanish deb olish.",
+   "manba_bet": "26",
+   "tekshiruv": "8*3-2*9/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinch holatdan harakatlana boshlagan jismning koordinatasi t = 0, 1, 2 va 3 s paytlarda mos ravishda 0, 2, 8 va 18 m bo‘ldi. Jismning tezlanishi qancha?",
+   "A": "4 m/s²",
+   "B": "2 m/s²",
+   "C": "6 m/s²",
+   "D": "18 m/s²",
+   "kalit": "A",
+   "izoh": "x = at²/2 dan 2 = a · 1/2, a = 4 m/s². 2 m/s² — t² oldidagi koeffitsiyentni tezlanish deb olish.",
+   "manba_bet": "26",
+   "tekshiruv": "2*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism x = 3t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). U koordinatasi 27 m bo‘lgan nuqtaga qancha vaqtda yetadi?",
+   "A": "2 s",
+   "B": "4,5 s",
+   "C": "3 s",
+   "D": "9 s",
+   "kalit": "C",
+   "izoh": "3t² = 27, t² = 9, t = 3 s. 9 s — ildiz chiqarishni unutish.",
+   "manba_bet": "26",
+   "tekshiruv": "sqrt(27/3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism x = 6t − t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Jism to‘xtagan paytdagi koordinatasi qancha?",
+   "A": "27 m",
+   "B": "0",
+   "C": "9 m",
+   "D": "18 m",
+   "kalit": "C",
+   "izoh": "vₓ = 6 − 2t = 0 dan t = 3 s; x = 18 − 9 = 9 m. 18 m — t² hadini hisobga olmaslik, 0 — jism boshlang‘ich nuqtaga qaytadigan payt (t = 6 s).",
+   "manba_bet": "32",
+   "tekshiruv": "6*3-9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = t² va x₂ = 8 + 2t (SI birliklarida). Ular qayerda uchrashadi?",
+   "A": "x = 4 m nuqtada",
+   "B": "x = 16 m nuqtada",
+   "C": "x = 8 m nuqtada",
+   "D": "x = 12 m nuqtada",
+   "kalit": "B",
+   "izoh": "t² = 8 + 2t dan t² − 2t − 8 = 0, t = 4 s; x = 16 m. 4 — uchrashish vaqti, koordinata emas.",
+   "manba_bet": "35",
+   "tekshiruv": "16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tekis sekinlanuvchan harakatlangan jismning tezligi 4 s ichida 6 m/s dan 2 m/s gacha kamaydi. Shu vaqtda u qancha yo‘l bosgan?",
+   "A": "4 m",
+   "B": "16 m",
+   "C": "24 m",
+   "D": "8 m",
+   "kalit": "B",
+   "izoh": "s = (v₀ + v)t/2 = (6 + 2) · 4/2 = 16 m. 24 m — boshlang‘ich tezlikni butun vaqtga ko‘paytirish, 8 m — tezliklar ayirmasidan foydalanish.",
+   "manba_bet": "32",
+   "tekshiruv": "(6+2)/2*4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism x = 3t² + 2t tenglama bo‘yicha harakatlanmoqda (SI birliklarida). t = 2 s paytdagi oniy tezlik qancha?",
+   "A": "14 m/s",
+   "B": "8 m/s",
+   "C": "12 m/s",
+   "D": "16 m/s",
+   "kalit": "A",
+   "izoh": "v = ẋ = 6t + 2 = 14 m/s. 16 m — shu paytdagi koordinata, 8 m/s — koordinatani vaqtga bo‘lish (o‘rtacha tezlik).",
+   "manba_bet": "33",
+   "tekshiruv": "6*2+2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatlangan jism dastlabki 2 s da 6 m yo‘l bosdi. Dastlabki 6 s da u qancha yo‘l bosadi?",
+   "A": "30 m",
+   "B": "36 m",
+   "C": "18 m",
+   "D": "54 m",
+   "kalit": "D",
+   "izoh": "Yo‘l vaqt kvadratiga proporsional: vaqt 3 marta ortsa, yo‘l 9 marta ortadi: 6 · 9 = 54 m. 18 m — yo‘lni vaqtga proporsional deb olish.",
+   "manba_bet": "27",
+   "tekshiruv": "6*9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Jism x = 4t − t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). 0–4 s oralig‘idagi ko‘chish va yo‘l qancha?",
+   "A": "Ko‘chish 0, yo‘l 8 m",
+   "B": "Ko‘chish 0, yo‘l 0",
+   "C": "Ko‘chish 4 m, yo‘l 8 m",
+   "D": "Ko‘chish 8 m, yo‘l 8 m",
+   "kalit": "A",
+   "izoh": "Jism t = 2 s da x = 4 m nuqtada to‘xtab, t = 4 s da yana x = 0 ga qaytadi. Ko‘chish 0, yo‘l 4 + 4 = 8 m.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism x = 24t − 2t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Jismning eng katta koordinatasi qancha?",
+   "A": "144 m",
+   "B": "6 m",
+   "C": "96 m",
+   "D": "72 m",
+   "kalit": "D",
+   "izoh": "vₓ = 24 − 4t = 0 dan t = 6 s; x = 144 − 72 = 72 m. 144 m — t² hadini hisobga olmaslik, 6 — to‘xtash vaqti.",
+   "manba_bet": "32",
+   "tekshiruv": "24**2/(2*4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda tinch holatdan harakatlana boshlagan jism koordinatasining vaqtga bog‘liqligi berilgan. t = 4 s paytdagi oniy tezlik qancha?",
+   "A": "2 m/s",
+   "B": "4 m/s",
+   "C": "16 m/s",
+   "D": "8 m/s",
+   "kalit": "D",
+   "izoh": "Grafikdan x = t², ya’ni a/2 = 1, a = 2 m/s²; v = at = 8 m/s. 4 m/s — koordinatani vaqtga bo‘lish (o‘rtacha tezlik), 2 — tezlanish.",
+   "manba_bet": "32",
+   "tekshiruv": "2*4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        9
+       ],
+       [
+        4,
+        16
+       ]
+      ],
+      "nom": "x"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism tinch holatdan 2 m/s² tezlanish bilan 5 s harakatlandi, so‘ng erishgan tezligi bilan yana 5 s tekis harakatlandi. Jismning umumiy yo‘li qancha?",
+   "A": "125 m",
+   "B": "100 m",
+   "C": "50 m",
+   "D": "75 m",
+   "kalit": "D",
+   "izoh": "Birinchi qismda s₁ = 2 · 25/2 = 25 m, v = 10 m/s; ikkinchisida s₂ = 10 · 5 = 50 m; jami 75 m. 100 m — butun vaqt bo‘yi tezlanish bor deb olish.",
+   "manba_bet": "32",
+   "tekshiruv": "25+50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil 1,5 m/s² tezlanish bilan harakatlanib, tezligini 36 km/soat dan 72 km/soat gacha oshirdi. U qancha yo‘l bosgan?",
+   "A": "50 m",
+   "B": "100 m",
+   "C": "200 m",
+   "D": "300 m",
+   "kalit": "B",
+   "izoh": "v₀ = 10 m/s, v = 20 m/s; s = (400 − 100)/(2 · 1,5) = 100 m. 200 m — maxrajdagi 2 ni unutish, 300 m — tezlanishga bo‘lmaslik.",
+   "manba_bet": "29",
+   "tekshiruv": "(400-100)/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Boshlang‘ich tezligi 5 m/s bo‘lgan jism tekis tezlanuvchan harakatlanib, 5 s da 50 m ko‘chdi. Shu paytda uning tezligi qancha?",
+   "A": "20 m/s",
+   "B": "5 m/s",
+   "C": "15 m/s",
+   "D": "10 m/s",
+   "kalit": "C",
+   "izoh": "s = (v₀ + v)t/2 dan v = 2s/t − v₀ = 20 − 5 = 15 m/s. 10 m/s — o‘rtacha tezlik, 20 m/s — v₀ ni ayirmaslik.",
+   "manba_bet": "26",
+   "tekshiruv": "2*50/5-5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda jism tezligi proyeksiyasining vaqtga bog‘liqligi berilgan. Jism qaysi paytda boshlang‘ich nuqtaga qaytib keladi?",
+   "A": "t = 2 s da",
+   "B": "t = 8 s da",
+   "C": "t = 6 s da",
+   "D": "t = 4 s da",
+   "kalit": "D",
+   "izoh": "v₀ = 4 m/s, a = −2 m/s²; x = 4t − t² = 0 dan t = 4 s. 2 s da jism to‘xtaydi — bu eng uzoq nuqta, qaytish emas.",
+   "manba_bet": "32",
+   "tekshiruv": "4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "vₓ, m/s",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": -8,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        4
+       ],
+       [
+        6,
+        -8
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism x = 2 + 4t + 2t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Qaysi paytda uning koordinatasi 32 m bo‘ladi?",
+   "A": "3 s da",
+   "B": "5 s da",
+   "C": "7,5 s da",
+   "D": "15 s da",
+   "kalit": "A",
+   "izoh": "2t² + 4t − 30 = 0, t² + 2t − 15 = 0, t = 3 s (manfiy ildiz yaroqsiz). 7,5 s — 30 ni t ning koeffitsiyentiga bo‘lish xatosi.",
+   "manba_bet": "26",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun v(t) grafigi ostidagi yuza jism bosgan yo‘lga teng?",
+   "A": "Grafikning qiyaligi yo‘lni ko‘rsatgani uchun",
+   "B": "Tezlik vaqtga teskari proporsional bo‘lgani uchun",
+   "C": "Har bir kichik Δt oraliqda yuza vΔt ga, ya’ni shu oraliqdagi yo‘lga teng",
+   "D": "Yuza tezlanishning vaqtga ko‘paytmasiga teng bo‘lgani uchun",
+   "kalit": "C",
+   "izoh": "Vaqtni kichik oraliqlarga bo‘lsak, har birida tezlik deyarli o‘zgarmas va yo‘l vΔt — ensiz to‘g‘ri to‘rtburchak yuzasi; ularning yig‘indisi yuzani beradi. Qiyalik esa tezlanishni ko‘rsatadi.",
+   "manba_bet": "32",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatlangan jism birinchi 3 s da va keyingi 3 s da bosgan yo‘llar qanday nisbatda?",
+   "A": "1 : 9",
+   "B": "1 : 3",
+   "C": "1 : 4",
+   "D": "1 : 2",
+   "kalit": "B",
+   "izoh": "Ketma-ket teng vaqt oraliqlarida yo‘llar toq sonlardek nisbatda: 1 : 3. 1 : 4 — 3 s va 6 s dagi umumiy yo‘llar nisbati.",
+   "manba_bet": "27",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism x = −8 + 2t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). U qaysi paytda koordinata boshidan o‘tadi?",
+   "A": "4 s da",
+   "B": "16 s da",
+   "C": "2 s da",
+   "D": "≈ 2,8 s da",
+   "kalit": "C",
+   "izoh": "−8 + 2t² = 0, t² = 4, t = 2 s. 4 s — ildiz chiqarishni unutish, 2,8 — √8 (2 ga bo‘lmaslik).",
+   "manba_bet": "26",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil tinch holatdan tekis tezlanuvchan harakatlanib, 8 s da 64 m yo‘l bosdi. Uning tezlanishi qancha?",
+   "A": "2 m/s²",
+   "B": "4 m/s²",
+   "C": "8 m/s²",
+   "D": "1 m/s²",
+   "kalit": "A",
+   "izoh": "a = 2s/t² = 128/64 = 2 m/s². 1 m/s² — 2 ko‘paytuvchini unutish, 8 — s/t (o‘rtacha tezlik).",
+   "manba_bet": "26",
+   "tekshiruv": "2*64/64"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism x = 1 + 2t + 0,5t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). t = 4 s paytda uning koordinatasi qancha?",
+   "A": "13 m",
+   "B": "17 m",
+   "C": "25 m",
+   "D": "9 m",
+   "kalit": "B",
+   "izoh": "x = 1 + 8 + 8 = 17 m. 13 m — t² hadida 0,5 ni 0,25 deb olish (1 + 8 + 4), 25 m — 0,5t² o‘rniga t² olish.",
+   "manba_bet": "26",
+   "tekshiruv": "1+2*4+0.5*16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism tinch holatdan tekis tezlanuvchan harakatlanmoqda. Uning tezligi 3 marta ortishi uchun bosib o‘tilgan yo‘l necha marta ortishi kerak?",
+   "A": "9 marta",
+   "B": "6 marta",
+   "C": "3 marta",
+   "D": "≈ 1,7 marta",
+   "kalit": "A",
+   "izoh": "v² = 2as, ya’ni s ~ v²: tezlik 3 marta ortsa, yo‘l 9 marta ortadi. 1,7 — √3, bog‘lanishni teskari olish.",
+   "manba_bet": "26",
+   "tekshiruv": "9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism x = 3t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Ketma-ket ikkita 2 s lik oraliqda bosgan yo‘llari farqi qancha?",
+   "A": "48 m",
+   "B": "12 m",
+   "C": "24 m",
+   "D": "6 m",
+   "kalit": "C",
+   "izoh": "a = 6 m/s²; ketma-ket teng T oraliqlardagi yo‘llar farqi aT² = 6 · 4 = 24 m. 12 m — a/2 ni olish.",
+   "manba_bet": "27",
+   "tekshiruv": "6*4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tekis tezlanuvchan harakatlanayotgan jismning koordinatasi (x₀ = 0) t = 1, 2 va 3 s paytlarda mos ravishda 3, 8 va 15 m bo‘ldi. t = 3 s dagi oniy tezlik qancha?",
+   "A": "5 m/s",
+   "B": "6 m/s",
+   "C": "7 m/s",
+   "D": "8 m/s",
+   "kalit": "D",
+   "izoh": "v₀ + a/2 = 3 va 2v₀ + 2a = 8 dan v₀ = 2 m/s, a = 2 m/s²; v = 2 + 2 · 3 = 8 m/s. 5 m/s — 0–3 s dagi o‘rtacha tezlik, 7 m — uchinchi sekunddagi yo‘l.",
+   "manba_bet": "26",
+   "tekshiruv": "2+2*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir to‘g‘ri chiziq bo‘ylab harakatlanayotgan ikki jismning koordinatalari berilgan (1-jism tinch holatdan tekis tezlanuvchan, 2-jism tekis harakatlanadi). Uchrashuv paytida 1-jismning 2-jismga nisbatan tezligi qancha?",
+   "A": "0",
+   "B": "8 m/s",
+   "C": "9 m/s",
+   "D": "7 m/s",
+   "kalit": "D",
+   "izoh": "x₁ = t² dan a = 2 m/s², 4 s da v₁ = 8 m/s; v₂ = 1 m/s. Nisbiy tezlik 8 − 1 = 7 m/s. 0 — uchrashuvda koordinatalar teng, tezliklar emas.",
+   "manba_bet": "35",
+   "tekshiruv": "8-1",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "x₁, m",
+     "x₂, m"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0,
+      12
+     ],
+     [
+      2,
+      4,
+      14
+     ],
+     [
+      4,
+      16,
+      16
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "12 m/s tezlik bilan harakatlanayotgan jism o‘zgarmas 2 m/s² tezlanish bilan sekinlanib, to‘xtagach, shu tezlanish ta’sirida orqaga harakatlana boshladi. 0–8 s oralig‘idagi ko‘chish moduli qancha?",
+   "A": "32 m",
+   "B": "40 m",
+   "C": "160 m",
+   "D": "36 m",
+   "kalit": "A",
+   "izoh": "s = v₀t − |a|t²/2 = 96 − 64 = 32 m. 40 m — yo‘l (36 + 4), 36 m — to‘xtaguncha bosgan yo‘l.",
+   "manba_bet": "26",
+   "tekshiruv": "12*8-2*64/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda jism tezligining vaqtga bog‘liqligi berilgan. Butun harakatdagi o‘rtacha tezlik qancha?",
+   "A": "6 m/s",
+   "B": "≈ 4,3 m/s",
+   "C": "3 m/s",
+   "D": "4,5 m/s",
+   "kalit": "B",
+   "izoh": "Yo‘l — grafik ostidagi trapetsiya yuzasi: 6 + 24 + 9 = 39 m; vo‘rt = 39/9 ≈ 4,3 m/s. 3 m/s — tezliklarning o‘rta arifmetigi (0 va 6).",
+   "manba_bet": "32",
+   "tekshiruv": "39/9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 9,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        9,
+        0
+       ]
+      ],
+      "nom": "v"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda tinch holatdan harakatlana boshlagan jism tezlanish proyeksiyasining vaqtga bog‘liqligi berilgan. 0–7 s oralig‘ida jism qancha yo‘l bosgan?",
+   "A": "16 m",
+   "B": "2 m",
+   "C": "25 m",
+   "D": "9 m",
+   "kalit": "C",
+   "izoh": "0–3 s da v 0 dan 6 m/s gacha oshadi, s₁ = 9 m; 3–7 s da v 6 dan 2 m/s gacha kamayadi, s₂ = (6 + 2) · 4/2 = 16 m. Jami 25 m; 2 — oxirgi tezlik (a(t) yuzasi).",
+   "manba_bet": "33",
+   "tekshiruv": "9+16",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "aₓ, m/s²",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": -2,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        3,
+        2
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        3,
+        -1
+       ],
+       [
+        7,
+        -1
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri 10 m/s boshlang‘ich tezlik va 1 m/s² sekinlanish bilan, ikkinchisi tinch holatdan 1,5 m/s² tezlanish bilan. Ular boshlang‘ich nuqtadan qancha uzoqlikda uchrashadi?",
+   "A": "32 m",
+   "B": "80 m",
+   "C": "96 m",
+   "D": "48 m",
+   "kalit": "D",
+   "izoh": "10t − 0,5t² = 0,75t² dan t = 8 s (bu paytda birinchi jism hali to‘xtamagan: v₁ = 2 m/s); x = 0,75 · 64 = 48 m.",
+   "manba_bet": "35",
+   "tekshiruv": "0.75*64"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism tinch holatdan 2 m/s² tezlanish bilan 6 s harakatlandi, so‘ng tekis sekinlanib, 3 s da to‘xtadi. Jismning umumiy yo‘li qancha?",
+   "A": "36 m",
+   "B": "108 m",
+   "C": "54 m",
+   "D": "72 m",
+   "kalit": "C",
+   "izoh": "vmax = 12 m/s; v(t) grafigi ostidagi uchburchak yuzasi: s = vmax(t₁ + t₂)/2 = 12 · 9/2 = 54 m. 36 m — faqat birinchi qism yo‘li.",
+   "manba_bet": "27",
+   "tekshiruv": "12*9/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism x = 15 + 8t − t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). 0–6 s oralig‘ida u qancha yo‘l bosgan?",
+   "A": "16 m",
+   "B": "27 m",
+   "C": "20 m",
+   "D": "12 m",
+   "kalit": "C",
+   "izoh": "t = 4 s da to‘xtaydi: x(0) = 15, x(4) = 31, x(6) = 27. Yo‘l 16 + 4 = 20 m; 12 m — ko‘chish, 27 — oxirgi koordinata.",
+   "manba_bet": "32",
+   "tekshiruv": "16+4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Svetofordan tinch holatdan 2 m/s² tezlanish bilan avtomobil jo‘nagan paytda uning yonidan 15 m/s o‘zgarmas tezlikli yuk mashinasi o‘tib ketdi. Avtomobil yetib olguncha ular orasidagi eng katta masofa qancha bo‘ladi?",
+   "A": "225 m",
+   "B": "56,25 m",
+   "C": "15 m",
+   "D": "112,5 m",
+   "kalit": "B",
+   "izoh": "Masofa tezliklar tenglashganda eng katta: t = 7,5 s; d = 15 · 7,5 − 7,5² = 56,25 m. 225 m — yetib olgan paytdagi yo‘l.",
+   "manba_bet": "35",
+   "tekshiruv": "15*7.5-7.5**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun tormozlanayotgan avtomobil uchun s = v₀t − |a|t²/2 formulasini to‘xtash vaqtidan keyingi paytlarga qo‘llab bo‘lmaydi?",
+   "A": "Formula jism to‘xtagach shu tezlanish bilan orqaga yuradi deb hisoblaydi, avtomobil esa to‘xtab qoladi",
+   "B": "Formula faqat tezlanuvchan harakat uchun to‘g‘ri",
+   "C": "To‘xtagandan keyin tezlanish ishorasi o‘zgarib, formula musbat bo‘lib qoladi",
+   "D": "To‘xtash vaqtidan keyin yo‘l manfiy chiqadi, yo‘l esa manfiy bo‘lmaydi",
+   "kalit": "A",
+   "izoh": "s = v₀t − |a|t²/2 tezlanish o‘zgarmas deb chiqarilgan; tormozlangan avtomobil to‘xtagach tezlanish yo‘qoladi. Shuning uchun t > v₀/|a| da yo‘l v₀²/(2|a|) ga teng.",
+   "manba_bet": "29",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Jismning v(t) grafigi musbat qiymatlardan tekis pasayib, t = 5 s da vaqt o‘qini kesib o‘tadi. t = 3 s va t = 7 s paytlarda jism harakati haqida qaysi javob to‘g‘ri?",
+   "A": "3 s da orqaga, 7 s da oldinga harakatlanadi",
+   "B": "Ikkala paytda ham orqaga harakatlanadi",
+   "C": "3 s da oldinga sekinlanib, 7 s da orqaga tezlanib harakatlanadi",
+   "D": "Ikkala paytda ham oldinga sekinlanib harakatlanadi",
+   "kalit": "C",
+   "izoh": "v(t) grafigining pasayishi orqaga ketish emas, sekinlanish. Orqaga harakat v < 0 bo‘lganda — chiziq vaqt o‘qidan pastga o‘tgach boshlanadi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "t = 0 paytda jism x = −10 m nuqtada, 2 m/s tezlik bilan Ox o‘qi bo‘ylab harakatlanmoqda; uning tezligi har sekundda 0,5 m/s ga kamayadi. Harakat tenglamasi qanday?",
+   "A": "x = −10 + 2t − 0,25t²",
+   "B": "x = −10 + 0,5t − t²",
+   "C": "x = 2t − 0,25t²",
+   "D": "x = −10 + 2t − 0,5t²",
+   "kalit": "A",
+   "izoh": "x₀ = −10 m, v₀ = 2 m/s, aₓ = −0,5 m/s², at²/2 = −0,25t². −0,5t² — tezlanishni 2 ga bo‘lmaslik, 2t − 0,25t² — x₀ ni unutish.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sekinlanuvchan harakatlanayotgan jism koordinatasining vaqtga bog‘liqligi berilgan; t = 4 s da grafik eng yuqori nuqtaga yetadi. Jismning boshlang‘ich tezligi qancha?",
+   "A": "8 m/s",
+   "B": "16 m/s",
+   "C": "7 m/s",
+   "D": "4 m/s",
+   "kalit": "A",
+   "izoh": "Eng yuqori nuqtada v = 0: s = v₀t/2, v₀ = 2 · 16/4 = 8 m/s. 4 m/s — o‘rtacha tezlik, 7 — birinchi sekunddagi yo‘l.",
+   "manba_bet": "32",
+   "tekshiruv": "2*16/4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        7
+       ],
+       [
+        2,
+        12
+       ],
+       [
+        3,
+        15
+       ],
+       [
+        4,
+        16
+       ]
+      ],
+      "nom": "x"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir nuqtadan bir vaqtda bir tomonga jo‘nagan ikki jism tezligining vaqtga bog‘liqligi berilgan. Grafiklar davom ettirilsa, jismlar qaysi paytda uchrashadi?",
+   "A": "6 s da",
+   "B": "4 s da",
+   "C": "16 s da",
+   "D": "8 s da",
+   "kalit": "D",
+   "izoh": "s₁ = t² (a = 2 m/s²), s₂ = 8t; t² = 8t dan t = 8 s. 4 s — tezliklar tenglashgan payt, bu paytda ikkinchi jism oldinda.",
+   "manba_bet": "35",
+   "tekshiruv": "8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        12
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        8
+       ],
+       [
+        6,
+        8
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil sekinlanish bilan tormozlangan avtomobilning boshlang‘ich tezligi va tormozlanish yo‘li berilgan. 30 m/s tezlikda tormozlanish yo‘li qancha bo‘ladi?",
+   "A": "60 m",
+   "B": "30 m",
+   "C": "45 m",
+   "D": "40 m",
+   "kalit": "C",
+   "izoh": "s = v₀²/(2|a|) — yo‘l tezlik kvadratiga proporsional: 5 · 3² = 45 m. 30 m — chiziqli bog‘liq deb olish, 40 m — farqlarni teng deb olish.",
+   "manba_bet": "35",
+   "tekshiruv": "5*9",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v₀, m/s",
+     "s, m"
+    ],
+    "qatorlar": [
+     [
+      10,
+      5
+     ],
+     [
+      20,
+      20
+     ],
+     [
+      30,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatlana boshlagan poyezdning birinchi vagoni platformadagi kuzatuvchi yonidan 4 s da o‘tdi. Dastlabki 4 ta vagon uning yonidan qancha vaqtda o‘tadi (vagonlar bir xil)?",
+   "A": "8 s da",
+   "B": "16 s da",
+   "C": "10 s da",
+   "D": "12 s da",
+   "kalit": "A",
+   "izoh": "s = at²/2, ya’ni t ~ √s: yo‘l 4 marta ortsa, vaqt 2 marta ortadi — 8 s. 16 s — vaqtni yo‘lga proporsional deb olish.",
+   "manba_bet": "27",
+   "tekshiruv": "4*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tekis tezlanuvchan harakatlanayotgan avtomobil birinchi 2 s da 10 m, keyingi 2 s da 18 m yo‘l bosdi. Uchinchi 2 s da u qancha yo‘l bosadi?",
+   "A": "18 m",
+   "B": "26 m",
+   "C": "28 m",
+   "D": "34 m",
+   "kalit": "B",
+   "izoh": "Ketma-ket teng oraliqlardagi yo‘llar farqi o‘zgarmas: aT² = 8 m. Shuning uchun 18 + 8 = 26 m. 28 m — yo‘llarni qo‘shish xatosi.",
+   "manba_bet": "27",
+   "tekshiruv": "18+8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism x = 4t − 0,5t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). U qaysi paytlarda x = 6 m nuqtada bo‘ladi?",
+   "A": "Faqat 6 s da",
+   "B": "2 s va 6 s da",
+   "C": "4 s da",
+   "D": "Faqat 2 s da",
+   "kalit": "B",
+   "izoh": "0,5t² − 4t + 6 = 0, t² − 8t + 12 = 0, t = 2 s va t = 6 s: jism avval borishda, so‘ng qaytishda shu nuqtadan o‘tadi. 4 s da u to‘xtaydi (x = 8 m).",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism x = 2 + 3t + 2t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Ikkinchi sekundning o‘zida u qancha ko‘chadi?",
+   "A": "16 m",
+   "B": "14 m",
+   "C": "7 m",
+   "D": "9 m",
+   "kalit": "D",
+   "izoh": "x(1) = 7 m, x(2) = 16 m; ko‘chish 16 − 7 = 9 m. 16 m — t = 2 s dagi koordinata, 14 m — dastlabki 2 s dagi ko‘chish.",
+   "manba_bet": "26",
+   "tekshiruv": "16-7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tekis sekinlanib to‘xtagan jism tormozlanishning birinchi sekundida 9 m, oxirgi sekundida 1 m yo‘l bosdi. Tormozlanish yo‘li qancha?",
+   "A": "10 m",
+   "B": "25 m",
+   "C": "50 m",
+   "D": "20 m",
+   "kalit": "B",
+   "izoh": "Oxirgi sekundda |a|/2 = 1 m, |a| = 2 m/s²; birinchi sekundda v₀ − 1 = 9, v₀ = 10 m/s. s = v₀²/(2|a|) = 25 m; 10 m — faqat ikki sekunddagi yo‘l.",
+   "manba_bet": "27",
+   "tekshiruv": "10**2/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikkinchi jism birinchisidan 40 m oldinda tinch holatdan 2 m/s² tezlanish bilan harakatlana boshladi; shu paytda birinchi jism 10 m/s o‘zgarmas tezlik bilan uning orqasidan ketmoqda. Ular orasidagi eng kichik masofa qancha bo‘ladi?",
+   "A": "15 m",
+   "B": "25 m",
+   "C": "40 m",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "d = 40 + t² − 10t; eng kichik qiymat tezliklar tenglashganda (t = 5 s): d = 40 + 25 − 50 = 15 m. Tenglama t² − 10t + 40 = 0 ning ildizi yo‘q — jismlar uchrashmaydi.",
+   "manba_bet": "35",
+   "tekshiruv": "40+25-50"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobilning tormozlanishdagi harakat tenglamasi x = 50 + 20t − 2t² (SI birliklarida). Tormozlanish boshlangandan keyingi 10 s ichida avtomobil qancha ko‘chadi?",
+   "A": "50 m",
+   "B": "100 m",
+   "C": "0",
+   "D": "150 m",
+   "kalit": "A",
+   "izoh": "aₓ = −4 m/s², avtomobil t = 5 s da to‘xtaydi va joyida qoladi: ko‘chish 20²/(2 · 4) = 50 m. 0 — formulani 10 s ga qo‘llab, avtomobil orqaga yurgan deb olish.",
+   "manba_bet": "29",
+   "tekshiruv": "20**2/(2*4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis tezlanuvchan harakatlanayotgan jism ketma-ket ikkita 2 s lik oraliqda mos ravishda 16 m va 32 m yo‘l bosdi. Ikkinchi oraliq oxirida uning tezligi qancha?",
+   "A": "24 m/s",
+   "B": "12 m/s",
+   "C": "16 m/s",
+   "D": "20 m/s",
+   "kalit": "D",
+   "izoh": "aT² = 32 − 16 dan a = 4 m/s²; 16 = 2v₀ + 8, v₀ = 4 m/s; v = 4 + 4 · 4 = 20 m/s. 12 m/s — 4 s dagi o‘rtacha tezlik, 16 — ikkinchi oraliqdagi o‘rtacha tezlik.",
+   "manba_bet": "27",
+   "tekshiruv": "4+4*4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatlana boshlagan poyezdning birinchi vagoni kuzatuvchi yonidan 4 s da o‘tdi. To‘qqizinchi vagon uning yonidan qancha vaqtda o‘tadi (vagonlar bir xil)?",
+   "A": "≈ 1,33 s da",
+   "B": "4 s da",
+   "C": "≈ 0,69 s da",
+   "D": "≈ 0,44 s da",
+   "kalit": "C",
+   "izoh": "n ta vagon o‘tish vaqti 4√n: 9-vagon o‘tishiga 4(√9 − √8) ≈ 0,69 s ketadi. 0,44 s — vaqtni vagon soniga teskari proporsional deb olish (4/9).",
+   "manba_bet": "27",
+   "tekshiruv": "4*(3-sqrt(8))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis sekinlanib to‘xtagan avtomobil tormozlanish vaqtining birinchi yarmida 30 m yo‘l bosdi. Ikkinchi yarmida u qancha yo‘l bosgan?",
+   "A": "30 m",
+   "B": "10 m",
+   "C": "15 m",
+   "D": "20 m",
+   "kalit": "B",
+   "izoh": "Harakatni teskari tomondan qarasak, tinch holatdan tezlanish: teng vaqtlardagi yo‘llar 1 : 3. Demak ikkinchi yarimda 30/3 = 10 m. 30 m — yo‘llarni teng deb olish.",
+   "manba_bet": "27",
+   "tekshiruv": "30/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Oralig‘i 100 m bo‘lgan ikki nuqtadan bir vaqtda bir-biriga qarab ikki jism jo‘nadi: biri tinch holatdan 2 m/s² tezlanish bilan, ikkinchisi 10 m/s o‘zgarmas tezlik bilan. Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "≈ 7,1 s",
+   "B": "10 s",
+   "C": "≈ 6,2 s",
+   "D": "5 s",
+   "kalit": "C",
+   "izoh": "t² + 10t = 100, t = −5 + √125 ≈ 6,2 s. 10 s — tezlanuvchi jismni hisobga olmaslik, 7,1 s — √50 (tekis jismni hisobga olmaslik).",
+   "manba_bet": "35",
+   "tekshiruv": "-5+sqrt(125)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism tezligi proyeksiyasi vₓ = −6 + 3t qonun bo‘yicha o‘zgaradi (SI birliklarida). 0–6 s oralig‘idagi ko‘chish proyeksiyasi va yo‘l qancha?",
+   "A": "Ko‘chish 18 m, yo‘l 18 m",
+   "B": "Ko‘chish 24 m, yo‘l 30 m",
+   "C": "Ko‘chish 18 m, yo‘l 30 m",
+   "D": "Ko‘chish 30 m, yo‘l 30 m",
+   "kalit": "C",
+   "izoh": "0–2 s da jism Ox ga qarshi 6 m yuradi, 2–6 s da 0,5 · 3 · 16 = 24 m oldinga. Ko‘chish −6 + 24 = 18 m, yo‘l 6 + 24 = 30 m.",
+   "manba_bet": "32",
+   "tekshiruv": "24-6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Tekis o‘zgaruvchan harakat grafiklari haqidagi qaysi tasdiq noto‘g‘ri?",
+   "A": "x(t) grafigining tikligi tezlikni ko‘rsatadi",
+   "B": "v(t) grafigi ostidagi yuza jism bosgan yo‘lga teng",
+   "C": "v(t) grafigining qiyaligi tezlanishni ko‘rsatadi",
+   "D": "a(t) grafigi ostidagi yuza jism bosgan yo‘lga teng",
+   "kalit": "D",
+   "izoh": "a(t) grafigi ostidagi yuza yo‘l emas, tezlik o‘zgarishi Δv ga teng. Qolgan uch tasdiq to‘g‘ri.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis tezlanuvchan harakatlanayotgan jism ketma-ket ikkita 3 s lik oraliqda 12 m va 30 m yo‘l bosdi. Birinchi oraliq boshlanishidan oldin jism tinch holatdan qancha vaqt harakatlangan?",
+   "A": "0,5 s",
+   "B": "1,5 s",
+   "C": "1 s",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "aT² = 18 m dan a = 2 m/s²; 12 = 3v₁ + 9 dan v₁ = 1 m/s; tinch holatdan bu tezlikka erishish vaqti v₁/a = 0,5 s. 0 — jism birinchi oraliqni tinch holatdan boshlagan deb o‘ylash.",
+   "manba_bet": "27",
+   "tekshiruv": "1/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch holatdan tekis tezlanuvchan harakatlangan jism oxirgi 2 s da butun yo‘lning 3/4 qismini bosdi. Harakat qancha davom etgan?",
+   "A": "8 s",
+   "B": "4 s",
+   "C": "≈ 2,7 s",
+   "D": "6 s",
+   "kalit": "B",
+   "izoh": "Oxirgi 2 s dan oldingi yo‘l butun yo‘lning 1/4 qismi: (T − 2)²/T² = 1/4, T − 2 = T/2, T = 4 s. 2,7 s — yo‘lni vaqtga proporsional deb olish.",
+   "manba_bet": "27",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 12t − t² va x₂ = t² (SI birliklarida). Ular uchrashgan paytda birinchi jismning tezligi qancha?",
+   "A": "0 — u shu paytda to‘xtagan bo‘ladi",
+   "B": "6 m/s",
+   "C": "12 m/s",
+   "D": "36 m/s",
+   "kalit": "A",
+   "izoh": "12t − t² = t² dan t = 6 s, x = 36 m. v₁ = 12 − 2t = 0 — birinchi jism aynan shu paytda to‘xtaydi. 12 m/s — ikkinchi jismning tezligi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jismning tezligi t = 2 s da 8 m/s, t = 6 s da 0 ga teng; tezlanish o‘zgarmas va harakat t = 0 da x = 0 dan boshlangan. Qaysi paytda jism boshlang‘ich nuqtaga qaytib keladi?",
+   "A": "8 s da",
+   "B": "6 s da",
+   "C": "24 s da",
+   "D": "12 s da",
+   "kalit": "D",
+   "izoh": "a = −2 m/s², v₀ = 12 m/s; x = 12t − t² = 0 dan t = 12 s. 6 s — to‘xtash payti, eng uzoq nuqta.",
+   "manba_bet": "32",
+   "tekshiruv": "12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis sekinlanib to‘xtagan jism to‘xtagunga qadar 4 s ichida 32 m yo‘l bosdi. Harakatning birinchi sekundida u qancha yo‘l bosgan?",
+   "A": "2 m",
+   "B": "14 m",
+   "C": "8 m",
+   "D": "16 m",
+   "kalit": "B",
+   "izoh": "Teskari tomondan qaralsa, teng vaqtlardagi yo‘llar 1 : 3 : 5 : 7; birinchi sekundga 7/16 qism to‘g‘ri keladi: 32 · 7/16 = 14 m. 8 m — yo‘llarni teng deb olish, 2 m — oxirgi sekunddagi yo‘l.",
+   "manba_bet": "27",
+   "tekshiruv": "32*7/16"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qiyalikdan velosipedchi tinch holatdan 0,5 m/s² tezlanish bilan tusha boshladi. 2 s dan keyin shu nuqtadan ikkinchi velosipedchi 3 m/s boshlang‘ich tezlik va xuddi shunday tezlanish bilan tushdi. Birinchisi jo‘naganidan qancha vaqt o‘tgach ikkinchisi unga yetib oladi?",
+   "A": "2,5 s",
+   "B": "6 s",
+   "C": "4 s",
+   "D": "3 s",
+   "kalit": "A",
+   "izoh": "0,25t² = 3(t − 2) + 0,25(t − 2)² dan 2t = 5, t = 2,5 s. Tezlanishlar teng bo‘lgani uchun nisbiy harakat tekis: oraliq 1 m, nisbiy tezlik 2 m/s.",
+   "manba_bet": "26",
+   "tekshiruv": "2.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis sekinlanib to‘xtagan jism tormozlanish yo‘lining birinchi yarmini 2 s da o‘tdi. Butun tormozlanish qancha vaqt davom etgan?",
+   "A": "4 s",
+   "B": "≈ 6,8 s",
+   "C": "≈ 2,8 s",
+   "D": "≈ 4,8 s",
+   "kalit": "B",
+   "izoh": "Teskari harakatda yo‘lning oxirgi yarmi T/√2 vaqtda o‘tiladi, birinchi yarmi T − T/√2 = 2 s; T = 2/(1 − 1/√2) ≈ 6,8 s. 4 s — yarim yo‘llarni teng vaqtda o‘tiladi deb o‘ylash.",
+   "manba_bet": "27",
+   "tekshiruv": "2/(1-1/sqrt(2))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tekis sekinlanib to‘xtagan jismning tormozlanishi 8 s davom etdi. Tormozlanish yo‘lining oxirgi 1/4 qismini u qancha vaqtda o‘tgan?",
+   "A": "≈ 1,1 s da",
+   "B": "6 s da",
+   "C": "2 s da",
+   "D": "4 s da",
+   "kalit": "D",
+   "izoh": "Teskari tomondan qaralsa, tinch holatdan harakat: s ~ t², yo‘lning 1/4 qismi T/2 = 4 s da o‘tiladi. 2 s — vaqtni yo‘lga proporsional deb olish.",
+   "manba_bet": "27",
+   "tekshiruv": "8/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism x = 3 + 2t − t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida, t ≥ 0). U koordinata boshidan necha marta va qachon o‘tadi?",
+   "A": "Bir marta, t = 1 s da",
+   "B": "Ikki marta, t = 3 s va t = 5 s da",
+   "C": "Bir marta, t = 3 s da",
+   "D": "Ikki marta, t = 1 s va t = 3 s da",
+   "kalit": "C",
+   "izoh": "3 + 2t − t² = 0 dan t = 3 s va t = −1 s; manfiy ildiz harakat boshlanishidan oldingi payt. t = 1 s da jism to‘xtaydi (x = 4 m) — bu koordinata boshi emas.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil A punktdan tinch holatdan 1 m/s² tezlanish bilan jo‘nab, tezligi 15 m/s ga yetgach tekis harakatlandi. A dan 300 m uzoqlikdagi B punktga u qancha vaqtda yetadi?",
+   "A": "35 s da",
+   "B": "20 s da",
+   "C": "≈ 24,5 s da",
+   "D": "27,5 s da",
+   "kalit": "D",
+   "izoh": "Tezlanish 15 s davom etadi, s₁ = 112,5 m; qolgan 187,5 m ni 15 m/s da 12,5 s da o‘tadi; jami 27,5 s. 24,5 s — butun yo‘lni tezlanish bilan o‘tdi deb olish.",
+   "manba_bet": "26",
+   "tekshiruv": "15+187.5/15"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda qarama-qarshi tomonlarga ikki jism jo‘nadi: biri 4 m/s boshlang‘ich tezlik va 1 m/s² tezlanish bilan, ikkinchisi tinch holatdan 3 m/s² tezlanish bilan. 4 s dan keyin ular orasidagi masofa qancha?",
+   "A": "0",
+   "B": "48 m",
+   "C": "32 m",
+   "D": "24 m",
+   "kalit": "B",
+   "izoh": "s₁ = 16 + 8 = 24 m, s₂ = 3 · 16/2 = 24 m; qarama-qarshi tomonga yurgani uchun masofa 48 m. 0 — bir tomonga harakat deb olish.",
+   "manba_bet": "26",
+   "tekshiruv": "24+24"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Moddiy nuqta x = 6t − 2t² tenglama bo‘yicha harakatlanmoqda (SI birliklarida). Qaysi vaqt oralig‘ida uning koordinatasi musbat bo‘ladi?",
+   "A": "1,5 s < t < 3 s",
+   "B": "t > 3 s",
+   "C": "0 < t < 3 s",
+   "D": "0 < t < 1,5 s",
+   "kalit": "C",
+   "izoh": "x = 2t(3 − t) > 0 dan 0 < t < 3 s. 1,5 s — to‘xtash payti; undan keyin ham jism musbat sohada qoladi, faqat orqaga qaytadi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  }
+ ]
+}

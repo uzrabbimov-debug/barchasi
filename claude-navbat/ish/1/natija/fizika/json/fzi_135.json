@@ -1,0 +1,1906 @@
+{
+ "mavzu_id": 813,
+ "mavzu_kodi": "fzi_135",
+ "mavzu": "Nurlanish va yutilish spektrlari",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 18.3 (714–716: jismlarning rangi, yorug‘lik filtrlari, Buger qonuni, tutash, chiziqli va yo‘l-yo‘l spektrlar, yutilish spektri, Kirxgof qonuni, Fraungofer chiziqlari, geliy, spektral analiz, spektroskop, spektrograf, spektrometr, H, Na, He chiziqlari, yulduzlar) va 20.1 (741–745: issiqlik nurlanishi, muvozanatdagi nurlanish, Φe, Re, rλ, yutish koeffitsienti, absolut qora jism, kulrang jismlar, Kirxgof qonuni, Stefan–Bolsman va Vin qonunlari, ultrabinafsha halokat, rλ(λ) va Re(T) grafiklari, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tutash (uzluksiz) spektr qanday ko‘rinishga ega?",
+   "A": "U yorqin fonda joylashgan bir nechta qora chiziqdan iborat",
+   "B": "Unda barcha to‘lqin uzunliklar bor, birorta ham uzilish yo‘q",
+   "C": "U qora oraliqlar bilan ajralgan polosalardan iborat",
+   "D": "U qorong‘i sohalar bilan ajralgan yorqin rangli chiziqlardan iborat",
+   "kalit": "B",
+   "izoh": "Tutash spektrda barcha to‘lqin uzunliklar uzilishsiz bor. Yorqin chiziqlar — chiziqli, polosalar — yo‘l-yo‘l spektr.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Chiziqli spektr qanday ko‘rinishga ega?",
+   "A": "Uzilishsiz kamalak polosasi",
+   "B": "Qora oraliqlar bilan ajralgan keng polosalar",
+   "C": "Qorong‘i sohalar bilan ajralgan yorqin rangli chiziqlar",
+   "D": "Tekis kulrang fon",
+   "kalit": "C",
+   "izoh": "Chiziqli spektr — qorong‘i sohalar bilan ajralgan yorqin rangli chiziqlar; uni atomar gazlar va bug‘lar beradi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yo‘l-yo‘l (polosasimon) spektrning har bir polosasi nimadan iborat?",
+   "A": "Bitta keng yorqin chiziqdan",
+   "B": "Juda zich joylashgan ko‘p chiziqlardan",
+   "C": "Qora yutilish chiziqlaridan",
+   "D": "Tutash spektrning kichik bo‘lagidan",
+   "kalit": "B",
+   "izoh": "Yo‘l-yo‘l spektrdagi har bir polosa juda zich joylashgan ko‘p chiziqlardan iborat; bunday spektrni gaz molekulalari beradi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yutilish spektrini olish uchun oq yorug‘lik qanday modda orqali o‘tkaziladi?",
+   "A": "Yuqori temperaturali plazma orqali",
+   "B": "Cho‘g‘langan qattiq jism orqali",
+   "C": "Uyg‘onmagan (sovuqroq) gaz yoki bug‘ orqali",
+   "D": "Yuqori bosimdagi qizigan gaz orqali",
+   "kalit": "C",
+   "izoh": "Oq yorug‘lik uyg‘onmagan (sovuqroq) modda orqali o‘tkazilsa, tutash spektrda qora chiziqlar paydo bo‘ladi — yutilish spektri.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Fraungofer chiziqlari deb nimaga aytiladi?",
+   "A": "Natriy spektridagi sariq dubletga",
+   "B": "Vodorod spektridagi yorqin chiziqlarga",
+   "C": "Difraksion panjara hosil qilgan maksimumlarga",
+   "D": "Quyosh spektridagi qora chiziqlarga",
+   "kalit": "D",
+   "izoh": "Fraungofer chiziqlari — Quyosh spektridagi qora chiziqlar: Quyosh va Yer atmosferasidagi elementlarning yutilish spektrlari.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Geliy elementining nomi qaysi so‘zdan olingan?",
+   "A": "Grekcha «gelios» — gaz",
+   "B": "Lotincha «helius» — yengil",
+   "C": "Lotincha «helios» — osmon",
+   "D": "Grekcha «gelios» — quyosh",
+   "kalit": "D",
+   "izoh": "Geliy Quyosh spektrida topilgani uchun grekcha «gelios» — quyosh so‘zidan nomlangan.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Spektral analiz deb qanday usulga aytiladi?",
+   "A": "Prizma yordamida moddaning zichligini aniqlash usuliga",
+   "B": "Moddaning sindirish ko‘rsatkichini o‘lchash usuliga",
+   "C": "Nurlanish va yutilish spektrlariga qarab moddaning kimyoviy tarkibini aniqlash usuliga",
+   "D": "Spektr yordamida yorug‘lik tezligini o‘lchash usuliga",
+   "kalit": "C",
+   "izoh": "Spektral analiz — spektrlarga qarab moddaning kimyoviy tarkibini aniqlash usuli.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Spektral analiz elementning qancha miqdorini ham aniqlay oladi?",
+   "A": "1 g",
+   "B": "10⁻¹⁰ g",
+   "C": "10⁻⁶ g",
+   "D": "10⁻³ g",
+   "kalit": "B",
+   "izoh": "Usul juda sezgir: elementning 10⁻¹⁰ g miqdorini ham aniqlaydi, kimyoviy usullar bunga qodir emas.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Spektrni fotoplastinkada qayd qiladigan asbob qanday nomlanadi?",
+   "A": "Spektrograf",
+   "B": "Okulyar",
+   "C": "Kollimator",
+   "D": "Spektroskop",
+   "kalit": "A",
+   "izoh": "Spektroskop — ko‘z bilan kuzatish, spektrograf — fotoplastinkada qayd qilish asbobi; kollimator va okulyar — asbob qismlari.",
+   "manba_bet": "715",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Spektral analiz uchun qanday spektr hosil qilinadi?",
+   "A": "Chiziqli spektr",
+   "B": "Yo‘l-yo‘l spektr",
+   "C": "Tutash spektr",
+   "D": "Issiqlik nurlanishining uzluksiz spektri",
+   "kalit": "A",
+   "izoh": "Har bir element o‘ziga xos chiziqli spektrga ega, shuning uchun spektral analiz uchun chiziqli spektr hosil qilinadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Issiqlik nurlanishi qanday jismlarga xos?",
+   "A": "Faqat 1 000 K dan issiq jismlarga",
+   "B": "Faqat Quyosh va yulduzlarga",
+   "C": "Faqat cho‘g‘langan metallarga",
+   "D": "Temperaturasi 0 K dan farq qiladigan har qanday jismga",
+   "kalit": "D",
+   "izoh": "Temperaturasi 0 K dan farq qiladigan har qanday jism ichki energiyasi hisobiga elektromagnit to‘lqin nurlaydi.",
+   "manba_bet": "741",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Absolut qora jism deb qanday jismga aytiladi?",
+   "A": "Umuman nurlanmaydigan jismga",
+   "B": "Qora rangga bo‘yalgan har qanday jismga",
+   "C": "Unga tushgan barcha to‘lqinlarni yutadigan jismga",
+   "D": "Unga tushgan barcha nurni qaytaradigan jismga",
+   "kalit": "C",
+   "izoh": "Absolut qora jism barcha tushgan to‘lqinlarni yutadi (αλ = 1); u nurlanadi ham. Qorakuya va qora baxmal unga yaqin.",
+   "manba_bet": "742",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Stefan–Bolsman qonuni qaysi formula bilan ifodalanadi?",
+   "A": "Re = σT²",
+   "B": "Re = σ/T⁴",
+   "C": "Re = σT",
+   "D": "Re = σT⁴",
+   "kalit": "D",
+   "izoh": "Qora jismning nurlanishi absolut temperaturaning to‘rtinchi darajasiga proporsional: Re = σT⁴.",
+   "manba_bet": "742",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vinning siljish qonuni qaysi formula bilan ifodalanadi?",
+   "A": "λmax = T/b",
+   "B": "λmax = b/T",
+   "C": "λmax = b/T²",
+   "D": "λmax = bT",
+   "kalit": "B",
+   "izoh": "Spektral zichlik maksimumiga mos λmax temperaturaga teskari proporsional: λmax = b/T.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal ko‘zguning yutish koeffitsienti nechaga teng?",
+   "A": "0",
+   "B": "100",
+   "C": "1",
+   "D": "0,5",
+   "kalit": "A",
+   "izoh": "Ideal ko‘zgu hech narsani yutmaydi: α = 0. α = 1 — absolut qora jism.",
+   "manba_bet": "742",
+   "tekshiruv": "0"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yutish koeffitsienti α qanday qiymatlar oralig‘ida bo‘ladi?",
+   "A": "0 dan 100 gacha",
+   "B": "1 dan cheksizgacha",
+   "C": "0 dan 1 gacha",
+   "D": "−1 dan 1 gacha",
+   "kalit": "C",
+   "izoh": "α — yutilgan oqimning tushgan oqimga nisbati, shuning uchun 0 ≤ α ≤ 1.",
+   "manba_bet": "742",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Jismning nurlanishi (nurlanish qobiliyati) Re ning SI dagi birligi qanday?",
+   "A": "J",
+   "B": "W/m³",
+   "C": "W",
+   "D": "W/m²",
+   "kalit": "D",
+   "izoh": "Re — birlik yuzadan vaqt birligida chiqayotgan energiya: W/m². W — nurlanish oqimi, W/m³ — spektral zichlik birligi.",
+   "manba_bet": "742",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Buger qonuni qaysi hodisani tavsiflaydi?",
+   "A": "Yorug‘likning ikki muhit chegarasida sinishini",
+   "B": "Yorug‘likning moddada yutilishini",
+   "C": "Yorug‘likning qutblanishini",
+   "D": "Yorug‘likning ko‘zgudan qaytishini",
+   "kalit": "B",
+   "izoh": "Buger qonuni I = I0e^(−αx) yorug‘lik moddadan o‘tganda intensivligining yutilish hisobiga kamayishini tavsiflaydi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Spektrda qaysi rangli chiziq bo‘lsa, moddada natriy borligi aniqlanadi?",
+   "A": "Sariq",
+   "B": "Binafsha",
+   "C": "Qizil",
+   "D": "Yashil",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra, spektrda sariq chiziq (589 nm) bo‘lsa, moddada natriy bor.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Unga tushgan barcha nurni yutadigan noshaffof jism qanday rangda ko‘rinadi?",
+   "A": "Qora",
+   "B": "Kulrang",
+   "C": "Oq",
+   "D": "Qizil",
+   "kalit": "A",
+   "izoh": "Barcha nurni yutadigan jism qora, barchasini qaytaradigan jism oq ko‘rinadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Quyosh qanday nurlanish spektrini beradi?",
+   "A": "Chiziqli spektr",
+   "B": "Tutash spektr",
+   "C": "Yo‘l-yo‘l spektr",
+   "D": "Faqat qora chiziqlardan iborat spektr",
+   "kalit": "B",
+   "izoh": "Tutash spektrni qizdirilgan qattiq va suyuq jismlar, yuqori bosimdagi gazlar, Quyosh va yuqori temperaturali plazma beradi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Qaysi manba chiziqli nurlanish spektrini beradi?",
+   "A": "Atomar holdagi natriy bug‘i",
+   "B": "Yuqori bosimdagi qizigan gaz",
+   "C": "Cho‘g‘lanma lampa tolasi",
+   "D": "Erigan metall",
+   "kalit": "A",
+   "izoh": "Chiziqli spektrni atomar holdagi gazlar va bug‘lar beradi. Qolgan manbalar tutash spektr beradi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Qaysi manba yo‘l-yo‘l spektr beradi?",
+   "A": "Gaz molekulalari",
+   "B": "Erigan po‘lat",
+   "C": "Atomar vodorod",
+   "D": "Quyosh",
+   "kalit": "A",
+   "izoh": "Yo‘l-yo‘l spektrni gaz molekulalari beradi; atomar vodorod — chiziqli, erigan po‘lat va Quyosh — tutash spektr.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Quyosh spektridagi yutilish chiziqlari yordamida Quyoshda qaysi elementlar topilgan?",
+   "A": "Vodorod, natriy, kalsiy, temir",
+   "B": "Xlor, ftor, brom, yod",
+   "C": "Uran, radiy, poloniy, toriy",
+   "D": "Oltin, kumush, platina, simob",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra, Fraungofer chiziqlari orqali Quyoshda vodorod, natriy, kalsiy va temir topilgan.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Xronologiya",
+   "savol": "Quyosh spektrida topilgan geliy Yerda qancha vaqtdan keyin topilgan?",
+   "A": "100 yildan so‘ng",
+   "B": "Shu yilning o‘zida",
+   "C": "26 yildan so‘ng",
+   "D": "5 yildan so‘ng",
+   "kalit": "C",
+   "izoh": "Geliy avval Quyosh spektrida topilgan, 26 yildan so‘ng Yerda ham topilgan.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Spektroskopda yorug‘lik qaysi tartibda o‘tadi?",
+   "A": "Tirqish → kollimator → prizma → ko‘rish trubasi",
+   "B": "Kollimator → ko‘rish trubasi → tirqish → prizma",
+   "C": "Tirqish → prizma → ko‘rish trubasi → kollimator",
+   "D": "Prizma → tirqish → kollimator → ko‘rish trubasi",
+   "kalit": "A",
+   "izoh": "Tirqishdan kelgan nur kollimatordan o‘tib prizmada ranglarga ajraladi va ko‘rish trubasi orqali kuzatiladi.",
+   "manba_bet": "715",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Qizil shisha nima uchun qizil ko‘rinadi?",
+   "A": "U o‘zi qizil nur chiqaradi",
+   "B": "U qizil nurni yutadi, qolganlarini o‘tkazadi",
+   "C": "U oq yorug‘likni qizil rangga bo‘yaydi",
+   "D": "U asosan qizil nurni o‘tkazadi, qolganlarini yutadi",
+   "kalit": "D",
+   "izoh": "Shaffof jism rangi undan o‘tadigan yorug‘lik bilan aniqlanadi: qizil shisha qizil nurni o‘tkazadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Qizil olma oq yorug‘likda nima uchun qizil ko‘rinadi?",
+   "A": "U barcha nurni bir xil qaytaradi",
+   "B": "U qizil nurni o‘tkazib yuboradi",
+   "C": "U qizil nurni yutadi, qolganlarini qaytaradi",
+   "D": "U qizil nurni qaytaradi, qolganlarini yutadi",
+   "kalit": "D",
+   "izoh": "Noshaffof jism rangi u qaytaradigan nurlar aralashmasi bilan aniqlanadi: qizil olma qizil nurni qaytaradi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qora jismning absolut temperaturasi 2 marta oshirildi. Uning nurlanishi Re necha marta ortadi?",
+   "A": "4 marta",
+   "B": "8 marta",
+   "C": "16 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "Re = σT⁴: (2)⁴ = 16 marta. 4 marta — T² deb hisoblash.",
+   "manba_bet": "742",
+   "tekshiruv": "2**4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qora jismning absolut temperaturasi 2 marta oshirildi. Spektral zichlik maksimumiga mos λmax qanday o‘zgaradi?",
+   "A": "16 marta kamayadi",
+   "B": "2 marta kamayadi",
+   "C": "2 marta ortadi",
+   "D": "4 marta kamayadi",
+   "kalit": "B",
+   "izoh": "λmax = b/T — temperaturaga teskari proporsional, 2 marta kamayadi. 16 marta — Stefan–Bolsman qonuni bilan adashtirish.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qora jism temperaturasi 2 900 K. Uning spektral zichlik maksimumiga mos to‘lqin uzunligi qancha? b = 2,9·10⁻³ m·K.",
+   "A": "1·10⁻⁹ m",
+   "B": "1·10⁻³ m",
+   "C": "8,41 m",
+   "D": "1·10⁻⁶ m",
+   "kalit": "D",
+   "izoh": "λmax = b/T = 2,9·10⁻³ : 2 900 = 10⁻⁶ m = 1 mkm (infraqizil). 8,41 m — b ni T ga ko‘paytirish.",
+   "manba_bet": "743",
+   "tekshiruv": "2.9e-3/2900"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Absolut qora jism temperaturasi 1 000 K. Uning nurlanishi Re qancha? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "5,67·10⁻⁵ W/m²",
+   "B": "5,67·10¹ W/m²",
+   "C": "5,67·10⁴ W/m²",
+   "D": "5,67·10⁻² W/m²",
+   "kalit": "C",
+   "izoh": "Re = σT⁴ = 5,67·10⁻⁸ · 10¹² = 5,67·10⁴ W/m². 5,67·10⁻² — T², 5,67·10¹ — T³ olingan.",
+   "manba_bet": "742",
+   "tekshiruv": "5.67e-8*1000**4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Lampa 1 minutda 3 600 J nurlanish energiyasi chiqaradi. Uning nurlanish oqimi qancha?",
+   "A": "216 000 W",
+   "B": "60 W",
+   "C": "3 600 W",
+   "D": "1 W",
+   "kalit": "B",
+   "izoh": "Φe = W/t = 3 600 : 60 = 60 W. 3 600 W — minutni sekundga o‘tkazmaslik.",
+   "manba_bet": "742",
+   "tekshiruv": "3600/60"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzasi 0,02 m² bo‘lgan sirt 10 s da 400 J energiya nurladi. Shu sirtning nurlanishi Re qancha?",
+   "A": "200 W/m²",
+   "B": "40 W/m²",
+   "C": "80 000 W/m²",
+   "D": "2 000 W/m²",
+   "kalit": "D",
+   "izoh": "Re = W/(St) = 400 : (0,02 · 10) = 2 000 W/m². 40 W/m² — yuzaga bo‘linmagan.",
+   "manba_bet": "742",
+   "tekshiruv": "400/(0.02*10)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismga 50 W nurlanish oqimi tushadi, shundan 40 W ini u yutadi. Jismning yutish koeffitsienti qancha?",
+   "A": "1,25",
+   "B": "10",
+   "C": "0,8",
+   "D": "0,2",
+   "kalit": "C",
+   "izoh": "α = Φe/Φ′e = 40 : 50 = 0,8. 1,25 — teskari nisbat, 0,2 — qaytgan ulush.",
+   "manba_bet": "742",
+   "tekshiruv": "40/50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Isitish batareyasi va pech kabi isitilgan jismlar asosan qanday nur chiqaradi?",
+   "A": "Ko‘zga ko‘rinadigan binafsha nur",
+   "B": "Rentgen nurlari",
+   "C": "Infraqizil nur",
+   "D": "Ultrabinafsha nur",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra, isitilgan jismlar asosan infraqizil nur chiqaradi.",
+   "manba_bet": "745",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Quyosh nurlanishi spektral zichligining maksimumi λmax = 0,48 mkm ga to‘g‘ri keladi. Quyosh sirtining temperaturasi taxminan qancha? b = 2,9·10⁻³ m·K.",
+   "A": "≈ 1 400 K",
+   "B": "≈ 60 000 K",
+   "C": "≈ 600 K",
+   "D": "≈ 6 000 K",
+   "kalit": "D",
+   "izoh": "T = b/λmax = 2,9·10⁻³ : 0,48·10⁻⁶ ≈ 6 000 K. 600 K va 60 000 K — mikrometrni metrga noto‘g‘ri o‘tkazish.",
+   "manba_bet": "745",
+   "tekshiruv": "2.9e-3/0.48e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmaga ko‘ra, Quyosh qanday yulduzlar qatoriga kiradi?",
+   "A": "Ko‘k yulduz, sirti ≈ 30 000 K",
+   "B": "Sariq yulduz, sirti ≈ 6 000 K",
+   "C": "Qizil yulduz, sirti ≈ 3 000 K",
+   "D": "Oq yulduz, sirti ≈ 100 000 K",
+   "kalit": "B",
+   "izoh": "Quyosh — sariq yulduz, temperaturasi ≈ 6 000 K. Yulduzlar ≈ 100 000 K dan ≈ 3 000 K gacha bo‘ladi.",
+   "manba_bet": "716",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Oq yorug‘lik sovuqroq natriy bug‘i orqali o‘tkazilib, spektroskopda kuzatildi. Spektrda nima ko‘rinadi?",
+   "A": "Tutash spektrda sariq chiziq o‘rnida qora chiziq",
+   "B": "Butun spektr sariq tusga kiradi",
+   "C": "Spektrning qizil qismi butunlay yo‘qoladi",
+   "D": "Qora fonda yorqin sariq chiziq",
+   "kalit": "A",
+   "izoh": "Kirxgof qonuniga ko‘ra natriy o‘zi chiqaradigan sariq nurni yutadi: tutash spektrda sariq chiziq o‘rnida qora chiziq paydo bo‘ladi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Absolut qora jismning yaxshi modeli qaysi?",
+   "A": "Shaffof shisha kub",
+   "B": "Ichi yutuvchi moddali, kichik tirqishli kovak",
+   "C": "Oq bo‘yalgan shar",
+   "D": "Silliqlangan kumush ko‘zgu",
+   "kalit": "B",
+   "izoh": "Tirqishdan kirgan nur kovak ichida ko‘p marta qaytib, har gal qisman yutiladi va deyarli chiqmaydi.",
+   "manba_bet": "742",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qora jismning absolut temperaturasi 3 marta oshirildi. Uning nurlanishi Re necha marta ortadi?",
+   "A": "9 marta",
+   "B": "3 marta",
+   "C": "27 marta",
+   "D": "81 marta",
+   "kalit": "D",
+   "izoh": "Re ∼ T⁴: 3⁴ = 81. 9 — T², 27 — T³ deb hisoblash.",
+   "manba_bet": "742",
+   "tekshiruv": "3**4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qora jism 500 K temperaturada. Uning nurlanishi Re 4 marta ortishi uchun temperaturasi qancha bo‘lishi kerak?",
+   "A": "2 000 K",
+   "B": "1 000 K",
+   "C": "≈ 595 K",
+   "D": "≈ 707 K",
+   "kalit": "D",
+   "izoh": "T⁴ 4 marta ortishi uchun T √2 marta ortadi: 500 · 1,414 ≈ 707 K. 1 000 K — Re ∼ T² deb, 595 K — ⁴√2 ga ko‘paytirish.",
+   "manba_bet": "745",
+   "tekshiruv": "500*4**0.25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "4 000 K da qora jism nurlanishining maksimumi 0,725 mkm ga to‘g‘ri keladi. 5 800 K da maksimum qaysi to‘lqin uzunligiga to‘g‘ri keladi?",
+   "A": "0,5 mkm",
+   "B": "0,25 mkm",
+   "C": "0,725 mkm",
+   "D": "1,05 mkm",
+   "kalit": "A",
+   "izoh": "λmax ∼ 1/T: 0,725 · 4 000 : 5 800 = 0,5 mkm. 1,05 mkm — λ ni T ga to‘g‘ri proporsional deb olish.",
+   "manba_bet": "743",
+   "tekshiruv": "0.725*4000/5800"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qora jism temperaturasi 727 °C. Uning nurlanishi Re qancha? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "5,67·10⁴ W/m²",
+   "B": "5,67·10⁻² W/m²",
+   "C": "1,58·10⁴ W/m²",
+   "D": "5,67·10¹ W/m²",
+   "kalit": "A",
+   "izoh": "T = 727 + 273 = 1 000 K; Re = 5,67·10⁻⁸ · 10¹² = 5,67·10⁴ W/m². 1,58·10⁴ — °C ni kelvinga o‘tkazmaslik.",
+   "manba_bet": "742",
+   "tekshiruv": "5.67e-8*(727+273)**4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sirti 20 sm² bo‘lgan absolut qora jism 2 000 K temperaturada. U har sekundda qancha energiya nurlaydi? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 9,07·10⁵ J",
+   "B": "≈ 1,81·10⁷ J",
+   "C": "≈ 181 J",
+   "D": "≈ 1 814 J",
+   "kalit": "D",
+   "izoh": "Re = 5,67·10⁻⁸ · 1,6·10¹³ ≈ 9,07·10⁵ W/m²; W = ReSt = 9,07·10⁵ · 2·10⁻³ ≈ 1 814 J. 1,81·10⁷ J — sm² ni m² ga o‘tkazmaslik.",
+   "manba_bet": "742",
+   "tekshiruv": "5.67e-8*2000**4*20e-4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Inson tanasining temperaturasi 37 °C. Tana nurlanishining maksimumi qaysi to‘lqin uzunligiga to‘g‘ri keladi? b = 2,9·10⁻³ m·K.",
+   "A": "≈ 0,94 mkm",
+   "B": "≈ 9,4 mkm",
+   "C": "≈ 0,94 nm",
+   "D": "≈ 78 mkm",
+   "kalit": "B",
+   "izoh": "T = 310 K; λmax = 2,9·10⁻³ : 310 ≈ 9,4·10⁻⁶ m — infraqizil soha. 78 mkm — temperaturani Selsiyda olish.",
+   "manba_bet": "743",
+   "tekshiruv": "2.9e-3/310*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Oq rangda cho‘g‘langan metall soviy boshlaganda nima uchun qizil tusga kiradi?",
+   "A": "Soviyotganda metallning sindirish ko‘rsatkichi ortadi",
+   "B": "Soviyotgan metall qizil nurni yuta boshlaydi",
+   "C": "Soviyotgan metall nurlanishni butunlay to‘xtatadi",
+   "D": "Temperatura kamayganda nurlanish maksimumi uzun to‘lqinlar tomon siljiydi",
+   "kalit": "D",
+   "izoh": "Vin qonuni λmax = b/T: T kamaysa λmax ortadi, nurlanish qizil va infraqizil tomonga siljiydi.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Oq qog‘ozdagi qizil harflarga ko‘k shisha orqali qaralsa, ular qora ko‘rinadi. Buning sababi nima?",
+   "A": "Ko‘k shisha harflardan qaytgan qizil nurni o‘tkazmaydi",
+   "B": "Ko‘k shisha orqali faqat oq rang ko‘rinadi",
+   "C": "Qizil harflar ko‘k nurni qaytaradi",
+   "D": "Ko‘k shisha qizil nurni ko‘k nurga aylantiradi",
+   "kalit": "A",
+   "izoh": "Qizil harflar faqat qizil nurni qaytaradi, ko‘k shisha esa qizil nurni o‘tkazmaydi — ko‘zga nur yetmaydi va harflar qora ko‘rinadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Moddaning yutilish koeffitsienti α = 100 m⁻¹. Qalinligi 1 sm bo‘lgan qatlamdan o‘tgan yorug‘lik intensivligi tushgan intensivlikning qancha qismini tashkil etadi?",
+   "A": "0",
+   "B": "≈ 0,37",
+   "C": "≈ 0,99",
+   "D": "≈ 0,63",
+   "kalit": "B",
+   "izoh": "I/I0 = e^(−αx) = e^(−100 · 0,01) = e^(−1) ≈ 0,37. 0,99 — santimetrni metrga o‘tkazmaslik, 0,63 — yutilgan ulush.",
+   "manba_bet": "714",
+   "tekshiruv": "exp(-100*0.01)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir qatlam moddadan yorug‘likning 50 % i o‘tadi. Xuddi shunday ikkinchi qatlam qo‘yilsa, ikki qatlamdan yorug‘likning necha foizi o‘tadi?",
+   "A": "0 %",
+   "B": "12,5 %",
+   "C": "50 %",
+   "D": "25 %",
+   "kalit": "D",
+   "izoh": "I = I0e^(−αx): qalinlik 2 marta ortsa I/I0 = 0,5² = 0,25, ya’ni 25 %. 0 % — yutilishni chiziqli deb o‘ylash.",
+   "manba_bet": "714",
+   "tekshiruv": "0.5**2*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun spektral analizda moddaning chiziqli spektri olinadi?",
+   "A": "Har bir kimyoviy element o‘ziga xos chiziqli spektrga ega",
+   "B": "Chiziqli spektr modda temperaturasiga bog‘liq emas",
+   "C": "Chiziqli spektr tutash spektrdan yorqinroq",
+   "D": "Chiziqli spektrni faqat qattiq jismlar beradi",
+   "kalit": "A",
+   "izoh": "Har bir element o‘ziga xos chiziqlar to‘plamiga ega, shuning uchun chiziqlar bo‘yicha element aniqlanadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Spektral chiziqlarning yorqinligi nima haqida ma’lumot beradi?",
+   "A": "Moddaning sindirish ko‘rsatkichi haqida",
+   "B": "Elementning birikmadagi miqdori haqida",
+   "C": "Moddaning harakat tezligi haqida",
+   "D": "Moddaning zichligi haqida",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra, spektral chiziqlarning yorqinligi elementning birikmadagi miqdorini ham ko‘rsatadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Biror temperatura va to‘lqin uzunligida absolut qora jism uchun rλ = 2·10¹³ W/m³. Xuddi shu sharoitda yutish koeffitsienti 0,4 bo‘lgan kulrang jism uchun rλ qancha?",
+   "A": "5·10¹³ W/m³",
+   "B": "1,2·10¹³ W/m³",
+   "C": "8·10¹² W/m³",
+   "D": "2·10¹³ W/m³",
+   "kalit": "C",
+   "izoh": "Kirxgof qonuni: rλ/αλ barcha jismlar uchun bir xil; qora jismda α = 1, shuning uchun r = 0,4 · 2·10¹³ = 8·10¹² W/m³. 5·10¹³ — α ga bo‘lish.",
+   "manba_bet": "742",
+   "tekshiruv": "0.4*2e13"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qora jism spektrining 10 nm kenglikdagi kichik oralig‘iga 5·10⁴ W/m² nurlanish to‘g‘ri keladi. Shu oraliqdagi spektral zichlik rλ qancha?",
+   "A": "5·10³ W/m³",
+   "B": "5·10⁻⁴ W/m³",
+   "C": "5·10¹² W/m³",
+   "D": "5·10⁵ W/m³",
+   "kalit": "C",
+   "izoh": "rλ = ΔRe/Δλ = 5·10⁴ : 10⁻⁸ = 5·10¹² W/m³. 5·10³ — nanometrni metrga o‘tkazmaslik.",
+   "manba_bet": "742",
+   "tekshiruv": "5e4/1e-8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Issiq va sovuq yulduzlarning spektrlari qanday farqlanadi?",
+   "A": "Issiqlarida geliy va azotning yorqin chiziqlari, sovuqlarida molekulalarning yutilish yo‘llari ko‘p",
+   "B": "Issiqlarida molekulalarning yutilish yo‘llari, sovuqlarida geliy va azotning yorqin chiziqlari ko‘p",
+   "C": "Ikkalasining spektri bir xil, faqat yorqinligi farq qiladi",
+   "D": "Issiq yulduzlar chiziqli, sovuqlari faqat tutash spektr beradi",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra, issiq yulduzlarda geliy va azotning yorqin chiziqlari, sovuqlarida molekulalarning yutilish yo‘llari ko‘p.",
+   "manba_bet": "716",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Quyosh spektridagi qora chiziqlar qanday hosil bo‘ladi?",
+   "A": "Yorug‘lik to‘lqinlari interferensiyada so‘nadi",
+   "B": "Quyosh va Yer atmosferasidagi elementlar o‘zlari chiqaradigan to‘lqinlarni yutadi",
+   "C": "Quyosh bu to‘lqin uzunliklarda umuman nur chiqarmaydi",
+   "D": "Quyosh nurlari Oyda difraksiyalanadi",
+   "kalit": "B",
+   "izoh": "Fraungofer chiziqlari — Quyosh va Yer atmosferasidagi elementlarning yutilish spektrlari (Kirxgof qonuni).",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "«Ultrabinafsha halokat» deb nimaga aytilgan?",
+   "A": "Ultrabinafsha nurlarning tirik organizmga zarariga",
+   "B": "Klassik formula bo‘yicha λ → 0 da spektral zichlik cheksiz ortib ketishiga",
+   "C": "Quyoshning ultrabinafsha nurlanishi to‘satdan o‘chishiga",
+   "D": "Ultrabinafsha nurlarni prizma sindira olmasligiga",
+   "kalit": "B",
+   "izoh": "Reley va Jins klassik fizika asosida olgan formula λ → 0 da rλ → ∞ berdi — «ultrabinafsha halokat». Uni Plank gipotezasi bartaraf etgan.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Xonadagi stol nurlanib tursa ham, uning temperaturasi o‘zgarmaydi. Buning sababi nima?",
+   "A": "Xona temperaturasidagi jismlar umuman nurlanmaydi",
+   "B": "Issiqlik nurlanishi ichki energiyaga bog‘liq emas",
+   "C": "U chiqaradigan va yutadigan energiyalar teng — muvozanatdagi nurlanish",
+   "D": "Stol faqat yutadi, nurlanmaydi",
+   "kalit": "C",
+   "izoh": "Jism bir vaqtda nurlaydi va yutadi; chiqarilgan va yutilgan energiya tenglashsa, temperatura o‘zgarmaydi.",
+   "manba_bet": "741",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Quyosh sirtini absolut qora jism deb, temperaturasi 6 000 K ga teng deb oling. Quyosh sirtining nurlanishi Re qancha? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 2,04 W/m²",
+   "B": "≈ 1,22·10⁴ W/m²",
+   "C": "≈ 7,35·10⁷ W/m²",
+   "D": "≈ 1,3·10¹⁵ W/m²",
+   "kalit": "C",
+   "izoh": "Re = 5,67·10⁻⁸ · 6 000⁴ ≈ 7,35·10⁷ W/m² (73,5 MW/m²). 1,3·10¹⁵ — σ ga ko‘paytirilmagan T⁴, 2,04 — T².",
+   "manba_bet": "745",
+   "tekshiruv": "5.67e-8*6000**4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Geliy chiziqlarining dastlab Quyosh spektrida topilishi nimani ko‘rsatdi?",
+   "A": "Geliy faqat Quyoshda mavjud bo‘ladi",
+   "B": "Quyosh faqat geliydan iborat",
+   "C": "Spektrdagi oldin ma’lum bo‘lmagan chiziq yangi element borligini bildiradi",
+   "D": "Spektral analiz faqat Yerdagi moddalarga yaraydi",
+   "kalit": "C",
+   "izoh": "Oldin ma’lum bo‘lmagan chiziq — yangi element kashf qilinganining isboti; geliy keyin Yerda ham topilgan.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda absolut qora jism nurlanishining spektral zichligi rλ (10¹³ W/m³ hisobida) uch temperatura uchun berilgan. 5 000 K egri chizig‘i maksimumidan foydalanib, Vin doimiysini toping.",
+   "A": "≈ 2,9·10⁻³ m·K",
+   "B": "≈ 2,9·10⁻⁶ m·K",
+   "C": "≈ 8,6·10⁹ m·K",
+   "D": "≈ 1,16·10⁻¹⁰ m·K",
+   "kalit": "A",
+   "izoh": "Grafikdan λmax ≈ 0,58 mkm; b = λmaxT = 0,58·10⁻⁶ · 5 000 ≈ 2,9·10⁻³ m·K. 2,9·10⁻⁶ — mikrometrni metrga o‘tkazmaslik.",
+   "manba_bet": "744",
+   "tekshiruv": "0.58e-6*5000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "λ, mkm",
+    "y": "rλ, 10¹³ W/m³",
+    "x_min": 0,
+    "x_max": 1.6,
+    "y_min": 0,
+    "y_max": 4.5,
+    "qadam_x": 0.2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.2,
+        0.07
+       ],
+       [
+        0.3,
+        1.05
+       ],
+       [
+        0.4,
+        2.74
+       ],
+       [
+        0.5,
+        3.8
+       ],
+       [
+        0.58,
+        4.02
+       ],
+       [
+        0.7,
+        3.71
+       ],
+       [
+        0.8,
+        3.22
+       ],
+       [
+        1.0,
+        2.23
+       ],
+       [
+        1.2,
+        1.5
+       ],
+       [
+        1.4,
+        1.02
+       ],
+       [
+        1.6,
+        0.71
+       ]
+      ],
+      "nom": "5 000 K"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.2,
+        0.01
+       ],
+       [
+        0.3,
+        0.36
+       ],
+       [
+        0.4,
+        1.23
+       ],
+       [
+        0.5,
+        2.0
+       ],
+       [
+        0.64,
+        2.35
+       ],
+       [
+        0.8,
+        2.14
+       ],
+       [
+        1.0,
+        1.59
+       ],
+       [
+        1.2,
+        1.13
+       ],
+       [
+        1.4,
+        0.79
+       ],
+       [
+        1.6,
+        0.56
+       ]
+      ],
+      "nom": "4 500 K"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.3,
+        0.1
+       ],
+       [
+        0.4,
+        0.45
+       ],
+       [
+        0.5,
+        0.9
+       ],
+       [
+        0.6,
+        1.2
+       ],
+       [
+        0.725,
+        1.32
+       ],
+       [
+        0.8,
+        1.29
+       ],
+       [
+        1.0,
+        1.05
+       ],
+       [
+        1.2,
+        0.79
+       ],
+       [
+        1.4,
+        0.58
+       ],
+       [
+        1.6,
+        0.42
+       ]
+      ],
+      "nom": "4 000 K"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda absolut qora jism nurlanishi Re ning temperaturaga bog‘liqligi berilgan. Sirti 0,5 m² bo‘lgan qora jism 3 000 K da 1 minutda qancha energiya nurlaydi?",
+   "A": "≈ 1,38·10⁸ J",
+   "B": "≈ 2,75·10⁸ J",
+   "C": "≈ 1,38·10² J",
+   "D": "≈ 2,3·10⁶ J",
+   "kalit": "A",
+   "izoh": "Grafikdan 3 000 K da Re ≈ 4,59 MW/m²; W = ReSt = 4,59·10⁶ · 0,5 · 60 ≈ 1,38·10⁸ J. 1,38·10² J — MW ni W ga o‘tkazmaslik.",
+   "manba_bet": "744",
+   "tekshiruv": "4.59e6*0.5*60",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, 1000 K",
+    "y": "Re, MW/m²",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.06
+       ],
+       [
+        2,
+        0.91
+       ],
+       [
+        2.5,
+        2.21
+       ],
+       [
+        3,
+        4.59
+       ],
+       [
+        3.5,
+        8.51
+       ],
+       [
+        4,
+        14.52
+       ],
+       [
+        4.5,
+        23.25
+       ],
+       [
+        5,
+        35.44
+       ],
+       [
+        5.5,
+        51.88
+       ],
+       [
+        6,
+        73.48
+       ]
+      ],
+      "nom": "Re = σT⁴"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ba’zi elementlar spektral chiziqlarining to‘lqin uzunliklari va noma’lum gaz aralashmasining nurlanish spektridagi chiziqlar berilgan. Aralashmada qaysi elementlar bor?",
+   "A": "Vodorod va geliy",
+   "B": "Vodorod va natriy",
+   "C": "Geliy va natriy",
+   "D": "Faqat vodorod",
+   "kalit": "B",
+   "izoh": "656, 486, 434, 410 nm — vodorod, 589 nm — natriy chizig‘i. Geliyning 668, 502, 471 nm li chiziqlari yo‘q, 588 nm ham kuzatilmagan.",
+   "manba_bet": "716",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Modda",
+     "Chiziqlar, nm"
+    ],
+    "qatorlar": [
+     [
+      "Vodorod",
+      "656; 486; 434; 410"
+     ],
+     [
+      "Natriy",
+      "589"
+     ],
+     [
+      "Geliy",
+      "668; 588; 502; 492; 471; 447"
+     ],
+     [
+      "Noma’lum gaz",
+      "656; 589; 486; 434; 410"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda noma’lum gaz nurlanish spektridagi chiziqlar o‘rni berilgan. Chiziqlar (nm): vodorod — 656, 486, 434, 410; natriy — 589; geliy — 668, 588, 502, 492, 471, 447. Gaz tarkibida nima bor?",
+   "A": "Geliy va natriy",
+   "B": "Natriy va vodorod",
+   "C": "Vodorod va geliy",
+   "D": "Faqat geliy",
+   "kalit": "D",
+   "izoh": "Barcha 6 chiziq geliyniki. 588 nm — geliy chizig‘i, natriyning 589 nm chizig‘i emas; vodorodning 656 va 486 nm chiziqlari yo‘q.",
+   "manba_bet": "716",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "λ, nm",
+    "y": "Intensivlik",
+    "x_min": 400,
+    "x_max": 700,
+    "y_min": 0,
+    "y_max": 1.2,
+    "qadam_x": 50,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        447,
+        0
+       ],
+       [
+        447,
+        0.6
+       ]
+      ],
+      "nom": "447"
+     },
+     {
+      "nuqtalar": [
+       [
+        471,
+        0
+       ],
+       [
+        471,
+        0.4
+       ]
+      ],
+      "nom": "471"
+     },
+     {
+      "nuqtalar": [
+       [
+        492,
+        0
+       ],
+       [
+        492,
+        0.3
+       ]
+      ],
+      "nom": "492"
+     },
+     {
+      "nuqtalar": [
+       [
+        502,
+        0
+       ],
+       [
+        502,
+        0.5
+       ]
+      ],
+      "nom": "502"
+     },
+     {
+      "nuqtalar": [
+       [
+        588,
+        0
+       ],
+       [
+        588,
+        1
+       ]
+      ],
+      "nom": "588"
+     },
+     {
+      "nuqtalar": [
+       [
+        668,
+        0
+       ],
+       [
+        668,
+        0.7
+       ]
+      ],
+      "nom": "668"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yorug‘lik intensivligining modda qatlami qalinligiga bog‘liqligi berilgan. Shu moddaning 8 mm qalinlikdagi qatlamidan chiqqan yorug‘lik intensivligi qancha?",
+   "A": "20 W/m²",
+   "B": "0",
+   "C": "5 W/m²",
+   "D": "10 W/m²",
+   "kalit": "C",
+   "izoh": "Grafikdan har 2 mm da intensivlik 2 marta kamayadi (Buger qonuni): 80 · (1/2)⁴ = 5 W/m². 0 — kamayishni chiziqli deb davom ettirish.",
+   "manba_bet": "714",
+   "tekshiruv": "80*0.5**4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, mm",
+    "y": "I, W/m²",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 90,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        80
+       ],
+       [
+        1,
+        56.6
+       ],
+       [
+        2,
+        40
+       ],
+       [
+        3,
+        28.3
+       ],
+       [
+        4,
+        20
+       ],
+       [
+        5,
+        14.1
+       ],
+       [
+        6,
+        10
+       ]
+      ],
+      "nom": "I(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch yulduz sirtining temperaturasi berilgan. Qaysi yulduz nurlanishining maksimumi ultrabinafsha sohaga (λ < 400 nm) to‘g‘ri keladi? b = 2,9·10⁻³ m·K.",
+   "A": "Faqat A",
+   "B": "Faqat C",
+   "C": "B va C",
+   "D": "Faqat B",
+   "kalit": "B",
+   "izoh": "λmax = b/T: A — 967 nm, B — 483 nm, C — 290 nm. Faqat C ning maksimumi 400 nm dan qisqa. A — λ ∼ T deb o‘ylash.",
+   "manba_bet": "743",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Yulduz",
+     "A",
+     "B",
+     "C"
+    ],
+    "qatorlar": [
+     [
+      "T, K",
+      "3 000",
+      "6 000",
+      "10 000"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "To‘rt jismga tushgan va ular yutgan nurlanish oqimlari: 1) 20 W va 18 W; 2) 50 W va 40 W; 3) 10 W va 9,8 W; 4) 40 W va 2 W. Qaysi jism absolut qora jismga eng yaqin?",
+   "A": "2-jism",
+   "B": "1-jism",
+   "C": "3-jism",
+   "D": "4-jism",
+   "kalit": "C",
+   "izoh": "α = Φe/Φ′e: 0,9; 0,8; 0,98; 0,05. Eng kattasi 3-jismda — u qora jismga eng yaqin. 2-jism — eng ko‘p yutgan oqimni tanlash.",
+   "manba_bet": "742",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 10 sm bo‘lgan qora shar 600 K temperaturada. U 1 s da qancha energiya nurlaydi? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 7 348 J",
+   "B": "≈ 9,23·10⁶ J",
+   "C": "≈ 231 J",
+   "D": "≈ 923 J",
+   "kalit": "D",
+   "izoh": "S = 4πr² ≈ 0,126 m²; Re = σT⁴ ≈ 7 348 W/m²; W ≈ 923 J. 231 J — yuzani πr² deb olish.",
+   "manba_bet": "742",
+   "tekshiruv": "5.67e-8*600**4*4*pi*0.1**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qora jism temperaturasi 27 °C dan 327 °C gacha oshirildi. Uning nurlanishi necha marta ortdi?",
+   "A": "16 marta",
+   "B": "2 marta",
+   "C": "≈ 146 marta",
+   "D": "≈ 2,15·10⁴ marta",
+   "kalit": "A",
+   "izoh": "T: 300 K → 600 K, 2 marta; Re 2⁴ = 16 marta ortadi. 2,15·10⁴ — Selsiy bo‘yicha nisbat (327/27)⁴, 146 — (327/27)².",
+   "manba_bet": "742",
+   "tekshiruv": "(600/300)**4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qora jism nurlanishining maksimumiga mos to‘lqin uzunligi 20 % ga kamaydi. Jismning nurlanishi Re necha marta ortdi?",
+   "A": "≈ 1,56 marta",
+   "B": "≈ 2,44 marta",
+   "C": "1,25 marta",
+   "D": "≈ 2,07 marta",
+   "kalit": "B",
+   "izoh": "λmax 0,8 marta → T 1/0,8 = 1,25 marta; Re ∼ T⁴: 1,25⁴ ≈ 2,44. 2,07 — 1,2⁴ (T ni 20 % ortadi deb olish).",
+   "manba_bet": "743",
+   "tekshiruv": "(1/0.8)**4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Quvvati 100 W bo‘lgan lampa tolasi 2 900 K temperaturada. Tolani absolut qora jism deb, barcha quvvat nurlanadi deb hisoblab, tola sirtining yuzasini toping. σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 250 mm²",
+   "B": "≈ 0,25 mm²",
+   "C": "≈ 25 mm²",
+   "D": "≈ 2,5 mm²",
+   "kalit": "C",
+   "izoh": "σT⁴ ≈ 4,01·10⁶ W/m²; S = P/(σT⁴) ≈ 2,5·10⁻⁵ m² = 25 mm². 250 mm² va 2,5 mm² — m² ni mm² ga noto‘g‘ri o‘tkazish.",
+   "manba_bet": "742",
+   "tekshiruv": "100/(5.67e-8*2900**4)*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun spektral analiz osmon jismlari tarkibini bilishning yagona yo‘li hisoblanadi?",
+   "A": "Yulduzlar nuri Yerga yetib kelmaydi, faqat ularning issiqligi keladi",
+   "B": "Spektral analiz faqat juda uzoq jismlar uchun to‘g‘ri ishlaydi",
+   "C": "Ulardan faqat nurlanish yetib keladi, spektrdagi chiziqlar esa elementlarni ko‘rsatadi",
+   "D": "Osmon jismlari faqat tutash spektr beradi",
+   "kalit": "C",
+   "izoh": "Yulduz moddasini olib kelib bo‘lmaydi; uning nurlanish va yutilish spektridagi chiziqlar tarkibini aniqlashga imkon beradi.",
+   "manba_bet": "716",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Avval cho‘g‘lanma lampa nuri sovuqroq natriy bug‘i orqali spektroskopga yuborildi. So‘ng lampa o‘chirildi, natriy bug‘i esa qattiq qizdirildi. Ikki holda spektroskopda nima ko‘rinadi?",
+   "A": "Avval tutash spektr, so‘ng yo‘l-yo‘l spektr",
+   "B": "Ikkala holda ham tutash fonda 589 nm da qora chiziq",
+   "C": "Avval tutash fonda 589 nm da qora chiziq, so‘ng qora fonda 589 nm da sariq chiziq",
+   "D": "Avval qora fonda sariq chiziq, so‘ng tutash fonda qora chiziq",
+   "kalit": "C",
+   "izoh": "Birinchi holda yutilish spektri, ikkinchisida atomar natriyning chiziqli nurlanish spektri; qora va yorqin chiziq bir joyda (Kirxgof qonuni).",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yorug‘lik qalinligi 4 sm bo‘lgan qatlamdan o‘tganda intensivligi e² marta kamaydi. Moddaning yutilish koeffitsienti qancha?",
+   "A": "50 m⁻¹",
+   "B": "200 m⁻¹",
+   "C": "0,5 m⁻¹",
+   "D": "25 m⁻¹",
+   "kalit": "A",
+   "izoh": "e^(−αx) = e^(−2) ⇒ αx = 2, α = 2 : 0,04 = 50 m⁻¹. 0,5 m⁻¹ — santimetrni metrga o‘tkazmaslik, 25 m⁻¹ — daraja 1 deb olish.",
+   "manba_bet": "714",
+   "tekshiruv": "2/0.04"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Moddaning yutilish koeffitsienti 2 sm⁻¹. Yorug‘likning faqat 1 % i o‘tishi uchun qatlam qalinligi qancha bo‘lishi kerak? ln 100 ≈ 4,6.",
+   "A": "0,5 sm",
+   "B": "≈ 2,3 sm",
+   "C": "50 sm",
+   "D": "1 sm",
+   "kalit": "B",
+   "izoh": "e^(−αx) = 0,01 ⇒ x = ln 100/α = 4,6 : 2 ≈ 2,3 sm. 1 sm — natural logarifm o‘rniga lg 100 = 2 olish.",
+   "manba_bet": "714",
+   "tekshiruv": "log(100)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki yulduz nurlanishining maksimumlari 300 nm va 600 nm ga to‘g‘ri keladi. Birinchi yulduz sirtining nurlanishi Re ikkinchisinikidan necha marta katta?",
+   "A": "1/16 marta",
+   "B": "4 marta",
+   "C": "2 marta",
+   "D": "16 marta",
+   "kalit": "D",
+   "izoh": "λmax ∼ 1/T: T1 = 2T2; Re ∼ T⁴: 2⁴ = 16. 1/16 — λ va T bog‘lanishini to‘g‘ri proporsional deb olish.",
+   "manba_bet": "743",
+   "tekshiruv": "2**4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Quyosh radiusi 7·10⁸ m, sirti 6 000 K temperaturali absolut qora jism deb olinsin. Quyoshning to‘la nurlanish quvvati qancha? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 1,1·10²⁶ W",
+   "B": "≈ 4,5·10²⁶ W",
+   "C": "≈ 6,5·10¹⁷ W",
+   "D": "≈ 7,35·10⁷ W",
+   "kalit": "B",
+   "izoh": "Re ≈ 7,35·10⁷ W/m²; P = 4πR²Re ≈ 6,16·10¹⁸ · 7,35·10⁷ ≈ 4,5·10²⁶ W. 1,1·10²⁶ W — yuzani πR² deb olish.",
+   "manba_bet": "742",
+   "tekshiruv": "4*pi*(7e8)**2*5.67e-8*6000**4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir xil temperaturagacha qizdirilgan qora baxmal va oq chinni bo‘lagidan qaysi biri ko‘proq nurlaydi?",
+   "A": "Qora baxmal, chunki yaxshi yutadigan jism yaxshi nurlaydi ham",
+   "B": "Hech qaysisi nurlamaydi, chunki ular qattiq jism",
+   "C": "Ikkalasi teng, chunki nurlanish faqat temperaturaga bog‘liq",
+   "D": "Oq chinni, chunki u yorug‘likni yaxshi qaytaradi",
+   "kalit": "A",
+   "izoh": "Kirxgof qonuniga ko‘ra rλ/αλ barcha jismlar uchun bir xil: α katta (qora baxmal) bo‘lsa, rλ ham katta.",
+   "manba_bet": "742",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qora jism temperaturasi 1 500 K dan 3 000 K gacha oshirildi. λmax qanday o‘zgardi? b = 2,9·10⁻³ m·K.",
+   "A": "≈ 1,45 mkm ga kamaydi",
+   "B": "≈ 1,93 mkm ga kamaydi",
+   "C": "≈ 0,97 mkm ga ortdi",
+   "D": "≈ 0,97 mkm ga kamaydi",
+   "kalit": "D",
+   "izoh": "λ1 = 2,9·10⁻³ : 1 500 ≈ 1,93 mkm, λ2 ≈ 0,97 mkm; Δλ ≈ 0,97 mkm ga kamaydi. 1,93 mkm — dastlabki qiymatning o‘zi.",
+   "manba_bet": "743",
+   "tekshiruv": "(2.9e-3/1500-2.9e-3/3000)*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Moslashtiring: 1) cho‘g‘lanma lampa tolasi; 2) siyrak natriy bug‘i; 3) gaz molekulalari. a) chiziqli spektr; b) tutash spektr; d) yo‘l-yo‘l spektr.",
+   "A": "1 — d, 2 — a, 3 — b",
+   "B": "1 — b, 2 — d, 3 — a",
+   "C": "1 — a, 2 — b, 3 — d",
+   "D": "1 — b, 2 — a, 3 — d",
+   "kalit": "D",
+   "izoh": "Qizdirilgan qattiq jism — tutash, atomar bug‘ — chiziqli, molekulalar — yo‘l-yo‘l spektr beradi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qora jismning nurlanishi Re 2 marta ortdi. λmax qanday o‘zgardi?",
+   "A": "2 marta kamaydi",
+   "B": "16 marta kamaydi",
+   "C": "≈ 1,41 marta kamaydi",
+   "D": "≈ 1,19 marta kamaydi",
+   "kalit": "D",
+   "izoh": "Re ∼ T⁴: T ⁴√2 ≈ 1,19 marta ortadi; λmax ∼ 1/T — 1,19 marta kamayadi. 1,41 — √2, Re ∼ T² deb olish.",
+   "manba_bet": "742",
+   "tekshiruv": "2**0.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki absolut qora shar bor: birinchisining radiusi ikkinchisinikidan 2 marta katta, temperaturasi esa 2 marta kichik. Birinchi sharning nurlanish quvvati ikkinchisinikiga nisbatan qancha?",
+   "A": "0,5",
+   "B": "1",
+   "C": "0,125",
+   "D": "0,25",
+   "kalit": "D",
+   "izoh": "P = 4πR²σT⁴: P1/P2 = 2² · (1/2)⁴ = 4/16 = 0,25. 1 — T⁴ o‘rniga T², 0,125 — R² o‘rniga R olish.",
+   "manba_bet": "742",
+   "tekshiruv": "2**2*(0.5)**4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qora jism temperaturasi 3 000 K dan 6 000 K gacha oshirildi. Uning nurlanishi Re qanchaga ortdi? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 73,5 MW/m²",
+   "B": "≈ 9,2 MW/m²",
+   "C": "≈ 4,6 MW/m²",
+   "D": "≈ 68,9 MW/m²",
+   "kalit": "D",
+   "izoh": "Re1 ≈ 4,6 MW/m², Re2 ≈ 73,5 MW/m²; ortish ≈ 68,9 MW/m². 73,5 — oxirgi qiymatning o‘zi, 9,2 — Re ni 2 marta ortadi deb olish.",
+   "manba_bet": "742",
+   "tekshiruv": "5.67e-8*(6000**4-3000**4)/1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qirrasi 10 sm bo‘lgan absolut qora kub 1 000 K temperaturada. U 1 minutda qancha energiya nurlaydi? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 3,4·10³ J",
+   "B": "≈ 3,4·10⁴ J",
+   "C": "≈ 2,04·10⁹ J",
+   "D": "≈ 2,04·10⁵ J",
+   "kalit": "D",
+   "izoh": "S = 6 · 0,01 = 0,06 m²; W = σT⁴St = 5,67·10⁴ · 0,06 · 60 ≈ 2,04·10⁵ J. 3,4·10⁴ J — faqat bitta yoq, 2,04·10⁹ J — santimetrni metrga o‘tkazmaslik.",
+   "manba_bet": "742",
+   "tekshiruv": "5.67e-8*1000**4*6*0.1**2*60"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yulduz nurlanishining maksimumi 0,5 mkm ga to‘g‘ri keladi. Yulduz sirtining nurlanishi Re qancha? b = 2,9·10⁻³ m·K, σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 6,4·10⁷ W/m²",
+   "B": "≈ 1,9 W/m²",
+   "C": "≈ 7,35·10⁷ W/m²",
+   "D": "≈ 1,13·10¹⁵ W/m²",
+   "kalit": "A",
+   "izoh": "T = b/λmax = 5 800 K; Re = σT⁴ ≈ 6,4·10⁷ W/m². 7,35·10⁷ — T ni 6 000 K deb yaxlitlash, 1,9 W/m² — T² olish.",
+   "manba_bet": "743",
+   "tekshiruv": "5.67e-8*(2.9e-3/0.5e-6)**4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki qora jism nurlanishining spektral zichligi berilgan. Maksimumlari 0,725 mkm (1) va 0,58 mkm (2) da. 2-jism sirtining nurlanishi Re 1-jismnikidan necha marta katta?",
+   "A": "≈ 0,41 marta",
+   "B": "1,25 marta",
+   "C": "≈ 2,44 marta",
+   "D": "≈ 3,05 marta",
+   "kalit": "C",
+   "izoh": "T2/T1 = 0,725 : 0,58 = 1,25; Re ∼ T⁴: 1,25⁴ ≈ 2,44. 3,05 — egri chiziqlar cho‘qqilari balandliklari nisbati (4,02 : 1,32), Re esa egri chiziq ostidagi yuza.",
+   "manba_bet": "744",
+   "tekshiruv": "(0.725/0.58)**4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "λ, mkm",
+    "y": "rλ, 10¹³ W/m³",
+    "x_min": 0,
+    "x_max": 1.6,
+    "y_min": 0,
+    "y_max": 4.5,
+    "qadam_x": 0.2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.3,
+        0.1
+       ],
+       [
+        0.4,
+        0.45
+       ],
+       [
+        0.5,
+        0.9
+       ],
+       [
+        0.6,
+        1.2
+       ],
+       [
+        0.725,
+        1.32
+       ],
+       [
+        0.8,
+        1.29
+       ],
+       [
+        1.0,
+        1.05
+       ],
+       [
+        1.2,
+        0.79
+       ],
+       [
+        1.4,
+        0.58
+       ],
+       [
+        1.6,
+        0.42
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.2,
+        0.07
+       ],
+       [
+        0.3,
+        1.05
+       ],
+       [
+        0.4,
+        2.74
+       ],
+       [
+        0.5,
+        3.8
+       ],
+       [
+        0.58,
+        4.02
+       ],
+       [
+        0.7,
+        3.71
+       ],
+       [
+        0.8,
+        3.22
+       ],
+       [
+        1.0,
+        2.23
+       ],
+       [
+        1.2,
+        1.5
+       ],
+       [
+        1.4,
+        1.02
+       ],
+       [
+        1.6,
+        0.71
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda moddadan o‘tgan yorug‘lik intensivligining qatlam qalinligiga bog‘liqligi berilgan. Moddaning yutilish koeffitsienti qancha?",
+   "A": "≈ 51 m⁻¹",
+   "B": "40 m⁻¹",
+   "C": "≈ 0,51 m⁻¹",
+   "D": "60 m⁻¹",
+   "kalit": "A",
+   "izoh": "Har 1 sm da I 0,6 marta kamayadi: e^(−α · 0,01) = 0,6 ⇒ α = ln(1/0,6) : 0,01 ≈ 51 m⁻¹. 40 m⁻¹ — yutilishni chiziqli deb olish.",
+   "manba_bet": "714",
+   "tekshiruv": "log(1/0.6)/0.01",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "x, sm",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "I, W/m²",
+      "100",
+      "60",
+      "36",
+      "21,6"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Spektrlar haqidagi qaysi tasdiq noto‘g‘ri?",
+   "A": "Yuqori bosimdagi gazlar tutash spektr beradi",
+   "B": "Spektral analiz elementning 10⁻¹⁰ g miqdorini ham aniqlaydi",
+   "C": "Yutilish spektridagi qora chiziqlar shu moddaning nurlanish chiziqlaridan boshqa joyda turadi",
+   "D": "Atomar gazlar va bug‘lar chiziqli spektr beradi",
+   "kalit": "C",
+   "izoh": "Kirxgof qonuniga ko‘ra yutilish spektridagi qora chiziqlar shu moddaning nurlanish chiziqlari o‘rnida turadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Oq yorug‘likda qizil gul va yashil barg ko‘rinadi. Ularga faqat yashil nurni o‘tkazadigan shisha orqali qaralsa, qanday ko‘rinadi?",
+   "A": "Gul qora, barg yashil",
+   "B": "Gul ham, barg ham yashil",
+   "C": "Gul ham, barg ham qora",
+   "D": "Gul qizil, barg qora",
+   "kalit": "A",
+   "izoh": "Gul faqat qizil nurni qaytaradi — u yashil shishadan o‘tmaydi, gul qora ko‘rinadi; barg qaytargan yashil nur o‘tadi.",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yupqa qora plastinka quyosh nurlariga tik qo‘yilgan: har 1 m² yuzasi 1 000 W yutadi va faqat bir tomondan nurlaydi. Muvozanatdagi temperaturasi qancha? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 306 K",
+   "B": "≈ 1,76·10¹⁰ K",
+   "C": "≈ 364 K",
+   "D": "≈ 1,33·10⁵ K",
+   "kalit": "C",
+   "izoh": "Muvozanatda σT⁴ = 1 000 W/m²: T = ⁴√(1 000 : 5,67·10⁻⁸) ≈ 364 K. 306 K — ikki tomondan nurlanadi deb olish, 1,33·10⁵ K — kvadrat ildiz.",
+   "manba_bet": "741",
+   "tekshiruv": "(1000/5.67e-8)**0.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qora jism temperaturasi 1 000 K ga oshirilganda nurlanish maksimumiga mos to‘lqin uzunligi 2 marta kamaydi. Dastlabki λmax qancha bo‘lgan? b = 2,9·10⁻³ m·K.",
+   "A": "2,9 mm",
+   "B": "5,8 mkm",
+   "C": "2,9 mkm",
+   "D": "1,45 mkm",
+   "kalit": "C",
+   "izoh": "λ ∼ 1/T: T + 1 000 = 2T ⇒ T = 1 000 K; λmax = 2,9·10⁻³ : 1 000 = 2,9·10⁻⁶ m. 1,45 mkm — oxirgi qiymat.",
+   "manba_bet": "743",
+   "tekshiruv": "2.9e-3/1000*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qora jismning nurlanishi Re 81 marta ortdi. Dastlab λmax = 1,2 mkm bo‘lgan. Endi λmax qancha?",
+   "A": "3,6 mkm",
+   "B": "0,4 mkm",
+   "C": "≈ 0,13 mkm",
+   "D": "≈ 0,015 mkm",
+   "kalit": "B",
+   "izoh": "Re ∼ T⁴: T 3 marta ortgan; λmax 3 marta kamayadi: 0,4 mkm. 0,13 mkm — 9 ga, 0,015 mkm — 81 ga bo‘lish.",
+   "manba_bet": "742",
+   "tekshiruv": "1.2/81**0.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qora jism nurlanishi Re ning temperaturaga bog‘liqligi berilgan. Sirti 2 sm² bo‘lgan qora jism 4 000 K dan 5 000 K gacha qizdirildi. Uning nurlanish quvvati qanchaga ortdi?",
+   "A": "≈ 4,18 kW",
+   "B": "≈ 41,8 W",
+   "C": "≈ 2,9 kW",
+   "D": "≈ 7,09 kW",
+   "kalit": "A",
+   "izoh": "Grafikdan Re: 14,5 va 35,4 MW/m², farq ≈ 20,9 MW/m²; ΔP = 20,9·10⁶ · 2·10⁻⁴ ≈ 4,18 kW. 7,09 kW — faqat 5 000 K dagi quvvat.",
+   "manba_bet": "744",
+   "tekshiruv": "(35.44-14.52)*1e6*2e-4/1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, 1000 K",
+    "y": "Re, MW/m²",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.06
+       ],
+       [
+        2,
+        0.91
+       ],
+       [
+        3,
+        4.59
+       ],
+       [
+        3.5,
+        8.51
+       ],
+       [
+        4,
+        14.52
+       ],
+       [
+        4.5,
+        23.25
+       ],
+       [
+        5,
+        35.44
+       ],
+       [
+        5.5,
+        51.88
+       ],
+       [
+        6,
+        73.48
+       ]
+      ],
+      "nom": "Re = σT⁴"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Uzoq yulduz spektrida tutash fonda 589 nm da qora chiziq kuzatildi. Bundan qanday xulosa chiqariladi?",
+   "A": "Yulduzda natriy umuman yo‘q",
+   "B": "Nur yo‘lida, masalan yulduzning sovuqroq atmosferasida, natriy atomlari bor",
+   "C": "Yulduz juda issiq bo‘lgani uchun 589 nm nur chiqarmaydi",
+   "D": "Bu chiziq geliyning nurlanish chizig‘i",
+   "kalit": "B",
+   "izoh": "Qora chiziq — yutilish chizig‘i; 589 nm — natriy chizig‘i. Natriy o‘zi chiqaradigan nurni yutadi (Fraungofer chiziqlari kabi).",
+   "manba_bet": "714",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Lampa tolasi 2 500 K temperaturada, sirti 0,5 sm², yutish koeffitsienti 0,3 (kulrang jism). Tolaning nurlanish quvvati qancha? σ = 5,67·10⁻⁸ W/(m²·K⁴).",
+   "A": "≈ 77,5 W",
+   "B": "≈ 3,32·10⁵ W",
+   "C": "≈ 33,2 W",
+   "D": "≈ 110,7 W",
+   "kalit": "C",
+   "izoh": "Kirxgof: kulrang jism qora jismdan α marta kam nurlaydi: P = ασT⁴S = 0,3 · 2,21·10⁶ · 5·10⁻⁵ ≈ 33,2 W. 110,7 W — α hisobga olinmagan, 77,5 W — (1 − α) olingan.",
+   "manba_bet": "742",
+   "tekshiruv": "0.3*5.67e-8*2500**4*0.5e-4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yorug‘lik ketma-ket ikki qatlamdan o‘tadi: 1-qatlam qalinligi 1 sm, α1 = 0,5 sm⁻¹; 2-qatlam qalinligi 2 sm, α2 = 0,25 sm⁻¹. Tushgan yorug‘likning necha foizi o‘tadi?",
+   "A": "≈ 60,7 %",
+   "B": "≈ 36,8 %",
+   "C": "50 %",
+   "D": "≈ 13,5 %",
+   "kalit": "B",
+   "izoh": "I/I0 = e^(−0,5 · 1) · e^(−0,25 · 2) = e^(−1) ≈ 0,368. 60,7 % — bitta qatlam hisobga olingan, 13,5 % — e^(−2).",
+   "manba_bet": "714",
+   "tekshiruv": "exp(-(0.5*1+0.25*2))*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun klassik fizika qora jism nurlanishi spektrini tushuntira olmadi?",
+   "A": "Nurlanish faqat chiziqli spektrdan iborat deb qaralgan",
+   "B": "Energiya uzluksiz o‘zgaradi deb qaralgan, natijada qisqa to‘lqinlarda rλ cheksiz chiqqan",
+   "C": "Yorug‘lik tezligi cheksiz deb olingan",
+   "D": "Temperatura Selsiy shkalasida olingan",
+   "kalit": "B",
+   "izoh": "Reley–Jins formulasi energiyaning uzluksizligiga asoslangan va λ → 0 da rλ → ∞ bergan; Plank kvantlar gipotezasi muammoni hal qilgan.",
+   "manba_bet": "743",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki yulduzning radiusi (Quyosh radiusi R0 hisobida) va sirt temperaturasi berilgan. A yulduzning nurlanish quvvati B yulduznikiga nisbatan qancha?",
+   "A": "1/16",
+   "B": "4",
+   "C": "16",
+   "D": "1 (teng)",
+   "kalit": "D",
+   "izoh": "P ∼ R²T⁴: A — 4 · 3 000⁴, B — 0,25 · 16 · 3 000⁴ = 4 · 3 000⁴. Quvvatlar teng. 1/16 — faqat temperaturalar, 16 — faqat radiuslar nisbati hisobga olingan.",
+   "manba_bet": "742",
+   "tekshiruv": "(2/0.5)**2*(3000/6000)**4",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Yulduz",
+     "R",
+     "T, K"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "2R0",
+      "3 000"
+     ],
+     [
+      "B",
+      "0,5R0",
+      "6 000"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qora jism nurlanishining maksimumi 0,8 mkm dan 0,4 mkm gacha siljidi. Dastlab uning nurlanishi 2·10⁶ W/m² edi. Endi qancha?",
+   "A": "3,2·10⁷ W/m²",
+   "B": "8·10⁶ W/m²",
+   "C": "4·10⁶ W/m²",
+   "D": "1,25·10⁵ W/m²",
+   "kalit": "A",
+   "izoh": "λmax 2 marta kamaygan — T 2 marta ortgan; Re 16 marta: 3,2·10⁷ W/m². 1,25·10⁵ — 16 ga bo‘lish.",
+   "manba_bet": "743",
+   "tekshiruv": "2e6*16"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qora jism temperaturasi 100 °C dan 200 °C gacha oshirildi. Uning nurlanishi necha marta ortdi?",
+   "A": "16 marta",
+   "B": "≈ 2,59 marta",
+   "C": "≈ 1,27 marta",
+   "D": "2 marta",
+   "kalit": "B",
+   "izoh": "T: 373 K → 473 K; (473/373)⁴ ≈ 2,59. 16 — Selsiy bo‘yicha 2 marta ortdi deb hisoblash, 1,27 — darajaga ko‘tarilmagan nisbat.",
+   "manba_bet": "742",
+   "tekshiruv": "(473/373)**4"
+  }
+ ]
+}

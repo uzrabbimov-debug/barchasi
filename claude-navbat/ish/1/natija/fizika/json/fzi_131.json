@@ -1,0 +1,1757 @@
+{
+ "mavzu_id": 809,
+ "mavzu_kodi": "fzi_131",
+ "mavzu": "Difraksiya",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 18.2 (707–711: difraksiya ta’rifi, d ≈ λ sharti, Gyuygens–Frenel prinsipi, Frenel zonalari, doiraviy teshik va disk, yakka tirqish a sin φ = mλ, difraksion panjara d = a + b = l/N, d sin φ = kλ, sin φ = x/√(L² + x²), kmax va Nmax, difraksion spektr, ajrata olish qobiliyati λ/Δλ = kN, qo‘llanilishi, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yorug‘lik difraksiyasi deb nimaga aytiladi?",
+   "A": "Yorug‘lik to‘lqinlarining to‘siqni aylanib o‘tib, geometrik soya sohasiga og‘ishi",
+   "B": "Kogerent yorug‘lik to‘lqinlari qo‘shilganda yorug‘lik oqimining qayta taqsimlanishi",
+   "C": "Sindirish ko‘rsatkichining yorug‘lik to‘lqin uzunligiga bog‘liqligi",
+   "D": "Yorug‘likning ikki muhit chegarasida yo‘nalishini o‘zgartirib, ikkinchi muhitga o‘tishi",
+   "kalit": "A",
+   "izoh": "Difraksiya — to‘siqni aylanib o‘tish va soya sohasiga og‘ish. Ikkinchi variant — sinish, uchinchisi — interferensiya, to‘rtinchisi — dispersiya.",
+   "manba_bet": "707",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "«Difraksiya» atamasi lotincha diffractus so‘zidan olingan. Uning ma’nosi qanday?",
+   "A": "Qo‘shilgan, birlashgan",
+   "B": "Qaytgan, orqaga yo‘nalgan",
+   "C": "Singan, yo‘nalishini o‘zgartirgan",
+   "D": "Sochilgan, tarqalib ketgan",
+   "kalit": "C",
+   "izoh": "Diffractus — «singan, yo‘nalishini o‘zgartirgan». «Sochilish» (dispersio) — dispersiya atamasining asl ma’nosi.",
+   "manba_bet": "707",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik difraksiyasi qachon sezilarli bo‘ladi?",
+   "A": "Yorug‘lik manbai juda kuchli bo‘lganda",
+   "B": "To‘siq o‘lchami to‘lqin uzunligidan juda katta bo‘lganda",
+   "C": "Yorug‘lik faqat vakuumda tarqalganda",
+   "D": "To‘siq yoki tirqish o‘lchami to‘lqin uzunligiga yaqin bo‘lganda",
+   "kalit": "D",
+   "izoh": "Difraksiya d ≈ λ bo‘lganda sezilarli. d ≫ λ bo‘lsa, geometrik optika qonunlari o‘rinli.",
+   "manba_bet": "707",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Difraksiya hodisasi yorug‘likning qanday tabiatga ega ekanini isbotlaydi?",
+   "A": "Elektr zaryadga ega ekanini",
+   "B": "Faqat to‘g‘ri chiziq bo‘ylab tarqalishini",
+   "C": "Zarra (korpuskula) tabiatini",
+   "D": "To‘lqin tabiatini",
+   "kalit": "D",
+   "izoh": "To‘siqni aylanib o‘tish to‘lqinlarga xos — difraksiya yorug‘likning to‘lqin tabiatini isbotlaydi.",
+   "manba_bet": "707",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik difraksiyasini qaysi prinsip tushuntiradi?",
+   "A": "Gyuygens–Frenel prinsipi",
+   "B": "Ferma prinsipi",
+   "C": "Nisbiylik prinsipi",
+   "D": "Superpozitsiya qilinmaydigan nurlar prinsipi",
+   "kalit": "A",
+   "izoh": "Gyuygens–Frenel prinsipi: front nuqtalari kogerent ikkilamchi manbalar, manzara ularning interferensiyasi natijasi. Ferma prinsipi geometrik optikaga tegishli.",
+   "manba_bet": "707",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Frenel Gyuygens prinsipiga qanday qo‘shimcha kiritgan?",
+   "A": "Ikkilamchi manbalar turli chastotada tebranadi",
+   "B": "Ikkilamchi manbalar kogerent va ulardan kelgan to‘lqinlar interferensiyalashadi",
+   "C": "Ikkilamchi to‘lqinlar faqat oldinga emas, orqaga ham tarqaladi",
+   "D": "Yorug‘lik nurlari bir-biriga ta’sir qilmay tarqaladi",
+   "kalit": "B",
+   "izoh": "Frenel qo‘shimchasi — ikkilamchi manbalar kogerent, kuzatish nuqtasidagi tebranish ular interferensiyasining natijasi; to‘lqinlar bir-birini kuchaytirishi yoki so‘ndirishi mumkin.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘shni Frenel zonalarining chetlaridan kuzatish nuqtasigacha bo‘lgan masofalar qanchaga farq qiladi?",
+   "A": "2λ ga",
+   "B": "λ ga",
+   "C": "λ/4 ga",
+   "D": "λ/2 ga",
+   "kalit": "D",
+   "izoh": "Zonalar shunday tuziladi: qo‘shni zonalar chetlaridan M gacha masofalar yarim to‘lqinga farq qiladi, shuning uchun ular qarama-qarshi fazada (Δφ = π).",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Difraksion panjara qanday optik asbob?",
+   "A": "Yorug‘likni bitta tekislikda tebranadigan qilib o‘tkazadigan plastinka",
+   "B": "Teng noshaffof oraliqlar bilan ajratilgan juda ko‘p parallel tirqishlardan iborat asbob",
+   "C": "Uchburchak kesimli shisha prizmalar to‘plami",
+   "D": "Ikki tomoni sferik sirt bilan chegaralangan shaffof jism",
+   "kalit": "B",
+   "izoh": "Panjara — bir tekislikda yotgan, teng noshaffof oraliqlar bilan ajratilgan juda ko‘p parallel tirqish. Ikkinchi variant — linza, uchinchisi — polyarizator.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tirqish kengligi a, noshaffof oraliq kengligi b bo‘lsa, panjara doimiysi qanday topiladi?",
+   "A": "Kengliklar yig‘indisi: d = a + b",
+   "B": "Tirqish kengligining ikki hissasi: d = 2a",
+   "C": "Kengliklar nisbati: d = b/a",
+   "D": "Kengliklar ayirmasi: d = b − a",
+   "kalit": "A",
+   "izoh": "Panjara davri — qo‘shni tirqishlar mos nuqtalari orasidagi masofa, ya’ni tirqish va oraliq kengliklari yig‘indisi: d = a + b.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Difraksion panjarada bosh maksimumlar sharti qaysi?",
+   "A": "d = kλ sin φ",
+   "B": "d sin φ = kλ",
+   "C": "d cos φ = kλ",
+   "D": "d sin φ = (2k + 1)λ/2",
+   "kalit": "B",
+   "izoh": "Qo‘shni tirqishlardan kelgan nurlar yo‘l farqi d sin φ butun sondagi to‘lqin uzunligiga teng bo‘lsa — bosh maksimum.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kengligi a bo‘lgan yakka tirqishda a sin φ = mλ shart nimani bildiradi?",
+   "A": "Difraksion minimumni (qorong‘i polosani)",
+   "B": "Tirqishdan o‘tgan nurning sinish burchagini",
+   "C": "Bosh maksimumni (yorug‘ polosani)",
+   "D": "Markaziy maksimum o‘rnini",
+   "kalit": "A",
+   "izoh": "Yakka tirqishda a sin φ = ±mλ — minimum sharti: tirqishdagi Frenel zonalari soni juft. Panjarada esa d sin φ = kλ — maksimum.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Difraksion panjaradagi markaziy maksimumning tartibi nechaga teng?",
+   "A": "k = 2",
+   "B": "k = 1",
+   "C": "k = 0",
+   "D": "k = 3",
+   "kalit": "C",
+   "izoh": "Markaziy maksimum φ = 0 yo‘nalishida, unda yo‘l farqi nol: k = 0. Uning ikki tomonida k = 1, 2, … tartibli maksimumlar joylashadi.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Difraksion panjaraning ajrata olish qobiliyati qaysi formula bilan ifodalanadi?",
+   "A": "λ/Δλ = N/k",
+   "B": "λ/Δλ = d/k",
+   "C": "λ/Δλ = kN",
+   "D": "λ/Δλ = k/N",
+   "kalit": "C",
+   "izoh": "Ajrata olish qobiliyati tartib va shtrixlar sonining ko‘paytmasiga teng: λ/Δλ = kN.",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Difraksion spektrda qaysi rangdagi nur markaziy maksimumdan eng ko‘p og‘adi?",
+   "A": "Binafsha",
+   "B": "Qizil",
+   "C": "Yashil",
+   "D": "Ko‘k",
+   "kalit": "B",
+   "izoh": "sin φ = kλ/d: to‘lqin uzunligi eng katta bo‘lgan qizil nur eng ko‘p og‘adi. Prizmada esa aksincha — binafsha eng ko‘p og‘adi.",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Fraungofer difraksiyasida tirqishga qanday nurlar tushadi?",
+   "A": "Nuqtaviy manbadan tarqaluvchi nurlar",
+   "B": "Bir nuqtaga yig‘iluvchi nurlar",
+   "C": "Faqat oq yorug‘lik nurlari",
+   "D": "Parallel nurlar",
+   "kalit": "D",
+   "izoh": "Kengligi a bo‘lgan tirqishga parallel nurlar tik tushganda kuzatiladigan difraksiya Fraungofer difraksiyasi deyiladi.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Panjaraning l uzunligida N ta shtrix bo‘lsa, panjara doimiysi qanday topiladi?",
+   "A": "d = N/l",
+   "B": "d = lN",
+   "C": "d = l/N",
+   "D": "d = l/(2N)",
+   "kalit": "C",
+   "izoh": "N ta shtrix l uzunlikka teng taqsimlangan, bitta davr d = l/N. Masalan, 1 mm da 500 shtrix → d = 2 mkm.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Kompakt disk (CD) sirtidan qaytgan oq yorug‘lik kamalak ranglariga ajraladi. Buning sababi nima?",
+   "A": "Disk sirti faqat qizil nurni yutadi",
+   "B": "Disk sirti tabiiy difraksion panjara vazifasini o‘taydi",
+   "C": "Disk sirti yorug‘likni qutblaydi",
+   "D": "Disk sirti shisha prizma kabi yorug‘likni sindiradi",
+   "kalit": "B",
+   "izoh": "CD sirtidagi yo‘lakchalar tabiiy difraksion panjara hosil qiladi, qaytgan oq yorug‘lik spektrga ajraladi.",
+   "manba_bet": "711",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Devor ortida turgan odam tovushni eshitadi. Bu qaysi hodisaga misol?",
+   "A": "Tovush to‘lqinlari dispersiyasiga",
+   "B": "Tovushning to‘g‘ri chiziqli tarqalishiga",
+   "C": "Tovush to‘lqinlari difraksiyasiga",
+   "D": "Tovush to‘lqinlari qutblanishiga",
+   "kalit": "C",
+   "izoh": "Tovush to‘lqin uzunligi to‘siq o‘lchamiga yaqin, shuning uchun tovush to‘siqni aylanib o‘tadi — difraksiya.",
+   "manba_bet": "711",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Golografiya qaysi qonunlarga asoslangan?",
+   "A": "Interferensiya va difraksiya qonunlariga",
+   "B": "Yorug‘likning qaytish va sinish qonunlariga",
+   "C": "Fotoeffekt qonunlariga",
+   "D": "Yorug‘likning to‘g‘ri chiziqli tarqalish qonuniga",
+   "kalit": "A",
+   "izoh": "Gologrammadagi interferension manzaradan yorug‘lik difraksiyalanib, jismning hajmiy tasviri tiklanadi.",
+   "manba_bet": "711",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Panjaraga oq yorug‘lik tushganda markaziy maksimum qanday rangda bo‘ladi?",
+   "A": "Binafsha",
+   "B": "Qizil",
+   "C": "Kamalak ranglarida",
+   "D": "Oq",
+   "kalit": "D",
+   "izoh": "k = 0 da har qanday λ uchun φ = 0 — barcha ranglar markazda ustma-ust tushadi, markaziy maksimum oq bo‘ladi.",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Difraksion panjaraning 1 mm uzunligida 800 ta shtrix bor. Panjara doimiysi necha mikrometr?",
+   "A": "12,5 mkm",
+   "B": "2,5 mkm",
+   "C": "1,25 mkm",
+   "D": "0,8 mkm",
+   "kalit": "C",
+   "izoh": "d = l/N = 1 mm : 800 = 1,25·10⁻³ mm = 1,25 mkm. 0,8 mkm — N/l nisbatini olish xatosi.",
+   "manba_bet": "709",
+   "tekshiruv": "1000/800"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Difraksion panjarada tirqish kengligi 0,8 mkm, noshaffof oraliq kengligi 1,2 mkm. Panjara doimiysi qancha?",
+   "A": "2 mkm",
+   "B": "0,96 mkm",
+   "C": "1,2 mkm",
+   "D": "0,4 mkm",
+   "kalit": "A",
+   "izoh": "d = a + b = 0,8 + 1,2 = 2 mkm. 0,4 mkm — ayirma, 1,2 mkm — faqat noshaffof oraliq.",
+   "manba_bet": "709",
+   "tekshiruv": "0.8+1.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Davri 4 mkm bo‘lgan panjaraga to‘lqin uzunligi 500 nm bo‘lgan yorug‘lik tik tushmoqda. Birinchi tartibli maksimum uchun sin φ nechaga teng?",
+   "A": "0,0125",
+   "B": "8",
+   "C": "0,125",
+   "D": "0,25",
+   "kalit": "C",
+   "izoh": "sin φ = kλ/d = 0,5 mkm : 4 mkm = 0,125. 8 — d/λ nisbatini olish, 0,0125 — birlikni noto‘g‘ri o‘tkazish.",
+   "manba_bet": "709",
+   "tekshiruv": "0.5/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Davri 3 mkm bo‘lgan panjarada ikkinchi tartibli maksimum 30° burchak ostida kuzatiladi. Yorug‘lik to‘lqin uzunligi qancha?",
+   "A": "1 500 nm",
+   "B": "750 nm",
+   "C": "1 300 nm",
+   "D": "375 nm",
+   "kalit": "B",
+   "izoh": "λ = d sin φ/k = 3 mkm · 0,5 : 2 = 0,75 mkm = 750 nm. 1 500 nm — k = 2 ni hisobga olmaslik.",
+   "manba_bet": "709",
+   "tekshiruv": "3000*0.5/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Difraksion panjarada eng katta tartib kmax = 3. Ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "3 ta",
+   "B": "7 ta",
+   "C": "6 ta",
+   "D": "4 ta",
+   "kalit": "B",
+   "izoh": "Markaziy maksimumning ikki tomonida 3 tadan maksimum va markaziysi: 2kmax + 1 = 7. 6 ta — markaziyni unutish.",
+   "manba_bet": "709",
+   "tekshiruv": "2*3+1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Doiraviy teshik kuzatish nuqtasi uchun 3 ta Frenel zonasini ochgan. Manzara markazida nima kuzatiladi?",
+   "A": "Yorug‘ dog‘",
+   "B": "Rangli halqa",
+   "C": "Qorong‘i dog‘",
+   "D": "Hech qanday dog‘ bo‘lmaydi",
+   "kalit": "A",
+   "izoh": "Ochiq zonalar soni toq (k = 3) bo‘lsa, A ≈ A1 — markazda yorug‘ dog‘. Juft bo‘lsa — qorong‘i.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Doiraviy teshik 4 ta Frenel zonasini ochgan. Manzara markazida nima kuzatiladi?",
+   "A": "Oq halqa",
+   "B": "Qorong‘i dog‘",
+   "C": "Teshik soyasi bir tekis yoritiladi",
+   "D": "Yorug‘ dog‘",
+   "kalit": "B",
+   "izoh": "Ochiq zonalar juft bo‘lsa, qo‘shni zonalar bir-birini so‘ndiradi: A ≈ 0 — markazda qorong‘i dog‘.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "To‘lqin frontidagi hamma Frenel zonalari ochiq bo‘lsa, kuzatish nuqtasidagi amplituda nimaga teng bo‘ladi?",
+   "A": "Nolga",
+   "B": "Barcha zonalar amplitudalari yig‘indisiga",
+   "C": "Birinchi zona amplitudasiga",
+   "D": "Birinchi zona amplitudasining yarmiga",
+   "kalit": "D",
+   "izoh": "A = A1 − A2 + A3 − … ≈ A1/2. Barcha amplitudalar yig‘indisi — qo‘shni zonalar qarama-qarshi fazada ekanini unutish.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Shaffofmas disk dastlabki bir necha Frenel zonasini berkitdi. Disk soyasining markazida nima kuzatiladi?",
+   "A": "Doim qorong‘i dog‘",
+   "B": "Berkitilgan zonalar toq bo‘lsa yorug‘, juft bo‘lsa qorong‘i dog‘",
+   "C": "Doim yorug‘ dog‘",
+   "D": "Soya markazi butunlay qorong‘i, chetlari rangli",
+   "kalit": "C",
+   "izoh": "Disk k ta zonani berkitsa, A ≈ Ak+1/2 — soya markazida doim yorug‘ dog‘. Toq/juft qoidasi teshik uchun o‘rinli.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kengligi 10 mkm bo‘lgan tirqishga to‘lqin uzunligi 600 nm bo‘lgan parallel nurlar tik tushmoqda. Birinchi minimum uchun sin φ nechaga teng?",
+   "A": "0,06",
+   "B": "0,6",
+   "C": "0,09",
+   "D": "0,03",
+   "kalit": "A",
+   "izoh": "a sin φ = mλ, m = 1: sin φ = 0,6 mkm : 10 mkm = 0,06. 0,03 — maksimum sharti (λ/2), 0,6 — birlik xatosi.",
+   "manba_bet": "708",
+   "tekshiruv": "0.6/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yakka tirqishda φ yo‘nalishi uchun tirqishdagi Frenel zonalari soni juft bo‘ldi. Bu yo‘nalishda nima kuzatiladi?",
+   "A": "Markaziy maksimum",
+   "B": "Minimum",
+   "C": "Yorug‘lik ranglarga ajraladi",
+   "D": "Maksimum",
+   "kalit": "B",
+   "izoh": "Juft zonalar juft-juft bo‘lib bir-birini so‘ndiradi — minimum. Toq bo‘lsa, bitta zona so‘nmay qoladi — maksimum.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir xil tartibli spektrda qizil nur binafsha nurdan ko‘proq og‘adi. Buning sababi nima?",
+   "A": "Qizil nurning energiyasi kattaroq",
+   "B": "Qizil nurning to‘lqin uzunligi kattaroq",
+   "C": "Qizil nurning chastotasi kattaroq",
+   "D": "Qizil nur shishada sekinroq tarqaladi",
+   "kalit": "B",
+   "izoh": "sin φ = kλ/d — og‘ish to‘lqin uzunligiga proporsional; qizil nurda λ eng katta. Chastotasi esa qizil nurda kichikroq.",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Difraksion panjara va prizma hosil qilgan spektrlarni taqqoslang. Qaysi javob to‘g‘ri?",
+   "A": "Panjarada qizil, prizmada binafsha nur eng ko‘p og‘adi",
+   "B": "Panjarada binafsha, prizmada qizil nur eng ko‘p og‘adi",
+   "C": "Ikkalasida ham qizil nur eng ko‘p og‘adi",
+   "D": "Ikkalasida ham binafsha nur eng ko‘p og‘adi",
+   "kalit": "A",
+   "izoh": "Panjarada og‘ish λ ga proporsional — qizil eng ko‘p; prizmada nbin > nqiz — binafsha eng ko‘p sinadi.",
+   "manba_bet": "711",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Difraksion panjaradan ekrangacha masofa oshirildi. Ekrandagi manzara qanday o‘zgaradi?",
+   "A": "Maksimumlar soni ortadi, ular orasidagi masofa o‘zgarmaydi",
+   "B": "Maksimumlar soni ham, ular orasidagi masofa ham o‘zgarmaydi",
+   "C": "Maksimumlar soni kamayadi, ular orasidagi masofa ortadi",
+   "D": "Maksimumlar soni o‘zgarmaydi, ular orasidagi masofa ortadi",
+   "kalit": "D",
+   "izoh": "kmax = [d/λ] ekran masofasiga bog‘liq emas. x ≈ L tg φ — L ortsa, maksimumlar oralig‘i va kengligi ortadi.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Panjara davri kattaroq panjara bilan almashtirildi (λ o‘zgarmagan). Kuzatiladigan maksimumlar soni qanday o‘zgaradi?",
+   "A": "Faqat markaziy maksimum qoladi",
+   "B": "Kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Ortadi",
+   "kalit": "D",
+   "izoh": "kmax = [d/λ]: d ortsa, eng katta tartib va maksimumlar soni ortadi, ular orasidagi masofa esa kamayadi.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Panjaradan 2 m uzoqdagi ekranda birinchi maksimum uchun sin φ = 0,03. Bu maksimum markaziy maksimumdan qancha masofada joylashgan?",
+   "A": "0,6 sm",
+   "B": "60 sm",
+   "C": "3 sm",
+   "D": "6 sm",
+   "kalit": "D",
+   "izoh": "Kichik burchakda sin φ ≈ tg φ = x/L: x = 2 m · 0,03 = 0,06 m = 6 sm.",
+   "manba_bet": "709",
+   "tekshiruv": "2*0.03*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Panjarada 1 000 ta shtrix bor. Ikkinchi tartibli spektrda uning ajrata olish qobiliyati λ/Δλ nechaga teng?",
+   "A": "500",
+   "B": "1 000",
+   "C": "2 000",
+   "D": "4 000",
+   "kalit": "C",
+   "izoh": "λ/Δλ = kN = 2 · 1 000 = 2 000. 500 — N ni k ga bo‘lish xatosi.",
+   "manba_bet": "710",
+   "tekshiruv": "2*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Davri 2,5 mkm bo‘lgan panjaraning qo‘shni tirqishlaridan sin φ = 0,6 yo‘nalishida chiqqan nurlar yo‘l farqi qancha?",
+   "A": "4,2 mkm",
+   "B": "2,5 mkm",
+   "C": "1,5 mkm",
+   "D": "2 mkm",
+   "kalit": "C",
+   "izoh": "Yo‘l farqi Δ = d sin φ = 2,5 · 0,6 = 1,5 mkm. 4,2 mkm — d ni sin φ ga bo‘lish xatosi.",
+   "manba_bet": "709",
+   "tekshiruv": "2.5*0.6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Qanday sharoitda yorug‘lik uchun geometrik optika qonunlari o‘rinli bo‘ladi?",
+   "A": "To‘siq o‘lchami to‘lqin uzunligiga yaqin bo‘lganda",
+   "B": "To‘siq o‘lchami to‘lqin uzunligidan kichik bo‘lganda",
+   "C": "Faqat yorug‘lik monoxromatik bo‘lganda",
+   "D": "To‘siq o‘lchami to‘lqin uzunligidan juda katta bo‘lganda",
+   "kalit": "D",
+   "izoh": "d ≫ λ bo‘lsa, difraksiya sezilmaydi — geometrik optika o‘rinli. d ≈ λ da difraksiya sezilarli bo‘ladi.",
+   "manba_bet": "707",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Spektrografda davri 2 mkm bo‘lgan panjaraning birinchi tartibli chizig‘i uchun sin φ = 0,3 o‘lchandi. Chiziqning to‘lqin uzunligi qancha?",
+   "A": "600 nm",
+   "B": "150 nm",
+   "C": "667 nm",
+   "D": "300 nm",
+   "kalit": "A",
+   "izoh": "λ = d sin φ/k = 2 mkm · 0,3 = 0,6 mkm = 600 nm. Shu usul bilan spektral analizda modda tarkibi aniqlanadi.",
+   "manba_bet": "711",
+   "tekshiruv": "2000*0.3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Davri 4 mkm bo‘lgan panjaraga to‘lqin uzunligi 650 nm bo‘lgan yorug‘lik tik tushmoqda. Ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "12 ta",
+   "B": "15 ta",
+   "C": "6 ta",
+   "D": "13 ta",
+   "kalit": "D",
+   "izoh": "d/λ = 4 : 0,65 ≈ 6,15, kmax = 6; jami 2·6 + 1 = 13. 12 — markaziyni unutish, 6 — bir tomonini sanash.",
+   "manba_bet": "709",
+   "tekshiruv": "2*floor(4/0.65)+1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Panjaraning 1 mm uzunligida 600 ta shtrix bor. To‘lqin uzunligi 500 nm bo‘lgan nurning birinchi tartibli maksimumi uchun sin φ nechaga teng?",
+   "A": "0,6",
+   "B": "0,15",
+   "C": "0,3",
+   "D": "0,83",
+   "kalit": "C",
+   "izoh": "d = 1 mm : 600 ≈ 1,67 mkm; sin φ = λ/d = 0,5 : 1,67 = 0,3. 0,83 — d/λ ni olish.",
+   "manba_bet": "709",
+   "tekshiruv": "0.5*600/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Davri 10 mkm bo‘lgan panjaraga 600 nm li yorug‘lik tushmoqda, ekran 1,5 m uzoqda. Ikkinchi tartibli maksimum markaziydan qancha masofada?",
+   "A": "12 sm",
+   "B": "18 sm",
+   "C": "36 sm",
+   "D": "9 sm",
+   "kalit": "B",
+   "izoh": "x ≈ kλL/d = 2 · 0,6·10⁻⁶ · 1,5 : 10⁻⁵ = 0,18 m. 9 sm — birinchi tartib uchun hisob.",
+   "manba_bet": "709",
+   "tekshiruv": "2*0.6e-6*1.5/10e-6*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Davri 20 mkm bo‘lgan panjaraga 500 nm li yorug‘lik tushmoqda. Panjaradan 2 m uzoqdagi ekranda qo‘shni maksimumlar orasidagi masofa qancha?",
+   "A": "2,5 sm",
+   "B": "0,5 sm",
+   "C": "5 sm",
+   "D": "10 sm",
+   "kalit": "C",
+   "izoh": "Δx ≈ λL/d = 0,5·10⁻⁶ · 2 : 2·10⁻⁵ = 0,05 m = 5 sm.",
+   "manba_bet": "709",
+   "tekshiruv": "0.5*2/20*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Davri 2,4 mkm bo‘lgan panjaraga 600 nm li yorug‘lik tushmoqda. Ikkinchi tartibli ikki simmetrik maksimum orasidagi burchak qancha?",
+   "A": "60°",
+   "B": "120°",
+   "C": "15°",
+   "D": "30°",
+   "kalit": "A",
+   "izoh": "sin φ = 2 · 0,6 : 2,4 = 0,5, φ = 30°; ikki tomondagi maksimumlar orasidagi burchak α = 2φ = 60°.",
+   "manba_bet": "709",
+   "tekshiruv": "2*degrees(asin(2*0.6/2.4))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuzatish nuqtasi to‘lqin frontidan b masofada, λ = 500 nm. 4-Frenel zonasining chetidan nuqtagacha masofa b dan qanchaga katta?",
+   "A": "1 mkm",
+   "B": "0,25 mkm",
+   "C": "2 mkm",
+   "D": "0,5 mkm",
+   "kalit": "A",
+   "izoh": "PkM = b + kλ/2: farq 4 · 500 nm : 2 = 1 000 nm = 1 mkm. 2 mkm — kλ olish xatosi.",
+   "manba_bet": "708",
+   "tekshiruv": "4*0.5/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kengligi 6 mkm bo‘lgan tirqishga 600 nm li parallel nurlar tik tushmoqda. Ikkinchi tartibli minimum uchun sin φ nechaga teng?",
+   "A": "0,25",
+   "B": "0,2",
+   "C": "0,4",
+   "D": "0,1",
+   "kalit": "B",
+   "izoh": "a sin φ = mλ: sin φ = 2 · 0,6 : 6 = 0,2. 0,25 — maksimum sharti (2m + 1)λ/2 ni ishlatish.",
+   "manba_bet": "708",
+   "tekshiruv": "2*0.6/6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tirqishga 500 nm li parallel nurlar tik tushganda birinchi minimum 30° burchak ostida kuzatildi. Tirqish kengligi qancha?",
+   "A": "0,5 mkm",
+   "B": "0,25 mkm",
+   "C": "2 mkm",
+   "D": "1 mkm",
+   "kalit": "D",
+   "izoh": "a = mλ/sin φ = 0,5 mkm : 0,5 = 1 mkm. 0,25 mkm — sin φ ga bo‘lish o‘rniga ko‘paytirish.",
+   "manba_bet": "708",
+   "tekshiruv": "0.5/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunliklari 500 nm va 500,5 nm bo‘lgan ikki chiziqni birinchi tartibli spektrda ajratish uchun panjarada kamida nechta shtrix bo‘lishi kerak?",
+   "A": "2 000 ta",
+   "B": "500 ta",
+   "C": "100 ta",
+   "D": "1 000 ta",
+   "kalit": "D",
+   "izoh": "λ/Δλ = kN: N = 500 : (1 · 0,5) = 1 000. 500 ta — ikkinchi tartib uchun hisob.",
+   "manba_bet": "710",
+   "tekshiruv": "500/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzunligi 2 sm bo‘lgan panjaraning har 1 mm ida 100 ta shtrix bor. Uchinchi tartibli spektrda ajrata olish qobiliyati nechaga teng?",
+   "A": "600",
+   "B": "300",
+   "C": "6 000",
+   "D": "2 000",
+   "kalit": "C",
+   "izoh": "N = 20 mm · 100 = 2 000 shtrix; λ/Δλ = kN = 3 · 2 000 = 6 000. 300 — faqat 1 mm dagi shtrixlarni olish.",
+   "manba_bet": "710",
+   "tekshiruv": "3*2000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Davri 10 mkm bo‘lgan panjaraga oq yorug‘lik (400–760 nm) tushmoqda, ekran 1 m uzoqda. Ekrandagi birinchi tartibli spektr kengligi qancha?",
+   "A": "4 sm",
+   "B": "1,8 sm",
+   "C": "3,6 sm",
+   "D": "7,6 sm",
+   "kalit": "C",
+   "izoh": "x ≈ λL/d: binafsha chekka 4 sm, qizil chekka 7,6 sm; kenglik 7,6 − 4 = 3,6 sm.",
+   "manba_bet": "710",
+   "tekshiruv": "(0.76-0.4)/10*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bitta panjaraga 750 nm li va 400 nm li nurlar tushmoqda. Qizil nurning 2-tartibli maksimumi bilan binafsha nurning 3-tartibli maksimumidan qaysi biri markazdan uzoqroq?",
+   "A": "Panjara davrini bilmasdan aniqlab bo‘lmaydi",
+   "B": "Binafsha nurning 3-tartibli maksimumi",
+   "C": "Qizil nurning 2-tartibli maksimumi",
+   "D": "Ikkalasi bir joyda",
+   "kalit": "C",
+   "izoh": "sin φ ∼ kλ: 2 · 750 = 1 500 nm > 3 · 400 = 1 200 nm. Panjara davri ikkalasiga bir xil, natijaga ta’sir qilmaydi.",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Panjaraning 1 mm dagi shtrixlari soni 2 marta oshirildi (λ va ekran masofasi o‘zgarmagan, burchaklar kichik). Birinchi maksimumgacha masofa qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "D",
+   "izoh": "Shtrixlar 2 marta ko‘p — d 2 marta kichik. x ≈ λL/d — d kamaysa, x 2 marta ortadi.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Doiraviy teshik 5 ta Frenel zonasini ochgan. Markazdagi intensivlik to‘siq bo‘lmagandagidan necha marta katta?",
+   "A": "2 marta",
+   "B": "25 marta",
+   "C": "5 marta",
+   "D": "4 marta",
+   "kalit": "D",
+   "izoh": "Toq k da A ≈ A1, to‘siqsiz A ≈ A1/2. Intensivlik amplituda kvadratiga proporsional: (A1 : A1/2)² = 4.",
+   "manba_bet": "708",
+   "tekshiruv": "(1/(1/2))**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Doiraviy teshik avval 3 ta, kattalashtirilgach 4 ta Frenel zonasini ochdi. Manzara markazi qanday o‘zgaradi?",
+   "A": "Yorug‘ dog‘ yanada yorqinroq bo‘ladi",
+   "B": "Yorug‘ dog‘ qorong‘i dog‘ga aylanadi",
+   "C": "O‘zgarmaydi, chunki teshik markazi o‘sha joyda qoladi",
+   "D": "Qorong‘i dog‘ yorug‘ dog‘ga aylanadi",
+   "kalit": "B",
+   "izoh": "k = 3 (toq) — A ≈ A1, yorug‘; k = 4 (juft) — to‘rtinchi zona uchinchisini deyarli so‘ndiradi, A ≈ 0 — qorong‘i.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Davri 3,2 mkm bo‘lgan panjaraga 600 nm li yorug‘lik tik tushmoqda. Eng katta tartib nechaga teng?",
+   "A": "5",
+   "B": "6",
+   "C": "11",
+   "D": "4",
+   "kalit": "A",
+   "izoh": "d/λ = 3,2 : 0,6 ≈ 5,33; butun qismi kmax = 5. 11 — jami maksimumlar soni, savol tartibni so‘raydi.",
+   "manba_bet": "709",
+   "tekshiruv": "floor(3.2/0.6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Panjarada 600 nm li nurning 2-tartibli maksimumi boshqa nurning 3-tartibli maksimumi bilan ustma-ust tushdi. Ikkinchi nurning to‘lqin uzunligi qancha?",
+   "A": "400 nm",
+   "B": "450 nm",
+   "C": "900 nm",
+   "D": "300 nm",
+   "kalit": "A",
+   "izoh": "Bir yo‘nalishda k1λ1 = k2λ2: λ2 = 2 · 600 : 3 = 400 nm. 900 nm — nisbatni teskari olish.",
+   "manba_bet": "710",
+   "tekshiruv": "2*600/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "600 nm li yorug‘likda panjaradan 1 m uzoqdagi ekranda birinchi maksimum markazdan 3 sm da kuzatildi. Panjaraning 1 mm ida nechta shtrix bor?",
+   "A": "50 ta",
+   "B": "20 ta",
+   "C": "30 ta",
+   "D": "500 ta",
+   "kalit": "A",
+   "izoh": "d ≈ λL/x = 0,6 mkm · 1 : 0,03 = 20 mkm; 1 mm : 20 mkm = 50 shtrix. 20 — d ni shtrixlar soni deb olish.",
+   "manba_bet": "709",
+   "tekshiruv": "1000/(0.6*1/0.03)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "CD sirtidagi qo‘shni yo‘lakchalar orasi 1,6 mkm. Undan qaytgan 640 nm li nurning birinchi tartibli maksimumi uchun sin φ nechaga teng?",
+   "A": "0,2",
+   "B": "0,4",
+   "C": "0,8",
+   "D": "2,5",
+   "kalit": "B",
+   "izoh": "CD — difraksion panjara, d = 1,6 mkm: sin φ = λ/d = 0,64 : 1,6 = 0,4. 2,5 — d/λ nisbati.",
+   "manba_bet": "711",
+   "tekshiruv": "0.64/1.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Yakka tirqishda birinchi yon maksimum intensivligi markaziy maksimumnikining 0,047 qismiga teng. Markaziy maksimum undan taxminan necha marta yorug‘?",
+   "A": "47 marta",
+   "B": "21 marta",
+   "C": "4,7 marta",
+   "D": "2 marta",
+   "kalit": "B",
+   "izoh": "I0 : 0,047I0 ≈ 21. Yon maksimumlar markaziydan ancha xira.",
+   "manba_bet": "710",
+   "tekshiruv": "1/0.047"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Davri 3 mkm bo‘lgan panjaraga 500 nm li yorug‘lik tik tushmoqda. Ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "13 ta",
+   "B": "12 ta",
+   "C": "6 ta",
+   "D": "11 ta",
+   "kalit": "D",
+   "izoh": "d/λ = 6 — butun son: 6-tartib φ = 90° ga to‘g‘ri keladi va kuzatilmaydi, kmax = 5; jami 2·5 + 1 = 11. 13 — 6-tartibni ham sanash.",
+   "manba_bet": "711",
+   "tekshiruv": "2*5+1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda davri 2 mkm bo‘lgan panjara uchun maksimumlar yo‘nalishi sin φ ning tartib k ga bog‘liqligi berilgan. Yorug‘lik to‘lqin uzunligi va kuzatiladigan maksimumlar soni qancha?",
+   "A": "500 nm va 7 ta",
+   "B": "500 nm va 9 ta",
+   "C": "500 nm va 4 ta",
+   "D": "250 nm va 7 ta",
+   "kalit": "A",
+   "izoh": "sin φ = kλ/d: qiyalik λ/d = 0,25, λ = 0,5 mkm. k = 4 da sin φ = 1 (φ = 90°) — kuzatilmaydi, kmax = 3, jami 7 ta.",
+   "manba_bet": "710",
+   "tekshiruv": "0.25*2000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "k",
+    "y": "sin φ",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 1,
+    "qadam_y": 0.25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.25
+       ],
+       [
+        2,
+        0.5
+       ],
+       [
+        3,
+        0.75
+       ],
+       [
+        4,
+        1
+       ]
+      ],
+      "nom": "sin φ(k)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 500 nm li yorug‘likda panjaradan 2 m uzoqdagi ekranda maksimumlarning markazdan masofalari berilgan. Panjara davri qancha?",
+   "A": "12,5 mkm",
+   "B": "50 mkm",
+   "C": "25 mkm",
+   "D": "2,5 mkm",
+   "kalit": "C",
+   "izoh": "Qo‘shni maksimumlar orasi Δx = 4 sm = λL/d: d = 0,5·10⁻⁶ · 2 : 0,04 = 2,5·10⁻⁵ m = 25 mkm.",
+   "manba_bet": "709",
+   "tekshiruv": "0.5/(0.04/2)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "k",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "x, sm",
+      "4",
+      "8",
+      "12"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 600 nm li parallel nurlar tushgan yakka tirqish uchun intensivlik taqsimoti I/I0 ning sin φ ga bog‘liqligi berilgan. Tirqish kengligi qancha?",
+   "A": "12 mkm",
+   "B": "3 mkm",
+   "C": "0,6 mkm",
+   "D": "6 mkm",
+   "kalit": "D",
+   "izoh": "Birinchi minimum sin φ = 0,1 da: a = λ/sin φ = 0,6 : 0,1 = 6 mkm. 3 mkm — markaziy maksimum kengligini (0,2) olish.",
+   "manba_bet": "710",
+   "tekshiruv": "0.6/0.1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "sin φ",
+    "y": "I/I0",
+    "x_min": -0.3,
+    "x_max": 0.3,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 0.1,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -0.3,
+        0
+       ],
+       [
+        -0.25,
+        0.017
+       ],
+       [
+        -0.2,
+        0
+       ],
+       [
+        -0.15,
+        0.047
+       ],
+       [
+        -0.1,
+        0
+       ],
+       [
+        -0.05,
+        0.4
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0.05,
+        0.4
+       ],
+       [
+        0.1,
+        0
+       ],
+       [
+        0.15,
+        0.047
+       ],
+       [
+        0.2,
+        0
+       ],
+       [
+        0.25,
+        0.017
+       ],
+       [
+        0.3,
+        0
+       ]
+      ],
+      "nom": "I/I0"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bitta panjarada 400 nm li nurning birinchi maksimumi sin φ = 0,2 da kuzatildi. Shu panjarada 600 nm li nur uchun eng katta tartib nechaga teng?",
+   "A": "4",
+   "B": "2",
+   "C": "3",
+   "D": "5",
+   "kalit": "C",
+   "izoh": "d = λ/sin φ = 0,4 : 0,2 = 2 mkm. 600 nm uchun d/λ ≈ 3,33 → kmax = 3. 5 — 400 nm uchun d/λ ni olish, 2 — 600 nm ni 2-tartibda deb hisoblash.",
+   "manba_bet": "709",
+   "tekshiruv": "floor(2/0.6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Panjaraga oq yorug‘lik (400–760 nm) tushmoqda. Nima uchun 1- va 2-tartibli spektrlar ustma-ust tushmaydi?",
+   "A": "Spektrlar orasidagi masofa ekran uzoqligiga bog‘liq bo‘lgani uchun",
+   "B": "2-tartibli spektr 1-tartiblidan xiraroq bo‘lgani uchun",
+   "C": "Panjara 2-tartibda faqat qizil nurni o‘tkazgani uchun",
+   "D": "2-tartibli binafsha chekka 1-tartibli qizil chekkadan uzoqroqda, chunki 2·400 > 760",
+   "kalit": "D",
+   "izoh": "sin φ ∼ kλ: 2-tartib boshlanishi 2 · 400 = 800 nm ga mos, 1-tartib tugashi 760 nm — oraliq qoladi. 2- va 3-tartib esa qisman ustma-ust tushadi (3 · 400 < 2 · 760).",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Panjara va ekran orasidagi havo suv bilan almashtirildi. Maksimumlar manzarasi qanday o‘zgaradi?",
+   "A": "Maksimumlar markazga yaqinlashadi, ularning soni ortishi mumkin",
+   "B": "Maksimumlar markazdan uzoqlashadi, soni kamayadi",
+   "C": "Manzara o‘zgarmaydi, chunki chastota saqlanadi",
+   "D": "Faqat markaziy maksimum qoladi",
+   "kalit": "A",
+   "izoh": "Suvda to‘lqin uzunligi λ = λ0/n marta kichik: sin φ = kλ/d kamayadi, kmax = [d/λ] ortishi mumkin.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Natriyning 589,0 nm va 589,6 nm li ikki chizig‘ini ikkinchi tartibli spektrda ajratish uchun panjarada kamida nechta shtrix bo‘lishi kerak?",
+   "A": "491 ta",
+   "B": "245 ta",
+   "C": "982 ta",
+   "D": "1 964 ta",
+   "kalit": "A",
+   "izoh": "N = λ/(kΔλ) = 589 : (2 · 0,6) ≈ 491. 982 — birinchi tartib uchun hisob, 1 964 — k ga bo‘lish o‘rniga ko‘paytirish.",
+   "manba_bet": "710",
+   "tekshiruv": "589/0.6/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Davri 2 mkm bo‘lgan panjarada ikkinchi tartibli ikki simmetrik maksimum orasidagi burchak 74°. Yorug‘lik to‘lqin uzunligi qancha? (sin 37° = 0,6)",
+   "A": "1 200 nm",
+   "B": "600 nm",
+   "C": "480 nm",
+   "D": "960 nm",
+   "kalit": "B",
+   "izoh": "α = 2φ: φ = 37°, λ = d sin φ/k = 2 · 0,6 : 2 = 0,6 mkm. 1 200 nm — k ni hisobga olmaslik; 960 nm — 74° ni φ deb olish (sin 74° ≈ 0,96).",
+   "manba_bet": "709",
+   "tekshiruv": "2000*0.6/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Doiraviy teshik bitta Frenel zonasini ochganda markazdagi intensivlik I1 edi. Teshik juda kattalashtirildi (zonalar juda ko‘p). Markazdagi intensivlik qancha bo‘ladi?",
+   "A": "2I1",
+   "B": "I1/4",
+   "C": "I1/2",
+   "D": "Nolga yaqin",
+   "kalit": "B",
+   "izoh": "Bitta zona — A1, zonalar juda ko‘p — A ≈ A1/2. Intensivlik A² ga proporsional: (1/2)² = 1/4. I1/2 — amplitudani intensivlik deb olish.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 1 mm dagi shtrixlar soni turlicha bo‘lgan uch panjara keltirilgan, λ = 550 nm. 3-panjarada ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "13 ta",
+   "B": "3 ta",
+   "C": "37 ta",
+   "D": "7 ta",
+   "kalit": "D",
+   "izoh": "d = 1 mm : 600 ≈ 1,67 mkm; d/λ ≈ 3,03 → kmax = 3, jami 7. 37 va 13 — 1- va 2-panjaralar uchun javob.",
+   "manba_bet": "709",
+   "tekshiruv": "2*floor((1000/600)/0.55)+1",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Panjara",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "1 mm dagi shtrixlar",
+      "100",
+      "300",
+      "600"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 1 mm da 50 ta shtrixi bor panjaradan 1 m uzoqdagi ekranda maksimumlarning markazdan masofasi x ning tartib k ga bog‘liqligi berilgan. To‘lqin uzunligi qancha?",
+   "A": "1 500 nm",
+   "B": "300 nm",
+   "C": "600 nm",
+   "D": "900 nm",
+   "kalit": "C",
+   "izoh": "d = 1 mm : 50 = 20 mkm; birinchi maksimum x = 3 sm: λ ≈ dx/L = 20 mkm · 0,03 = 0,6 mkm. 900 nm — k = 3 dagi x ni birinchi tartibga yozish.",
+   "manba_bet": "709",
+   "tekshiruv": "20e3*0.03",
+   "rasm": {
+    "tur": "grafik",
+    "x": "k",
+    "y": "x, sm",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        9
+       ]
+      ],
+      "nom": "x(k)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Yakka tirqishga monoxromatik parallel nurlar tushmoqda. Tirqish kengaytirilsa, markaziy maksimum qanday o‘zgaradi?",
+   "A": "Kengayadi",
+   "B": "Torayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Qorong‘i polosaga aylanadi",
+   "kalit": "B",
+   "izoh": "Birinchi minimum sin φ = λ/a da: a ortsa, φ kamayadi — markaziy maksimum torayadi; a ≫ λ da geometrik optikaga o‘tiladi.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kengligi 0,1 mm bo‘lgan tirqishga 500 nm li parallel nurlar tushmoqda, ekran 2 m uzoqda. Ekrandagi markaziy maksimum kengligi qancha?",
+   "A": "2 sm",
+   "B": "1 sm",
+   "C": "0,5 sm",
+   "D": "4 sm",
+   "kalit": "A",
+   "izoh": "Birinchi minimumlar x = ±λL/a = ±0,5·10⁻⁶ · 2 : 10⁻⁴ = ±1 sm; markaziy maksimum kengligi 2 sm. 1 sm — faqat bir tomon.",
+   "manba_bet": "708",
+   "tekshiruv": "2*0.5e-6*2/1e-4*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Spektrografdagi panjara davri 1,25 mkm. Noma’lum chiziqning ikkinchi tartibli maksimumi sin φ = 0,8 yo‘nalishida o‘lchandi. Chiziqning to‘lqin uzunligi qancha?",
+   "A": "780 nm",
+   "B": "250 nm",
+   "C": "500 nm",
+   "D": "1 000 nm",
+   "kalit": "C",
+   "izoh": "λ = d sin φ/k = 1,25 · 0,8 : 2 = 0,5 mkm. 1 000 nm — tartibni hisobga olmaslik.",
+   "manba_bet": "711",
+   "tekshiruv": "1250*0.8/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Kengligi 1 m bo‘lgan eshik ortida turgan odamga qaysi to‘lqin eng sezilarli difraksiyalanib yetib boradi? Tovush tezligi 340 m/s.",
+   "A": "Qizil yorug‘lik",
+   "B": "Chastotasi 340 Hz bo‘lgan tovush",
+   "C": "Chastotasi 34 kHz bo‘lgan ultratovush",
+   "D": "Binafsha yorug‘lik",
+   "kalit": "B",
+   "izoh": "340 Hz da λ = v/ν = 1 m — eshik kengligiga teng, difraksiya kuchli. 34 kHz da λ = 1 sm, yorug‘likda esa λ ≪ 1 m.",
+   "manba_bet": "707",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda davri 3 mkm bo‘lgan panjara uchun 500 nm li (1) va 750 nm li (2) nurlarning sin φ(k) bog‘lanishi berilgan. Qaysi tartiblarda ikki nur maksimumlari ustma-ust tushadi?",
+   "A": "Hech qaysi tartibda ustma-ust tushmaydi",
+   "B": "1-nurning 2-tartibi va 2-nurning 3-tartibi",
+   "C": "1-nurning 6-tartibi va 2-nurning 4-tartibi",
+   "D": "1-nurning 3-tartibi va 2-nurning 2-tartibi",
+   "kalit": "D",
+   "izoh": "3 · 500 = 2 · 750 = 1 500 nm, sin φ = 0,5. 6- va 4-tartiblar sin φ = 1 ga to‘g‘ri keladi — kuzatilmaydi.",
+   "manba_bet": "710",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "k",
+    "y": "sin φ",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 1,
+    "qadam_y": 0.25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        1
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Panjara davri o‘zgarmagan holda shtrixlari soni N oshirildi (panjara uzunroq). Spektrda nima o‘zgaradi?",
+   "A": "Spektrdagi ranglar tartibi teskari bo‘ladi",
+   "B": "Kuzatiladigan maksimumlar soni ortadi",
+   "C": "Maksimumlar o‘rni o‘zgarmaydi, yaqin chiziqlar yaqqolroq ajraladi",
+   "D": "Maksimumlar markazdan uzoqlashadi",
+   "kalit": "C",
+   "izoh": "Maksimum o‘rni d sin φ = kλ bilan aniqlanadi — d o‘zgarmasa, o‘rin ham o‘zgarmaydi. λ/Δλ = kN — N ortsa, ajrata olish qobiliyati ortadi.",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Har 1 mm ida 6 000 ta shtrixi bor panjaraga 760 nm li qizil nur tushmoqda. Ekranda nechta bosh maksimum kuzatiladi?",
+   "A": "7 ta",
+   "B": "1 ta (faqat markaziy)",
+   "C": "13 ta",
+   "D": "3 ta",
+   "kalit": "B",
+   "izoh": "d = 1 mm : 6 000 ≈ 0,167 mkm < λ = 0,76 mkm, d/λ < 1 — kmax = 0, faqat markaziy maksimum qoladi.",
+   "manba_bet": "709",
+   "tekshiruv": "2*floor((1000/6000)/0.76)+1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Davri 2 mkm bo‘lgan panjaradan 1 m uzoqdagi ekranda ikkinchi tartibli maksimum markazdan 75 sm da kuzatildi. Yorug‘lik to‘lqin uzunligi qancha?",
+   "A": "600 nm",
+   "B": "1 200 nm",
+   "C": "750 nm",
+   "D": "375 nm",
+   "kalit": "A",
+   "izoh": "Burchak katta: sin φ = x/√(L² + x²) = 0,75 : 1,25 = 0,6; λ = 2 · 0,6 : 2 = 0,6 mkm. 750 nm — sin φ ≈ x/L deb olish.",
+   "manba_bet": "709",
+   "tekshiruv": "2000*0.75/sqrt(1+0.75**2)/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Har 1 mm ida 250 ta shtrixi bor panjaraga 800 nm li yorug‘lik tik tushmoqda. Ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "9 ta",
+   "B": "11 ta",
+   "C": "5 ta",
+   "D": "10 ta",
+   "kalit": "A",
+   "izoh": "d = 4 mkm, d/λ = 5 — butun son: 5-tartib φ = 90° da, kuzatilmaydi; kmax = 4, jami 9. 11 — 5-tartibni ham sanash.",
+   "manba_bet": "711",
+   "tekshiruv": "2*4+1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Davri 2 mkm bo‘lgan panjaraga oq yorug‘lik (400–760 nm) tushmoqda. Markaziy maksimumning har bir tomonida nechta to‘liq (binafshadan qizilgacha) spektr kuzatiladi?",
+   "A": "3 tadan",
+   "B": "2 tadan",
+   "C": "4 tadan",
+   "D": "5 tadan",
+   "kalit": "B",
+   "izoh": "To‘liq spektr uchun qizil chekka ham ko‘rinishi kerak: k · 760 < 2 000 → k ≤ 2. 3-tartibda faqat binafsha qismi ko‘rinadi; 5 va 4 — 400 nm bo‘yicha hisob.",
+   "manba_bet": "710",
+   "tekshiruv": "floor(2000/760)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Davri 2 mkm, shtrixlari 400 ta bo‘lgan panjara bilan natriyning 589,0 nm va 589,6 nm li chiziqlarini ajratib bo‘ladimi?",
+   "A": "Hech qaysi tartibda ajralmaydi",
+   "B": "2- va 3-tartibli spektrlarda ajraladi",
+   "C": "Faqat 3-tartibli spektrda ajraladi",
+   "D": "1-tartibdan boshlab hamma tartibda ajraladi",
+   "kalit": "C",
+   "izoh": "Kerak: λ/Δλ ≈ 982. kN: 1-tartibda 400, 2-tartibda 800 < 982, 3-tartibda 1 200 > 982. kmax = [2 : 0,589] = 3 — 3-tartib kuzatiladi.",
+   "manba_bet": "710",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Difraksion panjarada tirqish kengligi noshaffof oraliq kengligiga teng (d = 2a). Qaysi tartibli bosh maksimumlar ekranda ko‘rinmaydi?",
+   "A": "Hamma maksimumlar ko‘rinadi",
+   "B": "Juft tartiblilar (2, 4, …)",
+   "C": "Toq tartiblilar (1, 3, …)",
+   "D": "Faqat markaziy maksimum",
+   "kalit": "B",
+   "izoh": "d sin φ = kλ va a sin φ = mλ bir vaqtda: k = 2m. Juft tartibli maksimum yakka tirqish minimumiga to‘g‘ri keladi — bosh minimum, ko‘rinmaydi.",
+   "manba_bet": "709",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Davri 5 mkm bo‘lgan panjaraga oq yorug‘lik (400–760 nm) tushmoqda. 600 nm li nurning 3-tartibli maksimumi bilan qaysi ko‘rinadigan nurning maksimumi ustma-ust tushadi?",
+   "A": "900 nm li nurning 2-tartibli maksimumi",
+   "B": "720 nm li nurning 2-tartibli maksimumi",
+   "C": "400 nm li nurning 4-tartibli maksimumi",
+   "D": "450 nm li nurning 4-tartibli maksimumi",
+   "kalit": "D",
+   "izoh": "kλ = 3 · 600 = 1 800 nm: k = 4 → 450 nm (ko‘rinadi), k = 2 → 900 nm (infraqizil, ko‘rinmaydi), k = 5 → 360 nm (ko‘rinmaydi).",
+   "manba_bet": "710",
+   "tekshiruv": "1800/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bitta panjara uchun 1- va 2-tartibli maksimumlar yo‘nalishi sin φ ning to‘lqin uzunligiga bog‘liqligi berilgan. Panjara davri qancha va bu tartiblar spektrlari qanday joylashgan?",
+   "A": "2,5 mkm; spektrlar orasida bo‘shliq qoladi",
+   "B": "5 mkm; spektrlar bir-biriga tutashadi",
+   "C": "2,5 mkm; spektrlar bir-biriga tutashadi",
+   "D": "1,25 mkm; spektrlar qisman ustma-ust tushadi",
+   "kalit": "C",
+   "izoh": "k = 1: d = λ/sin φ = 400 : 0,16 = 2 500 nm. 1-tartibli 800 nm va 2-tartibli 400 nm bir xil sin φ = 0,32 da — spektrlar chegarada tutashadi.",
+   "manba_bet": "710",
+   "tekshiruv": "400/0.16/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "λ, nm",
+    "y": "sin φ",
+    "x_min": 400,
+    "x_max": 800,
+    "y_min": 0,
+    "y_max": 0.8,
+    "qadam_x": 100,
+    "qadam_y": 0.16,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        400,
+        0.16
+       ],
+       [
+        800,
+        0.32
+       ]
+      ],
+      "nom": "k = 1"
+     },
+     {
+      "nuqtalar": [
+       [
+        400,
+        0.32
+       ],
+       [
+        800,
+        0.64
+       ]
+      ],
+      "nom": "k = 2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil sharoitda ikki to‘siq: doiraviy teshik dastlabki 2 ta Frenel zonasini ochadi, shaffofmas disk esa dastlabki 2 ta zonani berkitadi. Manzaralar markazida nima kuzatiladi?",
+   "A": "Ikkalasida ham yorug‘ dog‘",
+   "B": "Teshikda qorong‘i, diskda yorug‘ dog‘",
+   "C": "Teshikda yorug‘, diskda qorong‘i dog‘",
+   "D": "Ikkalasida ham qorong‘i dog‘",
+   "kalit": "B",
+   "izoh": "Teshik: k = 2 juft — A ≈ 0, qorong‘i. Disk: A ≈ A3/2 — soya markazida doim yorug‘ dog‘. Toq/juft qoidasi disk uchun ishlamaydi.",
+   "manba_bet": "708",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Spektrografda 600 nm li chiziqning 1-tartibli maksimumi sin φ = 0,24 da kuzatildi. Shu panjarada noma’lum chiziqning 2-tartibli maksimumi sin φ = 0,4 da. Noma’lum to‘lqin uzunligi qancha?",
+   "A": "360 nm",
+   "B": "333 nm",
+   "C": "1 000 nm",
+   "D": "500 nm",
+   "kalit": "D",
+   "izoh": "d = 600 : 0,24 = 2 500 nm; λ = d sin φ/k = 2 500 · 0,4 : 2 = 500 nm. 1 000 nm — k = 2 ni unutish.",
+   "manba_bet": "711",
+   "tekshiruv": "2500*0.4/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "λ = 650 nm li yorug‘likda panjarada eng katta tartib aynan 3 bo‘lishi uchun panjara davri qaysi oraliqda bo‘lishi kerak?",
+   "A": "1,95 mkm < d ≤ 3,25 mkm",
+   "B": "2,6 mkm < d ≤ 3,25 mkm",
+   "C": "1,3 mkm < d ≤ 1,95 mkm",
+   "D": "1,95 mkm < d ≤ 2,6 mkm",
+   "kalit": "D",
+   "izoh": "kmax = 3 uchun 3λ < d (3-tartib φ < 90°) va d ≤ 4λ (d = 4λ da 4-tartib 90° da — kuzatilmaydi): 1,95 < d ≤ 2,6 mkm.",
+   "manba_bet": "711",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Davri 10 mkm bo‘lgan panjaradan 2 m uzoqdagi ekranda 500 nm va 700 nm li nurlarning birinchi tartibli maksimumlari orasidagi masofa qancha?",
+   "A": "4 sm",
+   "B": "2 sm",
+   "C": "8 sm",
+   "D": "24 sm",
+   "kalit": "A",
+   "izoh": "x ≈ λL/d: 10 sm va 14 sm, farqi 4 sm. 24 sm — masofalarni qo‘shish, 2 sm — L ni hisobga olmaslik.",
+   "manba_bet": "710",
+   "tekshiruv": "0.2*2/10*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Davri 1,2 mkm bo‘lgan panjaraga 600 nm li yorug‘lik tushmoqda, ekran 1 m uzoqda. Birinchi tartibli maksimum markazdan qancha masofada?",
+   "A": "86,6 sm",
+   "B": "50 sm",
+   "C": "57,7 sm",
+   "D": "100 sm",
+   "kalit": "C",
+   "izoh": "sin φ = 0,5, φ = 30°; burchak katta, x = L tg φ = 1 · 0,577 = 57,7 sm. 50 sm — kichik burchak taqribidan (sin φ ≈ x/L) foydalanish.",
+   "manba_bet": "709",
+   "tekshiruv": "100*tan(asin(0.5))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Davri 2 mkm bo‘lgan panjaraga oq yorug‘lik (400–760 nm) tushmoqda, ekran 1 m uzoqda. Ekrandagi birinchi tartibli spektr kengligi qancha?",
+   "A": "20,7 sm",
+   "B": "38 sm",
+   "C": "41,1 sm",
+   "D": "18 sm",
+   "kalit": "A",
+   "izoh": "Binafsha: sin φ = 0,2, x = tg φ ≈ 20,4 sm; qizil: sin φ = 0,38, x ≈ 41,1 sm; kenglik ≈ 20,7 sm. 18 sm — kichik burchak taqribi, burchaklar katta bo‘lgani uchun noto‘g‘ri.",
+   "manba_bet": "710",
+   "tekshiruv": "100*(tan(asin(0.38))-tan(asin(0.2)))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kengligi a = 3λ bo‘lgan yakka tirqishga parallel nurlar tushmoqda. Ekranda markaziy maksimumning ikki tomonida jami nechta minimum kuzatiladi?",
+   "A": "2 ta",
+   "B": "6 ta",
+   "C": "4 ta",
+   "D": "3 ta",
+   "kalit": "C",
+   "izoh": "a sin φ = mλ: sin φ = m/3 ≤ 1. m = 3 da φ = 90° — kuzatilmaydi; m = 1, 2 — har tomonda 2 tadan, jami 4 ta.",
+   "manba_bet": "708",
+   "tekshiruv": "2*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Davri 2,4 mkm bo‘lgan panjara va ekran orasidagi bo‘shliq suv (n = 4/3) bilan to‘ldirildi. Havodagi to‘lqin uzunligi 600 nm. Ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "13 ta",
+   "B": "11 ta",
+   "C": "9 ta",
+   "D": "7 ta",
+   "kalit": "B",
+   "izoh": "Suvda λ = 600 : (4/3) = 450 nm; d/λ ≈ 5,33 → kmax = 5, jami 11. 7 — havodagi hisob (d/λ = 4 → kmax = 3).",
+   "manba_bet": "709",
+   "tekshiruv": "2*floor(2.4/(0.6*3/4))+1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Panjaraning 1 sm uzunligida 2 000 ta shtrix bor. Ikkinchi tartibli spektrda 600 nm atrofida ajratiladigan eng kichik to‘lqin uzunliklar farqi qancha?",
+   "A": "0,15 nm",
+   "B": "0,3 nm",
+   "C": "0,6 nm",
+   "D": "1,5 nm",
+   "kalit": "A",
+   "izoh": "Δλ = λ/(kN) = 600 : (2 · 2 000) = 0,15 nm. 0,3 nm — birinchi tartib uchun hisob.",
+   "manba_bet": "710",
+   "tekshiruv": "600/(2*2000)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil 500 nm li yorug‘likda ikki yakka tirqish uchun intensivlik I/I0 ning sin φ ga bog‘liqligi berilgan. Tor tirqishning kengligi qancha?",
+   "A": "1,25 mkm",
+   "B": "2,5 mkm",
+   "C": "0,1 mkm",
+   "D": "5 mkm",
+   "kalit": "B",
+   "izoh": "Markaziy maksimum keng bo‘lgan 1-egri chiziq — tor tirqish: birinchi minimum sin φ = 0,2, a = λ/sin φ = 2,5 mkm. 5 mkm — 2-tirqish (keng) kengligi.",
+   "manba_bet": "708",
+   "tekshiruv": "0.5/0.2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "sin φ",
+    "y": "I/I0",
+    "x_min": -0.4,
+    "x_max": 0.4,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 0.1,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        -0.4,
+        0
+       ],
+       [
+        -0.3,
+        0.047
+       ],
+       [
+        -0.2,
+        0
+       ],
+       [
+        -0.1,
+        0.4
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0.1,
+        0.4
+       ],
+       [
+        0.2,
+        0
+       ],
+       [
+        0.3,
+        0.047
+       ],
+       [
+        0.4,
+        0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        -0.4,
+        0
+       ],
+       [
+        -0.35,
+        0.008
+       ],
+       [
+        -0.3,
+        0
+       ],
+       [
+        -0.25,
+        0.017
+       ],
+       [
+        -0.2,
+        0
+       ],
+       [
+        -0.15,
+        0.047
+       ],
+       [
+        -0.1,
+        0
+       ],
+       [
+        -0.05,
+        0.4
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0.05,
+        0.4
+       ],
+       [
+        0.1,
+        0
+       ],
+       [
+        0.15,
+        0.047
+       ],
+       [
+        0.2,
+        0
+       ],
+       [
+        0.25,
+        0.017
+       ],
+       [
+        0.3,
+        0
+       ],
+       [
+        0.35,
+        0.008
+       ],
+       [
+        0.4,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Davri 2 mkm bo‘lgan spektrografda vodorod spektrining ikki chizig‘i 2-tartibda sin φ = 0,486 va sin φ = 0,656 yo‘nalishlarda kuzatildi. Chiziqlarning to‘lqin uzunliklari qancha?",
+   "A": "972 nm va 1 312 nm",
+   "B": "243 nm va 328 nm",
+   "C": "486 nm va 656 nm",
+   "D": "411 nm va 305 nm",
+   "kalit": "C",
+   "izoh": "λ = d sin φ/k = 2 000 · 0,486 : 2 = 486 nm va 2 000 · 0,656 : 2 = 656 nm. 972 va 1 312 nm — tartibni hisobga olmaslik.",
+   "manba_bet": "711",
+   "tekshiruv": "2000*0.486/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda davri 2 mkm bo‘lgan panjara uchun 400 nm li (1) va 500 nm li (2) nurlarning sin φ(k) bog‘lanishi berilgan. Har bir nur uchun ekranda jami nechta bosh maksimum kuzatiladi?",
+   "A": "1-nurda 5 ta, 2-nurda 4 ta",
+   "B": "1-nurda 10 ta, 2-nurda 8 ta",
+   "C": "1-nurda 11 ta, 2-nurda 9 ta",
+   "D": "1-nurda 9 ta, 2-nurda 7 ta",
+   "kalit": "D",
+   "izoh": "1-nurda k = 5, 2-nurda k = 4 da sin φ = 1 — kuzatilmaydi: kmax = 4 va 3, jami 2·4 + 1 = 9 va 2·3 + 1 = 7.",
+   "manba_bet": "710",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "k",
+    "y": "sin φ",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 1,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.2
+       ],
+       [
+        2,
+        0.4
+       ],
+       [
+        3,
+        0.6
+       ],
+       [
+        4,
+        0.8
+       ],
+       [
+        5,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.25
+       ],
+       [
+        2,
+        0.5
+       ],
+       [
+        3,
+        0.75
+       ],
+       [
+        4,
+        1
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Yakka tirqishda a sin φ = λ va panjarada d sin φ = λ shartlar bajariladigan yo‘nalishlarda nima kuzatiladi?",
+   "A": "Tirqishda minimum, panjarada maksimum",
+   "B": "Ikkalasida ham maksimum",
+   "C": "Tirqishda maksimum, panjarada minimum",
+   "D": "Ikkalasida ham minimum",
+   "kalit": "A",
+   "izoh": "Yakka tirqishda a sin φ = mλ — minimum (zonalar juft), panjarada d sin φ = kλ — bosh maksimum. Bu ikki shartni almashtirish — tipik xato.",
+   "manba_bet": "711",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "600 nm li yorug‘likda birinchi maksimum ekranda markazdan 6 sm da edi. Panjaradagi 1 mm ga to‘g‘ri keladigan shtrixlar soni 2 marta oshirildi, ekran 2 marta yaqinlashtirildi, nur 400 nm li bilan almashtirildi. Endi bu masofa qancha?",
+   "A": "6 sm",
+   "B": "2 sm",
+   "C": "9 sm",
+   "D": "4 sm",
+   "kalit": "D",
+   "izoh": "x ≈ λL/d: λ 2/3 marta, L 1/2 marta, d 1/2 marta (x 2 marta ortadi): 6 · (2/3) · (1/2) · 2 = 4 sm.",
+   "manba_bet": "709",
+   "tekshiruv": "6*(400/600)*0.5*2"
+  }
+ ]
+}

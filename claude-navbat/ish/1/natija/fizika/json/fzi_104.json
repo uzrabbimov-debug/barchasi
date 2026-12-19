@@ -1,0 +1,1608 @@
+{
+ "mavzu_id": 782,
+ "mavzu_kodi": "fzi_104",
+ "mavzu": "Doimiy magnitlar. Magnit maydon. Toklarning magnit maydoni",
+ "bolim": "ELEKTROMAGNIT HODISALAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 14.1 (580–584: Ersted tajribasi, magnit maydon manbai, doimiy magnit qutblari, Yerning magnit maydoni, tokli kontur pm = IS, B = Mmax/(IS), M = ISB sin α, induksiya chiziqlari, uyurmaviy maydon, o‘ng parma qoidasi, tesla), 14.2 (585–589: Bio–Savar–Laplas, superpozitsiya, to‘g‘ri tok μμ0I/(2πr), chekli sim, qalin o‘tkazgich, aylanma tok μμ0I/(2R), o‘qdagi BL, I = Qν, solenoid μμ0nI, toroid, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Ersted tokli o‘tkazgich yonidagi magnit strelkaning burilishini qaysi yilda kuzatgan?",
+   "A": "1911-yilda",
+   "B": "1831-yilda",
+   "C": "1785-yilda",
+   "D": "1820-yilda",
+   "kalit": "D",
+   "izoh": "1820-yilda daniyalik fizik X. Ersted tok atrofida magnit maydon hosil bo‘lishini aniqlagan.",
+   "manba_bet": "580",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tok atrofida magnit maydon borligini tajribada birinchi ko‘rsatgan olim kim?",
+   "A": "Golland fizigi Kamerling-Onnes",
+   "B": "Serb olimi N. Tesla",
+   "C": "Fransuz fizigi A. Amper",
+   "D": "Daniyalik fizik X. Ersted",
+   "kalit": "D",
+   "izoh": "Ersted tokli sim yonidagi strelka burilishini kuzatgan; Amper keyinroq tokli o‘tkazgichga ta’sir etuvchi kuchni aniqlagan.",
+   "manba_bet": "580",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit maydonni nima hosil qiladi?",
+   "A": "Faqat zaryadlangan dielektriklar",
+   "B": "Harakatlanayotgan zaryadlar (tok) va doimiy magnitlar",
+   "C": "Har qanday zaryad, harakatidan qat’i nazar",
+   "D": "Faqat tinch turgan zaryadlar",
+   "kalit": "B",
+   "izoh": "Magnit maydonni faqat harakatdagi zaryadlar va doimiy magnitlar hosil qiladi; tinch zaryad faqat elektr maydon hosil qiladi.",
+   "manba_bet": "580",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit induksiyaning SI dagi birligi qaysi?",
+   "A": "Amper (A)",
+   "B": "Veber (Wb)",
+   "C": "Tesla (T)",
+   "D": "Genri (H)",
+   "kalit": "C",
+   "izoh": "Magnit induksiya B teslada o‘lchanadi: 1 T = 1 N/(A·m).",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit induksiya birligi kimning sharafiga nomlangan?",
+   "A": "Fransuz fizigi A. Amper",
+   "B": "Serb olimi N. Tesla",
+   "C": "Daniyalik fizik X. Ersted",
+   "D": "Ingliz fizigi M. Faradey",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada aytilganidek, tesla birligi serb olimi N. Tesla sharafiga nomlangan.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikki doimiy magnitning bir xil ismli qutblari qanday ta’sirlashadi?",
+   "A": "Itarishadi",
+   "B": "Ta’sirlashmaydi",
+   "C": "Faqat tekkizilganda tortishadi",
+   "D": "Tortishadi",
+   "kalit": "A",
+   "izoh": "Bir xil ismli qutblar itarishadi, har xil ismlilar tortishadi.",
+   "manba_bet": "580",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit induksiya chiziqlarining asosiy xususiyati qaysi?",
+   "A": "Bir-birini kesib o‘tadi",
+   "B": "Musbat zaryaddan chiqib, manfiy zaryadda tugaydi",
+   "C": "Ular doim berk: boshi ham, oxiri ham yo‘q",
+   "D": "Doim to‘g‘ri chiziq bo‘ladi",
+   "kalit": "C",
+   "izoh": "Induksiya chiziqlari doimo berk, shuning uchun magnit maydon uyurmaviy maydon deyiladi.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Doimiy magnit tashqarisida induksiya chiziqlari qanday yo‘nalgan?",
+   "A": "Magnit o‘qiga tik aylanalar bo‘ylab",
+   "B": "Shimoliy qutb N dan janubiy qutb S ga",
+   "C": "Magnitdan hamma tomonga radial",
+   "D": "Janubiy qutb S dan shimoliy qutb N ga",
+   "kalit": "B",
+   "izoh": "Tashqarida chiziqlar N dan S ga, magnit ichida esa S dan N ga yo‘nalib, berk chiziq hosil qiladi.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit doimiysi μ0 nimaga teng?",
+   "A": "8,85·10⁻¹² F/m",
+   "B": "4π·10⁻⁷ N/A²",
+   "C": "9·10⁹ N·m²/C²",
+   "D": "2·10⁻⁷ N/A²",
+   "kalit": "B",
+   "izoh": "μ0 = 4π·10⁻⁷ N/A² (T·m/A); 2·10⁻⁷ — bu k = μ0/(2π), 8,85·10⁻¹² — elektr doimiysi.",
+   "manba_bet": "582",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uzun solenoid ichidagi magnit induksiya qaysi formula bilan hisoblanadi?",
+   "A": "B = μμ0I/(2R)",
+   "B": "B = μμ0I/(2πr)",
+   "C": "B = μμ0nI",
+   "D": "B = μμ0nI/l",
+   "kalit": "C",
+   "izoh": "Solenoid ichida maydon bir jinsli: B = μμ0nI, n = N/l — birlik uzunlikdagi o‘ramlar soni.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit strelkaning N uchi geografik shimolni ko‘rsatadi. U yerda Yerning qaysi magnit qutbi joylashgan?",
+   "A": "Shimoliy magnit qutbi",
+   "B": "Janubiy magnit qutbi",
+   "C": "Ikkala qutb ham",
+   "D": "Hech qanday qutb yo‘q",
+   "kalit": "B",
+   "izoh": "Strelkaning N qutbi har xil ismli qutbga tortiladi, demak geografik shimolda Yerning janubiy magnit qutbi joylashgan.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "To‘g‘ri tokli sim atrofidagi induksiya chiziqlari qanday shaklda?",
+   "A": "Simga tik tekislikda yotuvchi konsentrik aylanalar",
+   "B": "Simni o‘rab olgan spirallar",
+   "C": "Simga parallel to‘g‘ri chiziqlar",
+   "D": "Simdan chiqib ketuvchi radial to‘g‘ri chiziqlar",
+   "kalit": "A",
+   "izoh": "Chiziqlar markazi sim o‘qida bo‘lgan, simga tik tekislikdagi konsentrik aylanalardir; B aylanaga urinma.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tokning magnit maydoni yo‘nalishini qaysi qoida bilan topiladi?",
+   "A": "O‘ng parma qoidasi",
+   "B": "Kirxgof qoidasi",
+   "C": "Lens qoidasi",
+   "D": "Chap qo‘l qoidasi",
+   "kalit": "A",
+   "izoh": "Induksiya chiziqlari yo‘nalishi o‘ng parma (o‘ng qo‘l) qoidasi bilan topiladi; chap qo‘l qoidasi kuch yo‘nalishi uchun.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "To‘g‘ri tok maydoni uchun Bio va Savar topgan qonunni ixtiyoriy shakldagi tok uchun kim umumlashtirgan?",
+   "A": "N. Tesla",
+   "B": "A. Amper",
+   "C": "X. Ersted",
+   "D": "P. Laplas",
+   "kalit": "D",
+   "izoh": "J. Bio va F. Savar tajriba natijasini topgan, P. Laplas uni ixtiyoriy shakldagi tok uchun umumlashtirgan.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit maydon tinch turgan elektr zaryadga qanday ta’sir qiladi?",
+   "A": "Uni aylana bo‘ylab harakatlantiradi",
+   "B": "Uni induksiya chiziqlari bo‘ylab itaradi",
+   "C": "Uni N qutb tomon tortadi",
+   "D": "Ta’sir qilmaydi",
+   "kalit": "D",
+   "izoh": "Magnit maydon faqat harakatdagi zaryadlarga, toklarga va magnitlarga ta’sir qiladi.",
+   "manba_bet": "580",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qayerda magnit maydonni bir jinsli deb hisoblash mumkin?",
+   "A": "Uzun solenoid ichida",
+   "B": "Aylanma tok o‘qi bo‘ylab",
+   "C": "Polosa magnit qutbi yonida",
+   "D": "To‘g‘ri tokli sim yaqinida",
+   "kalit": "A",
+   "izoh": "Uzunligi diametridan ko‘p marta katta solenoid ichida chiziqlar o‘qqa parallel, B hamma joyda bir xil.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tokli konturning magnit momenti qanday ifodalanadi?",
+   "A": "pm = IS, birligi A·m²",
+   "B": "pm = ISB, birligi N·m",
+   "C": "pm = Il, birligi A·m",
+   "D": "pm = I/S, birligi A/m²",
+   "kalit": "A",
+   "izoh": "Konturning magnit momenti tok kuchi bilan kontur yuzining ko‘paytmasi: pm = IS (A·m²).",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Toroid nima?",
+   "A": "Ichida temir o‘zak bo‘lgan to‘g‘ri sim",
+   "B": "Bitta o‘ramli tokli halqa",
+   "C": "Ikki qutbli doimiy magnit",
+   "D": "O‘qi aylana shaklida egilgan solenoid",
+   "kalit": "D",
+   "izoh": "Toroid — o‘qi aylana shaklida egilgan solenoid; uning maydoni faqat ichida bo‘ladi.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Solenoid formulasidagi n = N/l nimani bildiradi?",
+   "A": "Solenoiddagi jami o‘ramlar sonini",
+   "B": "O‘ramlardagi tok kuchini",
+   "C": "Birlik uzunlikdagi o‘ramlar sonini",
+   "D": "O‘zakning magnit singdiruvchanligini",
+   "kalit": "C",
+   "izoh": "n = N/l — o‘ramlar zichligi, birligi 1/m.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Induksiya chiziqlarining zichligi nimani ko‘rsatadi?",
+   "A": "Magnit strelkaning massasini",
+   "B": "Maydon manbaining zaryadini",
+   "C": "Magnit induksiya kattaligini",
+   "D": "Tok yo‘nalishini",
+   "kalit": "C",
+   "izoh": "Chiziqlar qayerda zich bo‘lsa, maydon o‘sha yerda kuchli — zichlik B ning kattaligini ko‘rsatadi.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzun to‘g‘ri simdan 5 A tok o‘tmoqda. Simdan 2 sm uzoqlikdagi magnit induksiya qancha?",
+   "A": "3,1·10⁻⁴ T",
+   "B": "2,5·10⁻⁵ T",
+   "C": "5·10⁻⁷ T",
+   "D": "5·10⁻⁵ T",
+   "kalit": "D",
+   "izoh": "B = μ0I/(2πr) = 2·10⁻⁷·5/0,02 = 5·10⁻⁵ T. 3,1·10⁻⁴ — 2π ni tashlab yuborish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "2e-7*5/0.02"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Radiusi 10 sm aylana o‘ramdan 4 A tok o‘tmoqda. Aylana markazidagi magnit induksiya qancha?",
+   "A": "≈ 5,0·10⁻⁵ T",
+   "B": "≈ 2,5·10⁻⁵ T",
+   "C": "≈ 1,26·10⁻⁵ T",
+   "D": "8·10⁻⁶ T",
+   "kalit": "B",
+   "izoh": "B0 = μ0I/(2R) = 4π·10⁻⁷·4/0,2 ≈ 2,5·10⁻⁵ T. 8·10⁻⁶ — to‘g‘ri sim formulasini qo‘llash xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*4/(2*0.1)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi 25 sm, o‘ramlar soni 500 bo‘lgan solenoiddan 3 A tok o‘tmoqda. Ichidagi magnit induksiya qancha?",
+   "A": "≈ 0,075 mT",
+   "B": "≈ 7,5 mT",
+   "C": "≈ 3,8 mT",
+   "D": "≈ 1,9 mT",
+   "kalit": "B",
+   "izoh": "n = 500/0,25 = 2 000 m⁻¹; B = μ0nI = 4π·10⁻⁷·2 000·3 ≈ 7,5·10⁻³ T. 0,075 mT — uzunlikni sm da olish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*2000*3*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Solenoiddagi tok kuchi 3 marta oshirildi. Uning ichidagi magnit induksiya qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "3 marta ortadi",
+   "C": "9 marta ortadi",
+   "D": "6 marta ortadi",
+   "kalit": "B",
+   "izoh": "B = μμ0nI — tok kuchiga to‘g‘ri proporsional.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Aylana o‘ramdagi tok o‘zgarmagan holda uning radiusi 2 marta kattalashtirildi. Markazdagi B qanday o‘zgaradi?",
+   "A": "4 marta kamayadi",
+   "B": "2 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "B0 = μ0I/(2R) — radiusga teskari proporsional.",
+   "manba_bet": "589",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ersted tajribasida o‘tkazgichdagi tok yo‘nalishi o‘zgartirilsa, magnit strelka qanday buriladi?",
+   "A": "180° ga",
+   "B": "45° ga",
+   "C": "90° ga",
+   "D": "Burilmaydi",
+   "kalit": "A",
+   "izoh": "Tok yo‘nalishi o‘zgarsa, maydon yo‘nalishi ham teskariga o‘zgaradi va strelka 180° ga buriladi.",
+   "manba_bet": "585",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Toki 0,5 A, yuzi 20 sm² ramkaga bir jinsli maydonda eng katta aylantiruvchi moment 2·10⁻³ N·m ta’sir qiladi. Maydon induksiyasi qancha?",
+   "A": "2·10⁻⁶ T",
+   "B": "200 T",
+   "C": "0,02 T",
+   "D": "2 T",
+   "kalit": "D",
+   "izoh": "B = Mmax/(IS) = 2·10⁻³/(0,5·2·10⁻³) = 2 T. 0,02 T — sm² ni m² ga noto‘g‘ri o‘tkazish.",
+   "manba_bet": "581",
+   "tekshiruv": "2e-3/(0.5*20e-4)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 50 sm² ramkadan 2 A tok o‘tmoqda. Ramkaning magnit momenti qancha?",
+   "A": "0,01 A·m²",
+   "B": "0,0025 A·m²",
+   "C": "25 A·m²",
+   "D": "100 A·m²",
+   "kalit": "A",
+   "izoh": "pm = IS = 2·50·10⁻⁴ = 0,01 A·m².",
+   "manba_bet": "581",
+   "tekshiruv": "2*50e-4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir nuqtada ikki tok hosil qilgan induksiyalar 3 mT va 5 mT, ular qarama-qarshi yo‘nalgan. Natijaviy induksiya qancha?",
+   "A": "≈ 5,8 mT",
+   "B": "2 mT",
+   "C": "4 mT",
+   "D": "8 mT",
+   "kalit": "B",
+   "izoh": "Qarama-qarshi yo‘nalgan vektorlar uchun B = |B1 − B2| = 2 mT. 5,8 mT — vektorlarni tik deb qo‘shish xatosi.",
+   "manba_bet": "586",
+   "tekshiruv": "5-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Solenoidni uchidan qaraganda tok soat miliga teskari oqmoqda. Bu uch qaysi qutb bo‘ladi?",
+   "A": "Janubiy qutb S",
+   "B": "Qutb bo‘lmaydi",
+   "C": "Tok kuchiga qarab N yoki S",
+   "D": "Shimoliy qutb N",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada: uchidan qaraganda tok soat miliga teskari oqsa, o‘sha uch N bo‘ladi.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Elektromagnit g‘altagidagi tok yo‘nalishi teskariga o‘zgartirildi. Nima o‘zgaradi?",
+   "A": "Qutblari o‘rin almashadi",
+   "B": "Induksiya 2 marta ortadi",
+   "C": "Maydon yo‘qoladi",
+   "D": "Hech narsa o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "Tok yo‘nalishi o‘zgarsa, B ham teskari yo‘naladi — solenoid (elektromagnit) qutblari almashadi.",
+   "manba_bet": "589",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Solenoidga magnit singdiruvchanligi μ = 500 bo‘lgan o‘zak kiritildi. Ichidagi induksiya qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "500 marta kamayadi",
+   "C": "500 marta ortadi",
+   "D": "250 marta ortadi",
+   "kalit": "C",
+   "izoh": "O‘zak kiritilsa B = μμ0nI — induksiya μ marta o‘zgaradi.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Solenoidning o‘ramlar soni ham, uzunligi ham 2 marta oshirildi, tok o‘zgarmadi. Ichidagi B qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta ortadi",
+   "kalit": "C",
+   "izoh": "B = μμ0IN/l; N va l bir xil marta oshsa, n = N/l o‘zgarmaydi.",
+   "manba_bet": "589",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydondagi tokli ramkaga ta’sir etuvchi aylantiruvchi moment qachon nolga teng?",
+   "A": "Ramka normali B ga parallel bo‘lganda",
+   "B": "Tok kuchi eng katta bo‘lganda",
+   "C": "Normal bilan B orasidagi burchak 90° bo‘lganda",
+   "D": "Ramka tekisligi induksiya chiziqlariga parallel bo‘lganda",
+   "kalit": "A",
+   "izoh": "M = ISB sin α, α — normal bilan B orasidagi burchak; α = 0 da moment nol — bu muvozanat vaziyati.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzun to‘g‘ri simdan 5 sm uzoqlikda magnit induksiya 4·10⁻⁵ T. Simdagi tok kuchi qancha?",
+   "A": "31,4 A",
+   "B": "10 A",
+   "C": "1 A",
+   "D": "0,4 A",
+   "kalit": "B",
+   "izoh": "B = 2·10⁻⁷I/r dan I = Br/(2·10⁻⁷) = 4·10⁻⁵·0,05/2·10⁻⁷ = 10 A.",
+   "manba_bet": "587",
+   "tekshiruv": "4e-5*0.05/2e-7"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘ramlar soni 400, o‘qining radiusi 10 sm bo‘lgan toroiddan 2,5 A tok o‘tmoqda. O‘q bo‘ylab magnit induksiya qancha?",
+   "A": "1,26·10⁻² T",
+   "B": "2·10⁻⁵ T",
+   "C": "6,3·10⁻³ T",
+   "D": "2·10⁻³ T",
+   "kalit": "D",
+   "izoh": "B = μ0NI/(2πr) = 2·10⁻⁷·400·2,5/0,1 = 2·10⁻³ T. 6,3·10⁻³ — 2π ni tashlab, aylana tok formulasini olish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "2e-7*400*2.5/0.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zaryadi 5 mkC bo‘lgan halqa sekundiga 100 marta aylantirilmoqda. Hosil bo‘lgan aylanma tok qancha?",
+   "A": "5·10⁻⁸ A",
+   "B": "5·10⁻² A",
+   "C": "5·10⁻⁴ A",
+   "D": "2·10⁷ A",
+   "kalit": "C",
+   "izoh": "I = Qν = 5·10⁻⁶·100 = 5·10⁻⁴ A.",
+   "manba_bet": "587",
+   "tekshiruv": "5e-6*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Maydonning berilgan nuqtasida B vektorining yo‘nalishi qanday aniqlanadi?",
+   "A": "Eng yaqin tokdan nuqtaga o‘tkazilgan radius bo‘ylab",
+   "B": "Tokli o‘tkazgichga ta’sir etuvchi kuch yo‘nalishi bilan",
+   "C": "Shu nuqtadagi magnit strelkaning N qutbi ko‘rsatgan yo‘nalish bilan",
+   "D": "Shu nuqtadagi strelkaning S qutbi ko‘rsatgan yo‘nalish bilan",
+   "kalit": "C",
+   "izoh": "B yo‘nalishi strelkaning shimoliy qutbiga ta’sir etuvchi kuch yo‘nalishi bilan mos keladi.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qalin to‘g‘ri o‘tkazgichdan o‘zgarmas tok o‘tmoqda. Uning o‘qidagi magnit induksiya nimaga teng?",
+   "A": "Cheksiz katta qiymatga",
+   "B": "Sirtdagi qiymatga",
+   "C": "Sirtdagining yarmiga",
+   "D": "Nolga",
+   "kalit": "D",
+   "izoh": "Ichkarida B = μ0Ir/(2πR²) — o‘qdan masofaga to‘g‘ri proporsional; o‘qda r = 0, shuning uchun B = 0.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Yerning magnit qutblari geografik qutblariga nisbatan qanday joylashgan?",
+   "A": "Geografik qutblariga to‘g‘ri kelmaydi",
+   "B": "Ular har kuni o‘rin almashadi",
+   "C": "Ekvatorda joylashgan",
+   "D": "Geografik qutblarining aynan ustida",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada aytilganidek, Yerning magnit qutblari geografik qutblariga to‘g‘ri kelmaydi.",
+   "manba_bet": "581",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzun to‘g‘ri tokdan 4 sm uzoqlikda induksiya 50 mkT. Simdan 10 sm uzoqlikda induksiya qancha?",
+   "A": "8 mkT",
+   "B": "40 mkT",
+   "C": "125 mkT",
+   "D": "20 mkT",
+   "kalit": "D",
+   "izoh": "B ∼ 1/r: B₂ = 50·4/10 = 20 mkT. 8 mkT — B ∼ 1/r² deb olish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "50*4/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Orasi 20 sm bo‘lgan ikki uzun parallel simdan qarama-qarshi yo‘nalishda 10 A dan tok o‘tmoqda. Simlar o‘rtasidagi nuqtada induksiya qancha?",
+   "A": "4·10⁻⁵ T",
+   "B": "2·10⁻⁵ T",
+   "C": "1·10⁻⁵ T",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "Har biri B1 = 2·10⁻⁷·10/0,1 = 2·10⁻⁵ T; qarama-qarshi toklar o‘rtasida maydonlar bir yo‘nalishda — B = 2B1 = 4·10⁻⁵ T.",
+   "manba_bet": "588",
+   "tekshiruv": "2*2e-7*10/0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir nuqtada ikki tok hosil qilgan induksiyalar 2 mT dan, ular orasidagi burchak 60°. Natijaviy induksiya qancha?",
+   "A": "≈ 2,83 mT",
+   "B": "2 mT",
+   "C": "≈ 3,46 mT",
+   "D": "4 mT",
+   "kalit": "C",
+   "izoh": "B = √(B1² + B2² + 2B1B2 cos 60°) = √12 ≈ 3,46 mT. 2,83 — vektorlarni tik deb olish xatosi.",
+   "manba_bet": "586",
+   "tekshiruv": "(4+4+2*4*0.5)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiusi 5 sm, o‘ramlari soni 50 bo‘lgan yassi g‘altakdan 0,2 A tok o‘tmoqda. Markazdagi induksiya qancha?",
+   "A": "≈ 2,5·10⁻⁶ T",
+   "B": "≈ 4,0·10⁻⁵ T",
+   "C": "≈ 6,3·10⁻⁵ T",
+   "D": "≈ 1,26·10⁻⁴ T",
+   "kalit": "D",
+   "izoh": "Har o‘ram μ0I/(2R) beradi, ular qo‘shiladi: B = Nμ0I/(2R) = 50·4π·10⁻⁷·0,2/0,1 ≈ 1,26·10⁻⁴ T. 2,5·10⁻⁶ — o‘ramlar sonini hisobga olmaslik.",
+   "manba_bet": "587",
+   "tekshiruv": "50*4*pi*1e-7*0.2/0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Diametri 0,5 mm izolyatsiyalangan sim bir qatlam qilib zich o‘raldi va solenoid yasaldi. Undan 2 A tok o‘tsa, ichidagi B qancha?",
+   "A": "≈ 2,5 mT",
+   "B": "≈ 5,0 mT",
+   "C": "≈ 10 mT",
+   "D": "≈ 1,26 mT",
+   "kalit": "B",
+   "izoh": "Zich o‘ramda n = 1/d = 2 000 m⁻¹; B = μ0nI = 4π·10⁻⁷·2 000·2 ≈ 5,0·10⁻³ T.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*2000*2*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Aylanma tok markazida induksiya 40 mkT. O‘q bo‘ylab markazdan radiusga teng masofada induksiya qancha?",
+   "A": "≈ 14 mkT",
+   "B": "20 mkT",
+   "C": "≈ 28 mkT",
+   "D": "10 mkT",
+   "kalit": "A",
+   "izoh": "BL = B0(1 + L²/R²)^(−3/2); L = R da BL = 40·2^(−3/2) ≈ 0,35·40 ≈ 14 mkT.",
+   "manba_bet": "588",
+   "tekshiruv": "40*(1+1)**(-1.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiusi 2 mm qalin to‘g‘ri o‘tkazgichdan 10 A tok o‘tmoqda. O‘qdan 1 mm masofadagi (o‘tkazgich ichidagi) induksiya qancha?",
+   "A": "1·10⁻³ T",
+   "B": "5·10⁻⁴ T",
+   "C": "2·10⁻³ T",
+   "D": "2,5·10⁻⁴ T",
+   "kalit": "B",
+   "izoh": "Ichkarida B = μ0Ir/(2πR²) = 2·10⁻⁷·10·10⁻³/(4·10⁻⁶) = 5·10⁻⁴ T. 2·10⁻³ — tashqi formula B = 2·10⁻⁷I/r ni qo‘llash.",
+   "manba_bet": "586",
+   "tekshiruv": "2e-7*10*0.001/(0.002**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "20 A tokli chekli to‘g‘ri simning uchlari nuqtadan perpendikulyarga nisbatan 30° va 30° burchak ostida ko‘rinadi, nuqtadan simgacha 10 sm. Induksiya qancha?",
+   "A": "≈ 3,46·10⁻⁵ T",
+   "B": "4·10⁻⁵ T",
+   "C": "2·10⁻⁵ T",
+   "D": "1·10⁻⁵ T",
+   "kalit": "C",
+   "izoh": "B = μ0I(sin α + sin β)/(4πr) = 10⁻⁷·20·(0,5 + 0,5)/0,1 = 2·10⁻⁵ T. 4·10⁻⁵ — cheksiz sim formulasi.",
+   "manba_bet": "587",
+   "tekshiruv": "1e-7*20*(0.5+0.5)/0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil I tok aylanma o‘ramdan (radiusi R) va uzun to‘g‘ri simdan o‘tmoqda. O‘ram markazidagi B simdan R masofadagi B dan necha marta katta?",
+   "A": "2π ≈ 6,28 marta",
+   "B": "Teng",
+   "C": "π ≈ 3,14 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "B_ayl/B_sim = (μ0I/2R)/(μ0I/2πR) = π ≈ 3,14.",
+   "manba_bet": "589",
+   "tekshiruv": "pi"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadi 2 mkC bo‘lgan, radiusi 5 sm halqa sekundiga 50 marta aylantirilmoqda. Halqa markazidagi induksiya qancha?",
+   "A": "≈ 1,26·10⁻¹⁰ T",
+   "B": "≈ 1,26·10⁻⁹ T",
+   "C": "≈ 6,3·10⁻¹⁰ T",
+   "D": "≈ 4,0·10⁻¹⁰ T",
+   "kalit": "B",
+   "izoh": "I = Qν = 10⁻⁴ A, B0 = μ0I/(2R) = 4π·10⁻⁷·10⁻⁴/0,1 ≈ 1,26·10⁻⁹ T. 4,0·10⁻¹⁰ — to‘g‘ri sim formulasini qo‘llash.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*2e-6*50/(2*0.05)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Toroid tashqarisidagi nuqtada magnit induksiya qanday?",
+   "A": "Deyarli nolga teng",
+   "B": "Ichidagidan 2 marta kichik",
+   "C": "Ichidagidan μ marta katta",
+   "D": "Toroid ichidagi bilan teng",
+   "kalit": "A",
+   "izoh": "Toroid maydoni butunlay uning ichida yopiq bo‘ladi — tashqarida maydon yo‘q.",
+   "manba_bet": "587",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "10 A tokli o‘tkazgichning 1 mm uzunlikdagi elementi undan 10 sm uzoqlikdagi nuqtada qancha induksiya hosil qiladi (r elementga tik)?",
+   "A": "1,26·10⁻⁶ T",
+   "B": "1·10⁻⁹ T",
+   "C": "1·10⁻⁸ T",
+   "D": "1·10⁻⁷ T",
+   "kalit": "D",
+   "izoh": "ΔB = μ0IΔl sin α/(4πr²) = 10⁻⁷·10·10⁻³·1/0,01 = 10⁻⁷ T. 10⁻⁸ — r² o‘rniga r olish xatosi.",
+   "manba_bet": "586",
+   "tekshiruv": "1e-7*10*1e-3/0.1**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "1 mkC zaryad 10³ m/s tezlik bilan harakatlanmoqda. Tezlikka tik yo‘nalishda 1 sm uzoqlikdagi nuqtada u qancha induksiya hosil qiladi?",
+   "A": "1·10⁻⁶ T",
+   "B": "1,26·10⁻⁵ T",
+   "C": "1·10⁻⁸ T",
+   "D": "1·10⁻⁴ T",
+   "kalit": "A",
+   "izoh": "Bq = μ0qv sin α/(4πr²) = 10⁻⁷·10⁻⁶·10³/10⁻⁴ = 10⁻⁶ T. 10⁻⁸ — r² o‘rniga r olish xatosi.",
+   "manba_bet": "586",
+   "tekshiruv": "1e-7*1e-6*1e3/0.01**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Solenoiddan 5 A tok o‘tganda ichidagi induksiya 6,28 mT. Birlik uzunlikdagi o‘ramlar soni qancha?",
+   "A": "≈ 500 m⁻¹",
+   "B": "≈ 100 m⁻¹",
+   "C": "≈ 1 000 m⁻¹",
+   "D": "≈ 10 000 m⁻¹",
+   "kalit": "C",
+   "izoh": "n = B/(μ0I) = 6,28·10⁻³/(4π·10⁻⁷·5) ≈ 1 000 m⁻¹.",
+   "manba_bet": "587",
+   "tekshiruv": "6.28e-3/(4*pi*1e-7*5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 100 sm², toki 2 A ramka 0,5 T maydonda turibdi; normal bilan B orasidagi burchak 30°. Aylantiruvchi moment qancha?",
+   "A": "5·10⁻¹ N·m",
+   "B": "≈ 8,7·10⁻³ N·m",
+   "C": "5·10⁻³ N·m",
+   "D": "1·10⁻² N·m",
+   "kalit": "C",
+   "izoh": "M = ISB sin α = 2·0,01·0,5·0,5 = 5·10⁻³ N·m. 8,7·10⁻³ — sin o‘rniga cos olish xatosi.",
+   "manba_bet": "581",
+   "tekshiruv": "2*0.01*0.5*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir jinsli maydondagi tokli ramka tekisligi induksiya chiziqlariga parallel joylashgan. Unga ta’sir etuvchi moment qanday?",
+   "A": "Eng kattaning yarmiga teng",
+   "B": "Nolga teng",
+   "C": "Ramka yuzidan qat’i nazar nolga teng",
+   "D": "Eng katta qiymatga ega",
+   "kalit": "D",
+   "izoh": "Tekislik chiziqlarga parallel bo‘lsa, normal B ga tik (α = 90°) — M = ISB eng katta.",
+   "manba_bet": "584",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Orasi 16 sm ikki uzun parallel simdan bir yo‘nalishda 2 A va 6 A tok o‘tmoqda. Simlar orasidagi qaysi nuqtada B = 0?",
+   "A": "2 A li simdan 5,3 sm da",
+   "B": "Simlar o‘rtasida, 8 sm da",
+   "C": "2 A li simdan 12 sm da",
+   "D": "2 A li simdan 4 sm da",
+   "kalit": "D",
+   "izoh": "B1 = B2: 2/x = 6/(16 − x) dan x = 4 sm — kichik tokka yaqinroq.",
+   "manba_bet": "588",
+   "tekshiruv": "16*2/8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "To‘g‘ri tok uchun parma uchi tok bo‘ylab, dastasi B chiziqlari bo‘ylab olinadi. Aylanma tok markazidagi B ni topishda parma qanday qo‘llanadi?",
+   "A": "Dastasi tok bo‘ylab buraladi, uchining harakati B ni ko‘rsatadi",
+   "B": "Parma halqa tekisligida, B tok bo‘ylab yo‘naladi",
+   "C": "Chap qo‘l kaftiga B kiradigan qilib tutiladi",
+   "D": "Uchi tok bo‘ylab, dastasi B ni ko‘rsatadi",
+   "kalit": "A",
+   "izoh": "Aylanma tok va g‘altakda qoida teskari qo‘llanadi: dasta — tok, uchi — markazdagi (ichidagi) B.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzunligi 50 sm, o‘ramlari 1 000 ta solenoidda 0,4 A tok bor; o‘zakli solenoid ichida B = 0,5 T. O‘zakning magnit singdiruvchanligi qancha?",
+   "A": "≈ 0,5",
+   "B": "≈ 500",
+   "C": "≈ 250",
+   "D": "≈ 1 000",
+   "kalit": "B",
+   "izoh": "μ = Bl/(μ0NI) = 0,5·0,5/(4π·10⁻⁷·1 000·0,4) ≈ 497 ≈ 500.",
+   "manba_bet": "587",
+   "tekshiruv": "0.5*0.5/(4*pi*1e-7*1000*0.4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal tokli simning tagiga magnit strelka qo‘yildi. Tok juda kuchli bo‘lsa (Yer maydoni hisobga olinmasa), strelka qanday joylashadi?",
+   "A": "Tik (vertikal) holatda",
+   "B": "Simga tik",
+   "C": "Simga 45° burchak ostida",
+   "D": "Simga parallel",
+   "kalit": "B",
+   "izoh": "Sim ostida B chiziqlari simga tik tekislikdagi aylanaga urinma — gorizontal va simga tik; strelka B bo‘ylab joylashadi.",
+   "manba_bet": "585",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda uzun to‘g‘ri tok induksiyasining simdan masofaga bog‘liqligi berilgan. Simdagi tok kuchi qancha?",
+   "A": "20 A",
+   "B": "6,3 A",
+   "C": "2 A",
+   "D": "0,2 A",
+   "kalit": "C",
+   "izoh": "Masalan r = 1 sm da B = 40 mkT: I = Br/(2·10⁻⁷) = 4·10⁻⁵·0,01/2·10⁻⁷ = 2 A.",
+   "manba_bet": "588",
+   "tekshiruv": "40e-6*0.01/2e-7",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, sm",
+    "y": "B, mkT",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 45,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        40
+       ],
+       [
+        2,
+        20
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        5,
+        8
+       ],
+       [
+        8,
+        5
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "nom": "B(r)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda uzunligi 40 sm solenoid ichidagi induksiyaning tok kuchiga bog‘liqligi berilgan. Solenoid o‘ramlari soni qancha?",
+   "A": "400",
+   "B": "1 000",
+   "C": "2 500",
+   "D": "160",
+   "kalit": "A",
+   "izoh": "Og‘malik μ0n = 6,28·10⁻³/5 ≈ 1,26·10⁻³ T/A, n = 1 000 m⁻¹, N = nl = 1 000·0,4 = 400. 1 000 — n ni N deb olish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "6.28e-3/5/(4*pi*1e-7)*0.4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "B, mT",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        6.28
+       ]
+      ],
+      "nom": "B(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda aylanma tok o‘qidagi induksiyaning BL/B0 nisbati L/R ga bog‘liqligi berilgan. Markazda B0 = 50 mkT. Markazdan L = R masofada induksiya qancha?",
+   "A": "25 mkT",
+   "B": "≈ 4,5 mkT",
+   "C": "≈ 35,8 mkT",
+   "D": "≈ 17,7 mkT",
+   "kalit": "D",
+   "izoh": "L/R = 1 da grafikdan BL/B0 ≈ 0,354; BL ≈ 0,354·50 ≈ 17,7 mkT. 4,5 mkT — L/R = 2 nuqtasini olish.",
+   "manba_bet": "588",
+   "tekshiruv": "50*2**(-1.5)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "L/R",
+    "y": "BL/B0",
+    "x_min": 0,
+    "x_max": 2,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 0.5,
+    "qadam_y": 0.25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        0.25,
+        0.914
+       ],
+       [
+        0.5,
+        0.716
+       ],
+       [
+        0.75,
+        0.512
+       ],
+       [
+        1,
+        0.354
+       ],
+       [
+        1.5,
+        0.171
+       ],
+       [
+        2,
+        0.089
+       ]
+      ],
+      "nom": "BL/B0"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uzun to‘g‘ri toklar va ulardan turli masofadagi induksiya berilgan. Uchinchi qatordagi masofa qancha?",
+   "A": "6 sm",
+   "B": "1,5 sm",
+   "C": "3 sm",
+   "D": "4 sm",
+   "kalit": "C",
+   "izoh": "B o‘zgarmas bo‘lishi uchun I/r o‘zgarmas: r = 6·1/2 = 3 sm.",
+   "manba_bet": "587",
+   "tekshiruv": "6*1/2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "I, A",
+     "r, sm",
+     "B, mkT"
+    ],
+    "qatorlar": [
+     [
+      "2",
+      "1",
+      "40"
+     ],
+     [
+      "4",
+      "2",
+      "40"
+     ],
+     [
+      "6",
+      "?",
+      "40"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qalin to‘g‘ri o‘tkazgich induksiyasining o‘qdan masofaga bog‘liqligi berilgan. O‘tkazgich radiusi va undagi tok qancha?",
+   "A": "R = 2 mm, I = 1 A",
+   "B": "R = 8 mm, I = 0,1 A",
+   "C": "R = 2 mm, I = 2 A",
+   "D": "R = 4 mm, I = 1 A",
+   "kalit": "A",
+   "izoh": "B eng katta qiymatga sirtda erishadi: R = 2 mm, Bs = 100 mkT; I = Bs·R/(2·10⁻⁷) = 10⁻⁴·0,002/2·10⁻⁷ = 1 A.",
+   "manba_bet": "588",
+   "tekshiruv": "100e-6*0.002/2e-7",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, mm",
+    "y": "B, mkT",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 110,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        100
+       ],
+       [
+        3,
+        66.7
+       ],
+       [
+        4,
+        50
+       ],
+       [
+        6,
+        33.3
+       ],
+       [
+        8,
+        25
+       ]
+      ],
+      "nom": "B(r)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yer maydonining gorizontal tashkil etuvchisi 20 mkT. Meridian bo‘ylab tortilgan simdan 5 A tok o‘tadi; sim ostidan 5 sm da kompas turibdi. Strelka meridiandan qancha og‘adi?",
+   "A": "30°",
+   "B": "60°",
+   "C": "45°",
+   "D": "90°",
+   "kalit": "C",
+   "izoh": "Simning maydoni 2·10⁻⁷·5/0,05 = 2·10⁻⁵ T — Yer maydoniga teng va unga tik; tg φ = 1, φ = 45°.",
+   "manba_bet": "581",
+   "tekshiruv": "degrees(atan(2e-7*5/0.05/2e-5))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Orasi 10 sm ikki uzun parallel simdan bir yo‘nalishda 10 A dan tok o‘tadi. Birinchi simdan 6 sm, ikkinchisidan 8 sm uzoqlikdagi nuqtada induksiya qancha?",
+   "A": "≈ 0,8·10⁻⁵ T",
+   "B": "≈ 4,2·10⁻⁵ T",
+   "C": "≈ 5,8·10⁻⁵ T",
+   "D": "≈ 3,3·10⁻⁵ T",
+   "kalit": "B",
+   "izoh": "B1 = 2·10⁻⁷·10/0,06 ≈ 3,33·10⁻⁵ T, B2 = 2,5·10⁻⁵ T; 6–8–10 uchburchak to‘g‘ri burchakli, radiuslar tik — B lar ham tik: B = √(B1² + B2²) ≈ 4,2·10⁻⁵ T.",
+   "manba_bet": "586",
+   "tekshiruv": "((2e-7*10/0.06)**2+(2e-7*10/0.08)**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Teng tomonli uchburchak uchlaridan uchburchak tekisligiga tik uchta uzun sim o‘tgan, ulardan bir yo‘nalishda teng toklar oqmoqda. Uchburchak markazida induksiya qanday?",
+   "A": "Bitta tok maydoniga teng",
+   "B": "Nolga teng",
+   "C": "Bitta tok maydonidan 3 marta katta",
+   "D": "Bitta tok maydonidan 2 marta katta",
+   "kalit": "B",
+   "izoh": "Uchala vektor moduli teng, o‘zaro 120° burchak ostida — yig‘indisi nolga teng.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 2 sm karkasga uzunligi 31,4 m sim o‘ralib, uzunligi 50 sm solenoid yasaldi. Undan 4 A tok o‘tsa, ichidagi induksiya qancha?",
+   "A": "≈ 5,0 mT",
+   "B": "≈ 0,1 mT",
+   "C": "≈ 2,5 mT",
+   "D": "≈ 316 mT",
+   "kalit": "C",
+   "izoh": "N = 31,4/(2π·0,02) = 250, n = 250/0,5 = 500 m⁻¹, B = μ0nI = 4π·10⁻⁷·500·4 ≈ 2,5·10⁻³ T.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*(31.4/(2*pi*0.02))/0.5*4*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadi 10 mkC, radiusi 10 sm halqa sekundiga 1 000 marta aylanmoqda. Halqa markazidagi induksiya qancha?",
+   "A": "≈ 6,3·10⁻⁸ T",
+   "B": "≈ 6,3·10⁻¹¹ T",
+   "C": "≈ 2,0·10⁻⁸ T",
+   "D": "≈ 1,26·10⁻⁷ T",
+   "kalit": "A",
+   "izoh": "I = Qν = 10⁻⁵·10³ = 10⁻² A, B0 = μ0I/(2R) = 4π·10⁻⁷·10⁻²/0,2 ≈ 6,3·10⁻⁸ T.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*1e-2/0.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiuslari 10 sm va 20 sm bo‘lgan ikki konsentrik o‘ram bir tekislikda yotibdi, ulardan qarama-qarshi yo‘nalishda 2 A dan tok o‘tadi. Markazdagi induksiya qancha?",
+   "A": "≈ 1,9·10⁻⁵ T",
+   "B": "≈ 6,3·10⁻⁶ T",
+   "C": "≈ 1,26·10⁻⁵ T",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "B = μ0I/(2R1) − μ0I/(2R2) = 4π·10⁻⁷·2·(5 − 2,5) ≈ 6,3·10⁻⁶ T. 1,9·10⁻⁵ — maydonlarni qo‘shish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*2/0.2-4*pi*1e-7*2/0.4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Toroidning ichki radiusi 8 sm, tashqi radiusi 12 sm. Uning ichki chetidagi induksiya tashqi chetidagidan necha marta katta?",
+   "A": "≈ 0,67 marta",
+   "B": "Teng",
+   "C": "2,25 marta",
+   "D": "1,5 marta",
+   "kalit": "D",
+   "izoh": "Toroid ichida B = μμ0NI/(2πr) — r ga teskari proporsional: 12/8 = 1,5.",
+   "manba_bet": "587",
+   "tekshiruv": "12/8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 5 sm yarim aylana va uning diametri davomida yotgan ikki to‘g‘ri uchastkadan iborat o‘tkazgichdan 10 A tok o‘tadi. Yarim aylana markazidagi induksiya qancha?",
+   "A": "≈ 4,0·10⁻⁵ T",
+   "B": "≈ 1,26·10⁻⁴ T",
+   "C": "≈ 3,1·10⁻⁵ T",
+   "D": "≈ 6,3·10⁻⁵ T",
+   "kalit": "D",
+   "izoh": "To‘g‘ri uchastkalar davomida yotgan nuqtada sin α = 0 — maydon bermaydi; yarim aylana butun aylananing yarmi: B = μ0I/(4R) ≈ 6,3·10⁻⁵ T.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*10/(4*0.05)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzun to‘g‘ri simdan 20 A tok o‘tmoqda, simga tik yo‘nalgan tashqi bir jinsli maydon induksiyasi 100 mkT. Simdan qanday masofada natijaviy induksiya nolga teng bo‘lishi mumkin?",
+   "A": "0,4 sm",
+   "B": "4 sm",
+   "C": "2 sm",
+   "D": "40 sm",
+   "kalit": "B",
+   "izoh": "Sim maydoni tashqi maydonga teng va qarama-qarshi bo‘lgan nuqtada: 2·10⁻⁷·20/r = 10⁻⁴, r = 0,04 m.",
+   "manba_bet": "586",
+   "tekshiruv": "2e-7*20/1e-4*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki uzun solenoidning o‘ramlar zichligi va toki bir xil, birining radiusi ikkinchisinikidan 2 marta katta. Ichidagi induksiyalar qanday nisbatda?",
+   "A": "Kattasida 4 marta kichik",
+   "B": "Kattasida 2 marta kichik",
+   "C": "Kattasida 2 marta katta",
+   "D": "Teng",
+   "kalit": "D",
+   "izoh": "B = μμ0nI solenoid radiusiga bog‘liq emas — faqat n va I ga bog‘liq.",
+   "manba_bet": "589",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil tokli turli radiusli aylana o‘ramlar markazidagi induksiya berilgan. O‘ramlardagi tok kuchi qancha?",
+   "A": "5 A",
+   "B": "1 A",
+   "C": "10 A",
+   "D": "31,4 A",
+   "kalit": "C",
+   "izoh": "B0 = μ0I/(2R) dan I = 2RB0/μ0 = 2·0,02·314·10⁻⁶/(4π·10⁻⁷) ≈ 10 A. 31,4 A — to‘g‘ri sim formulasini qo‘llash.",
+   "manba_bet": "587",
+   "tekshiruv": "2*0.02*314e-6/(4*pi*1e-7)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "R, sm",
+     "2",
+     "4",
+     "8"
+    ],
+    "qatorlar": [
+     [
+      "B, mkT",
+      "314",
+      "157",
+      "78,5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Qalin to‘g‘ri o‘tkazgichning ichida o‘qdan R/2 masofada va tashqarida 2R masofada induksiyalar nisbati qanday?",
+   "A": "Ichkaridagi 2 marta katta",
+   "B": "Ichkaridagi 4 marta katta",
+   "C": "Ichkaridagi 4 marta kichik",
+   "D": "Teng",
+   "kalit": "D",
+   "izoh": "Ichkarida B ∼ r: r = R/2 da Bs/2; tashqarida B ∼ 1/r: r = 2R da ham Bs/2 — teng.",
+   "manba_bet": "588",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron 10⁷ m/s tezlik bilan harakatlanmoqda. Tezlikka tik yo‘nalishda undan 1 sm uzoqlikdagi nuqtada u qancha induksiya hosil qiladi?",
+   "A": "1,6·10⁻¹⁵ T",
+   "B": "1,6·10⁻¹⁷ T",
+   "C": "2·10⁻¹⁴ T",
+   "D": "1,6·10⁻¹³ T",
+   "kalit": "A",
+   "izoh": "B = μ0ev/(4πr²) = 10⁻⁷·1,6·10⁻¹⁹·10⁷/10⁻⁴ = 1,6·10⁻¹⁵ T.",
+   "manba_bet": "586",
+   "tekshiruv": "1e-7*1.6e-19*1e7/0.01**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqta 10 A tokli to‘g‘ri simning bir uchidan unga o‘tkazilgan perpendikulyarda, simdan 10 sm uzoqlikda; simning ikkinchi uchi 45° burchak ostida ko‘rinadi. Induksiya qancha?",
+   "A": "≈ 7,1·10⁻⁶ T",
+   "B": "≈ 1,41·10⁻⁵ T",
+   "C": "1·10⁻⁵ T",
+   "D": "2·10⁻⁵ T",
+   "kalit": "A",
+   "izoh": "α = 0, β = 45°: B = μ0I(sin 0 + sin 45°)/(4πr) = 10⁻⁷·10·0,707/0,1 ≈ 7,1·10⁻⁶ T.",
+   "manba_bet": "587",
+   "tekshiruv": "1e-7*10*(0+sin(radians(45)))/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Solenoid ichida Yer maydonini (50 mkT) to‘liq kompensatsiyalash kerak. O‘ramlar zichligi 1 000 m⁻¹ bo‘lsa, qancha tok kerak?",
+   "A": "≈ 0,4 mA",
+   "B": "≈ 40 mA",
+   "C": "≈ 4 A",
+   "D": "≈ 50 mA",
+   "kalit": "B",
+   "izoh": "μ0nI = BYer dan I = 5·10⁻⁵/(4π·10⁻⁷·1 000) ≈ 0,04 A; solenoid o‘qi Yer maydoniga qarama-qarshi yo‘naltiriladi.",
+   "manba_bet": "587",
+   "tekshiruv": "5e-5/(4*pi*1e-7*1000)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vodorod atomida elektron 5,3·10⁻¹¹ m radiusli orbitada 2,2·10⁶ m/s tezlik bilan aylanadi. Orbita markazida qancha induksiya hosil bo‘ladi?",
+   "A": "≈ 12,5 T",
+   "B": "≈ 25 T",
+   "C": "≈ 4,0 T",
+   "D": "≈ 1,1·10⁻³ T",
+   "kalit": "A",
+   "izoh": "I = ev/(2πr) ≈ 1,06·10⁻³ A, B = μ0I/(2r) ≈ 12,5 T. 4,0 T — to‘g‘ri sim formulasini qo‘llash xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*(1.6e-19*2.2e6/(2*pi*5.3e-11))/(2*5.3e-11)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tomoni 20 sm kvadrat ramkadan 5 A tok o‘tmoqda. Kvadrat markazidagi induksiya qancha?",
+   "A": "≈ 7,1·10⁻⁶ T",
+   "B": "≈ 1,57·10⁻⁵ T",
+   "C": "≈ 2,83·10⁻⁵ T",
+   "D": "4·10⁻⁵ T",
+   "kalit": "C",
+   "izoh": "Har tomon markazdan a/2 = 0,1 m da, uchlari 45° ostida ko‘rinadi: B₁ = 10⁻⁷·5·(2 sin 45°)/0,1 ≈ 7,07·10⁻⁶ T; to‘rttasi qo‘shiladi: ≈ 2,83·10⁻⁵ T. 4·10⁻⁵ — tomonlarni cheksiz sim deb olish.",
+   "manba_bet": "587",
+   "tekshiruv": "4*1e-7*5*2*sin(radians(45))/0.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil uzunlikdagi ikki simdan biri aylana, ikkinchisi kvadrat qilib bukildi, toklari teng. Kvadrat markazidagi B aylana markazidagidan necha marta katta?",
+   "A": "≈ 1,15 marta",
+   "B": "Teng",
+   "C": "≈ 0,87 marta",
+   "D": "≈ 1,27 marta",
+   "kalit": "A",
+   "izoh": "Uzunlik L: aylanada B = πμ0I/L, kvadratda B = 8√2μ0I/(πL); nisbat 8√2/π² ≈ 1,15.",
+   "manba_bet": "587",
+   "tekshiruv": "8*sqrt(2)/pi**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radiusi 10 sm o‘ram va uzun to‘g‘ri sim bir tekislikda; sim o‘ramga urinadi. Ikkalasidan 10 A tok o‘tadi, markazda maydonlari bir yo‘nalishda. Markazdagi induksiya qancha?",
+   "A": "≈ 8,3·10⁻⁵ T",
+   "B": "≈ 6,3·10⁻⁵ T",
+   "C": "≈ 4,3·10⁻⁵ T",
+   "D": "≈ 1,26·10⁻⁴ T",
+   "kalit": "A",
+   "izoh": "B = μ0I/(2R) + μ0I/(2πR) = 6,28·10⁻⁵ + 2·10⁻⁵ ≈ 8,3·10⁻⁵ T. 4,3·10⁻⁵ — maydonlarni ayirish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "4*pi*1e-7*10/0.2+2e-7*10/0.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Orasi 10 sm ikki uzun parallel simdan qarama-qarshi yo‘nalishda 10 A va 30 A tok o‘tadi. Induksiya nolga teng nuqta qayerda?",
+   "A": "Simlar tashqarisida, 30 A li simdan 5 sm da",
+   "B": "Simlar orasida, o‘rtada",
+   "C": "Simlar tashqarisida, 10 A li simdan 5 sm da",
+   "D": "Simlar orasida, 10 A li simdan 2,5 sm da",
+   "kalit": "C",
+   "izoh": "Qarama-qarshi toklar orasida maydonlar qo‘shiladi; nol nuqta tashqarida, kichik tok tomonida: 10/x = 30/(x + 10), x = 5 sm.",
+   "manba_bet": "588",
+   "tekshiruv": "10*10/(30-10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda o‘zakli solenoid (N = 500, l = 0,5 m) ichidagi induksiyaning tok kuchiga bog‘liqligi berilgan. O‘zakning magnit singdiruvchanligi qancha?",
+   "A": "≈ 1,25",
+   "B": "≈ 500",
+   "C": "≈ 2 000",
+   "D": "≈ 1 000",
+   "kalit": "D",
+   "izoh": "μ = Bl/(μ0NI) = 0,25·0,5/(4π·10⁻⁷·500·0,2) ≈ 995 ≈ 1 000. 500 — l ni hisobga olmaslik (n = N deb olish).",
+   "manba_bet": "587",
+   "tekshiruv": "0.25*0.5/(4*pi*1e-7*500*0.2)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "I, A",
+     "0,2",
+     "0,4",
+     "0,6"
+    ],
+    "qatorlar": [
+     [
+      "B, T",
+      "0,25",
+      "0,5",
+      "0,75"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda aylanma tok o‘qidagi induksiyaning markazdan masofaga bog‘liqligi berilgan. O‘ramdagi tok kuchi qancha?",
+   "A": "≈ 5 A",
+   "B": "≈ 10 A",
+   "C": "≈ 20 A",
+   "D": "≈ 3,5 A",
+   "kalit": "B",
+   "izoh": "L = 10 sm da B = 22,2 ≈ 0,354·62,8 mkT, demak R = 10 sm; I = 2RB0/μ0 = 0,2·62,8·10⁻⁶/(4π·10⁻⁷) ≈ 10 A.",
+   "manba_bet": "588",
+   "tekshiruv": "2*0.1*62.8e-6/(4*pi*1e-7)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "L, sm",
+    "y": "B, mkT",
+    "x_min": 0,
+    "x_max": 20,
+    "y_min": 0,
+    "y_max": 70,
+    "qadam_x": 5,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        62.8
+       ],
+       [
+        5,
+        45
+       ],
+       [
+        10,
+        22.2
+       ],
+       [
+        15,
+        10.7
+       ],
+       [
+        20,
+        5.6
+       ]
+      ],
+      "nom": "B(L)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal o‘qi sharq–g‘arb bo‘ylab yotgan solenoid ichida kompas bor; Yer maydonining gorizontal tashkil etuvchisi 20 mkT. n = 500 m⁻¹ bo‘lsa, strelka 60° og‘ishi uchun qancha tok kerak?",
+   "A": "≈ 32 mA",
+   "B": "≈ 18 mA",
+   "C": "≈ 55 mA",
+   "D": "≈ 64 mA",
+   "kalit": "C",
+   "izoh": "Solenoid maydoni Yer maydoniga tik: tg 60° = Bs/BYer, Bs ≈ 34,6 mkT; I = Bs/(μ0n) ≈ 0,055 A. 18 mA — tg o‘rniga ctg olish xatosi.",
+   "manba_bet": "587",
+   "tekshiruv": "2e-5*tan(radians(60))/(4*pi*1e-7*500)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Ramka normali bilan B orasidagi qanday burchakda aylantiruvchi moment eng katta qiymatning yarmiga teng?",
+   "A": "30° yoki 150°",
+   "B": "60° yoki 120°",
+   "C": "Faqat 90°",
+   "D": "45° yoki 135°",
+   "kalit": "A",
+   "izoh": "M = Mmax sin α, sin α = 1/2 dan α = 30° yoki 150°. 60° — normal o‘rniga ramka tekisligi bilan burchakni olish xatosi.",
+   "manba_bet": "584",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir tekislikdagi ikki uzun parallel simdan biridan 10 A, 5 sm naridagisidan teskari yo‘nalishda 20 A tok o‘tadi. 10 A li simdan 10 sm (20 A li simdan 5 sm) narida induksiya qancha?",
+   "A": "2·10⁻⁵ T",
+   "B": "6·10⁻⁵ T",
+   "C": "1·10⁻⁴ T",
+   "D": "8·10⁻⁵ T",
+   "kalit": "B",
+   "izoh": "B1 = 2·10⁻⁷·10/0,1 = 2·10⁻⁵ T, B2 = 2·10⁻⁷·20/0,05 = 8·10⁻⁵ T; toklar qarama-qarshi, nuqta ikkalasidan bir tomonda — maydonlar qarama-qarshi: 6·10⁻⁵ T.",
+   "manba_bet": "588",
+   "tekshiruv": "8e-5-2e-5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Tokli o‘tkazgich elementi to‘g‘ri chiziq bo‘ylab yo‘nalgan. Shu chiziqning davomida yotgan nuqtada element hosil qilgan induksiya qancha?",
+   "A": "μ0I/(2πr) ga teng",
+   "B": "Nolga teng",
+   "C": "Eng katta qiymatga teng",
+   "D": "μ0IΔl/(4πr²) ga teng",
+   "kalit": "B",
+   "izoh": "ΔB ∼ sin α, α — tok yo‘nalishi va r orasidagi burchak; element davomida α = 0, demak ΔB = 0.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Solenoidning o‘ramlar soni 2 marta, uzunligi 4 marta, tok kuchi 3 marta oshirildi. Ichidagi induksiya qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "1,5 marta kamayadi",
+   "C": "1,5 marta ortadi",
+   "D": "6 marta ortadi",
+   "kalit": "C",
+   "izoh": "B = μ0NI/l: 2·3/4 = 1,5 marta ortadi.",
+   "manba_bet": "589",
+   "tekshiruv": "2*3/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil simdan radiuslari R va 2R bo‘lgan ikki aylana o‘ram yasalib, har biri alohida bir xil kuchlanishli manbaga ulandi. Kichik o‘ram markazidagi B kattasinikidan necha marta katta?",
+   "A": "2 marta",
+   "B": "4 marta",
+   "C": "Teng",
+   "D": "8 marta",
+   "kalit": "B",
+   "izoh": "Katta o‘ram simi 2 marta uzun — qarshiligi 2 marta katta, toki 2 marta kichik; radiusi ham 2 marta katta: B = μ0I/(2R) 4 marta kichik.",
+   "manba_bet": "587",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqta uzunligi a bo‘lgan to‘g‘ri tokli simning o‘rta perpendikulyarida, simdan a/2 masofada. Uning induksiyasi xuddi shunday tokli cheksiz sim maydonining qancha qismini tashkil etadi?",
+   "A": "≈ 0,35 qismini",
+   "B": "0,5 qismini",
+   "C": "≈ 0,87 qismini",
+   "D": "≈ 0,71 qismini",
+   "kalit": "D",
+   "izoh": "Uchlar 45° ostida ko‘rinadi: B = μ0I(2 sin 45°)/(4πr); cheksiz simda μ0I·2/(4πr). Nisbat sin 45° ≈ 0,71.",
+   "manba_bet": "587",
+   "tekshiruv": "sqrt(2)/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Radiusi 10 sm ikki o‘ramning markazlari ustma-ust, tekisliklari o‘zaro tik. Ulardan 3 A va 4 A tok o‘tadi. Markazdagi induksiya qancha?",
+   "A": "≈ 4,4·10⁻⁵ T",
+   "B": "≈ 3,1·10⁻⁵ T",
+   "C": "≈ 6,3·10⁻⁶ T",
+   "D": "≈ 1,0·10⁻⁵ T",
+   "kalit": "B",
+   "izoh": "Har biri o‘z tekisligiga tik B beradi, ular o‘zaro tik: B = μ0√(3² + 4²)/(2R) = 4π·10⁻⁷·5/0,2 ≈ 3,1·10⁻⁵ T. 4,4·10⁻⁵ — modullarni qo‘shish xatosi.",
+   "manba_bet": "586",
+   "tekshiruv": "4*pi*1e-7*5/0.2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yuzi 50 sm², toki 2 A ramkaga ta’sir etuvchi momentning normal bilan B orasidagi burchakka bog‘liqligi berilgan. Maydon induksiyasi qancha?",
+   "A": "0,2 T",
+   "B": "1 T",
+   "C": "4 T",
+   "D": "2 T",
+   "kalit": "D",
+   "izoh": "Eng katta moment 90° da: Mmax = 0,02 N·m; B = Mmax/(IS) = 0,02/(2·5·10⁻³) = 2 T. 1 T — 30° dagi momentni Mmax deb olish.",
+   "manba_bet": "581",
+   "tekshiruv": "0.02/(2*50e-4)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "M, N·m",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": 0,
+    "y_max": 0.025,
+    "qadam_x": 30,
+    "qadam_y": 0.005,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        30,
+        0.01
+       ],
+       [
+        60,
+        0.0173
+       ],
+       [
+        90,
+        0.02
+       ],
+       [
+        120,
+        0.0173
+       ],
+       [
+        150,
+        0.01
+       ],
+       [
+        180,
+        0
+       ]
+      ],
+      "nom": "M(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Tasdiqlar: 1) doimiy magnit ichida chiziqlar S dan N ga yo‘nalgan; 2) to‘g‘ri tok maydoni B ∼ 1/r²; 3) solenoid ichidagi B uning radiusiga bog‘liq; 4) aylanma tok markazidagi B o‘ram tekisligiga tik; 5) tinch zaryad magnit maydon hosil qiladi. Qaysilari to‘g‘ri?",
+   "A": "1, 4 va 5",
+   "B": "1, 3 va 4",
+   "C": "2 va 4",
+   "D": "1 va 4",
+   "kalit": "D",
+   "izoh": "To‘g‘ri tokda B ∼ 1/r (2 xato), solenoid B radiusga bog‘liq emas (3 xato), magnit maydonni faqat harakatdagi zaryadlar hosil qiladi (5 xato).",
+   "manba_bet": "589",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Izolyatsiyalangan ikki uzun sim x va y o‘qlari bo‘ylab kesishgan; birida x ning musbat yo‘nalishida 10 A, ikkinchisida y ning musbat yo‘nalishida 20 A tok. (4 sm; 2 sm) nuqtadagi induksiya qancha?",
+   "A": "0",
+   "B": "2·10⁻⁴ T",
+   "C": "1·10⁻⁴ T",
+   "D": "≈ 1,41·10⁻⁴ T",
+   "kalit": "A",
+   "izoh": "x o‘qidagi sim maydoni 2·10⁻⁷·10/0,02 = 10⁻⁴ T (bizga), y o‘qidagi sim maydoni 2·10⁻⁷·20/0,04 = 10⁻⁴ T (bizdan); qarama-qarshi — B = 0.",
+   "manba_bet": "586",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘qining radiusi 5 sm, o‘ramlari 1 000 ta toroid ichida induksiya 8 mT. O‘ramlardagi tok qancha?",
+   "A": "0,64 A",
+   "B": "0,4 A",
+   "C": "6,4 A",
+   "D": "2 A",
+   "kalit": "D",
+   "izoh": "B = μ0NI/(2πr) dan I = 2πrB/(μ0N) = 2π·0,05·8·10⁻³/(4π·10⁻⁷·1 000) = 2 A.",
+   "manba_bet": "587",
+   "tekshiruv": "2*pi*0.05*8e-3/(4*pi*1e-7*1000)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Orasi 20 sm ikki uzun parallel simdan qarama-qarshi yo‘nalishda 10 A dan tok o‘tadi. Simlar orasidagi kesmaning o‘rta perpendikulyarida, kesmadan 10 sm uzoqlikda induksiya qancha?",
+   "A": "0",
+   "B": "≈ 2,83·10⁻⁵ T",
+   "C": "2·10⁻⁵ T",
+   "D": "4·10⁻⁵ T",
+   "kalit": "C",
+   "izoh": "Har sim nuqtadan 10√2 sm da, B1 = B2 ≈ 1,41·10⁻⁵ T; vektorlar o‘zaro tik, yig‘indisi simlar tekisligiga tik: B = √2·1,41·10⁻⁵ = 2·10⁻⁵ T.",
+   "manba_bet": "588",
+   "tekshiruv": "2*2e-7*10/(0.1*2**0.5)*2**0.5/2"
+  }
+ ]
+}

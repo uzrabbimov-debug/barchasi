@@ -1,0 +1,881 @@
+mavzu_id: 752
+mavzu_kodi: fzi_074
+mavzu: Termodinamikaning birinchi qonuni
+bolim: TERMODINAMIKA ASOSLARI
+manba: UZZEHN Fizika Premium qo'llanma, 8.4 (363–367: ichki energiyani o'zgartirish usullari, birinchi qonunning uch ta'rifi, ishoralar, issiqlikning taqsimlanishi, birinchi tur abadiy dvigatel); 8.5 (368–372: izobarik, izoxorik, izotermik jarayonlarga tatbiq, ishlarni solishtirish, cp, cV, γ)
+
+# 1 Fakt 364
+S: Termodinamikaning birinchi qonuni gazning o'zi bajargan ish A′ orqali qanday yoziladi?
++ Q = ΔU + A′ — issiqlik ichki energiya o'zgarishi va ish yig'indisiga teng
+- Q = ΔU − A′ — issiqlik ichki energiya o'zgarishi va ish ayirmasiga teng
+- Q = A′ − ΔU — issiqlik ishdan ichki energiya o'zgarishining ayirmasiga teng
+- ΔU = Q + A′ — ichki energiya o'zgarishi issiqlik va gaz ishi yig'indisiga teng
+I: Sistemaga berilgan issiqlik ichki energiyani oshirishga va gazning tashqi kuchlarga qarshi ishiga sarflanadi: Q = ΔU + A′.
+
+# 1 Fakt 364
+S: Birinchi qonunning tashqi kuchlar ishi A orqali yozilgan ko'rinishini ko'rsating.
++ ΔU = Q + A — issiqlik va tashqi kuchlar ishining yig'indisi
+- ΔU = Q − A — issiqlik va tashqi kuchlar ishining ayirmasi
+- ΔU = A − Q — tashqi kuchlar ishidan issiqlikning ayirmasi
+- Q = ΔU + A — issiqlik ichki energiya va tashqi kuchlar ishi yig'indisiga teng
+I: 1-ta'rif: ichki energiya o'zgarishi berilgan issiqlik bilan tashqi kuchlar sistema ustida bajargan ish yig'indisiga teng.
+
+# 1 Fakt 364
+S: Birinchi qonundagi Q, ΔU va A′ kattaliklari SI da qaysi birlikda o'lchanadi?
++ Uchalasi ham joulda (J)
+- Q — kaloriyada, ΔU va A′ — joulda
+- Q — joulda, ΔU — kelvinda, A′ — vattda
+- Q va A′ — joulda, ΔU — J/K da
+I: Q, ΔU va A′ — energiya, shuning uchun uchalasi ham joulda o'lchanadi.
+
+# 1 Tushuncha 364
+S: Gazning o'zi bajargan ish A′ va tashqi kuchlarning gaz ustida bajargan ishi A qanday bog'langan?
++ Son jihatdan teng, ishoralari qarama-qarshi (A′ = −A)
+- Son jihatdan ham, ishorasi bilan ham teng (A′ = A)
+- Gaz ishi ikki baravar katta (A′ = 2A)
+- Ularning yig'indisi issiqlikka teng (A′ + A = Q)
+I: Ikki ish son jihatdan teng, ishorasi qarama-qarshi: A′ = −A.
+
+# 1 Tushuncha 365
+S: Birinchi tur abadiy dvigatel deb nimaga aytiladi?
++ Olgan energiyasidan ko'proq ish bajaradigan xayoliy mashinaga
+- Issiqlikning hammasini ishga aylantiradigan bug' mashinasiga
+- Sovitkichsiz ishlaydigan issiqlik dvigateliga
+- Yonilg'isiz ishlaydigan elektr dvigateliga
+I: Birinchi tur abadiy dvigatel (perpetuum mobile) — sarflangan energiyadan ko'p ish bajaradigan xayoliy mashina; birinchi qonun uni yasab bo'lmasligini ko'rsatadi.
+
+# 1 Fakt 365
+S: Davriy ishlaydigan dvigatelda bir davr davomida ishchi jism ichki energiyasining o'zgarishi nimaga teng?
++ Nolga
+- Olingan issiqlikka
+- Bajarilgan ishga
+- Olingan issiqlik bilan ishning yig'indisiga
+I: Bir davrdan keyin sistema boshlang'ich holatiga qaytadi, shuning uchun ΔU = 0 va Q = A′.
+
+# 1 Tushuncha 364
+S: Sistema tashqariga issiqlik bersa, birinchi qonundagi Q qanday ishorali olinadi?
++ Manfiy (Q < 0)
+- Musbat (Q > 0)
+- Nolga teng (Q = 0)
+- Ishorasi jarayon turiga bog'liq
+I: Ishoralar qoidasi: sistemaga issiqlik uzatilsa Q > 0, sistema tashqariga issiqlik bersa Q < 0.
+
+# 1 Tushuncha 364
+S: Gaz siqilganda uning o'zi bajargan ish A′ qanday ishorali bo'ladi?
++ Manfiy (A′ < 0)
+- Musbat (A′ > 0)
+- Nolga teng (A′ = 0)
+- Har doim berilgan issiqlikka teng (A′ = Q)
+I: Gaz kengaysa A′ > 0, tashqi kuchlar uni siqsa A′ < 0 (bunda A > 0).
+
+# 1 Fakt 369
+S: Izobarik jarayonda gaz ishi p–V grafigida qanday shaklning yuziga teng?
++ To'g'ri to'rtburchak
+- Uchburchak
+- Giperbola ostidagi egri chiziqli shakl
+- Yuza nolga teng
+I: p = const da grafik gorizontal chiziq, ish uning ostidagi to'g'ri to'rtburchak yuzi. Giperbola osti — izotermik, nol — izoxorik ish.
+
+# 1 Fakt 370
+S: Izotermik jarayonda gazning issiqlik sig'imi qanday?
++ Cheksiz katta (cT = ∞)
+- Nolga teng
+- cV ga teng
+- cp ga teng
+I: Izotermik jarayonda qancha issiqlik berilsa ham temperatura ko'tarilmaydi, shuning uchun cT = ∞.
+
+# 1 Fakt 370
+S: Adiabatik jarayonda gazning issiqlik sig'imi qanday?
++ Nolga teng
+- Cheksiz katta
+- cV ga teng
+- cp − cV ga teng
+I: Adiabatik jarayonda Q = 0, temperatura esa o'zgaradi — c = 0. Cheksiz issiqlik sig'imi izotermik jarayonga tegishli.
+
+# 1 Fakt 371
+S: Bir atomli ideal gaz uchun Puasson koeffitsienti γ = cp/cV nimaga teng?
++ 5/3
+- 7/5
+- 4/3
+- 3/5
+I: Bir atomli gaz: Cp = 5R/2, CV = 3R/2, γ = 5/3. 7/5 — ikki atomli, 4/3 — uch atomli gaz uchun.
+
+# 1 Fakt 371
+S: Uch atomli ideal gazning o'zgarmas bosimdagi molyar issiqlik sig'imi Cp nimaga teng?
++ 4R
+- 3R
+- 7R/2
+- 5R/2
+I: i = 6 uchun Cp = (i + 2)R/2 = 4R. 3R — uch atomli gazning CV si.
+
+# 1 Tushuncha 365
+S: Ideal gaz ichki energiyasining o'zgarishi nimaga bog'liq?
++ Faqat temperatura o'zgarishiga
+- Faqat hajm o'zgarishiga
+- Faqat bosim o'zgarishiga
+- Gaz bajargan ishga
+I: Ideal gazning ichki energiyasi faqat temperaturaga bog'liq: ΔU = (i/2)νRΔT.
+
+# 1 Fakt 365
+S: Ideal gaz ichki energiyasining o'zgarishi qaysi formula bilan hisoblanadi?
++ ΔU = (i/2)νRΔT
+- ΔU = νRΔT
+- ΔU = pΔV
+- ΔU = ((i + 2)/2)νRΔT
+I: ΔU = (i/2)νRΔT, i — erkinlik darajalari soni. νRΔT — izobarik ish, (i + 2)/2 — izobarik issiqlik.
+
+# 1 Tushuncha 366
+S: Velosiped nasosi bilan havo tez siqilganda havo isiydi. Bunda ichki energiya nima hisobiga ortadi?
++ Tashqi kuchlarning havo ustida bajargan ishi hisobiga
+- Havoga tashqaridan berilgan issiqlik hisobiga
+- Havo molekulalari sonining ortishi hisobiga
+- Havoning o'zi bajargan ishi hisobiga
+I: Ichki energiya ish bajarib ham o'zgartiriladi: siqishda tashqi kuchlar ishi havoning ichki energiyasini oshiradi.
+
+# 1 Tushuncha 364
+S: Olov ustidagi choynakka berilgan issiqlik nimalarga sarflanadi?
++ Suv va bug'ning isishiga hamda bug' qopqoqni ko'tarishda bajargan ishga
+- Faqat suvning isishiga
+- Faqat bug' qopqoqni ko'tarishda bajargan ishga
+- Choynak massasini oshirishga
+I: Qo'llanmadagi misol: issiqlik ichki energiyani oshiradi (ΔU) va bug' qopqoq og'irligiga qarshi ish bajaradi (A′).
+
+# 1 Fakt 370
+S: Gaz bir xil holatdan bir xil V₂ hajmgacha izoxorik, izotermik va izobarik jarayonlarda o'tdi. Bu jarayonlardagi ishlar qanday munosabatda?
++ A′V = 0 < A′T < A′p
+- A′V < A′p < A′T
+- A′T = 0 < A′V < A′p
+- A′V = A′T = A′p
+I: Izoxorik ish nol, izotermik ish izobarik ishdan kichik: A′V = 0 < A′T < A′p.
+
+# 1 Tushuncha 369
+S: Ballondagi gazdan izoxorik ravishda issiqlik olindi. Gaz bilan nima yuz beradi?
++ Ichki energiyasi kamayadi, gaz soviydi
+- Ichki energiyasi ortadi, gaz isiydi
+- Gaz ish bajaradi, temperaturasi o'zgarmaydi
+- Ichki energiyasi o'zgarmaydi, bosimi ortadi
+I: V = const da A′ = 0, Q = ΔU: issiqlik olinsa (Q < 0) ΔU < 0 — gaz soviydi.
+
+# 1 Fakt 372
+S: Ichki yonish dvigatelida yonilg'i aralashmasining tez yonishi qaysi jarayonga misol bo'ladi?
++ Adiabatik
+- Izotermik
+- Izoxorik
+- Izobarik
+I: Qo'llanmaga ko'ra aralashmaning tez yonishi — adiabatik jarayonga misol (Q = 0).
+
+# 2 Masala 364
+S: Gazga 800 J issiqlik berildi, uning ichki energiyasi 300 J ga ortdi. Gaz qancha ish bajargan?
++ 500 J
+- 1 100 J
+- 300 J
+- 800 J
+I: A′ = Q − ΔU = 800 − 300 = 500 J. 1 100 J — Q va ΔU qo'shib yuborilgan.
+T: 800-300
+
+# 2 Masala 364
+S: Gaz kengayib 350 J ish bajardi, uning ichki energiyasi esa 150 J ga kamaydi. Gazga qancha issiqlik berilgan?
++ 200 J
+- 500 J
+- 150 J
+- 350 J
+I: Q = ΔU + A′ = −150 + 350 = 200 J. 500 J — ΔU ning ishorasi hisobga olinmagan.
+T: -150+350
+
+# 2 Masala 367
+S: Tashqi kuchlar gaz ustida 250 J ish bajardi, gaz esa atrofga 100 J issiqlik berdi. Gaz ichki energiyasi qanchaga o'zgardi?
++ 150 J ga ortdi
+- 350 J ga ortdi
+- 150 J ga kamaydi
+- 350 J ga kamaydi
+I: ΔU = Q + A = −100 + 250 = 150 J > 0. 350 J — berilgan issiqlik ishorasi teskari olingan.
+T: -100+250
+
+# 2 Masala 369
+S: Ballondagi gazdan izoxorik ravishda 120 J issiqlik olindi. Gaz ichki energiyasi qanchaga o'zgardi?
++ 120 J ga kamaydi
+- 120 J ga ortdi
+- O'zgarmadi
+- 240 J ga kamaydi
+I: V = const da A′ = 0, ΔU = Q = −120 J — gaz soviydi.
+T: 120
+
+# 2 Masala 370
+S: Ideal gaz izotermik siqilganda tashqi kuchlar 300 J ish bajardi. Gaz issiqlik almashinuvida qatnashadimi?
++ Ha, gaz atrofga 300 J issiqlik beradi
+- Ha, gaz atrofdan 300 J issiqlik oladi
+- Yo'q, issiqlik almashinuvi bo'lmaydi
+- Ha, gaz atrofga 600 J issiqlik beradi
+I: T = const da ΔU = 0, Q = A′ = −300 J — gaz tashqi kuchlar ishiga teng issiqlik beradi.
+T: 300
+
+# 2 Masala 369
+S: Ikki atomli ideal gaz izobarik isitilganda unga 700 J issiqlik berildi. Gaz qancha ish bajargan?
++ 200 J
+- 500 J
+- 280 J
+- 400 J
+I: Ikki atomli gaz (i = 5) uchun A′ = 2Q/(i + 2) = 2·700/7 = 200 J. 280 J — bir atomli gaz ulushi (0,4Q) olingan.
+T: 2*700/7
+
+# 2 Masala 369
+S: Uch atomli ideal gaz izobarik isitilganda unga 800 J issiqlik berildi. Gazning ichki energiyasi qanchaga ortgan?
++ 600 J
+- 200 J
+- 480 J
+- ≈ 571 J
+I: i = 6 uchun ΔU = iQ/(i + 2) = 6·800/8 = 600 J, ishga 200 J ketadi. 480 J — bir atomli gaz ulushi (0,6Q).
+T: 6*800/8
+
+# 2 Masala 365
+S: 3 mol bir atomli ideal gazning temperaturasi 40 K ga ortdi. Gaz ichki energiyasi qanchaga ortgan? R = 8,31 J/(mol·K).
++ ≈ 1,5 kJ
+- ≈ 2,49 kJ
+- ≈ 1,0 kJ
+- ≈ 0,5 kJ
+I: ΔU = (3/2)νRΔT = 1,5·3·8,31·40 ≈ 1 496 J. 2,49 kJ — i = 5 olingan, 0,5 kJ — 1 mol deb hisoblangan.
+T: 1.5*3*8.31*40/1000
+
+# 2 Masala 369
+S: 200 kPa o'zgarmas bosimda gaz hajmi 3 l dan 5 l gacha ortdi, bunda gazga 1 kJ issiqlik berildi. Gaz ichki energiyasi qanchaga ortgan?
++ 600 J
+- 1 400 J
+- 400 J
+- 1 000 J
+I: A′ = pΔV = 2·10⁵·2·10⁻³ = 400 J, ΔU = Q − A′ = 1000 − 400 = 600 J.
+T: 1000-2e5*2e-3
+
+# 2 Masala 365
+S: Davriy ishlaydigan dvigatelda gaz bir siklda 2 kJ ish bajardi. Gaz bir siklda olgan va bergan issiqliklari farqi qancha?
++ 2 kJ
+- 0
+- 4 kJ
+- 1 kJ
+I: Bir siklda ΔU = 0, shuning uchun Q = A′ = 2 kJ — olingan va berilgan issiqliklar farqi ishga teng.
+T: 2
+
+# 2 Masala 364
+S: Gazga 60 J issiqlik berildi, gaz esa 90 J ish bajardi. Gaz ichki energiyasi qanday o'zgardi?
++ 30 J ga kamaydi, gaz sovidi
+- 150 J ga ortdi, gaz isidi
+- 30 J ga ortdi, gaz isidi
+- 30 J ga kamaydi, gaz isidi
+I: ΔU = Q − A′ = 60 − 90 = −30 J. Gaz olgan issiqligidan ko'p ish bajardi, ish qisman ichki energiya hisobiga — gaz soviydi.
+T: 90-60
+
+# 2 Grafik/jadval 369
+S: Grafikda bir atomli ideal gazning holati o'zgarishi berilgan. Bu jarayonda gazga qancha issiqlik berilgan?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":4,"y_min":0,"y_max":300,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[1,250],[3,250]],"nom":"1→2"}]}
++ 1 250 J
+- 500 J
+- 750 J
+- 1 750 J
+I: Izobarik kengayish: A′ = pΔV = 250·10³·2·10⁻³ = 500 J, Q = (5/2)A′ = 1 250 J. 750 J — ΔU, 1 750 J — ikki atomli gaz uchun.
+T: 2.5*250e3*2e-3
+
+# 2 Grafik/jadval 369
+S: Grafikda bir atomli ideal gazning holati o'zgarishi berilgan. Gazga qancha issiqlik berilgan?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":6,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[4,100],[4,300]],"nom":"1→2"}]}
++ 1 200 J
+- 0
+- 800 J
+- 2 000 J
+I: Izoxorik jarayon: A′ = 0, Q = ΔU = (3/2)VΔp = 1,5·4·10⁻³·2·10⁵ = 1 200 J. 2 000 J — i = 5 olingan.
+T: 1.5*4e-3*2e5
+
+# 2 Tushuncha 370
+S: Ideal gaz izotermik kengaydi. Qaysi tasdiq to'g'ri?
++ ΔU = 0, gaz olgan issiqlikning hammasi ishga aylanadi
+- Q = 0, gaz ichki energiyasi hisobiga ish bajaradi
+- A′ = 0, issiqlikning hammasi ichki energiyaga ketadi
+- ΔU > 0, gaz isiydi va ish bajaradi
+I: T = const da ΔU = 0, Q = A′ > 0. Q = 0 — adiabatik, A′ = 0 — izoxorik jarayon.
+
+# 2 Taqqoslash 370
+S: Gaz bir xil boshlang'ich holatdan bir xil oxirgi hajmgacha izobarik va izotermik kengaydi. Qaysi jarayonda gaz ko'proq ish bajaradi?
++ Izobarik jarayonda
+- Izotermik jarayonda
+- Ishlar teng
+- Gaz turiga qarab har xil
+I: Izobarik kengayishda bosim o'zgarmaydi, izotermikda pasayadi — grafik ostidagi yuza izobarikda katta: A′T < A′p.
+
+# 2 Sabab-oqibat 370
+S: Gaz issiqlik almashinuvisiz (Q = 0) kengayib ish bajardi. Uning temperaturasi qanday o'zgaradi va nima uchun?
++ Pasayadi, chunki ish ichki energiya hisobiga bajariladi: A′ = −ΔU
+- Ortadi, chunki gaz ish bajardi
+- O'zgarmaydi, chunki issiqlik berilmadi
+- Ortadi, chunki hajm ortdi
+I: Q = 0 da birinchi qonun A′ = −ΔU ko'rinishini oladi: kengayishda ΔU < 0 — gaz soviydi.
+
+# 2 Masala 364
+S: Gaz atrofga 400 J issiqlik berdi, uning ichki energiyasi 100 J ga kamaydi. Ish haqida qaysi xulosa to'g'ri?
++ Tashqi kuchlar gaz ustida 300 J ish bajargan
+- Gaz 300 J ish bajargan
+- Gaz 500 J ish bajargan
+- Tashqi kuchlar 500 J ish bajargan
+I: A′ = Q − ΔU = −400 − (−100) = −300 J: gaz siqilgan, tashqi kuchlar 300 J ish bajargan.
+T: 400-100
+
+# 2 Qo'llash 372
+S: Erkin siljiydigan porshenli silindrdagi gaz qizdirilmoqda. Bu qaysi jarayon?
++ Izobarik
+- Izoxorik
+- Izotermik
+- Adiabatik
+I: Erkin porshen ostida gaz bosimi o'zgarmas (porshen og'irligi va atmosfera bosimi bilan aniqlanadi) — izobarik jarayon.
+
+# 2 Masala 369
+S: Bir atomli ideal gaz izobarik isitildi, uning ichki energiyasi 900 J ga ortdi. Gaz qancha ish bajargan?
++ 600 J
+- 1 500 J
+- 900 J
+- 360 J
+I: Bir atomli gazda izobarik jarayonda ΔU : A′ = 3 : 2, demak A′ = (2/3)·900 = 600 J. 1 500 J — gazga berilgan issiqlik.
+T: 2/3*900
+
+# 2 Masala 369
+S: Ballondagi 2 mol ikki atomli ideal gaz 30 K ga isitildi. Gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
++ ≈ 1,25 kJ
+- ≈ 0,75 kJ
+- ≈ 1,75 kJ
+- 0
+I: Izoxorik jarayonda Q = ΔU = (5/2)νRΔT = 2,5·2·8,31·30 ≈ 1 247 J. 1,75 kJ — izobarik issiqlik formulasi olingan.
+T: 2.5*2*8.31*30/1000
+
+# 3 Masala 369
+S: 0,5 mol ikki atomli ideal gazni o'zgarmas bosimda 40 K ga isitish uchun qancha issiqlik kerak? R = 8,31 J/(mol·K).
++ ≈ 582 J
+- ≈ 416 J
+- ≈ 166 J
+- ≈ 249 J
+I: Q = ((i + 2)/2)νRΔT = 3,5·0,5·8,31·40 ≈ 582 J. 416 J — faqat ΔU, 166 J — faqat ish.
+T: 3.5*0.5*8.31*40
+
+# 3 Masala 369
+S: 64 g kislorod (ikki atomli, M = 32 g/mol) izobarik ravishda 25 K ga isitildi. Gaz ichki energiyasi qanchaga ortgan? R = 8,31 J/(mol·K).
++ ≈ 1,04 kJ
+- ≈ 1,45 kJ
+- ≈ 0,42 kJ
+- ≈ 0,62 kJ
+I: ν = 2 mol, ΔU = (5/2)νRΔT = 2,5·2·8,31·25 ≈ 1 039 J. 1,45 kJ — berilgan issiqlik Q, 0,62 kJ — i = 3 olingan.
+T: 2.5*2*8.31*25/1000
+
+# 3 Masala 369
+S: Ikki atomli gaz 120 kPa o'zgarmas bosimda kengayib, yuzi 200 sm² bo'lgan porshenni 15 sm ga surdi. Gazga qancha issiqlik berilgan?
++ 1 260 J
+- 360 J
+- 900 J
+- 1 440 J
+I: A′ = pSΔl = 1,2·10⁵·0,02·0,15 = 360 J, Q = (7/2)A′ = 1 260 J. 900 J — faqat ΔU, 1 440 J — uch atomli gaz uchun.
+T: 3.5*1.2e5*0.02*0.15
+
+# 3 Masala 369
+S: Hajmi 10 l bo'lgan ballondagi ikki atomli gazning bosimi 150 kPa dan 250 kPa gacha ortdi. Gazga qancha issiqlik berilgan?
++ 2,5 kJ
+- 1,5 kJ
+- 3,5 kJ
+- 0
+I: Izoxorik: Q = ΔU = (5/2)VΔp = 2,5·0,01·10⁵ = 2 500 J. 1,5 kJ — bir atomli gaz formulasi olingan.
+T: 2.5*0.01*1e5/1000
+
+# 3 Masala 369
+S: Ballondagi 8 g geliy (M = 4 g/mol) 400 K dan 250 K gacha sovidi. Bu jarayonda gaz qancha issiqlik oladi yoki beradi? R = 8,31 J/(mol·K).
++ ≈ 3,74 kJ beradi
+- ≈ 3,74 kJ oladi
+- ≈ 6,23 kJ beradi
+- ≈ 2,49 kJ beradi
+I: ν = 2 mol, Q = ΔU = 1,5·2·8,31·(−150) ≈ −3 740 J — gaz issiqlik beradi. 6,23 kJ — i = 5 olingan.
+T: 1.5*2*8.31*150/1000
+
+# 3 Masala 370
+S: 1 mol ideal gaz 360 K da izotermik kengayib, hajmi 3 marta ortdi. Gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.
++ ≈ 3,29 kJ
+- 0
+- ≈ 8,97 kJ
+- ≈ 2,99 kJ
+I: Q = A′ = νRT ln(V₂/V₁) = 8,31·360·1,1 ≈ 3,29 kJ. 0 — ΔU = 0 ni Q = 0 bilan adashtirish, 8,97 kJ — ln o'rniga 3 olingan.
+T: 8.31*360*log(3)/1000
+
+# 3 Grafik/jadval 369
+S: Jadvalda bir atomli ideal gazning ikki holati berilgan. Gaz 1-holatdan 2-holatga o'tishida qancha issiqlik olgan?
+R: {"tur":"jadval","ustunlar":["Holat","p, kPa","V, l"],"qatorlar":[["1",100,8],["2",100,20]]}
++ 3 kJ
+- 1,2 kJ
+- 1,8 kJ
+- 4,2 kJ
+I: p o'zgarmas — izobarik: A′ = 10⁵·0,012 = 1 200 J, Q = (5/2)A′ = 3 000 J. 1,8 kJ — ΔU, 4,2 kJ — ikki atomli gaz uchun.
+T: 2.5*1e5*0.012/1000
+
+# 3 Taqqoslash 369
+S: Bir atomli va ikki atomli gazlarga izobarik ravishda bir xil issiqlik berildi. Qaysi gaz ko'proq ish bajaradi?
++ Bir atomli gaz, 1,4 marta ko'p
+- Ikki atomli gaz, 1,4 marta ko'p
+- Ikkalasi bir xil ish bajaradi
+- Bir atomli gaz, 5/3 marta ko'p
+I: Bir atomli gazda A′ = 0,4Q, ikki atomlida A′ = (2/7)Q ≈ 0,286Q; nisbat 0,4/(2/7) = 1,4.
+T: 0.4/(2/7)
+
+# 3 Masala 369
+S: Ikki atomli ideal gaz izobarik kengayib 400 J ish bajardi. Gazga qancha issiqlik berilgan?
++ 1 400 J
+- 1 000 J
+- 1 600 J
+- 400 J
+I: Ikki atomli gazda Q = ((i + 2)/2)·A′ = 3,5·400 = 1 400 J. 1 000 J — bir atomli gaz uchun yoki faqat ΔU.
+T: 3.5*400
+
+# 3 Sabab-oqibat 365
+S: Birinchi qonunga ko'ra birinchi tur abadiy dvigatel yasab bo'lmasligining sababi qaysi?
++ Davriy ishlaganda ΔU = 0, shuning uchun ish olingan issiqlikdan oshmaydi: A′ = Q
+- Dvigatelda doim ishqalanish bo'ladi
+- Ish bajarish uchun doim sovitkich kerak
+- Gazning ichki energiyasi har siklda ortib boradi
+I: Bir davrda sistema boshlang'ich holatga qaytadi, ΔU = 0 va Q = A′ — sarflanmagan energiyadan ish olib bo'lmaydi.
+
+# 3 Masala 371
+S: Ideal gaz uchun cp/cV = 1,4. Bu gaz izobarik isitilganda unga berilgan issiqlikning qancha qismi ish bajarishga ketadi?
++ ≈ 28,6 %
+- 40 %
+- ≈ 71,4 %
+- 25 %
+I: γ = (i + 2)/i = 1,4 → i = 5; A′/Q = 2/(i + 2) = 2/7 ≈ 28,6 %. 40 % — bir atomli gaz uchun, 71,4 % — ichki energiyaga ketgan ulush.
+T: 2/7*100
+
+# 3 Masala 365
+S: 2 mol bir atomli ideal gazga 3 kJ issiqlik berildi, gaz 1 kJ ish bajardi. Gaz temperaturasi qanchaga ortgan? R = 8,31 J/(mol·K).
++ ≈ 80 K
+- ≈ 120 K
+- ≈ 48 K
+- ≈ 40 K
+I: ΔU = Q − A′ = 2 000 J, ΔT = ΔU/(1,5νR) = 2000/(1,5·2·8,31) ≈ 80 K. 120 K — ish ayirilmagan.
+T: 2000/(1.5*2*8.31)
+
+# 3 Masala 369
+S: 2 mol ikki atomli ideal gaz o'zgarmas bosimda 300 K dan 400 K gacha isitildi. Gaz ichki energiyasining o'zgarishi va bajargan ishi qancha? R = 8,31 J/(mol·K).
++ ΔU ≈ 4,16 kJ, A′ ≈ 1,66 kJ
+- ΔU ≈ 2,49 kJ, A′ ≈ 1,66 kJ
+- ΔU ≈ 4,16 kJ, A′ = 0
+- ΔU ≈ 5,82 kJ, A′ ≈ 1,66 kJ
+I: ΔU = 2,5·2·8,31·100 ≈ 4 155 J, A′ = νRΔT ≈ 1 662 J. 5,82 kJ — bu Q, 2,49 kJ — i = 3 olingan.
+T: 2.5*2*8.31*100/1000
+
+# 3 Grafik/jadval 370
+S: Jadvalda ideal gazdagi to'rt jarayon uchun Q, ΔU va A′ qiymatlari berilgan. Qaysi qatordagi jarayon izotermik?
+R: {"tur":"jadval","ustunlar":["Qator","Q, J","ΔU, J","A′, J"],"qatorlar":[["1",300,300,0],["2",300,0,300],["3",0,-300,300],["4",500,300,200]]}
++ 2-qator
+- 1-qator
+- 3-qator
+- 4-qator
+I: Izotermikda ΔU = 0, Q = A′ — 2-qator. 1 — izoxorik (A′ = 0), 3 — adiabatik (Q = 0), 4 — izobarik.
+
+# 3 Masala 365
+S: 28 g azot (ikki atomli, M = 28 g/mol) ballonda 0 °C dan 100 °C gacha isitildi. Gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
++ ≈ 2,08 kJ
+- ≈ 2,91 kJ
+- ≈ 1,25 kJ
+- ≈ 7,75 kJ
+I: Izoxorik: Q = ΔU = (5/2)νRΔT = 2,5·1·8,31·100 ≈ 2 078 J. 2,91 kJ — izobarik Q, 7,75 kJ — ΔT o'rniga 373 K olingan.
+T: 2.5*8.31*100/1000
+
+# 3 Masala 364
+S: Gazga berilgan issiqlikning 35 % ish bajarishga ketdi, ichki energiya esa 520 J ga ortdi. Gazga qancha issiqlik berilgan?
++ 800 J
+- ≈ 1 486 J
+- 702 J
+- 280 J
+I: ΔU = 0,65Q → Q = 520/0,65 = 800 J. 1 486 J — 520 ni 0,35 ga bo'lish xatosi, 280 J — ish.
+T: 520/0.65
+
+# 3 Tushuncha 372
+S: Masala shartida «gaz ustida 200 J ish bajarildi» deyilgan. Birinchi qonunga qaysi qiymat qo'yiladi?
++ Gaz ishi manfiy: A′ = −200 J
+- Gaz ishi musbat: A′ = +200 J
+- Tashqi kuchlar ishi manfiy olinadi: A = −200 J
+- Gaz o'zi ish bajarmagani uchun A′ = 0
+I: Tashqi kuchlar ishi A = 200 J, gazning ishi A′ = −A = −200 J; Q = ΔU + A′ ga −200 J qo'yiladi.
+
+# 3 Taqqoslash 370
+S: Gaz bir xil holatdan izobarik va izotermik kengaydi. Issiqlik va temperatura haqida qaysi tasdiq to'g'ri?
++ Ikkalasida gaz issiqlik yutadi; izobarikda isiydi, izotermikda temperaturasi o'zgarmaydi
+- Izobarikda gaz issiqlik yutadi, izotermikda issiqlik almashmaydi
+- Ikkalasida gaz issiqlik yutadi va isiydi
+- Izotermikda gaz issiqlik beradi va soviydi
+I: Qo'llanmaga ko'ra izobarik kengayishda gaz isiydi, izotermikda temperatura o'zgarmaydi; ikkala holda Q > 0.
+
+# 3 Masala 369
+S: Hajmi 5 l bo'lgan ballondagi bir atomli gazning bosimi 100 kPa dan 3 marta ortdi. Gazga qancha issiqlik berilgan?
++ 1,5 kJ
+- 2,25 kJ
+- 2,5 kJ
+- 1 kJ
+I: Q = ΔU = (3/2)VΔp = 1,5·0,005·2·10⁵ = 1 500 J. 2,25 kJ — Δp o'rniga oxirgi bosim 300 kPa olingan.
+T: 1.5*0.005*2e5/1000
+
+# 3 Masala 369
+S: Bir atomli ideal gaz izobarik kengayib, 0,8 kJ ish bajardi. Gaz ichki energiyasi qanchaga ortgan?
++ 1,2 kJ
+- 2 kJ
+- 0,8 kJ
+- ≈ 0,53 kJ
+I: Bir atomli gazda izobarik jarayonda ΔU = (3/2)A′ = 1,2 kJ. 2 kJ — berilgan issiqlik, 0,53 kJ — nisbat teskari olingan.
+T: 1.5*0.8
+
+# 4 Grafik/jadval 371
+S: Grafikda bir atomli ideal gazning 1→2→3 jarayoni berilgan. Butun jarayonda gazga qancha issiqlik berilgan?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":5,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,100],[2,300],[4,300]],"nom":"1→2→3"}]}
++ 2,1 kJ
+- 1,5 kJ
+- 0,6 kJ
+- 2,7 kJ
+I: 1→2 izoxorik: Q = 1,5·0,002·2·10⁵ = 600 J; 2→3 izobarik: Q = 2,5·3·10⁵·0,002 = 1 500 J; jami 2,1 kJ. 1,5 kJ — umumiy ΔU, 0,6 kJ — umumiy ish.
+T: (1.5*0.002*2e5+2.5*3e5*0.002)/1000
+
+# 4 Qo'llash 369
+S: Ideal gaz izobarik kengayib, 450 J ish bajardi va 1 575 J issiqlik oldi. Gaz molekulalari necha atomli?
++ Ikki atomli
+- Bir atomli
+- Uch atomli
+- Aniqlab bo'lmaydi
+I: ΔU = 1575 − 450 = 1 125 J, ΔU/A′ = i/2 = 2,5 → i = 5 — ikki atomli gaz.
+
+# 4 Grafik/jadval 371
+S: Grafikda bir atomli ideal gazning 1→2→3 jarayoni berilgan. Butun jarayonda gaz olgan issiqlik qancha?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":4,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[1,300],[3,300],[3,100]],"nom":"1→2→3"}]}
++ 600 J
+- 1 500 J
+- 0
+- 2 100 J
+I: p₃V₃ = p₁V₁ = 300 J, demak T₃ = T₁ va ΔU = 0; Q = A′ = 3·10⁵·2·10⁻³ = 600 J. 1 500 J — faqat 1→2 bosqich issiqligi.
+T: 3e5*2e-3
+
+# 4 Masala 369
+S: Tik silindrda massasi 10 kg, yuzi 50 sm² bo'lgan erkin porshen ostida bir atomli gaz bor, patm = 100 kPa. Gaz qizdirilganda porshen 8 sm ko'tarildi. Gazga qancha issiqlik berilgan? g = 10 m/s².
++ 120 J
+- 100 J
+- 48 J
+- 72 J
+I: p = patm + mg/S = 120 kPa, A′ = pSΔh = 1,2·10⁵·0,005·0,08 = 48 J, Q = 2,5·48 = 120 J. 100 J — porshen og'irligi hisobga olinmagan.
+T: 2.5*1.2e5*0.005*0.08
+
+# 4 Masala 369
+S: 2 mol ikki atomli ideal gaz 300 K dan izobarik isitilib, hajmi 1,5 marta ortdi. Gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
++ ≈ 8,73 kJ
+- ≈ 6,23 kJ
+- ≈ 2,49 kJ
+- ≈ 26,2 kJ
+I: V ∼ T: T₂ = 450 K, ΔT = 150 K; Q = 3,5·2·8,31·150 ≈ 8 726 J. 6,23 kJ — ΔU, 26,2 kJ — ΔT o'rniga 450 K olingan.
+T: 3.5*2*8.31*150/1000
+
+# 4 Masala 370
+S: 2 mol ideal gaz 290 K da izotermik kengayib, bosimi 5 marta kamaydi. Gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K), ln 5 ≈ 1,61.
++ ≈ 7,76 kJ
+- ≈ 24,1 kJ
+- ≈ 4,82 kJ
+- 0
+I: Q = A′ = νRT ln(p₁/p₂) = 2·8,31·290·1,61 ≈ 7,76 kJ. 24,1 kJ — ln o'rniga 5 olingan, 0 — ΔU = 0 ni Q = 0 deb o'ylash.
+T: 2*8.31*290*log(5)/1000
+
+# 4 Masala 370
+S: Ideal gaz p₁ = 150 kPa, V₁ = 2 l holatdan V₂ = 10 l gacha bir safar izobarik, bir safar izotermik kengaydi. Izobarik ish izotermik ishdan qanchaga katta? ln 5 ≈ 1,61.
++ ≈ 717 J
+- 1 200 J
+- ≈ 483 J
+- ≈ 1 683 J
+I: A′p = 150·10³·8·10⁻³ = 1 200 J, A′T = p₁V₁ ln 5 = 300·1,61 ≈ 483 J; farq ≈ 717 J.
+T: 1200-300*log(5)
+
+# 4 Grafik/jadval 369
+S: Grafikda 2 mol bir atomli ideal gazning o'zgarmas bosimdagi holat o'zgarishi berilgan. Gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
+R: {"tur":"grafik","x":"T, K","y":"V, l","x_min":0,"x_max":500,"y_min":0,"y_max":20,"qadam_x":50,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[300,10],[450,15]],"nom":"1→2"}]}
++ ≈ 6,23 kJ
+- ≈ 2,49 kJ
+- ≈ 3,74 kJ
+- ≈ 18,7 kJ
+I: ΔT = 150 K, Q = (5/2)νRΔT = 2,5·2·8,31·150 ≈ 6 233 J. 2,49 kJ — ish, 3,74 kJ — ΔU, 18,7 kJ — ΔT o'rniga 450 K olingan.
+T: 2.5*2*8.31*150/1000
+
+# 4 Masala 364
+S: Gaz siqilganda tashqi kuchlar 500 J ish bajardi, gaz ichki energiyasi esa 200 J ga kamaydi. Gaz issiqlik almashinuvida qanday qatnashgan?
++ 700 J issiqlik bergan
+- 300 J issiqlik bergan
+- 300 J issiqlik olgan
+- 700 J issiqlik olgan
+I: Q = ΔU + A′ = −200 + (−500) = −700 J — gaz 700 J issiqlik bergan.
+T: 200+500
+
+# 4 Masala 369
+S: Ikki atomli ideal gazdan izobarik ravishda 1,4 kJ issiqlik olindi. Ish haqida qaysi xulosa to'g'ri?
++ Tashqi kuchlar gaz ustida 400 J ish bajargan
+- Gaz 400 J ish bajargan
+- Tashqi kuchlar 560 J ish bajargan
+- Tashqi kuchlar 1 000 J ish bajargan
+I: A′ = (2/7)Q = (2/7)·(−1400) = −400 J: gaz siqilgan, ishni tashqi kuchlar bajargan. 560 J — bir atomli gaz ulushi.
+T: 2/7*1400
+
+# 4 Masala 369
+S: 3 mol bir atomli ideal gazni bir xil 20 K ga o'zgarmas bosimda va o'zgarmas hajmda isitish kerak. Birinchi holda ikkinchisiga qaraganda qancha ko'p issiqlik kerak? R = 8,31 J/(mol·K).
++ ≈ 499 J
+- ≈ 748 J
+- ≈ 1 246 J
+- 0
+I: Qp − QV = νRΔT = 3·8,31·20 ≈ 499 J — izobarik kengayish ishi. 748 J — QV, 1 246 J — Qp.
+T: 3*8.31*20
+
+# 4 Masala 369
+S: Ballondagi 2 mol ikki atomli gaz 27 °C da. Unga 6 kJ issiqlik berildi. Gaz temperaturasi qancha bo'ladi? R = 8,31 J/(mol·K).
++ ≈ 171 °C
+- ≈ 144 °C
+- ≈ 268 °C
+- ≈ 130 °C
+I: ΔT = Q/(2,5νR) = 6000/41,55 ≈ 144 K, t = 27 + 144 ≈ 171 °C. 144 °C — faqat o'zgarish, 268 °C — i = 3 olingan.
+T: 27+6000/(2.5*2*8.31)
+
+# 4 Grafik/jadval 371
+S: Grafikda ideal gaz bajargan yopiq sikl berilgan (1→2→3→4→1). Bir siklda gaz olgan va bergan issiqliklar farqi qancha?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":6,"y_min":0,"y_max":300,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,100],[2,250],[5,250],[5,100],[2,100]],"nom":"sikl"}]}
++ 450 J
+- 0
+- 750 J
+- 1 200 J
+I: Siklda ΔU = 0, shuning uchun Q = A′ = sikl yuzi = 150·10³·3·10⁻³ = 450 J. 750 J — faqat yuqori izobara ostidagi yuza.
+T: 150e3*3e-3
+
+# 4 Masala 365
+S: Davriy ishlaydigan dvigatelning ishchi jismi bir siklda isitgichdan 4 kJ issiqlik olib, sovitkichga 3 kJ issiqlik beradi. Bir siklda u qancha ish bajaradi?
++ 1 kJ
+- 7 kJ
+- 4 kJ
+- 0
+I: Bir siklda ΔU = 0, shuning uchun A′ = Q_ol − Q_ber = 4 − 3 = 1 kJ.
+T: 4-3
+
+# 4 Masala 369
+S: Yuzi 0,01 m² bo'lgan erkin porshen ostida 1 mol ideal gaz bor, bosim 100 kPa. Gaz izobarik ravishda 25 K ga isitildi. Porshen necha santimetr ko'tariladi? R = 8,31 J/(mol·K).
++ ≈ 20,8 sm
+- ≈ 52 sm
+- ≈ 2,1 sm
+- ≈ 31,2 sm
+I: A′ = νRΔT ≈ 207,8 J = pSΔh → Δh = 207,8/(10⁵·0,01) ≈ 0,208 m. 52 sm — ish o'rniga Q (5/2) olingan.
+T: 8.31*25/(1e5*0.01)*100
+
+# 4 Masala 370
+S: Ideal gaz izotermik kengayishda 2 kJ issiqlik oldi, so'ng izoxorik sovitilib 1,5 kJ issiqlik berdi. Ikki jarayonda gaz ichki energiyasi jami qanchaga o'zgardi?
++ 1,5 kJ ga kamaydi
+- 0,5 kJ ga ortdi
+- 3,5 kJ ga kamaydi
+- O'zgarmadi
+I: Izotermik bosqichda ΔU = 0, izoxorik bosqichda ΔU = Q = −1,5 kJ. 0,5 kJ — ikki issiqlik yig'ilib, ΔU deb olingan.
+T: 1.5
+
+# 4 Grafik/jadval 369
+S: Grafikda bir atomli ideal gazning p–V diagrammadagi to'g'ri chiziqli jarayoni berilgan. Gaz olgan issiqlikni toping.
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":5,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,100],[4,300]],"nom":"1→2"}]}
++ 1,9 kJ
+- 1,5 kJ
+- 0,4 kJ
+- 1,1 kJ
+I: A′ = trapetsiya yuzi = (100 + 300)/2·10³·2·10⁻³ = 400 J; ΔU = 1,5(p₂V₂ − p₁V₁) = 1,5·1000 = 1 500 J; Q = 1 900 J. 1,1 kJ — ish ayirilgan.
+T: (400+1500)/1000
+
+# 4 Masala 364
+S: 0,4 mol bir atomli ideal gazga 1 kJ issiqlik berilganda uning temperaturasi 50 K ga ortdi. Gaz qancha ish bajargan? R = 8,31 J/(mol·K).
++ ≈ 751 J
+- ≈ 249 J
+- ≈ 1 249 J
+- ≈ 584 J
+I: ΔU = 1,5·0,4·8,31·50 ≈ 249 J, A′ = Q − ΔU ≈ 751 J. 249 J — ΔU ning o'zi, 584 J — ΔU i = 5 bilan hisoblangan.
+T: 1000-1.5*0.4*8.31*50
+
+# 4 Tushuncha 364
+S: To'rt xil gazga 100 J dan issiqlik berildi. Qaysi natija birinchi qonunga zid?
++ ΔU = 70 J, A′ = 40 J
+- ΔU = −15 J, A′ = 115 J
+- ΔU = 10 J, A′ = 90 J
+- ΔU = 100 J, A′ = 0
+I: Q = ΔU + A′ bo'lishi kerak: 70 + 40 = 110 J ≠ 100 J. Qolganlarida yig'indi 100 J (ΔU < 0 holat ham mumkin — gaz soviydi).
+
+# 4 Masala 364
+S: Gaz bir holatdan ikkinchisiga ikki yo'l bilan o'tkazildi. 1-yo'lda u 900 J issiqlik olib, 300 J ish bajardi; 2-yo'lda 500 J ish bajardi. 2-yo'lda gaz qancha issiqlik olgan?
++ 1 100 J
+- 900 J
+- 700 J
+- 1 400 J
+I: Ichki energiya o'zgarishi faqat boshlang'ich va oxirgi holatga bog'liq: ΔU = 900 − 300 = 600 J; Q₂ = 600 + 500 = 1 100 J.
+T: 900-300+500
+
+# 5 Grafik/jadval 371
+S: Grafikda bir atomli ideal gazning yopiq sikli berilgan: 1→2 izobarik, 2→3 izoxorik, 3→1 to'g'ri chiziq. 1→2 bosqichda gaz olgan issiqlik va bir sikldagi ish qancha?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":5,"y_min":0,"y_max":250,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[1,200],[4,200],[4,100],[1,200]],"nom":"1→2→3→1"}]}
++ 1 500 J; 150 J
+- 600 J; 150 J
+- 1 500 J; 300 J
+- 900 J; 150 J
+I: Q₁₂ = (5/2)pΔV = 2,5·2·10⁵·3·10⁻³ = 1 500 J; sikl ishi — uchburchak yuzi: 0,5·3·10⁻³·10⁵ = 150 J. 600 J — faqat ish, 900 J — faqat ΔU.
+T: 2.5*2e5*3e-3
+
+# 5 Masala 369
+S: 1 mol bir atomli va 1 mol ikki atomli ideal gaz aralashmasi o'zgarmas bosimda 10 K ga isitildi. Aralashmaga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
++ ≈ 499 J
+- ≈ 332 J
+- ≈ 166 J
+- ≈ 291 J
+I: Q = (5/2 + 7/2)RΔT = 6·8,31·10 ≈ 499 J. 332 J — o'zgarmas hajmdagi issiqlik, 166 J — faqat ish, 291 J — faqat ikki atomli gaz.
+T: 6*8.31*10
+
+# 5 Masala 370
+S: Ideal gaz 300 K da izotermik kengayib, hajmi 3 marta ortdi va gaz 1,1 kJ issiqlik oldi. Gaz miqdori qancha? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.
++ ≈ 0,4 mol
+- ≈ 0,15 mol
+- ≈ 0,44 mol
+- ≈ 1,2 mol
+I: Q = νRT ln 3 → ν = 1100/(8,31·300·1,1) ≈ 0,40 mol. 0,15 mol — ln o'rniga 3 olingan, 0,44 mol — ln 3 tushib qolgan.
+T: 1100/(8.31*300*log(3))
+
+# 5 Masala 369
+S: 400 K dagi 1 mol bir atomli gaz izoxorik sovitilib, bosimi 2 marta kamaytirildi, so'ng izobarik kengayib dastlabki temperaturaga qaytdi. Ikki bosqichda gaz olgan umumiy issiqlik qancha? R = 8,31 J/(mol·K).
++ ≈ 1,66 kJ
+- 0
+- ≈ 4,16 kJ
+- ≈ 6,65 kJ
+I: T: 400 → 200 → 400 K, ΔU = 0, Q = A′ = νRΔT₂₃ = 8,31·200 ≈ 1 662 J. 0 — ΔU = 0 dan Q = 0 deb xulosa, 4,16 kJ — faqat izobarik bosqich issiqligi.
+T: 8.31*200/1000
+
+# 5 Masala 369
+S: Ikki atomli gazga izoxorik ravishda 300 J issiqlik berildi, so'ng u izobarik sovitilib dastlabki temperaturaga qaytarildi. Ikkinchi bosqichda tashqi kuchlar gaz ustida qancha ish bajargan?
++ 120 J
+- 420 J
+- 200 J
+- 300 J
+I: 2-bosqichda ΔU = −300 J, Q = (7/5)ΔU = −420 J, A′ = Q − ΔU = −120 J. 200 J — bir atomli gaz uchun natija.
+T: 1.4*300-300
+
+# 5 Masala 369
+S: 0,5 mol bir atomli gazga 600 J issiqlik berildi. Gaz qattiq ballonda bo'lsa va erkin porshen ostida bo'lsa, temperatura mos ravishda qanchaga ortadi? R = 8,31 J/(mol·K).
++ ≈ 96 K va ≈ 58 K
+- ≈ 58 K va ≈ 96 K
+- ≈ 96 K va ≈ 96 K
+- ≈ 144 K va ≈ 96 K
+I: Ballonda ΔT = Q/(1,5νR) ≈ 96 K; porshen ostida ΔT = Q/(2,5νR) ≈ 58 K — issiqlikning bir qismi ishga ketadi.
+T: 600/(1.5*0.5*8.31)
+
+# 5 Masala 369
+S: Tik silindrda massasi 20 kg, yuzi 100 sm² bo'lgan erkin porshen ostida 1 mol ikki atomli gaz bor, patm = 100 kPa. Gaz 40 K ga isitildi. Porshen qanchaga ko'tarilgan va gazga qancha issiqlik berilgan? g = 10 m/s².
++ ≈ 27,7 sm; ≈ 1,16 kJ
+- ≈ 33,2 sm; ≈ 1,16 kJ
+- ≈ 27,7 sm; ≈ 0,83 kJ
+- ≈ 33,2 sm; ≈ 0,83 kJ
+I: p = 10⁵ + 200/0,01 = 1,2·10⁵ Pa; A′ = RΔT ≈ 332 J, Δh = A′/(pS) ≈ 0,277 m; Q = 3,5RΔT ≈ 1 163 J — porshen massasiga bog'liq emas.
+T: 3.5*8.31*40/1000
+
+# 5 Tushuncha 370
+S: Izojarayonlar haqidagi qaysi fikr noto'g'ri?
++ Izotermik jarayonda gaz atrof bilan issiqlik almashmaydi
+- Izoxorik jarayonda gaz ish bajarmaydi
+- Izobarik kengayishda gaz isiydi va issiqlik yutadi
+- Izotermik jarayonda gaz ichki energiyasi o'zgarmaydi
+I: Izotermik jarayonda Q ≠ 0: issiqlik beriladi, lekin hammasi ishga aylanadi. Issiqlik almashmaydigan jarayon — adiabatik.
+
+# 5 Masala 370
+S: Bir atomli gaz p₁ = 300 kPa, V₁ = 2 l holatdan V₂ = 5 l gacha bir safar izobarik, bir safar izotermik kengaydi. Izobarik jarayonda olingan issiqlik izotermikdagidan necha marta ko'p? ln 2,5 ≈ 0,916.
++ ≈ 4,1 marta
+- ≈ 1,64 marta
+- 2,5 marta
+- Bir xil
+I: Qp = 2,5·3·10⁵·3·10⁻³ = 2 250 J, QT = p₁V₁ ln 2,5 = 600·0,916 ≈ 550 J; nisbat ≈ 4,1. 1,64 — ishlar nisbati (900/550).
+T: 2250/(600*log(2.5))
+
+# 5 Masala 364
+S: Ideal gaz p–V grafigida to'g'ri chiziq bo'ylab 400 kPa, 1 l holatdan 200 kPa, 2 l holatga o'tdi. Gaz ichki energiyasining o'zgarishi va olgan issiqligi qancha?
++ ΔU = 0, Q = 300 J
+- ΔU = 0, Q = 0
+- ΔU = −300 J, Q = 0
+- ΔU = 0, Q ≈ 277 J
+I: p₁V₁ = p₂V₂ = 400 J — T₁ = T₂, ΔU = 0 (jarayon izotermik bo'lmasa ham). Q = A′ = trapetsiya yuzi = 300·10³·10⁻³ = 300 J. 277 J — izotermik formula noto'g'ri qo'llangan.
+T: 300
+
+# 5 Masala 369
+S: 200 kPa o'zgarmas bosimda 4 l bir atomli gaz isitilganda uning zichligi 1,5 marta kamaydi. Gazga qancha issiqlik berilgan?
++ 1 000 J
+- 400 J
+- 600 J
+- 1 400 J
+I: ρ 1,5 marta kamaysa, V 1,5 marta ortadi: ΔV = 2 l. A′ = 400 J, Q = (5/2)A′ = 1 000 J. 1 400 J — ikki atomli gaz uchun.
+T: 2.5*2e5*2e-3
+
+# 5 Masala 369
+S: Ballondagi 12 g geliy (M = 4 g/mol) 250 K da edi. Qizdirilganda gaz bosimi 1,6 marta ortdi. Gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
++ ≈ 5,61 kJ
+- ≈ 9,35 kJ
+- ≈ 14,96 kJ
+- ≈ 1,87 kJ
+I: V = const: T₂ = 1,6·250 = 400 K, ΔT = 150 K; Q = 1,5·3·8,31·150 ≈ 5 609 J. 14,96 kJ — ΔT o'rniga 400 K olingan, 1,87 kJ — 1 mol deb olingan.
+T: 1.5*3*8.31*150/1000
+
+# 5 Sabab-oqibat 369
+S: Bir atomli ideal gaz izobarik isitilganda bajarilgan ish doim berilgan issiqlikning 40 % ini tashkil etadi. Buning sababi nimada?
++ A′ = νRΔT va ΔU = (3/2)νRΔT — ikkalasi ham ΔT ga proporsional, nisbati o'zgarmas
+- Bosim o'zgarmagani uchun ichki energiya o'zgarmaydi
+- Gaz molekulalari soni isitishda kamayadi
+- Issiqlikning 60 % i doim atrofga chiqib ketadi
+I: Q = (5/2)νRΔT, A′ = νRΔT, shuning uchun A′/Q = 2/5 har qanday ΔT da o'zgarmaydi; qolgan 60 % ichki energiyaga ketadi.
+
+# 5 Masala 370
+S: 2 mol bir atomli gaz 300 K da izotermik siqilib, hajmi 2 marta kamaydi, so'ng izobarik isitilib dastlabki hajmga qaytdi. Ikkinchi bosqichda gazga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
++ ≈ 12,5 kJ
+- ≈ 7,48 kJ
+- ≈ 4,99 kJ
+- ≈ 3,46 kJ
+I: Izobarik bosqichda hajm 2 marta ortadi — T 300 K dan 600 K gacha: Q = 2,5·2·8,31·300 ≈ 12,5 kJ. 7,48 kJ — ΔU, 4,99 kJ — ish, 3,46 kJ — izotermik bosqich issiqligi.
+T: 2.5*2*8.31*300/1000
+
+# 5 Taqqoslash 370
+S: Gaz bir xil boshlang'ich holatdan bir xil oxirgi hajmgacha izobarik va izotermik kengaydi. Qaysi jarayonda gaz ko'proq issiqlik oladi va nima uchun?
++ Izobarikda: ish ham katta, ichki energiya ham ortadi
+- Izotermikda: issiqlikning hammasi ishga aylanadi
+- Bir xil: ikkalasida hajm bir xil ortadi
+- Izotermikda: temperatura o'zgarmagani uchun ko'p issiqlik kerak
+I: Izobarikda Qp = ΔU + A′p, bunda ΔU > 0 va A′p > A′T; izotermikda QT = A′T. Demak Qp > QT.
+
+# 5 Masala 369
+S: 2 kg havo (ikki atomli, M = 29 g/mol) o'zgarmas bosimda 10 K ga isitildi. Havoga qancha issiqlik berilgan? R = 8,31 J/(mol·K).
++ ≈ 20,1 kJ
+- ≈ 14,3 kJ
+- ≈ 5,73 kJ
+- ≈ 0,58 kJ
+I: ν = 2/0,029 ≈ 69 mol, Q = 3,5·69·8,31·10 ≈ 20 060 J. 14,3 kJ — o'zgarmas hajmdagi issiqlik, 5,73 kJ — ish.
+T: 3.5*(2/0.029)*8.31*10/1000
+
+# 5 Taqqoslash 371
+S: Uch atomli ideal gazga bir xil issiqlik bir safar izoxorik, bir safar izobarik berildi. Izoxorik holda temperatura necha marta ko'p ortadi?
++ ≈ 1,33 marta (4/3)
+- 0,75 marta (3/4)
+- ≈ 1,67 marta (5/3)
+- 1,4 marta (7/5)
+I: ΔT_V/ΔT_p = Cp/CV = 4R/3R = 4/3. 5/3 va 7/5 — bir va ikki atomli gazlar uchun.
+T: 4/3
+
+# 5 Masala 364
+S: Gaz avval 400 J issiqlik olib 100 J ish bajardi, so'ng issiqlik almashmasdan siqilib, tashqi kuchlar uning ustida 150 J ish bajardi. Ikki bosqichda gaz ichki energiyasi jami qanchaga o'zgardi?
++ 450 J ga ortdi
+- 150 J ga ortdi
+- 650 J ga ortdi
+- 300 J ga ortdi
+I: 1-bosqich: ΔU₁ = 400 − 100 = 300 J; 2-bosqich: ΔU₂ = 0 + 150 = 150 J; jami 450 J. 150 J — 2-bosqich ishi ayirilgan.
+T: 300+150
+
+# 5 Qo'llash 365
+S: Ixtirochi davriy ishlaydigan mashina loyihasini taqdim etdi: bir siklda u 1,2 kJ issiqlik olib, 1,5 kJ ish bajaradi. Bunday mashina haqida qaysi xulosa to'g'ri?
++ Mumkin emas: bir siklda ΔU = 0, ish olingan issiqlikdan oshmaydi
+- Mumkin, FIK 125 % bo'ladi
+- Mumkin, agar ishchi jism ichki energiyasi har siklda kamaysa
+- Mumkin, agar ishchi jism ideal gaz bo'lsa
+I: Davriy mashinada ΔU = 0 va A′ = Q ≤ 1,2 kJ. 1,5 kJ ish — birinchi tur abadiy dvigatel, birinchi qonunga zid.
+
+# 5 Masala 370
+S: 1 mol bir atomli gaz 300 K da izobarik isitilib, 2 077,5 J issiqlik oldi, so'ng izotermik kengayib hajmi yana 2 marta ortdi. Ikkinchi bosqichda gaz qancha issiqlik olgan? R = 8,31 J/(mol·K), ln 2 ≈ 0,69.
++ ≈ 2,3 kJ
+- ≈ 1,73 kJ
+- ≈ 3,32 kJ
+- 0
+I: ΔT = 2077,5/(2,5·8,31) = 100 K, T = 400 K; Q = RT ln 2 = 8,31·400·0,69 ≈ 2,3 kJ. 1,73 kJ — T = 300 K olingan, 0 — izotermikda Q = 0 deb o'ylash.
+T: 8.31*400*log(2)/1000

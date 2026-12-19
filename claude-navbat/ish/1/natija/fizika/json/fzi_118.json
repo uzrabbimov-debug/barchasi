@@ -1,0 +1,2206 @@
+{
+ "mavzu_id": 796,
+ "mavzu_kodi": "fzi_118",
+ "mavzu": "O‘zgaruvchan tok zanjirida induktiv g‘altak",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.3 (634–638: induktiv qarshilik XL = ωL = 2πνL, Im = Um/(ωL), i = Im sin ωt, u = Um sin(ωt + π/2), kuchlanish tokdan π/2 oldinda, o‘zgarmas tokda XL = 0, temir o‘zak, XL(ν) to‘g‘ri chiziq, reaktiv qarshilik issiqlik ajratmaydi, qo‘llanilishi); 16.2 (ta’sir etuvchi qiymat); 15.3 (L ∼ N²S/l, μ, W = LI²/2)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altakning induktiv qarshiligi qaysi formula bilan topiladi?",
+   "A": "XL = 1/(ωL)",
+   "B": "XL = ω/L",
+   "C": "XL = L/ω",
+   "D": "XL = ωL",
+   "kalit": "D",
+   "izoh": "Induktiv qarshilik siklik chastota va induktivlikka to‘g‘ri proporsional: XL = ωL; 1/(ωL) — sig‘im qarshilik formulasi bilan adashtirish.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Induktiv qarshilik tok chastotasi ν orqali qanday ifodalanadi?",
+   "A": "XL = πνL",
+   "B": "XL = 1/(2πνL)",
+   "C": "XL = νL",
+   "D": "XL = 2πνL",
+   "kalit": "D",
+   "izoh": "ω = 2πν bo‘lgani uchun XL = 2πνL; ν ni ω o‘rniga to‘g‘ridan-to‘g‘ri qo‘yish — tipik xato.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tok zanjiriga ulangan ideal g‘altakda kuchlanish va tok fazalari qanday bog‘langan?",
+   "A": "Kuchlanish va tok bir fazada",
+   "B": "Kuchlanish tokdan π/2 oldinda",
+   "C": "Kuchlanish tokdan π oldinda",
+   "D": "Tok kuchlanishdan π/2 oldinda",
+   "kalit": "B",
+   "izoh": "O‘zinduksiya EYK tok o‘zgarishiga to‘sqinlik qiladi, natijada kuchlanish tokdan chorak davr oldin maksimumga erishadi. Tok oldinda bo‘lishi — kondensatorga xos.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgarmas tokda (ω = 0) ideal g‘altakning induktiv qarshiligi nimaga teng?",
+   "A": "1 Ω ga",
+   "B": "Nolga",
+   "C": "Induktivlikka son jihatdan teng qiymatga",
+   "D": "Cheksiz katta qiymatga",
+   "kalit": "B",
+   "izoh": "XL = ωL da ω = 0 bo‘lsa, XL = 0; cheksiz qarshilik o‘zgarmas tokda kondensatorga xos.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Induktiv qarshilik qanday birlikda o‘lchanadi?",
+   "A": "Genri (H)",
+   "B": "Veber (Wb)",
+   "C": "Om (Ω)",
+   "D": "Gers (Hz)",
+   "kalit": "C",
+   "izoh": "[XL] = [L]·[ω] = H·s⁻¹ = (V·s/A)·s⁻¹ = V/A = Ω; genri — induktivlik birligi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "G‘altak o‘zgaruvchan tokka qarshilik ko‘rsatishining asosiy sababi nima?",
+   "A": "O‘ramlari orasida dielektrik qatlam bo‘ladi",
+   "B": "Uning simi katta solishtirma qarshilikka ega",
+   "C": "Unda tok o‘zgarishiga to‘sqinlik qiluvchi o‘zinduksiya EYK hosil bo‘ladi",
+   "D": "Unda elektr energiyasi issiqlikka aylanadi",
+   "kalit": "C",
+   "izoh": "G‘altakda Eo‘z = −LΔi/Δt hosil bo‘ladi va Lens qoidasiga ko‘ra tok o‘zgarishiga qarshilik qiladi; sim qarshiligi — aktiv qarshilik.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Induktiv qarshilik qarshilikning qaysi turiga kiradi?",
+   "A": "Reaktiv qarshilikka",
+   "B": "Aktiv qarshilikka",
+   "C": "Ichki qarshilikka",
+   "D": "Omik qarshilikka",
+   "kalit": "A",
+   "izoh": "XL va XC reaktiv qarshiliklar: ular faza siljishi hosil qiladi va issiqlik ajratmaydi; aktiv (omik) qarshilik — rezistor.",
+   "manba_bet": "634",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal g‘altakdagi tok kuchining amplitudasi qaysi formula bilan topiladi?",
+   "A": "Im = Um/(ωL)",
+   "B": "Im = Um/L",
+   "C": "Im = ωL/Um",
+   "D": "Im = UmωL",
+   "kalit": "A",
+   "izoh": "Om qonuni amplitudalar uchun: Im = Um/XL = Um/(ωL).",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal g‘altakda kuchlanish o‘z maksimumiga tokdan qancha vaqt oldin erishadi?",
+   "A": "Davrning sakkizdan biri (T/8)",
+   "B": "Chorak davr (T/4)",
+   "C": "Bir davr (T)",
+   "D": "Yarim davr (T/2)",
+   "kalit": "B",
+   "izoh": "π/2 faza farqi chorak davrga mos keladi: kuchlanish maksimumga tokdan T/4 oldin yetadi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tok zanjiridagi g‘altak ichiga temir o‘zak kiritildi, kuchlanish o‘zgarmadi. Tok kuchi qanday o‘zgaradi?",
+   "A": "Nolga tushadi",
+   "B": "O‘zgarmaydi",
+   "C": "Kamayadi",
+   "D": "Ortadi",
+   "kalit": "C",
+   "izoh": "O‘zak kiritilsa L ortadi, demak XL = ωL ortadi va tok kamayadi; tok to‘liq to‘xtamaydi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altakning induktiv qarshiligi tok chastotasiga qanday bog‘liq?",
+   "A": "Chastota kvadratiga proporsional",
+   "B": "Chastotaga bog‘liq emas",
+   "C": "Chastotaga to‘g‘ri proporsional",
+   "D": "Chastotaga teskari proporsional",
+   "kalit": "C",
+   "izoh": "XL = 2πνL: chastota necha marta ortsa, induktiv qarshilik ham shuncha marta ortadi; teskari proporsionallik — XC ga xos.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Grafik/jadval",
+   "savol": "XL ning tok chastotasi ν ga bog‘liqlik grafigi qanday chiziq bo‘ladi?",
+   "A": "Gorizontal to‘g‘ri chiziq",
+   "B": "Koordinata boshidan o‘tuvchi og‘ma to‘g‘ri chiziq",
+   "C": "Koordinata boshidan o‘tuvchi parabola",
+   "D": "Giperbola",
+   "kalit": "B",
+   "izoh": "XL = 2πνL — chiziqli bog‘lanish; giperbola XC(ν) grafigiga xos.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altakdagi tok i = Im sin ωt bo‘lsa, uning uchlaridagi kuchlanish qanday ifodalanadi?",
+   "A": "u = Um sin(ωt + π/4)",
+   "B": "u = Um sin(ωt + π)",
+   "C": "u = Um sin ωt",
+   "D": "u = Um sin(ωt + π/2)",
+   "kalit": "D",
+   "izoh": "G‘altakda kuchlanish tokdan π/2 oldinda: u = Um sin(ωt + π/2) = Um cos ωt.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quyidagilardan qaysi biri induktiv qarshilik birligi Ω ga teng?",
+   "A": "Wb·A",
+   "B": "H/s",
+   "C": "V·s",
+   "D": "H·A",
+   "kalit": "B",
+   "izoh": "[XL] = H·s⁻¹ = H/s = Ω; V·s — magnit oqimi birligi (Wb), Wb·A — energiya birligi, H·A — magnit oqimi birligi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "G‘altakdagi tok i = Im sin ωt. t = 0 paytda uning uchlaridagi kuchlanish qanday bo‘ladi?",
+   "A": "Um/√2 ga teng",
+   "B": "Nolga teng",
+   "C": "−Um ga teng",
+   "D": "Eng katta qiymatga (Um) teng",
+   "kalit": "D",
+   "izoh": "u = Um cos ωt: t = 0 da tok nolga teng, kuchlanish esa maksimal — bu chorak davr oldinda borishning natijasi.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal g‘altak o‘zgaruvchan tok zanjirida bir davr davomida qancha issiqlik ajratadi?",
+   "A": "Issiqlik ajratmaydi",
+   "B": "U²/XL·T issiqlik ajratadi",
+   "C": "I²XL·T issiqlik ajratadi",
+   "D": "UI·T/2 issiqlik ajratadi",
+   "kalit": "A",
+   "izoh": "Reaktiv qarshilikda Joul–Lens issiqligi ajralmaydi: magnit maydon olgan energiya davriy ravishda zanjirga qaytadi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Tokda o‘zgarmas va yuqori chastotali qismlar bor. Zanjirga ketma-ket ulangan g‘altak qaysi qismni kuchli cheklaydi?",
+   "A": "Hech qaysisini cheklamaydi",
+   "B": "O‘zgarmas qismni",
+   "C": "Yuqori chastotali qismni",
+   "D": "Ikkalasini bir xil cheklaydi",
+   "kalit": "C",
+   "izoh": "O‘zgarmas tokda XL = 0, yuqori chastotada XL = 2πνL katta — g‘altak tokning qismlarini ajratishda shunday ishlatiladi.",
+   "manba_bet": "638",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altakda hosil bo‘ladigan o‘zinduksiya EYK qaysi formula bilan ifodalanadi?",
+   "A": "Eo‘z = −Li",
+   "B": "Eo‘z = −Δi/(LΔt)",
+   "C": "Eo‘z = −LΔt/Δi",
+   "D": "Eo‘z = −LΔi/Δt",
+   "kalit": "D",
+   "izoh": "O‘zinduksiya EYK tokning o‘zgarish tezligiga proporsional: Eo‘z = −LΔi/Δt; minus ishora Lens qoidasini ifodalaydi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "G‘altakning induktiv qarshiligi qaysi kattaliklarga bog‘liq?",
+   "A": "Tok chastotasi va g‘altak induktivligiga",
+   "B": "Kuchlanish va tok amplitudasiga",
+   "C": "Kondensator sig‘imi va chastotaga",
+   "D": "Simning solishtirma qarshiligi va uzunligiga",
+   "kalit": "A",
+   "izoh": "XL = 2πνL — faqat ν va L ga bog‘liq; sim materiali aktiv qarshilikni belgilaydi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kitoblarda induktiv qarshilik XL dan tashqari yana qanday belgilanadi?",
+   "A": "RL",
+   "B": "R0",
+   "C": "Z",
+   "D": "RC",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada induktiv qarshilik XL (kitoblarda RL) deb berilgan; Z — to‘la qarshilik (impedans).",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,05 H bo‘lgan g‘altak chastotasi 50 Hz bo‘lgan tok zanjiriga ulangan. Induktiv qarshilik qancha?",
+   "A": "0,064 Ω",
+   "B": "2,5 Ω",
+   "C": "31,4 Ω",
+   "D": "15,7 Ω",
+   "kalit": "D",
+   "izoh": "XL = 2πνL = 2·3,14·50·0,05 ≈ 15,7 Ω; 2,5 Ω — 2π ni unutish, 0,064 Ω — 1/(ωL) ni hisoblash.",
+   "manba_bet": "635",
+   "tekshiruv": "2*pi*50*0.05"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H bo‘lgan g‘altakdagi tokning siklik chastotasi 500 rad/s. Induktiv qarshilik qancha?",
+   "A": "1 256 Ω",
+   "B": "0,005 Ω",
+   "C": "31,8 Ω",
+   "D": "200 Ω",
+   "kalit": "D",
+   "izoh": "Siklik chastota berilgan: XL = ωL = 500·0,4 = 200 Ω; 1 256 Ω — ω ni yana 2π ga ko‘paytirish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "500*0.4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastota o‘zgarmagan holda g‘altak induktivligi 3 marta oshirildi. Induktiv qarshilik qanday o‘zgaradi?",
+   "A": "6 marta ortadi",
+   "B": "3 marta kamayadi",
+   "C": "3 marta ortadi",
+   "D": "9 marta ortadi",
+   "kalit": "C",
+   "izoh": "XL = ωL — induktivlikka to‘g‘ri proporsional, demak 3 marta ortadi; 9 marta — kvadratik bog‘lanish deb o‘ylash.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivlik o‘zgarmagan holda tok chastotasi 5 marta kamaytirildi. G‘altakning induktiv qarshiligi qanday o‘zgaradi?",
+   "A": "5 marta ortadi",
+   "B": "5 marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "25 marta kamayadi",
+   "kalit": "B",
+   "izoh": "XL ∼ ν: chastota 5 marta kamaysa, qarshilik ham 5 marta kamayadi; ortishi — XC uchun to‘g‘ri bo‘lardi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktiv qarshiligi 25 Ω bo‘lgan ideal g‘altakka ulangan voltmetr 75 V ni ko‘rsatmoqda. Ampermetr nimani ko‘rsatadi?",
+   "A": "4,24 A",
+   "B": "1 875 A",
+   "C": "3 A",
+   "D": "2,12 A",
+   "kalit": "C",
+   "izoh": "Om qonuni ta’sir etuvchi qiymatlar uchun ham bajariladi: I = U/XL = 75/25 = 3 A; 4,24 A — amplituda.",
+   "manba_bet": "636",
+   "tekshiruv": "75/25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,5 H bo‘lgan g‘altakdagi kuchlanish u = 200 sin 100t (V). Tok kuchining amplitudasi qancha?",
+   "A": "0,64 A",
+   "B": "4 A",
+   "C": "2,83 A",
+   "D": "10 000 A",
+   "kalit": "B",
+   "izoh": "XL = ωL = 100·0,5 = 50 Ω, Im = Um/XL = 200/50 = 4 A; 0,64 A — 100 ni chastota ν deb, yana 2π ga ko‘paytirish.",
+   "manba_bet": "635",
+   "tekshiruv": "200/(100*0.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastotasi 100 Hz bo‘lgan tok zanjirida g‘altakning induktiv qarshiligi 314 Ω. G‘altak induktivligi qancha?",
+   "A": "0,25 H",
+   "B": "0,5 H",
+   "C": "3,14 H",
+   "D": "1 H",
+   "kalit": "B",
+   "izoh": "L = XL/(2πν) = 314/(2·3,14·100) = 0,5 H; 3,14 H — 2π ni hisobga olmaslik.",
+   "manba_bet": "635",
+   "tekshiruv": "314/(2*pi*100)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Lampa va g‘altak ketma-ket ulanib, o‘zgaruvchan tok tarmog‘iga ulangan. G‘altak ichiga temir o‘zak kiritilsa, lampa qanday yonadi?",
+   "A": "Xiraroq yonadi",
+   "B": "Darhol o‘chib, so‘ng yana yonadi",
+   "C": "Ravshanroq yonadi",
+   "D": "Avvalgidek yonadi",
+   "kalit": "A",
+   "izoh": "O‘zak L ni oshiradi, XL ortadi, zanjirdagi tok kamayadi — lampa xiralashadi.",
+   "manba_bet": "638",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Lampa va g‘altak ketma-ket ulangan. Bu zanjir avval 12 V o‘zgarmas, so‘ng ta’sir etuvchi qiymati 12 V o‘zgaruvchan kuchlanishga ulandi. Qaysi holda lampa ravshanroq yonadi?",
+   "A": "O‘zgarmas kuchlanishda",
+   "B": "Ikkala holda bir xil",
+   "C": "O‘zgaruvchan kuchlanishda",
+   "D": "O‘zgarmas kuchlanishda lampa umuman yonmaydi",
+   "kalit": "A",
+   "izoh": "O‘zgarmas tokda XL = 0, o‘zgaruvchan tokda esa g‘altak qo‘shimcha induktiv qarshilik ko‘rsatadi va tok kamayadi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,2 H bo‘lgan g‘altakning induktiv qarshiligi qanday chastotada 100 Ω bo‘ladi?",
+   "A": "20 Hz",
+   "B": "500 Hz",
+   "C": "79,6 Hz",
+   "D": "125,6 Hz",
+   "kalit": "C",
+   "izoh": "ν = XL/(2πL) = 100/(2·3,14·0,2) ≈ 79,6 Hz; 500 Hz — 2π ni unutish.",
+   "manba_bet": "635",
+   "tekshiruv": "100/(2*pi*0.2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ideal g‘altakdagi tok nolga teng bo‘lgan paytda uning uchlaridagi kuchlanish qanday bo‘ladi?",
+   "A": "Moduli bo‘yicha eng katta",
+   "B": "Nolga teng",
+   "C": "Amplitudaning yarmiga teng",
+   "D": "Ta’sir etuvchi qiymatga teng",
+   "kalit": "A",
+   "izoh": "Kuchlanish tokdan π/2 oldinda: tok nol bo‘lganda tokning o‘zgarish tezligi eng katta, demak |u| = Um.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Tok chastotasi oshirilganda g‘altakning induktiv va kondensatorning sig‘im qarshiligi qanday o‘zgaradi?",
+   "A": "Ikkalasi ham kamayadi",
+   "B": "Ikkalasi ham ortadi",
+   "C": "XL kamayadi, XC ortadi",
+   "D": "XL ortadi, XC kamayadi",
+   "kalit": "D",
+   "izoh": "XL = ωL — chastotaga to‘g‘ri, XC = 1/(ωC) — teskari proporsional.",
+   "manba_bet": "638",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun ideal g‘altakda o‘zgaruvchan tok issiqlik ajratmaydi?",
+   "A": "Energiya g‘altak ichidagi elektr maydonda to‘planib qoladi",
+   "B": "G‘altak simining qarshiligi juda katta bo‘ladi",
+   "C": "G‘altakdan o‘tayotgan tokning ta’sir etuvchi qiymati nolga teng",
+   "D": "Magnit maydonda to‘plangan energiya davriy ravishda zanjirga qaytadi",
+   "kalit": "D",
+   "izoh": "Reaktiv qarshilikda energiya chorak davrda magnit maydonga o‘tadi, keyingi chorakda manbaga qaytadi; o‘rtacha quvvat nolga teng.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakdagi tok amplitudasi 3 A, induktiv qarshiligi 50 Ω. G‘altakdagi kuchlanish amplitudasi qancha?",
+   "A": "0,06 V",
+   "B": "150 V",
+   "C": "106 V",
+   "D": "16,7 V",
+   "kalit": "B",
+   "izoh": "Um = ImXL = 3·50 = 150 V; 106 V — ta’sir etuvchi qiymat.",
+   "manba_bet": "635",
+   "tekshiruv": "3*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "G‘altakdagi tok i = Im sin ωt. t = T/4 paytda g‘altak uchlaridagi kuchlanish nimaga teng?",
+   "A": "Um/2 ga",
+   "B": "Ta’sir etuvchi qiymatga (Um/√2)",
+   "C": "Um ga",
+   "D": "Nolga",
+   "kalit": "D",
+   "izoh": "t = T/4 da tok maksimal, o‘zgarish tezligi nol; u = Um cos(π/2) = 0.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastota 3 marta oshirilib, g‘altak induktivligi 2 marta kamaytirildi. Induktiv qarshilik qanday o‘zgaradi?",
+   "A": "1,5 marta ortadi",
+   "B": "1,5 marta kamayadi",
+   "C": "6 marta ortadi",
+   "D": "6 marta kamayadi",
+   "kalit": "A",
+   "izoh": "XL ∼ νL: 3·(1/2) = 1,5 — qarshilik 1,5 marta ortadi.",
+   "manba_bet": "635",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal g‘altak bir xil kuchlanishli 50 Hz va 200 Hz chastotali tarmoqlarga navbat bilan ulandi. 50 Hz dagi tok 200 Hz dagidan necha marta katta?",
+   "A": "16 marta",
+   "B": "2 marta",
+   "C": "4 marta",
+   "D": "4 marta kichik",
+   "kalit": "C",
+   "izoh": "I = U/(2πνL) ∼ 1/ν: chastota 4 marta kichik bo‘lgan holda tok 4 marta katta.",
+   "manba_bet": "635",
+   "tekshiruv": "200/50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Siklik chastotasi 1 000 rad/s bo‘lgan zanjirda g‘altakning induktiv qarshiligi 50 Ω. G‘altak induktivligi qancha?",
+   "A": "20 mH",
+   "B": "8 mH",
+   "C": "50 mH",
+   "D": "5 mH",
+   "kalit": "C",
+   "izoh": "L = XL/ω = 50/1 000 = 0,05 H = 50 mH; 8 mH — ω ni yana 2π ga bo‘lish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "1000*50/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun g‘altak o‘zgarmas tok zanjiridan teng kuchlanishli o‘zgaruvchan tok zanjiriga o‘tkazilsa, undagi tok kamayadi?",
+   "A": "O‘zgaruvchan tokda o‘zinduksiya EYK tok o‘zgarishiga to‘sqinlik qiladi",
+   "B": "O‘zgaruvchan tokda g‘altak induktivligi kamayadi",
+   "C": "O‘zgaruvchan tok g‘altak o‘ramlari orasidan o‘tmaydi",
+   "D": "O‘zgaruvchan tokda simning aktiv qarshiligi keskin ortadi",
+   "kalit": "A",
+   "izoh": "Tok o‘zgarganda Eo‘z = −LΔi/Δt hosil bo‘lib, tok amplitudasini cheklaydi; o‘zgarmas tokda bu EYK yo‘q.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakdagi tok va kuchlanish amplitudalari mos ravishda 2 A va 60 V. G‘altakning induktiv qarshiligi qancha?",
+   "A": "0,033 Ω",
+   "B": "30 Ω",
+   "C": "42,4 Ω",
+   "D": "120 Ω",
+   "kalit": "B",
+   "izoh": "Om qonuni amplitudalar uchun: XL = Um/Im = 60/2 = 30 Ω; 120 Ω — Um va Im ni ko‘paytirish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "60/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,3 H bo‘lgan ideal g‘altak 220 V, 50 Hz tarmoqqa ulandi. Ampermetr nimani ko‘rsatadi?",
+   "A": "2,33 A",
+   "B": "14,7 A",
+   "C": "1,65 A",
+   "D": "3,30 A",
+   "kalit": "A",
+   "izoh": "XL = 2π·50·0,3 ≈ 94,2 Ω, I = U/XL ≈ 2,33 A; 14,7 A — 2π ni unutish, 3,30 A — amplituda.",
+   "manba_bet": "635",
+   "tekshiruv": "220/(2*pi*50*0.3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakdagi tok amplitudasi 6 A, induktiv qarshiligi 40 Ω. G‘altakka ulangan voltmetr nimani ko‘rsatadi?",
+   "A": "339 V",
+   "B": "240 V",
+   "C": "6,67 V",
+   "D": "170 V",
+   "kalit": "D",
+   "izoh": "Um = ImXL = 240 V; voltmetr ta’sir etuvchi qiymatni ko‘rsatadi: U = Um/√2 ≈ 170 V.",
+   "manba_bet": "629",
+   "tekshiruv": "6*40/sqrt(2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda g‘altak induktiv qarshiligining tok chastotasiga bog‘liqligi berilgan. G‘altak induktivligi qancha?",
+   "A": "0,1 H",
+   "B": "0,2 H",
+   "C": "0,4 H",
+   "D": "1,26 H",
+   "kalit": "B",
+   "izoh": "ν = 250 Hz da XL = 314 Ω: L = XL/(2πν) = 314/(2·3,14·250) = 0,2 H; 1,26 H — 2π ni hisobga olmaslik.",
+   "manba_bet": "637",
+   "tekshiruv": "314/(2*pi*250)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "XL, Ω",
+    "x_min": 0,
+    "x_max": 300,
+    "y_min": 0,
+    "y_max": 400,
+    "qadam_x": 50,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        250,
+        314
+       ],
+       [
+        300,
+        376.8
+       ]
+      ],
+      "nom": "XL(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir qatlamli g‘altakning uzunligi va kesimi o‘zgartirilmay, o‘ramlar soni 2 marta oshirildi. Kuchlanish va chastota o‘zgarmasa, tok amplitudasi qanday o‘zgaradi?",
+   "A": "4 marta kamayadi",
+   "B": "2 marta kamayadi",
+   "C": "4 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "L ∼ N²: induktivlik 4 marta, XL ham 4 marta ortadi, tok esa 4 marta kamayadi.",
+   "manba_bet": "617",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "G‘altak ichiga magnit singdiruvchanligi 25 bo‘lgan o‘zak kiritildi. Kuchlanish va chastota o‘zgarmasa, tok amplitudasi qanday o‘zgaradi?",
+   "A": "25 marta kamayadi",
+   "B": "625 marta kamayadi",
+   "C": "5 marta kamayadi",
+   "D": "25 marta ortadi",
+   "kalit": "A",
+   "izoh": "L = μL0: induktivlik va XL 25 marta ortadi, tok 25 marta kamayadi; 5 marta — √μ deb olish xatosi.",
+   "manba_bet": "617",
+   "tekshiruv": "25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,05 H bo‘lgan g‘altakdan i = 2 sin 314t (A) tok o‘tmoqda. G‘altakdagi kuchlanish qanday o‘zgaradi?",
+   "A": "u = 31,4 cos 314t (V)",
+   "B": "u = 0,13 cos 314t (V)",
+   "C": "u = 62,8 cos 314t (V)",
+   "D": "u = 31,4 sin 314t (V)",
+   "kalit": "A",
+   "izoh": "Um = ωLIm = 314·0,05·2 = 31,4 V; kuchlanish tokdan π/2 oldinda: sin(314t + π/2) = cos 314t.",
+   "manba_bet": "635",
+   "tekshiruv": "314*0.05*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,2 H bo‘lgan ideal g‘altakdagi tokning ta’sir etuvchi qiymati 3 A. G‘altak magnit maydoni energiyasining eng katta qiymati qancha?",
+   "A": "0,6 J",
+   "B": "1,8 J",
+   "C": "3,6 J",
+   "D": "0,9 J",
+   "kalit": "B",
+   "izoh": "Im = I√2, Wmax = LIm²/2 = LI² = 0,2·9 = 1,8 J; 0,9 J — ta’sir etuvchi qiymatni amplituda deb olish.",
+   "manba_bet": "618",
+   "tekshiruv": "0.2*(3*sqrt(2))**2/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Induktivliklari L1 = 2L2 bo‘lgan ikki ideal g‘altak bir xil o‘zgaruvchan kuchlanishga parallel ulangan. Toklar nisbati I1 : I2 qanday?",
+   "A": "1 : 2",
+   "B": "2 : 1",
+   "C": "1 : 4",
+   "D": "1 : 1",
+   "kalit": "A",
+   "izoh": "Parallel ulanishda kuchlanish bir xil, I = U/(ωL) ∼ 1/L: induktivligi katta g‘altakdagi tok 2 marta kichik.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Chastotasi 50 Hz bo‘lgan tarmoqqa ulangan ideal g‘altakda kuchlanish maksimumga tokdan qancha vaqt oldin erishadi?",
+   "A": "10 ms",
+   "B": "5 ms",
+   "C": "20 ms",
+   "D": "2,5 ms",
+   "kalit": "B",
+   "izoh": "T = 1/ν = 20 ms; π/2 faza farqi T/4 = 5 ms ga mos keladi.",
+   "manba_bet": "637",
+   "tekshiruv": "1000/50/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tarmoq chastotasi kuchlanish o‘zgarmagan holda 50 Hz dan 60 Hz ga oshirildi. Ideal g‘altakdagi tok kuchi necha foizga kamayadi?",
+   "A": "20 %",
+   "B": "30,6 %",
+   "C": "16,7 %",
+   "D": "83,3 %",
+   "kalit": "C",
+   "izoh": "I ∼ 1/ν: I2/I1 = 50/60 ≈ 0,833, ya’ni tok 16,7 % ga kamayadi; 20 % — chastota ortishini tokka ko‘chirish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "100*(1-50/60)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt g‘altakning induktivligi va ular ulangan tarmoq chastotasi berilgan. Kuchlanishlar bir xil bo‘lsa, qaysi g‘altakdagi tok eng kichik?",
+   "A": "4-g‘altakda",
+   "B": "2-g‘altakda",
+   "C": "1-g‘altakda",
+   "D": "3-g‘altakda",
+   "kalit": "B",
+   "izoh": "XL = 2πνL ∼ νL: 10; 15; 12,5; 12 — eng katta induktiv qarshilik va eng kichik tok 2-g‘altakda.",
+   "manba_bet": "635",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "G‘altak",
+     "L, H",
+     "ν, Hz"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "0,2",
+      "50"
+     ],
+     [
+      "2",
+      "0,05",
+      "300"
+     ],
+     [
+      "3",
+      "0,5",
+      "25"
+     ],
+     [
+      "4",
+      "0,1",
+      "120"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil chastotada turli induktivlikdagi g‘altaklarning induktiv qarshiligi berilgan. Tok chastotasi qancha?",
+   "A": "50 Hz",
+   "B": "628 Hz",
+   "C": "200 Hz",
+   "D": "100 Hz",
+   "kalit": "D",
+   "izoh": "XL/L = 2πν = 628 rad/s, demak ν = 628/(2·3,14) = 100 Hz; 628 — siklik chastota, Hz da emas.",
+   "manba_bet": "635",
+   "tekshiruv": "62.8/(2*pi*0.1)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "L, H",
+     "0,1",
+     "0,2",
+     "0,4"
+    ],
+    "qatorlar": [
+     [
+      "XL, Ω",
+      "62,8",
+      "125,6",
+      "251,2"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki g‘altakning induktiv qarshiligi chastotaga bog‘liqligi berilgan. 1-g‘altak induktivligi 2-nikidan necha marta katta?",
+   "A": "6,25 marta",
+   "B": "0,4 marta",
+   "C": "1,5 marta",
+   "D": "2,5 marta",
+   "kalit": "D",
+   "izoh": "Bir xil chastotada XL ∼ L: ν = 200 Hz da 250 Ω va 100 Ω — nisbat 2,5.",
+   "manba_bet": "637",
+   "tekshiruv": "250/100",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "XL, Ω",
+    "x_min": 0,
+    "x_max": 250,
+    "y_min": 0,
+    "y_max": 300,
+    "qadam_x": 50,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        200,
+        250
+       ],
+       [
+        240,
+        300
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        200,
+        100
+       ],
+       [
+        250,
+        125
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Kuchlanish o‘zgarmagan holda ideal g‘altakka temir o‘zak kiritilganda undagi tok 2,2 A dan 0,55 A gacha kamaydi. G‘altak induktivligi necha marta ortgan?",
+   "A": "2 marta",
+   "B": "16 marta",
+   "C": "1,65 marta",
+   "D": "4 marta",
+   "kalit": "D",
+   "izoh": "I ∼ 1/L: tok 2,2/0,55 = 4 marta kamaygan, demak induktivlik 4 marta ortgan.",
+   "manba_bet": "638",
+   "tekshiruv": "2.2/0.55"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakka u = 311 sin 314t (V) kuchlanish berilgan, induktivligi 0,7 H. Ampermetr nimani ko‘rsatadi?",
+   "A": "0,71 A",
+   "B": "1,41 A",
+   "C": "1 A",
+   "D": "2 A",
+   "kalit": "C",
+   "izoh": "XL = 314·0,7 ≈ 220 Ω, U = 311/√2 ≈ 220 V, I = U/XL ≈ 1 A; 1,41 A — tok amplitudasi.",
+   "manba_bet": "635",
+   "tekshiruv": "311/sqrt(2)/(314*0.7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok i = 3 sin 200t (A), o‘zinduksiya EYK ining amplitudasi 120 V. G‘altak induktivligi qancha?",
+   "A": "0,04 H",
+   "B": "5 H",
+   "C": "0,032 H",
+   "D": "0,2 H",
+   "kalit": "D",
+   "izoh": "Eo‘z amplitudasi ωLIm ga teng: L = 120/(200·3) = 0,2 H; 0,032 H — 200 ni ν deb, 2π ga ko‘paytirish.",
+   "manba_bet": "615",
+   "tekshiruv": "120/(200*3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,25 H bo‘lgan ideal g‘altakda kuchlanishning ta’sir etuvchi qiymati 100 V, tokniki 0,5 A. Tok chastotasi qancha?",
+   "A": "90 Hz",
+   "B": "800 Hz",
+   "C": "127 Hz",
+   "D": "254 Hz",
+   "kalit": "C",
+   "izoh": "XL = U/I = 200 Ω, ν = XL/(2πL) = 200/(2·3,14·0,25) ≈ 127 Hz; 800 Hz — 2π ni unutish.",
+   "manba_bet": "635",
+   "tekshiruv": "100/0.5/(2*pi*0.25)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "50 Hz da induktiv qarshiligi 50 Ω bo‘lgan ideal g‘altak va 50 Ω li rezistor navbat bilan 100 V tarmoqqa ulandi. Qaysi fikr to‘g‘ri?",
+   "A": "Rezistordagi tok katta, issiqlik ikkalasida ajraladi",
+   "B": "Toklar teng va ikkalasida bir xil issiqlik ajraladi",
+   "C": "Toklar teng, lekin issiqlik faqat rezistorda ajraladi",
+   "D": "G‘altakdagi tok katta, issiqlik faqat rezistorda ajraladi",
+   "kalit": "C",
+   "izoh": "Ikkalasida ham I = 100/50 = 2 A; ammo reaktiv qarshilik issiqlik ajratmaydi — energiya faqat R da ajraladi.",
+   "manba_bet": "636",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Nima uchun o‘zgaruvchan tokni kamaytirish uchun reostat o‘rniga ko‘pincha g‘altak (drossel) ishlatiladi?",
+   "A": "G‘altak kuchlanish va tokni bir fazaga keltiradi",
+   "B": "G‘altakda issiqlik isrofi deyarli bo‘lmaydi",
+   "C": "G‘altakda tok chastotaga bog‘liq bo‘lmaydi",
+   "D": "G‘altak o‘zgarmas tokni ham kuchli cheklaydi",
+   "kalit": "B",
+   "izoh": "Reaktiv qarshilik issiqlik ajratmaydi, shuning uchun g‘altak tokni isrofsiz kamaytiradi; reostatda energiya issiqlikka aylanadi.",
+   "manba_bet": "638",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal g‘altak 50 Hz tarmoqqa ulangan. Uning magnit maydon energiyasi qanday chastota bilan tebranadi?",
+   "A": "25 Hz",
+   "B": "314 Hz",
+   "C": "100 Hz",
+   "D": "50 Hz",
+   "kalit": "C",
+   "izoh": "W = Li²/2, i² esa tokdan 2 marta tez o‘zgaradi — energiya chastotasi 2ν = 100 Hz.",
+   "manba_bet": "618",
+   "tekshiruv": "2*50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ideal g‘altakka ta’sir etuvchi qiymati 62,8 V bo‘lgan kuchlanish berilganda tok kuchining chastotaga bog‘liqligi keltirilgan. G‘altak induktivligi qancha?",
+   "A": "0,31 H",
+   "B": "0,16 H",
+   "C": "0,025 H",
+   "D": "0,05 H",
+   "kalit": "D",
+   "izoh": "ν = 50 Hz da XL = 62,8/4 = 15,7 Ω, L = 15,7/(2·3,14·50) = 0,05 H; Iν = const — tok chastotaga teskari proporsional.",
+   "manba_bet": "635",
+   "tekshiruv": "62.8/4/(2*pi*50)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, Hz",
+     "50",
+     "100",
+     "200",
+     "400"
+    ],
+    "qatorlar": [
+     [
+      "I, A",
+      "4",
+      "2",
+      "1",
+      "0,5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ideal g‘altakdagi kuchlanish va tok kuchining vaqtga bog‘liqligi berilgan. G‘altak induktivligi qancha?",
+   "A": "120 mH",
+   "B": "9,5 mH",
+   "C": "3,2 mH",
+   "D": "19,1 mH",
+   "kalit": "D",
+   "izoh": "T = 20 ms → ω = 314 rad/s; XL = Um/Im = 12/2 = 6 Ω, L = 6/314 ≈ 19,1 mH; 120 mH — ω o‘rniga ν ni qo‘yish.",
+   "manba_bet": "637",
+   "tekshiruv": "1000*12/2/(2*pi*50)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "u, V; i, A",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -12,
+    "y_max": 12,
+    "qadam_x": 5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        12.0
+       ],
+       [
+        0.8333,
+        11.5911
+       ],
+       [
+        1.6667,
+        10.3923
+       ],
+       [
+        2.5,
+        8.4853
+       ],
+       [
+        3.3333,
+        6.0
+       ],
+       [
+        4.1667,
+        3.1058
+       ],
+       [
+        5.0,
+        0.0
+       ],
+       [
+        5.8333,
+        -3.1058
+       ],
+       [
+        6.6667,
+        -6.0
+       ],
+       [
+        7.5,
+        -8.4853
+       ],
+       [
+        8.3333,
+        -10.3923
+       ],
+       [
+        9.1667,
+        -11.5911
+       ],
+       [
+        10.0,
+        -12.0
+       ],
+       [
+        10.8333,
+        -11.5911
+       ],
+       [
+        11.6667,
+        -10.3923
+       ],
+       [
+        12.5,
+        -8.4853
+       ],
+       [
+        13.3333,
+        -6.0
+       ],
+       [
+        14.1667,
+        -3.1058
+       ],
+       [
+        15.0,
+        -0.0
+       ],
+       [
+        15.8333,
+        3.1058
+       ],
+       [
+        16.6667,
+        6.0
+       ],
+       [
+        17.5,
+        8.4853
+       ],
+       [
+        18.3333,
+        10.3923
+       ],
+       [
+        19.1667,
+        11.5911
+       ],
+       [
+        20.0,
+        12.0
+       ],
+       [
+        20.8333,
+        11.5911
+       ],
+       [
+        21.6667,
+        10.3923
+       ],
+       [
+        22.5,
+        8.4853
+       ],
+       [
+        23.3333,
+        6.0
+       ],
+       [
+        24.1667,
+        3.1058
+       ],
+       [
+        25.0,
+        0.0
+       ],
+       [
+        25.8333,
+        -3.1058
+       ],
+       [
+        26.6667,
+        -6.0
+       ],
+       [
+        27.5,
+        -8.4853
+       ],
+       [
+        28.3333,
+        -10.3923
+       ],
+       [
+        29.1667,
+        -11.5911
+       ],
+       [
+        30.0,
+        -12.0
+       ],
+       [
+        30.8333,
+        -11.5911
+       ],
+       [
+        31.6667,
+        -10.3923
+       ],
+       [
+        32.5,
+        -8.4853
+       ],
+       [
+        33.3333,
+        -6.0
+       ],
+       [
+        34.1667,
+        -3.1058
+       ],
+       [
+        35.0,
+        -0.0
+       ],
+       [
+        35.8333,
+        3.1058
+       ],
+       [
+        36.6667,
+        6.0
+       ],
+       [
+        37.5,
+        8.4853
+       ],
+       [
+        38.3333,
+        10.3923
+       ],
+       [
+        39.1667,
+        11.5911
+       ],
+       [
+        40.0,
+        12.0
+       ]
+      ],
+      "nom": "u"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        0.5176
+       ],
+       [
+        1.6667,
+        1.0
+       ],
+       [
+        2.5,
+        1.4142
+       ],
+       [
+        3.3333,
+        1.7321
+       ],
+       [
+        4.1667,
+        1.9319
+       ],
+       [
+        5.0,
+        2.0
+       ],
+       [
+        5.8333,
+        1.9319
+       ],
+       [
+        6.6667,
+        1.7321
+       ],
+       [
+        7.5,
+        1.4142
+       ],
+       [
+        8.3333,
+        1.0
+       ],
+       [
+        9.1667,
+        0.5176
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -0.5176
+       ],
+       [
+        11.6667,
+        -1.0
+       ],
+       [
+        12.5,
+        -1.4142
+       ],
+       [
+        13.3333,
+        -1.7321
+       ],
+       [
+        14.1667,
+        -1.9319
+       ],
+       [
+        15.0,
+        -2.0
+       ],
+       [
+        15.8333,
+        -1.9319
+       ],
+       [
+        16.6667,
+        -1.7321
+       ],
+       [
+        17.5,
+        -1.4142
+       ],
+       [
+        18.3333,
+        -1.0
+       ],
+       [
+        19.1667,
+        -0.5176
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        0.5176
+       ],
+       [
+        21.6667,
+        1.0
+       ],
+       [
+        22.5,
+        1.4142
+       ],
+       [
+        23.3333,
+        1.7321
+       ],
+       [
+        24.1667,
+        1.9319
+       ],
+       [
+        25.0,
+        2.0
+       ],
+       [
+        25.8333,
+        1.9319
+       ],
+       [
+        26.6667,
+        1.7321
+       ],
+       [
+        27.5,
+        1.4142
+       ],
+       [
+        28.3333,
+        1.0
+       ],
+       [
+        29.1667,
+        0.5176
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -0.5176
+       ],
+       [
+        31.6667,
+        -1.0
+       ],
+       [
+        32.5,
+        -1.4142
+       ],
+       [
+        33.3333,
+        -1.7321
+       ],
+       [
+        34.1667,
+        -1.9319
+       ],
+       [
+        35.0,
+        -2.0
+       ],
+       [
+        35.8333,
+        -1.9319
+       ],
+       [
+        36.6667,
+        -1.7321
+       ],
+       [
+        37.5,
+        -1.4142
+       ],
+       [
+        38.3333,
+        -1.0
+       ],
+       [
+        39.1667,
+        -0.5176
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "i"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakda kuchlanish amplitudasi 100 V, tok amplitudasi 4 A. Tok 2 A bo‘lgan paytda kuchlanish moduli qancha?",
+   "A": "50 V",
+   "B": "86,6 V",
+   "C": "70,7 V",
+   "D": "100 V",
+   "kalit": "B",
+   "izoh": "i = Im sin ωt, u = Um cos ωt: (i/Im)² + (u/Um)² = 1, |u| = 100·√(1 − 0,25) ≈ 86,6 V; 50 V — tok va kuchlanishni bir fazada deb olish.",
+   "manba_bet": "637",
+   "tekshiruv": "100*sqrt(1-(2/4)**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,2 H bo‘lgan g‘altak va sig‘imi 50 mkF bo‘lgan kondensatorning qarshiliklari qanday chastotada tenglashadi?",
+   "A": "25,2 Hz",
+   "B": "50,3 Hz",
+   "C": "316 Hz",
+   "D": "100 Hz",
+   "kalit": "B",
+   "izoh": "2πνL = 1/(2πνC) dan ν = 1/(2π√(LC)) ≈ 50,3 Hz; 316 — siklik chastota ω = 1/√(LC).",
+   "manba_bet": "637",
+   "tekshiruv": "1/(2*pi*sqrt(0.2*50e-6))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakka 40 Hz chastotali kuchlanish berilganda tok 5 A edi. Kuchlanish 1,5 marta oshirilsa, tok 3 A bo‘lishi uchun chastota qancha bo‘lishi kerak?",
+   "A": "100 Hz",
+   "B": "67 Hz",
+   "C": "36 Hz",
+   "D": "24 Hz",
+   "kalit": "A",
+   "izoh": "I ∼ U/ν: 3 = 5·1,5·40/ν → ν = 100 Hz; 24 Hz — kuchlanish o‘zgarishini hisobga olmay, tokni chastotaga to‘g‘ri proporsional deb olish.",
+   "manba_bet": "635",
+   "tekshiruv": "5*1.5*40/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakdagi kuchlanish 2 marta, chastotasi esa 4 marta oshirildi. Tok kuchi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "8 marta kamayadi",
+   "D": "8 marta ortadi",
+   "kalit": "B",
+   "izoh": "I = U/(2πνL): surat 2 marta, maxraj 4 marta ortadi — tok 2 marta kamayadi.",
+   "manba_bet": "635",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,15 H bo‘lgan g‘altakdagi tok amplitudasi 2 A, chastotasi 50 Hz. Tokning o‘zgarish tezligi eng katta qiymati qancha?",
+   "A": "94,2 A/s",
+   "B": "628 A/s",
+   "C": "444 A/s",
+   "D": "100 A/s",
+   "kalit": "B",
+   "izoh": "i = Im sin ωt uchun (Δi/Δt)max = ωIm = 314·2 ≈ 628 A/s; 100 A/s — ν·Im, 94,2 — bu kuchlanish amplitudasi (V).",
+   "manba_bet": "635",
+   "tekshiruv": "2*pi*50*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakda kuchlanish va tokning ta’sir etuvchi qiymatlari 220 V va 2 A. Oniy quvvatning eng katta qiymati va o‘rtacha quvvat qancha?",
+   "A": "440 W va 0",
+   "B": "880 W va 0",
+   "C": "880 W va 440 W",
+   "D": "440 W va 440 W",
+   "kalit": "A",
+   "izoh": "p = ui = (UmIm/2) sin 2ωt, pmax = UmIm/2 = UI = 440 W; o‘rtacha quvvat nol — energiya manbaga qaytadi.",
+   "manba_bet": "636",
+   "tekshiruv": "220*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ideal g‘altakka ta’sir etuvchi qiymati 31,4 V bo‘lgan kuchlanish berilganda tok kuchining chastotaga bog‘liqligi keltirilgan. G‘altak induktivligi qancha?",
+   "A": "25 mH",
+   "B": "100 mH",
+   "C": "314 mH",
+   "D": "50 mH",
+   "kalit": "D",
+   "izoh": "ν = 50 Hz da I = 2 A: XL = 15,7 Ω, L = 15,7/(2·3,14·50) = 0,05 H = 50 mH; 314 mH — 2π ni unutish.",
+   "manba_bet": "637",
+   "tekshiruv": "1000*31.4/2/(2*pi*50)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 250,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 25,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        20,
+        5
+       ],
+       [
+        25,
+        4
+       ],
+       [
+        40,
+        2.5
+       ],
+       [
+        50,
+        2
+       ],
+       [
+        75,
+        1.333
+       ],
+       [
+        100,
+        1
+       ],
+       [
+        125,
+        0.8
+       ],
+       [
+        150,
+        0.667
+       ],
+       [
+        200,
+        0.5
+       ],
+       [
+        250,
+        0.4
+       ]
+      ],
+      "nom": "I(ν)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir qatlamli g‘altakning o‘ramlar soni 3 marta oshirildi (uzunlik va kesim o‘zgarmagan), tok chastotasi esa 3 marta kamaytirildi. Kuchlanish o‘zgarmasa, tok kuchi qanday o‘zgaradi?",
+   "A": "3 marta kamayadi",
+   "B": "3 marta ortadi",
+   "C": "9 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "L ∼ N² — 9 marta ortadi, ν 3 marta kamayadi: XL 3 marta ortadi, tok 3 marta kamayadi.",
+   "manba_bet": "617",
+   "tekshiruv": "9/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktiv qarshiligi 10 Ω bo‘lgan ideal g‘altakdagi kuchlanishning vaqtga bog‘liqligi berilgan. Tok kuchi qaysi qonun bilan o‘zgaradi?",
+   "A": "i = 2 sin 100πt (A)",
+   "B": "i = 2 sin(50πt − π/2) (A)",
+   "C": "i = 2 sin(100πt − π/2) (A)",
+   "D": "i = 0,2 sin(100πt − π/2) (A)",
+   "kalit": "C",
+   "izoh": "Um = 20 V, T = 20 ms → ω = 100π; Im = 20/10 = 2 A; tok kuchlanishdan π/2 orqada.",
+   "manba_bet": "637",
+   "tekshiruv": "20/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "u, V",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -25,
+    "y_max": 25,
+    "qadam_x": 5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        5.1764
+       ],
+       [
+        1.6667,
+        10.0
+       ],
+       [
+        2.5,
+        14.1421
+       ],
+       [
+        3.3333,
+        17.3205
+       ],
+       [
+        4.1667,
+        19.3185
+       ],
+       [
+        5.0,
+        20.0
+       ],
+       [
+        5.8333,
+        19.3185
+       ],
+       [
+        6.6667,
+        17.3205
+       ],
+       [
+        7.5,
+        14.1421
+       ],
+       [
+        8.3333,
+        10.0
+       ],
+       [
+        9.1667,
+        5.1764
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -5.1764
+       ],
+       [
+        11.6667,
+        -10.0
+       ],
+       [
+        12.5,
+        -14.1421
+       ],
+       [
+        13.3333,
+        -17.3205
+       ],
+       [
+        14.1667,
+        -19.3185
+       ],
+       [
+        15.0,
+        -20.0
+       ],
+       [
+        15.8333,
+        -19.3185
+       ],
+       [
+        16.6667,
+        -17.3205
+       ],
+       [
+        17.5,
+        -14.1421
+       ],
+       [
+        18.3333,
+        -10.0
+       ],
+       [
+        19.1667,
+        -5.1764
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        5.1764
+       ],
+       [
+        21.6667,
+        10.0
+       ],
+       [
+        22.5,
+        14.1421
+       ],
+       [
+        23.3333,
+        17.3205
+       ],
+       [
+        24.1667,
+        19.3185
+       ],
+       [
+        25.0,
+        20.0
+       ],
+       [
+        25.8333,
+        19.3185
+       ],
+       [
+        26.6667,
+        17.3205
+       ],
+       [
+        27.5,
+        14.1421
+       ],
+       [
+        28.3333,
+        10.0
+       ],
+       [
+        29.1667,
+        5.1764
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -5.1764
+       ],
+       [
+        31.6667,
+        -10.0
+       ],
+       [
+        32.5,
+        -14.1421
+       ],
+       [
+        33.3333,
+        -17.3205
+       ],
+       [
+        34.1667,
+        -19.3185
+       ],
+       [
+        35.0,
+        -20.0
+       ],
+       [
+        35.8333,
+        -19.3185
+       ],
+       [
+        36.6667,
+        -17.3205
+       ],
+       [
+        37.5,
+        -14.1421
+       ],
+       [
+        38.3333,
+        -10.0
+       ],
+       [
+        39.1667,
+        -5.1764
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "u"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Ideal g‘altakdagi tok nolga teng bo‘lgan paytda kuchlanish haqida qaysi fikr to‘g‘ri?",
+   "A": "u = 0, chunki u = iXL va tok nolga teng",
+   "B": "|u| eng katta, chunki shu paytda tokning o‘zgarish tezligi eng katta",
+   "C": "|u| eng katta, chunki shu paytda magnit maydon energiyasi eng katta",
+   "D": "|u| = Um/√2, chunki voltmetr ta’sir etuvchi qiymatni ko‘rsatadi",
+   "kalit": "B",
+   "izoh": "u = LΔi/Δt: i = 0 da tok eng tez o‘zgaradi; u = iXL faqat amplitudalar uchun o‘rinli, oniy qiymatlar uchun emas.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tok chastotasi 20 Hz ga oshirilganda g‘altakning induktiv qarshiligi 25 % ga ortdi. Dastlabki chastota qancha bo‘lgan?",
+   "A": "60 Hz",
+   "B": "100 Hz",
+   "C": "80 Hz",
+   "D": "125 Hz",
+   "kalit": "C",
+   "izoh": "(ν + 20)/ν = 1,25 → ν = 80 Hz; 100 Hz — 20 Hz ni oxirgi chastotaning 20 % i deb olish.",
+   "manba_bet": "635",
+   "tekshiruv": "20/0.25"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakka ta’sir etuvchi qiymati 100 V bo‘lgan kuchlanish berildi. Chastota o‘zgarmagan holda induktivlik 20 % ga oshirilsa, tok necha foizga kamayadi?",
+   "A": "80 %",
+   "B": "20 %",
+   "C": "16,7 %",
+   "D": "44 %",
+   "kalit": "C",
+   "izoh": "I ∼ 1/L: I2/I1 = 1/1,2 ≈ 0,833 — tok 16,7 % ga kamayadi.",
+   "manba_bet": "635",
+   "tekshiruv": "100*(1-1/1.2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "G‘altakdagi kuchlanish nega tokdan π/2 oldinda bo‘ladi?",
+   "A": "Tok kuchlanishning o‘zgarish tezligiga proporsional",
+   "B": "Kuchlanish tokning oniy qiymatiga proporsional",
+   "C": "G‘altakda energiya issiqlikka aylanib, tok kechikadi",
+   "D": "Kuchlanish tokning o‘zgarish tezligiga proporsional va tok nolda u eng katta",
+   "kalit": "D",
+   "izoh": "Ideal g‘altakda u = LΔi/Δt: sinusning o‘zgarish tezligi kosinus bo‘lgani uchun kuchlanish chorak davr oldinda boradi.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakdagi tok i = 0,8 sin 400t (A), induktivligi 0,5 H. G‘altakka ulangan voltmetr nimani ko‘rsatadi?",
+   "A": "113 V",
+   "B": "0,0028 V",
+   "C": "160 V",
+   "D": "711 V",
+   "kalit": "A",
+   "izoh": "Um = ωLIm = 400·0,5·0,8 = 160 V, voltmetr U = 160/√2 ≈ 113 V ni ko‘rsatadi.",
+   "manba_bet": "629",
+   "tekshiruv": "400*0.5*0.8/sqrt(2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altak 50 Hz, 120 V tarmoqqa ulanganda tok 1,5 A edi. Shu g‘altak 120 V, 400 Hz tarmoqqa ulansa, tok qancha bo‘ladi?",
+   "A": "0,53 A",
+   "B": "12 A",
+   "C": "0,19 A",
+   "D": "1,5 A",
+   "kalit": "C",
+   "izoh": "Tok chastotaga teskari proporsional: 1,5·50/400 ≈ 0,19 A; 12 A — proporsionallikni to‘g‘ri deb olish.",
+   "manba_bet": "635",
+   "tekshiruv": "1.5*50/400"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ideal g‘altak va kondensatordagi tok i = Im sin ωt. Ularning kuchlanishlari fazalari bir-biridan qancha farq qiladi?",
+   "A": "π/2",
+   "B": "π/4",
+   "C": "π",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "G‘altakda kuchlanish tokdan π/2 oldinda, kondensatorda π/2 orqada — farq π, ya’ni ular qarama-qarshi fazada.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakning induktiv qarshiligi 55 Ω. U amplitudasi 311 V bo‘lgan tarmoqqa ulandi. Ampermetr nimani ko‘rsatadi?",
+   "A": "5,65 A",
+   "B": "2,83 A",
+   "C": "8 A",
+   "D": "4 A",
+   "kalit": "D",
+   "izoh": "U = 311/√2 ≈ 220 V, I = 220/55 = 4 A; 5,65 A — tok amplitudasi.",
+   "manba_bet": "631",
+   "tekshiruv": "311/sqrt(2)/55"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Induktivligi 40 mH bo‘lgan g‘altakdagi tok i = 0,5 sin 1 000t (A). t = π/3 000 s paytda g‘altakdagi kuchlanish qancha?",
+   "A": "10 V",
+   "B": "0 V",
+   "C": "20 V",
+   "D": "17,3 V",
+   "kalit": "A",
+   "izoh": "Um = ωLIm = 1 000·0,04·0,5 = 20 V; u = Um cos ωt = 20·cos(π/3) = 10 V. 17,3 V — kuchlanishni ham sinus bo‘yicha hisoblash.",
+   "manba_bet": "637",
+   "tekshiruv": "1000*0.04*0.5*cos(pi/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakda bir paytda tok 3 A, kuchlanish 40 V; boshqa paytda tok 4 A, kuchlanish 30 V. G‘altakning induktiv qarshiligi qancha?",
+   "A": "13,3 Ω",
+   "B": "5 Ω",
+   "C": "10 Ω",
+   "D": "7,5 Ω",
+   "kalit": "C",
+   "izoh": "(i/Im)² + (u/Um)² = 1 ni ikki holat uchun yechib Im = 5 A, Um = 50 V; XL = 10 Ω. u/i nisbat oniy qiymatlar uchun XL ga teng emas.",
+   "manba_bet": "637",
+   "tekshiruv": "50/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok i = Im sin ωt, chastota 50 Hz. t = 0 dan keyin birinchi marta qaysi paytda i/Im = u/Um bo‘ladi?",
+   "A": "2,5 ms",
+   "B": "1,25 ms",
+   "C": "5 ms",
+   "D": "10 ms",
+   "kalit": "A",
+   "izoh": "u/Um = cos ωt, sin ωt = cos ωt → ωt = π/4, t = T/8 = 20/8 = 2,5 ms.",
+   "manba_bet": "637",
+   "tekshiruv": "20/8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal g‘altak 50 Hz tarmoqqa ulangan. Bir davr davomida g‘altak jami qancha vaqt energiyani manbaga qaytaradi?",
+   "A": "5 ms",
+   "B": "0 ms",
+   "C": "10 ms",
+   "D": "20 ms",
+   "kalit": "C",
+   "izoh": "p = ui ∼ sin 2ωt: davrning yarmida p > 0 (energiya olinadi), yarmida p < 0 (qaytariladi) — jami T/2 = 10 ms, ikki bo‘lakda.",
+   "manba_bet": "636",
+   "tekshiruv": "20/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H bo‘lgan ideal g‘altakka u = 100 sin 50t (V) kuchlanish berilgan. Ampermetr nimani ko‘rsatadi?",
+   "A": "0,80 A",
+   "B": "0,56 A",
+   "C": "5 A",
+   "D": "3,54 A",
+   "kalit": "D",
+   "izoh": "50 — siklik chastota: XL = 50·0,4 = 20 Ω, Im = 5 A, I = 5/√2 ≈ 3,54 A; 0,56 A — 50 ni ν deb olish tuzog‘i.",
+   "manba_bet": "635",
+   "tekshiruv": "100/(50*0.4)/sqrt(2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "ν0 chastotada g‘altakning induktiv va kondensatorning sig‘im qarshiliklari teng. Ular 3ν0 chastotali bir xil kuchlanishga alohida ulansa, g‘altakdagi tokning kondensatordagi tokka nisbati qancha?",
+   "A": "9",
+   "B": "1/9",
+   "C": "3",
+   "D": "1/3",
+   "kalit": "B",
+   "izoh": "3ν0 da XL 3 marta ortadi, XC 3 marta kamayadi: XL/XC = 9, toklar nisbati IL/IC = XC/XL = 1/9.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "G‘altak simi qayta o‘raldi: sim uzunligi va g‘altak uzunligi o‘zgarmadi, o‘ram radiusi esa 2 marta kamaytirildi. Shu kuchlanish va chastotada tok qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "4 marta kamayadi",
+   "D": "2 marta kamayadi",
+   "kalit": "B",
+   "izoh": "Radius 2 marta kamaysa, o‘ramlar soni 2 marta ortadi (N² — 4 marta), kesim esa 4 marta kamayadi: L ∼ N²S o‘zgarmaydi, XL ham.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda g‘altakning XL va kondensatorning XC qarshiliklari chastotaga bog‘liqligi berilgan. Ular 200 Hz li bir xil kuchlanishga alohida ulansa, IC/IL nisbati qancha bo‘ladi?",
+   "A": "0,25",
+   "B": "4",
+   "C": "2",
+   "D": "1",
+   "kalit": "B",
+   "izoh": "Grafikdan 100 Hz da XL = XC = 200 Ω; 200 Hz da XL = 400 Ω, XC = 100 Ω: IC/IL = XL/XC = 4.",
+   "manba_bet": "637",
+   "tekshiruv": "400/100",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ν, Hz",
+    "y": "X, Ω",
+    "x_min": 0,
+    "x_max": 300,
+    "y_min": 0,
+    "y_max": 600,
+    "qadam_x": 50,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        200
+       ],
+       [
+        300,
+        600
+       ]
+      ],
+      "nom": "XL"
+     },
+     {
+      "nuqtalar": [
+       [
+        40,
+        500
+       ],
+       [
+        50,
+        400
+       ],
+       [
+        80,
+        250
+       ],
+       [
+        100,
+        200
+       ],
+       [
+        150,
+        133.3
+       ],
+       [
+        200,
+        100
+       ],
+       [
+        250,
+        80
+       ],
+       [
+        300,
+        66.7
+       ]
+      ],
+      "nom": "XC"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal g‘altak o‘zgaruvchan kuchlanish tarmog‘iga ulangan. Kuchlanish o‘zgarmagan holda chastota 2 marta oshirilsa, magnit maydon energiyasining eng katta qiymati qanday o‘zgaradi?",
+   "A": "4 marta kamayadi",
+   "B": "4 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "Im = Um/(ωL) 2 marta kamayadi, Wmax = LIm²/2 ∼ Im² — 4 marta kamayadi.",
+   "manba_bet": "618",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,2 H bo‘lgan ideal g‘altakda kuchlanish amplitudasi 100 V. Kuchlanish 60 V bo‘lgan paytda tok moduli 2 A edi. Tok chastotasi qancha?",
+   "A": "200 Hz",
+   "B": "26,5 Hz",
+   "C": "31,8 Hz",
+   "D": "47,7 Hz",
+   "kalit": "C",
+   "izoh": "(i/Im)² = 1 − 0,36 = 0,64 → Im = 2,5 A; XL = 100/2,5 = 40 Ω, ν = 40/(2π·0,2) ≈ 31,8 Hz. 26,5 Hz — 60/2 = 30 Ω deb olish (u/i).",
+   "manba_bet": "637",
+   "tekshiruv": "100/2.5/(2*pi*0.2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kuchlanish o‘zgarmagan holda chastota 50 Hz oshirilganda ideal g‘altakdagi tok 6 A dan 4 A ga kamaydi. Dastlabki chastota qancha bo‘lgan?",
+   "A": "33 Hz",
+   "B": "150 Hz",
+   "C": "75 Hz",
+   "D": "100 Hz",
+   "kalit": "D",
+   "izoh": "Iν = const: 6ν = 4(ν + 50) → ν = 100 Hz; 150 Hz — bu oxirgi chastota.",
+   "manba_bet": "635",
+   "tekshiruv": "4*50/(6-4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakdagi chastota 50 Hz dan 60 Hz ga, kuchlanish 200 V dan 240 V ga oshirildi. Tok kuchi qanday o‘zgaradi?",
+   "A": "1,2 marta kamayadi",
+   "B": "1,44 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "1,2 marta ortadi",
+   "kalit": "C",
+   "izoh": "I = U/(2πνL): U va ν bir xil 1,2 marta ortgan, nisbat o‘zgarmaydi; faqat bittasini hisobga olish — tuzoq.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivliklari 0,2 H va 0,3 H bo‘lgan ideal g‘altaklar 120 V, 50 Hz tarmoqqa parallel ulangan. Umumiy tok qancha?",
+   "A": "1,27 A",
+   "B": "2,30 A",
+   "C": "0,76 A",
+   "D": "3,18 A",
+   "kalit": "D",
+   "izoh": "I1 = 120/62,8 ≈ 1,91 A, I2 = 120/94,2 ≈ 1,27 A; ikkala tok kuchlanishdan π/2 orqada — fazalari bir xil, arifmetik qo‘shiladi: 3,18 A. 2,30 A — vektor qo‘shish xatosi.",
+   "manba_bet": "635",
+   "tekshiruv": "120/(2*pi*50*0.2)+120/(2*pi*50*0.3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ideal g‘altak haqidagi fikrlardan qaysilari to‘g‘ri? 1) XL chastotaga proporsional; 2) kuchlanish tokdan orqada; 3) o‘rtacha quvvat nol; 4) o‘zgarmas tokda XL cheksiz.",
+   "A": "1, 2 va 3",
+   "B": "3 va 4",
+   "C": "1 va 2",
+   "D": "1 va 3",
+   "kalit": "D",
+   "izoh": "XL = 2πνL, o‘rtacha quvvat nol — to‘g‘ri; g‘altakda kuchlanish oldinda, o‘zgarmas tokda XL = 0.",
+   "manba_bet": "635",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Magnit maydon energiyasi eng katta bo‘lgan paytda ideal g‘altakdagi kuchlanish va energiyaning o‘zgarish tezligi qanday?",
+   "A": "Ikkalasi ham nolga teng",
+   "B": "Ikkalasi ham eng katta",
+   "C": "Kuchlanish Um, energiyaning o‘zgarish tezligi nol",
+   "D": "Kuchlanish nol, energiyaning o‘zgarish tezligi eng katta",
+   "kalit": "A",
+   "izoh": "W = Li²/2 eng katta bo‘lganda tok maksimal, Δi/Δt = 0 → u = 0; quvvat p = ui = 0, ya’ni energiya o‘zgarmayapti.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakdagi tok i = Im sin ωt, chastota 50 Hz. Kuchlanish moduli tok moduliga nisbatan (u/Um va i/Im ulushlarda) katta bo‘lgan vaqt bir davrda jami qancha?",
+   "A": "2,5 ms",
+   "B": "5 ms",
+   "C": "15 ms",
+   "D": "10 ms",
+   "kalit": "D",
+   "izoh": "|cos ωt| > |sin ωt| har chorak davrning yarmida bajariladi: jami T/2 = 10 ms.",
+   "manba_bet": "637",
+   "tekshiruv": "20/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Lampa ideal g‘altak bilan ketma-ket, 220 V tarmoqqa ulangan. Qaysi o‘zgarish lampani ravshanroq yondiradi?",
+   "A": "G‘altakdan temir o‘zakni chiqarish",
+   "B": "G‘altak ichiga temir o‘zak kiritish",
+   "C": "G‘altak o‘ramlarini zichroq o‘rab, sonini oshirish",
+   "D": "Tarmoq chastotasini oshirish",
+   "kalit": "A",
+   "izoh": "Lampa ravshanroq yonishi uchun XL = 2πνL kamayishi kerak: o‘zak chiqarilsa L kamayadi; qolgan o‘zgarishlar XL ni oshiradi.",
+   "manba_bet": "638",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "50 Hz tarmoqqa ulangan ideal g‘altakda tok 0 dan eng katta qiymatigacha ortadi. Shu chorak davrda g‘altak manbadan energiya oladimi yoki qaytaradimi?",
+   "A": "Na oladi, na qaytaradi: o‘rtacha quvvat nol",
+   "B": "Oladi va issiqlikka aylantiradi",
+   "C": "Oladi: u va i ishorasi bir xil, p = ui > 0",
+   "D": "Qaytaradi: tok ortsa, EYK manbaga qarshi ishlaydi",
+   "kalit": "C",
+   "izoh": "Tok ortayotganda magnit energiya Li²/2 ortadi — energiya manbadan olinadi; tok kamayganda qaytariladi. Ideal g‘altakda issiqlik ajralmaydi.",
+   "manba_bet": "637",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal g‘altakka u = 141 sin 314t (V) kuchlanish berildi, ampermetr 2 A ni ko‘rsatdi. Shu g‘altak ta’sir etuvchi qiymati 100 V, chastotasi 100 Hz tarmoqqa ulansa, ampermetr nimani ko‘rsatadi?",
+   "A": "1 A",
+   "B": "2 A",
+   "C": "0,71 A",
+   "D": "4 A",
+   "kalit": "A",
+   "izoh": "Birinchi holda U = 100 V, ν = 50 Hz, XL = 50 Ω; 100 Hz da XL = 100 Ω, I = 100/100 = 1 A. 0,71 A — 141 V ni ta’sir etuvchi deb olmay, ikki marta √2 ga bo‘lish.",
+   "manba_bet": "636",
+   "tekshiruv": "100/(2*(141/sqrt(2)/2))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,5 H bo‘lgan ideal g‘altakdagi tok i = 2 sin 100t (A). Magnit maydon energiyasining o‘zgarish tezligi eng katta qiymati qancha?",
+   "A": "0 W",
+   "B": "100 W",
+   "C": "50 W",
+   "D": "200 W",
+   "kalit": "B",
+   "izoh": "Um = ωLIm = 100·0,5·2 = 100 V; energiyaning o‘zgarish tezligi p = ui = (UmIm/2) sin 2ωt, eng katta qiymati UmIm/2 = 100 W. 200 W — 1/2 ni unutish.",
+   "manba_bet": "636",
+   "tekshiruv": "100*2/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,2 H bo‘lgan ideal g‘altakda tok amplitudasi 2 A, chastota 50 Hz. Tok 0 dan 2 A gacha ortadigan chorak davrda o‘zinduksiya EYK ining o‘rtacha qiymati qancha?",
+   "A": "40 V",
+   "B": "80 V",
+   "C": "126 V",
+   "D": "89 V",
+   "kalit": "B",
+   "izoh": "Chorak davr 5 ms: ⟨E⟩ = LΔI/Δt = 0,2·2/0,005 = 80 V; 126 V — EYK amplitudasi ωLIm, o‘rtacha qiymat emas.",
+   "manba_bet": "615",
+   "tekshiruv": "0.2*2/0.005"
+  }
+ ]
+}

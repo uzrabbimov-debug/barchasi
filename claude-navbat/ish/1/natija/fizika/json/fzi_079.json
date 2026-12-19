@@ -1,0 +1,1631 @@
+{
+ "mavzu_id": 757,
+ "mavzu_kodi": "fzi_079",
+ "mavzu": "Elektr maydon. Maydon kuchlanganligi",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.2 (458–463: elektr maydon, sinov zaryadi, E = F/q₀, F = qE, nuqtaviy zaryad maydoni, kuch chiziqlari, bir jinsli maydon, superpozitsiya prinsipi); 11.3 (466: E = k|q|/(εr²), ε₀; 469: a = eE/m, qE = mg); 5.3 (mayatnik davri)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektr maydon nima?",
+   "A": "Zaryadlangan jismdan oqib chiqadigan zarralar oqimi",
+   "B": "Faqat o‘tkazgich ichida bo‘ladigan modda turi",
+   "C": "Zaryadlar ta’sirini uzatuvchi materiyaning maxsus turi",
+   "D": "Zaryadlar orasidagi siyraklashgan havo qatlami",
+   "kalit": "C",
+   "izoh": "Elektr maydon — modda emas, materiyaning maxsus turi; vakuumda ham mavjud va zaryadlarga kuch bilan ta’sir qiladi.",
+   "manba_bet": "458",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "J. Maksvell nazariyasiga ko‘ra elektr ta’sir fazoda qanday tezlik bilan tarqaladi?",
+   "A": "Oniy, ya’ni cheksiz katta tezlik bilan",
+   "B": "Yorug‘lik tezligi bilan — 300 000 km/s",
+   "C": "Havodagi tovush tezligi bilan",
+   "D": "30 000 km/s tezlik bilan",
+   "kalit": "B",
+   "izoh": "Maksvell elektr ta’sir yorug‘lik tezligi (300 000 km/s) bilan tarqalishini nazariy isbotlagan. «Oniy ta’sir» — eski uzoqdan ta’sir g‘oyasi.",
+   "manba_bet": "458",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "«Zaryadlar o‘z maydonlari orqali ta’sirlashadi» degan g‘oyani kim ilgari surgan?",
+   "A": "M. Faradey",
+   "B": "B. Franklin",
+   "C": "Sh. Kulon",
+   "D": "J. Maksvell",
+   "kalit": "A",
+   "izoh": "Maydon g‘oyasi M. Faradeyga tegishli; Maksvell esa ta’sirning yorug‘lik tezligida tarqalishini nazariy isbotlagan.",
+   "manba_bet": "458",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qo‘zg‘almas zaryadning vaqt bo‘yicha o‘zgarmaydigan maydoni qanday ataladi?",
+   "A": "Magnit maydon",
+   "B": "O‘zgaruvchan elektr maydon",
+   "C": "Elektrostatik maydon",
+   "D": "Bir jinsli maydon",
+   "kalit": "C",
+   "izoh": "Qo‘zg‘almas zaryad maydoni vaqt bo‘yicha o‘zgarmaydi va elektrostatik maydon deyiladi. U bir jinsli bo‘lishi shart emas.",
+   "manba_bet": "458",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydon qaysi ikki kattalik bilan tavsiflanadi?",
+   "A": "Tok kuchi va qarshilik bilan",
+   "B": "Kuchlanganlik va magnit induksiya bilan",
+   "C": "Zaryad va massa bilan",
+   "D": "Kuchlanganlik va potensial bilan",
+   "kalit": "D",
+   "izoh": "Kuchlanganlik — maydonning kuch xarakteristikasi, potensial — energetik xarakteristikasi.",
+   "manba_bet": "458",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydon kuchlanganligining ta’rif formulasi qaysi?",
+   "A": "E = q₀/F",
+   "B": "E = Fq₀",
+   "C": "E = F/q₀",
+   "D": "E = F/r²",
+   "kalit": "C",
+   "izoh": "Kuchlanganlik — sinov zaryadiga ta’sir etuvchi kuchning shu zaryadga nisbati: E = F/q₀.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydon kuchlanganligining SI dagi birligi qaysi?",
+   "A": "N·C",
+   "B": "C/N",
+   "C": "V·m",
+   "D": "N/C (V/m)",
+   "kalit": "D",
+   "izoh": "E = F/q₀ bo‘lgani uchun birligi N/C; amalda unga teng V/m ishlatiladi. V·m — kuchlanganlik oqimining birligi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Maydonni o‘rganish uchun qanday sinov zaryadi olinadi?",
+   "A": "Juda katta musbat zaryadli shar",
+   "B": "Istalgan ishorali katta zaryad",
+   "C": "Juda kichik musbat nuqtaviy zaryad",
+   "D": "Juda kichik manfiy nuqtaviy zaryad",
+   "kalit": "C",
+   "izoh": "Sinov zaryadi kichik va musbat bo‘ladi: uning o‘z maydoni tekshirilayotgan maydonni sezilarli o‘zgartirmaydi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektr maydon kuchlanganligi vektori qanday yo‘naladi?",
+   "A": "Maydonga kiritilgan zaryad tezligi yo‘nalishida",
+   "B": "Musbat zaryadga ta’sir etuvchi kuch yo‘nalishida",
+   "C": "Doim maydon hosil qilgan zaryad tomonga",
+   "D": "Manfiy zaryadga ta’sir etuvchi kuch yo‘nalishida",
+   "kalit": "B",
+   "izoh": "E yo‘nalishi musbat sinov zaryadiga ta’sir etuvchi kuch yo‘nalishi bilan bir xil. Manfiy zaryadga kuch E ga qarama-qarshi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektrostatik maydonning kuch chiziqlari qayerdan boshlanib, qayerda tugaydi?",
+   "A": "Musbat zaryaddan boshlanib, manfiy zaryadda tugaydi",
+   "B": "Manfiy zaryaddan boshlanib, musbat zaryadda tugaydi",
+   "C": "Musbat zaryaddan chiqib, yana o‘shanga qaytadi",
+   "D": "Hech qayerda tugamaydi, chunki ular yopiq",
+   "kalit": "A",
+   "izoh": "Kuch chiziqlari musbat zaryaddan chiqadi va manfiy zaryadga kiradi (yoki cheksizlikka ketadi); ular yopiq emas.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektr maydonning ikki kuch chizig‘i kesishishi mumkinmi?",
+   "A": "Ha, maydon kuchli bo‘lgan joylarda",
+   "B": "Faqat manfiy zaryad yaqinida kesishadi",
+   "C": "Ha, ikki zaryadning o‘rtasida",
+   "D": "Yo‘q, har nuqtadan faqat bitta kuch chizig‘i o‘tadi",
+   "kalit": "D",
+   "izoh": "Har nuqtada E ning yo‘nalishi bitta, shuning uchun u nuqtadan faqat bitta kuch chizig‘i o‘tadi — chiziqlar kesishmaydi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kuch chiziqlari zich joylashgan sohada maydon kuchlanganligi qanday bo‘ladi?",
+   "A": "Nolga teng",
+   "B": "Katta",
+   "C": "Kichik",
+   "D": "Chiziqlar zichligiga bog‘liq emas",
+   "kalit": "B",
+   "izoh": "Chiziqlar shunday chiziladiki, ularga tik birlik yuzadan o‘tuvchi chiziqlar soni E ga teng; zich joyda maydon kuchli.",
+   "manba_bet": "460",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday elektr maydon bir jinsli deyiladi?",
+   "A": "Faqat E ning kattaligi hamma nuqtada bir xil",
+   "B": "E ning kattaligi ham, yo‘nalishi ham hamma nuqtada bir xil",
+   "C": "Faqat E ning yo‘nalishi hamma nuqtada bir xil",
+   "D": "Kuch chiziqlari bir nuqtadan radial chiqadi",
+   "kalit": "B",
+   "izoh": "Bir jinsli maydonda E = const: kattaligi ham, yo‘nalishi ham bir xil, kuch chiziqlari parallel va teng zich.",
+   "manba_bet": "460",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi maydon bir jinsli maydonga misol bo‘ladi?",
+   "A": "Ikki bir xil nuqtaviy zaryad maydoni",
+   "B": "Elektr dipoli maydoni",
+   "C": "Qarama-qarshi zaryadlangan ikki parallel plastinka orasidagi maydon",
+   "D": "Bitta nuqtaviy zaryad maydoni",
+   "kalit": "C",
+   "izoh": "Plastinkalar orasida (chetlaridan uzoqda) kuch chiziqlari parallel va teng zich. Nuqtaviy zaryadlar maydoni bir jinsli emas.",
+   "manba_bet": "460",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Superpozitsiya prinsipiga ko‘ra bir necha zaryadning natijaviy maydon kuchlanganligi qanday topiladi?",
+   "A": "Har bir zaryad kuchlanganliklarining vektor yig‘indisi sifatida",
+   "B": "Kuchlanganlik modullarining arifmetik yig‘indisi sifatida",
+   "C": "Eng katta kuchlanganlik olinadi",
+   "D": "Kuchlanganliklarning o‘rtacha arifmetigi sifatida",
+   "kalit": "A",
+   "izoh": "Natijaviy E — har bir zaryad alohida hosil qilgan kuchlanganliklarning geometrik (vektor) yig‘indisi.",
+   "manba_bet": "460",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydonga kiritilgan manfiy zaryadga ta’sir etuvchi kuch qanday yo‘nalgan?",
+   "A": "Kuchlanganlik vektoriga qarama-qarshi",
+   "B": "Kuchlanganlik vektori bo‘ylab",
+   "C": "Kuchlanganlik vektoriga tik",
+   "D": "Manfiy zaryadga maydon kuch bilan ta’sir qilmaydi",
+   "kalit": "A",
+   "izoh": "F = qE: q < 0 bo‘lsa, F vektori E ga qarama-qarshi yo‘naladi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nuqtaviy zaryad maydonining kuchlanganligi qaysi formula bilan hisoblanadi?",
+   "A": "E = k|q|/(εr²)",
+   "B": "E = k|q₁||q₂|/(εr²)",
+   "C": "E = k|q|r²/ε",
+   "D": "E = k|q|/(εr)",
+   "kalit": "A",
+   "izoh": "Nuqtaviy zaryad maydoni E = k|q|/(εr²): zaryadga to‘g‘ri, ε va r² ga teskari proporsional. Oxirgi formula — Kulon kuchi.",
+   "manba_bet": "466",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr doimiysi ε₀ ning qiymati qancha?",
+   "A": "6,67·10⁻¹¹ N·m²/kg²",
+   "B": "1,6·10⁻¹⁹ C",
+   "C": "9·10⁹ N·m²/C²",
+   "D": "8,85·10⁻¹² F/m",
+   "kalit": "D",
+   "izoh": "ε₀ = 8,85·10⁻¹² F/m; k = 1/(4πε₀) = 9·10⁹ N·m²/C². 1,6·10⁻¹⁹ C — elementar zaryad, 6,67·10⁻¹¹ — gravitatsion doimiy.",
+   "manba_bet": "466",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Manfiy nuqtaviy zaryad maydonida kuchlanganlik vektori qanday yo‘nalgan?",
+   "A": "Zaryaddan o‘tgan radiusga tik",
+   "B": "Zaryad tomonga",
+   "C": "Zaryad atrofida aylana bo‘ylab",
+   "D": "Zaryaddan tashqariga",
+   "kalit": "B",
+   "izoh": "q < 0 maydonida E zaryadga qarab yo‘nalgan; musbat zaryad maydonida esa zaryaddan tashqariga.",
+   "manba_bet": "466",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Kuch chiziqlari manzarasini ko‘z bilan ko‘rish uchun qanday tajriba qilinadi?",
+   "A": "Qog‘oz ustiga temir qipig‘i sepilib, ostiga magnit qo‘yiladi",
+   "B": "Shisha tayoqcha ipak bilan ishqalanib, yorug‘likka tutiladi",
+   "C": "Suvli idishga bo‘yoq tomizilib, u isitiladi",
+   "D": "Moy solingan idishga yorma sepilib, unga tushirilgan plastinkalar zaryadlanadi",
+   "kalit": "D",
+   "izoh": "Moy yoki neftdagi yorma (qipiq) zarrachalari zaryadlangan plastinkalar maydonida kuch chiziqlari bo‘ylab tiziladi. Temir qipig‘i — magnit maydon tajribasi.",
+   "manba_bet": "462",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektr maydonning biror nuqtasiga kiritilgan 4 nC zaryadga 8 μN kuch ta’sir qiladi. Shu nuqtadagi maydon kuchlanganligi qancha?",
+   "A": "0,5 kV/m",
+   "B": "2 kV/m",
+   "C": "32 V/m",
+   "D": "2 V/m",
+   "kalit": "B",
+   "izoh": "E = F/q = 8·10⁻⁶/4·10⁻⁹ = 2 000 V/m = 2 kV/m. 0,5 kV/m — nisbat teskari olingan.",
+   "manba_bet": "459",
+   "tekshiruv": "8e-6/4e-9/1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 5 kV/m bo‘lgan nuqtaga kiritilgan 6 nC zaryadga qanday kuch ta’sir qiladi?",
+   "A": "30 μN",
+   "B": "3 μN",
+   "C": "1,2 μN",
+   "D": "300 μN",
+   "kalit": "A",
+   "izoh": "F = qE = 6·10⁻⁹·5·10³ = 3·10⁻⁵ N = 30 μN. 1,2 μN — E zaryadga bo‘lingan.",
+   "manba_bet": "459",
+   "tekshiruv": "6e-9*5e3*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 400 N/C bo‘lgan nuqtada zaryadga 2 mN kuch ta’sir qilmoqda. Zaryad qancha?",
+   "A": "0,5 μC",
+   "B": "50 μC",
+   "C": "5 μC",
+   "D": "0,8 C",
+   "kalit": "C",
+   "izoh": "q = F/E = 2·10⁻³/400 = 5·10⁻⁶ C = 5 μC. 0,8 C — kuch va kuchlanganlik ko‘paytirilgan.",
+   "manba_bet": "459",
+   "tekshiruv": "2e-3/400*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Maydonning bir nuqtasiga kiritilgan sinov zaryadi 3 marta orttirilsa, unga ta’sir etuvchi kuch F va kuchlanganlik E qanday o‘zgaradi?",
+   "A": "F 3 marta ortadi, E 3 marta kamayadi",
+   "B": "F o‘zgarmaydi, E 3 marta ortadi",
+   "C": "F 3 marta ortadi, E o‘zgarmaydi",
+   "D": "F ham, E ham 3 marta ortadi",
+   "kalit": "C",
+   "izoh": "F = q₀E: kuch zaryadga proporsional ortadi, nisbat E = F/q₀ esa faqat maydon va nuqtaga bog‘liq — o‘zgarmaydi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumdagi 2 nC nuqtaviy zaryaddan 3 sm masofadagi maydon kuchlanganligi qancha? k = 9·10⁹ N·m²/C².",
+   "A": "2 kV/m",
+   "B": "200 kV/m",
+   "C": "20 kV/m",
+   "D": "0,6 kV/m",
+   "kalit": "C",
+   "izoh": "E = kq/r² = 9·10⁹·2·10⁻⁹/(0,03)² = 2·10⁴ V/m. 0,6 kV/m — masofa kvadratga oshirilmagan.",
+   "manba_bet": "466",
+   "tekshiruv": "9e9*2e-9/0.03**2/1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryad 2 marta orttirilib, kuzatish nuqtasigacha masofa ham 2 marta orttirilsa, shu nuqtadagi maydon kuchlanganligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "2 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "4 marta kamayadi",
+   "kalit": "C",
+   "izoh": "E ∼ q/r²: zaryad 2 marta ortsa E 2 marta ortadi, masofa 2 marta ortsa 4 marta kamayadi; natijada 2/4 = 1/2.",
+   "manba_bet": "466",
+   "tekshiruv": "2**2/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda nuqtaviy zaryaddan biror masofada kuchlanganlik 162 kV/m. Zaryad va nuqta kerosinga (ε = 2) botirilsa, shu masofadagi kuchlanganlik qancha bo‘ladi?",
+   "A": "162 kV/m",
+   "B": "324 kV/m",
+   "C": "40,5 kV/m",
+   "D": "81 kV/m",
+   "kalit": "D",
+   "izoh": "E = k|q|/(εr²): muhitda E ε marta kamayadi, 162/2 = 81 kV/m. 40,5 kV/m — ε kvadratga oshirilgan.",
+   "manba_bet": "466",
+   "tekshiruv": "162/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Musbat nuqtaviy zaryad maydoniga elektron kiritildi. Elektronga ta’sir etuvchi kuch qayerga yo‘nalgan?",
+   "A": "Maydon hosil qilgan zaryaddan uzoqqa",
+   "B": "Zaryadga yo‘nalgan radiusga tik",
+   "C": "Elektronga kuch ta’sir qilmaydi",
+   "D": "Maydon hosil qilgan zaryad tomonga",
+   "kalit": "D",
+   "izoh": "Musbat zaryad maydonida E zaryaddan tashqariga; elektron manfiy, kuch E ga qarama-qarshi — zaryad tomonga.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Maydonning biror nuqtasidagi kuchlanganlik vektori yo‘nalishini nima belgilaydi?",
+   "A": "Muhitning dielektrik singdiruvchanligi",
+   "B": "Maydon hosil qilgan zaryadning ishorasi",
+   "C": "Sinov zaryadining kattaligi",
+   "D": "Shu nuqtaga kiritilgan zaryadning ishorasi",
+   "kalit": "B",
+   "izoh": "E musbat zaryaddan chiqadi, manfiy zaryadga kiradi — bu nuqtaga kiritilgan zaryad ishorasiga bog‘liq emas.",
+   "manba_bet": "463",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqtada ikki zaryad hosil qilgan kuchlanganliklar qarama-qarshi yo‘nalgan: E₁ = 7 kV/m, E₂ = 3 kV/m. Natijaviy kuchlanganlik qancha?",
+   "A": "7,6 kV/m",
+   "B": "10 kV/m",
+   "C": "21 kV/m",
+   "D": "4 kV/m",
+   "kalit": "D",
+   "izoh": "E₁ ↑↓ E₂ bo‘lsa E = |E₁ − E₂| = 4 kV/m. 10 kV/m — vektorlar sonlar kabi qo‘shilgan.",
+   "manba_bet": "460",
+   "tekshiruv": "7-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqtada ikki zaryad hosil qilgan kuchlanganliklar o‘zaro tik: E₁ = 5 V/m, E₂ = 12 V/m. Natijaviy kuchlanganlik qancha?",
+   "A": "13 V/m",
+   "B": "7 V/m",
+   "C": "8,5 V/m",
+   "D": "17 V/m",
+   "kalit": "A",
+   "izoh": "E₁ ⊥ E₂ bo‘lsa E = √(E₁² + E₂²) = √(25 + 144) = 13 V/m. 17 V/m — modullar qo‘shilgan.",
+   "manba_bet": "460",
+   "tekshiruv": "(5**2+12**2)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 2 kV/m bo‘lgan maydonda protonga qanday kuch ta’sir qiladi? e = 1,6·10⁻¹⁹ C.",
+   "A": "3,2·10⁻¹³ N",
+   "B": "3,2·10⁻¹⁶ N",
+   "C": "8·10⁻²³ N",
+   "D": "1,6·10⁻¹⁶ N",
+   "kalit": "B",
+   "izoh": "F = eE = 1,6·10⁻¹⁹·2·10³ = 3,2·10⁻¹⁶ N. 3,2·10⁻¹³ N — kilo prefiksi ikki marta hisoblangan.",
+   "manba_bet": "459",
+   "tekshiruv": "1.6e-19*2e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 4 g, zaryadi 2 μC bo‘lgan zarra kuchlanganligi 500 V/m bo‘lgan bir jinsli maydonda qanday tezlanish oladi? Og‘irlik kuchini hisobga olmang.",
+   "A": "0,25 m/s²",
+   "B": "250 m/s²",
+   "C": "4 m/s²",
+   "D": "2,5 m/s²",
+   "kalit": "A",
+   "izoh": "a = qE/m = 2·10⁻⁶·500/4·10⁻³ = 0,25 m/s². 250 m/s² — massa grammda qoldirilgan.",
+   "manba_bet": "462",
+   "tekshiruv": "2e-6*500/4e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Modullari teng, ishoralari har xil ikki nuqtaviy zaryad o‘rtasidagi nuqtada har birining kuchlanganligi 3 kV/m. Natijaviy kuchlanganlik qancha va qayerga yo‘nalgan?",
+   "A": "6 kV/m, manfiy zaryad tomonga",
+   "B": "3 kV/m, manfiy zaryad tomonga",
+   "C": "6 kV/m, musbat zaryad tomonga",
+   "D": "0, maydon yo‘q",
+   "kalit": "A",
+   "izoh": "Turli ishorali zaryadlar o‘rtasida E₁ va E₂ bir tomonga — musbatdan manfiyga — yo‘nalgan: E = 2E₁ = 6 kV/m.",
+   "manba_bet": "463",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Ipga osilgan zaryadli sharcha zaryadlangan tayoqchaga yaqin joyda ko‘proq, uzoqda kamroq og‘adi. Bu nimani ko‘rsatadi?",
+   "A": "Yaqinlashganda sharcha zaryadi ortishini",
+   "B": "Maydon bir jinsli ekanini",
+   "C": "Uzoqlashganda tayoqcha zaryadi kamayishini",
+   "D": "Maydon zaryad yaqinida kuchliroq ekanini",
+   "kalit": "D",
+   "izoh": "Og‘ish kuchga bog‘liq, kuch esa F = qE; yaqinda og‘ish katta — demak, E zaryad yaqinida katta.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda havodagi nuqtaviy zaryad maydon kuchlanganligining masofaga bog‘liqligi tasvirlangan. Zaryaddan 6 m uzoqlikda kuchlanganlik qancha bo‘ladi?",
+   "A": "0,6 V/m",
+   "B": "0,9 V/m",
+   "C": "0,1 V/m",
+   "D": "0,2 V/m",
+   "kalit": "C",
+   "izoh": "Grafikdan E·r² = 3,6·1² = 3,6 V·m (2 m da 0,9, 3 m da 0,4). 6 m da E = 3,6/36 = 0,1 V/m. 0,6 V/m — E ni r ga teskari deb olish xatosi.",
+   "manba_bet": "461",
+   "tekshiruv": "3.6/6**2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, m",
+    "y": "E, V/m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        3.6
+       ],
+       [
+        1.5,
+        1.6
+       ],
+       [
+        2,
+        0.9
+       ],
+       [
+        2.5,
+        0.576
+       ],
+       [
+        3,
+        0.4
+       ],
+       [
+        4,
+        0.225
+       ]
+      ],
+      "nom": "E(r)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda maydonning bir nuqtasiga kiritilgan turli sinov zaryadlariga ta’sir etuvchi kuchlar berilgan. Shu nuqtadagi kuchlanganlik qancha?",
+   "A": "12 kV/m",
+   "B": "3 kV/m",
+   "C": "0,33 kV/m",
+   "D": "3 V/m",
+   "kalit": "B",
+   "izoh": "E = F/q₀ = 3·10⁻⁶/1·10⁻⁹ = 3 000 V/m — hamma qatorda bir xil. 3 V/m — μ va n prefikslari hisobga olinmagan.",
+   "manba_bet": "459",
+   "tekshiruv": "3e-6/1e-9/1e3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "q₀, nC",
+     "F, μN"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "3"
+     ],
+     [
+      "2",
+      "6"
+     ],
+     [
+      "4",
+      "12"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kuch chizig‘ining biror nuqtasiga o‘tkazilgan urinma nimani ko‘rsatadi?",
+   "A": "Shu nuqtadagi kuchlanganlik vektorining yo‘nalishini",
+   "B": "Shu nuqtadagi zaryad tezligining yo‘nalishini",
+   "C": "Shu nuqtadagi kuchlanganlik modulini",
+   "D": "Shu nuqtadagi potensial qiymatini",
+   "kalit": "A",
+   "izoh": "Kuch chizig‘i shunday chiziladiki, uning har nuqtasidagi urinma E yo‘nalishi bilan mos tushadi; E moduli esa chiziqlar zichligidan bilinadi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryaddan biror masofada kuchlanganlik vakuumda 90 kV/m, suyuqlikda esa 45 kV/m. Suyuqlikning dielektrik singdiruvchanligi qancha?",
+   "A": "0,5",
+   "B": "2",
+   "C": "45",
+   "D": "4",
+   "kalit": "B",
+   "izoh": "E = E₀/ε, demak ε = 90/45 = 2. 4 — ε kvadratga ko‘tarilgan deb olingan.",
+   "manba_bet": "466",
+   "tekshiruv": "90/45"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Maydonning biror nuqtasidagi −2 μC zaryadga 0,6 N kuch ta’sir qiladi. Shu nuqtadagi kuchlanganlik moduli qancha?",
+   "A": "1,2 kV/m",
+   "B": "30 kV/m",
+   "C": "3 kV/m",
+   "D": "300 kV/m",
+   "kalit": "D",
+   "izoh": "E = F/|q| = 0,6/2·10⁻⁶ = 3·10⁵ V/m = 300 kV/m. Zaryad ishorasi faqat E yo‘nalishini belgilaydi, modulga ta’sir qilmaydi.",
+   "manba_bet": "459",
+   "tekshiruv": "0.6/2e-6/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi −5 nC nuqtaviy zaryaddan 15 sm uzoqlikdagi kuchlanganlik qancha va qayerga yo‘nalgan?",
+   "A": "2 kV/m, zaryaddan tashqariga",
+   "B": "2 kV/m, zaryad tomonga",
+   "C": "20 kV/m, zaryaddan tashqariga",
+   "D": "0,3 kV/m, zaryad tomonga",
+   "kalit": "B",
+   "izoh": "E = k|q|/r² = 9·10⁹·5·10⁻⁹/0,0225 = 2 000 V/m; manfiy zaryad maydonida E zaryadga qarab yo‘nalgan.",
+   "manba_bet": "466",
+   "tekshiruv": "9e9*5e-9/0.15**2/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi 1 nC nuqtaviy zaryaddan qanday masofada maydon kuchlanganligi 100 V/m bo‘ladi?",
+   "A": "3 sm",
+   "B": "90 sm",
+   "C": "9 sm",
+   "D": "30 sm",
+   "kalit": "D",
+   "izoh": "r = √(kq/E) = √(9·10⁹·10⁻⁹/100) = √0,09 = 0,3 m. 9 sm — ildiz chiqarilmagan (r² = 0,09 m²).",
+   "manba_bet": "466",
+   "tekshiruv": "(9e9*1e-9/100)**0.5*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda nuqtaviy zaryaddan 2 sm uzoqlikda kuchlanganlik 45 kV/m. Zaryad qancha?",
+   "A": "20 nC",
+   "B": "100 nC",
+   "C": "2 nC",
+   "D": "0,2 nC",
+   "kalit": "C",
+   "izoh": "q = Er²/k = 4,5·10⁴·(0,02)²/9·10⁹ = 2·10⁻⁹ C. 100 nC — masofa kvadratga oshirilmagan.",
+   "manba_bet": "466",
+   "tekshiruv": "45e3*0.02**2/9e9*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "6 nC nuqtaviy zaryad suyuqlikka botirilgan. Undan 3 sm uzoqlikda kuchlanganlik 24 kV/m. Suyuqlikning dielektrik singdiruvchanligi qancha?",
+   "A": "6,25",
+   "B": "1,6",
+   "C": "2,5",
+   "D": "0,4",
+   "kalit": "C",
+   "izoh": "Vakuumda E₀ = kq/r² = 9·10⁹·6·10⁻⁹/9·10⁻⁴ = 60 kV/m; ε = E₀/E = 60/24 = 2,5. 1,6 — √2,5 olingan.",
+   "manba_bet": "466",
+   "tekshiruv": "9e9*6e-9/0.03**2/24e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 910 V/m bo‘lgan bir jinsli maydonda elektron qanday tezlanish oladi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.",
+   "A": "1,76·10¹¹ m/s²",
+   "B": "1,6·10¹⁴ m/s²",
+   "C": "1,6·10¹⁷ m/s²",
+   "D": "8,7·10¹⁰ m/s²",
+   "kalit": "B",
+   "izoh": "a = eE/mₑ = 1,6·10⁻¹⁹·910/9,1·10⁻³¹ = 1,6·10¹⁴ m/s². 8,7·10¹⁰ — proton massasi olingan, 1,76·10¹¹ — E unutilgan.",
+   "manba_bet": "469",
+   "tekshiruv": "1.6e-19*910/9.1e-31"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 4,8·10⁻¹⁵ kg bo‘lgan moy tomchisi kuchlanganligi 10⁵ V/m bo‘lgan vertikal maydonda muallaq turibdi. Tomchida nechta ortiqcha elektron bor? g = 10 m/s², e = 1,6·10⁻¹⁹ C.",
+   "A": "6 ta",
+   "B": "2 ta",
+   "C": "3 ta",
+   "D": "30 ta",
+   "kalit": "C",
+   "izoh": "qE = mg dan q = 4,8·10⁻¹⁴/10⁵ = 4,8·10⁻¹⁹ C; N = q/e = 3. 30 ta — g hisobga olinmagan xatoga yaqin.",
+   "manba_bet": "469",
+   "tekshiruv": "4.8e-15*10/1e5/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Manfiy zaryadlangan tomchi vertikal elektr maydonda muallaq turishi uchun maydon kuchlanganligi qayerga yo‘nalgan bo‘lishi kerak?",
+   "A": "Yo‘nalishi ahamiyatsiz, faqat moduli muhim",
+   "B": "Vertikal pastga",
+   "C": "Gorizontal",
+   "D": "Vertikal yuqoriga",
+   "kalit": "B",
+   "izoh": "Og‘irlik kuchi pastga, demak elektr kuch yuqoriga bo‘lishi kerak. Manfiy zaryadga kuch E ga qarama-qarshi, shuning uchun E pastga yo‘nalgan.",
+   "manba_bet": "469",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi 6 nC nuqtaviy zaryaddan 30 sm uzoqlikdagi nuqtaga 2 nC zaryad kiritildi. Unga maydon qanday kuch bilan ta’sir qiladi?",
+   "A": "1,2 μN",
+   "B": "0,36 μN",
+   "C": "600 μN",
+   "D": "12 μN",
+   "kalit": "A",
+   "izoh": "E = kq/r² = 54/0,09 = 600 V/m; F = q₀E = 2·10⁻⁹·600 = 1,2·10⁻⁶ N. 0,36 μN — masofa kvadratga oshirilmagan.",
+   "manba_bet": "466",
+   "tekshiruv": "9e9*6e-9/0.3**2*2e-9*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "A nuqta nuqtaviy zaryaddan 2 sm, B nuqta esa 6 sm uzoqlikda. A nuqtadagi kuchlanganlik B nuqtadagidan necha marta katta?",
+   "A": "9 marta",
+   "B": "1/9 marta",
+   "C": "81 marta",
+   "D": "3 marta",
+   "kalit": "A",
+   "izoh": "E ∼ 1/r²: E_A/E_B = (6/2)² = 9. 3 marta — kvadrat unutilgan.",
+   "manba_bet": "466",
+   "tekshiruv": "(6/2)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryaddan 5 sm uzoqlikda kuchlanganlik 64 kV/m. Zaryaddan qanday masofada kuchlanganlik 4 kV/m bo‘ladi?",
+   "A": "80 sm",
+   "B": "1,25 sm",
+   "C": "10 sm",
+   "D": "20 sm",
+   "kalit": "D",
+   "izoh": "r₂ = r₁√(E₁/E₂) = 5·√16 = 20 sm. 80 sm — E masofaga teskari proporsional deb olingan.",
+   "manba_bet": "466",
+   "tekshiruv": "5*(64/4)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtada ikki zaryad hosil qilgan kuchlanganliklar teng: E₁ = E₂ = 3 kV/m, ular orasidagi burchak 60°. Natijaviy kuchlanganlik qancha?",
+   "A": "≈ 5,2 kV/m",
+   "B": "6 kV/m",
+   "C": "3 kV/m",
+   "D": "≈ 4,2 kV/m",
+   "kalit": "A",
+   "izoh": "E = √(E₁² + E₂² + 2E₁E₂cos 60°) = 3√3 ≈ 5,2 kV/m. 6 kV/m — vektorlar bir yo‘nalishda deb olingan, 4,2 — 90° deb olingan.",
+   "manba_bet": "460",
+   "tekshiruv": "(9+9+2*9*cos(pi/3))**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nuqtada ikki zaryad hosil qilgan kuchlanganliklar teng: E₁ = E₂ = 4 kV/m, ular orasidagi burchak 120°. Natijaviy kuchlanganlik qancha?",
+   "A": "0",
+   "B": "4 kV/m",
+   "C": "8 kV/m",
+   "D": "≈ 6,9 kV/m",
+   "kalit": "B",
+   "izoh": "E = √(16 + 16 + 2·16·cos 120°) = √16 = 4 kV/m. ≈ 6,9 kV/m — 60° uchun javob.",
+   "manba_bet": "460",
+   "tekshiruv": "(16+16+2*16*cos(2*pi/3))**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Maydonning biror nuqtasidagi musbat sinov zaryadi xuddi shunday modulli manfiy zaryad bilan almashtirildi. Nima o‘zgaradi?",
+   "A": "Kuch ham, kuchlanganlik ham o‘zgarmaydi",
+   "B": "Kuchlanganlik nolga aylanadi",
+   "C": "Kuchlanganlik vektori teskari yo‘naladi",
+   "D": "Kuch teskari yo‘naladi, kuchlanganlik o‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "E maydon va nuqtaga bog‘liq, kiritilgan zaryadga emas. Manfiy zaryadga kuch E ga qarama-qarshi bo‘ladi, moduli esa o‘zgarmaydi.",
+   "manba_bet": "463",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir jinsli elektr maydonda proton va elektron tezlanishlarining nisbati aₑ/aₚ qancha? mₚ = 1,67·10⁻²⁷ kg, mₑ = 9,1·10⁻³¹ kg.",
+   "A": "≈ 1 835",
+   "B": "≈ 5,4·10⁻⁴",
+   "C": "≈ 43",
+   "D": "1",
+   "kalit": "A",
+   "izoh": "Kuchlar moduli teng (eE), tezlanish massaga teskari: aₑ/aₚ = mₚ/mₑ ≈ 1 835. 5,4·10⁻⁴ — nisbat teskari olingan.",
+   "manba_bet": "469",
+   "tekshiruv": "1.67e-27/9.1e-31"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 2 g, zaryadi 4 μC bo‘lgan zarra kuchlanganligi 1 kV/m bo‘lgan bir jinsli maydonda tinch holatdan harakatlana boshladi. 3 s dan keyin uning tezligi qancha bo‘ladi? Og‘irlik kuchini hisobga olmang.",
+   "A": "9 m/s",
+   "B": "2 m/s",
+   "C": "6 m/s",
+   "D": "18 m/s",
+   "kalit": "C",
+   "izoh": "a = qE/m = 4·10⁻⁶·10³/2·10⁻³ = 2 m/s²; v = at = 6 m/s. 9 m/s — yo‘l formulasi (at²/2) ishlatilgan.",
+   "manba_bet": "469",
+   "tekshiruv": "4e-6*1e3/2e-3*3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumdagi nuqtaviy zaryad maydon kuchlanganligining masofaga bog‘liqligi tasvirlangan. Zaryad qancha?",
+   "A": "40 nC",
+   "B": "4 nC",
+   "C": "400 nC",
+   "D": "0,4 nC",
+   "kalit": "A",
+   "izoh": "r = 10 sm da E = 36 kV/m: q = Er²/k = 3,6·10⁴·0,01/9·10⁹ = 4·10⁻⁸ C. 400 nC — r kvadratga oshirilmagan.",
+   "manba_bet": "466",
+   "tekshiruv": "36e3*0.1**2/9e9*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, sm",
+    "y": "E, kV/m",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 150,
+    "qadam_x": 5,
+    "qadam_y": 25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        5,
+        144
+       ],
+       [
+        7.5,
+        64
+       ],
+       [
+        10,
+        36
+       ],
+       [
+        15,
+        16
+       ],
+       [
+        20,
+        9
+       ],
+       [
+        30,
+        4
+       ]
+      ],
+      "nom": "E(r)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda maydonning bir nuqtasiga kiritilgan sinov zaryadlari va ularga ta’sir etuvchi kuchlar berilgan. Shu nuqtadagi kuchlanganlik va 8 nC zaryadga ta’sir etuvchi kuch qancha?",
+   "A": "2,5 kV/m; 40 μN",
+   "B": "10 kV/m; 80 μN",
+   "C": "2,5 kV/m; 20 μN",
+   "D": "5 kV/m; 20 μN",
+   "kalit": "C",
+   "izoh": "E = F/q₀ = 5·10⁻⁶/2·10⁻⁹ = 2 500 V/m; F = 8·10⁻⁹·2 500 = 2·10⁻⁵ N = 20 μN.",
+   "manba_bet": "459",
+   "tekshiruv": "5e-6/2e-9/1e3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "q₀, nC",
+     "2",
+     "4",
+     "6"
+    ],
+    "qatorlar": [
+     [
+      "F, μN",
+      "5",
+      "10",
+      "15"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "A va B nuqtalar nuqtaviy zaryaddan bir tomonda, bir to‘g‘ri chiziqda yotadi, AB = 10 sm. A da kuchlanganlik 100 V/m, B da 400 V/m. A nuqta zaryaddan qanday uzoqlikda?",
+   "A": "10 sm",
+   "B": "40 sm",
+   "C": "13,3 sm",
+   "D": "20 sm",
+   "kalit": "D",
+   "izoh": "E_B/E_A = 4 bo‘lgani uchun r_A = 2r_B; r_A − r_B = 10 sm, demak r_B = 10 sm, r_A = 20 sm. 13,3 sm — masofalar nisbati 4 deb olingan.",
+   "manba_bet": "466",
+   "tekshiruv": "2*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Musbat nuqtaviy zaryad maydonining bir nuqtasiga navbat bilan proton va elektron kiritildi. Ularga ta’sir etuvchi kuchlar haqida qaysi fikr to‘g‘ri?",
+   "A": "Elektronga ta’sir etuvchi kuch 1 835 marta katta",
+   "B": "Protonga ta’sir etuvchi kuch 1 835 marta katta",
+   "C": "Modullari teng va bir xil yo‘nalgan",
+   "D": "Modullari teng, yo‘nalishlari qarama-qarshi",
+   "kalit": "D",
+   "izoh": "F = qE: zaryad modullari teng (e), shuning uchun kuchlar moduli teng; ishoralari har xil — yo‘nalishlari qarama-qarshi. Massa farqi faqat tezlanishga ta’sir qiladi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun maydonni o‘rganishda sinov zaryadi juda kichik olinadi?",
+   "A": "Katta zaryad maydonda tinch tura olmagani uchun",
+   "B": "Uning o‘z maydoni o‘rganilayotgan maydonni sezilarli o‘zgartirmasligi uchun",
+   "C": "Kuchlanganlik sinov zaryadiga to‘g‘ri proporsional bo‘lgani uchun",
+   "D": "Kichik zaryadga ta’sir etuvchi kuch katta bo‘lgani uchun",
+   "kalit": "B",
+   "izoh": "Katta zaryad maydon manbalaridagi zaryadlarni siljitib, maydonni o‘zgartirib yuboradi. Kuchlanganlik esa sinov zaryadiga bog‘liq emas.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda x o‘qida +9 nC zaryad x = 0 nuqtada, −4 nC zaryad x = 3 sm nuqtada turibdi. x = 6 sm nuqtadagi natijaviy kuchlanganlik qancha va qayerga yo‘nalgan?",
+   "A": "17,5 kV/m, −4 nC zaryaddan uzoqqa",
+   "B": "62,5 kV/m, −4 nC zaryad tomonga",
+   "C": "4 kV/m, +9 nC zaryaddan uzoqqa",
+   "D": "17,5 kV/m, −4 nC zaryad tomonga",
+   "kalit": "D",
+   "izoh": "E₁ = 9·10⁹·9·10⁻⁹/0,06² = 22,5 kV/m (+x), E₂ = 9·10⁹·4·10⁻⁹/0,03² = 40 kV/m (−x, ya’ni −4 nC tomonga); E = 40 − 22,5 = 17,5 kV/m.",
+   "manba_bet": "460",
+   "tekshiruv": "(9e9*4e-9/0.03**2-9e9*9e-9/0.06**2)/1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda koordinata boshidan +3 nC zaryad x o‘qida 3 sm, +16 nC zaryad y o‘qida 6 sm uzoqlikda turibdi. Koordinata boshidagi natijaviy kuchlanganlik qancha?",
+   "A": "25 kV/m",
+   "B": "10 kV/m",
+   "C": "70 kV/m",
+   "D": "50 kV/m",
+   "kalit": "D",
+   "izoh": "E₁ = 9·10⁹·3·10⁻⁹/0,03² = 30 kV/m, E₂ = 9·10⁹·16·10⁻⁹/0,06² = 40 kV/m, ular o‘zaro tik: E = √(30² + 40²) = 50 kV/m. 70 — modullar qo‘shilgan.",
+   "manba_bet": "460",
+   "tekshiruv": "((9e9*3e-9/0.03**2)**2+(9e9*16e-9/0.06**2)**2)**0.5/1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tomoni 30 sm bo‘lgan teng tomonli uchburchakning ikki uchida +3 nC dan zaryad turibdi (vakuum). Uchinchi uchdagi kuchlanganlik qancha?",
+   "A": "0",
+   "B": "300 V/m",
+   "C": "≈ 520 V/m",
+   "D": "600 V/m",
+   "kalit": "C",
+   "izoh": "Har biri E₁ = 9·10⁹·3·10⁻⁹/0,09 = 300 V/m, vektorlar orasidagi burchak 60°: E = 2E₁cos 30° = √3·300 ≈ 520 V/m. 600 — vektorlar sonlar kabi qo‘shilgan.",
+   "manba_bet": "460",
+   "tekshiruv": "300*3**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 3 mg, zaryadi 1 μC bo‘lgan zarra kuchlanganligi 3 kV/m bo‘lgan bir jinsli maydonda tinch holatdan maydon bo‘ylab 2 sm o‘tdi. Uning tezligi qancha bo‘ldi? Og‘irlik kuchini hisobga olmang.",
+   "A": "≈ 4,5 m/s",
+   "B": "≈ 6,3 m/s",
+   "C": "20 m/s",
+   "D": "40 m/s",
+   "kalit": "B",
+   "izoh": "a = qE/m = 10⁻⁶·3·10³/3·10⁻⁶ = 1 000 m/s²; v = √(2as) = √40 ≈ 6,3 m/s. 4,5 m/s — formulada 2 unutilgan.",
+   "manba_bet": "469",
+   "tekshiruv": "(2*1e-6*3e3/3e-6*0.02)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 2 g, zaryadi 5 μC bo‘lgan sharcha ipga osilgan va kuchlanganligi 3 kV/m bo‘lgan gorizontal bir jinsli maydonda muvozanatda turibdi. Ipning taranglik kuchi qancha? g = 10 m/s².",
+   "A": "20 mN",
+   "B": "15 mN",
+   "C": "35 mN",
+   "D": "25 mN",
+   "kalit": "D",
+   "izoh": "qE = 5·10⁻⁶·3·10³ = 15 mN (gorizontal), mg = 20 mN (vertikal); T = √(15² + 20²) = 25 mN. 35 mN — kuchlar sonlar kabi qo‘shilgan.",
+   "manba_bet": "469",
+   "tekshiruv": "((5e-6*3e3)**2+(2e-3*10)**2)**0.5*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 2 mg, zaryadi 3 nC bo‘lgan zarra kuchlanganligi 5 kV/m bo‘lgan gorizontal bir jinsli maydonda tinch holatdan qo‘yib yuborildi. Uning tezlanishi qancha? g = 10 m/s².",
+   "A": "12,5 m/s²",
+   "B": "17,5 m/s²",
+   "C": "2,5 m/s²",
+   "D": "7,5 m/s²",
+   "kalit": "A",
+   "izoh": "qE/m = 3·10⁻⁹·5·10³/2·10⁻⁶ = 7,5 m/s² (gorizontal) va g = 10 m/s² (vertikal): a = √(10² + 7,5²) = 12,5 m/s². 17,5 — vektorlar sonlar kabi qo‘shilgan.",
+   "manba_bet": "469",
+   "tekshiruv": "(10**2+(3e-9*5e3/2e-6)**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron 4·10⁶ m/s tezlik bilan kuchlanganligi 910 V/m bo‘lgan bir jinsli maydonga kuch chiziqlari bo‘ylab uchib kirdi. U to‘xtagunicha qancha yo‘l bosadi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.",
+   "A": "5 sm",
+   "B": "0,05 sm",
+   "C": "2,5 sm",
+   "D": "10 sm",
+   "kalit": "A",
+   "izoh": "Elektronga kuch E ga qarama-qarshi — u tormozlanadi: a = eE/m = 1,6·10¹⁴ m/s²; s = v₀²/(2a) = 16·10¹²/3,2·10¹⁴ = 0,05 m.",
+   "manba_bet": "469",
+   "tekshiruv": "(4e6)**2/(2*1.6e-19*910/9.1e-31)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda nuqtaviy zaryaddan r masofadagi kuchlanganlik E ga teng. Zaryad va nuqta kerosinga (ε = 2) botirilib, ular orasidagi masofa 2 marta kamaytirildi. Endi kuchlanganlik qancha?",
+   "A": "2E",
+   "B": "8E",
+   "C": "E/2",
+   "D": "E",
+   "kalit": "A",
+   "izoh": "E′ = k|q|/(ε(r/2)²) = 4E/2 = 2E. 8E — ε ga bo‘linmagan, E — masofa kvadrati unutilgan.",
+   "manba_bet": "466",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda moyga (ε = 2,5) botirilgan nuqtaviy zaryad maydon kuchlanganligining turli masofalardagi qiymatlari berilgan. Zaryad qancha?",
+   "A": "4 nC",
+   "B": "10 nC",
+   "C": "1 nC",
+   "D": "25 nC",
+   "kalit": "B",
+   "izoh": "q = εEr²/k = 2,5·9·10⁴·4·10⁻⁴/9·10⁹ = 10⁻⁸ C = 10 nC. 4 nC — ε hisobga olinmagan.",
+   "manba_bet": "466",
+   "tekshiruv": "2.5*90e3*0.02**2/9e9*1e9",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "r, sm",
+     "2",
+     "4",
+     "6"
+    ],
+    "qatorlar": [
+     [
+      "E, kV/m",
+      "90",
+      "22,5",
+      "10"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda maydonning bir nuqtasiga kiritilgan sinov zaryadiga ta’sir etuvchi kuchning zaryadga bog‘liqligi tasvirlangan. Shu nuqtaga kiritilgan elektron qanday tezlanish oladi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.",
+   "A": "≈ 1,76·10¹¹ m/s²",
+   "B": "≈ 1,05·10¹⁵ m/s²",
+   "C": "6·10³ m/s²",
+   "D": "≈ 1,05·10¹² m/s²",
+   "kalit": "B",
+   "izoh": "Grafik qiyaligi E = 30·10⁻⁶/5·10⁻⁹ = 6 000 V/m; a = eE/mₑ = 1,6·10⁻¹⁹·6·10³/9,1·10⁻³¹ ≈ 1,05·10¹⁵ m/s². 10¹² — E kV/m da olingan.",
+   "manba_bet": "459",
+   "tekshiruv": "1.6e-19*30e-6/5e-9/9.1e-31",
+   "rasm": {
+    "tur": "grafik",
+    "x": "q₀, nC",
+    "y": "F, μN",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 35,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        30
+       ]
+      ],
+      "nom": "F(q₀)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumdagi q₁ va q₂ nuqtaviy zaryadlar maydon kuchlanganligining masofaga bog‘liqligi tasvirlangan. q₂ zaryaddan qanday masofada kuchlanganlik 18 kV/m bo‘ladi?",
+   "A": "5 sm",
+   "B": "10 sm",
+   "C": "2,5 sm",
+   "D": "20 sm",
+   "kalit": "A",
+   "izoh": "q₂ grafigida 10 sm da 4,5 kV/m: E·r² = 450 kV/m·sm². 18 kV/m uchun r = √(450/18) = 5 sm. 10 sm — q₁ grafigidan olingan.",
+   "manba_bet": "466",
+   "tekshiruv": "(4.5*10**2/18)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, sm",
+    "y": "E, kV/m",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 5,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        5,
+        72
+       ],
+       [
+        7.5,
+        32
+       ],
+       [
+        10,
+        18
+       ],
+       [
+        15,
+        8
+       ],
+       [
+        20,
+        4.5
+       ],
+       [
+        30,
+        2
+       ]
+      ],
+      "nom": "q₁"
+     },
+     {
+      "nuqtalar": [
+       [
+        2.5,
+        72
+       ],
+       [
+        5,
+        18
+       ],
+       [
+        7.5,
+        8
+       ],
+       [
+        10,
+        4.5
+       ],
+       [
+        15,
+        2
+       ],
+       [
+        20,
+        1.125
+       ]
+      ],
+      "nom": "q₂"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 0,5 g, zaryadi +2 μC bo‘lgan sharcha ipga osilgan. Kuchlanganligi 1 kV/m bo‘lgan vertikal yuqoriga yo‘nalgan bir jinsli maydon ulandi. Ipning taranglik kuchi qancha? g = 10 m/s².",
+   "A": "2 mN",
+   "B": "7 mN",
+   "C": "3 mN",
+   "D": "5 mN",
+   "kalit": "C",
+   "izoh": "Elektr kuch qE = 2 mN yuqoriga, og‘irlik mg = 5 mN pastga: T = mg − qE = 3 mN. 7 mN — elektr kuch pastga deb olingan.",
+   "manba_bet": "469",
+   "tekshiruv": "(0.5e-3*10-2e-6*1e3)*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun teng ikki musbat zaryad o‘rtasida kuchlanganlik nolga teng nuqta bor, teng va turli ishorali zaryadlar o‘rtasida esa yo‘q?",
+   "A": "Turli ishorali zaryadlar maydoni ular orasida bo‘lmaydi",
+   "B": "Musbat zaryadlar kuch chiziqlari ular o‘rtasida kesishadi",
+   "C": "Bir xil zaryadlar maydoni bir jinsli, turli ishoralilarniki bir jinsli emas",
+   "D": "Bir xil zaryadlar o‘rtasida E₁ va E₂ qarama-qarshi, turli ishoralilarda bir tomonga yo‘nalgan",
+   "kalit": "D",
+   "izoh": "Teng musbat zaryadlar o‘rtasida kuchlanganliklar qarama-qarshi yo‘nalib yo‘qoladi; turli ishoralilarda ikkalasi musbatdan manfiyga yo‘nalib qo‘shiladi (E = 2E₁).",
+   "manba_bet": "463",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Proton kuchlanganligi 2 kV/m bo‘lgan bir jinsli maydonda tinch holatdan harakatlana boshladi. 1 μs dan keyin uning tezligi qancha bo‘ladi? e = 1,6·10⁻¹⁹ C, mₚ = 1,67·10⁻²⁷ kg.",
+   "A": "≈ 9,6·10⁴ m/s",
+   "B": "≈ 1,9·10² m/s",
+   "C": "≈ 1,9·10⁵ m/s",
+   "D": "≈ 3,5·10⁸ m/s",
+   "kalit": "C",
+   "izoh": "a = eE/mₚ ≈ 1,92·10¹¹ m/s², v = at ≈ 1,9·10⁵ m/s. 3,5·10⁸ — elektron massasi olingan (bu yorug‘lik tezligidan ham katta), 10² — μs o‘rniga ms olingan.",
+   "manba_bet": "469",
+   "tekshiruv": "1.6e-19*2e3/1.67e-27*1e-6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda vakuumdagi to‘rtta nuqtaviy zaryad va kuzatish nuqtalarigacha masofalar berilgan. Kuchlanganliklar qanday tartiblanadi?",
+   "A": "E_C > E_B > E_D > E_A",
+   "B": "E_D > E_B > E_A = E_C",
+   "C": "E_D > E_A = E_C > E_B",
+   "D": "E_A = E_B = E_C < E_D",
+   "kalit": "B",
+   "izoh": "E ∼ q/r²: A — 1, B — 8/4 = 2, C — 9/9 = 1, D — 3. Tartib: D > B > A = C. Ikkinchi variant — masofa hisobga olinmagan.",
+   "manba_bet": "466",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Nuqta",
+     "q, nC",
+     "r, sm"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "1",
+      "1"
+     ],
+     [
+      "B",
+      "8",
+      "2"
+     ],
+     [
+      "C",
+      "9",
+      "3"
+     ],
+     [
+      "D",
+      "3",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqtada ikki zaryad hosil qilgan kuchlanganliklar proyeksiyalari: E₁ₓ = 3 kV/m, E₁ᵧ = 4 kV/m; E₂ₓ = 5 kV/m, E₂ᵧ = −10 kV/m. Natijaviy kuchlanganlik moduli qancha?",
+   "A": "14 kV/m",
+   "B": "16,2 kV/m",
+   "C": "10 kV/m",
+   "D": "22 kV/m",
+   "kalit": "C",
+   "izoh": "Eₓ = 3 + 5 = 8, Eᵧ = 4 − 10 = −6; E = √(64 + 36) = 10 kV/m. 16,2 — har bir vektor modullari (5 va 11,2) qo‘shilgan.",
+   "manba_bet": "460",
+   "tekshiruv": "((3+5)**2+(4-10)**2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vodorod atomida elektron yadrodan 5,3·10⁻¹¹ m uzoqlikda turadi. Proton shu masofada qanday kuchlanganlikli maydon hosil qiladi? k = 9·10⁹ N·m²/C², e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 27 V/m",
+   "B": "≈ 5,1·10¹¹ V/m",
+   "C": "≈ 8,2·10⁻⁸ V/m",
+   "D": "≈ 5,1·10⁸ V/m",
+   "kalit": "B",
+   "izoh": "E = ke/r² = 9·10⁹·1,6·10⁻¹⁹/(5,3·10⁻¹¹)² ≈ 5,1·10¹¹ V/m. 8,2·10⁻⁸ — bu Kulon kuchining (N) qiymati, 27 V/m — r kvadratga oshirilmagan.",
+   "manba_bet": "466",
+   "tekshiruv": "9e9*1.6e-19/(5.3e-11)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda x o‘qida ikki +2 nC zaryad x = 0 va x = 4 sm nuqtalarda turibdi. x = 6 sm nuqtadagi natijaviy kuchlanganlik qancha?",
+   "A": "5 kV/m",
+   "B": "45 kV/m",
+   "C": "50 kV/m",
+   "D": "40 kV/m",
+   "kalit": "C",
+   "izoh": "Yaqin zaryaddan (2 sm) 45 kV/m, uzog‘idan (6 sm) 5 kV/m; ikkalasi ham +x tomonga: E = 50 kV/m. 40 — kuchlanganliklar ayirilgan.",
+   "manba_bet": "460",
+   "tekshiruv": "9e9*2e-9*(1/0.02**2+1/0.06**2)/1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Ipga osilgan zaryadli sharcha gorizontal bir jinsli maydonda vertikaldan α burchakka og‘gan. Maydon kuchlanganligi 2 marta orttirilsa, nima o‘zgaradi?",
+   "A": "tg α 2 marta ortadi",
+   "B": "α burchak 2 marta ortadi",
+   "C": "Og‘ish burchagi o‘zgarmaydi",
+   "D": "tg α 4 marta ortadi",
+   "kalit": "A",
+   "izoh": "Muvozanatda tg α = qE/(mg) — E ga proporsional. Burchakning o‘zi esa 2 marta ortmaydi (tg chiziqli funksiya emas).",
+   "manba_bet": "469",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Kuchlanganligi 455 V/m bo‘lgan bir jinsli maydonda elektronga ta’sir etuvchi elektr kuch uning og‘irlik kuchidan necha marta katta? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg, g = 10 m/s².",
+   "A": "≈ 8·10⁹ marta",
+   "B": "≈ 1,25·10⁻¹³ marta",
+   "C": "≈ 8·10¹³ marta",
+   "D": "≈ 8·10¹² marta",
+   "kalit": "D",
+   "izoh": "eE/(mₑg) = 1,6·10⁻¹⁹·455/(9,1·10⁻³¹·10) = 8·10¹² — shuning uchun elektron harakatida og‘irlik kuchi hisobga olinmaydi. 8·10¹³ — g ga bo‘linmagan.",
+   "manba_bet": "469",
+   "tekshiruv": "1.6e-19*455/(9.1e-31*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tomoni 30 sm bo‘lgan teng tomonli uchburchakning ikki uchida +3 nC va −3 nC zaryadlar turibdi (vakuum). Uchinchi uchdagi kuchlanganlik qancha va qanday yo‘nalgan?",
+   "A": "600 V/m, shu tomonga parallel",
+   "B": "0",
+   "C": "≈ 520 V/m, shu tomonga tik",
+   "D": "300 V/m, zaryadlarni tutashtiruvchi tomonga parallel",
+   "kalit": "D",
+   "izoh": "E₁ = E₂ = 300 V/m, vektorlar orasidagi burchak 120°: E = E₁ = 300 V/m, musbatdan manfiy zaryad tomon yo‘nalishga parallel. ≈ 520 — bir xil zaryadlar uchun javob.",
+   "manba_bet": "460",
+   "tekshiruv": "9e9*3e-9/0.3**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tomoni 20 sm bo‘lgan kvadratning ikki qo‘shni uchida +2 nC va −2 nC zaryadlar turibdi (vakuum). Kvadrat markazidagi kuchlanganlik qancha?",
+   "A": "1,8 kV/m",
+   "B": "0,9 kV/m",
+   "C": "≈ 1,27 kV/m",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Markazgacha r² = a²/2 = 0,02 m²; E₁ = E₂ = 9·10⁹·2·10⁻⁹/0,02 = 900 V/m, ular orasida 90°: E = 900√2 ≈ 1 270 V/m. 1,8 kV/m — vektorlar bir yo‘nalishda deb olingan.",
+   "manba_bet": "460",
+   "tekshiruv": "9e9*2e-9/0.02*2**0.5/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ipga osilgan zaryadli sharcha gorizontal bir jinsli maydonda og‘gan holda muvozanatda turibdi. Ip kuyib uzilsa, sharcha qanday harakatlanadi (havo qarshiligi yo‘q)?",
+   "A": "Ipning davomi bo‘ylab to‘g‘ri chiziq bo‘yicha tekis tezlanuvchan",
+   "B": "Vertikal pastga erkin tushadi",
+   "C": "Gorizontal otilgan jism kabi parabola bo‘ylab",
+   "D": "Maydon yo‘nalishida gorizontal tekis harakat qiladi",
+   "kalit": "A",
+   "izoh": "Uzilgandan keyin mg va qE o‘zgarmaydi, ularning teng ta’sir etuvchisi taranglikka qarama-qarshi — ip yo‘nalishida. Boshlang‘ich tezlik nol, shuning uchun harakat to‘g‘ri chiziqli.",
+   "manba_bet": "469",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1 g, zaryadi 2 μC bo‘lgan sharcha kuchlanganligi 5 kV/m bo‘lgan gorizontal maydonda ipga osilib muvozanatda turibdi. Ip uzilgandan 0,5 s o‘tib sharcha qancha masofaga ko‘chadi? g = 10 m/s².",
+   "A": "≈ 3,5 m",
+   "B": "2,5 m",
+   "C": "1,25 m",
+   "D": "≈ 1,77 m",
+   "kalit": "D",
+   "izoh": "qE/m = 10 m/s² = g, demak a = √(10² + 10²) ≈ 14,1 m/s²; s = at²/2 ≈ 1,77 m. 1,25 m — faqat erkin tushish hisoblangan.",
+   "manba_bet": "469",
+   "tekshiruv": "(10**2+(2e-6*5e3/1e-3)**2)**0.5*0.5**2/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda +4 nC zaryad (0; 2 sm) nuqtada turibdi. x o‘qidagi (3 sm; 0) nuqtaga qanday q₂ zaryad qo‘yilsa, koordinata boshidagi natijaviy kuchlanganlik ikkala o‘qqa 45° burchak ostida, uchinchi chorak tomonga yo‘naladi?",
+   "A": "9 nC, musbat",
+   "B": "4 nC, musbat",
+   "C": "9 nC, manfiy",
+   "D": "6 nC, musbat",
+   "kalit": "A",
+   "izoh": "E₁ = 9·10⁹·4·10⁻⁹/0,02² = 90 kV/m (−y). Shuncha E₂ (−x) kerak: q₂ musbat, q₂ = 9·10⁴·0,03²/9·10⁹ = 9 nC. −9 nC bo‘lsa E₂ +x tomonga yo‘naladi.",
+   "manba_bet": "460",
+   "tekshiruv": "9e9*4e-9/0.02**2*0.03**2/9e9*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 10 g, zaryadi +10 μC bo‘lgan sharchali matematik mayatnik kuchlanganligi 5 kV/m bo‘lgan vertikal pastga yo‘nalgan maydonga kiritildi. Tebranish davri qanday o‘zgaradi? g = 10 m/s².",
+   "A": "1,5 marta (ortadi)",
+   "B": "≈ 1,22 marta (ortadi)",
+   "C": "≈ 0,82 marta (kamayadi)",
+   "D": "≈ 0,67 marta (kamayadi)",
+   "kalit": "C",
+   "izoh": "Elektr kuch pastga: g_sam = g + qE/m = 10 + 5 = 15 m/s²; T ∼ 1/√g_sam: T/T₀ = √(10/15) ≈ 0,82. 0,67 — ildiz chiqarilmagan.",
+   "manba_bet": "469",
+   "tekshiruv": "(10/(10+1e-5*5e3/1e-2))**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kerosinda (ε = 2) +6 nC va −6 nC zaryadlar bir-biridan 6 sm uzoqlikda turibdi. Ular o‘rtasiga qo‘yilgan elektronga qanday kuch ta’sir qiladi? e = 1,6·10⁻¹⁹ C.",
+   "A": "0, maydon yo‘q",
+   "B": "1,92·10⁻¹⁴ N, musbat zaryad tomonga",
+   "C": "9,6·10⁻¹⁵ N, manfiy zaryad tomonga",
+   "D": "9,6·10⁻¹⁵ N, musbat zaryad tomonga",
+   "kalit": "D",
+   "izoh": "E = 2kq/(εr²) = 2·9·10⁹·6·10⁻⁹/(2·9·10⁻⁴) = 60 kV/m, −6 nC tomonga; elektronga kuch teskari: F = eE = 9,6·10⁻¹⁵ N. 1,92·10⁻¹⁴ — ε hisobga olinmagan.",
+   "manba_bet": "466",
+   "tekshiruv": "1.6e-19*2*9e9*6e-9/(2*0.03**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda +5 nC va −5 nC zaryadlar oralig‘i 6 sm. Ularni tutashtiruvchi kesma o‘rtasidan unga tik ravishda 4 sm uzoqlikdagi nuqtada kuchlanganlik qancha?",
+   "A": "21,6 kV/m",
+   "B": "28,8 kV/m",
+   "C": "0",
+   "D": "36 kV/m",
+   "kalit": "A",
+   "izoh": "Har bir zaryadgacha 5 sm: E₁ = 18 kV/m. Tik tashkil etuvchilar yo‘qoladi, kesmaga parallellari qo‘shiladi: E = 2·18·(3/5) = 21,6 kV/m. 28,8 — kosinus o‘rniga sinus olingan.",
+   "manba_bet": "460",
+   "tekshiruv": "2*9e9*5e-9/0.05**2*0.6/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda ikki +4 nC zaryad oralig‘i 8 sm. Ularni tutashtiruvchi kesma o‘rtasidan unga tik ravishda 3 sm uzoqlikdagi nuqtada kuchlanganlik qancha?",
+   "A": "0",
+   "B": "≈ 17,3 kV/m",
+   "C": "28,8 kV/m",
+   "D": "≈ 23 kV/m",
+   "kalit": "B",
+   "izoh": "Zaryadgacha 5 sm, E₁ = 14,4 kV/m. Kesmaga parallel tashkil etuvchilar yo‘qoladi, tiklari qo‘shiladi: E = 2·14,4·(3/5) ≈ 17,3 kV/m. 0 — o‘rtadagi nuqta bilan adashtirish.",
+   "manba_bet": "460",
+   "tekshiruv": "2*9e9*4e-9/0.05**2*0.6/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron 2·10⁶ m/s tezlik bilan kuchlanganligi 91 V/m bo‘lgan bir jinsli maydonga kuch chiziqlari yo‘nalishida uchib kirdi. Qancha vaqtdan keyin u maydonga kirgan nuqtasiga qaytib keladi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.",
+   "A": "25 μs",
+   "B": "0,25 μs",
+   "C": "2,5 μs",
+   "D": "0,125 μs",
+   "kalit": "B",
+   "izoh": "a = eE/mₑ = 1,6·10¹³ m/s², kuch harakatga qarshi. To‘xtash vaqti v₀/a = 0,125 μs, qaytish uchun yana shuncha: t = 2v₀/a = 0,25 μs.",
+   "manba_bet": "469",
+   "tekshiruv": "2*2e6/(1.6e-19*91/9.1e-31)*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zaryadi 2 nC bo‘lgan zarraning kuchlanganligi 10 kV/m bo‘lgan bir jinsli maydondagi tezligi vaqtga bog‘liqligi tasvirlangan. Zarraning massasi qancha? Og‘irlik kuchini hisobga olmang.",
+   "A": "5·10⁻⁶ kg",
+   "B": "2·10⁸ kg",
+   "C": "5·10⁻⁹ kg",
+   "D": "5·10⁻¹² kg",
+   "kalit": "C",
+   "izoh": "a = Δv/Δt = 20/0,005 = 4 000 m/s²; m = qE/a = 2·10⁻⁹·10⁴/4 000 = 5·10⁻⁹ kg. 5·10⁻⁶ — ms sekundga o‘tkazilmagan.",
+   "manba_bet": "469",
+   "tekshiruv": "2e-9*1e4/(20/0.005)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 25,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        20
+       ]
+      ],
+      "nom": "v(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda +2 nC zaryad (3 sm; 0), −2 nC zaryad (−3 sm; 0), +2 nC zaryad (0; 3 sm) nuqtalarda turibdi. Koordinata boshidagi natijaviy kuchlanganlik qancha?",
+   "A": "20 kV/m",
+   "B": "60 kV/m",
+   "C": "≈ 44,7 kV/m",
+   "D": "40 kV/m",
+   "kalit": "C",
+   "izoh": "Har biri 20 kV/m. x o‘qidagi ikki zaryad kuchlanganligi bir tomonga (−x): 40 kV/m; uchinchisi −y: 20 kV/m. E = √(40² + 20²) ≈ 44,7 kV/m. 20 — x dagilar yo‘qoladi deb olingan.",
+   "manba_bet": "460",
+   "tekshiruv": "((2*9e9*2e-9/0.03**2)**2+(9e9*2e-9/0.03**2)**2)**0.5/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Elektrostatik maydon kuch chiziqlari haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Zich joyda kuchlanganlik katta bo‘ladi",
+   "B": "Kuch chiziqlari yopiq egri chiziqlar bo‘ladi",
+   "C": "Urinma shu nuqtadagi E yo‘nalishini ko‘rsatadi",
+   "D": "Har bir nuqtadan faqat bitta kuch chizig‘i o‘tadi",
+   "kalit": "B",
+   "izoh": "Elektrostatik maydon kuch chiziqlari zaryadlarda boshlanib-tugaydi, yopiq emas. Qolgan uch fikr qo‘llanmadagi xossalarga mos.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Tinch holatdan qo‘yib yuborilgan musbat zaryadli zarra (og‘irlik kuchisiz) qachon aniq kuch chizig‘i bo‘ylab harakatlanadi?",
+   "A": "Hech qachon, kuch chizig‘iga tik harakatlanadi",
+   "B": "Kuch chiziqlari to‘g‘ri chiziq bo‘lganda",
+   "C": "Faqat kuch chiziqlari egri bo‘lganda",
+   "D": "Har doim, chunki kuch urinma bo‘ylab yo‘nalgan",
+   "kalit": "B",
+   "izoh": "Tezlanish urinma bo‘ylab, ammo egri chiziqda tezlik inersiya bilan urinmadan chetlashadi. To‘g‘ri kuch chiziqlarida (masalan, bir jinsli maydonda) zarra chiziq bo‘ylab harakatlanadi.",
+   "manba_bet": "459",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Moy tomchisida 4 ta ortiqcha elektron bor va u vertikal elektr maydonda muallaq turibdi. Tomchi bitta elektronini yo‘qotsa, qanday tezlanish oladi? g = 10 m/s².",
+   "A": "2,5 m/s², pastga",
+   "B": "0",
+   "C": "2,5 m/s², yuqoriga",
+   "D": "7,5 m/s², pastga",
+   "kalit": "A",
+   "izoh": "Avval 4eE = mg. Endi elektr kuch 3eE = 0,75mg: a = g − 0,75g = 2,5 m/s², pastga. 7,5 — elektr kuchi bo‘yicha tezlanish olingan.",
+   "manba_bet": "469",
+   "tekshiruv": "10*(1-3/4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ipga osilgan zaryadli sharcha gorizontal bir jinsli maydonda vertikaldan 30° ga og‘gan. Sharcha 60° ga og‘ishi uchun maydon kuchlanganligini necha marta oshirish kerak?",
+   "A": "√3 ≈ 1,73 marta",
+   "B": "4 marta",
+   "C": "2 marta",
+   "D": "3 marta",
+   "kalit": "D",
+   "izoh": "tg α = qE/(mg): E₂/E₁ = tg 60°/tg 30° = √3/(1/√3) = 3. 2 marta — burchak kuchlanganlikka proporsional deb olingan.",
+   "manba_bet": "469",
+   "tekshiruv": "tan(pi/3)/tan(pi/6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nuqtaviy zaryad moyga (ε = 2,5) botirilgan. Moyda zaryaddan 10 sm uzoqlikdagi kuchlanganlik vakuumda zaryaddan qanday masofadagi kuchlanganlikka teng bo‘ladi?",
+   "A": "≈ 6,3 sm",
+   "B": "25 sm",
+   "C": "4 sm",
+   "D": "≈ 15,8 sm",
+   "kalit": "A",
+   "izoh": "kq/(εr₁²) = kq/r₂² dan r₂ = r₁/√ε = 10/1,58 ≈ 6,3 sm. 4 sm — ildiz chiqarilmagan, 15,8 sm — ko‘paytirilgan.",
+   "manba_bet": "466",
+   "tekshiruv": "10/2.5**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ionga ta’sir etuvchi kuchning maydon kuchlanganligiga bog‘liqligi tasvirlangan. Ion zaryadi necha elementar zaryadga teng? e = 1,6·10⁻¹⁹ C.",
+   "A": "6e",
+   "B": "2e",
+   "C": "5e",
+   "D": "3e",
+   "kalit": "D",
+   "izoh": "q = F/E = 4,8·10⁻¹⁶/10³ = 4,8·10⁻¹⁹ C = 3e. 5e — grafikdagi 24 ni 4,8 ga bo‘lish xatosi.",
+   "manba_bet": "459",
+   "tekshiruv": "4.8e-16/1e3/1.6e-19",
+   "rasm": {
+    "tur": "grafik",
+    "x": "E, kV/m",
+    "y": "F, 10⁻¹⁶ N",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 25,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        4.8
+       ],
+       [
+        5,
+        24
+       ]
+      ],
+      "nom": "F(E)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massalari teng ikki tomchidan birining zaryadi q, ikkinchisiniki 3q. Vertikal yuqoriga yo‘nalgan maydonda birinchi tomchi muallaq turibdi. Ikkinchi tomchi qanday tezlanish oladi? g = 10 m/s².",
+   "A": "20 m/s², pastga",
+   "B": "10 m/s², yuqoriga",
+   "C": "20 m/s², yuqoriga",
+   "D": "30 m/s², yuqoriga",
+   "kalit": "C",
+   "izoh": "qE = mg, demak 3qE = 3mg; teng ta’sir etuvchi 3mg − mg = 2mg yuqoriga: a = 2g = 20 m/s². 30 — og‘irlik kuchi unutilgan.",
+   "manba_bet": "469",
+   "tekshiruv": "2*10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi holatda shakl markazidagi natijaviy kuchlanganlik nolga teng?",
+   "A": "Kvadratning ikki qo‘shni uchida +q, qolgan ikkisida −q",
+   "B": "Teng tomonli uchburchak uchlarida uchta +q",
+   "C": "Kvadratning uchta uchida +q, to‘rtinchisi bo‘sh",
+   "D": "Teng tomonli uchburchak uchlarida +q, +q va −q",
+   "kalit": "B",
+   "izoh": "Uchburchak markazida uchta teng vektor 120° dan yo‘nalib yo‘qoladi. Kvadratda qarama-qarshi uchlardagi zaryadlar bir xil bo‘lmasa, maydon qoladi; uchta zaryadda bitta diagonal kompensatsiyalanmaydi.",
+   "manba_bet": "460",
+   "tekshiruv": null
+  }
+ ]
+}

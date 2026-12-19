@@ -1,0 +1,34 @@
+{
+ "mavzu": "trd_11_012",
+ "tekshirildi": 100,
+ "tuzatishlar": [
+  {
+   "id": "12-05-092",
+   "asl_id": "trd_11_012#089",
+   "turi": "fakt",
+   "muammo": "Kalit «ikkalasi ham oliy ta’limni moliyalashtirishning qo‘shimcha manbalarini yaratish bilan bog‘liq» darslikka tayanmaydi: 76-betda kontrakt to‘lovi faqat «1996-yildan ta’lim olishda joriy etildi» deyilgan, «qo‘shimcha moliya manbai» iborasi faqat 2017-yilgi farmonga (78-bet) tegishli — bu muallif talqini. Bundan tashqari distraktorlar kuchsiz (test qabuli, doktorantura, anaxronizm) — javob tahlilsiz topiladi.",
+   "tuzatish": "Savol darslikdagi aniq sabab-oqibat bog‘lanishlariga (filiallar — izchil islohotlar natijasi; tajriba almashish — yoshlar ta’limidagi ahamiyat) qurilgan yangi 5-daraja sabab_oqibat savoliga almashtirildi; kontrakt mavzusi anaxronistik sabab sifatida, ikki pog‘onali doktorantura noto‘g‘ri sabab sifatida adashtiruvchi fikrlarda qoldi. be_idlar E12-21, E12-24, E12-12, E12-27, E12-38, E12-39; izoh va audit sababi yangilandi."
+  },
+  {
+   "id": "12-04-076",
+   "asl_id": "trd_11_012#075",
+   "turi": "bir_nechta_javob",
+   "muammo": "«Iqtisodiyotga oid yo‘nalish» deyilgani uchun Singapur instituti (menejment) ham iqtisodiyotga oid deb hisoblanishi va «Buyuk Britaniya va Singapur» varianti ham asosli ko‘rinishi mumkin.",
+   "tuzatish": "Mezon aniqlashtirildi: «yo‘nalishi nomida «iqtisodiyot» so‘zi bor filiallar»; izohlar moslashtirildi, kalit o‘zgarmadi."
+  },
+  {
+   "id": "12-03-050",
+   "asl_id": "trd_11_012#050",
+   "turi": "til",
+   "muammo": "To‘g‘ri variant grammatik jihatdan chala: «Test shaffof, haqqoniy o‘tishi va abituriyent, ota-onalarga yengillik».",
+   "tuzatish": "«Test shaffof va haqqoniy o‘tishi, abituriyentlarga yengillik yaratish» deb tahrirlandi (uzunligi boshqa variantlarga yaqin)."
+  }
+ ],
+ "xulosa": {
+  "fakt": "100 savol darslik 74–80-betlari (80-bet kitob matni bilan) bo‘yicha yechib chiqildi: sana, raqam (8, 5, 6, 19/46, 15, 19/37/6/13/7, 360), filiallar yili va yo‘nalishi, tibbiyot muddatlari to‘g‘ri. Bitta asossiz talqin (#089, kontrakt = qo‘shimcha moliya manbai) bartaraf etildi. Tibbiyot muddatlari darslikda aniq sanasiz, 2017-yilgi islohotlar qismida berilgan — #026 shu kontekstga tayanadi.",
+  "metodik": "Darajalar 5×20; ms_turi taqsimoti 5/5/4/3/3 saqlandi; 5-darajada eslash savoli qolmadi. 3-darajadagi bir nechta sabab-oqibat savollari (#048, #050, #051, #056, #060, #093) aslida tushunish darajasida — darslikda bevosita aytilgan sababni tanlash; kritik emas, saqlandi.",
+  "qamrov": "44 ta testga yaroqli elementning barchasi qamralgan (100%, tekshir_mavzu); #089 yangi savoli E12-24 (xalqaro hamkorlik) va E12-21 ni qo‘shimcha mustahkamladi.",
+  "javob": "Barcha kalitlar to‘g‘ri; bitta ikki ma’noli mezon (#075 «iqtisodiyotga oid») aniqlashtirildi. Filiallar yili/yo‘nalishi va ijodiy imtihon faktlari bir necha darajada takrorlanadi, lekin har safar boshqa ko‘nikma bilan.",
+  "texnik": "Tahrirlar ish_mat/12/nazorat_tuzat.py orqali kiritildi; yakunla.py + tekshir_mavzu.py — OK (3 ogohlantirish: 12-03-050, 051, 059 — 3-darajada bitta element; mazmunan maqbul, saqlandi)."
+ }
+}

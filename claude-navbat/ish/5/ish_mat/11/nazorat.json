@@ -1,0 +1,41 @@
+{
+ "mavzu": "trd_11_011",
+ "tekshirildi": 100,
+ "tuzatishlar": [
+  {
+   "id": "11-01-003",
+   "asl_id": "trd_11_011#004",
+   "turi": "til",
+   "muammo": "Savolda «1 oktabr» — tartib son chiziqchasiz yozilgan.",
+   "tuzatish": "«1-oktabr» deb tuzatildi (mazmun o‘zgarmadi, holat «saqlandi»)."
+  },
+  {
+   "id": "11-02-023",
+   "asl_id": "trd_11_011#028",
+   "turi": "distraktor",
+   "muammo": "To‘g‘ri javob («1997-yilgi yangi tahrirdagi «Ta’lim to‘g‘risida»gi qonun va Kadrlar tayyorlash milliy dasturida») boshqa variantlardan ikki baravar uzun — ishora beradi.",
+   "tuzatish": "To‘g‘ri variant qisqartirildi, qisqa distraktor kengaytirildi, savol matni aniqlashtirildi; audit_holati va audit.json dagi yakuniy_holat «tahrirlandi»."
+  },
+  {
+   "id": "11-02-024",
+   "asl_id": "trd_11_011#032",
+   "turi": "til",
+   "muammo": "«Asosiy vazifasi nima edi?» savoliga variantlar «…shakllantirishga» shaklida — grammatik nomuvofiqlik.",
+   "tuzatish": "Savol «… asosan nimaga qaratilgan edi?» shakliga keltirildi (darslikdagi «qaratilgan» iborasiga mos)."
+  },
+  {
+   "id": "11-02-030",
+   "asl_id": "trd_11_011#045",
+   "turi": "izoh",
+   "muammo": "distraktor_izoh dagi «o‘qituvchilar referendumi» variantdagi «pedagoglar va maktab direktorlari so‘rovnomasi» bilan mos emas.",
+   "tuzatish": "distraktor_izoh variant matniga moslashtirildi."
+  }
+ ],
+ "xulosa": {
+  "fakt": "100 savol darslik (71–75-betlar) bilan solishtirildi: sana, raqam (10/22/50 ming, 65 mlrd, 300, 1400, 200, 466/288 ming, 4916, 45/30/70 foiz) va hujjat nomlari to‘g‘ri; darslikka zid fakt yoki noto‘g‘ri kalit topilmadi.",
+  "metodik": "Darajalar 5×20, ms_turi taqsimoti me’yorda (manba 5, kop_faktli 5, sabab_oqibat 4, xronologik 3, ziddiyat 3). 11-03-057 (umumiy o‘rta ta’lim vazifalari, inkor shakli) 3-daraja uchun yengilroq, ammo «dastlabki kasbiy yo‘nalish» nozik farqi tufayli qoldirildi. 11-05-093 (lotin alifbosi va 1996-yil dekabr qarori tartibi) o‘quv yili kuzda boshlanishini bilishni talab qiladi — izohda asoslangan.",
+  "qamrov": "51 ta testga yaroqli elementning barchasi qamralgan (100%); be_idlar savol mazmuniga mos.",
+  "javob": "Har savol yechib ko‘rildi: bitta to‘g‘ri javob, izohlar kalitni asoslaydi, variant harflari izohda tilga olinmagan; bitta uzunlik ishorasi tuzatildi. 11-05-098 (bosqichlar chegarasida 4-sinf takrorlanishi) darslik matnidagi ichki nomuvofiqlikka tayanadi — ziddiyat turi uchun maqbul.",
+  "texnik": "Imlo belgilari (‘ ’) to‘g‘ri, kirill harfi yo‘q; yakunla.py va tekshir_mavzu.py qayta ishga tushirildi."
+ }
+}

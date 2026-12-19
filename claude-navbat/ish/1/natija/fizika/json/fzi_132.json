@@ -1,0 +1,1675 @@
+{
+ "mavzu_id": 810,
+ "mavzu_kodi": "fzi_132",
+ "mavzu": "Qutblanish",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 18.4 (718–723: yorug‘lik vektori E ⊥ B ⊥ v, tabiiy, qisman va yassi qutblangan yorug‘lik, tebranish va qutblanish tekisligi, ko‘ndalanglik isboti, qutblagich va analizator, IP = I0/2, Malyus qonuni I = IP cos²α, E∥ = E0 cos α, ΔIA = IP sin²α, qaytish va sinishda qutblanish, Bryuster qonuni tg iB = n21, iB + i2 = 90°, optik faol moddalar, qo‘llanilishi, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Maksvell nazariyasiga ko‘ra yorug‘lik to‘lqinida E va B vektorlar qanday tebranadi?",
+   "A": "O‘zaro perpendikulyar, lekin tarqalish yo‘nalishi bo‘ylab",
+   "B": "O‘zaro perpendikulyar va tarqalish yo‘nalishiga perpendikulyar tekislikda",
+   "C": "O‘zaro parallel va tarqalish yo‘nalishiga perpendikulyar",
+   "D": "O‘zaro parallel va tarqalish yo‘nalishi bo‘ylab",
+   "kalit": "B",
+   "izoh": "Yorug‘lik — ko‘ndalang elektromagnit to‘lqin: E ⊥ B, ikkalasi ham tarqalish tezligi v ga perpendikulyar.",
+   "manba_bet": "718",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qutblanishni o‘rganishda qaysi vektor «yorug‘lik vektori» deb olinadi?",
+   "A": "To‘lqin uzunligi vektori",
+   "B": "Magnit maydon induksiyasi B",
+   "C": "Tarqalish tezligi v",
+   "D": "Elektr maydon kuchlanganligi E",
+   "kalit": "D",
+   "izoh": "Moddaga ta’sir asosan elektr maydon orqali bo‘ladi, elektr ta’sir magnit ta’sirdan ancha katta — shuning uchun E qaraladi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday yorug‘lik tabiiy (qutblanmagan) yorug‘lik deyiladi?",
+   "A": "Faqat bitta to‘lqin uzunligiga ega yorug‘lik",
+   "B": "E vektori barcha yo‘nalishlar bo‘yicha teng taqsimlangan yorug‘lik",
+   "C": "E vektori faqat bitta yo‘nalishda tebranadigan yorug‘lik",
+   "D": "E vektori bir yo‘nalishda boshqalaridan ko‘proq tebranadigan yorug‘lik",
+   "kalit": "B",
+   "izoh": "Tabiiy yorug‘likda hech bir yo‘nalish ustun emas. Bitta yo‘nalish — yassi qutblangan, bir yo‘nalish ustun — qisman qutblangan yorug‘lik.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yassi (chiziqli) qutblangan yorug‘likda E vektori qanday tebranadi?",
+   "A": "Tarqalish yo‘nalishi bo‘ylab",
+   "B": "Barcha yo‘nalishlarda teng",
+   "C": "Ikki o‘zaro perpendikulyar yo‘nalishda navbat bilan",
+   "D": "Faqat bitta yo‘nalishda (bitta tekislikda)",
+   "kalit": "D",
+   "izoh": "E faqat bitta tekislikda tebransa — yassi (chiziqli) qutblangan yorug‘lik. Tarqalish yo‘nalishi bo‘ylab tebranish — bo‘ylama to‘lqin belgisi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qisman qutblangan yorug‘likni qanday ta’riflash mumkin?",
+   "A": "Yarmi so‘ngan yassi qutblangan yorug‘lik",
+   "B": "Kogerent nurlar aralashmasi",
+   "C": "Tabiiy va yassi qutblangan yorug‘lik aralashmasi",
+   "D": "Ikki xil rangdagi yorug‘lik aralashmasi",
+   "kalit": "C",
+   "izoh": "Qisman qutblangan yorug‘likda bir yo‘nalishdagi tebranishlar ko‘proq — bu tabiiy va yassi qutblangan yorug‘lik aralashmasi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tabiiy yorug‘likdan qutblangan yorug‘lik oladigan qurilma qanday ataladi?",
+   "A": "Qutblagich (polyarizator)",
+   "B": "Difraksion panjara",
+   "C": "Spektrograf",
+   "D": "Interferometr",
+   "kalit": "A",
+   "izoh": "Qutblagich yorug‘lik tebranishlarining faqat optik o‘qi bo‘ylabgisini o‘tkazadi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nurning qutblangan-qutblanmaganini va tebranish tekisligi vaziyatini aniqlash uchun ishlatiladigan polyarizator qanday ataladi?",
+   "A": "Kollimator",
+   "B": "Analizator",
+   "C": "Rezonator",
+   "D": "Kompensator",
+   "kalit": "B",
+   "izoh": "Shu maqsadda ishlatiladigan polyarizator analizator deyiladi; tuzilishi qutblagichdan farq qilmaydi.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi kristall yorug‘lik uchun «tirqishli to‘siq» — polyarizator vazifasini bajaradi?",
+   "A": "Turmalin",
+   "B": "Osh tuzi",
+   "C": "Olmos",
+   "D": "Muz",
+   "kalit": "A",
+   "izoh": "Turmalin kristali, yupqa sellyuloid plyonka, island shpatidan tayyorlangan prizmalar polyarizator vazifasini bajaradi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Malyus qonuni qaysi formula bilan ifodalanadi?",
+   "A": "I = IP cos α",
+   "B": "I = IP tg²α",
+   "C": "I = IP cos²α",
+   "D": "I = IP sin²α",
+   "kalit": "C",
+   "izoh": "Analizatordan o‘tgan intensivlik o‘qlar orasidagi burchak kosinusining kvadratiga proporsional. IP sin²α — analizatorda yutilgan qism.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Analizatordan o‘tgan yorug‘lik intensivligining burchakka bog‘liqlik qonunini qaysi olim aniqlagan?",
+   "A": "Fransuz fizigi E. Malyus",
+   "B": "Gollandiyalik olim X. Gyuygens",
+   "C": "Shotlandiyalik fizik D. Bryuster",
+   "D": "Ingliz fizigi T. Yung",
+   "kalit": "A",
+   "izoh": "I = IP cos²α — Malyus qonuni. Bryuster qaytgan nurning to‘la qutblanish shartini topgan.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bryuster qonuni qaysi formula bilan ifodalanadi?",
+   "A": "tg iB = n21",
+   "B": "tg iB = 1/n21",
+   "C": "cos iB = n21",
+   "D": "sin iB = n21",
+   "kalit": "A",
+   "izoh": "Bryuster burchagida qaytgan va singan nurlar perpendikulyar, sinish qonunidan tg iB = n21. «sin» bilan almashtirish — tipik xato.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bryuster burchagi ostida tushgan nurning qaytgan va singan nurlari orasidagi burchak qancha?",
+   "A": "180°",
+   "B": "60°",
+   "C": "90°",
+   "D": "45°",
+   "kalit": "C",
+   "izoh": "Bryuster burchagida iB + i2 = 90°, ya’ni qaytgan va singan nurlar o‘zaro perpendikulyar.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qutblanish qaysi to‘lqinlarga xos?",
+   "A": "Faqat bo‘ylama to‘lqinlarga",
+   "B": "Ham ko‘ndalang, ham bo‘ylama to‘lqinlarga",
+   "C": "Faqat tovush to‘lqinlariga",
+   "D": "Faqat ko‘ndalang to‘lqinlarga",
+   "kalit": "D",
+   "izoh": "Bo‘ylama to‘lqin tirqishdan har doim o‘tadi — qutblanmaydi. Qutblanish ko‘ndalang to‘lqin belgisi.",
+   "manba_bet": "718",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi moddalar optik faol moddalar deyiladi?",
+   "A": "Yorug‘likni spektrga ajratadigan moddalar",
+   "B": "Yorug‘lik ta’sirida elektron chiqaradigan moddalar",
+   "C": "Yorug‘likni to‘la qaytaradigan moddalar",
+   "D": "Qutblangan yorug‘lik o‘tganda qutblanish tekisligini buradigan moddalar",
+   "kalit": "D",
+   "izoh": "Kvars, shakarning suvdagi eritmasi qutblanish tekisligini buradi — optik faol moddalar.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi modda optik faol moddaga misol bo‘ladi?",
+   "A": "Shakarning suvdagi eritmasi",
+   "B": "Havo",
+   "C": "Distillangan suv",
+   "D": "Oddiy deraza oynasi",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada optik faol moddalarga kvars va shakarning suvdagi eritmasi misol qilib keltirilgan.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tebranish tekisligi deb qaysi tekislikka aytiladi?",
+   "A": "Nur tarqalish yo‘nalishiga perpendikulyar tekislikka",
+   "B": "E vektori va nur tarqalish yo‘nalishi yotgan tekislikka",
+   "C": "B vektori va E vektori yotgan tekislikka",
+   "D": "Tushish va qaytish nurlari yotgan tekislikka",
+   "kalit": "B",
+   "izoh": "E vektori va nur tarqalish yo‘nalishi yotgan tekislik — tebranish tekisligi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Atom bitta nurlanishda taxminan qancha vaqt davomida to‘lqin tizmasini chiqaradi?",
+   "A": "1 s",
+   "B": "10⁻³ s",
+   "C": "10⁻⁸ s",
+   "D": "10⁻¹⁵ s",
+   "kalit": "C",
+   "izoh": "Atom bitta nurlanishda taxminan 10⁻⁸ s davomida uzunligi 3 m chamasidagi to‘lqin tizmasini chiqaradi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Nur sxematik chizilganda uning bo‘ylab qo‘yilgan nuqtalar yorug‘lik vektorining qanday tebranishini bildiradi?",
+   "A": "Chizma tekisligida yotgan tebranishni",
+   "B": "Nur bo‘ylab tebranishni",
+   "C": "Chizma tekisligiga perpendikulyar tebranishni",
+   "D": "Tebranish yo‘qligini",
+   "kalit": "C",
+   "izoh": "Tebranish chizma tekisligida bo‘lsa — strelka yoki chiziqchalar, chizmaga perpendikulyar bo‘lsa — nuqtalar bilan ko‘rsatiladi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "LCD ekranlarda tasvir qanday hosil qilinadi?",
+   "A": "Ikki yassi ko‘zgu orasida",
+   "B": "Ikki difraksion panjara orasida",
+   "C": "Ikki yig‘uvchi linza orasida",
+   "D": "Ikki polyarizator orasida",
+   "kalit": "D",
+   "izoh": "LCD ekranlarda tasvir ikki polyarizator orasida hosil qilinadi.",
+   "manba_bet": "723",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Polyaroid ko‘zoynak nima uchun ishlatiladi?",
+   "A": "Ultrabinafsha nurlarni ko‘rinadigan nurga aylantirish uchun",
+   "B": "Suv, yo‘l, oyna sirtidan qaytgan qutblangan yaltirashni so‘ndirish uchun",
+   "C": "Uzoqdagi narsalarni kattalashtirib ko‘rish uchun",
+   "D": "Yorug‘likni spektrga ajratish uchun",
+   "kalit": "B",
+   "izoh": "Sirtdan qaytgan nur qutblangan; polyaroid ko‘zoynak bunday yaltirashni so‘ndiradi.",
+   "manba_bet": "723",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Intensivligi 60 W/m² bo‘lgan tabiiy yorug‘lik polyarizatordan o‘tdi. O‘tgan yorug‘lik intensivligi qancha?",
+   "A": "45 W/m²",
+   "B": "60 W/m²",
+   "C": "15 W/m²",
+   "D": "30 W/m²",
+   "kalit": "D",
+   "izoh": "Tabiiy yorug‘lik polyarizatordan o‘tganda intensivligi 2 marta kamayadi: IP = I0/2 = 30 W/m².",
+   "manba_bet": "720",
+   "tekshiruv": "60/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Analizatorga intensivligi 40 W/m² bo‘lgan yassi qutblangan yorug‘lik tushmoqda, o‘qlar orasidagi burchak 60°. Analizatordan o‘tgan intensivlik qancha?",
+   "A": "20 W/m²",
+   "B": "10 W/m²",
+   "C": "30 W/m²",
+   "D": "5 W/m²",
+   "kalit": "B",
+   "izoh": "I = IP cos²α = 40 · 0,25 = 10 W/m². 20 W/m² — kosinusni kvadratga oshirmaslik, 5 W/m² — keraksiz 1/2 ko‘paytuvchi.",
+   "manba_bet": "720",
+   "tekshiruv": "40*cos(radians(60))**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Polyarizator va analizator optik o‘qlari o‘zaro perpendikulyar. Analizatordan qancha yorug‘lik o‘tadi?",
+   "A": "Tushgan tabiiy yorug‘likning to‘rtdan biri",
+   "B": "Polyarizatordan o‘tganning hammasi",
+   "C": "Polyarizatordan o‘tganning yarmi",
+   "D": "Umuman o‘tmaydi",
+   "kalit": "D",
+   "izoh": "α = 90° da cos²α = 0 — I = 0, yorug‘lik umuman o‘tmaydi.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Tabiiy yorug‘lik yo‘liga qo‘yilgan polyarizator nur atrofida aylantirilmoqda. O‘tgan yorug‘lik intensivligi qanday o‘zgaradi?",
+   "A": "Uzluksiz ortib boradi",
+   "B": "Har chorak aylanishda nolga tushadi",
+   "C": "Bir aylanishda ikki marta maksimum bo‘ladi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Tabiiy yorug‘likda hech bir yo‘nalish ustun emas — polyarizator qanday burilmasin, I0/2 o‘tadi.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi √3 ≈ 1,73 bo‘lgan moddadan qaytgan nur to‘la qutblanishi uchun nur qanday burchak ostida tushishi kerak?",
+   "A": "35°",
+   "B": "60°",
+   "C": "45°",
+   "D": "30°",
+   "kalit": "B",
+   "izoh": "tg iB = n = √3, iB = 60°. 35° — sin iB = 1/n deb olish xatosi.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(sqrt(3)))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bryuster burchagi 55° ga teng. Shu holda sinish burchagi qancha?",
+   "A": "55°",
+   "B": "45°",
+   "C": "35°",
+   "D": "125°",
+   "kalit": "C",
+   "izoh": "Bryuster burchagida iB + i2 = 90°: i2 = 90° − 55° = 35°.",
+   "manba_bet": "721",
+   "tekshiruv": "90-55"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Tabiiy yorug‘lik ikki dielektrik chegarasidan qaytdi. Qaytgan nurda qaysi tebranishlar ustun bo‘ladi?",
+   "A": "Tushish tekisligiga perpendikulyar tebranishlar",
+   "B": "Tushish tekisligiga parallel tebranishlar",
+   "C": "Nur bo‘ylab tebranishlar",
+   "D": "Hech qaysi yo‘nalish ustun bo‘lmaydi",
+   "kalit": "A",
+   "izoh": "Qaytgan nurda tushish tekisligiga perpendikulyar (nuqtalar), singan nurda parallel (strelkalar) tebranishlar ustun.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Tabiiy yorug‘lik suv sirtida sinib, suvga o‘tdi. Singan nurda qaysi tebranishlar ustun?",
+   "A": "Singan nur to‘la qutblangan, tebranishlar yo‘q",
+   "B": "Tushish tekisligiga parallel tebranishlar",
+   "C": "Faqat nur bo‘ylab tebranishlar",
+   "D": "Tushish tekisligiga perpendikulyar tebranishlar",
+   "kalit": "B",
+   "izoh": "Energiya ikki nur orasida taqsimlanadi: qaytgan nurda ko‘p bo‘lgan perpendikulyar tebranishlar singan nurda kam, parallel tebranishlar ustun.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Tabiiy yorug‘lik dielektrik sirtiga Bryuster burchagi ostida tushdi. Qaysi nur to‘la (yassi) qutblanadi?",
+   "A": "Ikkalasi ham qisman qutblanadi",
+   "B": "Faqat qaytgan nur",
+   "C": "Faqat singan nur",
+   "D": "Ikkalasi ham to‘la qutblanadi",
+   "kalit": "B",
+   "izoh": "Bryuster burchagida qaytgan nur to‘la qutblanadi, singan nur esa maksimal, lekin to‘la emas, qutblanadi.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Chilvir bo‘ylab tarqalayotgan to‘lqin yo‘liga tirqishli to‘siq qo‘yildi. To‘siq 90° ga burilganda to‘lqin to‘siqdan o‘tmay qoldi. Bundan qanday xulosa chiqadi?",
+   "A": "To‘lqin amplitudasi juda kichik",
+   "B": "To‘lqin ko‘ndalang",
+   "C": "To‘lqin bo‘ylama",
+   "D": "To‘lqin uzunligi tirqishdan katta",
+   "kalit": "B",
+   "izoh": "Tirqishdan faqat unga parallel tebranishlar o‘tadi; burilganda so‘nish — ko‘ndalang to‘lqin belgisi. Bo‘ylama to‘lqin tirqishdan har doim o‘tardi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Tovush to‘lqini tirqishli to‘siqdan to‘siq qanday burilmasin o‘tadi, yorug‘lik esa turmalin juftidan ba’zi vaziyatda o‘tmaydi. Bu farqning sababi nima?",
+   "A": "Tovush tezligi yorug‘lik tezligidan katta",
+   "B": "Tovush ko‘ndalang, yorug‘lik bo‘ylama to‘lqin",
+   "C": "Tovush bo‘ylama, yorug‘lik ko‘ndalang to‘lqin",
+   "D": "Tovushning to‘lqin uzunligi yorug‘liknikidan kichik",
+   "kalit": "C",
+   "izoh": "Bo‘ylama to‘lqinda tebranish nur bo‘ylab — tirqish yo‘nalishi ahamiyatsiz. Ko‘ndalang to‘lqin tirqish 90° burilganda so‘nadi.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Analizatorga intensivligi 18 W/m² bo‘lgan yassi qutblangan yorug‘lik tushmoqda, o‘qlar orasidagi burchak 45°. O‘tgan intensivlik qancha?",
+   "A": "9 W/m²",
+   "B": "4,5 W/m²",
+   "C": "18 W/m²",
+   "D": "12,7 W/m²",
+   "kalit": "A",
+   "izoh": "cos²45° = 0,5: I = 18 · 0,5 = 9 W/m². 12,7 W/m² — cos α ni kvadratga oshirmaslik.",
+   "manba_bet": "720",
+   "tekshiruv": "18*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Analizatorga 20 W/m² li yassi qutblangan yorug‘lik tushmoqda, o‘qlar orasidagi burchak 30°. Analizatorda qancha intensivlik yutiladi?",
+   "A": "2,5 W/m²",
+   "B": "15 W/m²",
+   "C": "10 W/m²",
+   "D": "5 W/m²",
+   "kalit": "D",
+   "izoh": "ΔIA = IP sin²α = 20 · 0,25 = 5 W/m². 15 W/m² — o‘tgan qism (cos²α).",
+   "manba_bet": "720",
+   "tekshiruv": "20*sin(radians(30))**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Polyarizatorga intensivligi 50 W/m² bo‘lgan tabiiy yorug‘lik tushmoqda. Polyarizatorda qancha intensivlik yutiladi?",
+   "A": "12,5 W/m²",
+   "B": "0",
+   "C": "25 W/m²",
+   "D": "50 W/m²",
+   "kalit": "C",
+   "izoh": "ΔIP = I0/2 = 25 W/m²: yarmi o‘tadi, yarmi yutiladi.",
+   "manba_bet": "720",
+   "tekshiruv": "50/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Analizator o‘qlar parallel holatdan 180° ga burildi. O‘tgan yorug‘lik intensivligi qanday bo‘ladi?",
+   "A": "Yana to‘liq o‘tadi (I = IP)",
+   "B": "Umuman o‘tmaydi",
+   "C": "To‘rtdan biri o‘tadi",
+   "D": "Yarmi o‘tadi",
+   "kalit": "A",
+   "izoh": "cos²180° = 1 — 180° da yorug‘lik yana to‘liq o‘tadi; nol faqat 90° va 270° da.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Atom taxminan 10⁻⁸ s davomida to‘lqin tizmasini chiqaradi. Vakuumda bu tizma uzunligi taxminan qancha?",
+   "A": "3 m",
+   "B": "0,3 m",
+   "C": "3 km",
+   "D": "30 m",
+   "kalit": "A",
+   "izoh": "l = ct = 3·10⁸ m/s · 10⁻⁸ s = 3 m.",
+   "manba_bet": "719",
+   "tekshiruv": "3e8*1e-8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 1,2 bo‘lgan suyuqlik sirtidan qaytgan nur to‘la qutblanishi uchun tushish burchagi taxminan qancha bo‘lishi kerak?",
+   "A": "56,4°",
+   "B": "39,8°",
+   "C": "50,2°",
+   "D": "33,6°",
+   "kalit": "C",
+   "izoh": "iB = arctg 1,2 ≈ 50,2°. 39,8° — sinish burchagi (90° − iB), 56,4° — arcsin(1/1,2).",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(1.2))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik to‘lqin uzunligi taxminan qaysi oraliqda bo‘ladi?",
+   "A": "400–800 nm",
+   "B": "400–800 mm",
+   "C": "4–8 nm",
+   "D": "4–8 mkm",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra yorug‘lik — to‘lqin uzunligi taxminan 400–800 nm bo‘lgan ko‘ndalang elektromagnit to‘lqin.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Turli darsliklarda «qutblanish tekisligi» turlicha ta’riflanadi. Masala yechishda nimaga tayanish eng ishonchli?",
+   "A": "B vektorining yo‘nalishiga",
+   "B": "Tushish tekisligiga",
+   "C": "E vektorining yo‘nalishiga",
+   "D": "Nurning tarqalish tezligiga",
+   "kalit": "C",
+   "izoh": "Darsliklarda qutblanish tekisligi E yoki B bilan bog‘lab ta’riflanadi; masalada E ning yo‘nalishi bilan ishlash eng ishonchli.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Mashina detallaridagi elastik kuchlanish joylarini aniqlashda yorug‘likning qaysi xossasidan foydalaniladi?",
+   "A": "Difraksiyasidan",
+   "B": "To‘g‘ri chiziqli tarqalishidan",
+   "C": "Dispersiyasidan",
+   "D": "Qutblanishidan",
+   "kalit": "D",
+   "izoh": "Qutblanish detallardagi elastik kuchlanish joylarini aniqlash, tovush yozish jarayonlarini o‘rganish va eritma konsentratsiyasini aniqlashda qo‘llanadi.",
+   "manba_bet": "723",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Intensivligi 80 W/m² bo‘lgan tabiiy yorug‘lik o‘qlari 30° burchak hosil qilgan polyarizator va analizatordan o‘tdi. O‘tgan intensivlik qancha?",
+   "A": "60 W/m²",
+   "B": "40 W/m²",
+   "C": "34,6 W/m²",
+   "D": "30 W/m²",
+   "kalit": "D",
+   "izoh": "IP = 40 W/m², I = 40 · cos²30° = 40 · 0,75 = 30 W/m². 60 W/m² — birinchi polyarizatorda yarmi yo‘qolishini unutish.",
+   "manba_bet": "720",
+   "tekshiruv": "80/2*0.75"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tabiiy yorug‘lik polyarizator va analizatordan o‘tib, intensivligi 4 marta kamaydi. O‘qlar orasidagi burchak qancha?",
+   "A": "45°",
+   "B": "75°",
+   "C": "60°",
+   "D": "30°",
+   "kalit": "A",
+   "izoh": "I/I0 = (1/2)cos²α = 1/4 → cos²α = 1/2, α = 45°. 60° — 1/2 ko‘paytuvchini hisobga olmaslik.",
+   "manba_bet": "720",
+   "tekshiruv": "degrees(acos(sqrt(0.5)))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Analizator unga tushgan yassi qutblangan yorug‘lik intensivligini 4 marta kamaytirdi. O‘qlar orasidagi burchak qancha?",
+   "A": "60°",
+   "B": "75,5°",
+   "C": "45°",
+   "D": "30°",
+   "kalit": "A",
+   "izoh": "cos²α = 1/4, cos α = 1/2, α = 60°. 75,5° — cos α = 1/4 deb olish.",
+   "manba_bet": "720",
+   "tekshiruv": "degrees(acos(0.5))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suv (n = 1,33) sirtidan qaytgan nur to‘la qutblanishi uchun nur sirtga qanday burchak ostida (normalga nisbatan) tushishi kerak?",
+   "A": "48,8°",
+   "B": "41,2°",
+   "C": "53,1°",
+   "D": "36,9°",
+   "kalit": "C",
+   "izoh": "iB = arctg 1,33 ≈ 53,1°. 36,9° — sinish burchagi, 48,8° — arcsin(1/1,33).",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(1.33))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Moddaga 60° burchak ostida tushgan nurning qaytgan qismi to‘la qutblandi. Shu moddada yorug‘lik tezligi qancha? (c = 3·10⁸ m/s)",
+   "A": "1,5·10⁸ m/s",
+   "B": "2,6·10⁸ m/s",
+   "C": "3,46·10⁸ m/s",
+   "D": "1,73·10⁸ m/s",
+   "kalit": "D",
+   "izoh": "n = tg 60° = √3, v = c/n = 3·10⁸ : 1,73 ≈ 1,73·10⁸ m/s. 2,6·10⁸ — n = 1/sin 60° deb olish.",
+   "manba_bet": "721",
+   "tekshiruv": "3e8/sqrt(3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur suv (n = 1,33) ichidan shisha (n = 1,5) sirtiga tushmoqda. Qaytgan nur to‘la qutblanadigan tushish burchagi qancha?",
+   "A": "41,6°",
+   "B": "53,1°",
+   "C": "48,4°",
+   "D": "56,3°",
+   "kalit": "C",
+   "izoh": "n21 = 1,5 : 1,33 ≈ 1,128, iB = arctg 1,128 ≈ 48,4°. 56,3° — havo-shisha uchun, 41,6° — n21 ni teskari olish.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(1.5/1.33))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bryuster burchagi ostida tushgan nurning sinish burchagi 33° bo‘ldi. Moddaning sindirish ko‘rsatkichi qancha?",
+   "A": "1,84",
+   "B": "0,65",
+   "C": "1,54",
+   "D": "1,19",
+   "kalit": "C",
+   "izoh": "iB = 90° − 33° = 57°, n = tg 57° ≈ 1,54. 0,65 — tg 33° ni olish.",
+   "manba_bet": "721",
+   "tekshiruv": "tan(radians(57))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Analizatordan o‘tgan yorug‘likning E∥ amplitudasi tushgan yassi qutblangan yorug‘lik amplitudasining 0,8 qismiga teng. O‘tgan intensivlik tushganning qanday qismi?",
+   "A": "0,36 qismi",
+   "B": "0,64 qismi",
+   "C": "0,8 qismi",
+   "D": "0,32 qismi",
+   "kalit": "B",
+   "izoh": "I ∼ E²: I/IP = 0,8² = 0,64. 0,36 — yutilgan qism (sin²α), 0,32 — keraksiz 1/2 ko‘paytuvchi.",
+   "manba_bet": "720",
+   "tekshiruv": "0.8**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tabiiy yorug‘lik o‘qlari ketma-ket 45° dan burilgan uchta polyarizatordan o‘tdi (birinchi va uchinchisi o‘zaro perpendikulyar). O‘tgan intensivlik tushganning qanday qismi?",
+   "A": "1/4 qismi",
+   "B": "0 (o‘tmaydi)",
+   "C": "1/8 qismi",
+   "D": "1/2 qismi",
+   "kalit": "C",
+   "izoh": "I = (I0/2) · cos²45° · cos²45° = I0/8. Kesishgan juftlik orasiga 45° li plastinka qo‘yilsa, yorug‘lik o‘ta boshlaydi.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Analizator o‘qlar parallel holatdan boshlab 90° ga sekin burilmoqda. O‘tgan yorug‘lik intensivligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "IP dan nolgacha kamayib boradi",
+   "C": "Avval ortadi, keyin kamayadi",
+   "D": "Noldan IP gacha ortib boradi",
+   "kalit": "B",
+   "izoh": "I = IP cos²α: α = 0 da IP, α = 90° da 0 — intensivlik uzluksiz kamayadi.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi qutblangan yorug‘lik yo‘liga qo‘yilgan analizator bir marta to‘liq aylantirildi. Bu vaqtda ko‘rish maydoni necha marta qorong‘i bo‘ladi?",
+   "A": "1 marta",
+   "B": "2 marta",
+   "C": "4 marta",
+   "D": "0 marta",
+   "kalit": "B",
+   "izoh": "cos²α = 0 bo‘ladigan burchaklar: 90° va 270° — bir aylanishda 2 marta qorong‘ilik.",
+   "manba_bet": "721",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi qutblangan yorug‘lik yo‘lidagi analizator sekundiga 5 marta aylanmoqda. O‘tgan yorug‘lik sekundiga necha marta maksimal bo‘ladi?",
+   "A": "5 marta",
+   "B": "20 marta",
+   "C": "2,5 marta",
+   "D": "10 marta",
+   "kalit": "D",
+   "izoh": "Har aylanishda α = 0° va 180° da maksimum — 2 marta; 5 ayl/s · 2 = 10 marta.",
+   "manba_bet": "721",
+   "tekshiruv": "2*5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ko‘l (n = 1,33) sirtidan qaytgan Quyosh nuri to‘la qutblangan. Quyosh gorizontdan qanday balandlikda turibdi?",
+   "A": "≈ 49°",
+   "B": "≈ 53°",
+   "C": "≈ 41°",
+   "D": "≈ 37°",
+   "kalit": "D",
+   "izoh": "Tushish burchagi normalga nisbatan iB = arctg 1,33 ≈ 53°; gorizontdan balandlik 90° − 53° ≈ 37°.",
+   "manba_bet": "721",
+   "tekshiruv": "90-degrees(atan(1.33))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Gorizontal yo‘l sirtidan qaytgan yaltirash nurida gorizontal tebranishlar ustun. Polyaroid ko‘zoynak o‘qi qanday joylashtiriladi?",
+   "A": "O‘qning yo‘nalishi ahamiyatsiz",
+   "B": "Vertikal",
+   "C": "45° qiya",
+   "D": "Gorizontal",
+   "kalit": "B",
+   "izoh": "Qaytgan nurda tushish tekisligiga perpendikulyar (gorizontal) tebranishlar ustun; vertikal o‘qli polyaroid ularni so‘ndiradi.",
+   "manba_bet": "723",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Monitor ekrani intensivligi 12 W/m² bo‘lgan yassi qutblangan yorug‘lik chiqaradi. Unga o‘qi 30° burilgan polyaroid orqali qaraldi. O‘tgan intensivlik qancha?",
+   "A": "6 W/m²",
+   "B": "4,5 W/m²",
+   "C": "3 W/m²",
+   "D": "9 W/m²",
+   "kalit": "D",
+   "izoh": "Yorug‘lik allaqachon qutblangan — faqat Malyus qonuni: 12 · cos²30° = 9 W/m². 4,5 W/m² — tabiiy yorug‘likdagidek 1/2 ga ko‘paytirish.",
+   "manba_bet": "720",
+   "tekshiruv": "12*0.75"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Intensivligi 40 W/m² bo‘lgan tabiiy yorug‘lik o‘qlari 60° burchak hosil qilgan polyarizator va analizatordan o‘tdi. Ikkala plastinkada jami qancha intensivlik yutildi?",
+   "A": "35 W/m²",
+   "B": "30 W/m²",
+   "C": "20 W/m²",
+   "D": "15 W/m²",
+   "kalit": "A",
+   "izoh": "Polyarizatorda 20 W/m², analizatorda 20 · sin²60° = 15 W/m² yutiladi; jami 35 W/m² (o‘tgani 5 W/m²).",
+   "manba_bet": "720",
+   "tekshiruv": "20+20*0.75"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Shisha (n = 1,5) sirtiga Bryuster burchagi ostida tushgan nurning sinish burchagi qancha?",
+   "A": "19,5°",
+   "B": "56,3°",
+   "C": "33,7°",
+   "D": "41,8°",
+   "kalit": "C",
+   "izoh": "iB = arctg 1,5 ≈ 56,3°, i2 = 90° − 56,3° = 33,7°. 41,8° — to‘la ichki qaytish chegaraviy burchagi.",
+   "manba_bet": "721",
+   "tekshiruv": "90-degrees(atan(1.5))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Tabiiy yorug‘lik shisha sirtiga tushdi. Nima uchun qaytgan nurda perpendikulyar tebranishlar ko‘p bo‘lsa, singan nurda ular kam bo‘ladi?",
+   "A": "Energiya qaytgan va singan nurlar orasida taqsimlanadi",
+   "B": "Shisha perpendikulyar tebranishlarni to‘liq yutadi",
+   "C": "Qaytgan nur tezligi singan nurnikidan katta",
+   "D": "Singan nurning chastotasi o‘zgaradi",
+   "kalit": "A",
+   "izoh": "Tushgan energiya ikki nurga bo‘linadi: qaytgan nurda ko‘p bo‘lgan yo‘nalish singan nurda kam bo‘ladi.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Cho‘g‘lanma lampa nuri va bitta atomning bitta nurlanishi qutblanish jihatidan qanday farq qiladi?",
+   "A": "Lampa nuri yassi qutblangan, atom nurlanishi tabiiy",
+   "B": "Lampa nuri tabiiy, atomning bitta nurlanishi yassi qutblangan",
+   "C": "Ikkalasi ham qisman qutblangan",
+   "D": "Ikkalasi ham tabiiy yorug‘lik",
+   "kalit": "B",
+   "izoh": "Bitta atomning bitta nurlanishi yassi qutblangan; son-sanoqsiz atomlar tekisliklari turlicha bo‘lgani uchun lampa nuri tabiiy.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Analizatorga 20 W/m² li yassi qutblangan yorug‘lik tushmoqda, undan 15 W/m² o‘tdi. Polyarizator va analizator o‘qlari orasidagi burchak qancha?",
+   "A": "30°",
+   "B": "60°",
+   "C": "45°",
+   "D": "41,4°",
+   "kalit": "A",
+   "izoh": "cos²α = 15 : 20 = 0,75, cos α ≈ 0,866, α = 30°. 41,4° — cos α = 0,75 deb olish.",
+   "manba_bet": "720",
+   "tekshiruv": "degrees(acos(sqrt(0.75)))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda analizatordan o‘tgan yorug‘lik intensivligining polyarizator va analizator o‘qlari orasidagi burchakka bog‘liqligi berilgan. Polyarizatorga tushgan tabiiy yorug‘lik intensivligi qancha?",
+   "A": "4 W/m²",
+   "B": "32 W/m²",
+   "C": "8 W/m²",
+   "D": "16 W/m²",
+   "kalit": "D",
+   "izoh": "Grafikdagi maksimum α = 0 da IP = 8 W/m²; tabiiy yorug‘lik polyarizatorda 2 marta kamaygan: I0 = 16 W/m².",
+   "manba_bet": "721",
+   "tekshiruv": "2*8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "I, W/m²",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 30,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        8
+       ],
+       [
+        30,
+        6
+       ],
+       [
+        45,
+        4
+       ],
+       [
+        60,
+        2
+       ],
+       [
+        90,
+        0
+       ],
+       [
+        120,
+        2
+       ],
+       [
+        135,
+        4
+       ],
+       [
+        150,
+        6
+       ],
+       [
+        180,
+        8
+       ]
+      ],
+      "nom": "I(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda analizatordan o‘tgan yassi qutblangan yorug‘lik intensivligi turli burchaklar uchun keltirilgan. Bo‘sh katakdagi qiymat qancha?",
+   "A": "3 W/m²",
+   "B": "6 W/m²",
+   "C": "4,5 W/m²",
+   "D": "1,5 W/m²",
+   "kalit": "A",
+   "izoh": "IP = 12 W/m² (α = 0). α = 60° da I = 12 · cos²60° = 3 W/m². 6 W/m² — cos α ni kvadratga oshirmaslik.",
+   "manba_bet": "720",
+   "tekshiruv": "12*0.25",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "α, °",
+     "0",
+     "30",
+     "60",
+     "90"
+    ],
+    "qatorlar": [
+     [
+      "I, W/m²",
+      "12",
+      "9",
+      "?",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qisman qutblangan yorug‘lik yo‘lidagi analizatordan o‘tgan intensivlikning burilish burchagiga bog‘liqligi berilgan. Yorug‘likdagi tabiiy va yassi qutblangan qismlar intensivligi qancha?",
+   "A": "Tabiiy 4 W/m², qutblangan 6 W/m²",
+   "B": "Tabiiy 8 W/m², qutblangan 2 W/m²",
+   "C": "Tabiiy 2 W/m², qutblangan 8 W/m²",
+   "D": "Tabiiy 2 W/m², qutblangan 6 W/m²",
+   "kalit": "A",
+   "izoh": "Tabiiy qismning yarmi har doim o‘tadi: Imin = In/2 = 2 → In = 4 W/m². Imax = In/2 + Ip = 8 → Ip = 6 W/m².",
+   "manba_bet": "720",
+   "tekshiruv": "2*2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "I, W/m²",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 30,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        8
+       ],
+       [
+        30,
+        6.5
+       ],
+       [
+        60,
+        3.5
+       ],
+       [
+        90,
+        2
+       ],
+       [
+        120,
+        3.5
+       ],
+       [
+        150,
+        6.5
+       ],
+       [
+        180,
+        8
+       ]
+      ],
+      "nom": "I(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Intensivligi 64 W/m² bo‘lgan tabiiy yorug‘lik uchta polyarizatordan o‘tdi: ikkinchisi birinchiga nisbatan 30°, uchinchisi birinchiga perpendikulyar. O‘tgan intensivlik qancha?",
+   "A": "0",
+   "B": "18 W/m²",
+   "C": "8 W/m²",
+   "D": "6 W/m²",
+   "kalit": "D",
+   "izoh": "I = 32 · cos²30° · cos²60° = 32 · 0,75 · 0,25 = 6 W/m². 0 — o‘rtadagi plastinka ta’sirini hisobga olmaslik.",
+   "manba_bet": "720",
+   "tekshiruv": "64/2*0.75*0.25"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Har bir polyarizator ideal holdagidan tashqari o‘tayotgan yorug‘likning yana 10 % ini yutadi. 100 W/m² li tabiiy yorug‘lik o‘qlari parallel ikki shunday plastinkadan o‘tsa, qancha intensivlik qoladi?",
+   "A": "40 W/m²",
+   "B": "50 W/m²",
+   "C": "40,5 W/m²",
+   "D": "45 W/m²",
+   "kalit": "C",
+   "izoh": "Birinchisidan 100/2 · 0,9 = 45 W/m², ikkinchisidan (α = 0) 45 · 0,9 = 40,5 W/m². 45 W/m² — ikkinchi plastinkadagi yutilishni unutish.",
+   "manba_bet": "720",
+   "tekshiruv": "100/2*0.9*0.9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur shisha (n = 1,5) ichidan havo bilan chegaraga tushmoqda. Qaytgan nur to‘la qutblanadigan tushish burchagi qancha?",
+   "A": "41,8°",
+   "B": "56,3°",
+   "C": "33,7°",
+   "D": "48,2°",
+   "kalit": "C",
+   "izoh": "n21 = 1/1,5, iB = arctg(0,667) ≈ 33,7°. 56,3° — havodan shishaga tushish uchun, 41,8° — to‘la ichki qaytish burchagi.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(1/1.5))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "O‘qlari kesishgan polyarizator va analizatordan yorug‘lik o‘tmaydi. Ular orasiga o‘qi 45° burilgan uchinchi polyarizator qo‘yilsa nima bo‘ladi?",
+   "A": "Yorug‘lik ranglarga ajraladi",
+   "B": "Yorug‘lik o‘ta boshlaydi",
+   "C": "O‘tgan yorug‘lik tabiiy bo‘lib qoladi",
+   "D": "Yorug‘lik baribir o‘tmaydi",
+   "kalit": "B",
+   "izoh": "O‘rtadagi plastinka qutblanish yo‘nalishini 45° ga «buradi»: I = (I0/2) · cos²45° · cos²45° = I0/8 ≠ 0.",
+   "manba_bet": "720",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Yorug‘lik x o‘qi bo‘ylab tarqalmoqda, yorug‘lik vektori E y o‘qi bo‘ylab tebranmoqda. B vektori qaysi o‘q bo‘ylab tebranadi?",
+   "A": "y va z o‘qlariga 45° burchak ostida",
+   "B": "x o‘qi bo‘ylab",
+   "C": "y o‘qi bo‘ylab",
+   "D": "z o‘qi bo‘ylab",
+   "kalit": "D",
+   "izoh": "E ⊥ B, E ⊥ v, B ⊥ v: v ∥ x, E ∥ y bo‘lsa, B faqat z bo‘ylab bo‘lishi mumkin.",
+   "manba_bet": "719",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda analizatordan o‘tgan (1) va unda yutilgan (2) yorug‘lik ulushlarining burchakka bog‘liqligi berilgan. Qaysi burchaklarda o‘tgan va yutilgan qismlar teng?",
+   "A": "30° va 150°",
+   "B": "60° va 120°",
+   "C": "45° va 135°",
+   "D": "Faqat 90° da",
+   "kalit": "C",
+   "izoh": "cos²α = sin²α bo‘lganda — α = 45° va 135°; bu nuqtalarda har ulush 1/2. Ulushlar yig‘indisi doim 1.",
+   "manba_bet": "721",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "ulush",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 15,
+    "qadam_y": 0.25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        30,
+        0.75
+       ],
+       [
+        45,
+        0.5
+       ],
+       [
+        60,
+        0.25
+       ],
+       [
+        90,
+        0
+       ],
+       [
+        120,
+        0.25
+       ],
+       [
+        135,
+        0.5
+       ],
+       [
+        150,
+        0.75
+       ],
+       [
+        180,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        30,
+        0.25
+       ],
+       [
+        45,
+        0.5
+       ],
+       [
+        60,
+        0.75
+       ],
+       [
+        90,
+        1
+       ],
+       [
+        120,
+        0.75
+       ],
+       [
+        135,
+        0.5
+       ],
+       [
+        150,
+        0.25
+       ],
+       [
+        180,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Noma’lum suyuqlik sirtiga 54° burchak ostida tushgan nurning qaytgan va singan qismlari o‘zaro perpendikulyar bo‘ldi. Suyuqlikning sindirish ko‘rsatkichi qancha?",
+   "A": "1,70",
+   "B": "0,73",
+   "C": "1,24",
+   "D": "1,38",
+   "kalit": "D",
+   "izoh": "Nurlar perpendikulyar — Bryuster burchagi: n = tg 54° ≈ 1,38. 1,24 — 1/sin 54°, 0,73 — tg 36°.",
+   "manba_bet": "721",
+   "tekshiruv": "tan(radians(54))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tabiiy yorug‘lik o‘qlari 30° burchak hosil qilgan polyarizator va analizatordan o‘tgach, intensivligi 3 W/m² bo‘ldi. Tushgan yorug‘lik intensivligi qancha?",
+   "A": "12 W/m²",
+   "B": "4 W/m²",
+   "C": "8 W/m²",
+   "D": "6 W/m²",
+   "kalit": "C",
+   "izoh": "I = (I0/2) · cos²30° = 0,375I0 = 3 → I0 = 8 W/m². 4 W/m² — 1/2 ko‘paytuvchini unutish.",
+   "manba_bet": "720",
+   "tekshiruv": "3/(0.5*0.75)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Analizator o‘qlar orasidagi 30° burchakdan 60° burchakka burildi. O‘tgan yorug‘lik intensivligi necha marta kamaydi?",
+   "A": "3 marta",
+   "B": "1,73 marta",
+   "C": "4 marta",
+   "D": "2 marta",
+   "kalit": "A",
+   "izoh": "I1/I2 = cos²30° : cos²60° = 0,75 : 0,25 = 3. 1,73 — kosinuslar nisbatini kvadratga oshirmaslik.",
+   "manba_bet": "720",
+   "tekshiruv": "0.75/0.25"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Kesishgan polyarizator va analizator orasidan yorug‘lik o‘tmaydi. Ular orasiga shakar eritmasi solingan idish qo‘yildi. Nima kuzatiladi?",
+   "A": "Yorug‘lik qisman o‘ta boshlaydi",
+   "B": "Yorug‘lik ranglarga ajraladi",
+   "C": "Yorug‘lik to‘liq o‘tadi, chunki eritma tiniq",
+   "D": "Yorug‘lik baribir o‘tmaydi",
+   "kalit": "A",
+   "izoh": "Shakar eritmasi — optik faol modda, qutblanish tekisligini buradi; endi analizator o‘qiga parallel tashkil etuvchi paydo bo‘ladi. Bu konsentratsiyani aniqlashda qo‘llanadi.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda moddalarning sindirish ko‘rsatkichlari keltirilgan. Qaysi moddadan qaytgan nurni to‘la qutblash uchun nur eng katta burchak ostida tushishi kerak va bu burchak qancha?",
+   "A": "Olmos, ≈ 67,5°",
+   "B": "Suv, ≈ 53,1°",
+   "C": "Shisha, ≈ 56,3°",
+   "D": "Olmos, ≈ 24,4°",
+   "kalit": "A",
+   "izoh": "iB = arctg n — n katta bo‘lsa iB katta: olmos uchun arctg 2,42 ≈ 67,5°. 24,4° — arcsin(1/n), to‘la ichki qaytish burchagi.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(2.42))",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Modda",
+     "suv",
+     "shisha",
+     "olmos"
+    ],
+    "qatorlar": [
+     [
+      "n",
+      "1,33",
+      "1,5",
+      "2,42"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Moddaga 60° burchak ostida tushgan nurning qaytgan qismi to‘la qutblandi. Sinish burchagi va moddaning sindirish ko‘rsatkichi qancha?",
+   "A": "30° va 0,58",
+   "B": "30° va 1,73",
+   "C": "60° va 1,73",
+   "D": "30° va 1,15",
+   "kalit": "B",
+   "izoh": "iB + i2 = 90° → i2 = 30°; n = tg 60° ≈ 1,73. 1,15 — 1/sin 60°, 0,58 — tg 30°.",
+   "manba_bet": "721",
+   "tekshiruv": "tan(radians(60))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Do‘kon vitrinasi oynasidan (n = 1,5) qaytgan yaltirash fotosuratga xalaqit bermoqda. Fotoapparat qutblovchi filtri yaltirashni qachon to‘liq so‘ndira oladi?",
+   "A": "Nur oynaga tik (0°) tushganda",
+   "B": "Nur oynaga ≈ 42° burchak ostida tushganda",
+   "C": "Istalgan burchakda, filtr qanday burilmasin",
+   "D": "Nur oynaga ≈ 56° burchak ostida tushganda, filtr o‘qi mos burilganda",
+   "kalit": "D",
+   "izoh": "Bryuster burchagida (arctg 1,5 ≈ 56°) qaytgan nur yassi qutblangan — filtr o‘qini unga perpendikulyar qo‘yib, to‘liq so‘ndirish mumkin.",
+   "manba_bet": "723",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Analizatorga tushgan yassi qutblangan yorug‘lik amplitudasi 10 V/m, o‘qlar orasidagi burchak 37° (cos 37° = 0,8). Analizatorda yutiladigan tashkil etuvchi amplitudasi qancha?",
+   "A": "2 V/m",
+   "B": "8 V/m",
+   "C": "6 V/m",
+   "D": "3,6 V/m",
+   "kalit": "C",
+   "izoh": "E⊥ = E0 sin α = 10 · 0,6 = 6 V/m — yutiladi; E∥ = E0 cos α = 8 V/m — o‘tadi. 3,6 — sin²α ni olish.",
+   "manba_bet": "720",
+   "tekshiruv": "10*0.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Tabiiy yorug‘lik shishaga Bryuster burchagi ostida tushdi. Qaytgan va singan nurlarning qutblanishini taqqoslang.",
+   "A": "Singan nur to‘la, qaytgan nur qisman qutblangan",
+   "B": "Qaytgan nur to‘la, singan nur maksimal, lekin qisman qutblangan",
+   "C": "Ikkalasi ham to‘la qutblangan",
+   "D": "Ikkalasi ham qutblanmagan",
+   "kalit": "B",
+   "izoh": "Bryuster burchagida faqat qaytgan nur to‘la qutblanadi; singan nurning qutblanishi bu burchakda eng katta, lekin to‘la emas.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yassi qutblangan yorug‘lik yo‘lidagi analizator sekundiga 4 marta aylanmoqda. O‘tgan yorug‘lik intensivligi o‘zgarishining davri qancha?",
+   "A": "0,25 s",
+   "B": "0,125 s",
+   "C": "0,0625 s",
+   "D": "0,5 s",
+   "kalit": "B",
+   "izoh": "Intensivlik har 180° da takrorlanadi — bir aylanishda 2 davr. Aylanish davri 0,25 s, intensivlik davri 0,125 s.",
+   "manba_bet": "721",
+   "tekshiruv": "1/(2*4)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Intensivligi 48 W/m² bo‘lgan tabiiy yorug‘lik polyarizator va analizatordan o‘tmoqda. Analizator 45° dan 90° vaziyatga burilsa, o‘tgan intensivlik qanchaga kamayadi?",
+   "A": "6 W/m²",
+   "B": "12 W/m²",
+   "C": "24 W/m²",
+   "D": "17 W/m²",
+   "kalit": "B",
+   "izoh": "45° da I = 24 · 0,5 = 12 W/m², 90° da 0 — 12 W/m² ga kamayadi. 24 W/m² — tabiiy yorug‘likning yarmini olishni unutish.",
+   "manba_bet": "720",
+   "tekshiruv": "48/2*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kesishgan polyarizator va analizator orasidagi uchinchi plastinka o‘qining birinchiga nisbatan burchagi θ ga o‘tgan ulush I/I0 ning bog‘liqligi berilgan. I0 = 40 W/m² bo‘lsa, eng katta o‘tgan intensivlik va θ qancha?",
+   "A": "20 W/m², θ = 90°",
+   "B": "5 W/m², θ = 45°",
+   "C": "5 W/m², θ = 30°",
+   "D": "10 W/m², θ = 45°",
+   "kalit": "B",
+   "izoh": "I = (I0/2)cos²θ·sin²θ = (I0/8)sin²2θ; maksimum θ = 45° da: 40 : 8 = 5 W/m². 10 W/m² — I0/4 deb olish.",
+   "manba_bet": "720",
+   "tekshiruv": "40/8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "θ, °",
+    "y": "I/I0",
+    "x_min": 0,
+    "x_max": 90,
+    "y_min": 0,
+    "y_max": 0.15,
+    "qadam_x": 15,
+    "qadam_y": 0.025,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        15,
+        0.03125
+       ],
+       [
+        30,
+        0.09375
+       ],
+       [
+        45,
+        0.125
+       ],
+       [
+        60,
+        0.09375
+       ],
+       [
+        75,
+        0.03125
+       ],
+       [
+        90,
+        0
+       ]
+      ],
+      "nom": "I/I0"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda qisman qutblangan yorug‘lik yo‘lidagi analizatordan o‘tgan intensivlik burilish burchagi bo‘yicha keltirilgan. Yorug‘lik intensivligining necha foizi yassi qutblangan qismga to‘g‘ri keladi?",
+   "A": "40 %",
+   "B": "≈ 43 %",
+   "C": "≈ 71 %",
+   "D": "60 %",
+   "kalit": "B",
+   "izoh": "Imin = In/2 = 4 → In = 8 W/m²; Imax = In/2 + Ip = 10 → Ip = 6 W/m². Ulush 6 : 14 ≈ 43 %. 60 % — (Imax − Imin)/Imax.",
+   "manba_bet": "720",
+   "tekshiruv": "6/14*100",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "α, °",
+     "0",
+     "45",
+     "90"
+    ],
+    "qatorlar": [
+     [
+      "I, W/m²",
+      "10",
+      "7",
+      "4"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shisha plastinka (n = 1,5) suv (n = 1,33) qatlami ostida yotibdi. Shisha sirtidan qaytgan nur to‘la qutblanishi uchun nur havodan suv sirtiga qanday burchak ostida tushishi kerak?",
+   "A": "≈ 84°",
+   "B": "≈ 53°",
+   "C": "≈ 56°",
+   "D": "≈ 48°",
+   "kalit": "A",
+   "izoh": "Suv-shisha chegarasida iB = arctg(1,5/1,33) ≈ 48,4°. Havo-suvda: sin α = 1,33 · sin 48,4° ≈ 0,995 → α ≈ 84°. 48° — suvdagi burchakni javob deb olish.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(asin(1.33*sin(atan(1.5/1.33))))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Nur shisha (n = 1,5) ichidan havo bilan chegaraga tushmoqda. Qaysi tasdiq to‘g‘ri?",
+   "A": "≈ 41,8° da qaytgan nur to‘la qutblanadi, ≈ 33,7° dan boshlab to‘la ichki qaytish bo‘ladi",
+   "B": "To‘la ichki qaytish burchagida qaytgan nur to‘la qutblanadi",
+   "C": "≈ 56,3° da qaytgan nur to‘la qutblanadi, ≈ 41,8° dan boshlab to‘la ichki qaytish bo‘ladi",
+   "D": "≈ 33,7° da qaytgan nur to‘la qutblanadi, ≈ 41,8° dan boshlab to‘la ichki qaytish bo‘ladi",
+   "kalit": "D",
+   "izoh": "Shishadan havoga: tg iB = 1/1,5 → 33,7°; sin α0 = 1/1,5 → 41,8°. Bryuster burchagi chegaraviy burchakdan kichik.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sindirish ko‘rsatkichi 1,6 bo‘lgan modda uchun Bryuster burchagini toping. Talabalar turli formula ishlatgan; qaysi javob to‘g‘ri?",
+   "A": "1,6 > 1 bo‘lgani uchun Bryuster burchagi mavjud emas",
+   "B": "≈ 39°",
+   "C": "≈ 58°",
+   "D": "≈ 32°",
+   "kalit": "C",
+   "izoh": "tg iB = 1,6 → iB ≈ 58°. 39° — sin iB = 1/n, 32° — sinish burchagi. «Mavjud emas» — sin iB = n deb olgan talaba xulosasi.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(1.6))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Intensivligi 64 W/m² bo‘lgan tabiiy yorug‘lik to‘rtta polyarizatordan o‘tdi: har biri oldingisiga nisbatan 30° ga burilgan. O‘tgan intensivlik qancha?",
+   "A": "13,5 W/m²",
+   "B": "0",
+   "C": "18 W/m²",
+   "D": "8 W/m²",
+   "kalit": "A",
+   "izoh": "I = 32 · (cos²30°)³ = 32 · 0,422 ≈ 13,5 W/m². Oxirgisi birinchiga perpendikulyar bo‘lsa ham, oraliq plastinkalar yorug‘likni o‘tkazadi; 18 — uchta plastinka uchun javob.",
+   "manba_bet": "720",
+   "tekshiruv": "32*0.75**3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Har bir polyarizator ideal holdagidan tashqari o‘tayotgan yorug‘likning 20 % ini yutadi. 100 W/m² li tabiiy yorug‘lik o‘qlari 45° burchak hosil qilgan ikki shunday plastinkadan o‘tsa, qancha qoladi?",
+   "A": "16 W/m²",
+   "B": "12,8 W/m²",
+   "C": "20 W/m²",
+   "D": "25 W/m²",
+   "kalit": "A",
+   "izoh": "Birinchisi: 50 · 0,8 = 40; ikkinchisi: 40 · cos²45° · 0,8 = 16 W/m². 25 — ideal holat, 20 — bitta plastinkadagi yutilishni hisobga olish.",
+   "manba_bet": "720",
+   "tekshiruv": "100/2*0.8*0.5*0.8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki xil yorug‘lik dastasi (1 va 2) yo‘lidagi analizatordan o‘tgan intensivlik keltirilgan. Bu dastalar qanday yorug‘lik?",
+   "A": "1-dasta yassi qutblangan, 2-dasta tabiiy",
+   "B": "1-dasta tabiiy, 2-dasta yassi qutblangan",
+   "C": "Ikkalasi ham qisman qutblangan",
+   "D": "1-dasta qisman qutblangan, 2-dasta tabiiy",
+   "kalit": "B",
+   "izoh": "1-dastada I burchakka bog‘liq emas — tabiiy. 2-dastada I = 10cos²α, 90° da nol — yassi qutblangan. Qisman qutblanganda minimum noldan katta bo‘lardi.",
+   "manba_bet": "720",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "α, °",
+     "0",
+     "45",
+     "90",
+     "135"
+    ],
+    "qatorlar": [
+     [
+      "1-dasta, W/m²",
+      "6",
+      "6",
+      "6",
+      "6"
+     ],
+     [
+      "2-dasta, W/m²",
+      "10",
+      "5",
+      "0",
+      "5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shisha plastinka (n = 1,5) sindirish ko‘rsatkichi 1,2 bo‘lgan suyuqlikka botirilgan. Suyuqlikdan plastinkaga tushgan nurning qaytgan qismi to‘la qutblanadigan tushish burchagi qancha?",
+   "A": "≈ 38,7°",
+   "B": "≈ 56,3°",
+   "C": "≈ 50,2°",
+   "D": "≈ 51,3°",
+   "kalit": "D",
+   "izoh": "n21 = 1,5 : 1,2 = 1,25, iB = arctg 1,25 ≈ 51,3°. 56,3° — havodagi qiymat, 38,7° — n21 ni teskari olish.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(1.5/1.2))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Moddaga 56° burchak ostida tushgan nurning qaytgan qismi to‘la qutblandi. Shu moddada yorug‘lik tezligi qancha? (c = 3·10⁸ m/s)",
+   "A": "≈ 1,68·10⁸ m/s",
+   "B": "≈ 3,62·10⁸ m/s",
+   "C": "≈ 2,49·10⁸ m/s",
+   "D": "≈ 2,02·10⁸ m/s",
+   "kalit": "D",
+   "izoh": "n = tg 56° ≈ 1,48, v = c/n ≈ 2,02·10⁸ m/s. 2,49·10⁸ — c sin 56°, 3,62·10⁸ — c ni sin 56° ga bo‘lish.",
+   "manba_bet": "721",
+   "tekshiruv": "3e8/tan(radians(56))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Monitor vertikal tebranishli yassi qutblangan yorug‘lik chiqaradi. Vertikal o‘qli polyaroid ko‘zoynak taqqan odam boshini 60° ga qiyshaytirdi. Ekran ravshanligi dastlabkisining necha foizini tashkil etadi?",
+   "A": "12,5 %",
+   "B": "50 %",
+   "C": "25 %",
+   "D": "75 %",
+   "kalit": "C",
+   "izoh": "Malyus qonuni: cos²60° = 0,25 — 25 %. 12,5 % — qutblangan yorug‘likka ham 1/2 ko‘paytuvchini qo‘llash; 75 % — sin²α.",
+   "manba_bet": "723",
+   "tekshiruv": "100*cos(radians(60))**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Intensivligi 64 W/m² bo‘lgan tabiiy yorug‘lik o‘qlari ketma-ket 30° dan burilgan uchta polyarizatordan o‘tdi (birinchi va uchinchisi orasida 60°). Bu holda o‘tgan intensivlik o‘rtadagi plastinka olib tashlangandagidan necha marta katta?",
+   "A": "2,25 marta",
+   "B": "1,5 marta",
+   "C": "1 marta",
+   "D": "3 marta",
+   "kalit": "A",
+   "izoh": "Uchta bilan: 32 · 0,75 · 0,75 = 18 W/m²; ikkita (60°): 32 · 0,25 = 8 W/m². 18 : 8 = 2,25.",
+   "manba_bet": "720",
+   "tekshiruv": "(32*0.75*0.75)/(32*0.25)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qisman qutblangan yorug‘lik yo‘lidagi analizator burilganda eng katta o‘tgan intensivlik eng kichigidan 3 marta katta. Yassi qutblangan qism intensivligi tabiiy qism intensivligidan necha marta katta?",
+   "A": "1,5 marta",
+   "B": "1 marta (teng)",
+   "C": "2 marta",
+   "D": "3 marta",
+   "kalit": "B",
+   "izoh": "Imin = In/2, Imax = In/2 + Ip = 3 · In/2 → Ip = In. 2 — Imax − Imin = Ip ni Imin bilan solishtirish.",
+   "manba_bet": "720",
+   "tekshiruv": "1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Polyarizatordan o‘tgan yorug‘lik analizatorga tushmoqda. Analizatordan o‘tgan intensivlik unda yutilgandan 3 marta katta. O‘qlar orasidagi burchak qancha?",
+   "A": "60°",
+   "B": "18,4°",
+   "C": "30°",
+   "D": "45°",
+   "kalit": "C",
+   "izoh": "cos²α : sin²α = 3 → tg²α = 1/3, α = 30°. 60° — nisbatni teskari olish, 18,4° — tg α = 1/3 deb olish.",
+   "manba_bet": "720",
+   "tekshiruv": "degrees(atan(sqrt(1/3)))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘qlari kesishgan polyarizator va analizator orasiga qutblanish tekisligini 30° ga buruvchi eritma qo‘yildi. 40 W/m² li tabiiy yorug‘likdan qancha o‘tadi?",
+   "A": "5 W/m²",
+   "B": "15 W/m²",
+   "C": "10 W/m²",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "Polyarizatordan 20 W/m². Tekislik 30° ga burilgach, analizator o‘qi bilan 60°: 20 · cos²60° = 5 W/m². 15 — burchakni 30° deb olish.",
+   "manba_bet": "721",
+   "tekshiruv": "20*0.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Polyarizator va analizator o‘qlari parallel. Ular orasiga qutblanish tekisligini 90° ga buruvchi kvars plastinka qo‘yildi. Nima kuzatiladi?",
+   "A": "Faqat yarmi o‘tadi",
+   "B": "Yorug‘lik o‘zgarishsiz o‘tadi",
+   "C": "Yorug‘lik o‘tmaydi",
+   "D": "Yorug‘lik tabiiy bo‘lib, to‘liq o‘tadi",
+   "kalit": "C",
+   "izoh": "Kvars — optik faol: tekislik 90° ga burilib, analizator o‘qiga perpendikulyar bo‘ladi, cos²90° = 0 — yorug‘lik o‘tmaydi.",
+   "manba_bet": "721",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yassi qutblangan yorug‘lik yo‘lidagi analizatordan o‘tgan intensivlikning analizator burchagiga bog‘liqligi berilgan. Analizator qaysi burchakda yorug‘likni o‘tkazmaydi va tushgan intensivlik qancha?",
+   "A": "90° da, 12 W/m²",
+   "B": "90° da, 9 W/m²",
+   "C": "120° da, 12 W/m²",
+   "D": "120° da, 9 W/m²",
+   "kalit": "C",
+   "izoh": "Maksimum α = 30° da — qutblanish yo‘nalishi shu: IP = 12 W/m². Nol undan 90° keyin, α = 120° da. 90° va 9 W/m² — maksimum α = 0 da deb o‘ylash.",
+   "manba_bet": "720",
+   "tekshiruv": "12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "I, W/m²",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 30,
+    "qadam_y": 3,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        9
+       ],
+       [
+        30,
+        12
+       ],
+       [
+        60,
+        9
+       ],
+       [
+        90,
+        3
+       ],
+       [
+        120,
+        0
+       ],
+       [
+        150,
+        3
+       ],
+       [
+        180,
+        9
+       ]
+      ],
+      "nom": "I(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bryuster burchagi ostida tushgan nurning sinish burchagi tushish burchagidan 20° kichik. Moddaning sindirish ko‘rsatkichi qancha?",
+   "A": "0,70",
+   "B": "1,19",
+   "C": "1,22",
+   "D": "1,43",
+   "kalit": "D",
+   "izoh": "iB + i2 = 90°, iB − i2 = 20° → iB = 55°, n = tg 55° ≈ 1,43. 0,70 — tg 35°, 1,22 — 1/sin 55°.",
+   "manba_bet": "721",
+   "tekshiruv": "tan(radians(55))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Polyaroid ko‘zoynak orqali ko‘l sirtiga qaralmoqda. Ko‘zoynak nur atrofida 90° burilganda sirtdagi yaltirash keskin kuchaydi. Sababi nima?",
+   "A": "Ko‘zoynak burilganda uning shaffofligi ortadi",
+   "B": "Suvdan qaytgan nur tabiiy, ko‘zoynak uni burab kuchaytiradi",
+   "C": "Burilganda yorug‘lik difraksiyalanib kuchayadi",
+   "D": "Qaytgan nur qutblangan: endi uning ustun tebranishlari ko‘zoynak o‘qiga parallel bo‘ldi",
+   "kalit": "D",
+   "izoh": "Suvdan qaytgan nurda tushish tekisligiga perpendikulyar (gorizontal) tebranishlar ustun. Ko‘zoynak o‘qi gorizontal bo‘lganda ular o‘tadi.",
+   "manba_bet": "723",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Moddada yorug‘lik tezligi 2,25·10⁸ m/s. Havodan shu modda sirtiga tushgan nurning qaytgan qismi to‘la qutblanishi uchun tushish burchagi qancha bo‘lishi kerak? (c = 3·10⁸ m/s)",
+   "A": "≈ 36,9°",
+   "B": "≈ 53,1°",
+   "C": "≈ 48,6°",
+   "D": "≈ 41,4°",
+   "kalit": "B",
+   "izoh": "n = c/v = 4/3, iB = arctg(4/3) ≈ 53,1°. 48,6° — arcsin(1/n), 36,9° — sinish burchagi.",
+   "manba_bet": "721",
+   "tekshiruv": "degrees(atan(3/2.25))"
+  }
+ ]
+}

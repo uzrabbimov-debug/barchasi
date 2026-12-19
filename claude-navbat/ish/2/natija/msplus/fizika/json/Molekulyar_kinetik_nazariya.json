@@ -1,0 +1,862 @@
+{
+ "mavzu_id": null,
+ "mavzu_idlar": [
+  735,
+  736,
+  737,
+  738,
+  739,
+  740,
+  741,
+  742,
+  743,
+  744,
+  745,
+  746,
+  747,
+  748
+ ],
+ "mavzu_kodi": "MSP_07",
+ "mavzu": "Molekulyar kinetik nazariya — MS+ masalalar",
+ "bolim": "Molekulyar kinetik nazariya",
+ "bolim_no": 7,
+ "manba": "UZZEHN Fizika Premium qo‘llanma",
+ "testlar": [
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "1 sm³ suvda nechta molekula bor? Suvning molyar massasi 18 g/mol, N_A = 6,02·10²³ mol⁻¹.",
+   "A": "2,65·10¹⁹ ta",
+   "B": "3,34·10¹⁹ ta",
+   "C": "3,34·10²² ta",
+   "D": "6,02·10²³ ta",
+   "kalit": "C",
+   "izoh": "1 sm³ suv massasi 1 g, bu 1/18 mol. N = νN_A = 6,02·10²³/18 ≈ 3,3·10²² ta. 2,7·10¹⁹ — normal sharoitdagi gazning 1 sm³ idagi molekulalar soni (Loshmidt soni); suyuqlikda molekulalar ming marta zich joylashgan. 6,02·10²³ — bir moldagi son, 1 sm³ dagi emas.",
+   "manba_bet": "286–292",
+   "tekshiruv": "1/18*6.02e23",
+   "mavzular": [
+    "fzi_057"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Suv molekulalari orasidagi o‘rtacha masofani baholang. Suv zichligi 1000 kg/m³, molyar massasi 18 g/mol, N_A = 6,02·10²³ mol⁻¹.",
+   "A": "3,1·10⁻⁹ m",
+   "B": "3,1·10⁻¹⁰ m",
+   "C": "5,47·10⁻¹⁵ m",
+   "D": "2,99·10⁻²⁹ m",
+   "kalit": "B",
+   "izoh": "Bitta molekulaga to‘g‘ri keladigan hajm V₀ = M/(ρN_A) ≈ 3·10⁻²⁹ m³. Molekulani shu hajmdagi kub markazida deb hisoblasak, masofa d = ∛V₀ ≈ 3,1·10⁻¹⁰ m. 3·10⁻²⁹ — masofa emas, hajm; birligi m³. Kvadrat ildiz olish o‘lchamlar bo‘yicha noto‘g‘ri.",
+   "manba_bet": "286–292",
+   "tekshiruv": "(18e-3/(1000*6.02e23))**(1/3)",
+   "mavzular": [
+    "fzi_057"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gaz bosimi 10⁵ Pa, zichligi 1,2 kg/m³. Gaz molekulalarining o‘rtacha kvadratik tezligini toping.",
+   "A": "289 m/s",
+   "B": "408 m/s",
+   "C": "500 m/s",
+   "D": "707 m/s",
+   "kalit": "C",
+   "izoh": "MKN ning asosiy tenglamasi: p = ρv²/3, chunki n·m₀ = ρ. v = √(3p/ρ) = √250 000 = 500 m/s. 3 ko‘paytuvchisini unutish 289 m/s beradi. Gaz turini bilmasdan ham bosim va zichlikdan tezlikni topish mumkin.",
+   "manba_bet": "299–303",
+   "tekshiruv": "(3*1e5/1.2)**0.5",
+   "mavzular": [
+    "fzi_058",
+    "fzi_060"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gaz temperaturasi 27 °C. Molekulalarning o‘rtacha kvadratik tezligi 2 marta ortishi uchun gazni qanday temperaturagacha qizdirish kerak?",
+   "A": "54 °C",
+   "B": "108 °C",
+   "C": "327 °C",
+   "D": "927 °C",
+   "kalit": "D",
+   "izoh": "v ∝ √T, demak tezlik 2 marta ortishi uchun absolyut temperatura 4 marta ortishi kerak: 300 K → 1200 K. Selsiyda bu 1200 − 273 = 927 °C. Selsiy shkalasidagi sonni ikkilantirish (54 °C) eng qo‘pol xato. 327 °C — temperaturani faqat 2 marta oshirish, bunda tezlik √2 marta ortadi.",
+   "manba_bet": "304–309",
+   "tekshiruv": "300*4-273",
+   "mavzular": [
+    "fzi_060",
+    "fzi_059"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Hajmi 10 l bo‘lgan idishda 300 K temperaturada 4 g geliy va 16 g kislorod bor. Aralashma bosimini toping. R = 8,31 J/(mol·K).",
+   "A": "374 kPa",
+   "B": "249 kPa",
+   "C": "125 kPa",
+   "D": "33,7 kPa",
+   "kalit": "A",
+   "izoh": "Dalton qonuni: aralashma bosimi parsial bosimlar yig‘indisi, ya’ni umumiy modda miqdori bilan aniqlanadi. ν = 4/4 + 16/32 = 1,5 mol. p = νRT/V = 1,5·8,31·300/0,01 ≈ 374 kPa. Kislorod molyar massasini 16 g/mol deb olish yoki faqat bitta gazni hisoblash noto‘g‘ri natija beradi.",
+   "manba_bet": "340–345",
+   "tekshiruv": "(4/4+16/32)*8.31*300/0.01/1000",
+   "mavzular": [
+    "fzi_061"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ballondagi gaz bosimi 27 °C da 10 MPa edi. Gazning bir qismi ishlatilib, ballon 7 °C gacha sovigach, bosim 4 MPa bo‘ldi. Gazning necha foizi ishlatilgan?",
+   "A": "60 %",
+   "B": "57,1 %",
+   "C": "42,9 %",
+   "D": "40 %",
+   "kalit": "B",
+   "izoh": "Hajm o‘zgarmas: m ∝ p/T. m₂/m₁ = (4/280)/(10/300) ≈ 0,43, ya’ni gazning 43 % i qolgan. Ishlatilgan ulush ≈ 57 %. Temperatura o‘zgarishini hisobga olmaslik 60 % beradi.",
+   "manba_bet": "310–314",
+   "tekshiruv": "(1-(4/280)/(10/300))*100",
+   "mavzular": [
+    "fzi_063",
+    "fzi_061"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gaz o‘zgarmas bosimda 3 K ga qizdirilganda uning hajmi 1 % ga ortdi. Gazning boshlang‘ich temperaturasini toping.",
+   "A": "27 °C",
+   "B": "30 °C",
+   "C": "270 °C",
+   "D": "300 °C",
+   "kalit": "A",
+   "izoh": "Izobarik jarayonda V/T = const, demak ΔV/V = ΔT/T. 0,01 = 3/T, bundan T = 300 K, ya’ni 27 °C. 300 °C javobi kelvinni selsiy deb yozish xatosi. Nisbiy o‘zgarishlar faqat absolyut temperatura bilan to‘g‘ri hisoblanadi.",
+   "manba_bet": "325–329",
+   "tekshiruv": "3/0.01-273",
+   "mavzular": [
+    "fzi_064"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Hajmi 2 l bo‘lgan idishdan havo porshenli nasos bilan so‘rib olinmoqda; nasos har yurishda 0,2 l havo oladi. Boshlang‘ich bosim 100 kPa. 10 yurishdan keyin idishdagi bosim qancha bo‘ladi? Temperatura o‘zgarmas.",
+   "A": "0 kPa",
+   "B": "38,6 kPa",
+   "C": "61,4 kPa",
+   "D": "90,9 kPa",
+   "kalit": "B",
+   "izoh": "Har yurishda gaz 2 l dan 2,2 l gacha izotermik kengayadi, so‘ng 0,2 l chiqarib yuboriladi: bosim 2/2,2 marta kamayadi. 10 yurishdan keyin p = 100·(1/1,1)¹⁰ ≈ 38,6 kPa. «Har yurishda 10 % olinadi, 10 yurishda hammasi» degan fikr (0) — chiziqli hisob xatosi. Shu sababli nasos bilan to‘liq vakuum hosil qilib bo‘lmaydi.",
+   "manba_bet": "321–324",
+   "tekshiruv": "100*(2/2.2)**10",
+   "mavzular": [
+    "fzi_064"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ideal gaz p–V diagrammada ko‘rsatilgan to‘g‘ri to‘rtburchak sikl bo‘yicha ishlaydi; 1-holatda temperatura 200 K. Sikldagi eng yuqori temperaturani toping.",
+   "A": "400 K",
+   "B": "600 K",
+   "C": "1 000 K",
+   "D": "1 200 K",
+   "kalit": "D",
+   "izoh": "pV = νRT, demak T ∝ pV. 1-holatda pV = 1·1 (shartli birlikda), eng katta pV esa (3 l; 2·10⁵ Pa) nuqtada: 3·2 = 6. T_max = 200·6 = 1200 K. Faqat hajm yoki faqat bosim o‘zgarishini hisobga olish 600 K yoki 400 K beradi.",
+   "manba_bet": "335–339",
+   "tekshiruv": "200*(3*2)/(1*1)",
+   "mavzular": [
+    "fzi_065",
+    "fzi_061"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, 10⁵ Pa",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        1
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        3,
+        2
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "nom": "1"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bir xil massali ideal gaz ikki izobarik jarayonining V–T grafiklari berilgan. 1-jarayonda bosim 100 kPa. 2-jarayondagi bosimni toping.",
+   "A": "50 kPa",
+   "B": "100 kPa",
+   "C": "200 kPa",
+   "D": "400 kPa",
+   "kalit": "C",
+   "izoh": "Izobara V = (νR/p)·T — koordinata boshidan o‘tuvchi to‘g‘ri chiziq, qiyaligi bosimga teskari proporsional. Grafikdan 1-chiziq qiyaligi 2 l/100 K, 2-chiziqniki 1 l/100 K. Qiyalik 2 marta kichik — bosim 2 marta katta: 200 kPa. Tikroq chiziqni katta bosim deb o‘ylash (50 kPa) — p–T grafigi bilan adashtirish.",
+   "manba_bet": "335–339",
+   "tekshiruv": "100*2",
+   "mavzular": [
+    "fzi_065",
+    "fzi_064"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "V, l",
+    "x_min": 0,
+    "x_max": 500,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 100,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        10
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        5
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Silindrda nisbiy namligi 40 % bo‘lgan havo bor. Temperatura o‘zgarmagan holda havo hajmi 3 marta kamaytirildi. Silindrdagi havoning nisbiy namligi qancha bo‘ladi?",
+   "A": "13,3 %",
+   "B": "40 %",
+   "C": "100 %",
+   "D": "120 %",
+   "kalit": "C",
+   "izoh": "Siqilganda bug‘ zichligi 3 marta ortib, to‘yingan bug‘ zichligining 120 % iga teng bo‘lishi kerak edi. Ammo bug‘ zichligi to‘yingan bug‘nikidan oshmaydi: ortiqcha bug‘ kondensatlanadi (shudring hosil bo‘ladi). Shuning uchun namlik 100 % da to‘xtaydi. 120 % javobi to‘yingan bug‘ Boyl–Mariott qonuniga bo‘ysunmasligini unutishdir.",
+   "manba_bet": "407–411",
+   "tekshiruv": "100",
+   "mavzular": [
+    "fzi_066",
+    "fzi_067"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Hajmi 50 m³ bo‘lgan xonada 20 °C da havoning nisbiy namligi 60 %. Xona 10 °C gacha sovitildi. Qancha suv kondensatlanadi? To‘yingan bug‘ zichligi 20 °C da 17,3 g/m³, 10 °C da 9,4 g/m³.",
+   "A": "49 g",
+   "B": "395 g",
+   "C": "470 g",
+   "D": "519 g",
+   "kalit": "A",
+   "izoh": "20 °C da bug‘ zichligi 0,6·17,3 = 10,38 g/m³, bu 10 °C dagi to‘yingan bug‘ zichligidan katta. Ortiqcha bug‘ 10,38 − 9,4 = 0,98 g/m³ kondensatlanadi. Butun xonada 50·0,98 ≈ 49 g. To‘yingan zichliklar ayirmasini olish (395 g) havo boshda to‘yingan bo‘lmaganini unutishdir.",
+   "manba_bet": "412–417",
+   "tekshiruv": "50*(0.6*17.3-9.4)",
+   "mavzular": [
+    "fzi_067",
+    "fzi_066"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "25 °C da havoning shudring nuqtasi 15 °C. To‘yingan bug‘ zichligi 25 °C da 23 g/m³, 15 °C da 12,8 g/m³. Havoning nisbiy namligini toping.",
+   "A": "44,3 %",
+   "B": "55,7 %",
+   "C": "60 %",
+   "D": "180 %",
+   "kalit": "B",
+   "izoh": "Shudring nuqtasida bug‘ to‘yinadi, demak havodagi bug‘ zichligi 12,8 g/m³. φ = ρ/ρ_t(25 °C) = 12,8/23 ≈ 55,7 %. Temperaturalar nisbati (60 %) namlikka aloqasi yo‘q. Bug‘ zichligi sovitishda o‘zgarmaydi, faqat to‘yingan bug‘ zichligi kamayadi.",
+   "manba_bet": "412–417",
+   "tekshiruv": "12.8/23*100",
+   "mavzular": [
+    "fzi_067"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Radiusi 0,5 mm bo‘lgan kapillyarda suv 29,2 mm ga ko‘tariladi (σ = 73 mN/m). Radiusi 0,2 mm bo‘lgan kapillyarda kerosin qancha ko‘tariladi? Kerosin uchun σ = 24 mN/m, zichligi 800 kg/m³, ho‘llash to‘liq, g = 10 m/s².",
+   "A": "11,7 mm",
+   "B": "15 mm",
+   "C": "30 mm",
+   "D": "73 mm",
+   "kalit": "C",
+   "izoh": "Kapillyarda ko‘tarilish balandligi h = 2σ/(ρgr). Kerosin uchun h = 2·0,024/(800·10·0,0002) = 0,03 m = 30 mm. Faqat radiuslar nisbatini olish (73 mm) suyuqlik almashganini unutishdir. Diametrni radius o‘rniga qo‘yish natijani ikki baravar kamaytiradi.",
+   "manba_bet": "434–438",
+   "tekshiruv": "2*0.024/(800*10*0.0002)*1000",
+   "mavzular": [
+    "fzi_068"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sovun pardasi tortilgan ramkaning harakatlanuvchi tomoni uzunligi 5 sm. Sovunli eritmaning sirt taranglik koeffitsiyenti 40 mN/m. Pardani muvozanatda ushlab turish uchun bu tomonga qanday kuch qo‘yish kerak?",
+   "A": "8 mN",
+   "B": "4 mN",
+   "C": "2 mN",
+   "D": "0,2 mN",
+   "kalit": "B",
+   "izoh": "Sovun pardasining ikki sirti bor, har biri chegara bo‘ylab σL kuch bilan tortadi. F = 2σL = 2·0,04·0,05 = 0,004 N = 4 mN. Bitta sirtni hisoblash (2 mN) eng ko‘p uchraydigan xato. Kuch parda yuzasiga bog‘liq emas, faqat chegara uzunligiga bog‘liq.",
+   "manba_bet": "429–433",
+   "tekshiruv": "2*0.04*0.05*1000",
+   "mavzular": [
+    "fzi_068"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ichki diametri 1 mm bo‘lgan pipetkadan suv tomchilab tushmoqda. Suvning sirt taranglik koeffitsiyenti 73 mN/m. Tomchi uzilish paytida uning massasi qancha? g = 10 m/s².",
+   "A": "7,3 mg",
+   "B": "11,5 mg",
+   "C": "22,9 mg",
+   "D": "45,9 mg",
+   "kalit": "C",
+   "izoh": "Tomchi bo‘yni aylanasi bo‘ylab sirt taranglik kuchi σπd ta’sir qiladi; uzilish paytida u og‘irlikka teng. m = σπd/g = 0,073·π·10⁻³/10 ≈ 2,3·10⁻⁵ kg ≈ 22,9 mg. Radiusni diametr o‘rniga qo‘yish 11,5 mg beradi. Tomchi bitta sirtga ega, shuning uchun 2 ko‘paytuvchisi kerak emas.",
+   "manba_bet": "429–433",
+   "tekshiruv": "0.073*pi*1e-3/10*1e6",
+   "mavzular": [
+    "fzi_068"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Uzunligi 12,5 m bo‘lgan po‘lat relslar −20 °C da yotqizilmoqda. Yozda harorat 40 °C gacha ko‘tariladi. Relslar orasida kamida qanday tirqish qoldirish kerak? Po‘latning chiziqli kengayish koeffitsiyenti 1,2·10⁻⁵ K⁻¹.",
+   "A": "3 mm",
+   "B": "4,5 mm",
+   "C": "6 mm",
+   "D": "9 mm",
+   "kalit": "D",
+   "izoh": "Δl = αl₀ΔT, temperatura farqi 40 − (−20) = 60 K. Δl = 12,5·1,2·10⁻⁵·60 = 9·10⁻³ m = 9 mm. Faqat 40 °C ni olish (6 mm) yotqizish paytidagi manfiy temperaturani unutishdir. Tirqish bo‘lmasa, rels egilib qoladi.",
+   "manba_bet": "423–428",
+   "tekshiruv": "12.5*1.2e-5*60*1000",
+   "mavzular": [
+    "fzi_070"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Po‘lat plastinkada diametri 10 sm bo‘lgan teshik bor. Plastinka 20 °C dan 520 °C gacha qizdirildi. Teshik diametri qanchaga o‘zgaradi? α = 1,2·10⁻⁵ K⁻¹.",
+   "A": "Δd = −0,6 mm",
+   "B": "Δd = 0,6 mm",
+   "C": "Δd = 1,2 mm",
+   "D": "Δd = 1,8 mm",
+   "kalit": "B",
+   "izoh": "Qizdirilganda plastinka barcha o‘lchamlari bir xil nisbatda o‘sadi — xuddi fotosuratni kattalashtirgandek. Teshik ham shu metalldan yasalgan disk kabi kengayadi: Δd = αdΔT = 100·1,2·10⁻⁵·500 = 0,6 mm. «Metall teshikka qarab kengayib, uni toraytiradi» degan fikr (−0,6 mm) noto‘g‘ri. Yuza bo‘yicha 2α koeffitsiyenti diametrga emas, yuzaga tegishli.",
+   "manba_bet": "423–428",
+   "tekshiruv": "100*1.2e-5*500",
+   "mavzular": [
+    "fzi_070"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sig‘imi 1 l bo‘lgan shisha kolba 0 °C da simob bilan to‘ldirilgan. Kolba 100 °C gacha qizdirildi. Qancha simob to‘kiladi? Simobning hajmiy kengayish koeffitsiyenti 1,8·10⁻⁴ K⁻¹, shishaniki 2,7·10⁻⁵ K⁻¹.",
+   "A": "2,7 sm³",
+   "B": "15,3 sm³",
+   "C": "18 sm³",
+   "D": "20,7 sm³",
+   "kalit": "B",
+   "izoh": "Simob ham, kolba ham kengayadi; to‘kiladigan hajm ular kengayishlarining farqiga teng. ΔV = V₀(β_s − β_sh)ΔT = 1000·1,53·10⁻⁴·100 ≈ 15,3 sm³. Kolba kengayishini unutish 18 sm³ beradi. Shu farq bo‘yicha simobli termometr ishlaydi.",
+   "manba_bet": "423–428",
+   "tekshiruv": "1000*(1.8e-4-2.7e-5)*100",
+   "mavzular": [
+    "fzi_070"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Uzunligi 2 m, diametri 1 mm bo‘lgan po‘lat simga 10 kg yuk osildi. Po‘latning Yung moduli 2·10¹¹ Pa, g = 10 m/s². Simning absolyut uzayishini toping.",
+   "A": "0,318 mm",
+   "B": "1 mm",
+   "C": "1,27 mm",
+   "D": "2,55 mm",
+   "kalit": "C",
+   "izoh": "Guk qonuni: Δl = Fl₀/(ES), bu yerda S = πd²/4 ≈ 7,85·10⁻⁷ m². Δl = 100·2/(2·10¹¹·7,85·10⁻⁷) ≈ 1,27·10⁻³ m = 1,27 mm. Diametrni radius o‘rniga qo‘yish yuzani 4 marta oshirib, 0,32 mm beradi. Mexanik kuchlanish σ = F/S ≈ 127 MPa — po‘lat uchun ruxsat etilgan chegarada.",
+   "manba_bet": "444–451",
+   "tekshiruv": "100*2/(2e11*pi*(0.5e-3)**2)*1000",
+   "mavzular": [
+    "fzi_069"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ikki uchi qo‘zg‘almas devorlarga mahkamlangan po‘lat sterjen 50 K ga qizdirildi. Sterjenda qanday mexanik kuchlanish hosil bo‘ladi? E = 2·10¹¹ Pa, α = 1,2·10⁻⁵ K⁻¹.",
+   "A": "2,4 MPa",
+   "B": "60 MPa",
+   "C": "120 MPa",
+   "D": "240 MPa",
+   "kalit": "C",
+   "izoh": "Erkin sterjen εl = αΔT nisbiy uzayishga erishgan bo‘lardi. Devorlar uni shu miqdorda siqib turadi: σ = Eε = EαΔT. σ = 2·10¹¹·1,2·10⁻⁵·50 = 1,2·10⁸ Pa = 120 MPa. Natija sterjen uzunligi va kesimiga bog‘liq emas.",
+   "manba_bet": "444–451",
+   "tekshiruv": "2e11*1.2e-5*50/1e6",
+   "mavzular": [
+    "fzi_069",
+    "fzi_070"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vertikal silindrda gaz massasi 10 kg, yuzi 50 sm² bo‘lgan porshen ostida turibdi; ustun balandligi 20 sm. Silindr ochiq tomoni pastga qaratib to‘ntarildi (porshen tushib ketmaydi). Gaz ustunining balandligi qancha bo‘ladi? Atmosfera bosimi 10⁵ Pa, temperatura o‘zgarmas, g = 10 m/s².",
+   "A": "13,3 sm",
+   "B": "20 sm",
+   "C": "24 sm",
+   "D": "30 sm",
+   "kalit": "D",
+   "izoh": "Boshida gaz bosimi p₀ + mg/S = 1,2·10⁵ Pa, to‘ntarilgach porshen og‘irligi gazni cho‘zadi: p₀ − mg/S = 0,8·10⁵ Pa. Izotermik jarayon: p₁h₁ = p₂h₂, bundan h₂ = 20·1,2/0,8 = 30 sm. Porshen og‘irligini faqat bir holatda hisobga olish 24 sm beradi. Nisbatni teskari olish (13,3 sm) bosim kamayganda hajm ortishini unutishdir.",
+   "manba_bet": "321–324",
+   "tekshiruv": "20*(1e5+100/50e-4)/(1e5-100/50e-4)",
+   "mavzular": [
+    "fzi_064",
+    "fzi_042"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Hajmi 60 m³ bo‘lgan xonada havo temperaturasi 17 °C dan 27 °C gacha ko‘tarildi, bosim 10⁵ Pa ga teng bo‘lib qoldi. Xonadan qancha havo chiqib ketdi? Havoning molyar massasi 29 g/mol, R = 8,31 J/(mol·K).",
+   "A": "2,41 kg",
+   "B": "24,1 kg",
+   "C": "42,5 kg",
+   "D": "72,2 kg",
+   "kalit": "A",
+   "izoh": "Bosim va hajm o‘zgarmas bo‘lsa, havo massasi absolyut temperaturaga teskari proporsional: m = pVM/(RT). 17 °C da m₁ ≈ 72,2 kg, 27 °C da m₂ ≈ 69,8 kg. Chiqib ketgan havo ≈ 2,4 kg. Selsiy shkalasidagi nisbatdan foydalanish (10/17 ulush) noto‘g‘ri natija beradi.",
+   "manba_bet": "310–314",
+   "tekshiruv": "1e5*60*0.029/8.31*(1/290-1/300)",
+   "mavzular": [
+    "fzi_063",
+    "fzi_061"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Qanday temperaturada gaz molekulalari ilgarilanma harakatining o‘rtacha kinetik energiyasi 1 eV ga teng bo‘ladi? k = 1,38·10⁻²³ J/K, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "3 860 K",
+   "B": "7 730 K",
+   "C": "11 600 K",
+   "D": "17 400 K",
+   "kalit": "B",
+   "izoh": "Molekula o‘rtacha kinetik energiyasi E = (3/2)kT. T = 2E/(3k) = 2·1,6·10⁻¹⁹/(3·1,38·10⁻²³) ≈ 7730 K. E = kT deb olish 11 600 K beradi. Shunday yuqori temperaturada gaz ionlasha boshlaydi — plazmaga o‘tadi.",
+   "manba_bet": "304–309",
+   "tekshiruv": "2*1.6e-19/(3*1.38e-23)",
+   "mavzular": [
+    "fzi_059"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Kislorod molekulalarining o‘rtacha kvadratik tezligi −73 °C dagi vodorod molekulalarinikiga teng bo‘lishi uchun kislorod qanday temperaturada bo‘lishi kerak? M(H₂) = 2 g/mol, M(O₂) = 32 g/mol.",
+   "A": "12,5 K",
+   "B": "800 K",
+   "C": "2 930 K",
+   "D": "3 200 K",
+   "kalit": "D",
+   "izoh": "v = √(3RT/M), tezliklar teng bo‘lsa T/M bir xil. T(O₂) = 200·32/2 = 3200 K. Massalar nisbatining ildizini olish (800 K) — tezlik ildizini temperaturaga ko‘chirish xatosi. Selsiy temperaturasini qo‘yish manfiy, ma’nosiz natija beradi.",
+   "manba_bet": "304–309",
+   "tekshiruv": "200*16",
+   "mavzular": [
+    "fzi_060"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Avtomobil shinasidagi manometr 7 °C da 2 atm ortiqcha bosimni ko‘rsatdi. Yurish davomida shina 47 °C gacha qizidi. Manometr endi qanday ortiqcha bosimni ko‘rsatadi? Atmosfera bosimi 1 atm, shina hajmi o‘zgarmaydi.",
+   "A": "2,43 atm",
+   "B": "2,29 atm",
+   "C": "3,43 atm",
+   "D": "13,4 atm",
+   "kalit": "A",
+   "izoh": "Gaz qonunlari absolyut bosim uchun yoziladi: p₁ = 2 + 1 = 3 atm. Izoxorik jarayon: p₂ = 3·320/280 ≈ 3,43 atm (absolyut). Manometr ko‘rsatishi 3,43 − 1 ≈ 2,43 atm. Ortiqcha bosimni to‘g‘ridan to‘g‘ri qonunga qo‘yish (2,29 atm) — eng ko‘p uchraydigan xato.",
+   "manba_bet": "330–334",
+   "tekshiruv": "3*320/280-1",
+   "mavzular": [
+    "fzi_064",
+    "fzi_062"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bir xil massali ideal gazning ikki izotermasi p–V diagrammada berilgan; pastki izoterma temperaturasi 300 K. Yuqori izoterma temperaturasini toping.",
+   "A": "300 K",
+   "B": "400 K",
+   "C": "450 K",
+   "D": "600 K",
+   "kalit": "D",
+   "izoh": "Izotermada pV = const = νRT. Grafikdan pastki izoterma uchun pV = 2 l·3·10⁵ Pa = 600 J, yuqorisi uchun 3 l·4·10⁵ Pa = 1200 J. Temperaturalar pV ga proporsional: T = 300·2 = 600 K. Faqat bosimlar yoki faqat hajmlar nisbatini olish 400 K yoki 450 K degan xato javob beradi.",
+   "manba_bet": "335–339",
+   "tekshiruv": "300*(3*4)/(2*3)",
+   "mavzular": [
+    "fzi_065",
+    "fzi_064"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, 10⁵ Pa",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1.0,
+        6.0
+       ],
+       [
+        1.25,
+        4.8
+       ],
+       [
+        1.5,
+        4.0
+       ],
+       [
+        1.75,
+        3.429
+       ],
+       [
+        2.0,
+        3.0
+       ],
+       [
+        2.25,
+        2.667
+       ],
+       [
+        2.5,
+        2.4
+       ],
+       [
+        2.75,
+        2.182
+       ],
+       [
+        3.0,
+        2.0
+       ],
+       [
+        3.25,
+        1.846
+       ],
+       [
+        3.5,
+        1.714
+       ],
+       [
+        3.75,
+        1.6
+       ],
+       [
+        4.0,
+        1.5
+       ],
+       [
+        4.25,
+        1.412
+       ],
+       [
+        4.5,
+        1.333
+       ],
+       [
+        4.75,
+        1.263
+       ],
+       [
+        5.0,
+        1.2
+       ],
+       [
+        5.25,
+        1.143
+       ],
+       [
+        5.5,
+        1.091
+       ],
+       [
+        5.75,
+        1.043
+       ],
+       [
+        6.0,
+        1.0
+       ],
+       [
+        6.25,
+        0.96
+       ],
+       [
+        6.5,
+        0.923
+       ],
+       [
+        6.75,
+        0.889
+       ],
+       [
+        7.0,
+        0.857
+       ],
+       [
+        7.25,
+        0.828
+       ],
+       [
+        7.5,
+        0.8
+       ],
+       [
+        7.75,
+        0.774
+       ],
+       [
+        8.0,
+        0.75
+       ]
+      ],
+      "nom": "300 K"
+     },
+     {
+      "nuqtalar": [
+       [
+        1.75,
+        6.857
+       ],
+       [
+        2.0,
+        6.0
+       ],
+       [
+        2.25,
+        5.333
+       ],
+       [
+        2.5,
+        4.8
+       ],
+       [
+        2.75,
+        4.364
+       ],
+       [
+        3.0,
+        4.0
+       ],
+       [
+        3.25,
+        3.692
+       ],
+       [
+        3.5,
+        3.429
+       ],
+       [
+        3.75,
+        3.2
+       ],
+       [
+        4.0,
+        3.0
+       ],
+       [
+        4.25,
+        2.824
+       ],
+       [
+        4.5,
+        2.667
+       ],
+       [
+        4.75,
+        2.526
+       ],
+       [
+        5.0,
+        2.4
+       ],
+       [
+        5.25,
+        2.286
+       ],
+       [
+        5.5,
+        2.182
+       ],
+       [
+        5.75,
+        2.087
+       ],
+       [
+        6.0,
+        2.0
+       ],
+       [
+        6.25,
+        1.92
+       ],
+       [
+        6.5,
+        1.846
+       ],
+       [
+        6.75,
+        1.778
+       ],
+       [
+        7.0,
+        1.714
+       ],
+       [
+        7.25,
+        1.655
+       ],
+       [
+        7.5,
+        1.6
+       ],
+       [
+        7.75,
+        1.548
+       ],
+       [
+        8.0,
+        1.5
+       ]
+      ],
+      "nom": "T"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "O‘zgarmas massali ideal gazning ikki holati jadvalda berilgan. 2-holatdagi hajmni toping.",
+   "A": "4 l",
+   "B": "3 l",
+   "C": "8 l",
+   "D": "9 l",
+   "kalit": "A",
+   "izoh": "Klapeyron tenglamasi: p₁V₁/T₁ = p₂V₂/T₂. V₂ = V₁·(p₁/p₂)·(T₂/T₁) = 6·0,5·(4/3) = 4 l. Temperaturani hisobga olmaslik 3 l beradi. Bosim va temperatura ta’sirlari qarama-qarshi: bosim hajmni kamaytiradi, qizish oshiradi.",
+   "manba_bet": "315–320",
+   "tekshiruv": "6*100*400/(200*300)",
+   "mavzular": [
+    "fzi_062"
+   ],
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Holat",
+     "p, kPa",
+     "V, l",
+     "T, K"
+    ],
+    "qatorlar": [
+     [
+      1,
+      100,
+      6,
+      300
+     ],
+     [
+      2,
+      200,
+      "?",
+      400
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Og‘zi ochiq kolba 27 °C dan 127 °C gacha qizdirildi. Kolbadagi havoning necha foizi chiqib ketadi? Atmosfera bosimi o‘zgarmas.",
+   "A": "25 %",
+   "B": "33,3 %",
+   "C": "75 %",
+   "D": "78,7 %",
+   "kalit": "A",
+   "izoh": "Bosim va hajm o‘zgarmas, demak m ∝ 1/T. m₂/m₁ = 300/400 = 0,75, chiqib ketgani 25 %. 33,3 % — xuddi shu haroratda gaz hajmi qancha ortishi, lekin kolba hajmiga nisbatan ulush 25 %. Selsiy bo‘yicha hisoblash (78,7 %) mutlaqo noto‘g‘ri.",
+   "manba_bet": "310–314",
+   "tekshiruv": "(1-300/400)*100",
+   "mavzular": [
+    "fzi_063",
+    "fzi_064"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bitta karbonat angidrid (CO₂) molekulasining massasini toping. N_A = 6,02·10²³ mol⁻¹.",
+   "A": "2,66·10⁻²⁶ kg",
+   "B": "7,31·10⁻²³ kg",
+   "C": "1,37·10²⁵ kg",
+   "D": "7,31·10⁻²⁶ kg",
+   "kalit": "D",
+   "izoh": "Molyar massa M = 12 + 2·16 = 44 g/mol = 0,044 kg/mol. m₀ = M/N_A = 0,044/6,02·10²³ ≈ 7,3·10⁻²⁶ kg. Molyar massani grammda qoldirish 1000 marta katta javob beradi. Nisbatni teskari olish fizik ma’noga ega emas.",
+   "manba_bet": "286–292",
+   "tekshiruv": "44e-3/6.02e23",
+   "mavzular": [
+    "fzi_057"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "mavzu_id": null,
+ "mavzu_idlar": [
+  817,
+  818,
+  819,
+  820,
+  821
+ ],
+ "mavzu_kodi": "MSP_15",
+ "mavzu": "Atom va yadro fizikasi — MS+ masalalar",
+ "bolim": "Atom va yadro fizikasi",
+ "bolim_no": 15,
+ "manba": "UZZEHN Fizika Premium qo‘llanma",
+ "testlar": [
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Kinetik energiyasi 5 MeV bo‘lgan α-zarra oltin yadrosiga (Z = 79) markaziy to‘qnashuvda qanday eng kichik masofagacha yaqinlasha oladi? Yadro qo‘zg‘almas deb olinsin. k = 9·10⁹ N·m²/C², e = 1,6·10⁻¹⁹ C, 1 MeV = 1,6·10⁻¹³ J.",
+   "A": "2,28·10⁻¹⁴ m",
+   "B": "4,55·10⁻¹⁴ m",
+   "C": "9,1·10⁻¹⁴ m",
+   "D": "2,84·10⁻¹¹ m",
+   "kalit": "B",
+   "izoh": "Eng yaqin nuqtada α-zarraning kinetik energiyasi to‘liq Kulon potensial energiyasiga aylanadi: E = k·2e·79e/r. r = 9·10⁹·158·(1,6·10⁻¹⁹)²/8·10⁻¹³ ≈ 4,5·10⁻¹⁴ m. α-zarra zaryadini e deb olish (2e o‘rniga) masofani ikki baravar kamaytiradi. Rezerford shu baho asosida yadro o‘lchami 10⁻¹⁴ m dan kichik degan xulosaga keldi.",
+   "manba_bet": "765–770",
+   "tekshiruv": "9e9*2*79*(1.6e-19)**2/(5*1.6e-13)",
+   "mavzular": [
+    "fzi_139",
+    "fzi_083"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vodorod atomida elektron uchinchi energetik sathdan ikkinchisiga o‘tdi. Chiqarilgan foton to‘lqin uzunligini toping. Eₙ = −13,6/n² eV, hc = 1240 eV·nm.",
+   "A": "103 nm",
+   "B": "365 nm",
+   "C": "486 nm",
+   "D": "656 nm",
+   "kalit": "D",
+   "izoh": "Foton energiyasi sathlar farqiga teng: E = 13,6·(1/4 − 1/9) ≈ 1,89 eV. λ = 1240/1,89 ≈ 656 nm — Balmer seriyasining qizil chizig‘i. 365 nm — Balmer seriyasining chegarasi (n = ∞ → 2). 486 nm esa 4 → 2 o‘tishga mos keladi.",
+   "manba_bet": "771–777",
+   "tekshiruv": "1240/(13.6*(1/4-1/9))",
+   "mavzular": [
+    "fzi_139",
+    "fzi_135"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vodorod atomini ikkinchi energetik sathdan ionlashtirish uchun yorug‘likning eng kichik chastotasi qancha bo‘lishi kerak? Eₙ = −13,6/n² eV, h = 6,63·10⁻³⁴ J·s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "3,28·10¹⁵ Hz",
+   "B": "2,46·10¹⁵ Hz",
+   "C": "8,21·10¹⁴ Hz",
+   "D": "4,1·10¹⁴ Hz",
+   "kalit": "C",
+   "izoh": "Ikkinchi sathdan ionlash energiyasi |E₂| = 13,6/4 = 3,4 eV. ν = E/h = 3,4·1,6·10⁻¹⁹/6,63·10⁻³⁴ ≈ 8,2·10¹⁴ Hz. 13,6 eV — asosiy holatdan ionlash energiyasi. 10,2 eV — 1-sathdan 2-sathga uyg‘otish energiyasi, ionlash emas.",
+   "manba_bet": "771–777",
+   "tekshiruv": "13.6/4*1.6e-19/6.63e-34",
+   "mavzular": [
+    "fzi_139",
+    "fzi_136"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vodorod atomlari to‘rtinchi energetik sathgacha uyg‘otildi. Ular asosiy holatga qaytishda nurlanish spektrida nechta turli chiziq kuzatilishi mumkin?",
+   "A": "3 ta",
+   "B": "4 ta",
+   "C": "6 ta",
+   "D": "12 ta",
+   "kalit": "C",
+   "izoh": "Elektron 4-sathdan pastki sathlarning istalganiga, so‘ng undan pastroqlariga o‘tishi mumkin. Turli o‘tishlar soni — 4 ta sathdan ikkitasini tanlash: n(n − 1)/2 = 6. 3 ta chiziq faqat ketma-ket pog‘onali o‘tishlarni hisoblaydi. Har bir o‘tish o‘z to‘lqin uzunligini beradi.",
+   "manba_bet": "771–777",
+   "tekshiruv": "4*3/2",
+   "mavzular": [
+    "fzi_139"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vodorod atomida birinchi Bor orbitasi radiusi 0,53·10⁻¹⁰ m. Uchinchi orbita radiusini toping.",
+   "A": "4,77·10⁻¹⁰ m",
+   "B": "2,12·10⁻¹⁰ m",
+   "C": "1,59·10⁻¹⁰ m",
+   "D": "5,89·10⁻¹² m",
+   "kalit": "A",
+   "izoh": "Bor nazariyasida orbita radiusi rₙ = r₁n². r₃ = 0,53·10⁻¹⁰·9 ≈ 4,8·10⁻¹⁰ m. Radiusni n ga chiziqli bog‘liq deb olish 1,59·10⁻¹⁰ m beradi. Energiya esa aksincha n² ga teskari proporsional.",
+   "manba_bet": "771–777",
+   "tekshiruv": "0.53e-10*3**2",
+   "mavzular": [
+    "fzi_139"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vodorod atomida birinchi orbitadagi elektron tezligi 2,19·10⁶ m/s. Ikkinchi orbitadagi elektron tezligini toping.",
+   "A": "5,47·10⁵ m/s",
+   "B": "1,09·10⁶ m/s",
+   "C": "2,19·10⁶ m/s",
+   "D": "4,38·10⁶ m/s",
+   "kalit": "B",
+   "izoh": "Bor nazariyasida elektron tezligi vₙ = v₁/n. v₂ = 2,19·10⁶/2 ≈ 1,1·10⁶ m/s. n² ga bo‘lish radius formulasi bilan adashtirishdir. Tashqi orbitalarda elektron sekinroq harakatlanadi, chunki yadroga tortilish kuchsizroq.",
+   "manba_bet": "771–777",
+   "tekshiruv": "2.19e6/2",
+   "mavzular": [
+    "fzi_139"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch turgan vodorod atomi 10,2 eV energiyali foton chiqardi. Atom qanday tezlik bilan orqaga tepiladi? Atom massasi 1,67·10⁻²⁷ kg, c = 3·10⁸ m/s, 1 eV = 1,6·10⁻¹⁹ J.",
+   "A": "1,63 m/s",
+   "B": "3,26 m/s",
+   "C": "6,51 m/s",
+   "D": "44 200 m/s",
+   "kalit": "B",
+   "izoh": "Foton impulsi p = E/c ≈ 5,4·10⁻²⁷ kg·m/s. Impuls saqlanishiga ko‘ra atom teskari yo‘nalishda shuncha impuls oladi: v = p/m ≈ 3,3 m/s. Foton energiyasini atomning kinetik energiyasi deb olish (44 km/s) energiya taqsimotini noto‘g‘ri tushunishdir. Tepilish energiyasi juda kichik, shuning uchun u spektral chiziq o‘rnini deyarli siljitmaydi.",
+   "manba_bet": "771–777",
+   "tekshiruv": "10.2*1.6e-19/3e8/1.67e-27",
+   "mavzular": [
+    "fzi_139",
+    "fzi_033",
+    "fzi_136"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Geliy-4 yadrosining bog‘lanish energiyasini toping. Proton massasi 1,00728 m.a.b., neytronniki 1,00866 m.a.b., geliy yadrosiniki 4,00151 m.a.b.; 1 m.a.b. ga 931,5 MeV energiya mos keladi.",
+   "A": "56,6 MeV",
+   "B": "37,6 MeV",
+   "C": "28,3 MeV",
+   "D": "7,07 MeV",
+   "kalit": "C",
+   "izoh": "Massa defekti Δm = 2m_p + 2m_n − m_He = 0,03037 m.a.b. Bog‘lanish energiyasi E = Δm·931,5 ≈ 28,3 MeV. 7,07 MeV — bitta nuklonga to‘g‘ri keladigan solishtirma bog‘lanish energiyasi. Yadro o‘z nuklonlari yig‘indisidan yengil — bu farq bog‘lanish energiyasiga mos keladi.",
+   "manba_bet": "778–782",
+   "tekshiruv": "(2*1.00728+2*1.00866-4.00151)*931.5",
+   "mavzular": [
+    "fzi_142"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Temir-56 (Z = 26) yadrosining bog‘lanish energiyasi 492 MeV. Uning solishtirma bog‘lanish energiyasini toping.",
+   "A": "8,79 MeV/nuklon",
+   "B": "16,4 MeV/nuklon",
+   "C": "18,9 MeV/nuklon",
+   "D": "492 MeV/nuklon",
+   "kalit": "A",
+   "izoh": "Solishtirma bog‘lanish energiyasi — bitta nuklonga to‘g‘ri keladigan energiya: ε = E/A. ε = 492/56 ≈ 8,79 MeV/nuklon — eng katta qiymatlardan biri. Protonlar soniga bo‘lish (18,9) nuklonlarni faqat protonlar deb hisoblashdir. Shu sababli temir guruhidagi yadrolar eng barqaror.",
+   "manba_bet": "778–782",
+   "tekshiruv": "492/56",
+   "mavzular": [
+    "fzi_142"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Radioaktiv izotopning yarim yemirilish davri 8 sutka. 24 sutkada boshlang‘ich yadrolarning necha foizi yemiriladi?",
+   "A": "12,5 %",
+   "B": "66,7 %",
+   "C": "75 %",
+   "D": "87,5 %",
+   "kalit": "D",
+   "izoh": "24 sutka — uchta yarim yemirilish davri: qolgan ulush (1/2)³ = 1/8 = 12,5 %. Yemirilgani 100 − 12,5 = 87,5 %. 12,5 % — qolgan yadrolar, yemirilganlar emas. Yemirilishni chiziqli deb olish (har 8 sutkada 50 % dan) 24 sutkada 150 % degan bema’ni natija beradi.",
+   "manba_bet": "788–793",
+   "tekshiruv": "(1-2**(-24/8))*100",
+   "mavzular": [
+    "fzi_141"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Qadimiy yog‘och namunasida ¹⁴C faolligi yangi kesilgan yog‘ochnikidan 16 marta kichik. ¹⁴C ning yarim yemirilish davri 5730 yil. Namunaning yoshini toping.",
+   "A": "11 500 yil",
+   "B": "22 900 yil",
+   "C": "45 800 yil",
+   "D": "91 700 yil",
+   "kalit": "B",
+   "izoh": "Faollik har yarim yemirilish davrida ikki marta kamayadi: 16 = 2⁴. Demak 4 ta davr o‘tgan: t = 4·5730 = 22 920 yil. Faollikni vaqtga teskari proporsional deb olish (16·5730) eksponensial qonunni unutishdir. Radiouglerod usuli arxeologiyada keng qo‘llaniladi.",
+   "manba_bet": "788–793",
+   "tekshiruv": "5730*log2(16)",
+   "mavzular": [
+    "fzi_141"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Radioaktiv namunadagi yadrolar sonining vaqtga bog‘liqlik grafigi (boshlang‘ich sonning foizlarida) berilgan. 10 soatdan keyin namunada yadrolarning necha foizi qoladi?",
+   "A": "0 %",
+   "B": "1,56 %",
+   "C": "3,12 %",
+   "D": "6,25 %",
+   "kalit": "C",
+   "izoh": "Grafikdan yadrolar soni har 2 soatda ikki baravar kamayadi: T = 2 soat. 10 soat — 5 ta davr: N = 100 %·(1/2)⁵ ≈ 3,1 %. Grafikni to‘g‘ri chiziq bilan davom ettirish nolga olib keladi — bu eksponensial kamayishga zid. Yadrolar soni hech qachon nolga tushmaydi, faqat cheksiz kamayadi.",
+   "manba_bet": "788–793",
+   "tekshiruv": "100*2**(-10/2)",
+   "mavzular": [
+    "fzi_141"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, soat",
+    "y": "N, %",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        100.0
+       ],
+       [
+        0.5,
+        84.09
+       ],
+       [
+        1.0,
+        70.71
+       ],
+       [
+        1.5,
+        59.46
+       ],
+       [
+        2.0,
+        50.0
+       ],
+       [
+        2.5,
+        42.04
+       ],
+       [
+        3.0,
+        35.36
+       ],
+       [
+        3.5,
+        29.73
+       ],
+       [
+        4.0,
+        25.0
+       ],
+       [
+        4.5,
+        21.02
+       ],
+       [
+        5.0,
+        17.68
+       ],
+       [
+        5.5,
+        14.87
+       ],
+       [
+        6.0,
+        12.5
+       ],
+       [
+        6.5,
+        10.51
+       ],
+       [
+        7.0,
+        8.84
+       ],
+       [
+        7.5,
+        7.43
+       ],
+       [
+        8.0,
+        6.25
+       ]
+      ],
+      "nom": "N"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Uran-238 (Z = 92) bir necha α- va β⁻-yemirilishdan so‘ng barqaror qo‘rg‘oshin-206 (Z = 82) ga aylanadi. Bu zanjirda nechta β⁻-yemirilish bo‘ladi?",
+   "A": "6 ta",
+   "B": "8 ta",
+   "C": "10 ta",
+   "D": "14 ta",
+   "kalit": "A",
+   "izoh": "Massa soni faqat α-yemirilishda 4 ga kamayadi: (238 − 206)/4 = 8 ta α. 8 ta α zaryadni 16 ga kamaytiradi: 92 − 16 = 76, lekin oxirida 82 bo‘lishi kerak. Har β⁻-yemirilish zaryadni 1 ga oshiradi: 82 − 76 = 6 ta β⁻. Zaryadlar farqini (10) to‘g‘ridan to‘g‘ri olish α-yemirilishlarning zaryadga ta’sirini unutishdir.",
+   "manba_bet": "783–787",
+   "tekshiruv": "2*(238-206)/4-(92-82)",
+   "mavzular": [
+    "fzi_140"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Toriy-232 (Z = 90) yadrosi ketma-ket uchta α- va ikkita β⁻-yemirilishga uchradi. Hosil bo‘lgan yadroda nechta neytron bor?",
+   "A": "86 ta",
+   "B": "134 ta",
+   "C": "142 ta",
+   "D": "220 ta",
+   "kalit": "B",
+   "izoh": "Uchta α: A = 232 − 12 = 220, Z = 90 − 6 = 84. Ikkita β⁻: Z = 84 + 2 = 86, A o‘zgarmaydi. Neytronlar soni N = 220 − 86 = 134 (radon-220). β⁻-yemirilishda neytron protonga aylanadi, shuning uchun neytronlar kamayadi.",
+   "manba_bet": "783–787",
+   "tekshiruv": "(232-12)-(90-6+2)",
+   "mavzular": [
+    "fzi_140"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "1 g radiy-226 ning faolligini toping. Yarim yemirilish davri 1600 yil, 1 yil = 3,16·10⁷ s, N_A = 6,02·10²³ mol⁻¹.",
+   "A": "8,25·10¹² Bq",
+   "B": "5,27·10¹⁰ Bq",
+   "C": "3,65·10¹⁰ Bq",
+   "D": "1,83·10¹⁰ Bq",
+   "kalit": "C",
+   "izoh": "Yadrolar soni N = N_A/M = 6,02·10²³/226 ≈ 2,66·10²¹. Faollik A = λN = (ln 2/T)·N ≈ 0,693·2,66·10²¹/5,06·10¹⁰ ≈ 3,7·10¹⁰ Bq. Aynan shu qiymat faollikning eski birligi — 1 kyuri sifatida qabul qilingan. ln 2 ni unutish 5,3·10¹⁰ Bq beradi.",
+   "manba_bet": "788–793",
+   "tekshiruv": "log(2)*6.02e23/226/(1600*3.16e7)",
+   "mavzular": [
+    "fzi_141",
+    "fzi_057"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "⁷Li + ¹H → 2·⁴He reaksiyasining energiya chiqishini toping. Atom massalari: ⁷Li — 7,01601 m.a.b., ¹H — 1,00783 m.a.b., ⁴He — 4,00260 m.a.b.; 1 m.a.b. — 931,5 MeV.",
+   "A": "3,75 MeV",
+   "B": "8,68 MeV",
+   "C": "17,4 MeV",
+   "D": "34,7 MeV",
+   "kalit": "C",
+   "izoh": "Reaksiyagacha massa 8,02384 m.a.b., keyin 8,00520 m.a.b. Massa kamayishi 0,01864 m.a.b., ajralgan energiya ≈ 17,4 MeV. 8,7 MeV — har bir α-zarraga tushadigan ulush. Bu sun’iy tezlatilgan protonlar bilan amalga oshirilgan birinchi yadro reaksiyalaridan biri.",
+   "manba_bet": "794–803",
+   "tekshiruv": "(7.01601+1.00783-2*4.00260)*931.5",
+   "mavzular": [
+    "fzi_143",
+    "fzi_142"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bitta uran-235 yadrosi bo‘linganda 200 MeV energiya ajraladi. 1 g uran-235 to‘liq bo‘linganda qancha energiya ajraladi? N_A = 6,02·10²³ mol⁻¹, 1 MeV = 1,6·10⁻¹³ J.",
+   "A": "1,93·10¹³ J",
+   "B": "8,2·10¹⁰ J",
+   "C": "8,2·10⁷ J",
+   "D": "3,2·10⁻¹¹ J",
+   "kalit": "B",
+   "izoh": "1 g da yadrolar soni N = 6,02·10²³/235 ≈ 2,56·10²¹. E = 2,56·10²¹·200·1,6·10⁻¹³ ≈ 8,2·10¹⁰ J. Bu taxminan 2,7 t ko‘mir yonganda ajraladigan energiya. Molyar massaga bo‘lishni unutish natijani 235 marta oshiradi.",
+   "manba_bet": "794–803",
+   "tekshiruv": "6.02e23/235*200*1.6e-13",
+   "mavzular": [
+    "fzi_143"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Elektr quvvati 1000 MW, FIK i 33 % bo‘lgan AES bir sutkada qancha uran-235 sarflaydi? 1 g uran-235 bo‘linganda 8,2·10¹⁰ J energiya ajraladi.",
+   "A": "0,133 kg",
+   "B": "0,348 kg",
+   "C": "1,05 kg",
+   "D": "3,19 kg",
+   "kalit": "D",
+   "izoh": "Reaktorning issiqlik quvvati 1000/0,33 ≈ 3030 MW. Sutkalik energiya 3,03·10⁹·86 400 ≈ 2,6·10¹⁴ J. Uran massasi 2,6·10¹⁴/8,2·10¹⁰ ≈ 3200 g ≈ 3,2 kg. FIK ni hisobga olmaslik 1,05 kg beradi — elektr energiyasini issiqlik bilan adashtirish.",
+   "manba_bet": "794–803",
+   "tekshiruv": "1e9/0.33*86400/8.2e10/1000",
+   "mavzular": [
+    "fzi_143",
+    "fzi_041"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Deyteriy va tritiy sintezi ²H + ³H → ⁴He + n reaksiyasida 17,6 MeV energiya ajraladi. Boshlang‘ich zarralar kinetik energiyasini hisobga olmasa, neytron qancha energiya oladi?",
+   "A": "3,52 MeV",
+   "B": "8,8 MeV",
+   "C": "14,1 MeV",
+   "D": "17,6 MeV",
+   "kalit": "C",
+   "izoh": "Boshlang‘ich impuls nolga yaqin, demak neytron va geliy teng va qarama-qarshi impuls oladi. Teng impulsda kinetik energiya massaga teskari proporsional: E_n/E_He = 4/1. Neytronga 17,6·4/5 ≈ 14,1 MeV, geliyga 3,5 MeV to‘g‘ri keladi. Energiyani teng bo‘lish (8,8 MeV) impuls saqlanishini unutishdir.",
+   "manba_bet": "794–803",
+   "tekshiruv": "17.6*4/5",
+   "mavzular": [
+    "fzi_143",
+    "fzi_033"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch turgan radiy-226 yadrosi α-yemirilib radon-222 ga aylandi, ajralgan energiya 4,87 MeV. α-zarraning kinetik energiyasini toping.",
+   "A": "9,74 MeV",
+   "B": "4,78 MeV",
+   "C": "2,44 MeV",
+   "D": "0,0862 MeV",
+   "kalit": "B",
+   "izoh": "Impuls saqlanishidan α-zarra va radon yadrosi teng impuls oladi, energiyalar massalarga teskari proporsional. α-zarraga Q·M_Rn/(M_Rn + M_α) = 4,87·222/226 ≈ 4,78 MeV. Qolgan 0,086 MeV — radon yadrosining tepilish energiyasi. Butun energiyani α-zarraga berish taxminan to‘g‘ri, lekin aniq emas.",
+   "manba_bet": "783–787",
+   "tekshiruv": "4.87*222/226",
+   "mavzular": [
+    "fzi_140",
+    "fzi_033"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yadro 1 MeV energiyali γ-kvant chiqardi. Uning to‘lqin uzunligini toping. hc = 1240 eV·nm.",
+   "A": "0,124 pm",
+   "B": "1,24 pm",
+   "C": "12,4 pm",
+   "D": "1 240 pm",
+   "kalit": "B",
+   "izoh": "Foton to‘lqin uzunligi λ = hc/E = 1240 eV·nm/10⁶ eV = 1,24·10⁻³ nm. Pikometrda bu 1,24 pm — atom o‘lchamidan yuz baravar kichik. MeV ni keV bilan adashtirish 1000 marta katta natija beradi. γ-nurlanish qisqa to‘lqinli va juda o‘tuvchan.",
+   "manba_bet": "783–787",
+   "tekshiruv": "1240/1e6*1000",
+   "mavzular": [
+    "fzi_140",
+    "fzi_136"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vodorod spektrida Balmer seriyasi birinchi chizig‘ining (3 → 2) to‘lqin uzunligi Layman seriyasi birinchi chizig‘ining (2 → 1) to‘lqin uzunligidan necha marta katta?",
+   "A": "1,5 marta",
+   "B": "2,25 marta",
+   "C": "5,4 marta",
+   "D": "7,2 marta",
+   "kalit": "C",
+   "izoh": "To‘lqin uzunligi foton energiyasiga teskari proporsional. Layman: ΔE ∝ 1 − 1/4 = 3/4; Balmer: ΔE ∝ 1/4 − 1/9 = 5/36. λ_B/λ_L = (3/4)/(5/36) = 5,4. Sath raqamlari nisbatini olish (1,5 yoki 2,25) energiya formulasidagi kvadratlarni noto‘g‘ri qo‘llashdir.",
+   "manba_bet": "771–777",
+   "tekshiruv": "(1-1/4)/(1/4-1/9)",
+   "mavzular": [
+    "fzi_139",
+    "fzi_135"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ikki radioaktiv izotopning yarim yemirilish davrlari 2 soat va 3 soat. Boshda ularning yadrolari soni teng edi. Qancha vaqtdan keyin birinchi izotop yadrolari ikkinchisinikidan 2 marta kam bo‘ladi?",
+   "A": "6 soat",
+   "B": "1 soat",
+   "C": "1,2 soat",
+   "D": "12 soat",
+   "kalit": "A",
+   "izoh": "N₁/N₂ = 2^(−t/2)/2^(−t/3) = 2^(−t/6). Nisbat 1/2 bo‘lishi uchun t/6 = 1, ya’ni t = 6 soat. Davrlar farqini olish (1 soat) eksponensial qonunni chiziqli deb hisoblashdir. Tekshiruv: 6 soatda birinchisi 1/8, ikkinchisi 1/4 qismga kamayadi.",
+   "manba_bet": "788–793",
+   "tekshiruv": "1/(1/2-1/3)",
+   "mavzular": [
+    "fzi_141"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yarim yemirilish davri 4 sutka bo‘lgan izotop barqaror izotopga aylanadi. Boshda faqat ona izotop bor edi. 12 sutkadan keyin hosil bo‘lgan barqaror yadrolar soni qolgan ona yadrolar sonidan necha marta ko‘p?",
+   "A": "0,875 marta",
+   "B": "3 marta",
+   "C": "8 marta",
+   "D": "7 marta",
+   "kalit": "D",
+   "izoh": "12 sutka — uchta davr, ona yadrolar 1/8 qismga kamayadi. Yemirilgan 7/8 qismi barqaror yadrolarga aylangan. Nisbat (7/8)/(1/8) = 7. 8 marta javobi boshlang‘ich son bilan qolgan son nisbatini beradi, so‘ralgan nisbatni emas.",
+   "manba_bet": "788–793",
+   "tekshiruv": "(1-1/8)/(1/8)",
+   "mavzular": [
+    "fzi_141"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Asosiy holatdagi vodorod atomi 12,75 eV energiyali fotonni yutdi. Elektron qaysi energetik sathga o‘tadi? Eₙ = −13,6/n² eV.",
+   "A": "n = 4",
+   "B": "n = 2",
+   "C": "n = 3",
+   "D": "n = 5",
+   "kalit": "A",
+   "izoh": "Yutilgandan keyingi energiya −13,6 + 12,75 = −0,85 eV. −13,6/n² = −0,85 dan n² = 16, n = 4. Foton energiyasi aynan sathlar farqiga teng bo‘lgani uchun u yutiladi. Shundan keyin atom 6 xil chiziq chiqarib asosiy holatga qaytishi mumkin.",
+   "manba_bet": "771–777",
+   "tekshiruv": "(13.6/(13.6-12.75))**0.5",
+   "mavzular": [
+    "fzi_139"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Uran-235 yadrosining solishtirma bog‘lanish energiyasi taxminan 7,6 MeV/nuklon, bo‘linish parchalarinikidir esa 8,5 MeV/nuklon. Bitta yadro bo‘linganda ajraladigan energiyani baholang (236 nuklon).",
+   "A": "0,9 MeV",
+   "B": "1 790 MeV",
+   "C": "2 010 MeV",
+   "D": "212 MeV",
+   "kalit": "D",
+   "izoh": "Bo‘linishda nuklonlar mustahkamroq bog‘langan yadrolarga o‘tadi; ajralgan energiya bog‘lanish energiyalari farqiga teng. E ≈ 236·(8,5 − 7,6) ≈ 212 MeV. 0,9 MeV — bitta nuklonga to‘g‘ri keladigan ulush. Natija bo‘linishda o‘rtacha 200 MeV ajralishi bilan mos keladi.",
+   "manba_bet": "794–803",
+   "tekshiruv": "236*(8.5-7.6)",
+   "mavzular": [
+    "fzi_142",
+    "fzi_143"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "¹⁴N + ⁴He → ¹⁷O + ¹H reaksiyasining energiya chiqishini toping. Atom massalari: ¹⁴N — 14,00307, ⁴He — 4,00260, ¹⁷O — 16,99913, ¹H — 1,00783 m.a.b.; 1 m.a.b. — 931,5 MeV.",
+   "A": "Q = −1,2 MeV",
+   "B": "Q = −2,4 MeV",
+   "C": "Q = −0,12 MeV",
+   "D": "Q = +1,2 MeV",
+   "kalit": "A",
+   "izoh": "Reaksiyagacha massa 18,00567, keyin 18,00696 m.a.b.: mahsulotlar og‘irroq. Q = −0,00129·931,5 ≈ −1,2 MeV — reaksiya energiya yutadi (endotermik). Ishorani adashtirish reaksiyani energiya ajratadi degan noto‘g‘ri xulosaga olib keladi. Bu Rezerford 1919-yilda amalga oshirgan birinchi sun’iy yadro reaksiyasi.",
+   "manba_bet": "794–803",
+   "tekshiruv": "(14.00307+4.00260-16.99913-1.00783)*931.5",
+   "mavzular": [
+    "fzi_143",
+    "fzi_142"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Radioaktiv preparatni hisoblagich bilan o‘lchash natijalari jadvalda berilgan. 25-minutda hisoblagich minutiga nechta zarrani qayd etadi?",
+   "A": "0 ta/min",
+   "B": "12,5 ta/min",
+   "C": "50 ta/min",
+   "D": "25 ta/min",
+   "kalit": "D",
+   "izoh": "Jadvaldan qayd etish tezligi har 5 minutda ikki baravar kamayadi: T = 5 min. 25 min — 5 ta davr: 800/2⁵ = 25 ta/min. Kamayishni chiziqli davom ettirish (har 5 minutda 400 ta kamayadi) 10-minutdan keyin nol beradi — bu eksponensial qonunga zid. Faollik qolgan yadrolar soniga proporsional.",
+   "manba_bet": "788–793",
+   "tekshiruv": "800*2**(-25/5)",
+   "mavzular": [
+    "fzi_141"
+   ],
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, min",
+     "0",
+     "5",
+     "10",
+     "15"
+    ],
+    "qatorlar": [
+     [
+      "Qayd etish, ta/min",
+      800,
+      400,
+      200,
+      100
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Vodorod spektridagi Layman seriyasining eng uzun to‘lqinli chizig‘ini toping. Eₙ = −13,6/n² eV, hc = 1240 eV·nm.",
+   "A": "122 nm",
+   "B": "91,2 nm",
+   "C": "103 nm",
+   "D": "656 nm",
+   "kalit": "A",
+   "izoh": "Layman seriyasi asosiy sathga o‘tishlardan iborat; eng uzun to‘lqin eng kichik energiya farqiga — 2 → 1 o‘tishga mos. ΔE = 13,6·3/4 = 10,2 eV, λ = 1240/10,2 ≈ 122 nm (ultrabinafsha). 91,2 nm — seriyaning qisqa to‘lqinli chegarasi. 656 nm — Balmer seriyasining chizig‘i.",
+   "manba_bet": "771–777",
+   "tekshiruv": "1240/(13.6*(1-1/4))",
+   "mavzular": [
+    "fzi_139",
+    "fzi_135"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch turgan elektron va pozitron annigilyatsiyalanib, ikkita bir xil γ-kvantga aylandi. Har bir kvant energiyasini toping. Elektron massasi 9,1·10⁻³¹ kg, c = 3·10⁸ m/s, 1 MeV = 1,6·10⁻¹³ J.",
+   "A": "0,256 MeV",
+   "B": "1,02 MeV",
+   "C": "939 MeV",
+   "D": "0,512 MeV",
+   "kalit": "D",
+   "izoh": "Zarralarning umumiy tinchlikdagi energiyasi 2mc² ≈ 1,02 MeV. Impuls saqlanishi uchun ikki kvant teskari yo‘nalishda uchadi va energiyani teng bo‘ladi: har biri mc² ≈ 0,51 MeV. 1,02 MeV — ikkala kvantning umumiy energiyasi. Bitta kvant hosil bo‘lishi impuls saqlanishiga zid.",
+   "manba_bet": "733–740",
+   "tekshiruv": "9.1e-31*(3e8)**2/1.6e-13",
+   "mavzular": [
+    "fzi_143",
+    "fzi_134"
+   ]
+  }
+ ]
+}

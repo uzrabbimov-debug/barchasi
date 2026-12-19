@@ -1,0 +1,1503 @@
+{
+ "mavzu_id": 681,
+ "mavzu_kodi": "fzi_003",
+ "mavzu": "To‘g‘ri chiziqli tekis harakatni grafik ravishda tasvirlash",
+ "bolim": "KINEMATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 1.2-mavzu",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "To‘g‘ri chiziqli tekis harakatda koordinata grafigi x(t) qanday ko‘rinishda bo‘ladi?",
+   "A": "Giperbola",
+   "B": "Og‘ma to‘g‘ri chiziq",
+   "C": "Vaqt o‘qiga parallel to‘g‘ri chiziq",
+   "D": "Parabola",
+   "kalit": "B",
+   "izoh": "Tekis harakatda x = x₀ + vₓt — chiziqli bog‘lanish, grafigi og‘ma to‘g‘ri chiziq. Vaqt o‘qiga parallel chiziq — tinch turgan jism yoki v(t) grafigi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis harakatda tezlik grafigi v(t) qanday ko‘rinishda bo‘ladi?",
+   "A": "Vaqt o‘qiga parallel to‘g‘ri chiziq",
+   "B": "Koordinata boshidan o‘tuvchi og‘ma chiziq",
+   "C": "Vaqt o‘qiga tik chiziq",
+   "D": "Parabola",
+   "kalit": "A",
+   "izoh": "Tekis harakatda v = const, shuning uchun v(t) grafigi vaqt o‘qiga parallel to‘g‘ri chiziq.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis harakatda yo‘l grafigi s(t) qaysi nuqtadan o‘tadi?",
+   "A": "Faqat (1; v) nuqtadan",
+   "B": "Hech qachon koordinata boshidan o‘tmaydi",
+   "C": "Doim (0; x₀) nuqtadan",
+   "D": "Koordinata boshidan",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada aytilishicha, s(t) — koordinata boshidan o‘tuvchi to‘g‘ri chiziq: t = 0 da yo‘l nolga teng.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "x(t) grafigida tezlikni qaysi kattalik beradi?",
+   "A": "Chiziq uzunligi",
+   "B": "Grafik ostidagi yuza",
+   "C": "Chiziqning vaqt o‘qini kesgan nuqtasi",
+   "D": "Chiziqning qiyaligi (tg α)",
+   "kalit": "D",
+   "izoh": "x(t) grafigida tezlik — chiziqning qiyaligi, ya’ni vaqt o‘qi bilan hosil qilgan burchak tangensi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "v(t) grafigida bosib o‘tilgan yo‘l nimaga teng?",
+   "A": "Chiziqning balandligiga",
+   "B": "Chiziqning qiyaligiga",
+   "C": "Chiziq va vaqt o‘qi orasidagi burchakka",
+   "D": "Grafik ostidagi yuzaga",
+   "kalit": "D",
+   "izoh": "Tezlik grafigi ostidagi yuza son jihatdan bosib o‘tilgan yo‘lga (ko‘chishga) teng. Balandlik — bu tezlik qiymati.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "s(t) grafigida tezlik qaysi formula bilan topiladi?",
+   "A": "v = s/t = tg α",
+   "B": "v = s · tg α",
+   "C": "v = s · t",
+   "D": "v = sin α",
+   "kalit": "A",
+   "izoh": "s(t) grafigining vaqt o‘qiga og‘ish burchagi tangensi tezlikni beradi: v = s/t = tg α.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki s(t) grafigidan qaysi biri kattaroq tezlikka mos keladi?",
+   "A": "Pastroqda joylashgan chiziq",
+   "B": "Yotiqroq chiziq",
+   "C": "Tikroq (vaqt o‘qiga katta burchak ostidagi) chiziq",
+   "D": "Uzunroq chiziq",
+   "kalit": "C",
+   "izoh": "Chiziq qancha tik bo‘lsa, tg α va demak tezlik shuncha katta.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis harakat uchun v(t) grafigi ostidagi shakl qanday?",
+   "A": "Doira bo‘lagi",
+   "B": "Trapetsiya",
+   "C": "To‘g‘ri to‘rtburchak",
+   "D": "Uchburchak",
+   "kalit": "C",
+   "izoh": "v = const bo‘lgani uchun grafik ostidagi shakl to‘g‘ri to‘rtburchak, uning yuzi s = v · t.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Grafikda ikki jismning uchrashishi qanday aniqlanadi?",
+   "A": "Ikki v(t) chizig‘ining kesishish nuqtasi bilan",
+   "B": "v(t) grafigi ostidagi yuzalar tengligi bilan",
+   "C": "x(t) chizig‘ining vaqt o‘qini kesishi bilan",
+   "D": "Ikki x(t) chizig‘ining kesishish nuqtasi bilan",
+   "kalit": "D",
+   "izoh": "Uchrashganda koordinatalar teng bo‘ladi, grafikda bu ikki x(t) chizig‘ining kesishish nuqtasi.",
+   "manba_bet": "8",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "x(t) grafigi vaqt o‘qiga parallel to‘g‘ri chiziq bo‘lsa, jism qanday holatda?",
+   "A": "Tekis harakatlanmoqda",
+   "B": "Tezlanish bilan harakatlanmoqda",
+   "C": "Tinch turibdi",
+   "D": "Ox o‘qiga qarshi harakatlanmoqda",
+   "kalit": "C",
+   "izoh": "Koordinata o‘zgarmasa, jism tinch turibdi: chiziq qiyaligi, ya’ni tezlik nolga teng.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "x(t) grafigi pastga qarab og‘gan (koordinata kamayayotgan) to‘g‘ri chiziq bo‘lsa, tezlik proyeksiyasi qanday?",
+   "A": "Musbat",
+   "B": "Nolga teng",
+   "C": "Manfiy",
+   "D": "Vaqt o‘tishi bilan ortadi",
+   "kalit": "C",
+   "izoh": "Koordinata kamaysa, jism Ox o‘qiga qarshi harakatlanadi va vₓ < 0.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis harakatning v(t) grafigida vertikal o‘qda qaysi kattalik qo‘yiladi?",
+   "A": "Yo‘l",
+   "B": "Tezlik",
+   "C": "Vaqt",
+   "D": "Koordinata",
+   "kalit": "B",
+   "izoh": "v(t) grafigida gorizontal o‘qda vaqt, vertikal o‘qda tezlik qo‘yiladi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "x(t) grafigining vertikal o‘qni (t = 0 da) kesgan nuqtasi nimani bildiradi?",
+   "A": "Bosib o‘tilgan yo‘lni",
+   "B": "Tezlikni",
+   "C": "Boshlang‘ich koordinata x₀ ni",
+   "D": "Harakat vaqtini",
+   "kalit": "C",
+   "izoh": "t = 0 dagi koordinata x₀ — grafikning vertikal o‘q bilan kesishish nuqtasi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qo‘llanmaga ko‘ra v(t) grafigida yo‘lni topishda qanday xatoga yo‘l qo‘yiladi?",
+   "A": "Yo‘lni chiziq balandligi deb olish",
+   "B": "Vaqtni gorizontal o‘qdan o‘qish",
+   "C": "Yo‘lni grafik ostidagi yuza deb olish",
+   "D": "Tezlikni vertikal o‘qdan o‘qish",
+   "kalit": "A",
+   "izoh": "«Adashmang!» bo‘limida ta’kidlanganidek, v(t) grafigida yo‘l — grafik ostidagi yuza, chiziq balandligi emas.",
+   "manba_bet": "10",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis harakat uchun tezlanish grafigi a(t) qanday bo‘ladi?",
+   "A": "Vaqt o‘qiga parallel, undan yuqorida",
+   "B": "Og‘ma to‘g‘ri chiziq",
+   "C": "Parabola",
+   "D": "Vaqt o‘qining o‘zi bilan ustma-ust tushadi (a = 0)",
+   "kalit": "D",
+   "izoh": "Tekis harakatda a = 0, shuning uchun a(t) grafigi vaqt o‘qi bilan ustma-ust tushadi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Koordinata boshidan o‘tuvchi x(t) to‘g‘ri chizig‘i qaysi tenglamaga mos?",
+   "A": "x = vₓ",
+   "B": "x = vₓt",
+   "C": "x = x₀ + vₓt, x₀ ≠ 0",
+   "D": "x = x₀",
+   "kalit": "B",
+   "izoh": "Grafik koordinata boshidan o‘tsa, x₀ = 0 va tenglama x = vₓt ko‘rinishida bo‘ladi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis harakatda v(t) grafigi vaqt o‘qidan pastda joylashgan bo‘lsa, bu nimani bildiradi?",
+   "A": "Jism Ox o‘qiga qarshi harakatlanmoqda",
+   "B": "Jism tezlashmoqda",
+   "C": "Jism sekinlashmoqda",
+   "D": "Jism tinch turibdi",
+   "kalit": "A",
+   "izoh": "vₓ < 0 bo‘lsa, grafik vaqt o‘qidan pastda yotadi va jism o‘qqa qarshi harakatlanadi; tekis harakatda sekinlashish yo‘q.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "s(t) grafigida burchak α nimaning orasidagi burchak?",
+   "A": "Ikki s(t) chizig‘i orasidagi",
+   "B": "s(t) chizig‘i va vaqt o‘qi orasidagi",
+   "C": "s(t) chizig‘i va yo‘l o‘qi orasidagi",
+   "D": "v(t) chizig‘i va vaqt o‘qi orasidagi",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada α — s(t) grafigining vaqt o‘qiga og‘ish burchagi deb ta’riflanadi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tekis harakat uchun x(t), s(t) va v(t) grafiklari haqida qaysi tasdiq to‘g‘ri?",
+   "A": "v(t) og‘ma, x(t) esa gorizontal chiziq",
+   "B": "Uchalasi ham to‘g‘ri chiziq",
+   "C": "s(t) parabola, v(t) to‘g‘ri chiziq",
+   "D": "x(t) parabola, qolganlari to‘g‘ri chiziq",
+   "kalit": "B",
+   "izoh": "Tekis harakatda x(t) va s(t) og‘ma, v(t) esa gorizontal to‘g‘ri chiziq; parabola faqat tezlanuvchan harakatda bo‘ladi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Uch jismning s(t) grafiklari tekis harakatda: v₁ = 3, v₂ = 2, v₃ = 1 m/s. Bitta koordinata tekisligida qaysi jismning grafigi eng tik bo‘ladi?",
+   "A": "v₁ ga mos chiziq",
+   "B": "v₂ ga mos chiziq",
+   "C": "Uchalasi bir xil tik",
+   "D": "v₃ ga mos chiziq",
+   "kalit": "A",
+   "izoh": "Tezlik qancha katta bo‘lsa, s(t) chizig‘i shuncha tik. Eng katta tezlik v₁ = 3 m/s.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 2 m) va (4 s; 14 m) nuqtalardan o‘tuvchi to‘g‘ri chiziq. Tezlikni toping.",
+   "A": "12 m/s",
+   "B": "4 m/s",
+   "C": "3,5 m/s",
+   "D": "3 m/s",
+   "kalit": "D",
+   "izoh": "vₓ = (14 − 2)/4 = 3 m/s. 3,5 m/s — 14 ni 4 ga bo‘lishdan chiqqan xato (x₀ hisobga olinmagan).",
+   "manba_bet": "9",
+   "tekshiruv": "(14-2)/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi v = 6 m/s darajadagi gorizontal chiziq. 0–8 s oraliqda bosib o‘tilgan yo‘lni toping.",
+   "A": "0,75 m",
+   "B": "14 m",
+   "C": "48 m",
+   "D": "6 m",
+   "kalit": "C",
+   "izoh": "Yo‘l — grafik ostidagi to‘g‘ri to‘rtburchak yuzi: 6 · 8 = 48 m. 6 m — chiziq balandligi, yo‘l emas.",
+   "manba_bet": "9",
+   "tekshiruv": "6*8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "s(t) grafigi koordinata boshidan va (5 s; 20 m) nuqtadan o‘tadi. Tezlikni toping.",
+   "A": "100 m/s",
+   "B": "4 m/s",
+   "C": "20 m/s",
+   "D": "0,25 m/s",
+   "kalit": "B",
+   "izoh": "v = s/t = 20/5 = 4 m/s.",
+   "manba_bet": "9",
+   "tekshiruv": "20/5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi t = 0 da x = 12 m dan boshlanib, t = 6 s da vaqt o‘qini kesadi. Tezlik proyeksiyasini toping.",
+   "A": "12 m/s",
+   "B": "2 m/s (o‘q bo‘ylab)",
+   "C": "−6 m/s",
+   "D": "−2 m/s",
+   "kalit": "D",
+   "izoh": "vₓ = (0 − 12)/6 = −2 m/s. Koordinata kamayayotgani uchun proyeksiya manfiy.",
+   "manba_bet": "9",
+   "tekshiruv": "-(12/6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; −4 m) nuqtadan boshlanib, (2 s; 0) nuqtadan o‘tadi. Harakat tenglamasini toping.",
+   "A": "x = −4 + 4t",
+   "B": "x = 2t",
+   "C": "x = −4 + 2t",
+   "D": "x = 2 − 4t",
+   "kalit": "C",
+   "izoh": "x₀ = −4 m, vₓ = (0 − (−4))/2 = 2 m/s. Tenglama x = −4 + 2t.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "s(t) grafigining vaqt o‘qiga og‘ish burchagi 45°. Tezlik qancha (o‘qlarda m va s birliklari teng masshtabda)?",
+   "A": "0,7 m/s",
+   "B": "1 m/s",
+   "C": "45 m/s",
+   "D": "0,5 m/s",
+   "kalit": "B",
+   "izoh": "v = tg α = tg45° = 1 m/s.",
+   "manba_bet": "9",
+   "tekshiruv": "1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda tekis harakatlanayotgan jismning turli paytlardagi koordinatalari berilgan. t = 4 s da koordinata qancha bo‘ladi?",
+   "A": "17 m",
+   "B": "20 m",
+   "C": "12 m",
+   "D": "14 m",
+   "kalit": "A",
+   "izoh": "Har sekundda koordinata 3 m ga ortadi: x = 5 + 3t; t = 4 s da 17 m.",
+   "manba_bet": "9",
+   "tekshiruv": "5+3*4",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "x, m"
+    ],
+    "qatorlar": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      2,
+      11
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi v = 15 m/s gorizontal chiziq. Grafik ostidagi yuza 75 m bo‘lsa, harakat vaqti qancha?",
+   "A": "5 s",
+   "B": "60 s",
+   "C": "0,2 s",
+   "D": "1125 s",
+   "kalit": "A",
+   "izoh": "Yuza s = v · t, bundan t = 75/15 = 5 s.",
+   "manba_bet": "9",
+   "tekshiruv": "75/15"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi x = 7 m darajadagi gorizontal chiziq. Jism 10 s da qancha yo‘l bosgan?",
+   "A": "70 m",
+   "B": "0",
+   "C": "0,7 m",
+   "D": "7 m",
+   "kalit": "B",
+   "izoh": "Koordinata o‘zgarmagan — jism tinch turgan, yo‘l nolga teng. 7 m — jismning o‘rni, yo‘l emas.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jismning x(t) bog‘lanishi berilgan. Grafiklar qaysi nuqtada kesishadi?",
+   "A": "t = 6 s, x = 12 m",
+   "B": "t = 2 s, x = 4 m",
+   "C": "t = 3 s, x = 6 m",
+   "D": "t = 3 s, x = 12 m",
+   "kalit": "C",
+   "izoh": "2t = 12 − 2t → t = 3 s; x = 6 m. Bu ikki jismning uchrashish vaqti va joyi.",
+   "manba_bet": "9",
+   "tekshiruv": "12/4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        12
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        12
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 0) va (3 s; 9 m) nuqtalardan o‘tadi. Jism 7 s da qayerda bo‘ladi?",
+   "A": "x = 27 m",
+   "B": "x = 21 m",
+   "C": "x = 63 m",
+   "D": "x = 16 m",
+   "kalit": "B",
+   "izoh": "vₓ = 9/3 = 3 m/s; x = 3 · 7 = 21 m.",
+   "manba_bet": "9",
+   "tekshiruv": "3*7"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi vₓ = −3 m/s darajadagi gorizontal chiziq (vaqt o‘qidan pastda). 0–4 s dagi yo‘lni toping.",
+   "A": "12 m",
+   "B": "−12 m (yo‘l)",
+   "C": "0,75 m",
+   "D": "7 m",
+   "kalit": "A",
+   "izoh": "Yuza moduli 3 · 4 = 12 m — yo‘l. Yo‘l manfiy bo‘lmaydi; ko‘chish proyeksiyasi esa −12 m.",
+   "manba_bet": "9",
+   "tekshiruv": "3*4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Uchta s(t) grafigi 2 s da mos ravishda 4 m, 10 m va 6 m yo‘lni ko‘rsatadi. Eng katta tezlik qancha?",
+   "A": "10 m/s",
+   "B": "5 m/s",
+   "C": "20 m/s",
+   "D": "3 m/s",
+   "kalit": "B",
+   "izoh": "Tezliklar 2, 5 va 3 m/s. Eng kattasi 10/2 = 5 m/s; 10 m/s — yo‘lni tezlik deb olish xatosi.",
+   "manba_bet": "9",
+   "tekshiruv": "10/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "s(t) grafigi koordinata boshidan o‘tadi va 4 s da s = 32 m ni ko‘rsatadi. Shu grafikka mos v(t) grafigi qanday?",
+   "A": "v = 32 m/s darajadagi gorizontal chiziq",
+   "B": "v = 4 m/s darajadagi gorizontal chiziq",
+   "C": "v = 8 m/s darajadagi gorizontal chiziq",
+   "D": "Koordinata boshidan o‘tuvchi og‘ma chiziq",
+   "kalit": "C",
+   "izoh": "v = 32/4 = 8 m/s, tekis harakatda v(t) — shu darajadagi gorizontal chiziq.",
+   "manba_bet": "9",
+   "tekshiruv": "32/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi x = 20 − 5t chizig‘i. t = 2 s dagi koordinata qancha?",
+   "A": "30 m",
+   "B": "15 m",
+   "C": "20 m",
+   "D": "10 m",
+   "kalit": "D",
+   "izoh": "x(2) = 20 − 5 · 2 = 10 m.",
+   "manba_bet": "9",
+   "tekshiruv": "20-5*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ikki jismning x(t) grafiklari o‘zaro parallel to‘g‘ri chiziqlar. Bu nimani bildiradi?",
+   "A": "Ular albatta uchrashadi",
+   "B": "Ikkalasi ham tinch turibdi",
+   "C": "Boshlang‘ich koordinatalari teng, tezliklari har xil",
+   "D": "Tezliklari teng, boshlang‘ich koordinatalari har xil",
+   "kalit": "D",
+   "izoh": "Parallel chiziqlar bir xil qiyalikka, ya’ni bir xil tezlikka ega. Ular uchrashmaydi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigida v = 2 m/s; 0–5 s oraliqdagi to‘g‘ri to‘rtburchak yuzi qancha?",
+   "A": "2,5 m",
+   "B": "5 m",
+   "C": "10 m",
+   "D": "7 m",
+   "kalit": "C",
+   "izoh": "Yuza = v · t = 2 · 5 = 10 m; bu shu vaqtda bosib o‘tilgan yo‘l.",
+   "manba_bet": "9",
+   "tekshiruv": "2*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 10 m) dan (5 s; 10 m) gacha gorizontal kesma. Shu oraliqda tezlik qancha?",
+   "A": "0",
+   "B": "10 m/s",
+   "C": "2 m/s",
+   "D": "50 m/s",
+   "kalit": "A",
+   "izoh": "Koordinata o‘zgarmagan — qiyalik nol, tezlik nol.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "s(t) grafigida 3 s da s = 15 m. Shu grafik bo‘yicha 6 s da yo‘l qancha?",
+   "A": "30 m",
+   "B": "90 m",
+   "C": "18 m",
+   "D": "45 m",
+   "kalit": "A",
+   "izoh": "Yo‘l vaqtga to‘g‘ri proporsional: v = 5 m/s, 6 s da 30 m.",
+   "manba_bet": "9",
+   "tekshiruv": "5*6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 3 m) va (5 s; 3 m) nuqtalardan o‘tuvchi to‘g‘ri chiziq, so‘ng (8 s; 15 m) gacha ko‘tariladi. 5–8 s oraliqdagi tezlikni toping.",
+   "A": "3 m/s",
+   "B": "5 m/s",
+   "C": "1,9 m/s",
+   "D": "4 m/s",
+   "kalit": "D",
+   "izoh": "5–8 s da vₓ = (15 − 3)/(8 − 5) = 4 m/s. 1,9 m/s — 15 ni 8 ga bo‘lishdan chiqqan xato (tinch turgan qism hisobga olingan).",
+   "manba_bet": "9",
+   "tekshiruv": "12/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jismning x(t) bog‘lanishi berilgan. Ular qachon uchrashadi?",
+   "A": "2 s da",
+   "B": "4 s da",
+   "C": "3 s da",
+   "D": "6 s da",
+   "kalit": "C",
+   "izoh": "x₁ = 5t, x₂ = 30 − 5t; 5t = 30 − 5t → t = 3 s. 4 s da ular kesishmagan: 20 m va 10 m.",
+   "manba_bet": "9",
+   "tekshiruv": "30/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        20
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        30
+       ],
+       [
+        4,
+        10
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Ikki jismning x(t) grafiklari: x₁ — (0; 0) va (4 s; 20 m) dan, x₂ — (0; 30 m) va (4 s; 10 m) dan o‘tadi. Uchrashish joyini toping.",
+   "A": "30 m",
+   "B": "20 m",
+   "C": "15 m",
+   "D": "10 m",
+   "kalit": "C",
+   "izoh": "x₁ = 5t, x₂ = 30 − 5t; t = 3 s; x = 5 · 3 = 15 m.",
+   "manba_bet": "9",
+   "tekshiruv": "5*3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (1 s; 6 m) va (5 s; 18 m) nuqtalardan o‘tadi. Harakat tenglamasini toping.",
+   "A": "x = 3 + 3t",
+   "B": "x = 6 + 4t",
+   "C": "x = 6 + 3t",
+   "D": "x = 3t",
+   "kalit": "A",
+   "izoh": "vₓ = (18 − 6)/(5 − 1) = 3 m/s; x₀ = 6 − 3 · 1 = 3 m. Grafik t = 1 s dan boshlangan deb x₀ = 6 olish — xato.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (2 s; 10 m) va (6 s; −2 m) nuqtalardan o‘tadi. t = 0 dagi koordinatani toping.",
+   "A": "4 m",
+   "B": "12 m",
+   "C": "16 m",
+   "D": "10 m",
+   "kalit": "C",
+   "izoh": "vₓ = (−2 − 10)/(6 − 2) = −3 m/s; x₀ = 10 − (−3) · 2 = 16 m.",
+   "manba_bet": "9",
+   "tekshiruv": "10+3*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 8 m) dan (4 s; 0) gacha. Shu oraliqqa mos v(t) grafigi qanday?",
+   "A": "(0; 8) dan (4; 0) gacha og‘ma chiziq",
+   "B": "vₓ = −2 m/s darajadagi, vaqt o‘qidan pastdagi gorizontal chiziq",
+   "C": "vₓ = −8 m/s darajadagi gorizontal chiziq",
+   "D": "vₓ = 2 m/s darajadagi, vaqt o‘qidan yuqoridagi gorizontal chiziq",
+   "kalit": "B",
+   "izoh": "vₓ = (0 − 8)/4 = −2 m/s. Tekis harakatda v(t) gorizontal, manfiy proyeksiyada vaqt o‘qidan pastda.",
+   "manba_bet": "9",
+   "tekshiruv": "-(8/4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigida vₓ = 4 m/s. Boshlang‘ich koordinata −10 m bo‘lsa, x(t) tenglamasi qaysi?",
+   "A": "x = 4 − 10t",
+   "B": "x = 4t",
+   "C": "x = −10t + 4t²",
+   "D": "x = −10 + 4t",
+   "kalit": "D",
+   "izoh": "x = x₀ + vₓt ga qo‘yamiz: x = −10 + 4t.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi 0–3 s da 4 m/s, 3–7 s da 2 m/s bo‘lgan pog‘onali chiziq. Umumiy yo‘lni toping.",
+   "A": "28 m",
+   "B": "20 m",
+   "C": "12 m",
+   "D": "6 m",
+   "kalit": "B",
+   "izoh": "Yuzalar yig‘indisi: 4 · 3 + 2 · 4 = 12 + 8 = 20 m.",
+   "manba_bet": "9",
+   "tekshiruv": "4*3+2*4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi 0–2 s da (0; 0) dan (2 s; 8 m) gacha, 2–5 s da x = 8 m da gorizontal. 0–5 s dagi yo‘lni toping.",
+   "A": "20 m",
+   "B": "8 m",
+   "C": "16 m",
+   "D": "40 m",
+   "kalit": "B",
+   "izoh": "0–2 s da 8 m yurgan, 2–5 s da tinch turgan. Jami yo‘l 8 m.",
+   "manba_bet": "9",
+   "tekshiruv": "8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi 0–3 s da (0; 0) dan (3 s; 9 m) ga ko‘tariladi, 3–6 s da (6 s; 0) ga tushadi. 0–6 s dagi yo‘l va ko‘chishni toping.",
+   "A": "18 m; 0",
+   "B": "18 m; 9 m",
+   "C": "0; 18 m",
+   "D": "9 m; 0",
+   "kalit": "A",
+   "izoh": "Borishda 9 m, qaytishda 9 m — yo‘l 18 m. Oxirgi koordinata boshlang‘ichga teng — ko‘chish 0.",
+   "manba_bet": "9",
+   "tekshiruv": "9+9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi 0–2 s da (0; 4 m) dan (2 s; 10 m) gacha, 2–4 s da (4 s; 2 m) gacha siniq chiziq. 2–4 s oraliqdagi tezlik proyeksiyasini toping.",
+   "A": "−2 m/s",
+   "B": "−4 m/s",
+   "C": "4 m/s (o‘q bo‘ylab)",
+   "D": "3 m/s",
+   "kalit": "B",
+   "izoh": "vₓ = (2 − 10)/(4 − 2) = −4 m/s. Koordinata kamaygani uchun proyeksiya manfiy.",
+   "manba_bet": "9",
+   "tekshiruv": "-(8/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Birinchi jismning s(t) grafigi 3 s da 18 m ni, ikkinchisiniki 4 s da 20 m ni ko‘rsatadi. Tezliklar nisbati v₁/v₂ qancha?",
+   "A": "0,83",
+   "B": "0,9",
+   "C": "1,2",
+   "D": "1,33",
+   "kalit": "C",
+   "izoh": "v₁ = 6 m/s, v₂ = 5 m/s; nisbat 1,2. 0,9 — yo‘llarni taqqoslashdan chiqqan xato.",
+   "manba_bet": "9",
+   "tekshiruv": "6/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadval: t = 0 — x = 20 m; t = 2 s — x = 14 m; t = 4 s — x = 8 m. Jism koordinata boshiga qachon yetadi?",
+   "A": "10 s da",
+   "B": "8 s da",
+   "C": "6 s da",
+   "D": "≈ 6,7 s da",
+   "kalit": "D",
+   "izoh": "vₓ = −3 m/s; 0 = 20 − 3t → t = 20/3 ≈ 6,7 s.",
+   "manba_bet": "9",
+   "tekshiruv": "20/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi v = 10 m/s. t = 2 s dan t = 6 s gacha bo‘lgan yo‘lni toping.",
+   "A": "40 m",
+   "B": "60 m",
+   "C": "20 m",
+   "D": "80 m",
+   "kalit": "A",
+   "izoh": "Yuza = 10 · (6 − 2) = 40 m. 60 m — oxirgi paytgacha butun yo‘l, 20 m — dastlabki 2 s yo‘li.",
+   "manba_bet": "9",
+   "tekshiruv": "10*4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Ikki s(t) grafigi: birinchisi vaqt o‘qi bilan 60°, ikkinchisi 30° burchak hosil qiladi (masshtab bir xil). Tezliklar nisbati v₁/v₂ qancha?",
+   "A": "1,73",
+   "B": "0,33",
+   "C": "2",
+   "D": "3",
+   "kalit": "D",
+   "izoh": "v₁/v₂ = tg60°/tg30° = √3 : (1/√3) = 3. Burchaklarni bo‘lish (2) — tipik xato.",
+   "manba_bet": "9",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jismning x(t) bog‘lanishi berilgan. t = 5 s paytda jismlar orasidagi masofa qancha?",
+   "A": "12 m",
+   "B": "8 m",
+   "C": "2 m",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "x₁(5) = 10 m, x₂(5) = 2 m; masofa 8 m. Ular t = 3 s da uchrashgan, keyin uzoqlashmoqda.",
+   "manba_bet": "9",
+   "tekshiruv": "10-2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        12
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        12
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; −6 m) dan boshlanib, 1 s da 3 m ga ortib boradi. Jism koordinata boshidan qachon o‘tadi?",
+   "A": "2 s da",
+   "B": "6 s da",
+   "C": "0,5 s da",
+   "D": "3 s da",
+   "kalit": "A",
+   "izoh": "x = −6 + 3t = 0 → t = 2 s.",
+   "manba_bet": "9",
+   "tekshiruv": "6/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi 0–4 s da 5 m/s, 4–6 s da −5 m/s (vaqt o‘qidan pastda). 0–6 s dagi yo‘lni toping.",
+   "A": "20 m",
+   "B": "0",
+   "C": "10 m",
+   "D": "30 m",
+   "kalit": "D",
+   "izoh": "Yo‘l — yuzalar modullari yig‘indisi: 5 · 4 + 5 · 2 = 30 m. 10 m — ko‘chish proyeksiyasi.",
+   "manba_bet": "9",
+   "tekshiruv": "5*4+5*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi 0–4 s da 5 m/s, 4–6 s da −5 m/s (vaqt o‘qidan pastda). 0–6 s dagi ko‘chish proyeksiyasini toping.",
+   "A": "10 m",
+   "B": "30 m",
+   "C": "20 m",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "Ko‘chish — yuzalarning ishorali yig‘indisi: 20 − 10 = 10 m. 30 m — yo‘l.",
+   "manba_bet": "9",
+   "tekshiruv": "20-10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda x(t) chizig‘ining vaqt o‘qi bilan hosil qilgan burchagi 0° dan 60° ga o‘zgartirilsa (masshtab bir xil), tezlik qanday bo‘ladi?",
+   "A": "O‘zgarmaydi",
+   "B": "0 dan 60 m/s gacha ortadi",
+   "C": "0 dan ≈ 1,73 m/s gacha ortadi",
+   "D": "0 dan 0,87 m/s gacha ortadi",
+   "kalit": "C",
+   "izoh": "v = tg α: tg0° = 0, tg60° ≈ 1,73. 0,87 — sin60° bilan adashtirish.",
+   "manba_bet": "9",
+   "tekshiruv": "sqrt(3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "s(t) grafigi koordinata boshidan o‘tadi; 4 s da s = 10 m. Shu jism uchun v(t) grafigi ostidagi 0–12 s yuza qancha?",
+   "A": "120 m",
+   "B": "2,5 m",
+   "C": "40 m",
+   "D": "30 m",
+   "kalit": "D",
+   "izoh": "v = 10/4 = 2,5 m/s; yuza 2,5 · 12 = 30 m.",
+   "manba_bet": "9",
+   "tekshiruv": "2.5*12"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi: 0–2 s da 6 m/s, 2–5 s da 0, 5–8 s da 4 m/s. 0–8 s dagi yo‘lni toping.",
+   "A": "30 m",
+   "B": "24 m",
+   "C": "10 m",
+   "D": "32 m",
+   "kalit": "B",
+   "izoh": "Yuzalar: 6 · 2 + 0 + 4 · 3 = 12 + 12 = 24 m. Oraliqdagi to‘xtashni yo‘l deb qo‘shish — xato.",
+   "manba_bet": "9",
+   "tekshiruv": "6*2+4*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi: 0–2 s da 6 m/s, 2–5 s da 0, 5–8 s da 4 m/s. 0–8 s dagi o‘rtacha yo‘l tezligini toping.",
+   "A": "3,3 m/s",
+   "B": "5 m/s",
+   "C": "4,8 m/s",
+   "D": "3 m/s",
+   "kalit": "D",
+   "izoh": "Yo‘l 24 m, butun vaqt 8 s (to‘xtash vaqti ham kiradi): 24/8 = 3 m/s. 4,8 m/s — to‘xtashni hisobga olmaslik xatosi.",
+   "manba_bet": "9",
+   "tekshiruv": "24/8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi: (0; 2 m) → (3 s; 11 m) → (5 s; 11 m) → (8 s; 2 m) siniq chiziq. 0–8 s dagi yo‘lni toping.",
+   "A": "9 m",
+   "B": "18 m",
+   "C": "0",
+   "D": "27 m",
+   "kalit": "B",
+   "izoh": "0–3 s: 9 m; 3–5 s: tinch; 5–8 s: 9 m qaytgan. Yo‘l 18 m, ko‘chish esa 0.",
+   "manba_bet": "9",
+   "tekshiruv": "9+9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi: (0; 2 m) → (3 s; 11 m) → (5 s; 11 m) → (8 s; 2 m). Qaysi oraliqda tezlik moduli eng katta?",
+   "A": "Faqat 5–8 s da",
+   "B": "3–5 s da",
+   "C": "0–3 s va 5–8 s da bir xil, 3 m/s",
+   "D": "Faqat 0–3 s da",
+   "kalit": "C",
+   "izoh": "0–3 s: 9/3 = 3 m/s; 5–8 s: −9/3 = −3 m/s (moduli 3). 3–5 s da tezlik nol.",
+   "manba_bet": "9",
+   "tekshiruv": "9/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Ikki jism x(t) grafiklari: x₁ — (0; 0) va (5 s; 10 m) dan; x₂ — (0; 18 m) va (3 s; 9 m) dan o‘tadi. Uchrashish joyini toping.",
+   "A": "10 m",
+   "B": "9 m",
+   "C": "7,2 m",
+   "D": "3,6 m",
+   "kalit": "C",
+   "izoh": "x₁ = 2t, x₂ = 18 − 3t; 2t = 18 − 3t → t = 3,6 s; x = 7,2 m. 3,6 — vaqt, joy emas.",
+   "manba_bet": "9",
+   "tekshiruv": "2*3.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafiklari: birinchi jism (0; 0) dan 4 m/s qiyalik bilan; ikkinchisi t = 2 s da (2 s; 0) dan 6 m/s qiyalik bilan boshlanadi. Ikkinchisi birinchisini qachon quvib yetadi?",
+   "A": "t = 3 s da",
+   "B": "t = 8 s da",
+   "C": "t = 6 s da",
+   "D": "t = 4 s da",
+   "kalit": "C",
+   "izoh": "x₁ = 4t, x₂ = 6(t − 2). 4t = 6t − 12 → t = 6 s. Kechikishni hisobga olmaslik noto‘g‘ri javobga olib keladi.",
+   "manba_bet": "9",
+   "tekshiruv": "12/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafiklari: birinchi jism (0; 0) dan 4 m/s qiyalik bilan; ikkinchisi (2 s; 0) dan 6 m/s qiyalik bilan. Quvib yetish joyini toping.",
+   "A": "24 m",
+   "B": "12 m",
+   "C": "36 m",
+   "D": "16 m",
+   "kalit": "A",
+   "izoh": "t = 6 s da x = 4 · 6 = 24 m. 36 m — 6 m/s ni 6 s ga ko‘paytirib, kechikishni unutish xatosi.",
+   "manba_bet": "9",
+   "tekshiruv": "4*6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi 3 m/s darajadagi gorizontal chiziq, x₀ = −9 m. x(t) grafigi vaqt o‘qini qachon kesadi?",
+   "A": "27 s da",
+   "B": "9 s da",
+   "C": "0,33 s da",
+   "D": "3 s da",
+   "kalit": "D",
+   "izoh": "x = −9 + 3t = 0 → t = 3 s. v(t) dan x(t) ga o‘tishda boshlang‘ich koordinata qo‘shiladi.",
+   "manba_bet": "9",
+   "tekshiruv": "9/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Ikki jismning v(t) grafiklari: v₁ = 5 m/s, v₂ = 3 m/s; ular bir nuqtadan bir yo‘nalishda jo‘nagan. 10 s dan keyin ular orasidagi masofa grafikda nimaga teng?",
+   "A": "Ikki to‘g‘ri to‘rtburchak yuzalari farqiga — 20 m",
+   "B": "Yuzalar yig‘indisiga — 80 m",
+   "C": "v(t) chiziqlari orasidagi masofaga — 2 m",
+   "D": "Chiziqlarning kesishish nuqtasiga",
+   "kalit": "A",
+   "izoh": "Yo‘llar 50 m va 30 m — farq 20 m. Chiziqlar orasidagi vertikal masofa tezliklar farqi (2 m/s), masofa emas.",
+   "manba_bet": "9",
+   "tekshiruv": "50-30"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 10 m) dan boshlanib, 4 s da (4 s; −6 m) ga yetadi, keyin to‘xtaydi. 0–4 s dagi yo‘l va tezlik modulini toping.",
+   "A": "4 m; 1 m/s",
+   "B": "16 m; 1,5 m/s",
+   "C": "6 m; 4 m/s",
+   "D": "16 m; 4 m/s",
+   "kalit": "D",
+   "izoh": "Ko‘chish proyeksiyasi −16 m, yo‘nalish o‘zgarmagani uchun yo‘l 16 m; tezlik moduli 16/4 = 4 m/s.",
+   "manba_bet": "9",
+   "tekshiruv": "16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Uch s(t) grafigi 6 s da mos ravishda 12 m, 18 m va 30 m ni ko‘rsatadi. Eng tez va eng sekin jismlar tezliklari farqi qancha?",
+   "A": "2 m/s",
+   "B": "3 m/s",
+   "C": "18 m/s",
+   "D": "1 m/s",
+   "kalit": "B",
+   "izoh": "Tezliklar 2, 3 va 5 m/s. Farq 5 − 2 = 3 m/s. 18 — yo‘llar farqi.",
+   "manba_bet": "9",
+   "tekshiruv": "5-2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadval: t = 1 s — x = 7 m; t = 3 s — x = 13 m; t = 6 s — x = 22 m. Bu harakat tekismi va x₀ qancha?",
+   "A": "Ha, tekis; x₀ = 0",
+   "B": "Ha, tekis; x₀ = 4 m",
+   "C": "Yo‘q, notekis",
+   "D": "Ha, tekis; x₀ = 7 m",
+   "kalit": "B",
+   "izoh": "Har oraliqda vₓ = 3 m/s (6/2 va 9/3) — tekis. x₀ = 7 − 3 · 1 = 4 m.",
+   "manba_bet": "9",
+   "tekshiruv": "7-3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadval: t = 0 — x = 0; t = 2 s — x = 6 m; t = 4 s — x = 16 m. Bu harakat haqida qaysi xulosa to‘g‘ri?",
+   "A": "Harakat tekis, tezlik 4 m/s",
+   "B": "Harakat tekis emas: oraliqlardagi tezliklar 3 m/s va 5 m/s",
+   "C": "Harakat tekis, tezlik 3 m/s",
+   "D": "Jism tinch turibdi",
+   "kalit": "B",
+   "izoh": "0–2 s da 3 m/s, 2–4 s da 5 m/s — teng vaqtlarda teng ko‘chish yo‘q, harakat tekis emas.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafiklari: x₁ = 3 + 2t va x₂ = 15 − 4t. Uchrashishgacha ikkinchi jism bosib o‘tgan yo‘lni toping.",
+   "A": "8 m",
+   "B": "15 m",
+   "C": "7 m",
+   "D": "4 m",
+   "kalit": "A",
+   "izoh": "3 + 2t = 15 − 4t → t = 2 s. Ikkinchi jism yo‘li 4 · 2 = 8 m.",
+   "manba_bet": "9",
+   "tekshiruv": "4*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi 0–t₁ da 8 m/s darajada. Grafik ostidagi yuza 120 m. Shu vaqtda tezligi 5 m/s bo‘lgan jism necha metr yuradi?",
+   "A": "75 m",
+   "B": "40 m",
+   "C": "192 m",
+   "D": "120 m",
+   "kalit": "A",
+   "izoh": "t₁ = 120/8 = 15 s; 5 · 15 = 75 m.",
+   "manba_bet": "9",
+   "tekshiruv": "5*120/8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki jismning tekis harakat tezliklari berilgan. 1-jism 5 s da bosgan yo‘lni 2-jism necha sekundda bosadi?",
+   "A": "20 s",
+   "B": "2,5 s",
+   "C": "5 s",
+   "D": "10 s",
+   "kalit": "D",
+   "izoh": "Yo‘l 4 · 5 = 20 m; 2 m/s tezlik bilan 20/2 = 10 s.",
+   "manba_bet": "9",
+   "tekshiruv": "20/2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Jism",
+     "v, m/s"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      4
+     ],
+     [
+      "2",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafiklari: x₁ = 4t va x₂ = 20 + 4t. Ikki grafik haqida qaysi xulosa to‘g‘ri?",
+   "A": "Chiziqlar parallel: jismlar uchrashmaydi, oradagi masofa 20 m",
+   "B": "Chiziqlar 20 m da kesishadi",
+   "C": "Ikkinchi jism birinchisini quvib yetadi",
+   "D": "5 s da kesishadi",
+   "kalit": "A",
+   "izoh": "Qiyaliklar (tezliklar) bir xil — chiziqlar parallel, kesishmaydi; oradagi masofa doim 20 m.",
+   "manba_bet": "9",
+   "tekshiruv": "20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafiklari: v₁ = 6 m/s, v₂ = −4 m/s. Jismlar t = 0 da bir-biridan 50 m uzoqlikda bo‘lib, bir-biriga qarab kelmoqda. Qachon uchrashadi?",
+   "A": "12,5 s da",
+   "B": "25 s da",
+   "C": "5 s da",
+   "D": "8,3 s da",
+   "kalit": "C",
+   "izoh": "Yaqinlashish tezligi 6 + 4 = 10 m/s; t = 50/10 = 5 s. Tezliklarni ayirish (25 s) — tipik xato.",
+   "manba_bet": "9",
+   "tekshiruv": "50/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 0) dan (2 s; 6 m) ga, so‘ng (5 s; 0) ga to‘g‘ri kesmalar. Ikkinchi bo‘lakdagi tezlik moduli birinchisidan necha marta kichik?",
+   "A": "Teng",
+   "B": "2 marta",
+   "C": "3 marta",
+   "D": "1,5 marta",
+   "kalit": "D",
+   "izoh": "v₁ = 6/2 = 3 m/s, v₂ = 6/3 = 2 m/s; nisbat 3/2 = 1,5.",
+   "manba_bet": "9",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigida v₁ = 12 m/s (0–5 s), keyin v₂ (5–10 s). 0–10 s dagi yo‘l 100 m bo‘lsa, v₂ ni toping.",
+   "A": "20 m/s",
+   "B": "4 m/s",
+   "C": "8 m/s",
+   "D": "10 m/s",
+   "kalit": "C",
+   "izoh": "Birinchi yuza 12 · 5 = 60 m, ikkinchisi 40 m: v₂ = 40/5 = 8 m/s. 10 m/s — o‘rtacha tezlik bilan adashtirish.",
+   "manba_bet": "9",
+   "tekshiruv": "40/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jismning x(t) bog‘lanishi berilgan. Qaysi paytlarda jismlar orasidagi masofa 4 m bo‘ladi?",
+   "A": "Faqat 2 s da",
+   "B": "2 s va 4 s da",
+   "C": "Faqat 4 s da",
+   "D": "1 s va 5 s da",
+   "kalit": "B",
+   "izoh": "|12 − 4t| = 4 → t = 2 s (uchrashishgacha) va t = 4 s (uchrashgandan keyin). Ikkinchi yechimni unutish — tuzoq.",
+   "manba_bet": "9",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        12
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        12
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi: 0–3 s da 4 m/s, 3–5 s da −6 m/s, 5–9 s da 2 m/s. x₀ = 0 bo‘lsa, t = 9 s dagi koordinata qancha?",
+   "A": "−4 m",
+   "B": "20 m",
+   "C": "32 m",
+   "D": "8 m",
+   "kalit": "D",
+   "izoh": "Ishorali yuzalar: 12 − 12 + 8 = 8 m. 32 m — yuzalar modullari yig‘indisi, ya’ni yo‘l.",
+   "manba_bet": "9",
+   "tekshiruv": "12-12+8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi: 0–3 s da 4 m/s, 3–5 s da −6 m/s, 5–9 s da 2 m/s. Shu vaqt ichida jism eng uzoqqa (x eng katta) qachon bo‘lgan?",
+   "A": "t = 9 s da (x = 8 m)",
+   "B": "t = 3 s da (x = 12 m)",
+   "C": "t = 0 da",
+   "D": "t = 5 s da (x = 0)",
+   "kalit": "B",
+   "izoh": "x(3) = 12 m, x(5) = 0, x(9) = 8 m. Eng katta koordinata t = 3 s da. Oxirgi paytni eng uzoq deb olish — tuzoq.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Tekis harakat qilayotgan jismning x(t) grafigi 2 s dagi koordinatani 5 m, 7 s dagi koordinatani −10 m deb ko‘rsatadi. Grafikning vaqt o‘qini kesish va vertikal o‘qni kesish nuqtalarini toping.",
+   "A": "t = 3 s; x₀ = 9 m",
+   "B": "t = 2 s; x₀ = 5 m",
+   "C": "t = 5 s; x₀ = 15 m",
+   "D": "t = 3⅔ s; x₀ = 11 m",
+   "kalit": "D",
+   "izoh": "vₓ = −15/5 = −3 m/s; x₀ = 5 + 6 = 11 m; x = 0 da t = 11/3 ≈ 3,67 s.",
+   "manba_bet": "9",
+   "tekshiruv": "11"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Ikki jismning x(t) grafiklari t = 4 s da kesishadi. Birinchisi (0; 0) dan, ikkinchisi (0; 24 m) dan boshlanadi; birinchisining tezligi 3 m/s. Ikkinchisining tezlik proyeksiyasini toping.",
+   "A": "3 m/s (o‘q bo‘ylab)",
+   "B": "−3 m/s",
+   "C": "−6 m/s",
+   "D": "9 m/s",
+   "kalit": "B",
+   "izoh": "Uchrashish joyi x = 3 · 4 = 12 m. Ikkinchisi: 12 = 24 + v₂ · 4 → v₂ = −3 m/s.",
+   "manba_bet": "9",
+   "tekshiruv": "-(12/4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafiklari: birinchi jism 6 m/s, ikkinchisi 4 m/s; ikkalasi bir nuqtadan bir yo‘nalishda, ammo ikkinchisi 3 s oldin jo‘nagan. Birinchisi uni necha sekundda (o‘z harakati boshidan) quvib yetadi?",
+   "A": "6 s da",
+   "B": "2 s da",
+   "C": "9 s da",
+   "D": "3 s da",
+   "kalit": "A",
+   "izoh": "6t = 4(t + 3) → t = 6 s. Grafikda bu yuzalar tengligi: 6 · 6 = 4 · 9 = 36 m.",
+   "manba_bet": "9",
+   "tekshiruv": "12/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi bo‘yicha jism 0–4 s da x = 0 dan x = 12 m ga bordi, 4–6 s da tinch turdi, 6–10 s da x = −4 m ga qaytdi. 0–10 s dagi o‘rtacha yo‘l tezligi va ko‘chish proyeksiyasini toping.",
+   "A": "2,8 m/s; −4 m",
+   "B": "2,8 m/s; 28 m",
+   "C": "1,6 m/s; −4 m",
+   "D": "3,5 m/s; 4 m",
+   "kalit": "A",
+   "izoh": "Yo‘l 12 + 16 = 28 m, vaqt 10 s: 2,8 m/s. Ko‘chish proyeksiyasi −4 − 0 = −4 m.",
+   "manba_bet": "9",
+   "tekshiruv": "28/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "s(t) va x(t) grafiklari haqida qaysi tasdiq noto‘g‘ri?",
+   "A": "x(t) grafigi har doim koordinata boshidan o‘tadi",
+   "B": "x(t) grafigi vaqt o‘qidan pastda bo‘lishi mumkin",
+   "C": "s(t) grafigi vaqt o‘tishi bilan pasaymaydi",
+   "D": "s(t) grafigi tekis harakatda koordinata boshidan o‘tadi",
+   "kalit": "A",
+   "izoh": "x(t) faqat x₀ = 0 bo‘lgandagina koordinata boshidan o‘tadi. Yo‘l esa kamaymaydi, shuning uchun s(t) pasaymaydi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafiklari haqida qaysi tasdiq noto‘g‘ri?",
+   "A": "Grafik vaqt o‘qidan pastda bo‘lsa, jism o‘qqa qarshi harakatlanadi",
+   "B": "Tekis harakatda grafik vaqt o‘qiga parallel",
+   "C": "Grafik ostidagi yuza ko‘chishga son jihatdan teng",
+   "D": "Ikki v(t) chizig‘ining kesishish nuqtasi jismlarning uchrashish paytini beradi",
+   "kalit": "D",
+   "izoh": "Uchrashish x(t) chiziqlari kesishganda bo‘ladi. v(t) chiziqlari kesishsa, faqat tezliklar teng — tekis harakatda esa ular kesishmaydi ham.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Qaysi x(t) grafigi jismning tekis harakatiga mos emas?",
+   "A": "Vaqt o‘qini kesib o‘tuvchi pastga og‘gan to‘g‘ri chiziq",
+   "B": "Koordinata boshidan o‘tuvchi parabola",
+   "C": "Vertikal o‘qni 5 m da kesuvchi og‘ma to‘g‘ri chiziq",
+   "D": "Koordinata boshidan o‘tuvchi og‘ma to‘g‘ri chiziq",
+   "kalit": "B",
+   "izoh": "Tekis harakatda x chiziqli funksiya: grafik faqat to‘g‘ri chiziq. Parabola tezlanuvchan harakatga xos.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafiklari: x₁ = −8 + 4t va x₂ = 16 − 2t. Uchrashish momentida birinchi jism koordinata boshidan qancha masofada?",
+   "A": "4 m",
+   "B": "16 m",
+   "C": "8 m",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "−8 + 4t = 16 − 2t → t = 4 s; x = −8 + 16 = 8 m.",
+   "manba_bet": "9",
+   "tekshiruv": "-8+4*4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "s(t) grafigi koordinata boshidan o‘tadi va vaqt o‘qi bilan α burchak hosil qiladi. Tezlik 2 baravar ortsa, yangi grafikning qiyaligi qanday bo‘ladi?",
+   "A": "tg α 2 baravar ortadi (burchak 2α emas)",
+   "B": "Burchak 2 baravar ortadi",
+   "C": "tg α 2 baravar kamayadi",
+   "D": "Burchak o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "v = tg α: tezlik 2 baravar ortsa, tg α 2 baravar ortadi. Burchak esa 2 baravar ortmaydi — tangens chiziqli emas.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi: 0–5 s da 3 m/s. Jism shu vaqtda x = 4 m dan boshlagan. Ox o‘qiga qarshi 2 m/s tezlik bilan x = 20 m dan bir vaqtda jo‘nagan ikkinchi jism bilan uchrashish vaqtini toping.",
+   "A": "8 s",
+   "B": "3,2 s",
+   "C": "4 s",
+   "D": "5 s",
+   "kalit": "B",
+   "izoh": "4 + 3t = 20 − 2t → t = 16/5 = 3,2 s.",
+   "manba_bet": "9",
+   "tekshiruv": "16/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Ikki jismning x(t) grafiklari t = 2 s da kesishadi, t = 6 s da esa ular orasidagi masofa 12 m. Ularning tezliklari farqi (moduli) qancha?",
+   "A": "3 m/s",
+   "B": "2 m/s",
+   "C": "6 m/s",
+   "D": "4 m/s",
+   "kalit": "A",
+   "izoh": "Kesishishdan keyin 4 s o‘tdi; masofa 12 m: farq 12/4 = 3 m/s. 2 m/s — 12 ni 6 ga bo‘lish xatosi.",
+   "manba_bet": "9",
+   "tekshiruv": "12/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "x(t) grafigi (0; 6 m) dan (3 s; 0) gacha tushadi va keyin xuddi shunday qiyalik bilan pastga davom etadi. 0–5 s dagi yo‘l va ko‘chish proyeksiyasini toping.",
+   "A": "16 m; −10 m",
+   "B": "6 m; −6 m",
+   "C": "10 m; −10 m",
+   "D": "10 m; −4 m",
+   "kalit": "C",
+   "izoh": "vₓ = −2 m/s; 5 s da x = −4 m. Ko‘chish −4 − 6 = −10 m, yo‘nalish o‘zgarmagani uchun yo‘l 10 m.",
+   "manba_bet": "9",
+   "tekshiruv": "10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Uchta jismning x(t) grafiklari: x₁ = 2t, x₂ = 10 − 3t, x₃ = 4 (SI da). Grafiklar qanday kesishadi?",
+   "A": "1- va 3-chiziq t = 4 s da kesishadi",
+   "B": "Faqat 1- va 2-chiziq kesishadi, 3-si ular bilan kesishmaydi",
+   "C": "2- va 3-chiziq t = 3 s da kesishadi",
+   "D": "Uchalasi t = 2 s da x = 4 m nuqtada kesishadi",
+   "kalit": "D",
+   "izoh": "x₁ = x₃ → t = 2 s; x₂ = x₃ → t = 2 s; x₁ = x₂ → t = 2 s. Uchala jism bir paytda bir nuqtada uchrashadi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi 0–t oraliqda v darajada, t–2t oraliqda 2v darajada. 0–t dagi yuza 36 m bo‘lsa, 0–2t dagi yo‘l qancha?",
+   "A": "144 m",
+   "B": "72 m",
+   "C": "54 m",
+   "D": "108 m",
+   "kalit": "D",
+   "izoh": "Birinchi oraliq: vt = 36 m. Ikkinchi oraliq: 2v · t = 72 m. Jami 108 m.",
+   "manba_bet": "9",
+   "tekshiruv": "36+72"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Ikki jismning x(t) grafiklari vertikal o‘qni 0 va 30 m da kesadi, bir-biriga qarab yo‘nalgan va t = 5 s da kesishadi. Birinchisining tezligi ikkinchisinikidan 2 baravar katta. Birinchisining tezligini toping.",
+   "A": "3 m/s",
+   "B": "6 m/s",
+   "C": "4 m/s",
+   "D": "2 m/s",
+   "kalit": "C",
+   "izoh": "Yaqinlashish tezligi v₁ + v₂ = 30/5 = 6 m/s; v₁ = 2v₂ → v₂ = 2 m/s, v₁ = 4 m/s.",
+   "manba_bet": "9",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "v(t) grafigi 0–4 s da 5 m/s darajada. x(t) grafigi bilan solishtirganda qaysi tasdiq noto‘g‘ri?",
+   "A": "x(t) — og‘ma to‘g‘ri chiziq",
+   "B": "x(t) chizig‘ining qiyaligi 5 m/s ga teng",
+   "C": "x(t) grafigi albatta koordinata boshidan o‘tadi",
+   "D": "0–4 s da ko‘chish proyeksiyasi 20 m",
+   "kalit": "C",
+   "izoh": "v(t) grafigi boshlang‘ich koordinatani bermaydi: x₀ ixtiyoriy bo‘lishi mumkin. Qolgan tasdiqlar v = 5 m/s dan kelib chiqadi.",
+   "manba_bet": "9",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadval: t = 0 — x = 9 m; t = 3 s — x = 0; t = 6 s — x = −9 m. Shu jism va x = −3 + 2t tenglama bilan harakatlanayotgan jism qachon uchrashadi?",
+   "A": "3 s da",
+   "B": "1,2 s da",
+   "C": "2,4 s da",
+   "D": "6 s da",
+   "kalit": "C",
+   "izoh": "Birinchi jism: x = 9 − 3t. 9 − 3t = −3 + 2t → t = 12/5 = 2,4 s.",
+   "manba_bet": "9",
+   "tekshiruv": "12/5"
+  }
+ ]
+}

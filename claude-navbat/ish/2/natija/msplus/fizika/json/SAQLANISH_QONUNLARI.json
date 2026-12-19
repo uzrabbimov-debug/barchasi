@@ -1,0 +1,586 @@
+{
+ "mavzu_id": null,
+ "mavzu_idlar": [
+  710,
+  711,
+  712,
+  713,
+  714,
+  715,
+  716,
+  717,
+  718,
+  719
+ ],
+ "mavzu_kodi": "MSP_04",
+ "mavzu": "SAQLANISH QONUNLARI — MS+ masalalar",
+ "bolim": "SAQLANISH QONUNLARI",
+ "bolim_no": 4,
+ "manba": "UZZEHN Fizika Premium qo‘llanma",
+ "testlar": [
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "1 kg massali shar tinch turgan 4 kg massali sharga markaziy elastik urildi. Birinchi shar kinetik energiyasining necha foizi ikkinchi sharga o‘tadi?",
+   "A": "20 %",
+   "B": "36 %",
+   "C": "64 %",
+   "D": "80 %",
+   "kalit": "C",
+   "izoh": "Impuls va energiya saqlanishidan ikkinchi shar tezligi v₂ = 2m₁v/(m₁ + m₂) = 0,4v. Uzatilgan ulush m₂v₂²/(m₁v²) = 4m₁m₂/(m₁ + m₂)² = 16/25 = 64 %. 36 % — birinchi sharda qolgan energiya ulushi. Energiya massalarga proporsional taqsimlanadi degan fikr (80 %) noto‘g‘ri.",
+   "manba_bet": "152–158",
+   "tekshiruv": "4*1*4/(1+4)**2*100",
+   "mavzular": [
+    "fzi_033",
+    "fzi_035"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "10 g massali o‘q 500 m/s tezlik bilan ipga osilgan 0,99 kg massali qum to‘ldirilgan yashikka kirib qoldi. Yashik qanday balandlikka ko‘tariladi? g = 10 m/s².",
+   "A": "0,25 m",
+   "B": "1,25 m",
+   "C": "2,5 m",
+   "D": "125 m",
+   "kalit": "B",
+   "izoh": "Urilish noelastik va qisqa: impuls saqlanadi, energiya esa saqlanmaydi. u = 0,01·500/1 = 5 m/s, keyin energiya saqlanishidan h = u²/(2g) = 1,25 m. O‘q energiyasini to‘liq ko‘tarilishga sarflash (125 m) — noelastik urilishda energiya saqlanadi degan xato. Aslida o‘q energiyasining 99 % i issiqlikka aylanadi.",
+   "manba_bet": "152–158",
+   "tekshiruv": "(0.01*500/1)**2/(2*10)",
+   "mavzular": [
+    "fzi_033",
+    "fzi_038"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch suvda turgan 120 kg massali, uzunligi 3 m bo‘lgan qayiqning tumshug‘idan quyrug‘iga 60 kg massali odam o‘tdi. Qayiq qirg‘oqqa nisbatan qancha masofaga suriladi? Suv qarshiligini hisobga olmang.",
+   "A": "1 m",
+   "B": "1,5 m",
+   "C": "2 m",
+   "D": "3 m",
+   "kalit": "A",
+   "izoh": "Tashqi gorizontal kuch yo‘q, shuning uchun tizim massa markazi joyida qoladi. Odam qayiqqa nisbatan 3 m yurganda m(3 − x) = Mx, bundan x = 3·60/180 = 1 m. 1,5 m javobi odam qirg‘oqqa nisbatan ham 3 m yurdi deb olishdan kelib chiqadi. 2 m — odamning qirg‘oqqa nisbatan ko‘chishi.",
+   "manba_bet": "147–151",
+   "tekshiruv": "3*60/(60+120)",
+   "mavzular": [
+    "fzi_033"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Snaryad otilganda uchish uzoqligi 4 km bo‘lishi kerak edi. Traektoriyaning eng yuqori nuqtasida u ikkita teng bo‘lakka ajraldi: biri boshlang‘ich tezliksiz tik pastga tushdi. Ikkinchi bo‘lak to‘pdan qancha masofaga tushadi?",
+   "A": "3 km",
+   "B": "4 km",
+   "C": "6 km",
+   "D": "8 km",
+   "kalit": "C",
+   "izoh": "Eng yuqori nuqtada snaryad tezligi gorizontal: v. Impuls saqlanishidan mv = (m/2)·0 + (m/2)·u, bundan u = 2v. Bo‘laklar bir xil vaqt tushadi; tushish vaqtida butun snaryad L/2 = 2 km o‘tardi, ikkinchi bo‘lak esa 4 km o‘tadi. Jami 2 + 4 = 6 km. Tekshiruv: bo‘laklar massa markazi (2 + 6)/2 = 4 km ga tushadi, ya’ni portlash uni o‘zgartirmagan.",
+   "manba_bet": "147–151",
+   "tekshiruv": "4/2+2*4/2",
+   "mavzular": [
+    "fzi_033"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bikrligi 500 N/m bo‘lgan prujina 2 sm ga cho‘zilgan holatdan 6 sm gacha cho‘zildi. Bunda qancha ish bajarildi?",
+   "A": "0,4 J",
+   "B": "0,8 J",
+   "C": "0,9 J",
+   "D": "1,6 J",
+   "kalit": "B",
+   "izoh": "Elastiklik kuchi cho‘zilishga chiziqli bog‘liq, shuning uchun ish potensial energiyalar farqiga teng. A = k(x₂² − x₁²)/2 = 250·(0,0036 − 0,0004) = 0,8 J. (x₂ − x₁)² ni olish (0,4 J) prujina boshidanoq cho‘zilganini unutishdir. Kuch–cho‘zilish grafigi ostidagi trapetsiya yuzi ham 0,8 J ni beradi.",
+   "manba_bet": "175–180",
+   "tekshiruv": "500*(0.06**2-0.02**2)/2",
+   "mavzular": [
+    "fzi_037",
+    "fzi_034"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Uzunligi 1 m bo‘lgan bir jinsli zanjir silliq stolda yotibdi, uning to‘rtdan bir qismi stol chetidan osilib turibdi. Zanjir qo‘yib yuborildi. Zanjir stoldan to‘liq sirpanib tushayotgan paytdagi tezligini toping. g = 10 m/s².",
+   "A": "2,24 m/s",
+   "B": "2,74 m/s",
+   "C": "3,06 m/s",
+   "D": "4,47 m/s",
+   "kalit": "C",
+   "izoh": "Zanjir massa markazining pasayishi potensial energiyani beradi. Boshida osilgan qism (m/4) massa markazi L/8 chuqurlikda, oxirida butun zanjir massa markazi L/2 chuqurlikda. mv²/2 = mg(L/2 − L/32) = mg·15L/32, bundan v = √(15gL/16) ≈ 3,06 m/s. √(2gL) — zanjirni nuqtaviy jism kabi L balandlikdan tushgan deb olish xatosi.",
+   "manba_bet": "181–187",
+   "tekshiruv": "(10*1*(1-0.25**2))**0.5",
+   "mavzular": [
+    "fzi_038",
+    "fzi_036"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "0,5 kg massali kichik jism silliq novdan sirpanib, radiusi R bo‘lgan vertikal halqa ichidan o‘tmoqda. Jism 3R balandlikdan boshlang‘ich tezliksiz qo‘yib yuborildi. Halqaning eng yuqori nuqtasida jismning halqaga bosim kuchini toping. g = 10 m/s².",
+   "A": "0 N",
+   "B": "5 N",
+   "C": "10 N",
+   "D": "15 N",
+   "kalit": "B",
+   "izoh": "Eng yuqori nuqtada balandlik 2R, demak v² = 2g(3R − 2R) = 2gR. Nyutonning ikkinchi qonuni: N + mg = mv²/R = 2mg, bundan N = mg = 5 N. 15 N javobi og‘irlik kuchi va bosim kuchi yo‘nalishini teskari olishdan kelib chiqadi. Javob R ga bog‘liq emas.",
+   "manba_bet": "181–187",
+   "tekshiruv": "0.5*10*(2*(3-2))-0.5*10",
+   "mavzular": [
+    "fzi_038",
+    "fzi_035"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ipga osilgan sharcha ip gorizontal holatda bo‘lgan joydan qo‘yib yuborildi. Ip sharcha og‘irligidan 2 marta katta taranglikka chidaydi. Ip vertikal bilan qanday burchak hosil qilganda uziladi?",
+   "A": "41,8°",
+   "B": "48,2°",
+   "C": "60°",
+   "D": "70,5°",
+   "kalit": "B",
+   "izoh": "Vertikaldan θ burchakda balandlik pasayishi L cos θ, shuning uchun v² = 2gL cos θ. Radial tenglama: T − mg cos θ = mv²/L, bundan T = 3mg cos θ. T = 2mg bo‘lganda cos θ = 2/3, θ ≈ 48,2°. Sinus va kosinusni almashtirish 41,8° ni beradi — burchak gorizontaldan o‘lchangan bo‘lib qoladi.",
+   "manba_bet": "181–187",
+   "tekshiruv": "degrees(acos(2/3))",
+   "mavzular": [
+    "fzi_038",
+    "fzi_035"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Massasi 1500 kg bo‘lgan avtomobil dvigatelining eng katta quvvati 60 kW. Harakatga qarshilik kuchi og‘irlikning 5 % iga teng. Qiyaligi sin α = 0,1 bo‘lgan tepalikka avtomobil qanday eng katta tezlik bilan chiqa oladi? g = 10 m/s².",
+   "A": "96 m/s",
+   "B": "80 m/s",
+   "C": "40 m/s",
+   "D": "26,7 m/s",
+   "kalit": "D",
+   "izoh": "Tekis harakatda tortish kuchi og‘irlik tashkil etuvchisi va qarshilik yig‘indisiga teng: F = mg(sin α + 0,05) = 2250 N. Eng katta tezlik v = P/F = 60 000/2250 ≈ 26,7 m/s. 80 m/s — tekis yo‘ldagi tezlik, tepalikni hisobga olmaydi. 96 m/s javobi m/s ni km/soat ga o‘tkazishda birlikni yozmay qoldirishdir.",
+   "manba_bet": "166–169",
+   "tekshiruv": "60000/(15000*(0.1+0.05))",
+   "mavzular": [
+    "fzi_040",
+    "fzi_029"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Foydali ish koeffitsiyenti 80 % bo‘lgan 5 kW quvvatli nasos suvni 20 m balandlikka chiqaradi. Nasos 1 minutda qancha suv chiqaradi? g = 10 m/s².",
+   "A": "1 880 kg",
+   "B": "1 500 kg",
+   "C": "1 200 kg",
+   "D": "20 kg",
+   "kalit": "C",
+   "izoh": "Foydali quvvat 0,8·5000 = 4000 W, 1 minutda 240 kJ foydali ish. Bu ish suvni ko‘tarishga ketadi: m = A/(gh) = 240 000/200 = 1200 kg. FIK ga bo‘lish (1875 kg) yo‘qotishni foyda deb hisoblash xatosi. 20 kg — 1 sekundda chiqadigan suv.",
+   "manba_bet": "188–194",
+   "tekshiruv": "0.8*5000*60/(10*20)",
+   "mavzular": [
+    "fzi_041",
+    "fzi_040"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Brusok balandligi 2 m bo‘lgan, gorizont bilan 30° burchak hosil qiluvchi qiyalikdan tinch holatdan sirpanib tushib, gorizontal sirtda to‘xtadi. Qiyalikda ham, gorizontal sirtda ham ishqalanish koeffitsiyenti 0,2. Brusok gorizontal sirtda qancha yo‘l bosadi?",
+   "A": "6 m",
+   "B": "6,54 m",
+   "C": "8,27 m",
+   "D": "10 m",
+   "kalit": "B",
+   "izoh": "Kinetik energiya haqidagi teorema: mgh − μmg cos α·l − μmg·s = 0, bu yerda qiyalik uzunligi l = h/sin 30° = 4 m. 2 − 0,2·0,866·4 = 0,2s, bundan s ≈ 6,54 m. 10 m javobi qiyalikdagi ishqalanishni unutadi. 6 m esa qiyalikda normal bosimni mg deb olishdan kelib chiqadi.",
+   "manba_bet": "170–174",
+   "tekshiruv": "(2-0.2*cos(radians(30))*4)/0.2",
+   "mavzular": [
+    "fzi_039",
+    "fzi_035"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "0,5 kg massali to‘p devorga 4 m/s tezlik bilan perpendikulyar urildi. Devor ta’sir kuchining vaqtga bog‘liqlik grafigi berilgan. To‘p devordan qanday tezlik bilan qaytadi?",
+   "A": "12 m/s",
+   "B": "8 m/s",
+   "C": "4 m/s",
+   "D": "0 m/s",
+   "kalit": "C",
+   "izoh": "Kuch impulsi grafik ostidagi yuzaga teng: 0,5·400·0,02 = 4 N·s. Impuls o‘zgarishi: m(v + 4) = 4, bundan v = 8 − 4 = 4 m/s, teskari yo‘nalishda. 8 m/s — impuls o‘zgarishini to‘g‘ridan to‘g‘ri tezlik deb olish xatosi. Boshlang‘ich impuls ishorasi hisobga olinishi shart.",
+   "manba_bet": "139–146",
+   "tekshiruv": "0.5*400*0.02/0.5-4",
+   "mavzular": [
+    "fzi_032"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "F, N",
+    "x_min": 0,
+    "x_max": 25,
+    "y_min": 0,
+    "y_max": 500,
+    "qadam_x": 5,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        400
+       ],
+       [
+        20,
+        0
+       ]
+      ],
+      "nom": "F"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "2 kg massali jism aylana bo‘ylab 5 m/s o‘zgarmas tezlik bilan harakatlanmoqda. Davrning chorak qismida jism impulsining o‘zgarishi moduli qancha?",
+   "A": "0 N·s",
+   "B": "10 N·s",
+   "C": "14,1 N·s",
+   "D": "20 N·s",
+   "kalit": "C",
+   "izoh": "Tezlik moduli o‘zgarmasa ham uning yo‘nalishi 90° ga buriladi. Impuls o‘zgarishi Δp = p₂ − p₁, perpendikulyar teng vektorlar ayirmasining moduli p√2 ≈ 14,1 N·s. Nol javobi impulsni skalyar deb qarash xatosi. 20 N·s — yarim davrdagi o‘zgarish.",
+   "manba_bet": "139–146",
+   "tekshiruv": "2*5*2**0.5",
+   "mavzular": [
+    "fzi_032"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Massasi 50 kg bo‘lgan aravacha silliq relsda 2 m/s tezlik bilan ketmoqda. Unga tik yog‘ayotgan yomg‘irdan 10 kg suv yig‘ildi, keyin bu suv aravacha tubidagi teshikdan aravachaga nisbatan tik oqib chiqib ketdi. Aravachaning oxirgi tezligini toping.",
+   "A": "1,39 m/s",
+   "B": "1,67 m/s",
+   "C": "2 m/s",
+   "D": "2,5 m/s",
+   "kalit": "B",
+   "izoh": "Tik tushgan suvning gorizontal impulsi yo‘q, shuning uchun suv yig‘ilganda 50·2 = 60·u va u ≈ 1,67 m/s. Teshikdan tik oqib chiqqan suv aravacha bilan bir xil gorizontal tezlikka ega, u impulsni olib ketadi, lekin aravacha tezligini o‘zgartirmaydi. Demak tezlik 1,67 m/s bo‘lib qoladi. Suv chiqib ketsa tezlik tiklanadi (2 m/s) degan fikr impuls saqlanishiga zid.",
+   "manba_bet": "147–151",
+   "tekshiruv": "50*2/60",
+   "mavzular": [
+    "fzi_033"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bikrligi 800 N/m bo‘lgan prujinali to‘pponcha prujinasi 5 sm ga siqilgan. 20 g massali sharcha tik yuqoriga otildi. Sharcha prujina siqilgan holatdagi joyidan qanday balandlikka ko‘tariladi? g = 10 m/s².",
+   "A": "1 m",
+   "B": "2,5 m",
+   "C": "5 m",
+   "D": "10 m",
+   "kalit": "C",
+   "izoh": "Prujina energiyasi kx²/2 = 800·0,0025/2 = 1 J. Bu energiya to‘liq potensial energiyaga aylanadi: mgh = 1 J, h = 1/0,2 = 5 m. 10 m javobi energiya formulasidagi 1/2 ni unutishdan kelib chiqadi. Balandlik siqilgan holatdan o‘lchangani uchun 5 sm ni ayirish shart emas.",
+   "manba_bet": "175–180",
+   "tekshiruv": "800*0.05**2/2/(0.02*10)",
+   "mavzular": [
+    "fzi_037",
+    "fzi_038"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "10 m/s tezlik bilan uchayotgan sharcha unga qarab 2 m/s tezlik bilan harakatlanayotgan og‘ir devorga perpendikulyar elastik urildi. Sharcha qanday tezlik bilan qaytadi?",
+   "A": "8 m/s",
+   "B": "10 m/s",
+   "C": "12 m/s",
+   "D": "14 m/s",
+   "kalit": "D",
+   "izoh": "Devor bilan bog‘liq sistemada sharcha 12 m/s tezlik bilan yaqinlashadi va elastik urilishda 12 m/s bilan qaytadi. Yerga qaytsak, unga devor tezligini qo‘shamiz: 12 + 2 = 14 m/s. 12 m/s — devorga nisbatan tezlik. Raketka bilan to‘pni urishda tezlik shu sababli keskin oshadi.",
+   "manba_bet": "152–158",
+   "tekshiruv": "10+2*2",
+   "mavzular": [
+    "fzi_033",
+    "fzi_004"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Silliq stolda massalari 1 kg va 3 kg bo‘lgan aravachalar orasida siqilgan prujina bor; prujina energiyasi 24 J. Prujina qo‘yib yuborilgach, yengil aravacha qanday tezlik oladi?",
+   "A": "6,93 m/s",
+   "B": "6 m/s",
+   "C": "4,9 m/s",
+   "D": "2 m/s",
+   "kalit": "B",
+   "izoh": "Impuls saqlanishidan m₁v₁ = m₂v₂, ya’ni v₂ = v₁/3. Energiya teskari massalarga proporsional taqsimlanadi: yengil aravachaga 24·3/4 = 18 J. v₁ = √(2·18/1) = 6 m/s. Barcha energiyani yengil aravachaga berish (6,93 m/s) impuls saqlanishini buzadi.",
+   "manba_bet": "147–151",
+   "tekshiruv": "(2*24*3/(1*4))**0.5",
+   "mavzular": [
+    "fzi_033",
+    "fzi_037"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Avtomobil 90 km/soat tezlikda tekis harakatlanganda dvigatel 20 kW quvvat sarflaydi. Qarshilik kuchi tezlik kvadratiga proporsional. 120 km/soat tezlikda tekis harakat uchun qanday quvvat kerak?",
+   "A": "26,7 kW",
+   "B": "35,6 kW",
+   "C": "47,4 kW",
+   "D": "63,2 kW",
+   "kalit": "C",
+   "izoh": "Tekis harakatda N = F·v, qarshilik F ∝ v², demak N ∝ v³. N = 20·(4/3)³ ≈ 47,4 kW. 35,6 kW javobi quvvatni kuch kabi v² ga proporsional deb olishdir. Shu sababli yuqori tezlikda yoqilg‘i sarfi keskin oshadi.",
+   "manba_bet": "166–169",
+   "tekshiruv": "20*(120/90)**3",
+   "mavzular": [
+    "fzi_040"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Polda yotgan, uzunligi 2 m va massasi 4 kg bo‘lgan bir jinsli arqonning bir uchidan ushlab, uning yarmini tik holatga ko‘tarishdi. Bunda qancha ish bajarildi? g = 10 m/s².",
+   "A": "5 J",
+   "B": "10 J",
+   "C": "20 J",
+   "D": "40 J",
+   "kalit": "B",
+   "izoh": "Ko‘tarilgan yarim massasi 2 kg, uzunligi 1 m. Uning massa markazi poldan 0,5 m balandga ko‘tariladi: A = mgh = 2·10·0,5 = 10 J. 20 J javobi massa markazini ko‘tarilgan qism uchida deb olishdan kelib chiqadi. Polda qolgan yarim ish talab qilmaydi.",
+   "manba_bet": "175–180",
+   "tekshiruv": "2*10*0.5",
+   "mavzular": [
+    "fzi_036",
+    "fzi_034"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch turgan bir xil massali sharga ikkinchi shar 10 m/s tezlik bilan elastik urildi (markaziy bo‘lmagan urilish). Urilgan shar dastlabki yo‘nalishdan 30° ga og‘di. Tinch turgan shar qanday tezlik oladi?",
+   "A": "5 m/s",
+   "B": "7,07 m/s",
+   "C": "8,66 m/s",
+   "D": "10 m/s",
+   "kalit": "A",
+   "izoh": "Teng massali sharlarning elastik markaziy bo‘lmagan urilishida sochilgandan keyingi tezliklar o‘zaro perpendikulyar. Impuls uchburchagi to‘g‘ri burchakli: v₁ = v cos 30° ≈ 8,66 m/s, v₂ = v sin 30° = 5 m/s. Energiya tekshiruvi: 8,66² + 5² = 100. 8,66 m/s — urilgan sharning o‘z tezligi.",
+   "manba_bet": "152–158",
+   "tekshiruv": "10*sin(radians(30))",
+   "mavzular": [
+    "fzi_033",
+    "fzi_035"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "2 kg massali jism 6 m/s tezlik bilan unga qarama-qarshi 3 m/s tezlik bilan kelayotgan 4 kg massali jismga urilib, u bilan yopishib qoldi. Urilishda qancha mexanik energiya issiqlikka aylandi?",
+   "A": "0 J",
+   "B": "18 J",
+   "C": "36 J",
+   "D": "54 J",
+   "kalit": "D",
+   "izoh": "Impulslar 12 va −12 kg·m/s, yig‘indisi nol — jismlar urilgandan keyin to‘xtaydi. Demak barcha kinetik energiya issiqlikka aylanadi: 36 + 18 = 54 J. 36 J javobi faqat bitta jism energiyasini hisoblaydi. Noelastik urilishda energiya saqlanadi degan fikr (0) xato.",
+   "manba_bet": "152–158",
+   "tekshiruv": "2*6**2/2+4*3**2/2",
+   "mavzular": [
+    "fzi_033",
+    "fzi_039"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "0,5 kg massali tosh gorizontga 30° burchak ostida 20 m/s tezlik bilan otildi. Uchish davomida (otilgandan yerga tushguncha) tosh impulsining o‘zgarishi moduli qancha? Havo qarshiligi yo‘q.",
+   "A": "10 N·s",
+   "B": "0 N·s",
+   "C": "17,3 N·s",
+   "D": "20 N·s",
+   "kalit": "A",
+   "izoh": "Impulsning gorizontal tashkil etuvchisi o‘zgarmaydi, tik tashkil etuvchisi teskarisiga almashadi. Δp = 2mv₀ sin α = 2·0,5·10 = 10 N·s, pastga yo‘nalgan. Tezlik moduli o‘zgarmagani uchun nol deb javob berish — impuls vektor ekanini unutishdir. Xuddi shu qiymatni og‘irlik kuchi impulsi mg·t ham beradi.",
+   "manba_bet": "139–146",
+   "tekshiruv": "0.5*2*20*sin(radians(30))",
+   "mavzular": [
+    "fzi_032"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Massasi 1 t bo‘lgan tinch turgan raketa bir zumda 50 kg yoqilg‘i gazini raketaga nisbatan emas, Yerga nisbatan 1000 m/s tezlik bilan chiqardi. Raketa qanday tezlik oladi?",
+   "A": "5,26 m/s",
+   "B": "47,6 m/s",
+   "C": "50 m/s",
+   "D": "52,6 m/s",
+   "kalit": "D",
+   "izoh": "Boshlang‘ich impuls nol: 50·1000 = 950·v. Raketaning qolgan massasi 950 kg, shuning uchun v ≈ 52,6 m/s. 1000 kg ga bo‘lish (50 m/s) chiqib ketgan gaz massasini ayirmaslik xatosi. Reaktiv harakat aynan impulsning saqlanishiga asoslangan.",
+   "manba_bet": "147–151",
+   "tekshiruv": "50*1000/950",
+   "mavzular": [
+    "fzi_033"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "1 kg massali brusok 3 m/s tezlik bilan gorizontal sirtda bikrligi 100 N/m bo‘lgan prujinaga yetib keldi; brusok va sirt orasidagi ishqalanish koeffitsiyenti 0,2. Prujinaning eng katta siqilishini toping. g = 10 m/s².",
+   "A": "0,281 m",
+   "B": "0,3 m",
+   "C": "0,321 m",
+   "D": "0,424 m",
+   "kalit": "A",
+   "izoh": "Energiya balansi: mv²/2 = kx²/2 + μmgx, ya’ni 4,5 = 50x² + 2x. Kvadrat tenglamaning musbat ildizi x ≈ 0,28 m. Ishqalanishni hisobga olmaslik 0,3 m beradi. Ishqalanish ishining ishorasini adashtirish 0,32 m ga olib keladi.",
+   "manba_bet": "181–187",
+   "tekshiruv": "(-2+(4+4*50*4.5)**0.5)/100",
+   "mavzular": [
+    "fzi_039",
+    "fzi_037"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Uzunligi 5 m, balandligi 1 m bo‘lgan qiya tekislik bo‘ylab 100 kg massali yashikni 300 N kuch bilan tekis tortib chiqarishdi; kuch qiyalik bo‘ylab yo‘nalgan. Qiya tekislikning foydali ish koeffitsiyentini toping. g = 10 m/s².",
+   "A": "20 %",
+   "B": "33,3 %",
+   "C": "40 %",
+   "D": "66,7 %",
+   "kalit": "D",
+   "izoh": "Foydali ish — yukni 1 m ko‘tarish: 1000 J. Bajarilgan to‘liq ish: 300·5 = 1500 J. η = 1000/1500 ≈ 66,7 %. 33,3 % — ishqalanishga sarflangan ulush, FIK emas.",
+   "manba_bet": "188–194",
+   "tekshiruv": "100*10*1/(300*5)*100",
+   "mavzular": [
+    "fzi_041"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yerga nisbatan 4 m/s tezlik bilan ketayotgan vagonda yo‘lovchi tinch turgan 2 kg massali jismni vagon harakati yo‘nalishida vagonga nisbatan 3 m/s tezlikkacha tezlatdi. Yer bilan bog‘langan sistemada jism kinetik energiyasining o‘zgarishini toping.",
+   "A": "33 J",
+   "B": "9 J",
+   "C": "24 J",
+   "D": "49 J",
+   "kalit": "A",
+   "izoh": "Vagon sistemasida energiya o‘zgarishi 9 J. Yer sistemasida jism tezligi 4 dan 7 m/s gacha o‘zgaradi: ΔE = 49 − 16 = 33 J. Kinetik energiya va bajarilgan ish sanoq sistemasiga bog‘liq, chunki yo‘l ham turlicha. 9 J javobi Yer sistemasida ham energiyani nisbiy tezlik bilan hisoblashdan kelib chiqadi.",
+   "manba_bet": "170–174",
+   "tekshiruv": "2*(4+3)**2/2-2*4**2/2",
+   "mavzular": [
+    "fzi_035",
+    "fzi_004"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "1000 kg massali avtomobil joyidan tekis tezlanuvchan harakat qilib, 10 s da 20 m/s tezlikka erishdi. Qarshilik kuchlari hisobga olinmasin. 10-sekund oxirida dvigatelning oniy quvvati qancha?",
+   "A": "40 kW",
+   "B": "10 kW",
+   "C": "20 kW",
+   "D": "80 kW",
+   "kalit": "A",
+   "izoh": "Tortish kuchi F = ma = 1000·2 = 2000 N, u o‘zgarmaydi. Oniy quvvat N = Fv = 2000·20 = 40 kW. 20 kW — o‘rtacha quvvat (energiya/vaqt), u tezlanish oxiridagi quvvatning yarmi. Tekis tezlanishda quvvat vaqtga chiziqli ortadi.",
+   "manba_bet": "166–169",
+   "tekshiruv": "1000*20/10*20/1000",
+   "mavzular": [
+    "fzi_040",
+    "fzi_035"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bikrliklari 100 N/m va 400 N/m bo‘lgan ketma-ket ulangan ikki prujina birgalikda 10 sm ga cho‘zildi. Tizimning potensial energiyasini toping.",
+   "A": "2,5 J",
+   "B": "2 J",
+   "C": "0,5 J",
+   "D": "0,4 J",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulangan prujinalarning umumiy bikrligi k = k₁k₂/(k₁ + k₂) = 80 N/m. Energiya E = kx²/2 = 0,5·80·0,01 = 0,4 J. Bikrliklarni qo‘shish (2,5 J) parallel ulashga tegishli. Energiyaning ko‘p qismi yumshoq prujinada to‘planadi.",
+   "manba_bet": "175–180",
+   "tekshiruv": "0.5*(100*400/(100+400))*0.1**2",
+   "mavzular": [
+    "fzi_037"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "To‘p 5 m balandlikdan tushirildi. Har urilishda to‘p kinetik energiyasining 36 % ini yo‘qotadi. To‘p to‘xtaguncha bosib o‘tadigan to‘liq yo‘lni toping (havo qarshiligini hisobga olmang).",
+   "A": "22,8 m",
+   "B": "8,89 m",
+   "C": "13,9 m",
+   "D": "27,8 m",
+   "kalit": "A",
+   "izoh": "Har urilishdan keyin to‘p oldingi balandlikning 0,64 qismiga ko‘tariladi. Yo‘l: H + 2H(0,64 + 0,64² + …) = H + 2H·0,64/0,36 = H(1 + 0,64)/(1 − 0,64). Bu 5·1,64/0,36 ≈ 22,8 m ga teng. Har ko‘tarilish yo‘li ikki marta (yuqoriga va pastga) o‘tilishini unutish 13,9 m beradi.",
+   "manba_bet": "181–187",
+   "tekshiruv": "5*(1+0.64)/(1-0.64)",
+   "mavzular": [
+    "fzi_039",
+    "fzi_038"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Silliq gorizontal sirtda tinch turgan 2 kg massali jismga harakat yo‘nalishida kuch ta’sir qila boshladi; kuchning koordinataga bog‘liqlik grafigi berilgan. x = 6 m nuqtada jism tezligini toping.",
+   "A": "4,47 m/s",
+   "B": "5,48 m/s",
+   "C": "8,94 m/s",
+   "D": "6,32 m/s",
+   "kalit": "D",
+   "izoh": "Kuchning ishi F(x) grafigi ostidagi yuzaga teng: 10 + 20 + 10 = 40 J. Kinetik energiya haqidagi teoremaga ko‘ra mv²/2 = 40 J, bundan v = √40 ≈ 6,32 m/s. Faqat o‘rta to‘g‘ri to‘rtburchakni hisoblash 4,47 m/s beradi. 8,94 m/s — energiya formulasidagi 1/2 ni unutish natijasi.",
+   "manba_bet": "159–165",
+   "tekshiruv": "(2*(0.5*2*10+2*10+0.5*2*10)/2)**0.5",
+   "mavzular": [
+    "fzi_034",
+    "fzi_035"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "F, N",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        10
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "F"
+     }
+    ]
+   }
+  }
+ ]
+}

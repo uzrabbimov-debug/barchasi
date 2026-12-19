@@ -1,0 +1,1600 @@
+{
+ "mavzu_id": 767,
+ "mavzu_kodi": "fzi_089",
+ "mavzu": "Elektr toki. Tok kuchi",
+ "bolim": "O‘ZGARMAS TOK QONUNLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 12.1 (508–512: elektr toki ta’rifi, o‘tkazuvchanlik va konveksion tok, tok yo‘nalishi, mavjud bo‘lish shartlari, turli muhitlarda tok tashuvchilar, tok ta’sirlari, I = Δq/Δt, I = q′, amper va kulon, N = It/e, j = I/S, I = q₀nvS, j = q₀nv, tartibli/issiqlik harakati va tokning tarqalish tezligi, I(t) grafigi ostidagi yuza, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr toki deb nimaga aytiladi?",
+   "A": "Zaryadlarning o‘tkazgich sirtida to‘planishiga",
+   "B": "Neytral atomlarning tartibli harakatiga",
+   "C": "Zaryadli zarralarning tartibli (bir tomonga yo‘nalgan) harakatiga",
+   "D": "Zarralarning tartibsiz issiqlik harakatiga",
+   "kalit": "C",
+   "izoh": "Erkin zaryadli zarralarning tartibli, bir tomonga yo‘nalgan harakati elektr toki deyiladi; tartibsiz harakat tok hosil qilmaydi.",
+   "manba_bet": "508",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 kulon zaryad qanday ifodalanadi?",
+   "A": "1 V · 1 A",
+   "B": "1 J · 1 s",
+   "C": "1 V · 1 s",
+   "D": "1 A · 1 s",
+   "kalit": "D",
+   "izoh": "q = It dan [q] = 1 A · 1 s = 1 C.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tok kuchining SI dagi birligi qaysi olim sharafiga nomlangan?",
+   "A": "Om",
+   "B": "Kulon",
+   "C": "Amper",
+   "D": "Volta",
+   "kalit": "C",
+   "izoh": "Tok kuchi birligi — amper (A), fransuz fizigi A. Amper (1775–1836) sharafiga nomlangan.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tokning yo‘nalishi deb shartli ravishda qaysi yo‘nalish qabul qilingan?",
+   "A": "Elektronlarning harakat yo‘nalishi",
+   "B": "Musbat zaryadlarning harakat yo‘nalishi",
+   "C": "Tashqi zanjirda manfiy qutbdan musbat qutbga tomon",
+   "D": "Manfiy ionlarning harakat yo‘nalishi",
+   "kalit": "B",
+   "izoh": "Tok yo‘nalishi — musbat zaryadlarning harakat yo‘nalishi; tashqi zanjirda tok musbat qutbdan manfiy qutbga oqadi.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Metallarda elektr tokini qanday zarralar hosil qiladi?",
+   "A": "Elektronlar va kovaklar",
+   "B": "Erkin elektronlar",
+   "C": "Musbat ionlar",
+   "D": "Musbat va manfiy ionlar",
+   "kalit": "B",
+   "izoh": "Metallarda tok tashuvchilar — erkin elektronlar; ionlar elektrolitlarda, kovaklar yarimo‘tkazgichlarda tok tashiydi.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrolitlarda elektr tokini qanday zarralar hosil qiladi?",
+   "A": "Musbat va manfiy ionlar",
+   "B": "Elektronlar va kovaklar",
+   "C": "Erkin elektronlar",
+   "D": "Faqat musbat ionlar",
+   "kalit": "A",
+   "izoh": "Elektrolitlarda tokni musbat va manfiy ionlar tashiydi, shuning uchun tok o‘tganda kimyoviy o‘zgarishlar bo‘ladi.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yarimo‘tkazgichlarda tok tashuvchilar qaysilar?",
+   "A": "Musbat va manfiy ionlar",
+   "B": "Faqat musbat ionlar",
+   "C": "Faqat kovaklar",
+   "D": "Elektronlar va kovaklar",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra yarimo‘tkazgichlarda tokni elektronlar va kovaklar tashiydi.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vakuumda elektr tokini qanday zarralar tashiydi?",
+   "A": "Musbat ionlar",
+   "B": "Kovaklar",
+   "C": "Ionlar va elektronlar",
+   "D": "Faqat elektronlar",
+   "kalit": "D",
+   "izoh": "Vakuumda tok tashuvchilar faqat elektronlar; ionlar va elektronlar — gazlarda.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi moddalar birinchi tur o‘tkazgichlar deyiladi?",
+   "A": "Tuz eritmalari",
+   "B": "Elektrolitlar",
+   "C": "Metallar",
+   "D": "Ionlashgan gazlar",
+   "kalit": "C",
+   "izoh": "Metallar birinchi tur o‘tkazgichlar: ulardan tok o‘tganda kimyoviy o‘zgarish bo‘lmaydi.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr toki mavjud bo‘lishi uchun qaysi shart zarur?",
+   "A": "O‘tkazgich sovuq bo‘lishi",
+   "B": "Simlar misdan bo‘lishi",
+   "C": "Zanjir berk (yopiq) bo‘lishi",
+   "D": "Zanjirda lampa bo‘lishi",
+   "kalit": "C",
+   "izoh": "Tok uchun erkin zaryadlar, ularni harakatga keltiruvchi elektr maydon (potensiallar farqi) va berk zanjir kerak.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tok zichligining SI dagi birligi qaysi?",
+   "A": "V/m",
+   "B": "A·m",
+   "C": "C/m²",
+   "D": "A/m²",
+   "kalit": "D",
+   "izoh": "j = I/S, birligi A/m². C/m² — zaryadning sirt zichligi birligi.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tok kuchi va tok zichligi qanday kattaliklar?",
+   "A": "Tok kuchi — skalyar, tok zichligi — vektor",
+   "B": "Tok kuchi — vektor, tok zichligi — skalyar",
+   "C": "Ikkalasi ham skalyar",
+   "D": "Ikkalasi ham vektor",
+   "kalit": "A",
+   "izoh": "Tok kuchi skalyar kattalik, tok zichligi esa musbat zaryadlar harakati yo‘nalishidagi vektor.",
+   "manba_bet": "512",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tokning asosiy belgisi — har qanday tok atrofida albatta paydo bo‘ladigan ta’sir qaysi?",
+   "A": "Yorug‘lik ta’siri",
+   "B": "Issiqlik ta’siri",
+   "C": "Magnit maydon",
+   "D": "Kimyoviy ta’sir",
+   "kalit": "C",
+   "izoh": "Tokning asosiy belgisi — magnit maydon: u har qanday tok atrofida hosil bo‘ladi; boshqa ta’sirlar muhitga bog‘liq.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tok kuchi qaysi asbob bilan o‘lchanadi?",
+   "A": "Dinamometr",
+   "B": "Ampermetr",
+   "C": "Elektrometr",
+   "D": "Voltmetr",
+   "kalit": "B",
+   "izoh": "Tok kuchi ampermetr bilan o‘lchanadi; voltmetr kuchlanishni, elektrometr potensialni o‘lchaydi.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "t vaqtda o‘tkazgich kesimidan o‘tgan elektronlar soni qaysi formula bilan topiladi?",
+   "A": "N = et/I",
+   "B": "N = It/e",
+   "C": "N = Ie/t",
+   "D": "N = I/(et)",
+   "kalit": "B",
+   "izoh": "q = It va q = Ne, demak N = It/e.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Xona temperaturasida metalldagi elektronlarning issiqlik (tartibsiz) harakati tezligi taxminan qancha?",
+   "A": "≈ 1 mm/s",
+   "B": "≈ 10⁵ m/s",
+   "C": "≈ 340 m/s",
+   "D": "≈ 3·10⁸ m/s",
+   "kalit": "B",
+   "izoh": "Issiqlik harakati tezligi ≈ 10⁵ m/s; tartibli harakat tezligi mm/s dan kam, 3·10⁸ m/s — tokning tarqalish tezligi.",
+   "manba_bet": "511",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Konveksion tok deb nimaga aytiladi?",
+   "A": "Zaryadlangan jismning o‘zi bilan zaryad tashib harakatlanishiga",
+   "B": "O‘tkazgichdagi erkin elektronlar harakatiga",
+   "C": "Metalldagi elektronlarning issiqlik harakatiga",
+   "D": "Elektrolitdagi ionlar harakatiga",
+   "kalit": "A",
+   "izoh": "Zaryadlangan jism (masalan, meteorit) o‘zi bilan zaryad tashib harakatlansa — konveksion tok; o‘tkazgichdagi tok — o‘tkazuvchanlik toki.",
+   "manba_bet": "508",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Oniy tok kuchi qanday aniqlanadi?",
+   "A": "Zaryaddan vaqt bo‘yicha olingan hosila: I = q′",
+   "B": "Vaqtdan zaryad bo‘yicha olingan hosila",
+   "C": "Zaryadning vaqtga ko‘paytmasi: I = qt",
+   "D": "Zaryadning vaqt kvadratiga nisbati",
+   "kalit": "A",
+   "izoh": "Oniy tok kuchi I = lim Δq/Δt = dq/dt = q′.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tok kuchining vaqtga bog‘liqlik grafigi I(t) ostidagi yuza son jihatdan nimaga teng?",
+   "A": "Kesimdan o‘tgan zaryadga",
+   "B": "Elektronlarning tartibli harakat tezligiga",
+   "C": "O‘tkazgich uchlaridagi kuchlanishga",
+   "D": "Tok zichligiga",
+   "kalit": "A",
+   "izoh": "q = It — to‘g‘ri to‘rtburchak yuzi; tok o‘zgarsa ham zaryad I(t) grafigi ostidagi yuzaga teng.",
+   "manba_bet": "511",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektroliz tokning qaysi ta’siriga asoslangan?",
+   "A": "Issiqlik ta’siriga",
+   "B": "Yorug‘lik ta’siriga",
+   "C": "Magnit ta’siriga",
+   "D": "Kimyoviy ta’siriga",
+   "kalit": "D",
+   "izoh": "Elektroliz — tokning kimyoviy ta’siri; isitkich — issiqlik, elektromagnit — magnit ta’sirga misol.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zanjirdagi tok kuchi 3 A. 2 minutda o‘tkazgich kesimidan qancha zaryad o‘tadi?",
+   "A": "6 C",
+   "B": "360 C",
+   "C": "1,5 C",
+   "D": "180 C",
+   "kalit": "B",
+   "izoh": "q = It = 3 · 120 = 360 C. 6 C — minut sekundga o‘tkazilmagan.",
+   "manba_bet": "509",
+   "tekshiruv": "3*120"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘tkazgich kesimidan 0,1 s da 30 mC zaryad o‘tdi. Tok kuchi qancha?",
+   "A": "3 mA",
+   "B": "3 A",
+   "C": "0,3 A",
+   "D": "0,03 A",
+   "kalit": "C",
+   "izoh": "I = q/t = 0,03/0,1 = 0,3 A. 3 mA — mC kulonga o‘tkazilmagan va 10 ga bo‘lingan.",
+   "manba_bet": "509",
+   "tekshiruv": "0.03/0.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok kuchi 0,8 A. 10 s da uning kesimidan nechta elektron o‘tadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "5·10¹⁹",
+   "B": "2·10¹⁹",
+   "C": "5·10¹⁸",
+   "D": "1,28·10⁻¹⁸",
+   "kalit": "A",
+   "izoh": "N = It/e = 0,8 · 10/1,6·10⁻¹⁹ = 5·10¹⁹. 5·10¹⁸ — vaqt hisobga olinmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "0.8*10/1.6e-19"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kesimi 2 mm² bo‘lgan o‘tkazgichdan 4 mA tok o‘tmoqda. Tok zichligi qancha?",
+   "A": "8·10⁻⁹ A/m²",
+   "B": "2·10³ A/m²",
+   "C": "0,5 A/m²",
+   "D": "2 A/m²",
+   "kalit": "B",
+   "izoh": "j = I/S = 4·10⁻³/(2·10⁻⁶) = 2000 A/m². 2 A/m² — mA va mm² SI ga o‘tkazilmagan; 8·10⁻⁹ — I·S olingan.",
+   "manba_bet": "510",
+   "tekshiruv": "4e-3/2e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kesimi 4 mm² bo‘lgan simda tok zichligi 5·10⁵ A/m². Simdagi tok kuchi qancha?",
+   "A": "20 A",
+   "B": "0,2 A",
+   "C": "200 A",
+   "D": "2 A",
+   "kalit": "D",
+   "izoh": "I = jS = 5·10⁵ · 4·10⁻⁶ = 2 A. 200 A — kesim sm² deb olingan.",
+   "manba_bet": "510",
+   "tekshiruv": "5e5*4e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgichdagi tok kuchining vaqtga bog‘liqligi berilgan. Dastlabki 4 s da o‘tkazgich kesimidan qancha zaryad o‘tgan?",
+   "A": "3 C",
+   "B": "18 C",
+   "C": "0,75 C",
+   "D": "12 C",
+   "kalit": "D",
+   "izoh": "Tok o‘zgarmas, I = 3 A; q = It = 3 · 4 = 12 C. 18 C — butun 6 s uchun.",
+   "manba_bet": "511",
+   "tekshiruv": "3*4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        3
+       ],
+       [
+        6,
+        3
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Gaz oqimidagi neytral atomlar quvur bo‘ylab tartibli harakatlanmoqda. Bu harakat elektr toki bo‘ladimi?",
+   "A": "Faqat metall quvur ichida bo‘ladi",
+   "B": "Yo‘q, chunki kesimdan o‘tgan jami zaryad nolga teng",
+   "C": "Ha, chunki atomlarda zaryadli zarralar bor",
+   "D": "Ha, faqat oqim tezligi katta bo‘lsa",
+   "kalit": "B",
+   "izoh": "Teng miqdordagi musbat va manfiy zaryad birga ko‘chsa, kesimdan o‘tgan jami zaryad nol — tok bo‘lmaydi.",
+   "manba_bet": "508",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ikkinchi tur o‘tkazgichlar birinchi tur o‘tkazgichlardan nimasi bilan farq qiladi?",
+   "A": "Ular tokni umuman o‘tkazmaydi",
+   "B": "Ularda tokni faqat erkin elektronlar tashiydi",
+   "C": "Ulardan tok o‘tganda kimyoviy o‘zgarish bo‘lmaydi",
+   "D": "Ulardan tok o‘tganda kimyoviy o‘zgarishlar ro‘y beradi",
+   "kalit": "D",
+   "izoh": "Elektrolitlar va gazlar — ikkinchi tur o‘tkazgichlar: tokni ionlar tashigani uchun kimyoviy o‘zgarishlar bo‘ladi.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Kesimi har xil simning ingichka qismi kesimi yo‘g‘on qismidagidan 2 marta kichik. Ingichka qismdagi tok zichligi yo‘g‘on qismdagiga nisbatan qanday?",
+   "A": "4 marta katta",
+   "B": "2 marta kichik",
+   "C": "2 marta katta",
+   "D": "Bir xil",
+   "kalit": "C",
+   "izoh": "Simning hamma joyida tok kuchi bir xil, j = I/S: kesim 2 marta kichik joyda tok zichligi 2 marta katta.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Simning bir qismi ingichka, bir qismi yo‘g‘on; sim zanjirga ulangan. Ularning qaysi birida tok kuchi kattaroq?",
+   "A": "Yo‘g‘on qismda",
+   "B": "Ikkala qismda tok kuchi bir xil",
+   "C": "Ingichka qismda",
+   "D": "Kesimlar kvadratlari nisbatida farq qiladi",
+   "kalit": "B",
+   "izoh": "Zaryad simda to‘planmaydi, shuning uchun har bir kesimdan vaqt birligida bir xil zaryad o‘tadi — tok kuchi bir xil, tok zichligi esa har xil.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Simdagi erkin elektronlar konsentratsiyasi 5·10²⁸ m⁻³, ularning tartibli harakat tezligi 0,2 mm/s. Tok zichligi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "1,6·10⁶ A/m²",
+   "B": "8·10⁵ A/m²",
+   "C": "1,6·10³ A/m²",
+   "D": "1,6·10⁹ A/m²",
+   "kalit": "A",
+   "izoh": "j = env = 1,6·10⁻¹⁹ · 5·10²⁸ · 2·10⁻⁴ = 1,6·10⁶ A/m². 1,6·10⁹ — mm/s m/s ga o‘tkazilmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "1.6e-19*5e28*2e-4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Zaryad tashuvchilar konsentratsiyasi 4·10²² sm⁻³. Uni SI da ifodalang.",
+   "A": "4·10²⁴ m⁻³",
+   "B": "4·10¹⁶ m⁻³",
+   "C": "4·10²⁸ m⁻³",
+   "D": "4·10²⁰ m⁻³",
+   "kalit": "C",
+   "izoh": "1 sm⁻³ = 10⁶ m⁻³, shuning uchun 4·10²² sm⁻³ = 4·10²⁸ m⁻³. 4·10¹⁶ — 10⁶ ga ko‘paytirish o‘rniga bo‘lingan.",
+   "manba_bet": "512",
+   "tekshiruv": "4e22*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Lampadagi tok kuchi 12 mA. 5 minutda lampa spiralidan qancha zaryad o‘tadi?",
+   "A": "3600 C",
+   "B": "0,06 C",
+   "C": "60 C",
+   "D": "3,6 C",
+   "kalit": "D",
+   "izoh": "q = It = 0,012 · 300 = 3,6 C. 60 C — mA va minut SI ga o‘tkazilmagan.",
+   "manba_bet": "509",
+   "tekshiruv": "0.012*300"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgichdagi tok kuchining vaqtga bog‘liqligi berilgan. 4 s ichida kesimdan qancha zaryad o‘tgan?",
+   "A": "6 C",
+   "B": "12 C",
+   "C": "24 C",
+   "D": "1,5 C",
+   "kalit": "B",
+   "izoh": "Zaryad grafik ostidagi uchburchak yuziga teng: q = 6 · 4/2 = 12 C. 24 C — I_max · t olingan.",
+   "manba_bet": "511",
+   "tekshiruv": "6*4/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgich kesimidan o‘tgan zaryadning vaqtga bog‘liqligi berilgan. O‘tkazgichdagi tok kuchi qancha?",
+   "A": "3 A",
+   "B": "30 A",
+   "C": "300 A",
+   "D": "0,33 A",
+   "kalit": "A",
+   "izoh": "I = Δq/Δt = 30/10 = 3 A. 0,33 A — vaqt zaryadga bo‘lingan.",
+   "manba_bet": "509",
+   "tekshiruv": "30/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "q, C",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 2,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        30
+       ]
+      ],
+      "nom": "q(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘tkazgich kesimidan 5 s da 2,5·10¹⁹ ta elektron o‘tdi. Tok kuchi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "8 A",
+   "B": "4 A",
+   "C": "0,16 A",
+   "D": "0,8 A",
+   "kalit": "D",
+   "izoh": "I = Ne/t = 2,5·10¹⁹ · 1,6·10⁻¹⁹/5 = 0,8 A. 4 A — vaqtga bo‘linmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "2.5e19*1.6e-19/5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Metall simdagi tok zichligi vektori qaysi tomonga yo‘nalgan?",
+   "A": "Elektr maydon kuchlanganligi E bo‘ylab",
+   "B": "E ga qarama-qarshi",
+   "C": "Elektronlar harakati bo‘ylab",
+   "D": "Kesim tekisligi bo‘ylab",
+   "kalit": "A",
+   "izoh": "j musbat zaryadlar harakati, ya’ni E yo‘nalishida; elektronlar esa E ga qarshi siljiydi.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Metall simda tok o‘tganda erkin elektronlarning tartibli harakati tezligi taxminan qanday?",
+   "A": "3·10⁸ m/s",
+   "B": "≈ 1 km/s",
+   "C": "1 mm/s dan kam",
+   "D": "≈ 10⁵ m/s",
+   "kalit": "C",
+   "izoh": "Elektronlar sim bo‘ylab juda sekin — mm/s dan kam tezlikda siljiydi; 10⁵ m/s — issiqlik harakati tezligi.",
+   "manba_bet": "511",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Kalit ulanishi bilan uzoqdagi lampa deyarli darhol yonadi. Buning sababi nima?",
+   "A": "Elektronlarning issiqlik harakati tezligi katta",
+   "B": "Elektronlar sim bo‘ylab yorug‘lik tezligida harakatlanadi",
+   "C": "Elektr maydon simda yorug‘lik tezligida tarqaladi",
+   "D": "Lampa ichida zaryad oldindan to‘plangan bo‘ladi",
+   "kalit": "C",
+   "izoh": "Elektronlar sekin siljiydi, lekin maydon 3·10⁸ m/s tezlikda tarqalib, barcha erkin elektronlarni qariyb bir paytda harakatga keltiradi.",
+   "manba_bet": "512",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Zanjirda o‘zgarmas tok bo‘lishi uchun qaysi shart bajarilishi kerak?",
+   "A": "Zanjir berk va o‘tkazgich uchlaridagi potensiallar farqi o‘zgarmas bo‘lishi",
+   "B": "Zanjir ochiq, lekin uchlarida kuchlanish bo‘lishi",
+   "C": "Potensiallar farqi vaqt o‘tishi bilan tekis ortib borishi",
+   "D": "O‘tkazgichda erkin zaryad bo‘lmasa ham maydon bo‘lishi",
+   "kalit": "A",
+   "izoh": "Tok uchun erkin zaryadlar, maydon va berk zanjir kerak; tok o‘zgarmas bo‘lishi uchun potensiallar farqi o‘zgarmas bo‘lishi lozim.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgichdagi tok kuchining vaqtga bog‘liqligi berilgan. 6 s davomida kesimdan qancha zaryad o‘tgan?",
+   "A": "24 C",
+   "B": "16 C",
+   "C": "12 C",
+   "D": "8 C",
+   "kalit": "B",
+   "izoh": "Yuza: to‘g‘ri to‘rtburchak 4 · 2 = 8 C va uchburchak 4 · 4/2 = 8 C, jami 16 C. 24 C — 4 A · 6 s.",
+   "manba_bet": "511",
+   "tekshiruv": "4*2+4*4/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        4
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok 3 s davomida 0 dan 6 A gacha tekis ortdi, keyingi 2 s da 6 A ga teng bo‘lib qoldi. Shu 5 s dagi o‘rtacha tok kuchi qancha?",
+   "A": "3 A",
+   "B": "4,8 A",
+   "C": "6 A",
+   "D": "4,2 A",
+   "kalit": "D",
+   "izoh": "q = 6 · 3/2 + 6 · 2 = 9 + 12 = 21 C; o‘rtacha tok q/t = 21/5 = 4,2 A. 3 A — tok qiymatlarining o‘rtachasi deb olingan.",
+   "manba_bet": "511",
+   "tekshiruv": "(6*3/2+6*2)/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Diametri 4 mm bo‘lgan simdan 6,28 A tok o‘tmoqda. Tok zichligi qancha?",
+   "A": "2·10⁶ A/m²",
+   "B": "5·10⁵ A/m²",
+   "C": "0,5 A/m²",
+   "D": "1,25·10⁵ A/m²",
+   "kalit": "B",
+   "izoh": "S = πd²/4 = 3,14 · 16·10⁻⁶/4 = 1,256·10⁻⁵ m²; j = 6,28/1,256·10⁻⁵ = 5·10⁵ A/m². 1,25·10⁵ — diametr radius o‘rnida olingan.",
+   "manba_bet": "510",
+   "tekshiruv": "6.28/(pi*(4e-3)**2/4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kesimi 2 mm² bo‘lgan simdan 3,2 A tok o‘tmoqda, erkin elektronlar konsentratsiyasi 10²⁹ m⁻³. Elektronlarning tartibli harakat tezligi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "1 mm/s",
+   "B": "0,1 mm/s",
+   "C": "10 mm/s",
+   "D": "0,1 m/s",
+   "kalit": "B",
+   "izoh": "v = I/(enS) = 3,2/(1,6·10⁻¹⁹ · 10²⁹ · 2·10⁻⁶) = 10⁻⁴ m/s = 0,1 mm/s.",
+   "manba_bet": "510",
+   "tekshiruv": "3.2/(1.6e-19*1e29*2e-6)*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kesimi 1 mm² bo‘lgan simdan 1,6 A tok o‘tganda elektronlar 0,2 mm/s tezlik bilan tartibli harakatlanadi. Erkin elektronlar konsentratsiyasi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "2·10²⁸ m⁻³",
+   "B": "5·10²⁵ m⁻³",
+   "C": "5·10²² m⁻³",
+   "D": "5·10²⁸ m⁻³",
+   "kalit": "D",
+   "izoh": "n = I/(evS) = 1,6/(1,6·10⁻¹⁹ · 2·10⁻⁴ · 10⁻⁶) = 5·10²⁸ m⁻³. 5·10²² — kesim mm² SI ga o‘tkazilmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "1.6/(1.6e-19*2e-4*1e-6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Xona temperaturasida metalldagi elektronlarning issiqlik harakati tezligi ularning tartibli harakat tezligidan taxminan necha marta katta?",
+   "A": "≈ 10⁸ marta",
+   "B": "≈ 10³ marta",
+   "C": "≈ 10 marta",
+   "D": "≈ 10¹² marta",
+   "kalit": "A",
+   "izoh": "Issiqlik harakati tezligi ≈ 10⁵ m/s, tartibli harakat ≈ 10⁻³ m/s dan kam — farq qariyb 10⁸ marta.",
+   "manba_bet": "511",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Manbadan 600 km uzoqlikdagi iste’molchiga tok qancha vaqtda yetib boradi? c = 3·10⁸ m/s.",
+   "A": "20 ms",
+   "B": "2 s",
+   "C": "2 ms",
+   "D": "0,2 ms",
+   "kalit": "C",
+   "izoh": "t = l/c = 6·10⁵/3·10⁸ = 2·10⁻³ s. 2 s — km metrga o‘tkazilmagan.",
+   "manba_bet": "511",
+   "tekshiruv": "6e5/3e8*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Simda elektronlar 0,5 mm/s tezlik bilan tartibli harakatlanmoqda. Bitta elektron sim bo‘ylab 1 m masofani taxminan qancha vaqtda o‘tadi?",
+   "A": "≈ 33 min",
+   "B": "2 s",
+   "C": "≈ 3,3 ns",
+   "D": "0,5 s",
+   "kalit": "A",
+   "izoh": "t = l/v = 1/5·10⁻⁴ = 2000 s ≈ 33 min. 3,3 ns — tokning (maydonning) 1 m ga tarqalish vaqti.",
+   "manba_bet": "511",
+   "tekshiruv": "1/5e-4/60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadi 2 mkC bo‘lgan halqa o‘z o‘qi atrofida sekundiga 50 marta aylanadi. Halqa hosil qiladigan konveksion tok kuchi qancha?",
+   "A": "0,04 mkA",
+   "B": "2 mkA",
+   "C": "314 mkA",
+   "D": "100 mkA",
+   "kalit": "D",
+   "izoh": "1 s da kesimdan q·ν zaryad o‘tadi: I = qν = 2 · 50 = 100 mkA. 314 mkA — ν o‘rniga ω olingan.",
+   "manba_bet": "509",
+   "tekshiruv": "2*50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Simning kesimi 3 mm² bo‘lgan qismi kesimi 1,5 mm² bo‘lgan qismiga ulangan, simdan 6 A tok o‘tmoqda. Ingichka qismdagi tok zichligi qancha?",
+   "A": "2·10⁶ A/m²",
+   "B": "4·10⁶ A/m²",
+   "C": "4 A/m²",
+   "D": "9·10⁻⁶ A/m²",
+   "kalit": "B",
+   "izoh": "Tok kuchi ikkala qismda 6 A; j = 6/(1,5·10⁻⁶) = 4·10⁶ A/m². 2·10⁶ — yo‘g‘on qism uchun.",
+   "manba_bet": "510",
+   "tekshiruv": "6/1.5e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda o‘tkazgich kesimidan o‘tgan zaryadning vaqtga bog‘liqligi keltirilgan. Kesimdan 1 s da nechta elektron o‘tadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 9,4·10¹⁶",
+   "B": "≈ 4·10⁻²²",
+   "C": "≈ 1,56·10¹⁶",
+   "D": "≈ 1,56·10¹⁹",
+   "kalit": "C",
+   "izoh": "I = 15 mC/6 s = 2,5 mA; N = I/e = 2,5·10⁻³/1,6·10⁻¹⁹ ≈ 1,56·10¹⁶. 9,4·10¹⁶ — 6 s dagi elektronlar soni.",
+   "manba_bet": "510",
+   "tekshiruv": "2.5e-3/1.6e-19",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "q, mC"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      6,
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil materialdan yasalgan ikki simdan bir xil tok o‘tmoqda, ikkinchi simning diametri birinchisinikidan 2 marta katta. Elektronlar tartibli harakat tezliklarining nisbati v₁/v₂ qancha?",
+   "A": "1",
+   "B": "4",
+   "C": "0,25",
+   "D": "2",
+   "kalit": "B",
+   "izoh": "v = I/(enS), S ∼ d²: ikkinchi simning kesimi 4 marta katta, unda elektronlar 4 marta sekin, v₁/v₂ = 4.",
+   "manba_bet": "510",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Metall simdagi tok kuchi 3 marta oshirildi. Qaysi kattalik o‘zgarmay qoladi?",
+   "A": "1 s da kesimdan o‘tgan elektronlar soni",
+   "B": "Tok zichligi",
+   "C": "Erkin elektronlar konsentratsiyasi",
+   "D": "Elektronlarning tartibli harakat tezligi",
+   "kalit": "C",
+   "izoh": "Metallarda elektronlar konsentratsiyasi amalda o‘zgarmas; I = envS da tok 3 marta ortishi tartibli harakat tezligi 3 marta ortishi hisobiga bo‘ladi.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Akkumulyator 2 A tok bilan 5 soat zaryadlandi. Akkumulyator orqali qancha zaryad o‘tgan?",
+   "A": "600 C",
+   "B": "10 C",
+   "C": "3,6 kC",
+   "D": "36 kC",
+   "kalit": "D",
+   "izoh": "q = It = 2 · 5 · 3600 = 36 000 C. 10 C — soat sekundga o‘tkazilmagan; 600 C — soat minutga o‘tkazilgan.",
+   "manba_bet": "509",
+   "tekshiruv": "2*5*3600/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok 1 s davomida 1 A ga teng bo‘ldi, keyingi 3 s da 3 A ga oshdi va shu qiymatda qoldi. Shu 4 s dagi o‘rtacha tok kuchi qancha?",
+   "A": "3 A",
+   "B": "2 A",
+   "C": "2,5 A",
+   "D": "1,25 A",
+   "kalit": "C",
+   "izoh": "q = 1 · 1 + 3 · 3 = 10 C; o‘rtacha tok 10/4 = 2,5 A. 2 A — tok qiymatlarining oddiy o‘rtachasi.",
+   "manba_bet": "511",
+   "tekshiruv": "(1*1+3*3)/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Mis simda erkin elektronlar konsentratsiyasi 8,5·10²² sm⁻³, simning kesimi 1 mm², tok kuchi 13,6 A. Elektronlarning tartibli harakat tezligi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "10 mm/s",
+   "B": "1 mkm/s",
+   "C": "1 m/s",
+   "D": "1 mm/s",
+   "kalit": "D",
+   "izoh": "n = 8,5·10²⁸ m⁻³; v = I/(enS) = 13,6/(1,6·10⁻¹⁹ · 8,5·10²⁸ · 10⁻⁶) = 10⁻³ m/s. 1 m/s — sm⁻³ SI ga o‘tkazilmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "13.6/(1.6e-19*8.5e28*1e-6)*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok kuchi 5 marta oshirildi, kesimi esa 5 marta kichik bo‘lgan o‘tkazgich bilan almashtirildi. Tok zichligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "10 marta ortadi",
+   "C": "25 marta ortadi",
+   "D": "5 marta ortadi",
+   "kalit": "C",
+   "izoh": "j = I/S: surat 5 marta ortadi, maxraj 5 marta kamayadi — j 25 marta ortadi.",
+   "manba_bet": "510",
+   "tekshiruv": "5*5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Chaqmoqda 1 ms ichida 20 C zaryad o‘tadi. Chaqmoqdagi o‘rtacha tok kuchi qancha?",
+   "A": "20 kA",
+   "B": "50 mkA",
+   "C": "20 mA",
+   "D": "20 A",
+   "kalit": "A",
+   "izoh": "I = q/t = 20/10⁻³ = 2·10⁴ A = 20 kA. 20 A — ms sekundga o‘tkazilmagan.",
+   "manba_bet": "509",
+   "tekshiruv": "20/1e-3/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kesimi 1 mm² bo‘lgan simning kesimidan 1 s da 6,25·10¹⁸ ta elektron o‘tadi. Tok zichligi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "10⁶ A/m²",
+   "B": "1 A/m²",
+   "C": "10⁻⁶ A/m²",
+   "D": "6,25·10²⁴ A/m²",
+   "kalit": "A",
+   "izoh": "I = Ne/t = 6,25·10¹⁸ · 1,6·10⁻¹⁹ = 1 A; j = 1/10⁻⁶ = 10⁶ A/m². 1 A/m² — kesim m² ga o‘tkazilmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "6.25e18*1.6e-19/1e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Mis sim uchun eng katta tok zichligi 10⁷ A/m². Kesimi 1,5 mm² bo‘lgan mis simdan o‘tkazish mumkin bo‘lgan eng katta tok kuchi qancha?",
+   "A": "15 A",
+   "B": "6,7 A",
+   "C": "150 A",
+   "D": "1,5 A",
+   "kalit": "A",
+   "izoh": "I = jS = 10⁷ · 1,5·10⁻⁶ = 15 A. 6,7 A — j ni kesimga ko‘paytirish o‘rniga bo‘lish xatosi.",
+   "manba_bet": "511",
+   "tekshiruv": "1e7*1.5e-6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgichdagi tok kuchining vaqtga bog‘liqligi berilgan. 10 s davomida kesimdan nechta elektron o‘tgan? e = 1,6·10⁻¹⁹ C.",
+   "A": "1,25·10²⁰",
+   "B": "2,5·10²⁰",
+   "C": "5·10²⁰",
+   "D": "6,4·10⁻¹⁸",
+   "kalit": "B",
+   "izoh": "q — uchburchak yuzi: 8 · 10/2 = 40 C; N = q/e = 40/1,6·10⁻¹⁹ = 2,5·10²⁰. 5·10²⁰ — 2 ga bo‘linmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "8*10/2/1.6e-19",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 2,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        8
+       ],
+       [
+        10,
+        0
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgich kesimidan o‘tgan zaryadning vaqtga bog‘liqligi berilgan. Qaysi vaqt oralig‘ida tok kuchi eng katta va u qancha?",
+   "A": "5–7 s da, 16 A",
+   "B": "2–5 s da, 6 A",
+   "C": "0–2 s da, 3 A",
+   "D": "5–7 s da, 5 A",
+   "kalit": "D",
+   "izoh": "Tok — q(t) qiyaligi: 0–2 s da 6/2 = 3 A, 2–5 s da 0, 5–7 s da (16 − 6)/2 = 5 A. 16 A — zaryad qiymati tok deb olingan.",
+   "manba_bet": "509",
+   "tekshiruv": "(16-6)/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "q, C",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 18,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        5,
+        6
+       ],
+       [
+        7,
+        16
+       ]
+      ],
+      "nom": "q(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki simdan bir xil tok o‘tmoqda. Ikkinchi simning diametri birinchisinikidan 2 marta katta, erkin elektronlar konsentratsiyasi esa 2 marta kichik. v₂/v₁ nisbat qancha?",
+   "A": "2",
+   "B": "8",
+   "C": "1",
+   "D": "0,5",
+   "kalit": "D",
+   "izoh": "v = I/(enS): n₂S₂ = (n₁/2) · 4S₁ = 2n₁S₁, demak v₂ = v₁/2. 8 — konsentratsiya maxrajda ekanini unutish.",
+   "manba_bet": "510",
+   "tekshiruv": "1/(0.5*4)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunligi 2 m, kesimi 1 mm² bo‘lgan mis simda (n = 8,5·10²⁸ m⁻³) 2 A tok o‘tmoqda. Simning bir uchiga kirgan elektron ikkinchi uchidan qancha vaqtda chiqadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 13,6 s",
+   "B": "≈ 3,8 min",
+   "C": "≈ 3,8 soat",
+   "D": "≈ 6,7 ns",
+   "kalit": "C",
+   "izoh": "v = I/(enS) = 2/13 600 ≈ 1,47·10⁻⁴ m/s; t = l/v = 13 600 s ≈ 3,8 soat. 6,7 ns — maydonning tarqalish vaqti.",
+   "manba_bet": "510",
+   "tekshiruv": "2*8.5e28*1.6e-19*1e-6/2/3600"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Manbadan 1,5 km uzoqdagi lampa. Elektronlar 0,3 mm/s tezlikda siljisa, elektronning lampagacha borish vaqti tokning lampagacha tarqalish vaqtidan necha marta katta?",
+   "A": "10⁹ marta",
+   "B": "10¹² marta",
+   "C": "5·10³ marta",
+   "D": "10⁸ marta",
+   "kalit": "B",
+   "izoh": "Nisbat c/v = 3·10⁸/3·10⁻⁴ = 10¹²; masofa qisqaradi. 10⁸ — issiqlik va tartibli harakat tezliklari nisbati bilan adashtirilgan.",
+   "manba_bet": "511",
+   "tekshiruv": "3e8/3e-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta simdagi tok kuchi va sim kesimi keltirilgan. Qaysi simda tok zichligi eng katta?",
+   "A": "3-simda",
+   "B": "2-simda",
+   "C": "4-simda",
+   "D": "1-simda",
+   "kalit": "C",
+   "izoh": "j = I/S: 1) 4, 2) 3, 3) 2,5, 4) 5 A/mm². Tok kuchi eng katta bo‘lgan 3-simda tok zichligi eng kichik.",
+   "manba_bet": "510",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Sim",
+     "I, A",
+     "S, mm²"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      2,
+      0.5
+     ],
+     [
+      "2",
+      6,
+      2
+     ],
+     [
+      "3",
+      10,
+      4
+     ],
+     [
+      "4",
+      1,
+      0.2
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Mis kuporosi eritmasida 1 s da kesimdan 2·10¹⁸ ta Cu²⁺ ioni bir tomonga, 2·10¹⁸ ta SO₄²⁻ ioni qarama-qarshi tomonga o‘tdi. Tok kuchi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "0,64 A",
+   "B": "1,28 A",
+   "C": "0 A",
+   "D": "0,32 A",
+   "kalit": "B",
+   "izoh": "Har bir ion zaryadi 2e; qarama-qarshi ishorali zaryadlarning qarama-qarshi harakati bir xil tok beradi: I = 2 · 2·10¹⁸ · 2 · 1,6·10⁻¹⁹ = 1,28 A. 0 — toklar ayirilgan.",
+   "manba_bet": "509",
+   "tekshiruv": "2*2e18*2*1.6e-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Telefon akkumulyatorining sig‘imi 3000 mA·soat. Telefon o‘rtacha 0,5 A tok iste’mol qilsa, to‘la zaryadlangan akkumulyator necha soatda zaryadsizlanadi?",
+   "A": "0,6 soat",
+   "B": "60 soat",
+   "C": "1,5 soat",
+   "D": "6 soat",
+   "kalit": "D",
+   "izoh": "q = 3 A·soat; t = q/I = 3/0,5 = 6 soat. 60 soat — 0,5 A ni 50 mA deb olish xatosi.",
+   "manba_bet": "509",
+   "tekshiruv": "3/0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Sim cho‘zilib, uzunligi 2 marta oshirildi (hajmi o‘zgarmadi). Simdagi tok kuchi avvalgidek qoldirilsa, elektronlarning tartibli harakat tezligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "2 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "B",
+   "izoh": "Hajm o‘zgarmasa, uzunlik 2 marta ortganda kesim 2 marta kamayadi; v = I/(enS) 2 marta ortadi. n o‘zgarmaydi.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘tkazgichdagi tok 3 s davomida 2 A ga teng bo‘ldi, keyin yo‘nalishi o‘zgarib, 2 s davomida 1 A ga teng bo‘ldi. 5 s ichida kesim orqali tok yo‘nalishida ko‘chgan natijaviy zaryad qancha?",
+   "A": "4 C",
+   "B": "2 C",
+   "C": "6 C",
+   "D": "8 C",
+   "kalit": "A",
+   "izoh": "Teskari yo‘nalishdagi zaryad ayiriladi: q = 2 · 3 − 1 · 2 = 4 C. 8 C — ikkala zaryad qo‘shilgan.",
+   "manba_bet": "511",
+   "tekshiruv": "2*3-1*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Simda elektronlarning tartibli harakat tezligi 0,1 mm/s. Elektron sim bo‘ylab 1 sm masofani necha sekundda o‘tadi?",
+   "A": "100 s",
+   "B": "10 000 s",
+   "C": "0,01 s",
+   "D": "1 s",
+   "kalit": "A",
+   "izoh": "t = l/v = 10⁻²/10⁻⁴ = 100 s. 10 000 s — 1 sm o‘rniga 1 m olingan.",
+   "manba_bet": "510",
+   "tekshiruv": "1e-2/1e-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kesimi tekis o‘zgaradigan (konus shaklidagi) o‘tkazgich uchlarida tok zichligi 9 marta farq qiladi. Uchlaridagi diametrlar necha marta farq qiladi?",
+   "A": "9 marta",
+   "B": "4,5 marta",
+   "C": "3 marta",
+   "D": "81 marta",
+   "kalit": "C",
+   "izoh": "Tok kuchi bir xil, j ∼ 1/S ∼ 1/d²; j 9 marta farq qilsa, diametrlar √9 = 3 marta farq qiladi.",
+   "manba_bet": "510",
+   "tekshiruv": "9**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tok zichligi 2 A/mm² bo‘lgan o‘tkazgichning 1 sm² kesimidan 1 minutda nechta elektron o‘tadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "7,5·10¹⁸",
+   "B": "1,25·10²¹",
+   "C": "7,5·10²²",
+   "D": "7,5·10²⁰",
+   "kalit": "C",
+   "izoh": "j = 2·10⁶ A/m², I = jS = 2·10⁶ · 10⁻⁴ = 200 A; N = It/e = 200 · 60/1,6·10⁻¹⁹ = 7,5·10²². 1,25·10²¹ — 1 s uchun.",
+   "manba_bet": "510",
+   "tekshiruv": "2e6*1e-4*60/1.6e-19"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadi 5 nC bo‘lgan sharcha radiusi 10 sm aylana bo‘ylab 20 m/s tezlik bilan tekis aylanmoqda. Hosil bo‘lgan konveksion tokning o‘rtacha kuchi qancha?",
+   "A": "≈ 0,16 mkA",
+   "B": "≈ 6,3 mkA",
+   "C": "≈ 0,08 mkA",
+   "D": "≈ 1 mkA",
+   "kalit": "A",
+   "izoh": "T = 2πr/v ≈ 0,0314 s; I = q/T ≈ 5·10⁻⁹/0,0314 ≈ 1,6·10⁻⁷ A. 0,08 mkA — radius o‘rniga diametr olingan.",
+   "manba_bet": "509",
+   "tekshiruv": "5e-9/(2*pi*0.1/20)*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘tkazgich kesimidan o‘tgan zaryad q = kt² qonun bo‘yicha ortadi va 4 s da 8 C ga yetadi. t = 4 s paytdagi oniy tok kuchi qancha?",
+   "A": "8 A",
+   "B": "1 A",
+   "C": "2 A",
+   "D": "4 A",
+   "kalit": "D",
+   "izoh": "k = 8/16 = 0,5 C/s²; I = q′ = 2kt = 2 · 0,5 · 4 = 4 A. 2 A — 4 s dagi o‘rtacha tok.",
+   "manba_bet": "509",
+   "tekshiruv": "2*0.5*4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Simning ingichka va yo‘g‘on qismlari kesimlari 1 : 4 nisbatda. Ingichka qismda elektron 1 sm masofani 50 s da o‘tadi. Yo‘g‘on qismda u shu masofani necha sekundda o‘tadi?",
+   "A": "800 s",
+   "B": "12,5 s",
+   "C": "50 s",
+   "D": "200 s",
+   "kalit": "D",
+   "izoh": "v ∼ 1/S: yo‘g‘on qismda elektronlar 4 marta sekin, vaqt 4 · 50 = 200 s. 800 s — v ∼ 1/S² deb olingan.",
+   "manba_bet": "510",
+   "tekshiruv": "4*50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Akkumulyatorni zaryadlashda tok 30 min davomida 4 A dan 0 gacha tekis kamaydi. Akkumulyatorga o‘tgan zaryad va o‘rtacha tok kuchi qancha?",
+   "A": "7200 C; 4 A",
+   "B": "3600 C; 4 A",
+   "C": "3600 C; 2 A",
+   "D": "60 C; 2 A",
+   "kalit": "C",
+   "izoh": "q — uchburchak yuzi: 4 · 1800/2 = 3600 C; o‘rtacha tok 3600/1800 = 2 A. 60 C — minut sekundga o‘tkazilmagan.",
+   "manba_bet": "509",
+   "tekshiruv": "4*1800/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Simning kesimi 2 marta orttirilib, undagi tok kuchi 4 marta orttirildi. Elektronlarning tartibli harakat tezligi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "8 marta ortadi",
+   "D": "2 marta kamayadi",
+   "kalit": "A",
+   "izoh": "v = I/(enS): I 4 marta, S 2 marta ortadi — v 4/2 = 2 marta ortadi.",
+   "manba_bet": "510",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektrolitda faqat bir xil ionlar tok tashiydi: konsentratsiyasi 5·10²⁵ m⁻³, tartibli harakat tezligi 1 mm/s, tok zichligi 16 A/m². Bitta ionning zaryadi qancha?",
+   "A": "3,2·10⁻²² C",
+   "B": "3,2·10⁻¹⁹ C (ikki valentli ion)",
+   "C": "1,6·10⁻¹⁹ C (bir valentli ion)",
+   "D": "4,8·10⁻¹⁹ C (uch valentli ion)",
+   "kalit": "B",
+   "izoh": "j = q₀nv, q₀ = j/(nv) = 16/(5·10²⁵ · 10⁻³) = 3,2·10⁻¹⁹ C = 2e. 3,2·10⁻²² — mm/s m/s ga o‘tkazilmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "16/(5e25*1e-3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bitta zanjirga ketma-ket ulangan har xil kesimli simlardagi tok zichligining sim kesimiga bog‘liqligi berilgan. Kesimdan 1 s da nechta elektron o‘tadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "5·10¹⁹",
+   "B": "2,5·10¹⁹",
+   "C": "5·10¹³",
+   "D": "1,28·10⁻¹⁸",
+   "kalit": "A",
+   "izoh": "Grafikdan I = jS = 8 A/mm² · 1 mm² = 8 A (hamma nuqtada bir xil); N = I/e = 8/1,6·10⁻¹⁹ = 5·10¹⁹.",
+   "manba_bet": "510",
+   "tekshiruv": "8/1.6e-19",
+   "rasm": {
+    "tur": "grafik",
+    "x": "S, mm²",
+    "y": "j, A/mm²",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 16,
+    "qadam_x": 0.5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.5,
+        16
+       ],
+       [
+        1,
+        8
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        2.67
+       ],
+       [
+        4,
+        2
+       ]
+      ],
+      "nom": "j(S)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘tkazgichdagi tok kuchining vaqtga bog‘liqligi berilgan. 10 s davomida o‘tadigan zaryadning yarmi kesimdan qaysi paytgacha o‘tib bo‘ladi?",
+   "A": "≈ 6,2 s",
+   "B": "≈ 3,8 s",
+   "C": "≈ 7,1 s",
+   "D": "5 s",
+   "kalit": "A",
+   "izoh": "q(t) = 2t + 0,2t²; jami q(10) = 40 C, yarmi 20 C: t² + 10t − 100 = 0, t ≈ 6,2 s. 5 s — tok o‘zgarmas deb olingan.",
+   "manba_bet": "511",
+   "tekshiruv": "(-10+sqrt(500))/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        10,
+        6
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Konus shaklidagi mis o‘tkazgichning ingichka uchida tok zichligi 4 A/mm², yo‘g‘on uchining diametri ingichka uchinikidan 2 marta katta. n = 8·10²⁸ m⁻³. Yo‘g‘on uchda elektronlarning tartibli harakat tezligi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 0,31 mm/s",
+   "B": "≈ 78 mm/s",
+   "C": "≈ 0,16 mm/s",
+   "D": "≈ 0,078 mm/s",
+   "kalit": "D",
+   "izoh": "Yo‘g‘on uchda S 4 marta katta, j = 1 A/mm² = 10⁶ A/m²; v = j/(en) = 10⁶/(1,6·10⁻¹⁹ · 8·10²⁸) ≈ 7,8·10⁻⁵ m/s. 0,16 — diametr kvadratga oshirilmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "1e6/(1.6e-19*8e28)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘tkazgich kesimidan o‘tgan zaryad q = 2t² + 3t (C) qonun bo‘yicha o‘zgaradi. 1 s dan 3 s gacha o‘rtacha tok va t = 3 s paytdagi oniy tok qancha?",
+   "A": "15 A va 11 A",
+   "B": "9 A va 15 A",
+   "C": "11 A va 15 A",
+   "D": "11 A va 12 A",
+   "kalit": "C",
+   "izoh": "q(3) = 27 C, q(1) = 5 C, o‘rtacha tok (27 − 5)/2 = 11 A; oniy tok I = q′ = 4t + 3 = 15 A. 9 A — q(3)/3.",
+   "manba_bet": "509",
+   "tekshiruv": "(27-5)/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tok kuchi 4 s davomida 3 A dan −1 A gacha tekis o‘zgardi (manfiy qiymat — tok yo‘nalishi teskari). Shu vaqtda kesim orqali dastlabki yo‘nalishda ko‘chgan natijaviy zaryad qancha?",
+   "A": "4,5 C",
+   "B": "5 C",
+   "C": "4 C",
+   "D": "8 C",
+   "kalit": "C",
+   "izoh": "Tok t = 3 s da nolga teng: musbat yuza 3 · 3/2 = 4,5 C, manfiy yuza 1 · 1/2 = 0,5 C; natija 4 C. 5 C — yuzalar modullari qo‘shilgan.",
+   "manba_bet": "511",
+   "tekshiruv": "3*3/2-1*1/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Mis sim qizdirildi, undagi tok kuchi esa o‘zgarmay qoldi. Elektronlarning tartibli harakat tezligi qanday o‘zgaradi (simning kengayishini hisobga olmang)?",
+   "A": "Nolga teng bo‘ladi, chunki harakat tartibsizlashadi",
+   "B": "O‘zgarmaydi, chunki n, S va I o‘zgarmagan",
+   "C": "Ortadi, chunki issiqlik harakati tezligi ortadi",
+   "D": "Kamayadi, chunki elektronlar konsentratsiyasi kamayadi",
+   "kalit": "B",
+   "izoh": "Metallarda elektronlar konsentratsiyasi temperaturaga bog‘liq emas; v = I/(enS) o‘zgarmaydi. Issiqlik harakati tezligi bilan tartibli harakat tezligini adashtirmang.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "I = q₀nvS formulasida elektron uchun q₀ manfiy. Nima uchun metallda tok zichligi j maydon E yo‘nalishida bo‘ladi?",
+   "A": "Elektron E ga qarshi siljiydi, v ham manfiy — q₀v ko‘paytma musbat",
+   "B": "Metallda tokni musbat ionlar tashiydi",
+   "C": "Tok zichligi skalyar, yo‘nalishi yo‘q",
+   "D": "Elektronlar E bo‘ylab harakatlanadi",
+   "kalit": "A",
+   "izoh": "Elektron uchun q₀ < 0 va v (E ga nisbatan) < 0, ko‘paytmasi musbat — j E bo‘ylab yo‘nalgan.",
+   "manba_bet": "510",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "6 C zaryadli zarralar kesim tekisligiga 30° burchak ostida 3 s davomida o‘tdi. O‘tkazgichdagi tok kuchi qancha?",
+   "A": "4 A",
+   "B": "1 A",
+   "C": "2 A",
+   "D": "≈ 1,73 A",
+   "kalit": "C",
+   "izoh": "Tok kuchi zarralar kesimga qanday burchak ostida o‘tishiga bog‘liq emas, faqat o‘tgan zaryad bilan aniqlanadi: I = q/t = 2 A. 1 A — sin 30° ga ko‘paytirilgan.",
+   "manba_bet": "509",
+   "tekshiruv": "6/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kalit ulangach 3 km uzoqdagi lampa qachon yonadi va kalit yonidagi elektron lampagacha 0,1 mm/s tezlik bilan qancha vaqtda yetib boradi?",
+   "A": "≈ 1 yil; ≈ 1 yil",
+   "B": "10 mks; ≈ 1 yil",
+   "C": "10 ms; ≈ 1 yil",
+   "D": "10 mks; 10 mks",
+   "kalit": "B",
+   "izoh": "Lampa maydon yetib borganda yonadi: t = 3000/3·10⁸ = 10⁻⁵ s; elektron uchun t = 3000/10⁻⁴ = 3·10⁷ s ≈ 1 yil.",
+   "manba_bet": "511",
+   "tekshiruv": "3000/3e8*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron nurida tok kuchi 1,6 mA, elektronlar tezligi 2·10⁷ m/s. Nurning 1 m uzunligida nechta elektron bor? e = 1,6·10⁻¹⁹ C.",
+   "A": "10¹⁶",
+   "B": "2·10²³",
+   "C": "5·10⁵",
+   "D": "5·10⁸",
+   "kalit": "D",
+   "izoh": "1 s da 10¹⁶ elektron o‘tadi; ular 2·10⁷ m uzunlikka tarqalgan: 10¹⁶/2·10⁷ = 5·10⁸ ta/m. 10¹⁶ — 1 s dagi soni.",
+   "manba_bet": "510",
+   "tekshiruv": "1.6e-3/1.6e-19/2e7"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kesimi 1 mm² bo‘lgan proton dastasida tok kuchi 3,2 mA, protonlar tezligi 10⁶ m/s. Dastadagi protonlar konsentratsiyasi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "2·10¹⁰ m⁻³",
+   "B": "2·10¹⁶ m⁻³",
+   "C": "2·10²² m⁻³",
+   "D": "5·10⁻¹⁷ m⁻³",
+   "kalit": "B",
+   "izoh": "n = I/(evS) = 3,2·10⁻³/(1,6·10⁻¹⁹ · 10⁶ · 10⁻⁶) = 2·10¹⁶ m⁻³. 2·10¹⁰ — kesim mm² SI ga o‘tkazilmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "3.2e-3/(1.6e-19*1e6*1e-6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Mis kuporosi eritmasidan 1 soat davomida 2 A tok o‘tdi. Katodga nechta Cu²⁺ ioni yetib kelgan? e = 1,6·10⁻¹⁹ C.",
+   "A": "1,125·10²²",
+   "B": "3,75·10²⁰",
+   "C": "4,5·10²²",
+   "D": "2,25·10²²",
+   "kalit": "D",
+   "izoh": "q = It = 7200 C, har ion zaryadi 2e: N = 7200/(3,2·10⁻¹⁹) = 2,25·10²². 4,5·10²² — ion zaryadi e deb olingan.",
+   "manba_bet": "510",
+   "tekshiruv": "7200/3.2e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ionlashgan gazda elektronlar va bir valentli musbat ionlar konsentratsiyasi 10¹⁶ m⁻³ dan. Elektronlar 10⁵ m/s, ionlar 10³ m/s tezlik bilan qarama-qarshi siljiydi. Kesimi 1 sm² naydagi tok kuchi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 0,16 mA",
+   "B": "≈ 16,2 mA",
+   "C": "≈ 15,8 mA",
+   "D": "≈ 1,6 A",
+   "kalit": "B",
+   "izoh": "I = enS(vₑ + vᵢ) = 1,6·10⁻¹⁹ · 10¹⁶ · 10⁻⁴ · 1,01·10⁵ ≈ 1,62·10⁻² A. 15,8 mA — tezliklar ayirilgan; 0,16 mA — faqat ionlar.",
+   "manba_bet": "510",
+   "tekshiruv": "1.6e-19*1e16*1e-4*(1e5+1e3)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Tok yo‘q simda kesim orqali 1 s da 3·10¹⁸ elektron chapdan o‘ngga va 3·10¹⁸ elektron o‘ngdan chapga (issiqlik harakati) o‘tdi. Simdagi tok kuchi qancha?",
+   "A": "1,92 A",
+   "B": "0,96 A",
+   "C": "0",
+   "D": "0,48 A",
+   "kalit": "C",
+   "izoh": "Tartibsiz harakatda kesimdan ikki tomonga teng zaryad o‘tadi, natijaviy zaryad nol — tok yo‘q. 0,96 A — ikki oqim qo‘shilgan.",
+   "manba_bet": "509",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 2 m bo‘lgan simdagi barcha erkin elektronlarning umumiy zaryadi 1,36·10⁴ C. Simdan 6,8 A tok o‘tmoqda. Elektronlarning tartibli harakat tezligi qancha?",
+   "A": "1 mm/s",
+   "B": "1 m/s",
+   "C": "0,25 mm/s",
+   "D": "4 mm/s",
+   "kalit": "A",
+   "izoh": "Q = enSl, I = enSv, demak v = Il/Q = 6,8 · 2/13 600 = 10⁻³ m/s. 0,25 mm/s — l ga ko‘paytirish o‘rniga bo‘lingan.",
+   "manba_bet": "510",
+   "tekshiruv": "6.8*2/13600*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 2000 mA·soat bo‘lgan batareyadan avval 2 soat davomida 300 mA, keyin 100 mA tok olindi. To‘liq zaryadsizlanguncha jami qancha vaqt o‘tadi?",
+   "A": "14 soat",
+   "B": "20 soat",
+   "C": "16 soat",
+   "D": "6,7 soat",
+   "kalit": "C",
+   "izoh": "2 soatda 600 mA·soat sarflandi, qolgan 1400 mA·soat 100 mA da 14 soat yetadi; jami 16 soat. 14 soat — birinchi 2 soat qo‘shilmagan.",
+   "manba_bet": "509",
+   "tekshiruv": "2+(2000-600)/100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kesimlari 2 mm² va 3 mm² bo‘lgan ikki sim tugunda kesimi 5 mm² bo‘lgan simga ulanadi. Simlardagi tok zichliklari 3 A/mm² va 2 A/mm². Umumiy simdagi tok zichligi qancha?",
+   "A": "5 A/mm²",
+   "B": "2,5 A/mm²",
+   "C": "12 A/mm²",
+   "D": "2,4 A/mm²",
+   "kalit": "D",
+   "izoh": "Toklar qo‘shiladi: 3 · 2 + 2 · 3 = 12 A; j = 12/5 = 2,4 A/mm². 5 A/mm² — tok zichliklari qo‘shilgan, 2,5 — ularning o‘rtachasi.",
+   "manba_bet": "510",
+   "tekshiruv": "(3*2+2*3)/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ketma-ket ulangan ikki simning har biri 1 m uzun, ikkinchisining kesimi birinchisinikidan 4 marta katta. Birinchi simda elektronlar 0,4 mm/s tezlik bilan siljiydi. Elektron ikkala simni qancha vaqtda o‘tadi?",
+   "A": "≈ 1,4 soat",
+   "B": "≈ 0,9 soat",
+   "C": "≈ 2,8 soat",
+   "D": "≈ 3,5 soat",
+   "kalit": "D",
+   "izoh": "t₁ = 1/4·10⁻⁴ = 2500 s; ikkinchi simda v 4 marta kichik: t₂ = 10 000 s; jami 12 500 s ≈ 3,5 soat. 0,9 soat — v ∼ S deb olingan.",
+   "manba_bet": "510",
+   "tekshiruv": "(2500+10000)/3600"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektrolitda Cu²⁺ ionlari (n = 10²⁵ m⁻³, v = 10⁻⁵ m/s) va Cl⁻ ionlari (n = 2·10²⁵ m⁻³, v = 2·10⁻⁵ m/s) qarama-qarshi siljiydi. Tok zichligi qancha? e = 1,6·10⁻¹⁹ C.",
+   "A": "96 A/m²",
+   "B": "64 A/m²",
+   "C": "32 A/m²",
+   "D": "80 A/m²",
+   "kalit": "A",
+   "izoh": "j = 2e · 10²⁵ · 10⁻⁵ + e · 2·10²⁵ · 2·10⁻⁵ = 1,6·10⁻¹⁹ · 6·10²⁰ = 96 A/m². 32 — hissalar ayirilgan; 80 — ion valentligi hisobga olinmagan.",
+   "manba_bet": "510",
+   "tekshiruv": "1.6e-19*(2*1e25*1e-5+2e25*2e-5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 1 mkF bo‘lgan kondensator 200 V gacha zaryadlangan. U 2 ms davomida o‘zgarmas 50 mA tok bilan zaryadsizlantirildi. Qoplamalar orasida qancha kuchlanish qoladi?",
+   "A": "100 V",
+   "B": "190 V",
+   "C": "150 V",
+   "D": "0 V",
+   "kalit": "A",
+   "izoh": "q₀ = CU = 2·10⁻⁴ C; ketgan zaryad It = 0,05 · 0,002 = 10⁻⁴ C; qolgan 10⁻⁴ C, U = q/C = 100 V. 190 V — mA yoki ms noto‘g‘ri o‘tkazilgan.",
+   "manba_bet": "509",
+   "tekshiruv": "(2e-4-0.05*0.002)/1e-6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kesimdan 2 s da 5·10¹⁸ ta proton o‘ngga, 5·10¹⁸ ta elektron chapga o‘tdi. Tok kuchi va yo‘nalishi qanday? e = 1,6·10⁻¹⁹ C.",
+   "A": "0,4 A, o‘ngga",
+   "B": "0,8 A, o‘ngga",
+   "C": "0,8 A, chapga",
+   "D": "0, tok yo‘q",
+   "kalit": "B",
+   "izoh": "Elektronlarning chapga harakati musbat zaryadning o‘ngga harakatiga teng: q = 10¹⁹ · 1,6·10⁻¹⁹ = 1,6 C, I = 0,8 A, tok o‘ngga. 0 — zarralar sonlari ayirilgan.",
+   "manba_bet": "509",
+   "tekshiruv": "1e19*1.6e-19/2"
+  }
+ ]
+}

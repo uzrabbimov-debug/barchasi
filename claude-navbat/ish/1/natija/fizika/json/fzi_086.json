@@ -1,0 +1,1622 @@
+{
+ "mavzu_id": 764,
+ "mavzu_kodi": "fzi_086",
+ "mavzu": "Elektr sig‘im. Kondensatorlar",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.7 (489–494: C = q/φ, farad, pF/nF/mkF, Yer sig‘imi ≈ 700 mkF, shar C = 4πεε₀R, kondensator ta’rifi va nomi, q = CU, teshilish, turlari, sferik va silindrik kondensator, yassi kondensator C = εε₀S/d, σ, E = σ/(εε₀), manbaga ulangan/uzilgan kondensator, qatlamli dielektrik C′ = 2ε₁ε₂C/(ε₁ + ε₂), C″ = (ε₁ + ε₂)C/2, q(U) va C(d) grafiklari, o‘zgaruvchan sig‘imli kondensator)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yakkalangan o‘tkazgichning elektr sig‘imi qaysi formula bilan aniqlanadi?",
+   "A": "C = q/φ",
+   "B": "C = φ/q",
+   "C": "C = qφ",
+   "D": "C = q/φ²",
+   "kalit": "A",
+   "izoh": "Sig‘im — o‘tkazgich zaryadining uning potensialiga nisbati: C = q/φ.",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr sig‘imi birligi — farad kimning sharafiga nomlangan?",
+   "A": "A. Volta",
+   "B": "J. Maksvell",
+   "C": "M. Faradey",
+   "D": "Sh. Kulon",
+   "kalit": "C",
+   "izoh": "SI da sig‘im birligi farad (F) ingliz fizigi M. Faradey sharafiga nomlangan.",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 F sig‘im qanday ifodalanadi?",
+   "A": "1 J / 1 C",
+   "B": "1 C·V",
+   "C": "1 C / 1 V",
+   "D": "1 V / 1 C",
+   "kalit": "C",
+   "izoh": "1 F — 1 C zaryad berilganda potensiali 1 V ga o‘zgaradigan o‘tkazgich sig‘imi. J/C — volt.",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 pF necha faradga teng?",
+   "A": "10⁻⁹ F",
+   "B": "10⁻¹² F",
+   "C": "10⁻⁶ F",
+   "D": "10⁻¹⁵ F",
+   "kalit": "B",
+   "izoh": "1 pF = 10⁻¹² F; 10⁻⁹ F — nanofarad, 10⁻⁶ F — mikrofarad.",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yakkalangan o‘tkazgichning sig‘imi nimalarga bog‘liq?",
+   "A": "Uning potensialiga",
+   "B": "Unga berilgan zaryad miqdoriga",
+   "C": "Qaysi metalldan yasalganiga",
+   "D": "O‘lchami, shakli va atrofidagi muhitga",
+   "kalit": "D",
+   "izoh": "q/φ nisbat zaryadga ham, potensialga ham bog‘liq emas — faqat o‘tkazgichning o‘lchami, shakli va atrofidagi muhitga bog‘liq.",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmaga ko‘ra Yer kattaligidagi sharning sig‘imi taxminan qancha?",
+   "A": "≈ 7 pF",
+   "B": "≈ 9·10⁹ F",
+   "C": "≈ 700 mkF",
+   "D": "≈ 1 F",
+   "kalit": "C",
+   "izoh": "Yer kattaligidagi sharning sig‘imi taxminan 7·10⁻⁴ F ≈ 700 mkF — farad juda katta birlik ekani shundan ko‘rinadi.",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensator qanday tuzilgan?",
+   "A": "O‘tkazgich bilan tutashtirilgan ikki dielektrik plastinkadan",
+   "B": "Ichi bo‘sh bitta metall shardan",
+   "C": "Dielektrik bilan ajratilgan, o‘zaro yaqin ikki o‘tkazgichdan",
+   "D": "Bitta yakkalangan o‘tkazgichdan",
+   "kalit": "C",
+   "izoh": "Kondensator — dielektrik bilan ajratilgan, o‘zaro yaqin ikki o‘tkazgich (qoplama); u ko‘p zaryad to‘plash uchun mo‘ljallangan.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "«Kondensator» nomi qaysi so‘zdan kelib chiqqan?",
+   "A": "Inglizcha «charge» — zaryadlash",
+   "B": "Yunoncha «elektron» — qahrabo",
+   "C": "Lotincha «kapasitas» — sig‘diruvchi",
+   "D": "Lotincha «kondensatsiya» — to‘plovchi, quyuqlovchi",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada kondensator nomi lotincha «kondensatsiya» — to‘plovchi, quyuqlovchi so‘zidan olingani aytilgan.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensator zaryadlanganda uning qoplamalarida qanday zaryadlar to‘planadi?",
+   "A": "Miqdori va ishorasi bir xil",
+   "B": "Zaryad faqat musbat qoplamada to‘planadi",
+   "C": "Miqdori teng, ishorasi qarama-qarshi",
+   "D": "Ishorasi qarama-qarshi, miqdori turlicha",
+   "kalit": "C",
+   "izoh": "Zaryadlanganda qoplamalarga +q va −q zaryadlar to‘planadi; kondensator zaryadi deb bitta qoplamadagi q tushuniladi.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yassi kondensatorda zaryadlar qoplamalarning qayerida to‘planadi?",
+   "A": "Bir-biriga qaragan ichki yuzalarida",
+   "B": "Tashqi yuzalarida",
+   "C": "Faqat qoplamalarning chetlarida",
+   "D": "Qoplamalar orasidagi dielektrik ichida",
+   "kalit": "A",
+   "izoh": "Zaryadlar qoplamalarning bir-biriga qaragan ichki yuzalarida to‘planadi, tashqi tomonlari neytral bo‘ladi.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Kondensatordagi kuchlanish teshilish kuchlanishidan oshib ketsa nima bo‘ladi?",
+   "A": "Kondensator sig‘imi keskin ortadi",
+   "B": "Dielektrik teshiladi va kondensator ishdan chiqadi",
+   "C": "Qoplamalar orasidagi maydon yo‘qoladi",
+   "D": "Zaryad ikki marta ortib, saqlanib qoladi",
+   "kalit": "B",
+   "izoh": "Teshilish kuchlanishidan oshganda zaryad dielektrik orqali o‘tib ketadi va kondensator ishdan chiqadi.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatorlar shakliga ko‘ra qanday turlarga bo‘linadi?",
+   "A": "Qog‘ozli, sludali, keramik",
+   "B": "Yassi, silindrik, sferik",
+   "C": "Elektrolitik, havoli, vakuumli",
+   "D": "O‘zgarmas, o‘zgaruvchan, yarim o‘zgaruvchan",
+   "kalit": "B",
+   "izoh": "Shakliga ko‘ra yassi, silindrik va sferik kondensatorlar bor; qog‘ozli, sludali, keramik — dielektrigiga ko‘ra turlari.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrolitik kondensatorda dielektrik vazifasini nima bajaradi?",
+   "A": "Havo qatlami",
+   "B": "Sluda",
+   "C": "Parafinli qog‘oz",
+   "D": "Aluminiydagi yupqa oksid qatlami",
+   "kalit": "D",
+   "izoh": "Elektrolitik kondensatorning dielektrigi — aluminiydagi yupqa oksid qatlami, shuning uchun sig‘imi juda katta.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektrolitik kondensatorlar qanday kuchlanishli qurilmalarda ishlatiladi?",
+   "A": "Faqat o‘zgaruvchan kuchlanishli",
+   "B": "Faqat o‘zgarmas kuchlanishli",
+   "C": "Faqat juda yuqori kuchlanishli",
+   "D": "Har ikki turdagi",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada elektrolitik kondensatorlar sig‘imi juda katta, lekin faqat o‘zgarmas kuchlanishda ishlashi ta’kidlangan.",
+   "manba_bet": "493",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Radiopriyomnikni to‘lqinga sozlashda o‘zgaruvchan sig‘imli kondensatorning sig‘imi qanday o‘zgartiriladi?",
+   "A": "Plastinkalarni burab, qoplanish yuzini o‘zgartirib",
+   "B": "Qoplamalar orasidagi dielektrikni almashtirib",
+   "C": "Qoplamalar zaryadini o‘zgartirib",
+   "D": "Unga beriladigan kuchlanishni o‘zgartirib",
+   "kalit": "A",
+   "izoh": "O‘zgaruvchan sig‘imli kondensatorda bir guruh plastinkalar o‘q atrofida buriladi — qoplanish yuzi S va sig‘im bir tekis o‘zgaradi.",
+   "manba_bet": "493",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr doimiysi ε₀ ning qiymati va birligi qanday?",
+   "A": "8,85·10⁻¹² F/m",
+   "B": "8,85·10¹² F/m",
+   "C": "1,6·10⁻¹⁹ F/m",
+   "D": "9·10⁹ F/m",
+   "kalit": "A",
+   "izoh": "ε₀ = 8,85·10⁻¹² C²/(N·m²) = 8,85·10⁻¹² F/m; 9·10⁹ — k koeffitsiyentining qiymati (m/F).",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Manbaga ulangan kondensatorda qoplamalar orasidagi masofa o‘zgartirilsa, qaysi kattalik o‘zgarmaydi?",
+   "A": "Sig‘im C",
+   "B": "Zaryad q",
+   "C": "Kuchlanganlik E",
+   "D": "Kuchlanish U",
+   "kalit": "D",
+   "izoh": "Manbaga ulangan kondensatorda d ni o‘zgartirish yoki dielektrik kiritishdan qat’i nazar kuchlanish manba kuchlanishiga teng qoladi.",
+   "manba_bet": "492",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zaryadlab, manbadan uzilgan kondensatorda qoplamalar orasiga dielektrik kiritilsa, qaysi kattalik o‘zgarmaydi?",
+   "A": "Kuchlanganlik E",
+   "B": "Kuchlanish U",
+   "C": "Sig‘im C",
+   "D": "Zaryad q",
+   "kalit": "D",
+   "izoh": "Uzilgan kondensatorda zaryad ketadigan joy yo‘q, shuning uchun q o‘zgarmaydi; C, U, E esa o‘zgaradi.",
+   "manba_bet": "492",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sferik kondensatorda tashqi qoplama radiusi ichkisidan juda katta (R ≫ r) bo‘lsa, uning sig‘imi qaysi formulaga keladi?",
+   "A": "Sig‘im nolga intiladi",
+   "B": "Yakka shar sig‘imi formulasiga",
+   "C": "Yassi kondensator formulasiga",
+   "D": "Silindrik kondensator formulasiga",
+   "kalit": "B",
+   "izoh": "R ≫ r da Rr/(R − r) ≈ r, ya’ni C = 4πεε₀r — yakka shar sig‘imi; d = R − r ≪ r da esa yassi kondensator formulasi chiqadi.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun kondensator sig‘imiga atrofdagi jismlar deyarli ta’sir qilmaydi?",
+   "A": "Maydon qoplamalar orasidagi tor fazoda to‘planadi",
+   "B": "Qoplamalar dielektrikdan yasaladi",
+   "C": "Kondensator zaryadi nolga teng",
+   "D": "Kondensator qoplamalari doim Yerga ulangan bo‘ladi",
+   "kalit": "A",
+   "izoh": "Kondensator maydoni qoplamalar orasidagi tor fazoda to‘planadi, shuning uchun atrofdagi jismlar uning sig‘imiga ta’sir qilmaydi.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yakkalangan o‘tkazgichga 6 nC zaryad berilganda uning potensiali 300 V bo‘ldi. O‘tkazgichning sig‘imi qancha?",
+   "A": "20 pF",
+   "B": "2 pF",
+   "C": "200 pF",
+   "D": "0,05 pF",
+   "kalit": "A",
+   "izoh": "C = q/φ = 6·10⁻⁹ / 300 = 2·10⁻¹¹ F = 20 pF.",
+   "manba_bet": "490",
+   "tekshiruv": "6e-9/300*1e12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 2,5 mkF bo‘lgan kondensator 40 V kuchlanishgacha zaryadlandi. Kondensator zaryadi qancha?",
+   "A": "16 mkC",
+   "B": "0,0625 mkC",
+   "C": "100 mkC",
+   "D": "10 mkC",
+   "kalit": "C",
+   "izoh": "q = CU = 2,5 mkF · 40 V = 100 mkC. 0,0625 — C ni U ga bo‘lish xatosi.",
+   "manba_bet": "491",
+   "tekshiruv": "2.5*40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 600 pF bo‘lgan kondensatorga 3 mkC zaryad berildi. Qoplamalar orasidagi kuchlanish qancha?",
+   "A": "50 kV",
+   "B": "1,8 kV",
+   "C": "0,5 kV",
+   "D": "5 kV",
+   "kalit": "D",
+   "izoh": "U = q/C = 3·10⁻⁶ / 6·10⁻¹⁰ = 5·10³ V = 5 kV.",
+   "manba_bet": "491",
+   "tekshiruv": "3e-6/600e-12/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda turgan, radiusi 9 sm bo‘lgan yakkalangan sharning sig‘imi qancha? k = 9·10⁹ m/F.",
+   "A": "81 pF",
+   "B": "100 pF",
+   "C": "1 pF",
+   "D": "10 pF",
+   "kalit": "D",
+   "izoh": "C = 4πε₀R = R/k = 0,09 / 9·10⁹ = 10⁻¹¹ F = 10 pF.",
+   "manba_bet": "490",
+   "tekshiruv": "0.09/9e9*1e12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yassi kondensator qoplamalarining yuzi 50 sm², ular orasidagi masofa 0,5 mm, dielektrik singdiruvchanligi 2. Sig‘imi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "1,77 pF",
+   "B": "177 pF",
+   "C": "88,5 pF",
+   "D": "17,7 pF",
+   "kalit": "B",
+   "izoh": "C = εε₀S/d = 2 · 8,85·10⁻¹² · 5·10⁻³ / 5·10⁻⁴ = 1,77·10⁻¹⁰ F = 177 pF. 88,5 pF — ε ni hisobga olmaslik xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "2*8.85e-12*0.005/0.0005*1e12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 4 nF bo‘lgan kondensator qoplamalarining potensiallari +150 V va −50 V. Kondensator zaryadi qancha?",
+   "A": "0,6 mkC",
+   "B": "0,2 mkC",
+   "C": "0,8 mkC",
+   "D": "0,4 mkC",
+   "kalit": "C",
+   "izoh": "U = φ₁ − φ₂ = 150 − (−50) = 200 V, q = CU = 4·10⁻⁹ · 200 = 0,8 mkC. 0,4 mkC — potensiallarni oddiy qo‘shish (100 V) xatosi.",
+   "manba_bet": "494",
+   "tekshiruv": "4e-9*200*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kondensator zaryadining kuchlanishga bog‘liqligi berilgan. Kondensator sig‘imi qancha?",
+   "A": "0,33 mkF",
+   "B": "192 mkF",
+   "C": "3 mkF",
+   "D": "24 mkF",
+   "kalit": "C",
+   "izoh": "q = CU, grafik qiyaligi sig‘imni beradi: C = 24 mkC / 8 V = 3 mkF.",
+   "manba_bet": "493",
+   "tekshiruv": "24/8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        24
+       ]
+      ],
+      "nom": "q(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Havo kondensatori zaryadlanib, manbadan uzildi; uning kuchlanishi 200 V. Qoplamalar orasi singdiruvchanligi 4 bo‘lgan dielektrik bilan to‘ldirilsa, kuchlanish qancha bo‘ladi?",
+   "A": "200 V",
+   "B": "50 V",
+   "C": "800 V",
+   "D": "12,5 V",
+   "kalit": "B",
+   "izoh": "Uzilgan kondensatorda q o‘zgarmas, C 4 marta ortadi, demak U = 200/4 = 50 V.",
+   "manba_bet": "492",
+   "tekshiruv": "200/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Manbaga ulangan yassi kondensatorning zaryadi 2 mkC. Qoplamalar orasidagi masofa 3 marta kamaytirilsa, zaryad qancha bo‘ladi?",
+   "A": "6 mkC",
+   "B": "2 mkC",
+   "C": "0,67 mkC",
+   "D": "18 mkC",
+   "kalit": "A",
+   "izoh": "U o‘zgarmas, C = εε₀S/d 3 marta ortadi, q = CU ham 3 marta ortib, 6 mkC bo‘ladi.",
+   "manba_bet": "492",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Manbaga ulangan yassi kondensator qoplamalari orasidagi masofa 2 marta oshirildi. Qoplamalar orasidagi maydon kuchlanganligi qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "4 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "A",
+   "izoh": "Manbaga ulangan kondensatorda U o‘zgarmas, E = U/d bo‘lgani uchun d ortsa E kamayadi.",
+   "manba_bet": "492",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yassi kondensator zaryadi 1,77 nC, har bir qoplamasining yuzi 100 sm². Zaryadning sirt zichligi qancha?",
+   "A": "1,77·10⁻⁵ C/m²",
+   "B": "1,77·10⁻⁹ C/m²",
+   "C": "1,77·10⁻⁷ C/m²",
+   "D": "1,77·10⁻¹¹ C/m²",
+   "kalit": "C",
+   "izoh": "σ = q/S = 1,77·10⁻⁹ / 10⁻² = 1,77·10⁻⁷ C/m² (100 sm² = 10⁻² m²).",
+   "manba_bet": "492",
+   "tekshiruv": "1.77e-9/0.01"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "4 700 pF sig‘im necha nanofaradga teng?",
+   "A": "0,47 nF",
+   "B": "4,7 nF",
+   "C": "4 700 000 nF",
+   "D": "47 nF",
+   "kalit": "B",
+   "izoh": "1 nF = 1 000 pF, shuning uchun 4 700 pF = 4,7 nF.",
+   "manba_bet": "490",
+   "tekshiruv": "4700/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Vakuumdagi yakkalangan shar radiusi 3 marta oshirilsa, uning sig‘imi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "3 marta ortadi",
+   "C": "3 marta kamayadi",
+   "D": "9 marta ortadi",
+   "kalit": "B",
+   "izoh": "C = 4πε₀R — sig‘im radiusga to‘g‘ri proporsional (R² ga emas).",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Radiuslari 2 sm va 6 sm bo‘lgan ikki yakka sharga bir xil zaryad berildi. Kichik shar potensialining katta shar potensialiga nisbati qancha?",
+   "A": "3",
+   "B": "9",
+   "C": "1/3",
+   "D": "1",
+   "kalit": "A",
+   "izoh": "φ = q/C, C ~ R: bir xil zaryadda kichik sharning potensiali katta, φ₁/φ₂ = R₂/R₁ = 3.",
+   "manba_bet": "490",
+   "tekshiruv": "6/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "O‘lchamlari bir xil bo‘lgan mis shar va aluminiy sharning vakuumdagi sig‘imlari qanday?",
+   "A": "Aluminiy sharniki katta",
+   "B": "Mis sharniki katta",
+   "C": "Moddalarning zichligiga qarab farq qiladi",
+   "D": "Teng",
+   "kalit": "D",
+   "izoh": "Shar sig‘imi C = 4πεε₀R faqat radius va muhitga bog‘liq, shar moddasiga bog‘liq emas.",
+   "manba_bet": "490",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda kondensator qoplamalari orasidagi kuchlanish va zaryad qiymatlari berilgan. Kondensator sig‘imi qancha?",
+   "A": "450 mkF",
+   "B": "1,5 mkF",
+   "C": "15 mkF",
+   "D": "0,67 mkF",
+   "kalit": "B",
+   "izoh": "C = q/U = 15 mkC / 10 V = 1,5 mkF; nisbat barcha qatorlarda bir xil — sig‘im U ga bog‘liq emas.",
+   "manba_bet": "491",
+   "tekshiruv": "15/10",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "U, V",
+     "q, mkC"
+    ],
+    "qatorlar": [
+     [
+      10,
+      15
+     ],
+     [
+      20,
+      30
+     ],
+     [
+      30,
+      45
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Havo kondensatorining sig‘imi 20 pF edi. Qoplamalar orasi dielektrik bilan to‘ldirilgach, sig‘imi 120 pF bo‘ldi. Dielektrik singdiruvchanligi qancha?",
+   "A": "6",
+   "B": "100",
+   "C": "0,17",
+   "D": "5",
+   "kalit": "A",
+   "izoh": "C = εC₀ dan ε = 120/20 = 6. 5 — sig‘imlar farqini dastlabki sig‘imga bo‘lish xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "120/20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 35,4 pF bo‘lgan yassi havo kondensatori qoplamalari orasidagi masofa 1 mm. Bitta qoplamaning yuzi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "400 sm²",
+   "B": "0,4 sm²",
+   "C": "40 sm²",
+   "D": "4 sm²",
+   "kalit": "C",
+   "izoh": "S = Cd/ε₀ = 35,4·10⁻¹² · 10⁻³ / 8,85·10⁻¹² = 4·10⁻³ m² = 40 sm².",
+   "manba_bet": "492",
+   "tekshiruv": "35.4e-12*1e-3/8.85e-12*1e4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zaryadlangan va manbadan uzilgan yassi kondensator kuchlanishi 100 V. Qoplamalar orasidagi masofa 3 marta oshirilsa, kuchlanish qancha bo‘ladi?",
+   "A": "900 V",
+   "B": "33 V",
+   "C": "100 V",
+   "D": "300 V",
+   "kalit": "D",
+   "izoh": "q o‘zgarmas, C 3 marta kamayadi, U = q/C 3 marta ortib, 300 V bo‘ladi.",
+   "manba_bet": "492",
+   "tekshiruv": "100*3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yassi, silindrik va sferik kondensatorlarning sig‘imi qaysi kattalikka to‘g‘ri proporsional?",
+   "A": "Qoplamalar orasidagi masofaga",
+   "B": "Qoplamadagi zaryadga",
+   "C": "Qoplamalar orasidagi kuchlanishga",
+   "D": "Dielektrik singdiruvchanlik ε ga",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra, barcha turdagi kondensatorlar sig‘imi ε ga to‘g‘ri proporsional; masofaga esa teskari bog‘liq.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yassi havo kondensatori sig‘imining qoplamalar orasidagi masofaga bog‘liqligi berilgan. Bitta qoplamaning yuzi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "10 sm²",
+   "B": "1 sm²",
+   "C": "100 sm²",
+   "D": "1 000 sm²",
+   "kalit": "C",
+   "izoh": "Grafikdan d = 1 mm da C = 88,5 pF; S = Cd/ε₀ = 88,5·10⁻¹² · 10⁻³ / 8,85·10⁻¹² = 10⁻² m² = 100 sm².",
+   "manba_bet": "493",
+   "tekshiruv": "88.5e-12*1e-3/8.85e-12*1e4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "d, mm",
+    "y": "C, pF",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 1,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        88.5
+       ],
+       [
+        1.5,
+        59
+       ],
+       [
+        2,
+        44.25
+       ],
+       [
+        2.5,
+        35.4
+       ],
+       [
+        3,
+        29.5
+       ],
+       [
+        3.5,
+        25.3
+       ],
+       [
+        4,
+        22.1
+       ]
+      ],
+      "nom": "C(d)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi radiusi 5 sm bo‘lgan yakkalangan sharga 10 nC zaryad berildi. Shar potensiali qancha? k = 9·10⁹ m/F.",
+   "A": "4 500 V",
+   "B": "36 000 V",
+   "C": "180 V",
+   "D": "1 800 V",
+   "kalit": "D",
+   "izoh": "C = R/k ≈ 5,56 pF, φ = q/C = kq/R = 9·10⁹ · 10⁻⁸ / 0,05 = 1 800 V. 36 000 V — R² ga bo‘lish xatosi.",
+   "manba_bet": "490",
+   "tekshiruv": "9e9*1e-8/0.05"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi havo kondensatori zaryadi 1,77 nC, har bir qoplamasining yuzi 100 sm². Qoplamalar orasidagi maydon kuchlanganligi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "2·10⁴ V/m",
+   "B": "2·10⁸ V/m",
+   "C": "1,77·10⁻⁷ V/m",
+   "D": "1·10⁴ V/m",
+   "kalit": "A",
+   "izoh": "σ = q/S = 1,77·10⁻⁷ C/m², E = σ/ε₀ = 2·10⁴ V/m. 1·10⁴ V/m — bitta qoplama maydoni (σ/2ε₀).",
+   "manba_bet": "492",
+   "tekshiruv": "1.77e-9/0.01/8.85e-12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi havo kondensatori qoplamalarining yuzi 200 sm², ular orasidagi masofa 1,77 mm. Kondensator 300 V kuchlanishga ulangan. Uning zaryadi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "300 nC",
+   "B": "30 nC",
+   "C": "3 nC",
+   "D": "0,3 nC",
+   "kalit": "B",
+   "izoh": "C = ε₀S/d = 8,85·10⁻¹² · 0,02 / 1,77·10⁻³ = 10⁻¹⁰ F, q = CU = 3·10⁻⁸ C = 30 nC.",
+   "manba_bet": "492",
+   "tekshiruv": "8.85e-12*0.02/0.00177*300*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi havo kondensatori qoplamalari radiusi 5 sm bo‘lgan doiralar, ular orasidagi masofa 0,5 mm. Kondensator sig‘imi taxminan qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 556 pF",
+   "B": "≈ 1,39 pF",
+   "C": "≈ 139 pF",
+   "D": "≈ 44 pF",
+   "kalit": "C",
+   "izoh": "S = πr² ≈ 7,85·10⁻³ m², C = ε₀S/d ≈ 1,39·10⁻¹⁰ F. 44 pF — π ni tushirib qoldirish, 556 pF — radiusni ikki marta katta olish xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "8.85e-12*pi*0.05**2/0.0005*1e12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlangan va manbadan uzilgan havo kondensatori ichidagi maydon kuchlanganligi 10 kV/m. Qoplamalar orasi singdiruvchanligi 5 bo‘lgan dielektrik bilan to‘ldirilsa, kuchlanganlik qancha bo‘ladi?",
+   "A": "0,4 kV/m",
+   "B": "10 kV/m",
+   "C": "50 kV/m",
+   "D": "2 kV/m",
+   "kalit": "D",
+   "izoh": "Uzilgan kondensatorda dielektrik kiritilsa U → U/ε, E → E/ε: 10/5 = 2 kV/m.",
+   "manba_bet": "492",
+   "tekshiruv": "10/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Manbaga ulangan yassi havo kondensatori qoplamalari orasi singdiruvchanligi 3 bo‘lgan dielektrik bilan to‘ldirildi va masofa 2 marta oshirildi. Zaryad qanday o‘zgaradi?",
+   "A": "6 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "1,5 marta kamayadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "C = εε₀S/d: ε 3 marta, d 2 marta ortgani uchun C 3/2 = 1,5 marta ortadi; U o‘zgarmas, q = CU ham 1,5 marta ortadi.",
+   "manba_bet": "492",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki kondensator zaryadining kuchlanishga bog‘liqligi berilgan. Ikkalasi ham 5 V kuchlanishgacha zaryadlansa, ularning zaryadlari farqi qancha bo‘ladi?",
+   "A": "20 mkC",
+   "B": "40 mkC",
+   "C": "4 mkC",
+   "D": "30 mkC",
+   "kalit": "A",
+   "izoh": "Grafikdan C₁ = 48/8 = 6 mkF, C₂ = 16/8 = 2 mkF; 5 V da q₁ = 30 mkC, q₂ = 10 mkC, farqi 20 mkC.",
+   "manba_bet": "493",
+   "tekshiruv": "(6-2)*5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 50,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        48
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        16
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Havoda turgan radiusi 0,9 m bo‘lgan yakkalangan sharning potensialini 1 kV ga yetkazish uchun unga qancha zaryad berish kerak? k = 9·10⁹ m/F.",
+   "A": "1 000 nC",
+   "B": "81 nC",
+   "C": "10 nC",
+   "D": "100 nC",
+   "kalit": "D",
+   "izoh": "C = R/k = 0,9 / 9·10⁹ = 10⁻¹⁰ F, q = Cφ = 10⁻¹⁰ · 10³ = 10⁻⁷ C = 100 nC.",
+   "manba_bet": "490",
+   "tekshiruv": "0.9/9e9*1000*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlangan va manbadan uzilgan havo kondensatori qoplamalari orasidagi masofa 2 marta oshirildi va oraliq singdiruvchanligi 4 bo‘lgan dielektrik bilan to‘ldirildi. Kuchlanish qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "8 marta kamayadi",
+   "C": "2 marta kamayadi",
+   "D": "8 marta ortadi",
+   "kalit": "C",
+   "izoh": "C = εε₀S/d: 4/2 = 2 marta ortadi; q o‘zgarmas, U = q/C 2 marta kamayadi.",
+   "manba_bet": "492",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 pF bo‘lgan havo kondensatori qoplamalari orasining yarmi ε₁ = 2, yarmi ε₂ = 6 bo‘lgan dielektrik qatlamlar bilan to‘ldirildi; qatlamlar qoplamalarga parallel. Yangi sig‘im qancha?",
+   "A": "120 pF",
+   "B": "30 pF",
+   "C": "80 pF",
+   "D": "40 pF",
+   "kalit": "B",
+   "izoh": "Qatlamlar qoplamalarga parallel bo‘lsa C′ = 2ε₁ε₂C/(ε₁ + ε₂) = 2·2·6·10/8 = 30 pF. 40 pF — chegara qoplamalarga tik bo‘lgan holning formulasi.",
+   "manba_bet": "492",
+   "tekshiruv": "2*2*6/(2+6)*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 pF bo‘lgan havo kondensatori qoplama yuzining yarmi ε₁ = 2, yarmi ε₂ = 6 bo‘lgan dielektrik bilan to‘ldirildi; chegara qoplamalarga tik. Yangi sig‘im qancha?",
+   "A": "40 pF",
+   "B": "30 pF",
+   "C": "12 pF",
+   "D": "80 pF",
+   "kalit": "A",
+   "izoh": "Chegara qoplamalarga tik bo‘lsa C″ = (ε₁ + ε₂)C/2 = 8·10/2 = 40 pF. 30 pF — qatlamlar qoplamalarga parallel bo‘lgan holga mos.",
+   "manba_bet": "492",
+   "tekshiruv": "(2+6)/2*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta yassi kondensatorning qoplama yuzi, qoplamalar orasidagi masofa va dielektrik singdiruvchanligi berilgan. Qaysi kondensatorning sig‘imi eng katta?",
+   "A": "2-kondensator",
+   "B": "4-kondensator",
+   "C": "3-kondensator",
+   "D": "1-kondensator",
+   "kalit": "C",
+   "izoh": "C ~ εS/d: 1- 200, 2- 150, 3- 400, 4- 300 (sm²/mm hisobida). Eng katta yuzli (4-) kondensator sig‘imi eng katta emas.",
+   "manba_bet": "492",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kondensator",
+     "S, sm²",
+     "d, mm",
+     "ε"
+    ],
+    "qatorlar": [
+     [
+      1,
+      100,
+      1,
+      2
+     ],
+     [
+      2,
+      200,
+      4,
+      3
+     ],
+     [
+      3,
+      50,
+      0.5,
+      4
+     ],
+     [
+      4,
+      300,
+      2,
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yerni radiusi 6 400 km bo‘lgan shar deb, uning sig‘imini hisoblang. k = 9·10⁹ m/F.",
+   "A": "≈ 711 mkF",
+   "B": "≈ 0,71 mkF",
+   "C": "≈ 1,4·10³ mkF",
+   "D": "≈ 7,1·10⁵ mkF",
+   "kalit": "A",
+   "izoh": "C = R/k = 6,4·10⁶ / 9·10⁹ ≈ 7,1·10⁻⁴ F ≈ 711 mkF — qo‘llanmadagi «≈ 700 mkF» ga mos. 0,71 mkF — kilometrni metrga o‘tkazmaslik xatosi.",
+   "manba_bet": "490",
+   "tekshiruv": "6.4e6/9e9*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Zaryadlangan va manbadan uzilgan yassi kondensatorning bir qoplamasi o‘z tekisligida surilib, qoplanish yuzi kamaytirildi. Qoplamalarga ulangan elektrometr ko‘rsatishi qanday o‘zgaradi?",
+   "A": "Kamayadi, chunki sig‘im kamayadi",
+   "B": "Ortadi, chunki sig‘im kamayadi",
+   "C": "O‘zgarmaydi, chunki zaryad o‘zgarmaydi",
+   "D": "Kamayadi, chunki zaryad kamayadi",
+   "kalit": "B",
+   "izoh": "Qoplanish yuzi kamaysa C = εε₀S/d kamayadi; zaryad o‘zgarmas bo‘lgani uchun U = q/C ortadi.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Zaryadlangan va manbadan uzilgan havo kondensatori ε = 2 dielektrik bilan to‘ldirildi, so‘ng qoplamalar orasidagi masofa 2 marta oshirildi. Maydon kuchlanganligi dastlabkiga nisbatan qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "4 marta kamayadi",
+   "C": "2 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "Dielektrik kiritilganda E → E/ε = E/2; uzilgan kondensatorda d ni o‘zgartirish E ga ta’sir qilmaydi (σ o‘zgarmas).",
+   "manba_bet": "492",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sferik havo kondensatori qoplamalarining radiuslari 9 sm va 10 sm. Uning sig‘imi qancha? k = 9·10⁹ m/F.",
+   "A": "1 000 pF",
+   "B": "10 pF",
+   "C": "100 pF",
+   "D": "11,1 pF",
+   "kalit": "C",
+   "izoh": "C = 4πε₀Rr/(R − r) = Rr/(k(R − r)) = 0,1 · 0,09 / (9·10⁹ · 0,01) = 10⁻¹⁰ F. 10 pF — ichki sharning yakka holdagi sig‘imi.",
+   "manba_bet": "491",
+   "tekshiruv": "0.1*0.09/0.01/9e9*1e12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi yakkalangan sharning sig‘imi 5 pF. Uning radiusi qancha? k = 9·10⁹ m/F.",
+   "A": "45 sm",
+   "B": "4,5 sm",
+   "C": "1,8 sm",
+   "D": "0,45 sm",
+   "kalit": "B",
+   "izoh": "R = kC = 9·10⁹ · 5·10⁻¹² = 4,5·10⁻² m = 4,5 sm.",
+   "manba_bet": "490",
+   "tekshiruv": "9e9*5e-12*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi havo kondensatori qoplamalari orasidagi masofa 0,5 mm, u 200 V kuchlanishga ulangan. Qoplamalardagi zaryadning sirt zichligi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "3,54·10⁻⁹ C/m²",
+   "B": "1,77·10⁻⁶ C/m²",
+   "C": "8,85·10⁻¹⁰ C/m²",
+   "D": "3,54·10⁻⁶ C/m²",
+   "kalit": "D",
+   "izoh": "E = U/d = 4·10⁵ V/m, σ = ε₀E = 8,85·10⁻¹² · 4·10⁵ = 3,54·10⁻⁶ C/m². 3,54·10⁻⁹ — millimetrni metrga o‘tkazmaslik xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "8.85e-12*200/0.0005"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qoplamalari orasida sluda (ε = 7) bo‘lgan yassi kondensatorning sig‘imi 62 pF, har bir qoplamasining yuzi 10 sm². Qoplamalar orasidagi masofa taxminan qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 7 mm",
+   "B": "≈ 1 mm",
+   "C": "≈ 0,14 mm",
+   "D": "≈ 10 mm",
+   "kalit": "B",
+   "izoh": "d = εε₀S/C = 7 · 8,85·10⁻¹² · 10⁻³ / 62·10⁻¹² ≈ 10⁻³ m. 0,14 mm — ε ni hisobga olmaslik xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "7*8.85e-12*1e-3/62e-12*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 5 nF bo‘lgan havo kondensatori 100 V manbaga ulangan holda ε = 4 dielektrik bilan to‘ldirildi, so‘ng manbadan uzilib, dielektrik sug‘urib olindi. Endi kuchlanish qancha?",
+   "A": "400 V",
+   "B": "100 V",
+   "C": "25 V",
+   "D": "1 600 V",
+   "kalit": "A",
+   "izoh": "Ulangan holda q = 4C·U = 2 mkC; uzilgach q o‘zgarmaydi, dielektriksiz C = 5 nF, U = q/C = 400 V.",
+   "manba_bet": "492",
+   "tekshiruv": "4*5e-9*100/5e-9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 pF, zaryadi 2 nC bo‘lgan havo kondensatori manbadan uzilgan; qoplamalar orasidagi masofa 2 mm. Masofa 3 marta oshirilgandan keyin kuchlanish va kuchlanganlik qancha bo‘ladi?",
+   "A": "67 V; 3,3·10⁴ V/m",
+   "B": "600 V; 3·10⁵ V/m",
+   "C": "600 V; 10⁵ V/m",
+   "D": "200 V; 10⁵ V/m",
+   "kalit": "C",
+   "izoh": "U₀ = q/C = 200 V, E = U₀/d = 10⁵ V/m; d 3 marta ortsa C 3 marta kamayadi, U = 600 V, E = 600/0,006 = 10⁵ V/m — o‘zgarmaydi.",
+   "manba_bet": "492",
+   "tekshiruv": "2e-9/10e-12*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qoplamalari va ular orasidagi masofa bir xil, lekin dielektriklari turlicha bo‘lgan ikki yassi kondensator zaryadining kuchlanishga bog‘liqligi berilgan. ε₁/ε₂ nisbat qancha?",
+   "A": "2",
+   "B": "4",
+   "C": "16",
+   "D": "0,25",
+   "kalit": "B",
+   "izoh": "C₁ = 40/10 = 4 mkF, C₂ = 10/10 = 1 mkF; geometriya bir xil bo‘lgani uchun ε₁/ε₂ = C₁/C₂ = 4.",
+   "manba_bet": "493",
+   "tekshiruv": "4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 2,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        40
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        10
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Manbaga ulangan havo kondensatori zaryadi 4 mkC. Qoplamalar orasi ε = 3 dielektrik bilan to‘ldirildi, so‘ng masofa 2 marta kamaytirildi. Zaryad qancha bo‘ladi?",
+   "A": "8 mkC",
+   "B": "24 mkC",
+   "C": "6 mkC",
+   "D": "0,67 mkC",
+   "kalit": "B",
+   "izoh": "U o‘zgarmas; C avval 3 marta, keyin yana 2 marta ortadi — jami 6 marta, q = 6 · 4 = 24 mkC.",
+   "manba_bet": "492",
+   "tekshiruv": "4*3*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda manbaga ulangan yassi havo kondensatori qoplamalari orasidagi masofa va zaryad berilgan. Qoplama yuzi 100 sm². Manba kuchlanishi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "20 V",
+   "B": "2 V",
+   "C": "2 000 V",
+   "D": "200 V",
+   "kalit": "D",
+   "izoh": "d = 1 mm da C = ε₀S/d = 88,5 pF, U = q/C = 17,7·10⁻⁹ / 88,5·10⁻¹² = 200 V; boshqa qatorlar ham shu natijani beradi.",
+   "manba_bet": "492",
+   "tekshiruv": "17.7e-9/(8.85e-12*0.01/0.001)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "d, mm",
+     "q, nC"
+    ],
+    "qatorlar": [
+     [
+      1,
+      17.7
+     ],
+     [
+      2,
+      8.85
+     ],
+     [
+      4,
+      4.425
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiusi 10 sm bo‘lgan yakkalangan shar dielektrik singdiruvchanligi 2 bo‘lgan suyuqlikka botirilgan. Uning potensiali 900 V bo‘lishi uchun qancha zaryad berish kerak? k = 9·10⁹ m/F.",
+   "A": "20 nC",
+   "B": "40 nC",
+   "C": "10 nC",
+   "D": "5 nC",
+   "kalit": "A",
+   "izoh": "C = 4πεε₀R = εR/k ≈ 22,2 pF, q = Cφ = 2 · 0,1 · 900 / 9·10⁹ = 2·10⁻⁸ C. 10 nC — ε ni hisobga olmaslik xatosi.",
+   "manba_bet": "490",
+   "tekshiruv": "2*0.1/9e9*900*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yassi kondensator qoplamalarining yuzi 50 sm², ular orasidagi masofa 2 mm, dielektrik singdiruvchanligi 2; zaryadi 4,425 nC. Qoplamalar orasidagi kuchlanish qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "200 V",
+   "B": "100 V",
+   "C": "50 V",
+   "D": "0,1 V",
+   "kalit": "B",
+   "izoh": "C = εε₀S/d = 2 · 8,85·10⁻¹² · 5·10⁻³ / 2·10⁻³ = 44,25 pF, U = q/C = 100 V. 200 V — ε ni hisobga olmaslik xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "4.425e-9/(2*8.85e-12*0.005/0.002)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Manbaga ulangan havo kondensatoriga qoplamalarga parallel, qalinligi masofaning yarmiga teng, ε = 3 bo‘lgan dielektrik plastina kiritildi. Zaryad qanday o‘zgaradi?",
+   "A": "1,5 marta ortadi",
+   "B": "3 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "1,25 marta ortadi",
+   "kalit": "A",
+   "izoh": "Bu ε₁ = 3 va ε₂ = 1 qatlamli kondensator: C′ = 2·3·1·C/(3 + 1) = 1,5C; U o‘zgarmas, q ham 1,5 marta ortadi. 2 marta — chegara tik bo‘lgan holning formulasi.",
+   "manba_bet": "492",
+   "tekshiruv": "2*3*1/(3+1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sferik havo kondensatorining ichki qoplamasi radiusi 2 sm, tashqisiniki 4 sm. Uning sig‘imi ichki sharning yakka holdagi sig‘imidan necha marta katta?",
+   "A": "4",
+   "B": "1",
+   "C": "2",
+   "D": "0,5",
+   "kalit": "C",
+   "izoh": "C_sfer = 4πε₀Rr/(R − r), C_shar = 4πε₀r; nisbat R/(R − r) = 4/2 = 2.",
+   "manba_bet": "491",
+   "tekshiruv": "4/(4-2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Silindrik havo kondensatorining uzunligi 10 sm, qoplamalari radiuslarining nisbati R/r ≈ 2,72 (ln(R/r) = 1). Sig‘imi taxminan qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 2,78 pF",
+   "B": "≈ 11,1 pF",
+   "C": "≈ 0,56 pF",
+   "D": "≈ 5,56 pF",
+   "kalit": "D",
+   "izoh": "C = 2πε₀L/ln(R/r) = 2π · 8,85·10⁻¹² · 0,1 / 1 ≈ 5,56·10⁻¹² F. 2,78 pF — 2 ni tushirib qoldirish xatosi.",
+   "manba_bet": "491",
+   "tekshiruv": "2*pi*8.85e-12*0.1*1e12"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda havo kondensatori zaryadining kuchlanishga bog‘liqligi berilgan. Shu kondensator ε = 2,5 dielektrik bilan to‘ldirilib, 40 V manbaga ulansa, uning zaryadi qancha bo‘ladi?",
+   "A": "32 mkC",
+   "B": "80 mkC",
+   "C": "500 mkC",
+   "D": "200 mkC",
+   "kalit": "D",
+   "izoh": "Grafikdan C₀ = 20/10 = 2 mkF; dielektrik bilan C = 2,5 · 2 = 5 mkF, q = CU = 200 mkC. 80 mkC — ε ni hisobga olmaslik xatosi.",
+   "manba_bet": "493",
+   "tekshiruv": "20/10*2.5*40",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 25,
+    "qadam_x": 2,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        20
+       ]
+      ],
+      "nom": "q(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Manbaga ulangan havo kondensatori qoplamalari orasidagi masofa 2 marta oshirildi, so‘ng manbadan uzilib, oraliq ε = 4 dielektrik bilan to‘ldirildi. Kuchlanish dastlabkiga nisbatan qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "4 marta kamayadi",
+   "C": "8 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "B",
+   "izoh": "Ulangan holda d 2 marta ortganda C va q 2 marta kamayadi; uzilgach C 4 marta ortadi: U = (q/2)/(4C/2) = U/4.",
+   "manba_bet": "492",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Manbaga ulangan yassi havo kondensatori qoplamalari orasi ε = 3 dielektrik bilan to‘ldirildi. Qaysi tasdiq to‘g‘ri?",
+   "A": "Zaryad 3 marta ortadi, kuchlanganlik o‘zgarmaydi",
+   "B": "Zaryad o‘zgarmaydi, kuchlanganlik 3 marta kamayadi",
+   "C": "Zaryad 3 marta ortadi, kuchlanganlik 3 marta ortadi",
+   "D": "Sig‘im o‘zgarmaydi, zaryad 3 marta ortadi",
+   "kalit": "A",
+   "izoh": "Ulangan holda U o‘zgarmas: C → 3C, q → 3q, E = U/d o‘zgarmaydi. Ikkinchi variant manbadan uzilgan kondensatorga tegishli.",
+   "manba_bet": "492",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 1 nF bo‘lgan qog‘ozli kondensatorda dielektrik (ε = 2) qalinligi 0,1 mm. Bitta qoplamaning yuzi taxminan qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 113 sm²",
+   "B": "≈ 0,565 sm²",
+   "C": "≈ 28,2 sm²",
+   "D": "≈ 56,5 sm²",
+   "kalit": "D",
+   "izoh": "S = Cd/(εε₀) = 10⁻⁹ · 10⁻⁴ / (2 · 8,85·10⁻¹²) ≈ 5,65·10⁻³ m² ≈ 56,5 sm². 113 sm² — ε ni hisobga olmaslik xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "1e-9*1e-4/(2*8.85e-12)*1e4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kondensator zaryadi 20 % ga oshirilganda qoplamalar orasidagi kuchlanish 40 V ga ortdi. Dastlabki kuchlanish qancha bo‘lgan?",
+   "A": "40 V",
+   "B": "8 V",
+   "C": "200 V",
+   "D": "240 V",
+   "kalit": "C",
+   "izoh": "Sig‘im o‘zgarmas, q ~ U: kuchlanish ham 20 % ortgan, 0,2U = 40 V, U = 200 V. 240 V — oxirgi kuchlanish.",
+   "manba_bet": "491",
+   "tekshiruv": "40/0.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadlangan, manbadan uzilgan havo kondensatori qoplamalarining potensiallari +200 V va −200 V. Oraliq ε = 4 dielektrik bilan to‘ldirilsa, qoplamalar orasidagi kuchlanish qancha bo‘ladi?",
+   "A": "100 V",
+   "B": "400 V",
+   "C": "1 600 V",
+   "D": "50 V",
+   "kalit": "A",
+   "izoh": "Dastlabki kuchlanish U = 200 − (−200) = 400 V; uzilgan kondensatorda U → U/ε = 100 V. 50 V — bitta qoplama potensialini kuchlanish deb olish xatosi.",
+   "manba_bet": "494",
+   "tekshiruv": "400/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki yassi kondensatordan birinchisining qoplama yuzi ikkinchisinikidan 2 marta katta, qoplamalar orasidagi masofa 3 marta katta, dielektrik singdiruvchanligi esa 2 marta kichik. Sig‘imlari qanday munosabatda?",
+   "A": "C₂ = 12C₁",
+   "B": "C₁ = C₂",
+   "C": "C₁ = 3C₂",
+   "D": "C₂ = 3C₁",
+   "kalit": "D",
+   "izoh": "C ~ εS/d: C₁/C₂ = (1/2)·2/3 = 1/3, ya’ni C₂ = 3C₁.",
+   "manba_bet": "492",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yassi kondensator dielektrigining singdiruvchanligi 2, qoplamalardagi zaryadning sirt zichligi 1,77·10⁻⁶ C/m², qoplamalar orasidagi masofa 2 mm. Kuchlanish qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "0,2 V",
+   "B": "200 V",
+   "C": "100 V",
+   "D": "400 V",
+   "kalit": "B",
+   "izoh": "E = σ/(εε₀) = 1,77·10⁻⁶ / (2 · 8,85·10⁻¹²) = 10⁵ V/m, U = Ed = 200 V. 400 V — ε ni hisobga olmaslik xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "1.77e-6/(2*8.85e-12)*0.002"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qoplamalari 113 sm² bo‘lgan yassi kondensator sig‘imining dielektrik singdiruvchanligiga bog‘liqligi berilgan. Qoplamalar orasidagi masofa qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "50 mm",
+   "B": "0,5 mm",
+   "C": "5 mm",
+   "D": "1 mm",
+   "kalit": "C",
+   "izoh": "ε = 1 da C₀ = 20 pF; d = ε₀S/C₀ = 8,85·10⁻¹² · 0,0113 / 2·10⁻¹¹ ≈ 5·10⁻³ m.",
+   "manba_bet": "492",
+   "tekshiruv": "8.85e-12*0.0113/20e-12*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "ε",
+    "y": "C, pF",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 140,
+    "qadam_x": 1,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        20
+       ],
+       [
+        6,
+        120
+       ]
+      ],
+      "nom": "C(ε)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Havo kondensatori qoplamalari orasidagi masofa 3 mm dan 2 mm gacha kamaytirilganda sig‘imi 10 pF ga ortdi. Dastlabki sig‘im qancha bo‘lgan?",
+   "A": "30 pF",
+   "B": "10 pF",
+   "C": "20 pF",
+   "D": "15 pF",
+   "kalit": "C",
+   "izoh": "C ~ 1/d: C₂ = 1,5C₁, ortish 0,5C₁ = 10 pF, C₁ = 20 pF. 30 pF — oxirgi sig‘im.",
+   "manba_bet": "492",
+   "tekshiruv": "10/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadlangan, manbadan uzilgan havo kondensatorining kuchlanishi 300 V. Qoplamalar orasiga ularga parallel, qalinligi masofaning yarmiga teng, ε = 4 bo‘lgan dielektrik plastina kiritildi. Kuchlanish qancha bo‘ladi?",
+   "A": "75 V",
+   "B": "480 V",
+   "C": "187,5 V",
+   "D": "120 V",
+   "kalit": "C",
+   "izoh": "C′ = 2·4·1·C/(4 + 1) = 1,6C; q o‘zgarmas, U = 300/1,6 = 187,5 V. 75 V — plastina butun oraliqni to‘ldirgan deb olish, 120 V — tik chegara formulasi (2,5C) xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "300/1.6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 pF bo‘lgan havo kondensatori 120 V manbaga ulangan. Qoplama yuzining yarmi ε = 5 dielektrik bilan to‘ldirildi (chegara qoplamalarga tik). Manbadan kondensatorga qo‘shimcha qancha zaryad o‘tadi?",
+   "A": "1,2 nC",
+   "B": "4,8 nC",
+   "C": "3,6 nC",
+   "D": "2,4 nC",
+   "kalit": "D",
+   "izoh": "C″ = (5 + 1)C/2 = 3C = 30 pF; q 1,2 nC dan 3,6 nC ga ortadi, Δq = 2,4 nC. 3,6 nC — oxirgi zaryad, qo‘shimcha emas.",
+   "manba_bet": "492",
+   "tekshiruv": "(3-1)*10e-12*120*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadlangan, manbadan uzilgan havo kondensatorining kuchlanishi 400 V. Qoplamalar orasidagi masofa 2 marta oshirildi, so‘ng oraliq ε = 4 dielektrik bilan to‘liq to‘ldirildi. Kuchlanish va kuchlanganlik qanday bo‘ladi?",
+   "A": "U = 400 V, E 2 marta kamayadi",
+   "B": "U = 800 V, E 4 marta kamayadi",
+   "C": "U = 200 V, E 4 marta kamayadi",
+   "D": "U = 200 V, E o‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "C = 4C₀/2 = 2C₀, U = 400/2 = 200 V; E = U/d = 200/(2d₀) = E₀/4. E o‘zgarmaydi deyish dielektrik ta’sirini unutishdir.",
+   "manba_bet": "492",
+   "tekshiruv": "400/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sferik kondensator qoplamalarining radiuslari r = 10 sm va R = 10,1 sm. Uning sig‘imi yassi kondensator formulasi bilan (S = 4πr², d = R − r) hisoblansa, natija aniq qiymatdan taxminan qancha farq qiladi?",
+   "A": "Aynan teng chiqadi",
+   "B": "≈ 10 % kam chiqadi",
+   "C": "≈ 1 % ko‘p chiqadi",
+   "D": "≈ 1 % kam chiqadi",
+   "kalit": "D",
+   "izoh": "Aniq: 4πε₀Rr/(R − r), taxminiy: 4πε₀r²/(R − r); nisbat r/R = 10/10,1 ≈ 0,99 — taxminiy qiymat ≈ 1 % kam.",
+   "manba_bet": "491",
+   "tekshiruv": "(1-10/10.1)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda manbaga ulangan havo kondensatori zaryadining kuchlanishga bog‘liqligi berilgan: U = 20 V bo‘lganda qoplamalar orasi dielektrik bilan to‘ldirilgan. Dielektrik singdiruvchanligi qancha?",
+   "A": "2",
+   "B": "6",
+   "C": "3",
+   "D": "1,5",
+   "kalit": "C",
+   "izoh": "20 V da zaryad 40 mkC dan 120 mkC ga sakradi — U o‘zgarmas, C ε marta ortgan: ε = 120/40 = 3; keyingi qism qiyaligi ham 6 mkF = 3 · 2 mkF.",
+   "manba_bet": "492",
+   "tekshiruv": "120/40",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 200,
+    "qadam_x": 5,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        40
+       ],
+       [
+        20,
+        120
+       ],
+       [
+        30,
+        180
+       ]
+      ],
+      "nom": "q(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qoplamalari orasidagi masofa 2 mm bo‘lgan havo kondensatori 150 V manbaga ulangan. Qoplamalarga parallel, qalinligi 1 mm, ε = 2 bo‘lgan dielektrik plastina kiritildi. Havo qatlamidagi kuchlanganlik qancha?",
+   "A": "5·10⁴ V/m",
+   "B": "7,5·10⁴ V/m",
+   "C": "10⁵ V/m",
+   "D": "1,5·10⁵ V/m",
+   "kalit": "C",
+   "izoh": "Dielektrikda kuchlanganlik ε marta kichik: U = E·d/2 + (E/2)·d/2 = 0,75Ed, E = 150/(0,75 · 0,002) = 10⁵ V/m. 7,5·10⁴ — plastinkasiz qiymat, 5·10⁴ — dielektrik ichidagi kuchlanganlik.",
+   "manba_bet": "492",
+   "tekshiruv": "150/(0.75*0.002)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadlangan, manbadan uzilgan havo kondensatori qoplamalari orasidagi masofa 1 mm ga oshirilganda kuchlanish 200 V dan 300 V ga ortdi. Dastlabki masofa qancha bo‘lgan?",
+   "A": "1 mm",
+   "B": "2 mm",
+   "C": "0,67 mm",
+   "D": "3 mm",
+   "kalit": "B",
+   "izoh": "q o‘zgarmas, U ~ d: (d + 1)/d = 1,5, d = 2 mm. 3 mm — oxirgi masofa.",
+   "manba_bet": "492",
+   "tekshiruv": "1/(300/200-1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Manbaga ulangan havo kondensatori qoplamalari bir-biridan yana 2 mm ga uzoqlashtirilganda zaryadi 25 % ga kamaydi. Qoplamalar orasidagi dastlabki masofa qancha bo‘lgan?",
+   "A": "4 mm",
+   "B": "8 mm",
+   "C": "2 mm",
+   "D": "6 mm",
+   "kalit": "D",
+   "izoh": "U o‘zgarmas, q ~ C ~ 1/d: d/(d + 2) = 0,75, d = 6 mm. 8 mm — oxirgi masofa.",
+   "manba_bet": "492",
+   "tekshiruv": "0.75*2/0.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Sig‘im haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Kondensator zaryadi — bitta qoplamadagi zaryad miqdori",
+   "B": "Kondensator sig‘imi uning zaryadiga to‘g‘ri proporsional",
+   "C": "O‘lchami bir xil, moddasi turlicha sharlar sig‘imi teng",
+   "D": "Elektrolitik kondensator faqat o‘zgarmas kuchlanishda ishlaydi",
+   "kalit": "B",
+   "izoh": "Sig‘im q ga ham, U ga ham bog‘liq emas: U ikki marta oshsa, q ham ikki marta ortadi, C esa o‘zgarmaydi. Qolgan uch fikr qo‘llanmaga mos.",
+   "manba_bet": "494",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumdagi radiusi 9 sm bo‘lgan yakka shar va qoplama yuzi 100 sm² bo‘lgan yassi havo kondensatori sig‘imlari teng. Kondensator qoplamalari orasidagi masofa qancha? k = 9·10⁹ m/F, ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "8,85 mm",
+   "B": "88,5 mm",
+   "C": "0,885 mm",
+   "D": "1 mm",
+   "kalit": "A",
+   "izoh": "Shar sig‘imi R/k = 10 pF; d = ε₀S/C = 8,85·10⁻¹² · 10⁻² / 10⁻¹¹ = 8,85·10⁻³ m.",
+   "manba_bet": "492",
+   "tekshiruv": "8.85e-12*0.01/(0.09/9e9)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadlangan, manbadan uzilgan havo kondensatori suyuq dielektrikka to‘liq botirilganda kuchlanishi 400 V dan 160 V ga tushdi. So‘ng suyuqlik ichida qoplamalar orasidagi masofa 2 marta oshirildi. Yakuniy kuchlanish qancha?",
+   "A": "320 V",
+   "B": "80 V",
+   "C": "800 V",
+   "D": "160 V",
+   "kalit": "A",
+   "izoh": "Botirilganda U → U/ε (ε = 2,5); keyin q o‘zgarmas holda d 2 marta ortgani uchun U ham 2 marta ortadi: 2 · 160 = 320 V. 800 V — d ni dastlabki 400 V ga qo‘llash xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "160*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yassi havo kondensatori qoplamalarining yuzi 200 sm², u 500 V manbaga ulangan. Qoplamalar orasidagi masofa 1 mm dan 2,5 mm gacha oshirildi. Kondensator zaryadi qanchaga kamayadi? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "88,5 nC",
+   "B": "53,1 nC",
+   "C": "35,4 nC",
+   "D": "132,8 nC",
+   "kalit": "B",
+   "izoh": "C₁ = 177 pF, q₁ = 88,5 nC; C₂ = 70,8 pF, q₂ = 35,4 nC; Δq = 53,1 nC. 35,4 nC — oxirgi zaryad, 88,5 nC — dastlabki zaryad.",
+   "manba_bet": "492",
+   "tekshiruv": "8.85e-12*0.02*500*(1/0.001-1/0.0025)*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Zaryadlangan, manbadan uzilgan kondensatorga dielektrik kiritildi. Qoplamalardagi zaryad o‘zgarmasa ham, nega ular orasidagi kuchlanganlik ε marta kamayadi?",
+   "A": "Dielektrikdagi bog‘langan zaryadlar maydoni tashqi maydonni qisman susaytiradi",
+   "B": "Dielektrik kiritilganda qoplamalar orasidagi masofa ortadi",
+   "C": "Qoplamalardagi zaryadning bir qismi dielektrikka o‘tib ketadi",
+   "D": "Dielektrik kiritilganda kondensator sig‘imi kamayadi",
+   "kalit": "A",
+   "izoh": "Qutblangan dielektrik sirtida bog‘langan zaryadlar paydo bo‘ladi; ularning maydoni qoplamalar maydoniga qarama-qarshi, natijaviy E ε marta kamayadi, C esa ε marta ortadi.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Zaryadlangan, manbadan uzilgan havo kondensatori qoplamalari orasidagi masofa 3 marta oshirildi va qoplamalar surilib, qoplanish yuzi 2 marta kamaytirildi. Maydon kuchlanganligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "2 marta ortadi",
+   "C": "3 marta ortadi",
+   "D": "6 marta ortadi",
+   "kalit": "B",
+   "izoh": "C 6 marta kamayadi, U 6 marta ortadi, d esa 3 marta ortgan: E = U/d — 6/3 = 2 marta ortadi (zaryad kichik yuzaga to‘planib, σ 2 marta ortadi).",
+   "manba_bet": "492",
+   "tekshiruv": "6/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 50 pF, zaryadi 10 nC bo‘lgan havo kondensatori manbadan uzilgan, uning manfiy qoplamasi Yerga ulangan. Qoplamalar orasidagi masofa 1,5 marta oshirilsa, musbat qoplama potensiali qancha bo‘ladi?",
+   "A": "450 V",
+   "B": "200 V",
+   "C": "133 V",
+   "D": "300 V",
+   "kalit": "D",
+   "izoh": "Yerga ulangan qoplama potensiali nol; U₀ = q/C = 200 V, d 1,5 marta ortsa C 1,5 marta kamayadi, U = 300 V = φ₊.",
+   "manba_bet": "491",
+   "tekshiruv": "10e-9/50e-12*1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qoplamalari orasidagi masofa 1 mm bo‘lgan yassi havo kondensatorining sig‘imi Yer sig‘imiga (≈ 700 mkF) teng bo‘lishi uchun bitta qoplamaning yuzi qancha bo‘lishi kerak? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 79 m²",
+   "B": "≈ 7,9·10⁷ m²",
+   "C": "≈ 6,2·10³ m²",
+   "D": "≈ 7,9·10⁴ m²",
+   "kalit": "D",
+   "izoh": "S = Cd/ε₀ = 7·10⁻⁴ · 10⁻³ / 8,85·10⁻¹² ≈ 7,9·10⁴ m² — taxminan 280 m × 280 m maydon; farad juda katta birlik ekani shundan ham ko‘rinadi.",
+   "manba_bet": "490",
+   "tekshiruv": "7e-4*1e-3/8.85e-12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Manbaga ulangan, ε = 3 dielektrik bilan to‘ldirilgan kondensator kuchlanishi 90 V. U manbadan uzildi, dielektrik sug‘urib olindi va qoplamalar orasidagi masofa 2 marta kamaytirildi. Kuchlanish qancha bo‘ladi?",
+   "A": "135 V",
+   "B": "45 V",
+   "C": "60 V",
+   "D": "540 V",
+   "kalit": "A",
+   "izoh": "q = 3C₀·90 o‘zgarmas; yakuniy sig‘im 2C₀ (dielektriksiz, d yarim): U = 3C₀·90/(2C₀) = 135 V. 540 V — d kamayishini teskari hisoblash xatosi.",
+   "manba_bet": "492",
+   "tekshiruv": "90*3/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil zaryad berilgan ikki yakka shardan birinchisi (R₁ = 3 sm) havoda, ikkinchisi (R₂ = 6 sm) ε = 2 suyuqlikda turibdi. Birinchi shar potensialining ikkinchisinikiga nisbati qancha?",
+   "A": "4",
+   "B": "1",
+   "C": "2",
+   "D": "0,25",
+   "kalit": "A",
+   "izoh": "C = 4πεε₀R: C₂/C₁ = 2·6/3 = 4; bir xil zaryadda φ = q/C, demak φ₁/φ₂ = C₂/C₁ = 4. 2 — muhitni hisobga olmaslik xatosi.",
+   "manba_bet": "490",
+   "tekshiruv": "2*6/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 5 nF bo‘lgan kondensatorning kuchlanishi U₁ dan 3U₁ gacha oshirilganda zaryadi 4 mkC ga ortdi. U₁ qancha?",
+   "A": "800 V",
+   "B": "400 V",
+   "C": "267 V",
+   "D": "1 200 V",
+   "kalit": "B",
+   "izoh": "Δq = C(3U₁ − U₁) = 2CU₁, U₁ = 4·10⁻⁶ / (2 · 5·10⁻⁹) = 400 V. 800 V — kuchlanish o‘zgarishi, 1 200 V — oxirgi kuchlanish.",
+   "manba_bet": "491",
+   "tekshiruv": "4e-6/5e-9/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Silindrik kondensator uzunligi 2 marta oshirildi, qoplamalar radiuslarining nisbati R/r esa e dan e² gacha oshirildi (e ≈ 2,72). Sig‘im qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta kamayadi",
+   "kalit": "C",
+   "izoh": "C = 2πεε₀L/ln(R/r): L 2 marta ortadi, ln(R/r) esa 1 dan 2 ga ortadi — nisbat o‘zgarmaydi.",
+   "manba_bet": "491",
+   "tekshiruv": null
+  }
+ ]
+}

@@ -1,0 +1,1614 @@
+{
+ "mavzu_id": 718,
+ "mavzu_kodi": "fzi_040",
+ "mavzu": "Quvvat",
+ "bolim": "SAQLANISH QONUNLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 3.5-mavzu (166–169-betlar); 2.3 (75–79), 2.9 (111–114), 3.6 (170–171)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada quvvat qaysi harf bilan belgilanadi?",
+   "A": "N",
+   "B": "E",
+   "C": "F",
+   "D": "A",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada quvvat N harfi bilan belgilanadi; A — ish, F — kuch, E — energiya belgisi.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quvvatning SI dagi birligi qaysi?",
+   "A": "Vatt (Vt)",
+   "B": "Joul (J)",
+   "C": "Nyuton (N)",
+   "D": "Kilovatt-soat (kVt·soat)",
+   "kalit": "A",
+   "izoh": "Quvvat birligi — vatt. Joul va kilovatt-soat ish (energiya), nyuton esa kuch birligi.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Quvvat deb qanday kattalikka aytiladi?",
+   "A": "Bajarilgan ishning bosib o‘tilgan yo‘lga nisbatiga",
+   "B": "Bajarilgan ishning shu ishga ketgan vaqtga ko‘paytmasiga",
+   "C": "Kuchning bosib o‘tilgan yo‘lga ko‘paytmasiga",
+   "D": "Bajarilgan ishning shu ishga ketgan vaqtga nisbatiga",
+   "kalit": "D",
+   "izoh": "N = A/t — quvvat vaqt birligida bajarilgan ish. Kuch bilan yo‘l ko‘paytmasi quvvat emas, ishning o‘zi.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "1 Vt quvvat qanday qurilmaning quvvatiga teng?",
+   "A": "1 s davomida 1 N kuch bilan ta’sir qiladigan qurilmaning",
+   "B": "1 m yo‘lda 1 J ish bajaradigan qurilmaning",
+   "C": "1 soatda 1 kJ ish bajaradigan qurilmaning",
+   "D": "1 s da 1 J ish bajaradigan qurilmaning",
+   "kalit": "D",
+   "izoh": "1 Vt = 1 J/s: qurilma har sekundda 1 J ish bajaradi. Yo‘l yoki kuch bu ta’rifga kirmaydi.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quvvat skalyar kattalikmi yoki vektor kattalikmi?",
+   "A": "Vektor kattalik, kuch bo‘ylab yo‘naladi",
+   "B": "Skalyar kattalik",
+   "C": "Vektor kattalik, tezlik bo‘ylab yo‘naladi",
+   "D": "Vektor kattalik, ko‘chish bo‘ylab yo‘naladi",
+   "kalit": "B",
+   "izoh": "Quvvat ish kabi skalyar kattalik: u yo‘nalishga ega emas, faqat son qiymati va birligi bor.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kilovatt-soat qaysi kattalikning birligi?",
+   "A": "Quvvat",
+   "B": "Ish (energiya)",
+   "C": "Kuch",
+   "D": "Vaqt",
+   "kalit": "B",
+   "izoh": "Kilovatt-soat — quvvati 1 kVt mashinaning 1 soatda bajargan ishi, ya’ni ish (energiya) birligi; nomida «vatt» bo‘lsa ham quvvat birligi emas.",
+   "manba_bet": "168",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 ot kuchi taxminan necha vattga teng?",
+   "A": "75 Vt",
+   "B": "736 Vt",
+   "C": "1000 Vt",
+   "D": "360 Vt",
+   "kalit": "B",
+   "izoh": "1 o.k. ≈ 736 Vt ≈ 0,736 kVt. 75 — ot kuchi ta’rifidagi yuk massasi (kg), vatt emas.",
+   "manba_bet": "167",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Quvvat va vaqt ma’lum bo‘lsa, bajarilgan ish qanday topiladi?",
+   "A": "Quvvatni vaqtga ko‘paytirib",
+   "B": "Quvvatdan vaqtni ayirib",
+   "C": "Vaqtni quvvatga bo‘lib",
+   "D": "Quvvatni vaqtga bo‘lib",
+   "kalit": "A",
+   "izoh": "N = A/t dan A = Nt. Quvvatni vaqtga bo‘lish o‘lcham jihatidan ham ish bermaydi.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "O‘zgarmas tezlik bilan harakatlanayotgan avtomobilning quvvati nimaga teng?",
+   "A": "Tortish kuchining tezlikka nisbatiga",
+   "B": "Tezlikning tortish kuchiga nisbatiga",
+   "C": "Tortish kuchi bilan bosib o‘tilgan yo‘l ko‘paytmasiga",
+   "D": "Tortish kuchi bilan tezlik ko‘paytmasiga",
+   "kalit": "D",
+   "izoh": "N = Fv. Kuch bilan yo‘l ko‘paytmasi ishni beradi, quvvatni emas.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 kVt necha vattga teng?",
+   "A": "3600 Vt",
+   "B": "1000 Vt",
+   "C": "1 000 000 Vt",
+   "D": "100 Vt",
+   "kalit": "B",
+   "izoh": "«Kilo» — 10³: 1 kVt = 1000 Vt. 10⁶ Vt — 1 MVt; 3600 — bir soatdagi sekundlar soni.",
+   "manba_bet": "166",
+   "tekshiruv": "1000"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 MVt necha vattga teng?",
+   "A": "10⁶ Vt",
+   "B": "10³ Vt",
+   "C": "10⁹ Vt",
+   "D": "10⁵ Vt",
+   "kalit": "A",
+   "izoh": "«Mega» — 10⁶: 1 MVt = 10⁶ Vt. 10³ Vt — 1 kVt.",
+   "manba_bet": "166",
+   "tekshiruv": "1e6"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Oniy quvvat qanday aniqlanadi?",
+   "A": "Ishdan vaqt bo‘yicha olingan integral sifatida",
+   "B": "Tezlikdan vaqt bo‘yicha olingan hosila sifatida",
+   "C": "Butun ishni butun vaqtga bo‘lib",
+   "D": "Ishdan vaqt bo‘yicha olingan birinchi tartibli hosila sifatida",
+   "kalit": "D",
+   "izoh": "Oniy quvvat N = dA/dt = A′(t). Butun ishni butun vaqtga bo‘lish o‘rtacha quvvatni beradi.",
+   "manba_bet": "167",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ish bir tekis bajarilmasa, N = A/t formula qanday quvvatni beradi?",
+   "A": "Oniy quvvatni",
+   "B": "Boshlang‘ich paytdagi quvvatni",
+   "C": "O‘rtacha quvvatni",
+   "D": "Eng katta quvvatni",
+   "kalit": "C",
+   "izoh": "Ish notekis bajarilganda A/t butun vaqt bo‘yicha o‘rtacha quvvat; ayni paytdagi qiymat — oniy quvvat.",
+   "manba_bet": "167",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Mashina 10 s da 500 J ish bajardi. Uning quvvati qancha?",
+   "A": "5000 Vt",
+   "B": "5 Vt",
+   "C": "50 Vt",
+   "D": "490 Vt",
+   "kalit": "C",
+   "izoh": "N = A/t = 500/10 = 50 Vt. 5000 Vt — ishni vaqtga ko‘paytirish xatosi.",
+   "manba_bet": "166",
+   "tekshiruv": "500/10"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Quvvati 2 kVt bo‘lgan dvigatel 10 s da qancha ish bajaradi?",
+   "A": "200 J",
+   "B": "2 kJ",
+   "C": "20 kJ",
+   "D": "0,2 kJ",
+   "kalit": "C",
+   "izoh": "A = Nt = 2000 · 10 = 20 000 J = 20 kJ. kVt ni vattga o‘tkazmaslik 20 J yoki 200 J kabi xatoga olib keladi.",
+   "manba_bet": "166",
+   "tekshiruv": "2*10"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ot kuchi (o.k.) qanday birlik?",
+   "A": "SI ga kirmaydigan energiya birligi",
+   "B": "SI dagi quvvat birligi",
+   "C": "SI dagi kuch birligi",
+   "D": "SI ga kirmaydigan quvvat birligi",
+   "kalit": "D",
+   "izoh": "Ot kuchi — SI ga kirmaydigan quvvat birligi (1 o.k. ≈ 736 Vt). Nomida «kuch» bo‘lsa ham u kuch birligi emas.",
+   "manba_bet": "167",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Quvvat ishning qaysi xususiyatini tavsiflaydi?",
+   "A": "Ishning musbat yoki manfiyligini",
+   "B": "Ish bajarish uchun kerak bo‘lgan kuchni",
+   "C": "Ishning bajarilish tezligini (jadalligini)",
+   "D": "Ishning yo‘nalishini",
+   "kalit": "C",
+   "izoh": "Quvvat ish qanchalik tez bajarilishini bildiradi: bir xil vaqtda ko‘p ish bajargan mashinaning quvvati katta.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Ikki mashina bir xil ishni bajardi: birinchisi 10 s da, ikkinchisi 20 s da. Quvvatlari qanday farqlanadi?",
+   "A": "Birinchisining quvvati 2 marta katta",
+   "B": "Ikkinchisining quvvati 2 marta katta",
+   "C": "Quvvatlari teng",
+   "D": "Birinchisining quvvati 4 marta katta",
+   "kalit": "A",
+   "izoh": "Ish bir xil bo‘lsa N = A/t vaqtga teskari proporsional: ishni 2 marta tez bajargan mashinaning quvvati 2 marta katta.",
+   "manba_bet": "166",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Mashinaning quvvati va bajarishi kerak bo‘lgan ish ma’lum. Ishga ketadigan vaqt qanday topiladi?",
+   "A": "Ishdan quvvatni ayirib",
+   "B": "Ishni quvvatga bo‘lib",
+   "C": "Quvvatni ishga bo‘lib",
+   "D": "Ishni quvvatga ko‘paytirib",
+   "kalit": "B",
+   "izoh": "N = A/t dan t = A/N. Quvvatni ishga bo‘lish vaqtga teskari kattalikni beradi.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Jismga harakat yo‘nalishiga tik (α = 90°) kuch ta’sir qilmoqda. Bu kuchning quvvati qanday?",
+   "A": "Eng katta qiymatga ega",
+   "B": "Kuch bilan tezlik ko‘paytmasiga teng",
+   "C": "Nolga teng",
+   "D": "Kuch bilan tezlik ko‘paytmasining yarmiga teng",
+   "kalit": "C",
+   "izoh": "N = Fv cos α, cos 90° = 0. Harakatga tik kuch ish bajarmaydi, demak quvvat ham bermaydi.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektr dvigatel 2 min davomida 12 kJ ish bajardi. Dvigatelning quvvati qancha?",
+   "A": "1,44 MVt",
+   "B": "10 Vt",
+   "C": "100 Vt",
+   "D": "6 kVt",
+   "kalit": "C",
+   "izoh": "t = 2 min = 120 s; N = 12 000/120 = 100 Vt. 6 kVt — minutni sekundga o‘tkazmaslik xatosi.",
+   "manba_bet": "166",
+   "tekshiruv": "12000/120"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Quvvati 1,5 kVt bo‘lgan elektr choynak 4 min ishladi. Tok qancha ish bajardi?",
+   "A": "36 kJ",
+   "B": "375 J",
+   "C": "6 kJ",
+   "D": "360 kJ",
+   "kalit": "D",
+   "izoh": "A = Nt = 1500 · 240 = 360 000 J = 360 kJ. 6 kJ — vaqtni minutda qoldirish xatosi.",
+   "manba_bet": "166",
+   "tekshiruv": "1500*240/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "1 kVt·soat necha joulga teng?",
+   "A": "3,6·10³ J",
+   "B": "6·10⁴ J",
+   "C": "1·10³ J",
+   "D": "3,6·10⁶ J",
+   "kalit": "D",
+   "izoh": "1 kVt·soat = 1000 Vt · 3600 s = 3,6·10⁶ J = 3,6 MJ. 6·10⁴ J — soatni minut deb olish xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "1000*3600"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Avtomobil 15 m/s o‘zgarmas tezlik bilan harakatlanmoqda, tortish kuchi 2 kN. Dvigatel quvvati qancha?",
+   "A": "0,13 kVt",
+   "B": "30 kVt",
+   "C": "300 kVt",
+   "D": "3 kVt",
+   "kalit": "B",
+   "izoh": "N = Fv = 2000 · 15 = 30 000 Vt = 30 kVt. 0,13 kVt — kuchni tezlikka bo‘lish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "2000*15/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kran 600 kg yukni 8 s da 4 m balandlikka tekis ko‘tardi. Kranning foydali quvvati qancha? g = 10 m/s².",
+   "A": "300 Vt",
+   "B": "3 kVt",
+   "C": "1,5 kVt",
+   "D": "19,2 kVt",
+   "kalit": "B",
+   "izoh": "N = mgh/t = 600 · 10 · 4/8 = 3000 Vt. 300 Vt — g ni hisobga olmaslik, ya’ni massani kuch deb olish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "600*10*4/8/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Dvigatel quvvati 100 o.k. Bu necha kilovatt?",
+   "A": "100 kVt",
+   "B": "73,6 kVt",
+   "C": "75 kVt",
+   "D": "7,36 kVt",
+   "kalit": "B",
+   "izoh": "1 o.k. ≈ 736 Vt, 100 o.k. ≈ 73 600 Vt = 73,6 kVt. 75 kVt — 75 kg ni vatt deb olish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "100*736/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Quvvati 18,4 kVt bo‘lgan dvigatel quvvati taxminan necha ot kuchiga teng?",
+   "A": "13,5 o.k.",
+   "B": "2,5 o.k.",
+   "C": "25 o.k.",
+   "D": "250 o.k.",
+   "kalit": "C",
+   "izoh": "18 400/736 = 25 o.k. 13,5 o.k. — bo‘lish o‘rniga 0,736 ga ko‘paytirish xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "18400/736"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 3 m/s tezlik bilan harakatlanmoqda, unga harakat yo‘nalishiga 60° burchak ostida 80 N kuch ta’sir qiladi. Shu kuchning quvvati qancha?",
+   "A": "240 Vt",
+   "B": "40 Vt",
+   "C": "120 Vt",
+   "D": "208 Vt",
+   "kalit": "C",
+   "izoh": "N = Fv cos α = 80 · 3 · 0,5 = 120 Vt. 240 Vt — burchakni hisobga olmaslik, 208 Vt — kosinus o‘rniga sinus olish.",
+   "manba_bet": "167",
+   "tekshiruv": "80*3*cos(radians(60))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda mashina bajargan ishning vaqtga bog‘liqligi ko‘rsatilgan. Mashinaning quvvati qancha?",
+   "A": "1500 Vt",
+   "B": "30 Vt",
+   "C": "60 Vt",
+   "D": "300 Vt",
+   "kalit": "C",
+   "izoh": "A(t) to‘g‘ri chiziq, uning qiyaligi quvvat: N = 300/5 = 60 Vt. 300 Vt — ishni quvvat deb olish xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "300/5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "A, J",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 400,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        300
+       ]
+      ],
+      "nom": "A(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qurilma quvvatining vaqtga bog‘liqligi ko‘rsatilgan. Qurilma 8 s da qancha ish bajargan?",
+   "A": "200 J",
+   "B": "25 J",
+   "C": "33 J",
+   "D": "3,1 J",
+   "kalit": "A",
+   "izoh": "Ish N(t) grafigi ostidagi yuzaga teng: A = Nt = 25 · 8 = 200 J. 3,1 J — quvvatni vaqtga bo‘lish xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "25*8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "N, Vt",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 2,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        25
+       ],
+       [
+        8,
+        25
+       ]
+      ],
+      "nom": "N(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Avtomobil dvigatelining quvvati 60 kVt, tekis harakat tezligi 20 m/s. Tortish kuchi qancha?",
+   "A": "3 kN",
+   "B": "30 kN",
+   "C": "0,33 kN",
+   "D": "1200 kN",
+   "kalit": "A",
+   "izoh": "F = N/v = 60 000/20 = 3000 N = 3 kN. 1200 kN — quvvatni tezlikka ko‘paytirish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "60000/20/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Dvigatel quvvati 90 kVt, tortish kuchi 4,5 kN bo‘lgan avtomobil qanday eng katta tezlikka erisha oladi?",
+   "A": "72 m/s",
+   "B": "20 m/s",
+   "C": "0,05 m/s",
+   "D": "405 m/s",
+   "kalit": "B",
+   "izoh": "v = N/F = 90 000/4500 = 20 m/s. 72 — shu tezlikning km/soatdagi qiymati, m/s da emas.",
+   "manba_bet": "169",
+   "tekshiruv": "90000/4500"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Avtomobil dvigatelining quvvati o‘zgarmas. Tezlik ortgan sari tortish kuchi qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "Avval ortadi, keyin kamayadi",
+   "C": "Ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "N = Fv o‘zgarmas bo‘lsa, F = N/v: tezlik ortsa tortish kuchi kamayadi.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Haydovchi tik tepalikka chiqishda past uzatmaga o‘tib, tezlikni kamaytiradi. Buning sababi nima?",
+   "A": "Tezlik kamayganda ishqalanish kuchi yo‘qoladi",
+   "B": "Tezlik kamayganda dvigatel quvvati ortadi",
+   "C": "Tezlik kamayganda og‘irlik kuchi kamayadi",
+   "D": "Dvigatel quvvati o‘zgarmasa, tezlik kamayganda tortish kuchi ortadi",
+   "kalit": "D",
+   "izoh": "F = N/v: shu quvvatda tezlikni kamaytirsa, tepalikka chiqish uchun kerakli katta tortish kuchi olinadi.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinch turgan 1 kg massali jismga 2 s da 10 m/s tezlik berildi. Bunga sarflangan o‘rtacha quvvat qancha?",
+   "A": "50 Vt",
+   "B": "5 Vt",
+   "C": "100 Vt",
+   "D": "25 Vt",
+   "kalit": "D",
+   "izoh": "N = mv²/(2t) = 1 · 100/(2 · 2) = 25 Vt. 50 Vt — kinetik energiyani vaqtga bo‘lishni unutish.",
+   "manba_bet": "167",
+   "tekshiruv": "1*10**2/2/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 60 kg bo‘lgan o‘quvchi zina bo‘ylab 3 m balandlikka 6 s da chiqdi. U qanday quvvat sarflagan? g = 10 m/s².",
+   "A": "30 Vt",
+   "B": "3 kVt",
+   "C": "10,8 kVt",
+   "D": "300 Vt",
+   "kalit": "D",
+   "izoh": "N = mgh/t = 60 · 10 · 3/6 = 300 Vt. 30 Vt — og‘irlik o‘rniga massani olish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "60*10*3/6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Quvvati 2 kVt bo‘lgan nasos 1 soat ishladi. U qancha ish bajardi?",
+   "A": "7,2 MJ",
+   "B": "7,2 kJ",
+   "C": "120 kJ",
+   "D": "2 kJ",
+   "kalit": "A",
+   "izoh": "A = Nt = 2000 · 3600 = 7,2·10⁶ J = 7,2 MJ. 120 kJ — soatni 60 s deb olish xatosi.",
+   "manba_bet": "166",
+   "tekshiruv": "2000*3600/1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Uydagi elektr hisoblagich kilovatt-soatda nimani o‘lchaydi?",
+   "A": "Sarflangan elektr energiyasini",
+   "B": "Asboblarning quvvatini",
+   "C": "Asboblar ishlagan vaqtni",
+   "D": "Tarmoqdagi tok kuchini",
+   "kalit": "A",
+   "izoh": "Kilovatt-soat — energiya birligi: hisoblagich sarflangan elektr energiyasini (bajarilgan ishni) o‘lchaydi.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Quvvati 500 Vt bo‘lgan dazmol qancha vaqtda 1 kVt·soat energiya sarflaydi?",
+   "A": "1 soat",
+   "B": "500 soat",
+   "C": "2 soat",
+   "D": "0,5 soat",
+   "kalit": "C",
+   "izoh": "t = A/N = 1000 Vt·soat / 500 Vt = 2 soat. 0,5 soat — quvvatni energiyaga bo‘lish xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "1000/500"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Mashina quvvati 2 marta oshirildi. Shu ishni bajarishga ketadigan vaqt qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "4 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "t = A/N: ish o‘zgarmasa, quvvat 2 marta ortganda vaqt 2 marta kamayadi.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil 72 km/soat o‘zgarmas tezlik bilan harakatlanmoqda, tortish kuchi 1,8 kN. Dvigatel quvvati qancha?",
+   "A": "129,6 kVt",
+   "B": "3,6 kVt",
+   "C": "25 kVt",
+   "D": "36 kVt",
+   "kalit": "D",
+   "izoh": "72 km/soat = 20 m/s; N = Fv = 1800 · 20 = 36 000 Vt. 129,6 kVt — tezlikni m/s ga o‘tkazmaslik xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "1800*20/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Dvigatel quvvati 45 kVt bo‘lgan avtomobil 108 km/soat tezlik bilan tekis harakatlanmoqda. Tortish kuchi qancha?",
+   "A": "0,42 kN",
+   "B": "1,5 kN",
+   "C": "4,86 kN",
+   "D": "15 kN",
+   "kalit": "B",
+   "izoh": "108 km/soat = 30 m/s; F = N/v = 45 000/30 = 1500 N. 0,42 kN — tezlikni km/soatda qoldirish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "45000/30/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kran 1,5 t yukni 0,4 m/s o‘zgarmas tezlik bilan ko‘tarmoqda. Kranning foydali quvvati qancha? g = 10 m/s².",
+   "A": "6 kVt",
+   "B": "0,6 kVt",
+   "C": "3 kVt",
+   "D": "37,5 kVt",
+   "kalit": "A",
+   "izoh": "Tekis ko‘tarishda F = mg = 15 000 N; N = Fv = 15 000 · 0,4 = 6000 Vt. 37,5 kVt — og‘irlikni tezlikka bo‘lish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "1500*10*0.4/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nasos 30 min da 9 m³ suvni 10 m balandlikka chiqardi. Nasosning foydali quvvati qancha? Suv zichligi 1000 kg/m³, g = 10 m/s².",
+   "A": "5 kVt",
+   "B": "30 kVt",
+   "C": "500 Vt",
+   "D": "50 Vt",
+   "kalit": "C",
+   "izoh": "m = 9000 kg; A = mgh = 9·10⁵ J; t = 1800 s; N = 500 Vt. 30 kVt — vaqtni minutda olish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "9000*10*10/1800"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 4 m/s tezlik bilan tekis tortilmoqda, tortish kuchi 50 N va harakat yo‘nalishiga 60° burchak ostida. Bu kuch 10 s da qancha ish bajaradi?",
+   "A": "1732 J",
+   "B": "100 J",
+   "C": "1000 J",
+   "D": "2000 J",
+   "kalit": "C",
+   "izoh": "N = Fv cos α = 50 · 4 · 0,5 = 100 Vt; A = Nt = 1000 J. 2000 J — burchakni hisobga olmaslik xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "50*4*cos(radians(60))*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Motor 0,5 soat davomida 3,6 MJ ish bajardi. Motorning quvvati qancha?",
+   "A": "7,2 kVt",
+   "B": "1 kVt",
+   "C": "60 kVt",
+   "D": "2 kVt",
+   "kalit": "D",
+   "izoh": "t = 1800 s; N = 3,6·10⁶/1800 = 2000 Vt. 7,2 kVt — soatni sekundga o‘tkazmay bo‘lish xatosi.",
+   "manba_bet": "166",
+   "tekshiruv": "3.6e6/1800/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki mashina bajargan ishning vaqtga bog‘liqligi ko‘rsatilgan. Ularning quvvatlari qanday farqlanadi?",
+   "A": "Birinchisiniki 2,5 marta katta",
+   "B": "Quvvatlari teng",
+   "C": "Birinchisiniki 1,5 marta katta",
+   "D": "Ikkinchisiniki 2,5 marta katta",
+   "kalit": "A",
+   "izoh": "N₁ = 600/6 = 100 Vt, N₂ = 240/6 = 40 Vt; nisbat 2,5. Grafik qancha tik bo‘lsa, quvvat shuncha katta.",
+   "manba_bet": "168",
+   "tekshiruv": "600/240",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "A, J",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 700,
+    "qadam_x": 1,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        600
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        240
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 1200 kg bo‘lgan avtomobil tinch holatdan 10 s da 20 m/s tezlikka erishdi. Dvigatelning o‘rtacha foydali quvvati qancha (qarshilik e’tiborsiz)?",
+   "A": "48 kVt",
+   "B": "2,4 kVt",
+   "C": "24 kVt",
+   "D": "12 kVt",
+   "kalit": "C",
+   "izoh": "N = mv²/(2t) = 1200 · 400/(2 · 10) = 24 000 Vt. 48 kVt — kinetik energiyada 2 ga bo‘lishni unutish.",
+   "manba_bet": "167",
+   "tekshiruv": "1200*20**2/2/10/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Quvvati 1,2 kVt bo‘lgan changyutgich 30 min ishladi. U qancha energiya sarfladi?",
+   "A": "2,16 MJ",
+   "B": "36 kJ",
+   "C": "21,6 MJ",
+   "D": "0,6 MJ",
+   "kalit": "A",
+   "izoh": "E = Nt = 1,2 kVt · 0,5 soat = 0,6 kVt·soat = 0,6 · 3,6 MJ = 2,16 MJ. 0,6 MJ — kVt·soatni MJ ga o‘tkazmaslik xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "1.2*0.5*3.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Avtomobil tekis harakatlanmoqda, qarshilik kuchi o‘zgarmas. Dvigatel quvvati 2 marta oshirilsa, tekis harakat tezligi qanday bo‘ladi?",
+   "A": "2 marta kamayadi",
+   "B": "4 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Tekis harakatda tortish kuchi qarshilik kuchiga teng va o‘zgarmaydi; v = N/F, demak tezlik quvvatga proporsional.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Quvvatlari 4 kVt va 6 kVt bo‘lgan ikki motor bir xil ishni bajaradi. Birinchi motor bu ishni 3 min da bajardi. Ikkinchisi qancha vaqt sarflaydi?",
+   "A": "1,5 min",
+   "B": "2 min",
+   "C": "4,5 min",
+   "D": "18 min",
+   "kalit": "B",
+   "izoh": "A = N₁t₁ = N₂t₂, t₂ = 4 · 3/6 = 2 min. 4,5 min — quvvat va vaqtni to‘g‘ri proporsional deb olish xatosi.",
+   "manba_bet": "166",
+   "tekshiruv": "4*3/6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Velosipedchi 6 m/s o‘zgarmas tezlik bilan harakatlanmoqda, harakatga qarshilik kuchi 25 N. Velosipedchi qanday quvvat sarflayapti?",
+   "A": "300 Vt",
+   "B": "150 Vt",
+   "C": "0,24 Vt",
+   "D": "4,2 Vt",
+   "kalit": "B",
+   "izoh": "Tekis harakatda tortish kuchi qarshilik kuchiga teng: N = Fv = 25 · 6 = 150 Vt.",
+   "manba_bet": "169",
+   "tekshiruv": "25*6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bajarilgan ish vaqtga A = 3t² (J) qonun bo‘yicha bog‘liq. t = 2 s paytdagi oniy quvvat qancha?",
+   "A": "12 Vt",
+   "B": "24 Vt",
+   "C": "6 Vt",
+   "D": "3 Vt",
+   "kalit": "A",
+   "izoh": "N = A′(t) = 6t = 12 Vt. 6 Vt — 0–2 s oralig‘idagi o‘rtacha quvvat (12 J/2 s), oniy quvvat emas.",
+   "manba_bet": "167",
+   "tekshiruv": "6*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Dvigatel quvvati 15 o.k. U 10 s da qancha ish bajaradi?",
+   "A": "11,04 kJ",
+   "B": "150 J",
+   "C": "7,5 kJ",
+   "D": "110,4 kJ",
+   "kalit": "D",
+   "izoh": "N = 15 · 736 = 11 040 Vt; A = Nt = 110 400 J ≈ 110,4 kJ. 150 J — ot kuchini vattga o‘tkazmaslik xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "15*736*10/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil 36 km/soat tezlik bilan tekis harakatlanmoqda. Dvigatel 15 min da 9 MJ ish bajardi. Tortish kuchi qancha?",
+   "A": "278 N",
+   "B": "1 kN",
+   "C": "100 N",
+   "D": "10 kN",
+   "kalit": "B",
+   "izoh": "N = 9·10⁶/900 = 10 kVt; v = 10 m/s; F = N/v = 1000 N. 278 N — tezlikni km/soatda qoldirish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "9e6/900/10/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektr dvigatel 5 min da 1,5 MJ ish bajardi. Uning quvvati qancha?",
+   "A": "50 kVt",
+   "B": "5 kVt",
+   "C": "0,5 kVt",
+   "D": "300 kVt",
+   "kalit": "B",
+   "izoh": "t = 300 s; N = 1,5·10⁶/300 = 5000 Vt. 300 kVt — vaqtni minutda qoldirish xatosi.",
+   "manba_bet": "166",
+   "tekshiruv": "1.5e6/300/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda qurilma quvvatining vaqtga bog‘liqligi ko‘rsatilgan. Qurilma 5 s da qancha ish bajargan?",
+   "A": "200 J",
+   "B": "150 J",
+   "C": "90 J",
+   "D": "40 J",
+   "kalit": "C",
+   "izoh": "Ish — grafik ostidagi yuza: 30 · 2 + 10 · 3 = 90 J. 150 J — butun vaqt bo‘yicha 30 Vt deb olish xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "30*2+10*3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "N, Vt",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        30
+       ],
+       [
+        2,
+        30
+       ],
+       [
+        2,
+        10
+       ],
+       [
+        5,
+        10
+       ]
+      ],
+      "nom": "N(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Quvvati 2 kVt bo‘lgan kran 400 kg yukni 15 m balandlikka qancha vaqtda tekis ko‘taradi? g = 10 m/s².",
+   "A": "300 s",
+   "B": "3 s",
+   "C": "0,03 s",
+   "D": "30 s",
+   "kalit": "D",
+   "izoh": "t = mgh/N = 400 · 10 · 15/2000 = 30 s. 3 s — og‘irlik o‘rniga massani olish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "400*10*15/2000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Quvvatlari bir xil ikki avtomobil 15 m/s va 25 m/s tezlik bilan tekis harakatlanmoqda. Birinchi avtomobil tortish kuchining ikkinchisinikiga nisbati qancha?",
+   "A": "0,6",
+   "B": "≈ 2,78",
+   "C": "1",
+   "D": "≈ 1,67",
+   "kalit": "D",
+   "izoh": "F = N/v, quvvat bir xil: F₁/F₂ = v₂/v₁ = 25/15 ≈ 1,67. 0,6 — kuchni tezlikka to‘g‘ri proporsional deb olish.",
+   "manba_bet": "169",
+   "tekshiruv": "25/15"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Dvigatel quvvati 50 kVt, harakatga qarshilik kuchi 2,5 kN. Avtomobil qanday eng katta tezlik bilan tekis harakatlana oladi?",
+   "A": "72 km/soat",
+   "B": "5,6 km/soat",
+   "C": "180 km/soat",
+   "D": "20 km/soat",
+   "kalit": "A",
+   "izoh": "v = N/F = 50 000/2500 = 20 m/s = 72 km/soat. 20 km/soat — m/s dagi sonni km/soat deb yozish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "50000/2500*3.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda quvvati o‘zgarmas avtomobil tortish kuchining tezlikka bog‘liqligi ko‘rsatilgan. Dvigatel quvvati qancha?",
+   "A": "3 kVt",
+   "B": "6 kVt",
+   "C": "30 kVt",
+   "D": "60 kVt",
+   "kalit": "C",
+   "izoh": "Har bir nuqtada Fv bir xil: 6000 · 5 = 3000 · 10 = 1000 · 30 = 30 000 Vt. 6 kVt — kuchning o‘zini quvvat deb olish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "6000*5/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v, m/s",
+    "y": "F, N",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 7000,
+    "qadam_x": 5,
+    "qadam_y": 1000,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        5,
+        6000
+       ],
+       [
+        10,
+        3000
+       ],
+       [
+        15,
+        2000
+       ],
+       [
+        20,
+        1500
+       ],
+       [
+        30,
+        1000
+       ]
+      ],
+      "nom": "F(v)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 kg massali jism tinch holatdan 5 s da tekis tezlanuvchan harakat qilib, 10 m/s tezlikka erishdi (qarshilik yo‘q). t = 5 s paytdagi oniy quvvat qancha?",
+   "A": "100 Vt",
+   "B": "20 Vt",
+   "C": "40 Vt",
+   "D": "8 Vt",
+   "kalit": "C",
+   "izoh": "a = 2 m/s², F = ma = 4 N; oniy quvvat N = Fv = 4 · 10 = 40 Vt. 20 Vt — o‘rtacha quvvat (100 J/5 s).",
+   "manba_bet": "167",
+   "tekshiruv": "2*(10/5)*10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Lift 800 kg yukni 2 m/s o‘zgarmas tezlik bilan ko‘tarmoqda. Dvigatelning FIK 80 %. Dvigatel qanday quvvat sarflaydi? g = 10 m/s².",
+   "A": "2 kVt",
+   "B": "20 kVt",
+   "C": "12,8 kVt",
+   "D": "16 kVt",
+   "kalit": "B",
+   "izoh": "Foydali quvvat mgv = 16 kVt; sarflangan quvvat 16/0,8 = 20 kVt. 12,8 kVt — FIK ga bo‘lish o‘rniga ko‘paytirish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "800*10*2/0.8/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1000 kg massali avtomobil qiyaligi sin α = 0,1 bo‘lgan tepalikka 10 m/s tezlik bilan tekis chiqmoqda, qarshilik kuchi 500 N. Dvigatel quvvati qancha? g = 10 m/s².",
+   "A": "10 kVt",
+   "B": "105 kVt",
+   "C": "15 kVt",
+   "D": "5 kVt",
+   "kalit": "C",
+   "izoh": "F = mg sin α + Fq = 1000 + 500 = 1500 N; N = Fv = 15 kVt. 105 kVt — og‘irlikni to‘liq (mg) olish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "(1000*10*0.1+500)*10/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda quvvati o‘zgarmas avtomobil tortish kuchining tezlikka bog‘liqligi keltirilgan. Jadvaldagi noma’lum kuch qancha?",
+   "A": "750 N",
+   "B": "1200 N",
+   "C": "1875 N",
+   "D": "7500 N",
+   "kalit": "B",
+   "izoh": "N = Fv = 30 000 Vt o‘zgarmas; F = 30 000/25 = 1200 N. 750 N — kuchni tezlikka chiziqli kamayadi deb olish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "3000*10/25",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v, m/s",
+     "10",
+     "20",
+     "25"
+    ],
+    "qatorlar": [
+     [
+      "F, N",
+      "3000",
+      "1500",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Mashina bajargan ish vaqtga A = 10t² (J) qonun bo‘yicha bog‘liq. t = 3 s paytdagi oniy quvvat qancha?",
+   "A": "90 Vt",
+   "B": "60 Vt",
+   "C": "30 Vt",
+   "D": "20 Vt",
+   "kalit": "B",
+   "izoh": "N = A′(t) = 20t = 60 Vt. 30 Vt — 0–3 s dagi o‘rtacha quvvat (90 J/3 s); 90 — shu paytgacha bajarilgan ish (J).",
+   "manba_bet": "167",
+   "tekshiruv": "2*10*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "5 kg massali yuk ip yordamida tinch holatdan 2 m/s² tezlanish bilan yuqoriga ko‘tarilmoqda. t = 3 s paytda ip taranglik kuchining quvvati qancha? g = 10 m/s².",
+   "A": "360 Vt",
+   "B": "300 Vt",
+   "C": "180 Vt",
+   "D": "720 Vt",
+   "kalit": "A",
+   "izoh": "T = m(g + a) = 60 N; v = at = 6 m/s; N = Tv = 360 Vt. 300 Vt — tezlanishni hisobga olmaslik, 180 Vt — o‘rtacha quvvat.",
+   "manba_bet": "167",
+   "tekshiruv": "5*(10+2)*2*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Velosipedchi 5 km masofani 10 min da o‘zgarmas tezlik bilan bosib o‘tdi, uning quvvati 200 Vt. Harakatga qarshilik kuchi qancha?",
+   "A": "24 N",
+   "B": "40 N",
+   "C": "0,33 N",
+   "D": "2,4 N",
+   "kalit": "A",
+   "izoh": "v = 5000/600 ≈ 8,33 m/s; F = N/v ≈ 24 N. 40 N — tezlikni km/min da (5) olish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "200/(5000/600)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ot kuchi ta’rifiga ko‘ra, quvvati 1 o.k. bo‘lgan mashina 150 kg yukni 3 m balandlikka qancha vaqtda tekis ko‘taradi?",
+   "A": "3 s",
+   "B": "2 s",
+   "C": "1,5 s",
+   "D": "6 s",
+   "kalit": "D",
+   "izoh": "1 o.k. — 75 kg ni 1 s da 1 m ga ko‘tarish. 150 kg ni 3 m ga ko‘tarish ishi 2 · 3 = 6 marta katta, demak 6 s kerak.",
+   "manba_bet": "167",
+   "tekshiruv": "150*9.81*3/736"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Mashina dastlabki 4 s da 400 J, keyingi 6 s da 300 J ish bajardi. Butun 10 s dagi o‘rtacha quvvat qancha?",
+   "A": "50 Vt",
+   "B": "70 Vt",
+   "C": "100 Vt",
+   "D": "75 Vt",
+   "kalit": "B",
+   "izoh": "N = (400 + 300)/10 = 70 Vt. 75 Vt — ikki bosqich quvvatlarining (100 va 50 Vt) o‘rta arifmetigini olish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "700/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nasosning foydali quvvati 1,5 kVt. U 45 m³ suvni 12 m balandlikka qancha vaqtda chiqaradi? Suv zichligi 1000 kg/m³, g = 10 m/s².",
+   "A": "2 soat",
+   "B": "6 min",
+   "C": "10 soat",
+   "D": "1 soat",
+   "kalit": "D",
+   "izoh": "A = ρVgh = 5,4·10⁶ J; t = A/N = 3600 s = 1 soat. 6 min — g ni hisobga olmaslik xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "45000*10*12/1500/3600"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qurilmaning quvvati 6 s davomida 0 dan 120 Vt gacha vaqtga proporsional ortdi. Shu vaqtda qancha ish bajarildi?",
+   "A": "20 J",
+   "B": "720 J",
+   "C": "120 J",
+   "D": "360 J",
+   "kalit": "D",
+   "izoh": "A — N(t) grafigi ostidagi uchburchak yuzi: 120 · 6/2 = 360 J. 720 J — quvvatni butun vaqt 120 Vt deb olish.",
+   "manba_bet": "168",
+   "tekshiruv": "120*6/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dvigatel quvvati 72 kVt bo‘lgan avtomobil 108 km/soat tezlik bilan tekis harakatlanib, 20 km yo‘l bosdi. Tortish kuchi qancha ish bajardi?",
+   "A": "48 MJ",
+   "B": "4,8 MJ",
+   "C": "13,3 MJ",
+   "D": "1,44 MJ",
+   "kalit": "A",
+   "izoh": "F = N/v = 72 000/30 = 2400 N; A = Fs = 2400 · 20 000 = 4,8·10⁷ J. 13,3 MJ — tezlikni km/soatda olish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "72000/30*20000/1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir xil quvvatda ishlayotgan yuk mashinasi yuk ortilganda tekis yo‘lda sekinroq yuradi. Buning sababi nima?",
+   "A": "Qarshilik kuchi ortadi, o‘zgarmas quvvatda kattaroq tortish kuchi kichikroq tezlikda olinadi",
+   "B": "Yuk ortilganda dvigatel quvvati kamayadi",
+   "C": "Yuk og‘irligi harakatga tik bo‘lib, quvvatni nolga tushiradi",
+   "D": "Massa ortganda quvvat ham ortadi, tezlik esa o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "Tekis harakatda F = Fq; yuk ortsa qarshilik ortadi, v = N/F esa kamayadi. Quvvatning o‘zi o‘zgarmaydi.",
+   "manba_bet": "169",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Massalari 60 kg dan bo‘lgan ikki o‘quvchidan birinchisi 12 m balandlikka 30 s da, ikkinchisi 8 m balandlikka 16 s da chiqdi. Quvvatlarini taqqoslang. g = 10 m/s².",
+   "A": "Ikkinchisiniki 1,5 marta katta",
+   "B": "Ikkinchisiniki 60 Vt ga katta",
+   "C": "Quvvatlari teng",
+   "D": "Birinchisiniki 60 Vt ga katta",
+   "kalit": "B",
+   "izoh": "N₁ = 7200/30 = 240 Vt, N₂ = 4800/16 = 300 Vt. Katta balandlikka chiqqan birinchisi ko‘p ish bajarsa ham, quvvati kichik.",
+   "manba_bet": "167",
+   "tekshiruv": "4800/16-7200/30"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki mashina bajargan ishning vaqtga bog‘liqligi ko‘rsatilgan. Ikkalasi birga ishlasa, 1200 J ishni qancha vaqtda bajaradi?",
+   "A": "16 s",
+   "B": "12 s",
+   "C": "24 s",
+   "D": "8 s",
+   "kalit": "D",
+   "izoh": "N₁ = 100 Vt, N₂ = 50 Vt; birga 150 Vt; t = 1200/150 = 8 s. 16 s — quvvatlarning o‘rtachasini (75 Vt) olish xatosi.",
+   "manba_bet": "168",
+   "tekshiruv": "1200/(500/5+400/8)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "A, J",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 600,
+    "qadam_x": 1,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        500
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        400
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "30 kg massali chana gorizontal ip yordamida 2 m/s tezlik bilan tekis tortilmoqda, ishqalanish koeffitsiyenti 0,1. Tortish kuchining quvvati qancha? g = 10 m/s².",
+   "A": "30 Vt",
+   "B": "600 Vt",
+   "C": "60 Vt",
+   "D": "6 Vt",
+   "kalit": "C",
+   "izoh": "Tekis harakatda F = μmg = 30 N; N = Fv = 60 Vt. 600 Vt — ishqalanish koeffitsiyentini hisobga olmaslik xatosi.",
+   "manba_bet": "113",
+   "tekshiruv": "0.1*30*10*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt motor bajargan ish va unga ketgan vaqt keltirilgan. Qaysi motorning quvvati eng katta?",
+   "A": "4-motor, 200 Vt",
+   "B": "1-motor, 300 Vt",
+   "C": "2-motor, 250 Vt",
+   "D": "3-motor, 400 Vt",
+   "kalit": "D",
+   "izoh": "N = A/t: 300, 250, 400 va 200 Vt. Eng ko‘p ish bajargan 4-motorning quvvati eng kichik — vaqt ham hisobga olinadi.",
+   "manba_bet": "166",
+   "tekshiruv": "48000/120",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Motor",
+     "A, kJ",
+     "t, min"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "36",
+      "2"
+     ],
+     [
+      "2",
+      "90",
+      "6"
+     ],
+     [
+      "3",
+      "48",
+      "2"
+     ],
+     [
+      "4",
+      "120",
+      "10"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1,5 t massali avtomobil 15 m/s tezlik bilan tekis harakatlanmoqda, dvigatel quvvati 30 kVt. Dvigatel o‘chirilsa (qarshilik o‘zgarmas), avtomobil qanday tezlanish bilan sekinlashadi?",
+   "A": "≈ 1,33 m/s²",
+   "B": "0,75 m/s²",
+   "C": "2 m/s²",
+   "D": "20 m/s²",
+   "kalit": "A",
+   "izoh": "Qarshilik kuchi tortish kuchiga teng: F = N/v = 2000 N; a = F/m = 2000/1500 ≈ 1,33 m/s².",
+   "manba_bet": "77",
+   "tekshiruv": "30000/15/1500"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Lift har qavati 3 m bo‘lgan binoning 1-qavatidan 10-qavatiga 30 s da tekis ko‘tarildi. Kabina va odamlar massasi 600 kg. Dvigatelning foydali quvvati qancha? g = 10 m/s².",
+   "A": "2,7 kVt",
+   "B": "6 kVt",
+   "C": "5,4 kVt",
+   "D": "0,54 kVt",
+   "kalit": "C",
+   "izoh": "1-qavatdan 10-qavatgacha 9 ta oraliq: h = 27 m; N = mgh/t = 600 · 10 · 27/30 = 5400 Vt. 6 kVt — 10 ta qavat deb olish xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "600*10*27/30/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1,2 t massali avtomobil dvigateli o‘zgarmas 60 kVt quvvat bilan ishlaydi, qarshilik kuchi 1,5 kN. Tezlik 10 m/s bo‘lgan paytda avtomobil tezlanishi qancha?",
+   "A": "3,75 m/s²",
+   "B": "1,25 m/s²",
+   "C": "5 m/s²",
+   "D": "6,25 m/s²",
+   "kalit": "A",
+   "izoh": "F = N/v = 6000 N; a = (F − Fq)/m = 4500/1200 = 3,75 m/s². 5 m/s² — qarshilikni unutish, 6,25 — uni qo‘shib yuborish.",
+   "manba_bet": "77",
+   "tekshiruv": "(60000/10-1500)/1200"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Harakatga qarshilik kuchi tezlik kvadratiga proporsional. Avtomobilning tekis harakat tezligini 2 marta oshirish uchun dvigatel quvvatini necha marta oshirish kerak?",
+   "A": "2 marta",
+   "B": "4 marta",
+   "C": "16 marta",
+   "D": "8 marta",
+   "kalit": "D",
+   "izoh": "Fq = kv², tekis harakatda N = Fq·v = kv³; tezlik 2 marta ortsa quvvat 2³ = 8 marta ortadi. 4 marta — faqat kuch ortishini hisoblash.",
+   "manba_bet": "169",
+   "tekshiruv": "2**3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kran dvigatelining quvvati 6 kVt, FIK 75 %. U 900 kg yukni qanday o‘zgarmas tezlik bilan ko‘tara oladi? g = 10 m/s².",
+   "A": "0,5 m/s",
+   "B": "0,89 m/s",
+   "C": "5 m/s",
+   "D": "0,67 m/s",
+   "kalit": "A",
+   "izoh": "Foydali quvvat ηN = 4500 Vt; v = ηN/(mg) = 4500/9000 = 0,5 m/s. 0,67 m/s — FIK ni hisobga olmaslik xatosi.",
+   "manba_bet": "167",
+   "tekshiruv": "0.75*6000/(900*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1000 kg massali avtomobil tinch holatdan 10 s da tekis tezlanuvchan harakat qilib, 20 m/s tezlikka erishdi, qarshilik kuchi 1000 N. Shu oraliqdagi eng katta oniy quvvat qancha?",
+   "A": "60 kVt",
+   "B": "20 kVt",
+   "C": "40 kVt",
+   "D": "30 kVt",
+   "kalit": "A",
+   "izoh": "a = 2 m/s²; F = ma + Fq = 3000 N; eng katta quvvat oxirida: N = Fv = 60 kVt. 40 kVt — qarshilikni unutish, 30 kVt — o‘rtacha quvvat.",
+   "manba_bet": "77",
+   "tekshiruv": "(1000*2+1000)*20/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sharsharadan har sekundda 5 m³ suv 20 m balandlikdan tushadi. Suv bir sutkada qancha mexanik energiya beradi (kVt·soatda)? Suv zichligi 1000 kg/m³, g = 10 m/s².",
+   "A": "2400 kVt·soat",
+   "B": "1000 kVt·soat",
+   "C": "24 000 kVt·soat",
+   "D": "86 400 kVt·soat",
+   "kalit": "C",
+   "izoh": "N = ρVgh/t = 10⁶ Vt = 1000 kVt; bir sutkada 1000 · 24 = 24 000 kVt·soat. 86 400 — vaqtni soat o‘rniga sekundda olish.",
+   "manba_bet": "168",
+   "tekshiruv": "5000*10*20/1000*24"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "40 kg massali chana gorizontga 30° burchak ostidagi ip bilan 2 m/s tezlikda tekis tortilmoqda, ishqalanish koeffitsiyenti 0,2. Ip taranglik kuchining quvvati qancha? g = 10 m/s².",
+   "A": "≈ 181 Vt",
+   "B": "160 Vt",
+   "C": "≈ 143 Vt",
+   "D": "≈ 166 Vt",
+   "kalit": "C",
+   "izoh": "F cos α = μ(mg − F sin α) ⇒ F ≈ 82,8 N; N = Fv cos α ≈ 143 Vt. 160 Vt — ipning ko‘taruvchi ta’sirini hisobga olmaslik.",
+   "manba_bet": "114",
+   "tekshiruv": "0.2*40*10/(cos(radians(30))+0.2*sin(radians(30)))*2*cos(radians(30))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bajarilgan ish A = 2t³ (J) qonun bo‘yicha o‘zgaradi. t = 2 s paytdagi oniy quvvat 0–2 s oralig‘idagi o‘rtacha quvvatdan necha marta katta?",
+   "A": "1,5 marta",
+   "B": "2 marta",
+   "C": "6 marta",
+   "D": "3 marta",
+   "kalit": "D",
+   "izoh": "N(2) = A′ = 6t² = 24 Vt; o‘rtacha quvvat 16 J/2 s = 8 Vt; nisbat 3. 2 marta — tekis tezlanuvchan harakatdagi kabi deb o‘ylash.",
+   "manba_bet": "167",
+   "tekshiruv": "6*2**2/(2*2**3/2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kran dvigateli o‘zgarmas 10 kVt quvvat bilan 500 kg yukni tinch holatdan ko‘tara boshladi. Yuk tezligi 1 m/s bo‘lgan paytda uning tezlanishi qancha? g = 10 m/s².",
+   "A": "10 m/s²",
+   "B": "0",
+   "C": "20 m/s²",
+   "D": "5 m/s²",
+   "kalit": "A",
+   "izoh": "Tortish kuchi F = N/v = 10 000 N; a = (F − mg)/m = 5000/500 = 10 m/s². 20 m/s² — og‘irlik kuchini unutish.",
+   "manba_bet": "77",
+   "tekshiruv": "(10000/1-500*10)/500"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nasos 5 min da 2 m³ suvni 15 m balandlikka chiqaradi, suv quvurdan 4 m/s tezlik bilan otilib chiqadi. Nasosning foydali quvvati qancha? ρ = 1000 kg/m³, g = 10 m/s².",
+   "A": "≈ 0,05 kVt",
+   "B": "≈ 1,11 kVt",
+   "C": "≈ 1,05 kVt",
+   "D": "1 kVt",
+   "kalit": "C",
+   "izoh": "A = mgh + mv²/2 = 300 000 + 16 000 = 316 kJ; N = 316 000/300 ≈ 1053 Vt. 1 kVt — kinetik energiyani unutish, 1,11 — mv² ni 2 ga bo‘lmaslik.",
+   "manba_bet": "170",
+   "tekshiruv": "(2000*10*15+2000*4**2/2)/300/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil tinch holatdan o‘zgarmas 2 kN tortish kuchi ta’sirida harakatlana boshladi (qarshilik yo‘q). Dvigatel quvvati 10 s da 0 dan 40 kVt gacha tekis ortdi. Avtomobil massasi qancha?",
+   "A": "500 kg",
+   "B": "1000 kg",
+   "C": "2000 kg",
+   "D": "4000 kg",
+   "kalit": "B",
+   "izoh": "10 s oxirida v = N/F = 20 m/s; a = 2 m/s²; m = F/a = 1000 kg. 2000 kg — tezlanishni 1 m/s² deb olish xatosi.",
+   "manba_bet": "77",
+   "tekshiruv": "2000/((40000/2000)/10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Quyidagi fikrlardan qaysi biri NOTO‘G‘RI?",
+   "A": "1 Vt — 1 s da 1 J ish bajaradigan qurilma quvvati",
+   "B": "Kilovatt-soat quvvat birligi bo‘lib, 3,6 MVt ga teng",
+   "C": "Harakatga tik yo‘nalgan kuch quvvat bermaydi",
+   "D": "1 o.k. taxminan 0,736 kVt ga teng",
+   "kalit": "B",
+   "izoh": "Kilovatt-soat — energiya birligi: 1 kVt·soat = 3,6 MJ. Qolgan uch fikr to‘g‘ri.",
+   "manba_bet": "168",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yuk mashinasi bo‘sh holda 72 km/soat tezlik bilan tekis yuradi. Yuk ortilganda qarshilik kuchi 1,5 marta ortdi, dvigatel quvvati o‘zgarmadi. Endi tekis harakat tezligi qancha?",
+   "A": "32 km/soat",
+   "B": "48 km/soat",
+   "C": "72 km/soat",
+   "D": "108 km/soat",
+   "kalit": "B",
+   "izoh": "N = Fv o‘zgarmas: v₂ = v₁/1,5 = 48 km/soat. 32 km/soat — kuchni tezlik kvadratiga bog‘lash, 108 — teskari proporsionallikni unutish.",
+   "manba_bet": "169",
+   "tekshiruv": "72/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtomobil gorizontal yo‘lda 72 km/soat tezlik bilan tekis yuradi, qarshilik kuchi og‘irlikning 0,05 qismi. Shu quvvat bilan qiyaligi sin α = 0,05 bo‘lgan tepalikka qanday tezlik bilan chiqadi?",
+   "A": "72 km/soat",
+   "B": "144 km/soat",
+   "C": "36 km/soat",
+   "D": "54 km/soat",
+   "kalit": "C",
+   "izoh": "Tepalikda F = 0,05mg + 0,05mg = 0,1mg — 2 marta katta; N o‘zgarmas, demak v = 72/2 = 36 km/soat.",
+   "manba_bet": "169",
+   "tekshiruv": "72*0.05/(0.05+0.05)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Eskalator 30° qiyalikda 0,75 m/s tezlik bilan harakatlanib, har biri 60 kg bo‘lgan 20 kishini ko‘tarmoqda. Eskalator dvigatelining foydali quvvati qancha? g = 10 m/s².",
+   "A": "0,23 kVt",
+   "B": "9 kVt",
+   "C": "≈ 7,8 kVt",
+   "D": "4,5 kVt",
+   "kalit": "D",
+   "izoh": "Og‘irlik kuchi bilan tezlik orasidagi burchak 120°: N = mgv·|cos 120°| = 12 000 · 0,75 · 0,5 = 4500 Vt. 9 kVt — burchakni unutish.",
+   "manba_bet": "167",
+   "tekshiruv": "20*60*10*0.75*sin(radians(30))/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda avtomobil tekis harakatidagi qarshilik kuchining tezlikka bog‘liqligi keltirilgan. Tezlik 30 m/s dan 20 m/s gacha kamaysa, tekis harakat uchun kerakli quvvat necha marta kamayadi?",
+   "A": "1,9 marta",
+   "B": "1,5 marta",
+   "C": "≈ 2,85 marta",
+   "D": "2,25 marta",
+   "kalit": "C",
+   "izoh": "N = Fv: 1900 · 30 = 57 kVt va 1000 · 20 = 20 kVt; nisbat 2,85. 1,9 — faqat kuch nisbatini olish xatosi.",
+   "manba_bet": "169",
+   "tekshiruv": "1900*30/(1000*20)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v, m/s",
+     "10",
+     "20",
+     "30"
+    ],
+    "qatorlar": [
+     [
+      "F, N",
+      "400",
+      "1000",
+      "1900"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Kran bir xil massali ikki yukni bir xil vaqtda bir xil balandlikka ko‘taradi: birinchi holda tekis, ikkinchi holda tinch holatdan tekis tezlanuvchan. Qaysi holatda o‘rtacha quvvat katta?",
+   "A": "Ikkinchisida, chunki yukka kattaroq kinetik energiya ham beriladi",
+   "B": "Ikkinchisida, chunki yukning og‘irlik kuchi ortadi",
+   "C": "Birinchisida, chunki tezlik o‘zgarmaydi",
+   "D": "Ikkalasida teng, chunki mgh bir xil",
+   "kalit": "A",
+   "izoh": "Ikkala holda ham mgh bajariladi, ammo tezlanuvchan ko‘tarishda oxirgi tezlik 2 marta katta va qo‘shimcha ish kinetik energiyaga ketadi.",
+   "manba_bet": "167",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir dvigatel quvvati 150 o.k., ikkinchisiniki 100 kVt. Qaysi dvigatel quvvati katta va qanchaga?",
+   "A": "100 kVt li dvigatelniki, 50 kVt ga",
+   "B": "150 o.k. li dvigatelniki, taxminan 10,4 kVt ga",
+   "C": "Quvvatlari teng",
+   "D": "100 kVt li dvigatelniki, taxminan 10,4 kVt ga",
+   "kalit": "B",
+   "izoh": "150 o.k. ≈ 150 · 0,736 = 110,4 kVt — bu 100 kVt dan 10,4 kVt ga ko‘p. Sonlarni birlikka keltirmay taqqoslash xato.",
+   "manba_bet": "168",
+   "tekshiruv": "150*0.736-100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki mashina bajargan ishning vaqtga bog‘liqligi ko‘rsatilgan: ikkinchisi 4 s kechroq ishga tushgan. Ishga tushgan paytdan hisoblaganda, qaysi paytda ular bajargan ishlar tenglashadi?",
+   "A": "t = 4 s da",
+   "B": "t = 10 s da",
+   "C": "t = 2,4 s da",
+   "D": "t = 6,4 s da",
+   "kalit": "D",
+   "izoh": "N₁ = 30 Vt, N₂ = 80 Vt; 30t = 80(t − 4) ⇒ t = 6,4 s. 2,4 s — ikkinchi mashina ishga tushgandan keyingi vaqt.",
+   "manba_bet": "168",
+   "tekshiruv": "80*4/(80-30)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "A, J",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 500,
+    "qadam_x": 1,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        300
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        4,
+        0
+       ],
+       [
+        10,
+        480
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fontan nasosi har sekundda 20 kg suvni 10 m/s tezlik bilan otib chiqaradi (balandlik o‘zgarishi e’tiborsiz). Nasosning foydali quvvati qancha?",
+   "A": "200 Vt",
+   "B": "1 kVt",
+   "C": "2 kVt",
+   "D": "100 Vt",
+   "kalit": "B",
+   "izoh": "Har sekundda beriladigan kinetik energiya mv²/2 = 20 · 100/2 = 1000 J, demak N = 1 kVt. 2 kVt — 2 ga bo‘lishni unutish, 200 Vt — impulsni olish.",
+   "manba_bet": "170",
+   "tekshiruv": "20*10**2/2/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Lift kabinasi 400 kg, unga 300 kg yuk ortilgan; kabina blok orqali 500 kg qarshi yukka bog‘langan. Kabina 1,5 m/s tezlikda tekis ko‘tariladi, dvigatel FIK 80 %. Dvigatel qanday quvvat sarflaydi? g = 10 m/s².",
+   "A": "2,4 kVt",
+   "B": "≈ 13,1 kVt",
+   "C": "3 kVt",
+   "D": "3,75 kVt",
+   "kalit": "D",
+   "izoh": "Dvigatel faqat og‘irliklar farqini ko‘taradi: (700 − 500) · 10 · 1,5 = 3000 Vt foydali; sarf 3000/0,8 = 3750 Vt. 13,1 kVt — qarshi yukni unutish.",
+   "manba_bet": "136",
+   "tekshiruv": "(400+300-500)*10*1.5/0.8/1000"
+  }
+ ]
+}

@@ -1,0 +1,1796 @@
+{
+ "mavzu_id": 820,
+ "mavzu_kodi": "fzi_142",
+ "mavzu": "Yadroning bog‘lanish energiyasi",
+ "bolim": "Atom va yadro fizikasi",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 22.1 «Yadro tuzilishi. Massa defekti va bog‘lanish energiyasi» (779–782: massa defekti Δm = Zmp + Nmn − mya, mya = matom − Zmₑ, bog‘lanish energiyasi Ebog‘ = Δm c², 1 m.a.b.·c² ≈ 931,5 MeV, 1 MeV = 1,6·10⁻¹³ J, solishtirma bog‘lanish energiyasi ε = Ebog‘/A, ε(A) grafigi, sehrli yadrolar, qobiq va tomchi modellari, «Adashmang») va 22.4 (795: Q = ΣEbog‘,keyin − ΣEbog‘,oldin)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Massa defekti deb nimaga aytiladi?",
+   "A": "Proton va neytron massalari orasidagi farqqa",
+   "B": "Yadro massasi bilan elektronlar massasi yig‘indisiga",
+   "C": "Nuklonlar massalari yig‘indisi bilan yadro massasi orasidagi farqqa",
+   "D": "Atom massasi bilan yadro massasi orasidagi farqqa",
+   "kalit": "C",
+   "izoh": "Massa defekti Δm = Zmp + Nmn − mya — yadro massasining uni tashkil etgan nuklonlar massalari yig‘indisidan kichikligi. Atom va yadro massalari farqi — elektronlar massasi.",
+   "manba_bet": "779",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yadroning bog‘lanish energiyasi qanday energiya?",
+   "A": "Yadro yemirilganda chiqadigan α-zarra energiyasi",
+   "B": "Yadroning tinchlikdagi to‘liq energiyasi mc²",
+   "C": "Yadrodan bitta elektronni uzish uchun zarur energiya",
+   "D": "Yadroni alohida nuklonlarga to‘liq ajratish uchun zarur energiya",
+   "kalit": "D",
+   "izoh": "Bog‘lanish energiyasi — yadroni nuklonlarga to‘liq ajratish uchun kerak bo‘lgan energiya; yadro nuklonlardan hosil bo‘lganda xuddi shuncha energiya ajraladi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bog‘lanish energiyasi massa defekti orqali qanday ifodalanadi?",
+   "A": "Ebog‘ = Δm c²/2 (kinetik energiyadagidek yarmi)",
+   "B": "Ebog‘ = Δm c (c ning birinchi darajasiga)",
+   "C": "Ebog‘ = Δm c² (massa defekti c² ga ko‘paytiriladi)",
+   "D": "Ebog‘ = Δm/c² (c² ga bo‘linadi)",
+   "kalit": "C",
+   "izoh": "Massa defektiga mos energiya: Ebog‘ = Δm c². Δm c²/2 — kinetik energiya formulasiga o‘xshatish xatosi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 MeV necha joulga teng?",
+   "A": "1,6·10⁻¹⁶ J",
+   "B": "1,6·10⁻¹³ J",
+   "C": "1,6·10⁻¹⁰ J",
+   "D": "1,6·10⁻¹⁹ J",
+   "kalit": "B",
+   "izoh": "1 MeV = 10⁶ eV = 10⁶ · 1,6·10⁻¹⁹ J = 1,6·10⁻¹³ J. 1,6·10⁻¹⁹ J — 1 eV.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Solishtirma bog‘lanish energiyasi qanday aniqlanadi?",
+   "A": "Bog‘lanish energiyasining nuklonlar soniga nisbati",
+   "B": "Bog‘lanish energiyasining protonlar soniga nisbati",
+   "C": "Bog‘lanish energiyasining yadro massasiga nisbati",
+   "D": "Massa defektining massa soniga ko‘paytmasi",
+   "kalit": "A",
+   "izoh": "ε = Ebog‘/A — bitta nuklonni uzib chiqarish uchun o‘rtacha kerak bo‘lgan energiya. Protonlar soniga emas, barcha nuklonlar soniga bo‘linadi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Solishtirma bog‘lanish energiyasining birligi qanday?",
+   "A": "m.a.b./nuklon (massa birligi nuklonga)",
+   "B": "MeV·nuklon (megaelektronvolt ko‘paytma nuklon)",
+   "C": "MeV/nuklon (megaelektronvolt nuklonga)",
+   "D": "MeV/m.a.b. (megaelektronvolt massa birligiga)",
+   "kalit": "C",
+   "izoh": "ε = Ebog‘/A, shuning uchun birligi MeV/nuklon. MeV/m.a.b. — 931,5 MeV/m.a.b. o‘tkazish koeffitsiyentining birligi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Solishtirma bog‘lanish energiyasi qanday yadrolarda eng katta?",
+   "A": "Eng yengil yadrolarda (vodorod izotoplarida)",
+   "B": "Massa soni 50–60 bo‘lgan o‘rta yadrolarda (temir atrofida)",
+   "C": "Eng og‘ir yadrolarda (uran atrofida)",
+   "D": "Barcha yadrolarda bir xil",
+   "kalit": "B",
+   "izoh": "ε o‘rta yadrolarda, A ≈ 50–60 da eng katta (≈ 8,7 MeV) — ular eng barqaror. Yengil yadrolarda ham, og‘irlarida ham kichikroq.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Solishtirma bog‘lanish energiyasining eng katta qiymati taxminan qancha?",
+   "A": "≈ 28,3 MeV/nuklon",
+   "B": "≈ 8,7 MeV/nuklon",
+   "C": "≈ 931,5 MeV/nuklon",
+   "D": "≈ 1,1 MeV/nuklon",
+   "kalit": "B",
+   "izoh": "Eng katta ε ≈ 8,7 MeV/nuklon — temir atrofida. 1,1 — deyteriy, 28,3 MeV — ⁴He ning to‘liq bog‘lanish energiyasi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Deyteriy yadrosining solishtirma bog‘lanish energiyasi taxminan qancha?",
+   "A": "7,1 MeV/nuklon",
+   "B": "2,2 MeV/nuklon",
+   "C": "8,7 MeV/nuklon",
+   "D": "1,1 MeV/nuklon",
+   "kalit": "D",
+   "izoh": "Deyteriyda ε ≈ 1,1 MeV/nuklon — juda kuchsiz bog‘langan yadro. 2,2 MeV — uning to‘liq bog‘lanish energiyasi (2 nuklon uchun).",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "⁴₂He yadrosining solishtirma bog‘lanish energiyasi taxminan qancha?",
+   "A": "1,1 MeV/nuklon",
+   "B": "28,3 MeV/nuklon",
+   "C": "5,6 MeV/nuklon",
+   "D": "7,1 MeV/nuklon",
+   "kalit": "D",
+   "izoh": "ε = 28,3/4 ≈ 7,1 MeV/nuklon. 5,6 MeV/nuklon — ⁷₃Li niki.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uran yadrosining solishtirma bog‘lanish energiyasi taxminan qancha?",
+   "A": "≈ 8,7 MeV/nuklon",
+   "B": "≈ 7,6 MeV/nuklon",
+   "C": "≈ 200 MeV/nuklon",
+   "D": "≈ 1,1 MeV/nuklon",
+   "kalit": "B",
+   "izoh": "Og‘ir yadrolarda ε kamayadi: uranda ≈ 7,6 MeV/nuklon. 200 MeV — bitta bo‘linishda ajraladigan energiya.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yadrolarning barqarorligi qaysi kattalik bilan taqqoslanadi?",
+   "A": "Solishtirma bog‘lanish energiyasi ε bilan",
+   "B": "To‘liq bog‘lanish energiyasi Ebog‘ bilan",
+   "C": "Yadro radiusi bilan",
+   "D": "Massa soni A bilan",
+   "kalit": "A",
+   "izoh": "Barqarorlikni Ebog‘ emas, ε = Ebog‘/A ko‘rsatadi: uranning Ebog‘ i temirnikidan katta, lekin uran kamroq barqaror.",
+   "manba_bet": "782",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Og‘ir yadrolarda solishtirma bog‘lanish energiyasi nima uchun kamayadi?",
+   "A": "Protonlarning Kulon itarishi ortadi",
+   "B": "Neytronlar soni kamayadi",
+   "C": "Yadro kuchlari zaryadga bog‘liq bo‘lib qoladi",
+   "D": "Elektronlar soni ortadi",
+   "kalit": "A",
+   "izoh": "Og‘ir yadrolarda protonlar ko‘p, ularning Kulon itarishi ortadi va bog‘lanishni susaytiradi. Yadro kuchlari zaryadga bog‘liq emas.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi qatorda sehrli sonlar to‘g‘ri berilgan?",
+   "A": "2, 8, 18, 32, 50, 72, 98",
+   "B": "2, 4, 8, 16, 32, 64, 128",
+   "C": "2, 8, 20, 28, 50, 82, 126",
+   "D": "1, 4, 9, 16, 25, 36, 49",
+   "kalit": "C",
+   "izoh": "Protonlar yoki neytronlar soni 2, 8, 20, 28, 50, 82, 126 bo‘lgan yadrolar ayniqsa barqaror. 2, 8, 18, 32 — atomdagi elektron qobiqlar sig‘imi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Sehrli yadrolarning ayniqsa barqarorligini qaysi model tushuntiradi?",
+   "A": "Planetar model",
+   "B": "Tomson modeli",
+   "C": "Tomchi modeli",
+   "D": "Qobiq modeli",
+   "kalit": "D",
+   "izoh": "Qobiq modelida nuklonlar Pauli prinsipi bo‘yicha qobiqlarda joylashadi — sehrli sonlar to‘lgan qobiqlarga mos. Tomchi modeli bog‘lanish energiyasi formulasini va bo‘linishni tushuntiradi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bog‘lanish energiyasi formulasini beradigan va yadro bo‘linishini tushuntiradigan model qaysi?",
+   "A": "Tomchi modeli",
+   "B": "Bor modeli",
+   "C": "Qobiq modeli",
+   "D": "Tomson modeli",
+   "kalit": "A",
+   "izoh": "Tomchi modeli yadroni suyuqlik tomchisiga o‘xshatadi: u bog‘lanish energiyasi formulasini beradi va bo‘linishni tushuntiradi. Qobiq modeli — sehrli yadrolarni.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Yadro nuklonlardan hosil bo‘lganda kamaygan massa (massa defekti) qayerga ketadi?",
+   "A": "Neytronlar protonlarga aylanadi",
+   "B": "Massa yo‘qolmaydi, faqat o‘lchash xatosi",
+   "C": "Nurlangan γ-kvantlar energiyasi bilan ketadi",
+   "D": "Elektron qobiqqa o‘tadi",
+   "kalit": "C",
+   "izoh": "Nuklonlar yadro kuchlari ta’sirida katta tezlanish oladi va γ-kvantlar nurlanadi — kamaygan massa shu energiya bilan ketadi.",
+   "manba_bet": "779",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Massa defekti va bog‘lanish energiyasi qaysi asbob bilan o‘tkazilgan o‘lchashlardan topiladi?",
+   "A": "Geyger hisoblagichi",
+   "B": "Mass-spektrometr",
+   "C": "Spektroskop",
+   "D": "Vilson kamerasi",
+   "kalit": "B",
+   "izoh": "Mass-spektrometr izotoplar massalarini juda aniq o‘lchaydi; massa defekti va bog‘lanish energiyasi aynan shu o‘lchashlardan topiladi.",
+   "manba_bet": "781",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Nuklonning yadroga bog‘lanishi elektronning atomga bog‘lanishidan taxminan necha marta kuchli?",
+   "A": "Ikki marta",
+   "B": "Ming marta",
+   "C": "Bir xil",
+   "D": "Million marta",
+   "kalit": "D",
+   "izoh": "Elektronning atomga bog‘lanishi ∼10 eV, nuklonning yadroga bog‘lanishi esa MeV lar — million marta kuchli.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Massalar jadvallarida odatda qaysi massa beriladi?",
+   "A": "Neytral atom massasi",
+   "B": "Yadro massasi",
+   "C": "Faqat protonlar massasi",
+   "D": "Atomning molyar massasi g/mol da",
+   "kalit": "A",
+   "izoh": "Jadvallarda neytral atom massasi beriladi; yadro massasi uchun undan elektronlar massasi ayiriladi: mya = matom − Zmₑ.",
+   "manba_bet": "779",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yadroning massa defekti 0,01 m.a.b. Uning bog‘lanish energiyasini toping (1 m.a.b.·c² ≈ 931,5 MeV).",
+   "A": "≈ 0,93 MeV",
+   "B": "≈ 9,3 MeV",
+   "C": "≈ 93,2 MeV",
+   "D": "≈ 931,5 MeV",
+   "kalit": "B",
+   "izoh": "Ebog‘ = 0,01 · 931,5 ≈ 9,3 MeV. 93,2 va 0,93 MeV — o‘nli tartibni noto‘g‘ri olish.",
+   "manba_bet": "780",
+   "tekshiruv": "0.01*931.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "¹²₆C yadrosining bog‘lanish energiyasi 92,2 MeV. Uning solishtirma bog‘lanish energiyasini toping.",
+   "A": "≈ 1 106 MeV/nuklon",
+   "B": "≈ 15,4 MeV/nuklon",
+   "C": "≈ 7,7 MeV/nuklon",
+   "D": "≈ 3,8 MeV/nuklon",
+   "kalit": "C",
+   "izoh": "ε = Ebog‘/A = 92,2/12 ≈ 7,7 MeV/nuklon. 15,4 — protonlar soniga (6) bo‘lish xatosi.",
+   "manba_bet": "780",
+   "tekshiruv": "92.2/12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "¹⁶₈O yadrosining solishtirma bog‘lanish energiyasi 8,0 MeV/nuklon. Uning bog‘lanish energiyasi qancha?",
+   "A": "128 MeV",
+   "B": "0,5 MeV",
+   "C": "2 MeV",
+   "D": "64 MeV",
+   "kalit": "A",
+   "izoh": "Ebog‘ = εA = 8,0 · 16 = 128 MeV. 64 MeV — faqat protonlar soniga (8) ko‘paytirish.",
+   "manba_bet": "780",
+   "tekshiruv": "8.0*16"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massa defekti 0,0024 m.a.b. Uni kilogrammda ifodalang (1 m.a.b. = 1,66·10⁻²⁷ kg).",
+   "A": "≈ 4,0·10⁻²⁴ kg",
+   "B": "≈ 1,45·10⁻³⁰ kg",
+   "C": "≈ 4,0·10⁻³⁰ kg",
+   "D": "≈ 4,0·10⁻²⁷ kg",
+   "kalit": "C",
+   "izoh": "Δm = 0,0024 · 1,66·10⁻²⁷ ≈ 4,0·10⁻³⁰ kg. 1,45·10⁻³⁰ — m.a.b. ga ko‘paytirish o‘rniga bo‘lish.",
+   "manba_bet": "779",
+   "tekshiruv": "0.0024*1.66e-27"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Deytronning bog‘lanish energiyasi 2,2 MeV. Uni joulda ifodalang (1 MeV = 1,6·10⁻¹³ J).",
+   "A": "3,52·10⁻⁷ J",
+   "B": "3,52·10⁻¹³ J",
+   "C": "1,375·10⁻¹³ J",
+   "D": "3,52·10⁻¹⁹ J",
+   "kalit": "B",
+   "izoh": "2,2 · 1,6·10⁻¹³ = 3,52·10⁻¹³ J. 3,52·10⁻¹⁹ — MeV ni eV deb olish.",
+   "manba_bet": "780",
+   "tekshiruv": "2.2*1.6e-13"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "⁷₃Li atomining massasi 7,016004 m.a.b. Uning yadrosi massasini toping (mₑ = 0,0005486 m.a.b.).",
+   "A": "≈ 7,017650 m.a.b.",
+   "B": "≈ 7,014358 m.a.b.",
+   "C": "≈ 7,012164 m.a.b.",
+   "D": "≈ 7,015455 m.a.b.",
+   "kalit": "B",
+   "izoh": "mya = matom − Zmₑ = 7,016004 − 3 · 0,0005486 ≈ 7,014358 m.a.b. 7,012164 — 7 ta (A) elektron ayirish, 7,015455 — bitta elektron ayirish.",
+   "manba_bet": "780",
+   "tekshiruv": "7.016004-3*0.0005486"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "¹²₆C yadrosini tashkil etgan protonlar va neytronlar massalari yig‘indisini toping (mp = 1,007276 m.a.b., mn = 1,008665 m.a.b.).",
+   "A": "12,087312 m.a.b.",
+   "B": "12,095646 m.a.b.",
+   "C": "12,000000 m.a.b.",
+   "D": "12,103980 m.a.b.",
+   "kalit": "B",
+   "izoh": "6 · 1,007276 + 6 · 1,008665 = 12,095646 m.a.b. 12,000000 — ¹²C atomining massasi; 12,087312 va 12,103980 — 12 ta proton yoki 12 ta neytron olish.",
+   "manba_bet": "779",
+   "tekshiruv": "6*1.007276+6*1.008665"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "X yadroda Ebog‘ = 1 700 MeV, ε = 8,5 MeV/nuklon; Y yadroda Ebog‘ = 1 800 MeV, ε = 7,6 MeV/nuklon. Qaysi yadro barqarorroq?",
+   "A": "Y, chunki uning Ebog‘ i katta",
+   "B": "Ikkalasi bir xil barqaror",
+   "C": "X, chunki uning ε i katta",
+   "D": "Y, chunki unda nuklonlar ko‘p",
+   "kalit": "C",
+   "izoh": "Barqarorlikni ε ko‘rsatadi: 8,5 > 7,6, demak X barqarorroq. Y ning Ebog‘ i katta, chunki unda nuklonlar ko‘p — bu barqarorlik o‘lchovi emas.",
+   "manba_bet": "782",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Uranning bog‘lanish energiyasi temirnikidan katta. Qaysi yadro barqarorroq?",
+   "A": "Ikkalasi bir xil",
+   "B": "Uran, chunki uning bog‘lanish energiyasi katta",
+   "C": "Uran, chunki u og‘irroq",
+   "D": "Temir, chunki uning solishtirma bog‘lanish energiyasi katta",
+   "kalit": "D",
+   "izoh": "«Adashmang»: barqarorlikni Ebog‘ emas, ε ko‘rsatadi. Temirda ε ≈ 8,7, uranda ≈ 7,6 MeV/nuklon — temir barqarorroq.",
+   "manba_bet": "782",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "⁴⁰₂₀Ca yadrosi nima uchun ikki karra sehrli hisoblanadi?",
+   "A": "Massa soni 40 — sehrli son",
+   "B": "Elektronlar soni 40 ga teng",
+   "C": "Protonlar soni 20, neytronlar soni 40",
+   "D": "Protonlar soni ham, neytronlar soni ham 20 — sehrli son",
+   "kalit": "D",
+   "izoh": "Z = 20, N = 40 − 20 = 20 — ikkalasi ham sehrli son. Massa soni sehrli sonlar ro‘yxatiga kirmaydi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "²⁰⁸₈₂Pb yadrosidagi neytronlar soni qaysi sehrli songa teng?",
+   "A": "126",
+   "B": "208",
+   "C": "50",
+   "D": "82",
+   "kalit": "A",
+   "izoh": "N = 208 − 82 = 126 — sehrli son; Z = 82 ham sehrli, shuning uchun ²⁰⁸Pb ikki karra sehrli.",
+   "manba_bet": "780",
+   "tekshiruv": "208-82"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Og‘ir yadro bo‘linganda energiya nima uchun ajraladi?",
+   "A": "Hosil bo‘lgan yadrolarning solishtirma bog‘lanish energiyasi kichik",
+   "B": "Bo‘linishda massa ortadi",
+   "C": "Bo‘linishda elektronlar ajraladi",
+   "D": "Hosil bo‘lgan o‘rta yadrolarning solishtirma bog‘lanish energiyasi katta",
+   "kalit": "D",
+   "izoh": "Uran bo‘linganda o‘rta yadrolar hosil bo‘ladi, ε 7,6 dan ≈ 8,7 MeV ga ortadi — farq energiya bo‘lib ajraladi.",
+   "manba_bet": "781",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Yengil yadrolar sintezida (masalan, vodorod izotoplaridan geliy hosil bo‘lganda) energiya nima uchun ajraladi?",
+   "A": "Geliyning solishtirma bog‘lanish energiyasi vodorod izotoplarinikidan katta",
+   "B": "Sintezda yadro kuchlari yo‘qoladi",
+   "C": "Geliyning solishtirma bog‘lanish energiyasi kichik",
+   "D": "Sintezda nuklonlar soni ortadi",
+   "kalit": "A",
+   "izoh": "ε deyteriyda 1,1, ⁴He da 7,1 MeV/nuklon — sintezda ε ortadi, farq energiya bo‘lib ajraladi (Quyosh, yulduzlar energiyasi).",
+   "manba_bet": "781",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massa defekti 5·10⁻³⁰ kg. Bog‘lanish energiyasini joulda toping (c = 3·10⁸ m/s).",
+   "A": "4,5·10⁻¹⁰ J",
+   "B": "4,5·10⁻¹³ J",
+   "C": "4,5·10⁻¹⁴ J",
+   "D": "1,5·10⁻²¹ J",
+   "kalit": "B",
+   "izoh": "Ebog‘ = Δm c² = 5·10⁻³⁰ · 9·10¹⁶ = 4,5·10⁻¹³ J (≈ 2,8 MeV). 1,5·10⁻²¹ — c ni kvadratga ko‘tarmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "5e-30*9e16"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda solishtirma bog‘lanish energiyasining massa soniga bog‘liqligi berilgan. Massa soni qanday yadrolar eng barqaror?",
+   "A": "A ≈ 56",
+   "B": "A ≈ 4",
+   "C": "A ≈ 2",
+   "D": "A ≈ 238",
+   "kalit": "A",
+   "izoh": "Grafikda ε eng katta qiymatga (8,7) A ≈ 56 da — temir atrofida erishadi. A = 4 — ⁴He ning mahalliy cho‘qqisi, A = 2 — eng kichik ε.",
+   "manba_bet": "781",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "A",
+    "y": "ε, MeV/nuklon",
+    "x_min": 0,
+    "x_max": 240,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 20,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        1.1
+       ],
+       [
+        4,
+        7.1
+       ],
+       [
+        6,
+        5.3
+       ],
+       [
+        12,
+        7.7
+       ],
+       [
+        16,
+        8.0
+       ],
+       [
+        28,
+        8.4
+       ],
+       [
+        56,
+        8.7
+       ],
+       [
+        100,
+        8.6
+       ],
+       [
+        120,
+        8.5
+       ],
+       [
+        150,
+        8.3
+       ],
+       [
+        200,
+        7.9
+       ],
+       [
+        238,
+        7.6
+       ]
+      ],
+      "nom": "ε(A)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Massa defekti Δm = Zmp + Nmn − mya qanday ishorali bo‘ladi?",
+   "A": "Har doim musbat",
+   "B": "Nolga teng",
+   "C": "Yengil yadrolarda manfiy, og‘irlarida musbat",
+   "D": "Har doim manfiy",
+   "kalit": "A",
+   "izoh": "Yadro massasi uni tashkil etgan nuklonlar massalari yig‘indisidan har doim kichik: mya < Zmp + Nmn, demak Δm > 0.",
+   "manba_bet": "779",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Deyteriy yadrosining solishtirma bog‘lanish energiyasi 1,1 MeV/nuklon. Uning bog‘lanish energiyasi qancha?",
+   "A": "0,55 MeV",
+   "B": "1,1 MeV",
+   "C": "2,2 MeV",
+   "D": "3,3 MeV",
+   "kalit": "C",
+   "izoh": "Deyteriyda 2 nuklon: Ebog‘ = 1,1 · 2 = 2,2 MeV. 1,1 MeV — faqat bitta nuklon (proton) hisobga olingan.",
+   "manba_bet": "780",
+   "tekshiruv": "1.1*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yadroning solishtirma bog‘lanish energiyasi nimani ko‘rsatadi?",
+   "A": "Bitta protonning tinchlikdagi energiyasini",
+   "B": "Yadroni to‘liq parchalash uchun kerak bo‘lgan energiyani",
+   "C": "Bitta elektronni atomdan uzish energiyasini",
+   "D": "Bitta nuklonni uzib chiqarish uchun o‘rtacha kerak bo‘lgan energiyani",
+   "kalit": "D",
+   "izoh": "ε = Ebog‘/A — bitta nuklonga to‘g‘ri keladigan, ya’ni uni uzish uchun o‘rtacha kerak bo‘lgan energiya. Yadroni to‘liq parchalash energiyasi — Ebog‘.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Δm ni atom massalari jadvalidan hisoblashda ifodaga matom qo‘yilsa, proton massasi o‘rniga nima olinadi?",
+   "A": "Deyteriy atomining massasi",
+   "B": "Neytron massasi mn",
+   "C": "Elektron massasi mₑ",
+   "D": "Vodorod atomining massasi m(¹₁H)",
+   "kalit": "D",
+   "izoh": "«Adashmang»: atom massasi qo‘yilsa, Z ta elektron massasini ayirish yoki mp o‘rniga m(¹₁H) olish kerak — shunda elektronlar massalari qisqarib ketadi.",
+   "manba_bet": "782",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Massa defektini hisoblashda ishlatiladigan 1 m.a.b. necha kilogrammga teng?",
+   "A": "6·10⁻²³ kg",
+   "B": "1,6·10⁻¹⁹ kg",
+   "C": "1,66057·10⁻²⁷ kg",
+   "D": "9,11·10⁻³¹ kg",
+   "kalit": "C",
+   "izoh": "1 m.a.b. — ¹²C atomi massasining 1/12 qismi, 1,66057·10⁻²⁷ kg. 9,11·10⁻³¹ kg — elektron massasi.",
+   "manba_bet": "779",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "²₁H atomining massasi 2,014102 m.a.b. Deytronning bog‘lanish energiyasini toping (mp = 1,007276; mn = 1,008665; mₑ = 0,0005486 m.a.b.; 1 m.a.b.·c² ≈ 931,5 MeV).",
+   "A": "≈ 2,73 MeV",
+   "B": "≈ 1,11 MeV",
+   "C": "≈ 1,71 MeV",
+   "D": "≈ 2,22 MeV",
+   "kalit": "D",
+   "izoh": "mya = 2,014102 − 0,0005486 = 2,013553; Δm = 2,015941 − 2,013553 = 0,002388 m.a.b.; Ebog‘ ≈ 2,22 MeV. 1,71 MeV — elektron massasini ayirmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "(1.007276+1.008665-(2.014102-0.0005486))*931.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "¹²₆C atomining massasi aniq 12 m.a.b. (m.a.b. ta’rifiga ko‘ra). ¹²C yadrosining bog‘lanish energiyasini toping (mp = 1,007276; mn = 1,008665; mₑ = 0,0005486 m.a.b.; 931,5 MeV/m.a.b.).",
+   "A": "≈ 89,1 MeV",
+   "B": "≈ 92,2 MeV",
+   "C": "≈ 0,099 MeV",
+   "D": "≈ 7,7 MeV",
+   "kalit": "B",
+   "izoh": "mya = 12 − 6 · 0,0005486 = 11,996708; Δm = 12,095646 − 11,996708 ≈ 0,098938 m.a.b.; Ebog‘ ≈ 92,2 MeV. 89,1 MeV — elektronlarni ayirmaslik, 7,7 MeV — ε.",
+   "manba_bet": "780",
+   "tekshiruv": "(6*1.007276+6*1.008665-(12-6*0.0005486))*931.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "¹⁶₈O atomining massasi 15,994915 m.a.b. Uning solishtirma bog‘lanish energiyasini toping (mp = 1,007276; mn = 1,008665; mₑ = 0,0005486 m.a.b.; 931,5 MeV/m.a.b.).",
+   "A": "≈ 7,98 MeV/nuklon",
+   "B": "≈ 127,6 MeV/nuklon",
+   "C": "≈ 7,66 MeV/nuklon",
+   "D": "≈ 15,95 MeV/nuklon",
+   "kalit": "A",
+   "izoh": "mya = 15,994915 − 8 · 0,0005486 = 15,990526; Δm = 16,127528 − 15,990526 = 0,137002; Ebog‘ ≈ 127,6 MeV, ε ≈ 7,98. 15,95 — Z ga bo‘lish, 7,66 — elektronlarni ayirmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "(8*1.007276+8*1.008665-(15.994915-8*0.0005486))*931.5/16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "⁸₄Be atomining massasi 8,005307 m.a.b. Uning yadrosi bog‘lanish energiyasini toping (mp = 1,007276; mn = 1,008665; mₑ = 0,0005486 m.a.b.; 931,5 MeV/m.a.b.).",
+   "A": "≈ 56,5 MeV",
+   "B": "≈ 58,5 MeV",
+   "C": "≈ 54,5 MeV",
+   "D": "≈ 7,06 MeV",
+   "kalit": "A",
+   "izoh": "mya = 8,005307 − 4 · 0,0005486 = 8,003113; Δm = 8,063764 − 8,003113 ≈ 0,060651 m.a.b.; Ebog‘ ≈ 56,5 MeV. 54,5 MeV — elektronlarni ayirmaslik, 7,06 — ε.",
+   "manba_bet": "780",
+   "tekshiruv": "(4*1.007276+4*1.008665-(8.005307-4*0.0005486))*931.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "⁶₃Li atomining massasi 6,015123 m.a.b. Uning solishtirma bog‘lanish energiyasini toping (mp = 1,007276; mn = 1,008665; mₑ = 0,0005486 m.a.b.; 931,5 MeV/m.a.b.).",
+   "A": "≈ 5,07 MeV/nuklon",
+   "B": "≈ 5,33 MeV/nuklon",
+   "C": "≈ 32 MeV/nuklon",
+   "D": "≈ 10,7 MeV/nuklon",
+   "kalit": "B",
+   "izoh": "mya = 6,015123 − 0,001646 = 6,013477; Δm = 6,047823 − 6,013477 ≈ 0,034346; Ebog‘ ≈ 32,0 MeV, ε ≈ 5,33. 10,7 — Z = 3 ga bo‘lish, 5,07 — elektronlarni ayirmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "(3*1.007276+3*1.008665-(6.015123-3*0.0005486))*931.5/6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "⁵⁶₂₆Fe yadrosining solishtirma bog‘lanish energiyasi 8,8 MeV/nuklon. Uning massa defekti necha m.a.b.?",
+   "A": "≈ 0,246 m.a.b.",
+   "B": "≈ 492,8 m.a.b.",
+   "C": "≈ 0,529 m.a.b.",
+   "D": "≈ 0,0094 m.a.b.",
+   "kalit": "C",
+   "izoh": "Ebog‘ = 8,8 · 56 = 492,8 MeV; Δm = 492,8/931,5 ≈ 0,529 m.a.b. 0,0094 — A ga ko‘paytirmaslik, 0,246 — Z ga ko‘paytirish.",
+   "manba_bet": "780",
+   "tekshiruv": "8.8*56/931.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "⁴₂He yadrosining bog‘lanish energiyasi 28,3 MeV. Yadro massasini toping (2mp + 2mn = 4,031882 m.a.b., 931,5 MeV/m.a.b.).",
+   "A": "≈ 4,00150 m.a.b.",
+   "B": "≈ 4,06226 m.a.b.",
+   "C": "≈ 4,00260 m.a.b.",
+   "D": "≈ 3,03038 m.a.b.",
+   "kalit": "A",
+   "izoh": "Δm = 28,3/931,5 ≈ 0,030381; mya = 4,031882 − 0,030381 ≈ 4,00150 m.a.b. 4,06226 — Δm ni qo‘shish xatosi, 4,00260 — atom massasi.",
+   "manba_bet": "780",
+   "tekshiruv": "4.031882-28.3/931.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Uran-238 (ε ≈ 7,6 MeV/nuklon) bog‘lanish energiyasi temir-56 (ε ≈ 8,7 MeV/nuklon) bog‘lanish energiyasidan necha marta katta?",
+   "A": "≈ 0,87 marta",
+   "B": "≈ 3,7 marta",
+   "C": "≈ 1,14 marta",
+   "D": "≈ 4,25 marta",
+   "kalit": "B",
+   "izoh": "Ebog‘(U) = 238 · 7,6 ≈ 1 809 MeV, Ebog‘(Fe) = 56 · 8,7 ≈ 487 MeV; nisbat ≈ 3,7. Lekin ε uranda kichik — u kamroq barqaror. 4,25 — faqat A lar nisbati.",
+   "manba_bet": "782",
+   "tekshiruv": "238*7.6/(56*8.7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "⁴₂He yadrosining massa defekti 0,030376 m.a.b., yadro massasi 4,001506 m.a.b. Massa defekti yadro massasining necha foizini tashkil etadi?",
+   "A": "≈ 0,076 %",
+   "B": "≈ 0,76 %",
+   "C": "≈ 3,0 %",
+   "D": "≈ 7,6 %",
+   "kalit": "B",
+   "izoh": "0,030376/4,001506 · 100 % ≈ 0,76 %. Shuning uchun qo‘llanmadagi rasm «masshtabsiz» — haqiqiy massa defekti juda kichik.",
+   "manba_bet": "780",
+   "tekshiruv": "0.030376/4.001506*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Deytronning bog‘lanish energiyasi 2,2 MeV, vodorod atomida elektronning bog‘lanish energiyasi 13,6 eV. Birinchisi ikkinchisidan necha marta katta?",
+   "A": "≈ 1,6·10⁸ marta",
+   "B": "≈ 1,6·10² marta",
+   "C": "≈ 0,16 marta",
+   "D": "≈ 1,6·10⁵ marta",
+   "kalit": "D",
+   "izoh": "2,2·10⁶/13,6 ≈ 1,6·10⁵. Nuklonlar yadroda elektronning atomga bog‘lanishidan yuz minglab marta kuchli bog‘langan. 0,16 — MeV ni eV ga o‘tkazmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "2.2e6/13.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta yadroning massa soni va bog‘lanish energiyasi berilgan. Qaysi yadro eng barqaror?",
+   "A": "Y",
+   "B": "W",
+   "C": "Z",
+   "D": "X",
+   "kalit": "A",
+   "izoh": "ε = Ebog‘/A: X — 8,03; Y — 8,55; Z — 8,5; W — 7,9 MeV/nuklon. Eng katta ε — Y. W ning Ebog‘ i eng katta, lekin ε i eng kichik.",
+   "manba_bet": "780",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Yadro",
+     "X",
+     "Y",
+     "Z",
+     "W"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "20",
+      "40",
+      "120",
+      "200"
+     ],
+     [
+      "Ebog‘, MeV",
+      "160,6",
+      "342",
+      "1 020",
+      "1 580"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sekin neytron tinch turgan proton bilan qo‘shilib deytron hosil qildi (Ebog‘ = 2,22 MeV). Bunda chiqqan γ-kvant energiyasi taxminan qancha?",
+   "A": "≈ 4,44 MeV",
+   "B": "≈ 0,51 MeV",
+   "C": "≈ 2,22 MeV",
+   "D": "≈ 1,11 MeV",
+   "kalit": "C",
+   "izoh": "Yadro hosil bo‘lishida bog‘lanish energiyasiga teng energiya ajraladi va γ-kvant bilan ketadi: Eγ ≈ 2,22 MeV. 1,11 MeV — ε (bitta nuklonga).",
+   "manba_bet": "780",
+   "tekshiruv": "2.22"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yadroning bog‘lanish energiyasi 100 MeV. Massa defektini kilogrammda toping (c = 3·10⁸ m/s, 1 MeV = 1,6·10⁻¹³ J).",
+   "A": "≈ 1,78·10⁻²⁸ kg",
+   "B": "≈ 1,6·10⁻¹¹ kg",
+   "C": "≈ 1,78·10⁻³⁴ kg",
+   "D": "≈ 5,3·10⁻²⁰ kg",
+   "kalit": "A",
+   "izoh": "Ebog‘ = 1,6·10⁻¹¹ J; Δm = E/c² = 1,6·10⁻¹¹/9·10¹⁶ ≈ 1,78·10⁻²⁸ kg. 5,3·10⁻²⁰ — c ni kvadratga ko‘tarmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "100*1.6e-13/9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Deytron massasi 2,013553 m.a.b. Uni kilogrammda ifodalang (1 m.a.b. = 1,66057·10⁻²⁷ kg).",
+   "A": "≈ 1,661·10⁻²⁷ kg",
+   "B": "≈ 3,344·10⁻²⁷ kg",
+   "C": "≈ 1,213·10⁻²⁷ kg",
+   "D": "≈ 3,344·10⁻³⁰ kg",
+   "kalit": "B",
+   "izoh": "m = 2,013553 · 1,66057·10⁻²⁷ ≈ 3,344·10⁻²⁷ kg. 1,213·10⁻²⁷ — bo‘lish xatosi, 1,661·10⁻²⁷ — 1 m.a.b. ning o‘zi.",
+   "manba_bet": "779",
+   "tekshiruv": "2.013553*1.66057e-27"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uran-235 yadrosi (ε ≈ 7,6 MeV/nuklon) bo‘linib, ε ≈ 8,5 MeV/nuklon bo‘lgan o‘rta yadrolar hosil bo‘ladi. Barcha nuklonlar o‘rta yadrolarga o‘tadi deb, ajraladigan energiyani baholang.",
+   "A": "≈ 1 998 MeV",
+   "B": "≈ 0,9 MeV",
+   "C": "≈ 1 786 MeV",
+   "D": "≈ 210 MeV",
+   "kalit": "D",
+   "izoh": "Har nuklonga ≈ 0,9 MeV ortadi: 235 · 0,9 ≈ 210 MeV — qo‘llanmadagi ≈ 200 MeV ga mos. 1 998 va 1 786 MeV — bo‘linishdan keyingi va oldingi to‘liq bog‘lanish energiyalari.",
+   "manba_bet": "781",
+   "tekshiruv": "235*(8.5-7.6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "1 MeV energiyaga qancha massa mos keladi (1 m.a.b.·c² ≈ 931,5 MeV)?",
+   "A": "≈ 0,931 m.a.b.",
+   "B": "≈ 1,07·10⁻⁶ m.a.b.",
+   "C": "931,5 m.a.b.",
+   "D": "≈ 1,07·10⁻³ m.a.b.",
+   "kalit": "D",
+   "izoh": "Δm = 1/931,5 ≈ 1,07·10⁻³ m.a.b. 931,5 m.a.b. — ko‘paytirish va bo‘lishni adashtirish.",
+   "manba_bet": "780",
+   "tekshiruv": "1/931.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda solishtirma bog‘lanish energiyasining massa soniga bog‘liqligi berilgan. Massa soni 100 bo‘lgan yadroning bog‘lanish energiyasini toping.",
+   "A": "≈ 870 MeV",
+   "B": "≈ 8,6 MeV",
+   "C": "≈ 11,6 MeV",
+   "D": "≈ 860 MeV",
+   "kalit": "D",
+   "izoh": "Grafikdan ε(100) ≈ 8,6 MeV/nuklon; Ebog‘ = 8,6 · 100 = 860 MeV. 870 MeV — eng katta ε (8,7) ni olish.",
+   "manba_bet": "781",
+   "tekshiruv": "8.6*100",
+   "rasm": {
+    "tur": "grafik",
+    "x": "A",
+    "y": "ε, MeV/nuklon",
+    "x_min": 0,
+    "x_max": 240,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 20,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        1.1
+       ],
+       [
+        4,
+        7.1
+       ],
+       [
+        6,
+        5.3
+       ],
+       [
+        12,
+        7.7
+       ],
+       [
+        16,
+        8.0
+       ],
+       [
+        28,
+        8.4
+       ],
+       [
+        56,
+        8.7
+       ],
+       [
+        100,
+        8.6
+       ],
+       [
+        120,
+        8.5
+       ],
+       [
+        150,
+        8.3
+       ],
+       [
+        200,
+        7.9
+       ],
+       [
+        238,
+        7.6
+       ]
+      ],
+      "nom": "ε(A)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "A = 60 yadroda ε = 8,7 MeV/nuklon, A = 30 yadroda ε = 8,5 MeV/nuklon. Birinchi yadroning bog‘lanish energiyasi ikkinchisinikidan necha marta katta?",
+   "A": "≈ 1,02 marta",
+   "B": "4 marta",
+   "C": "≈ 2,05 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "(60 · 8,7)/(30 · 8,5) = 522/255 ≈ 2,05. 2 marta — ε farqini hisobga olmaslik, 1,02 — faqat ε lar nisbati.",
+   "manba_bet": "780",
+   "tekshiruv": "60*8.7/(30*8.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yadroning bog‘lanish energiyasi 1 637 MeV, solishtirma bog‘lanish energiyasi 7,87 MeV/nuklon. Yadroda nechta nuklon bor?",
+   "A": "82 ta",
+   "B": "126 ta",
+   "C": "208 ta",
+   "D": "12 883 ta",
+   "kalit": "C",
+   "izoh": "A = Ebog‘/ε = 1 637/7,87 ≈ 208 (masalan, ²⁰⁸Pb). 12 883 — bo‘lish o‘rniga ko‘paytirish.",
+   "manba_bet": "780",
+   "tekshiruv": "1637/7.87"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "⁴He yadrosi nuklonlardan hosil bo‘lganda ajralgan 28,3 MeV energiyani bitta γ-kvant olib ketdi. Uning chastotasini toping (h = 6,62·10⁻³⁴ J·s, 1 MeV = 1,6·10⁻¹³ J).",
+   "A": "≈ 4,3·10⁻²¹ Hz",
+   "B": "≈ 6,8·10¹⁵ Hz",
+   "C": "≈ 6,8·10²¹ Hz",
+   "D": "≈ 1,7·10²¹ Hz",
+   "kalit": "C",
+   "izoh": "ν = E/h = 28,3 · 1,6·10⁻¹³ / 6,62·10⁻³⁴ ≈ 6,8·10²¹ Hz. 6,8·10¹⁵ — MeV ni eV deb olish, 1,7·10²¹ — ε (7,1 MeV) bo‘yicha hisoblash.",
+   "manba_bet": "780",
+   "tekshiruv": "28.3*1.6e-13/6.62e-34"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda solishtirma bog‘lanish energiyasining massa soniga bog‘liqligi berilgan. ⁵⁶Fe yadrosini to‘liq nuklonlarga ajratish uchun qancha energiya kerak?",
+   "A": "≈ 6,4 MeV",
+   "B": "≈ 487 MeV",
+   "C": "≈ 8,7 MeV",
+   "D": "≈ 226 MeV",
+   "kalit": "B",
+   "izoh": "ε(56) ≈ 8,7 MeV/nuklon; Ebog‘ = 8,7 · 56 ≈ 487 MeV. 226 MeV — Z = 26 ga ko‘paytirish, 8,7 MeV — bitta nuklon uchun.",
+   "manba_bet": "781",
+   "tekshiruv": "8.7*56",
+   "rasm": {
+    "tur": "grafik",
+    "x": "A",
+    "y": "ε, MeV/nuklon",
+    "x_min": 0,
+    "x_max": 240,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 20,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        1.1
+       ],
+       [
+        4,
+        7.1
+       ],
+       [
+        6,
+        5.3
+       ],
+       [
+        12,
+        7.7
+       ],
+       [
+        16,
+        8.0
+       ],
+       [
+        28,
+        8.4
+       ],
+       [
+        56,
+        8.7
+       ],
+       [
+        100,
+        8.6
+       ],
+       [
+        120,
+        8.5
+       ],
+       [
+        150,
+        8.3
+       ],
+       [
+        200,
+        7.9
+       ],
+       [
+        238,
+        7.6
+       ]
+      ],
+      "nom": "ε(A)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikdan foydalanib, ⁵⁶Fe yadrosini ikkita A = 28 yadroga ajratishda energiya ajraladimi yoki yutiladimi va qancha?",
+   "A": "Ajraladi, ≈ 17 MeV",
+   "B": "Yutiladi, ≈ 17 MeV",
+   "C": "Yutiladi, ≈ 0,3 MeV",
+   "D": "Ajraladi, ≈ 470 MeV",
+   "kalit": "B",
+   "izoh": "Bog‘lanish energiyalari: oldin 56 · 8,7 = 487,2, keyin 56 · 8,4 = 470,4 MeV; Q = 470,4 − 487,2 ≈ −17 MeV — yutiladi. Temir eng barqaror: uni bo‘lish ham energiya talab qiladi.",
+   "manba_bet": "781",
+   "tekshiruv": "56*(8.7-8.4)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "A",
+    "y": "ε, MeV/nuklon",
+    "x_min": 0,
+    "x_max": 240,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 20,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        1.1
+       ],
+       [
+        4,
+        7.1
+       ],
+       [
+        6,
+        5.3
+       ],
+       [
+        12,
+        7.7
+       ],
+       [
+        16,
+        8.0
+       ],
+       [
+        28,
+        8.4
+       ],
+       [
+        56,
+        8.7
+       ],
+       [
+        100,
+        8.6
+       ],
+       [
+        120,
+        8.5
+       ],
+       [
+        150,
+        8.3
+       ],
+       [
+        200,
+        7.9
+       ],
+       [
+        238,
+        7.6
+       ]
+      ],
+      "nom": "ε(A)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikdan foydalanib, A = 200 bo‘lgan yadro ikkita A = 100 yadroga bo‘linganda ajraladigan energiyani baholang.",
+   "A": "≈ 140 MeV",
+   "B": "≈ 70 MeV",
+   "C": "≈ 1 720 MeV",
+   "D": "≈ 0,7 MeV",
+   "kalit": "A",
+   "izoh": "ε 7,9 dan 8,6 MeV/nuklon ga ortadi: Q = 200 · (8,6 − 7,9) = 140 MeV. 70 MeV — faqat bitta parcha nuklonlarini hisoblash, 1 720 MeV — parchalarning to‘liq bog‘lanish energiyasi.",
+   "manba_bet": "781",
+   "tekshiruv": "200*(8.6-7.9)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "A",
+    "y": "ε, MeV/nuklon",
+    "x_min": 0,
+    "x_max": 240,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 20,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        1.1
+       ],
+       [
+        4,
+        7.1
+       ],
+       [
+        6,
+        5.3
+       ],
+       [
+        12,
+        7.7
+       ],
+       [
+        16,
+        8.0
+       ],
+       [
+        28,
+        8.4
+       ],
+       [
+        56,
+        8.7
+       ],
+       [
+        100,
+        8.6
+       ],
+       [
+        120,
+        8.5
+       ],
+       [
+        150,
+        8.3
+       ],
+       [
+        200,
+        7.9
+       ],
+       [
+        238,
+        7.6
+       ]
+      ],
+      "nom": "ε(A)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘quvchi ⁴₂He uchun Δm ni hisoblashda 2mp + 2mn dan atom massasini (4,002603 m.a.b.) ayirdi, elektronlarni hisobga olmadi. U topgan Ebog‘ haqiqiy qiymatdan qanchaga kichik chiqadi (mₑ = 0,0005486 m.a.b., 931,5 MeV/m.a.b.)?",
+   "A": "≈ 0,51 MeV ga",
+   "B": "≈ 28,3 MeV ga",
+   "C": "≈ 1,02 MeV ga",
+   "D": "≈ 2,04 MeV ga",
+   "kalit": "C",
+   "izoh": "Xato 2mₑ ga teng: 2 · 0,0005486 · 931,5 ≈ 1,02 MeV (27,3 o‘rniga 28,3 MeV). 0,51 MeV — bitta elektron.",
+   "manba_bet": "782",
+   "tekshiruv": "2*0.0005486*931.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "γ-kvant ta’sirida deytron proton va neytronga parchalanishi uchun γ-kvant to‘lqin uzunligi ko‘pi bilan qancha bo‘lishi kerak (Ebog‘ = 2,22 MeV, h = 6,62·10⁻³⁴ J·s, c = 3·10⁸ m/s, 1 MeV = 1,6·10⁻¹³ J)?",
+   "A": "≈ 2,8·10⁻¹³ m",
+   "B": "≈ 1,1·10⁻¹² m",
+   "C": "≈ 5,6·10⁻¹⁰ m",
+   "D": "≈ 5,6·10⁻¹³ m",
+   "kalit": "D",
+   "izoh": "Eγ ≥ Ebog‘: λmax = hc/Ebog‘ = 1,986·10⁻²⁵/(2,22 · 1,6·10⁻¹³) ≈ 5,6·10⁻¹³ m. 1,1·10⁻¹² — ε (1,11 MeV) bo‘yicha hisoblash.",
+   "manba_bet": "780",
+   "tekshiruv": "6.62e-34*3e8/(2.22*1.6e-13)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvaldagi ma’lumotlardan tritiy ³₁H yadrosining bog‘lanish energiyasini toping (931,5 MeV/m.a.b.).",
+   "A": "≈ 2,83 MeV",
+   "B": "≈ 9,77 MeV",
+   "C": "≈ 7,97 MeV",
+   "D": "≈ 8,48 MeV",
+   "kalit": "D",
+   "izoh": "mya = 3,016049 − 0,0005486 = 3,015500; Δm = 1,007276 + 2 · 1,008665 − 3,015500 ≈ 0,009106 m.a.b.; Ebog‘ ≈ 8,48 MeV. 7,97 — elektronni ayirmaslik, 2,83 — ε.",
+   "manba_bet": "780",
+   "tekshiruv": "(1.007276+2*1.008665-(3.016049-0.0005486))*931.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Zarra",
+     "mp",
+     "mn",
+     "mₑ",
+     "m(³₁H atom)"
+    ],
+    "qatorlar": [
+     [
+      "Massa, m.a.b.",
+      "1,007276",
+      "1,008665",
+      "0,0005486",
+      "3,016049"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bog‘lanish energiyalari: ²H — 2,22 MeV, ³H — 8,48 MeV, ⁴He — 28,3 MeV. ²H + ³H → ⁴He + n reaksiyasida ajraladigan energiyani toping.",
+   "A": "≈ 39 MeV",
+   "B": "≈ 19,8 MeV",
+   "C": "≈ 23,8 MeV",
+   "D": "≈ 17,6 MeV",
+   "kalit": "D",
+   "izoh": "Q = ΣEbog‘,keyin − ΣEbog‘,oldin = 28,3 − (2,22 + 8,48) ≈ 17,6 MeV; erkin neytronning bog‘lanish energiyasi yo‘q. 39 MeV — energiyalarni qo‘shib yuborish.",
+   "manba_bet": "795",
+   "tekshiruv": "28.3-(2.22+8.48)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "⁴He ning bog‘lanish energiyasi 28,3 MeV, ³He niki 7,72 MeV. ⁴He yadrosidan bitta neytronni uzib olish uchun qancha energiya kerak?",
+   "A": "≈ 36,0 MeV",
+   "B": "≈ 20,6 MeV",
+   "C": "≈ 7,1 MeV",
+   "D": "≈ 28,3 MeV",
+   "kalit": "B",
+   "izoh": "⁴He → ³He + n: E = 28,3 − 7,72 ≈ 20,6 MeV. 7,1 MeV — o‘rtacha ε, u aniq bitta nuklonni uzish energiyasi emas.",
+   "manba_bet": "780",
+   "tekshiruv": "28.3-7.72"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tinch turgan deytronga energiyasi 3 MeV bo‘lgan γ-kvant yutildi va u proton va neytronga parchalandi (Ebog‘ = 2,22 MeV). Proton va neytron kinetik energiyalarining yig‘indisi qancha?",
+   "A": "3 MeV",
+   "B": "≈ 0,78 MeV",
+   "C": "≈ 5,22 MeV",
+   "D": "≈ 0,39 MeV",
+   "kalit": "B",
+   "izoh": "Energiyaning 2,22 MeV qismi bog‘lanishni uzishga sarflanadi: Eₖ = 3 − 2,22 = 0,78 MeV. 0,39 MeV — bitta zarraning ulushi (teng bo‘linsa).",
+   "manba_bet": "780",
+   "tekshiruv": "3-2.22"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ayrim yadrolar bog‘lanish energiyasining massa soniga bog‘liqligi berilgan. A = 16 bo‘lgan yadroning solishtirma bog‘lanish energiyasini toping.",
+   "A": "≈ 0,125 MeV/nuklon",
+   "B": "≈ 15,95 MeV/nuklon",
+   "C": "≈ 7,98 MeV/nuklon",
+   "D": "≈ 127,6 MeV/nuklon",
+   "kalit": "C",
+   "izoh": "Grafikdan Ebog‘(16) ≈ 127,6 MeV; ε = 127,6/16 ≈ 7,98 MeV/nuklon. 15,95 — protonlar soniga (8) bo‘lish, 0,125 — A/Ebog‘.",
+   "manba_bet": "780",
+   "tekshiruv": "127.6/16",
+   "rasm": {
+    "tur": "grafik",
+    "x": "A",
+    "y": "Ebog‘, MeV",
+    "x_min": 0,
+    "x_max": 240,
+    "y_min": 0,
+    "y_max": 2000,
+    "qadam_x": 20,
+    "qadam_y": 200,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        4,
+        28.3
+       ],
+       [
+        12,
+        92.2
+       ],
+       [
+        16,
+        127.6
+       ],
+       [
+        56,
+        487
+       ],
+       [
+        100,
+        860
+       ],
+       [
+        200,
+        1580
+       ],
+       [
+        238,
+        1809
+       ]
+      ],
+      "nom": "Ebog‘(A)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Atom massalaridan foydalanib ᴬ_ZX yadrosining massa defekti qaysi ifoda bilan to‘g‘ri hisoblanadi?",
+   "A": "Δm = Z·m(¹₁H) + (A − Z)·mn − matom",
+   "B": "Δm = A·m(¹₁H) − matom",
+   "C": "Δm = Z·mp + (A − Z)·mn − matom",
+   "D": "Δm = Z·m(¹₁H) + A·mn − matom",
+   "kalit": "A",
+   "izoh": "Z·m(¹₁H) ichidagi Z ta elektron matom dagi elektronlar bilan qisqaradi. mp bilan matom ni aralashtirish Δm ni Zmₑ ga kichraytiradi.",
+   "manba_bet": "782",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikkita deyteriy yadrosi qo‘shilib ⁴He hosil qildi. Atom massalari: m(²H) = 2,014102, m(⁴He) = 4,002603 m.a.b. Ajraladigan energiyani toping (931,5 MeV/m.a.b.).",
+   "A": "≈ 23,8 MeV",
+   "B": "≈ 22,8 MeV",
+   "C": "≈ 24,9 MeV",
+   "D": "≈ 28,3 MeV",
+   "kalit": "A",
+   "izoh": "Elektronlar soni ikki tomonda teng (2 ta), shuning uchun atom massalaridan foydalansa bo‘ladi: Δm = 2 · 2,014102 − 4,002603 = 0,025601; Q ≈ 23,8 MeV. 22,8/24,9 — bir tomondagina elektronlarni hisobga olish.",
+   "manba_bet": "795",
+   "tekshiruv": "(2*2.014102-4.002603)*931.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "⁵⁶Fe yadrosida ε ≈ 8,7 MeV/nuklon. Massa defekti yadro massasining taxminan necha foizini tashkil etadi (yadro massasini ≈ A m.a.b. deb oling, 931,5 MeV/m.a.b.)?",
+   "A": "≈ 0,017 %",
+   "B": "≈ 9,3 %",
+   "C": "≈ 52 %",
+   "D": "≈ 0,93 %",
+   "kalit": "D",
+   "izoh": "Δm/m ≈ εA/(931,5A) = 8,7/931,5 ≈ 0,0093 = 0,93 %. 0,017 % — A ga ikki marta bo‘lish.",
+   "manba_bet": "780",
+   "tekshiruv": "8.7/931.5*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bog‘lanish energiyalari: ¹⁶O — 127,6 MeV, ⁴He — 28,3 MeV. ¹⁶O yadrosini to‘rtta α-zarraga ajratish uchun kamida qancha energiya kerak?",
+   "A": "≈ 14,4 MeV",
+   "B": "≈ 113,2 MeV",
+   "C": "≈ 99,3 MeV",
+   "D": "≈ 127,6 MeV",
+   "kalit": "A",
+   "izoh": "E = Ebog‘(¹⁶O) − 4Ebog‘(⁴He) = 127,6 − 113,2 = 14,4 MeV. 127,6 MeV — nuklonlarga to‘liq ajratish energiyasi, 99,3 — bitta α ni ayirish.",
+   "manba_bet": "780",
+   "tekshiruv": "127.6-4*28.3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Deytronning massa defekti 3,96·10⁻³⁰ kg. Uning solishtirma bog‘lanish energiyasini toping (c = 3·10⁸ m/s, 1 MeV = 1,6·10⁻¹³ J).",
+   "A": "≈ 3,7·10⁻⁹ MeV/nuklon",
+   "B": "≈ 2,23 MeV/nuklon",
+   "C": "≈ 1,11 MeV/nuklon",
+   "D": "≈ 0,56 MeV/nuklon",
+   "kalit": "C",
+   "izoh": "Ebog‘ = 3,96·10⁻³⁰ · 9·10¹⁶ ≈ 3,56·10⁻¹³ J ≈ 2,23 MeV; ε = 2,23/2 ≈ 1,11. 2,23 — A ga bo‘lmaslik, 0,56 — 4 ga bo‘lish.",
+   "manba_bet": "780",
+   "tekshiruv": "3.96e-30*9e16/1.6e-13/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Qaysi jarayonlarda energiya ajraladi? I. ²³⁸U bo‘linishi. II. ⁵⁶Fe ning ikki yadroga bo‘linishi. III. Ikki deyteriy yadrosi sintezi. IV. Ikki ⁵⁶Fe yadrosining qo‘shilishi.",
+   "A": "I, III va IV",
+   "B": "II va IV",
+   "C": "I va III",
+   "D": "Faqat I",
+   "kalit": "C",
+   "izoh": "Energiya ε ortganda ajraladi: og‘ir yadro bo‘linishida (I) va yengil yadrolar sintezida (III). Temir — eng katta ε, uni bo‘lish ham, qo‘shish ham energiya talab qiladi.",
+   "manba_bet": "781",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bog‘lanish energiyalari: ⁷Li — 39,2 MeV, ⁶Li — 32,0 MeV. ⁷Li yadrosidan bitta neytronni uzib olish uchun qancha energiya kerak?",
+   "A": "≈ 7,2 MeV",
+   "B": "≈ 71,2 MeV",
+   "C": "≈ 5,6 MeV",
+   "D": "≈ 5,3 MeV",
+   "kalit": "A",
+   "izoh": "⁷Li → ⁶Li + n: E = 39,2 − 32,0 = 7,2 MeV. 5,6 va 5,3 MeV — ⁷Li va ⁶Li ning o‘rtacha ε lari.",
+   "manba_bet": "780",
+   "tekshiruv": "39.2-32.0"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Deytronning bog‘lanish energiyasi 2,22 MeV. Deytron massasi proton va neytron massalari yig‘indisidan necha foizga kichik (mp + mn = 2,015941 m.a.b., 931,5 MeV/m.a.b.)?",
+   "A": "≈ 0,24 %",
+   "B": "≈ 0,06 %",
+   "C": "≈ 1,2 %",
+   "D": "≈ 0,12 %",
+   "kalit": "D",
+   "izoh": "Δm = 2,22/931,5 ≈ 0,002383 m.a.b.; 0,002383/2,015941 ≈ 0,0012 = 0,12 %. 0,06 % — ε ni olish.",
+   "manba_bet": "780",
+   "tekshiruv": "2.22/931.5/2.015941*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuklonlardan yadrolar hosil bo‘lganda 1 g massa defekti yuzaga kelishi uchun qancha energiya ajralishi kerak (c = 3·10⁸ m/s)?",
+   "A": "9·10¹⁰ J",
+   "B": "9·10¹³ J",
+   "C": "3·10⁵ J",
+   "D": "9·10¹⁶ J",
+   "kalit": "B",
+   "izoh": "E = Δm c² = 10⁻³ · 9·10¹⁶ = 9·10¹³ J. 9·10¹⁶ J — grammni kilogrammga o‘tkazmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "1e-3*9e16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "1 g ⁴He erkin proton va neytronlardan hosil bo‘lganda qancha energiya ajraladi (Ebog‘ = 28,3 MeV, NA = 6·10²³ mol⁻¹, 1 MeV = 1,6·10⁻¹³ J)?",
+   "A": "≈ 2,7·10¹² J",
+   "B": "≈ 4,5·10⁻¹² J",
+   "C": "≈ 6,8·10¹¹ J",
+   "D": "≈ 1,7·10¹¹ J",
+   "kalit": "C",
+   "izoh": "N = 1/4 · 6·10²³ = 1,5·10²³ yadro; E = 1,5·10²³ · 28,3 · 1,6·10⁻¹³ ≈ 6,8·10¹¹ J. 2,7·10¹² — 1 mol uchun, 4,5·10⁻¹² J — bitta yadro uchun.",
+   "manba_bet": "780",
+   "tekshiruv": "1/4*6e23*28.3*1.6e-13"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Atom massalari: m(⁸Be) = 8,005307, m(⁴He) = 4,002603 m.a.b. ⁸Be → 2⁴He jarayonida energiya ajraladimi (931,5 MeV/m.a.b.)?",
+   "A": "Yo‘q, ≈ 0,094 MeV yutiladi — ⁸Be barqaror",
+   "B": "Ha, ≈ 0,094 MeV — shuning uchun ⁸Be beqaror",
+   "C": "Ha, ≈ 56,5 MeV ajraladi",
+   "D": "Yo‘q, ≈ 28,3 MeV yutiladi",
+   "kalit": "B",
+   "izoh": "Δm = 8,005307 − 2 · 4,002603 = 0,000101 m.a.b. > 0; Q ≈ 0,094 MeV. Ebog‘(⁸Be) ≈ 56,5 < 2 · 28,3 = 56,6 MeV — ⁸Be o‘z-o‘zidan ikki α ga parchalanadi.",
+   "manba_bet": "780",
+   "tekshiruv": "(8.005307-2*4.002603)*931.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "¹²C yadrosining bog‘lanish energiyasi 92,2 MeV, ⁴He niki 28,3 MeV. ¹²C → 3⁴He jarayoni uchun qancha energiya kerak?",
+   "A": "≈ 63,9 MeV",
+   "B": "≈ 7,3 MeV",
+   "C": "≈ 92,2 MeV",
+   "D": "Energiya kerak emas, ≈ 7,3 MeV ajraladi",
+   "kalit": "B",
+   "izoh": "E = Ebog‘(¹²C) − 3Ebog‘(⁴He) = 92,2 − 84,9 = 7,3 MeV — sarflanishi kerak, chunki ¹²C uchta α dan mustahkamroq bog‘langan. 63,9 — faqat bitta α ni ayirish.",
+   "manba_bet": "780",
+   "tekshiruv": "92.2-3*28.3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Atom massalari: m(³₁H) = 3,016049, m(³₂He) = 3,016029 m.a.b. Tritiyning β⁻-yemirilishida elektronning eng katta energiyasini baholang (931,5 MeV/m.a.b.).",
+   "A": "≈ 0,49 MeV",
+   "B": "≈ 18,6 keV",
+   "C": "≈ 0,51 MeV",
+   "D": "≈ 0,53 MeV",
+   "kalit": "B",
+   "izoh": "Atom massalari bilan elektron massasi o‘z-o‘zidan hisobga olinadi: Q = (3,016049 − 3,016029) · 931,5 ≈ 0,0186 MeV = 18,6 keV. 0,53 MeV — yadro massalarini ayirib, elektronni chiqarib tashlamaslik.",
+   "manba_bet": "784",
+   "tekshiruv": "(3.016049-3.016029)*931.5*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "⁴He (Ebog‘ = 28,3 MeV) yadrosiga 25 MeV li γ-kvant tushib, undan neytron urib chiqardi (³He uchun Ebog‘ = 7,72 MeV). Neytron va ³He kinetik energiyalari yig‘indisi qancha?",
+   "A": "≈ 3,3 MeV",
+   "B": "≈ 25 MeV",
+   "C": "≈ 4,4 MeV",
+   "D": "≈ 17,9 MeV",
+   "kalit": "C",
+   "izoh": "Neytronni uzish energiyasi 28,3 − 7,72 = 20,6 MeV; qolgan 25 − 20,6 ≈ 4,4 MeV kinetik energiyaga o‘tadi. 17,9 MeV — ε = 7,1 ni ayirish xatosi.",
+   "manba_bet": "780",
+   "tekshiruv": "25-(28.3-7.72)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Qaysi fikrlar to‘g‘ri? I. Ebog‘ qancha katta bo‘lsa, yadro shuncha barqaror. II. Har doim mya < Zmp + Nmn. III. Og‘ir yadro bo‘linishida ε ortadi. IV. Yengil yadrolar sintezida ε kamayadi.",
+   "A": "III va IV",
+   "B": "I, II va III",
+   "C": "I va II",
+   "D": "II va III",
+   "kalit": "D",
+   "izoh": "Barqarorlikni ε ko‘rsatadi (I noto‘g‘ri); massa defekti doim musbat (II to‘g‘ri); bo‘linishda ham (III), sintezda ham ε ortadi — shuning uchun IV noto‘g‘ri.",
+   "manba_bet": "782",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "⁴He ning solishtirma bog‘lanish energiyasi 7,07 MeV/nuklon. ⁴He atomining massasini toping (mp = 1,007276; mn = 1,008665; mₑ = 0,0005486 m.a.b.; 931,5 MeV/m.a.b.).",
+   "A": "≈ 4,00262 m.a.b.",
+   "B": "≈ 4,06227 m.a.b.",
+   "C": "≈ 4,02428 m.a.b.",
+   "D": "≈ 4,00152 m.a.b.",
+   "kalit": "A",
+   "izoh": "Δm = 4 · 7,07/931,5 ≈ 0,030360; mya = 4,031882 − 0,030360 = 4,001522; matom = mya + 2mₑ ≈ 4,00262. 4,00152 — elektronlarni qo‘shmaslik, 4,02428 — A ga ko‘paytirmaslik.",
+   "manba_bet": "780",
+   "tekshiruv": "4.031882-4*7.07/931.5+2*0.0005486"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "O‘rta va og‘ir yadrolarda bog‘lanish energiyasi nima uchun taxminan massa soniga proporsional (ε ≈ 8 MeV/nuklon)?",
+   "A": "Yadro kuchlari to‘yinadi — nuklon faqat yonidagi bir necha nuklon bilan ta’sirlashadi",
+   "B": "Yadro kuchlari faqat protonlar orasida ta’sir qiladi",
+   "C": "Yadro kuchlari uzoq masofali — har nuklon barcha nuklonlar bilan ta’sirlashadi",
+   "D": "Kulon itarishi massa soniga bog‘liq emas",
+   "kalit": "A",
+   "izoh": "Yadro kuchlari qisqa masofali va to‘yinadi: har nuklon faqat qo‘shnilariga bog‘lanadi, shuning uchun Ebog‘ ∼ A. Har nuklon hammasi bilan ta’sirlashsa, Ebog‘ ∼ A² bo‘lardi.",
+   "manba_bet": "779",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "ε(A) grafigida ⁴He keskin cho‘qqi hosil qiladi (qo‘shni yengil yadrolardan ancha katta). Bu nima bilan tushuntiriladi?",
+   "A": "⁴He da neytronlar protonlardan ko‘p",
+   "B": "⁴He da Kulon itarishi yo‘q",
+   "C": "⁴He eng og‘ir yengil yadro",
+   "D": "⁴He ikki karra sehrli: protonlar va neytronlar soni 2 dan",
+   "kalit": "D",
+   "izoh": "Z = 2 va N = 2 — ikkalasi ham sehrli son, ⁴He ikki karra sehrli va ayniqsa mustahkam. Unda ikki proton bor, Kulon itarishi mavjud.",
+   "manba_bet": "781",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vodorod atomida elektronning bog‘lanish energiyasi 13,6 eV. Shunga mos massa defektini toping (931,5 MeV/m.a.b.).",
+   "A": "≈ 1,46·10⁻⁸ m.a.b.",
+   "B": "≈ 1,27·10⁻⁵ m.a.b.",
+   "C": "≈ 1,46·10⁻² m.a.b.",
+   "D": "≈ 1,46·10⁻¹⁴ m.a.b.",
+   "kalit": "A",
+   "izoh": "Δm = 13,6·10⁻⁶ MeV/931,5 ≈ 1,46·10⁻⁸ m.a.b. — yadroviy massa defektidan million marta kichik, shuning uchun atom massalarida e’tiborga olinmaydi.",
+   "manba_bet": "780",
+   "tekshiruv": "13.6e-6/931.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "²³⁵U yadrosi (ε ≈ 7,6 MeV/nuklon) neytron yutib, ikkita bir xil o‘rta yadroga (ε ≈ 8,5 MeV/nuklon) va 4 ta erkin neytronga bo‘lindi. Ajraladigan energiyani toping.",
+   "A": "≈ 212 MeV",
+   "B": "≈ 1 972 MeV",
+   "C": "≈ 220 MeV",
+   "D": "≈ 186 MeV",
+   "kalit": "D",
+   "izoh": "Parchalarda 236 − 4 = 232 nuklon: Ebog‘ = 232 · 8,5 = 1 972; uranda 235 · 7,6 = 1 786; Q ≈ 186 MeV. Erkin neytronlar bog‘lanmagan. 220 MeV — 236 nuklonning hammasini parchalarga yozish, 212 MeV — 235 · 0,9, 1 972 MeV — parchalarning bog‘lanish energiyasi.",
+   "manba_bet": "781",
+   "tekshiruv": "232*8.5-235*7.6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Qaysi kalsiy izotoplari ikki karra sehrli?",
+   "A": "⁴⁰₂₀Ca va ⁴⁴₂₀Ca",
+   "B": "Faqat ⁴⁰₂₀Ca",
+   "C": "⁴⁰₂₀Ca va ⁴⁸₂₀Ca",
+   "D": "⁴²₂₀Ca va ⁴⁸₂₀Ca",
+   "kalit": "C",
+   "izoh": "Z = 20 sehrli; N = 20 (⁴⁰Ca) va N = 28 (⁴⁸Ca) ham sehrli. ⁴⁴Ca da N = 24, ⁴²Ca da N = 22 — sehrli emas.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Erkin neytron β⁻-yemiriladi: n → p + e⁻ + ν̃. Elektron va antineytrino birgalikda oladigan eng katta energiyani toping (mn = 1,008665; mp = 1,007276; mₑ = 0,0005486 m.a.b.; 931,5 MeV/m.a.b.).",
+   "A": "≈ 0,51 MeV",
+   "B": "≈ 2,22 MeV",
+   "C": "≈ 1,29 MeV",
+   "D": "≈ 0,78 MeV",
+   "kalit": "D",
+   "izoh": "Q = (mn − mp − mₑ) · 931,5 = 0,0008404 · 931,5 ≈ 0,78 MeV. 1,29 MeV — elektron massasini hisobga olmaslik.",
+   "manba_bet": "784",
+   "tekshiruv": "(1.008665-1.007276-0.0005486)*931.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Erkin proton β⁺-yemirila olmaydi, yadro ichidagi proton esa β⁺-yemirilishi mumkin. Buning sababi nima?",
+   "A": "Erkin proton zaryadsiz bo‘lgani uchun",
+   "B": "Yadroda protonning massasi neytronnikidan katta bo‘lib qoladi",
+   "C": "Yadro kuchlari erkin protonni ham ushlab turadi",
+   "D": "mp < mn + mₑ; yadroda yetishmagan energiyani bog‘lanish energiyalari farqi beradi",
+   "kalit": "D",
+   "izoh": "Erkin proton neytron va pozitrondan yengil — jarayon energiyani saqlash qonunini buzardi. Yadroda ona va bola yadrolar bog‘lanish energiyalari farqi bu energiyani beradi.",
+   "manba_bet": "785",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "³H (Ebog‘ ≈ 8,48 MeV) va ³He (Ebog‘ ≈ 7,72 MeV) bog‘lanish energiyalari farqi asosan nima bilan tushuntiriladi?",
+   "A": "Yadro kuchlari neytron–neytron orasida kuchliroq bo‘lishi bilan",
+   "B": "³H ning radioaktivligi bilan",
+   "C": "³He dagi ikki protonning Kulon itarishi bilan",
+   "D": "³He da elektronlar ko‘pligi bilan",
+   "kalit": "C",
+   "izoh": "Yadro kuchlari zaryadga bog‘liq emas; farq ≈ 0,76 MeV — ³He dagi protonlarning Kulon itarishi bog‘lanishni susaytiradi.",
+   "manba_bet": "780",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikdan foydalanib, ²H + ²H → ⁴He sintezi va ²⁰⁰X → 2 · ¹⁰⁰Y bo‘linishida har bir nuklonga to‘g‘ri keladigan ajraladigan energiyalarni taqqoslang.",
+   "A": "Bo‘linishda ≈ 8,6 marta ko‘p",
+   "B": "Sintezda ≈ 8,6 marta ko‘p",
+   "C": "Sintezda ≈ 10 marta kam",
+   "D": "Ikkalasida teng",
+   "kalit": "B",
+   "izoh": "Sintez: (4 · 7,1 − 4 · 1,1)/4 = 6 MeV/nuklon; bo‘linish: 8,6 − 7,9 = 0,7 MeV/nuklon; 6/0,7 ≈ 8,6. Bir reaksiyada bo‘linish ko‘p energiya bersa ham, nuklonga hisoblaganda sintez samaraliroq.",
+   "manba_bet": "781",
+   "tekshiruv": "(7.1-1.1)/(8.6-7.9)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "A",
+    "y": "ε, MeV/nuklon",
+    "x_min": 0,
+    "x_max": 240,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 20,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        1.1
+       ],
+       [
+        4,
+        7.1
+       ],
+       [
+        6,
+        5.3
+       ],
+       [
+        12,
+        7.7
+       ],
+       [
+        16,
+        8.0
+       ],
+       [
+        28,
+        8.4
+       ],
+       [
+        56,
+        8.7
+       ],
+       [
+        100,
+        8.6
+       ],
+       [
+        120,
+        8.5
+       ],
+       [
+        150,
+        8.3
+       ],
+       [
+        200,
+        7.9
+       ],
+       [
+        238,
+        7.6
+       ]
+      ],
+      "nom": "ε(A)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Quyoshda 4 proton qo‘shilib ⁴He yadrosi, 2 ta pozitron va 2 ta neytrino hosil bo‘ladi. Ajraladigan energiyani toping (mp = 1,007276; m(⁴He yadro) = 4,001506; mₑ = 0,0005486 m.a.b.; 931,5 MeV/m.a.b.).",
+   "A": "≈ 25,7 MeV",
+   "B": "≈ 24,7 MeV",
+   "C": "≈ 26,7 MeV",
+   "D": "≈ 28,3 MeV",
+   "kalit": "B",
+   "izoh": "Δm = 4 · 1,007276 − 4,001506 − 2 · 0,0005486 ≈ 0,026501; Q ≈ 24,7 MeV. 25,7 MeV — pozitronlar massasini hisobga olmaslik, 28,3 MeV — ⁴He ning bog‘lanish energiyasi.",
+   "manba_bet": "795",
+   "tekshiruv": "(4*1.007276-4.001506-2*0.0005486)*931.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "1 mg ⁴He gazi to‘liq erkin proton va neytronlarga ajratildi. Sistema massasi qanchaga ortadi (Δm/mya = 0,030376/4,001506)?",
+   "A": "Massa o‘zgarmaydi",
+   "B": "≈ 30 μg",
+   "C": "≈ 7,6 μg",
+   "D": "≈ 0,76 μg",
+   "kalit": "C",
+   "izoh": "Δm = 1 mg · 0,030376/4,001506 ≈ 0,0076 mg = 7,6 μg — sarflangan energiya nuklonlar massasiga aylanadi. «O‘zgarmaydi» — massa defekti tushunchasini inkor qilish.",
+   "manba_bet": "780",
+   "tekshiruv": "1e3*0.030376/4.001506"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bog‘lanish energiyalari: ⁶Li — 32,0 MeV, ³H — 8,48 MeV, ⁴He — 28,3 MeV. ⁶Li + n → ⁴He + ³H reaksiyasida energiya ajraladimi va qancha?",
+   "A": "Ajraladi, ≈ 4,8 MeV",
+   "B": "Ajraladi, ≈ 36,8 MeV",
+   "C": "Ajraladi, ≈ 68,8 MeV",
+   "D": "Yutiladi, ≈ 4,8 MeV",
+   "kalit": "A",
+   "izoh": "Q = (28,3 + 8,48) − 32,0 ≈ 4,8 MeV > 0 — ajraladi. 68,8 MeV — barcha energiyalarni qo‘shish, 36,8 — faqat mahsulotlar yig‘indisi.",
+   "manba_bet": "795",
+   "tekshiruv": "28.3+8.48-32.0"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Atom massalari: m(³₁H) = 3,016049, m(³₂He) = 3,016029 m.a.b.; mₑ = 0,0005486 m.a.b. Qaysi yadro og‘irroq va necha MeV ga (931,5 MeV/m.a.b.)?",
+   "A": "Tritiy yadrosi, ≈ 0,53 MeV ga",
+   "B": "Tritiy yadrosi, ≈ 0,019 MeV ga",
+   "C": "³He yadrosi, ≈ 0,53 MeV ga",
+   "D": "Ular teng",
+   "kalit": "A",
+   "izoh": "mya(³H) = 3,016049 − 0,0005486 = 3,015500; mya(³He) = 3,016029 − 0,0010972 = 3,014932; farq 0,000569 m.a.b. ≈ 0,53 MeV. 0,019 MeV — elektronlarni hisobga olmay atom massalarini solishtirish.",
+   "manba_bet": "780",
+   "tekshiruv": "((3.016049-0.0005486)-(3.016029-2*0.0005486))*931.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "²³₁₁Na atomining massasi 22,989770 m.a.b.; m(¹₁H) = 1,007825, mn = 1,008665 m.a.b. Natriy yadrosining solishtirma bog‘lanish energiyasini toping (931,5 MeV/m.a.b.).",
+   "A": "≈ 16,96 MeV/nuklon",
+   "B": "≈ 0,0087 MeV/nuklon",
+   "C": "≈ 8,11 MeV/nuklon",
+   "D": "≈ 7,87 MeV/nuklon",
+   "kalit": "C",
+   "izoh": "Δm = 11 · 1,007825 + 12 · 1,008665 − 22,989770 ≈ 0,200285 m.a.b.; Ebog‘ ≈ 186,6 MeV; ε = 186,6/23 ≈ 8,11. 7,87 — m(¹H) o‘rniga mp olib, elektronlarni hisobga olmaslik, 16,96 — Z ga bo‘lish.",
+   "manba_bet": "782",
+   "tekshiruv": "(11*1.007825+12*1.008665-22.98977)*931.5/23"
+  }
+ ]
+}

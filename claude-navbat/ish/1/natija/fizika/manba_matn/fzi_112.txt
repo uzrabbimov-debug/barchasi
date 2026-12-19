@@ -1,0 +1,867 @@
+mavzu_id: 790
+mavzu_kodi: fzi_112
+mavzu: Tebranishlar konturida zaryad, kuchlanish va tok kuchi
+bolim: ELEKTROMAGNIT TEBRANISHLAR VA TO'LQINLAR
+manba: UZZEHN Fizika Premium qo'llanma, 16.1 (622–626: tebranish konturi, erkin va so'nuvchi tebranishlar, bir davr ichidagi jarayon, q″ = −q/(LC), q = qM cos ωt, u = UM cos ωt, i = −qMω sin ωt, IM = qMω, UM = qM/C, mexanik o'xshashlik x → q, v → i, m → L, k → 1/C)
+
+# 1 Fakt 622
+S: Tebranish konturi qanday elementlardan tuzilgan berk zanjir?
++ Kondensator va g'altakdan
+- Rezistor va kondensatordan
+- G'altak va tok manbaidan
+- Ikki kondensator va rezistordan
+I: Tebranish konturi — C sig'imli kondensator va L induktivlikli g'altakdan tuzilgan berk zanjir; tok manbai tebranish uyg'otish uchun faqat dastlab ulanadi.
+
+# 1 Fakt 622
+S: Zaryad, tok kuchi, kuchlanish hamda elektr va magnit maydonlarning davriy ravishda bir-biriga bog'liq o'zgarishi nima deyiladi?
++ Elektromagnit tebranishlar
+- Elektromagnit induksiya
+- O'zinduksiya hodisasi
+- Elektr razryad
+I: Bu ta'rif elektromagnit tebranishlarga tegishli; induksiya va o'zinduksiya tebranish jarayonining ichidagi hodisalar, xolos.
+
+# 1 Fakt 622
+S: Konturga dastlab berilgan energiya hisobiga, tashqi ta'sirsiz ro'y beradigan tebranishlar qanday ataladi?
++ Erkin (xususiy) tebranishlar
+- Majburiy tebranishlar
+- So'nmas tebranishlar
+- Garmonik bo'lmagan tebranishlar
+I: Tashqi ta'sirsiz, dastlabki energiya hisobiga bo'ladigan tebranishlar erkin (xususiy) deyiladi; so'nmas tebranish uchun energiyani manbadan to'ldirib turish kerak.
+
+# 1 Fakt 622
+S: Konturda erkin tebranish uyg'otish uchun avval nima qilinadi?
++ Kondensatorga zaryad beriladi
+- G'altakka temir o'zak kiritiladi
+- Konturga rezistor ulanadi
+- G'altak uchlari qisqa tutashtiriladi
+I: Konturni kalit bilan batareyaga ulab, keyin uziladi — kondensator qoplamalarida qarama-qarshi ishorali zaryad qoladi va tebranish boshlanadi.
+
+# 1 Fakt 623
+S: Konturdagi kondensator kuchlanishi zaryad bilan qanday bog'langan?
++ u = q/C
+- u = qC
+- u = C/q
+- u = qL
+I: Sig'im ta'rifidan u = q/C; qC ko'paytmaning birligi C·F bo'lib, voltga to'g'ri kelmaydi.
+
+# 1 Tushuncha 623
+S: Konturdagi tok kuchi kondensator zaryadining vaqt bo'yicha qanday hosilasi?
++ Birinchi hosilasi
+- Ikkinchi hosilasi
+- Uchinchi hosilasi
+- Hosila emas, zaryadning o'zi
+I: i = q′ — tok zaryadning vaqt bo'yicha birinchi hosilasi; ikkinchi hosila q″ tok kuchining o'zgarish tezligini beradi.
+
+# 1 Fakt 624
+S: Zaryad amplitudasi qM ning birligi qaysi?
++ Kulon (C)
+- Amper (A)
+- Volt (V)
+- Farad (F)
+I: qM — zaryadning eng katta qiymati, shuning uchun kulonda o'lchanadi; F — sig'im birligi, adashtirmang.
+
+# 1 Tushuncha 622
+S: Tebranish konturini prujinali mayatnik bilan taqqoslaganda kondensator zaryadi qaysi kattalikka mos keladi?
++ Koordinataga
+- Tezlikka
+- Massaga
+- Bikrlikka
+I: Zaryad — koordinata, tok — tezlik, induktivlik — massa, 1/C esa bikrlik rolini o'ynaydi.
+
+# 1 Tushuncha 625
+S: Tebranish konturini prujinali mayatnik bilan taqqoslaganda tok kuchi qaysi kattalikka mos keladi?
++ Tezlikka
+- Koordinataga
+- Tezlanishga
+- Massaga
+I: i = q′ bo'lgani kabi v = x′; shuning uchun tok kuchi tezlikka mos keladi.
+
+# 1 Tushuncha 622
+S: Mexanik va elektr tebranishlar o'xshashligida g'altak induktivligi L qaysi kattalik rolini o'ynaydi?
++ Massa
+- Bikrlik
+- Koordinata
+- Tezlik
+I: Massa harakat o'zgarishiga, induktivlik esa tok o'zgarishiga qarshilik qiladi: m → L.
+
+# 1 Tushuncha 625
+S: Mexanik va elektr tebranishlar o'xshashligida prujina bikrligi k ga konturning qaysi kattaligi mos keladi?
++ Sig'imga teskari kattalik 1/C
+- Sig'imning o'zi C
+- Induktivlik L
+- Zaryad q
+I: Jadvalda k → 1/C; sig'imning o'zi bikrlikka emas, «yumshoqlik»ka mos keladi.
+
+# 1 Fakt 623
+S: Kuzatish boshida kondensator to'la zaryadlangan bo'lsa, zaryad qaysi qonun bo'yicha o'zgaradi?
++ q = qM cos ωt
+- q = qM sin ωt
+- q = qMω cos ωt
+- q = qM ωt
+I: t = 0 da q = qM bo'lishi uchun kosinus qonuni kerak; sinus qonunida boshlang'ich zaryad nol bo'lardi.
+
+# 1 Fakt 623
+S: Tok kuchi amplitudasi IM zaryad amplitudasi qM orqali qanday ifodalanadi?
++ IM = qMω
+- IM = qM/ω
+- IM = qMω²
+- IM = qM/C
+I: i = q′ = −qMω sin ωt, demak IM = qMω; qMω² tok o'zgarish tezligining amplitudasi.
+
+# 1 Fakt 623
+S: Kondensatordagi kuchlanish amplitudasi UM qanday topiladi?
++ UM = qM/C
+- UM = qMC
+- UM = qMω
+- UM = qM/L
+I: u = q/C bo'lgani uchun amplitudalar ham shunday bog'langan: UM = qM/C.
+
+# 1 Tushuncha 623
+S: Erkin elektromagnit tebranishlarda tok kuchi faza bo'yicha zaryaddan qanchaga oldinda boradi?
++ π/2 ga
+- π ga
+- π/4 ga
+- 2π ga
+I: Tok zaryadning birinchi hosilasi, shuning uchun faza bo'yicha π/2 ga oldinda: zaryad nol bo'lganda tok eng katta.
+
+# 1 Tushuncha 623
+S: Kondensatordagi kuchlanish va zaryad tebranishlari fazasi qanday bog'langan?
++ Bir fazada tebranadi
+- Kuchlanish π/2 ga oldinda
+- Kuchlanish π/2 ga orqada
+- Qarama-qarshi fazada tebranadi
+I: u = q/C, C o'zgarmas — kuchlanish zaryadga proporsional, demak ular bir fazada.
+
+# 1 Sabab-oqibat 622
+S: Konturning aktiv qarshiligi nolga teng bo'lsa, erkin tebranishlar qanday bo'lar edi?
++ So'nmas bo'lar edi
+- Tezda so'nib qolardi
+- Umuman hosil bo'lmasdi
+- Chastotasi tobora ortib borardi
+I: Ideal konturda energiya issiqlikka aylanmaydi, shuning uchun tebranishlar so'nmas bo'lar edi.
+
+# 1 Sabab-oqibat 622
+S: Haqiqiy konturda erkin elektromagnit tebranishlar nima sababdan so'nadi?
++ G'altak va simlar qarshiligida energiya issiqlikka aylanadi
+- Kondensator zaryadi havoga tarqalib ketadi
+- G'altak induktivligi vaqt o'tishi bilan kamayadi
+- G'altakda magnit maydon hosil bo'lmay qoladi
+I: Joul–Lens qonuniga ko'ra qarshilikda energiya asta-sekin issiqlikka aylanadi va amplituda kamayib boradi.
+
+# 1 Fakt 623
+S: Siklik (doiraviy) chastota ω ning birligi qaysi?
++ rad/s
+- Hz
+- s
+- H·F
+I: ω — siklik chastota, rad/s da o'lchanadi; Hz — chastota ν ning birligi, H·F ko'paytmaning ildizi esa sekundni beradi.
+
+# 1 Fakt 623
+S: Qarshilik hisobga olinmaganda erkin elektromagnit tebranishlar tenglamasi qanday ko'rinishda bo'ladi?
++ q″ = −q/(LC)
+- q″ = −qLC
+- q″ = −q/L
+- q″ = −qC/L
+I: −LΔI/Δt = q/C dan q″ = −q/(LC) = −ω²q kelib chiqadi; bu x″ = −(k/m)x tenglamasiga o'xshaydi.
+
+# 2 Masala 623
+S: Konturdagi zaryad q = 4·10⁻⁶ cos 2000t (C) qonun bo'yicha o'zgaradi. Tok kuchi amplitudasi qanday?
++ 8 mA
+- 0,8 mA
+- 80 mA
+- 2 mA
+I: IM = qMω = 4·10⁻⁶ · 2000 = 8·10⁻³ A = 8 mA; 2 mA qM ni ω ga bo'lish xatosidan chiqadi.
+T: 4e-6*2000*1000
+
+# 2 Masala 623
+S: Sig'imi 2 μF bo'lgan kondensatorning zaryadi q = 6·10⁻⁵ cos ωt (C) qonun bo'yicha tebranadi. Kuchlanish amplitudasi qanday?
++ 30 V
+- 15 V
+- 3 V
+- 300 V
+I: UM = qM/C = 6·10⁻⁵ / (2·10⁻⁶) = 30 V; 15 V — bekorga 2 ga bo'lish (energiya formulasi bilan adashish).
+T: 6e-5/2e-6
+
+# 2 Tushuncha 623
+S: Kuzatish boshida kondensator to'la zaryadlangan. Tebranish davri T bo'lsa, kondensator birinchi marta qachon to'la razryadlanadi?
++ t = T/4 da
+- t = T/2 da
+- t = T da
+- t = T/8 da
+I: q = qM cos ωt birinchi marta ωt = π/2 da, ya'ni T/4 da nolga teng; T/2 da kondensator teskari ishorada qayta zaryadlangan bo'ladi.
+
+# 2 Tushuncha 623
+S: Kuzatish boshida kondensator to'la zaryadlangan edi. t = T/2 paytda konturning holati qanday?
++ Kondensator teskari ishorada to'la zaryadlangan, tok nol
+- Kondensator razryadlangan, tok eng katta
+- Kondensator zaryadi qM/2, tok IM/2
+- Kondensator razryadlangan, tok nol
+I: Yarim davrda kondensator qayta to'la zaryadlanadi, lekin qoplamalar ishorasi teskari bo'ladi; bu paytda tok nolga teng.
+
+# 2 Tushuncha 623
+S: Konturdagi tok kuchi eng katta bo'lgan paytda kondensator zaryadi nimaga teng?
++ Nolga
+- qM ga
+- Yarim amplitudaga
+- qM/4 ga
+I: Tok zaryaddan π/2 ga oldinda: tok eng katta bo'lganda zaryad va kuchlanish nolga teng.
+
+# 2 Fakt 623
+S: Zaryad q = qM cos ωt qonun bo'yicha o'zgarsa, tok kuchi qaysi qonun bo'yicha o'zgaradi?
++ i = −qMω sin ωt
+- i = qMω cos ωt
+- i = −qM sin ωt
+- i = qMω² cos ωt
+I: i = q′ = −qMω sin ωt; ω ko'paytuvchisini unutish yoki ikkinchi hosilani olish — tipik xato.
+
+# 2 Masala 624
+S: Konturdagi tok kuchi i = 0,2 cos 5000t (A) qonun bo'yicha o'zgaradi. Kondensator zaryadining amplitudasi qanday?
++ 40 μC
+- 4 μC
+- 400 μC
+- 0,4 μC
+I: qM = IM/ω = 0,2 / 5000 = 4·10⁻⁵ C = 40 μC; boshqa variantlar mikroga o'tkazishdagi xato.
+T: 0.2/5000*1e6
+
+# 2 Masala 624
+S: Kondensator zaryadi q = 3·10⁻⁶ cos 4000πt (C) qonun bo'yicha o'zgaradi. Tebranish davri qanday?
++ 0,5 ms
+- 2 ms
+- 0,25 ms
+- 1 ms
+I: ω = 4000π rad/s, T = 2π/ω = 1/2000 s = 0,5 ms; 2 ms — davr o'rniga 1/ω ni noto'g'ri hisoblash.
+T: 2*pi/(4000*pi)*1000
+
+# 2 Tushuncha 625
+S: Mexanik va elektr tebranishlar o'xshashligida tok kuchining o'zgarish tezligi ΔI/Δt qaysi kattalikka mos keladi?
++ Tezlanishga
+- Tezlikka
+- Koordinataga
+- Kuchga
+I: Tok tezlikka mos bo'lgani uchun uning o'zgarish tezligi i′ tezlanishga mos keladi (m/s² → A/s).
+
+# 2 Sabab-oqibat 623
+S: Erkin tebranishda kondensator zaryadi moduli kamayib borayotgan bo'lsa, tok kuchi moduli qanday o'zgaradi?
++ Ortadi
+- Kamayadi
+- O'zgarmaydi
+- Nolga teng bo'lib qoladi
+I: Qo'llanmada aytilganidek, zaryad kamayganda tok ortadi va aksincha — elektr maydon energiyasi magnit maydon energiyasiga aylanadi.
+
+# 2 Tushuncha 623
+S: Bir davr davomida konturdagi tok yo'nalishi haqida qaysi fikr to'g'ri?
++ Birinchi yarim davrda bir tomonga, ikkinchisida teskariga oqadi
+- Butun davr davomida bir tomonga oqadi
+- Har chorak davrda yo'nalishini o'zgartiradi
+- Faqat zaryad eng katta bo'lganda oqadi
+I: Davrning birinchi yarmida tok bir yo'nalishda, ikkinchi yarmida qarama-qarshi yo'nalishda oqadi; yo'nalish tok nol bo'lgan paytlarda (0, T/2) almashadi.
+
+# 2 Masala 623
+S: Sig'imi 4 μF bo'lgan kondensatordagi kuchlanish amplitudasi 50 V. Zaryad amplitudasi qanday?
++ 200 μC
+- 12,5 μC
+- 20 μC
+- 0,08 μC
+I: qM = CUM = 4·10⁻⁶ · 50 = 2·10⁻⁴ C = 200 μC; 12,5 μC kuchlanishni sig'imga bo'lishdan chiqadi.
+T: 4e-6*50*1e6
+
+# 2 Grafik/jadval 623
+S: Grafikda konturdagi kondensator zaryadining vaqtga bog'lanishi ko'rsatilgan. Zaryad amplitudasi va tebranish davri qanday?
+R: {"tur":"grafik","x":"t, ms","y":"q, μC","x_min":0,"x_max":8,"y_min":-6,"y_max":6,"qadam_x":1,"qadam_y":1,"chiziqlar":[{"nuqtalar":[[0.0,5.0],[0.1667,4.8296],[0.3333,4.3301],[0.5,3.5355],[0.6667,2.5],[0.8333,1.2941],[1.0,-0.0],[1.1667,-1.2941],[1.3333,-2.5],[1.5,-3.5355],[1.6667,-4.3301],[1.8333,-4.8296],[2.0,-5.0],[2.1667,-4.8296],[2.3333,-4.3301],[2.5,-3.5355],[2.6667,-2.5],[2.8333,-1.2941],[3.0,0.0],[3.1667,1.2941],[3.3333,2.5],[3.5,3.5355],[3.6667,4.3301],[3.8333,4.8296],[4.0,5.0],[4.1667,4.8296],[4.3333,4.3301],[4.5,3.5355],[4.6667,2.5],[4.8333,1.2941],[5.0,-0.0],[5.1667,-1.2941],[5.3333,-2.5],[5.5,-3.5355],[5.6667,-4.3301],[5.8333,-4.8296],[6.0,-5.0],[6.1667,-4.8296],[6.3333,-4.3301],[6.5,-3.5355],[6.6667,-2.5],[6.8333,-1.2941],[7.0,0.0],[7.1667,1.2941],[7.3333,2.5],[7.5,3.5355],[7.6667,4.3301],[7.8333,4.8296],[8.0,5.0]],"nom":"q(t)"}]}
++ 5 μC va 4 ms
+- 10 μC va 4 ms
+- 5 μC va 2 ms
+- 10 μC va 8 ms
+I: Amplituda — eng katta og'ish 5 μC (cho'qqidan cho'qqigacha 10 μC emas); egri chiziq 4 ms da takrorlanadi, 2 ms — yarim davr.
+T: 5
+
+# 2 Tushuncha 623
+S: Kondensator zaryadi q = qM cos ωt, davri 4 ms. Qaysi paytlarda konturdagi tok kuchi moduli eng katta bo'ladi?
++ 1 ms va 3 ms da
+- 0, 2 va 4 ms da
+- Faqat 2 ms da
+- Faqat 4 ms da
+I: Tok moduli zaryad nol bo'lganda — T/4 va 3T/4 da eng katta; 0, T/2, T da esa tok nol, zaryad moduli eng katta.
+
+# 2 Sabab-oqibat 622
+S: Kondensator to'la razryadlangandan keyin ham konturdagi tok nima uchun darhol to'xtamaydi?
++ G'altakdagi o'zinduksiya tokning birdan kamayishiga yo'l qo'ymaydi
+- Kondensatorda qoldiq zaryad saqlanib qoladi
+- G'altakning aktiv qarshiligi tokni ushlab turadi
+- Konturga tok manbai ulangan bo'ladi
+I: O'zinduksiya tokni birdan to'xtatmaydi va kondensatorni teskari ishorada qayta zaryadlaydi; erkin tebranishda manba ulanmagan.
+
+# 2 Fakt 623
+S: Qarshilik hisobga olinmasa, g'altakdagi o'zinduksiya EYK si har onda nimaga teng bo'ladi?
++ Kondensatordagi kuchlanishga
+- Nolga
+- Kuchlanish amplitudasining yarmiga
+- Tok kuchi amplitudasiga
+I: Ideal konturda −LΔI/Δt = q/C, ya'ni o'zinduksiya EYK si kondensator kuchlanishiga teng.
+
+# 2 Fakt 623
+S: Konturdagi isrof bo'lgan energiyani manbadan davriy ravishda to'ldirib turilsa, qanday tebranishlar hosil bo'ladi?
++ So'nmas tebranishlar
+- So'nuvchi tebranishlar
+- Erkin tebranishlar
+- Bir martalik razryad
+I: Isrofni har davrda to'ldirib turish tebranishni so'nmas qiladi; so'nmas tebranishlar generatori shu asosda ishlaydi.
+
+# 2 Masala 623
+S: Sig'imi 3 μF bo'lgan kondensatorda biror paytda zaryad 12 μC bo'ldi. Shu paytdagi kuchlanish qanday?
++ 4 V
+- 36 V
+- 0,25 V
+- 2 V
+I: u = q/C = 12/3 = 4 V; 36 V — zaryadni sig'imga ko'paytirish, 0,25 V — nisbatni teskari olish xatosi.
+T: 12e-6/3e-6
+
+# 2 Grafik/jadval 623
+S: Grafikda konturdagi tok kuchining vaqtga bog'lanishi ko'rsatilgan. Tebranish chastotasi qanday?
+R: {"tur":"grafik","x":"t, ms","y":"i, A","x_min":0,"x_max":4,"y_min":-0.5,"y_max":0.5,"qadam_x":0.5,"qadam_y":0.1,"chiziqlar":[{"nuqtalar":[[0.0,-0.0],[0.0833,-0.1035],[0.1667,-0.2],[0.25,-0.2828],[0.3333,-0.3464],[0.4167,-0.3864],[0.5,-0.4],[0.5833,-0.3864],[0.6667,-0.3464],[0.75,-0.2828],[0.8333,-0.2],[0.9167,-0.1035],[1.0,0.0],[1.0833,0.1035],[1.1667,0.2],[1.25,0.2828],[1.3333,0.3464],[1.4167,0.3864],[1.5,0.4],[1.5833,0.3864],[1.6667,0.3464],[1.75,0.2828],[1.8333,0.2],[1.9167,0.1035],[2.0,-0.0],[2.0833,-0.1035],[2.1667,-0.2],[2.25,-0.2828],[2.3333,-0.3464],[2.4167,-0.3864],[2.5,-0.4],[2.5833,-0.3864],[2.6667,-0.3464],[2.75,-0.2828],[2.8333,-0.2],[2.9167,-0.1035],[3.0,0.0],[3.0833,0.1035],[3.1667,0.2],[3.25,0.2828],[3.3333,0.3464],[3.4167,0.3864],[3.5,0.4],[3.5833,0.3864],[3.6667,0.3464],[3.75,0.2828],[3.8333,0.2],[3.9167,0.1035],[4.0,-0.0]],"nom":"i(t)"}]}
++ 500 Hz
+- 1 000 Hz
+- 250 Hz
+- 3 140 Hz
+I: Grafikdan T = 2 ms, ν = 1/T = 500 Hz; 1 000 Hz — yarim davrni to'la davr deb olish, 3 140 Hz — ω bilan ν ni aralashtirish.
+T: 1/2e-3
+
+# 2 Tushuncha 625
+S: Mexanik va elektr tebranishlar o'xshashligida ishqalanish kuchiga konturning qaysi xususiyati mos keladi?
++ Aktiv qarshiligi
+- Induktivligi
+- Sig'imi
+- Zaryad amplitudasi
+I: Ishqalanish mexanik tebranishni, aktiv qarshilik esa elektr tebranishni so'ndiradi; induktivlik massaga mos.
+
+# 3 Masala 623
+S: Zaryad q = 5·10⁻⁶ cos 10⁴t (C) qonun bo'yicha o'zgaradi, kondensator sig'imi 0,5 μF. Tok va kuchlanish amplitudalari qanday?
++ 50 mA va 10 V
+- 0,5 mA va 10 V
+- 50 mA va 5 V
+- 5 mA va 100 V
+I: IM = qMω = 5·10⁻⁶ · 10⁴ = 0,05 A; UM = qM/C = 5·10⁻⁶ / (0,5·10⁻⁶) = 10 V.
+T: 5e-6*1e4*1000
+
+# 3 Masala 623
+S: Sig'imi 2 μF bo'lgan kondensatorda kuchlanish amplitudasi 20 V, siklik chastota 5000 rad/s. Tok kuchi amplitudasi qanday?
++ 0,2 A
+- 0,02 A
+- 2 A
+- 0,1 A
+I: qM = CUM = 4·10⁻⁵ C, IM = qMω = 4·10⁻⁵ · 5000 = 0,2 A.
+T: 2e-6*20*5000
+
+# 3 Masala 623
+S: Konturda tok amplitudasi 0,1 A, siklik chastota 10⁴ rad/s, kondensator sig'imi 1 μF. Kondensatordagi kuchlanish amplitudasi qanday?
++ 10 V
+- 1 V
+- 100 V
+- 0,1 V
+I: qM = IM/ω = 10⁻⁵ C, UM = qM/C = 10⁻⁵ / 10⁻⁶ = 10 V.
+T: 0.1/1e4/1e-6
+
+# 3 Masala 623
+S: Kondensator zaryadi q = qM cos ωt qonun bo'yicha o'zgaradi, qM = 8 μC. t = T/6 paytda zaryad qanday?
++ 4 μC
+- 6,9 μC
+- 8 μC
+- 0
+I: ωt = 2π/6 = π/3, q = 8 cos 60° = 4 μC; 6,9 μC — cos 30° olish xatosi.
+T: 8*cos(pi/3)
+
+# 3 Masala 623
+S: Kuzatish boshida kondensator to'la zaryadlangan, tok amplitudasi 0,4 A. t = T/8 paytda tok kuchi moduli qanday?
++ 0,28 A
+- 0,2 A
+- 0,4 A
+- 0,1 A
+I: |i| = IM sin ωt = 0,4 sin 45° ≈ 0,28 A; 0,1 A — tok vaqtga chiziqli ortadi deb o'ylash xatosi.
+T: 0.4*sin(pi/4)
+
+# 3 Masala 623
+S: Kuzatish boshida kondensator to'la zaryadlangan, tebranish davri 12 μs. Zaryad birinchi marta qachon qM/2 ga teng bo'ladi?
++ 2 μs da
+- 1,5 μs da
+- 3 μs da
+- 4 μs da
+I: cos ωt = 1/2 dan ωt = π/3, t = T/6 = 2 μs; 1,5 μs — zaryad chiziqli kamayadi deb hisoblash, 3 μs da zaryad nol.
+T: 12/6
+
+# 3 Tushuncha 623
+S: Kondensatordagi kuchlanish u = UM cos ωt bo'lsa, konturdagi tok kuchi qaysi ifoda bilan beriladi?
++ i = IM cos(ωt + π/2)
+- i = IM cos ωt
+- i = IM cos(ωt + π)
+- i = IM cos(ωt + π/4)
+I: Kuchlanish zaryad bilan bir fazada, tok esa zaryaddan π/2 ga oldinda — demak kuchlanishdan ham π/2 ga oldinda.
+
+# 3 Taqqoslash 623
+S: Ikki konturda zaryad amplitudasi bir xil, ikkinchisida siklik chastota 3 marta katta. Tok amplitudalari nisbati I₂/I₁ qanday?
++ 3
+- 1/3
+- 9
+- 1
+I: IM = qMω; qM bir xil bo'lgani uchun tok amplitudasi ω ga proporsional — 3 marta katta.
+T: 3
+
+# 3 Taqqoslash 623
+S: Zaryad amplitudasi o'zgarmagan holda kondensator sig'imi 4 marta katta bo'lganiga almashtirildi. Kuchlanish amplitudasi qanday o'zgaradi?
++ 4 marta kamayadi
+- 2 marta kamayadi
+- 4 marta ortadi
+- O'zgarmaydi
+I: UM = qM/C; qM o'zgarmasa, C 4 marta ortganda UM 4 marta kamayadi.
+
+# 3 Masala 624
+S: Zaryad q = 2·10⁻⁵ cos 500πt (C) qonun bo'yicha o'zgaradi. Tok amplitudasi va tebranish chastotasi qanday?
++ 31,4 mA va 250 Hz
+- 10 mA va 250 Hz
+- 31,4 mA va 500 Hz
+- 10 mA va 500 Hz
+I: IM = qMω = 2·10⁻⁵ · 500π ≈ 0,0314 A; ν = ω/2π = 250 Hz. 10 mA — π ko'paytuvchisini tushirib qoldirish.
+T: 2e-5*500*pi*1000
+
+# 3 Tushuncha 623
+S: Kuzatish boshida kondensator to'la zaryadlangan edi. t = 3T/4 paytda konturning holati qanday?
++ Zaryad nol, tok eng katta va teskari yo'nalishda
+- Zaryad nol, tok eng katta va dastlabki yo'nalishda
+- Kondensator teskari ishorada zaryadlangan, tok nol
+- Kondensator dastlabki ishorada zaryadlangan, tok nol
+I: 3T/4 da yana q = 0 va tok eng katta, ammo ikkinchi yarim davrda tok qarama-qarshi yo'nalishda oqadi.
+
+# 3 Grafik/jadval 623
+S: Grafikda sig'imi 2 μF bo'lgan kondensatordagi kuchlanishning vaqtga bog'lanishi ko'rsatilgan. Zaryad amplitudasi qanday?
+R: {"tur":"grafik","x":"t, ms","y":"u, V","x_min":0,"x_max":4,"y_min":-12,"y_max":12,"qadam_x":0.5,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[0.0,10.0],[0.0833,9.6592],[0.1667,8.6602],[0.25,7.071],[0.3333,5.0],[0.4167,2.5882],[0.5,-0.0],[0.5833,-2.5882],[0.6667,-5.0],[0.75,-7.0711],[0.8333,-8.6603],[0.9167,-9.6593],[1.0,-10.0],[1.0833,-9.6592],[1.1667,-8.6602],[1.25,-7.071],[1.3333,-5.0],[1.4167,-2.5882],[1.5,0.0],[1.5833,2.5882],[1.6667,5.0],[1.75,7.0711],[1.8333,8.6603],[1.9167,9.6593],[2.0,10.0],[2.0833,9.6592],[2.1667,8.6602],[2.25,7.071],[2.3333,5.0],[2.4167,2.5882],[2.5,-0.0],[2.5833,-2.5882],[2.6667,-5.0],[2.75,-7.0711],[2.8333,-8.6603],[2.9167,-9.6593],[3.0,-10.0],[3.0833,-9.6592],[3.1667,-8.6602],[3.25,-7.071],[3.3333,-5.0],[3.4167,-2.5882],[3.5,0.0],[3.5833,2.5882],[3.6667,5.0],[3.75,7.0711],[3.8333,8.6603],[3.9167,9.6593],[4.0,10.0]],"nom":"u(t)"}]}
++ 20 μC
+- 40 μC
+- 5 μC
+- 0,2 μC
+I: Grafikdan UM = 10 V, qM = CUM = 2·10⁻⁶ · 10 = 20 μC; 40 μC — cho'qqidan cho'qqigacha 20 V ni amplituda deb olish.
+T: 2e-6*10*1e6
+
+# 3 Masala 623
+S: Zaryad q = 10⁻⁶ cos 10⁴t (C) qonun bo'yicha o'zgaradi. Tok kuchining eng katta o'zgarish tezligi qanday?
++ 100 A/s
+- 0,01 A/s
+- 10⁴ A/s
+- 10 A/s
+I: |q″|max = qMω² = 10⁻⁶ · 10⁸ = 100 A/s; 0,01 — bu tok amplitudasining son qiymati (qMω).
+T: 1e-6*1e8
+
+# 3 Masala 623
+S: Ideal konturda zaryad tenglamasi q″ = −4·10⁶ q ko'rinishda (SI birliklarida). Siklik chastota qanday?
++ 2 000 rad/s
+- 4·10⁶ rad/s
+- 318 rad/s
+- 4 000 rad/s
+I: q″ = −ω²q dan ω² = 4·10⁶, ω = 2000 rad/s; 318 — bu chastota ν (Hz), siklik chastota emas.
+T: (4e6)**0.5
+
+# 3 Tushuncha 623
+S: Kondensator to'la zaryadlangan paytda konturdagi qaysi kattalik moduli eng katta bo'ladi?
++ Tok kuchining o'zgarish tezligi
+- Tok kuchi
+- G'altakdagi magnit maydon induksiyasi
+- Zaryadning o'zgarish tezligi
+I: q = qM bo'lganda tok nol, lekin LΔI/Δt = u eng katta; zaryad o'zgarish tezligi esa tokning o'zi, u nol.
+
+# 3 Grafik/jadval 623
+S: Jadvalda kondensator zaryadining vaqtga bog'lanishi berilgan. Tok kuchi amplitudasi qanday?
+R: {"tur":"jadval","ustunlar":["t, μs","0","1","2","3","4"],"qatorlar":[["q, nC","10","0","−10","0","10"]]}
++ 15,7 mA
+- 10 mA
+- 2,5 mA
+- 31,4 mA
+I: Jadvaldan qM = 10 nC, T = 4 μs; IM = qM·2π/T = 10⁻⁸ · 2π / (4·10⁻⁶) ≈ 15,7 mA. 31,4 mA — davrni 2 μs deb olish.
+T: 10e-9*2*pi/4e-6*1000
+
+# 3 Masala 623
+S: Kuchlanish u = UM cos ωt qonun bo'yicha o'zgaradi, UM = 40 V. t = T/3 paytda kuchlanish qanday?
++ −20 V
+- 0 V
+- −34,6 V
+- 13,3 V
+I: ωt = 2π/3, cos 120° = −1/2, u = −20 V; 13,3 V — kuchlanish vaqtga chiziqli bog'liq deb hisoblash.
+T: 40*cos(2*pi/3)
+
+# 3 Tushuncha 625
+S: Prujinali mayatnik tezligi eng katta bo'lgan holatga tebranish konturining qaysi holati mos keladi?
++ Kondensator razryadlangan, tok eng katta
+- Kondensator to'la zaryadlangan, tok nol
+- Kondensator zaryadi qM/2, tok eng katta
+- Kondensator to'la zaryadlangan, tok eng katta
+I: Tezlik ↔ tok, koordinata ↔ zaryad: mayatnik muvozanat holatidan eng katta tezlikda o'tadi, konturda shu paytda q = 0, tok eng katta.
+
+# 3 Fakt 623
+S: Kuzatish t = 0 da kondensator zaryadi nol, tok esa eng katta bo'lgan paytdan boshlangan. Zaryad qaysi qonun bo'yicha o'zgaradi?
++ q = qM sin ωt
+- q = qM cos ωt
+- q = qMω sin ωt
+- q = qM cos 2ωt
+I: t = 0 da q = 0 bo'lishi uchun sinus qonuni kerak; qMω sin ωt da birlik kulon emas.
+
+# 3 Tushuncha 623
+S: Kontur tenglamasi q″ = −q/(LC) ni mayatnik tenglamasi x″ = −(k/m)x bilan solishtirganda k/m nisbatiga nima mos keladi?
++ 1/(LC)
+- L/C
+- LC
+- C/L
+I: k → 1/C va m → L almashtirilsa, k/m → (1/C)/L = 1/(LC) = ω².
+
+# 4 Masala 623
+S: Zaryad amplitudasi 4 μC, siklik chastota 5·10⁴ rad/s. Zaryad qM/2 bo'lgan paytda tok kuchi moduli qanday?
++ 173 mA
+- 100 mA
+- 200 mA
+- 141 mA
+I: IM = qMω = 0,2 A; q = qM/2 da |sin ωt| = √3/2, |i| = 0,2 · 0,866 ≈ 0,173 A. 100 mA — tok ham yarmiga teng deb o'ylash.
+T: 4e-6*5e4*sqrt(3)/2*1000
+
+# 4 Grafik/jadval 623
+S: Grafikda konturdagi kondensator zaryadining vaqtga bog'lanishi ko'rsatilgan. Tok kuchi amplitudasi qanday?
+R: {"tur":"grafik","x":"t, ms","y":"q, μC","x_min":0,"x_max":16,"y_min":-8,"y_max":8,"qadam_x":2,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[0.0,6.0],[0.3333,5.7955],[0.6667,5.1961],[1.0,4.2426],[1.3333,3.0],[1.6667,1.5529],[2.0,-0.0],[2.3333,-1.5529],[2.6667,-3.0],[3.0,-4.2427],[3.3333,-5.1962],[3.6667,-5.7956],[4.0,-6.0],[4.3333,-5.7955],[4.6667,-5.1961],[5.0,-4.2426],[5.3333,-3.0],[5.6667,-1.5529],[6.0,0.0],[6.3333,1.5529],[6.6667,3.0],[7.0,4.2427],[7.3333,5.1962],[7.6667,5.7956],[8.0,6.0],[8.3333,5.7955],[8.6667,5.1961],[9.0,4.2426],[9.3333,3.0],[9.6667,1.5529],[10.0,-0.0],[10.3333,-1.5529],[10.6667,-3.0],[11.0,-4.2427],[11.3333,-5.1962],[11.6667,-5.7956],[12.0,-6.0],[12.3333,-5.7955],[12.6667,-5.1961],[13.0,-4.2426],[13.3333,-3.0],[13.6667,-1.5529],[14.0,0.0],[14.3333,1.5529],[14.6667,3.0],[15.0,4.2427],[15.3333,5.1962],[15.6667,5.7956],[16.0,6.0]],"nom":"q(t)"}]}
++ 4,7 mA
+- 0,75 mA
+- 3 mA
+- 9,4 mA
+I: Grafikdan qM = 6 μC, T = 8 ms; IM = qM·2π/T ≈ 4,7·10⁻³ A. 0,75 mA — qM/T, 9,4 mA — davrni 4 ms deb olish.
+T: 6e-6*2*pi/8e-3*1000
+
+# 4 Masala 623
+S: Konturda zaryad amplitudasi 10 nC, tok amplitudasi 5 mA. Tok kuchi 3 mA bo'lgan paytda kondensator zaryadi moduli qanday?
++ 8 nC
+- 6 nC
+- 4 nC
+- 7 nC
+I: (i/IM)² + (q/qM)² = 1: q = 10 · √(1 − 0,36) = 8 nC. 6 nC — zaryad tokka proporsional deb o'ylash.
+T: 10*sqrt(1-0.6**2)
+
+# 4 Masala 623
+S: Kuzatish boshida kondensator to'la zaryadlangan, davr 9 μs. Zaryad qM dan −qM/2 gacha o'zgarishi uchun eng kamida qancha vaqt kerak?
++ 3 μs
+- 4,5 μs
+- 6,75 μs
+- 2,25 μs
+I: cos ωt = −1/2 dan ωt = 2π/3, t = T/3 = 3 μs; 2,25 μs — bu T/4, unda zaryad faqat nolga yetadi.
+T: 9/3
+
+# 4 Tushuncha 623
+S: Kuzatish boshida kondensator to'la zaryadlangan. t = T/4 dan t = T/2 gacha oraliqda konturda nima ro'y beradi?
++ Kondensator teskari ishorada zaryadlanadi, tok kamayadi
+- Kondensator razryadlanadi, tok ortadi
+- Kondensator teskari ishorada zaryadlanadi, tok ortadi
+- Kondensator razryadlanadi, tok kamayadi
+I: T/4 da q = 0 va tok eng katta; T/2 gacha o'zinduksiya kondensatorni teskari ishorada zaryadlaydi, tok esa nolgacha kamayadi.
+
+# 4 Masala 623
+S: Sig'imi 1 μF bo'lgan kondensatorda kuchlanish u = 50 cos 2000t (V) qonun bo'yicha o'zgaradi. Tok kuchi qaysi qonun bo'yicha o'zgaradi?
++ i = −0,1 sin 2000t (A)
+- i = −5·10⁻⁵ sin 2000t (A)
+- i = 0,1 cos 2000t (A)
+- i = −2,5·10⁻⁸ sin 2000t (A)
+I: q = Cu = 5·10⁻⁵ cos 2000t, i = q′ = −5·10⁻⁵ · 2000 sin 2000t = −0,1 sin 2000t. Ikkinchi variantda ω ga ko'paytirilmagan.
+T: -1e-6*50*2000
+
+# 4 Grafik/jadval 623
+S: Grafikdagi 1 va 2 egri chiziqlardan biri kondensator zaryadini, ikkinchisi tok kuchini (amplitudaga nisbatda) ifodalaydi. Qaysi xulosa to'g'ri?
+R: {"tur":"grafik","x":"t/T","y":"q/qM, i/IM","x_min":0,"x_max":1.5,"y_min":-1.2,"y_max":1.2,"qadam_x":0.25,"qadam_y":0.5,"chiziqlar":[{"nuqtalar":[[0.0,1.0],[0.0417,0.9659],[0.0833,0.866],[0.125,0.7071],[0.1667,0.5],[0.2083,0.2588],[0.25,-0.0],[0.2917,-0.2588],[0.3333,-0.5],[0.375,-0.7071],[0.4167,-0.866],[0.4583,-0.9659],[0.5,-1.0],[0.5417,-0.9659],[0.5833,-0.866],[0.625,-0.7071],[0.6667,-0.5],[0.7083,-0.2588],[0.75,0.0],[0.7917,0.2588],[0.8333,0.5],[0.875,0.7071],[0.9167,0.866],[0.9583,0.9659],[1.0,1.0],[1.0417,0.9659],[1.0833,0.866],[1.125,0.7071],[1.1667,0.5],[1.2083,0.2588],[1.25,-0.0],[1.2917,-0.2588],[1.3333,-0.5],[1.375,-0.7071],[1.4167,-0.866],[1.4583,-0.9659],[1.5,-1.0]],"nom":"1"},{"nuqtalar":[[0.0,-0.0],[0.0417,-0.2588],[0.0833,-0.5],[0.125,-0.7071],[0.1667,-0.866],[0.2083,-0.9659],[0.25,-1.0],[0.2917,-0.9659],[0.3333,-0.866],[0.375,-0.7071],[0.4167,-0.5],[0.4583,-0.2588],[0.5,0.0],[0.5417,0.2588],[0.5833,0.5],[0.625,0.7071],[0.6667,0.866],[0.7083,0.9659],[0.75,1.0],[0.7917,0.9659],[0.8333,0.866],[0.875,0.7071],[0.9167,0.5],[0.9583,0.2588],[1.0,-0.0],[1.0417,-0.2588],[1.0833,-0.5],[1.125,-0.7071],[1.1667,-0.866],[1.2083,-0.9659],[1.25,-1.0],[1.2917,-0.9659],[1.3333,-0.866],[1.375,-0.7071],[1.4167,-0.5],[1.4583,-0.2588],[1.5,0.0]],"nom":"2"}]}
++ 2-chiziq — tok, u 1-chiziqdan π/2 ga oldinda
+- 1-chiziq — tok, u 2-chiziqdan π/2 ga oldinda
+- 2-chiziq — tok, u 1-chiziqdan π ga oldinda
+- 1-chiziq — tok, chunki t = 0 da u eng katta
+I: 1-chiziq 1 dan boshlanadi (q = qM cos ωt), 2-chiziq −sin ωt = cos(ωt + π/2) — tok, chunki u zaryaddan π/2 ga oldinda; t = 0 da tok nol.
+
+# 4 Masala 623
+S: Konturda kuchlanish amplitudasi 100 V, tok amplitudasi 0,5 A, kondensator sig'imi 2 μF. Tebranish chastotasi taxminan qanday?
++ 398 Hz
+- 2 500 Hz
+- 15 700 Hz
+- 199 Hz
+I: IM = qMω = CUMω, ω = 0,5 / (2·10⁻⁶ · 100) = 2500 rad/s, ν = ω/2π ≈ 398 Hz. 2 500 — siklik chastotani chastota deb olish.
+T: 0.5/(2e-6*100)/(2*pi)
+
+# 4 Grafik/jadval 623
+S: Jadvalda to'rt konturning zaryad amplitudasi va siklik chastotasi berilgan. Qaysi konturda tok amplitudasi eng katta?
+R: {"tur":"jadval","ustunlar":["Kontur","qM, μC","ω, rad/s"],"qatorlar":[["1","2","10 000"],["2","5","3 000"],["3","1","25 000"],["4","8","2 000"]]}
++ 3-konturda
+- 4-konturda
+- 2-konturda
+- 1-konturda
+I: IM = qMω: 20, 15, 25 va 16 mA — eng kattasi 3-konturda; 4-konturda zaryad eng katta bo'lsa ham ω kichik.
+
+# 4 Masala 623
+S: t = 0 da kondensator zaryadi qM/2 ga teng va kamaymoqda. Zaryad qaysi qonun bo'yicha o'zgaradi?
++ q = qM cos(ωt + π/3)
+- q = qM cos(ωt + π/6)
+- q = qM sin(ωt + π/6)
+- q = qM cos(ωt + 2π/3)
+I: cos φ₀ = 1/2 va kamayish uchun φ₀ = π/3. qM sin(ωt + π/6) ham t = 0 da qM/2 beradi, lekin u ortib boradi; 2π/3 da boshlang'ich zaryad −qM/2.
+
+# 4 Masala 623
+S: Induktivligi 0,5 H bo'lgan g'altakli konturda zaryad q = 2·10⁻⁶ cos 1000t (C) qonun bo'yicha o'zgaradi. Kondensatordagi kuchlanish amplitudasi qanday?
++ 1 V
+- 1 mV
+- 2 V
+- 0,5 V
+I: Ideal konturda u = LΔI/Δt, UM = L·qMω² = 0,5 · 2·10⁻⁶ · 10⁶ = 1 V; 1 mV — ΔI/Δt o'rniga IM ni olish.
+T: 0.5*2e-6*1e6
+
+# 4 Masala 623
+S: Sig'imi 5 μF bo'lgan kondensatorda kuchlanish amplitudasi 12 V, tebranish davri 2 ms. Tok kuchi amplitudasi qanday?
++ 0,19 A
+- 0,12 A
+- 0,03 A
+- 0,38 A
+I: qM = CUM = 60 μC, IM = qM·2π/T = 6·10⁻⁵ · 2π / (2·10⁻³) ≈ 0,19 A. 0,12 A — qM ni T/4 ga bo'lish (o'rtacha tok).
+T: 5e-6*12*2*pi/2e-3
+
+# 4 Tushuncha 623
+S: Ideal tebranish konturi haqidagi qaysi fikr noto'g'ri?
++ t = T/4 da tok kuchi nolga teng
+- Tok eng katta bo'lganda kuchlanish nolga teng
+- t = T/2 da kondensator teskari ishorada zaryadlangan
+- Zaryad va kuchlanish bir fazada tebranadi
+I: Kuzatish to'la zaryadlangan kondensatordan boshlansa, T/4 da kondensator razryadlangan va tok eng katta bo'ladi; qolgan fikrlar to'g'ri.
+
+# 4 Taqqoslash 623
+S: Birinchi konturda q₁ = 5·10⁻⁶ cos 2000t, ikkinchisida q₂ = 2·10⁻⁶ cos 6000t (C). Tok amplitudalari nisbati I₂/I₁ qanday?
++ 1,2
+- 0,4
+- 3
+- 0,83
+I: I₁ = 0,01 A, I₂ = 0,012 A, nisbat 1,2; 0,4 — faqat zaryadlar, 3 — faqat chastotalar nisbati.
+T: (2e-6*6000)/(5e-6*2000)
+
+# 4 Masala 623
+S: Konturda tok kuchi i = 0,05 cos 10⁴t (A), kondensator sig'imi 0,5 μF. Kuchlanish amplitudasi qanday?
++ 10 V
+- 1 V
+- 2,5 V
+- 100 V
+I: qM = IM/ω = 5·10⁻⁶ C, UM = qM/C = 10 V; 2,5 V — keraksiz 2 ga bo'lish.
+T: 0.05/1e4/0.5e-6
+
+# 4 Masala 623
+S: Kuzatish boshida kondensator to'la zaryadlangan, davr 12 μs. Tok kuchi birinchi marta qachon IM/2 ga teng bo'ladi?
++ 1 μs da
+- 2 μs da
+- 3 μs da
+- 4 μs da
+I: |i| = IM sin ωt = IM/2 dan ωt = π/6, t = T/12 = 1 μs; 2 μs (T/6) — sinus o'rniga kosinus olish xatosi.
+T: 12/12
+
+# 4 Masala 623
+S: Kuchlanish amplitudasi 50 V. Tok kuchi amplituda qiymatining 0,6 qismiga teng bo'lgan paytda kondensatordagi kuchlanish moduli qanday?
++ 40 V
+- 30 V
+- 20 V
+- 50 V
+I: Tok va kuchlanish fazalari π/2 ga farq qiladi: (u/UM)² + (i/IM)² = 1, u = 50 · 0,8 = 40 V; 30 V — kuchlanish tokka proporsional deb o'ylash.
+T: 50*sqrt(1-0.36)
+
+# 4 Grafik/jadval 623
+S: Grafikda konturdagi tok kuchining vaqtga bog'lanishi ko'rsatilgan. Qaysi paytlarda kondensator zaryadi moduli eng katta?
+R: {"tur":"grafik","x":"t, ms","y":"i, mA","x_min":0,"x_max":8,"y_min":-60,"y_max":60,"qadam_x":1,"qadam_y":20,"chiziqlar":[{"nuqtalar":[[0.0,-0.0004],[0.3333,-12.9413],[0.6667,-25.0003],[1.0,-35.3556],[1.3333,-43.3015],[1.6667,-48.2964],[2.0,-50.0],[2.3333,-48.2962],[2.6667,-43.3011],[3.0,-35.3551],[3.3333,-24.9997],[3.6667,-12.9406],[4.0,0.0004],[4.3333,12.9413],[4.6667,25.0003],[5.0,35.3556],[5.3333,43.3015],[5.6667,48.2964],[6.0,50.0],[6.3333,48.2962],[6.6667,43.3011],[7.0,35.3551],[7.3333,24.9997],[7.6667,12.9406],[8.0,-0.0004]],"nom":"i(t)"}]}
++ 0, 4 va 8 ms da
+- 2 va 6 ms da
+- Faqat 4 ms da
+- Faqat 2 ms da
+I: Zaryad moduli tok nol bo'lgan paytlarda eng katta: grafikda 0, 4 va 8 ms; 2 va 6 ms da tok eng katta, zaryad esa nol.
+
+# 4 Masala 623
+S: Konturda zaryad q = 2·10⁻⁵ cos 4000t (C) bo'yicha o'zgaradi va kondensator sig'imi 0,2 μF. Tok amplitudasi qanday?
++ 80 mA
+- 20 mA
+- 8 mA
+- 16 mA
+I: IM = qMω = 2·10⁻⁵ · 4000 = 0,08 A; sig'im bu yerda keraksiz ma'lumot (u UM = 100 V ni beradi).
+T: 2e-5*4000*1000
+
+# 4 Masala 623
+S: t = 0 da kondensator zaryadi nol, tok eng katta; zaryad amplitudasi 10 μC. t = T/3 paytda zaryad moduli qanday?
++ 8,66 μC
+- 5 μC
+- 10 μC
+- 3,33 μC
+I: q = qM sin ωt, ωt = 120°, q = 10 · 0,866 ≈ 8,66 μC; 5 μC — sinus o'rniga kosinus olish natijasi.
+T: 10*sin(2*pi/3)
+
+# 5 Masala 623
+S: Bir paytda kondensator zaryadi 3 μC, tok 40 mA; boshqa paytda zaryad 4 μC, tok 30 mA. Tok amplitudasi qanday?
++ 50 mA
+- 70 mA
+- 35 mA
+- 10 mA
+I: (i/ω)² + q² = qM²: (1600 − 900)·10⁻⁶/ω² = (16 − 9)·10⁻¹² → ω = 10⁴ rad/s; qM = 5 μC, IM = qMω = 50 mA.
+T: 5e-6*1e4*1000
+
+# 5 Masala 623
+S: Tok amplitudasi 0,1 A. Kondensator to'la zaryadlangan holatdan to'la razryadlanguncha konturdagi tokning o'rtacha qiymati qanday?
++ 64 mA
+- 50 mA
+- 71 mA
+- 100 mA
+I: T/4 da qM zaryad o'tadi: Io'rt = qM/(T/4) = 4qM/T = 2IM/π ≈ 64 mA; 50 mA — sinusoidal tokni chiziqli deb o'ylash.
+T: 2*0.1/pi*1000
+
+# 5 Masala 623
+S: Konturda tebranish davri 6 μs. Bir davr ichida tok kuchi moduli IM/2 dan katta bo'lib turadigan umumiy vaqt qancha?
++ 4 μs
+- 3 μs
+- 2 μs
+- 5 μs
+I: |sin ωt| > 1/2 shart ωt ∈ (π/6; 5π/6) va (7π/6; 11π/6) oraliqlarda bajariladi — jami 2/3 davr, ya'ni 4 μs.
+T: 6*2/3
+
+# 5 Masala 623
+S: t = 0 da kondensator zaryadi nol, tok eng katta; davr 24 μs. Zaryad birinchi marta qM/2 ga teng bo'ladigan payt qachon?
++ 2 μs
+- 4 μs
+- 6 μs
+- 3 μs
+I: q = qM sin ωt = qM/2 dan ωt = π/6, t = T/12 = 2 μs; 4 μs (T/6) — kosinus qonuni bilan hisoblash tuzog'i.
+T: 24/12
+
+# 5 Grafik/jadval 623
+S: Grafikda konturdagi tok kuchining vaqtga bog'lanishi ko'rsatilgan. Kondensator zaryadining amplitudasi qanday?
+R: {"tur":"grafik","x":"t, ms","y":"i, A","x_min":0,"x_max":8,"y_min":-0.4,"y_max":0.4,"qadam_x":1,"qadam_y":0.1,"chiziqlar":[{"nuqtalar":[[0.0,-0.0],[0.1667,-0.0776],[0.3333,-0.15],[0.5,-0.2121],[0.6667,-0.2598],[0.8333,-0.2898],[1.0,-0.3],[1.1667,-0.2898],[1.3333,-0.2598],[1.5,-0.2121],[1.6667,-0.15],[1.8333,-0.0776],[2.0,0.0],[2.1667,0.0776],[2.3333,0.15],[2.5,0.2121],[2.6667,0.2598],[2.8333,0.2898],[3.0,0.3],[3.1667,0.2898],[3.3333,0.2598],[3.5,0.2121],[3.6667,0.15],[3.8333,0.0776],[4.0,-0.0],[4.1667,-0.0776],[4.3333,-0.15],[4.5,-0.2121],[4.6667,-0.2598],[4.8333,-0.2898],[5.0,-0.3],[5.1667,-0.2898],[5.3333,-0.2598],[5.5,-0.2121],[5.6667,-0.15],[5.8333,-0.0776],[6.0,0.0],[6.1667,0.0776],[6.3333,0.15],[6.5,0.2121],[6.6667,0.2598],[6.8333,0.2898],[7.0,0.3],[7.1667,0.2898],[7.3333,0.2598],[7.5,0.2121],[7.6667,0.15],[7.8333,0.0776],[8.0,-0.0]],"nom":"i(t)"}]}
++ 0,19 mC
+- 1,2 mC
+- 0,3 mC
+- 0,095 mC
+I: Grafikdan IM = 0,3 A, T = 4 ms; qM = IM/ω = IM·T/2π = 0,3 · 4·10⁻³ / 2π ≈ 1,9·10⁻⁴ C. 1,2 mC — IM·T, 0,3 mC — IM·T/4.
+T: 0.3*4e-3/(2*pi)*1000
+
+# 5 Masala 623
+S: Sig'imi 10 μF bo'lgan kondensatorda kuchlanish u = 20 cos(500πt) (V). t = 0,5 ms paytda tok kuchi moduli qanday?
++ 0,22 A
+- 0,31 A
+- 0,16 A
+- 0,14 A
+I: IM = CUMω = 10⁻⁵ · 20 · 500π ≈ 0,314 A; ωt = π/4, |i| = IM sin 45° ≈ 0,22 A. 0,31 A — oniy qiymat o'rniga amplituda.
+T: 1e-5*20*500*pi*sin(500*pi*0.5e-3)
+
+# 5 Taqqoslash 623
+S: Ikki konturda kuchlanish amplitudalari bir xil, C₁ = 2C₂, siklik chastotalar esa ω₂ = 2ω₁. Tok amplitudalari qanday nisbatda?
++ Teng
+- I₁ ikki marta katta
+- I₁ to'rt marta katta
+- I₁ ikki marta kichik
+I: IM = CUMω: I₁/I₂ = (2C₂·ω₁)/(C₂·2ω₁) = 1 — sig'im va chastota ta'sirlari bir-birini yo'qotadi.
+
+# 5 Tushuncha 623
+S: Ideal kontur haqidagi fikrlar: 1) zaryad va kuchlanish bir fazada; 2) tok kuchlanishdan π/2 ga orqada; 3) t = T/2 da tok nol (kuzatish to'la zaryaddan); 4) ikkinchi yarim davrda tok teskari oqadi. Qaysilari to'g'ri?
++ 1, 3 va 4
+- 1 va 2
+- 2, 3 va 4
+- Faqat 1 va 3
+I: Tok kuchlanishdan π/2 ga oldinda, orqada emas — shuning uchun 2-fikr noto'g'ri; qolganlari qo'llanmadagi jarayonga mos.
+
+# 5 Masala 623
+S: Ideal konturda L = 40 mH, kuchlanish amplitudasi 12 V. Tok kuchi IM·√3/2 bo'lgan paytda tok o'zgarish tezligining moduli qanday?
++ 150 A/s
+- 300 A/s
+- 260 A/s
+- 0
+I: |i| = IM√3/2 da |q| = qM/2, demak |u| = UM/2 = 6 V; LΔI/Δt = u dan ΔI/Δt = 6/0,04 = 150 A/s. 260 A/s — √3/2 ni noto'g'ri kattalikka qo'llash.
+T: 6/0.04
+
+# 5 Grafik/jadval 623
+S: Grafikda ikki kontur kondensatorlari zaryadining vaqtga bog'lanishi ko'rsatilgan. Tok amplitudalari nisbati I₁/I₂ qanday?
+R: {"tur":"grafik","x":"t, ms","y":"q, μC","x_min":0,"x_max":6,"y_min":-7,"y_max":7,"qadam_x":1,"qadam_y":1,"chiziqlar":[{"nuqtalar":[[0.0,4.0],[0.0833,3.8637],[0.1667,3.4641],[0.25,2.8284],[0.3333,2.0],[0.4167,1.0353],[0.5,-0.0],[0.5833,-1.0353],[0.6667,-2.0],[0.75,-2.8284],[0.8333,-3.4641],[0.9167,-3.8637],[1.0,-4.0],[1.0833,-3.8637],[1.1667,-3.4641],[1.25,-2.8284],[1.3333,-2.0],[1.4167,-1.0353],[1.5,0.0],[1.5833,1.0353],[1.6667,2.0],[1.75,2.8284],[1.8333,3.4641],[1.9167,3.8637],[2.0,4.0],[2.0833,3.8637],[2.1667,3.4641],[2.25,2.8284],[2.3333,2.0],[2.4167,1.0353],[2.5,-0.0],[2.5833,-1.0353],[2.6667,-2.0],[2.75,-2.8284],[2.8333,-3.4641],[2.9167,-3.8637],[3.0,-4.0],[3.0833,-3.8637],[3.1667,-3.4641],[3.25,-2.8284],[3.3333,-2.0],[3.4167,-1.0353],[3.5,0.0],[3.5833,1.0353],[3.6667,2.0],[3.75,2.8284],[3.8333,3.4641],[3.9167,3.8637],[4.0,4.0],[4.0833,3.8637],[4.1667,3.4641],[4.25,2.8284],[4.3333,2.0],[4.4167,1.0353],[4.5,-0.0],[4.5833,-1.0353],[4.6667,-2.0],[4.75,-2.8284],[4.8333,-3.4641],[4.9167,-3.8637],[5.0,-4.0],[5.0833,-3.8637],[5.1667,-3.4641],[5.25,-2.8284],[5.3333,-2.0],[5.4167,-1.0353],[5.5,0.0],[5.5833,1.0353],[5.6667,2.0],[5.75,2.8284],[5.8333,3.4641],[5.9167,3.8637],[6.0,4.0]],"nom":"1"},{"nuqtalar":[[0.0,6.0],[0.25,5.7955],[0.5,5.1961],[0.75,4.2426],[1.0,3.0],[1.25,1.5529],[1.5,-0.0],[1.75,-1.5529],[2.0,-3.0],[2.25,-4.2427],[2.5,-5.1962],[2.75,-5.7956],[3.0,-6.0],[3.25,-5.7955],[3.5,-5.1961],[3.75,-4.2426],[4.0,-3.0],[4.25,-1.5529],[4.5,0.0],[4.75,1.5529],[5.0,3.0],[5.25,4.2427],[5.5,5.1962],[5.75,5.7956],[6.0,6.0]],"nom":"2"}]}
++ 2
+- 2/3
+- 0,5
+- 6
+I: IM = qM·2π/T: I₁ ∝ 4/2 = 2, I₂ ∝ 6/6 = 1, nisbat 2. 2/3 — faqat zaryad amplitudalarini solishtirish.
+T: (4/2)/(6/6)
+
+# 5 Masala 623
+S: Zaryad q = 2·10⁻⁶ cos(10⁵t + π/6) (C) qonun bo'yicha o'zgaradi. Tok kuchi qaysi ifoda bilan beriladi?
++ i = 0,2 cos(10⁵t + 2π/3) (A)
+- i = 0,2 cos(10⁵t + π/6) (A)
+- i = 0,2 cos(10⁵t + π/3) (A)
+- i = 2·10⁻¹¹ cos(10⁵t + 2π/3) (A)
+I: IM = qMω = 0,2 A; tok zaryaddan π/2 ga oldinda: π/6 + π/2 = 2π/3. π/3 — π/2 ni ayirish xatosi.
+T: 2e-6*1e5
+
+# 5 Masala 623
+S: Zaryad q = qM cos ωt, qM = 5 μC. t = T/6 dan t = T/3 gacha g'altak orqali qancha zaryad o'tadi?
++ 5 μC
+- 2,5 μC
+- 0
+- 10 μC
+I: q(T/6) = qM cos 60° = 2,5 μC, q(T/3) = qM cos 120° = −2,5 μC; Δq = 5 μC. 2,5 μC — faqat bitta paytdagi zaryad.
+T: 5*(cos(pi/3)-cos(2*pi/3))
+
+# 5 Masala 623
+S: Zaryad amplitudasi 3 μC. Bir to'la davrda g'altak kesimidan o'tgan zaryadlar moduli yig'indisi (yo'nalishni hisobga olmay) qancha?
++ 12 μC
+- 0
+- 6 μC
+- 3 μC
+I: Har chorak davrda qM zaryad o'tadi, to'rt chorakda 4qM = 12 μC (mayatnikda bir davrdagi yo'l 4A ga o'xshash); 0 — zaryad o'zgarishini yig'indi bilan adashtirish.
+T: 4*3
+
+# 5 Masala 623
+S: Sig'imi 1 μF, kuchlanish amplitudasi 10 V. Kondensatordagi kuchlanish 6 V bo'lgan paytda tok 4 mA. Siklik chastota qanday?
++ 500 rad/s
+- 667 rad/s
+- 400 rad/s
+- 80 rad/s
+I: qM = 10 μC, |i|/IM = √(1 − 0,36) = 0,8 → IM = 5 mA, ω = IM/qM = 500 rad/s. 667 — i ni oniy q ga bo'lish xatosi.
+T: (4e-3/0.8)/1e-5
+
+# 5 Masala 623
+S: Kondensator kuchlanishi u = 30 cos(2·10³t) (V), sig'imi 5 μF. Kuchlanish −15 V bo'lgan paytda tok kuchi moduli qanday?
++ 0,26 A
+- 0,15 A
+- 0,3 A
+- 0,13 A
+I: IM = CUMω = 5·10⁻⁶ · 30 · 2000 = 0,3 A; u = −UM/2 da |i| = IM·√3/2 ≈ 0,26 A. 0,15 A — tok ham yarmiga teng deb o'ylash.
+T: 0.3*sqrt(3)/2
+
+# 5 Tushuncha 623
+S: Zaryad q = qM cos ωt. Davrning qaysi oraliqlarida kondensator zaryadlanadi (zaryad moduli ortadi)?
++ T/4 dan T/2 gacha va 3T/4 dan T gacha
+- 0 dan T/4 gacha va T/2 dan 3T/4 gacha
+- 0 dan T/2 gacha
+- T/2 dan T gacha
+I: |q| nolda (T/4, 3T/4) eng kichik, T/2 va T da eng katta — zaryadlanish shu oraliqlarda; ularda tok va zaryad bir xil ishorali.
+
+# 5 Masala 623
+S: Kuzatish boshida kondensator to'la zaryadlangan, davr 6 ms. Kuchlanish ikkinchi marta UM/2 ga teng bo'ladigan payt qachon?
++ 5 ms
+- 1 ms
+- 2 ms
+- 4 ms
+I: cos ωt = 1/2 dan ωt = π/3 (1 ms) va 5π/3 (5 ms); 2 va 4 ms da u = −UM/2 — ishorani hisobga olmaslik tuzog'i.
+T: 6*5/6
+
+# 5 Masala 623
+S: Ideal konturda zaryad tenglamasi q″ = −9·10⁸ q (SI birliklarida), zaryad amplitudasi 2 μC. Tok amplitudasi qanday?
++ 60 mA
+- 1,8 kA
+- 6 mA
+- 0,67 mA
+I: ω = √(9·10⁸) = 3·10⁴ rad/s, IM = qMω = 2·10⁻⁶ · 3·10⁴ = 0,06 A; 1,8 kA — ω² ga ko'paytirish (bu q″ amplitudasi).
+T: 2e-6*(9e8)**0.5*1000
+
+# 5 Masala 623
+S: Konturda tok amplitudasi 0,2 A, tok kuchining eng katta o'zgarish tezligi 400 A/s. Zaryad amplitudasi qanday?
++ 100 μC
+- 500 μC
+- 50 μC
+- 200 μC
+I: IM = qMω va (ΔI/Δt)max = qMω²: ω = 400/0,2 = 2000 rad/s, qM = 0,2/2000 = 10⁻⁴ C. 500 μC — IM ni 400 ga bo'lish.
+T: 0.2/(400/0.2)*1e6
+
+# 5 Masala 623
+S: Ideal konturda kondensatordagi kuchlanish moduli UM/√2 ga teng bo'lgan paytda tok kuchi moduli tok amplitudasining qanday qismini tashkil etadi?
++ 0,71
+- 0,5
+- 0,29
+- 1
+I: (u/UM)² + (i/IM)² = 1: (i/IM)² = 1 − 1/2, i/IM ≈ 0,71. 0,29 — 1 − 0,71 ayirmasini olish, 0,5 — kvadratlar bilan ildizni adashtirish.
+T: sqrt(1-0.5)

@@ -1,0 +1,105 @@
+# 22-mavzu (trd_11_022): bilim xaritasi → xarita.json
+import json
+D = "/opt/claude-navbat/ish/5/ish_mat/22"
+P = [
+    {"p": "P1", "nom": "O‘zbekiston va BMT (a’zolik, BMT minbaridagi tashabbuslar, Bosh kotiblar tashriflari, 72-sessiya nutqi)", "bet": "129–131"},
+    {"p": "P2", "nom": "O‘zbekiston va YuNESKO", "bet": "131–132"},
+    {"p": "P3", "nom": "Afg‘onistonda tinchlik va barqarorlik o‘rnatish masalasi («6+2», Toshkent anjumani, amaliy ishlar)", "bet": "132–133"},
+    {"p": "P4", "nom": "Ekologik muammolar. Transchegaraviy daryolar (Orol, OQXJ, Rog‘un va Qambarota) va atamalar izohi", "bet": "133–135"},
+]
+# (nom, toifa, muhimlik, paragraf, bet, testga_yaroqli)
+E = [
+ ("1992-yil 2-mart — O‘zbekiston BMTga qabul qilinib, jahon hamjamiyatining teng huquqli a’zosi bo‘ldi", "sana", "A", "P1", "129", True),
+ ("BMT minbaridan ilgari surilgan takliflar tinchlik va barqarorlik, ijtimoiy-iqtisodiy taraqqiyot, yadro qurolini tarqatmaslik yo‘lida keng qo‘llab-quvvatlangani (umumiy baho)", "tushuncha", "C", "P1", "129", False),
+ ("1993-yil 28-sentabr — BMT Bosh Assambleyasining 48-sessiyasida I. Karimovning ilk ma’ruzasi", "sana", "A", "P1", "129", True),
+ ("48-sessiya takliflari: Markaziy Osiyoni yadro qurolidan xoli zona deb e’lon qilish; Orol muammosi bo‘yicha BMTning maxsus komissiyasini tuzish", "hujjat", "A", "P1", "129", True),
+ ("1993-yil oktabr — Toshkentda BMT vakolatxonasi ish boshladi", "sana", "B", "P1", "129", True),
+ ("1995-yil sentabr — O‘zbekiston tashabbusi, BMT rahnamoligida Markaziy Osiyoda xavfsizlik va hamkorlikka bag‘ishlangan Toshkent kengash-seminari", "voqea", "B", "P1", "129", True),
+ ("1995-yil 24-oktabr — Nyu-Yorkda BMTning 50 yilligidagi nutq: Afg‘onistondagi keskinlikni hal etish kaliti — tashqi kuchlar aralashuvini bartaraf etish", "voqea", "A", "P1", "129", True),
+ ("2000-yil — BA 55-sessiyasi «Ming yillik sammit»: BMTning mintaqaviy va global muammolarni hal etishdagi o‘rnini oshirish dasturi zarurligi", "voqea", "B", "P1", "129", True),
+ ("Ming yillik sammit takliflari: XK doimiy a’zolariga Germaniya va Yaponiyani kiritish; tahdidlarga tezkor munosabat uchun Bosh kotib vakolatlarini kengaytirish", "hujjat", "B", "P1", "129–130", True),
+ ("2001-yil — O‘zbekiston Prezidenti tashabbusi bilan BMT XK terrorizmga qarshi kurash bo‘yicha maxsus qo‘mitasi ta’sis etildi", "voqea", "A", "P1", "130", True),
+ ("2010-yil — BA 65-sessiyasidagi nutq: Markaziy Osiyodagi murakkab muammolarni hal etish yo‘llari", "voqea", "C", "P1", "130", True),
+ ("BMT Bosh kotiblarining tashriflari: Kofe Anan (2002-yil oktabr), Pan Gi Mun (2010-yil aprel) — xalqaro obro‘ ortganining dalili", "voqea", "B", "P1", "130", True),
+ ("2017-yil iyun — A. Guterrish Samarqandda Sh. Mirziyoyev bilan uchrashdi, I. Karimov qabrini ziyorat qildi, Orolbo‘yi vaziyati bilan tanishdi", "voqea", "B", "P1", "130", True),
+ ("BMT muassasalari bilan hamkorlik: Jahon banki, XVF, JST, YeIK, BMT savdo va rivojlanish konferensiyasi guruhi", "tashkilot", "B", "P1", "130", True),
+ ("O‘zbekiston a’zo bo‘lgan tashkilotlar: JSST, Xalqaro mehnat tashkiloti, YuNISEF, Xalqaro Olimpiya qo‘mitasi, Xalqaro avtomobilchilar ittifoqi", "tashkilot", "C", "P1", "130", True),
+ ("Ilk ma’ruzalar taqqosi: I. Karimov — 1993-yil sentabr, 48-sessiya; Sh. Mirziyoyev — 2017-yil sentabr, 72-sessiya", "taqqoslash", "B", "P1", "130", True),
+ ("2017-yil 19-sentabr — Sh. Mirziyoyevning BA 72-sessiyasidagi nutqi", "sana", "A", "P1", "131", True),
+ ("72-sessiya takliflari: BMTning Yoshlar huquqlari to‘g‘risidagi xalqaro konvensiyasi; «Ma’rifat va diniy bag‘rikenglik» maxsus rezolyutsiyasi", "hujjat", "A", "P1", "131", True),
+ ("72-sessiya nutqidagi boshqa masalalar: suv resurslaridan oqilona foydalanish, Orol dengizi qurishi, yaxshi qo‘shnichilik, Afg‘onistonda tinchlikning ma’rifiy yo‘llari", "voqea", "B", "P1", "131", True),
+ ("2017-yil xalqaro hamkorlik natijalari: 21 ta oliy darajadagi tashrif, 60 ta uchrashuv, 400 dan ortiq kelishuv, 60 mlrd AQSh dollari", "raqam", "C", "P1", "131", True),
+ ("YuNESKO — BMT homiyligidagi ta’lim, fan va madaniyat bilan shug‘ullanuvchi xalqaro tashkilot", "tushuncha", "B", "P2", "131", True),
+ ("1993-yil 29-oktabr — YuNESKOning Parijdagi qarorgohida O‘zbekistonni a’zolikka qabul qilish marosimi", "sana", "A", "P2", "131", True),
+ ("Shu kuni Mirzo Ulug‘bek tavalludining 600 yilligi YuNESKO dasturiga kiritildi; 1994-yil oktabr — Parijda Ulug‘bek haftaligi", "voqea", "B", "P2", "131", True),
+ ("Xiva va Buxoro YuNESKOning jahon madaniy qadriyatlari ro‘yxatida; darslikka ko‘ra ro‘yxatda O‘zbekistondan 411 ta obyekt bor", "raqam", "C", "P2", "131", True),
+ ("YuNESKO qarori bilan Samarqandda Markaziy Osiyo tadqiqotlari xalqaro instituti; 1995-yil iyulda Bosh direktor Federiko Mayor tashrifida ochildi", "tashkilot", "B", "P2", "131–132", True),
+ ("Amir Temur tavalludining 660 yilligi; 1996-yil oktabr — Parijda bir haftalik xalqaro anjuman", "voqea", "B", "P2", "132", True),
+ ("Amir Temur tavallud topgan Shahrisabz YuNESKOning madaniy qadriyatlar ro‘yxatiga kiritildi", "voqea", "C", "P2", "132", True),
+ ("1997-yil — Buxoro va Xivaning 2500 yillik sanalari Parijda nishonlandi", "voqea", "B", "P2", "132", True),
+ ("YuNESKO Shashmaqom, Katta ashula, Navro‘z kabi ming yillik qadriyatlarni saqlash va targ‘ib etishda ishtirok etmoqda", "voqea", "C", "P2", "132", True),
+ ("1997-yil — I. Karimovning «6+2» muloqot guruhini tuzish tashabbusi", "sana", "A", "P3", "132", True),
+ ("«6+2» tarkibi va maqsadi: Afg‘onistonga qo‘shni 6 davlat (Eron, Xitoy, Pokiston, Tojikiston, Turkmaniston, O‘zbekiston) + AQSh va Rossiya; BMT shafeligida muzokara yo‘li", "tushuncha", "A", "P3", "132", True),
+ ("Maxsus muzokaralar (O‘zbekiston, AQSh, Afg‘onistonda) → 1999-yil Toshkentda BMT shafeligida «6+2» guruhining xalqaro anjumani", "voqea", "A", "P3", "132–133", True),
+ ("Toshkent anjumani natijasi: Afg‘onistonda nifoqlashayotgan kuchlar vakillari ilk bor bir muzokara davrasida — o‘zbek diplomatiyasining muhim yutug‘i", "sabab-oqibat", "A", "P3", "133", True),
+ ("Amaliy ishlar: avtomobil va temir yo‘llar, ko‘priklar; «Termiz – Hayraton – Mozori Sharif» — Afg‘onistondagi birinchi zamonaviy temir yo‘l, 2010-yil", "voqea", "A", "P3", "133", True),
+ ("O‘zbekiston Qobulni uzluksiz elektr energiyasi bilan ta’minlay boshlagan mamlakatlardan biri", "voqea", "C", "P3", "133", True),
+ ("2017-yil 4-dekabr — Afg‘oniston Prezidenti Muhammad Ashraf G‘anining rasmiy tashrifi; 16 hujjat imzolandi", "voqea", "B", "P3", "133", True),
+ ("1992-yil 13-oktabr — O‘zbekiston va Afg‘oniston o‘rtasida diplomatik aloqalar o‘rnatildi", "sana", "B", "P3", "133", True),
+ ("Hamkorlik 2016-yilga kelib izchil rivojlana boshladi; 2017-yil yanvar — Prezidentning Afg‘oniston bo‘yicha maxsus vakili tayinlandi", "bosqich", "B", "P3", "133", True),
+ ("Sh. Mirziyoyev 72-sessiya nutqidan: Afg‘oniston masalasi global miqyosda markazda; sa’y-harakatlar avvalo o‘tkir ijtimoiy-iqtisodiy muammolarni hal qilishga qaratilsin", "hujjat", "B", "P3", "132", True),
+ ("Shu nutqdan: tinchlikning yagona yo‘li — markaziy hukumat va asosiy siyosiy kuchlarning oldindan shartsiz, to‘g‘ridan-to‘g‘ri muloqoti; Afg‘oniston hududida, BMT shafeligida", "hujjat", "A", "P3", "132", True),
+ ("1990-yillardan Orol fojiasini boshdan kechirayotgan mamlakatlar muammoning mintaqaviy va global xavfsizlik bilan bog‘liqligiga jahon e’tiborini qaratmoqda", "sabab-oqibat", "B", "P4", "133", True),
+ ("Orol fojiasi va uni bartaraf etish choralari — O‘zbekiston tashqi siyosatining ustuvor yo‘nalishlaridan biri", "tushuncha", "B", "P4", "133", True),
+ ("I. Karimov 48 (1993) va 50 (1995) sessiyalarda Orolni qutqarishga chaqirdi: BMT shafeligida xalqaro moliya tuzilmalari, rivojlangan davlatlar ko‘magisiz hal etib bo‘lmaydi", "sabab-oqibat", "A", "P4", "133–134", True),
+ ("1993-yil — Qozog‘iston, Qirg‘iziston, Tojikiston, Turkmaniston va O‘zbekiston ta’sisligida Orolni qutqarish xalqaro jamg‘armasi (OQXJ)", "tashkilot", "A", "P4", "134", True),
+ ("2010-yil «O‘rta Osiyoning transchegaraviy ekologik muammolari...» konferensiyasi: transchegaraviy daryolardan foydalanishda adolat tamoyili", "voqea", "B", "P4", "134", True),
+ ("2013-yil — Amudaryo deltasida kichik suv havzalari, sho‘rsizlantiruvchi suv chiqarish inshootlari, himoya o‘rmoni loyihalarini moliyalash rejasi", "voqea", "C", "P4", "134", True),
+ ("2013-yil — I. Karimov tashabbusi bilan BA 68-sessiyasining rasmiy hujjati sifatida Orol dasturi ilgari surildi", "hujjat", "A", "P4", "134", True),
+ ("Amudaryo va Sirdaryo — ikki asosiy transchegaraviy daryo, mintaqa xalqlarining umumiy boyligi, Orol havzasining suv manbai; chuchuk suv taqchilligi", "sabab-oqibat", "B", "P4", "134", True),
+ ("Rog‘un (Amudaryo yuqorisi, 350 m, Tojikiston) va Qambarota (Sirdaryo yuqorisi, Qirg‘iziston) GESlari loyihalari", "boglanish", "A", "P4", "134", True),
+ ("O‘zbekiston talabi: GESlarning daryo oqimi va tabiatga ta’sirini BMT shafeligida xolis xalqaro tekshiruv aniqlashi kerak", "sabab-oqibat", "A", "P4", "134–135", True),
+ ("Tojikiston bilan munosabatlar transchegaraviy daryolarni boshqarishda hamkorlik yo‘qligi tufayli murakkab", "sabab-oqibat", "B", "P4", "135", True),
+ ("I. Karimov davrida Rog‘unga qat’iy qarshilik: daryolar suvi kamayishi, to‘g‘on buzilsa ekologik falokat xavfi", "sabab-oqibat", "A", "P4", "135", True),
+ ("2017-yil yozi — pozitsiya o‘zgardi: Rog‘un qurilishiga qarshi emas, faqat O‘zbekiston milliy manfaatlari hisobga olinsin", "bosqich", "A", "P4", "135", True),
+ ("Atama: transchegaraviy — chegaralararo, bir necha davlat hududidan o‘tuvchi (daryo va yo‘llarga nisbatan)", "tushuncha", "B", "P4", "135", True),
+ ("Atama: shafe — homiy, vositachi, homiylik qiluvchi («BMT shafeligida»)", "tushuncha", "C", "P4", "135", True),
+]
+el = []
+for i, (nom, toifa, m, p, bet, ok) in enumerate(E, 1):
+    el.append({"id": f"E22-{i:02d}", "nom": nom, "toifa": toifa, "muhimlik": m, "paragraf": p, "bet": bet,
+               "testga_yaroqli": ok,
+               "istisno": None if ok else "Umumiy baho gapi; takliflarning aniq mazmuni E22-04, E22-09, E22-10 orqali tekshiriladi"})
+el[23]["istisno"] = "Darslikdagi 411 raqami rasmiy ma’lumot bilan tasdiqlanmagan — qo‘shimcha bankka"
+KONF = [
+ {"masala": "Mavzu betlari", "darslik": "darslik.txt sarlavhasida «128–135» deyilgan, lekin matn [bet 129] dan boshlanadi va 135-betda tugaydi (21-mavzu kitobda 129–135-betlar)",
+  "qollanma_yoki_hozirgi": "Qo‘llanma 129–135-bet deb ko‘rsatadi", "holat": "hal qilindi: elementlar va yakuniy testlar 129–135-betlar bo‘yicha belgilandi"},
+ {"masala": "Asl testlardagi manba_bet", "darslik": "[bet N] belgilari bo‘yicha: BMTga qabul, 48-sessiya, vakolatxona, 1995-yil voqealari, Ming yillik sammit – 129; 2001 qo‘mita, Bosh kotiblar, hamkorlik/a’zolik – 130; 72-sessiya, YuNESKOga a’zolik – 131; institut, Temur, «6+2» tashabbusi, «Buni o‘qing!» – 132; Toshkent anjumani, temir yo‘l, Ashraf G‘ani, Orol (boshlanishi) – 133; OQXJ, 2010 va 2013, Rog‘un – 134; Tojikiston, atamalar – 135",
+  "qollanma_yoki_hozirgi": "Asl testlarda 128, 129 kabi bir-ikki bet siljigan betlar ko‘p (masalan, BMTga qabul 128, OQXJ 133)", "holat": "hal qilindi: yakuniy testlarda bet darslik bo‘yicha qayta belgilandi"},
+ {"masala": "BMT Bosh kotibi ismining yozilishi", "darslik": "Kofe Anan", "qollanma_yoki_hozirgi": "Qo‘llanma va asl testlar: Kofe Annan (rasmiy shakli Kofi Annan)",
+  "holat": "hal qilindi: saqlangan asl savollarda «Kofe Annan», yangi savollarda darslikdagi «Kofe Anan» shakli; ikkalasi bir shaxs — o‘quvchi uchun ikki ma’nolilik yo‘q"},
+ {"masala": "YuNESKO ro‘yxatidagi O‘zbekiston obyektlari soni", "darslik": "«Bu ro‘yxatda O‘zbekistondan 411 ta obyekt bor»",
+  "qollanma_yoki_hozirgi": "Jahon merosi ro‘yxatida O‘zbekistondan bir necha (2018-yilda 5 ta) obyekt bor; 411 raqami ehtimol shu obyektlar tarkibidagi alohida yodgorliklar sonidir. Xiva (Ichan qal’a) ro‘yxatga O‘zbekiston YuNESKOga a’zo bo‘lishidan oldin kiritilgan",
+  "holat": "rasmiy manba bilan tekshirilmagan; 411 raqami bo‘yicha savollar (#033, #096) almashtirildi, element qo‘shimcha bankka o‘tkazildi"},
+ {"masala": "Jahon banki va XVF bilan munosabat", "darslik": "Jahon banki, XVF, JST bilan «hamkorlik aloqalari yo‘lga qo‘yildi»; a’zolik ro‘yxatida JSST, XMT, YuNISEF va b.",
+  "qollanma_yoki_hozirgi": "O‘zbekiston amalda 1992-yildan Jahon banki va XVF a’zosi; JSTga a’zolik jarayoni keyingi yillarda davom etgan",
+  "holat": "rasmiy manba bilan tekshirilmagan; savollar «darslikda qaysi ro‘yxatda berilgan» shaklida tuzildi, «a’zo emas» degan da’vo kalit qilinmadi"},
+ {"masala": "BMT XK terrorizmga qarshi qo‘mitasi (2001)", "darslik": "O‘zbekiston Prezidenti tashabbusi bilan 2001-yilda ta’sis etildi",
+  "qollanma_yoki_hozirgi": "Xalqaro manbalarda qo‘mita XK ning 2001-yil 28-sentabrdagi 1373-rezolyutsiyasi bilan tuzilgan deb ko‘rsatiladi; O‘zbekiston tashabbusining roli rasmiy manbada alohida tekshirilishi kerak",
+  "holat": "rasmiy manba bilan tekshirilmagan; savollarda darslik talqini «darslikka ko‘ra» doirasida ishlatildi"},
+ {"masala": "Rog‘un GESi balandligi va Ashraf G‘ani tashrifi sanasi", "darslik": "Rog‘un balandligi 350 metr; tashrif 2017-yil 4-dekabr",
+  "qollanma_yoki_hozirgi": "Loyiha hujjatlarida to‘g‘on balandligi 335 m atrofida ko‘rsatiladi; tashrif 2017-yil 5-dekabr deb ham beriladi",
+  "holat": "rasmiy manba bilan tekshirilmagan; savollarda darslikdagi raqam va sana ishlatildi"},
+]
+BANK = [
+ {"element": "E22-24", "tavsiya": "411 raqami rasmiy ma’lumot bilan tasdiqlangach, 1-darajada «Xiva va Buxoro qaysi ro‘yxatga kiritilgan» yoki 3-darajada YuNESKO bilan hamkorlik yo‘nalishlarini guruhlash savoli tuzish mumkin."},
+ {"element": "E22-20", "tavsiya": "Qo‘shimcha: 2017-yil ko‘rsatkichlarini (21/60/400/60 mlrd) eslash darajasida so‘rash — yakuniy bazada faqat jadval tahlili (4-daraja) shaklida bor."},
+]
+X = {"mavzu_kodi": "trd_11_022",
+     "mavzu": "O‘zbekistonning Birlashgan Millatlar Tashkiloti doirasidagi faoliyati va tinchlikparvar tashqi siyosati",
+     "paragraflar": P, "elementlar": el, "manba_konflikt": KONF, "qoshimcha_bank": BANK,
+     "mavzu_xulosa": {
+       "dastlabki_muammolar": "Asl 100 savolning deyarli barchasi faktik jihatdan darslikka mos, lekin 8 ta savol arifmetik «Masala» (yillar va sessiya raqamlari farqi, tug‘ilgan yilni hisoblash). Bir faktni bir xil usulda so‘rovchi takrorlar ko‘p (Rog‘un 2017, adolat tamoyili, «6+2» tarkibi, OQXJ ta’sischilari, 72-sessiya takliflari 2–3 martadan). 4–5-darajadagi savollarning katta qismi oddiy eslash bo‘lib, «to‘g‘ri berilgan qatorni toping» shakliga keltirilgan; manba_bet ko‘pincha 1–2 bet siljigan.",
+       "hal_etilmagan": "411 obyekt, 2001-yilgi XK qo‘mitasi tashabbusi, Rog‘un balandligi va Ashraf G‘ani tashrifi sanasi rasmiy manba bilan tekshirilmagan (savollar darslik ma’lumotiga bog‘langan). E22-24 qo‘shimcha bankda."}}
+json.dump(X, open(f"{D}/xarita.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print(len(el), "element")

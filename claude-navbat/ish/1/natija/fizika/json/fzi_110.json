@@ -1,0 +1,1646 @@
+{
+ "mavzu_id": 788,
+ "mavzu_kodi": "fzi_110",
+ "mavzu": "O‘zinduksiya. Induktivlik",
+ "bolim": "ELEKTROMAGNIT HODISALAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 15.3 (615–619: o‘zinduksiya hodisasi va tajribasi, Φ = LI, genri, solenoid induktivligi L = μμ0N²S/l = μμ0n²V, μ = L/L0, Eis = −LΔI/Δt, RL zanjirda tokning ortishi va kamayishi, τ = L/R, I(t) grafiklari, drossel, uchqun, «Adashmang»); 15.1 (Faradey qonuni, Lens qoidasi), 12.5 (Om qonuni)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "O‘zinduksiya hodisasi deb nimaga aytiladi?",
+   "A": "Zanjirdagi tok o‘zgarganda shu zanjirning o‘zida EYK induksiyalanishiga",
+   "B": "Zanjirdan tok o‘tganda o‘tkazgichning qizishiga",
+   "C": "Yonidagi g‘altakdagi tok o‘zgarganda zanjirda EYK hosil bo‘lishiga",
+   "D": "Doimiy magnit yaqinlashganda zanjirda tok paydo bo‘lishiga",
+   "kalit": "A",
+   "izoh": "O‘zinduksiyada EYK tokning o‘zi o‘zgargan konturda hosil bo‘ladi; qo‘shni g‘altak ta’siri — o‘zaro induksiya, magnit ta’siri — oddiy elektromagnit induksiya.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zinduksiya qaysi hodisaning xususiy holi hisoblanadi?",
+   "A": "Elektrolitik dissotsiatsiyaning",
+   "B": "Elektromagnit induksiyaning",
+   "C": "Elektrostatik induksiyaning",
+   "D": "Termoelektron emissiyaning",
+   "kalit": "B",
+   "izoh": "Tok o‘zgarsa uning xususiy magnit oqimi o‘zgaradi va konturda induksion EYK hosil bo‘ladi — bu elektromagnit induksiyaning xususiy holi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Induktivlik mexanikadagi qaysi kattalikka o‘xshaydi?",
+   "A": "Bikrlikka",
+   "B": "Kuchga",
+   "C": "Massaga (inertlikka)",
+   "D": "Tezlikka",
+   "kalit": "C",
+   "izoh": "Induktivligi katta g‘altakdagi tokni o‘zgartirish qiyin — xuddi massasi katta jism tezligini o‘zgartirish qiyin bo‘lganidek.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 H (genri) qanday konturning induktivligi?",
+   "A": "1 s da 1 C zaryad o‘tkazadigan konturning",
+   "B": "1 V kuchlanishda 1 A tok o‘tkazadigan konturning",
+   "C": "Undan 1 A tok o‘tganda 1 Wb magnit oqimi hosil bo‘ladigan konturning",
+   "D": "Undan 1 A tok o‘tganda 1 T induksiya hosil bo‘ladigan konturning",
+   "kalit": "C",
+   "izoh": "L = Φ/I: 1 H = 1 Wb/1 A; 1 V da 1 A tok o‘tkazish — 1 Ω qarshilik ta’rifi.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Konturning induktivligi qaysi kattalikka bog‘liq emas?",
+   "A": "Undagi tok kuchiga",
+   "B": "Kontur o‘lchamlariga",
+   "C": "O‘zak moddasiga",
+   "D": "O‘ramlar soniga",
+   "kalit": "A",
+   "izoh": "L shakl, o‘lchamlar, o‘ramlar soni va muhitga bog‘liq; L = Φ/I faqat hisoblash usuli, tok o‘zgarsa Φ ham shu nisbatda o‘zgaradi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "G‘altak ichiga temir o‘zak kiritilsa, uning induktivligi qanday o‘zgaradi?",
+   "A": "Nolga tushadi",
+   "B": "Bir necha marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Bir necha marta ortadi",
+   "kalit": "D",
+   "izoh": "Temir o‘zak magnit singdiruvchanlikni oshiradi: L = μL0, μ > 1, shuning uchun induktivlik bir necha marta ortadi.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zinduksiya tajribasida kalit uzilganda g‘altakli tarmoqdagi lampa qanday o‘chadi?",
+   "A": "Reostatli lampadan oldin o‘chadi",
+   "B": "Darhol o‘chadi",
+   "C": "Kechikib o‘chadi",
+   "D": "Umuman o‘chmaydi",
+   "kalit": "C",
+   "izoh": "Tok kamayganda o‘zinduksiya toki asosiy tok bilan bir tomonga yo‘naladi va uni qisqa vaqt saqlab turadi — lampa kechikib o‘chadi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "G‘altakdagi tok o‘zgarmas bo‘lsa, o‘zinduksiya EYK qanday bo‘ladi?",
+   "A": "Eng katta qiymatga ega",
+   "B": "Nolga teng",
+   "C": "Tok kuchiga proporsional",
+   "D": "Manba EYK iga teng",
+   "kalit": "B",
+   "izoh": "Eis = −LΔI/Δt: ΔI = 0 bo‘lsa EYK nol, tok qanchalik katta bo‘lmasin.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tok ortayotganda o‘zinduksiya toki asosiy tokka nisbatan qanday yo‘naladi?",
+   "A": "O‘zinduksiya toki hosil bo‘lmaydi",
+   "B": "U bilan bir tomonga yo‘naladi",
+   "C": "Qarama-qarshi yo‘naladi",
+   "D": "Unga tik yo‘naladi",
+   "kalit": "C",
+   "izoh": "Lens qoidasiga ko‘ra o‘zinduksiya toki tokning ortishiga to‘sqinlik qiladi, shuning uchun asosiy tokka qarama-qarshi yo‘naladi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tok kamayayotganda o‘zinduksiya toki asosiy tokka qanday ta’sir qiladi?",
+   "A": "Uning yo‘nalishini o‘zgartirib yuboradi",
+   "B": "Unga ta’sir qilmaydi",
+   "C": "Unga qarama-qarshi yo‘nalib, tezroq kamaytiradi",
+   "D": "U bilan bir tomonga yo‘nalib, uni qo‘llab-quvvatlaydi",
+   "kalit": "D",
+   "izoh": "Tok kamayganda o‘zinduksiya toki asosiy tok yo‘nalishida bo‘ladi va kamayishiga to‘sqinlik qiladi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "RL zanjirning vaqt doimiysi qaysi formula bilan topiladi?",
+   "A": "τ = 2π√(LR)",
+   "B": "τ = L/R",
+   "C": "τ = LR",
+   "D": "τ = R/L",
+   "kalit": "B",
+   "izoh": "Vaqt doimiysi τ = L/R: L katta bo‘lsa tok sekinroq o‘zgaradi, R katta bo‘lsa tezroq.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Induktivligi katta zanjir (masalan, elektromagnit chulg‘ami) uzilganda kalitda nega uchqun chiqadi?",
+   "A": "Manba EYK i birdan kamayadi",
+   "B": "Kalitda tok kuchi nolga tushadi",
+   "C": "G‘altak qarshiligi birdan ortadi",
+   "D": "Katta o‘zinduksiya EYK hosil bo‘ladi",
+   "kalit": "D",
+   "izoh": "Tok juda tez kamayadi, Eis = LΔI/Δt manba EYK idan ancha katta bo‘lishi mumkin — kalit kontaktlari orasida uchqun chiqadi.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Induktivlik g‘altaklari (drossellar) zanjirda qanday vazifani bajaradi?",
+   "A": "O‘zgarmas tokni butunlay to‘sib qo‘yadi",
+   "B": "Tokning keskin o‘zgarishini yumshatadi",
+   "C": "Zanjirdagi issiqlik isrofini nolga tushiradi",
+   "D": "Zanjirdagi kuchlanishni bir necha marta oshiradi",
+   "kalit": "B",
+   "izoh": "Drossel o‘zinduksiya tufayli tokning keskin o‘zgarishiga to‘sqinlik qiladi.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uzun solenoid induktivligi o‘ramlar soni N ga qanday bog‘liq (uzunlik o‘zgarmas)?",
+   "A": "N² ga proporsional",
+   "B": "N ga proporsional",
+   "C": "N ning kvadrat ildiziga proporsional",
+   "D": "N ga teskari proporsional",
+   "kalit": "A",
+   "izoh": "L = μμ0N²S/l: oqim ham, o‘ramlar soni ham N ga proporsional, shuning uchun L ∼ N².",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘ramlar soni va kesim yuzasi o‘zgarmay, solenoid uzunligi oshirilsa, induktivlik qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Avval ortib, so‘ng kamayadi",
+   "D": "Ortadi",
+   "kalit": "A",
+   "izoh": "L = μμ0N²S/l — uzunlikka teskari proporsional: o‘ramlar siyraklashib, maydon kuchsizlanadi.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "RL zanjir manbaga ulanganda tok qanday maksimal qiymatgacha ortadi?",
+   "A": "Imax = E/L",
+   "B": "Imax = E/(R + L)",
+   "C": "Imax = E/R",
+   "D": "Imax = EL/R",
+   "kalit": "C",
+   "izoh": "Tok barqarorlashgach o‘zinduksiya EYK nol bo‘ladi, shuning uchun Imax = E/R — induktivlikka bog‘liq emas.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Eis = −LΔI/Δt formulasidagi minus ishora nimani bildiradi?",
+   "A": "EYK manbaga teskari ulanganini",
+   "B": "O‘zinduksiya EYK tok o‘zgarishiga qarshilik qilishini",
+   "C": "Induktivlik manfiy kattalik ekanini",
+   "D": "Tok har doim kamayishini",
+   "kalit": "B",
+   "izoh": "Minus ishora Lens qoidasining ifodasi: o‘zinduksiya EYK tok o‘zgarishiga to‘sqinlik qiladi.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Real g‘altak RL zanjirda qanday model sifatida qaraladi?",
+   "A": "Ideal induktivlik L va qarshilik R ning parallel ulanishi",
+   "B": "Faqat qarshilik R sifatida",
+   "C": "Kondensator va qarshilikning ketma-ket ulanishi",
+   "D": "Ideal induktivlik L va qarshilik R ning ketma-ket ulanishi",
+   "kalit": "D",
+   "izoh": "Real g‘altak chulg‘ami qarshilikka ham ega, shuning uchun u ketma-ket ulangan L va R deb qaraladi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Induktivlikning o‘zinduksiya EYK orqali ta’rifi qaysi javobda to‘g‘ri?",
+   "A": "Tok 1 s da 1 A ga tekis o‘zgarganda 1 V EYK hosil bo‘lsa, L = 1 H",
+   "B": "1 A tok o‘tganda 1 V kuchlanish tushsa, L = 1 H",
+   "C": "1 V EYK 1 s da 1 C zaryad o‘tkazsa, L = 1 H",
+   "D": "Tok 1 s da 1 A ga tekis o‘zgarganda 1 Wb oqim hosil bo‘lsa, L = 1 H",
+   "kalit": "A",
+   "izoh": "|Eis| = LΔI/Δt ⇒ 1 H = 1 V·s/A; 1 A da 1 V kuchlanish tushishi — 1 Ω qarshilik.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kalit ulanganda temir o‘zakli g‘altakka ketma-ket ulangan lampa reostatli lampaga nisbatan qanday yonadi?",
+   "A": "Bir vaqtda yonadi",
+   "B": "Oldinroq yonadi",
+   "C": "Umuman yonmaydi",
+   "D": "Kechikib yonadi",
+   "kalit": "D",
+   "izoh": "O‘zinduksiya EYK tokning ortishiga to‘sqinlik qiladi, shuning uchun g‘altakli tarmoqda tok asta-sekin ortadi va lampa kechikib yonadi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,3 H bo‘lgan g‘altakdan 5 A tok o‘tmoqda. G‘altak orqali to‘la magnit oqimi qanday?",
+   "A": "0,06 Wb",
+   "B": "16,7 Wb",
+   "C": "15 Wb",
+   "D": "1,5 Wb",
+   "kalit": "D",
+   "izoh": "Φ = LI = 0,3·5 = 1,5 Wb; 0,06 Wb — L ni I ga bo‘lish xatosi.",
+   "manba_bet": "616",
+   "tekshiruv": "0.3*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,25 H bo‘lgan g‘altakdagi tok 0,3 s da 6 A ga tekis o‘zgardi. O‘zinduksiya EYK moduli qanday?",
+   "A": "0,45 V",
+   "B": "1,5 V",
+   "C": "7,2 V",
+   "D": "5 V",
+   "kalit": "D",
+   "izoh": "|Eis| = LΔI/Δt = 0,25·6/0,3 = 5 V; 1,5 V — Δt ga bo‘linmagan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.25*6/0.3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Uzunligi o‘zgarmay, solenoid o‘ramlari soni 3 marta oshirildi. Induktivlik qanday o‘zgaradi?",
+   "A": "3 marta kamayadi",
+   "B": "9 marta ortadi",
+   "C": "6 marta ortadi",
+   "D": "3 marta ortadi",
+   "kalit": "B",
+   "izoh": "L ∼ N²: 3² = 9 marta; 3 marta — chiziqli bog‘lanish deb o‘ylash xatosi.",
+   "manba_bet": "616",
+   "tekshiruv": "3**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘ramlar soni va kesim yuzasi o‘zgarmay, solenoid uzunligi 2 marta oshirildi. Induktivlik qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 marta kamayadi",
+   "kalit": "B",
+   "izoh": "L = μμ0N²S/l ∼ 1/l: uzunlik 2 marta ortsa, L 2 marta kamayadi.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "G‘altakning havodagi induktivligi 2 mH, temir o‘zak bilan 0,6 H. Temirning magnit singdiruvchanligi qanday?",
+   "A": "300",
+   "B": "3",
+   "C": "1 200",
+   "D": "0,003",
+   "kalit": "A",
+   "izoh": "μ = L/L0 = 0,6/0,002 = 300; 3 — millini hisobga olmaslik xatosi.",
+   "manba_bet": "616",
+   "tekshiruv": "0.6/2e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,5 H va qarshiligi 10 Ω bo‘lgan g‘altakli zanjirning vaqt doimiysi qanday?",
+   "A": "20 s",
+   "B": "0,5 s",
+   "C": "5 s",
+   "D": "0,05 s",
+   "kalit": "D",
+   "izoh": "τ = L/R = 0,5/10 = 0,05 s; 20 s — R/L olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.5/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 12 V bo‘lgan manbaga L = 0,4 H, R = 4 Ω g‘altak ulandi. Tok qanday eng katta qiymatgacha ortadi?",
+   "A": "3 A",
+   "B": "30 A",
+   "C": "0,3 A",
+   "D": "1,2 A",
+   "kalit": "A",
+   "izoh": "Imax = E/R = 12/4 = 3 A, L ga bog‘liq emas; 30 A — E/L olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "12/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "RL zanjir manbaga ulandi, o‘rnatilgan tok 5 A. t = τ paytida tok taxminan qanday bo‘ladi?",
+   "A": "2,5 A",
+   "B": "1,85 A",
+   "C": "4,75 A",
+   "D": "3,15 A",
+   "kalit": "D",
+   "izoh": "t = τ da tok Imax ning ~63% iga yetadi: 0,63·5 ≈ 3,15 A; 4,75 A — 3τ dagi 95% olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.63*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "G‘altakdagi tok 2 marta oshirildi. Uning induktivligi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "B",
+   "izoh": "L tok kuchiga bog‘liq emas: tok ortsa oqim ham shu nisbatda ortadi, Φ/I o‘zgarmaydi.",
+   "manba_bet": "619",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi 0,05 H bo‘lgan g‘altakdagi tokning vaqtga bog‘lanishi ko‘rsatilgan. O‘zinduksiya EYK moduli qanday?",
+   "A": "1 V",
+   "B": "0,2 V",
+   "C": "0,04 V",
+   "D": "4 V",
+   "kalit": "A",
+   "izoh": "ΔI/Δt = 4/0,2 = 20 A/s, |Eis| = 0,05·20 = 1 V; 0,2 V — tok kuchi o‘zgarish tezligi o‘rniga I = 4 A olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.05*4/0.2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 0.2,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 0.05,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.05,
+        1
+       ],
+       [
+        0.1,
+        2
+       ],
+       [
+        0.2,
+        4
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda g‘altakdagi tok va undan o‘tuvchi to‘la magnit oqimi berilgan. G‘altak induktivligi qanday?",
+   "A": "20 mH",
+   "B": "2 mH",
+   "C": "50 mH",
+   "D": "60 mH",
+   "kalit": "A",
+   "izoh": "L = Φ/I = 20 mWb/1 A = 20 mH — barcha qatorlarda bir xil; 50 mH — I/Φ nisbatidan olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "20e-3/1*1e3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "I, A",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "Φ, mWb",
+      "20",
+      "40",
+      "60"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 40 mH bo‘lgan g‘altakda 2 V o‘zinduksiya EYK hosil bo‘ldi. Tok qanday tezlik bilan o‘zgarmoqda?",
+   "A": "80 A/s",
+   "B": "50 A/s",
+   "C": "20 A/s",
+   "D": "0,08 A/s",
+   "kalit": "B",
+   "izoh": "ΔI/Δt = |Eis|/L = 2/0,04 = 50 A/s; 0,08 — EYK induktivlikka ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "2/0.04"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hajmi o‘zgarmay, solenoidning uzunlik birligidagi o‘ramlar soni n 2 marta oshirildi. Induktivlik qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "8 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "D",
+   "izoh": "L = μμ0n²V ∼ n²: 2² = 4 marta ortadi.",
+   "manba_bet": "616",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Induktivligi katta g‘altakka lampa parallel ulangan. Kalit uzilish oldidan lampa qanday yonadi?",
+   "A": "Darhol o‘chadi",
+   "B": "Hech qanday o‘zgarmaydi",
+   "C": "O‘chish oldidan ravshanroq yonadi",
+   "D": "Asta-sekin xiralashib boradi, avval ravshanlashmaydi",
+   "kalit": "C",
+   "izoh": "Uzilganda g‘altakdagi o‘zinduksiya toki lampa orqali yopiladi va katta EYK lampani bir lahza ravshanroq yondiradi.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Manbadan uzilgan RL zanjirda boshlang‘ich tok 3 A edi. 3τ vaqtdan keyin tok taxminan qanday bo‘ladi?",
+   "A": "2,85 A",
+   "B": "0,15 A",
+   "C": "1,1 A",
+   "D": "1 A",
+   "kalit": "B",
+   "izoh": "3τ da tok boshlang‘ich qiymatning ~5% iga tushadi: 0,05·3 = 0,15 A; 2,85 A — 95% qolgan deb hisoblash xatosi.",
+   "manba_bet": "617",
+   "tekshiruv": "3*exp(-3)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,4 H bo‘lgan g‘altakda 0,2 s davomida 6 V o‘zinduksiya EYK hosil bo‘ldi. Tok qanchaga o‘zgargan?",
+   "A": "7,5 A",
+   "B": "0,48 A",
+   "C": "3 A",
+   "D": "12 A",
+   "kalit": "C",
+   "izoh": "ΔI = |Eis|Δt/L = 6·0,2/0,4 = 3 A; 12 A — Δt ga ko‘paytirish o‘rniga bo‘lingan.",
+   "manba_bet": "616",
+   "tekshiruv": "6*0.2/0.4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "τ = L/R nisbatning birligi nima?",
+   "A": "Genri",
+   "B": "Om",
+   "C": "Sekund",
+   "D": "Amper",
+   "kalit": "C",
+   "izoh": "H/Ω = (V·s/A)/(V/A) = s; shuning uchun τ vaqt doimiysi deyiladi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Temir o‘zakli g‘altakdan o‘zak chiqarib olindi. Induktivlik qanday o‘zgaradi?",
+   "A": "μ marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "μ marta ortadi",
+   "D": "μ² marta kamayadi",
+   "kalit": "A",
+   "izoh": "L = μL0: o‘zak chiqarilsa μ ≈ 1 bo‘ladi va L μ marta kamayadi.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 50 mH bo‘lgan g‘altak orqali to‘la magnit oqimi 0,2 Wb. G‘altakdagi tok kuchi qanday?",
+   "A": "0,01 A",
+   "B": "10 A",
+   "C": "4 A",
+   "D": "0,25 A",
+   "kalit": "C",
+   "izoh": "I = Φ/L = 0,2/0,05 = 4 A; 0,01 A — oqim induktivlikka ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.2/0.05"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 0,5 A bo‘lganda undan o‘tuvchi to‘la oqim 0,04 Wb. Tok 2 A ga yetganda to‘la oqim qanday bo‘ladi?",
+   "A": "0,04 Wb",
+   "B": "0,08 Wb",
+   "C": "0,16 Wb",
+   "D": "0,01 Wb",
+   "kalit": "C",
+   "izoh": "L = 0,04/0,5 = 0,08 H tok kuchiga bog‘liq emas: Φ = LI = 0,08·2 = 0,16 Wb; 0,04 Wb — oqim o‘zgarmaydi deb o‘ylash.",
+   "manba_bet": "616",
+   "tekshiruv": "0.04/0.5*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Havodagi solenoidda 500 ta o‘ram bor, kesim yuzasi 10 sm², uzunligi 0,5 m. Induktivlik taxminan qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "1,26 mH",
+   "B": "6,3 mH",
+   "C": "0,31 mH",
+   "D": "0,63 mH",
+   "kalit": "D",
+   "izoh": "L = μ0N²S/l = 4π·10⁻⁷·2,5·10⁵·10⁻³/0,5 ≈ 6,3·10⁻⁴ H; 1,26 mH — l ga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "4*pi*1e-7*500**2*10e-4/0.5*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Havodagi solenoidning uzunlik birligidagi o‘ramlar soni 2 000 1/m, hajmi 5·10⁻⁴ m³. Induktivlik qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "0,25 mH",
+   "B": "5 mH",
+   "C": "2,5 mH",
+   "D": "1,26 μH",
+   "kalit": "C",
+   "izoh": "L = μ0n²V = 4π·10⁻⁷·4·10⁶·5·10⁻⁴ ≈ 2,5·10⁻³ H; 1,26 μH — n kvadratga ko‘tarilmagan.",
+   "manba_bet": "616",
+   "tekshiruv": "4*pi*1e-7*2000**2*5e-4*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,05 H bo‘lgan g‘altakdagi tok 0,03 s da 8 A dan 2 A gacha tekis kamaydi. O‘zinduksiya EYK moduli qanday?",
+   "A": "0,3 V",
+   "B": "13,3 V",
+   "C": "10 V",
+   "D": "3,3 V",
+   "kalit": "C",
+   "izoh": "|Eis| = LΔI/Δt = 0,05·6/0,03 = 10 V; 13,3 V — boshlang‘ich tok 8 A olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.05*6/0.03"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi 0,2 H bo‘lgan g‘altakdagi tokning vaqtga bog‘lanishi ko‘rsatilgan. O‘zinduksiya EYK modulining eng katta qiymati qanday?",
+   "A": "4 V",
+   "B": "8 V",
+   "C": "0,4 V",
+   "D": "2 V",
+   "kalit": "B",
+   "izoh": "Eng tik qiyalik 0,3–0,35 s da: ΔI/Δt = 2/0,05 = 40 A/s, |Eis| = 0,2·40 = 8 V; 4 V — 0–0,1 s oralig‘i olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.2*2/0.05",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 0.4,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 0.05,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.1,
+        2
+       ],
+       [
+        0.3,
+        2
+       ],
+       [
+        0.35,
+        0
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 20 V bo‘lgan manbaga L = 1 H, R = 5 Ω g‘altak ulandi. Ulangandan 0,2 s o‘tgach tok taxminan qanday bo‘ladi?",
+   "A": "3,8 A",
+   "B": "1,5 A",
+   "C": "2,5 A",
+   "D": "4 A",
+   "kalit": "C",
+   "izoh": "Imax = 20/5 = 4 A, τ = 1/5 = 0,2 s; t = τ da I ≈ 0,63·4 ≈ 2,5 A; 4 A — tok darhol o‘rnatiladi deb hisoblangan.",
+   "manba_bet": "617",
+   "tekshiruv": "4*(1-exp(-1))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki g‘altakli zanjirda E va R bir xil, L₂ = 2L₁. Ularning vaqt doimiylari va o‘rnatilgan toklari qanday?",
+   "A": "τ₂ = τ₁/2, o‘rnatilgan toklar teng",
+   "B": "τ₂ = 2τ₁, o‘rnatilgan toklar teng",
+   "C": "τ₂ = τ₁, ikkinchisida o‘rnatilgan tok 2 marta kichik",
+   "D": "τ₂ = 2τ₁, ikkinchisida o‘rnatilgan tok 2 marta kichik",
+   "kalit": "B",
+   "izoh": "τ = L/R induktivlikka proporsional, Imax = E/R esa L ga bog‘liq emas.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "RL zanjir manbaga ulangan ondayoq g‘altakdagi o‘zinduksiya EYK moduli nimaga teng?",
+   "A": "Manba EYK iga",
+   "B": "E·R/L ga",
+   "C": "Nolga",
+   "D": "Manba EYK ining yarmiga",
+   "kalit": "A",
+   "izoh": "t = 0 da tok nol, qarshilikda kuchlanish tushmaydi: E = |Eis|; tok ortgan sari Eis kamayadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 6 V bo‘lgan manbaga induktivligi 0,3 H g‘altak ulandi. Ulangan ondayoq tok qanday tezlik bilan orta boshlaydi?",
+   "A": "2 A/s",
+   "B": "0,05 A/s",
+   "C": "1,8 A/s",
+   "D": "20 A/s",
+   "kalit": "D",
+   "izoh": "t = 0 da I = 0, shuning uchun E = LΔI/Δt: ΔI/Δt = 6/0,3 = 20 A/s; 1,8 — E va L ko‘paytirilgan.",
+   "manba_bet": "617",
+   "tekshiruv": "6/0.3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "200 o‘ramli g‘altakning kesim yuzasi 10 sm². 2 A tok o‘tganda ichidagi induksiya 0,05 T. G‘altak induktivligi qanday?",
+   "A": "0,025 mH",
+   "B": "5 mH",
+   "C": "20 mH",
+   "D": "10 mH",
+   "kalit": "B",
+   "izoh": "Φ = NBS = 200·0,05·10⁻³ = 0,01 Wb, L = Φ/I = 0,01/2 = 5 mH; 20 mH — tokka bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "200*0.05*10e-4/2*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda havodagi uch solenoid haqida ma’lumot berilgan. Qaysi solenoid induktivligi eng katta?",
+   "A": "1- va 2-solenoid (teng)",
+   "B": "1-solenoid",
+   "C": "3-solenoid",
+   "D": "2-solenoid",
+   "kalit": "C",
+   "izoh": "L ∼ N²S/l: 1-si 2·10⁵, 2-si 2·10⁵, 3-si 4,5·10⁵ (nisbiy birlikda) — eng kattasi 3-solenoid; 2-sida N katta, lekin l ham katta.",
+   "manba_bet": "616",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Solenoid",
+     "N",
+     "l, m",
+     "S, sm²"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "100",
+      "0,1",
+      "2"
+     ],
+     [
+      "2",
+      "200",
+      "0,4",
+      "2"
+     ],
+     [
+      "3",
+      "150",
+      "0,2",
+      "4"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Kalit ulanganda g‘altakli tarmoqdagi lampa nega kechikib yonadi?",
+   "A": "Temir o‘zak lampaga tok o‘tishini to‘sadi",
+   "B": "G‘altak qarshiligi reostatnikidan ancha katta",
+   "C": "O‘zinduksiya EYK tokning ortishiga to‘sqinlik qiladi",
+   "D": "G‘altakdagi tok manbadan teskari yo‘nalishda oqadi",
+   "kalit": "C",
+   "izoh": "Ikki tarmoq qarshiligi reostat bilan tenglangan, farq faqat induktivlikda: o‘zinduksiya EYK tok ortishini sekinlashtiradi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil g‘altaklarda tok bir xil vaqtda o‘zgaradi: birinchisida 1 A dan 3 A gacha, ikkinchisida 10 A dan 11 A gacha. O‘zinduksiya EYK lari nisbati Eis1/Eis2 qanday?",
+   "A": "2",
+   "B": "3",
+   "C": "0,27",
+   "D": "0,5",
+   "kalit": "A",
+   "izoh": "Eis ∼ ΔI: 2 A va 1 A, nisbat 2; tokning o‘zi (3 A va 11 A) emas, o‘zgarishi muhim.",
+   "manba_bet": "616",
+   "tekshiruv": "2/1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kesim yuzasi va uzunligi o‘zgarmay, solenoid diametri 2 marta oshirildi (o‘ramlar soni o‘sha). Induktivlik qanday o‘zgaradi?",
+   "A": "8 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 marta ortadi",
+   "kalit": "D",
+   "izoh": "Diametr 2 marta ortsa, kesim yuzasi 4 marta ortadi; L ∼ S, demak 4 marta.",
+   "manba_bet": "616",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzun solenoid o‘rtasidan ikki teng bo‘lakka kesildi. Har bir bo‘lakning induktivligi butun solenoidnikiga nisbatan qanday?",
+   "A": "2 marta katta",
+   "B": "Teng",
+   "C": "4 marta kichik",
+   "D": "2 marta kichik",
+   "kalit": "D",
+   "izoh": "Har bir bo‘lakda N/2 o‘ram va l/2 uzunlik: L ∼ N²/l = (1/4)/(1/2) = 1/2.",
+   "manba_bet": "616",
+   "tekshiruv": "0.5/0.25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 0,2 s da 5 A ga tekis ortdi, shu vaqtda to‘la magnit oqimi 0,1 Wb ga ortdi. O‘zinduksiya EYK moduli qanday?",
+   "A": "0,5 V",
+   "B": "2,5 V",
+   "C": "0,1 V",
+   "D": "0,02 V",
+   "kalit": "A",
+   "izoh": "|Eis| = ΔΦ/Δt = 0,1/0,2 = 0,5 V (L = 0,02 H, ΔI/Δt = 25 A/s); 2,5 V — ΔΦ o‘rniga tok o‘zgarishi olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.1/0.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Induktivligi katta zanjir uzilganda o‘zinduksiya EYK manba EYK idan ancha katta bo‘lishi mumkin. Buning sababi nima?",
+   "A": "Zanjir qarshiligi uzilganda nolga tushadi",
+   "B": "G‘altakdagi tok kalit uzilganda ortib ketadi",
+   "C": "Manba EYK i kalit uzilganda o‘z ishorasini o‘zgartiradi",
+   "D": "Tok juda qisqa vaqtda kamayadi, ΔI/Δt katta bo‘ladi",
+   "kalit": "D",
+   "izoh": "|Eis| = LΔI/Δt: uzilishda Δt juda kichik, shuning uchun EYK katta bo‘lib, uchqun chiqaradi.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 1 A dan 4 A gacha ortganda undan o‘tuvchi to‘la oqim 2 mWb dan 8 mWb gacha ortdi. Induktivlik qanday?",
+   "A": "2 mH",
+   "B": "2,67 mH",
+   "C": "0,5 mH",
+   "D": "6 mH",
+   "kalit": "A",
+   "izoh": "L = ΔΦ/ΔI = 6/3 = 2 mH (Φ = LI har bir nuqtada ham: 2/1 = 8/4 = 2); 2,67 mH — 8/3 olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "(8-2)/(4-1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,05 H bo‘lgan g‘altakdagi tok 0,1 s da 2 A dan −2 A gacha (yo‘nalishi teskariga) tekis o‘zgardi. Eis moduli qanday?",
+   "A": "1 V",
+   "B": "2 V",
+   "C": "4 V",
+   "D": "0 V",
+   "kalit": "B",
+   "izoh": "ΔI = −2 − 2 = −4 A, |Eis| = 0,05·4/0,1 = 2 V; 0 V — tok moduli o‘zgarmagan deb hisoblangan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.05*4/0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "RL zanjirda g‘altak va manba o‘sha qoldi, zanjir qarshiligi 2 marta oshirildi. Vaqt doimiysi va o‘rnatilgan tok qanday o‘zgaradi?",
+   "A": "Ikkalasi ham 2 marta kamayadi",
+   "B": "τ o‘zgarmaydi, o‘rnatilgan tok 2 marta kamayadi",
+   "C": "τ 2 marta kamayadi, o‘rnatilgan tok o‘zgarmaydi",
+   "D": "τ 2 marta ortadi, o‘rnatilgan tok 2 marta kamayadi",
+   "kalit": "A",
+   "izoh": "τ = L/R va Imax = E/R — ikkalasi ham R ga teskari proporsional, shuning uchun 2 martadan kamayadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Manbadan uzilgan RL zanjirda boshlang‘ich tok 2 A. t = τ paytida tok taxminan qanday bo‘ladi?",
+   "A": "1,26 A",
+   "B": "0,74 A",
+   "C": "0,1 A",
+   "D": "1 A",
+   "kalit": "B",
+   "izoh": "Tok kamayishida τ vaqtda boshlang‘ich qiymatning 1 − 0,63 = 0,37 qismi qoladi: 0,37·2 ≈ 0,74 A; 1,26 A — ortishdagi 63% olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "2*exp(-1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi 0,1 H bo‘lgan g‘altakdagi tokning vaqtga bog‘lanishi ko‘rsatilgan. 0,6–0,7 s oralig‘ida Eis qanday bo‘ladi?",
+   "A": "4 V, 0–0,2 s dagiga qarama-qarshi ishorali",
+   "B": "2 V, 0–0,2 s dagi bilan bir xil ishorali",
+   "C": "4 V, 0–0,2 s dagi bilan bir xil ishorali",
+   "D": "0 V, chunki tok kamaymoqda",
+   "kalit": "A",
+   "izoh": "0,6–0,7 s da ΔI/Δt = −40 A/s, |Eis| = 4 V; 0–0,2 s da tok ortadi (2 V), kamayishda ishora teskari.",
+   "manba_bet": "616",
+   "tekshiruv": "0.1*4/0.1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 0.8,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 0.1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        4
+       ],
+       [
+        0.6,
+        4
+       ],
+       [
+        0.7,
+        0
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Temir o‘zakli (μ = 200) solenoidda 400 o‘ram bor, uzunligi 0,2 m, kesim yuzasi 5 sm². Induktivlik taxminan qanday?",
+   "A": "20 H",
+   "B": "0,05 H",
+   "C": "0,1 H",
+   "D": "0,5 mH",
+   "kalit": "C",
+   "izoh": "L = μμ0N²S/l = 200·4π·10⁻⁷·1,6·10⁵·5·10⁻⁴/0,2 ≈ 0,1 H; 0,5 mH — μ hisobga olinmagan.",
+   "manba_bet": "616",
+   "tekshiruv": "200*4*pi*1e-7*400**2*5e-4/0.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 9 V bo‘lgan manbaga R = 3 Ω, L = 0,6 H g‘altak ulandi. Tok 1 A ga yetgan paytda o‘zinduksiya EYK moduli qanday?",
+   "A": "6 V",
+   "B": "0,6 V",
+   "C": "9 V",
+   "D": "3 V",
+   "kalit": "A",
+   "izoh": "E = IR + |Eis| ⇒ |Eis| = 9 − 1·3 = 6 V; 3 V — qarshilikdagi kuchlanish olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "9-1*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda EYK i 60 V, qarshiligi 20 Ω bo‘lgan ikki RL zanjirdagi tok ortishi ko‘rsatilgan. 2-zanjir g‘altagining induktivligi qanday?",
+   "A": "0,01 H",
+   "B": "2 H",
+   "C": "4 H",
+   "D": "1 H",
+   "kalit": "C",
+   "izoh": "Imax = 3 A; tok 0,63·Imax ≈ 1,9 A ga 2-zanjirda 0,2 s da yetadi: τ = 0,2 s, L = τR = 4 H; 2 H — 1-zanjirniki.",
+   "manba_bet": "618",
+   "tekshiruv": "0.2*20",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 0.7,
+    "y_min": 0,
+    "y_max": 3.5,
+    "qadam_x": 0.1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.1,
+        1.9
+       ],
+       [
+        0.2,
+        2.59
+       ],
+       [
+        0.3,
+        2.85
+       ],
+       [
+        0.5,
+        2.98
+       ],
+       [
+        0.7,
+        3
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.1,
+        1.18
+       ],
+       [
+        0.2,
+        1.9
+       ],
+       [
+        0.3,
+        2.33
+       ],
+       [
+        0.5,
+        2.75
+       ],
+       [
+        0.7,
+        2.91
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "G‘altakdagi tok 0,05 s da 4 A dan 1 A gacha tekis kamayib, 9 V o‘zinduksiya EYK hosil qildi. Tok 4 A bo‘lganda g‘altak orqali to‘la oqim qanday?",
+   "A": "0,15 Wb",
+   "B": "0,6 Wb",
+   "C": "0,45 Wb",
+   "D": "1,8 Wb",
+   "kalit": "B",
+   "izoh": "L = |Eis|Δt/ΔI = 9·0,05/3 = 0,15 H, Φ = LI = 0,15·4 = 0,6 Wb; 0,45 Wb — ΔI = 3 A ga ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "9*0.05/3*4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Induktivligi katta g‘altakka parallel ulangan lampa kalit uzilganda bir lahza ravshanroq yonadi. Buning sababi nima?",
+   "A": "Kalit uzilganda manba EYK i ortadi",
+   "B": "G‘altakdagi o‘zinduksiya toki lampa orqali yopiladi va katta EYK hosil bo‘ladi",
+   "C": "G‘altakdagi temir o‘zak qizib, yorug‘lik chiqaradi",
+   "D": "Lampaning qarshiligi kalit uzilganda kamayadi",
+   "kalit": "B",
+   "izoh": "Tok kamayganda Eis asosiy tokni saqlab turadi; manba uzilgach bu tok lampa orqali o‘tadi va uni qisqa vaqt yorqin yondiradi.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘ramlarning zichligi n va kesim yuzasi o‘zgarmay, solenoid uzunligi 2 marta oshirildi (o‘ramlar qo‘shildi). Induktivlik qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "A",
+   "izoh": "L = μμ0n²V: n o‘zgarmaydi, hajm 2 marta ortadi — L 2 marta ortadi; 4 marta — N² ni hisobga olib, l ortishini unutish.",
+   "manba_bet": "616",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "G‘altakka μ = 100 bo‘lgan o‘zak kiritildi, tokning o‘zgarish tezligi avvalgidek qoldi. O‘zinduksiya EYK qanday o‘zgaradi?",
+   "A": "100 marta ortadi",
+   "B": "10 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "100 marta kamayadi",
+   "kalit": "A",
+   "izoh": "Eis = LΔI/Δt, L = μL0: ΔI/Δt o‘zgarmasa, EYK μ = 100 marta ortadi.",
+   "manba_bet": "616",
+   "tekshiruv": "100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Manbadan uzilgan RL zanjirda boshlang‘ich tok 4 A, vaqt doimiysi 0,05 s. 0,15 s dan keyin tok taxminan qanday bo‘ladi?",
+   "A": "0 A",
+   "B": "1,5 A",
+   "C": "3,8 A",
+   "D": "0,2 A",
+   "kalit": "D",
+   "izoh": "0,15 s = 3τ, bu vaqtda tok ~5% iga tushadi: 0,05·4 ≈ 0,2 A; 3,8 A — 95% qoladi deb o‘ylash.",
+   "manba_bet": "617",
+   "tekshiruv": "4*exp(-3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda EYK li manbaga ulangan RL zanjirdagi tok qiymatlari berilgan. Zanjir qarshiligi 15 Ω bo‘lsa, g‘altak induktivligi qanday?",
+   "A": "3 H",
+   "B": "1,5 H",
+   "C": "0,75 H",
+   "D": "0,0033 H",
+   "kalit": "C",
+   "izoh": "Imax ≈ 2 A, 0,63·2 = 1,26 A ga t = 0,05 s da yetadi: τ = 0,05 s, L = τR = 0,05·15 = 0,75 H; 1,5 H — τ = 0,1 s (86%) olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.05*15",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "0",
+     "0,05",
+     "0,1",
+     "0,15",
+     "0,2"
+    ],
+    "qatorlar": [
+     [
+      "I, A",
+      "0",
+      "1,26",
+      "1,73",
+      "1,90",
+      "1,96"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda g‘altak orqali to‘la oqimning tok kuchiga bog‘lanishi ko‘rsatilgan. Tok 5 A/s tezlik bilan ortsa, o‘zinduksiya EYK moduli qanday?",
+   "A": "0,1 V",
+   "B": "1 V",
+   "C": "0,01 V",
+   "D": "0,25 V",
+   "kalit": "D",
+   "izoh": "Grafik qiyaligi L = 0,2/4 = 0,05 H, |Eis| = LΔI/Δt = 0,05·5 = 0,25 V; 1 V — oqim (0,2 Wb) tezlikka ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.2/4*5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "Φ, Wb",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 0.3,
+    "qadam_x": 1,
+    "qadam_y": 0.05,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0.1
+       ],
+       [
+        4,
+        0.2
+       ]
+      ],
+      "nom": "Φ(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Havodagi solenoidda 1 000 ta o‘ram, uzunligi 0,5 m, kesim yuzasi 20 sm². Undan 2 A tok o‘tganda to‘la magnit oqimi qanday (μ0 = 4π·10⁻⁷ H/m)?",
+   "A": "5 mWb",
+   "B": "10 mWb",
+   "C": "2,5 mWb",
+   "D": "10 μWb",
+   "kalit": "B",
+   "izoh": "L = μ0N²S/l ≈ 5,0·10⁻³ H, Φ = LI ≈ 1,0·10⁻² Wb; 10 μWb — bitta o‘ramdan o‘tuvchi oqim (BS).",
+   "manba_bet": "616",
+   "tekshiruv": "4*pi*1e-7*1000**2*20e-4/0.5*2*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "O‘zinduksiya tajribasida g‘altakdan temir o‘zak chiqarib olinsa, 2-lampaning yonishidagi kechikish qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi, chunki o‘ramlar soni o‘sha",
+   "B": "Lampa umuman yonmay qoladi",
+   "C": "Kamayadi, chunki L va τ kichrayadi",
+   "D": "Ortadi, chunki g‘altak qarshiligi ortadi",
+   "kalit": "C",
+   "izoh": "O‘zaksiz induktivlik μ marta kichik, τ = L/R ham kichik, tok tezroq o‘rnatiladi va kechikish deyarli sezilmaydi.",
+   "manba_bet": "615",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 12 V bo‘lgan manbaga R = 6 Ω, L = 0,3 H g‘altak ulandi. Tok 1 A bo‘lgan paytda u qanday tezlik bilan ortmoqda?",
+   "A": "2 A/s",
+   "B": "10 A/s",
+   "C": "40 A/s",
+   "D": "20 A/s",
+   "kalit": "D",
+   "izoh": "E = IR + LΔI/Δt ⇒ ΔI/Δt = (12 − 6)/0,3 = 20 A/s; 40 A/s — qarshilikdagi kuchlanish ayirilmagan.",
+   "manba_bet": "617",
+   "tekshiruv": "(12-6)/0.3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "O‘zinduksiya tajribasida ikki tarmoq qarshiliklari reostat bilan tenglangan. Kalit ulanganidan ancha vaqt o‘tgach lampalar qanday yonadi?",
+   "A": "G‘altakli lampa yorqinroq",
+   "B": "G‘altakli lampa xiraroq",
+   "C": "G‘altakli lampa o‘chib qoladi",
+   "D": "Bir xil ravshanlikda",
+   "kalit": "D",
+   "izoh": "Tok o‘rnatilgach Eis = 0, tarmoqlar qarshiligi teng — toklar ham teng, lampalar bir xil yonadi.",
+   "manba_bet": "618",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "E = 10 V, R = 5 Ω, L = 0,5 H bo‘lgan zanjir manbaga ulandi. Dastlabki τ vaqt ichidagi o‘rtacha o‘zinduksiya EYK taxminan qanday?",
+   "A": "6,3 V",
+   "B": "10 V",
+   "C": "1,26 V",
+   "D": "3,7 V",
+   "kalit": "A",
+   "izoh": "τ = 0,1 s, Imax = 2 A; τ da tok 0,63·2 = 1,26 A: o‘rtacha |Eis| = 0,5·1,26/0,1 ≈ 6,3 V; 3,7 V — τ paytidagi oniy qiymat.",
+   "manba_bet": "617",
+   "tekshiruv": "0.5*2*(1-exp(-1))/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Induktivligi 2 H bo‘lgan g‘altakdagi 0,5 A tok kalit uzilganda 1 ms da nolgacha kamaydi. O‘zinduksiya EYK moduli qanday?",
+   "A": "4 kV",
+   "B": "1 kV",
+   "C": "0,25 kV",
+   "D": "1 V",
+   "kalit": "B",
+   "izoh": "|Eis| = LΔI/Δt = 2·0,5/10⁻³ = 1 000 V = 1 kV — shuning uchun kalitda uchqun chiqadi; 1 V — millisekundni sekund deb olish.",
+   "manba_bet": "616",
+   "tekshiruv": "2*0.5/1e-3/1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "RL zanjirda L ham, R ham 2 marta oshirildi, manba o‘sha. Vaqt doimiysi va o‘rnatilgan tok qanday o‘zgaradi?",
+   "A": "τ 2 marta ortadi, o‘rnatilgan tok o‘zgarmaydi",
+   "B": "τ o‘zgarmaydi, o‘rnatilgan tok 2 marta kamayadi",
+   "C": "τ o‘zgarmaydi, o‘rnatilgan tok o‘zgarmaydi",
+   "D": "τ 4 marta ortadi, o‘rnatilgan tok 2 marta kamayadi",
+   "kalit": "B",
+   "izoh": "τ = L/R nisbat o‘zgarmaydi, Imax = E/R esa 2 marta kamayadi.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki solenoidda N va l bir xil. Birinchisi havoda, ikkinchisining diametri 2 marta kichik, ichida μ = 8 o‘zak bor. L₂/L₁ nisbati qanday?",
+   "A": "4",
+   "B": "0,5",
+   "C": "16",
+   "D": "2",
+   "kalit": "D",
+   "izoh": "L ∼ μS: S₂ = S₁/4, μ₂ = 8: L₂/L₁ = 8/4 = 2; 4 — diametr yuzaga emas, chiziqli ta’sir qiladi deb olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "8/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "100 o‘ramli solenoid induktivligi 9 mH. Uzunligi va kesim yuzasi o‘sha qolib, induktivlik 36 mH bo‘lishi uchun nechta o‘ram kerak?",
+   "A": "400 ta",
+   "B": "141 ta",
+   "C": "200 ta",
+   "D": "300 ta",
+   "kalit": "C",
+   "izoh": "L ∼ N²: L 4 marta ortishi uchun N 2 marta ortishi kerak — 200 ta; 400 ta — L ∼ N deb hisoblangan.",
+   "manba_bet": "616",
+   "tekshiruv": "100*sqrt(36/9)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil uzunlikdagi sim bilan uzunligi l bo‘lgan solenoid o‘ralgan. Shu sim bilan diametri 2 marta katta, uzunligi yana l bo‘lgan solenoid o‘ralsa, induktivlik qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Sim uzunligi o‘zgarmas: N·πd = const, d 2 marta ortsa N 2 marta kamayadi; L ∼ N²S = (1/4)·4 = 1.",
+   "manba_bet": "616",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi 1 H bo‘lgan g‘altak manbaga ulangandagi tok ortishi ko‘rsatilgan. Manba EYK i qanday (ichki qarshilik hisobga olinmaydi)?",
+   "A": "4 V",
+   "B": "2 V",
+   "C": "8 V",
+   "D": "0,5 V",
+   "kalit": "C",
+   "izoh": "Imax = 2 A, 0,63·Imax = 1,26 A ga t = 0,25 s da yetadi: R = L/τ = 4 Ω, E = ImaxR = 8 V; 0,5 V — R = τ/L olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "2*1/0.25",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 1.25,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 0.25,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        1.26
+       ],
+       [
+        0.5,
+        1.73
+       ],
+       [
+        0.75,
+        1.9
+       ],
+       [
+        1,
+        1.96
+       ],
+       [
+        1.25,
+        1.99
+       ]
+      ],
+      "nom": "I(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "E = 10 V manbaga RL zanjir ulandi. t = τ paytida g‘altakdagi o‘zinduksiya EYK moduli taxminan qanday?",
+   "A": "6,3 V",
+   "B": "10 V",
+   "C": "0 V",
+   "D": "3,7 V",
+   "kalit": "D",
+   "izoh": "E = IR + |Eis|; t = τ da IR = 0,63E, demak |Eis| = 0,37E ≈ 3,7 V; 6,3 V — qarshilikdagi kuchlanish.",
+   "manba_bet": "617",
+   "tekshiruv": "10*exp(-1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "E = 6 V manbaga qarshiligi 2 Ω g‘altak va unga parallel 12 Ω lampa ulangan. Kalit uzilgan ondayoq lampadagi tok qanday?",
+   "A": "3 A, avvalgiga teskari yo‘nalishda",
+   "B": "0,5 A, avvalgi yo‘nalishda",
+   "C": "0,5 A, avvalgiga teskari yo‘nalishda",
+   "D": "3 A, avvalgi yo‘nalishda",
+   "kalit": "A",
+   "izoh": "Avval g‘altakda 6/2 = 3 A, lampada 0,5 A. Uzilgach g‘altak tokini saqlab, uni lampa orqali yopadi — 3 A, lampada yo‘nalish teskari.",
+   "manba_bet": "618",
+   "tekshiruv": "6/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "E = 6 V manbaga qarshiligi 2 Ω g‘altak va unga parallel 12 Ω lampa ulangan. Kalit uzilgan ondayoq g‘altakdagi o‘zinduksiya EYK moduli qanday?",
+   "A": "42 V",
+   "B": "36 V",
+   "C": "6 V",
+   "D": "7 V",
+   "kalit": "A",
+   "izoh": "Uzilgan ondan 3 A tok lampa (12 Ω) va g‘altak (2 Ω) orqali oqadi: |Eis| = 3·14 = 42 V — manba EYK idan 7 marta katta.",
+   "manba_bet": "618",
+   "tekshiruv": "3*(12+2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi solenoid uzunligi 2 marta cho‘zildi (o‘ramlar soni va S o‘sha), keyin ichiga μ = 50 o‘zak kiritildi. Induktivlik qanday o‘zgaradi?",
+   "A": "50 marta ortadi",
+   "B": "100 marta ortadi",
+   "C": "12,5 marta ortadi",
+   "D": "25 marta ortadi",
+   "kalit": "D",
+   "izoh": "L ∼ μ/l: cho‘zishda 2 marta kamayadi, o‘zak 50 marta oshiradi: 50/2 = 25 marta.",
+   "manba_bet": "616",
+   "tekshiruv": "50/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "400 o‘ramli g‘altakning induktivligi 0,2 H, undan 3 A tok o‘tmoqda. Bitta o‘ram orqali o‘tuvchi magnit oqimi qanday?",
+   "A": "0,6 Wb",
+   "B": "1,5 mWb",
+   "C": "240 Wb",
+   "D": "0,15 mWb",
+   "kalit": "B",
+   "izoh": "Φ = LI = 0,6 Wb — to‘la oqim (N ta o‘ram bo‘yicha); bitta o‘ramdan Φ/N = 0,6/400 = 1,5·10⁻³ Wb.",
+   "manba_bet": "616",
+   "tekshiruv": "0.2*3/400*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Fikrlar: I) L tok kuchiga bog‘liq emas; II) katta o‘zgarmas tokda Eis katta; III) uzunlik o‘zgarmasa L ∼ N²; IV) RL zanjirdagi o‘rnatilgan tok L ga bog‘liq. Qaysilari to‘g‘ri?",
+   "A": "I va III",
+   "B": "I va II",
+   "C": "I, III va IV",
+   "D": "II va IV",
+   "kalit": "A",
+   "izoh": "II noto‘g‘ri — o‘zgarmas tokda Eis = 0; IV noto‘g‘ri — Imax = E/R, L faqat o‘rnatilish tezligiga ta’sir qiladi.",
+   "manba_bet": "619",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch g‘altakdagi tok o‘zgarish tezligi va o‘zinduksiya EYK berilgan. Qaysi g‘altak induktivligi eng katta va u qanday?",
+   "A": "1-g‘altak, 0,2 H",
+   "B": "3-g‘altak, 0,3 H",
+   "C": "2-g‘altak, 250 H",
+   "D": "2-g‘altak, 0,1 H",
+   "kalit": "B",
+   "izoh": "L = Eis/(ΔI/Δt): 0,2; 0,1; 0,3 H — eng kattasi 3-g‘altakda; 2-g‘altakda EYK eng katta, lekin tok tez o‘zgaradi.",
+   "manba_bet": "616",
+   "tekshiruv": "3/10",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "G‘altak",
+     "ΔI/Δt, A/s",
+     "Eis, V"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "20",
+      "4"
+     ],
+     [
+      "2",
+      "50",
+      "5"
+     ],
+     [
+      "3",
+      "10",
+      "3"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki bir xil solenoid uchma-uch qo‘yilib, bitta uzun solenoid sifatida ketma-ket ulandi. Uning induktivligi bitta solenoidnikidan necha marta katta?",
+   "A": "2 marta",
+   "B": "1 marta (teng)",
+   "C": "4 marta",
+   "D": "0,5 marta",
+   "kalit": "A",
+   "izoh": "N va l ikkalasi 2 marta ortadi, S o‘sha: L ∼ N²/l = 4/2 = 2.",
+   "manba_bet": "616",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil o‘ramli va qarshilikli ikki g‘altak bir xil manbaga ulandi, birining ichida μ = 100 temir o‘zak bor. Ularni qanday taqqoslash mumkin?",
+   "A": "O‘zakli g‘altakda τ 100 marta kichik, o‘rnatilgan toklar teng",
+   "B": "O‘zakli g‘altakda τ 100 marta katta, o‘rnatilgan toklar teng",
+   "C": "O‘zakli g‘altakda o‘rnatilgan tok 100 marta kichik, τ teng",
+   "D": "O‘zakli g‘altakda τ va o‘rnatilgan tok 100 marta katta",
+   "kalit": "B",
+   "izoh": "L = μL0, τ = L/R μ marta katta; Imax = E/R induktivlikka bog‘liq emas.",
+   "manba_bet": "617",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "L = 0,6 H, R = 12 Ω bo‘lgan zanjir manbaga ulandi. Tok o‘rnatilgan qiymatning ~95% iga qancha vaqtda yetadi?",
+   "A": "0,05 s",
+   "B": "0,1 s",
+   "C": "0,6 s",
+   "D": "0,15 s",
+   "kalit": "D",
+   "izoh": "τ = L/R = 0,05 s; 95% ga 3τ = 0,15 s da yetadi; 0,05 s — bu faqat 63%.",
+   "manba_bet": "617",
+   "tekshiruv": "3*0.6/12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "E = 24 V, R = 8 Ω bo‘lgan RL zanjir ulangandan 0,1 s o‘tgach tok 1,9 A ga yetdi. G‘altak induktivligi qanday?",
+   "A": "1,6 H",
+   "B": "0,8 H",
+   "C": "80 H",
+   "D": "0,08 H",
+   "kalit": "B",
+   "izoh": "Imax = 24/8 = 3 A, 1,9 A ≈ 0,63·Imax — demak 0,1 s = τ; L = τR = 0,1·8 = 0,8 H; 80 H — R/τ olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "0.1*8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "G‘altakdagi tok ΔI ga o‘zgarganda 2 V EYK hosil bo‘ldi. Induktivligi 2 marta katta g‘altakda xuddi shu ΔI 2 marta qisqa vaqtda o‘zgarsa, EYK qanday bo‘ladi?",
+   "A": "4 V",
+   "B": "2 V",
+   "C": "1 V",
+   "D": "8 V",
+   "kalit": "D",
+   "izoh": "Eis = LΔI/Δt: L 2 marta, 1/Δt 2 marta ortadi — EYK 4 marta: 2·4 = 8 V; 2 V — ikki ta’sir bir-birini yo‘qotadi deb o‘ylash.",
+   "manba_bet": "616",
+   "tekshiruv": "2*2*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Havodagi solenoidda 2 A tokda induksiya 0,01 T. Uzunlik birligidagi o‘ramlar soni 4 000 1/m, hajmi 2·10⁻⁴ m³. Induktivlik qanday?",
+   "A": "0,4 mH",
+   "B": "1 mH",
+   "C": "4 mH",
+   "D": "16 mH",
+   "kalit": "C",
+   "izoh": "B = μ0nI ⇒ μ0n = B/I; L = μ0n²V = (B/I)·n·V = 0,005·4 000·2·10⁻⁴ = 4·10⁻³ H; 16 mH — I ga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "0.01/2*4000*2e-4*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "L = 0,4 H, R = 8 Ω bo‘lgan zanjir manbaga ulandi. Tok o‘rnatilgan qiymatning ~86% iga qancha vaqtda yetadi?",
+   "A": "0,15 s",
+   "B": "20 s",
+   "C": "0,1 s",
+   "D": "0,05 s",
+   "kalit": "C",
+   "izoh": "τ = L/R = 0,05 s; 86% ga 2τ = 0,1 s da yetadi; 20 s — τ o‘rniga R/L olingan.",
+   "manba_bet": "617",
+   "tekshiruv": "2*0.4/8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 5 H bo‘lgan g‘altakdan 2 A tok o‘tmoqda. Uzishda o‘zinduksiya EYK 500 V dan oshmasligi uchun tok kamida qancha vaqtda nolga tushishi kerak?",
+   "A": "0,002 s",
+   "B": "0,2 s",
+   "C": "0,02 s",
+   "D": "50 s",
+   "kalit": "C",
+   "izoh": "|Eis| = LΔI/Δt ≤ 500 V ⇒ Δt ≥ 5·2/500 = 0,02 s; 50 s — nisbat teskari olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "5*2/500"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil tok o‘zgarish tezligida o‘zaksiz g‘altakda 0,02 V, temir o‘zakli g‘altakda 6 V EYK hosil bo‘ldi. O‘zaksiz g‘altak induktivligi 1 mH bo‘lsa, o‘zakli g‘altakniki qanday?",
+   "A": "300 H",
+   "B": "0,3 H",
+   "C": "3 mH",
+   "D": "0,12 H",
+   "kalit": "B",
+   "izoh": "Eis ∼ L: μ = 6/0,02 = 300, L = μL0 = 300·10⁻³ = 0,3 H; 300 H — L0 = 1 H deb olingan.",
+   "manba_bet": "616",
+   "tekshiruv": "6/0.02*1e-3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Solenoid o‘ramlari soni 3 marta, uzunligi 1,5 marta oshirildi, kesim yuzasi o‘sha. Induktivlik qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4,5 marta ortadi",
+   "C": "6 marta ortadi",
+   "D": "13,5 marta ortadi",
+   "kalit": "C",
+   "izoh": "L ∼ N²/l = 9/1,5 = 6 marta; 2 marta — N² o‘rniga N olingan, 13,5 — l ga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "616",
+   "tekshiruv": "9/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "E = 30 V, R = 10 Ω, ikki zanjirda L₁ = 1 H va L₂ = 2 H. Ulangandan 0,1 s o‘tgach 2-zanjirdagi tok qanday?",
+   "A": "1,18 A",
+   "B": "3 A",
+   "C": "1,9 A",
+   "D": "0,95 A",
+   "kalit": "A",
+   "izoh": "Imax = 3 A, τ₂ = 0,2 s; I = 3(1 − e^(−0,5)) ≈ 1,18 A; 1,9 A — 1-zanjirdagi tok (t = τ₁).",
+   "manba_bet": "617",
+   "tekshiruv": "3*(1-exp(-0.5))"
+  }
+ ]
+}

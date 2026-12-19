@@ -1,0 +1,2575 @@
+{
+ "mavzu_id": 791,
+ "mavzu_kodi": "fzi_113",
+ "mavzu": "Ideal tebranishlar konturi uchun Tomson formulasi",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.1 (622–626: ω = 1/√(LC), ν = 1/(2π√(LC)), T = 2π√(LC), U. Tomson 1853, [√(LC)] = s, T = 2π√(m/k) → m → L, k → 1/C, radiopriyomnikni sozlash, «Adashmang»: √C, ω va ν, μF → F); 11.7–11.8 (sig‘im, kondensatorlarni ulash), 15.3 (L ∼ N², μ)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tomson formulasiga ko‘ra ideal konturning xususiy tebranish davri qaysi kattaliklarga bog‘liq?",
+   "A": "L, C va zaryad amplitudasiga",
+   "B": "Faqat L va C ga",
+   "C": "Faqat kondensator sig‘imiga",
+   "D": "Zaryad va kuchlanish amplitudasiga",
+   "kalit": "B",
+   "izoh": "Konturning ω, ν va T si faqat induktivlik va sig‘imga bog‘liq; zaryad amplitudasi davrni o‘zgartirmaydi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tebranish konturi davri formulasini kim nazariy yo‘l bilan chiqargan?",
+   "A": "M. Faradey",
+   "B": "X. Ersted",
+   "C": "U. Tomson",
+   "D": "E. Lens",
+   "kalit": "C",
+   "izoh": "Davr formulasini ingliz fizigi U. Tomson chiqargan, shuning uchun u Tomson formulasi deyiladi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "U. Tomson tebranish konturi davri formulasini qaysi yili chiqargan?",
+   "A": "1833-yilda",
+   "B": "1831-yilda",
+   "C": "1820-yilda",
+   "D": "1853-yilda",
+   "kalit": "D",
+   "izoh": "Tomson formulasi 1853-yilda chiqarilgan; 1831 — Faradey induksiyani kashf etgan, 1820 — Ersted tajribasi, 1833 — Lens qoidasi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ideal konturdagi erkin tebranishlar chastotasi ν qaysi formula bilan topiladi?",
+   "A": "ν = 2π/√(LC)",
+   "B": "ν = 1/(2π√(LC))",
+   "C": "ν = 1/(2πLC)",
+   "D": "ν = 1/√(LC)",
+   "kalit": "B",
+   "izoh": "ν = 1/T = 1/(2π√(LC)); ildizni tushirib qoldirish yoki 2π ni suratga chiqarish — tipik xato.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "√(LC) ifodaning birligi qaysi (L — genrida, C — faradda)?",
+   "A": "Gers",
+   "B": "Radian",
+   "C": "Sekund",
+   "D": "Om",
+   "kalit": "C",
+   "izoh": "[√(LC)] = √(H·F) = s; shuning uchun 2π√(LC) davrni sekundlarda beradi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Konturning induktivligi va sig‘imi qancha kichik bo‘lsa, xususiy tebranishlar chastotasi qanday bo‘ladi?",
+   "A": "Shuncha yuqori",
+   "B": "O‘zgarmaydi",
+   "C": "Nolga yaqinlashadi",
+   "D": "Shuncha past",
+   "kalit": "A",
+   "izoh": "ν = 1/(2π√(LC)): L va C kamaysa maxraj kichrayadi, chastota ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Davr T va siklik chastota ω qanday bog‘langan?",
+   "A": "T = 1/ω",
+   "B": "T = 2π/ω",
+   "C": "T = 2πω",
+   "D": "T = ω/2π",
+   "kalit": "B",
+   "izoh": "T = 2π/ω = 1/ν; T = 1/ω deb olish 2π ko‘paytuvchini yo‘qotadi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tomson formulasi qaysi mexanik tebranish davri formulasidan kattaliklarni almashtirib olinadi?",
+   "A": "To‘lqin: T = λ/v",
+   "B": "Aylana bo‘ylab harakat: T = 2πR/v",
+   "C": "Matematik mayatnik: T = 2π√(l/g)",
+   "D": "Prujinali mayatnik: T = 2π√(m/k)",
+   "kalit": "D",
+   "izoh": "m → L va k → 1/C almashtirilsa, T = 2π√(m/k) dan T = 2π√(LC) kelib chiqadi.",
+   "manba_bet": "626",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radiopriyomnik ma’lum stansiyaga odatda qanday sozlanadi?",
+   "A": "Antenna simini qisqartirib",
+   "B": "Karnay tovushini balandlatib",
+   "C": "Batareya kuchlanishini oshirib",
+   "D": "O‘zgaruvchan sig‘imli kondensator sig‘imini o‘zgartirib",
+   "kalit": "D",
+   "izoh": "Kontur chastotasi ν = 1/(2π√(LC)) bo‘lgani uchun sig‘im (yoki induktivlik) o‘zgartirilib kerakli chastota tanlanadi.",
+   "manba_bet": "626",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ideal konturning xususiy tebranish davri qaysi kattalikka bog‘liq emas?",
+   "A": "Kondensatorga berilgan zaryad miqdoriga",
+   "B": "G‘altak induktivligiga",
+   "C": "Kondensator qoplamalari orasidagi masofaga",
+   "D": "Kondensator sig‘imiga",
+   "kalit": "A",
+   "izoh": "Davr faqat L va C ga bog‘liq; qoplamalar orasidagi masofa sig‘imni o‘zgartiradi, zaryad miqdori esa davrga ta’sir qilmaydi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Masalada sig‘im 1 μF berilgan. Uni Tomson formulasiga qo‘yishdan oldin qanday o‘tkaziladi?",
+   "A": "10⁻⁶ F",
+   "B": "10⁻¹² F",
+   "C": "10⁻³ F",
+   "D": "10⁻⁹ F",
+   "kalit": "A",
+   "izoh": "Mikro — 10⁻⁶; 10⁻³ milli, 10⁻⁹ nano, 10⁻¹² piko ko‘paytuvchisi.",
+   "manba_bet": "626",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Konturning siklik chastotasi ω ma’lum bo‘lsa, chastota ν qanday topiladi?",
+   "A": "ν = ω/2π",
+   "B": "ν = ω²",
+   "C": "ν = 2πω",
+   "D": "ν = ω/π",
+   "kalit": "A",
+   "izoh": "ω = 2πν, demak ν = ω/2π; ω va ν ni aralashtirmaslik kerak.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tomson formulasi qanday tebranishlar uchun yozilgan?",
+   "A": "O‘zgarmas tok zanjiridagi jarayonlar uchun",
+   "B": "Faqat so‘nuvchi tebranishlar uchun",
+   "C": "Faqat mexanik tebranishlar uchun",
+   "D": "Ideal konturdagi erkin tebranishlar uchun",
+   "kalit": "D",
+   "izoh": "Formula aktiv qarshiligi hisobga olinmaydigan konturdagi xususiy (erkin) tebranishlar uchun chiqarilgan.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "U. Tomson davr formulasini qanday yo‘l bilan olgan?",
+   "A": "Faqat o‘lchashlar jadvalidan",
+   "B": "Radiopriyomnikni sinab",
+   "C": "Nazariy yo‘l bilan",
+   "D": "Tasodifiy kuzatish orqali",
+   "kalit": "C",
+   "izoh": "Qo‘llanmada yozilganidek, formulani Tomson 1853-yilda nazariy yo‘l bilan chiqargan.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 Hz chastota nimani bildiradi?",
+   "A": "Bitta tebranish 2π s davom etishi",
+   "B": "1 min da bitta to‘la tebranish",
+   "C": "1 s da bitta to‘la tebranish",
+   "D": "1 s da bir radianga burilish",
+   "kalit": "C",
+   "izoh": "Gers — 1 s da bitta to‘la tebranish; 1 s da 1 rad — bu siklik chastota birligi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Konturdagi tebranish davri 2 μs. Tebranish chastotasi qanday?",
+   "A": "50 kHz",
+   "B": "5 MHz",
+   "C": "500 kHz",
+   "D": "2 kHz",
+   "kalit": "C",
+   "izoh": "ν = 1/T = 1/(2·10⁻⁶) = 5·10⁵ Hz = 500 kHz; 2 kHz — mikroni milli deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "1/2e-6/1000"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Konturda LC ko‘paytma 4·10⁻⁸ s² ga teng. Siklik chastota qanday?",
+   "A": "2·10⁻⁴ rad/s",
+   "B": "5 000 rad/s",
+   "C": "796 rad/s",
+   "D": "2,5·10⁷ rad/s",
+   "kalit": "B",
+   "izoh": "ω = 1/√(LC) = 1/(2·10⁻⁴) = 5000 rad/s; 2,5·10⁷ — ildiz olinmagan, 796 — bu ν (Hz).",
+   "manba_bet": "624",
+   "tekshiruv": "1/(4e-8)**0.5"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Konturda qaysi o‘zgarish tebranish chastotasini oshiradi?",
+   "A": "Kondensator qoplamalari yuzini kamaytirish",
+   "B": "Kondensatorga yana bittasini parallel ulash",
+   "C": "G‘altak o‘ramlarini ko‘paytirish",
+   "D": "Kondensatorga dielektrik kiritish",
+   "kalit": "A",
+   "izoh": "Yuz kamaysa sig‘im kamayadi va ν ortadi; qolgan uchtasi L yoki C ni oshirib, chastotani kamaytiradi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Radiopriyomnikdagi tebranish konturi qanday vazifani bajaradi?",
+   "A": "Tovushni kuchaytiradi",
+   "B": "Kuchlanishni oshiradi",
+   "C": "O‘zgaruvchan tokni to‘g‘rilaydi",
+   "D": "Kerakli chastotani tanlaydi",
+   "kalit": "D",
+   "izoh": "Radiopriyomnik va radiouzatgichlarda kontur kerakli chastotani tanlash uchun ishlatiladi.",
+   "manba_bet": "626",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Konturning induktivligi orttirilsa, tebranish davri qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "Ortadi",
+   "C": "Avval ortib, keyin kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "T = 2π√(LC): L oshsa davr ortadi, chastota kamayadi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturda L = 0,4 H, C = 10 μF. Tebranish davri qanday?",
+   "A": "6,3 ms",
+   "B": "126 ms",
+   "C": "12,6 ms",
+   "D": "2 ms",
+   "kalit": "C",
+   "izoh": "√(LC) = √(4·10⁻⁶) = 2·10⁻³ s, T = 2π · 2·10⁻³ ≈ 12,6 ms; 2 ms — 2π ni unutish, 6,3 ms — π bilan cheklanish.",
+   "manba_bet": "624",
+   "tekshiruv": "2*pi*(0.4*10e-6)**0.5*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 10 mH bo‘lgan g‘altak va sig‘imi 1 μF bo‘lgan kondensatordan tuzilgan konturning siklik chastotasi qanday?",
+   "A": "100 rad/s",
+   "B": "1,6·10³ rad/s",
+   "C": "10⁴ rad/s",
+   "D": "10⁸ rad/s",
+   "kalit": "C",
+   "izoh": "LC = 10⁻² · 10⁻⁶ = 10⁻⁸ s², ω = 1/√(LC) = 10⁴ rad/s; 1,6·10³ — bu chastota ν, 10⁸ — ildiz olinmagan.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(10e-3*1e-6)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturda L = 25 mH, C = 10 nF. Tebranish chastotasi taxminan qanday?",
+   "A": "10 kHz",
+   "B": "63 kHz",
+   "C": "100 kHz",
+   "D": "1,6 kHz",
+   "kalit": "A",
+   "izoh": "√(LC) = √(2,5·10⁻¹⁰) ≈ 1,58·10⁻⁵ s, ν = 1/(2π · 1,58·10⁻⁵) ≈ 10 kHz; 63 kHz — bu ω ning son qiymati.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(2*pi*(25e-3*10e-9)**0.5)/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Konturdagi kondensator sig‘imi 9 marta orttirildi. Tebranish davri qanday o‘zgaradi?",
+   "A": "81 marta ortadi",
+   "B": "3 marta ortadi",
+   "C": "3 marta kamayadi",
+   "D": "9 marta ortadi",
+   "kalit": "B",
+   "izoh": "T ∼ √C: sig‘im 9 marta ortsa davr √9 = 3 marta ortadi. Davr C ga emas, √C ga proporsional.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Konturdagi g‘altak induktivligi 16 marta kamaytirildi. Tebranish chastotasi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "16 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "4 marta kamayadi",
+   "kalit": "A",
+   "izoh": "ν ∼ 1/√L: L 16 marta kamaysa chastota √16 = 4 marta ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturning siklik chastotasi 2·10⁴ rad/s. Tebranish davri qanday?",
+   "A": "50 μs",
+   "B": "314 μs",
+   "C": "157 μs",
+   "D": "628 μs",
+   "kalit": "B",
+   "izoh": "T = 2π/ω = 6,28 / (2·10⁴) ≈ 3,14·10⁻⁴ s; 50 μs — 1/ω, ya’ni 2π unutilgan.",
+   "manba_bet": "624",
+   "tekshiruv": "2*pi/2e4*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturda L = 1 mH, C = 1 μF. Tebranish davri qanday?",
+   "A": "31,6 μs",
+   "B": "6,28 μs",
+   "C": "199 μs",
+   "D": "2 ms",
+   "kalit": "C",
+   "izoh": "LC = 10⁻³ · 10⁻⁶ = 10⁻⁹ s², √(LC) ≈ 3,16·10⁻⁵ s, T ≈ 199 μs; 31,6 μs — 2π ga ko‘paytirilmagan.",
+   "manba_bet": "624",
+   "tekshiruv": "2*pi*(1e-3*1e-6)**0.5*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturning siklik chastotasi 6 280 rad/s. Tebranish chastotasi qanday?",
+   "A": "39 400 Hz",
+   "B": "6 280 Hz",
+   "C": "2 000 Hz",
+   "D": "1 000 Hz",
+   "kalit": "D",
+   "izoh": "ν = ω/2π = 6280 / 6,28 = 1000 Hz; 39 400 — ω ni 2π ga bo‘lish o‘rniga ko‘paytirish.",
+   "manba_bet": "624",
+   "tekshiruv": "6280/(2*pi)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "T = 2π√(m/k) formulasida m → L va k → 1/C almashtirilsa, qanday ifoda hosil bo‘ladi?",
+   "A": "T = 2π√(C/L)",
+   "B": "T = 2π√(L/C)",
+   "C": "T = 2π√(LC)",
+   "D": "T = 2πLC",
+   "kalit": "C",
+   "izoh": "m/k → L/(1/C) = LC, demak T = 2π√(LC); √(L/C) — k ni C bilan to‘g‘ridan-to‘g‘ri almashtirish xatosi.",
+   "manba_bet": "625",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt konturning induktivligi va sig‘imi berilgan. Qaysi konturning tebranish davri eng katta?",
+   "A": "3-konturning",
+   "B": "1-konturning",
+   "C": "2-konturning",
+   "D": "4-konturning",
+   "kalit": "A",
+   "izoh": "T ∼ √(LC): LC ko‘paytmalar 4, 2, 6 va 4,5 (mH·μF) — eng kattasi 3-konturda; 4-konturda L eng katta bo‘lsa ham C kichik.",
+   "manba_bet": "624",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kontur",
+     "L, mH",
+     "C, μF"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "1",
+      "4"
+     ],
+     [
+      "2",
+      "4",
+      "0,5"
+     ],
+     [
+      "3",
+      "2",
+      "3"
+     ],
+     [
+      "4",
+      "9",
+      "0,5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 0,1 H bo‘lgan konturda siklik chastota 1 000 rad/s bo‘lishi uchun kondensator sig‘imi qanday bo‘lishi kerak?",
+   "A": "0,1 μF",
+   "B": "100 μF",
+   "C": "1 μF",
+   "D": "10 μF",
+   "kalit": "D",
+   "izoh": "ω² = 1/(LC) dan C = 1/(Lω²) = 1/(0,1 · 10⁶) = 10⁻⁵ F = 10 μF.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(0.1*1000**2)*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 1 μF bo‘lgan konturda chastota 500 Hz bo‘lishi uchun g‘altak induktivligi qanday bo‘lishi kerak (π² ≈ 10)?",
+   "A": "0,01 H",
+   "B": "1 H",
+   "C": "0,4 H",
+   "D": "0,1 H",
+   "kalit": "D",
+   "izoh": "L = 1/(4π²ν²C) = 1/(40 · 2,5·10⁵ · 10⁻⁶) = 0,1 H; 0,4 H — 4 ga ko‘paytirib, bo‘lish o‘rniga xato qilish.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(40*500**2*1e-6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturdagi tebranish davri 40 μs. 1 ms davomida nechta to‘la tebranish ro‘y beradi?",
+   "A": "40",
+   "B": "25",
+   "C": "250",
+   "D": "2,5",
+   "kalit": "B",
+   "izoh": "N = t/T = 10⁻³ / (4·10⁻⁵) = 25; 2,5 va 250 — birliklarni o‘tkazishdagi xato.",
+   "manba_bet": "624",
+   "tekshiruv": "1e-3/40e-6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zaryad amplitudasi 5 μC, L = 0,1 H, C = 10 μF. Tok kuchi amplitudasi qanday?",
+   "A": "5 A",
+   "B": "50 mA",
+   "C": "0,5 mA",
+   "D": "5 mA",
+   "kalit": "D",
+   "izoh": "IM = qM/√(LC) = 5·10⁻⁶ / 10⁻³ = 5·10⁻³ A; 5 A — mikrokulonni kulonga o‘tkazmaslik xatosi.",
+   "manba_bet": "624",
+   "tekshiruv": "5e-6/(0.1*10e-6)**0.5*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Konturdagi kondensator sig‘imi 2,25 marta orttirildi. Tebranish chastotasi qanday o‘zgaradi?",
+   "A": "5,06 marta kamayadi",
+   "B": "1,5 marta kamayadi",
+   "C": "2,25 marta kamayadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "B",
+   "izoh": "ν ∼ 1/√C: √2,25 = 1,5, demak chastota 1,5 marta kamayadi.",
+   "manba_bet": "624",
+   "tekshiruv": "2.25**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun g‘altak induktivligi ortganda konturning tebranish davri ortadi?",
+   "A": "Kondensator sig‘imi ham avtomatik ravishda ortadi",
+   "B": "G‘altakning aktiv qarshiligi ortib, tok to‘xtab qoladi",
+   "C": "Kondensatordagi zaryad amplitudasi kamayadi",
+   "D": "O‘zinduksiya tok o‘zgarishiga ko‘proq qarshilik qilib, jarayonni sekinlashtiradi",
+   "kalit": "D",
+   "izoh": "Induktivlik massaga o‘xshaydi: katta L da tok sekinroq o‘zgaradi, kondensator sekinroq razryadlanadi va davr ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturda L = 50 mH, C = 20 μF. Tebranish chastotasi qanday?",
+   "A": "159 Hz",
+   "B": "6 280 Hz",
+   "C": "1 000 Hz",
+   "D": "318 Hz",
+   "kalit": "A",
+   "izoh": "LC = 10⁻⁶ s², ω = 1000 rad/s, ν = ω/2π ≈ 159 Hz; 1 000 — siklik chastotani chastota deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(2*pi*(50e-3*20e-6)**0.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Konturda L = 0,5 H, C = 2 μF. Tebranish davri qanday?",
+   "A": "3,14 ms",
+   "B": "1 ms",
+   "C": "6,28 ms",
+   "D": "62,8 ms",
+   "kalit": "C",
+   "izoh": "LC = 10⁻⁶ s², √(LC) = 10⁻³ s, T = 2π · 10⁻³ ≈ 6,28 ms; 1 ms — 2π ni unutish.",
+   "manba_bet": "624",
+   "tekshiruv": "2*pi*(0.5*2e-6)**0.5*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Konturdagi g‘altak induktivligi 25 marta orttirildi. Tebranish davri qanday o‘zgaradi?",
+   "A": "5 marta ortadi",
+   "B": "25 marta ortadi",
+   "C": "5 marta kamayadi",
+   "D": "625 marta ortadi",
+   "kalit": "A",
+   "izoh": "T ∼ √L: √25 = 5, davr 5 marta ortadi; 25 — davrni L ga to‘g‘ri proporsional deb o‘ylash.",
+   "manba_bet": "624",
+   "tekshiruv": "25**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induktivligi 1 mH bo‘lgan konturning siklik chastotasi 10⁶ rad/s. Kondensator sig‘imi qanday?",
+   "A": "1 μF",
+   "B": "1 nF",
+   "C": "1 pF",
+   "D": "1 mF",
+   "kalit": "B",
+   "izoh": "C = 1/(ω²L) = 1/(10¹² · 10⁻³) = 10⁻⁹ F = 1 nF.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(1e12*1e-3)*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Konturdagi g‘altak induktivligi 2 marta orttirildi, kondensator sig‘imi esa 8 marta kamaytirildi. Tebranish davri qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "4 marta kamayadi",
+   "C": "16 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "A",
+   "izoh": "LC ko‘paytma 2/8 = 1/4 marta o‘zgaradi, T ∼ √(LC) — davr 2 marta kamayadi.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(2/8)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Havo kondensatorining qoplamalari orasi dielektrik singdiruvchanligi 2,25 bo‘lgan modda bilan to‘la to‘ldirildi. Kontur davri qanday o‘zgaradi?",
+   "A": "1,5 marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "2,25 marta ortadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "C = εε₀S/d: sig‘im 2,25 marta ortadi, davr √2,25 = 1,5 marta ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": "2.25**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Konturdagi C sig‘imli kondensatorga 15C sig‘imli kondensator parallel ulandi. Tebranish davri qanday o‘zgaradi?",
+   "A": "3,9 marta ortadi",
+   "B": "16 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "4 marta kamayadi",
+   "kalit": "C",
+   "izoh": "Parallel ulanganda sig‘imlar qo‘shiladi: 16C; davr √16 = 4 marta ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": "16**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Konturdagi kondensatorga xuddi shunday ikkinchi kondensator ketma-ket ulandi. Tebranish chastotasi qanday o‘zgaradi?",
+   "A": "1,41 marta kamayadi",
+   "B": "1,41 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "2 marta kamayadi",
+   "kalit": "B",
+   "izoh": "Ikki teng kondensator ketma-ket ulansa umumiy sig‘im C/2 bo‘ladi; ν ∼ 1/√C, chastota √2 ≈ 1,41 marta ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": "2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 25 μH bo‘lgan konturda chastota 1 MHz bo‘lishi uchun kondensator sig‘imi qanday bo‘lishi kerak (π² ≈ 10)?",
+   "A": "1 nF",
+   "B": "1 μF",
+   "C": "1 pF",
+   "D": "10 nF",
+   "kalit": "A",
+   "izoh": "C = 1/(4π²ν²L) = 1/(40 · 10¹² · 25·10⁻⁶) = 10⁻⁹ F = 1 nF; boshqa variantlar ko‘paytuvchi qo‘shimchalarni adashtirish.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(40*1e12*25e-6)*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiopriyomnik konturidagi kondensator sig‘imi 50 pF dan 450 pF gacha o‘zgaradi. Sozlanadigan eng katta chastota eng kichigidan necha marta katta?",
+   "A": "81 marta",
+   "B": "1,73 marta",
+   "C": "9 marta",
+   "D": "3 marta",
+   "kalit": "D",
+   "izoh": "ν ∼ 1/√C: νmax/νmin = √(450/50) = √9 = 3; 9 — ildizni unutish.",
+   "manba_bet": "626",
+   "tekshiruv": "(450/50)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun kondensator sig‘imi ortganda konturning tebranish davri ortadi?",
+   "A": "Kondensatordagi kuchlanish amplitudasi ortadi",
+   "B": "Katta sig‘imli kondensator ko‘proq zaryad to‘playdi va uning razryadlanishi uzoqroq davom etadi",
+   "C": "Kondensator qarshiligi ortib, tok kamayadi",
+   "D": "G‘altakning induktivligi ham ortadi",
+   "kalit": "B",
+   "izoh": "Bir xil kuchlanishda katta sig‘imli kondensator ko‘proq zaryad oladi; g‘altak orqali uni razryadlash va qayta zaryadlash ko‘proq vaqt oladi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Konturda zaryad amplitudasi 0,2 μC, L = 4 mH, C = 1 nF. Tok kuchi amplitudasi qanday?",
+   "A": "10 mA",
+   "B": "100 mA",
+   "C": "200 mA",
+   "D": "0,4 mA",
+   "kalit": "B",
+   "izoh": "√(LC) = √(4·10⁻¹²) = 2·10⁻⁶ s, IM = qM/√(LC) = 2·10⁻⁷ / (2·10⁻⁶) = 0,1 A.",
+   "manba_bet": "624",
+   "tekshiruv": "0.2e-6/(4e-3*1e-9)**0.5*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ideal konturda L = 0,2 H, C = 5 μF, kondensatordagi kuchlanish amplitudasi 40 V. Tok kuchi amplitudasi qanday?",
+   "A": "0,1 A",
+   "B": "2 A",
+   "C": "0,04 A",
+   "D": "0,2 A",
+   "kalit": "D",
+   "izoh": "qM = CUM = 2·10⁻⁴ C, √(LC) = 10⁻³ s, IM = qM/√(LC) = 0,2 A (yoki IM = UM√(C/L)).",
+   "manba_bet": "625",
+   "tekshiruv": "40*(5e-6/0.2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sig‘imi 10 μF bo‘lgan kontur kondensatori zaryadining vaqtga bog‘lanishi ko‘rsatilgan. G‘altak induktivligi qanday (π² ≈ 10)?",
+   "A": "10 mH",
+   "B": "2,5 mH",
+   "C": "1 mH",
+   "D": "100 mH",
+   "kalit": "A",
+   "izoh": "Grafikdan T = 2 ms; L = T²/(4π²C) = 4·10⁻⁶ / (40 · 10⁻⁵) = 0,01 H. 2,5 mH — yarim davrni to‘la davr deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "(2e-3)**2/(40*10e-6)*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "q, μC",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": -5,
+    "y_max": 5,
+    "qadam_x": 0.5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        4.0
+       ],
+       [
+        0.0833,
+        3.8637
+       ],
+       [
+        0.1667,
+        3.4641
+       ],
+       [
+        0.25,
+        2.8284
+       ],
+       [
+        0.3333,
+        2.0
+       ],
+       [
+        0.4167,
+        1.0353
+       ],
+       [
+        0.5,
+        -0.0
+       ],
+       [
+        0.5833,
+        -1.0353
+       ],
+       [
+        0.6667,
+        -2.0
+       ],
+       [
+        0.75,
+        -2.8284
+       ],
+       [
+        0.8333,
+        -3.4641
+       ],
+       [
+        0.9167,
+        -3.8637
+       ],
+       [
+        1.0,
+        -4.0
+       ],
+       [
+        1.0833,
+        -3.8637
+       ],
+       [
+        1.1667,
+        -3.4641
+       ],
+       [
+        1.25,
+        -2.8284
+       ],
+       [
+        1.3333,
+        -2.0
+       ],
+       [
+        1.4167,
+        -1.0353
+       ],
+       [
+        1.5,
+        0.0
+       ],
+       [
+        1.5833,
+        1.0353
+       ],
+       [
+        1.6667,
+        2.0
+       ],
+       [
+        1.75,
+        2.8284
+       ],
+       [
+        1.8333,
+        3.4641
+       ],
+       [
+        1.9167,
+        3.8637
+       ],
+       [
+        2.0,
+        4.0
+       ],
+       [
+        2.0833,
+        3.8637
+       ],
+       [
+        2.1667,
+        3.4641
+       ],
+       [
+        2.25,
+        2.8284
+       ],
+       [
+        2.3333,
+        2.0
+       ],
+       [
+        2.4167,
+        1.0353
+       ],
+       [
+        2.5,
+        -0.0
+       ],
+       [
+        2.5833,
+        -1.0353
+       ],
+       [
+        2.6667,
+        -2.0
+       ],
+       [
+        2.75,
+        -2.8284
+       ],
+       [
+        2.8333,
+        -3.4641
+       ],
+       [
+        2.9167,
+        -3.8637
+       ],
+       [
+        3.0,
+        -4.0
+       ],
+       [
+        3.0833,
+        -3.8637
+       ],
+       [
+        3.1667,
+        -3.4641
+       ],
+       [
+        3.25,
+        -2.8284
+       ],
+       [
+        3.3333,
+        -2.0
+       ],
+       [
+        3.4167,
+        -1.0353
+       ],
+       [
+        3.5,
+        0.0
+       ],
+       [
+        3.5833,
+        1.0353
+       ],
+       [
+        3.6667,
+        2.0
+       ],
+       [
+        3.75,
+        2.8284
+       ],
+       [
+        3.8333,
+        3.4641
+       ],
+       [
+        3.9167,
+        3.8637
+       ],
+       [
+        4.0,
+        4.0
+       ]
+      ],
+      "nom": "q(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta g‘altakli konturda sig‘im va o‘lchangan davr berilgan. C = 16 μF bo‘lganda davr qanday bo‘ladi?",
+   "A": "6 ms",
+   "B": "32 ms",
+   "C": "8 ms",
+   "D": "16 ms",
+   "kalit": "C",
+   "izoh": "T ∼ √C: sig‘im 16 marta ortganda davr 4 marta ortadi — 8 ms; 32 ms — davrni sig‘imga to‘g‘ri proporsional deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "2*16**0.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "C, μF",
+     "1",
+     "4",
+     "16"
+    ],
+    "qatorlar": [
+     [
+      "T, ms",
+      "2",
+      "4",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Konturda L = 0,1 mH, C = 1 μF. 1 s davomida taxminan nechta to‘la tebranish ro‘y beradi?",
+   "A": "1,6·10³",
+   "B": "10⁵",
+   "C": "1,6·10⁴",
+   "D": "6,3·10⁴",
+   "kalit": "C",
+   "izoh": "√(LC) = 10⁻⁵ s, T = 2π·10⁻⁵ ≈ 6,28·10⁻⁵ s, N = 1/T ≈ 1,6·10⁴; 10⁵ — bu ω ning son qiymati.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(2*pi*(0.1e-3*1e-6)**0.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 1 μH bo‘lgan konturda tebranish davri 6,28 μs bo‘lishi uchun sig‘im qanday bo‘lishi kerak?",
+   "A": "6,28 μF",
+   "B": "1 nF",
+   "C": "39,4 μF",
+   "D": "1 μF",
+   "kalit": "D",
+   "izoh": "√(LC) = T/2π = 10⁻⁶ s, LC = 10⁻¹² s², C = 10⁻¹²/10⁻⁶ = 10⁻⁶ F.",
+   "manba_bet": "624",
+   "tekshiruv": "(6.28e-6/(2*pi))**2/1e-6*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Yassi kondensator qoplamalarining yuzi 4 marta orttirildi, ular orasidagi masofa ham 4 marta orttirildi. Kontur davri qanday o‘zgaradi?",
+   "A": "16 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta ortadi",
+   "kalit": "C",
+   "izoh": "C = εε₀S/d: S va d bir xil marta ortsa sig‘im o‘zgarmaydi, demak davr ham o‘zgarmaydi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzunligi o‘zgartirilmagan holda g‘altak o‘ramlari soni 2 marta orttirildi. Kontur davri qanday o‘zgaradi?",
+   "A": "1,41 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "4 marta ortadi",
+   "D": "2 marta ortadi",
+   "kalit": "D",
+   "izoh": "L = μμ₀n²V va n = N/l: N 2 marta ortsa L 4 marta ortadi, T ∼ √L — 2 marta ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": "4**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 0,4 nF bo‘lgan konturning siklik chastotasi 5·10⁵ rad/s. G‘altak induktivligi qanday?",
+   "A": "100 mH",
+   "B": "10 mH",
+   "C": "5 mH",
+   "D": "1 mH",
+   "kalit": "B",
+   "izoh": "L = 1/(ω²C) = 1/(2,5·10¹¹ · 4·10⁻¹⁰) = 10⁻² H.",
+   "manba_bet": "624",
+   "tekshiruv": "1/((5e5)**2*0.4e-9)*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Konturning tebranish chastotasini 2 marta oshirish uchun kondensator sig‘imini qanday o‘zgartirish kerak?",
+   "A": "2 marta kamaytirish",
+   "B": "4 marta kamaytirish",
+   "C": "4 marta oshirish",
+   "D": "2 marta oshirish",
+   "kalit": "B",
+   "izoh": "ν ∼ 1/√C: chastota 2 marta ortishi uchun sig‘im 2² = 4 marta kamayishi kerak.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Prujinali mayatnikda yuk massasi 4 marta orttirilsa, davr 2 marta ortadi. Tebranish konturida bunga qaysi o‘zgarish mos keladi?",
+   "A": "Induktivlik 4 marta ortsa, davr 2 marta ortadi",
+   "B": "Sig‘im 4 marta kamaysa, davr 2 marta ortadi",
+   "C": "Induktivlik 4 marta ortsa, davr 4 marta ortadi",
+   "D": "Zaryad 4 marta ortsa, davr 2 marta ortadi",
+   "kalit": "A",
+   "izoh": "Massaga induktivlik mos keladi: T ∼ √L, demak L 4 marta ortsa davr 2 marta ortadi.",
+   "manba_bet": "625",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Konturda L = 40 μH, C = 250 pF. Tebranish chastotasi qanday?",
+   "A": "1,59 MHz",
+   "B": "10 MHz",
+   "C": "159 kHz",
+   "D": "0,63 MHz",
+   "kalit": "A",
+   "izoh": "LC = 4·10⁻⁵ · 2,5·10⁻¹⁰ = 10⁻¹⁴ s², √(LC) = 10⁻⁷ s, ν = 1/(2π·10⁻⁷) ≈ 1,59 MHz; 10 MHz — 2π ga bo‘linmagan.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(2*pi*(40e-6*250e-12)**0.5)/1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 0,25 μF bo‘lgan konturda chastota 2 kHz bo‘lishi uchun g‘altak induktivligi qanday bo‘lishi kerak (π² ≈ 10)?",
+   "A": "2,5 mH",
+   "B": "100 mH",
+   "C": "25 mH",
+   "D": "250 mH",
+   "kalit": "C",
+   "izoh": "L = 1/(4π²ν²C) = 1/(40 · 4·10⁶ · 2,5·10⁻⁷) = 0,025 H; 100 mH — 4π² o‘rniga π² olish xatosi.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(40*4e6*0.25e-6)*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bitta g‘altakli konturda davr kvadratining sig‘imga bog‘lanishi ko‘rsatilgan. G‘altak induktivligi qanday (π² ≈ 10)?",
+   "A": "0,1 H",
+   "B": "4 H",
+   "C": "0,4 H",
+   "D": "1 H",
+   "kalit": "A",
+   "izoh": "T² = 4π²LC: grafik qiyaligi 4·10⁻⁶ s² / 10⁻⁶ F = 4 s²/F = 4π²L, L = 4/40 = 0,1 H. 4 H — qiyalikni induktivlik deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "4/40",
+   "rasm": {
+    "tur": "grafik",
+    "x": "C, μF",
+    "y": "T², 10⁻⁶ s²",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 20,
+    "qadam_x": 1,
+    "qadam_y": 4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        4
+       ],
+       [
+        2,
+        8
+       ],
+       [
+        4,
+        16
+       ],
+       [
+        5,
+        20
+       ]
+      ],
+      "nom": "T²(C)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sig‘imlari bir xil ikki kontur kondensatorlari zaryadining vaqtga bog‘lanishi ko‘rsatilgan. Induktivliklar nisbati L₂/L₁ qanday?",
+   "A": "2",
+   "B": "1,5",
+   "C": "0,25",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "Grafikdan T₁ = 2 ms, T₂ = 4 ms; T ∼ √L, demak L₂/L₁ = (T₂/T₁)² = 4. 1,5 — zaryad amplitudalari nisbati, u davrga ta’sir qilmaydi.",
+   "manba_bet": "624",
+   "tekshiruv": "(4/2)**2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "q, μC",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": -4,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        3.0
+       ],
+       [
+        0.0833,
+        2.8978
+       ],
+       [
+        0.1667,
+        2.5981
+       ],
+       [
+        0.25,
+        2.1213
+       ],
+       [
+        0.3333,
+        1.5
+       ],
+       [
+        0.4167,
+        0.7764
+       ],
+       [
+        0.5,
+        -0.0
+       ],
+       [
+        0.5833,
+        -0.7765
+       ],
+       [
+        0.6667,
+        -1.5
+       ],
+       [
+        0.75,
+        -2.1213
+       ],
+       [
+        0.8333,
+        -2.5981
+       ],
+       [
+        0.9167,
+        -2.8978
+       ],
+       [
+        1.0,
+        -3.0
+       ],
+       [
+        1.0833,
+        -2.8978
+       ],
+       [
+        1.1667,
+        -2.5981
+       ],
+       [
+        1.25,
+        -2.1213
+       ],
+       [
+        1.3333,
+        -1.5
+       ],
+       [
+        1.4167,
+        -0.7764
+       ],
+       [
+        1.5,
+        0.0
+       ],
+       [
+        1.5833,
+        0.7765
+       ],
+       [
+        1.6667,
+        1.5
+       ],
+       [
+        1.75,
+        2.1213
+       ],
+       [
+        1.8333,
+        2.5981
+       ],
+       [
+        1.9167,
+        2.8978
+       ],
+       [
+        2.0,
+        3.0
+       ],
+       [
+        2.0833,
+        2.8978
+       ],
+       [
+        2.1667,
+        2.5981
+       ],
+       [
+        2.25,
+        2.1213
+       ],
+       [
+        2.3333,
+        1.5
+       ],
+       [
+        2.4167,
+        0.7764
+       ],
+       [
+        2.5,
+        -0.0
+       ],
+       [
+        2.5833,
+        -0.7765
+       ],
+       [
+        2.6667,
+        -1.5
+       ],
+       [
+        2.75,
+        -2.1213
+       ],
+       [
+        2.8333,
+        -2.5981
+       ],
+       [
+        2.9167,
+        -2.8978
+       ],
+       [
+        3.0,
+        -3.0
+       ],
+       [
+        3.0833,
+        -2.8978
+       ],
+       [
+        3.1667,
+        -2.5981
+       ],
+       [
+        3.25,
+        -2.1213
+       ],
+       [
+        3.3333,
+        -1.5
+       ],
+       [
+        3.4167,
+        -0.7764
+       ],
+       [
+        3.5,
+        0.0
+       ],
+       [
+        3.5833,
+        0.7765
+       ],
+       [
+        3.6667,
+        1.5
+       ],
+       [
+        3.75,
+        2.1213
+       ],
+       [
+        3.8333,
+        2.5981
+       ],
+       [
+        3.9167,
+        2.8978
+       ],
+       [
+        4.0,
+        3.0
+       ],
+       [
+        4.0833,
+        2.8978
+       ],
+       [
+        4.1667,
+        2.5981
+       ],
+       [
+        4.25,
+        2.1213
+       ],
+       [
+        4.3333,
+        1.5
+       ],
+       [
+        4.4167,
+        0.7764
+       ],
+       [
+        4.5,
+        -0.0
+       ],
+       [
+        4.5833,
+        -0.7765
+       ],
+       [
+        4.6667,
+        -1.5
+       ],
+       [
+        4.75,
+        -2.1213
+       ],
+       [
+        4.8333,
+        -2.5981
+       ],
+       [
+        4.9167,
+        -2.8978
+       ],
+       [
+        5.0,
+        -3.0
+       ],
+       [
+        5.0833,
+        -2.8978
+       ],
+       [
+        5.1667,
+        -2.5981
+       ],
+       [
+        5.25,
+        -2.1213
+       ],
+       [
+        5.3333,
+        -1.5
+       ],
+       [
+        5.4167,
+        -0.7764
+       ],
+       [
+        5.5,
+        0.0
+       ],
+       [
+        5.5833,
+        0.7765
+       ],
+       [
+        5.6667,
+        1.5
+       ],
+       [
+        5.75,
+        2.1213
+       ],
+       [
+        5.8333,
+        2.5981
+       ],
+       [
+        5.9167,
+        2.8978
+       ],
+       [
+        6.0,
+        3.0
+       ],
+       [
+        6.0833,
+        2.8978
+       ],
+       [
+        6.1667,
+        2.5981
+       ],
+       [
+        6.25,
+        2.1213
+       ],
+       [
+        6.3333,
+        1.5
+       ],
+       [
+        6.4167,
+        0.7764
+       ],
+       [
+        6.5,
+        -0.0
+       ],
+       [
+        6.5833,
+        -0.7765
+       ],
+       [
+        6.6667,
+        -1.5
+       ],
+       [
+        6.75,
+        -2.1213
+       ],
+       [
+        6.8333,
+        -2.5981
+       ],
+       [
+        6.9167,
+        -2.8978
+       ],
+       [
+        7.0,
+        -3.0
+       ],
+       [
+        7.0833,
+        -2.8978
+       ],
+       [
+        7.1667,
+        -2.5981
+       ],
+       [
+        7.25,
+        -2.1213
+       ],
+       [
+        7.3333,
+        -1.5
+       ],
+       [
+        7.4167,
+        -0.7764
+       ],
+       [
+        7.5,
+        0.0
+       ],
+       [
+        7.5833,
+        0.7765
+       ],
+       [
+        7.6667,
+        1.5
+       ],
+       [
+        7.75,
+        2.1213
+       ],
+       [
+        7.8333,
+        2.5981
+       ],
+       [
+        7.9167,
+        2.8978
+       ],
+       [
+        8.0,
+        3.0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        2.0
+       ],
+       [
+        0.1667,
+        1.9318
+       ],
+       [
+        0.3333,
+        1.732
+       ],
+       [
+        0.5,
+        1.4142
+       ],
+       [
+        0.6667,
+        1.0
+       ],
+       [
+        0.8333,
+        0.5176
+       ],
+       [
+        1.0,
+        -0.0
+       ],
+       [
+        1.1667,
+        -0.5176
+       ],
+       [
+        1.3333,
+        -1.0
+       ],
+       [
+        1.5,
+        -1.4142
+       ],
+       [
+        1.6667,
+        -1.7321
+       ],
+       [
+        1.8333,
+        -1.9319
+       ],
+       [
+        2.0,
+        -2.0
+       ],
+       [
+        2.1667,
+        -1.9318
+       ],
+       [
+        2.3333,
+        -1.732
+       ],
+       [
+        2.5,
+        -1.4142
+       ],
+       [
+        2.6667,
+        -1.0
+       ],
+       [
+        2.8333,
+        -0.5176
+       ],
+       [
+        3.0,
+        0.0
+       ],
+       [
+        3.1667,
+        0.5176
+       ],
+       [
+        3.3333,
+        1.0
+       ],
+       [
+        3.5,
+        1.4142
+       ],
+       [
+        3.6667,
+        1.7321
+       ],
+       [
+        3.8333,
+        1.9319
+       ],
+       [
+        4.0,
+        2.0
+       ],
+       [
+        4.1667,
+        1.9318
+       ],
+       [
+        4.3333,
+        1.732
+       ],
+       [
+        4.5,
+        1.4142
+       ],
+       [
+        4.6667,
+        1.0
+       ],
+       [
+        4.8333,
+        0.5176
+       ],
+       [
+        5.0,
+        -0.0
+       ],
+       [
+        5.1667,
+        -0.5176
+       ],
+       [
+        5.3333,
+        -1.0
+       ],
+       [
+        5.5,
+        -1.4142
+       ],
+       [
+        5.6667,
+        -1.7321
+       ],
+       [
+        5.8333,
+        -1.9319
+       ],
+       [
+        6.0,
+        -2.0
+       ],
+       [
+        6.1667,
+        -1.9318
+       ],
+       [
+        6.3333,
+        -1.732
+       ],
+       [
+        6.5,
+        -1.4142
+       ],
+       [
+        6.6667,
+        -1.0
+       ],
+       [
+        6.8333,
+        -0.5176
+       ],
+       [
+        7.0,
+        0.0
+       ],
+       [
+        7.1667,
+        0.5176
+       ],
+       [
+        7.3333,
+        1.0
+       ],
+       [
+        7.5,
+        1.4142
+       ],
+       [
+        7.6667,
+        1.7321
+       ],
+       [
+        7.8333,
+        1.9319
+       ],
+       [
+        8.0,
+        2.0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt konturning induktivligi va sig‘imi berilgan. Qaysi ikki konturning tebranish davrlari teng?",
+   "A": "3 va 4",
+   "B": "1 va 2",
+   "C": "1 va 3",
+   "D": "2 va 4",
+   "kalit": "C",
+   "izoh": "LC ko‘paytmalar: 16, 8, 16, 32 (mH·μF). Davrlar LC teng bo‘lganda teng — 1 va 3-konturlar.",
+   "manba_bet": "624",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kontur",
+     "L, mH",
+     "C, μF"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "2",
+      "8"
+     ],
+     [
+      "2",
+      "4",
+      "2"
+     ],
+     [
+      "3",
+      "1",
+      "16"
+     ],
+     [
+      "4",
+      "8",
+      "4"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiopriyomnik konturida L = 0,5 mH, sig‘im 50 pF dan 500 pF gacha o‘zgaradi. Priyomnik qaysi chastotalar oralig‘ida sozlanadi?",
+   "A": "318 kHz dan 3,18 MHz gacha",
+   "B": "318 kHz dan 1 MHz gacha",
+   "C": "2 MHz dan 6,3 MHz gacha",
+   "D": "100 kHz dan 318 kHz gacha",
+   "kalit": "B",
+   "izoh": "νmin = 1/(2π√(0,5·10⁻³ · 5·10⁻¹⁰)) ≈ 318 kHz, νmax √10 marta katta ≈ 1 MHz. 3,18 MHz — chastota C ga teskari proporsional deb o‘ylash.",
+   "manba_bet": "626",
+   "tekshiruv": "1/(2*pi*(0.5e-3*500e-12)**0.5)/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kontur chastotasini 3 marta kamaytirish uchun C sig‘imli kondensatorga qanday sig‘imli kondensatorni parallel ulash kerak?",
+   "A": "3C",
+   "B": "8C",
+   "C": "9C",
+   "D": "2C",
+   "kalit": "B",
+   "izoh": "Chastota 3 marta kamayishi uchun umumiy sig‘im 9C bo‘lishi kerak; parallel ulanganda C + Cx = 9C, Cx = 8C. 9C — mavjud kondensatorni hisobga olmaslik.",
+   "manba_bet": "624",
+   "tekshiruv": "9-1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kontur chastotasini 3 marta oshirish uchun C sig‘imli kondensatorga qanday sig‘imli kondensatorni ketma-ket ulash kerak?",
+   "A": "8C",
+   "B": "C/9",
+   "C": "C/3",
+   "D": "C/8",
+   "kalit": "D",
+   "izoh": "Kerakli umumiy sig‘im C/9: 1/C + 1/Cx = 9/C dan Cx = C/8. C/9 — umumiy sig‘imni qo‘shiladigan kondensator deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yassi havo kondensatori qoplamalari orasidagi masofa 2 marta orttirildi va oraliq dielektrik singdiruvchanligi 8 bo‘lgan modda bilan to‘ldirildi. Kontur davri qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "4 marta ortadi",
+   "D": "2,83 marta ortadi",
+   "kalit": "A",
+   "izoh": "C = εε₀S/d: sig‘im 8/2 = 4 marta ortadi, davr √4 = 2 marta ortadi; 2,83 — faqat √8 ni olish.",
+   "manba_bet": "624",
+   "tekshiruv": "(8/2)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal konturda L = 10 mH, C = 0,1 μF, kuchlanish amplitudasi 100 V. Tok kuchi amplitudasi qanday?",
+   "A": "0,32 A",
+   "B": "0,1 A",
+   "C": "3,2 A",
+   "D": "1 A",
+   "kalit": "A",
+   "izoh": "IM = UM√(C/L) = 100 · √(10⁻⁷/10⁻²) ≈ 0,32 A (qM = CUM, IM = qM/√(LC) dan).",
+   "manba_bet": "625",
+   "tekshiruv": "100*(0.1e-6/10e-3)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi 4 mH bo‘lgan konturdagi tok kuchining vaqtga bog‘lanishi ko‘rsatilgan. Kondensator sig‘imi qanday (π² ≈ 10)?",
+   "A": "4 μF",
+   "B": "0,25 μF",
+   "C": "10 μF",
+   "D": "1 μF",
+   "kalit": "D",
+   "izoh": "Grafikdan T = 0,4 ms; C = T²/(4π²L) = 1,6·10⁻⁷ / (40 · 4·10⁻³) = 10⁻⁶ F. 0,25 μF — yarim davrni to‘la davr deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "(0.4e-3)**2/(40*4e-3)*1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "i, mA",
+    "x_min": 0,
+    "x_max": 0.8,
+    "y_min": -60,
+    "y_max": 60,
+    "qadam_x": 0.1,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        -0.0004
+       ],
+       [
+        0.0167,
+        -12.9413
+       ],
+       [
+        0.0333,
+        -25.0003
+       ],
+       [
+        0.05,
+        -35.3556
+       ],
+       [
+        0.0667,
+        -43.3015
+       ],
+       [
+        0.0833,
+        -48.2964
+       ],
+       [
+        0.1,
+        -50.0
+       ],
+       [
+        0.1167,
+        -48.2962
+       ],
+       [
+        0.1333,
+        -43.3011
+       ],
+       [
+        0.15,
+        -35.3551
+       ],
+       [
+        0.1667,
+        -24.9997
+       ],
+       [
+        0.1833,
+        -12.9406
+       ],
+       [
+        0.2,
+        0.0004
+       ],
+       [
+        0.2167,
+        12.9413
+       ],
+       [
+        0.2333,
+        25.0003
+       ],
+       [
+        0.25,
+        35.3556
+       ],
+       [
+        0.2667,
+        43.3015
+       ],
+       [
+        0.2833,
+        48.2964
+       ],
+       [
+        0.3,
+        50.0
+       ],
+       [
+        0.3167,
+        48.2962
+       ],
+       [
+        0.3333,
+        43.3011
+       ],
+       [
+        0.35,
+        35.3551
+       ],
+       [
+        0.3667,
+        24.9997
+       ],
+       [
+        0.3833,
+        12.9406
+       ],
+       [
+        0.4,
+        -0.0004
+       ],
+       [
+        0.4167,
+        -12.9413
+       ],
+       [
+        0.4333,
+        -25.0003
+       ],
+       [
+        0.45,
+        -35.3556
+       ],
+       [
+        0.4667,
+        -43.3015
+       ],
+       [
+        0.4833,
+        -48.2964
+       ],
+       [
+        0.5,
+        -50.0
+       ],
+       [
+        0.5167,
+        -48.2962
+       ],
+       [
+        0.5333,
+        -43.3011
+       ],
+       [
+        0.55,
+        -35.3551
+       ],
+       [
+        0.5667,
+        -24.9997
+       ],
+       [
+        0.5833,
+        -12.9406
+       ],
+       [
+        0.6,
+        0.0004
+       ],
+       [
+        0.6167,
+        12.9413
+       ],
+       [
+        0.6333,
+        25.0003
+       ],
+       [
+        0.65,
+        35.3556
+       ],
+       [
+        0.6667,
+        43.3015
+       ],
+       [
+        0.6833,
+        48.2964
+       ],
+       [
+        0.7,
+        50.0
+       ],
+       [
+        0.7167,
+        48.2962
+       ],
+       [
+        0.7333,
+        43.3011
+       ],
+       [
+        0.75,
+        35.3551
+       ],
+       [
+        0.7667,
+        24.9997
+       ],
+       [
+        0.7833,
+        12.9406
+       ],
+       [
+        0.8,
+        -0.0004
+       ]
+      ],
+      "nom": "i(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Birinchi konturda induktivlik ikkinchisidan 4 marta katta, sig‘im esa 9 marta kichik. Chastotalar nisbati ν₁/ν₂ qanday?",
+   "A": "0,67",
+   "B": "1,5",
+   "C": "0,44",
+   "D": "2,25",
+   "kalit": "B",
+   "izoh": "ν ∼ 1/√(LC): L₁C₁ = (4/9)L₂C₂, ν₁/ν₂ = √(9/4) = 1,5; 0,67 — bu davrlar nisbati.",
+   "manba_bet": "624",
+   "tekshiruv": "(9/4)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Konturda L = 1 mH, C = 4 nF. Kondensator to‘la zaryadlangan holatdan birinchi marta to‘la razryadlanguncha qancha vaqt o‘tadi?",
+   "A": "1,57 μs",
+   "B": "3,14 μs",
+   "C": "6,28 μs",
+   "D": "12,6 μs",
+   "kalit": "B",
+   "izoh": "√(LC) = 2·10⁻⁶ s, T = 12,6 μs; to‘la razryadlanish T/4 da — 3,14 μs. 6,28 μs (T/2) da kondensator teskari zaryadlangan bo‘ladi.",
+   "manba_bet": "624",
+   "tekshiruv": "2*pi*(1e-3*4e-9)**0.5/4*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Sig‘imlari 2 μF va 6 μF bo‘lgan ikki kondensator bir xil g‘altakka avval parallel, so‘ng ketma-ket ulandi. Parallel ulashdagi davr ketma-ketdagidan necha marta katta?",
+   "A": "2 marta",
+   "B": "5,33 marta",
+   "C": "2,31 marta",
+   "D": "1,73 marta",
+   "kalit": "C",
+   "izoh": "Parallel: 8 μF, ketma-ket: 1,5 μF; Tpar/Tket = √(8/1,5) ≈ 2,31. 5,33 — ildiz olinmagan.",
+   "manba_bet": "624",
+   "tekshiruv": "(8/1.5)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "G‘altakning o‘ramlar soni ham, uzunligi ham 3 marta orttirildi (kesim yuzi bir xil). Kontur davri qanday o‘zgaradi?",
+   "A": "5,2 marta ortadi",
+   "B": "3 marta ortadi",
+   "C": "9 marta ortadi",
+   "D": "1,73 marta ortadi",
+   "kalit": "D",
+   "izoh": "n = N/l o‘zgarmaydi, hajm V 3 marta ortadi: L = μμ₀n²V 3 marta ortadi, T ∼ √L — √3 ≈ 1,73 marta.",
+   "manba_bet": "624",
+   "tekshiruv": "3**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Konturda L = 0,2 H, C = 0,2 μF, tok amplitudasi 20 mA. Zaryad amplitudasi qanday?",
+   "A": "4 nC",
+   "B": "40 μC",
+   "C": "4 μC",
+   "D": "0,8 μC",
+   "kalit": "C",
+   "izoh": "√(LC) = √(4·10⁻⁸) = 2·10⁻⁴ s, qM = IM√(LC) = 0,02 · 2·10⁻⁴ = 4·10⁻⁶ C.",
+   "manba_bet": "624",
+   "tekshiruv": "0.02*(0.2*0.2e-6)**0.5*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Prujinali mayatnikda m = 0,4 kg, k = 40 N/m. Induktivligi 0,4 H bo‘lgan konturning davri mayatnik davriga teng bo‘lishi uchun sig‘im qanday bo‘lishi kerak?",
+   "A": "25 mF",
+   "B": "100 mF",
+   "C": "10 mF",
+   "D": "40 F",
+   "kalit": "A",
+   "izoh": "m/k = LC bo‘lishi kerak: 0,4/40 = 0,4·C, C = 0,025 F. 40 F — k ni to‘g‘ridan-to‘g‘ri C deb olish.",
+   "manba_bet": "625",
+   "tekshiruv": "(0.4/40)/0.4*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ideal konturda C = 2 μF, kuchlanish amplitudasi 50 V, tok amplitudasi 0,5 A. Tebranish davri qanday?",
+   "A": "0,63 ms",
+   "B": "1,26 ms",
+   "C": "0,2 ms",
+   "D": "6,28 ms",
+   "kalit": "B",
+   "izoh": "UM/IM = √(L/C) = 100 Ω dan L = 0,02 H; √(LC) = 2·10⁻⁴ s, T = 2π · 2·10⁻⁴ ≈ 1,26 ms.",
+   "manba_bet": "625",
+   "tekshiruv": "2*pi*((50/0.5)**2*2e-6*2e-6)**0.5*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Ideal tebranish konturi haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "L va C ikkalasi 2 marta ortsa, davr 2 marta ortadi",
+   "B": "Sig‘im 4 marta ortsa, chastota 2 marta kamayadi",
+   "C": "Kondensatorga ko‘proq zaryad berilsa, tebranish davri ortadi",
+   "D": "√(LC) ifoda sekundda o‘lchanadi",
+   "kalit": "C",
+   "izoh": "Davr faqat L va C ga bog‘liq, zaryad miqdoriga bog‘liq emas; qolgan fikrlar Tomson formulasidan kelib chiqadi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kontur 1 MHz chastotaga sozlangan. Faqat sig‘imni o‘zgartirib, uni 4 MHz ga sozlash uchun nima qilish kerak?",
+   "A": "Sig‘imni 2 marta kamaytirish",
+   "B": "Sig‘imni 4 marta kamaytirish",
+   "C": "Sig‘imni 16 marta oshirish",
+   "D": "Sig‘imni 16 marta kamaytirish",
+   "kalit": "D",
+   "izoh": "ν ∼ 1/√C: chastota 4 marta ortishi uchun sig‘im 4² = 16 marta kamayishi kerak.",
+   "manba_bet": "624",
+   "tekshiruv": "4**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Konturda L = 0,1 mH; 100 pF sig‘imda chastota 1,59 MHz bo‘ldi. Sig‘im 400 pF ga oshirilsa, chastota qanday bo‘ladi?",
+   "A": "0,80 MHz",
+   "B": "3,18 MHz",
+   "C": "0,40 MHz",
+   "D": "1,13 MHz",
+   "kalit": "A",
+   "izoh": "ν ∼ 1/√C: sig‘im 4 marta ortsa chastota 2 marta kamayadi — 0,8 MHz. 0,40 MHz — chastotani C ga teskari proporsional deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "1.59/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Birinchi kontur 10 ta to‘la tebranish qilgan vaqtda ikkinchisi 30 ta tebranish qiladi. G‘altaklar bir xil. Sig‘imlar nisbati C₁/C₂ qanday?",
+   "A": "1/9",
+   "B": "1/3",
+   "C": "9",
+   "D": "3",
+   "kalit": "C",
+   "izoh": "T₁/T₂ = 30/10 = 3, T ∼ √C — C₁/C₂ = 3² = 9; 1/9 — tebranishlar soni va davrni adashtirish.",
+   "manba_bet": "624",
+   "tekshiruv": "9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uchta bir xil kondensator avval ketma-ket, so‘ng parallel ulanib, bir xil g‘altakka ulandi. Ketma-ket ulashdagi chastota parallel ulashdagidan necha marta katta?",
+   "A": "3 marta kichik",
+   "B": "1,73 marta",
+   "C": "9 marta",
+   "D": "3 marta",
+   "kalit": "D",
+   "izoh": "Ketma-ket: C/3, parallel: 3C; sig‘imlar nisbati 9, ν ∼ 1/√C — chastota 3 marta katta. 9 — ildizni unutish.",
+   "manba_bet": "624",
+   "tekshiruv": "9**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Priyomnik 600 kHz dan 1,8 MHz gacha sozlanishi kerak, eng kichik sig‘im 40 pF. Kondensatorning eng katta sig‘imi qanday bo‘lishi kerak?",
+   "A": "360 pF",
+   "B": "3 240 pF",
+   "C": "120 pF",
+   "D": "13,3 pF",
+   "kalit": "A",
+   "izoh": "Chastotalar nisbati 3, demak sig‘imlar nisbati 9: Cmax = 9 · 40 = 360 pF. 120 pF — chastota C ga teskari proporsional deb olish.",
+   "manba_bet": "626",
+   "tekshiruv": "40*(1.8e6/600e3)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "G‘altakka magnit singdiruvchanligi 4 bo‘lgan o‘zak kiritildi va kondensator sig‘imi 9 marta kamaytirildi. Kontur davri qanday o‘zgaradi?",
+   "A": "1,5 marta ortadi",
+   "B": "1,5 marta kamayadi",
+   "C": "6 marta ortadi",
+   "D": "2,25 marta kamayadi",
+   "kalit": "B",
+   "izoh": "L 4 marta ortadi, C 9 marta kamayadi: LC 4/9 marta o‘zgaradi, T ∼ √(LC) — 2/3, ya’ni 1,5 marta kamayadi.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(4/9)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensatorga bir xil zaryad berib, sig‘imini 4 marta katta bo‘lganiga almashtirildi (L o‘zgarmas). Tok va kuchlanish amplitudalari qanday o‘zgaradi?",
+   "A": "IM 2 marta kamayadi, UM o‘zgarmaydi",
+   "B": "IM o‘zgarmaydi, UM 4 marta kamayadi",
+   "C": "IM 2 marta, UM 4 marta kamayadi",
+   "D": "IM 4 marta, UM 2 marta kamayadi",
+   "kalit": "C",
+   "izoh": "qM bir xil: UM = qM/C — 4 marta kamayadi; IM = qM/√(LC) — 2 marta kamayadi.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kondensator bir xil batareyadan zaryadlanib, sig‘imini 4 marta katta bo‘lganiga almashtirildi (L o‘zgarmas). Tok amplitudasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "2 marta kamayadi",
+   "C": "4 marta ortadi",
+   "D": "2 marta ortadi",
+   "kalit": "D",
+   "izoh": "UM bir xil, qM = CUM 4 marta ortadi; IM = qM/√(LC) = UM√(C/L) — 2 marta ortadi. Davr ham 2 marta ortadi, lekin zaryad 4 marta ko‘p.",
+   "manba_bet": "624",
+   "tekshiruv": "4**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Konturda L = 0,4 H, C = 0,9 μF, kuzatish kondensator to‘la zaryadlangan paytdan boshlangan. Kuchlanish birinchi marta −UM/2 ga teng bo‘ladigan payt qachon?",
+   "A": "1,88 ms",
+   "B": "0,63 ms",
+   "C": "1,26 ms",
+   "D": "0,94 ms",
+   "kalit": "C",
+   "izoh": "√(LC) = 6·10⁻⁴ s, T ≈ 3,77 ms; cos ωt = −1/2 dan t = T/3 ≈ 1,26 ms. 0,63 ms — T/6, ya’ni u = +UM/2 bo‘lgan payt.",
+   "manba_bet": "624",
+   "tekshiruv": "2*pi*(0.4*0.9e-6)**0.5/3*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki xil sig‘imli kondensator uchun davr kvadratining g‘altak induktivligiga bog‘lanishi ko‘rsatilgan. Sig‘imlar nisbati C₁/C₂ qanday?",
+   "A": "2",
+   "B": "0,25",
+   "C": "4",
+   "D": "16",
+   "kalit": "C",
+   "izoh": "T² = 4π²LC: qiyalik C ga proporsional. 1-chiziq qiyaligi 2, 2-chiziqniki 0,5 (10⁻⁶ s²/mH) — nisbat 4. 2 — davrlarni (ildizni) solishtirish.",
+   "manba_bet": "624",
+   "tekshiruv": "2/0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "L, mH",
+    "y": "T², 10⁻⁶ s²",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        4,
+        2
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil g‘altakli konturda turli sig‘imlarda o‘lchangan chastotalar berilgan. Qaysi o‘lchashda xato bor?",
+   "A": "C = 16 μF dagi",
+   "B": "C = 1 μF dagi",
+   "C": "C = 4 μF dagi",
+   "D": "C = 9 μF dagi",
+   "kalit": "D",
+   "izoh": "ν ∼ 1/√C: 1 200, 600, 400, 300 Hz bo‘lishi kerak. 9 μF da 300 Hz emas, 1 200/3 = 400 Hz chiqishi lozim.",
+   "manba_bet": "624",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "C, μF",
+     "1",
+     "4",
+     "9",
+     "16"
+    ],
+    "qatorlar": [
+     [
+      "ν, Hz",
+      "1 200",
+      "600",
+      "300",
+      "300"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Mexanik va elektr tebranishlar o‘xshashligida ikki prujinani parallel ulash konturdagi qaysi ulashga mos keladi?",
+   "A": "Kondensatorlarni parallel ulashga",
+   "B": "Kondensatorlarni ketma-ket ulashga",
+   "C": "Kondensator va rezistorni ulashga",
+   "D": "G‘altaklarni ketma-ket ulashga",
+   "kalit": "B",
+   "izoh": "Parallel prujinalarda bikrliklar qo‘shiladi: k = k₁ + k₂. k → 1/C bo‘lgani uchun 1/C = 1/C₁ + 1/C₂ — bu kondensatorlarning ketma-ket ulanishi.",
+   "manba_bet": "625",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal konturda zaryad tenglamasi q″ = −2,5·10⁹ q (SI birliklarida), kondensator sig‘imi 4 nF. G‘altak induktivligi qanday?",
+   "A": "0,1 H",
+   "B": "10 H",
+   "C": "1 mH",
+   "D": "0,4 H",
+   "kalit": "A",
+   "izoh": "ω² = 1/(LC) = 2,5·10⁹, L = 1/(2,5·10⁹ · 4·10⁻⁹) = 0,1 H.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(2.5e9*4e-9)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yassi kondensator qoplamalari orasidagi masofa 2 marta kamaytirildi, uzunligi o‘zgarmagan g‘altakning o‘ramlari soni ham 2 marta kamaytirildi. Kontur chastotasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "1,41 marta kamayadi",
+   "C": "1,41 marta ortadi",
+   "D": "2 marta ortadi",
+   "kalit": "C",
+   "izoh": "C 2 marta ortadi, L ∼ N² — 4 marta kamayadi; LC 2 marta kamayadi, ν ∼ 1/√(LC) — √2 ≈ 1,41 marta ortadi.",
+   "manba_bet": "624",
+   "tekshiruv": "2**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kontur 400 pF sig‘imda 750 kHz ga sozlangan. 1,5 MHz li stansiyani tutish uchun sig‘imni qanchaga kamaytirish kerak?",
+   "A": "200 pF ga",
+   "B": "300 pF ga",
+   "C": "350 pF ga",
+   "D": "100 pF ga",
+   "kalit": "B",
+   "izoh": "Chastota 2 marta ortishi uchun sig‘im 4 marta kamayib, 100 pF bo‘lishi kerak; kamayish 400 − 100 = 300 pF. 100 pF — oxirgi sig‘imning o‘zi.",
+   "manba_bet": "626",
+   "tekshiruv": "400-400/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal konturda davr 0,2 ms, kuchlanish amplitudasi 20 V, tok amplitudasi 0,1 A. G‘altak induktivligi qanday?",
+   "A": "1,0 mH",
+   "B": "6,4 mH",
+   "C": "40 mH",
+   "D": "0,64 mH",
+   "kalit": "B",
+   "izoh": "√(L/C) = UM/IM = 200 Ω, √(LC) = T/2π ≈ 3,18·10⁻⁵ s; ko‘paytirib L = 200 · 3,18·10⁻⁵ ≈ 6,4·10⁻³ H. 40 mH — 2π ga bo‘lmaslik.",
+   "manba_bet": "625",
+   "tekshiruv": "200*0.2e-3/(2*pi)*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Konturdagi tebranish davri 40 μs. 1 ms davomida kondensator necha marta to‘la razryadlanadi (q = 0 bo‘ladi)?",
+   "A": "12,5",
+   "B": "25",
+   "C": "100",
+   "D": "50",
+   "kalit": "D",
+   "izoh": "1 ms da 25 ta to‘la tebranish bo‘ladi; har davrda kondensator ikki marta (T/4 va 3T/4 da) razryadlanadi — 50 marta.",
+   "manba_bet": "623",
+   "tekshiruv": "2*1e-3/40e-6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ideal kontur haqidagi fikrlar: 1) T ∼ √L; 2) chastota √C ga teskari proporsional; 3) siklik chastota LC ga teskari proporsional; 4) davr zaryad amplitudasiga bog‘liq emas. Qaysilari to‘g‘ri?",
+   "A": "Faqat 1 va 4",
+   "B": "1, 2 va 3",
+   "C": "1, 2 va 4",
+   "D": "2, 3 va 4",
+   "kalit": "C",
+   "izoh": "ω = 1/√(LC) — LC ga emas, uning ildiziga teskari proporsional, shuning uchun 3-fikr noto‘g‘ri.",
+   "manba_bet": "624",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bitta g‘altakli kontur chastotasining kondensator sig‘imiga bog‘lanishi ko‘rsatilgan. G‘altak induktivligi qanday?",
+   "A": "1 mH",
+   "B": "0,1 mH",
+   "C": "10 mH",
+   "D": "6,28 mH",
+   "kalit": "A",
+   "izoh": "C = 4 nF da ν ≈ 79,6 kHz: L = 1/(4π²ν²C) = 1/(39,5 · 6,34·10⁹ · 4·10⁻⁹) ≈ 10⁻³ H. 6,28 mH — 2π ni ikki marta hisobga olish.",
+   "manba_bet": "624",
+   "tekshiruv": "1/(4*pi**2*(79.6e3)**2*4e-9)*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "C, nF",
+    "y": "ν, kHz",
+    "x_min": 0,
+    "x_max": 16,
+    "y_min": 0,
+    "y_max": 180,
+    "qadam_x": 2,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        159.2
+       ],
+       [
+        2,
+        112.5
+       ],
+       [
+        4,
+        79.6
+       ],
+       [
+        6,
+        65
+       ],
+       [
+        9,
+        53.1
+       ],
+       [
+        12,
+        45.9
+       ],
+       [
+        16,
+        39.8
+       ]
+      ],
+      "nom": "ν(C)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 1 μF bo‘lgan konturda davr 2 ms edi. Kondensatorga yana bittasi parallel ulangach, davr 3 ms bo‘ldi. Qo‘shilgan kondensator sig‘imi qanday?",
+   "A": "2,25 μF",
+   "B": "0,5 μF",
+   "C": "1,5 μF",
+   "D": "1,25 μF",
+   "kalit": "D",
+   "izoh": "(T₂/T₁)² = 2,25 — umumiy sig‘im 2,25 μF; qo‘shilgani 2,25 − 1 = 1,25 μF. 1,5 μF — davrni sig‘imga to‘g‘ri proporsional deb olish.",
+   "manba_bet": "624",
+   "tekshiruv": "(3/2)**2-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ideal konturda zaryad amplitudasi 5 μC, L = 20 mH, C = 0,5 μF. Tok kuchining eng katta o‘zgarish tezligi qanday?",
+   "A": "500 A/s",
+   "B": "0,05 A/s",
+   "C": "50 A/s",
+   "D": "5 A/s",
+   "kalit": "A",
+   "izoh": "LC = 10⁻⁸ s², ω² = 10⁸; (ΔI/Δt)max = qMω² = 5·10⁻⁶ · 10⁸ = 500 A/s (yoki UM/L = 10/0,02). 0,05 — bu IM ning son qiymati.",
+   "manba_bet": "623",
+   "tekshiruv": "5e-6/(20e-3*0.5e-6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Birinchi konturda L₁ = 2 mH, C₁ = 8 nF. Induktivligi 0,5 mH bo‘lgan ikkinchi kontur xuddi shu chastotada tebranishi uchun sig‘im qanday bo‘lishi kerak?",
+   "A": "16 nF",
+   "B": "32 nF",
+   "C": "8 nF",
+   "D": "2 nF",
+   "kalit": "B",
+   "izoh": "Chastotalar teng bo‘lishi uchun L₁C₁ = L₂C₂: C₂ = 2 · 8 / 0,5 = 32 nF. 2 nF — nisbatni teskari olish.",
+   "manba_bet": "624",
+   "tekshiruv": "2*8/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Konturda L = 2 mH, sig‘im 0,5 μF dan 4,5 μF gacha o‘zgaradi. Eng katta tebranish davri qanday?",
+   "A": "0,6 ms",
+   "B": "0,2 ms",
+   "C": "0,3 ms",
+   "D": "1,8 ms",
+   "kalit": "A",
+   "izoh": "Tmax = 2π√(2·10⁻³ · 4,5·10⁻⁶) = 2π · 9,5·10⁻⁵ s ≈ 0,6 ms; 1,8 ms — davrni C ga to‘g‘ri proporsional deb olish (9 × 0,2 ms).",
+   "manba_bet": "624",
+   "tekshiruv": "2*pi*(2e-3*4.5e-6)**0.5*1000"
+  }
+ ]
+}

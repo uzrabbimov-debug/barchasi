@@ -1,0 +1,12 @@
+‘qon, Andijon va Toshkentda yangi usul maktablari ochilgan. Bu shaharlarning har birida bitta maktab hisoblansa, jami nechta maktab bo‘ladi?
++ 4 ta
+- 3 ta
+- 5 ta
+- 6 ta
+I: Har bir shaharda bittadan maktab: 1 + 1 + 1 + 1 = 4.
+T: 1+1+1+1
+XATO: ko'rinmaydigan rasm/grafikka tayangan (rasm maydoni yo'q)
+
+
+===== JAVOB =====
+{"duration_api_ms":143549,"stop_reason":"end_turn","session_id":"c1e16aeb-5d8f-4624-8d1c-a49429904db7","total_cost_usd":0.5058148,"usage":{"input_tokens":4,"cache_creation_input_tokens":1176,"cache_read_input_tokens":22253,"output_tokens":342,"output_tokens_details":{"thinking_tokens":135},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":1176,"ephemeral_5m_input_tokens":0},"inference_geo":"global","iterations":[{"input_tokens":4,"output_tokens":342,"cache_read_input_tokens":22253,"cache_creation_input_tokens":1176,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":1176},"type":"message"}],"speed":"standard","fallback_credit":null},"modelUsage":{"claude-opus-5-5":{"inputTokens":14,"outputTokens":15462,"thinkingTokens":3004,"cacheReadInputTokens":45434,"cacheCreationInputTokens":23429,"cacheCreationEphemeral5mInputTokens":0,"cacheCreationEphemeral1hInputTokens":23429,"webSearchRequests":0,"costUSD":0.5058148,"contextWindow":1000000,"maxOutputTokens":128000,"canonicalModel":"claude-opus-5-5","provider":"firstParty","costBasis":"list"}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subagent_stats":{"spawned":0,"requested":{"background":0,"foreground":0,"unset":0},"started_in_background":0,"max_depth":0,"spawned_by_subagents":0,"completed":0,"failed":0,"killed":{"parent":0,"user":0,"system":0},"refused":{"depth_limit":0,"concurrency_limit":0,"budget":0},"by_type":{}},"safety_stops":0,"is_error":false,"num_turns":1,"subtype":"success","api_error_status":null,"result":"[59]\n# 3 Masala Q\nS: Yangi usul maktablari 1893-yilda Buxoro amirligida, 1898-yilda Qo‘qonda, 1899-yilda Andijon va Toshkentda ochilgan. Buxorodagi birinchi maktabdan Toshkentdagi maktabgacha necha yil o‘tgan?\n+ 6\n- 5\n- 1\n- 7\nI: 1899 – 1893 = 6. Qo‘qon yili (1898) olinsa, 5 chiqadi – bu tipik chalkashlik.\nT: 1899-1893","ttft_ms":2644,"type":"result","duration_ms":4186,"uuid":"ef99ca40-b033-4734-ab17-6a3ae6ee313f","ttft_stream_ms":936,"time_to_request_ms":229,"first_content_frame_ms":936,"queued_turn_count":0,"result_index":0}

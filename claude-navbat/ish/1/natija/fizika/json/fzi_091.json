@@ -1,0 +1,1673 @@
+{
+ "mavzu_id": 769,
+ "mavzu_kodi": "fzi_091",
+ "mavzu": "Elektr zanjirlar. O‘tkazgichlarni ketma-ket va parallel ulash",
+ "bolim": "O‘ZGARMAS TOK QONUNLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 12.4 (525–530: ketma-ket va parallel ulash, I, U, R qoidalari, U₁/U₂ = R₁/R₂, I₁/I₂ = R₂/R₁, R₁R₂/(R₁ + R₂), nR₀, R₀/n, teng potensialli nuqtalar, romb, kub 5r/6, I(U) grafigi, qo‘llanilishi, «Adashmang») va 12.3 (519–523: R = ρl/S, solishtirma qarshilik jadvali, simni cho‘zish va bo‘laklash)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "n ta o‘tkazgich ketma-ket ulanganda umumiy qarshilik qaysi formula bilan topiladi?",
+   "A": "R = (R₁ + R₂ + … + Rₙ)/n",
+   "B": "R = n · R₁ (n — o‘tkazgichlar soni)",
+   "C": "1/R = 1/R₁ + 1/R₂ + … + 1/Rₙ",
+   "D": "R = R₁ + R₂ + … + Rₙ",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulashda qarshiliklar qo‘shiladi. Teskari qiymatlar yig‘indisi parallel ulashga tegishli.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Parallel ulangan n ta o‘tkazgichning umumiy qarshiligi qaysi formula bilan topiladi?",
+   "A": "1/R = R₁ + R₂ + … + Rₙ",
+   "B": "R = 1/R₁ + 1/R₂ + … + 1/Rₙ",
+   "C": "1/R = 1/R₁ + 1/R₂ + … + 1/Rₙ",
+   "D": "R = R₁ + R₂ + … + Rₙ",
+   "kalit": "C",
+   "izoh": "Parallel ulashda o‘tkazuvchanliklar (1/R) qo‘shiladi; natijani teskarisiga aylantirish kerak.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan o‘tkazgichlar zanjirining uchlaridagi umumiy kuchlanish qanday topiladi?",
+   "A": "Qismlardagi kuchlanishlar yig‘indisiga teng",
+   "B": "Qismlardagi kuchlanishlarning o‘rtachasiga teng",
+   "C": "Eng katta qarshilikdagi kuchlanishga teng",
+   "D": "Har bir qismdagi kuchlanishga teng",
+   "kalit": "A",
+   "izoh": "Ketma-ket ulashda U = U₁ + U₂ + … + Uₙ. Kuchlanishning har bir qismda bir xil bo‘lishi parallel ulashga xos.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Parallel ulashda zanjirning tarmoqlanmagan qismidagi tok kuchi nimaga teng?",
+   "A": "Tarmoqlardagi toklar yig‘indisiga",
+   "B": "Eng kichik tarmoq tokiga",
+   "C": "Tarmoqlardagi toklar ayirmasiga",
+   "D": "Har bir tarmoqdagi tok kuchiga",
+   "kalit": "A",
+   "izoh": "Zaryadning saqlanish qonuniga ko‘ra I = I₁ + I₂ + … + Iₙ.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘tkazgichlar parallel ulanganda ularning uchlari qanday ulanadi?",
+   "A": "Faqat birinchi va oxirgi o‘tkazgich uchlari manbaga",
+   "B": "Hamma uchlari bitta umumiy tugunga",
+   "C": "Birinchisining oxiri ikkinchisining boshiga, ikkinchisiniki uchinchisiniki boshiga",
+   "D": "Bir uchlari bitta tugunga, ikkinchi uchlari boshqa tugunga",
+   "kalit": "D",
+   "izoh": "Parallel ulashda barcha boshlar bir tugunda (C), barcha oxirlar boshqa tugunda (D) bo‘ladi; ikkinchi variant — ketma-ket ulash.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘tkazgichlar ketma-ket ulanganda ular qanday biriktiriladi?",
+   "A": "Har bir o‘tkazgich manba qutblariga alohida-alohida",
+   "B": "Hamma o‘tkazgichlarning boshlari bitta tugunga, oxirlari boshqa tugunga",
+   "C": "Faqat o‘tkazgichlarning boshlari bir-biriga",
+   "D": "Birinchisining oxiri ikkinchisining boshiga, ikkinchisining oxiri uchinchisining boshiga va hokazo",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulashda tarmoqlanish yo‘q: o‘tkazgichlar zanjirdek ketma-ket tutashadi. Ikkinchi variant — parallel ulash.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uy elektr tarmog‘ida lampalar, rozetkalar va maishiy asboblar qanday ulanadi?",
+   "A": "Lampalar ketma-ket, rozetkalar parallel",
+   "B": "Guruh-guruh qilib ketma-ket",
+   "C": "Parallel",
+   "D": "Ketma-ket",
+   "kalit": "C",
+   "izoh": "Uyda asboblar parallel ulanadi: har biri tarmoqning to‘liq kuchlanishini oladi, bittasi o‘chsa, qolganlari ishlayveradi.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Saqlagich (predoxranitel) himoya qilinayotgan iste’molchiga qanday ulanadi?",
+   "A": "Iste’molchining bir uchiga, ikkinchi uchi ochiq qoldirilib",
+   "B": "Iste’molchiga emas, manba qutblariga parallel",
+   "C": "Ketma-ket",
+   "D": "Parallel",
+   "kalit": "C",
+   "izoh": "Saqlagich ketma-ket ulanadi: u erib uzilsa, zanjirda tok to‘xtaydi va iste’molchi himoyalanadi.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ampermetr va voltmetr zanjirga qanday ulanadi?",
+   "A": "Ampermetr parallel, voltmetr ketma-ket",
+   "B": "Ikkalasi ham parallel",
+   "C": "Ampermetr ketma-ket, voltmetr parallel",
+   "D": "Ikkalasi ham ketma-ket",
+   "kalit": "C",
+   "izoh": "Ampermetr o‘lchanayotgan tok o‘tadigan joyga ketma-ket, voltmetr kuchlanish o‘lchanadigan qism uchlariga parallel ulanadi.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket ulangan o‘tkazgichlarning umumiy qarshiligi alohida qarshiliklarga nisbatan qanday bo‘ladi?",
+   "A": "Qarshiliklarning o‘rtacha qiymatiga teng",
+   "B": "Eng katta qarshilikdan ham katta",
+   "C": "Eng kichik qarshilikdan ham kichik",
+   "D": "Eng katta va eng kichik qarshilik orasida",
+   "kalit": "B",
+   "izoh": "R = R₁ + R₂ + … bo‘lgani uchun R > Rmax. Eng kichigidan ham kichik bo‘lish parallel ulashga xos.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Parallel ulangan o‘tkazgichlarning umumiy qarshiligi alohida qarshiliklarga nisbatan qanday bo‘ladi?",
+   "A": "Eng kichik qarshilikdan ham kichik",
+   "B": "Eng katta va eng kichik qarshilik orasida",
+   "C": "Eng katta qarshilikdan ham katta",
+   "D": "Eng kichik qarshilikka teng",
+   "kalit": "A",
+   "izoh": "Parallel ulashda o‘tkazuvchanliklar qo‘shiladi, shuning uchun R < Rmin.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qarshiligi R₀ bo‘lgan n ta bir xil o‘tkazgich parallel ulansa, umumiy qarshilik qancha bo‘ladi?",
+   "A": "R₀/n",
+   "B": "n²R₀",
+   "C": "nR₀",
+   "D": "R₀/n²",
+   "kalit": "A",
+   "izoh": "1/R = n/R₀, demak R = R₀/n. nR₀ — ketma-ket ulash formulasi.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qarshiligi R₀ bo‘lgan n ta bir xil o‘tkazgich ketma-ket ulansa, umumiy qarshilik qancha bo‘ladi?",
+   "A": "R₀/n",
+   "B": "nR₀",
+   "C": "n²R₀",
+   "D": "(n + 1)R₀",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulashda bir xil qarshiliklar qo‘shiladi: R = nR₀.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 6 Ω va 9 Ω bo‘lgan ikki rezistor ketma-ket ulangan. Umumiy qarshilik qancha?",
+   "A": "3,6 Ω",
+   "B": "15 Ω",
+   "C": "54 Ω",
+   "D": "3 Ω",
+   "kalit": "B",
+   "izoh": "R = 6 + 9 = 15 Ω. 3,6 Ω — parallel ulash formulasi qo‘llangan.",
+   "manba_bet": "526",
+   "tekshiruv": "6+9"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 10 Ω va 15 Ω bo‘lgan ikki rezistor parallel ulangan. Umumiy qarshilik qancha?",
+   "A": "12,5 Ω",
+   "B": "25 Ω",
+   "C": "5 Ω",
+   "D": "6 Ω",
+   "kalit": "D",
+   "izoh": "R = R₁R₂/(R₁ + R₂) = 150/25 = 6 Ω. 25 Ω — ketma-ket ulash, 12,5 Ω — o‘rtacha qiymat.",
+   "manba_bet": "527",
+   "tekshiruv": "10*15/(10+15)"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 20 Ω bo‘lgan 5 ta rezistor parallel ulangan. Umumiy qarshilik qancha?",
+   "A": "100 Ω",
+   "B": "20 Ω",
+   "C": "0,8 Ω",
+   "D": "4 Ω",
+   "kalit": "D",
+   "izoh": "R = R₀/n = 20/5 = 4 Ω. 100 Ω — ketma-ket ulash, 0,8 Ω — n² ga bo‘lingan.",
+   "manba_bet": "527",
+   "tekshiruv": "20/5"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket ulangan ikki rezistorning biridan 0,5 A tok o‘tmoqda. Ikkinchisidan qancha tok o‘tadi?",
+   "A": "0,25 A",
+   "B": "0,5 A",
+   "C": "Qarshiliklarni bilmay aniqlab bo‘lmaydi",
+   "D": "1 A",
+   "kalit": "B",
+   "izoh": "Ketma-ket zanjirda tarmoq yo‘q, tok kuchi hamma joyda bir xil: I₁ = I₂ = 0,5 A.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Parallel ulangan ikki lampaning biri uchlaridagi kuchlanish 6 V. Ikkinchi lampa uchlaridagi kuchlanish qancha?",
+   "A": "3 V",
+   "B": "Lampalar qarshiligini bilmay aniqlab bo‘lmaydi",
+   "C": "6 V",
+   "D": "12 V",
+   "kalit": "C",
+   "izoh": "Parallel ulashda har bir tarmoq uchlari bir xil tugunlarga ulangan, kuchlanish bir xil: U₁ = U₂ = 6 V.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Parallel ulangan ikki qarshilikning umumiy qarshiligi qaysi formula bilan hisoblanadi?",
+   "A": "R = R₁R₂/(R₁ + R₂)",
+   "B": "R = (R₁ + R₂)/2",
+   "C": "R = (R₁ + R₂)/(R₁R₂)",
+   "D": "R = R₁ + R₂",
+   "kalit": "A",
+   "izoh": "1/R = 1/R₁ + 1/R₂ dan R = R₁R₂/(R₁ + R₂). (R₁ + R₂)/(R₁R₂) — bu 1/R ning o‘zi.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kuchlanish bo‘lgich nima?",
+   "A": "Ampermetrga parallel ulanadigan kichik qarshilik",
+   "B": "Manba kuchlanishini R₁ : R₂ nisbatda bo‘ladigan ketma-ket ulangan ikki qarshilik",
+   "C": "Zanjirdagi kuchlanishni o‘lchaydigan asbob",
+   "D": "Tokni ikki teng qismga bo‘ladigan parallel ulangan ikki qarshilik",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulangan qarshiliklarda kuchlanish qarshiliklarga proporsional taqsimlanadi — kuchlanish bo‘lgich shunga asoslangan. Oxirgi variant — shunt.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 4 Ω, 7 Ω va 9 Ω bo‘lgan rezistorlar ketma-ket ulangan, zanjirdan 2 A tok o‘tmoqda. Zanjir uchlaridagi kuchlanish qancha?",
+   "A": "20 V",
+   "B": "18 V",
+   "C": "10 V",
+   "D": "40 V",
+   "kalit": "D",
+   "izoh": "R = 4 + 7 + 9 = 20 Ω, U = IR = 2 · 20 = 40 V. 20 V — umumiy qarshilik kuchlanish deb olingan, 18 V — faqat 9 Ω dagi kuchlanish.",
+   "manba_bet": "526",
+   "tekshiruv": "2*(4+7+9)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 20 Ω va 30 Ω bo‘lgan rezistorlar parallel ulanib, 12 V kuchlanishga ulangan. Tarmoqlanmagan qismdagi tok kuchi qancha?",
+   "A": "1 A",
+   "B": "0,24 A",
+   "C": "0,6 A",
+   "D": "0,4 A",
+   "kalit": "A",
+   "izoh": "I = 12/20 + 12/30 = 0,6 + 0,4 = 1 A. 0,24 A — qarshiliklar ketma-ket qo‘shilgan.",
+   "manba_bet": "526",
+   "tekshiruv": "12/20+12/30"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "8 ta bir xil lampa ketma-ket ulanib, 220 V li tarmoqqa ulangan. Har bir lampa uchlaridagi kuchlanish qancha?",
+   "A": "1760 V",
+   "B": "220 V",
+   "C": "55 V",
+   "D": "27,5 V",
+   "kalit": "D",
+   "izoh": "Bir xil qarshiliklarda kuchlanish teng taqsimlanadi: 220/8 = 27,5 V. 220 V — parallel ulashdagi holat.",
+   "manba_bet": "526",
+   "tekshiruv": "220/8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 60 Ω bo‘lgan uchta rezistor parallel ulangan. Umumiy qarshilik qancha?",
+   "A": "30 Ω",
+   "B": "6,7 Ω",
+   "C": "180 Ω",
+   "D": "20 Ω",
+   "kalit": "D",
+   "izoh": "R = R₀/n = 60/3 = 20 Ω. 180 Ω — ketma-ket, 6,7 Ω — n² ga bo‘lingan.",
+   "manba_bet": "527",
+   "tekshiruv": "60/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiliklari R₁ = 3 Ω va R₂ = 9 Ω bo‘lgan rezistorlar ketma-ket ulanib, 24 V kuchlanishga ulangan. R₂ uchlaridagi kuchlanish qancha?",
+   "A": "8 V",
+   "B": "18 V",
+   "C": "6 V",
+   "D": "12 V",
+   "kalit": "B",
+   "izoh": "I = 24/12 = 2 A, U₂ = IR₂ = 18 V. 6 V — R₁ dagi kuchlanish, 12 V — kuchlanish teng bo‘lingan.",
+   "manba_bet": "526",
+   "tekshiruv": "24*9/12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiliklari R₁ = 6 Ω va R₂ = 12 Ω bo‘lgan rezistorlar parallel ulangan, tarmoqlanmagan qismdagi tok 3 A. R₁ dan qancha tok o‘tadi?",
+   "A": "1,5 A",
+   "B": "2 A",
+   "C": "3 A",
+   "D": "1 A",
+   "kalit": "B",
+   "izoh": "I₁ = I · R₂/(R₁ + R₂) = 3 · 12/18 = 2 A. 1 A — suratga R₁ qo‘yilgan; kichik qarshilikdan ko‘p tok o‘tadi.",
+   "manba_bet": "526",
+   "tekshiruv": "3*12/18"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket ulangan ikki rezistordan qaysi birida kuchlanish ko‘proq tushadi?",
+   "A": "Ikkalasida bir xil",
+   "B": "Qarshiligi kichigida",
+   "C": "Qarshiligi kattasida",
+   "D": "Manbaga yaqinroq turganida",
+   "kalit": "C",
+   "izoh": "Tok bir xil bo‘lgani uchun Uₖ = IRₖ: kuchlanish qarshilikka to‘g‘ri proporsional.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Parallel ulangan ikki rezistordan qaysi biridan kattaroq tok o‘tadi?",
+   "A": "Qarshiligi kichigidan",
+   "B": "Ikkalasidan bir xil tok o‘tadi",
+   "C": "Manbaga yaqinroq turganidan",
+   "D": "Qarshiligi kattasidan",
+   "kalit": "A",
+   "izoh": "Kuchlanish bir xil, I = U/R: toklar qarshiliklarga teskari proporsional.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Uydagi lampalardan biri kuyib qolsa, qolganlari nima uchun yonishda davom etadi?",
+   "A": "Kuygan lampa qarshiligi nolga tushib, tok undan o‘tib ketadi",
+   "B": "Lampalar ketma-ket ulangani uchun tok boshqalariga taqsimlanadi",
+   "C": "Lampalar parallel ulangani uchun har biri tarmoqqa alohida ulangan",
+   "D": "Tarmoq kuchlanishi o‘sha zahoti ikki marta ortadi",
+   "kalit": "C",
+   "izoh": "Parallel ulashda har bir tarmoq tugunlar orasiga mustaqil ulangan: bitta tarmoq uzilsa, qolganlarining kuchlanishi o‘zgarmaydi.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Ketma-ket ulangan bezak chiroqlaridan bittasining tolasi uzilsa, nima bo‘ladi?",
+   "A": "Faqat uzilgan chiroq o‘chadi, qolganlari yonaveradi",
+   "B": "Zanjirda tok to‘xtab, hamma chiroqlar o‘chadi",
+   "C": "Qolgan chiroqlar avvalgidan yorug‘roq yonadi",
+   "D": "Faqat uzilgan chiroqning qo‘shnilari o‘chadi",
+   "kalit": "B",
+   "izoh": "Ketma-ket zanjirda tarmoq yo‘q: bitta element uzilsa, butun zanjirda tok to‘xtaydi.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Har birining qarshiligi 10 Ω bo‘lgan rezistorlar bor. 5 Ω qarshilik hosil qilish uchun ularni qanday ulash kerak?",
+   "A": "Uchtasini parallel",
+   "B": "Ikkitasini ketma-ket",
+   "C": "Ikkitasini parallel",
+   "D": "To‘rttasini ketma-ket",
+   "kalit": "C",
+   "izoh": "Ikki bir xil qarshilik parallel ulansa R = 10/2 = 5 Ω. Kichikroq qarshilik kerak bo‘lsa, parallel ulanadi.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 36 Ω bo‘lgan bir jinsli sim uchta teng bo‘lakka qirqilib, bo‘laklar parallel ulandi. Hosil bo‘lgan qarshilik qancha?",
+   "A": "4 Ω",
+   "B": "12 Ω",
+   "C": "108 Ω",
+   "D": "1,33 Ω",
+   "kalit": "A",
+   "izoh": "Har bo‘lak 36/3 = 12 Ω, uchtasi parallel: 12/3 = 4 Ω (umumiy qarshilik n² = 9 marta kamaydi). 12 Ω — bitta bo‘lak.",
+   "manba_bet": "527",
+   "tekshiruv": "36/9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Parallel ulangan ikki rezistor 9 V kuchlanishga ulangan, ulardan 3 A va 1,5 A tok o‘tmoqda. Zanjirning umumiy qarshiligi qancha?",
+   "A": "9 Ω",
+   "B": "0,5 Ω",
+   "C": "4,5 Ω",
+   "D": "2 Ω",
+   "kalit": "D",
+   "izoh": "I = 3 + 1,5 = 4,5 A, R = U/I = 9/4,5 = 2 Ω. 9 Ω — tarmoq qarshiliklari (3 Ω va 6 Ω) qo‘shilgan, 0,5 Ω — I/U olingan.",
+   "manba_bet": "526",
+   "tekshiruv": "9/(3+1.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki rezistorning I(U) grafiklari berilgan. Rezistorlar parallel ulanib, 8 V kuchlanishga ulansa, tarmoqlanmagan qismdagi tok qancha bo‘ladi?",
+   "A": "3 A",
+   "B": "1 A",
+   "C": "0,67 A",
+   "D": "2 A",
+   "kalit": "A",
+   "izoh": "Grafikdan 8 V da I₁ = 2 A, I₂ = 1 A; parallelda toklar qo‘shiladi: 3 A. 0,67 A — rezistorlar ketma-ket ulangan deb hisoblangan (8/12).",
+   "manba_bet": "528",
+   "tekshiruv": "8/4+8/8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        2
+       ],
+       [
+        10,
+        2.5
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        1
+       ],
+       [
+        10,
+        1.25
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Lampa va qarshiligi 20 Ω bo‘lgan rezistor ketma-ket ulanib, 12 V kuchlanishga ulangan. Zanjirdagi tok 0,4 A. Lampa uchlaridagi kuchlanish qancha?",
+   "A": "20 V",
+   "B": "4 V",
+   "C": "12 V",
+   "D": "8 V",
+   "kalit": "B",
+   "izoh": "Rezistordagi kuchlanish 0,4 · 20 = 8 V, lampada 12 − 8 = 4 V. 8 V — rezistordagi kuchlanish.",
+   "manba_bet": "526",
+   "tekshiruv": "12-0.4*20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kuchlanishi o‘zgarmas manbaga ulangan ketma-ket zanjirga yana bitta rezistor ketma-ket qo‘shildi. Zanjirdagi tok qanday o‘zgaradi?",
+   "A": "Ortadi",
+   "B": "Qo‘shilgan rezistor kichik bo‘lsa ortadi",
+   "C": "Kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Ketma-ket qo‘shilgan har qanday rezistor umumiy qarshilikni oshiradi, I = U/R kamayadi.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Parallel ulangan rezistorlar guruhiga yana bitta rezistor parallel ulandi. Guruhning umumiy qarshiligi qanday o‘zgaradi?",
+   "A": "Qo‘shilgan rezistor katta bo‘lsa ortadi",
+   "B": "Kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Ortadi",
+   "kalit": "B",
+   "izoh": "Yangi tarmoq o‘tkazuvchanlikni (1/R) oshiradi, demak umumiy qarshilik har doim kamayadi.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 2 Ω, 3 Ω va 6 Ω bo‘lgan uchta rezistor parallel ulangan. Umumiy qarshilik qancha?",
+   "A": "1,2 Ω",
+   "B": "2 Ω",
+   "C": "1 Ω",
+   "D": "11 Ω",
+   "kalit": "C",
+   "izoh": "1/R = 1/2 + 1/3 + 1/6 = 1, R = 1 Ω. 1,2 Ω — faqat birinchi ikkitasi hisoblangan, 11 Ω — ketma-ket ulash.",
+   "manba_bet": "527",
+   "tekshiruv": "1/(1/2+1/3+1/6)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Murakkab zanjirdagi potensiallari teng bo‘lgan ikki nuqta orasiga ulangan o‘tkazgichdan qanday tok o‘tadi?",
+   "A": "Zanjirdagi eng katta tok o‘tadi",
+   "B": "O‘tkazgich qarshiligiga teskari proporsional tok o‘tadi",
+   "C": "Tarmoqlanmagan qismdagi tokning yarmi o‘tadi",
+   "D": "Tok o‘tmaydi",
+   "kalit": "D",
+   "izoh": "Potensiallar farqi nol bo‘lsa, I = U/R = 0. Shuning uchun bunday o‘tkazgichni olib tashlash umumiy qarshilikni o‘zgartirmaydi.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Ketma-ket ulangan uchta rezistor haqidagi ma’lumot jadvalda berilgan. Zanjir uchlaridagi umumiy kuchlanish qancha?",
+   "A": "18 V",
+   "B": "9 V",
+   "C": "36 V",
+   "D": "13 V",
+   "kalit": "A",
+   "izoh": "I = U₁/R₁ = 3/2 = 1,5 A — hamma rezistorda bir xil; U = I(2 + 4 + 6) = 18 V. 9 V — U₁ uchga ko‘paytirilgan.",
+   "manba_bet": "526",
+   "tekshiruv": "3/2*(2+4+6)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Rezistor",
+     "R, Ω",
+     "U, V"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      2,
+      3
+     ],
+     [
+      "2",
+      4,
+      "?"
+     ],
+     [
+      "3",
+      6,
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 4 Ω va 12 Ω bo‘lgan rezistorlar parallel ulangan, ularga 7 Ω li rezistor ketma-ket ulangan. Zanjirning umumiy qarshiligi qancha?",
+   "A": "23 Ω",
+   "B": "10 Ω",
+   "C": "4,9 Ω",
+   "D": "3 Ω",
+   "kalit": "B",
+   "izoh": "Parallel qism 4 · 12/16 = 3 Ω, unga 7 Ω qo‘shiladi: 10 Ω. 23 Ω — hammasi ketma-ket, 3 Ω — 7 Ω unutilgan.",
+   "manba_bet": "527",
+   "tekshiruv": "4*12/16+7"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 6 Ω va 3 Ω bo‘lgan rezistorlar ketma-ket ulangan, ularga 6 Ω li uchinchi rezistor parallel ulangan. Umumiy qarshilik qancha?",
+   "A": "9 Ω",
+   "B": "15 Ω",
+   "C": "3,6 Ω",
+   "D": "8 Ω",
+   "kalit": "C",
+   "izoh": "Ketma-ket qism 9 Ω, unga 6 Ω parallel: 9 · 6/15 = 3,6 Ω. 8 Ω — 3 Ω va 6 Ω parallel olinib, 6 Ω qo‘shilgan (guruhlash xato).",
+   "manba_bet": "527",
+   "tekshiruv": "9*6/15"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 8 Ω bo‘lgan to‘rtta rezistor ikkitadan parallel ulanib, hosil bo‘lgan ikki juft o‘zaro ketma-ket ulangan. Umumiy qarshilik qancha?",
+   "A": "2 Ω",
+   "B": "32 Ω",
+   "C": "16 Ω",
+   "D": "8 Ω",
+   "kalit": "D",
+   "izoh": "Har juft 8/2 = 4 Ω, ikki juft ketma-ket: 4 + 4 = 8 Ω. 32 Ω — hammasi ketma-ket, 2 Ω — hammasi parallel.",
+   "manba_bet": "527",
+   "tekshiruv": "8/2+8/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "12 V li manbaga 2 Ω li rezistor va noma’lum R rezistor ketma-ket ulangan. R uchlaridagi kuchlanish 8 V. R qancha?",
+   "A": "16 Ω",
+   "B": "4 Ω",
+   "C": "6 Ω",
+   "D": "1 Ω",
+   "kalit": "B",
+   "izoh": "2 Ω dagi kuchlanish 12 − 8 = 4 V, I = 4/2 = 2 A, R = 8/2 = 4 Ω. 16 Ω — U·R₁ ko‘paytirilgan, 6 Ω — 12/2.",
+   "manba_bet": "526",
+   "tekshiruv": "8/((12-8)/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Parallel ulangan ikki rezistordan birining qarshiligi 15 Ω va undan 0,8 A tok o‘tmoqda. Tarmoqlanmagan qismdagi tok 2 A. Ikkinchi rezistorning qarshiligi qancha?",
+   "A": "25 Ω",
+   "B": "6 Ω",
+   "C": "22,5 Ω",
+   "D": "10 Ω",
+   "kalit": "D",
+   "izoh": "U = 0,8 · 15 = 12 V, I₂ = 2 − 0,8 = 1,2 A, R₂ = 12/1,2 = 10 Ω. 6 Ω — umumiy qarshilik (12/2).",
+   "manba_bet": "526",
+   "tekshiruv": "15*0.8/(2-0.8)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Parallel ulangan ikki qarshilik uchun I₁ = I · R₂/(R₁ + R₂) formulasida suratda nega R₁ emas, R₂ turadi?",
+   "A": "Tok bir xil, kuchlanish qarshilikka to‘g‘ri proporsional bo‘lgani uchun",
+   "B": "Formula faqat R₁ = R₂ bo‘lganda o‘rinli bo‘lgani uchun",
+   "C": "Kuchlanish bir xil, tok qarshilikka teskari proporsional bo‘lgani uchun",
+   "D": "R₂ har doim R₁ dan katta bo‘lgani uchun",
+   "kalit": "C",
+   "izoh": "Parallelda I₁R₁ = I₂R₂, shuning uchun tok boshqa tarmoq qarshiligiga proporsional. Ikkinchi variant ketma-ket ulashga tegishli.",
+   "manba_bet": "530",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 3 Ω, 4 Ω va 12 Ω bo‘lgan rezistorlar parallel ulangan. O‘quvchi R₁R₂R₃/(R₁ + R₂ + R₃) formulasini ishlatdi. Umumiy qarshilikning to‘g‘ri qiymati qancha?",
+   "A": "7,6 Ω",
+   "B": "0,67 Ω",
+   "C": "1,5 Ω",
+   "D": "19 Ω",
+   "kalit": "C",
+   "izoh": "1/R = 1/3 + 1/4 + 1/12 = 2/3, R = 1,5 Ω. 7,6 Ω — ikki qarshilik formulasi uchtaga qo‘llangan, 0,67 Ω — 1/R teskarisiga aylantirilmagan.",
+   "manba_bet": "530",
+   "tekshiruv": "1/(1/3+1/4+1/12)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki rezistorning I(U) grafiklari berilgan. Rezistorlar parallel ulansa, umumiy qarshilik qancha bo‘ladi?",
+   "A": "18 Ω",
+   "B": "4 Ω",
+   "C": "9 Ω",
+   "D": "0,25 Ω",
+   "kalit": "B",
+   "izoh": "Grafikdan R₁ = 12/1 = 12 Ω, R₂ = 12/2 = 6 Ω; parallel: 12 · 6/18 = 4 Ω. 18 Ω — ketma-ket, 0,25 Ω — I/U olingan.",
+   "manba_bet": "528",
+   "tekshiruv": "12*6/18",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        2
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "6 V kuchlanish va 0,5 A tokka mo‘ljallangan lampalarni 120 V li tarmoqqa ulash kerak. Lampalarni ketma-ket ulab, nechtasini ulash kerak?",
+   "A": "10 ta",
+   "B": "20 ta",
+   "C": "40 ta",
+   "D": "240 ta",
+   "kalit": "B",
+   "izoh": "Har lampaga 6 V tushishi kerak: n = 120/6 = 20. 240 — 120 ni 0,5 ga bo‘lish (tok bilan adashtirish).",
+   "manba_bet": "526",
+   "tekshiruv": "120/6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ketma-ket ulangan ikki rezistordan birinchisining qarshiligi ikkinchisinikidan 2 marta katta. Birinchi rezistordagi kuchlanish umumiy kuchlanishning qancha qismini tashkil etadi?",
+   "A": "Umumiy kuchlanishdan 2 marta ko‘p",
+   "B": "1/2 qismini",
+   "C": "1/3 qismini",
+   "D": "2/3 qismini",
+   "kalit": "D",
+   "izoh": "U₁/U = R₁/(R₁ + R₂) = 2R₂/(3R₂) = 2/3. 1/3 — kichik qarshilikdagi ulush.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 3 Ω va 6 Ω bo‘lgan rezistorlar parallel ulangan, ularga 4 Ω li rezistor ketma-ket ulangan. Zanjir 18 V kuchlanishga ulansa, tarmoqlanmagan qismdan qancha tok o‘tadi?",
+   "A": "3 A",
+   "B": "1,4 A",
+   "C": "4,5 A",
+   "D": "9 A",
+   "kalit": "A",
+   "izoh": "R = 3 · 6/9 + 4 = 6 Ω, I = 18/6 = 3 A. 1,4 A — hammasi ketma-ket (13 Ω), 9 A — 4 Ω unutilgan.",
+   "manba_bet": "527",
+   "tekshiruv": "18/(3*6/9+4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 12 Ω va 4 Ω bo‘lgan rezistorlar parallel ulangan, tarmoqlanmagan qismdagi tok 2 A. 12 Ω li rezistordan qancha tok o‘tadi?",
+   "A": "1 A",
+   "B": "0,67 A",
+   "C": "0,5 A",
+   "D": "1,5 A",
+   "kalit": "C",
+   "izoh": "I₁ = I · R₂/(R₁ + R₂) = 2 · 4/16 = 0,5 A. 1,5 A — 4 Ω li tarmoqdagi tok.",
+   "manba_bet": "526",
+   "tekshiruv": "2*4/16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Har birining qarshiligi 6 Ω bo‘lgan uchta rezistordan 9 Ω qarshilik qanday hosil qilinadi?",
+   "A": "Ikkitasini parallel ulab, ularga uchinchisini ketma-ket ulash",
+   "B": "Uchalasini ketma-ket ulash",
+   "C": "Uchalasini parallel ulash",
+   "D": "Ikkitasini ketma-ket ulab, ularga uchinchisini parallel ulash",
+   "kalit": "A",
+   "izoh": "6/2 + 6 = 9 Ω. Qolganlari: 18 Ω, 2 Ω va 12 · 6/18 = 4 Ω.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 6 Ω bo‘lgan ikki rezistor parallel ulangan, ularga 3 Ω li rezistor ketma-ket ulangan; bu qismga yana 6 Ω li rezistor parallel ulangan. Umumiy qarshilik qancha?",
+   "A": "3 Ω",
+   "B": "15 Ω",
+   "C": "9 Ω",
+   "D": "2 Ω",
+   "kalit": "A",
+   "izoh": "6/2 + 3 = 6 Ω, unga 6 Ω parallel: 6/2 = 3 Ω. 9 Ω — oxirgi parallel ulash e’tiborga olinmagan.",
+   "manba_bet": "527",
+   "tekshiruv": "6*6/12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki rezistorning, shuningdek ularning ketma-ket va parallel ulanishining I(U) grafiklari berilgan. Qaysi chiziq ketma-ket ulanishga mos?",
+   "A": "4-chiziq",
+   "B": "2-chiziq",
+   "C": "3-chiziq",
+   "D": "1-chiziq",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulanishning qarshiligi eng katta, I(U) chizig‘i eng yotiq: 2-chiziq (16 Ω = 4 Ω + 12 Ω). 3-chiziq — parallel ulanish (3 Ω).",
+   "manba_bet": "528",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        3
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        0.75
+       ]
+      ],
+      "nom": "2"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        4
+       ]
+      ],
+      "nom": "3"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        1
+       ]
+      ],
+      "nom": "4"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuchlanish bo‘lgich qarshiliklari 2 kΩ va 3 kΩ bo‘lgan ketma-ket ulangan rezistorlardan iborat va 30 V li manbaga ulangan. 3 kΩ li rezistordagi kuchlanish qancha?",
+   "A": "15 V",
+   "B": "12 V",
+   "C": "20 V",
+   "D": "18 V",
+   "kalit": "D",
+   "izoh": "U₂ = U · R₂/(R₁ + R₂) = 30 · 3/5 = 18 V. 12 V — 2 kΩ dagi kuchlanish, 15 V — teng bo‘lingan.",
+   "manba_bet": "526",
+   "tekshiruv": "30*3/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "n ta bir xil rezistor parallel ulanganda umumiy qarshilik 5 Ω, ketma-ket ulanganda 125 Ω bo‘ldi. n nechaga teng?",
+   "A": "10",
+   "B": "4",
+   "C": "5",
+   "D": "25",
+   "kalit": "C",
+   "izoh": "Rketma-ket/Rparallel = n² = 125/5 = 25, n = 5. 25 — n² ning o‘zi.",
+   "manba_bet": "527",
+   "tekshiruv": "(125/5)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Saqlagich nima uchun himoya qilinayotgan iste’molchiga ketma-ket ulanadi?",
+   "A": "Ketma-ket ulanganda saqlagichdan tok o‘tmaydi",
+   "B": "Ketma-ket ulanganda saqlagich uchlaridagi kuchlanish tarmoq kuchlanishiga teng bo‘ladi",
+   "C": "Parallel ulansa, saqlagich zanjir qarshiligini oshirib yuboradi",
+   "D": "Ketma-ket zanjirda bitta element uzilsa, butun zanjirda tok to‘xtaydi",
+   "kalit": "D",
+   "izoh": "Saqlagich erib uzilganda unga ketma-ket ulangan iste’molchidan ham tok o‘tmay qoladi — himoya shunga asoslangan.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 10 Ω bo‘lgan beshta rezistordan ikkitasi parallel, uchtasi ketma-ket ulangan; bu ikki guruh o‘zaro ketma-ket ulangan. Umumiy qarshilik qancha?",
+   "A": "35 Ω",
+   "B": "4,3 Ω",
+   "C": "25 Ω",
+   "D": "50 Ω",
+   "kalit": "A",
+   "izoh": "10/2 + 3 · 10 = 5 + 30 = 35 Ω. 50 Ω — hammasi ketma-ket, 4,3 Ω — guruhlar parallel deb olingan.",
+   "manba_bet": "527",
+   "tekshiruv": "10/2+3*10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 10 Ω, 20 Ω va 20 Ω bo‘lgan rezistorlar parallel ulanib, 10 V kuchlanishga ulangan. Tarmoqlanmagan qismdagi tok qancha?",
+   "A": "2 A",
+   "B": "0,2 A",
+   "C": "1 A",
+   "D": "0,5 A",
+   "kalit": "A",
+   "izoh": "I = 10/10 + 10/20 + 10/20 = 2 A. 0,2 A — qarshiliklar ketma-ket qo‘shilgan (10/50).",
+   "manba_bet": "526",
+   "tekshiruv": "10/10+10/20+10/20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Har bir qirrasining qarshiligi 6 Ω bo‘lgan simdan kub yasalgan. Kubning fazoviy diagonali uchlari orasidagi qarshilik qancha?",
+   "A": "5 Ω",
+   "B": "3 Ω",
+   "C": "6 Ω",
+   "D": "18 Ω",
+   "kalit": "A",
+   "izoh": "Simmetriya bo‘yicha Rkub = r/3 + r/6 + r/3 = 5r/6 = 5 Ω. 18 Ω — uchta qirra ketma-ket deb olingan.",
+   "manba_bet": "527",
+   "tekshiruv": "5/6*6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Uchta bir xil rezistorning hammasini ishlatib, turli ulash usullari bilan nechta har xil umumiy qarshilik hosil qilish mumkin?",
+   "A": "4 ta",
+   "B": "6 ta",
+   "C": "3 ta",
+   "D": "2 ta",
+   "kalit": "A",
+   "izoh": "3R, R/3, R + R/2 = 1,5R va 2R · R/(3R) = 2R/3 — jami 4 ta. 2 ta — faqat to‘liq ketma-ket va parallel hisoblangan.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uchta tarmoq parallel ulangan: 1-tarmoqning qarshiligi 6 Ω va undan 2 A tok o‘tadi, 2-tarmoqdan 3 A tok o‘tadi, 3-tarmoqning qarshiligi 12 Ω. Zanjirning umumiy qarshiligi qancha?",
+   "A": "2 Ω",
+   "B": "7,3 Ω",
+   "C": "22 Ω",
+   "D": "4 Ω",
+   "kalit": "A",
+   "izoh": "U = 2 · 6 = 12 V, I₃ = 12/12 = 1 A, I = 6 A, R = 12/6 = 2 Ω. 22 Ω — qarshiliklar (6, 4, 12) qo‘shilgan.",
+   "manba_bet": "526",
+   "tekshiruv": "(6*2)/(2+3+(6*2)/12)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uchta bir xil lampadan ikkitasi parallel ulangan, uchinchisi ularga ketma-ket ulangan. Zanjir 9 V kuchlanishga ulangan. Ketma-ket ulangan lampadagi kuchlanish qancha?",
+   "A": "3 V",
+   "B": "6 V",
+   "C": "4,5 V",
+   "D": "9 V",
+   "kalit": "B",
+   "izoh": "Parallel juft R/2, umumiy 1,5R; U₃ = 9 · R/(1,5R) = 6 V, juftda 3 V. 3 V — juftdagi kuchlanish, 4,5 V — teng bo‘lingan.",
+   "manba_bet": "526",
+   "tekshiruv": "9*1/1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 6 Ω va 12 Ω bo‘lgan rezistorlar parallel ulangan, ularga 2 Ω li rezistor ketma-ket ulangan. Zanjir 36 V kuchlanishga ulangan. 12 Ω li rezistordan qancha tok o‘tadi?",
+   "A": "4 A",
+   "B": "3 A",
+   "C": "1,5 A",
+   "D": "2 A",
+   "kalit": "D",
+   "izoh": "R = 6 · 12/18 + 2 = 6 Ω, I = 6 A; parallel qismda U = 6 · 4 = 24 V, I₂ = 24/12 = 2 A. 3 A — 36 V to‘g‘ridan-to‘g‘ri 12 Ω ga berilgan, 4 A — 6 Ω dagi tok.",
+   "manba_bet": "526",
+   "tekshiruv": "36/(12*6/18+2)*6/18"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "60 V kuchlanishga uchta rezistor ketma-ket ulangan. R₁ = 10 Ω va undagi kuchlanish 20 V, R₂ = 6 Ω. R₃ ning qarshiligi qancha?",
+   "A": "20 Ω",
+   "B": "24 Ω",
+   "C": "14 Ω",
+   "D": "30 Ω",
+   "kalit": "C",
+   "izoh": "I = 20/10 = 2 A, U₂ = 12 V, U₃ = 60 − 20 − 12 = 28 V, R₃ = 14 Ω. 20 Ω — R₂ dagi kuchlanish ayirilmagan (40/2), 30 Ω — umumiy qarshilik.",
+   "manba_bet": "526",
+   "tekshiruv": "(60-20-2*6)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiligi 20 Ω bo‘lgan sim uzunligi 2 marta ortguncha cho‘zildi, so‘ng teng ikkiga qirqilib, bo‘laklar parallel ulandi. Hosil bo‘lgan qarshilik qancha?",
+   "A": "40 Ω",
+   "B": "20 Ω",
+   "C": "80 Ω",
+   "D": "10 Ω",
+   "kalit": "B",
+   "izoh": "Cho‘zilganda R = n²R₀ = 80 Ω; har bo‘lak 40 Ω, ikkitasi parallel — 20 Ω. 10 Ω — kesim kamayishi hisobga olinmagan (R = 40 Ω deb olingan).",
+   "manba_bet": "521",
+   "tekshiruv": "(20*4/2)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda R₁ rezistorning va R₁ ga parallel ulangan R₂ rezistor bilan birgalikdagi zanjirning I(U) grafiklari berilgan. R₂ ning qarshiligi qancha?",
+   "A": "3 Ω",
+   "B": "6 Ω",
+   "C": "16 Ω",
+   "D": "8 Ω",
+   "kalit": "B",
+   "izoh": "R₁ = 12/1 = 12 Ω, Rpar = 12/3 = 4 Ω; 1/R₂ = 1/4 − 1/12 = 1/6, R₂ = 6 Ω. 8 Ω — qarshiliklar ayirilgan (12 − 4).",
+   "manba_bet": "528",
+   "tekshiruv": "1/(1/4-1/12)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        1
+       ]
+      ],
+      "nom": "R₁"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        3
+       ]
+      ],
+      "nom": "R₁ va R₂ parallel"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "R₁ = 3 Ω va R₂ = 6 Ω rezistorlar ketma-ket ulangan, ularga R₃ = 9 Ω rezistor parallel ulangan; bu qismga R₄ = 1,5 Ω ketma-ket ulangan. Zanjir 12 V kuchlanishga ulangan. R₃ dan qancha tok o‘tadi?",
+   "A": "0,5 A",
+   "B": "1 A",
+   "C": "2 A",
+   "D": "1,33 A",
+   "kalit": "B",
+   "izoh": "(3 + 6) va 9 Ω parallel — 4,5 Ω, umumiy 6 Ω, I = 2 A; tarmoqlar teng (9 Ω), shuning uchun I₃ = 1 A. 2 A — umumiy tok, 1,33 A — 12/9.",
+   "manba_bet": "527",
+   "tekshiruv": "12/(9*9/18+1.5)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Qarshiligi R₁ bo‘lgan rezistorga undan ko‘p marta katta R₂ qarshilik parallel ulangan (R₂ ≫ R₁). Umumiy qarshilik qaysi qiymatga yaqin?",
+   "A": "R₁ + R₂ ga",
+   "B": "(R₁ + R₂)/2 ga",
+   "C": "R₁ ga, undan biroz kichik",
+   "D": "R₂ ga, undan biroz kichik",
+   "kalit": "C",
+   "izoh": "R = R₁R₂/(R₁ + R₂) ≈ R₁ (R₂ ≫ R₁ da), lekin har doim R < R₁. Katta qarshilikli tarmoqdan tok juda kam o‘tadi.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunligi va ko‘ndalang kesimi bir xil mis va alyuminiy simlar parallel ulangan. Misdan o‘tayotgan tok alyuminiydan o‘tayotgan tokdan necha marta katta? (ρ mis = 1,7 · 10⁻⁸ Ω·m, ρ alyuminiy = 2,8 · 10⁻⁸ Ω·m)",
+   "A": "2,71 marta",
+   "B": "1 marta",
+   "C": "1,65 marta",
+   "D": "0,61 marta",
+   "kalit": "C",
+   "izoh": "Parallelda I ∼ 1/R ∼ 1/ρ: Imis/Ial = 2,8/1,7 ≈ 1,65. 0,61 — nisbat teskari olingan, 2,71 — kvadratga oshirilgan.",
+   "manba_bet": "520",
+   "tekshiruv": "2.8/1.7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunligi va ko‘ndalang kesimi bir xil mis va po‘lat simlar ketma-ket ulangan. Po‘lat simdagi kuchlanish misdagidan necha marta katta? (ρ mis = 1,7 · 10⁻⁸ Ω·m, ρ po‘lat = 12 · 10⁻⁸ Ω·m)",
+   "A": "49,8 marta",
+   "B": "1 marta",
+   "C": "0,14 marta",
+   "D": "7,06 marta",
+   "kalit": "D",
+   "izoh": "Ketma-ketda tok bir xil, U ∼ R ∼ ρ: 12/1,7 ≈ 7,06. 1 marta — kuchlanish bir xil deb o‘ylangan (parallel bilan adashtirish).",
+   "manba_bet": "520",
+   "tekshiruv": "12/1.7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Parallel ulangan ikki rezistordagi toklar nisbati I₁ : I₂ = 3 : 1, umumiy qarshilik 6 Ω. Rezistorlarning qarshiliklari qancha?",
+   "A": "R₁ = 4,5 Ω, R₂ = 1,5 Ω",
+   "B": "R₁ = 24 Ω, R₂ = 8 Ω",
+   "C": "R₁ = 8 Ω, R₂ = 24 Ω",
+   "D": "R₁ = 2 Ω, R₂ = 6 Ω",
+   "kalit": "C",
+   "izoh": "R₂ = 3R₁; R = 3R₁²/(4R₁) = 0,75R₁ = 6 Ω, R₁ = 8 Ω, R₂ = 24 Ω. Ikkinchi variantda kichik qarshilikdan kam tok o‘tadi deb olingan.",
+   "manba_bet": "527",
+   "tekshiruv": "6*4/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Qarshiligi 10 Ω bo‘lgan lampa va 0 dan 20 Ω gacha o‘zgaradigan reostat ketma-ket ulanib, 12 V kuchlanishga ulangan. Reostat surgichi surilganda zanjirdagi tok qanday oraliqda o‘zgaradi?",
+   "A": "0,4 A dan 0,6 A gacha",
+   "B": "0,6 A dan 1,2 A gacha",
+   "C": "0 dan 1,2 A gacha",
+   "D": "0,4 A dan 1,2 A gacha",
+   "kalit": "D",
+   "izoh": "Rmax = 30 Ω da I = 0,4 A, reostat 0 bo‘lsa I = 12/10 = 1,2 A. 0,6 A — 12/20, ya’ni lampa qarshiligi unutilgan.",
+   "manba_bet": "523",
+   "tekshiruv": "12/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Ketma-ket ulangan ikki rezistor uchlaridagi kuchlanishlar turli tok kuchida o‘lchandi (jadval). Shu rezistorlar parallel ulanib, 10 V kuchlanishga ulansa, tarmoqlanmagan qismdagi tok qancha bo‘ladi?",
+   "A": "0,71 A",
+   "B": "3,5 A",
+   "C": "2,5 A",
+   "D": "1 A",
+   "kalit": "B",
+   "izoh": "R₁ = 2/0,5 = 4 Ω, R₂ = 5/0,5 = 10 Ω; parallelda I = 10/4 + 10/10 = 3,5 A. 0,71 A — ketma-ket qoldirilgan (10/14).",
+   "manba_bet": "526",
+   "tekshiruv": "10/4+10/10",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "I, A",
+     "U₁, V",
+     "U₂, V"
+    ],
+    "qatorlar": [
+     [
+      0.5,
+      2,
+      5
+     ],
+     [
+      1,
+      4,
+      10
+     ],
+     [
+      1.5,
+      6,
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qarshiligi 16 Ω bo‘lgan bir jinsli sim halqa shaklida bukilgan. Halqa ikki nuqtasidan zanjirga ulangan va bu nuqtalar uni uzunliklari 1 : 3 nisbatdagi yoylarga ajratadi. Halqaning qarshiligi qancha?",
+   "A": "16 Ω",
+   "B": "4 Ω",
+   "C": "8 Ω",
+   "D": "3 Ω",
+   "kalit": "D",
+   "izoh": "R ∼ l: yoylar 4 Ω va 12 Ω, ular parallel: 4 · 12/16 = 3 Ω. 4 Ω — diametrning ikki uchiga ulangan holat (8 va 8 Ω).",
+   "manba_bet": "521",
+   "tekshiruv": "4*12/16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 440 Ω bo‘lgan lampalar 220 V li tarmoqqa parallel ulangan. Tarmoqlanmagan qismdagi tok 4 A. Nechta lampa ulangan?",
+   "A": "16 ta",
+   "B": "4 ta",
+   "C": "8 ta",
+   "D": "2 ta",
+   "kalit": "C",
+   "izoh": "Har lampadan 220/440 = 0,5 A o‘tadi, n = 4/0,5 = 8. 2 ta — 4 ga 0,5 ko‘paytirilgan.",
+   "manba_bet": "526",
+   "tekshiruv": "4/(220/440)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Qarshiliklari R va 2R bo‘lgan lampalar o‘zgarmas kuchlanishli manbaga avval ketma-ket, keyin parallel ulandi. Parallel ulanganda R lampadagi kuchlanish ketma-ket ulangandagidan necha marta katta?",
+   "A": "3 marta",
+   "B": "1/3 marta",
+   "C": "1,5 marta",
+   "D": "2 marta",
+   "kalit": "A",
+   "izoh": "Ketma-ketda UR = U · R/(3R) = U/3, parallelda UR = U. Nisbat 3.",
+   "manba_bet": "526",
+   "tekshiruv": "1/(1/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki rezistorning I(U) grafiklari berilgan. Rezistorlar ketma-ket ulanib, 15 V kuchlanishga ulansa, zanjirdan qancha tok o‘tadi?",
+   "A": "1 A",
+   "B": "1,5 A",
+   "C": "3 A",
+   "D": "4,5 A",
+   "kalit": "A",
+   "izoh": "Grafikdan R₁ = 10/2 = 5 Ω, R₂ = 10/1 = 10 Ω; ketma-ket 15 Ω, I = 15/15 = 1 A. 4,5 A — parallel ulash deb toklar qo‘shilgan.",
+   "manba_bet": "528",
+   "tekshiruv": "15/15",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 3,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        2
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        1
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 6 Ω bo‘lgan ikki rezistor ketma-ket ulanib, 12 V kuchlanishga ulangan. Ulardan biriga yana 6 Ω li rezistor parallel ulansa, zanjirdagi tok necha marta ortadi?",
+   "A": "0,75 marta",
+   "B": "1,5 marta",
+   "C": "2 marta",
+   "D": "1,33 marta",
+   "kalit": "D",
+   "izoh": "Avval R = 12 Ω, keyin 6 + 3 = 9 Ω; tok 12/9 marta, ya’ni ≈ 1,33 marta ortadi. 0,75 — nisbat teskari olingan.",
+   "manba_bet": "527",
+   "tekshiruv": "12/9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Tomonlari 4 Ω dan bo‘lgan romb A va B uchlari orqali 12 V kuchlanishga ulangan; qolgan ikki uchi 7 Ω li rezistor bilan tutashtirilgan. Bu rezistordan qancha tok o‘tadi?",
+   "A": "1,71 A",
+   "B": "1,5 A",
+   "C": "3 A",
+   "D": "Tok o‘tmaydi",
+   "kalit": "D",
+   "izoh": "Simmetriya bo‘yicha qolgan ikki uchning potensiallari teng, ular orasidagi rezistordan tok o‘tmaydi. 1,71 A — 12 V shu rezistorga berilgan deb olingan.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil qarshilikli ikki rezistor ketma-ket ulanib, 12 V kuchlanishga ulangan. Voltmetr birinchi rezistorga ulanganda 4 V ni ko‘rsatdi. Shu voltmetr ikkinchi rezistorga ulansa, nimani ko‘rsatadi?",
+   "A": "12 V",
+   "B": "4 V",
+   "C": "6 V",
+   "D": "8 V",
+   "kalit": "B",
+   "izoh": "Voltmetr ulangan qism (R va RV parallel) qarshiligi kamayadi; zanjir simmetrik, shuning uchun ikkinchi rezistorda ham 4 V. 8 V — voltmetr zanjirga ta’sir qilmaydi deb 12 − 4 olingan.",
+   "manba_bet": "526",
+   "tekshiruv": "12/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "R₁ = 10 Ω va R₂ parallel ulangan, ularga R₃ = 5 Ω ketma-ket ulangan. R₂ ni 0 dan cheksizgacha o‘zgartirish mumkin. Zanjirning umumiy qarshiligi qanday oraliqda o‘zgaradi?",
+   "A": "5 Ω dan 15 Ω gacha",
+   "B": "5 Ω dan cheksizgacha",
+   "C": "0 dan 15 Ω gacha",
+   "D": "10 Ω dan 15 Ω gacha",
+   "kalit": "A",
+   "izoh": "R₂ = 0 da parallel qism qisqa tutashadi: R = 5 Ω; R₂ → ∞ da tarmoqdan tok o‘tmaydi: R = 10 + 5 = 15 Ω.",
+   "manba_bet": "527",
+   "tekshiruv": "10+5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uchta bir xil rezistordan R₂ va R₃ parallel ulangan, R₁ ularga ketma-ket ulangan; zanjir o‘zgarmas kuchlanishga ulangan. R₂ kuyib uzilsa, R₁ dagi kuchlanish qanday o‘zgaradi?",
+   "A": "1,5 marta kamayadi",
+   "B": "1,33 marta kamayadi",
+   "C": "2 marta kamayadi",
+   "D": "1,33 marta ortadi",
+   "kalit": "B",
+   "izoh": "Avval U₁ = U · R/(1,5R) = 2U/3, keyin U₁ = U/2; 2/3 : 1/2 ≈ 1,33 marta kamayadi. Umumiy qarshilik ortgani uchun tok va U₁ kamayadi.",
+   "manba_bet": "527",
+   "tekshiruv": "(2/3)/(1/2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Uchta rezistorni juft-juft qilib ketma-ket ulash natijalari jadvalda berilgan. Uchala rezistor parallel ulansa, umumiy qarshilik qancha bo‘ladi?",
+   "A": "1,56 Ω",
+   "B": "32 Ω",
+   "C": "16 Ω",
+   "D": "0,64 Ω",
+   "kalit": "A",
+   "izoh": "Yig‘indi: 2(R₁ + R₂ + R₃) = 32, R₁ + R₂ + R₃ = 16; R₁ = 3, R₂ = 6, R₃ = 7 Ω. 1/R = 1/3 + 1/6 + 1/7, R ≈ 1,56 Ω. 0,64 — 1/R teskarisiga aylantirilmagan.",
+   "manba_bet": "527",
+   "tekshiruv": "1/(1/3+1/6+1/7)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Ketma-ket ulangan juftlik",
+     "R, Ω"
+    ],
+    "qatorlar": [
+     [
+      "R₁ va R₂",
+      9
+     ],
+     [
+      "R₂ va R₃",
+      13
+     ],
+     [
+      "R₁ va R₃",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki rezistorning ketma-ket va parallel ulanishiga mos I(U) grafiklari berilgan. Kichik qarshilikli rezistor yolg‘iz o‘zi 12 V kuchlanishga ulansa, undan qancha tok o‘tadi?",
+   "A": "1 A",
+   "B": "0,75 A",
+   "C": "3 A",
+   "D": "4 A",
+   "kalit": "C",
+   "izoh": "Rk = 12/0,75 = 16 Ω, Rp = 12/4 = 3 Ω; R₁ + R₂ = 16, R₁R₂ = 3 · 16 = 48, demak 4 Ω va 12 Ω. I = 12/4 = 3 A. 1 A — katta rezistordagi tok.",
+   "manba_bet": "528",
+   "tekshiruv": "12/((16-(16**2-4*48)**0.5)/2)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        0.75
+       ]
+      ],
+      "nom": "ketma-ket"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        4
+       ]
+      ],
+      "nom": "parallel"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "A va B nuqtalar orasida ikki tarmoq bor: A–C–B tarmoqda 2 Ω va 4 Ω, A–D–B tarmoqda 3 Ω va 6 Ω ketma-ket ulangan; C va D nuqtalar 10 Ω li rezistor bilan tutashtirilgan. A va B orasidagi qarshilik qancha?",
+   "A": "10 Ω",
+   "B": "2,6 Ω",
+   "C": "3,6 Ω",
+   "D": "15 Ω",
+   "kalit": "C",
+   "izoh": "2/4 = 3/6, shuning uchun φC = φD va 10 Ω dan tok o‘tmaydi; R = 6 · 9/15 = 3,6 Ω. 2,6 Ω — 10 Ω ham parallel tarmoq deb qo‘shilgan.",
+   "manba_bet": "527",
+   "tekshiruv": "6*9/15"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 10 m, kesimi 0,5 mm² mis sim (ρ = 0,017 Ω·mm²/m) va uzunligi 1 m, kesimi 1 mm² nixrom sim (ρ = 1,1 Ω·mm²/m) parallel ulangan. Tarmoqlanmagan qismdagi tok 7,2 A. Nixrom simdan qancha tok o‘tadi?",
+   "A": "5,5 A",
+   "B": "3,6 A",
+   "C": "1,1 A",
+   "D": "1,7 A",
+   "kalit": "D",
+   "izoh": "Rmis = 0,017 · 10/0,5 = 0,34 Ω, Rnix = 1,1 Ω; Inix = 7,2 · 0,34/1,44 = 1,7 A. 5,5 A — misdagi tok (suratga o‘z qarshiligi qo‘yilgan).",
+   "manba_bet": "520",
+   "tekshiruv": "7.2*0.34/1.44"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "5 ta bir xil lampa ketma-ket ulanib, o‘zgarmas kuchlanishga ulangan. Lampalardan birining uchlari sim bilan qisqa tutashtirildi. Qolgan har bir lampadagi kuchlanish necha marta ortadi?",
+   "A": "1,2 marta",
+   "B": "4 marta",
+   "C": "1,25 marta",
+   "D": "5 marta",
+   "kalit": "C",
+   "izoh": "Avval har lampada U/5, keyin U/4: 5/4 = 1,25 marta. 1,2 — nisbat 6/5 deb olingan.",
+   "manba_bet": "526",
+   "tekshiruv": "5/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Kuchlanish bo‘lgichning pastki rezistoriga iste’molchi parallel ulansa, iste’molchidagi kuchlanish bo‘lgichning yuksiz holatdagi chiqish kuchlanishiga nisbatan qanday bo‘ladi?",
+   "A": "Kamroq, chunki parallel qism qarshiligi kamayib, unga tushadigan kuchlanish ulushi kamayadi",
+   "B": "O‘zgarmaydi, chunki parallel ulashda kuchlanish bir xil",
+   "C": "Ko‘proq, chunki umumiy qarshilik kamayib, tok ortadi",
+   "D": "Ko‘proq, chunki parallel ulanganda toklar qo‘shiladi",
+   "kalit": "A",
+   "izoh": "Pastki qism qarshiligi R₂·Ryuk/(R₂ + Ryuk) < R₂, ketma-ket zanjirda kuchlanish qarshilikka proporsional — chiqish kuchlanishi kamayadi.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qarshiligi 90 Ω bo‘lgan sim uchta teng bo‘lakka qirqildi. Ikki bo‘lak parallel ulanib, ularga uchinchi bo‘lak ketma-ket ulandi. Umumiy qarshilik qancha?",
+   "A": "10 Ω",
+   "B": "45 Ω",
+   "C": "20 Ω",
+   "D": "90 Ω",
+   "kalit": "B",
+   "izoh": "Har bo‘lak 30 Ω: 30/2 + 30 = 45 Ω. 20 Ω — ikki bo‘lak ketma-ket, uchinchisi ularga parallel deb olingan, 10 Ω — hammasi parallel.",
+   "manba_bet": "521",
+   "tekshiruv": "30/2+30"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Qarshiliklari 2 Ω, 4 Ω va 6 Ω bo‘lgan rezistorlar bor. Umumiy qarshilik 4,4 Ω bo‘lishi uchun ularni qanday ulash kerak?",
+   "A": "2 Ω va 6 Ω ni parallel ulab, ularga 4 Ω ni ketma-ket ulash",
+   "B": "2 Ω va 4 Ω ni ketma-ket ulab, ularga 6 Ω ni parallel ulash",
+   "C": "2 Ω va 4 Ω ni parallel ulab, ularga 6 Ω ni ketma-ket ulash",
+   "D": "4 Ω va 6 Ω ni parallel ulab, ularga 2 Ω ni ketma-ket ulash",
+   "kalit": "D",
+   "izoh": "4 · 6/10 + 2 = 4,4 Ω. Qolganlari: 1,5 + 4 = 5,5 Ω; 1,33 + 6 = 7,33 Ω; 6 · 6/12 = 3 Ω.",
+   "manba_bet": "529",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki tarmoq parallel ulangan: birida R₁ = 6 Ω, ikkinchisida R₂ = 4 Ω va R₃ = 8 Ω ketma-ket. Tarmoqlanmagan qismdagi tok 3 A. R₃ uchlaridagi kuchlanish qancha?",
+   "A": "8 V",
+   "B": "4 V",
+   "C": "16 V",
+   "D": "12 V",
+   "kalit": "A",
+   "izoh": "Ikkinchi tarmoq 12 Ω; I₂ = 3 · 6/18 = 1 A, U₃ = 1 · 8 = 8 V. 12 V — tugunlar orasidagi kuchlanish, 16 V — I₂ = 2 A deb olingan.",
+   "manba_bet": "526",
+   "tekshiruv": "3*6/18*8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Uchta bir xil rezistor to‘rt xil usulda ulanib, har gal 6 V li manbaga ulandi; zanjirdagi tok jadvalda berilgan. Qaysi usulda ikki rezistor parallel, uchinchisi ularga ketma-ket ulangan?",
+   "A": "3-usulda",
+   "B": "1-usulda",
+   "C": "4-usulda",
+   "D": "2-usulda",
+   "kalit": "D",
+   "izoh": "1-usul — hammasi ketma-ket: 3R = 6/0,5 = 12 Ω, R = 4 Ω. 1,5R = 6 Ω da I = 1 A — 2-usul; 3-usul — 2R/3, 4-usul — hammasi parallel.",
+   "manba_bet": "527",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Ulash usuli",
+     "I, A"
+    ],
+    "qatorlar": [
+     [
+      "1-usul",
+      0.5
+     ],
+     [
+      "2-usul",
+      1
+     ],
+     [
+      "3-usul",
+      2.25
+     ],
+     [
+      "4-usul",
+      4.5
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "R₂ = 30 Ω va R₃ parallel ulangan, ularga R₁ = 20 Ω ketma-ket ulangan. R₁ dagi kuchlanish umumiy kuchlanishning yarmiga teng. R₃ qancha?",
+   "A": "10 Ω",
+   "B": "50 Ω",
+   "C": "60 Ω",
+   "D": "12 Ω",
+   "kalit": "C",
+   "izoh": "Parallel qism ham 20 Ω bo‘lishi kerak: 1/R₃ = 1/20 − 1/30 = 1/60, R₃ = 60 Ω. 10 Ω — qarshiliklar ayirilgan (30 − 20).",
+   "manba_bet": "527",
+   "tekshiruv": "1/(1/20-1/30)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Sim kubning fazoviy diagonali uchlari orasidagi qarshilik hisoblanganda A uchiga tutash uchta qirraning boshqa uchlari bitta tugunga birlashtiriladi. Bunga nima asos bo‘ladi?",
+   "A": "Simmetriya bo‘yicha bu uch nuqtaning potensiallari teng",
+   "B": "Bu uch nuqta orasidagi qarshilik nolga teng",
+   "C": "Bu nuqtalar manbaning bir qutbiga ulangan",
+   "D": "Bu uch qirradan tok o‘tmaydi",
+   "kalit": "A",
+   "izoh": "Teng potensialli nuqtalarni bitta tugunga birlashtirish umumiy qarshilikni o‘zgartirmaydi. Qirralardan esa tok o‘tadi — har biridan I/3.",
+   "manba_bet": "527",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki bir xil sim ketma-ket ulanib, 12 V kuchlanishga ulangan. Simlardan biri uzunligi 2 marta ortguncha cho‘zilib, yana zanjirga ulandi. Endi cho‘zilgan simdagi kuchlanish qancha?",
+   "A": "6 V",
+   "B": "12 V",
+   "C": "9,6 V",
+   "D": "8 V",
+   "kalit": "C",
+   "izoh": "Cho‘zilgan sim qarshiligi 4R: U = 12 · 4R/5R = 9,6 V. 8 V — qarshilik faqat 2 marta ortgan deb olingan.",
+   "manba_bet": "521",
+   "tekshiruv": "12*4/5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki bir xil sim parallel ulanib, o‘zgarmas kuchlanishga ulangan. Simlardan biri yarmi kesib tashlanib, yana o‘z joyiga ulandi. Tarmoqlanmagan qismdagi tok necha marta ortadi?",
+   "A": "2 marta",
+   "B": "1,5 marta",
+   "C": "3 marta",
+   "D": "1,33 marta",
+   "kalit": "B",
+   "izoh": "Avval I = 2U/R, keyin U/R + 2U/R = 3U/R: 1,5 marta. 2 marta — faqat qisqargan simdagi tok hisoblangan.",
+   "manba_bet": "521",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Har birining qarshiligi 6 Ω bo‘lgan 6 ta rezistor uchtadan ikki guruhga bo‘lindi. 1-usulda guruh ichida parallel, guruhlar o‘zaro ketma-ket; 2-usulda guruh ichida ketma-ket, guruhlar o‘zaro parallel ulandi. 2-usuldagi qarshilik 1-usuldagidan necha marta katta?",
+   "A": "4 marta",
+   "B": "9 marta",
+   "C": "1 marta",
+   "D": "2,25 marta",
+   "kalit": "D",
+   "izoh": "1-usul: 2 + 2 = 4 Ω; 2-usul: 18/2 = 9 Ω; 9/4 = 2,25. 9 marta — qiymat nisbat bilan adashtirilgan.",
+   "manba_bet": "527",
+   "tekshiruv": "9/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "O‘zgarmas kuchlanishli manbaga R₁ va R₂ rezistorlar ketma-ket ulangan. R₂ ning qarshiligi oshirilsa, rezistorlardagi kuchlanishlar qanday o‘zgaradi?",
+   "A": "U₁ ortadi, U₂ kamayadi",
+   "B": "U₁ kamayadi, U₂ ortadi",
+   "C": "U₁ o‘zgarmaydi, U₂ ortadi",
+   "D": "Ikkalasi ham kamayadi",
+   "kalit": "B",
+   "izoh": "Tok kamayadi, U₁ = IR₁ kamayadi; U₁ + U₂ = U o‘zgarmas bo‘lgani uchun U₂ ortadi.",
+   "manba_bet": "526",
+   "tekshiruv": null
+  }
+ ]
+}

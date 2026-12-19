@@ -1,0 +1,1631 @@
+{
+ "mavzu_id": 702,
+ "mavzu_kodi": "fzi_024",
+ "mavzu": "Gorizontal otilgan jismning harakati",
+ "bolim": "DINAMIKA ASOSLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 1.10-mavzu «Gorizontal otilgan jism harakati» (52–56-betlar)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal otilgan jism (havo qarshiligisiz) qanday ikki mustaqil harakatda qatnashadi?",
+   "A": "Gorizontal bo‘yicha tekis tezlanuvchan va vertikal bo‘yicha tekis harakat",
+   "B": "Gorizontal bo‘yicha tekis harakat va vertikal bo‘yicha erkin tushish",
+   "C": "Ikkala yo‘nalishda ham tekis harakat",
+   "D": "Gorizontal bo‘yicha tekis sekinlanuvchan harakat va vertikal bo‘yicha erkin tushish",
+   "kalit": "B",
+   "izoh": "Gorizontal yo‘nalishda vx = v₀ = const (tekis harakat), vertikal yo‘nalishda boshlang‘ich tezliksiz erkin tushish (a = g).",
+   "manba_bet": "52",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal otilgan jism tezligining gorizontal tashkil etuvchisi vaqt o‘tishi bilan qanday o‘zgaradi?",
+   "A": "gt qonun bo‘yicha ortadi",
+   "B": "Avval ortib, keyin kamayadi",
+   "C": "Asta-sekin kamayadi",
+   "D": "O‘zgarmaydi, v₀ ga teng",
+   "kalit": "D",
+   "izoh": "Gorizontal yo‘nalishda jismga kuch ta’sir qilmaydi, shuning uchun vx = v₀ = const. Vaqt bilan faqat vy = gt ortadi.",
+   "manba_bet": "52",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jism tezligining vertikal tashkil etuvchisi qaysi formula bilan topiladi?",
+   "A": "vy = v₀ + gt",
+   "B": "vy = v₀t",
+   "C": "vy = gt²/2",
+   "D": "vy = gt",
+   "kalit": "D",
+   "izoh": "Vertikal bo‘yicha jism boshlang‘ich tezliksiz erkin tushadi: vy = gt. gt²/2 — vertikal ko‘chish formulasi.",
+   "manba_bet": "53",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jismning t vaqtdagi gorizontal ko‘chishi qaysi formula bilan topiladi?",
+   "A": "x = v₀/t",
+   "B": "x = v₀t + gt²/2",
+   "C": "x = gt²/2",
+   "D": "x = v₀t",
+   "kalit": "D",
+   "izoh": "Gorizontal harakat tekis bo‘lgani uchun x = v₀t. gt²/2 — vertikal ko‘chish.",
+   "manba_bet": "53",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jismning t vaqtdagi vertikal (pastga) ko‘chishi qaysi formula bilan topiladi?",
+   "A": "y = gt",
+   "B": "y = gt²/2",
+   "C": "y = v₀t − gt²/2",
+   "D": "y = v₀t",
+   "kalit": "B",
+   "izoh": "Vertikal bo‘yicha erkin tushish: y = gt²/2. v₀ vertikal ko‘chishga ta’sir qilmaydi.",
+   "manba_bet": "53",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "h balandlikdan gorizontal otilgan jismning uchish vaqti qaysi formula bilan topiladi?",
+   "A": "t = √(2h/g)",
+   "B": "t = √(2gh)",
+   "C": "t = v₀/g",
+   "D": "t = h/v₀",
+   "kalit": "A",
+   "izoh": "Uchish vaqti h balandlikdan erkin tushish vaqtiga teng: t = √(2h/g). √(2gh) — yerga urilishdagi vertikal tezlik.",
+   "manba_bet": "53",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal otilgan jismning uchish vaqti nimaga bog‘liq?",
+   "A": "Otilish tezligiga ham, balandligiga ham",
+   "B": "Faqat otilish balandligiga",
+   "C": "Jism massasiga",
+   "D": "Faqat otilish tezligiga",
+   "kalit": "B",
+   "izoh": "t = √(2h/g) — faqat h ga bog‘liq. Otilish tezligini oshirish vaqtni emas, uchish uzoqligini oshiradi.",
+   "manba_bet": "53",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "h balandlikdan v₀ tezlik bilan gorizontal otilgan jismning uchish uzoqligi qaysi formula bilan topiladi?",
+   "A": "L = v₀·√(2h/g)",
+   "B": "L = v₀²/g",
+   "C": "L = gt²/2",
+   "D": "L = v₀·t²",
+   "kalit": "A",
+   "izoh": "L = v₀t, t = √(2h/g) bo‘lgani uchun L = v₀·√(2h/g). gt²/2 — bu otilish balandligi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Harakatlarning mustaqillik prinsipi nimani bildiradi?",
+   "A": "Jism qatnashgan har bir harakat boshqasiga ta’sir qilmay ro‘y beradi",
+   "B": "Gorizontal tezlik vertikal tushishni sekinlashtiradi",
+   "C": "Jism bir vaqtda faqat bitta harakatda qatnasha oladi",
+   "D": "Murakkab harakatda tezlanishlar bir-birini yo‘qotadi",
+   "kalit": "A",
+   "izoh": "Gorizontal tekis harakat vertikal erkin tushishga mutlaqo ta’sir qilmaydi — murakkab harakat ana shu ikki harakatning yig‘indisi.",
+   "manba_bet": "52",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal otilgan jismning harakat davomidagi to‘la tezlanishi qanday?",
+   "A": "g ga teng, tezlik bo‘ylab yo‘nalgan",
+   "B": "Vaqt o‘tishi bilan ortib boradi",
+   "C": "g ga teng, vertikal pastga yo‘nalgan",
+   "D": "Nolga teng, chunki vx o‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Harakatning istalgan paytida to‘la tezlanish g ga teng va vertikal pastga yo‘nalgan; o‘zgaradigan narsa — uning tangensial va normal tashkil etuvchilari.",
+   "manba_bet": "52",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Bir balandlikdan bir vaqtda bir jism gorizontal otildi, ikkinchisi tinch holatda qo‘yib yuborildi. Ular yerga qachon tushadi?",
+   "A": "Qo‘yib yuborilgani kechroq",
+   "B": "Otilish tezligiga qarab har xil",
+   "C": "Gorizontal otilgani kechroq",
+   "D": "Bir vaqtda",
+   "kalit": "D",
+   "izoh": "Ikkalasining vertikal harakati bir xil — boshlang‘ich tezliksiz erkin tushish, shuning uchun t = √(2h/g) ikkalasida teng. Buni stroboskopik suratlar ham tasdiqlaydi.",
+   "manba_bet": "56",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal otilgan jismning tezlik vektori har bir nuqtada qanday yo‘nalgan?",
+   "A": "Doim vertikal pastga",
+   "B": "Doim gorizontal",
+   "C": "Traektoriyaga urinma bo‘ylab",
+   "D": "Traektoriyaga perpendikulyar",
+   "kalit": "C",
+   "izoh": "Tezlik vektori har doim traektoriyaga urinma bo‘ylab yo‘naladi. Vertikal pastga tezlanish yo‘nalgan, tezlik emas.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal otilgan jism tezligining gorizont bilan hosil qilgan burchagi vaqt o‘tishi bilan qanday o‘zgaradi?",
+   "A": "Ortadi",
+   "B": "Avval ortib, keyin kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Kamayadi",
+   "kalit": "A",
+   "izoh": "tg α = gt/v₀ — vaqt o‘tishi bilan vy ortadi, vx o‘zgarmaydi, demak burchak ortib boradi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jism tezligining gorizont bilan hosil qilgan burchagi qaysi formula bilan topiladi?",
+   "A": "tg α = v₀/(gt)",
+   "B": "tg α = gt²/v₀",
+   "C": "tg α = g/(v₀t)",
+   "D": "tg α = gt/v₀",
+   "kalit": "D",
+   "izoh": "tg α = vy/vx = gt/v₀: vertikal tezlik suratda, gorizontal tezlik maxrajda. Ularni almashtirish — tipik xato.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jismning t paytdagi tezlik moduli qaysi formula bilan topiladi?",
+   "A": "v = (v₀ + gt)/2",
+   "B": "v = gt",
+   "C": "v = √(v₀² + (gt)²)",
+   "D": "v = v₀ + gt",
+   "kalit": "C",
+   "izoh": "Tezlik proyeksiyalari o‘zaro perpendikulyar, shuning uchun modul Pifagor teoremasi bilan topiladi. v₀ + gt — vektorlarni sonlar kabi qo‘shish xatosi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jismning otilish paytidagi (t = 0) tangensial va normal tezlanishlari qanday?",
+   "A": "at = an = g/2",
+   "B": "at = 0, an = g",
+   "C": "at = an = 0",
+   "D": "at = g, an = 0",
+   "kalit": "B",
+   "izoh": "Otilish paytida tezlik gorizontal, g esa unga perpendikulyar — butun tezlanish normal: at = 0, an = g. Keyin at ortadi, an kamayadi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Gorizontal uchayotgan samolyotdan tashlangan yuk nishonga tushishi uchun yuk qachon tashlanishi kerak?",
+   "A": "Nishonga yetmasdan oldin",
+   "B": "Aynan nishon ustida",
+   "C": "Nishondan o‘tgandan keyin",
+   "D": "Balandlikka qarab nishondan keyin",
+   "kalit": "A",
+   "izoh": "Yuk samolyot tezligi bilan gorizontal harakatni davom ettiradi va S = v√(2h/g) masofa oldinroqda tushadi, shuning uchun u nishondan oldin tashlanadi.",
+   "manba_bet": "56",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontga burchak ostida otilgan jism traektoriyasining eng yuqori nuqtadan keyingi qismi qanday harakat hisoblanadi?",
+   "A": "Tik yuqoriga otilgan jism harakati",
+   "B": "To‘g‘ri chiziqli tekis harakat",
+   "C": "Gorizontal otilgan jism harakati",
+   "D": "Aylana bo‘ylab tekis harakat",
+   "kalit": "C",
+   "izoh": "Eng yuqori nuqtada tezlik gorizontal bo‘ladi, shundan keyingi harakat aynan gorizontal otilgan jism harakatidir.",
+   "manba_bet": "56",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "54 km/soat tezlik necha m/s ga teng?",
+   "A": "5,4 m/s",
+   "B": "54 m/s",
+   "C": "15 m/s",
+   "D": "150 m/s",
+   "kalit": "C",
+   "izoh": "1 km/soat = 1000 m / 3600 s, shuning uchun 54 : 3,6 = 15 m/s. Masalada tezlik km/soatda berilsa, avval m/s ga o‘tkaziladi.",
+   "manba_bet": "56",
+   "tekshiruv": "54/3.6"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gorizontal otilgan jism traektoriyasining tenglamasi qaysi (y — pastga ko‘chish)?",
+   "A": "y = gx²/v₀",
+   "B": "y = gx²/(2v₀²)",
+   "C": "y = v₀x²/(2g)",
+   "D": "y = gx/(2v₀)",
+   "kalit": "B",
+   "izoh": "x = v₀t dan t = x/v₀; uni y = gt²/2 ga qo‘ysak y = gx²/(2v₀²) — parabola tenglamasi.",
+   "manba_bet": "53",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Balandligi 1,25 m bo‘lgan stol chetidan sharcha gorizontal yo‘nalishda dumalab tushdi. U necha sekundda polga tushadi (g = 10 m/s²)?",
+   "A": "0,5 s",
+   "B": "0,25 s",
+   "C": "0,125 s",
+   "D": "5 s",
+   "kalit": "A",
+   "izoh": "t = √(2h/g) = √(2·1,25/10) = 0,5 s. 0,25 s — ildiz chiqarishni unutish, 0,125 s — 2 ga ko‘paytirishni unutish.",
+   "manba_bet": "53",
+   "tekshiruv": "(2*1.25/10)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Stol chetidan 3 m/s tezlik bilan gorizontal sirpanib tushgan brusok polga 0,4 s da yetdi. U stol chetidan gorizontal bo‘yicha qancha uzoqda tushgan?",
+   "A": "0,8 m",
+   "B": "0,75 m",
+   "C": "1,2 m",
+   "D": "7,5 m",
+   "kalit": "C",
+   "izoh": "L = v₀t = 3·0,4 = 1,2 m. 7,5 — tezlikni vaqtga bo‘lish, 0,8 m — bu vertikal pasayish (gt²/2).",
+   "manba_bet": "53",
+   "tekshiruv": "3*0.4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 12 m/s tezlik bilan gorizontal otildi. 2 s dan keyin uning tezligining gorizontal tashkil etuvchisi qancha (g = 10 m/s²)?",
+   "A": "23,3 m/s",
+   "B": "12 m/s",
+   "C": "32 m/s",
+   "D": "20 m/s",
+   "kalit": "B",
+   "izoh": "Gorizontal tezlik vaqt o‘tishi bilan o‘zgarmaydi: vx = v₀ = 12 m/s. 20 m/s — vy, 23,3 m/s — to‘la tezlik moduli.",
+   "manba_bet": "56",
+   "tekshiruv": "12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism tezligining vertikal tashkil etuvchisi 1,5 s dan keyin qancha bo‘ladi (g = 10 m/s²)?",
+   "A": "15 m/s",
+   "B": "1,5 m/s",
+   "C": "11,25 m/s",
+   "D": "30 m/s",
+   "kalit": "A",
+   "izoh": "vy = gt = 10·1,5 = 15 m/s; u v₀ ga bog‘liq emas. 11,25 — bu vertikal ko‘chish (gt²/2, metrda).",
+   "manba_bet": "53",
+   "tekshiruv": "10*1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ko‘prikdan gorizontal otilgan tosh 0,8 s dan keyin suvga tushdi. Ko‘prik suv sathidan qanday balandlikda (g = 10 m/s²)?",
+   "A": "6,4 m",
+   "B": "1,6 m",
+   "C": "3,2 m",
+   "D": "8 m",
+   "kalit": "C",
+   "izoh": "h = gt²/2 = 10·0,64/2 = 3,2 m. 6,4 m — 2 ga bo‘lmaslik, 8 m — gt (bu tezlik).",
+   "manba_bet": "54",
+   "tekshiruv": "10*0.8**2/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "45 m balandlikdagi jarlikdan tosh 7 m/s tezlik bilan gorizontal otildi. Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "14 m",
+   "B": "42 m",
+   "C": "21 m",
+   "D": "7 m",
+   "kalit": "C",
+   "izoh": "t = √(2·45/10) = 3 s, L = v₀t = 21 m. 14 m — vaqtni 2 s deb olish, 42 m — vaqtni ikki marta oshirish.",
+   "manba_bet": "54",
+   "tekshiruv": "7*(2*45/10)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 6 m/s tezlik bilan gorizontal otildi. 0,8 s dan keyin uning tezlik moduli qancha (g = 10 m/s²)?",
+   "A": "14 m/s",
+   "B": "8 m/s",
+   "C": "10 m/s",
+   "D": "6 m/s",
+   "kalit": "C",
+   "izoh": "vy = gt = 8 m/s, v = √(6² + 8²) = 10 m/s. 14 m/s — proyeksiyalarni oddiy qo‘shish xatosi.",
+   "manba_bet": "54",
+   "tekshiruv": "(6**2+8**2)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism 2 s uchib, 24 m uzoqlikka tushdi. Otilish tezligi qancha?",
+   "A": "48 m/s",
+   "B": "12 m/s",
+   "C": "6 m/s",
+   "D": "24 m/s",
+   "kalit": "B",
+   "izoh": "v₀ = L/t = 24/2 = 12 m/s. Gorizontal harakat tekis, shuning uchun g bu yerda kerak emas.",
+   "manba_bet": "54",
+   "tekshiruv": "24/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "31,25 m balandlikdan gorizontal otilgan jismning yerga urilish paytidagi vertikal tezligi qancha (g = 10 m/s²)?",
+   "A": "625 m/s",
+   "B": "25 m/s",
+   "C": "35 m/s",
+   "D": "12,5 m/s",
+   "kalit": "B",
+   "izoh": "vy = √(2gh) = √(2·10·31,25) = 25 m/s. 625 — ildizni unutish; vertikal tezlik v₀ ga bog‘liq emas.",
+   "manba_bet": "54",
+   "tekshiruv": "(2*10*31.25)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 20 m/s tezlik bilan gorizontal otildi. 1 s dan keyin tezlik vektori gorizont bilan hosil qilgan burchak tangensi qancha (g = 10 m/s²)?",
+   "A": "1",
+   "B": "2",
+   "C": "0,5",
+   "D": "0,25",
+   "kalit": "C",
+   "izoh": "tg α = gt/v₀ = 10/20 = 0,5. 2 — kasrni teskari olish (v₀/gt).",
+   "manba_bet": "54",
+   "tekshiruv": "10*1/20"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Bir balandlikdan gorizontal otilgan jismning otilish tezligi 3 marta oshirilsa, uchish uzoqligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "9 marta ortadi",
+   "C": "1,5 marta ortadi",
+   "D": "3 marta ortadi",
+   "kalit": "D",
+   "izoh": "Uchish vaqti o‘zgarmaydi (u faqat h ga bog‘liq), L = v₀t esa v₀ ga proporsional — 3 marta ortadi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Gorizontal otilgan jismning otilish balandligi 4 marta oshirilsa, uchish vaqti qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "16 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 marta ortadi",
+   "kalit": "A",
+   "izoh": "t = √(2h/g) — vaqt balandlikning kvadrat ildiziga proporsional: √4 = 2.",
+   "manba_bet": "53",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 72 km/soat tezlik bilan gorizontal otildi. 2 s dan keyin uning tezligining gorizontal tashkil etuvchisi necha m/s bo‘ladi?",
+   "A": "40 m/s",
+   "B": "20 m/s",
+   "C": "28,3 m/s",
+   "D": "72 m/s",
+   "kalit": "B",
+   "izoh": "72 km/soat = 20 m/s va gorizontal tezlik o‘zgarmaydi. 28,3 m/s — to‘la tezlik moduli √(20² + 20²).",
+   "manba_bet": "56",
+   "tekshiruv": "72/3.6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism 2 s da gorizontal bo‘yicha 30 m ko‘chdi. Shu vaqtda u vertikal bo‘yicha qancha pasaygan (g = 10 m/s²)?",
+   "A": "40 m",
+   "B": "10 m",
+   "C": "30 m",
+   "D": "20 m",
+   "kalit": "D",
+   "izoh": "Vertikal ko‘chish v₀ ga bog‘liq emas: y = gt²/2 = 20 m. 40 m — 2 ga bo‘lmaslik.",
+   "manba_bet": "53",
+   "tekshiruv": "10*2**2/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism yerga urilish paytida 15 m/s vertikal tezlikka ega bo‘ldi. U necha sekund uchgan (g = 10 m/s²)?",
+   "A": "1,5 s",
+   "B": "0,75 s",
+   "C": "15 s",
+   "D": "3 s",
+   "kalit": "A",
+   "izoh": "vy = gt dan t = vy/g = 1,5 s. 3 s — vaqtni ikkilantirish xatosi.",
+   "manba_bet": "53",
+   "tekshiruv": "15/10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir balandlikdan bir vaqtda bir jism 10 m/s tezlik bilan gorizontal otildi, ikkinchisi tinch holatda qo‘yib yuborildi. Birinchisi 2 s da yerga tushdi. Ikkinchisi qancha vaqtda tushadi?",
+   "A": "4 s",
+   "B": "2,2 s",
+   "C": "1 s",
+   "D": "2 s",
+   "kalit": "D",
+   "izoh": "Ikkalasi vertikal bo‘yicha bir xil erkin tushadi, shuning uchun tushish vaqtlari teng — 2 s.",
+   "manba_bet": "56",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 10 m/s tezlik bilan gorizontal otildi. 1 s dan keyin tezlik vektori gorizont bilan qanday burchak hosil qiladi (g = 10 m/s²)?",
+   "A": "30°",
+   "B": "45°",
+   "C": "90°",
+   "D": "60°",
+   "kalit": "B",
+   "izoh": "t = 1 s da vy = gt = 10 m/s = vx, demak tg α = 1 va α = 45°.",
+   "manba_bet": "55",
+   "tekshiruv": "degrees(atan(10*1/10))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "20 m balandlikdan 5 m/s tezlik bilan gorizontal otilgan jism qanday uzoqlikka tushadi (g = 10 m/s²)?",
+   "A": "5 m",
+   "B": "100 m",
+   "C": "20 m",
+   "D": "10 m",
+   "kalit": "D",
+   "izoh": "t = √(2·20/10) = 2 s, L = 5·2 = 10 m. 100 m — tezlikni balandlikka ko‘paytirish xatosi.",
+   "manba_bet": "55",
+   "tekshiruv": "5*(2*20/10)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism tezligining vertikal va gorizontal tashkil etuvchilari 1 s dan keyin tenglashdi. Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "10 m/s",
+   "B": "14,1 m/s",
+   "C": "20 m/s",
+   "D": "5 m/s",
+   "kalit": "A",
+   "izoh": "vx = vy dan v₀ = gt = 10 m/s. 14,1 m/s — shu paytdagi to‘la tezlik moduli.",
+   "manba_bet": "54",
+   "tekshiruv": "10*1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism 8 m/s tezlik bilan gorizontal otildi. 0,6 s dan keyin tezlikning vertikal tashkil etuvchisi gorizontal tashkil etuvchisidan qancha kichik (g = 10 m/s²)?",
+   "A": "8 m/s",
+   "B": "14 m/s",
+   "C": "6 m/s",
+   "D": "2 m/s",
+   "kalit": "D",
+   "izoh": "vx = 8 m/s o‘zgarmaydi, vy = gt = 6 m/s; farq 2 m/s. 6 va 8 m/s — proyeksiyalarning o‘zi.",
+   "manba_bet": "53",
+   "tekshiruv": "8-10*0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Darts o‘yinchisi nayzachani 10 m/s tezlik bilan gorizontal otdi. Nishon 2,5 m uzoqda. Nayzacha nishonga yetguncha qancha pastga tushadi (g = 10 m/s²)?",
+   "A": "0,25 m",
+   "B": "0,63 m",
+   "C": "1,25 m",
+   "D": "0,31 m",
+   "kalit": "D",
+   "izoh": "t = 2,5/10 = 0,25 s, y = gt²/2 = 10·0,0625/2 ≈ 0,31 m. 0,63 m — 2 ga bo‘lishni unutish.",
+   "manba_bet": "53",
+   "tekshiruv": "5*(2.5/10)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "40 m balandlikdan 10 m/s tezlik bilan gorizontal otilgan jism yerga qanday tezlik bilan uriladi (g = 10 m/s²)?",
+   "A": "30 m/s",
+   "B": "28,3 m/s",
+   "C": "20 m/s",
+   "D": "38,3 m/s",
+   "kalit": "A",
+   "izoh": "v = √(v₀² + 2gh) = √(100 + 800) = 30 m/s. 28,3 m/s — faqat vertikal tezlik, 38,3 — proyeksiyalarni oddiy qo‘shish.",
+   "manba_bet": "54",
+   "tekshiruv": "(10**2+2*10*40)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "15 m balandlikdan 10 m/s tezlik bilan gorizontal otilgan jism yerga gorizont bilan qanday burchak ostida tushadi (g = 10 m/s²)?",
+   "A": "45°",
+   "B": "60°",
+   "C": "30°",
+   "D": "75°",
+   "kalit": "B",
+   "izoh": "tg αtush = √(2gh)/v₀ = √300/10 ≈ 1,73, α = 60°. 30° — tangensni teskari olish xatosi.",
+   "manba_bet": "54",
+   "tekshiruv": "degrees(atan((2*10*15)**0.5/10))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "180 m balandlikda 144 km/soat tezlik bilan gorizontal uchayotgan vertolyotdan yuk tashlandi. Yuk tashlangan joyidan gorizontal bo‘yicha qancha uzoqda tushadi (g = 10 m/s²)?",
+   "A": "480 m",
+   "B": "120 m",
+   "C": "240 m",
+   "D": "864 m",
+   "kalit": "C",
+   "izoh": "144 km/soat = 40 m/s, t = √(2·180/10) = 6 s, S = 40·6 = 240 m. 864 m — km/soatni m/s ga o‘tkazmaslik.",
+   "manba_bet": "56",
+   "tekshiruv": "144/3.6*(2*180/10)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Balandligi 0,8 m bo‘lgan stol chetidan uchib chiqqan sharcha stoldan 1,2 m uzoqlikda polga tushdi. Sharcha stol chetidan qanday tezlik bilan uchgan (g = 10 m/s²)?",
+   "A": "0,48 m/s",
+   "B": "1,5 m/s",
+   "C": "3 m/s",
+   "D": "6 m/s",
+   "kalit": "C",
+   "izoh": "t = √(2·0,8/10) = 0,4 s, v₀ = L/t = 1,2/0,4 = 3 m/s. 0,48 — L ni t ga ko‘paytirish xatosi.",
+   "manba_bet": "54",
+   "tekshiruv": "1.2/(2*0.8/10)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 15 m/s tezlik bilan gorizontal otildi. 2 s dan keyin uning tezlik moduli qancha (g = 10 m/s²)?",
+   "A": "35 m/s",
+   "B": "25 m/s",
+   "C": "15 m/s",
+   "D": "20 m/s",
+   "kalit": "B",
+   "izoh": "vy = 20 m/s, v = √(15² + 20²) = 25 m/s. 35 m/s — proyeksiyalarni oddiy qo‘shish, 15 m/s — vx ning o‘zi.",
+   "manba_bet": "54",
+   "tekshiruv": "(15**2+20**2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 12 m/s tezlik bilan gorizontal otildi. Qancha vaqtdan keyin uning tezlik moduli 20 m/s ga yetadi (g = 10 m/s²)?",
+   "A": "1,6 s",
+   "B": "0,8 s",
+   "C": "2 s",
+   "D": "3,2 s",
+   "kalit": "A",
+   "izoh": "vy = √(v² − v₀²) = √(400 − 144) = 16 m/s, t = vy/g = 1,6 s. 0,8 s — (20 − 12)/10, ya’ni tezliklarni skalyar ayirish.",
+   "manba_bet": "54",
+   "tekshiruv": "(20**2-12**2)**0.5/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 4 m/s tezlik bilan gorizontal otildi va 12 m uzoqlikka tushdi. U qanday balandlikdan otilgan (g = 10 m/s²)?",
+   "A": "9 m",
+   "B": "45 m",
+   "C": "90 m",
+   "D": "15 m",
+   "kalit": "B",
+   "izoh": "t = L/v₀ = 3 s, h = gt²/2 = 45 m (yoki h = gL²/(2v₀²)). 90 m — 2 ga bo‘lmaslik.",
+   "manba_bet": "54",
+   "tekshiruv": "10*12**2/(2*4**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 15 m/s tezlik bilan gorizontal otildi. 2 s dan keyin uning otilish nuqtasidan ko‘chishi moduli qancha (g = 10 m/s²)?",
+   "A": "36,1 m",
+   "B": "30 m",
+   "C": "20 m",
+   "D": "50 m",
+   "kalit": "A",
+   "izoh": "x = 15·2 = 30 m, y = 10·4/2 = 20 m, ko‘chish √(30² + 20²) ≈ 36,1 m. 50 m — ko‘chishlarni oddiy qo‘shish.",
+   "manba_bet": "53",
+   "tekshiruv": "(30**2+20**2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki jism bir xil tezlik bilan gorizontal otildi: biri h, ikkinchisi 4h balandlikdan. Ikkinchisining uchish uzoqligi birinchisinikidan necha marta katta?",
+   "A": "16 marta",
+   "B": "Teng",
+   "C": "2 marta",
+   "D": "4 marta",
+   "kalit": "C",
+   "izoh": "L = v₀√(2h/g) — balandlikning kvadrat ildiziga proporsional: √4 = 2 marta.",
+   "manba_bet": "54",
+   "tekshiruv": "4**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "20 m balandlikdan bir yo‘nalishda ikki jism gorizontal otildi: biri 5 m/s, ikkinchisi 15 m/s tezlik bilan. Ular tushgan nuqtalar orasidagi masofa qancha (g = 10 m/s²)?",
+   "A": "20 m",
+   "B": "30 m",
+   "C": "10 m",
+   "D": "40 m",
+   "kalit": "A",
+   "izoh": "Ikkalasi ham t = 2 s uchadi: L₁ = 10 m, L₂ = 30 m, farq 20 m. 30 m — ikkinchi jismning uchish uzoqligining o‘zi.",
+   "manba_bet": "55",
+   "tekshiruv": "(15-5)*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 25 m/s tezlik bilan gorizontal otildi. Qancha vaqtdan keyin uning tezligi gorizont bilan 45° burchak hosil qiladi (g = 10 m/s²)?",
+   "A": "5 s",
+   "B": "1,25 s",
+   "C": "3,5 s",
+   "D": "2,5 s",
+   "kalit": "D",
+   "izoh": "45° da vy = vx: gt = 25 m/s, t = 2,5 s. 3,5 s — v ni 35 m/s (v₀√2) deb olib bo‘lish xatosi.",
+   "manba_bet": "54",
+   "tekshiruv": "25/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "20 m balandlikda 54 km/soat tezlik bilan gorizontal uchayotgan vertolyotdan yuk tashlandi. Yuk gorizontal bo‘yicha qancha masofaga borib tushadi (g = 10 m/s²)?",
+   "A": "108 m",
+   "B": "15 m",
+   "C": "30 m",
+   "D": "60 m",
+   "kalit": "C",
+   "izoh": "54 km/soat = 15 m/s, t = √(2·20/10) = 2 s, S = 30 m. 108 m — km/soatni o‘tkazmaslik.",
+   "manba_bet": "56",
+   "tekshiruv": "54/3.6*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jism 8 m/s tezlik bilan gorizontal otildi (Ox gorizontal, Oy pastga). 3 s dan keyin uning koordinatalari qanday (g = 10 m/s²)?",
+   "A": "x = 8 m, y = 30 m",
+   "B": "x = 45 m, y = 24 m",
+   "C": "x = 24 m, y = 90 m",
+   "D": "x = 24 m, y = 45 m",
+   "kalit": "D",
+   "izoh": "x = v₀t = 24 m, y = gt²/2 = 45 m. y = 90 m — 2 ga bo‘lmaslik, uchinchi variantda koordinatalar almashtirilgan.",
+   "manba_bet": "53",
+   "tekshiruv": "8*3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism traektoriyasining tenglamasi y = 0,05x² (m), y — pastga ko‘chish. Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "100 m/s",
+   "B": "10 m/s",
+   "C": "0,1 m/s",
+   "D": "3,2 m/s",
+   "kalit": "B",
+   "izoh": "y = gx²/(2v₀²) bilan solishtiramiz: g/(2v₀²) = 0,05, v₀² = 100, v₀ = 10 m/s. 100 — ildizni unutish.",
+   "manba_bet": "53",
+   "tekshiruv": "(10/(2*0.05))**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism yerga urilish paytida 30 m/s vertikal tezlikka ega bo‘ldi. U qanday balandlikdan otilgan (g = 10 m/s²)?",
+   "A": "90 m",
+   "B": "45 m",
+   "C": "30 m",
+   "D": "3 m",
+   "kalit": "B",
+   "izoh": "h = vy²/(2g) = 900/20 = 45 m. 90 m — 2 ga bo‘lmaslik; balandlik v₀ ga bog‘liq emas.",
+   "manba_bet": "54",
+   "tekshiruv": "30**2/20"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil tezlik bilan bir xil balandlikdan Oyda (g = 1,6 m/s²) va Yerda (g = 10 m/s²) gorizontal otilgan jismlarning uchish uzoqliklarini taqqoslang.",
+   "A": "Yerda 2,5 marta katta",
+   "B": "Oyda 6,25 marta katta",
+   "C": "Oyda 2,5 marta katta",
+   "D": "Ikkalasida teng",
+   "kalit": "C",
+   "izoh": "L = v₀√(2h/g) — g ning kvadrat ildiziga teskari proporsional: √(10/1,6) = 2,5. 6,25 — ildiz chiqarishni unutish.",
+   "manba_bet": "53",
+   "tekshiruv": "(10/1.6)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism 2-sekund ichida vertikal bo‘yicha qancha pasayadi (g = 10 m/s²)?",
+   "A": "5 m",
+   "B": "10 m",
+   "C": "20 m",
+   "D": "15 m",
+   "kalit": "D",
+   "izoh": "Vertikal bo‘yicha erkin tushish: 2-sekunddagi yo‘l g(2n − 1)/2 = 15 m. 20 m — dastlabki 2 s dagi pasayish.",
+   "manba_bet": "53",
+   "tekshiruv": "10*3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism 3 s uchib, 36 m uzoqlikka tushdi. Uning yerga urilish tezligi qancha (g = 10 m/s²)?",
+   "A": "12 m/s",
+   "B": "30 m/s",
+   "C": "42 m/s",
+   "D": "32,3 m/s",
+   "kalit": "D",
+   "izoh": "v₀ = 36/3 = 12 m/s, vy = gt = 30 m/s, v = √(144 + 900) ≈ 32,3 m/s. 42 m/s — proyeksiyalarni oddiy qo‘shish.",
+   "manba_bet": "54",
+   "tekshiruv": "(12**2+30**2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism tezligining gorizont bilan hosil qilgan burchagi tangensi 2 s dan keyin 0,5 ga teng bo‘ldi. Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "40 m/s",
+   "B": "20 m/s",
+   "C": "4 m/s",
+   "D": "10 m/s",
+   "kalit": "A",
+   "izoh": "tg α = gt/v₀ dan v₀ = gt/tg α = 20/0,5 = 40 m/s. 10 m/s — tangensni teskari olish (gt·tg α).",
+   "manba_bet": "54",
+   "tekshiruv": "10*2/0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 20 m balandlikdan gorizontal otilgan jism traektoriyasi berilgan (vertikal o‘q — yerdan balandlik). Jism qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "40 m/s",
+   "B": "5 m/s",
+   "C": "10 m/s",
+   "D": "20 m/s",
+   "kalit": "C",
+   "izoh": "Grafikdan L = 20 m; t = √(2·20/10) = 2 s, v₀ = L/t = 10 m/s. 20 m/s — vaqtni 1 s deb olish.",
+   "manba_bet": "55",
+   "tekshiruv": "20/(2*20/10)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "balandlik, m",
+    "x_min": 0,
+    "x_max": 25,
+    "y_min": 0,
+    "y_max": 25,
+    "qadam_x": 5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        20
+       ],
+       [
+        5,
+        18.75
+       ],
+       [
+        10,
+        15
+       ],
+       [
+        15,
+        8.75
+       ],
+       [
+        20,
+        0
+       ]
+      ],
+      "nom": "traektoriya"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal otilgan jism tezlik proyeksiyalarining vaqtga bog‘liqligi berilgan; jism t = 2 s da yerga tushgan. Yerga urilish tezligi qancha?",
+   "A": "10 m/s",
+   "B": "22,4 m/s",
+   "C": "30 m/s",
+   "D": "20 m/s",
+   "kalit": "B",
+   "izoh": "Grafikdan t = 2 s da vx = 10 m/s, vy = 20 m/s; v = √(10² + 20²) ≈ 22,4 m/s. 30 m/s — proyeksiyalarni oddiy qo‘shish.",
+   "manba_bet": "55",
+   "tekshiruv": "(10**2+20**2)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 2.5,
+    "y_min": 0,
+    "y_max": 25,
+    "qadam_x": 0.5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        2,
+        10
+       ]
+      ],
+      "nom": "vₓ"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        20
+       ]
+      ],
+      "nom": "vᵧ"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda gorizontal otilgan jism tezlik proyeksiyalarining vaqtga bog‘liqligi berilgan; jism t = 3 s da yerga tushgan. U qanday balandlikdan otilgan?",
+   "A": "45 m",
+   "B": "90 m",
+   "C": "30 m",
+   "D": "22,5 m",
+   "kalit": "A",
+   "izoh": "Balandlik — vy(t) grafigi ostidagi yuz: 30·3/2 = 45 m. 22,5 m — vx grafigi ostidagi yuzning yarmi (uchish uzoqligi 45 m bilan adashtirish).",
+   "manba_bet": "55",
+   "tekshiruv": "30*3/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 3.5,
+    "y_min": 0,
+    "y_max": 35,
+    "qadam_x": 0.5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        15
+       ],
+       [
+        3,
+        15
+       ]
+      ],
+      "nom": "vₓ"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        30
+       ]
+      ],
+      "nom": "vᵧ"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda gorizontal otilgan jism koordinatalari keltirilgan (Ox gorizontal, Oy pastga). t = 2 s paytda jism tezligining moduli qancha?",
+   "A": "11,7 m/s",
+   "B": "26 m/s",
+   "C": "20,9 m/s",
+   "D": "20 m/s",
+   "kalit": "C",
+   "izoh": "x bir tekis ortadi: vx = 6 m/s; y = 5t² dan g = 10 m/s², vy(2) = 20 m/s; v = √(36 + 400) ≈ 20,9 m/s. 11,7 m/s — o‘rtacha tezlik (ko‘chish/vaqt).",
+   "manba_bet": "53",
+   "tekshiruv": "(6**2+20**2)**0.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "x, m",
+     "y, m"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      6,
+      5
+     ],
+     [
+      2,
+      12,
+      20
+     ],
+     [
+      3,
+      18,
+      45
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Noma’lum sayyorada gorizontal otilgan jismning koordinatalari jadvalda keltirilgan (Oy pastga). Agar jism 18 m balandlikdan otilgan bo‘lsa, u qanday uzoqlikka tushadi?",
+   "A": "18 m",
+   "B": "9 m",
+   "C": "6 m",
+   "D": "13,5 m",
+   "kalit": "B",
+   "izoh": "Jadvaldan v₀ = 3 m/s, y = gt²/2 dan g = 4 m/s²; t = √(2·18/4) = 3 s, L = 3·3 = 9 m.",
+   "manba_bet": "53",
+   "tekshiruv": "3*(2*18/4)**0.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "x, m",
+     "y, m"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      3,
+      2
+     ],
+     [
+      2,
+      6,
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir balandlikdan bir vaqtda gorizontal otilgan 1 va 2 jismlar traektoriyalari berilgan (vertikal o‘q — yerdan balandlik). Qaysi xulosa to‘g‘ri?",
+   "A": "v₂ = 3v₁, ular yerga bir vaqtda tushadi",
+   "B": "v₂ = 3v₁, 1-jism yerga kechroq tushadi",
+   "C": "v₂ = 3v₁, 2-jism yerga kechroq tushadi",
+   "D": "v₂ = 9v₁, ular yerga bir vaqtda tushadi",
+   "kalit": "A",
+   "izoh": "Balandlik bir xil — uchish vaqti ham bir xil; uchish uzoqliklari 30 m va 10 m, ya’ni L v₀ ga proporsional: v₂ = 3v₁.",
+   "manba_bet": "55",
+   "tekshiruv": "30/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "balandlik, m",
+    "x_min": 0,
+    "x_max": 30,
+    "y_min": 0,
+    "y_max": 25,
+    "qadam_x": 5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        20
+       ],
+       [
+        2.5,
+        18.75
+       ],
+       [
+        5,
+        15
+       ],
+       [
+        7.5,
+        8.75
+       ],
+       [
+        10,
+        0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        20
+       ],
+       [
+        7.5,
+        18.75
+       ],
+       [
+        15,
+        15
+       ],
+       [
+        22.5,
+        8.75
+       ],
+       [
+        30,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal tekis uchayotgan samolyotdan har 1 s da bittadan yuk tashlanmoqda. Havo qarshiligi bo‘lmasa, havoda tushayotgan yuklar qanday joylashadi?",
+   "A": "Samolyot ostida, bitta vertikal chiziqda",
+   "B": "Bitta gorizontal chiziqda",
+   "C": "Orqaga qiya to‘g‘ri chiziqda",
+   "D": "Parabola bo‘ylab",
+   "kalit": "A",
+   "izoh": "Har bir yukning gorizontal tezligi samolyot tezligiga teng va o‘zgarmaydi, shuning uchun hammasi doim samolyot ostida bo‘ladi; ular faqat balandlik bo‘yicha farq qiladi.",
+   "manba_bet": "56",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism 30 m/s tezlik bilan gorizontal otildi. 4 s dan keyin uning tangensial tezlanishi qancha (g = 10 m/s²)?",
+   "A": "6 m/s²",
+   "B": "8 m/s²",
+   "C": "0",
+   "D": "10 m/s²",
+   "kalit": "B",
+   "izoh": "vy = 40 m/s, v = 50 m/s; at = g·vy/v = 10·40/50 = 8 m/s². 6 m/s² — normal tezlanish (g·v₀/v).",
+   "manba_bet": "55",
+   "tekshiruv": "10*40/50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism 20 m/s tezlik bilan gorizontal otildi. Otilish paytida traektoriyaning egrilik radiusi qancha (g = 10 m/s²)?",
+   "A": "40 m",
+   "B": "400 m",
+   "C": "2 m",
+   "D": "20 m",
+   "kalit": "A",
+   "izoh": "t = 0 da an = g, R = v₀²/an = 400/10 = 40 m. 400 m — g ga bo‘lishni unutish.",
+   "manba_bet": "55",
+   "tekshiruv": "20**2/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "80 m balandlikdan gorizontal otilgan jism yerga gorizont bilan 60° burchak ostida tushdi. Otilish tezligi qancha (g = 10 m/s²)?",
+   "A": "20 m/s",
+   "B": "69,3 m/s",
+   "C": "40 m/s",
+   "D": "23,1 m/s",
+   "kalit": "D",
+   "izoh": "vy = √(2gh) = 40 m/s, tg 60° = vy/v₀, v₀ = 40/√3 ≈ 23,1 m/s. 69,3 — tangensga bo‘lish o‘rniga ko‘paytirish.",
+   "manba_bet": "54",
+   "tekshiruv": "40/3**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Minoradan gorizontal otilgan jism tezligi 1 s dan keyin gorizont bilan 30° burchak hosil qildi. Otilgandan qancha vaqt o‘tgach bu burchak 60° bo‘ladi?",
+   "A": "2 s",
+   "B": "6 s",
+   "C": "3 s",
+   "D": "1,5 s",
+   "kalit": "C",
+   "izoh": "tg α = gt/v₀ — vaqtga proporsional: tg 60°/tg 30° = 3, demak t = 3 s. 2 s — burchakka proporsional deb o‘ylash.",
+   "manba_bet": "54",
+   "tekshiruv": "tan(radians(60))/tan(radians(30))*1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda gorizontal otilgan jism tezligining moduli keltirilgan (g = 10 m/s²). t = 3 s paytda tezlik moduli qancha bo‘ladi?",
+   "A": "35 m/s",
+   "B": "30,4 m/s",
+   "C": "40 m/s",
+   "D": "25,4 m/s",
+   "kalit": "B",
+   "izoh": "Jadvaldan v₀ = 5 m/s; t = 3 s da vy = 30 m/s, v = √(25 + 900) ≈ 30,4 m/s. 35 m/s — v₀ + gt, 25,4 — ketma-ket farqlarni chiziqli davom ettirish.",
+   "manba_bet": "54",
+   "tekshiruv": "(5**2+30**2)**0.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "v, m/s"
+    ],
+    "qatorlar": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      11.2
+     ],
+     [
+      2,
+      20.6
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "80 m balandlikdan gorizontal otilgan jism yerga tushishidan oldingi oxirgi 1 s da vertikal bo‘yicha qancha pasayadi (g = 10 m/s²)?",
+   "A": "45 m",
+   "B": "40 m",
+   "C": "5 m",
+   "D": "35 m",
+   "kalit": "D",
+   "izoh": "t = √(2·80/10) = 4 s; oxirgi 1 s dagi pasayish 80 − 10·3²/2 = 35 m. 45 m — dastlabki 3 s dagi pasayish.",
+   "manba_bet": "53",
+   "tekshiruv": "80-10*3**2/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "80 m balandlikdan gorizontal otilgan jism yerga 50 m/s tezlik bilan urildi. Uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "40 m",
+   "B": "200 m",
+   "C": "120 m",
+   "D": "160 m",
+   "kalit": "C",
+   "izoh": "vy = √(2gh) = 40 m/s, v₀ = √(50² − 40²) = 30 m/s, t = 4 s, L = 120 m. 200 m — urilish tezligini gorizontal tezlik deb olish.",
+   "manba_bet": "54",
+   "tekshiruv": "(50**2-40**2)**0.5*4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil balandlikdan turli tezliklar bilan gorizontal otilgan jismlarning uchish uzoqligi keltirilgan. Otilish balandligi qancha (g = 10 m/s²)?",
+   "A": "5 m",
+   "B": "1,25 m",
+   "C": "0,5 m",
+   "D": "2,5 m",
+   "kalit": "B",
+   "izoh": "L = v₀t dan t = 0,5 s (barcha qatorlarda bir xil), h = gt²/2 = 1,25 m. 0,5 — bu vaqt, balandlik emas.",
+   "manba_bet": "54",
+   "tekshiruv": "10*0.5**2/2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v₀, m/s",
+     "L, m"
+    ],
+    "qatorlar": [
+     [
+      4,
+      2
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      12,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 45 m balandlikdan gorizontal otilgan jism traektoriyasi berilgan (vertikal o‘q — yerdan balandlik). Jism yerga tushganda tezlik vektori gorizont bilan hosil qilgan burchak tangensi qancha?",
+   "A": "0,67",
+   "B": "2,25",
+   "C": "1,5",
+   "D": "0,75",
+   "kalit": "C",
+   "izoh": "t = 3 s, L = 60 m, v₀ = 20 m/s, vy = 30 m/s: tg α = 30/20 = 1,5. 0,75 = h/L — bu ko‘chish vektorining burchagi, tezlikniki emas.",
+   "manba_bet": "54",
+   "tekshiruv": "30/20",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "balandlik, m",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 0,
+    "y_max": 50,
+    "qadam_x": 10,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        45
+       ],
+       [
+        10,
+        43.75
+       ],
+       [
+        20,
+        40
+       ],
+       [
+        30,
+        33.75
+       ],
+       [
+        40,
+        25
+       ],
+       [
+        50,
+        13.75
+       ],
+       [
+        60,
+        0
+       ]
+      ],
+      "nom": "traektoriya"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism gorizontal otildi; 2 s dan keyin uning tezlik moduli otilish tezligidan 2 marta katta bo‘ldi. Otilish tezligi qancha (g = 10 m/s²)?",
+   "A": "5,8 m/s",
+   "B": "20 m/s",
+   "C": "10 m/s",
+   "D": "11,5 m/s",
+   "kalit": "D",
+   "izoh": "v² = v₀² + (gt)² = 4v₀², demak gt = √3·v₀ va v₀ = 20/√3 ≈ 11,5 m/s. 10 m/s — v = v₀ + gt deb hisoblash.",
+   "manba_bet": "54",
+   "tekshiruv": "20/3**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism 2 s uchib, yerga 25 m/s tezlik bilan urildi. Uning uchish uzoqligi qancha (g = 10 m/s²)?",
+   "A": "50 m",
+   "B": "40 m",
+   "C": "20 m",
+   "D": "30 m",
+   "kalit": "D",
+   "izoh": "vy = gt = 20 m/s, v₀ = √(25² − 20²) = 15 m/s, L = v₀t = 30 m. 50 m — urilish tezligini gorizontal deb olish.",
+   "manba_bet": "54",
+   "tekshiruv": "(25**2-20**2)**0.5*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism tezligi gorizont bilan 60° burchak hosil qilgan paytda uning normal tezlanishi qancha (g = 10 m/s²)?",
+   "A": "5 m/s²",
+   "B": "10 m/s²",
+   "C": "8,7 m/s²",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "an = g·v₀/v = g·cos α = 10·0,5 = 5 m/s². 8,7 m/s² — bu shu paytdagi tangensial tezlanish (g·sin α).",
+   "manba_bet": "55",
+   "tekshiruv": "10*cos(radians(60))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jism 10 m/s tezlik bilan gorizontal otildi. Qancha vaqtdan keyin uning ko‘chish vektori gorizont bilan 45° burchak hosil qiladi (g = 10 m/s²)?",
+   "A": "1 s",
+   "B": "1,4 s",
+   "C": "4 s",
+   "D": "2 s",
+   "kalit": "D",
+   "izoh": "x = y bo‘lishi kerak: v₀t = gt²/2, t = 2v₀/g = 2 s. 1 s da 45° ni tezlik vektori hosil qiladi, ko‘chish vektori emas.",
+   "manba_bet": "53",
+   "tekshiruv": "2*10/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda ikki jism qarama-qarshi tomonlarga 3 m/s va 4 m/s tezliklar bilan gorizontal otildi. Qancha vaqtdan keyin ularning tezlik vektorlari o‘zaro perpendikulyar bo‘ladi (g = 10 m/s²)?",
+   "A": "0,7 s",
+   "B": "0,12 s",
+   "C": "0,5 s",
+   "D": "0,35 s",
+   "kalit": "D",
+   "izoh": "Tezliklar (−3; gt) va (4; gt): skalyar ko‘paytma −12 + (gt)² = 0, gt = √12 ≈ 3,46 m/s, t ≈ 0,35 s.",
+   "manba_bet": "54",
+   "tekshiruv": "12**0.5/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "15 m balandlikdan 10 m/s tezlik bilan gorizontal otilgan jism traektoriyasining yerga tushish nuqtasidagi egrilik radiusi qancha (g = 10 m/s²)?",
+   "A": "10 m",
+   "B": "40 m",
+   "C": "160 m",
+   "D": "80 m",
+   "kalit": "D",
+   "izoh": "v = √(100 + 300) = 20 m/s; R = v³/(v₀g) = 8000/100 = 80 m. 40 m — v²/g, ya’ni an ni g ga teng deb olish; 10 m — otilish nuqtasidagi radius.",
+   "manba_bet": "55",
+   "tekshiruv": "20**3/(10*10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir yo‘nalishda ikki jism 10 m/s va 20 m/s tezliklar bilan gorizontal otildi. 1 s dan keyin ular orasidagi masofa qancha (g = 10 m/s²)?",
+   "A": "30 m",
+   "B": "10 m",
+   "C": "14,1 m",
+   "D": "22,4 m",
+   "kalit": "B",
+   "izoh": "Ikkalasi bir xil pasayadi (y = gt²/2), shuning uchun ular doim bitta gorizontal chiziqda: masofa (20 − 10)·1 = 10 m.",
+   "manba_bet": "53",
+   "tekshiruv": "(20-10)*1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "45 m balandlikdan gorizontal otilgan jism yerga tushishidan oldingi oxirgi 1 s da gorizontal va vertikal bo‘yicha bir xil masofaga ko‘chdi. Otilish tezligi qancha (g = 10 m/s²)?",
+   "A": "45 m/s",
+   "B": "25 m/s",
+   "C": "15 m/s",
+   "D": "20 m/s",
+   "kalit": "B",
+   "izoh": "t = 3 s; oxirgi 1 s da vertikal ko‘chish 45 − 20 = 25 m, gorizontal ko‘chish v₀·1 = 25 m, demak v₀ = 25 m/s. 15 m/s — 45 m ni 3 s ga bo‘lish.",
+   "manba_bet": "54",
+   "tekshiruv": "45-10*2**2/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jismning tezligi 2 s dan keyin 25 m/s bo‘ldi, jism 3 s da yerga tushdi. Uning yerga urilish tezligi qancha (g = 10 m/s²)?",
+   "A": "37,5 m/s",
+   "B": "30 m/s",
+   "C": "33,5 m/s",
+   "D": "45 m/s",
+   "kalit": "C",
+   "izoh": "v₀ = √(25² − 20²) = 15 m/s; t = 3 s da vy = 30 m/s, v = √(225 + 900) ≈ 33,5 m/s. 37,5 — tezlikni vaqtga proporsional deb olish, 30 m/s — faqat vy.",
+   "manba_bet": "54",
+   "tekshiruv": "(15**2+30**2)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "20 m balandlikdan gorizontal otilgan jism yerga yetishidan oldingi pastki 10 m ni qancha vaqtda o‘tadi (g = 10 m/s²)?",
+   "A": "1,41 s",
+   "B": "1 s",
+   "C": "0,59 s",
+   "D": "0,5 s",
+   "kalit": "C",
+   "izoh": "To‘liq tushish 2 s, yuqori 10 m ga t = √(2·10/10) ≈ 1,41 s ketadi; pastki yarmi 2 − 1,41 ≈ 0,59 s. 1 s — yo‘l teng bo‘lsa vaqt ham teng deb o‘ylash.",
+   "manba_bet": "53",
+   "tekshiruv": "2-2**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zinapoya pog‘onalarining balandligi va eni 20 sm dan. Eng yuqori pog‘ona chetidan to‘p 2,5 m/s tezlik bilan gorizontal dumalab tushdi. To‘p qaysi pog‘onaga birinchi bo‘lib tegadi (g = 10 m/s²)?",
+   "A": "6-pog‘onaga",
+   "B": "8-pog‘onaga",
+   "C": "7-pog‘onaga",
+   "D": "13-pog‘onaga",
+   "kalit": "C",
+   "izoh": "Pog‘ona chetlari y = x chiziqda yotadi; traektoriya bu chiziqni gx²/(2v₀²) = x da, ya’ni x = 2v₀²/g = 1,25 m da kesadi: 1,25/0,2 = 6,25 → to‘p 7-pog‘onaga tushadi.",
+   "manba_bet": "53",
+   "tekshiruv": "ceil(2*2.5**2/10/0.2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir vertikal chiziqda yotgan 20 m va 45 m balandlikdagi nuqtalardan bir vaqtda bir yo‘nalishda ikki jism gorizontal otildi va yerdagi bir nuqtaga tushdi. Pastdagisi 15 m/s bilan otilgan. Yuqoridagisining tezligi qancha?",
+   "A": "10 m/s",
+   "B": "6,7 m/s",
+   "C": "15 m/s",
+   "D": "22,5 m/s",
+   "kalit": "A",
+   "izoh": "Pastdagisi t₁ = 2 s uchib L = 30 m ga tushadi; yuqoridagisi t₂ = 3 s uchadi, v₂ = 30/3 = 10 m/s. 6,7 m/s — balandliklar nisbatini ildizsiz olish (15·20/45).",
+   "manba_bet": "54",
+   "tekshiruv": "15*2/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jismning tezligi biror paytda gorizont bilan 60° burchak hosil qildi. Shu paytda ko‘chish vektori gorizont bilan qanday burchak hosil qiladi?",
+   "A": "60°",
+   "B": "49,1°",
+   "C": "40,9°",
+   "D": "30°",
+   "kalit": "C",
+   "izoh": "tg β = y/x = gt/(2v₀) = tg α/2 = √3/2 ≈ 0,87, β ≈ 40,9°. 30° — burchakning o‘zini ikkiga bo‘lish xatosi.",
+   "manba_bet": "53",
+   "tekshiruv": "degrees(atan(tan(radians(60))/2))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism 10 m/s tezlik bilan gorizontal otildi. Uning 2-sekund ichidagi ko‘chish moduli qancha (g = 10 m/s²)?",
+   "A": "22,4 m",
+   "B": "10 m",
+   "C": "18 m",
+   "D": "15 m",
+   "kalit": "C",
+   "izoh": "2-sekundda Δx = 10 m, Δy = g(2·2 − 1)/2 = 15 m; ko‘chish √(10² + 15²) ≈ 18 m. 22,4 m — dastlabki 2 s dagi ko‘chish.",
+   "manba_bet": "53",
+   "tekshiruv": "(10**2+15**2)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Jism 15 m/s tezlik bilan gorizontal otildi. Qancha vaqtdan keyin uning tangensial va normal tezlanishlari tenglashadi (g = 10 m/s²)?",
+   "A": "0,75 s",
+   "B": "1,5 s",
+   "C": "2,1 s",
+   "D": "3 s",
+   "kalit": "B",
+   "izoh": "at = g·sin α, an = g·cos α; ular α = 45° da teng, ya’ni vy = vx: t = v₀/g = 1,5 s. 0,75 s — at = g/2 deb olish.",
+   "manba_bet": "55",
+   "tekshiruv": "15/10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "72 km/soat tezlik bilan ketayotgan avtomobilning 1,25 m balandlikdagi derazasidan buyum tushib ketdi. Yerga tushguncha u yerga nisbatan gorizontal bo‘yicha qancha ko‘chadi (g = 10 m/s²)?",
+   "A": "36 m",
+   "B": "5 m",
+   "C": "0",
+   "D": "10 m",
+   "kalit": "D",
+   "izoh": "Buyumning boshlang‘ich gorizontal tezligi avtomobil tezligiga teng: 20 m/s; t = √(2·1,25/10) = 0,5 s, x = 10 m. 0 — avtomobilga nisbatan ko‘chish bilan adashtirish.",
+   "manba_bet": "56",
+   "tekshiruv": "72/3.6*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "20 m balandlikdan 10 m/s va 20 m/s tezliklar bilan gorizontal otilgan ikki jismning yerga urilish tezliklari farqi qancha (g = 10 m/s²)?",
+   "A": "3 m/s",
+   "B": "20 m/s",
+   "C": "10 m/s",
+   "D": "5,9 m/s",
+   "kalit": "D",
+   "izoh": "v₁ = √(100 + 400) ≈ 22,4 m/s, v₂ = √(400 + 400) ≈ 28,3 m/s; farq ≈ 5,9 m/s. 10 m/s — tezliklar vektor ekanini unutib, otilish tezliklari farqini olish.",
+   "manba_bet": "54",
+   "tekshiruv": "800**0.5-500**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Havo qarshiligi bo‘lmasa, gorizontal otilgan jism haqida qaysi fikr NOTO‘G‘RI?",
+   "A": "Harakat davomida tangensial tezlanish kamayib boradi",
+   "B": "To‘la tezlanish moduli o‘zgarmaydi",
+   "C": "Harakat davomida normal tezlanish kamayib boradi",
+   "D": "Traektoriyaning egrilik radiusi kattalashib boradi",
+   "kalit": "A",
+   "izoh": "Jism pastga tushgan sari at ortadi, an kamayadi, egrilik radiusi kattalashadi; to‘la tezlanish doim g.",
+   "manba_bet": "55",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir balandlikdan bir xil v₀ tezlik bilan bir jism gorizontal, ikkinchisi tik pastga otildi. Yerga urilish tezliklari va tushish vaqtlari haqida qaysi fikr to‘g‘ri?",
+   "A": "Gorizontal otilganining tezligi katta, bir vaqtda tushadi",
+   "B": "Tezlik modullari teng, tik otilgani avval tushadi",
+   "C": "Tezlik modullari teng, bir vaqtda tushadi",
+   "D": "Tik otilganining tezligi katta, avval tushadi",
+   "kalit": "B",
+   "izoh": "Ikkalasida ham v = √(v₀² + 2gh). Tik pastga otilganining vertikal boshlang‘ich tezligi bor, shuning uchun u avval tushadi.",
+   "manba_bet": "54",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jismning 1 s dagi ko‘chish moduli 10 m bo‘ldi. U qanday tezlik bilan otilgan (g = 10 m/s²)?",
+   "A": "11,2 m/s",
+   "B": "5 m/s",
+   "C": "10 m/s",
+   "D": "8,7 m/s",
+   "kalit": "D",
+   "izoh": "y = gt²/2 = 5 m, x = √(10² − 5²) ≈ 8,7 m, demak v₀ = 8,7 m/s. 10 m/s — ko‘chishni faqat gorizontal deb olish.",
+   "manba_bet": "53",
+   "tekshiruv": "(100-25)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jismning biror paytdagi tangensial tezlanishi 6 m/s². Shu paytda normal tezlanishi qancha (g = 10 m/s²)?",
+   "A": "8 m/s²",
+   "B": "16 m/s²",
+   "C": "4 m/s²",
+   "D": "10 m/s²",
+   "kalit": "A",
+   "izoh": "To‘la tezlanish g: at² + an² = g², an = √(100 − 36) = 8 m/s². 4 m/s² — tezlanishlarni skalyar ayirish.",
+   "manba_bet": "55",
+   "tekshiruv": "(100-36)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Stol chetidan bir vaqtda ikki sharcha gorizontal uchib chiqdi: biri 2 m/s, ikkinchisi 4 m/s tezlik bilan. Ular poldagi bir-biridan 0,8 m uzoqlikdagi nuqtalarga tushdi. Stol balandligi qancha (g = 10 m/s²)?",
+   "A": "0,8 m",
+   "B": "3,2 m",
+   "C": "0,4 m",
+   "D": "1,6 m",
+   "kalit": "A",
+   "izoh": "(4 − 2)·t = 0,8 m, t = 0,4 s; h = gt²/2 = 0,8 m. 0,4 — bu vaqt, 1,6 m — 2 ga bo‘lmaslik.",
+   "manba_bet": "54",
+   "tekshiruv": "10*0.4**2/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Oyda (g = 1,6 m/s²) 5 m balandlikdan 4 m/s tezlik bilan gorizontal otilgan jism sirtga qanday tezlik bilan uriladi?",
+   "A": "5,7 m/s",
+   "B": "4 m/s",
+   "C": "8 m/s",
+   "D": "10,8 m/s",
+   "kalit": "A",
+   "izoh": "vy = √(2·1,6·5) = 4 m/s, v = √(4² + 4²) ≈ 5,7 m/s. 10,8 m/s — Yerdagi g = 10 m/s² bilan hisob, 8 m/s — proyeksiyalarni qo‘shish.",
+   "manba_bet": "53",
+   "tekshiruv": "(4**2+2*1.6*5)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal otilgan jism traektoriyasining tenglamasi y = 0,2x² (m), y — pastga ko‘chish. Uchish uzoqligi 5 m bo‘lsa, jism necha sekund uchgan (g = 10 m/s²)?",
+   "A": "0,2 s",
+   "B": "1 s",
+   "C": "2 s",
+   "D": "5 s",
+   "kalit": "B",
+   "izoh": "g/(2v₀²) = 0,2 dan v₀ = 5 m/s; t = L/v₀ = 1 s (tekshirish: h = 0,2·25 = 5 m = gt²/2).",
+   "manba_bet": "53",
+   "tekshiruv": "5/(10/(2*0.2))**0.5"
+  }
+ ]
+}

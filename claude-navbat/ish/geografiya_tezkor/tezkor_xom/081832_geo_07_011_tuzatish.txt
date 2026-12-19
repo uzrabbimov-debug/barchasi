@@ -1,0 +1,12 @@
+lda harorat 12 °C. Cho‘qqida harorat necha gradus?
++ −9,6 °C
+- 9,6 °C
+- −21,6 °C
+- 0 °C
+I: Harorat 36 × 0,6 = 21,6 °C ga pasayadi: 12 − 21,6 = −9,6. −21,6 — haroratning o‘zi emas, pasayish miqdori; 0 °C esa harorat noldan pastga tushmaydi degan xato.
+T: 12-3600/100*0.6
+XATO: variantlar takrorlangan
+
+
+===== JAVOB =====
+{"duration_api_ms":331210,"stop_reason":"end_turn","session_id":"4e8aa506-20fb-4e2d-bbf8-f425b2ecb8ed","total_cost_usd":1.0422208,"usage":{"input_tokens":4,"cache_creation_input_tokens":8048,"cache_read_input_tokens":33437,"output_tokens":430,"output_tokens_details":{"thinking_tokens":202},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":8048,"ephemeral_5m_input_tokens":0},"inference_geo":"global","iterations":[{"input_tokens":4,"output_tokens":430,"cache_read_input_tokens":33437,"cache_creation_input_tokens":8048,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":8048},"type":"message"}],"speed":"standard","fallback_credit":null},"modelUsage":{"claude-opus-5-5":{"inputTokens":22,"outputTokens":34557,"thinkingTokens":11571,"cacheReadInputTokens":95564,"cacheCreationInputTokens":41485,"cacheCreationEphemeral5mInputTokens":0,"cacheCreationEphemeral1hInputTokens":41485,"webSearchRequests":0,"costUSD":1.0422208,"contextWindow":1000000,"maxOutputTokens":128000,"canonicalModel":"claude-opus-5-5","provider":"firstParty","costBasis":"list"}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subagent_stats":{"spawned":0,"requested":{"background":0,"foreground":0,"unset":0},"started_in_background":0,"max_depth":0,"spawned_by_subagents":0,"completed":0,"failed":0,"killed":{"parent":0,"user":0,"system":0},"refused":{"depth_limit":0,"concurrency_limit":0,"budget":0},"by_type":{}},"safety_stops":0,"is_error":false,"num_turns":1,"subtype":"success","api_error_status":null,"result":"[86]\n# 5 Masala 35\nS: Dengiz sohili yonida ko‘tarilgan tog‘ning balandligi 3600 m. Sohilda harorat 12 °C. Cho‘qqida harorat necha gradus?\n+ −9,6 °C\n- 33,6 °C\n- −21,6 °C\n- 9,84 °C\nI: Harorat 36 × 0,6 = 21,6 °C ga pasayadi: 12 − 21,6 = −9,6. −21,6 — pasayish miqdori; 33,6 esa pasayishni qo‘shib yuborishdan chiqadi.\nT: 12-3600/100*0.6","ttft_ms":3743,"type":"result","duration_ms":5350,"uuid":"d4fb9c89-bd02-4081-9cf0-f427ecb954f0","ttft_stream_ms":1533,"time_to_request_ms":369,"first_content_frame_ms":1534,"queued_turn_count":0,"result_index":0}

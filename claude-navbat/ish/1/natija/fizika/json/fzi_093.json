@@ -1,0 +1,1635 @@
+{
+ "mavzu_id": 771,
+ "mavzu_kodi": "fzi_093",
+ "mavzu": "O‘zgarmas tokning ishi va quvvati",
+ "bolim": "O‘ZGARMAS TOK QONUNLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 12.6 (538–542: energiya aylanishi, tokning ishi A = qU = IUt = I²Rt = U²t/R, quvvat P = A/t = UI = I²R = U²/R, birliklar J, W, hW, kW, MW, W·soat, kW·soat = 3,6 · 10⁶ J, elektr hisoblagich, vattmetr, P(R) grafigi, quvvatni ampermetr va voltmetr bilan o‘lchash, «Adashmang»); 12.3 (520: ρ jadvali). Joul–Lens qonuni va spirallar — fzi_094, lampalarni ulash — fzi_095",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zanjir qismida o‘zgarmas tokning ishi qaysi formula bilan hisoblanadi?",
+   "A": "A = IU/t",
+   "B": "A = IUt",
+   "C": "A = It/U",
+   "D": "A = U/(It)",
+   "kalit": "B",
+   "izoh": "Tokning ishi kuchlanish, tok kuchi va vaqt ko‘paytmasiga teng: A = IUt.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zanjir qismidagi tokning quvvati qaysi formula bilan hisoblanadi?",
+   "A": "P = I/U",
+   "B": "P = UI",
+   "C": "P = U/I",
+   "D": "P = UIt",
+   "kalit": "B",
+   "izoh": "Quvvat kuchlanish bilan tok kuchi ko‘paytmasiga teng. UIt — tokning ishi.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "SI da tokning ishi qaysi birlikda o‘lchanadi?",
+   "A": "Amper (A)",
+   "B": "Joul (J)",
+   "C": "Kulon (C)",
+   "D": "Vatt (W)",
+   "kalit": "B",
+   "izoh": "Ish — joulda: 1 J = 1 V · 1 A · 1 s. Vatt — quvvat birligi.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "SI da tokning quvvati qaysi birlikda o‘lchanadi?",
+   "A": "Volt (V)",
+   "B": "Joul (J)",
+   "C": "Vatt (W)",
+   "D": "Kilovatt-soat (kW·soat)",
+   "kalit": "C",
+   "izoh": "Quvvat birligi — vatt: 1 W = 1 J/s. kW·soat — ish (energiya) birligi.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 kW·soat necha joulga teng?",
+   "A": "6 · 10⁴ J",
+   "B": "10³ J",
+   "C": "3,6 · 10⁶ J",
+   "D": "3,6 · 10³ J",
+   "kalit": "C",
+   "izoh": "1 kW·soat = 1000 W · 3600 s = 3,6 · 10⁶ J. 3,6 · 10³ J — bu 1 W·soat.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kilovatt-soat qaysi fizik kattalikning birligi?",
+   "A": "Quvvat",
+   "B": "Tok kuchi",
+   "C": "Zaryad",
+   "D": "Ish (energiya)",
+   "kalit": "D",
+   "izoh": "kW·soat — quvvat emas, ish birligi: 1 kW quvvatli tokning 1 soatdagi ishi.",
+   "manba_bet": "542",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uydagi elektr hisoblagich nimani qayd qiladi?",
+   "A": "Asboblarning quvvatini vattda",
+   "B": "Tarmoqdagi tok kuchini",
+   "C": "Tarmoq kuchlanishini",
+   "D": "Sarflangan elektr energiyani (kW·soatda)",
+   "kalit": "D",
+   "izoh": "Hisoblagich tokning bajargan ishini, ya’ni sarflangan energiyani kilovatt-soatda ko‘rsatadi.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tokning quvvati deb nimaga aytiladi?",
+   "A": "Tokning vaqt birligida bajargan ishiga",
+   "B": "Birlik qarshilikda bajarilgan ishga",
+   "C": "Birlik zaryadni ko‘chirishda bajarilgan ishga",
+   "D": "Tokning butun ish vaqtida bajargan ishiga",
+   "kalit": "A",
+   "izoh": "P = A/t: quvvat elektr energiyaning boshqa turga aylanish tezligini xarakterlaydi. Birlik zaryad uchun ish — kuchlanish.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zanjir qismidan q zaryad o‘tganda maydon kuchlarining bajargan ishi qanday ifodalanadi?",
+   "A": "A = q/U",
+   "B": "A = qI",
+   "C": "A = U/q",
+   "D": "A = qU",
+   "kalit": "D",
+   "izoh": "Kuchlanishi U bo‘lgan qismdan q zaryad o‘tganda A = qU; q = It ni qo‘ysak, A = IUt.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 vatt nimaga teng?",
+   "A": "1 J/s",
+   "B": "1 A/V",
+   "C": "1 V · A · s",
+   "D": "1 V/A",
+   "kalit": "A",
+   "izoh": "1 W = 1 J/s = 1 A · 1 V. 1 V · A · s — bu joul, 1 V/A — om.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 kW necha vattga teng?",
+   "A": "1000 W",
+   "B": "3600 W",
+   "C": "100 W",
+   "D": "10⁶ W",
+   "kalit": "A",
+   "izoh": "1 kW = 1000 W; 100 W — 1 hW, 10⁶ W — 1 MW.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Quvvatni bevosita o‘lchaydigan asbob qanday ataladi?",
+   "A": "Voltmetr",
+   "B": "Ampermetr",
+   "C": "Vattmetr",
+   "D": "Ommetr",
+   "kalit": "C",
+   "izoh": "Quvvat vattmetr bilan bevosita o‘lchanadi yoki ampermetr va voltmetr ko‘rsatishidan P = UI bo‘yicha topiladi.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tok manbayida qanday energiya aylanishi sodir bo‘ladi?",
+   "A": "Issiqlik energiyasi kimyoviy energiyaga aylanadi",
+   "B": "Mexanik, kimyoviy va boshqa energiya elektr energiyaga aylanadi",
+   "C": "Elektr energiya mexanik energiyaga aylanadi",
+   "D": "Elektr energiya issiqlik energiyasiga aylanadi",
+   "kalit": "B",
+   "izoh": "Manbada boshqa turdagi energiya elektr energiyaga, iste’molchida esa elektr energiya boshqa turlarga aylanadi.",
+   "manba_bet": "538",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Iste’molchi uchlaridagi kuchlanish 12 V, undan 2 A tok o‘tmoqda. Tokning quvvati qancha?",
+   "A": "0,17 W",
+   "B": "14 W",
+   "C": "6 W",
+   "D": "24 W",
+   "kalit": "D",
+   "izoh": "P = UI = 12 · 2 = 24 W. 6 W — U/I olingan, bu qarshilik qiymati.",
+   "manba_bet": "539",
+   "tekshiruv": "12*2"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "220 V kuchlanishga mo‘ljallangan asbobning quvvati 880 W. Undan qancha tok o‘tadi?",
+   "A": "4 A",
+   "B": "0,25 A",
+   "C": "193 600 A",
+   "D": "2,5 A",
+   "kalit": "A",
+   "izoh": "I = P/U = 880/220 = 4 A. 0,25 A — U/P olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "880/220"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Quvvati 2 kW bo‘lgan asbob 3 soat ishladi. U qancha energiya sarfladi?",
+   "A": "6 kW·soat",
+   "B": "1,5 kW·soat",
+   "C": "0,67 kW·soat",
+   "D": "5 kW·soat",
+   "kalit": "A",
+   "izoh": "A = Pt = 2 · 3 = 6 kW·soat. 0,67 — P/t olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "2 kW·soat energiya necha joulga teng?",
+   "A": "1,2 · 10⁵ J",
+   "B": "2 · 10³ J",
+   "C": "7,2 · 10³ J",
+   "D": "7,2 · 10⁶ J",
+   "kalit": "D",
+   "izoh": "2 · 3,6 · 10⁶ = 7,2 · 10⁶ J. 7,2 · 10³ J — W·soat bilan adashtirilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "2*3.6e6"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Kuchlanishi 9 V bo‘lgan zanjir qismidan 3 C zaryad o‘tdi. Maydon kuchlari qancha ish bajardi?",
+   "A": "0,33 J",
+   "B": "12 J",
+   "C": "27 J",
+   "D": "3 J",
+   "kalit": "C",
+   "izoh": "A = qU = 3 · 9 = 27 J. 3 J — U/q olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "3*9"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket ulangan iste’molchilarda tokning ishini hisoblash uchun qaysi formula qulay?",
+   "A": "A = qU, chunki zaryad hammasida har xil",
+   "B": "A = U²t/R, chunki kuchlanish hammasida bir xil",
+   "C": "A = I²Rt, chunki tok hammasida bir xil",
+   "D": "A = IUt, chunki qarshilik hammasida bir xil",
+   "kalit": "C",
+   "izoh": "Ketma-ket ulashda tok bir xil, shuning uchun A = I²Rt qulay; U²t/R esa parallel ulash uchun qulay.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Parallel ulangan iste’molchilarda tokning ishini hisoblash uchun qaysi formula qulay?",
+   "A": "A = qU, chunki zaryad hammasida bir xil",
+   "B": "A = U²t/R, chunki kuchlanish hammasida bir xil",
+   "C": "A = I²Rt, chunki tok hammasida bir xil",
+   "D": "A = IUt, chunki qarshilik hammasida bir xil",
+   "kalit": "B",
+   "izoh": "Parallel ulashda kuchlanish bir xil, shuning uchun A = U²t/R qulay.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 5 Ω bo‘lgan rezistordan 3 A tok o‘tmoqda. Rezistorda qancha quvvat ajraladi?",
+   "A": "75 W",
+   "B": "1,8 W",
+   "C": "45 W",
+   "D": "15 W",
+   "kalit": "C",
+   "izoh": "P = I²R = 9 · 5 = 45 W. 15 W — tok kvadratga oshirilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "3**2*5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 8 Ω bo‘lgan rezistor 24 V kuchlanishga ulangan. Unda qancha quvvat ajraladi?",
+   "A": "9 W",
+   "B": "192 W",
+   "C": "72 W",
+   "D": "3 W",
+   "kalit": "C",
+   "izoh": "P = U²/R = 576/8 = 72 W. 192 W — U · R olingan, 3 W — U/R, bu tok kuchi.",
+   "manba_bet": "539",
+   "tekshiruv": "24**2/8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V kuchlanishga ulangan asbobdan 0,5 A tok 10 minut davomida o‘tdi. Tok qancha ish bajardi?",
+   "A": "1,1 kJ",
+   "B": "66 kJ",
+   "C": "0,9 kJ",
+   "D": "3,96 MJ",
+   "kalit": "B",
+   "izoh": "A = IUt = 0,5 · 220 · 600 = 66 000 J = 66 kJ. 1,1 kJ — minut sekundga o‘tkazilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "0.5*220*600/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Quvvati 60 W bo‘lgan lampa 5 soat yondi. U qancha energiya sarfladi?",
+   "A": "300 kW·soat",
+   "B": "12 kW·soat",
+   "C": "0,3 kW·soat",
+   "D": "3 kW·soat",
+   "kalit": "C",
+   "izoh": "A = Pt = 60 · 5 = 300 W·soat = 0,3 kW·soat. 300 kW·soat — vatt kilovattga o‘tkazilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "60*5/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Quvvati 1,2 kW bo‘lgan dazmol 30 minut ishladi. U qancha energiya sarfladi?",
+   "A": "0,6 kW·soat",
+   "B": "2,4 kW·soat",
+   "C": "36 kW·soat",
+   "D": "0,04 kW·soat",
+   "kalit": "A",
+   "izoh": "30 min = 0,5 soat, A = 1,2 · 0,5 = 0,6 kW·soat. 36 kW·soat — minut soatga o‘tkazilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "1.2*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "24 V kuchlanishga mo‘ljallangan isitgichning quvvati 36 W. Uning ish rejimidagi qarshiligi qancha?",
+   "A": "864 Ω",
+   "B": "0,67 Ω",
+   "C": "1,5 Ω",
+   "D": "16 Ω",
+   "kalit": "D",
+   "izoh": "R = U²/P = 576/36 = 16 Ω. 1,5 Ω — I = P/U, bu tok kuchi.",
+   "manba_bet": "539",
+   "tekshiruv": "24**2/36"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 50 Ω bo‘lgan rezistorda 200 W quvvat ajralmoqda. Undan qancha tok o‘tmoqda?",
+   "A": "2 A",
+   "B": "4 A",
+   "C": "100 A",
+   "D": "0,25 A",
+   "kalit": "A",
+   "izoh": "P = I²R dan I = √(P/R) = √4 = 2 A. 4 A — ildiz olinmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "(200/50)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 25 Ω bo‘lgan rezistorda 100 W quvvat ajralmoqda. Uning uchlaridagi kuchlanish qancha?",
+   "A": "2 V",
+   "B": "2500 V",
+   "C": "4 V",
+   "D": "50 V",
+   "kalit": "D",
+   "izoh": "P = U²/R dan U = √(PR) = √2500 = 50 V. 2500 V — ildiz olinmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "(100*25)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektr asbobida tok 1 minutda 3,6 kJ ish bajardi. Asbobning quvvati qancha?",
+   "A": "6 W",
+   "B": "216 kW",
+   "C": "60 W",
+   "D": "3,6 kW",
+   "kalit": "C",
+   "izoh": "P = A/t = 3600/60 = 60 W. 3,6 kW — vaqt sekundda emas, minutda olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "3600/60"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanishi 240 V bo‘lgan zanjir qismida tok 4,8 kJ ish bajardi. Bu qismdan qancha zaryad o‘tdi?",
+   "A": "1152 C",
+   "B": "20 C",
+   "C": "0,05 C",
+   "D": "50 C",
+   "kalit": "B",
+   "izoh": "q = A/U = 4800/240 = 20 C. 0,05 C — nisbat teskari olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "4800/240"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘zgarmas kuchlanishga ulangan rezistordagi quvvatning uning qarshiligiga bog‘liqligi berilgan. Kuchlanish qancha?",
+   "A": "5 V",
+   "B": "10 V",
+   "C": "100 V",
+   "D": "25 V",
+   "kalit": "B",
+   "izoh": "P = U²/R dan U² = PR = 50 · 2 = 100, U = 10 V. 100 V — ildiz olinmagan.",
+   "manba_bet": "541",
+   "tekshiruv": "(50*2)**0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "R, Ω",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 60,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        50
+       ],
+       [
+        2.5,
+        40
+       ],
+       [
+        4,
+        25
+       ],
+       [
+        5,
+        20
+       ],
+       [
+        8,
+        12.5
+       ],
+       [
+        10,
+        10
+       ]
+      ],
+      "nom": "P(R)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 12 V kuchlanishga ulangan iste’molchida tokning bajargan ishi vaqtga bog‘liqligi berilgan. Iste’molchidan qancha tok o‘tmoqda?",
+   "A": "0,2 A",
+   "B": "5 A",
+   "C": "60 A",
+   "D": "50 A",
+   "kalit": "B",
+   "izoh": "P = A/t = 600/10 = 60 W, I = P/U = 60/12 = 5 A. 50 A — A/U olingan, vaqt hisobga olinmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "600/10/12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "A, J",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 800,
+    "qadam_x": 2,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        600
+       ],
+       [
+        12,
+        720
+       ]
+      ],
+      "nom": "A(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kuchlanish o‘zgarmas bo‘lganda rezistordagi quvvatning qarshilikka bog‘liqlik grafigi P(R) qanday chiziq bo‘ladi?",
+   "A": "Koordinata boshidan o‘tuvchi to‘g‘ri chiziq",
+   "B": "Gorizontal to‘g‘ri chiziq",
+   "C": "Parabola",
+   "D": "Giperbola",
+   "kalit": "D",
+   "izoh": "U = const da P = U²/R — qarshilik ortishi bilan quvvat kamayadi, grafik giperbola.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Tok kuchi o‘zgarmas bo‘lganda rezistordagi quvvatning qarshilikka bog‘liqlik grafigi P(R) qanday chiziq bo‘ladi?",
+   "A": "Koordinata boshidan o‘tuvchi to‘g‘ri chiziq",
+   "B": "Gorizontal to‘g‘ri chiziq",
+   "C": "Giperbola",
+   "D": "Parabola",
+   "kalit": "A",
+   "izoh": "I = const da P = I²R — quvvat qarshilikka to‘g‘ri proporsional.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Elektr dvigatelda tokning ishi asosan qanday energiyaga aylanadi?",
+   "A": "Yorug‘lik energiyasiga",
+   "B": "Faqat issiqlik energiyasiga",
+   "C": "Kimyoviy energiyaga",
+   "D": "Mexanik energiyaga",
+   "kalit": "D",
+   "izoh": "Iste’molchida elektr energiya issiqlik, yorug‘lik, mexanik energiyaga aylanadi; dvigatelda asosan mexanik energiyaga.",
+   "manba_bet": "538",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Iste’molchidan 2 minut davomida 0,5 A tok o‘tib, 6 kJ ish bajarildi. Iste’molchi uchlaridagi kuchlanish qancha?",
+   "A": "50 V",
+   "B": "12 V",
+   "C": "100 V",
+   "D": "6000 V",
+   "kalit": "C",
+   "izoh": "U = A/(It) = 6000/(0,5 · 120) = 100 V. 6000 V — minut sekundga o‘tkazilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "6000/(0.5*120)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektr choynak pasportida «220 V, 2,2 kW» deb yozilgan. Ish rejimida uning qarshiligi qancha?",
+   "A": "22 Ω",
+   "B": "484 Ω",
+   "C": "0,1 Ω",
+   "D": "10 Ω",
+   "kalit": "A",
+   "izoh": "R = U²/P = 48 400/2200 = 22 Ω. 10 Ω — tok kuchi (P/U) son qiymati.",
+   "manba_bet": "539",
+   "tekshiruv": "220**2/2200"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "5 W·soat energiya necha kilojoulga teng?",
+   "A": "1800 kJ",
+   "B": "5 kJ",
+   "C": "0,3 kJ",
+   "D": "18 kJ",
+   "kalit": "D",
+   "izoh": "1 W·soat = 3600 J, 5 · 3600 = 18 000 J = 18 kJ. 0,3 kJ — soat minutga o‘tkazilgan (5 · 60).",
+   "manba_bet": "539",
+   "tekshiruv": "5*3600/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Iste’molchi quvvatini ampermetr va voltmetr yordamida aniqlash uchun asboblar qanday ulanadi?",
+   "A": "Ampermetr iste’molchiga ketma-ket, voltmetr parallel",
+   "B": "Ikkalasi ham iste’molchiga ketma-ket",
+   "C": "Ampermetr parallel, voltmetr ketma-ket",
+   "D": "Ikkalasi ham iste’molchiga parallel",
+   "kalit": "A",
+   "izoh": "Ampermetr tokni, voltmetr kuchlanishni o‘lchaydi, quvvat P = UI dan topiladi.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qarshiligi 4 Ω bo‘lgan rezistordan 3 A tok o‘tmoqda. Rezistor uchlaridagi kuchlanish va undagi quvvat qancha?",
+   "A": "7 V va 21 W",
+   "B": "12 V va 36 W",
+   "C": "12 V va 48 W",
+   "D": "0,75 V va 2,25 W",
+   "kalit": "B",
+   "izoh": "U = IR = 12 V, P = UI = 36 W. 0,75 V — I/R olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "3**2*4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda elektr hisoblagichning oy boshidagi va oxiridagi ko‘rsatkichlari berilgan. Bir oyda qancha elektr energiya sarflangan?",
+   "A": "4,86 · 10⁵ J",
+   "B": "135 J",
+   "C": "4,86 · 10⁸ J",
+   "D": "1,35 · 10⁵ J",
+   "kalit": "C",
+   "izoh": "3587,6 − 3452,6 = 135 kW·soat; 135 · 3,6 · 10⁶ = 4,86 · 10⁸ J. 4,86 · 10⁵ J — 1 kW·soat = 3600 J deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "135*3.6e6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Sana",
+     "Ko‘rsatkich, kW·soat"
+    ],
+    "qatorlar": [
+     [
+      "1-oktabr",
+      3452.6
+     ],
+     [
+      "1-noyabr",
+      3587.6
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "120 V kuchlanishga ulangan isitgichdan 6 A tok o‘tadi. U 40 minut ishladi. Qancha energiya sarflandi?",
+   "A": "28,8 kW·soat",
+   "B": "0,72 kW·soat",
+   "C": "1,08 kW·soat",
+   "D": "0,48 kW·soat",
+   "kalit": "D",
+   "izoh": "P = 720 W = 0,72 kW, t = 2/3 soat; A = 0,48 kW·soat. 28,8 — minut soatga o‘tkazilmagan, 0,72 — bu quvvat.",
+   "manba_bet": "539",
+   "tekshiruv": "120*6*40/60/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Rezistordan 0,5 A tok o‘tganda unda 2 W quvvat ajraladi. Undan 1,5 A tok o‘tganda qancha quvvat ajraladi?",
+   "A": "18 W",
+   "B": "6 W",
+   "C": "54 W",
+   "D": "4,5 W",
+   "kalit": "A",
+   "izoh": "R = P/I² = 8 Ω; P = 1,5² · 8 = 18 W — tok 3 marta ortsa, quvvat 9 marta ortadi. 6 W — quvvat tokka proporsional deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "1.5**2*(2/0.5**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzunligi 5 m, kesimi 0,5 mm² bo‘lgan nixrom sim (ρ = 1,1 Ω·mm²/m) 22 V kuchlanishga ulandi. Simda qancha quvvat ajraladi?",
+   "A": "44 W",
+   "B": "2 W",
+   "C": "88 W",
+   "D": "4,4 W",
+   "kalit": "A",
+   "izoh": "R = ρl/S = 1,1 · 5/0,5 = 11 Ω, P = U²/R = 484/11 = 44 W. 2 W — U/R, ya’ni tok kuchi.",
+   "manba_bet": "520",
+   "tekshiruv": "22**2/(1.1*5/0.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Avtomobil starteri 12 V kuchlanishda 200 A tok bilan 3 s ishladi. Tok qancha ish bajardi?",
+   "A": "0,8 kJ",
+   "B": "0,6 kJ",
+   "C": "2,4 kJ",
+   "D": "7,2 kJ",
+   "kalit": "D",
+   "izoh": "A = IUt = 200 · 12 · 3 = 7200 J = 7,2 kJ. 2,4 kJ — vaqt hisobga olinmagan (UI).",
+   "manba_bet": "539",
+   "tekshiruv": "200*12*3/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordagi quvvatning qarshilikka bog‘liqligi ikki holat uchun berilgan: tok kuchi 3 A da o‘zgarmas va kuchlanish 9 V da o‘zgarmas. Chiziqlar qanday qarshilikda kesishadi?",
+   "A": "9 Ω",
+   "B": "3 Ω",
+   "C": "27 Ω",
+   "D": "1 Ω",
+   "kalit": "B",
+   "izoh": "Kesishishda ikkala formula bir xil quvvat beradi: I²R = U²/R, R = U/I = 9/3 = 3 Ω, P = 27 W. 27 Ω — quvvat qiymati qarshilik deb olingan.",
+   "manba_bet": "541",
+   "tekshiruv": "9/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "R, Ω",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 60,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        54
+       ]
+      ],
+      "nom": "I = 3 A"
+     },
+     {
+      "nuqtalar": [
+       [
+        1.5,
+        54
+       ],
+       [
+        2,
+        40.5
+       ],
+       [
+        3,
+        27
+       ],
+       [
+        4,
+        20.25
+       ],
+       [
+        6,
+        13.5
+       ]
+      ],
+      "nom": "U = 9 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa quvvati 1,5 kW bo‘lgan choynak va 2 kW li dazmol bir vaqtda (parallel) ulangan. Tarmoqdagi umumiy tok kuchi qancha?",
+   "A": "31,8 A",
+   "B": "6,8 A",
+   "C": "9,1 A",
+   "D": "15,9 A",
+   "kalit": "D",
+   "izoh": "Parallelda quvvatlar qo‘shiladi: 3500 W, I = 3500/220 ≈ 15,9 A. 6,8 A — faqat choynak toki.",
+   "manba_bet": "541",
+   "tekshiruv": "3500/220"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V li uy tarmog‘idagi saqlagich 10 A ga mo‘ljallangan. Tarmoqqa bir vaqtda ulanadigan asboblarning umumiy quvvati ko‘pi bilan qancha bo‘lishi mumkin?",
+   "A": "48,4 kW",
+   "B": "22 W",
+   "C": "0,045 kW",
+   "D": "2,2 kW",
+   "kalit": "D",
+   "izoh": "P = UI = 220 · 10 = 2200 W = 2,2 kW. 48,4 kW — U²/I kabi noto‘g‘ri formula.",
+   "manba_bet": "539",
+   "tekshiruv": "220*10/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "«Dazmol 1 kW» va «dazmol 1 kW·soat sarfladi» iboralaridagi kattaliklar qanday farq qiladi?",
+   "A": "Ikkalasi ham ish, 1 kW·soat 1 kW dan 60 marta katta",
+   "B": "1 kW — quvvat, 1 kW·soat — bajarilgan ish (energiya)",
+   "C": "1 kW — energiya, 1 kW·soat — quvvat",
+   "D": "Ikkalasi ham quvvat, faqat birligi har xil yozilgan",
+   "kalit": "B",
+   "izoh": "Kilovatt — quvvat birligi, kilovatt-soat — ish birligi: 1 kW·soat = 3,6 · 10⁶ J.",
+   "manba_bet": "542",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "2 soat davomida elektr hisoblagich ko‘rsatkichi 3 kW·soat ga ortdi. Iste’molchilarning o‘rtacha quvvati qancha?",
+   "A": "1,5 kW",
+   "B": "25 W",
+   "C": "0,67 kW",
+   "D": "6 kW",
+   "kalit": "A",
+   "izoh": "P = A/t = 3/2 = 1,5 kW. 6 kW — energiya vaqtga ko‘paytirilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V kuchlanishga ulangan lampadan 2 minutda 60 C zaryad o‘tdi. Lampaning quvvati qancha?",
+   "A": "110 W",
+   "B": "6,6 kW",
+   "C": "0,27 W",
+   "D": "13,2 kW",
+   "kalit": "A",
+   "izoh": "I = q/t = 60/120 = 0,5 A, P = UI = 110 W. 13,2 kW — qU, ya’ni ish son qiymati; 6,6 kW — minut sekundga o‘tkazilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "60/120*220"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 3 Ω va 6 Ω bo‘lgan rezistorlar ketma-ket ulanib, 18 V kuchlanishga ulangan. 6 Ω li rezistorda qancha quvvat ajraladi?",
+   "A": "24 W",
+   "B": "36 W",
+   "C": "54 W",
+   "D": "12 W",
+   "kalit": "A",
+   "izoh": "I = 18/9 = 2 A, P = I²R = 4 · 6 = 24 W. 54 W — 18 V to‘liq 6 Ω ga berilgan deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "4*6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiliklari 4 Ω va 12 Ω bo‘lgan rezistorlar parallel ulanib, 12 V kuchlanishga ulangan. Zanjirda ajraladigan umumiy quvvat qancha?",
+   "A": "12 W",
+   "B": "36 W",
+   "C": "48 W",
+   "D": "9 W",
+   "kalit": "C",
+   "izoh": "P = 144/4 + 144/12 = 36 + 12 = 48 W. 9 W — rezistorlar ketma-ket ulangan deb hisoblangan.",
+   "manba_bet": "539",
+   "tekshiruv": "12**2/4+12**2/12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordan o‘tayotgan tokning kuchlanishga bog‘liqligi berilgan. Kuchlanish 20 V bo‘lganda rezistorda qancha quvvat ajraladi?",
+   "A": "3,2 W",
+   "B": "20 W",
+   "C": "50 W",
+   "D": "8 W",
+   "kalit": "B",
+   "izoh": "R = 8/0,4 = 20 Ω, 20 V da I = 1 A, P = 20 W. 8 W — tok 0,4 A deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "20**2/20",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 24,
+    "y_min": 0,
+    "y_max": 1.2,
+    "qadam_x": 4,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        8,
+        0.4
+       ],
+       [
+        24,
+        1.2
+       ]
+      ],
+      "nom": "I(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "110 V kuchlanishga mo‘ljallangan, quvvati 500 W bo‘lgan isitgich xato bilan 220 V li tarmoqqa ulandi. Qarshilik o‘zgarmas deb hisoblasak, unda qancha quvvat ajraladi?",
+   "A": "1000 W",
+   "B": "250 W",
+   "C": "2000 W",
+   "D": "500 W",
+   "kalit": "C",
+   "izoh": "R = U²/P o‘zgarmas, kuchlanish 2 marta ortgani uchun P = U²/R 4 marta ortadi: 2000 W. Isitgich kuyib qolishi mumkin.",
+   "manba_bet": "539",
+   "tekshiruv": "500*4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda asbob quvvatining vaqtga bog‘liqligi berilgan. Asbob 45 minutda qancha energiya sarflagan?",
+   "A": "37,5 kW·soat",
+   "B": "0,75 kW·soat",
+   "C": "2,5 kW·soat",
+   "D": "1,25 kW·soat",
+   "kalit": "B",
+   "izoh": "A = 2 kW · 0,25 soat + 0,5 kW · 0,5 soat = 0,5 + 0,25 = 0,75 kW·soat (grafik ostidagi yuza). 37,5 — vaqt minutda olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "2*0.25+0.5*0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, min",
+    "y": "P, kW",
+    "x_min": 0,
+    "x_max": 45,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 5,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        15,
+        2
+       ],
+       [
+        15,
+        0.5
+       ],
+       [
+        45,
+        0.5
+       ]
+      ],
+      "nom": "P(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qarshiligi 10 Ω bo‘lgan rezistor ko‘pi bilan 5 W quvvatga mo‘ljallangan. Undan ko‘pi bilan qancha tok o‘tkazish mumkin?",
+   "A": "0,5 A",
+   "B": "2 A",
+   "C": "50 A",
+   "D": "0,71 A",
+   "kalit": "D",
+   "izoh": "I = √(P/R) = √0,5 ≈ 0,71 A. 0,5 A — ildiz olinmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "(5/10)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Energiyaning saqlanish qonuniga ko‘ra zanjir qismida tokning bajargan ishi nimaga teng?",
+   "A": "Qism uchlaridagi kuchlanishga",
+   "B": "Manbada hosil bo‘lgan butun energiyaga",
+   "C": "Shu qismda boshqa turga aylangan elektr energiyaga",
+   "D": "Qismdan o‘tgan zaryad miqdoriga",
+   "kalit": "C",
+   "izoh": "Tokning ishi shu qismda ajralgan (boshqa turga aylangan) energiyaga teng: A = IUt.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Quvvati 1,5 kW bo‘lgan konditsioner va 500 W li muzlatgich birga ishlamoqda. 6 kW·soat energiya ular uchun necha soatga yetadi?",
+   "A": "0,33 soat",
+   "B": "4 soat",
+   "C": "3 soat",
+   "D": "12 soat",
+   "kalit": "C",
+   "izoh": "Umumiy quvvat 2 kW, t = 6/2 = 3 soat. 4 soat — faqat konditsioner hisoblangan.",
+   "manba_bet": "539",
+   "tekshiruv": "6/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V kuchlanishda 5 A tok qancha vaqtda 1 kW·soat ish bajaradi?",
+   "A": "1,1 min",
+   "B": "54,5 min",
+   "C": "6,5 min",
+   "D": "10,9 min",
+   "kalit": "B",
+   "izoh": "P = 1100 W, t = 3,6 · 10⁶/1100 ≈ 3273 s ≈ 54,5 min.",
+   "manba_bet": "539",
+   "tekshiruv": "3.6e6/(220*5)/60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordagi quvvatning undan o‘tayotgan tokka bog‘liqligi berilgan. Rezistor 30 V kuchlanishga ulansa, unda qancha quvvat ajraladi?",
+   "A": "900 W",
+   "B": "150 W",
+   "C": "36 W",
+   "D": "180 W",
+   "kalit": "D",
+   "izoh": "Grafikdan R = P/I² = 20/4 = 5 Ω; P = U²/R = 900/5 = 180 W. 150 W — U · R olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "30**2/5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "I, A",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        5
+       ],
+       [
+        2,
+        20
+       ],
+       [
+        3,
+        45
+       ],
+       [
+        4,
+        80
+       ]
+      ],
+      "nom": "P(I)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rezistor 10 V kuchlanishga ulanganda unda 4 W quvvat ajraladi. Unda 9 W quvvat ajralishi uchun qancha kuchlanish berish kerak?",
+   "A": "22,5 V",
+   "B": "9 V",
+   "C": "15 V",
+   "D": "30 V",
+   "kalit": "C",
+   "izoh": "P ∼ U²: U₂ = U₁√(P₂/P₁) = 10 · 1,5 = 15 V. 22,5 V — quvvat kuchlanishga proporsional deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "10*(9/4)**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "R₁ = 2 Ω rezistor R₂ = 6 Ω va R₃ = 3 Ω parallel ulangan qismga ketma-ket ulangan; zanjir 16 V kuchlanishga ulangan. R₃ da qancha quvvat ajraladi?",
+   "A": "32 W",
+   "B": "85,3 W",
+   "C": "21,3 W",
+   "D": "10,7 W",
+   "kalit": "C",
+   "izoh": "R = 2 + 2 = 4 Ω, I = 4 A, parallel qismda 8 V; P₃ = 64/3 ≈ 21,3 W. 85,3 W — 16 V to‘liq R₃ ga berilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "8**2/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Cho‘g‘lanma lampa uchlaridagi kuchlanish va undagi tok o‘lchandi (jadval). Kuchlanish 2 V dan 6 V gacha oshirilganda lampa quvvati necha marta ortgan?",
+   "A": "9 marta",
+   "B": "6 marta",
+   "C": "2 marta",
+   "D": "3 marta",
+   "kalit": "B",
+   "izoh": "P₁ = 2 · 0,5 = 1 W, P₃ = 6 · 1 = 6 W — 6 marta. 9 marta — qarshilik o‘zgarmas deb olingan, lekin jadvaldan R 4 Ω dan 6 Ω gacha ortgan.",
+   "manba_bet": "539",
+   "tekshiruv": "6*1/(2*0.5)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "U, V",
+     "I, A"
+    ],
+    "qatorlar": [
+     [
+      2,
+      0.5
+     ],
+     [
+      4,
+      0.8
+     ],
+     [
+      6,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Uzunligi 100 m, kesimi 1,7 mm² bo‘lgan mis simdan (ρ = 0,017 Ω·mm²/m) 10 A tok o‘tmoqda. Simda qancha quvvat isrof bo‘ladi?",
+   "A": "1 W",
+   "B": "1000 W",
+   "C": "100 W",
+   "D": "10 W",
+   "kalit": "C",
+   "izoh": "R = 0,017 · 100/1,7 = 1 Ω, P = I²R = 100 W. 10 W — tok kvadratga oshirilmagan.",
+   "manba_bet": "520",
+   "tekshiruv": "10**2*(0.017*100/1.7)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordagi quvvatning uning uchlaridagi kuchlanishga bog‘liqligi berilgan. Kuchlanish 8 V bo‘lganda rezistordan qancha tok o‘tadi?",
+   "A": "1 A",
+   "B": "64 A",
+   "C": "8 A",
+   "D": "0,125 A",
+   "kalit": "A",
+   "izoh": "Grafikdan U = 8 V da P = 8 W, I = P/U = 1 A (R = U²/P = 8 Ω). 8 A — quvvat son qiymati tok deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "8/8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0.5
+       ],
+       [
+        4,
+        2
+       ],
+       [
+        6,
+        4.5
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "nom": "P(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa qarshiliklari 55 Ω va 110 Ω bo‘lgan ikki isitgich parallel ulanib, 2 soat ishladi. Qancha energiya sarflandi?",
+   "A": "2,64 kW·soat",
+   "B": "0,88 kW·soat",
+   "C": "1,76 kW·soat",
+   "D": "1,32 kW·soat",
+   "kalit": "A",
+   "izoh": "P = 220²/55 + 220²/110 = 880 + 440 = 1320 W; A = 1,32 · 2 = 2,64 kW·soat. 0,88 — isitgichlar ketma-ket deb olingan (Pt = 0,44 · 2).",
+   "manba_bet": "539",
+   "tekshiruv": "(220**2/55+220**2/110)*2/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "12 V kuchlanishga 4 Ω li rezistor va qarshiligi 0 dan 8 Ω gacha o‘zgaradigan reostat ketma-ket ulangan. Rezistordagi quvvat qanday oraliqda o‘zgaradi?",
+   "A": "4 W dan 36 W gacha",
+   "B": "0 dan 36 W gacha",
+   "C": "4 W dan 12 W gacha",
+   "D": "12 W dan 36 W gacha",
+   "kalit": "A",
+   "izoh": "Reostat 0 bo‘lsa P = 144/4 = 36 W; 8 Ω bo‘lsa I = 1 A, P = 4 W. 12 W — umumiy 12 Ω da U²/R.",
+   "manba_bet": "539",
+   "tekshiruv": "12**2/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Quvvatni P = UI, P = I²R va P = U²/R ko‘rinishlarida yozish mumkinligining sababi nima?",
+   "A": "Om qonuni I = U/R orqali bu ifodalar bir-biridan kelib chiqadi",
+   "B": "Ular faqat parallel ulashda bir xil natija beradi",
+   "C": "Ular faqat bitta rezistor uchun tasodifan mos keladi",
+   "D": "Ular har xil turdagi toklar uchun alohida o‘rinli",
+   "kalit": "A",
+   "izoh": "P = UI ga U = IR qo‘ysak I²R, I = U/R qo‘ysak U²/R chiqadi.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zanjir qismidan 30 C zaryad o‘tganda tok 0,9 kJ ish bajardi; tok kuchi 1,5 A. Tokning quvvati qancha?",
+   "A": "27 kW",
+   "B": "45 W",
+   "C": "20 W",
+   "D": "30 W",
+   "kalit": "B",
+   "izoh": "U = A/q = 900/30 = 30 V, P = UI = 30 · 1,5 = 45 W. 30 W — kuchlanish son qiymati olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "900/30*1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "R₁ = 6 Ω va R₂ rezistorlar parallel ulangan. R₁ da 24 W, ikkalasida birgalikda 36 W quvvat ajralmoqda. R₂ qancha?",
+   "A": "3 Ω",
+   "B": "12 Ω",
+   "C": "4 Ω",
+   "D": "9 Ω",
+   "kalit": "B",
+   "izoh": "U² = P₁R₁ = 144, U = 12 V; P₂ = 12 W, R₂ = U²/P₂ = 12 Ω. 3 Ω — R₂ = R₁P₂/P₁ (ketma-ket uchun nisbat).",
+   "manba_bet": "539",
+   "tekshiruv": "12**2/12"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "R₁ = 2 Ω va R₂ rezistorlar ketma-ket ulangan. R₁ da 8 W, ikkalasida birgalikda 20 W quvvat ajralmoqda. R₂ qancha?",
+   "A": "1,33 Ω",
+   "B": "3 Ω",
+   "C": "5 Ω",
+   "D": "12 Ω",
+   "kalit": "B",
+   "izoh": "I² = P₁/R₁ = 4, I = 2 A; P₂ = 12 W, R₂ = P₂/I² = 3 Ω. 1,33 Ω — parallel ulash nisbati qo‘llangan.",
+   "manba_bet": "539",
+   "tekshiruv": "12/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V da quvvati 1 kW bo‘lgan elektr plita bor. Tarmoq kuchlanishi 200 V gacha tushsa, plita quvvati qancha bo‘ladi? (qarshilik o‘zgarmas)",
+   "A": "751 W",
+   "B": "909 W",
+   "C": "1000 W",
+   "D": "826 W",
+   "kalit": "D",
+   "izoh": "P ∼ U²: 1000 · (200/220)² ≈ 826 W. 909 W — quvvat kuchlanishga proporsional deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "1000*(200/220)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uydagi asboblarning quvvati va bir kunda ishlash vaqti berilgan. Bir kunda qancha energiya sarflanadi?",
+   "A": "2,3 kW·soat",
+   "B": "3,9 kW·soat",
+   "C": "29,5 kW·soat",
+   "D": "6,3 kW·soat",
+   "kalit": "D",
+   "izoh": "0,2 · 24 + 0,1 · 5 + 2 · 0,5 = 4,8 + 0,5 + 1 = 6,3 kW·soat. 2,3 — faqat quvvatlar qo‘shilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "0.2*24+0.1*5+2*0.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Asbob",
+     "P, kW",
+     "t, soat"
+    ],
+    "qatorlar": [
+     [
+      "Muzlatgich",
+      0.2,
+      24
+     ],
+     [
+      "Televizor",
+      0.1,
+      5
+     ],
+     [
+      "Choynak",
+      2,
+      0.5
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rezistor qarshiligi va ishlash vaqti o‘zgarmas. Tokning ishi 30 % ga ortishi uchun kuchlanishni necha foizga oshirish kerak?",
+   "A": "30 %",
+   "B": "69 %",
+   "C": "14 %",
+   "D": "15 %",
+   "kalit": "C",
+   "izoh": "A ∼ U²: U₂/U₁ = √1,3 ≈ 1,14, ya’ni ≈ 14 %. 69 % — 1,3² olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "(1.3**0.5-1)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Rezistordan o‘tayotgan tok kuchi 20 % ga ortdi (qarshilik o‘zgarmas). Undagi quvvat necha foizga ortadi?",
+   "A": "44 %",
+   "B": "40 %",
+   "C": "20 %",
+   "D": "4 %",
+   "kalit": "A",
+   "izoh": "P ∼ I²: 1,2² = 1,44, ya’ni 44 % ga ortadi. 40 % — 2 · 20 % deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "(1.2**2-1)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Akkumulyator 12 V kuchlanishda 3 A tokni 20 soat davomida bera oladi. To‘liq zaryadlangan akkumulyatorda qancha energiya bor?",
+   "A": "720 kW·soat",
+   "B": "1,8 kW·soat",
+   "C": "0,06 kW·soat",
+   "D": "0,72 kW·soat",
+   "kalit": "D",
+   "izoh": "A = IUt = 3 · 12 · 20 = 720 W·soat = 0,72 kW·soat. 720 kW·soat — vatt kilovattga o‘tkazilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "3*12*20/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki rezistor uchun R₁ > R₂. Ular avval ketma-ket, keyin parallel ulandi. Har bir holda qaysi rezistorda ko‘proq quvvat ajraladi?",
+   "A": "Ikkala holda ham R₁ da",
+   "B": "Ketma-ketda R₁ da, parallelda R₂ da",
+   "C": "Ketma-ketda R₂ da, parallelda R₁ da",
+   "D": "Ikkala holda ham R₂ da",
+   "kalit": "B",
+   "izoh": "Ketma-ketda tok bir xil — P = I²R, katta qarshilikda ko‘p; parallelda kuchlanish bir xil — P = U²/R, kichik qarshilikda ko‘p.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki rezistor ketma-ket ulanib 12 V ga ulanganda 9 W, parallel ulanib shu kuchlanishga ulanganda 48 W quvvat ajraladi. Katta rezistorning qarshiligi qancha?",
+   "A": "4 Ω",
+   "B": "16 Ω",
+   "C": "3 Ω",
+   "D": "12 Ω",
+   "kalit": "D",
+   "izoh": "Ketma-ket R = 144/9 = 16 Ω, parallel R = 144/48 = 3 Ω; R₁ + R₂ = 16, R₁R₂ = 48 — 4 Ω va 12 Ω. 16 Ω — ketma-ket qarshilik.",
+   "manba_bet": "539",
+   "tekshiruv": "(16+(16**2-4*48)**0.5)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vattmetr asbob quvvatini 1,2 kW, ampermetr 6 A ni ko‘rsatmoqda. Voltmetr nimani ko‘rsatadi va asbob 15 minutda qancha energiya sarflaydi?",
+   "A": "200 V; 0,08 kW·soat",
+   "B": "200 V; 18 kW·soat",
+   "C": "200 V; 0,3 kW·soat",
+   "D": "7,2 V; 0,3 kW·soat",
+   "kalit": "C",
+   "izoh": "U = P/I = 1200/6 = 200 V; A = 1,2 · 0,25 = 0,3 kW·soat. 18 — minut soatga o‘tkazilmagan.",
+   "manba_bet": "539",
+   "tekshiruv": "1.2*0.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "10 V manbaga 2 Ω li rezistor va reostat ketma-ket ulangan. Reostatda 8 W quvvat ajralishi uchun uning qarshiligi qancha bo‘lishi kerak?",
+   "A": "0,5 Ω yoki 8 Ω",
+   "B": "Faqat 8 Ω",
+   "C": "Faqat 0,5 Ω",
+   "D": "4 Ω",
+   "kalit": "A",
+   "izoh": "P = 100x/(2 + x)² = 8 dan 2x² − 17x + 8 = 0, x₁ = 8 Ω, x₂ = 0,5 Ω — ikkala yechim ham to‘g‘ri. 4 Ω da quvvat 11,1 W bo‘ladi.",
+   "manba_bet": "539",
+   "tekshiruv": "(17+(17**2-64)**0.5)/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "12 V manbaga R₀ = 3 Ω li rezistor va reostat ketma-ket ulangan. Reostat qarshiligini o‘zgartirib, unda ajraladigan eng katta quvvat qancha bo‘lishi mumkin?",
+   "A": "48 W",
+   "B": "6 W",
+   "C": "24 W",
+   "D": "12 W",
+   "kalit": "D",
+   "izoh": "P = U²x/(R₀ + x)² eng katta qiymatga x = R₀ da erishadi: P = U²/(4R₀) = 144/12 = 12 W. 48 W — reostat qarshiligi nolga teng deb olingan (R₀ dagi quvvat).",
+   "manba_bet": "539",
+   "tekshiruv": "12**2/(4*3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uchta bir xil rezistor o‘zgarmas kuchlanishga avval hammasi ketma-ket ulandi. Keyin ikkitasi parallel ulanib, uchinchisi ularga ketma-ket ulandi. Zanjirdagi umumiy quvvat necha marta ortdi?",
+   "A": "3 marta",
+   "B": "4,5 marta",
+   "C": "2 marta",
+   "D": "1,5 marta",
+   "kalit": "C",
+   "izoh": "Avval 3R, keyin R/2 + R = 1,5R; P = U²/R bo‘yicha quvvat 3/1,5 = 2 marta ortadi. 4,5 — qarshilik nisbati kvadratga oshirilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "3/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "R₁ va R₂ ketma-ket ulanib U kuchlanishga ulanganda ularda P₁ = 6 W va P₂ = 12 W quvvat ajraladi. Shu rezistorlar parallel ulanib, o‘sha kuchlanishga ulansa, umumiy quvvat qancha bo‘ladi?",
+   "A": "18 W",
+   "B": "81 W",
+   "C": "54 W",
+   "D": "4 W",
+   "kalit": "B",
+   "izoh": "Ketma-ketda P ∼ R: R₂ = 2R₁; 18 = U²/(3R₁), U²/R₁ = 54. Parallelda 54 + 27 = 81 W. 4 W — 1/P lar qo‘shilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "54*1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "12 V ga ulangan 10 Ω li rezistorga yana bitta rezistor parallel ulanganda zanjirdagi umumiy quvvat 3 marta ortdi. Ulangan rezistorning qarshiligi qancha?",
+   "A": "30 Ω",
+   "B": "5 Ω",
+   "C": "3,33 Ω",
+   "D": "20 Ω",
+   "kalit": "B",
+   "izoh": "Umumiy quvvat 3 marta — o‘tkazuvchanlik 3 marta: 1/10 + 1/x = 3/10, x = 5 Ω. 3,33 Ω — umumiy qarshilik.",
+   "manba_bet": "539",
+   "tekshiruv": "1/(3/10-1/10)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘zgarmas kuchlanishga ulangan simni teng ikkiga qirqib, bo‘laklarini parallel ulab, yana o‘sha kuchlanishga ulashdi. Ajraladigan quvvat qanday o‘zgaradi?",
+   "A": "4 marta kamayadi",
+   "B": "2 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 marta ortadi",
+   "kalit": "D",
+   "izoh": "Har bo‘lak R/2, parallelda R/4; U = const da P = U²/R 4 marta ortadi. 4 marta kamayadi — P = I²R qo‘llangan (tok o‘zgarmas deb).",
+   "manba_bet": "521",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa ikki iste’molchi parallel ulangan. Tarmoqdagi umumiy tok 9 A, birinchi iste’molchining quvvati 1,1 kW. Ikkinchi iste’molchining qarshiligi qancha?",
+   "A": "24,4 Ω",
+   "B": "0,018 Ω",
+   "C": "55 Ω",
+   "D": "44 Ω",
+   "kalit": "C",
+   "izoh": "I₁ = 1100/220 = 5 A, I₂ = 4 A, R₂ = 220/4 = 55 Ω. 44 Ω — birinchi iste’molchining qarshiligi, 24,4 Ω — umumiy qarshilik.",
+   "manba_bet": "541",
+   "tekshiruv": "220/(9-1100/220)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uydagi asbob 220 V da 2,2 kW ga mo‘ljallangan. Tarmoqqa ulovchi simlarning umumiy qarshiligi 0,5 Ω, tarmoq boshidagi kuchlanish 220 V. Asbob uchlaridagi kuchlanish qancha bo‘ladi?",
+   "A": "215 V",
+   "B": "220 V",
+   "C": "210 V",
+   "D": "217,5 V",
+   "kalit": "A",
+   "izoh": "Asbob qarshiligi 220²/2200 = 22 Ω; I = 220/22,5 ≈ 9,78 A, Uasbob = 9,78 · 22 ≈ 215 V. 210 V — tok 10 A deb olinib, 5 V ayirilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "220*22/22.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistor uchlaridagi kuchlanish 10 % ga kamaydi (qarshilik o‘zgarmas). Undagi quvvat necha foizga kamayadi?",
+   "A": "20 %",
+   "B": "10 %",
+   "C": "81 %",
+   "D": "19 %",
+   "kalit": "D",
+   "izoh": "P ∼ U²: 0,9² = 0,81, quvvat 19 % ga kamayadi. 81 % — yangi quvvatning ulushi, 20 % — taxminiy 2 · 10 %.",
+   "manba_bet": "539",
+   "tekshiruv": "(1-0.9**2)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "O‘quvchi: «P = I²R bo‘yicha qarshilik ortsa quvvat ortadi, P = U²/R bo‘yicha kamayadi — bu ziddiyat». To‘g‘ri tushuntirishni toping.",
+   "A": "Natija qaysi kattalik o‘zgarmas qolishiga bog‘liq: I = const da quvvat ortadi, U = const da kamayadi",
+   "B": "P = U²/R faqat o‘zgaruvchan tok uchun o‘rinli",
+   "C": "P = I²R formulasi noto‘g‘ri, quvvat har doim qarshilikka teskari proporsional",
+   "D": "Quvvat qarshilikka umuman bog‘liq emas, ikkala formula ham taxminiy",
+   "kalit": "A",
+   "izoh": "Formulani nima o‘zgarmasligiga qarab tanlash kerak: ketma-ketda tok bir xil (P ∼ R), parallelda kuchlanish bir xil (P ∼ 1/R).",
+   "manba_bet": "542",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "R₁ = 2 Ω, R₂ = 3 Ω va R₃ = 6 Ω parallel ulangan, tarmoqlanmagan qismdagi tok 6 A. Qaysi rezistorda eng ko‘p quvvat ajraladi va qancha?",
+   "A": "R₁ da, 18 W",
+   "B": "R₃ da, 6 W",
+   "C": "R₁ da, 72 W",
+   "D": "R₃ da, 216 W",
+   "kalit": "A",
+   "izoh": "R = 1 Ω, U = 6 V; P₁ = 36/2 = 18 W — eng kichik qarshilikda eng ko‘p. 72 W — umumiy tok R₁ ga qo‘llangan (I²R₁).",
+   "manba_bet": "539",
+   "tekshiruv": "6**2/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "R₁ = 2 Ω, R₂ = 3 Ω va R₃ = 5 Ω ketma-ket ulangan; R₃ da 20 W quvvat ajralmoqda. Zanjirdagi umumiy quvvat qancha?",
+   "A": "100 W",
+   "B": "20 W",
+   "C": "40 W",
+   "D": "32 W",
+   "kalit": "C",
+   "izoh": "I² = 20/5 = 4, I = 2 A; P = I²R = 4 · 10 = 40 W. Ketma-ketda quvvat qarshilikka proporsional: 20 · 10/5.",
+   "manba_bet": "539",
+   "tekshiruv": "4*10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "R₁ = 4 Ω rezistor R₂ = 12 Ω va R₃ = 6 Ω parallel ulangan qismga ketma-ket ulangan. R₂ da 3 W quvvat ajralmoqda. Zanjirdagi umumiy quvvat qancha?",
+   "A": "13,5 W",
+   "B": "27 W",
+   "C": "9 W",
+   "D": "18 W",
+   "kalit": "D",
+   "izoh": "U₂ = √(3 · 12) = 6 V, I₂ = 0,5 A, I₃ = 1 A, I = 1,5 A; U₁ = 6 V, U = 12 V, P = UI = 18 W. 9 W — faqat parallel qism quvvati.",
+   "manba_bet": "539",
+   "tekshiruv": "12*1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qarshiligi 1 kΩ va ruxsat etilgan quvvati 0,25 W bo‘lgan ikkita bir xil rezistor ketma-ket ulangan. Ularga ko‘pi bilan qancha kuchlanish berish mumkin?",
+   "A": "22,4 V",
+   "B": "31,6 V",
+   "C": "15,8 V",
+   "D": "63,2 V",
+   "kalit": "B",
+   "izoh": "Bitta rezistor uchun Umax = √(PR) = √250 ≈ 15,8 V; ketma-ketda kuchlanish teng bo‘linadi: 2 · 15,8 ≈ 31,6 V.",
+   "manba_bet": "539",
+   "tekshiruv": "2*(0.25*1000)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistorlardan biri 100 Ω va 2 W ga, ikkinchisi 400 Ω va 1 W ga mo‘ljallangan. Ular ketma-ket ulansa, zanjirga ko‘pi bilan qancha kuchlanish berish mumkin?",
+   "A": "20 V",
+   "B": "70,7 V",
+   "C": "25 V",
+   "D": "34,1 V",
+   "kalit": "C",
+   "izoh": "Ruxsat etilgan toklar: √(2/100) ≈ 0,14 A va √(1/400) = 0,05 A; ketma-ketda kichigi olinadi: U = 0,05 · 500 = 25 V. 34,1 V — alohida Umax lar qo‘shilgan.",
+   "manba_bet": "539",
+   "tekshiruv": "0.05*500"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistorlardan biri 100 Ω va 1 W ga, ikkinchisi 25 Ω va 1 W ga mo‘ljallangan. Ular parallel ulansa, zanjirda ko‘pi bilan qancha quvvat ajralishi mumkin?",
+   "A": "2 W",
+   "B": "1,25 W",
+   "C": "1 W",
+   "D": "5 W",
+   "kalit": "B",
+   "izoh": "Umax: √100 = 10 V va √25 = 5 V; parallelda kichigi olinadi, U = 5 V: P = 25/100 + 25/25 = 1,25 W. 2 W — ikkala rezistor ham to‘liq quvvatda deb olingan.",
+   "manba_bet": "539",
+   "tekshiruv": "25/100+25/25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Rezistorda 8 W quvvat ajralmoqda, undan 1 minutda 120 C zaryad o‘tadi. Rezistorning qarshiligi qancha?",
+   "A": "0,0006 Ω",
+   "B": "2 Ω",
+   "C": "4 Ω",
+   "D": "0,5 Ω",
+   "kalit": "B",
+   "izoh": "I = 120/60 = 2 A, R = P/I² = 8/4 = 2 Ω. 4 Ω — P/I olingan, bu kuchlanish son qiymati.",
+   "manba_bet": "539",
+   "tekshiruv": "8/(120/60)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qarshiligi 15 Ω bo‘lgan rezistorda tok 20 s da 1,2 kJ ish bajardi. Rezistor uchlaridagi kuchlanish qancha?",
+   "A": "30 V",
+   "B": "900 V",
+   "C": "2 V",
+   "D": "4 V",
+   "kalit": "A",
+   "izoh": "P = 1200/20 = 60 W, U = √(PR) = √900 = 30 V. 900 V — ildiz olinmagan, 4 V — P/R.",
+   "manba_bet": "539",
+   "tekshiruv": "(1200/20*15)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Ampermetr iste’molchiga ketma-ket, voltmetr parallel ulangan; ular 0,5 A va 220 V ni ko‘rsatmoqda. Iste’molchi 3 soat ishlasa, elektr hisoblagich ko‘rsatkichi qanchaga ortadi?",
+   "A": "0,11 kW·soat",
+   "B": "330 kW·soat",
+   "C": "1,19 kW·soat",
+   "D": "0,33 kW·soat",
+   "kalit": "D",
+   "izoh": "P = UI = 110 W, A = 110 · 3 = 330 W·soat ≈ 0,33 kW·soat. 0,11 — vaqt hisobga olinmagan.",
+   "manba_bet": "542",
+   "tekshiruv": "0.5*220*3/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘zgarmas kuchlanishga ulangan 5 Ω li rezistorda 20 W quvvat ajralmoqda. Quvvat 16 W bo‘lishi uchun qarshilikni qanchaga oshirish kerak?",
+   "A": "4 Ω ga",
+   "B": "1 Ω ga",
+   "C": "1,25 Ω ga",
+   "D": "6,25 Ω ga",
+   "kalit": "C",
+   "izoh": "U² = 100; R₂ = 100/16 = 6,25 Ω, ya’ni 1,25 Ω ga oshirish kerak. 6,25 Ω — yangi qarshilikning o‘zi; 1 Ω — P = I²R qo‘llangan.",
+   "manba_bet": "541",
+   "tekshiruv": "100/16-5"
+  }
+ ]
+}

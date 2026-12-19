@@ -1,0 +1,2389 @@
+{
+ "mavzu_id": 799,
+ "mavzu_kodi": "fzi_121",
+ "mavzu": "Elektromagnit to‘lqinlar",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.6 (653–658: Maksvell nazariyasi, uyurmali elektr maydon, siljish toki, elektromagnit to‘lqin ta’rifi, ko‘ndalanglik, E va B bir fazada, v = c/√(εμ), c = 1/√(ε0μ0), λ = vT = v/ν, λ = λ0/√(εμ), xossalari va shkalasi, energiya zichligi, we = wm, intensivlik I = W/(St) = wv = EH, ochiq kontur, Gers vibratori, λ = 2πc√(LC), Wnur ∼ ν⁴)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr va magnit maydonlarning yagona nazariyasini kim yaratdi?",
+   "A": "G. Gers",
+   "B": "J. Maksvell",
+   "C": "M. Faradey",
+   "D": "A. S. Popov",
+   "kalit": "B",
+   "izoh": "XIX asrning 60-yillarida J. Maksvell elektromagnit maydon nazariyasini yaratdi; Gers to‘lqinlarni tajribada hosil qildi, Popov radiopriyomnikni namoyish qildi.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektromagnit to‘lqinlarni birinchi bo‘lib tajribada kim hosil qildi?",
+   "A": "B. Grabovskiy",
+   "B": "A. S. Popov",
+   "C": "J. Maksvell",
+   "D": "G. Gers",
+   "kalit": "D",
+   "izoh": "Maksvell elektromagnit to‘lqinlarni nazariy bashorat qildi, 1888-yilda G. Gers ularni tajribada hosil qildi.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektromagnit to‘lqin deb nimaga aytiladi?",
+   "A": "O‘zgaruvchan elektromagnit maydonning fazoda tarqalishiga",
+   "B": "Muhit zarralarining ko‘ndalang tebranishiga",
+   "C": "Zaryadlangan zarralarning fazoda tarqalishiga",
+   "D": "O‘zgarmas magnit maydonning fazoda tarqalishiga",
+   "kalit": "A",
+   "izoh": "Bir-birini uzluksiz vujudga keltirib turgan o‘zgaruvchan elektr va magnit maydonlarning fazoda tarqalishi elektromagnit to‘lqin deyiladi; muhit zarralari tebranishi shart emas.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Maksvell nazariyasiga ko‘ra o‘zgaruvchan magnit maydon nimani vujudga keltiradi?",
+   "A": "Gravitatsion maydonni",
+   "B": "Elektrostatik maydonni",
+   "C": "Uyurmali elektr maydonni",
+   "D": "O‘zgarmas magnit maydonni",
+   "kalit": "C",
+   "izoh": "Magnit maydonning har qanday o‘zgarishi kuch chiziqlari berk bo‘lgan uyurmali elektr maydonni vujudga keltiradi.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uyurmali elektr maydonning kuch chiziqlari qanday bo‘ladi?",
+   "A": "Doimo to‘g‘ri chiziqli va parallel",
+   "B": "Berk, boshi va oxiri yo‘q",
+   "C": "Musbat zaryadda boshlanib, manfiy zaryadda tugaydi",
+   "D": "Faqat manba yaqinida mavjud bo‘ladi",
+   "kalit": "B",
+   "izoh": "Uyurmali maydon kuch chiziqlari berk; zaryadlar maydonining chiziqlari esa zaryadda boshlanib, zaryadda tugaydi.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektromagnit to‘lqindagi E va B tebranishlari fazasi jihatidan qanday bog‘langan?",
+   "A": "Qarama-qarshi fazada tebranadi",
+   "B": "Bir fazada tebranadi",
+   "C": "B tebranishi E dan chorak davr orqada qoladi",
+   "D": "E tebranishi B dan chorak davr orqada qoladi",
+   "kalit": "B",
+   "izoh": "Elektromagnit to‘lqinda E va B bir fazada tebranadi: bir paytda maksimum, bir paytda nol bo‘ladi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr maydon kuchlanganligi E ning SI dagi birligi qaysi?",
+   "A": "A/m",
+   "B": "V/m",
+   "C": "J/m³",
+   "D": "T",
+   "kalit": "B",
+   "izoh": "E — elektr maydon kuchlanganligi, birligi V/m; T — magnit induksiya, A/m — magnit maydon kuchlanganligi birligi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektromagnit to‘lqin intensivligining SI dagi birligi qaysi?",
+   "A": "W",
+   "B": "J/m³",
+   "C": "J/m²",
+   "D": "W/m²",
+   "kalit": "D",
+   "izoh": "Intensivlik — birlik yuzadan birlik vaqtda o‘tadigan energiya, ya’ni birlik yuzaga to‘g‘ri keladigan quvvat: W/m².",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektromagnit maydon energiya zichligining birligi qaysi?",
+   "A": "J/m³",
+   "B": "W/m²",
+   "C": "J/s",
+   "D": "J/m²",
+   "kalit": "A",
+   "izoh": "Energiya zichligi — birlik hajmdagi energiya, birligi J/m³; W/m² esa intensivlik birligi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr doimiysi ε0 ning qiymati qaysi javobda to‘g‘ri berilgan?",
+   "A": "1,6·10⁻¹⁹ F/m",
+   "B": "8,85·10⁻¹² F/m",
+   "C": "9·10⁹ F/m",
+   "D": "4π·10⁻⁷ F/m",
+   "kalit": "B",
+   "izoh": "ε0 = 8,85·10⁻¹² F/m; 4π·10⁻⁷ — magnit doimiy μ0 ning son qiymati (H/m), 9·10⁹ esa Kulon qonunidagi k.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gers vibratori qanday qurilma?",
+   "A": "Temir o‘zakli ko‘p o‘ramli g‘altak",
+   "B": "Ikki parallel plastinadan iborat yassi kondensator",
+   "C": "O‘rtasida uchqunli oraliq bo‘lgan ikki sterjen",
+   "D": "Ichida aylanuvchi ramkasi bor doimiy magnit",
+   "kalit": "C",
+   "izoh": "Gers vibratori — o‘rtasida uchqunli oraliq qoldirilgan ikki sterjen; u ochiq tebranish konturi vazifasini bajaradi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektromagnit to‘lqin intensivligining vektori (E × H yo‘nalishidagi vektor) qanday ataladi?",
+   "A": "Lorens vektori",
+   "B": "Maksvell vektori",
+   "C": "Gers vektori",
+   "D": "Umov–Poynting vektori",
+   "kalit": "D",
+   "izoh": "Intensivlik vektori E × H to‘lqin tarqalish yo‘nalishida bo‘ladi va Umov–Poynting vektori deb ataladi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektromagnit to‘lqinlar shkalasida eng qisqa to‘lqin uzunligiga ega nurlanish qaysi?",
+   "A": "Radioto‘lqinlar",
+   "B": "Rentgen nurlari",
+   "C": "γ-nurlar",
+   "D": "Ultrabinafsha nurlar",
+   "kalit": "C",
+   "izoh": "γ-nurlarning to‘lqin uzunligi 6·10⁻¹² m dan kichik — shkaladagi eng qisqa to‘lqinlar; ular yadro jarayonlarida hosil bo‘ladi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Rentgen nurlari qanday manbada hosil qilinadi?",
+   "A": "Rentgen trubkasida",
+   "B": "Tebranish konturida",
+   "C": "Faqat yadro jarayonlarida",
+   "D": "Gers vibratorida",
+   "kalit": "A",
+   "izoh": "Shkalaga ko‘ra rentgen nurlarining manbai — rentgen trubkasi; tebranish konturi va vibrator radioto‘lqinlar hosil qiladi, γ-nurlar yadro jarayonlarida chiqadi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ko‘rinadigan yorug‘likning vakuumdagi to‘lqin uzunliklari qaysi oraliqda?",
+   "A": "8·10⁻⁷ – 4·10⁻⁷ m",
+   "B": "4·10⁻⁷ – 10⁻⁹ m",
+   "C": "5·10⁻⁴ – 8·10⁻⁷ m",
+   "D": "2·10⁻⁹ – 6·10⁻¹² m",
+   "kalit": "A",
+   "izoh": "Ko‘rinadigan yorug‘lik 8·10⁻⁷ – 4·10⁻⁷ m oraliqda; qolganlari mos ravishda infraqizil, ultrabinafsha va rentgen nurlari oraliqlari.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elektromagnit to‘lqinning tarqalishi uchun muhit kerakmi?",
+   "A": "Kerak emas — u vakuumda ham tarqaladi",
+   "B": "Kerak — u faqat qattiq jismlarda tarqaladi",
+   "C": "Kerak — u faqat havo va suvda tarqaladi",
+   "D": "Kerak — vakuumda u darhol so‘nadi",
+   "kalit": "A",
+   "izoh": "Tovushdan farqli ravishda elektromagnit to‘lqinga muhit shart emas — u vakuumda ham tarqaladi, masalan Quyosh yorug‘ligi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ochiq konturning nurlanish energiyasi tebranish chastotasiga qanday bog‘liq?",
+   "A": "Chastotaga teskari proporsional",
+   "B": "Chastotaning kvadratiga proporsional",
+   "C": "Chastotaning to‘rtinchi darajasiga proporsional",
+   "D": "Chastotaga to‘g‘ri proporsional",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra Wnur ∼ ν⁴, shuning uchun nurlanish uchun yuqori chastota kerak.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Chiziqli antenna qaysi yo‘nalishda umuman nurlamaydi?",
+   "A": "O‘qiga perpendikulyar tekislikda",
+   "B": "Yer sirtiga parallel yo‘nalishda",
+   "C": "O‘qiga 45° burchak ostida",
+   "D": "O‘z o‘qi bo‘ylab",
+   "kalit": "D",
+   "izoh": "Antenna o‘z o‘qiga perpendikulyar tekislikda eng kuchli nurlaydi, o‘qi bo‘ylab esa umuman nurlamaydi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit doimiy μ0 ning qiymati qaysi javobda to‘g‘ri berilgan?",
+   "A": "3·10⁸ H/m",
+   "B": "6,67·10⁻¹¹ H/m",
+   "C": "4π·10⁻⁷ H/m",
+   "D": "8,85·10⁻¹² H/m",
+   "kalit": "C",
+   "izoh": "μ0 = 4π·10⁻⁷ H/m; 8,85·10⁻¹² — elektr doimiy ε0 ning qiymati (F/m), 6,67·10⁻¹¹ — gravitatsiya doimiysi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tebranish konturi elektromagnit to‘lqinlarni nurlashi uchun u qanday bo‘lishi kerak?",
+   "A": "Kondensatori ko‘proq sig‘imli bo‘lishi kerak",
+   "B": "Yopiq kontur bo‘lishi kerak",
+   "C": "G‘altagi temir o‘zakli bo‘lishi kerak",
+   "D": "Ochiq kontur bo‘lishi kerak",
+   "kalit": "D",
+   "izoh": "Yopiq kontur deyarli nurlamaydi; maydon fazoga chiqishi va chastota ortishi uchun ochiq kontur kerak. Sig‘im va o‘zak chastotani pasaytiradi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastotasi 50 MHz bo‘lgan elektromagnit to‘lqinning vakuumdagi to‘lqin uzunligi qancha?",
+   "A": "0,6 m",
+   "B": "60 m",
+   "C": "1,5 m",
+   "D": "6 m",
+   "kalit": "D",
+   "izoh": "λ = c/ν = 3·10⁸/(5·10⁷) = 6 m. 0,6 m va 60 m — mega prefiksini noto‘g‘ri o‘tkazish natijasi.",
+   "manba_bet": "654",
+   "tekshiruv": "3e8/50e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumdagi to‘lqin uzunligi 120 m bo‘lgan radioto‘lqinning chastotasi qancha?",
+   "A": "0,4 MHz",
+   "B": "36 MHz",
+   "C": "25 MHz",
+   "D": "2,5 MHz",
+   "kalit": "D",
+   "izoh": "ν = c/λ = 3·10⁸/120 = 2,5·10⁶ Hz = 2,5 MHz; 36 MHz — c ni λ ga ko‘paytirib, prefiksni chalkashtirish natijasi.",
+   "manba_bet": "654",
+   "tekshiruv": "3e8/120/1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumdagi to‘lqin uzunligi 600 m bo‘lgan elektromagnit to‘lqinning tebranish davri qancha?",
+   "A": "5·10⁻⁷ s",
+   "B": "2·10⁻⁵ s",
+   "C": "2·10⁻⁶ s",
+   "D": "1,8·10¹¹ s",
+   "kalit": "C",
+   "izoh": "T = λ/c = 600/(3·10⁸) = 2·10⁻⁶ s; 5·10⁻⁷ s — davr o‘rniga chastotaga teskari kattalikni noto‘g‘ri olish.",
+   "manba_bet": "654",
+   "tekshiruv": "600/3e8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Dielektrik singdiruvchanligi ε = 9, magnit singdiruvchanligi μ = 1 bo‘lgan muhitda elektromagnit to‘lqin qanday tezlik bilan tarqaladi?",
+   "A": "3,3·10⁷ m/s",
+   "B": "3·10⁸ m/s",
+   "C": "9·10⁸ m/s",
+   "D": "1·10⁸ m/s",
+   "kalit": "D",
+   "izoh": "v = c/√(εμ) = 3·10⁸/3 = 10⁸ m/s. 3,3·10⁷ m/s — ildiz olinmay, c ni εμ ga bo‘lish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "3e8/sqrt(9)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumdagi to‘lqin uzunligi 6 m bo‘lgan to‘lqin εμ = 2,25 bo‘lgan muhitga o‘tdi. Muhitdagi to‘lqin uzunligi qancha?",
+   "A": "6 m",
+   "B": "9 m",
+   "C": "2,7 m",
+   "D": "4 m",
+   "kalit": "D",
+   "izoh": "λ = λ0/√(εμ) = 6/1,5 = 4 m. 2,7 m — ildizsiz bo‘lish, 9 m — ko‘paytirish xatosi, 6 m — λ o‘zgarmaydi deb o‘ylash.",
+   "manba_bet": "654",
+   "tekshiruv": "6/sqrt(2.25)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Elektromagnit to‘lqin bir muhitdan boshqa muhitga o‘tganda qaysi kattalik o‘zgarmaydi?",
+   "A": "Tarqalish tezligi",
+   "B": "Chastotasi",
+   "C": "To‘lqin uzunligi",
+   "D": "Tezlik va to‘lqin uzunligi",
+   "kalit": "B",
+   "izoh": "Muhitdan muhitga o‘tganda chastota o‘zgarmaydi, v va λ esa o‘zgaradi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun yopiq tebranish konturi deyarli elektromagnit to‘lqin nurlamaydi?",
+   "A": "Kondensatorda magnit maydon hosil bo‘lmaydi",
+   "B": "Konturdagi tok o‘zgarmas bo‘ladi",
+   "C": "Elektr maydon kondensator, magnit maydon g‘altak ichida to‘plangan",
+   "D": "Konturda tebranishlar umuman so‘nmaydi",
+   "kalit": "C",
+   "izoh": "Yopiq konturda maydonlar kondensator va g‘altak ichida qoladi, fazoga chiqmaydi; nurlanish uchun maydonni fazoga chiqarish kerak.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yopiq tebranish konturidan ochiq kontur hosil qilish uchun nima qilinadi?",
+   "A": "G‘altak ichiga temir o‘zak kiritiladi",
+   "B": "G‘altak o‘ramlari ko‘paytiriladi, qoplamalar yaqinlashtiriladi",
+   "C": "Kondensator qoplamalari orasiga dielektrik qo‘yiladi",
+   "D": "G‘altak o‘ramlari kamaytiriladi, kondensator qoplamalari uzoqlashtiriladi",
+   "kalit": "D",
+   "izoh": "L va C kamaysa chastota ortadi, qoplamalar uzoqlashsa maydon fazoga chiqadi. Dielektrik va temir o‘zak esa L, C ni oshiradi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Maksvell kiritgan siljish toki o‘tkazuvchanlik tokining qaysi xossasiga ega?",
+   "A": "Moddani kimyoviy parchalash xossasiga",
+   "B": "Faqat magnit maydon hosil qilish xossasiga",
+   "C": "Faqat o‘tkazgichni qizdirish xossasiga",
+   "D": "Zaryadlarni ko‘chirish xossasiga",
+   "kalit": "B",
+   "izoh": "Siljish toki tokning faqat bitta xossasiga — magnit maydon hosil qilishga ega; u o‘zgaruvchan elektr maydon bilan bog‘liq.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Vakuumda tarqalayotgan elektromagnit to‘lqinda elektr maydon energiya zichligi we va magnit maydon energiya zichligi wm qanday bog‘langan?",
+   "A": "we = wm",
+   "B": "wm = 2we",
+   "C": "we = wm²",
+   "D": "we = 2wm",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra elektromagnit to‘lqinda elektr va magnit maydon energiya zichliklari teng: we = wm.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektromagnit to‘lqinda elektr maydon kuchlanganligi 12 V/m, magnit maydon kuchlanganligi 0,05 A/m. Intensivlik qancha?",
+   "A": "0,6 W/m²",
+   "B": "12,05 W/m²",
+   "C": "0,0042 W/m²",
+   "D": "240 W/m²",
+   "kalit": "A",
+   "izoh": "I = EH = 12 · 0,05 = 0,6 W/m²; 240 W/m² — E ni H ga bo‘lish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "12*0.05"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda tarqalayotgan elektromagnit to‘lqinning energiya zichligi 2·10⁻⁹ J/m³. Uning intensivligi qancha?",
+   "A": "1,5·10¹⁷ W/m²",
+   "B": "2·10⁻⁹ W/m²",
+   "C": "0,6 W/m²",
+   "D": "6,7·10⁻¹⁸ W/m²",
+   "kalit": "C",
+   "izoh": "I = wv = wc = 2·10⁻⁹ · 3·10⁸ = 0,6 W/m²; qolganlari w ni c ga bo‘lish yoki tezlikni hisobga olmaslik xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "2e-9*3e8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzasi 2 m² bo‘lgan sirtdan 10 s da to‘lqin 600 J energiya olib o‘tdi (to‘lqin sirtga perpendikulyar). Intensivlik qancha?",
+   "A": "300 W/m²",
+   "B": "30 W/m²",
+   "C": "3 000 W/m²",
+   "D": "120 W/m²",
+   "kalit": "B",
+   "izoh": "I = W/(St) = 600/(2 · 10) = 30 W/m²; 300 W/m² — yuzani hisobga olmaslik, 120 W/m² — yuzaga bo‘lmay ko‘paytirish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "600/(2*10)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Quyidagi to‘lqinlardan qaysi biri elektromagnit to‘lqin emas?",
+   "A": "Ultratovush",
+   "B": "Rentgen nurlari",
+   "C": "Infraqizil nurlar",
+   "D": "Radioto‘lqinlar",
+   "kalit": "A",
+   "izoh": "Ultratovush — muhitda tarqaladigan mexanik to‘lqin; infraqizil, rentgen nurlari va radioto‘lqinlar elektromagnit tabiatli.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Gers o‘z tajribalarida elektromagnit to‘lqinlar tezligi haqida qanday xulosaga keldi?",
+   "A": "Ularning tezligi yorug‘lik tezligidan ancha kichik",
+   "B": "Ularning tezligi chastotaga proporsional",
+   "C": "Ularning tezligi yorug‘lik tezligiga teng",
+   "D": "Ularning tezligi tovush tezligiga teng",
+   "kalit": "C",
+   "izoh": "Gers vibrator yordamida 0,6–10 m li to‘lqinlarni hosil qilib, ularning tezligi yorug‘lik tezligiga tengligini ko‘rsatdi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Elektromagnit to‘lqin vakuumdan shaffof muhitga o‘tganda uning to‘lqin uzunligi qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Avval ortib, keyin kamayadi",
+   "D": "Ortadi",
+   "kalit": "A",
+   "izoh": "Muhitda tezlik √(εμ) marta kamayadi, chastota esa o‘zgarmaydi, shuning uchun λ = v/ν ham kamayadi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kontur kondensatorining sig‘imi 4 marta orttirildi, induktivlik o‘zgarmadi. Kontur nurlaydigan to‘lqin uzunligi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "16 marta ortadi",
+   "D": "2 marta kamayadi",
+   "kalit": "A",
+   "izoh": "λ = 2πc√(LC), shuning uchun C 4 marta ortsa, λ √4 = 2 marta ortadi; 4 marta — ildizni unutish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "sqrt(4)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumda tarqalayotgan to‘lqinning bir nuqtasidagi E va B tebranishlari nisbiy birliklarda tasvirlangan. Ular orasidagi faza farqi qancha?",
+   "A": "π/2",
+   "B": "π/4",
+   "C": "0",
+   "D": "π",
+   "kalit": "C",
+   "izoh": "Ikkala egri chiziq bir paytda nolga, bir paytda maksimumga yetadi — E va B bir fazada tebranadi, faza farqi nol. π/2 — kontur tebranishlaridagi u va i bilan adashtirish.",
+   "manba_bet": "654",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ns",
+    "y": "E, B (nisbiy)",
+    "x_min": 0,
+    "x_max": 20,
+    "y_min": -1.2,
+    "y_max": 1.2,
+    "qadam_x": 2,
+    "qadam_y": 0.4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.4167,
+        0.2588
+       ],
+       [
+        0.8333,
+        0.5
+       ],
+       [
+        1.25,
+        0.7071
+       ],
+       [
+        1.6667,
+        0.866
+       ],
+       [
+        2.0833,
+        0.9659
+       ],
+       [
+        2.5,
+        1.0
+       ],
+       [
+        2.9167,
+        0.9659
+       ],
+       [
+        3.3333,
+        0.866
+       ],
+       [
+        3.75,
+        0.7071
+       ],
+       [
+        4.1667,
+        0.5
+       ],
+       [
+        4.5833,
+        0.2588
+       ],
+       [
+        5.0,
+        0.0
+       ],
+       [
+        5.4167,
+        -0.2588
+       ],
+       [
+        5.8333,
+        -0.5
+       ],
+       [
+        6.25,
+        -0.7071
+       ],
+       [
+        6.6667,
+        -0.866
+       ],
+       [
+        7.0833,
+        -0.9659
+       ],
+       [
+        7.5,
+        -1.0
+       ],
+       [
+        7.9167,
+        -0.9659
+       ],
+       [
+        8.3333,
+        -0.866
+       ],
+       [
+        8.75,
+        -0.7071
+       ],
+       [
+        9.1667,
+        -0.5
+       ],
+       [
+        9.5833,
+        -0.2588
+       ],
+       [
+        10.0,
+        -0.0
+       ],
+       [
+        10.4167,
+        0.2588
+       ],
+       [
+        10.8333,
+        0.5
+       ],
+       [
+        11.25,
+        0.7071
+       ],
+       [
+        11.6667,
+        0.866
+       ],
+       [
+        12.0833,
+        0.9659
+       ],
+       [
+        12.5,
+        1.0
+       ],
+       [
+        12.9167,
+        0.9659
+       ],
+       [
+        13.3333,
+        0.866
+       ],
+       [
+        13.75,
+        0.7071
+       ],
+       [
+        14.1667,
+        0.5
+       ],
+       [
+        14.5833,
+        0.2588
+       ],
+       [
+        15.0,
+        0.0
+       ],
+       [
+        15.4167,
+        -0.2588
+       ],
+       [
+        15.8333,
+        -0.5
+       ],
+       [
+        16.25,
+        -0.7071
+       ],
+       [
+        16.6667,
+        -0.866
+       ],
+       [
+        17.0833,
+        -0.9659
+       ],
+       [
+        17.5,
+        -1.0
+       ],
+       [
+        17.9167,
+        -0.9659
+       ],
+       [
+        18.3333,
+        -0.866
+       ],
+       [
+        18.75,
+        -0.7071
+       ],
+       [
+        19.1667,
+        -0.5
+       ],
+       [
+        19.5833,
+        -0.2588
+       ],
+       [
+        20.0,
+        -0.0
+       ]
+      ],
+      "nom": "E"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.4167,
+        0.1553
+       ],
+       [
+        0.8333,
+        0.3
+       ],
+       [
+        1.25,
+        0.4243
+       ],
+       [
+        1.6667,
+        0.5196
+       ],
+       [
+        2.0833,
+        0.5796
+       ],
+       [
+        2.5,
+        0.6
+       ],
+       [
+        2.9167,
+        0.5796
+       ],
+       [
+        3.3333,
+        0.5196
+       ],
+       [
+        3.75,
+        0.4243
+       ],
+       [
+        4.1667,
+        0.3
+       ],
+       [
+        4.5833,
+        0.1553
+       ],
+       [
+        5.0,
+        0.0
+       ],
+       [
+        5.4167,
+        -0.1553
+       ],
+       [
+        5.8333,
+        -0.3
+       ],
+       [
+        6.25,
+        -0.4243
+       ],
+       [
+        6.6667,
+        -0.5196
+       ],
+       [
+        7.0833,
+        -0.5796
+       ],
+       [
+        7.5,
+        -0.6
+       ],
+       [
+        7.9167,
+        -0.5796
+       ],
+       [
+        8.3333,
+        -0.5196
+       ],
+       [
+        8.75,
+        -0.4243
+       ],
+       [
+        9.1667,
+        -0.3
+       ],
+       [
+        9.5833,
+        -0.1553
+       ],
+       [
+        10.0,
+        -0.0
+       ],
+       [
+        10.4167,
+        0.1553
+       ],
+       [
+        10.8333,
+        0.3
+       ],
+       [
+        11.25,
+        0.4243
+       ],
+       [
+        11.6667,
+        0.5196
+       ],
+       [
+        12.0833,
+        0.5796
+       ],
+       [
+        12.5,
+        0.6
+       ],
+       [
+        12.9167,
+        0.5796
+       ],
+       [
+        13.3333,
+        0.5196
+       ],
+       [
+        13.75,
+        0.4243
+       ],
+       [
+        14.1667,
+        0.3
+       ],
+       [
+        14.5833,
+        0.1553
+       ],
+       [
+        15.0,
+        0.0
+       ],
+       [
+        15.4167,
+        -0.1553
+       ],
+       [
+        15.8333,
+        -0.3
+       ],
+       [
+        16.25,
+        -0.4243
+       ],
+       [
+        16.6667,
+        -0.5196
+       ],
+       [
+        17.0833,
+        -0.5796
+       ],
+       [
+        17.5,
+        -0.6
+       ],
+       [
+        17.9167,
+        -0.5796
+       ],
+       [
+        18.3333,
+        -0.5196
+       ],
+       [
+        18.75,
+        -0.4243
+       ],
+       [
+        19.1667,
+        -0.3
+       ],
+       [
+        19.5833,
+        -0.1553
+       ],
+       [
+        20.0,
+        -0.0
+       ]
+      ],
+      "nom": "B"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Maksvell xulosasiga ko‘ra o‘zgaruvchan elektr maydon nimani vujudga keltiradi?",
+   "A": "Doimiy magnitlarni",
+   "B": "Uyurmali magnit maydonni",
+   "C": "Elektrostatik maydonni",
+   "D": "Zaryadlarning tartibli harakatini",
+   "kalit": "B",
+   "izoh": "Elektr maydonning har qanday o‘zgarishi uyurmali magnit maydonni vujudga keltiradi; buni Maksvell siljish toki orqali ifodaladi.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Chastotasi 3·10⁹ Hz bo‘lgan elektromagnit nurlanish shkalaning qaysi qismiga kiradi?",
+   "A": "Ko‘rinadigan yorug‘likka",
+   "B": "Radioto‘lqinlarga",
+   "C": "Infraqizil nurlarga",
+   "D": "Ultrabinafsha nurlarga",
+   "kalit": "B",
+   "izoh": "λ = c/ν = 3·10⁸/(3·10⁹) = 0,1 m; bu radioto‘lqinlar oralig‘i (10³ – 10⁻⁴ m) ichida.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Chastotasi 2 GHz bo‘lgan to‘lqin ε = 4, μ = 1 bo‘lgan muhitda tarqalmoqda. Muhitdagi to‘lqin uzunligi qancha?",
+   "A": "7,5 sm",
+   "B": "60 sm",
+   "C": "3,75 sm",
+   "D": "15 sm",
+   "kalit": "A",
+   "izoh": "λ0 = c/ν = 0,15 m, λ = λ0/√(εμ) = 0,15/2 = 0,075 m = 7,5 sm. 3,75 sm — ildizsiz 4 ga bo‘lish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "3e8/2e9/sqrt(4)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘lqinning vakuumdagi uzunligi 0,6 m, muhitdagi uzunligi 0,4 m. Muhit uchun εμ ko‘paytmasi qancha?",
+   "A": "0,44",
+   "B": "1,5",
+   "C": "0,67",
+   "D": "2,25",
+   "kalit": "D",
+   "izoh": "λ0/λ = √(εμ) = 1,5, demak εμ = 2,25; 1,5 — kvadratga ko‘tarishni unutish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "(0.6/0.4)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "ε0 = 8,85·10⁻¹² F/m va μ0 = 4π·10⁻⁷ H/m qiymatlaridan foydalanib, elektromagnit to‘lqinning vakuumdagi tezligini hisoblang.",
+   "A": "9·10¹⁶ m/s",
+   "B": "3·10⁻⁹ m/s",
+   "C": "3·10⁸ m/s",
+   "D": "1,1·10⁻¹⁷ m/s",
+   "kalit": "C",
+   "izoh": "c = 1/√(ε0μ0) = 1/√(1,11·10⁻¹⁷) ≈ 3·10⁸ m/s; 9·10¹⁶ — ildiz olinmagan qiymat.",
+   "manba_bet": "654",
+   "tekshiruv": "1/sqrt(8.85e-12*4*pi*1e-7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kontur induktivligi 0,5 mH, sig‘imi 2 nF. Kontur nurlaydigan elektromagnit to‘lqinning vakuumdagi uzunligi qancha?",
+   "A": "≈ 6·10⁻⁴ m",
+   "B": "≈ 1 885 m",
+   "C": "≈ 300 m",
+   "D": "≈ 159 m",
+   "kalit": "B",
+   "izoh": "λ = 2πc√(LC) = 2π · 3·10⁸ · √(10⁻¹²) ≈ 1 885 m; 300 m — 2π ni tushirib qoldirish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "2*pi*3e8*sqrt(0.5e-3*2e-9)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Induktivligi 10 mkH bo‘lgan konturni 600 m li to‘lqinga sozlash uchun kondensator sig‘imi qancha bo‘lishi kerak?",
+   "A": "≈ 10 nF",
+   "B": "≈ 1 nF",
+   "C": "≈ 0,3 mkF",
+   "D": "≈ 100 nF",
+   "kalit": "A",
+   "izoh": "C = λ²/(4π²c²L) = 3,6·10⁵/(3,55·10¹⁸ · 10⁻⁵) ≈ 1,0·10⁻⁸ F = 10 nF.",
+   "manba_bet": "655",
+   "tekshiruv": "600**2/(4*pi**2*9e16*10e-6)*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Radiopriyomnik 300 m li to‘lqindan 600 m li to‘lqinga qayta sozlandi, induktivlik o‘zgarmadi. Kondensator sig‘imi qanday o‘zgartirildi?",
+   "A": "2 marta orttirildi",
+   "B": "16 marta orttirildi",
+   "C": "4 marta kamaytirildi",
+   "D": "4 marta orttirildi",
+   "kalit": "D",
+   "izoh": "λ ∼ √C, shuning uchun λ 2 marta ortishi uchun C 4 marta orttiriladi; 2 marta — ildizni hisobga olmaslik xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "(600/300)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Gers hosil qilgan to‘lqinlar uzunligi 0,6 – 10 m oraliqda bo‘lgan. Ulardan eng qisqasining chastotasi qancha?",
+   "A": "50 MHz",
+   "B": "500 MHz",
+   "C": "180 MHz",
+   "D": "30 MHz",
+   "kalit": "B",
+   "izoh": "ν = c/λ = 3·10⁸/0,6 = 5·10⁸ Hz = 500 MHz; 30 MHz — eng uzun (10 m) to‘lqinning chastotasi.",
+   "manba_bet": "655",
+   "tekshiruv": "3e8/0.6/1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ko‘rinadigan yorug‘likning eng qisqa to‘lqin uzunligi 4·10⁻⁷ m. Unga mos chastota qancha?",
+   "A": "1,2·10² Hz",
+   "B": "1,3·10⁻¹⁵ Hz",
+   "C": "7,5·10¹⁴ Hz",
+   "D": "3,75·10¹⁴ Hz",
+   "kalit": "C",
+   "izoh": "ν = c/λ = 3·10⁸/(4·10⁻⁷) = 7,5·10¹⁴ Hz; 3,75·10¹⁴ Hz — 8·10⁻⁷ m li (eng uzun) to‘lqin chastotasi.",
+   "manba_bet": "654",
+   "tekshiruv": "3e8/4e-7"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Chastotasi 10¹⁵ Hz bo‘lgan elektromagnit nurlanish shkalaning qaysi qismiga kiradi?",
+   "A": "Ultrabinafsha nurlarga",
+   "B": "Infraqizil nurlarga",
+   "C": "Rentgen nurlariga",
+   "D": "Ko‘rinadigan yorug‘likka",
+   "kalit": "A",
+   "izoh": "λ = c/ν = 3·10⁻⁷ m; bu 4·10⁻⁷ – 10⁻⁹ m oralig‘iga, ya’ni ultrabinafsha nurlarga to‘g‘ri keladi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Elektromagnit to‘lqin vakuumdan ε = 4, μ = 1 bo‘lgan muhitga o‘tdi. Kattaliklar qanday o‘zgaradi?",
+   "A": "v va λ 2 marta kamayadi, ν o‘zgarmaydi",
+   "B": "v 4 marta, λ 4 marta kamayadi, ν o‘zgarmaydi",
+   "C": "v 2 marta kamayadi, λ 2 marta ortadi",
+   "D": "v va ν 2 marta kamayadi, λ o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "v = c/√(εμ) = c/2, chastota o‘zgarmaydi, λ = v/ν ham 2 marta kamayadi.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Intensivligi 5 W/m² bo‘lgan nurlanish unga perpendikulyar joylashgan 2 m² li panelga 10 minut tushdi. Panelga qancha energiya keldi?",
+   "A": "600 J",
+   "B": "6 000 J",
+   "C": "100 J",
+   "D": "60 J",
+   "kalit": "B",
+   "izoh": "W = ISt = 5 · 2 · 600 = 6 000 J; 100 J — vaqtni minutda qoldirish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "5*2*600"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda tarqalayotgan to‘lqin intensivligi 1,5 W/m². To‘lqinning energiya zichligi qancha?",
+   "A": "4,5·10⁸ J/m³",
+   "B": "2·10⁸ J/m³",
+   "C": "1,5 J/m³",
+   "D": "5·10⁻⁹ J/m³",
+   "kalit": "D",
+   "izoh": "I = wc dan w = I/c = 1,5/(3·10⁸) = 5·10⁻⁹ J/m³; 4,5·10⁸ — c ga bo‘lish o‘rniga ko‘paytirish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "1.5/3e8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda to‘lqinning magnit induksiyasi 1,256·10⁻⁶ T bo‘lgan paytda magnit maydon kuchlanganligi qancha?",
+   "A": "1,256·10⁻⁶ A/m",
+   "B": "1 A/m",
+   "C": "1,58·10⁻¹² A/m",
+   "D": "0,1 A/m",
+   "kalit": "B",
+   "izoh": "H = B/(μμ0) = 1,256·10⁻⁶/(4π·10⁻⁷) ≈ 1 A/m; 1,58·10⁻¹² — B ni μ0 ga ko‘paytirish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "1.256e-6/(4*pi*1e-7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Qo‘zg‘almas o‘tkazgichda o‘zgaruvchan magnit maydon induksion EYuK hosil qiladi. Bu hodisa qanday tushuntiriladi?",
+   "A": "O‘tkazgichda zaryadlar o‘z-o‘zidan paydo bo‘ladi",
+   "B": "Magnit maydon o‘tkazgichni qizdirib yuboradi",
+   "C": "O‘zgaruvchan magnit maydon uyurmali elektr maydon hosil qiladi",
+   "D": "Tinch zaryadlarga Lorens kuchi ta’sir qiladi",
+   "kalit": "C",
+   "izoh": "Tinch zaryadni Lorens kuchi harakatga keltira olmaydi; Maksvell xulosasi — magnit maydon o‘zgarishi uyurmali elektr maydon hosil qiladi va u zaryadlarni harakatlantiradi.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Ochiq konturda nurlanishni kuchaytirish uchun nima uchun L va C kamaytiriladi?",
+   "A": "Kontur zanjiri qarshiligi cheksiz ortadi",
+   "B": "Tebranishlar chastotasi kamayadi va so‘nish yo‘qoladi",
+   "C": "Konturdagi kuchlanish amplitudasi nolga tushadi",
+   "D": "Chastota ortadi, nurlanish energiyasi esa ν⁴ ga proporsional",
+   "kalit": "D",
+   "izoh": "ν = 1/(2π√(LC)), L va C kamaysa chastota ortadi; nurlanish energiyasi ν⁴ ga proporsional bo‘lgani uchun keskin ortadi.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Yorug‘likning elektromagnit tabiatli ekani qaysi dalil bilan asoslanadi?",
+   "A": "Yorug‘lik faqat muhitda tarqaladi, vakuumda tarqalmaydi",
+   "B": "Yorug‘lik zaryadli zarralar oqimidan iborat",
+   "C": "Elektromagnit to‘lqin va yorug‘lik xossalari bir xil, ikkalasi c tezlikda tarqaladi",
+   "D": "Yorug‘lik bo‘ylama to‘lqin, elektromagnit to‘lqin ham bo‘ylama",
+   "kalit": "C",
+   "izoh": "Elektromagnit to‘lqinlar qaytadi, sinadi, interferensiya va difraksiyaga uchraydi, vakuumda c tezlikda tarqaladi — yorug‘lik ham shunday.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil tok amplitudasida ochiq kontur nurlanish quvvatining chastotaga bog‘liqligi berilgan (Wnur ∼ ν⁴). Jadvaldagi noma’lum quvvat qancha?",
+   "A": "18 W",
+   "B": "6 W",
+   "C": "162 W",
+   "D": "72 W",
+   "kalit": "C",
+   "izoh": "Wnur ∼ ν⁴: (30/10)⁴ = 81, demak 2 · 81 = 162 W; 18 W va 72 W — kvadrat va kubga bog‘liq deb olish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "2*(30/10)**4",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, MHz",
+     "10",
+     "20",
+     "30"
+    ],
+    "qatorlar": [
+     [
+      "Wnur, W",
+      "2",
+      "32",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektromagnit to‘lqin 450 m masofani 2 mks da bosib o‘tdi. To‘lqin tarqalayotgan muhit uchun εμ ko‘paytmasi qancha?",
+   "A": "≈ 0,56",
+   "B": "≈ 1,78",
+   "C": "≈ 1,33",
+   "D": "≈ 3,16",
+   "kalit": "B",
+   "izoh": "v = 450/(2·10⁻⁶) = 2,25·10⁸ m/s; √(εμ) = c/v = 1,33, demak εμ ≈ 1,78. 1,33 — kvadratga ko‘tarishni unutish.",
+   "manba_bet": "654",
+   "tekshiruv": "(3e8/(450/2e-6))**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Vakuumdagi to‘lqin uzunliklari 10⁻⁵ m (infraqizil) va 10⁻¹⁰ m (rentgen) bo‘lgan nurlanishlarning chastotalari nisbati νr/νi qancha?",
+   "A": "10⁵",
+   "B": "10¹⁵",
+   "C": "10⁻⁵",
+   "D": "10¹⁰",
+   "kalit": "A",
+   "izoh": "ν = c/λ, shuning uchun νr/νi = λi/λr = 10⁻⁵/10⁻¹⁰ = 10⁵; 10⁻⁵ — nisbatni teskari olish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "1e-5/1e-10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Muhitda (εμ = 2,25) to‘lqin uzunligi 4 m bo‘lgan elektromagnit to‘lqin vakuumga chiqdi. Uning vakuumdagi to‘lqin uzunligi qancha?",
+   "A": "4 m",
+   "B": "9 m",
+   "C": "2,67 m",
+   "D": "6 m",
+   "kalit": "D",
+   "izoh": "λ0 = λ√(εμ) = 4 · 1,5 = 6 m; 2,67 m — bo‘lish xatosi, 4 m — λ o‘zgarmaydi deb o‘ylash, 9 m — ildiz olinmagan.",
+   "manba_bet": "654",
+   "tekshiruv": "4*sqrt(2.25)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumda tarqalayotgan to‘lqindagi E ning bir paytdagi x koordinataga bog‘liqligi tasvirlangan. To‘lqin chastotasi qancha?",
+   "A": "150 MHz",
+   "B": "37,5 MHz",
+   "C": "12 MHz",
+   "D": "75 MHz",
+   "kalit": "D",
+   "izoh": "Grafikdan λ = 4 m (bitta to‘liq to‘lqin); ν = c/λ = 3·10⁸/4 = 7,5·10⁷ Hz = 75 MHz. 150 MHz — yarim to‘lqinni λ deb olish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "3e8/4/1e6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "E, V/m",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": -60,
+    "y_max": 60,
+    "qadam_x": 1,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.1667,
+        12.941
+       ],
+       [
+        0.3333,
+        25.0
+       ],
+       [
+        0.5,
+        35.3553
+       ],
+       [
+        0.6667,
+        43.3013
+       ],
+       [
+        0.8333,
+        48.2963
+       ],
+       [
+        1.0,
+        50.0
+       ],
+       [
+        1.1667,
+        48.2963
+       ],
+       [
+        1.3333,
+        43.3013
+       ],
+       [
+        1.5,
+        35.3553
+       ],
+       [
+        1.6667,
+        25.0
+       ],
+       [
+        1.8333,
+        12.941
+       ],
+       [
+        2.0,
+        0.0
+       ],
+       [
+        2.1667,
+        -12.941
+       ],
+       [
+        2.3333,
+        -25.0
+       ],
+       [
+        2.5,
+        -35.3553
+       ],
+       [
+        2.6667,
+        -43.3013
+       ],
+       [
+        2.8333,
+        -48.2963
+       ],
+       [
+        3.0,
+        -50.0
+       ],
+       [
+        3.1667,
+        -48.2963
+       ],
+       [
+        3.3333,
+        -43.3013
+       ],
+       [
+        3.5,
+        -35.3553
+       ],
+       [
+        3.6667,
+        -25.0
+       ],
+       [
+        3.8333,
+        -12.941
+       ],
+       [
+        4.0,
+        -0.0
+       ],
+       [
+        4.1667,
+        12.941
+       ],
+       [
+        4.3333,
+        25.0
+       ],
+       [
+        4.5,
+        35.3553
+       ],
+       [
+        4.6667,
+        43.3013
+       ],
+       [
+        4.8333,
+        48.2963
+       ],
+       [
+        5.0,
+        50.0
+       ],
+       [
+        5.1667,
+        48.2963
+       ],
+       [
+        5.3333,
+        43.3013
+       ],
+       [
+        5.5,
+        35.3553
+       ],
+       [
+        5.6667,
+        25.0
+       ],
+       [
+        5.8333,
+        12.941
+       ],
+       [
+        6.0,
+        0.0
+       ],
+       [
+        6.1667,
+        -12.941
+       ],
+       [
+        6.3333,
+        -25.0
+       ],
+       [
+        6.5,
+        -35.3553
+       ],
+       [
+        6.6667,
+        -43.3013
+       ],
+       [
+        6.8333,
+        -48.2963
+       ],
+       [
+        7.0,
+        -50.0
+       ],
+       [
+        7.1667,
+        -48.2963
+       ],
+       [
+        7.3333,
+        -43.3013
+       ],
+       [
+        7.5,
+        -35.3553
+       ],
+       [
+        7.6667,
+        -25.0
+       ],
+       [
+        7.8333,
+        -12.941
+       ],
+       [
+        8.0,
+        -0.0
+       ]
+      ],
+      "nom": "E(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir muhitda tarqalayotgan turli elektromagnit to‘lqinlarning chastotasi va to‘lqin uzunligi berilgan. Muhit uchun εμ qancha?",
+   "A": "0,5",
+   "B": "0,25",
+   "C": "2",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "v = λν = 15 · 10⁷ = 1,5·10⁸ m/s; √(εμ) = c/v = 2, εμ = 4. 2 — kvadratga ko‘tarishni unutish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "(3e8/(15*10e6))**2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, MHz",
+     "λ, m"
+    ],
+    "qatorlar": [
+     [
+      "10",
+      "15"
+     ],
+     [
+      "20",
+      "7,5"
+     ],
+     [
+      "50",
+      "3"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induktivligi o‘zgarmas konturning nurlaydigan to‘lqin uzunligi kondensator sig‘imiga bog‘liqligi tasvirlangan. Kontur induktivligi qancha?",
+   "A": "≈ 10 mH",
+   "B": "≈ 1 mH",
+   "C": "≈ 3,2 mH",
+   "D": "≈ 0,1 mH",
+   "kalit": "B",
+   "izoh": "Masalan C = 100 pF da λ = 600 m: L = λ²/(4π²c²C) = 3,6·10⁵/(3,55·10¹⁸ · 10⁻¹⁰) ≈ 1·10⁻³ H.",
+   "manba_bet": "655",
+   "tekshiruv": "(600/(2*pi*3e8))**2/1e-10*1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "C, pF",
+    "y": "λ, m",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 1400,
+    "qadam_x": 50,
+    "qadam_y": 200,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6.25,
+        150
+       ],
+       [
+        25,
+        300
+       ],
+       [
+        56.25,
+        450
+       ],
+       [
+        100,
+        600
+       ],
+       [
+        156.25,
+        750
+       ],
+       [
+        225,
+        900
+       ],
+       [
+        306.25,
+        1050
+       ],
+       [
+        400,
+        1200
+       ]
+      ],
+      "nom": "λ(C)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt xil nurlanishning chastotasi berilgan. Ulardan qaysi biri ultrabinafsha nurlarga tegishli?",
+   "A": "2-nurlanish",
+   "B": "4-nurlanish",
+   "C": "3-nurlanish",
+   "D": "1-nurlanish",
+   "kalit": "B",
+   "izoh": "λ = c/ν: 1) 5·10⁻⁷ m — ko‘rinadigan yorug‘lik, 2) 10⁻¹⁰ m — rentgen, 3) 3·10⁻⁴ m — infraqizil, 4) 2·10⁻⁷ m — ultrabinafsha.",
+   "manba_bet": "654",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Nurlanish",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "qatorlar": [
+     [
+      "ν, Hz",
+      "6·10¹⁴",
+      "3·10¹⁸",
+      "1·10¹²",
+      "1,5·10¹⁵"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda to‘lqinga perpendikulyar joylashgan 0,2 m² yuzali sirtdan o‘tgan energiyaning vaqtga bog‘liqligi tasvirlangan. To‘lqin vakuumda tarqalmoqda. Uning energiya zichligi qancha?",
+   "A": "3·10⁹ J/m³",
+   "B": "3,33·10⁻⁸ J/m³",
+   "C": "1·10⁻⁷ J/m³",
+   "D": "6,67·10⁻⁹ J/m³",
+   "kalit": "B",
+   "izoh": "I = W/(St) = 120/(0,2 · 60) = 10 W/m², w = I/c = 3,33·10⁻⁸ J/m³; 6,67·10⁻⁹ — yuzani hisobga olmaslik xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "120/(0.2*60)/3e8",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "W, J",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 0,
+    "y_max": 140,
+    "qadam_x": 10,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        30,
+        60
+       ],
+       [
+        60,
+        120
+       ]
+      ],
+      "nom": "W(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda tarqalayotgan to‘lqinda elektr maydon kuchlanganligining oniy qiymati 300 V/m. Shu paytdagi to‘liq energiya zichligi qancha?",
+   "A": "≈ 8·10⁻⁷ J/m³",
+   "B": "≈ 4·10⁻⁷ J/m³",
+   "C": "≈ 2,7·10⁻⁹ J/m³",
+   "D": "≈ 1,3·10⁻⁹ J/m³",
+   "kalit": "A",
+   "izoh": "we = ε0E²/2 = 3,98·10⁻⁷ J/m³; to‘lqinda wm = we, demak w = ε0E² ≈ 8·10⁻⁷ J/m³. 4·10⁻⁷ — faqat elektr qismini olish.",
+   "manba_bet": "655",
+   "tekshiruv": "8.85e-12*300**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda to‘lqinning elektr maydon kuchlanganligi biror paytda 60 V/m. Shu paytdagi intensivlik (I = wc) qancha?",
+   "A": "≈ 1,8·10¹⁰ W/m²",
+   "B": "≈ 3,2·10⁻⁸ W/m²",
+   "C": "≈ 9,6 W/m²",
+   "D": "≈ 4,8 W/m²",
+   "kalit": "C",
+   "izoh": "w = ε0E² = 3,19·10⁻⁸ J/m³ (we = wm), I = wc ≈ 9,6 W/m²; 4,8 — magnit qismni unutish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "8.85e-12*60**2*3e8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kontur induktivligi 2 mkH, o‘zgaruvchan kondensator sig‘imi 50 pF dan 450 pF gacha o‘zgaradi. Kontur qabul qila oladigan eng uzun to‘lqin qancha?",
+   "A": "≈ 170 m",
+   "B": "≈ 56,5 m",
+   "C": "≈ 18,8 m",
+   "D": "≈ 9 m",
+   "kalit": "B",
+   "izoh": "λmax = 2πc√(L·Cmax) = 2π · 3·10⁸ · √(9·10⁻¹⁶) ≈ 56,5 m; 18,8 m — eng kichik sig‘imga mos eng qisqa to‘lqin.",
+   "manba_bet": "655",
+   "tekshiruv": "2*pi*3e8*sqrt(2e-6*450e-12)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumdagi uzunligi 1,2 m bo‘lgan to‘lqin εμ = 4 bo‘lgan muhitga o‘tdi. Shu muhitdagi 3 m li kesmaga nechta to‘lqin uzunligi joylashadi?",
+   "A": "1,25",
+   "B": "10",
+   "C": "5",
+   "D": "2,5",
+   "kalit": "C",
+   "izoh": "λ = λ0/√(εμ) = 0,6 m; 3/0,6 = 5. 2,5 — λ ni o‘zgarmas deb olish, 10 — √ olmay 4 ga bo‘lish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "3/(1.2/sqrt(4))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektromagnit to‘lqin εμ = 2,25 bo‘lgan qalinligi 3 sm li plastinkadan qancha vaqtda o‘tadi?",
+   "A": "1,5·10⁻¹⁰ s",
+   "B": "6,7·10⁻¹¹ s",
+   "C": "2,25·10⁻¹⁰ s",
+   "D": "1·10⁻¹⁰ s",
+   "kalit": "A",
+   "izoh": "v = c/1,5 = 2·10⁸ m/s; t = 0,03/(2·10⁸) = 1,5·10⁻¹⁰ s. 1·10⁻¹⁰ s — vakuumdagi tezlik bilan hisoblash.",
+   "manba_bet": "654",
+   "tekshiruv": "0.03/(3e8/1.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Radiosignal 600 m masofani vakuumda va εμ = 4 bo‘lgan muhitda bosib o‘tadi. Muhitda u qancha vaqtga kechikadi?",
+   "A": "2·10⁻⁶ s",
+   "B": "4·10⁻⁶ s",
+   "C": "6·10⁻⁶ s",
+   "D": "1·10⁻⁶ s",
+   "kalit": "A",
+   "izoh": "tvak = 600/(3·10⁸) = 2 mks, tmuh = 600/(1,5·10⁸) = 4 mks; kechikish 2 mks. 4 mks — muhitdagi to‘liq vaqt.",
+   "manba_bet": "654",
+   "tekshiruv": "600/1.5e8-600/3e8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ochiq konturda sig‘im 16 marta kamaytirilib, induktivlik 4 marta orttirildi. Tok amplitudasi o‘zgarmasa, nurlanish quvvati qanday o‘zgaradi?",
+   "A": "256 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "16 marta ortadi",
+   "D": "2 marta ortadi",
+   "kalit": "C",
+   "izoh": "LC 4 marta kamayadi, ν = 1/(2π√(LC)) 2 marta ortadi; Wnur ∼ ν⁴ bo‘lgani uchun 2⁴ = 16 marta ortadi.",
+   "manba_bet": "655",
+   "tekshiruv": "(sqrt(16/4))**4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Chastotasi 100 MHz bo‘lgan to‘lqin manbadan 1 km uzoqlikka yetib borguncha manbada nechta tebranish sodir bo‘ladi?",
+   "A": "≈ 33",
+   "B": "≈ 100",
+   "C": "≈ 3 000",
+   "D": "≈ 333",
+   "kalit": "D",
+   "izoh": "t = s/c = 3,33·10⁻⁶ s, N = νt ≈ 333; bu 1 km dagi to‘lqin uzunliklari soni (λ = 3 m) bilan bir xil.",
+   "manba_bet": "654",
+   "tekshiruv": "100e6*1000/3e8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Konturdagi kondensator sig‘imi 20 pF dan 500 pF gacha o‘zgaradi. Eng qisqa qabul qilinadigan to‘lqin 30 m bo‘lsa, eng uzuni qancha?",
+   "A": "150 m",
+   "B": "750 m",
+   "C": "6 m",
+   "D": "1 200 m",
+   "kalit": "A",
+   "izoh": "λ ∼ √C: √(500/20) = 5, demak λmax = 30 · 5 = 150 m; 750 m — ildiz olinmagan.",
+   "manba_bet": "655",
+   "tekshiruv": "30*sqrt(500/20)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Muhitda (εμ = 9) to‘lqin uzunligi 0,5 m bo‘lgan elektromagnit to‘lqinning chastotasi qancha?",
+   "A": "1 800 MHz",
+   "B": "200 MHz",
+   "C": "600 MHz",
+   "D": "66,7 MHz",
+   "kalit": "B",
+   "izoh": "v = c/3 = 10⁸ m/s, ν = v/λ = 2·10⁸ Hz = 200 MHz; 600 MHz — muhitda ham c tezlik bilan hisoblash xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "3e8/3/0.5/1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dielektrik singdiruvchanligi 2 bo‘lgan muhitda (μ = 1) to‘lqinning elektr maydon kuchlanganligi 100 V/m. To‘liq energiya zichligi qancha?",
+   "A": "≈ 4,4·10⁻⁸ J/m³",
+   "B": "≈ 1,77·10⁻⁹ J/m³",
+   "C": "≈ 1,77·10⁻⁷ J/m³",
+   "D": "≈ 8,85·10⁻⁸ J/m³",
+   "kalit": "C",
+   "izoh": "we = εε0E²/2 = 8,85·10⁻⁸ J/m³, wm = we, demak w = εε0E² ≈ 1,77·10⁻⁷ J/m³.",
+   "manba_bet": "655",
+   "tekshiruv": "2*8.85e-12*100**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Kondensator qoplamalari orasida zaryadlar harakatlanmaydi, lekin zaryadlanish vaqtida u yerda magnit maydon kuzatiladi. Sababi nima?",
+   "A": "Kondensator doimiy magnitga aylanadi",
+   "B": "Qoplamalar orasidan o‘tkazuvchanlik toki o‘tadi",
+   "C": "Qoplamalardagi zaryadlar Lorens kuchi ta’sirida aylanadi",
+   "D": "O‘zgaruvchan elektr maydon (siljish toki) magnit maydon hosil qiladi",
+   "kalit": "D",
+   "izoh": "Elektr maydonning har qanday o‘zgarishi uyurmali magnit maydon hosil qiladi; Maksvell buni siljish toki deb atadi.",
+   "manba_bet": "653",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Vertikal chiziqli antenna qaysi yo‘nalishda eng kuchli nurlaydi?",
+   "A": "Vertikal o‘q bo‘ylab ikkala tomonga",
+   "B": "Faqat vertikal pastga",
+   "C": "Faqat vertikal yuqoriga",
+   "D": "Gorizontal tekislikdagi barcha yo‘nalishlarda",
+   "kalit": "D",
+   "izoh": "Antenna o‘qiga perpendikulyar tekislikda eng kuchli nurlaydi; vertikal antenna uchun bu gorizontal tekislik. O‘q bo‘ylab nurlanish yo‘q.",
+   "manba_bet": "655",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Quyidagi nurlanishlar chastotasi ortib borish tartibida joylashtirilgan qatorni ko‘rsating.",
+   "A": "Infraqizil, yorug‘lik, ultrabinafsha, rentgen",
+   "B": "Rentgen, ultrabinafsha, yorug‘lik, infraqizil",
+   "C": "Yorug‘lik, infraqizil, rentgen, ultrabinafsha",
+   "D": "Ultrabinafsha, infraqizil, yorug‘lik, rentgen",
+   "kalit": "A",
+   "izoh": "Chastota to‘lqin uzunligiga teskari: λ kamayib boradigan tartib — infraqizil, yorug‘lik, ultrabinafsha, rentgen.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ochiq kontur 15 m li to‘lqin nurlaydi. Kondensator qoplamalari orasidagi masofa 4 marta orttirilsa (yassi kondensator), qanday to‘lqin nurlanadi?",
+   "A": "30 m",
+   "B": "60 m",
+   "C": "7,5 m",
+   "D": "3,75 m",
+   "kalit": "C",
+   "izoh": "C = εε0S/d, d 4 marta ortsa C 4 marta kamayadi; λ ∼ √C, demak λ 2 marta kamayib 7,5 m bo‘ladi. 3,75 m — ildizni unutish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "15/sqrt(4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kontur C1 kondensator bilan 30 m li, C2 bilan 40 m li to‘lqinga sozlanadi. Ikkala kondensator parallel ulansa, kontur qaysi to‘lqinga sozlanadi?",
+   "A": "24 m",
+   "B": "50 m",
+   "C": "70 m",
+   "D": "35 m",
+   "kalit": "B",
+   "izoh": "λ² ∼ C, parallelda C = C1 + C2, demak λ = √(30² + 40²) = 50 m; 70 m — λ ni qo‘shish, 24 m — ketma-ket ulash holi.",
+   "manba_bet": "655",
+   "tekshiruv": "sqrt(30**2+40**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kontur C1 kondensator bilan 30 m li, C2 bilan 40 m li to‘lqinga sozlanadi. Ikkala kondensator ketma-ket ulansa, kontur qaysi to‘lqinga sozlanadi?",
+   "A": "24 m",
+   "B": "10 m",
+   "C": "17,1 m",
+   "D": "50 m",
+   "kalit": "A",
+   "izoh": "λ² ∼ C, ketma-ketda 1/C = 1/C1 + 1/C2, demak 1/λ² = 1/30² + 1/40², λ = 24 m. 17,1 m — 1/λ larni qo‘shish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "1/sqrt(1/30**2+1/40**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Muhitning bir nuqtasida E ning tebranish davri 10 ns. Grafikda shu to‘lqindagi E ning bir paytdagi x ga bog‘liqligi tasvirlangan (μ = 1). Muhitning dielektrik singdiruvchanligi ε qancha?",
+   "A": "3",
+   "B": "2,25",
+   "C": "0,44",
+   "D": "1,5",
+   "kalit": "B",
+   "izoh": "Grafikdan λ = 2 m; v = λ/T = 2/10⁻⁸ = 2·10⁸ m/s; √ε = c/v = 1,5, ε = 2,25. 3 — grafikdagi uchta to‘lqinni λ = 3 m deb olish.",
+   "manba_bet": "654",
+   "tekshiruv": "(3e8/(2/1e-8))**2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "E, V/m",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": -25,
+    "y_max": 25,
+    "qadam_x": 0.5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.0833,
+        5.1764
+       ],
+       [
+        0.1667,
+        10.0
+       ],
+       [
+        0.25,
+        14.1421
+       ],
+       [
+        0.3333,
+        17.3205
+       ],
+       [
+        0.4167,
+        19.3185
+       ],
+       [
+        0.5,
+        20.0
+       ],
+       [
+        0.5833,
+        19.3185
+       ],
+       [
+        0.6667,
+        17.3205
+       ],
+       [
+        0.75,
+        14.1421
+       ],
+       [
+        0.8333,
+        10.0
+       ],
+       [
+        0.9167,
+        5.1764
+       ],
+       [
+        1.0,
+        0.0
+       ],
+       [
+        1.0833,
+        -5.1764
+       ],
+       [
+        1.1667,
+        -10.0
+       ],
+       [
+        1.25,
+        -14.1421
+       ],
+       [
+        1.3333,
+        -17.3205
+       ],
+       [
+        1.4167,
+        -19.3185
+       ],
+       [
+        1.5,
+        -20.0
+       ],
+       [
+        1.5833,
+        -19.3185
+       ],
+       [
+        1.6667,
+        -17.3205
+       ],
+       [
+        1.75,
+        -14.1421
+       ],
+       [
+        1.8333,
+        -10.0
+       ],
+       [
+        1.9167,
+        -5.1764
+       ],
+       [
+        2.0,
+        -0.0
+       ],
+       [
+        2.0833,
+        5.1764
+       ],
+       [
+        2.1667,
+        10.0
+       ],
+       [
+        2.25,
+        14.1421
+       ],
+       [
+        2.3333,
+        17.3205
+       ],
+       [
+        2.4167,
+        19.3185
+       ],
+       [
+        2.5,
+        20.0
+       ],
+       [
+        2.5833,
+        19.3185
+       ],
+       [
+        2.6667,
+        17.3205
+       ],
+       [
+        2.75,
+        14.1421
+       ],
+       [
+        2.8333,
+        10.0
+       ],
+       [
+        2.9167,
+        5.1764
+       ],
+       [
+        3.0,
+        0.0
+       ],
+       [
+        3.0833,
+        -5.1764
+       ],
+       [
+        3.1667,
+        -10.0
+       ],
+       [
+        3.25,
+        -14.1421
+       ],
+       [
+        3.3333,
+        -17.3205
+       ],
+       [
+        3.4167,
+        -19.3185
+       ],
+       [
+        3.5,
+        -20.0
+       ],
+       [
+        3.5833,
+        -19.3185
+       ],
+       [
+        3.6667,
+        -17.3205
+       ],
+       [
+        3.75,
+        -14.1421
+       ],
+       [
+        3.8333,
+        -10.0
+       ],
+       [
+        3.9167,
+        -5.1764
+       ],
+       [
+        4.0,
+        -0.0
+       ],
+       [
+        4.0833,
+        5.1764
+       ],
+       [
+        4.1667,
+        10.0
+       ],
+       [
+        4.25,
+        14.1421
+       ],
+       [
+        4.3333,
+        17.3205
+       ],
+       [
+        4.4167,
+        19.3185
+       ],
+       [
+        4.5,
+        20.0
+       ],
+       [
+        4.5833,
+        19.3185
+       ],
+       [
+        4.6667,
+        17.3205
+       ],
+       [
+        4.75,
+        14.1421
+       ],
+       [
+        4.8333,
+        10.0
+       ],
+       [
+        4.9167,
+        5.1764
+       ],
+       [
+        5.0,
+        0.0
+       ],
+       [
+        5.0833,
+        -5.1764
+       ],
+       [
+        5.1667,
+        -10.0
+       ],
+       [
+        5.25,
+        -14.1421
+       ],
+       [
+        5.3333,
+        -17.3205
+       ],
+       [
+        5.4167,
+        -19.3185
+       ],
+       [
+        5.5,
+        -20.0
+       ],
+       [
+        5.5833,
+        -19.3185
+       ],
+       [
+        5.6667,
+        -17.3205
+       ],
+       [
+        5.75,
+        -14.1421
+       ],
+       [
+        5.8333,
+        -10.0
+       ],
+       [
+        5.9167,
+        -5.1764
+       ],
+       [
+        6.0,
+        -0.0
+       ]
+      ],
+      "nom": "E(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektromagnit to‘lqin vakuumdan muhitga o‘tganda to‘lqin uzunligi 20 % ga kamaydi (μ = 1). Muhitning ε qiymati qancha?",
+   "A": "1,25",
+   "B": "0,64",
+   "C": "1,2",
+   "D": "≈ 1,56",
+   "kalit": "D",
+   "izoh": "λ/λ0 = 0,8 = 1/√ε, √ε = 1,25, ε = 1,5625. 1,25 — kvadratga ko‘tarmaslik, 1,2 — foizni to‘g‘ridan qo‘shish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "(1/0.8)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "To‘lqin avval 30 sm qalinlikdagi εμ = 4 muhitdan, so‘ng 60 sm qalinlikdagi εμ = 9 muhitdan o‘tadi. Ikkala qatlamdan o‘tish vaqti qancha?",
+   "A": "8·10⁻⁹ s",
+   "B": "5·10⁻⁹ s",
+   "C": "3·10⁻⁹ s",
+   "D": "2·10⁻⁸ s",
+   "kalit": "A",
+   "izoh": "v1 = 1,5·10⁸, v2 = 10⁸ m/s; t = 0,3/1,5·10⁸ + 0,6/10⁸ = 2 + 6 = 8 ns. 3 ns — vakuumdagi tezlik bilan hisoblash.",
+   "manba_bet": "654",
+   "tekshiruv": "0.3/1.5e8+0.6/1e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda va εμ = 4 bo‘lgan muhitda to‘lqinlarning energiya zichligi bir xil. Muhitdagi intensivlik vakuumdagidan necha marta farq qiladi?",
+   "A": "Farq qilmaydi",
+   "B": "4 marta kichik",
+   "C": "2 marta kichik",
+   "D": "2 marta katta",
+   "kalit": "C",
+   "izoh": "I = wv; w bir xil, v = c/√(εμ) = c/2, demak muhitdagi intensivlik 2 marta kichik.",
+   "manba_bet": "655",
+   "tekshiruv": "sqrt(4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "εμ = 4 (μ = 1) muhitda to‘lqinning E qiymati 150 V/m bo‘lgan paytdagi B ni toping. we = wm shartidan foydalaning.",
+   "A": "2·10⁻⁶ T",
+   "B": "4,5·10¹⁰ T",
+   "C": "1·10⁻⁶ T",
+   "D": "5·10⁻⁷ T",
+   "kalit": "C",
+   "izoh": "εε0E²/2 = B²/(2μ0) ⇒ B = E√(εμ)/c = 150 · 2/(3·10⁸) = 10⁻⁶ T; 5·10⁻⁷ T — vakuumdagidek B = E/c olish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "150*2/3e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda to‘lqinning magnit induksiyasi biror paytda 1 mkT. Shu paytda to‘lqinning intensivligi (I = wc) qancha?",
+   "A": "≈ 2,4·10⁻⁴ W/m²",
+   "B": "≈ 119 W/m²",
+   "C": "≈ 239 W/m²",
+   "D": "≈ 7,96·10⁻⁷ W/m²",
+   "kalit": "C",
+   "izoh": "wm = B²/(2μ0) = 3,98·10⁻⁷, w = 2wm = 7,96·10⁻⁷ J/m³, I = wc ≈ 239 W/m². 119 — faqat magnit qism, 7,96·10⁻⁷ — c ga ko‘paytirmaslik.",
+   "manba_bet": "655",
+   "tekshiruv": "(1e-6)**2/(4*pi*1e-7)*3e8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ochiq kontur nurlaydigan to‘lqin uzunligi 2 m dan 0,5 m ga kamaytirildi, tok amplitudasi o‘zgarmadi. Nurlanish quvvati qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "256 marta kamayadi",
+   "C": "16 marta ortadi",
+   "D": "256 marta ortadi",
+   "kalit": "D",
+   "izoh": "λ 4 marta kamaysa, ν 4 marta ortadi; Wnur ∼ ν⁴ = 4⁴ = 256 marta ortadi. 16 — ν² ga bog‘liq deb olish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "(2/0.5)**4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ochiq kontur 90 m li to‘lqin nurlaydi. Kondensatorni ε = 4 dielektrik bilan to‘ldirib, g‘altak induktivligi 9 marta kamaytirildi. Qanday to‘lqin nurlanadi?",
+   "A": "270 m",
+   "B": "60 m",
+   "C": "135 m",
+   "D": "40 m",
+   "kalit": "B",
+   "izoh": "LC ko‘paytmasi 4/9 marta o‘zgaradi, λ ∼ √(LC) — 2/3 marta: 90 · 2/3 = 60 m. 40 m — ildizni unutish, 135 m — nisbatni teskari olish.",
+   "manba_bet": "655",
+   "tekshiruv": "90*sqrt(4/9)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Elektromagnit to‘lqinlar shkalasi haqidagi fikrlardan qaysilari to‘g‘ri? 1) vakuumda hammasi c tezlikda tarqaladi; 2) γ-nurlar yadro jarayonlarida hosil bo‘ladi; 3) ultrabinafsha nurlar infraqizildan uzun; 4) diapazonlar chegarasi qat’iy.",
+   "A": "1 va 3",
+   "B": "1, 2 va 4",
+   "C": "2 va 4",
+   "D": "1 va 2",
+   "kalit": "D",
+   "izoh": "Vakuumda barcha nurlanishlar c tezlikda tarqaladi, γ-nurlar yadro jarayonlarida chiqadi; ultrabinafsha infraqizildan qisqa, chegaralar esa shartli.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Elektromagnit to‘lqin haqidagi fikrlardan qaysi biri noto‘g‘ri?",
+   "A": "To‘lqinda E va B bir-biriga parallel tebranadi",
+   "B": "E va B bir paytda nolga, bir paytda maksimumga yetadi",
+   "C": "To‘lqin ko‘ndalang, E va B tezlikka perpendikulyar",
+   "D": "To‘lqin energiya tashiydi va vakuumda tarqaladi",
+   "kalit": "A",
+   "izoh": "To‘lqinda E va B o‘zaro perpendikulyar; qolgan fikrlar qo‘llanmadagi xossalarga mos.",
+   "manba_bet": "654",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Havodagi tovush to‘lqini va elektromagnit to‘lqinni taqqoslang. Qaysi juftlik to‘g‘ri?",
+   "A": "Tovush — ko‘ndalang, muhit kerak; elektromagnit to‘lqin — bo‘ylama, vakuumda ham tarqaladi",
+   "B": "Tovush — bo‘ylama, vakuumda ham tarqaladi; elektromagnit to‘lqin — ko‘ndalang, muhit kerak",
+   "C": "Tovush — bo‘ylama, muhit kerak; elektromagnit to‘lqin — ko‘ndalang, vakuumda ham tarqaladi",
+   "D": "Ikkalasi ham ko‘ndalang va vakuumda tarqaladi",
+   "kalit": "C",
+   "izoh": "Qo‘llanmadagi «Adashmang» bandiga ko‘ra elektromagnit to‘lqin ko‘ndalang va vakuumda ham tarqaladi — havodagi bo‘ylama tovush to‘lqinidan farqli.",
+   "manba_bet": "658",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chastotasi 300 MHz bo‘lgan to‘lqin vakuumdan εμ = 2,25 muhitga o‘tdi. To‘lqin uzunligining o‘zgarishi Δλ qancha?",
+   "A": "0,56 m ga kamayadi",
+   "B": "0,33 m ga kamayadi",
+   "C": "0,5 m ga kamayadi",
+   "D": "0,5 m ga ortadi",
+   "kalit": "B",
+   "izoh": "λ0 = 1 m, λ = 1/1,5 = 0,667 m, Δλ = 0,33 m (kamayadi). 0,56 m — ildizsiz 2,25 ga bo‘lish xatosi.",
+   "manba_bet": "654",
+   "tekshiruv": "1-1/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kontur 3 MHz chastotali to‘lqinga sozlangan. Uni 300 m li to‘lqinga sozlash uchun kondensator sig‘imini necha marta o‘zgartirish kerak (L o‘zgarmaydi)?",
+   "A": "3 marta orttirish kerak",
+   "B": "3 marta kamaytirish kerak",
+   "C": "9 marta kamaytirish kerak",
+   "D": "9 marta orttirish kerak",
+   "kalit": "D",
+   "izoh": "Dastlabki λ = c/ν = 3·10⁸/(3·10⁶) = 100 m; λ 3 marta ortishi uchun λ ∼ √C bo‘lgani sababli C 9 marta orttiriladi. 3 marta — ildizni unutish.",
+   "manba_bet": "655",
+   "tekshiruv": "(300/(3e8/3e6))**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda tarqalayotgan to‘lqinning intensivligi 0,9 W/m². Shu paytdagi elektr maydon kuchlanganligi qancha (I = wc, we = wm)?",
+   "A": "≈ 13 V/m",
+   "B": "≈ 18,4 V/m",
+   "C": "≈ 339 V/m",
+   "D": "≈ 26 V/m",
+   "kalit": "B",
+   "izoh": "w = I/c = 3·10⁻⁹ J/m³ = ε0E², E = √(3·10⁻⁹/8,85·10⁻¹²) ≈ 18,4 V/m; 26 V/m — magnit qismni unutish (w = ε0E²/2).",
+   "manba_bet": "655",
+   "tekshiruv": "sqrt(0.9/3e8/8.85e-12)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki ochiq kontur bir xil tok amplitudasida ishlaydi. Birinchisi 10 m li, ikkinchisi 30 m li to‘lqin nurlaydi. Birinchi kontur nurlanish quvvati ikkinchisinikidan necha marta katta?",
+   "A": "3 marta",
+   "B": "27 marta",
+   "C": "9 marta",
+   "D": "81 marta",
+   "kalit": "D",
+   "izoh": "ν ∼ 1/λ, ν1/ν2 = 3; Wnur ∼ ν⁴, demak 3⁴ = 81 marta katta. 9 va 27 — ν² va ν³ ga bog‘liq deb olish.",
+   "manba_bet": "655",
+   "tekshiruv": "(30/10)**4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Bir xil chastotali to‘lqin vakuumda 1,2 m, muhitda 0,8 m to‘lqin uzunligiga ega. Shu to‘lqin muhitda 1 km masofani qancha vaqtda bosib o‘tadi?",
+   "A": "5·10⁻⁶ s",
+   "B": "3,33·10⁻⁶ s",
+   "C": "2,22·10⁻⁶ s",
+   "D": "7,5·10⁻⁶ s",
+   "kalit": "A",
+   "izoh": "v = c · λ/λ0 = 3·10⁸ · 0,8/1,2 = 2·10⁸ m/s, t = 1 000/(2·10⁸) = 5·10⁻⁶ s. 3,33 mks — vakuumdagi vaqt, 2,22 mks — nisbatni teskari olish.",
+   "manba_bet": "654",
+   "tekshiruv": "1000/(3e8*0.8/1.2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gers rezonatorida uchqun eng kuchli kuzatildi, vibrator 10 m li to‘lqin nurlagan. Rezonator konturining LC ko‘paytmasi qancha bo‘lgan?",
+   "A": "≈ 2,8·10⁻¹⁶ s²",
+   "B": "≈ 1,1·10⁻¹⁵ s²",
+   "C": "≈ 5,3·10⁻⁹ s²",
+   "D": "≈ 1,1·10⁻¹⁷ s²",
+   "kalit": "A",
+   "izoh": "Rezonansda rezonator xuddi shu to‘lqinga sozlangan: √(LC) = λ/(2πc) = 5,3·10⁻⁹ s, LC ≈ 2,8·10⁻¹⁶ s². 5,3·10⁻⁹ — kvadratga ko‘tarmaslik.",
+   "manba_bet": "655",
+   "tekshiruv": "(10/(2*pi*3e8))**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induktivligi 1 mH bo‘lgan ochiq kontur nurlagan to‘lqin εμ = 4 bo‘lgan muhitda 300 m to‘lqin uzunligiga ega. Kontur kondensatorining sig‘imi qancha?",
+   "A": "≈ 400 pF",
+   "B": "≈ 25 pF",
+   "C": "≈ 100 pF",
+   "D": "≈ 1 600 pF",
+   "kalit": "C",
+   "izoh": "Kontur vakuumdagi λ0 = λ√(εμ) = 600 m ga mos: C = λ0²/(4π²c²L) ≈ 1,0·10⁻¹⁰ F. 25 pF — muhitdagi 300 m ni bevosita qo‘yish xatosi.",
+   "manba_bet": "655",
+   "tekshiruv": "600**2/(4*pi**2*9e16*1e-3)*1e12"
+  }
+ ]
+}

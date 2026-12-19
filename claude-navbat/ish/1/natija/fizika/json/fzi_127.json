@@ -1,0 +1,1822 @@
+{
+ "mavzu_id": 805,
+ "mavzu_kodi": "fzi_127",
+ "mavzu": "Linzalar",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 17.5 (683–687: linza ta’rifi va turlari, yupqa linza, optik markaz, bosh va yordamchi optik o‘qlar, bosh fokus, fokus masofasi, fokal tekislik, prizmachalar modeli, qulay nurlar, haqiqiy va mavhum tasvir, xususiy hollar jadvali, sochuvchi linza tasviri, qo‘llanilishi, «Adashmang»), 17.6 (690–692: lmin = 4F, muhitdagi linza, f(d) grafigi). Linza formulasi bilan hisoblash fzi_128 ga qoldirildi",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Linza deb nimaga aytiladi?",
+   "A": "Ikki tomoni sferik sirtlar bilan chegaralangan shaffof jismga",
+   "B": "Ikki yog‘i parallel bo‘lgan shaffof plastinkaga",
+   "C": "Uch yog‘li shaffof shisha jismga",
+   "D": "Yorug‘likni qaytaradigan sferik sirtga",
+   "kalit": "A",
+   "izoh": "Linza — ikki sferik sirt (yoki bir sferik va bir yassi sirt) bilan chegaralangan shaffof jism. Uch yog‘li jism — prizma, qaytaruvchi sirt — ko‘zgu.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Havodagi shisha linzalardan qaysi biri yig‘uvchi?",
+   "A": "Qavariq-botiq (o‘rtasi chetlaridan yupqa)",
+   "B": "Yassi-botiq",
+   "C": "Botiq-qavariq (o‘rtasi chetlaridan qalin)",
+   "D": "Ikki yoqlama botiq",
+   "kalit": "C",
+   "izoh": "O‘rtasi chetlaridan qalin linzalar — ikki yoqlama qavariq, yassi-qavariq, botiq-qavariq — yig‘uvchi bo‘ladi.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "O‘rtasi chetlaridan yupqa bo‘lgan havodagi shisha linza qanday linza hisoblanadi?",
+   "A": "Yassi parallel plastinka",
+   "B": "Sochuvchi linza",
+   "C": "Linza emas, prizma",
+   "D": "Yig‘uvchi linza",
+   "kalit": "B",
+   "izoh": "Linza moddasining sindirish ko‘rsatkichi muhitnikidan katta bo‘lsa, o‘rtasi yupqa linza nurlarni sochadi.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Linzaning optik markazidan o‘tgan nur qanday yo‘l bilan ketadi?",
+   "A": "Sinib, orqadagi fokusdan o‘tadi",
+   "B": "Sinmaydi, yo‘nalishini o‘zgartirmaydi",
+   "C": "Sinib, bosh optik o‘qqa parallel ketadi",
+   "D": "Linzadan orqaga qaytadi",
+   "kalit": "B",
+   "izoh": "Optik markazdan o‘tgan nur yo‘nalishini o‘zgartirmaydi. Fokusdan o‘tish — o‘qqa parallel nurning xossasi.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Linzaning bosh optik o‘qi qanday chiziq?",
+   "A": "Linzaning chetlarini tutashtiruvchi to‘g‘ri chiziq",
+   "B": "Fokus orqali bosh o‘qqa tik o‘tkazilgan chiziq",
+   "C": "Optik markazdan o‘tuvchi istalgan to‘g‘ri chiziq",
+   "D": "Linza sirtlarining egrilik markazlari O1 va O2 dan o‘tuvchi simmetriya o‘qi",
+   "kalit": "D",
+   "izoh": "Bosh optik o‘q egrilik markazlaridan o‘tadi. Optik markazdan o‘tuvchi boshqa chiziqlar — yordamchi optik o‘qlar, fokus orqali tik tekislik — fokal tekislik.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yordamchi optik o‘q deb qanday chiziqqa aytiladi?",
+   "A": "Optik markazdan o‘tuvchi, bosh optik o‘q bilan ustma-ust tushmaydigan to‘g‘ri chiziqqa",
+   "B": "Bosh fokusdan o‘tuvchi va bosh o‘qqa parallel to‘g‘ri chiziqqa",
+   "C": "Ikki fokusni tutashtiruvchi kesmaga",
+   "D": "Linzaning chetidan o‘tuvchi va bosh o‘qqa tik chiziqqa",
+   "kalit": "A",
+   "izoh": "Optik markazdan o‘tuvchi, ammo bosh optik o‘qdan farqli har qanday to‘g‘ri chiziq yordamchi optik o‘q deyiladi.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yig‘uvchi linzaning bosh fokusi qanday nuqta?",
+   "A": "Bosh optik o‘qqa parallel tushgan nurlar sinib kesishadigan nuqta",
+   "B": "Optik markazdan o‘tgan nurlar kesishadigan nuqta",
+   "C": "Linzaning eng qalin joyidagi nuqta",
+   "D": "Linza sirtining egrilik markazi",
+   "kalit": "A",
+   "izoh": "Bosh o‘qqa parallel nurlar sinib, bosh optik o‘qdagi bitta F nuqtada kesishadi — bu bosh fokus.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Linzaning fokus masofasi deb nimaga aytiladi?",
+   "A": "Linzadan tasvirgacha bo‘lgan masofaga",
+   "B": "Optik markazdan bosh fokusgacha bo‘lgan masofaga",
+   "C": "Linzadan buyumgacha bo‘lgan masofaga",
+   "D": "Ikki bosh fokus orasidagi masofaga",
+   "kalit": "B",
+   "izoh": "Fokus masofasi F — optik markazdan bosh fokusgacha masofa. Ikki fokus orasidagi masofa 2F ga teng.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Fokal tekislik qanday tekislik?",
+   "A": "Linzaning optik markazidan o‘tuvchi tekislik",
+   "B": "Ikki egrilik markazidan o‘tuvchi tekislik",
+   "C": "Bosh optik o‘q orqali o‘tuvchi vertikal tekislik",
+   "D": "Fokusdan o‘tib, bosh optik o‘qqa perpendikulyar tekislik",
+   "kalit": "D",
+   "izoh": "Fokusdan o‘tib, bosh o‘qqa perpendikulyar tekislik — fokal tekislik. Qiya parallel dastalar shu tekislikda yig‘iladi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sochuvchi linzaning fokusi va fokus masofasi haqidagi qaysi fikr to‘g‘ri?",
+   "A": "Fokus mavhum, fokus masofasi manfiy hisoblanadi",
+   "B": "Sochuvchi linzaning fokusi bo‘lmaydi",
+   "C": "Fokus mavhum, fokus masofasi musbat hisoblanadi",
+   "D": "Fokus haqiqiy, fokus masofasi musbat hisoblanadi",
+   "kalit": "A",
+   "izoh": "Sochuvchi linzada singan nurlarning teskari davomlari kesishadi, shuning uchun fokus mavhum va F < 0.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Haqiqiy tasvir deb qanday tasvirga aytiladi?",
+   "A": "Buyumga teng va to‘g‘ri bo‘lgan tasvirga",
+   "B": "Singan nurlarning teskari davomlari kesishgan nuqtadagi tasvirga",
+   "C": "Faqat linza orqali qaraganda ko‘rinadigan tasvirga",
+   "D": "Singan nurlarning o‘zi kesishgan nuqtada hosil bo‘lgan, ekranda olinadigan tasvirga",
+   "kalit": "D",
+   "izoh": "Haqiqiy tasvir singan nurlarning o‘zi kesishganda hosil bo‘ladi va uni ekranda olish mumkin. Teskari davomlar kesishuvi — mavhum tasvir.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Mavhum tasvirni nima uchun ekranda olib bo‘lmaydi?",
+   "A": "Mavhum tasvir faqat sochuvchi linzada hosil bo‘ladi",
+   "B": "U har doim buyumdan kichik bo‘ladi",
+   "C": "U singan nurlarning o‘zi emas, teskari davomlari kesishgan joyda hosil bo‘ladi",
+   "D": "U linzadan juda uzoqda hosil bo‘ladi",
+   "kalit": "C",
+   "izoh": "Mavhum tasvir nuqtasiga nurlarning o‘zi kelmaydi, faqat ularning davomlari kesishadi; u faqat linza orqali ko‘rinadi. Yig‘uvchi linza ham mavhum tasvir beradi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sxemalarda yig‘uvchi linza qanday belgilanadi?",
+   "A": "Uchlari ichkariga qaragan strelkali kesma bilan",
+   "B": "Uchlari tashqariga qaragan strelkali kesma bilan",
+   "C": "Ikki parallel kesma bilan",
+   "D": "Bosh o‘qqa qiya kesma bilan",
+   "kalit": "B",
+   "izoh": "Sxemada yig‘uvchi linza uchlari tashqariga, sochuvchi linza uchlari ichkariga qaragan strelkali kesma bilan belgilanadi.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday linza yupqa linza deyiladi?",
+   "A": "Qalinligi buyumgacha va tasvirgacha masofalarga nisbatan kichik linza",
+   "B": "Faqat bir tomoni sferik bo‘lgan linza",
+   "C": "O‘rtasi chetlaridan yupqa bo‘lgan linza",
+   "D": "Fokus masofasi 1 sm dan kichik linza",
+   "kalit": "A",
+   "izoh": "Qalinligi d va f masofalarga nisbatan kichik linza yupqa deyiladi. O‘rtasi yupqa linza — sochuvchi linza, bu boshqa tushuncha.",
+   "manba_bet": "683",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Fotoapparatda buyum ob’ektivdan qanday masofada bo‘ladi?",
+   "A": "Fokus bilan ikkilangan fokus orasida (F < d < 2F)",
+   "B": "Aynan fokusda (d = F)",
+   "C": "Ikkilangan fokus masofasidan uzoqda (d > 2F)",
+   "D": "Fokusdan yaqinroqda (d < F)",
+   "kalit": "C",
+   "izoh": "Fotoapparatda d > 2F — plyonkada yoki matritsada haqiqiy, teskari, kichiklashgan tasvir hosil bo‘ladi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Proyeksion apparatda (diaskopda) buyum ob’ektivdan qanday masofaga qo‘yiladi?",
+   "A": "Aynan ikkilangan fokusga (d = 2F)",
+   "B": "Fokusdan yaqinroqqa (d < F)",
+   "C": "Ikkilangan fokusdan uzoqqa (d > 2F)",
+   "D": "Fokus bilan ikkilangan fokus orasiga (F < d < 2F)",
+   "kalit": "D",
+   "izoh": "Proyeksion apparatda F < d < 2F bo‘lgani uchun ekranda kattalashgan, haqiqiy, teskari tasvir olinadi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Lupa qanday linza?",
+   "A": "Fokus masofasi 1–10 m bo‘lgan yig‘uvchi linza",
+   "B": "Fokus masofasi 1–10 sm bo‘lgan sochuvchi linza",
+   "C": "Fokus masofasi 1–10 sm bo‘lgan yig‘uvchi linza",
+   "D": "Ikki sochuvchi linzadan iborat sistema",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra lupa — fokus masofasi 1–10 sm bo‘lgan yig‘uvchi linza; buyum fokusdan yaqinroq qo‘yiladi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ko‘zda to‘r pardada qanday tasvir hosil bo‘ladi?",
+   "A": "Mavhum tasvir — ko‘z yig‘uvchi linza kabi ishlaydi",
+   "B": "Haqiqiy tasvir — ko‘z sochuvchi linza kabi ishlaydi",
+   "C": "Haqiqiy tasvir — ko‘z yig‘uvchi linza kabi ishlaydi",
+   "D": "Mavhum tasvir — ko‘z sochuvchi linza kabi ishlaydi",
+   "kalit": "C",
+   "izoh": "Ko‘z — yig‘uvchi linza, to‘r pardada haqiqiy tasvir hosil bo‘ladi. Sochuvchi linza haqiqiy tasvir bermaydi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Yaqindan ko‘rarlik ko‘z qanday ko‘zoynak bilan tuzatiladi?",
+   "A": "Yassi oynali ko‘zoynak bilan",
+   "B": "Yig‘uvchi linzali ko‘zoynak bilan",
+   "C": "Lupa bilan",
+   "D": "Sochuvchi linzali ko‘zoynak bilan",
+   "kalit": "D",
+   "izoh": "Yaqindan ko‘rarlik sochuvchi, uzoqdan ko‘rarlik yig‘uvchi linzali ko‘zoynak bilan tuzatiladi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Har bir linzaning nechta bosh fokusi bor?",
+   "A": "Ikkita — optik markazdan har xil masofada",
+   "B": "Ikkita — optik markazdan ikki tomonda bir xil masofada",
+   "C": "Bitta — linzaning orqa tomonida",
+   "D": "To‘rtta — har bir sirtning ikki tomonida",
+   "kalit": "B",
+   "izoh": "Har bir linzaning ikki tomonida optik markazdan bir xil masofada ikkita bosh fokusi bor.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yig‘uvchi linzaga bosh optik o‘qqa parallel tushgan nur sinib qayerdan o‘tadi?",
+   "A": "Linza orqasidagi fokusdan",
+   "B": "Ikkilangan fokus nuqtasidan",
+   "C": "Linza oldidagi fokusdan",
+   "D": "Optik markazdan",
+   "kalit": "A",
+   "izoh": "Yig‘uvchi linzada bosh o‘qqa parallel nur sinib, orqadagi fokusdan o‘tadi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yig‘uvchi linzaga tushguncha oldingi fokusdan o‘tgan nur sinib qanday ketadi?",
+   "A": "Optik markazga qaytadi",
+   "B": "Bosh optik o‘qqa parallel ketadi",
+   "C": "Orqadagi fokusdan o‘tadi",
+   "D": "Sinmasdan to‘g‘ri ketadi",
+   "kalit": "B",
+   "izoh": "Uchinchi «qulay» nur: oldingi fokusdan o‘tgan nur sinib, bosh optik o‘qqa parallel ketadi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sochuvchi linzaga bosh optik o‘qqa parallel tushgan nur sinib qanday ketadi?",
+   "A": "Sinib, buyum tomonga orqaga qaytadi",
+   "B": "Sinmasdan, bosh o‘qqa parallel ketadi",
+   "C": "Sochilib ketadi, uning teskari davomi buyum tomondagi fokusdan o‘tadi",
+   "D": "Sinib, linza orqasidagi fokusdan o‘tadi",
+   "kalit": "C",
+   "izoh": "Sochuvchi linzada parallel nur sochiladi, fokusdan uning teskari davomi (punktir) o‘tadi. «Adashmang»: nur orqaga qaytmaydi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sochuvchi linzaning orqasidagi fokus tomon yo‘nalgan nur sinib qanday ketadi?",
+   "A": "Shu fokusdan o‘tadi",
+   "B": "Buyum tomondagi fokusdan o‘tadi",
+   "C": "Optik markazga qaytadi",
+   "D": "Bosh optik o‘qqa parallel ketadi",
+   "kalit": "D",
+   "izoh": "Sochuvchi linzada orqadagi fokus tomon yo‘nalgan nur sinib, bosh optik o‘qqa parallel ketadi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Nuqtaviy manba yig‘uvchi linzaning fokusida turibdi. Linzadan o‘tgan nurlar qanday dasta hosil qiladi?",
+   "A": "Parallel dasta",
+   "B": "Linzadan orqaga qaytuvchi dasta",
+   "C": "Sochiluvchi dasta, davomlari optik markazda kesishadi",
+   "D": "Fokusda yig‘iluvchi dasta",
+   "kalit": "A",
+   "izoh": "Fokusda turgan manbadan chiqqan nurlar sinib, parallel dasta hosil qiladi (oldingi fokusdan o‘tgan nur o‘qqa parallel ketadi).",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yig‘uvchi linzaga parallel nurlar dastasi bosh optik o‘qqa burchak ostida tushdi. Singan nurlar qayerda kesishadi?",
+   "A": "Fokal tekislikdagi yordamchi fokusda",
+   "B": "Optik markazda",
+   "C": "Ikkilangan fokus nuqtasida",
+   "D": "Bosh optik o‘qdagi bosh fokusda",
+   "kalit": "A",
+   "izoh": "Qiya parallel dasta fokal tekislikdagi F′ nuqtada — dastaga parallel yordamchi o‘q fokal tekislikni kesgan joyda yig‘iladi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Buyumning bir nuqtasi tasvirini yasash uchun eng kamida nechta nur chizish kerak?",
+   "A": "To‘rtta",
+   "B": "Bitta",
+   "C": "Uchta",
+   "D": "Ikkita",
+   "kalit": "D",
+   "izoh": "Uch «qulay» nurdan istalgan ikkitasini chizish yetarli: tasvir shu nurlar kesishgan nuqtada hosil bo‘ladi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Linzani mayda prizmachalardan iborat deb qarasak, qavariq linza nima uchun nurlarni yig‘adi?",
+   "A": "Prizmachalarda nur sinmaydi, faqat qaytadi",
+   "B": "Prizmachalar nurni qaytarib, o‘qqa yo‘naltiradi",
+   "C": "Prizmachalarning katta asoslari bosh optik o‘qqa yaqin, nurlar o‘qqa tomon og‘adi",
+   "D": "Prizmachalarning katta asoslari o‘qdan uzoqda, nurlar o‘qdan uzoqlashadi",
+   "kalit": "C",
+   "izoh": "Prizmada singan nur doim katta asos tomon og‘adi. Qavariq linzada katta asoslar o‘qqa yaqin, shuning uchun nurlar o‘qqa tomon yig‘iladi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Yig‘uvchi linzaga o‘qqa parallel tushgan barcha nurlar nega bitta nuqtada kesishadi?",
+   "A": "Optik markazdan uzoqroqdan o‘tgan nur kuchliroq sinadi",
+   "B": "Nurlar linza ichida to‘liq ichki qaytadi",
+   "C": "Optik markazga yaqin nur kuchliroq sinadi",
+   "D": "Barcha nurlar bir xil burchakka sinadi",
+   "kalit": "A",
+   "izoh": "Markazdan uzoqroqdagi prizmacha burchagi katta, nur kuchliroq sinadi — shu sababli barcha parallel nurlar fokusda kesishadi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sochuvchi linzada buyumning tasviri qayerda hosil bo‘ladi?",
+   "A": "Buyum turgan tomonda, fokusdan uzoqroqda",
+   "B": "Linza orqasida, aynan fokusda",
+   "C": "Buyum turgan tomonda, optik markaz bilan fokus orasida",
+   "D": "Linza orqasida, fokus bilan ikkilangan fokus orasida",
+   "kalit": "C",
+   "izoh": "Sochuvchi linza tasviri doim mavhum va buyum tomonda, optik markaz bilan fokus orasida (|F| dan yaqinda) bo‘ladi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yig‘uvchi linza ekranda buyumning tasvirini hosil qildi. Bu tasvir buyumga nisbatan qanday joylashgan?",
+   "A": "Buyum kattaligiga qarab to‘g‘ri yoki teskari",
+   "B": "Teskari (to‘nkarilgan)",
+   "C": "To‘g‘ri",
+   "D": "Buyumga nisbatan 90° burilgan",
+   "kalit": "B",
+   "izoh": "Ekranda faqat haqiqiy tasvir olinadi, haqiqiy tasvir esa doim teskari bo‘ladi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linzadan 25 sm uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "Aynan 20 sm da",
+   "B": "Buyum tomonda, 10 sm dan yaqinda",
+   "C": "20 sm dan uzoqda",
+   "D": "10 sm bilan 20 sm orasida",
+   "kalit": "D",
+   "izoh": "d = 25 sm > 2F = 20 sm, demak tasvir F < f < 2F oraliqda — haqiqiy, teskari, kichiklashgan.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linzadan 30 sm uzoqda buyum turibdi. Tasvir qanday bo‘ladi?",
+   "A": "Haqiqiy, teskari, kichiklashgan, 20 sm bilan 40 sm orasida",
+   "B": "Haqiqiy, teskari, kattalashgan, linzadan 40 sm dan uzoqda",
+   "C": "Haqiqiy, teskari, buyumga teng, aynan 40 sm da",
+   "D": "Mavhum, to‘g‘ri, kattalashgan, buyum tomonda",
+   "kalit": "B",
+   "izoh": "F < d < 2F (20 < 30 < 40) bo‘lgani uchun f > 2F — tasvir haqiqiy, teskari, kattalashgan.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Fokus masofasi 15 sm bo‘lgan yig‘uvchi linzadan 5 sm uzoqda buyum turibdi. Tasvir qanday bo‘ladi?",
+   "A": "Haqiqiy, teskari, kattalashgan, linza orqasida",
+   "B": "Mavhum, to‘g‘ri, kattalashgan, buyum tomonda",
+   "C": "Mavhum, to‘g‘ri, kichiklashgan, buyum tomonda",
+   "D": "Tasvir hosil bo‘lmaydi",
+   "kalit": "B",
+   "izoh": "d < F bo‘lgani uchun tasvir buyum tomonda, mavhum, to‘g‘ri va kattalashgan — lupadagi kabi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Fokus masofasi 12 sm bo‘lgan yig‘uvchi linzadan 24 sm uzoqda buyum turibdi. Tasvir qayerda va qanday bo‘ladi?",
+   "A": "Linza orqasida 48 sm da, haqiqiy, teskari, kattalashgan",
+   "B": "Buyum tomonda 24 sm da, mavhum, to‘g‘ri, teng",
+   "C": "Linza orqasida 24 sm da, haqiqiy, teskari, buyumga teng",
+   "D": "Linza orqasida 12 sm da, haqiqiy, teskari, kichiklashgan",
+   "kalit": "C",
+   "izoh": "d = 2F bo‘lganda f = 2F, tasvir haqiqiy, teskari va buyumga teng.",
+   "manba_bet": "685",
+   "tekshiruv": "2*12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Buyum yig‘uvchi linzaning aynan fokusiga qo‘yildi. Tasvir haqida nima deyish mumkin?",
+   "A": "Tasvir hosil bo‘lmaydi — singan nurlar parallel ketadi",
+   "B": "Tasvir 2F da, buyumga teng hosil bo‘ladi",
+   "C": "Tasvir buyum tomonda, mavhum hosil bo‘ladi",
+   "D": "Tasvir fokusda, nuqta shaklida hosil bo‘ladi",
+   "kalit": "A",
+   "izoh": "d = F da singan nurlar parallel ketadi, tasvir hosil bo‘lmaydi (cheksizlikda deyiladi).",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Fokus masofalari 10 sm va 25 sm bo‘lgan ikki yig‘uvchi linzadan qaysi biri nurni kuchliroq sindiradi?",
+   "A": "Linza diametri berilmagani uchun aytib bo‘lmaydi",
+   "B": "Fokus masofasi 25 sm bo‘lgan linza",
+   "C": "Ikkalasi bir xil sindiradi",
+   "D": "Fokus masofasi 10 sm bo‘lgan linza",
+   "kalit": "D",
+   "izoh": "Fokus masofasi qancha kichik bo‘lsa, linza nurni shuncha kuchli sindiradi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Yig‘uvchi linzaning ikkilangan fokusidan uzoqda turgan buyum asta linzaning fokusi tomon yaqinlashtirilmoqda. Haqiqiy tasvir qanday o‘zgaradi?",
+   "A": "Linzaga yaqinlashadi va kichrayadi",
+   "B": "Joyi o‘zgarmaydi, faqat kattalashadi",
+   "C": "Linzadan uzoqlashadi va kattalashadi",
+   "D": "Linzadan uzoqlashadi va kichrayadi",
+   "kalit": "C",
+   "izoh": "d kamayishi bilan haqiqiy tasvir linzadan uzoqlashadi va kattalashadi; d = 2F da u buyumga teng bo‘ladi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Buyum sochuvchi linzadan uzoqlashtirilmoqda. Tasvir qanday o‘zgaradi?",
+   "A": "Kattalashib, linzaga yaqinlashadi",
+   "B": "Kichrayib, linzaga yaqinlashadi",
+   "C": "Kattalashib, fokusdan uzoqlashadi",
+   "D": "Kichrayib, fokusga yaqinlashadi",
+   "kalit": "D",
+   "izoh": "Sochuvchi linzada buyum uzoqlashgan sari tasvir kichrayib, fokusga yaqinlashadi; cheksiz uzoqdagi buyum tasviri fokusdagi mavhum nuqta.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Yig‘uvchi linza bilan Quyosh nurlarini yig‘ib qog‘ozni yondirish uchun qog‘ozni qayerga qo‘yish kerak?",
+   "A": "Linzaga tegizib qo‘yish kerak",
+   "B": "Linzaning fokusiga",
+   "C": "Optik markaz bilan fokus o‘rtasiga",
+   "D": "Linzaning ikkilangan fokusiga",
+   "kalit": "B",
+   "izoh": "Juda uzoqdagi buyum (d = ∞) tasviri fokusda nuqta shaklida hosil bo‘ladi — nurlar energiyasi shu yerda to‘planadi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 8 sm bo‘lgan yig‘uvchi linzadan 12 sm uzoqda buyum turibdi. Tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "24 sm",
+   "B": "12 sm",
+   "C": "16 sm",
+   "D": "4,8 sm",
+   "kalit": "A",
+   "izoh": "d = 12 sm = 1,5F; qo‘llanmaga ko‘ra bunda f = 3F = 24 sm, tasvir 2 marta kattalashgan. 16 sm — 2F ni tasvir joyi deb olish.",
+   "manba_bet": "686",
+   "tekshiruv": "3*8"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 10 sm bo‘lgan yig‘uvchi linzadan 30 sm uzoqda balandligi 4 sm bo‘lgan buyum turibdi. Tasvir balandligi qancha?",
+   "A": "4 sm",
+   "B": "2 sm",
+   "C": "1,33 sm",
+   "D": "8 sm",
+   "kalit": "B",
+   "izoh": "d = 3F da tasvir haqiqiy, teskari, 2 marta kichiklashgan: H = 4/2 = 2 sm. 8 sm — kattalashgan deb olish xatosi.",
+   "manba_bet": "685",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 6 sm bo‘lgan lupadan 3 sm uzoqda balandligi 2 sm bo‘lgan buyum turibdi. Tasvir balandligi va turi qanday?",
+   "A": "4 sm, haqiqiy, teskari",
+   "B": "6 sm, mavhum, to‘g‘ri",
+   "C": "4 sm, mavhum, to‘g‘ri",
+   "D": "1 sm, mavhum, to‘g‘ri",
+   "kalit": "C",
+   "izoh": "d = F/2 da tasvir buyum tomonda, mavhum, to‘g‘ri, 2 marta kattalashgan: H = 4 sm.",
+   "manba_bet": "687",
+   "tekshiruv": "2*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan sochuvchi linzadan 20 sm uzoqda buyum turibdi. Tasvir qayerda hosil bo‘ladi?",
+   "A": "Buyum tomonda, linzadan 10 sm da",
+   "B": "Buyum tomonda, linzadan 40 sm da",
+   "C": "Tasvir hosil bo‘lmaydi",
+   "D": "Linza orqasida, 10 sm da",
+   "kalit": "A",
+   "izoh": "Sochuvchi linzada d = |F| bo‘lsa, tasvir |F|/2 = 10 sm masofada, buyum tomonda, 2 marta kichik. d = F da tasvir yo‘qolishi faqat yig‘uvchi linzaga tegishli.",
+   "manba_bet": "685",
+   "tekshiruv": "20/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sochuvchi linzaning ikkilangan fokus masofasida balandligi 6 sm bo‘lgan buyum turibdi. Tasvir balandligi qancha?",
+   "A": "3 sm",
+   "B": "2 sm",
+   "C": "12 sm",
+   "D": "6 sm",
+   "kalit": "B",
+   "izoh": "Sochuvchi linzada d = 2|F| da tasvir 3 marta kichik: 6/3 = 2 sm. 6 sm — yig‘uvchi linzadagi d = 2F holi bilan adashtirish.",
+   "manba_bet": "687",
+   "tekshiruv": "6/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 15 sm bo‘lgan yig‘uvchi linza ekranda buyumning haqiqiy tasvirini beradi. Buyum bilan ekran orasidagi masofa eng kamida qancha bo‘lishi mumkin?",
+   "A": "30 sm",
+   "B": "15 sm",
+   "C": "45 sm",
+   "D": "60 sm",
+   "kalit": "D",
+   "izoh": "Buyum bilan haqiqiy tasvir orasidagi masofa eng kamida 4F = 60 sm (d = f = 2F holida). 30 sm — faqat 2F.",
+   "manba_bet": "690",
+   "tekshiruv": "4*15"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Sham bilan ekran orasidagi masofa 80 sm. Fokus masofasi 25 sm bo‘lgan yig‘uvchi linzani ular orasida surib, ekranda aniq tasvir olish mumkinmi?",
+   "A": "Mumkin, linzani shamdan 25 sm ga qo‘yish kerak",
+   "B": "Mumkin, faqat tasvir mavhum bo‘ladi",
+   "C": "Mumkin, linzani o‘rtaga qo‘yish kerak",
+   "D": "Mumkin emas, chunki masofa 4F = 100 sm dan kichik",
+   "kalit": "D",
+   "izoh": "Haqiqiy tasvir uchun buyum–ekran masofasi kamida 4F = 100 sm bo‘lishi kerak. 80 sm < 100 sm — tasvir olinmaydi; mavhum tasvir esa ekranda ko‘rinmaydi.",
+   "manba_bet": "690",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Ikki yoqlama botiq shisha linza sindirish ko‘rsatkichi shishanikidan katta suyuqlikka botirildi. Linza qanday ishlaydi?",
+   "A": "Nurlarni sindirmaydi",
+   "B": "Avvalgidek nurlarni sochadi",
+   "C": "Nurlarni yig‘adi va haqiqiy tasvir bera oladi",
+   "D": "Nurlarni to‘liq qaytaradi",
+   "kalit": "C",
+   "izoh": "«Adashmang»: linzaning turi muhitga ham bog‘liq. Muhit linza moddasidan optik zichroq bo‘lsa, ikki yoqlama botiq linza yig‘uvchiga aylanadi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Suv ichida yupqa devorli ikki yoqlama qavariq shakldagi havo bo‘shlig‘i bor. U suvdagi nurlar uchun qanday linza bo‘ladi?",
+   "A": "Yig‘uvchi, chunki havoda yorug‘lik tezroq",
+   "B": "Linza vazifasini bajarmaydi",
+   "C": "Sochuvchi, chunki havo suvdan optik siyrakroq",
+   "D": "Yig‘uvchi, chunki shakli ikki yoqlama qavariq",
+   "kalit": "C",
+   "izoh": "Linza moddasi (havo) muhitdan (suv) siyrakroq bo‘lsa, qavariq linza nurlarni sochadi — yig‘uvchilik shaklga emas, nisbiy sindirish ko‘rsatkichiga ham bog‘liq.",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yig‘uvchi linzaga bosh optik o‘qqa parallel tushgan nurning yo‘li berilgan; linza x = 0 da, bosh optik o‘q — x o‘qi. Linzaning fokus masofasi qancha?",
+   "A": "6 sm",
+   "B": "12 sm",
+   "C": "18 sm",
+   "D": "3 sm",
+   "kalit": "B",
+   "izoh": "O‘qqa parallel nur sinib, orqadagi fokusdan o‘tadi: nur o‘qni x = 12 sm da kesadi, demak F = 12 sm. 3 sm — nurning o‘qdan balandligi.",
+   "manba_bet": "684",
+   "tekshiruv": "12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -10,
+    "x_max": 20,
+    "y_min": -3,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -3
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -10,
+        3
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        12,
+        0
+       ],
+       [
+        18,
+        -1.5
+       ]
+      ],
+      "nom": "nur"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yig‘uvchi linzaga tushib, undan bosh o‘qqa parallel chiqqan nurning yo‘li berilgan; linza x = 0 da, bosh optik o‘q — x o‘qi. Linzaning fokus masofasi qancha?",
+   "A": "6 sm",
+   "B": "9 sm",
+   "C": "3 sm",
+   "D": "2 sm",
+   "kalit": "A",
+   "izoh": "Linzadan o‘qqa parallel chiqqan nur tushguncha oldingi fokusdan o‘tgan: u o‘qni x = −6 sm da kesgan, demak F = 6 sm.",
+   "manba_bet": "684",
+   "tekshiruv": "6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -10,
+    "x_max": 10,
+    "y_min": -2,
+    "y_max": 3,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -2
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -9,
+        -1
+       ],
+       [
+        -6,
+        0
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        10,
+        2
+       ]
+      ],
+      "nom": "nur"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sochuvchi linzaga bosh o‘qqa parallel tushgan nur va singan nurning teskari davomi berilgan; linza x = 0 da. Fokus masofasining moduli qancha?",
+   "A": "12 sm",
+   "B": "10 sm",
+   "C": "2 sm",
+   "D": "5 sm",
+   "kalit": "B",
+   "izoh": "Sochuvchi linzada parallel nurning teskari davomi buyum tomondagi fokusdan o‘tadi: davom o‘qni x = −10 sm da kesadi, |F| = 10 sm.",
+   "manba_bet": "684",
+   "tekshiruv": "10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -12,
+    "x_max": 12,
+    "y_min": -1,
+    "y_max": 5,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        5
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -12,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "nom": "nur"
+     },
+     {
+      "nuqtalar": [
+       [
+        -10,
+        0
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "nom": "teskari davomi"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Proyeksion apparat ob’ektivining fokus masofasi 12 sm. Ekranda kattalashgan tasvir olish uchun diapozitivni ob’ektivdan qanday masofaga qo‘yish mumkin?",
+   "A": "8 sm",
+   "B": "12 sm",
+   "C": "30 sm",
+   "D": "18 sm",
+   "kalit": "D",
+   "izoh": "Buyum F < d < 2F, ya’ni 12 sm bilan 24 sm orasida bo‘lishi kerak — faqat 18 sm mos. 12 sm da tasvir yo‘q, 8 sm da mavhum.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Fotoapparat ob’ektivining fokus masofasi 5 sm, suratga olinayotgan odam 3 m uzoqda. Matritsada tasvir ob’ektivdan qanday masofada hosil bo‘ladi?",
+   "A": "Aynan 10 sm da",
+   "B": "10 sm dan uzoqda",
+   "C": "5 sm dan yaqinda",
+   "D": "5 sm dan sal uzoqda, 10 sm dan yaqinda",
+   "kalit": "D",
+   "izoh": "d = 300 sm > 2F, shuning uchun tasvir F < f < 2F oraliqda; buyum juda uzoq bo‘lgani uchun tasvir fokusga juda yaqin.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Fokus masofasi 8 sm bo‘lgan lupa bilan kattalashgan to‘g‘ri tasvirni ko‘rish uchun buyumni lupadan qanday masofaga qo‘yish kerak?",
+   "A": "5 sm",
+   "B": "12 sm",
+   "C": "16 sm",
+   "D": "20 sm",
+   "kalit": "A",
+   "izoh": "Lupada buyum fokusdan yaqinroq (d < F = 8 sm) qo‘yiladi — faqat 5 sm mos. 12 sm va 16 sm da tasvir haqiqiy va teskari bo‘ladi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linzaga parallel nurlar dastasi tushdi; dastaning bosh o‘qqa og‘ish burchagi tangensi 0,1. Nurlar bosh o‘qdan qanday masofada yig‘iladi?",
+   "A": "4 sm",
+   "B": "20 sm",
+   "C": "0,5 sm",
+   "D": "2 sm",
+   "kalit": "D",
+   "izoh": "Dasta fokal tekislikda dastaga parallel yordamchi o‘q kesgan nuqtada yig‘iladi: y = F tg α = 20·0,1 = 2 sm.",
+   "manba_bet": "684",
+   "tekshiruv": "20*0.1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Lupa orqali ko‘rinayotgan kattalashgan tasvirni ekranda olish mumkinmi?",
+   "A": "Mumkin, lekin tasvir teskari bo‘ladi",
+   "B": "Mumkin, ekranni fokusga qo‘ysa bo‘ladi",
+   "C": "Mumkin emas, chunki tasvir mavhum",
+   "D": "Mumkin, ekranni 2F ga qo‘ysa bo‘ladi",
+   "kalit": "C",
+   "izoh": "Lupada d < F, tasvir mavhum — u singan nurlarning teskari davomlarida hosil bo‘ladi va ekranda olinmaydi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 5 sm bo‘lgan lupadan 2,5 sm uzoqda buyum turibdi. Tasvir lupadan qanday masofada va necha marta kattalashgan holda hosil bo‘ladi?",
+   "A": "Buyum tomonda 2,5 sm da, 2 marta kattalashgan",
+   "B": "Buyum tomonda 5 sm da, 2 marta kattalashgan",
+   "C": "Lupa orqasida 5 sm da, 2 marta kattalashgan",
+   "D": "Buyum tomonda 10 sm da, 4 marta kattalashgan",
+   "kalit": "B",
+   "izoh": "d = F/2 da tasvir buyum tomonda, f = F = 5 sm, mavhum, to‘g‘ri, 2 marta kattalashgan (K = f/d = 2).",
+   "manba_bet": "687",
+   "tekshiruv": "5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Botiq linzani mayda prizmachalardan iborat deb qarasak, prizmachalarning katta asoslari qayerda joylashgan va nurlar qanday og‘adi?",
+   "A": "Bosh o‘qdan uzoqda; nurlar o‘qdan uzoqlashadi",
+   "B": "Bosh o‘qqa yaqin; nurlar o‘qdan uzoqlashadi",
+   "C": "Bosh o‘qqa yaqin; nurlar o‘qqa tomon og‘adi",
+   "D": "Bosh o‘qdan uzoqda; nurlar o‘qqa tomon og‘adi",
+   "kalit": "A",
+   "izoh": "Prizmada nur katta asos tomon og‘adi. Botiq linzada katta asoslar chetda, shuning uchun nurlar o‘qdan uzoqlashadi — sochiladi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Juda uzoqdagi daraxtga sochuvchi linza orqali qaralmoqda. Daraxtning tasviri qayerda hosil bo‘ladi?",
+   "A": "Linza orqasida, aynan fokusda — haqiqiy nuqta",
+   "B": "Tasvir hosil bo‘lmaydi — nurlar parallel ketadi",
+   "C": "Buyum tomonda, deyarli fokusda — mavhum, juda kichik",
+   "D": "Buyum tomonda, ikkilangan fokusda — mavhum, teng",
+   "kalit": "C",
+   "izoh": "Sochuvchi linzada buyum uzoqlashgan sari tasvir fokusga yaqinlashadi; cheksiz uzoqdagi buyum tasviri fokusdagi mavhum nuqtaga aylanadi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yig‘uvchi linza bergan tasvir masofasi f ning buyum masofasi d ga bog‘liqligi berilgan. Linzaning fokus masofasi qancha?",
+   "A": "30 sm",
+   "B": "60 sm",
+   "C": "20 sm",
+   "D": "15 sm",
+   "kalit": "D",
+   "izoh": "d = f bo‘lgan nuqta (30 sm; 30 sm) — d = f = 2F holi, demak F = 15 sm. 20 sm — grafik oxiridagi f qiymati, u F ga hali yetmagan.",
+   "manba_bet": "692",
+   "tekshiruv": "30/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "d, sm",
+    "y": "f, sm",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 0,
+    "y_max": 60,
+    "qadam_x": 10,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        20,
+        60
+       ],
+       [
+        22.5,
+        45
+       ],
+       [
+        25,
+        37.5
+       ],
+       [
+        30,
+        30
+       ],
+       [
+        40,
+        24
+       ],
+       [
+        60,
+        20
+       ]
+      ],
+      "nom": "f(d)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda buyum uchi B dan chiqqan ikki nurning yig‘uvchi linzadagi yo‘li berilgan; linza x = 0 da, bosh optik o‘q — x o‘qi. Tasvir qayerda va qanday?",
+   "A": "Linza orqasida 20 sm da, balandligi 2 sm, teskari",
+   "B": "Linza orqasida 10 sm da, balandligi 2 sm, teskari",
+   "C": "Linza orqasida 15 sm da, balandligi 4 sm, to‘g‘ri",
+   "D": "Linza orqasida 15 sm da, balandligi 1 sm, teskari",
+   "kalit": "D",
+   "izoh": "1-nur fokusdan o‘tadi (F = 10 sm), buyum d = 30 sm = 3F da. Nurlar x = 15 sm, y = −1 sm da kesishadi: tasvir haqiqiy, teskari, 2 marta kichik.",
+   "manba_bet": "686",
+   "tekshiruv": "15",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -30,
+    "x_max": 20,
+    "y_min": -3,
+    "y_max": 3,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -3
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -30,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        10,
+        0
+       ],
+       [
+        20,
+        -2
+       ]
+      ],
+      "nom": "1-nur"
+     },
+     {
+      "nuqtalar": [
+       [
+        -30,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        -1.333
+       ]
+      ],
+      "nom": "2-nur"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Ikki yoqlama qavariq shisha (n = 1,5) linza havodan suvga (n = 1,33) o‘tkazildi. Linza qanday bo‘lib qoladi?",
+   "A": "Sochuvchiga aylanadi",
+   "B": "Nurlarni umuman sindirmay qo‘yadi",
+   "C": "Yig‘uvchiligicha qoladi, lekin fokus masofasi ortadi",
+   "D": "Yig‘uvchiligicha qoladi, fokus masofasi kamayadi",
+   "kalit": "C",
+   "izoh": "Shisha suvdan zichroq, shuning uchun linza yig‘uvchi qoladi; nisbiy ko‘rsatkich n/nm kamaygani uchun fokus masofasi ortadi, optik kuchi kamayadi.",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sham va ekran orasidagi masofa 100 sm. Yig‘uvchi linzani ular orasida surganda ekranda faqat bitta holatda aniq tasvir olindi. Linzaning fokus masofasi qancha?",
+   "A": "50 sm",
+   "B": "100 sm",
+   "C": "20 sm",
+   "D": "25 sm",
+   "kalit": "D",
+   "izoh": "Yagona holat — buyum–tasvir masofasi eng kichik, ya’ni 4F bo‘lganda (d = f = 2F). F = 100/4 = 25 sm. 50 sm — 2F ni F deb olish.",
+   "manba_bet": "690",
+   "tekshiruv": "100/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Proyeksion apparat ob’ektivining fokus masofasi 10 sm. Ekranda 2 marta kattalashgan tasvir olingan. Diapozitiv bilan ekran orasidagi masofa qancha?",
+   "A": "45 sm",
+   "B": "40 sm",
+   "C": "30 sm",
+   "D": "15 sm",
+   "kalit": "A",
+   "izoh": "2 marta kattalashgan haqiqiy tasvirda d = 1,5F = 15 sm, f = 3F = 30 sm; masofa 45 sm. 30 sm — faqat linza–ekran masofasi.",
+   "manba_bet": "686",
+   "tekshiruv": "1.5*10+3*10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 15 sm bo‘lgan sochuvchi linzadan 30 sm uzoqda buyum turibdi. Buyum bilan uning tasviri orasidagi masofa qancha?",
+   "A": "45 sm",
+   "B": "40 sm",
+   "C": "20 sm",
+   "D": "10 sm",
+   "kalit": "C",
+   "izoh": "d = 2|F| da tasvir 3 marta kichik, ya’ni f = d/3 = 10 sm, buyum tomonda. Buyum–tasvir: 30 − 10 = 20 sm. 40 sm — tasvirni linza orqasida deb olish.",
+   "manba_bet": "687",
+   "tekshiruv": "30-30/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 20 sm bo‘lgan yig‘uvchi linzadan 10 sm uzoqda buyum turibdi. Buyum bilan uning tasviri orasidagi masofa qancha?",
+   "A": "30 sm",
+   "B": "40 sm",
+   "C": "10 sm",
+   "D": "20 sm",
+   "kalit": "C",
+   "izoh": "d = F/2 da tasvir buyum tomonda, f = F = 20 sm. Ikkalasi linzaning bir tomonida: 20 − 10 = 10 sm. 30 sm — tasvirni linza orqasida deb olish.",
+   "manba_bet": "687",
+   "tekshiruv": "20-10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Fokus masofalari 10 sm va 20 sm bo‘lgan ikki yig‘uvchi linzadan 30 sm uzoqda bir xil buyum turibdi. Ikkinchi linza bergan tasvir birinchisinikidan necha marta katta?",
+   "A": "4 marta",
+   "B": "1,5 marta",
+   "C": "3 marta",
+   "D": "2 marta",
+   "kalit": "A",
+   "izoh": "Birinchisida d = 3F — tasvir 2 marta kichik (K = 0,5); ikkinchisida d = 1,5F — 2 marta katta (K = 2). Nisbat 2/0,5 = 4.",
+   "manba_bet": "685",
+   "tekshiruv": "2/0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "F = 10 sm li yig‘uvchi linza uchun: d = 5 sm — mavhum, to‘g‘ri, kattalashgan; d = 15 sm — haqiqiy, teskari, kattalashgan; d = 20 sm — haqiqiy, teskari, teng; d = 30 sm — haqiqiy, to‘g‘ri, kichiklashgan. Qaysi holat noto‘g‘ri yozilgan?",
+   "A": "d = 5 sm holi",
+   "B": "d = 30 sm holi",
+   "C": "d = 15 sm holi",
+   "D": "d = 20 sm holi",
+   "kalit": "B",
+   "izoh": "d = 30 sm > 2F da tasvir haqiqiy, teskari va kichiklashgan bo‘ladi. Haqiqiy tasvir doim teskari, «to‘g‘ri» so‘zi xato.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Nuqtaviy manba yig‘uvchi linzaning fokal tekisligida, bosh optik o‘qdan biroz yuqorida turibdi. Linzadan chiqqan nurlar qanday ketadi?",
+   "A": "Optik markazda kesishib, sochilib",
+   "B": "Bosh optik o‘qqa parallel dasta bo‘lib",
+   "C": "Manbadan o‘tuvchi yordamchi optik o‘qqa parallel dasta bo‘lib",
+   "D": "Orqadagi bosh fokusda yig‘ilib",
+   "kalit": "C",
+   "izoh": "Yordamchi fokusdan chiqqan nurlar ham parallel dasta beradi; dastaning yo‘nalishini optik markazdan sinmay o‘tgan nur — yordamchi optik o‘q belgilaydi.",
+   "manba_bet": "684",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda sochuvchi linzaga tushib, undan bosh o‘qqa parallel chiqqan nur berilgan; tushgan nurning davomi punktir bilan ko‘rsatilgan, linza x = 0 da. Fokus masofasining moduli qancha?",
+   "A": "16 sm",
+   "B": "10 sm",
+   "C": "8 sm",
+   "D": "2 sm",
+   "kalit": "A",
+   "izoh": "Sochuvchi linzada orqadagi fokus tomon yo‘nalgan nur o‘qqa parallel chiqadi. Tushgan nurning davomi o‘qni x = 16 sm da kesadi, |F| = 16 sm.",
+   "manba_bet": "684",
+   "tekshiruv": "16",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -8,
+    "x_max": 16,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -8,
+        3
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        10,
+        2
+       ]
+      ],
+      "nom": "nur"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        16,
+        0
+       ]
+      ],
+      "nom": "davomi (punktir)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Proyektorda ekran uzoqroqqa surildi. Ekranda yana aniq tasvir olish uchun diapozitivni qanday siljitish kerak va tasvir qanday o‘zgaradi?",
+   "A": "Siljitish shart emas, tasvir o‘z-o‘zidan aniq bo‘ladi",
+   "B": "Ob’ektiv fokusiga yaqinlashtirish kerak, tasvir kattalashadi",
+   "C": "Ob’ektiv fokusiga yaqinlashtirish kerak, tasvir kichrayadi",
+   "D": "Ob’ektivdan uzoqlashtirish kerak, tasvir kattalashadi",
+   "kalit": "B",
+   "izoh": "Haqiqiy tasvir uzoqlashishi uchun buyum fokusga yaqinlashishi kerak; bunda tasvir kattalashadi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Fotoapparat uzoqdagi tog‘dan yaqindagi gulga qaratildi. Aniq tasvir olish uchun ob’ektivni matritsaga nisbatan qanday surish kerak?",
+   "A": "Ob’ektivni aynan fokusga qo‘yish kerak",
+   "B": "Surish shart emas",
+   "C": "Matritsadan uzoqlashtirish kerak",
+   "D": "Matritsaga yaqinlashtirish kerak",
+   "kalit": "C",
+   "izoh": "Buyum yaqinlashsa (d kamaysa), haqiqiy tasvir linzadan uzoqlashadi — ob’ektiv bilan matritsa orasidagi masofani oshirish kerak.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Buyum linzadan |F| masofada turibdi. Linza yig‘uvchi va sochuvchi bo‘lgan hollarni taqqoslang.",
+   "A": "Yig‘uvchida tasvir hosil bo‘lmaydi; sochuvchida tasvir |F|/2 da, 2 marta kichik",
+   "B": "Ikkalasida ham tasvir hosil bo‘lmaydi",
+   "C": "Yig‘uvchida tasvir 2F da; sochuvchida tasvir hosil bo‘lmaydi",
+   "D": "Ikkalasida ham tasvir |F|/2 da, 2 marta kichik",
+   "kalit": "A",
+   "izoh": "Yig‘uvchi linzada d = F da singan nurlar parallel. Sochuvchida esa d = |F| da tasvir |F|/2 masofada, mavhum, 2 marta kichik.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linza ekranda buyumga teng tasvir hosil qildi. Buyum bilan ekran orasidagi masofa 48 sm. Linzaning fokus masofasi qancha?",
+   "A": "12 sm",
+   "B": "24 sm",
+   "C": "16 sm",
+   "D": "48 sm",
+   "kalit": "A",
+   "izoh": "Teng tasvir d = f = 2F da hosil bo‘ladi, buyum–ekran masofasi 4F = 48 sm, F = 12 sm. 24 sm — 2F.",
+   "manba_bet": "690",
+   "tekshiruv": "48/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Yig‘uvchi linzaning ikkilangan fokusida turgan buyum linzadan biroz uzoqlashtirildi. Tasvir qanday o‘zgaradi?",
+   "A": "Kichiklashadi va buyum tomonga o‘tadi",
+   "B": "Kichiklashadi va linzaga yaqinlashib, F bilan 2F orasiga o‘tadi",
+   "C": "O‘zgarmaydi — buyumga teng qoladi",
+   "D": "Kattalashadi va linzadan 2F dan uzoqqa o‘tadi",
+   "kalit": "B",
+   "izoh": "d > 2F bo‘lsa F < f < 2F va tasvir kichiklashgan bo‘ladi. d ortishi bilan haqiqiy tasvir linzaga yaqinlashadi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Linza 12 sm uzoqdagi buyumning to‘g‘ri, 3 marta kichiklashgan tasvirini berdi. Bu qanday linza va uning fokus masofasi moduli qancha?",
+   "A": "Sochuvchi, 12 sm",
+   "B": "Yig‘uvchi, 4 sm",
+   "C": "Yig‘uvchi, 6 sm",
+   "D": "Sochuvchi, 6 sm",
+   "kalit": "D",
+   "izoh": "To‘g‘ri va kichik tasvirni faqat sochuvchi linza beradi; 3 marta kichik tasvir d = 2|F| da hosil bo‘ladi, |F| = 6 sm.",
+   "manba_bet": "687",
+   "tekshiruv": "12/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linzadan 10 sm uzoqdagi buyumning to‘g‘ri, 2 marta kattalashgan tasviri ko‘rindi. Linzaning fokus masofasi qancha?",
+   "A": "10 sm",
+   "B": "20 sm",
+   "C": "15 sm",
+   "D": "5 sm",
+   "kalit": "B",
+   "izoh": "To‘g‘ri kattalashgan tasvir d < F da; 2 marta kattalashish d = F/2 da bo‘ladi, F = 20 sm. 5 sm — F/2 ni F deb olish.",
+   "manba_bet": "687",
+   "tekshiruv": "2*10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linza ekranda 2 marta kattalashgan tasvir berdi. Linza bilan ekran orasidagi masofa 36 sm. Linzaning fokus masofasi qancha?",
+   "A": "18 sm",
+   "B": "24 sm",
+   "C": "9 sm",
+   "D": "12 sm",
+   "kalit": "D",
+   "izoh": "2 marta kattalashgan haqiqiy tasvirda f = 3F, F = 36/3 = 12 sm. 18 sm — f = 2F deb olish xatosi.",
+   "manba_bet": "686",
+   "tekshiruv": "36/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linzadan 1,5F masofada turgan buyumning tasviri linzadan 30 sm uzoqda hosil bo‘ldi. Buyum linzadan 3F masofaga ko‘chirilsa, tasvir linzadan qanday masofada hosil bo‘ladi?",
+   "A": "60 sm",
+   "B": "15 sm",
+   "C": "10 sm",
+   "D": "30 sm",
+   "kalit": "B",
+   "izoh": "d = 1,5F da f = 3F = 30 sm, demak F = 10 sm. d = 3F da qaytuvchanlikka ko‘ra f = 1,5F = 15 sm. 10 sm — F ning o‘zi.",
+   "manba_bet": "686",
+   "tekshiruv": "1.5*10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sham va ekran orasidagi masofa 90 sm, F = 20 sm li yig‘uvchi linza bilan ekranda ikki holatda aniq tasvir olinadi: linza shamdan 30 sm va 60 sm uzoqda. Birinchi holatdagi tasvir ikkinchisidan necha marta katta?",
+   "A": "1,5 marta",
+   "B": "4 marta",
+   "C": "9 marta",
+   "D": "2 marta",
+   "kalit": "B",
+   "izoh": "d = 30 sm = 1,5F da tasvir 2 marta katta, d = 60 sm = 3F da 2 marta kichik. Nisbat 2/0,5 = 4.",
+   "manba_bet": "686",
+   "tekshiruv": "2/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda buyum uchi B dan chiqqan nurlarning sochuvchi linzadagi yo‘li berilgan; linza x = 0 da, bosh optik o‘q — x o‘qi. Buyum balandligi 2 sm. Tasvir balandligi qancha?",
+   "A": "1 sm",
+   "B": "2 sm",
+   "C": "0,5 sm",
+   "D": "0,67 sm",
+   "kalit": "D",
+   "izoh": "2-nur davomi fokusdan (x = −10 sm) o‘tadi, buyum d = 20 sm = 2|F| da. Sochuvchi linzada bunda tasvir 3 marta kichik: 2/3 ≈ 0,67 sm. 1 sm — d = |F| holi.",
+   "manba_bet": "687",
+   "tekshiruv": "2/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -20,
+    "x_max": 10,
+    "y_min": -1,
+    "y_max": 4,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        4
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -20,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        -1
+       ]
+      ],
+      "nom": "1-nur"
+     },
+     {
+      "nuqtalar": [
+       [
+        -20,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "nom": "2-nur"
+     },
+     {
+      "nuqtalar": [
+       [
+        -10,
+        0
+       ],
+       [
+        0,
+        2
+       ]
+      ],
+      "nom": "2-nur davomi"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Ikki yoqlama botiq shisha linza (n = 1,5) sindirish ko‘rsatkichi 1,7 bo‘lgan suyuqlikda turibdi. Juda uzoqdagi buyumning tasviri qanday bo‘ladi?",
+   "A": "Mavhum, to‘g‘ri, kichiklashgan — linza sochuvchiligicha qoladi",
+   "B": "Hosil bo‘lmaydi — nurlar parallel ketadi",
+   "C": "Haqiqiy, fokusda nuqta shaklida — linza yig‘uvchiga aylangan",
+   "D": "Mavhum, fokusda — linza sochuvchiligicha qoladi",
+   "kalit": "C",
+   "izoh": "nm > n bo‘lgani uchun sochuvchi shakldagi linza yig‘uvchiga aylanadi. Cheksiz uzoqdagi buyum tasviri fokusda haqiqiy nuqta bo‘ladi.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Ikki yoqlama qavariq shisha linza (n = 1,5) sindirish ko‘rsatkichi 1,6 bo‘lgan suyuqlikka botirildi. Uning orqali qaralgan buyum tasviri qanday bo‘ladi?",
+   "A": "Mavhum, to‘g‘ri, kichiklashgan",
+   "B": "Haqiqiy, teskari, kichiklashgan",
+   "C": "Mavhum, to‘g‘ri, kattalashgan",
+   "D": "Tasvir hosil bo‘lmaydi",
+   "kalit": "A",
+   "izoh": "Muhit linzadan optik zichroq — yig‘uvchi shakldagi linza sochuvchiga aylanadi. Sochuvchi linza har doim mavhum, to‘g‘ri, kichiklashgan tasvir beradi.",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Fikrlar: 1) haqiqiy tasvir doim teskari; 2) sochuvchi linza ekranda tasvir bera oladi; 3) haqiqiy tasvirlarda buyum–tasvir masofasi eng kamida 4F; 4) d = F da tasvir hosil bo‘lmaydi. Havodagi shisha linzalar uchun qaysilari to‘g‘ri?",
+   "A": "2 va 4",
+   "B": "1 va 2",
+   "C": "1, 2 va 3",
+   "D": "1, 3 va 4",
+   "kalit": "D",
+   "izoh": "Havodagi sochuvchi linza faqat mavhum tasvir beradi, u ekranda olinmaydi — 2-fikr noto‘g‘ri. Qolganlari qo‘llanmadagi qoidalarga mos.",
+   "manba_bet": "685–687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Havodagi sochuvchi linza haqida fikrlar: 1) tasvir |F| dan yaqinda; 2) buyum uzoqlashsa tasvir kattalashadi; 3) d = |F| da tasvir 2 marta kichik; 4) parallel nur sinib orqaga qaytadi. Qaysilari to‘g‘ri?",
+   "A": "1, 2 va 3",
+   "B": "1 va 3",
+   "C": "3 va 4",
+   "D": "2 va 4",
+   "kalit": "B",
+   "izoh": "Buyum uzoqlashsa tasvir kichrayadi (2 — xato), parallel nur orqaga qaytmaydi, sochilib o‘tadi (4 — xato).",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 15 sm bo‘lgan yig‘uvchi linzaga parallel nurlar dastasi tushib, fokal tekislikda bosh o‘qdan 3 sm uzoqda yig‘ildi. Dasta bosh optik o‘q bilan qanday burchak hosil qiladi?",
+   "A": "11,3°",
+   "B": "5,7°",
+   "C": "0,2°",
+   "D": "78,7°",
+   "kalit": "A",
+   "izoh": "Yordamchi o‘q dastaga parallel: tg α = 3/15 = 0,2, α ≈ 11,3°. 78,7° — tangensni teskari olish; 0,2 — tangensning o‘zi.",
+   "manba_bet": "684",
+   "tekshiruv": "degrees(atan(3/15))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bosh optik o‘qdagi nuqtadan chiqib, yig‘uvchi linzada singan nur berilgan; linza x = 0 da. Fokal tekislik va yordamchi optik o‘q yordamida linzaning fokus masofasini toping.",
+   "A": "30 sm",
+   "B": "7,5 sm",
+   "C": "10 sm",
+   "D": "15 sm",
+   "kalit": "C",
+   "izoh": "Tushgan nurga parallel yordamchi o‘q y = x/15; singan nur y = 2 − 2x/15. Ular fokal tekislikda — x = 10 sm da kesishadi, F = 10 sm. 15 sm — tasvir masofasi.",
+   "manba_bet": "684",
+   "tekshiruv": "10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -30,
+    "x_max": 20,
+    "y_min": -1,
+    "y_max": 3,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -1
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -30,
+        0
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        15,
+        0
+       ],
+       [
+        20,
+        -0.667
+       ]
+      ],
+      "nom": "nur"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta yig‘uvchi linza uchun o‘lchangan buyum va tasvir masofalari berilgan. Buyum linzadan 18 sm uzoqda bo‘lsa, tasvir qayerda hosil bo‘ladi?",
+   "A": "36 sm",
+   "B": "12 sm",
+   "C": "18 sm",
+   "D": "24 sm",
+   "kalit": "A",
+   "izoh": "Nurlar yo‘li qaytuvchan: d = 36 sm da f = 18 sm bo‘lsa, buyumni 18 sm ga qo‘ysak tasvir 36 sm da hosil bo‘ladi (F = 12 sm, d = 1,5F, f = 3F).",
+   "manba_bet": "685",
+   "tekshiruv": "36",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "d, sm",
+     "24",
+     "36",
+     "60"
+    ],
+    "qatorlar": [
+     [
+      "f, sm",
+      "24",
+      "18",
+      "15"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda buyum uchi B dan chiqqan ikki nurning yig‘uvchi linzadagi yo‘li berilgan; linza x = 0 da, bosh optik o‘q — x o‘qi. Buyumning tasviri qayerda hosil bo‘ladi?",
+   "A": "Buyum tomonda 6 sm da, mavhum, to‘g‘ri",
+   "B": "Linza orqasida 12 sm da, teskari, 2 marta kattalashgan",
+   "C": "Tasvir hosil bo‘lmaydi — buyum fokusda, singan nurlar parallel",
+   "D": "Linza orqasida 6 sm da, teskari, buyumga teng",
+   "kalit": "C",
+   "izoh": "1-nur o‘qni x = 6 sm da kesadi (F = 6 sm), buyum ham d = 6 sm = F da. Ikkala singan nurning qiyaligi bir xil (−1/3) — ular parallel, tasvir yo‘q.",
+   "manba_bet": "685",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "y, sm",
+    "x_min": -6,
+    "x_max": 12,
+    "y_min": -4,
+    "y_max": 3,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        -4
+       ],
+       [
+        0,
+        3
+       ]
+      ],
+      "nom": "linza"
+     },
+     {
+      "nuqtalar": [
+       [
+        -6,
+        2
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        6,
+        0
+       ],
+       [
+        12,
+        -2
+       ]
+      ],
+      "nom": "1-nur"
+     },
+     {
+      "nuqtalar": [
+       [
+        -6,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        -4
+       ]
+      ],
+      "nom": "2-nur"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fokus masofasi moduli 20 sm bo‘lgan sochuvchi linzaga parallel nurlar dastasi tushdi; dastaning bosh o‘qqa og‘ish burchagi tangensi 0,15. Singan nurlar davomlari qayerda kesishadi?",
+   "A": "Buyum tomondagi fokal tekislikda, bosh o‘qdan 3 sm uzoqda",
+   "B": "Bosh o‘qdagi mavhum fokusda",
+   "C": "Linza orqasidagi fokal tekislikda, bosh o‘qdan 3 sm uzoqda",
+   "D": "Buyum tomondagi fokal tekislikda, bosh o‘qdan 1,5 sm uzoqda",
+   "kalit": "A",
+   "izoh": "Sochuvchi linzada davomlar buyum tomondagi fokal tekislikda, yordamchi o‘q kesgan nuqtada kesishadi: |F| tg α = 20·0,15 = 3 sm.",
+   "manba_bet": "684",
+   "tekshiruv": "20*0.15"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linza (F = 10 sm) ekranda buyumga teng tasvir berdi. Buyum linzaga 5 sm yaqinlashtirildi. Aniq tasvir olish uchun ekranni qayerga va qancha surish kerak?",
+   "A": "Linzaga 10 sm yaqinlashtirish kerak",
+   "B": "Linzadan 10 sm uzoqlashtirish kerak",
+   "C": "Linzaga 5 sm yaqinlashtirish kerak",
+   "D": "Linzadan 5 sm uzoqlashtirish kerak",
+   "kalit": "B",
+   "izoh": "Avval d = f = 2F = 20 sm. Endi d = 15 sm = 1,5F, tasvir f = 3F = 30 sm da. Ekran 30 − 20 = 10 sm uzoqlashtiriladi.",
+   "manba_bet": "685",
+   "tekshiruv": "3*10-2*10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Fokus masofasi 30 sm bo‘lgan sochuvchi linzadan 30 sm uzoqda buyum turibdi. Buyum linzadan yana 30 sm uzoqlashtirildi. Tasvir qanday siljiydi?",
+   "A": "Linzaga 5 sm yaqinlashadi",
+   "B": "Linzadan 30 sm uzoqlashadi",
+   "C": "Linzadan 5 sm uzoqlashadi",
+   "D": "Linzadan 10 sm uzoqlashadi",
+   "kalit": "C",
+   "izoh": "d = |F| da f = 15 sm, d = 2|F| da tasvir 3 marta kichik — f = 60/3 = 20 sm. Tasvir 5 sm uzoqlashib, fokusga yaqinlashadi.",
+   "manba_bet": "685",
+   "tekshiruv": "60/3-30/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "F = 10 sm li yig‘uvchi linzadan 1) 25 sm, 2) 15 sm, 3) 5 sm uzoqda buyum turibdi. Tasvir turlari: a) mavhum, kattalashgan; b) haqiqiy, kichiklashgan; c) haqiqiy, kattalashgan. To‘g‘ri moslikni toping.",
+   "A": "1–b, 2–a, 3–c",
+   "B": "1–c, 2–b, 3–a",
+   "C": "1–b, 2–c, 3–a",
+   "D": "1–a, 2–c, 3–b",
+   "kalit": "C",
+   "izoh": "25 sm > 2F — kichiklashgan haqiqiy; F < 15 sm < 2F — kattalashgan haqiqiy; 5 sm < F — mavhum, kattalashgan.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Yassi-qavariq shisha linza (n = 1,5) sindirish ko‘rsatkichi aynan 1,5 bo‘lgan shaffof suyuqlikka botirildi. Linza nurlarga qanday ta’sir qiladi?",
+   "A": "Hech qanday ta’sir qilmaydi — nurlar sinmay o‘tadi",
+   "B": "Sochuvchiga aylanadi",
+   "C": "Nurlarni to‘liq ichki qaytaradi",
+   "D": "Avvalgidek yig‘adi, fokus masofasi o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "Linzaning muhitga nisbatan nisbiy ko‘rsatkichi n/nm = 1 bo‘lsa, chegarada sinish bo‘lmaydi — linza nurlarni na yig‘adi, na sochadi.",
+   "manba_bet": "691",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Balandligi 3 sm bo‘lgan buyum yig‘uvchi linzadan 1,5F masofada turibdi. Buyum uchidan oldingi fokus orqali o‘tgan nur linzaga bosh o‘qdan qanday masofada tushadi?",
+   "A": "1,5 sm, bosh o‘qning narigi tomonida",
+   "B": "4,5 sm, bosh o‘qning narigi tomonida",
+   "C": "3 sm, bosh o‘qning shu tomonida",
+   "D": "6 sm, bosh o‘qning narigi tomonida",
+   "kalit": "D",
+   "izoh": "Bu nur sinib o‘qqa parallel ketadi va tasvir uchidan o‘tadi, demak u linzaga tasvir balandligida tushadi. d = 1,5F da tasvir 2 marta katta va teskari: 6 sm.",
+   "manba_bet": "686",
+   "tekshiruv": "3*2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Quyoshning burchak o‘lchami taxminan 0,01 rad. Fokus masofasi 50 sm bo‘lgan yig‘uvchi linza fokal tekislikda Quyoshning qanday diametrli tasvirini beradi?",
+   "A": "0,05 sm",
+   "B": "5 sm",
+   "C": "1 sm",
+   "D": "0,5 sm",
+   "kalit": "D",
+   "izoh": "Quyosh chetlaridan kelgan dastalar yordamchi fokuslarda yig‘iladi; ular orasidagi masofa F·α = 50·0,01 = 0,5 sm.",
+   "manba_bet": "684",
+   "tekshiruv": "50*0.01"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Buyum yig‘uvchi linzadan 1,5F masofada turib, ekranda tasvir bermoqda. Buyum linzaga yana 0,5F yaqinlashtirilsa, ekranda nima kuzatiladi?",
+   "A": "Tasvir buyumga teng bo‘lib qoladi",
+   "B": "Ekranni qayerga surmaylik, aniq tasvir olinmaydi",
+   "C": "Tasvir to‘g‘ri bo‘lib, ekranda qoladi",
+   "D": "Tasvir 4 marta kattalashadi",
+   "kalit": "B",
+   "izoh": "Buyum endi aynan fokusda (d = F): singan nurlar parallel ketadi, tasvir hosil bo‘lmaydi.",
+   "manba_bet": "685",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Fakt",
+   "savol": "Lupa haqida fikrlar: 1) fokus masofasi 1–10 sm; 2) buyum fokusdan uzoqroq qo‘yiladi; 3) lupa bergan tasvir ekranda olinmaydi; 4) lupa — sochuvchi linza. Qaysilari to‘g‘ri?",
+   "A": "1, 2 va 3",
+   "B": "1 va 3",
+   "C": "2 va 4",
+   "D": "3 va 4",
+   "kalit": "B",
+   "izoh": "Lupa — yig‘uvchi linza, buyum fokusdan yaqinroq (d < F) qo‘yiladi va mavhum tasvir beradi. Demak faqat 1 va 3 to‘g‘ri.",
+   "manba_bet": "687",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yig‘uvchi linza buyumning 2 marta kattalashgan haqiqiy tasvirini berdi. Buyum bilan tasvir orasidagi masofa 54 sm. Linzaning fokus masofasi qancha?",
+   "A": "13,5 sm",
+   "B": "27 sm",
+   "C": "18 sm",
+   "D": "12 sm",
+   "kalit": "D",
+   "izoh": "2 marta kattalashgan haqiqiy tasvirda d = 1,5F, f = 3F, ya’ni d + f = 4,5F = 54 sm, F = 12 sm. 13,5 sm — masofani 4F deb olish xatosi.",
+   "manba_bet": "686",
+   "tekshiruv": "54/4.5"
+  }
+ ]
+}

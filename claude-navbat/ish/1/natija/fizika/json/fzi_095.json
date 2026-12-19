@@ -1,0 +1,1633 @@
+{
+ "mavzu_id": 773,
+ "mavzu_kodi": "fzi_095",
+ "mavzu": "Lampalarni ketma-ket va parallel ulash",
+ "bolim": "O‘ZGARMAS TOK QONUNLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 12.6 (539–542: pasport quvvati, R = U²/P, ketma-ket ulanganda Pk = I²Rk, 1/Pum = 1/P₁ + 1/P₂ + …, P₁′ = P₁(P₂/(P₁ + P₂))², U₁′ = UP₂/(P₁ + P₂), P₁′/P₂′ = P₂/P₁; parallel ulanganda Pk = U²/Rk, Pum = P₁ + P₂ + …, Ik = Pk/U, P(R) grafigi, lampalar quvvatini ampermetr va voltmetr bilan o‘lchash, «Adashmang»); 12.4 (ketma-ket/parallel ulash qoidalari)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Lampaning pasport quvvati deb qanday quvvatga aytiladi?",
+   "A": "Lampa yolg‘iz o‘zi nominal kuchlanishga ulanganda beradigan quvvatga",
+   "B": "Lampadagi eng kichik ruxsat etilgan quvvatga",
+   "C": "Lampalar ketma-ket ulanganda ularning umumiy quvvatiga",
+   "D": "Lampa istalgan kuchlanishga ulanganda beradigan quvvatga",
+   "kalit": "A",
+   "izoh": "Pasport quvvati — iste’molchi yolg‘iz o‘zi U kuchlanishga ulanganda beradigan quvvat. Boshqa kuchlanishda quvvat boshqacha bo‘ladi.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Pasport kuchlanishi U va pasport quvvati P bo‘lgan lampaning qarshiligi qaysi formula bilan topiladi?",
+   "A": "R = U²/P",
+   "B": "R = U/P",
+   "C": "R = P/U²",
+   "D": "R = P²/U",
+   "kalit": "A",
+   "izoh": "P = U²/R dan R = U²/P. Masalan, 220 V, 100 W li lampa qarshiligi 484 Ω.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Pasport kuchlanishi U va pasport quvvati P bo‘lgan lampa nominal rejimda yonganda undan qanday tok o‘tadi?",
+   "A": "I = P/U",
+   "B": "I = PU",
+   "C": "I = U/P",
+   "D": "I = P/U²",
+   "kalit": "A",
+   "izoh": "P = UI dan I = P/U. Masalan, 220 V da 1,1 kW li asbobdan 5 A tok o‘tadi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir xil nominal kuchlanishga mo‘ljallangan lampalar shu kuchlanishli tarmoqqa parallel ulansa, har biri qanday quvvat bilan yonadi?",
+   "A": "O‘z pasport quvvati bilan",
+   "B": "Pasport quvvatlarining o‘rtachasi bilan",
+   "C": "Eng kichik pasport quvvati bilan",
+   "D": "Pasport quvvatining yarmi bilan",
+   "kalit": "A",
+   "izoh": "Parallel ulanganda har bir lampaga tarmoq kuchlanishi to‘liq tushadi, shuning uchun har biri o‘z pasport quvvatini beradi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Lampalar ketma-ket ulanganda hammasida qaysi kattalik bir xil bo‘ladi?",
+   "A": "Tok kuchi",
+   "B": "Kuchlanish",
+   "C": "Qarshilik",
+   "D": "Quvvat",
+   "kalit": "A",
+   "izoh": "Ketma-ket ulanganda tok hamma iste’molchida bir xil; kuchlanish va quvvat qarshilikka qarab taqsimlanadi.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Lampalar parallel ulanganda hammasida qaysi kattalik bir xil bo‘ladi?",
+   "A": "Quvvat",
+   "B": "Qarshilik",
+   "C": "Tok kuchi",
+   "D": "Kuchlanish",
+   "kalit": "D",
+   "izoh": "Parallel ulanganda kuchlanish hamma iste’molchida bir xil; tok va quvvat qarshilikka teskari proporsional taqsimlanadi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Pasport quvvatlari P₁ va P₂ bo‘lgan lampalar o‘sha kuchlanishli tarmoqqa ketma-ket ulansa, umumiy quvvat qaysi munosabatdan topiladi?",
+   "A": "Pum = √(P₁P₂)",
+   "B": "Pum = P₁ + P₂",
+   "C": "Pum = (P₁ + P₂)/2",
+   "D": "1/Pum = 1/P₁ + 1/P₂",
+   "kalit": "D",
+   "izoh": "Rk = U²/Pk va qarshiliklar qo‘shilgani uchun teskari quvvatlar qo‘shiladi: 1/Pum = 1/P₁ + 1/P₂.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Pasport quvvatlari P₁ va P₂ bo‘lgan lampalar o‘sha kuchlanishli tarmoqqa parallel ulansa, umumiy quvvat nimaga teng?",
+   "A": "Pasport quvvatlarining ayirmasiga teng",
+   "B": "Pum = P₁ + P₂",
+   "C": "Pum = P₁P₂/(P₁ + P₂)²",
+   "D": "1/Pum = 1/P₁ + 1/P₂",
+   "kalit": "B",
+   "izoh": "Parallel ulanganda har biri o‘z pasport quvvatini beradi, umumiy quvvat ularning yig‘indisiga teng.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir xil kuchlanishga mo‘ljallangan lampalar shu kuchlanishli tarmoqqa ketma-ket ulansa, natijaviy quvvat haqida qaysi fikr to‘g‘ri?",
+   "A": "Pasport quvvatlarining o‘rtachasiga teng bo‘ladi",
+   "B": "Pasport quvvatlarining yig‘indisiga teng bo‘ladi",
+   "C": "Pasport quvvatlarining eng kichigidan ham kichik bo‘ladi",
+   "D": "Pasport quvvatlarining eng kattasiga teng bo‘ladi",
+   "kalit": "C",
+   "izoh": "1/Pum = 1/P₁ + 1/P₂ + … bo‘lgani uchun 1/Pum har bir 1/Pk dan katta, ya’ni Pum eng kichik pasport quvvatidan ham kichik.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Pasport quvvatlari har xil ikki lampa tarmoqqa ketma-ket ulansa, qaysi biri yorqinroq yonadi?",
+   "A": "Ikkalasi bir xil yorqinlikda",
+   "B": "Pasport quvvati kichik lampa",
+   "C": "Pasport quvvati katta lampa",
+   "D": "Tarmoqqa birinchi ulangan lampa",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulanganda P₁′/P₂′ = P₂/P₁ — pasport quvvati KICHIK lampa ko‘proq quvvat oladi va yorqinroq yonadi.",
+   "manba_bet": "542",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Pasport quvvatlari har xil ikki lampa nominal kuchlanishli tarmoqqa parallel ulansa, qaysi biri yorqinroq yonadi?",
+   "A": "Qarshiligi katta lampa",
+   "B": "Pasport quvvati kichik lampa",
+   "C": "Ikkalasi bir xil yorqinlikda",
+   "D": "Pasport quvvati katta lampa",
+   "kalit": "D",
+   "izoh": "Parallel ulanganda har biri o‘z pasport quvvatida yonadi, demak pasport quvvati katta lampa yorqinroq.",
+   "manba_bet": "542",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Lampaning quvvatini P = UI formula bo‘yicha o‘lchashda ampermetr va voltmetr lampaga qanday ulanadi?",
+   "A": "Ampermetr parallel, voltmetr ketma-ket",
+   "B": "Ampermetr ketma-ket, voltmetr parallel",
+   "C": "Ikkalasi ham parallel",
+   "D": "Ikkalasi ham ketma-ket",
+   "kalit": "B",
+   "izoh": "Ampermetr iste’molchiga ketma-ket, voltmetr parallel ulanadi; quvvat ularning ko‘rsatkichlari ko‘paytmasiga teng.",
+   "manba_bet": "542",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Lampaning quvvatini bevosita o‘lchaydigan asbob qanday ataladi?",
+   "A": "Ommetr",
+   "B": "Vattmetr",
+   "C": "Ampermetr",
+   "D": "Voltmetr",
+   "kalit": "B",
+   "izoh": "Quvvatni ampermetr va voltmetr ko‘rsatkichlaridan P = UI bilan topish yoki vattmetr bilan bevosita o‘lchash mumkin.",
+   "manba_bet": "539",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Parallel ulangan lampalar zanjiridagi umumiy tok kuchi qanday topiladi?",
+   "A": "Tarmoqlardagi toklarning o‘rtachasiga teng",
+   "B": "Eng katta tarmoqdagi tokka teng",
+   "C": "Har bir tarmoqdagi tokka teng",
+   "D": "Tarmoqlardagi toklar yig‘indisiga teng: Ium = Pum/U",
+   "kalit": "D",
+   "izoh": "Tarmoqlanmagan qismdagi tok tarmoqlardagi toklar yig‘indisiga teng; uni Ium = Pum/U bilan ham topish mumkin.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket ulangan lampalarning har biridagi quvvat uning qarshiligiga qanday bog‘liq?",
+   "A": "Qarshilikka teskari proporsional",
+   "B": "Qarshilikka bog‘liq emas",
+   "C": "Qarshilik kvadratiga teskari proporsional",
+   "D": "Qarshilikka to‘g‘ri proporsional",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulanganda tok bir xil, Pk = I²Rk — quvvat qarshilikka to‘g‘ri proporsional.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Parallel ulangan lampalarning har biridagi quvvat uning qarshiligiga qanday bog‘liq?",
+   "A": "Qarshilik kvadratiga to‘g‘ri proporsional",
+   "B": "Qarshilikka to‘g‘ri proporsional",
+   "C": "Qarshilikka teskari proporsional",
+   "D": "Qarshilikka bog‘liq emas",
+   "kalit": "C",
+   "izoh": "Parallel ulanganda kuchlanish bir xil, Pk = U²/Rk — quvvat qarshilikka teskari proporsional.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil kuchlanishga mo‘ljallangan ikki lampadan pasport quvvati kattarog‘ining qarshiligi qanday bo‘ladi?",
+   "A": "Ikkalasiniki teng bo‘ladi",
+   "B": "Kattaroq bo‘ladi",
+   "C": "Kichikroq bo‘ladi",
+   "D": "Quvvatga bog‘liq bo‘lmaydi",
+   "kalit": "C",
+   "izoh": "R = U²/P: U bir xil bo‘lsa, pasport quvvati katta lampaning qarshiligi kichik bo‘ladi.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Lampaning yonish yorqinligi asosan nimaga bog‘liq?",
+   "A": "Uni tarmoqqa ulovchi simlar uzunligiga",
+   "B": "Unda haqiqatda ajralayotgan quvvatga",
+   "C": "Zanjirdagi lampalar soniga",
+   "D": "Pasportida yozilgan quvvatga",
+   "kalit": "B",
+   "izoh": "Lampa qanchalik ko‘p quvvat olsa, shunchalik yorqin yonadi. Ketma-ket ulanganda bu quvvat pasport quvvatidan farq qiladi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Lampa pasportidagi «220 V, 60 W» yozuvi nimani bildiradi?",
+   "A": "Lampa 60 V dan 220 V gacha kuchlanishda ishlaydi",
+   "B": "Lampadan 60 A gacha tok o‘tkazish mumkin",
+   "C": "Lampa 220 V kuchlanishga ulanganda 60 W quvvat beradi",
+   "D": "Lampa istalgan kuchlanishda 60 W quvvat beradi",
+   "kalit": "C",
+   "izoh": "Pasportda nominal kuchlanish va shu kuchlanishdagi quvvat ko‘rsatiladi: 220 V ga ulanganda 60 W.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "«Adashmang» qoidasiga ko‘ra lampalar ketma-ket ulanganda quvvatni qaysi formula bilan hisoblash qulay?",
+   "A": "P = U²/R",
+   "B": "P = A·t",
+   "C": "P = I²R",
+   "D": "P = U/I",
+   "kalit": "C",
+   "izoh": "Formulani nima o‘zgarmasligiga qarab tanlash kerak: ketma-ket ulanganda tok bir xil — P = I²R.",
+   "manba_bet": "542",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V kuchlanishga mo‘ljallangan lampaning pasport quvvati 44 W. Lampa tolasining ish holatidagi qarshiligi qancha?",
+   "A": "0,2 Ω",
+   "B": "5 Ω",
+   "C": "9680 Ω",
+   "D": "1100 Ω",
+   "kalit": "D",
+   "izoh": "R = U²/P = 48 400/44 = 1100 Ω. 5 Ω — kuchlanish kvadratga ko‘tarilmagan.",
+   "manba_bet": "540",
+   "tekshiruv": "220**2/44"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V, 66 W li lampa tarmoqqa ulangan. Undan qanday tok o‘tadi?",
+   "A": "3,3 A",
+   "B": "14 520 A",
+   "C": "0,6 A",
+   "D": "0,3 A",
+   "kalit": "D",
+   "izoh": "I = P/U = 66/220 = 0,3 A. 3,3 A — kuchlanish quvvatga bo‘lingan.",
+   "manba_bet": "541",
+   "tekshiruv": "66/220"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "120 V kuchlanishga mo‘ljallangan, quvvati 60 W bo‘lgan lampaning qarshiligi qancha?",
+   "A": "240 Ω",
+   "B": "2 Ω",
+   "C": "0,5 Ω",
+   "D": "120 Ω",
+   "kalit": "A",
+   "izoh": "R = U²/P = 14 400/60 = 240 Ω.",
+   "manba_bet": "540",
+   "tekshiruv": "120**2/60"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa 220 V, 75 W va 220 V, 150 W li lampalar parallel ulangan. Ularning umumiy quvvati qancha?",
+   "A": "112,5 W",
+   "B": "225 W",
+   "C": "50 W",
+   "D": "75 W",
+   "kalit": "B",
+   "izoh": "Parallel ulanganda Pum = P₁ + P₂ = 75 + 150 = 225 W. 50 W — ketma-ket ulash formulasi ishlatilgan.",
+   "manba_bet": "541",
+   "tekshiruv": "75+150"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V kuchlanishga mo‘ljallangan lampaning ish holatidagi qarshiligi 1210 Ω. Lampaning pasport quvvati qancha?",
+   "A": "400 W",
+   "B": "40 W",
+   "C": "5,5 W",
+   "D": "0,18 W",
+   "kalit": "B",
+   "izoh": "P = U²/R = 48 400/1210 = 40 W. 0,18 — bu tok kuchi (A), quvvat emas.",
+   "manba_bet": "540",
+   "tekshiruv": "220**2/1210"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V, 20 W va 220 V, 80 W li lampalar 220 V tarmoqqa ketma-ket ulangan. Ularning umumiy quvvati qancha?",
+   "A": "100 W",
+   "B": "50 W",
+   "C": "60 W",
+   "D": "16 W",
+   "kalit": "D",
+   "izoh": "1/Pum = 1/20 + 1/80 = 5/80, Pum = 16 W — eng kichik pasport quvvatidan ham kichik.",
+   "manba_bet": "540",
+   "tekshiruv": "1/(1/20+1/80)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa 40 W, 60 W va 100 W li lampalar (hammasi 220 V ga mo‘ljallangan) parallel ulangan. Tarmoqlanmagan qismdagi tok kuchi qancha?",
+   "A": "1,1 A",
+   "B": "0,91 A",
+   "C": "0,1 A",
+   "D": "0,45 A",
+   "kalit": "B",
+   "izoh": "Pum = 200 W, Ium = Pum/U = 200/220 ≈ 0,91 A. 0,45 A — faqat 100 W li lampa toki.",
+   "manba_bet": "541",
+   "tekshiruv": "200/220"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "220 V ga mo‘ljallangan to‘rtta bir xil lampa 220 V li tarmoqqa parallel ulangan. Ulardan biri kuyib qolsa, qolganlari qanday yonadi?",
+   "A": "Avvalgidek yonadi",
+   "B": "Avvalgidan yorqinroq yonadi",
+   "C": "Avvalgidan xiraroq yonadi",
+   "D": "Hammasi o‘chadi",
+   "kalit": "A",
+   "izoh": "Parallel ulanganda har bir lampaga tarmoq kuchlanishi to‘liq tushadi; bitta tarmoq uzilsa, qolganlarining kuchlanishi o‘zgarmaydi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "12 V, 36 W li avtomobil lampasi 6 V kuchlanishga ulandi. Qarshilikni o‘zgarmas deb, undan o‘tadigan tokni toping.",
+   "A": "6 A",
+   "B": "3 A",
+   "C": "1,5 A",
+   "D": "0,75 A",
+   "kalit": "C",
+   "izoh": "R = U²/P = 144/36 = 4 Ω; I = 6/4 = 1,5 A. 3 A — nominal tok (12 V dagi).",
+   "manba_bet": "540",
+   "tekshiruv": "6/(12**2/36)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa ulanadigan elektr pechning pasport quvvati 2,2 kW. U tarmoqdan qanday tok oladi?",
+   "A": "100 A",
+   "B": "22 A",
+   "C": "10 A",
+   "D": "0,1 A",
+   "kalit": "C",
+   "izoh": "I = P/U = 2200/220 = 10 A. 0,1 A — kuchlanish quvvatga bo‘lingan.",
+   "manba_bet": "541",
+   "tekshiruv": "2200/220"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Lampa 220 V li tarmoqqa ulanganda undan 0,5 A tok o‘tadi. Lampaning pasport quvvati qancha?",
+   "A": "440 W",
+   "B": "110 W",
+   "C": "55 W",
+   "D": "0,0023 W",
+   "kalit": "B",
+   "izoh": "P = UI = 220 · 0,5 = 110 W. 440 W — kuchlanish tokka bo‘lingan.",
+   "manba_bet": "540",
+   "tekshiruv": "220*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa 40 W va 100 W li lampalar (220 V ga mo‘ljallangan) parallel ulangan. Ulardagi toklar nisbati I₁ : I₂ qanday?",
+   "A": "4 : 25",
+   "B": "1 : 1",
+   "C": "2 : 5",
+   "D": "5 : 2",
+   "kalit": "C",
+   "izoh": "Kuchlanish bir xil, Ik = Pk/U: I₁ : I₂ = 40 : 100 = 2 : 5. 5 : 2 — qarshiliklar nisbati.",
+   "manba_bet": "541",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Archa bezagi uchun 22 ta bir xil lampa ketma-ket ulanib, 220 V li tarmoqqa ulangan. Har bir lampa uchlaridagi kuchlanish qancha?",
+   "A": "4840 V",
+   "B": "220 V",
+   "C": "22 V",
+   "D": "10 V",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulanganda kuchlanish bir xil lampalar orasida teng taqsimlanadi: 220/22 = 10 V.",
+   "manba_bet": "540",
+   "tekshiruv": "220/22"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "6 V, 3 W li cho‘ntak fonari lampasining ish holatidagi qarshiligi qancha?",
+   "A": "0,5 Ω",
+   "B": "18 Ω",
+   "C": "2 Ω",
+   "D": "12 Ω",
+   "kalit": "D",
+   "izoh": "R = U²/P = 36/3 = 12 Ω. 2 Ω — kuchlanish kvadratga ko‘tarilmagan; 0,5 — bu tok kuchi (A).",
+   "manba_bet": "540",
+   "tekshiruv": "6**2/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan uchta 100 W li lampa 220 V li tarmoqqa parallel ulangan. Tarmoqlanmagan qismdagi tok kuchi qancha?",
+   "A": "0,15 A",
+   "B": "0,45 A",
+   "C": "1,36 A",
+   "D": "2,2 A",
+   "kalit": "C",
+   "izoh": "Ium = Pum/U = 300/220 ≈ 1,36 A. 0,45 A — bitta lampa toki.",
+   "manba_bet": "541",
+   "tekshiruv": "300/220"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Bir xil lampalar ketma-ket ulanib, tarmoqqa ulangan. Ulardan bittasining tolasi uzilib qolsa, nima bo‘ladi?",
+   "A": "Zanjir uziladi, hamma lampalar o‘chadi",
+   "B": "Qolgan lampalar yorqinroq yonadi",
+   "C": "Qolgan lampalar xiraroq yonadi",
+   "D": "Faqat uzilgan lampa o‘chadi, qolganlari avvalgidek yonadi",
+   "kalit": "A",
+   "izoh": "Ketma-ket ulanganda tok bitta yo‘ldan o‘tadi; bitta lampa uzilsa, butun zanjirda tok to‘xtaydi.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 75 W va 25 W li lampalar 220 V li tarmoqqa ketma-ket ulangan. 75 W li lampa uchlaridagi kuchlanish qancha?",
+   "A": "55 V",
+   "B": "165 V",
+   "C": "73 V",
+   "D": "110 V",
+   "kalit": "A",
+   "izoh": "U₁′ = UP₂/(P₁ + P₂) = 220 · 25/100 = 55 V. 165 V — 25 W li lampadagi kuchlanish.",
+   "manba_bet": "540",
+   "tekshiruv": "220*25/100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Uy tarmog‘iga parallel ulangan lampalar qatoriga yana bitta lampa qo‘shib yoqildi. Tarmoqdagi umumiy quvvat va umumiy tok qanday o‘zgaradi?",
+   "A": "Ikkalasi ham o‘zgarmaydi",
+   "B": "Quvvat ortadi, tok kamayadi",
+   "C": "Ikkalasi ham ortadi",
+   "D": "Ikkalasi ham kamayadi",
+   "kalit": "C",
+   "izoh": "Parallel ulanganda Pum = P₁ + P₂ + …, Ium = Pum/U — yangi lampa qo‘shilsa, quvvat ham, tok ham ortadi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 12 V o‘zgarmas kuchlanishga ulangan rezistordagi quvvatning uning qarshiligiga bog‘liqligi berilgan. Qarshilik 3 Ω bo‘lganda rezistordan qanday tok o‘tadi?",
+   "A": "4 A",
+   "B": "0,25 A",
+   "C": "48 A",
+   "D": "16 A",
+   "kalit": "A",
+   "izoh": "Grafikdan R = 3 Ω da P = 48 W; I = P/U = 48/12 = 4 A. 16 A — quvvat qarshilikka bo‘lingan.",
+   "manba_bet": "541",
+   "tekshiruv": "48/12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "R, Ω",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 1,
+    "qadam_y": 12,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        72
+       ],
+       [
+        3,
+        48
+       ],
+       [
+        4,
+        36
+       ],
+       [
+        6,
+        24
+       ],
+       [
+        8,
+        18
+       ],
+       [
+        10,
+        14.4
+       ]
+      ],
+      "nom": "U = 12 V"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "220 V ga mo‘ljallangan 150 W va 50 W li lampalar qarshiliklarining nisbati R₁ : R₂ qanday?",
+   "A": "9 : 1",
+   "B": "1 : 3",
+   "C": "1 : 9",
+   "D": "3 : 1",
+   "kalit": "B",
+   "izoh": "R = U²/P — qarshilik pasport quvvatiga teskari proporsional: R₁ : R₂ = 50 : 150 = 1 : 3.",
+   "manba_bet": "540",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 100 W va 150 W li lampalar 220 V li tarmoqqa ketma-ket ulangan. 100 W li lampa qanday quvvat bilan yonadi?",
+   "A": "36 W",
+   "B": "60 W",
+   "C": "24 W",
+   "D": "16 W",
+   "kalit": "A",
+   "izoh": "P₁′ = P₁(P₂/(P₁ + P₂))² = 100 · 0,6² = 36 W. 60 W — umumiy quvvat, 24 W — 150 W li lampa quvvati.",
+   "manba_bet": "540",
+   "tekshiruv": "100*(150/250)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 60 W va 20 W li lampalar 220 V li tarmoqqa ketma-ket ulangan. 20 W li lampa uchlaridagi kuchlanish qancha?",
+   "A": "165 V",
+   "B": "110 V",
+   "C": "220 V",
+   "D": "55 V",
+   "kalit": "A",
+   "izoh": "U₂′ = UP₁/(P₁ + P₂) = 220 · 60/80 = 165 V. Qarshiligi katta (pasport quvvati kichik) lampaga ko‘p kuchlanish tushadi.",
+   "manba_bet": "540",
+   "tekshiruv": "220*60/80"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "6 V, 3 W va 6 V, 6 W li lampalar ketma-ket ulangan. Birorta lampa ham nominal tokdan ortiq tok olmasligi uchun zanjirga ko‘pi bilan qanday kuchlanish berish mumkin?",
+   "A": "18 V",
+   "B": "12 V",
+   "C": "6 V",
+   "D": "9 V",
+   "kalit": "D",
+   "izoh": "R₁ = 12 Ω, I₁ = 0,5 A; R₂ = 6 Ω, I₂ = 1 A. Tok 0,5 A dan oshmasligi kerak: U = 0,5 · 18 = 9 V. 12 V da 1-lampa kuyadi.",
+   "manba_bet": "541",
+   "tekshiruv": "0.5*(12+6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "12 V, 6 W li lampani 24 V li manbaga ulash kerak. Lampa normal yonishi uchun unga ketma-ket qanday rezistor ulash kerak?",
+   "A": "72 Ω",
+   "B": "48 Ω",
+   "C": "24 Ω",
+   "D": "12 Ω",
+   "kalit": "C",
+   "izoh": "Nominal tok I = P/U = 0,5 A; rezistorga 24 − 12 = 12 V tushishi kerak: R = 12/0,5 = 24 Ω. 48 Ω — butun kuchlanish tokka bo‘lingan.",
+   "manba_bet": "540",
+   "tekshiruv": "(24-12)/(6/12)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "6 V ga mo‘ljallangan bir xil lampalardan gulchambar yasab, 220 V li tarmoqqa ketma-ket ulash kerak. Lampalar kuyib qolmasligi uchun eng kamida nechta lampa kerak?",
+   "A": "36 ta",
+   "B": "6 ta",
+   "C": "38 ta",
+   "D": "37 ta",
+   "kalit": "D",
+   "izoh": "Har bir lampaga ko‘pi bilan 6 V tushishi kerak: n ≥ 220/6 ≈ 36,7, ya’ni kamida 37 ta. 36 ta bo‘lsa, har biriga 6,1 V tushadi.",
+   "manba_bet": "540",
+   "tekshiruv": "ceil(220/6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa 100 W va 60 W li lampalar hamda 1,1 kW li choynak parallel ulangan. Tarmoqlanmagan qismdagi tok kuchi qancha?",
+   "A": "5 A",
+   "B": "0,73 A",
+   "C": "5,73 A",
+   "D": "1,26 A",
+   "kalit": "C",
+   "izoh": "Pum = 100 + 60 + 1100 = 1260 W; Ium = Pum/U = 1260/220 ≈ 5,73 A. 5 A — faqat choynak toki.",
+   "manba_bet": "541",
+   "tekshiruv": "1260/220"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "127 V ga mo‘ljallangan, pasport quvvati 40 W bo‘lgan lampa xato bilan 220 V li tarmoqqa ulandi. Qarshilik o‘zgarmas desak, unda pasport quvvatidan necha marta ko‘p quvvat ajraladi?",
+   "A": "1,7 marta",
+   "B": "1,3 marta",
+   "C": "3 marta",
+   "D": "9 marta",
+   "kalit": "C",
+   "izoh": "P′/P = (U′/U)² = (220/127)² ≈ 3. 1,7 marta — kuchlanish kvadratga ko‘tarilmagan. Lampa tezda kuyadi.",
+   "manba_bet": "540",
+   "tekshiruv": "(220/127)**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "110 V ga mo‘ljallangan ikkita bir xil 60 W li lampa ketma-ket ulanib, 220 V li tarmoqqa ulandi. Ikkala lampaning umumiy quvvati qancha?",
+   "A": "60 W",
+   "B": "120 W",
+   "C": "30 W",
+   "D": "240 W",
+   "kalit": "B",
+   "izoh": "Ikkala lampa bir xil, har biriga 110 V tushadi — har biri nominal 60 W da yonadi: jami 120 W.",
+   "manba_bet": "540",
+   "tekshiruv": "2*60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa ikki lampa parallel ulangan, tarmoqlanmagan qismdagi tok 1 A. Birinchi lampaning quvvati 100 W. Ikkinchi lampaning quvvati qancha?",
+   "A": "120 W",
+   "B": "100 W",
+   "C": "320 W",
+   "D": "220 W",
+   "kalit": "A",
+   "izoh": "Pum = UIum = 220 W; P₂ = Pum − P₁ = 220 − 100 = 120 W.",
+   "manba_bet": "541",
+   "tekshiruv": "220*1-100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa bir xil 40 W li lampalar parallel ulangan, tarmoqlanmagan qismdagi tok kuchi 2 A. Tarmoqqa nechta lampa ulangan?",
+   "A": "11 ta",
+   "B": "22 ta",
+   "C": "18 ta",
+   "D": "5 ta",
+   "kalit": "A",
+   "izoh": "Pum = UI = 440 W; n = 440/40 = 11 ta.",
+   "manba_bet": "541",
+   "tekshiruv": "220*2/40"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda rezistordagi quvvatning qarshilikka bog‘liqligi ikki holat uchun berilgan: kuchlanish 12 V da o‘zgarmas va tok 2 A da o‘zgarmas. R = 3 Ω da birinchi holdagi quvvat ikkinchisidan necha marta katta?",
+   "A": "2 marta",
+   "B": "3 marta",
+   "C": "36 marta",
+   "D": "4 marta",
+   "kalit": "D",
+   "izoh": "Grafikdan R = 3 Ω da P = U²/R = 48 W va P = I²R = 12 W; nisbat 4. Chiziqlar R = 6 Ω da kesishadi.",
+   "manba_bet": "541",
+   "tekshiruv": "48/12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "R, Ω",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 1,
+    "qadam_y": 12,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        72
+       ],
+       [
+        3,
+        48
+       ],
+       [
+        4,
+        36
+       ],
+       [
+        6,
+        24
+       ],
+       [
+        8,
+        18
+       ],
+       [
+        10,
+        14.4
+       ]
+      ],
+      "nom": "U = 12 V"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        40
+       ]
+      ],
+      "nom": "I = 2 A"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 60 W, 60 W va 30 W li uch lampa 220 V li tarmoqqa ketma-ket ulangan. Ularning umumiy quvvati qancha?",
+   "A": "150 W",
+   "B": "30 W",
+   "C": "15 W",
+   "D": "50 W",
+   "kalit": "C",
+   "izoh": "1/Pum = 1/60 + 1/60 + 1/30 = 4/60, Pum = 15 W. 150 W — parallel ulash formulasi ishlatilgan.",
+   "manba_bet": "540",
+   "tekshiruv": "1/(1/60+1/60+1/30)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 100 W va 25 W li lampalar 220 V li tarmoqqa parallel ulangan. Zanjirning umumiy qarshiligi qancha?",
+   "A": "2420 Ω",
+   "B": "387 Ω",
+   "C": "1936 Ω",
+   "D": "484 Ω",
+   "kalit": "B",
+   "izoh": "Pum = 125 W; Rum = U²/Pum = 48 400/125 ≈ 387 Ω. 2420 Ω — ketma-ket ulangandagi qarshilik.",
+   "manba_bet": "541",
+   "tekshiruv": "220**2/125"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Ketma-ket ulangan ikki lampadan pasport quvvati kichigi yorqinroq yonadi. Buning sababi nima?",
+   "A": "Uning qarshiligi kichik, shuning uchun P = U²/R katta",
+   "B": "Uning qarshiligi katta, tok esa bir xil, shuning uchun P = I²R katta",
+   "C": "Undan kattaroq tok o‘tadi",
+   "D": "Uning uchlaridagi kuchlanish tarmoq kuchlanishiga teng",
+   "kalit": "B",
+   "izoh": "Pasport quvvati kichik lampaning qarshiligi R = U²/P katta. Ketma-ket ulanganda tok bir xil, quvvat qarshilikka proporsional.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Parallel ulangan ikki lampadan pasport quvvati kattasi yorqinroq yonadi. Buning sababi nima?",
+   "A": "Uning qarshiligi kichik, kuchlanish esa bir xil, shuning uchun P = U²/R katta",
+   "B": "Undan ham, ikkinchisidan ham bir xil tok o‘tadi",
+   "C": "Uning qarshiligi katta, shuning uchun P = I²R katta",
+   "D": "Unga tarmoq kuchlanishidan kattaroq kuchlanish tushadi",
+   "kalit": "A",
+   "izoh": "Parallel ulanganda kuchlanish bir xil, quvvat qarshilikka teskari proporsional — qarshiligi kichik lampa ko‘proq quvvat oladi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 100 W va 60 W li lampalar parallel ulanib, 110 V kuchlanishga ulandi. Qarshiliklarni o‘zgarmas desak, ularning umumiy quvvati qancha?",
+   "A": "20 W",
+   "B": "40 W",
+   "C": "80 W",
+   "D": "160 W",
+   "kalit": "B",
+   "izoh": "Kuchlanish 2 marta kichik — har bir quvvat 4 marta kamayadi: 25 + 15 = 40 W. 80 W — kuchlanish kvadratga ko‘tarilmagan.",
+   "manba_bet": "541",
+   "tekshiruv": "(100+60)/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki lampa nominal rejimda yonmoqda: biri 220 V, 100 W li, ikkinchisi 6 V, 3 W li. Qaysi lampadan kattaroq tok o‘tadi?",
+   "A": "220 V, 100 W li lampadan (2,2 A)",
+   "B": "Ikkalasidan bir xil tok o‘tadi",
+   "C": "220 V, 100 W li lampadan (0,45 A)",
+   "D": "6 V, 3 W li lampadan (0,5 A)",
+   "kalit": "D",
+   "izoh": "I = P/U: 100/220 ≈ 0,45 A va 3/6 = 0,5 A. Quvvat katta bo‘lsa ham, yuqori kuchlanishli lampaning toki kichik bo‘lishi mumkin.",
+   "manba_bet": "541",
+   "tekshiruv": "3/6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "12 V li akkumulyatorga 12 V, 6 W va 12 V, 18 W li lampalar parallel ulangan. Akkumulyatordan qanday tok olinadi?",
+   "A": "4 A",
+   "B": "1,5 A",
+   "C": "2 A",
+   "D": "0,5 A",
+   "kalit": "C",
+   "izoh": "Ium = Pum/U = (6 + 18)/12 = 2 A. 1,5 A — faqat 18 W li lampa toki.",
+   "manba_bet": "541",
+   "tekshiruv": "(6+18)/12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "20 ta bir xil lampadan iborat gulchambar 220 V li tarmoqqa ketma-ket ulangan, umumiy quvvati 44 W. Har bir lampaning qarshiligi qancha?",
+   "A": "1100 Ω",
+   "B": "55 Ω",
+   "C": "5,5 Ω",
+   "D": "22 Ω",
+   "kalit": "B",
+   "izoh": "I = P/U = 0,2 A; Rum = U/I = 1100 Ω; bitta lampa 1100/20 = 55 Ω.",
+   "manba_bet": "540",
+   "tekshiruv": "220/(44/220)/20"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan ikkita 100 W li lampa ketma-ket ulanib, tarmoqqa ulangan edi. Ulardan biri 220 V, 25 W li lampaga almashtirildi. Umumiy quvvat qanday o‘zgaradi?",
+   "A": "1,6 marta ortadi",
+   "B": "4 marta kamayadi",
+   "C": "2 marta kamayadi",
+   "D": "2,5 marta kamayadi",
+   "kalit": "D",
+   "izoh": "Avval Pum = 50 W, keyin 1/Pum = 1/100 + 1/25, Pum = 20 W: 50/20 = 2,5 marta kamayadi.",
+   "manba_bet": "540",
+   "tekshiruv": "50/(1/(1/100+1/25))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 6 V ga mo‘ljallangan lampaning turli kuchlanishlardagi toki berilgan. Lampaning pasport quvvati qancha?",
+   "A": "3 W",
+   "B": "9 W",
+   "C": "1 W",
+   "D": "6 W",
+   "kalit": "D",
+   "izoh": "Nominal kuchlanishda (6 V) I = 1 A: P = UI = 6 W. 9 W — 2 V dagi qarshilik (4 Ω) o‘zgarmas deb olingan, tola qizigach qarshiligi ortadi.",
+   "manba_bet": "540",
+   "tekshiruv": "6*1.0",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "U, V",
+     "I, A"
+    ],
+    "qatorlar": [
+     [
+      2,
+      0.5
+     ],
+     [
+      4,
+      0.8
+     ],
+     [
+      6,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "110 V ga mo‘ljallangan 40 W va 100 W li lampalar ketma-ket ulanib, 220 V li tarmoqqa ulandi. Natijada nima bo‘ladi?",
+   "A": "40 W li lampaga ≈ 63 V tushib, u xira yonadi",
+   "B": "Ikkalasiga 110 V dan tushib, normal yonadi",
+   "C": "100 W li lampaga ≈ 157 V tushib, u kuyadi",
+   "D": "40 W li lampaga ≈ 157 V tushib, u kuyadi",
+   "kalit": "D",
+   "izoh": "U₁′ = UP₂/(P₁ + P₂) = 220 · 100/140 ≈ 157 V > 110 V — 40 W li lampa kuyadi, keyin zanjir uziladi.",
+   "manba_bet": "540",
+   "tekshiruv": "220*100/140"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 40 W li lampa va 1 kW li isitgich ketma-ket ulanib, 220 V li tarmoqqa ulandi. Isitgichda qanday quvvat ajraladi?",
+   "A": "500 W",
+   "B": "960 W",
+   "C": "1,5 W",
+   "D": "37 W",
+   "kalit": "C",
+   "izoh": "P₂′ = P₂(P₁/(P₁ + P₂))² = 1000 · (40/1040)² ≈ 1,5 W. 37 W — lampaga tushadigan quvvat; isitgich deyarli qizimaydi.",
+   "manba_bet": "540",
+   "tekshiruv": "1000*(40/1040)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V, 100 W li uchta bir xil lampadan L₁ ikkita parallel ulangan L₂ va L₃ ga ketma-ket ulangan; zanjir 220 V li tarmoqqa ulangan. L₁ qanday quvvat bilan yonadi?",
+   "A": "11,1 W",
+   "B": "44,4 W",
+   "C": "100 W",
+   "D": "33,3 W",
+   "kalit": "B",
+   "izoh": "R = 484 Ω; Rum = 484 + 242 = 726 Ω; I = 220/726 ≈ 0,303 A; P₁ = I²R ≈ 44,4 W. 11,1 W — L₂ dagi quvvat.",
+   "manba_bet": "541",
+   "tekshiruv": "(220/726)**2*484"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "220 V ga mo‘ljallangan 25 W li L₁ lampa ikkita parallel ulangan 100 W li L₂ va L₃ lampalarga ketma-ket ulangan; zanjir 220 V ga ulangan. Qaysi lampa eng yorqin yonadi?",
+   "A": "Uchalasi bir xil",
+   "B": "Hech qaysisi yonmaydi, zanjir uzilgan",
+   "C": "L₂ va L₃ (100 W li)",
+   "D": "L₁ (25 W li)",
+   "kalit": "D",
+   "izoh": "R₁ = 1936 Ω, parallel juft 242 Ω. Tok bir xil qismlarda quvvat qarshilikka proporsional: L₁ ≈ 19,8 W, L₂ va L₃ ≈ 1,2 W dan.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda lampadagi quvvatning uchlaridagi kuchlanishga bog‘liqligi berilgan (qarshilik o‘zgarmas). Kuchlanish 6 V bo‘lganda lampadan qanday tok o‘tadi?",
+   "A": "4 A",
+   "B": "2 A",
+   "C": "1 A",
+   "D": "0,5 A",
+   "kalit": "C",
+   "izoh": "Grafikdan 12 V da 24 W: R = U²/P = 6 Ω. 6 V da I = U/R = 1 A (P = 6 W). 2 A — nominal tok (12 V dagi).",
+   "manba_bet": "540",
+   "tekshiruv": "6/(12**2/24)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 28,
+    "qadam_x": 2,
+    "qadam_y": 4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0.67
+       ],
+       [
+        4,
+        2.67
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        8,
+        10.67
+       ],
+       [
+        10,
+        16.67
+       ],
+       [
+        12,
+        24
+       ]
+      ],
+      "nom": "P(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 100 W va 25 W li lampalar ketma-ket ulangan. Birorta lampa ham nominal tokdan ortiq tok olmasligi uchun ularga ko‘pi bilan qancha kuchlanish berish mumkin?",
+   "A": "440 V",
+   "B": "220 V",
+   "C": "1100 V",
+   "D": "275 V",
+   "kalit": "D",
+   "izoh": "R₁ = 484 Ω, R₂ = 1936 Ω; kichik nominal tok I₂ = 25/220 A. U = I₂(R₁ + R₂) = 275 V. 440 V da 25 W li lampa kuyadi.",
+   "manba_bet": "540",
+   "tekshiruv": "25/220*(484+1936)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "6 V, 3 W va 12 V, 6 W li lampalar parallel ulangan. Birorta lampa ham nominal kuchlanishdan ortiq kuchlanish olmasa, zanjirda ko‘pi bilan qancha quvvat ajraladi?",
+   "A": "7,5 W",
+   "B": "6 W",
+   "C": "9 W",
+   "D": "4,5 W",
+   "kalit": "D",
+   "izoh": "Kuchlanish 6 V dan oshmasligi kerak. 1-lampa 3 W; 2-lampa (R = 24 Ω) 6 V da 36/24 = 1,5 W. Jami 4,5 W.",
+   "manba_bet": "541",
+   "tekshiruv": "3+6**2/24"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "12 V, 24 W li lampa 36 V li manbaga ketma-ket ulangan rezistor orqali ulandi va normal yonmoqda. Rezistorda qanday quvvat ajraladi?",
+   "A": "72 W",
+   "B": "48 W",
+   "C": "24 W",
+   "D": "12 W",
+   "kalit": "B",
+   "izoh": "I = P/U = 2 A; rezistorga 36 − 12 = 24 V tushadi: P = 24 · 2 = 48 W. 72 W — butun zanjir quvvati.",
+   "manba_bet": "540",
+   "tekshiruv": "(36-12)*2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 75 W va 25 W li lampalar avval parallel, keyin ketma-ket ulanib, 220 V li tarmoqqa ulandi. Parallel ulangandagi umumiy quvvat ketma-ketdagidan necha marta katta?",
+   "A": "4 marta",
+   "B": "5,3 marta",
+   "C": "3 marta",
+   "D": "1,3 marta",
+   "kalit": "B",
+   "izoh": "Pp = 100 W; 1/Pk = 1/75 + 1/25, Pk = 18,75 W; Pp/Pk ≈ 5,3.",
+   "manba_bet": "541",
+   "tekshiruv": "100/(1/(1/75+1/25))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "22 ta bir xil lampadan iborat gulchambar 220 V li tarmoqqa ketma-ket ulangan. Bir lampa kuyib, uning uchlari qisqa tutashtirildi. Qolgan har bir lampadagi quvvat necha foizga ortadi?",
+   "A": "≈ 9,8 % ga",
+   "B": "≈ 4,8 % ga",
+   "C": "O‘zgarmaydi",
+   "D": "≈ 4,5 % ga",
+   "kalit": "A",
+   "izoh": "Har lampadagi kuchlanish 10 V dan 220/21 V ga ortadi; P ∼ U²: (22/21)² ≈ 1,098 — 9,8 % ga ortadi. 4,8 % — kvadrat olinmagan.",
+   "manba_bet": "540",
+   "tekshiruv": "((22/21)**2-1)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V li uy tarmog‘idagi saqlagich 6 A ga mo‘ljallangan. Tarmoqqa bir vaqtda ko‘pi bilan nechta 100 W li lampa (220 V ga mo‘ljallangan) parallel ulash mumkin?",
+   "A": "13 ta",
+   "B": "14 ta",
+   "C": "36 ta",
+   "D": "6 ta",
+   "kalit": "A",
+   "izoh": "Pmax = UI = 1320 W; 1320/100 = 13,2 — butun lampalar soni 13 ta. 14 ta ulansa, tok 6 A dan oshadi.",
+   "manba_bet": "541",
+   "tekshiruv": "floor(220*6/100)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 60 W li lampa va noma’lum lampa ketma-ket ulanib, 220 V ga ulangan. 60 W li lampa uchlarida 88 V kuchlanish bor. Ikkinchi lampaning pasport quvvati qancha?",
+   "A": "90 W",
+   "B": "40 W",
+   "C": "24 W",
+   "D": "150 W",
+   "kalit": "B",
+   "izoh": "U₁′ = UP₂/(P₁ + P₂): 88 = 220P₂/(60 + P₂), bundan P₂ = 40 W. 90 W — kuchlanishlar nisbati teskari olingan.",
+   "manba_bet": "540",
+   "tekshiruv": "88*60/(220-88)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 220 V ga mo‘ljallangan to‘rt lampaning pasport quvvati berilgan. Qaysi ikkitasi 220 V li tarmoqqa ketma-ket ulansa, umumiy quvvat 45 W bo‘ladi?",
+   "A": "3- va 4-lampa",
+   "B": "2- va 4-lampa",
+   "C": "1- va 4-lampa",
+   "D": "2- va 3-lampa",
+   "kalit": "B",
+   "izoh": "1/60 + 1/180 = 4/180, Pum = 45 W. Boshqa juftlar: 90 va 180 — 60 W, 60 va 90 — 36 W, 30 va 180 ≈ 25,7 W.",
+   "manba_bet": "540",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Lampa",
+     "P, W"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      30
+     ],
+     [
+      "2",
+      60
+     ],
+     [
+      "3",
+      90
+     ],
+     [
+      "4",
+      180
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan uchta 40 W li lampadan ikkitasi ketma-ket ulanib, uchinchisi ularga parallel ulangan; zanjir 220 V ga ulangan. Umumiy quvvat qancha?",
+   "A": "60 W",
+   "B": "120 W",
+   "C": "26,7 W",
+   "D": "80 W",
+   "kalit": "A",
+   "izoh": "Ketma-ket juft 1/Pum = 1/40 + 1/40 — 20 W; parallel tarmoqdagi lampa o‘z pasport quvvatida — 40 W. Jami 60 W.",
+   "manba_bet": "540",
+   "tekshiruv": "20+40"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V, 60 W li lampa va 110 V, 60 W li lampa ketma-ket ulanib, 220 V li tarmoqqa ulandi. 110 V li lampada qanday quvvat ajraladi?",
+   "A": "9,6 W",
+   "B": "60 W",
+   "C": "30 W",
+   "D": "38,4 W",
+   "kalit": "A",
+   "izoh": "R₁ = 806,7 Ω, R₂ = 201,7 Ω; I = 220/1008,3 ≈ 0,218 A; P₂ = I²R₂ ≈ 9,6 W. 38,4 W — 220 V li lampadagi quvvat.",
+   "manba_bet": "540",
+   "tekshiruv": "(220/(220**2/60+110**2/60))**2*(110**2/60)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "220 V li tarmoqqa beshta 100 W li lampa va elektr choynak parallel ulangan, tarmoqlanmagan qismdagi tok 10 A. Choynakning quvvati qancha?",
+   "A": "1700 W",
+   "B": "2700 W",
+   "C": "1200 W",
+   "D": "2200 W",
+   "kalit": "A",
+   "izoh": "Pum = UI = 2200 W; choynak quvvati 2200 − 5 · 100 = 1700 W.",
+   "manba_bet": "541",
+   "tekshiruv": "220*10-500"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki lampa uchun tok kuchining kuchlanishga bog‘liqligi berilgan (qarshiliklar o‘zgarmas). Lampalar ketma-ket ulanib, 18 V ga ulansa, 2-lampada qanday quvvat ajraladi?",
+   "A": "6 W",
+   "B": "18 W",
+   "C": "12 W",
+   "D": "27 W",
+   "kalit": "C",
+   "izoh": "Grafikdan R₁ = 12/2 = 6 Ω, R₂ = 12/1 = 12 Ω; I = 18/18 = 1 A; P₂ = I²R₂ = 12 W. 6 W — 1-lampadagi quvvat.",
+   "manba_bet": "540",
+   "tekshiruv": "(18/18)**2*12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        2
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        12,
+        1
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "6 V, 3 W li bir xil lampalar va 12 V li manba bor. Hamma lampalar normal yonib, jami 12 W quvvat olinishi uchun ularni qanday ulash kerak?",
+   "A": "4 ta: hammasi parallel ulanadi",
+   "B": "4 ta: hammasi ketma-ket ulanadi",
+   "C": "4 ta: ikkitadan ketma-ket ulangan ikki juft parallel ulanadi",
+   "D": "2 ta: ikkalasi ketma-ket ulanadi",
+   "kalit": "C",
+   "izoh": "Lampaga 6 V tushishi uchun har tarmoqda ikkita lampa ketma-ket (6 W). 12 W uchun ikkita shunday tarmoq parallel ulanadi.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir xil kuchlanishga mo‘ljallangan ikki lampa shu kuchlanishli tarmoqqa ketma-ket ulanganda umumiy quvvat 30 W. Bir lampaning pasport quvvati 50 W. Ikkinchisiniki qancha?",
+   "A": "18,75 W",
+   "B": "80 W",
+   "C": "75 W",
+   "D": "20 W",
+   "kalit": "C",
+   "izoh": "1/P₂ = 1/30 − 1/50 = 2/150, P₂ = 75 W. 20 W — quvvatlar oddiy ayirilgan.",
+   "manba_bet": "540",
+   "tekshiruv": "1/(1/30-1/50)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Bir xil L₁ va L₂ lampalar parallel ulanib, ularga xuddi shunday L₃ ketma-ket ulangan; zanjir o‘zgarmas kuchlanishga ulangan. L₂ kuyib qolsa, L₁ dagi quvvat qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2,25 marta ortadi",
+   "D": "2,25 marta kamayadi",
+   "kalit": "C",
+   "izoh": "Avval Rum = 1,5R, L₁ toki U/(3R), P₁ = U²/(9R). Keyin L₁ va L₃ ketma-ket: P₁ = U²/(4R). Nisbat 9/4 = 2,25.",
+   "manba_bet": "540",
+   "tekshiruv": "9/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "To‘rt bir xil lampadan L₁ uchta parallel ulangan L₂, L₃, L₄ ga ketma-ket ulangan. L₁ dagi quvvat L₂ dagidan necha marta katta?",
+   "A": "3 marta",
+   "B": "27 marta",
+   "C": "9 marta",
+   "D": "4 marta",
+   "kalit": "C",
+   "izoh": "L₂ dan I/3 tok o‘tadi; R bir xil, P ∼ I²: (I/(I/3))² = 9. 3 marta — tok kvadratga ko‘tarilmagan.",
+   "manba_bet": "540",
+   "tekshiruv": "3**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 40 W li L₁ lampa parallel ulangan 60 W li va 100 W li lampalarga ketma-ket ulangan; zanjir 220 V ga ulangan. L₁ qanday quvvat bilan yonadi?",
+   "A": "≈ 16,7 W",
+   "B": "≈ 4 W",
+   "C": "40 W",
+   "D": "≈ 25,6 W",
+   "kalit": "D",
+   "izoh": "R: 1210, 806,7 va 484 Ω; parallel juft 302,5 Ω; I = 220/1512,5 ≈ 0,145 A; P₁ = I² · 1210 ≈ 25,6 W. 4 W — 100 W li lampadagi quvvat.",
+   "manba_bet": "540",
+   "tekshiruv": "(220/(1210+806.667*484/(806.667+484)))**2*1210"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "12 V, 6 W; 12 V, 12 W va 12 V, 24 W li lampalar ketma-ket ulangan. Birorta lampa ham nominal tokdan ortiq tok olmasligi uchun zanjirga ko‘pi bilan qancha kuchlanish berish mumkin?",
+   "A": "12 V",
+   "B": "21 V",
+   "C": "36 V",
+   "D": "84 V",
+   "kalit": "B",
+   "izoh": "R: 24, 12, 6 Ω; nominal toklar 0,5; 1; 2 A. Tok 0,5 A dan oshmasligi kerak: U = 0,5 · 42 = 21 V. 36 V da 6 W li lampa kuyadi.",
+   "manba_bet": "540",
+   "tekshiruv": "0.5*(24+12+6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "110 V, 50 W li ikki lampa parallel ulanib, ularga 110 V, 100 W li lampa ketma-ket ulandi; zanjir 220 V ga ulangan. Lampalar qanday yonadi?",
+   "A": "Uchala lampa ham nominal quvvatida yonadi",
+   "B": "Uchalasi ham nominaldan xira yonadi",
+   "C": "50 W li lampalar kuyadi",
+   "D": "100 W li lampa kuyadi, qolganlari o‘chadi",
+   "kalit": "A",
+   "izoh": "50 W li lampa qarshiligi 242 Ω, juftniki 121 Ω; 100 W li lampaniki ham 121 Ω. Kuchlanish teng bo‘linadi — har qismga 110 V.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "6 V, 3 W li L₁ va 6 V, 6 W li L₂ lampalar ketma-ket ulanib, 12 V ga ulangan. Ikkalasi normal yonishi uchun L₁ ga parallel qanday rezistor ulash kerak?",
+   "A": "6 Ω",
+   "B": "4 Ω",
+   "C": "24 Ω",
+   "D": "12 Ω",
+   "kalit": "D",
+   "izoh": "L₂ toki 1 A, L₁ toki 0,5 A; ortiqcha 0,5 A rezistordan 6 V da o‘tishi kerak: R = 6/0,5 = 12 Ω.",
+   "manba_bet": "540",
+   "tekshiruv": "6/(6/6-3/6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 100 W va 40 W li lampalar ketma-ket ulanib, 220 V li tarmoqda 5 soat yondi. Ular qancha elektr energiya sarflagan?",
+   "A": "≈ 0,029 kW·soat",
+   "B": "≈ 0,143 kW·soat",
+   "C": "0,7 kW·soat",
+   "D": "0,2 kW·soat",
+   "kalit": "B",
+   "izoh": "Pum = 1/(1/100 + 1/40) ≈ 28,6 W; A = Pt ≈ 28,6 · 5 = 143 W·soat. 0,7 kW·soat — parallel ulash deb olingan.",
+   "manba_bet": "540",
+   "tekshiruv": "1/(1/100+1/40)*5/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 100 W li lampa va kichikroq quvvatli boshqa lampa avval ketma-ket, keyin parallel ulandi. Parallel holdagi umumiy quvvat 4,5 marta katta. Ikkinchi lampaning pasport quvvati qancha?",
+   "A": "50 W",
+   "B": "22,2 W",
+   "C": "25 W",
+   "D": "200 W",
+   "kalit": "A",
+   "izoh": "(P₁ + P₂)²/(P₁P₂) = 4,5 dan P₁/P₂ = 2 yoki 1/2. Ikkinchisi kichik: P₂ = 50 W. 200 W — ikkinchi ildiz, shartga zid.",
+   "manba_bet": "540",
+   "tekshiruv": "100/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir xil kuchlanishga mo‘ljallangan ikki lampa shu tarmoqqa ketma-ket ulanganda biri ikkinchisidan 4 marta ko‘p quvvat oldi. Pasport quvvatlari haqida qaysi xulosa to‘g‘ri?",
+   "A": "Yorqinroq lampaning pasport quvvati 4 marta katta",
+   "B": "Yorqinroq lampaning pasport quvvati 2 marta kichik",
+   "C": "Yorqinroq lampaning pasport quvvati 4 marta kichik",
+   "D": "Pasport quvvatlari teng",
+   "kalit": "C",
+   "izoh": "Ketma-ket ulanganda P₁′/P₂′ = P₂/P₁ — quvvatlar nisbati pasport quvvatlarining teskari nisbatiga teng.",
+   "manba_bet": "542",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 12 V ga mo‘ljallangan lampaning toki berilgan (tola qizigan sari qarshilik ortadi). Ikki shunday lampa ketma-ket ulanib, 12 V ga ulansa, umumiy quvvat qancha bo‘ladi?",
+   "A": "12 W",
+   "B": "9 W",
+   "C": "6 W",
+   "D": "4,5 W",
+   "kalit": "B",
+   "izoh": "Har lampaga 6 V tushadi, jadvaldan I = 0,75 A: P = 12 · 0,75 = 9 W. 6 W — qarshilik nominal 12 Ω da o‘zgarmas deb olingan.",
+   "manba_bet": "540",
+   "tekshiruv": "12*0.75",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "U, V",
+     "I, A"
+    ],
+    "qatorlar": [
+     [
+      2,
+      0.4
+     ],
+     [
+      4,
+      0.6
+     ],
+     [
+      6,
+      0.75
+     ],
+     [
+      8,
+      0.85
+     ],
+     [
+      10,
+      0.93
+     ],
+     [
+      12,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki lampadagi quvvatning kuchlanishga bog‘liqligi berilgan (qarshiliklar o‘zgarmas). Lampalar ketma-ket ulanib, 12 V ga ulansa, 2-lampada qanday quvvat ajraladi?",
+   "A": "≈ 2,7 W",
+   "B": "≈ 5,3 W",
+   "C": "12 W",
+   "D": "8 W",
+   "kalit": "B",
+   "izoh": "12 V da P₁ = 24 W, P₂ = 12 W: R₁ = 6 Ω, R₂ = 12 Ω. I = 12/18 A; P₂ = I²R₂ ≈ 5,3 W. 2,7 W — 1-lampadagi quvvat.",
+   "manba_bet": "540",
+   "tekshiruv": "(12/18)**2*12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "P, W",
+    "x_min": 0,
+    "x_max": 12,
+    "y_min": 0,
+    "y_max": 28,
+    "qadam_x": 2,
+    "qadam_y": 4,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        1.5
+       ],
+       [
+        6,
+        6
+       ],
+       [
+        9,
+        13.5
+       ],
+       [
+        12,
+        24
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        3,
+        0.75
+       ],
+       [
+        6,
+        3
+       ],
+       [
+        9,
+        6.75
+       ],
+       [
+        12,
+        12
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "220 V li tarmoq saqlagichi 5 A ga mo‘ljallangan, tarmoqqa 660 W li dazmol ulangan. Yana ko‘pi bilan nechta 60 W li lampa (220 V ga mo‘ljallangan) parallel ulash mumkin?",
+   "A": "18 ta",
+   "B": "8 ta",
+   "C": "7 ta",
+   "D": "11 ta",
+   "kalit": "C",
+   "izoh": "Pmax = 220 · 5 = 1100 W; lampalarga 1100 − 660 = 440 W qoladi: 440/60 ≈ 7,3 — 7 ta. 18 ta — dazmol hisobga olinmagan.",
+   "manba_bet": "541",
+   "tekshiruv": "floor((220*5-660)/60)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tarmoqqa uchta bir xil lampa parallel ulangan edi. Shu guruhga xuddi shunday to‘rtinchi lampa ketma-ket ulandi (kuchlanish o‘sha). Umumiy quvvat qanday o‘zgaradi?",
+   "A": "4 marta kamayadi",
+   "B": "3 marta kamayadi",
+   "C": "1,33 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "A",
+   "izoh": "Avval Rum = R/3, keyin R/3 + R = 4R/3 — qarshilik 4 marta ortdi, U o‘zgarmas bo‘lgani uchun Pum = U²/Rum 4 marta kamayadi.",
+   "manba_bet": "540",
+   "tekshiruv": "(4/3)/(1/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "12 V, 24 W li lampa reostat bilan ketma-ket ulanib, 12 V li manbaga ulangan. Lampadagi quvvat nominalning 1/9 qismiga teng bo‘lishi uchun reostat qarshiligi qancha bo‘lishi kerak?",
+   "A": "6 Ω",
+   "B": "18 Ω",
+   "C": "12 Ω",
+   "D": "48 Ω",
+   "kalit": "C",
+   "izoh": "Lampa R = 6 Ω. P ∼ I², quvvat 9 marta kam bo‘lishi uchun tok 3 marta kam, umumiy qarshilik 18 Ω bo‘lishi kerak: reostat 18 − 6 = 12 Ω.",
+   "manba_bet": "540",
+   "tekshiruv": "3*6-6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 60 W li L₁ va L₂ lampalar parallel ulanib, ularga 30 W li L₃ lampa ketma-ket ulangan; zanjir 220 V ga ulangan. L₃ qanday quvvat bilan yonadi?",
+   "A": "≈ 9,6 W",
+   "B": "30 W",
+   "C": "≈ 2,4 W",
+   "D": "≈ 19,2 W",
+   "kalit": "D",
+   "izoh": "R(60 W) ≈ 806,7 Ω, juft 403,3 Ω, R₃ ≈ 1613,3 Ω; I ≈ 0,109 A; P₃ = I²R₃ ≈ 19,2 W. 2,4 W — L₁ dagi quvvat: pasporti kichik L₃ eng yorqin.",
+   "manba_bet": "540",
+   "tekshiruv": "(220/(806.667/2+1613.333))**2*1613.333"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki lampa ketma-ket ulanib, 220 V li tarmoqqa ulangan. Ampermetr 0,2 A, 1-lampaga parallel ulangan voltmetr 80 V ko‘rsatmoqda. 1-lampa 220 V ga mo‘ljallangan bo‘lsa, uning pasport quvvati qancha?",
+   "A": "44 W",
+   "B": "16 W",
+   "C": "28 W",
+   "D": "121 W",
+   "kalit": "D",
+   "izoh": "R₁ = 80/0,2 = 400 Ω; P = U²/R₁ = 48 400/400 = 121 W. 16 W — lampadagi haqiqiy quvvat, 28 W — 2-lampadagi quvvat.",
+   "manba_bet": "540",
+   "tekshiruv": "220**2/(80/0.2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "220 V ga mo‘ljallangan 40 W va 60 W li lampalar ketma-ket ulanib, 220 V ga ulangan. Keyin 40 W li lampaga 220 V, 100 W li lampa parallel ulandi. 60 W li lampaning quvvati qancha bo‘ladi?",
+   "A": "≈ 14,4 W",
+   "B": "60 W",
+   "C": "≈ 9,6 W",
+   "D": "≈ 29,4 W",
+   "kalit": "D",
+   "izoh": "R: 1210, 806,7, 484 Ω. Parallel juft 345,7 Ω; I = 220/1152,4 ≈ 0,191 A; P = I² · 806,7 ≈ 29,4 W. 9,6 W — 100 W li lampa ulangunga qadar.",
+   "manba_bet": "540",
+   "tekshiruv": "(220/(1210*484/(1210+484)+806.667))**2*806.667"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Bir xil kuchlanishga mo‘ljallangan lampalar shu tarmoqqa ulanadi. Qaysi fikr NOTO‘G‘RI?",
+   "A": "Ketma-ket ulanganda umumiy quvvat eng katta pasport quvvatidan katta bo‘ladi",
+   "B": "Ketma-ket ulanganda pasport quvvati kichik lampa yorqinroq yonadi",
+   "C": "Parallel ulanganda har bir lampa o‘z pasport quvvatida yonadi",
+   "D": "Parallel ulanganda umumiy quvvat pasport quvvatlari yig‘indisiga teng",
+   "kalit": "A",
+   "izoh": "Ketma-ket ulanganda umumiy quvvat eng kichik pasport quvvatidan ham kichik bo‘ladi; qolgan uch fikr qo‘llanmadagi qoidalarga mos.",
+   "manba_bet": "540",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "12 V, 6 W va 6 V, 6 W li lampalar ketma-ket ulanib, 18 V ga ulandi. Qaysi fikr to‘g‘ri?",
+   "A": "Nominal toklari har xil (0,5 A va 1 A), shuning uchun ikkalasi bir vaqtda nominal rejimda yona olmaydi",
+   "B": "6 V li lampa kuyadi, chunki unga 12 V tushadi",
+   "C": "Pasport quvvatlari teng, shuning uchun ikkalasi bir xil yorqinlikda yonadi",
+   "D": "Nominal kuchlanishlar yig‘indisi 18 V, shuning uchun ikkalasi normal yonadi",
+   "kalit": "A",
+   "izoh": "R₁ = 24 Ω, R₂ = 6 Ω; I = 18/30 = 0,6 A: 1-lampaga 14,4 V (nominaldan ortiq), 2-lampaga 3,6 V. Toklar mos kelmagani uchun normal rejim imkonsiz.",
+   "manba_bet": "541",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki lampa 220 V li tarmoqqa parallel ulanganda umumiy tok 0,75 A, ketma-ket ulanganda 0,12 A bo‘ladi. Lampalarning pasport quvvatlari qancha? (Ikkalasi 220 V ga mo‘ljallangan.)",
+   "A": "82,5 W va 82,5 W",
+   "B": "132 W va 33 W",
+   "C": "100 W va 65 W",
+   "D": "139 W va 26,4 W",
+   "kalit": "B",
+   "izoh": "P₁ + P₂ = 220 · 0,75 = 165 W; P₁P₂/(P₁ + P₂) = 220 · 0,12 = 26,4 W, ya’ni P₁P₂ = 4356. Bundan 132 W va 33 W.",
+   "manba_bet": "540",
+   "tekshiruv": "(165+(165**2-4*4356)**0.5)/2"
+  }
+ ]
+}

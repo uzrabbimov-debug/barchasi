@@ -1,0 +1,12 @@
+ qismida qizil tusli okean gili uchrashi mumkin?
++ uchdan bir qismida
+- yarmida
+- to‘rtdan bir qismida
+- uchdan ikki qismida
+I: Abissal 3000–6000 m (3000 m), qizil gil zonasi 5000–6000 m (1000 m): 1000 / 3000 = 1/3.
+T: (6000-5000)/(6000-3000)
+XATO: tekshiruv 0.333333 to'g'ri variant soniga mos emas
+
+
+===== JAVOB =====
+{"duration_api_ms":390826,"stop_reason":"end_turn","session_id":"5368711d-9828-4428-b334-f79ed67d43f1","total_cost_usd":1.1053162,"usage":{"input_tokens":4,"cache_creation_input_tokens":7471,"cache_read_input_tokens":34092,"output_tokens":246,"output_tokens_details":{"thinking_tokens":78},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":7471,"ephemeral_5m_input_tokens":0},"inference_geo":"global","iterations":[{"input_tokens":4,"output_tokens":246,"cache_read_input_tokens":34092,"cache_creation_input_tokens":7471,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":7471},"type":"message"}],"speed":"standard","fallback_credit":null},"modelUsage":{"claude-opus-5-5":{"inputTokens":26,"outputTokens":34348,"thinkingTokens":11311,"cacheReadInputTokens":125701,"cacheCreationInputTokens":49139,"cacheCreationEphemeral5mInputTokens":0,"cacheCreationEphemeral1hInputTokens":49139,"webSearchRequests":0,"costUSD":1.1053162,"contextWindow":1000000,"maxOutputTokens":128000,"canonicalModel":"claude-opus-5-5","provider":"firstParty","costBasis":"list"}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subagent_stats":{"spawned":0,"requested":{"background":0,"foreground":0,"unset":0},"started_in_background":0,"max_depth":0,"spawned_by_subagents":0,"completed":0,"failed":0,"killed":{"parent":0,"user":0,"system":0},"refused":{"depth_limit":0,"concurrency_limit":0,"budget":0},"by_type":{}},"safety_stops":0,"is_error":false,"num_turns":1,"subtype":"success","api_error_status":null,"result":"[85]\n# 5 Masala 44\nS: Abissal mintaqa chuqurlik oralig‘ining qancha qismida qizil tusli okean gili uchrashi mumkin?\n+ 1/3\n- 1/2\n- 1/4\n- 2/3\nI: Abissal 3000–6000 m (3000 m), qizil gil zonasi 5000–6000 m (1000 m): 1000 / 3000 = 1/3.\nT: (6000-5000)/(6000-3000)","ttft_ms":2499,"type":"result","duration_ms":3633,"uuid":"88b1a6d5-b4ec-40c9-8fb5-3db45388a808","ttft_stream_ms":1619,"time_to_request_ms":260,"first_content_frame_ms":1620,"queued_turn_count":0,"result_index":0}

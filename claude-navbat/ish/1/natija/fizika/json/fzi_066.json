@@ -1,0 +1,1650 @@
+{
+ "mavzu_id": 744,
+ "mavzu_kodi": "fzi_066",
+ "mavzu": "To‘yingan bug‘. Kritik temperatura",
+ "bolim": "MOLEKULYAR KINETIK NAZARIYA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 9.3 (402–406: bug‘lanish, kondensatsiya, qaynash, Q = rm), 9.4 (407–411: dinamik muvozanat, to‘yingan va to‘yinmagan bug‘, kritik temperatura); 7.1, 7.7 (Dalton qonuni)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Moddaning suyuq holatdan bug‘ holatiga o‘tishi nima deyiladi?",
+   "A": "Kondensatsiya",
+   "B": "Sublimatsiya",
+   "C": "Kristallanish",
+   "D": "Bug‘lanish",
+   "kalit": "D",
+   "izoh": "Suyuq (yoki qattiq) holatdan bug‘ holatiga o‘tish — bug‘lanish. Kondensatsiya — teskari jarayon, sublimatsiya — qattiq jismning to‘g‘ridan-to‘g‘ri bug‘lanishi.",
+   "manba_bet": "402",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bug‘lanish qanday sharoitda ro‘y beradi?",
+   "A": "Istalgan temperaturada, faqat suyuqlik sirtidan",
+   "B": "Istalgan temperaturada, butun hajm bo‘ylab",
+   "C": "Faqat qaynash temperaturasida, butun hajm bo‘ylab",
+   "D": "Faqat qaynash temperaturasida, faqat sirtdan",
+   "kalit": "A",
+   "izoh": "Bug‘lanish istalgan temperaturada va faqat sirtdan bo‘ladi. Butun hajm bo‘ylab aniq temperaturada bo‘ladigan jarayon — qaynash.",
+   "manba_bet": "402",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Suyuqlik qachon qaynay boshlaydi?",
+   "A": "To‘yingan bug‘ining bosimi nolga tushganda",
+   "B": "To‘yingan bug‘ining bosimi tashqi bosimga tenglashganda",
+   "C": "Temperaturasi har doim 100 °C ga yetganda",
+   "D": "Sirtidan bug‘lanish to‘xtaganda",
+   "kalit": "B",
+   "izoh": "Qaynash p_t.b. = p_tashqi bo‘lganda boshlanadi. 100 °C — faqat suv uchun va faqat normal bosimda.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Bug‘lanayotgan suyuqlikning temperaturasi nima uchun pasayadi?",
+   "A": "Bug‘lanishda suyuqlikka issiqlik ajraladi",
+   "B": "Sirtdan eng tez molekulalar uchib chiqadi, sekinroqlari qoladi",
+   "C": "Suyuqlik molekulalari kattalashadi",
+   "D": "Suyuqlik massasi ortadi",
+   "kalit": "B",
+   "izoh": "Faqat kinetik energiyasi yetarli bo‘lgan eng tez molekulalar sirtdan uzilib chiqadi; qolganlarining o‘rtacha energiyasi kamayadi.",
+   "manba_bet": "402",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kondensatsiyada issiqlik bilan nima bo‘ladi?",
+   "A": "Issiqlik ajraladi",
+   "B": "Issiqlik almashinuvi bo‘lmaydi",
+   "C": "Faqat suyuqlik qizisa, issiqlik yutiladi",
+   "D": "Issiqlik yutiladi",
+   "kalit": "A",
+   "izoh": "Bug‘lanishda issiqlik yutiladi, kondensatsiyada xuddi shuncha issiqlik ajraladi: Q_kond = −Q_bug‘.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Normal atmosfera bosimida etil efir qanday temperaturada qaynaydi?",
+   "A": "78 °C da",
+   "B": "35 °C da",
+   "C": "80 °C da",
+   "D": "56,2 °C da",
+   "kalit": "B",
+   "izoh": "Qo‘llanmadagi qiymatlar: efir 35 °C, atseton 56,2 °C, etil spirti 78 °C, benzol 80 °C.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Normal atmosfera bosimida simob qanday temperaturada qaynaydi?",
+   "A": "100 °C da",
+   "B": "78 °C da",
+   "C": "374 °C da",
+   "D": "357 °C da",
+   "kalit": "D",
+   "izoh": "Simob 357 °C da qaynaydi. 374 °C — suvning kritik temperaturasi, 78 °C — spirtning qaynash temperaturasi.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suvning solishtirma bug‘ hosil bo‘lish issiqligi qancha?",
+   "A": "0,33 MJ/kg",
+   "B": "0,9 MJ/kg",
+   "C": "4,2 MJ/kg",
+   "D": "2,3 MJ/kg",
+   "kalit": "D",
+   "izoh": "Suv uchun r = 2,3·10⁶ J/kg. 0,33 MJ/kg — erish issiqligi, 0,9 MJ/kg — spirtning bug‘ hosil bo‘lish issiqligi.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suvning kritik temperaturasi taxminan qancha?",
+   "A": "273 °C (546 K)",
+   "B": "647 °C (920 K)",
+   "C": "374 °C (647 K)",
+   "D": "100 °C (373 K)",
+   "kalit": "C",
+   "izoh": "Suv uchun T_k ≈ 647 K, ya’ni 374 °C. 100 °C — normal bosimdagi qaynash temperaturasi.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kritik temperatura tushunchasini fanga kim kiritgan?",
+   "A": "R. Boyl",
+   "B": "B. Klapeyron",
+   "C": "J. Sharl",
+   "D": "D. I. Mendeleyev",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra, kritik temperatura tushunchasini D. I. Mendeleyev kiritgan.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Naftalin yoki kofe hidini sezishimiz qaysi hodisa bilan bog‘liq?",
+   "A": "Erish",
+   "B": "Qaynash",
+   "C": "Kondensatsiya",
+   "D": "Sublimatsiya",
+   "kalit": "D",
+   "izoh": "Qattiq jism erimasdan to‘g‘ridan-to‘g‘ri bug‘ga aylanadi — sublimatsiya (vozgonka). Uchib chiqqan molekulalarni hid sifatida sezamiz.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Dinamik muvozanat holatida bug‘lanish jarayoni bilan nima bo‘ladi?",
+   "A": "To‘liq to‘xtaydi",
+   "B": "Kondensatsiyadan sekinroq boradi",
+   "C": "To‘xtamaydi — kondensatsiya bilan bir xil tezlikda davom etadi",
+   "D": "Kondensatsiyadan tezroq boradi",
+   "kalit": "C",
+   "izoh": "Dinamik muvozanatda molekulalar uchib chiqishda davom etadi, faqat vaqt birligida shuncha molekula qaytib tushadi.",
+   "manba_bet": "411",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "To‘yinmagan bug‘ bosimi shu temperaturadagi to‘yingan bug‘ bosimiga nisbatan qanday?",
+   "A": "Kichik",
+   "B": "Teng",
+   "C": "Ikki marta katta",
+   "D": "Katta",
+   "kalit": "A",
+   "izoh": "To‘yingan bug‘ bosimi berilgan temperaturadagi eng katta qiymat; to‘yinmagan bug‘da p < p_T.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday bug‘ qizdirilgan (quruq) bug‘ deyiladi?",
+   "A": "Bir xil bosimda to‘yinish temperaturasidan yuqori temperaturadagi bug‘",
+   "B": "Kritik temperaturadan past temperaturadagi har qanday bug‘",
+   "C": "Suyuqligi bilan dinamik muvozanatdagi bug‘",
+   "D": "Qaynash temperaturasidan past temperaturadagi bug‘",
+   "kalit": "A",
+   "izoh": "Qizdirilgan bug‘ — o‘z to‘yinish temperaturasidan yuqori temperaturaga ega bug‘; u bug‘ turbinalarida ishchi modda.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Moddaning gazsimon holati qachon bug‘ deb ataladi?",
+   "A": "Bosim kritik bosimdan katta bo‘lganda",
+   "B": "Faqat temperatura 100 °C dan yuqori bo‘lganda",
+   "C": "Temperatura kritik temperaturadan past bo‘lganda",
+   "D": "Temperatura kritik temperaturadan yuqori bo‘lganda",
+   "kalit": "C",
+   "izoh": "T < T_k dagi gazsimon holat — bug‘, uni siqib suyultirish mumkin; T > T_k dagisi — gaz.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Geliyning kritik temperaturasi taxminan qancha?",
+   "A": "5 K",
+   "B": "−119 °C",
+   "C": "374 °C",
+   "D": "31 °C",
+   "kalit": "A",
+   "izoh": "Geliy uchun T_k ≈ 5 K. 31 °C — karbonat angidrid, −119 °C — kislorod, 374 °C — suv uchun.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Bosimli qozonda (skorovarkada) ovqat nima uchun tez pishadi?",
+   "A": "Qozonda suvning bug‘ hosil bo‘lish issiqligi ortadi",
+   "B": "Bosim ortib, suv 100 °C dan yuqori temperaturada qaynaydi",
+   "C": "Qozonda suv umuman qaynamaydi",
+   "D": "Bosim kamayib, suv tezroq qaynaydi",
+   "kalit": "B",
+   "izoh": "Tashqi bosim ortsa, qaynash temperaturasi ham ko‘tariladi — ovqat yuqoriroq temperaturada pishadi.",
+   "manba_bet": "406",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Yomg‘ir, qor, shudring va qirov qaysi hodisa natijasida hosil bo‘ladi?",
+   "A": "Suvning qaynashi",
+   "B": "Suvning bug‘lanishi",
+   "C": "Suv bug‘ining kondensatsiyasi",
+   "D": "Muzning sublimatsiyasi",
+   "kalit": "C",
+   "izoh": "Havodagi suv bug‘i sovib to‘yinganda ortiqcha bug‘ kondensatsiyalanadi — yog‘inlar shu tarzda hosil bo‘ladi.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Og‘zi berk idishdagi suv nima uchun kamaymaydi?",
+   "A": "Berk idishda suv molekulalari sirtdan uzila olmaydi",
+   "B": "Bug‘lanayotgan va kondensatsiyalanayotgan molekulalar soni tenglashadi",
+   "C": "Berk idishda bug‘lanish butunlay to‘xtaydi",
+   "D": "Berk idishda temperatura doim pasayadi",
+   "kalit": "B",
+   "izoh": "Berk idishda dinamik muvozanat qaror topadi: N_bug‘ = N_kond, shuning uchun suyuqlik ham, bug‘ ham miqdorini o‘zgartirmaydi.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "p_T = n_T kT formulasida n_T nimani bildiradi?",
+   "A": "Suyuqlik molekulalari konsentratsiyasini",
+   "B": "Bug‘lanayotgan molekulalar sonini",
+   "C": "To‘yingan bug‘ molekulalari konsentratsiyasini",
+   "D": "Bug‘ning modda miqdorini",
+   "kalit": "C",
+   "izoh": "n_T — to‘yingan bug‘ molekulalari konsentratsiyasi (m⁻³); u faqat temperaturaga bog‘liq.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "100 °C dagi 2 kg suvni to‘la bug‘ga aylantirish uchun qancha issiqlik kerak? (r = 2,3 MJ/kg)",
+   "A": "4,6 MJ",
+   "B": "1,15 MJ",
+   "C": "2,3 MJ",
+   "D": "0,84 MJ",
+   "kalit": "A",
+   "izoh": "Suv qaynash temperaturasida, shuning uchun Q = rm = 2,3 · 2 = 4,6 MJ. 1,15 MJ — r massaga bo‘lingan.",
+   "manba_bet": "404",
+   "tekshiruv": "2.3*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "78 °C dagi 0,5 kg etil spirtini to‘la bug‘latish uchun qancha issiqlik kerak? (r = 0,9 MJ/kg)",
+   "A": "1 800 kJ",
+   "B": "45 kJ",
+   "C": "450 kJ",
+   "D": "900 kJ",
+   "kalit": "C",
+   "izoh": "Q = rm = 0,9·10⁶ · 0,5 = 4,5·10⁵ J = 450 kJ. Spirt qaynash temperaturasida, isitish kerak emas.",
+   "manba_bet": "404",
+   "tekshiruv": "0.9e6*0.5/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qaynash temperaturasidagi efirga 40 kJ issiqlik berildi. Qancha efir bug‘lanadi? (r = 0,4 MJ/kg)",
+   "A": "0,1 kg",
+   "B": "16 kg",
+   "C": "0,01 kg",
+   "D": "10 kg",
+   "kalit": "A",
+   "izoh": "m = Q/r = 40·10³/(0,4·10⁶) = 0,1 kg. 16 kg — Q va r ko‘paytirilgan.",
+   "manba_bet": "404",
+   "tekshiruv": "40e3/0.4e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "100 °C dagi 3 kg suv bug‘i shu temperaturada kondensatsiyalandi. Qancha issiqlik ajraladi? (r = 2,3 MJ/kg)",
+   "A": "2,3 MJ",
+   "B": "6,9 MJ",
+   "C": "0 MJ",
+   "D": "0,77 MJ",
+   "kalit": "B",
+   "izoh": "Kondensatsiyada bug‘lanishdagidek rm issiqlik ajraladi: 2,3 · 3 = 6,9 MJ.",
+   "manba_bet": "404",
+   "tekshiruv": "2.3*3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Silindrda suv ustidagi to‘yingan bug‘ hajmi izotermik ravishda 2 marta kamaytirildi (suv qoladi). Bug‘ massasi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 marta kamayadi",
+   "kalit": "B",
+   "izoh": "T = const da to‘yingan bug‘ zichligi o‘zgarmaydi, shuning uchun m_bug‘ ∼ V. Ortiqcha bug‘ kondensatsiyalanadi.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Suv ustidagi to‘yingan bug‘ porshen bilan izotermik kengaytirildi, suv hali qolgan. Bug‘ molekulalari konsentratsiyasi qanday o‘zgaradi?",
+   "A": "Ortadi",
+   "B": "Kamayadi",
+   "C": "Avval ortadi, keyin kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Kengayishda suyuqlikdan qo‘shimcha bug‘lanish bo‘ladi va avvalgi konsentratsiya tiklanadi: T = const da n_T o‘zgarmas.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda suv to‘yingan bug‘i bosimining temperaturaga bog‘liqligi berilgan. Bosimi 4,75·10⁵ Pa bo‘lgan qozonda suv qanday temperaturada qaynaydi?",
+   "A": "200 °C da",
+   "B": "475 °C da",
+   "C": "150 °C da",
+   "D": "100 °C da",
+   "kalit": "C",
+   "izoh": "Suv to‘yingan bug‘ining bosimi tashqi bosimga teng bo‘lganda qaynaydi: jadvalda 4,75·10⁵ Pa ga 150 °C mos.",
+   "manba_bet": "405",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "p_T, 10⁵ Pa"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0.006
+     ],
+     [
+      50,
+      0.122
+     ],
+     [
+      100,
+      1.013
+     ],
+     [
+      150,
+      4.75
+     ],
+     [
+      200,
+      15.54
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "50 °C da suv to‘yingan bug‘ining bosimi 12,2 kPa. Ustidagi bosim 12,2 kPa gacha kamaytirilgan suv qanday temperaturada qaynaydi?",
+   "A": "100 °C da",
+   "B": "12,2 °C da",
+   "C": "50 °C da",
+   "D": "0 °C da",
+   "kalit": "C",
+   "izoh": "Qaynash temperaturasi — to‘yingan bug‘ bosimi tashqi bosimga teng bo‘ladigan temperatura: bu yerda 50 °C.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Karbonat angidridning kritik temperaturasi ≈ 31 °C. Uni 20 °C da faqat siqib suyultirish mumkinmi?",
+   "A": "Faqat bosim nolga tushirilsa mumkin",
+   "B": "Mumkin, chunki 20 °C kritik temperaturadan past",
+   "C": "Mumkin emas — avval 31 °C dan yuqori isitish kerak",
+   "D": "Mumkin emas, chunki 20 °C kritik temperaturadan past",
+   "kalit": "B",
+   "izoh": "T < T_k da gazsimon holat — bug‘, uni o‘zgarmas temperaturada siqib suyultirish mumkin.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Kislorodning kritik temperaturasi ≈ −119 °C. Uni xona temperaturasida faqat siqib suyultirish mumkinmi?",
+   "A": "Mumkin emas — xona temperaturasi kritik temperaturadan yuqori",
+   "B": "Mumkin emas — chunki kislorodning kritik temperaturasi yo‘q",
+   "C": "Mumkin — yetarlicha katta bosim kerak, xolos",
+   "D": "Mumkin — chunki kislorod oson suyuladi",
+   "kalit": "A",
+   "izoh": "T > T_k da gaz hech qanday bosimda suyuqlikka aylanmaydi; kislorodni avval kuchli sovitish kerak.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil temperaturada qaysi suyuqlikning to‘yingan bug‘ bosimi eng katta?",
+   "A": "Etil spirtining (qaynash temperaturasi 78 °C)",
+   "B": "Suvning (qaynash temperaturasi 100 °C)",
+   "C": "Simobning (qaynash temperaturasi 357 °C)",
+   "D": "Etil efirning (qaynash temperaturasi 35 °C)",
+   "kalit": "D",
+   "izoh": "Bir xil temperaturada to‘yingan bug‘ bosimi kichik bo‘lgan suyuqlikning qaynash temperaturasi yuqori. Demak, eng past qaynaydigan efirda bosim eng katta.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qaynash temperaturasidagi bir xil massali suv va spirtni to‘la bug‘latish uchun kerak bo‘lgan issiqliklar nisbati Q_suv/Q_spirt qancha? (r_suv = 2,3 MJ/kg, r_spirt = 0,9 MJ/kg)",
+   "A": "0,39",
+   "B": "3,2",
+   "C": "1,4",
+   "D": "2,56",
+   "kalit": "D",
+   "izoh": "Q = rm, massalar bir xil: Q_suv/Q_spirt = 2,3/0,9 ≈ 2,56.",
+   "manba_bet": "404",
+   "tekshiruv": "2.3/0.9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "O‘zgarmas temperaturada suyuqligi bilan birga turgan to‘yingan bug‘ning izotermasi p–V grafigida qanday chiziq bo‘ladi?",
+   "A": "V o‘qiga parallel (gorizontal) to‘g‘ri chiziq",
+   "B": "Koordinata boshidan o‘tuvchi og‘ma to‘g‘ri chiziq",
+   "C": "Giperbola",
+   "D": "p o‘qiga parallel (vertikal) to‘g‘ri chiziq",
+   "kalit": "A",
+   "izoh": "T = const da to‘yingan bug‘ bosimi hajmga bog‘liq emas — p–V da gorizontal chiziq; ideal gaz izotermasi esa giperbola.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Berk idishdagi suv to‘liq bug‘lanib bo‘lgach, bug‘ o‘zgarmas hajmda isitilmoqda. Bug‘ bosimi qanday o‘zgaradi?",
+   "A": "Absolyut temperaturaga proporsionaldan ancha tez ortadi",
+   "B": "Kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Absolyut temperaturaga to‘g‘ri proporsional ortadi",
+   "kalit": "D",
+   "izoh": "Suyuqlik tugagach bug‘ to‘yinmagan bo‘ladi va ideal gaz kabi izoxorik jarayonda p ∼ T ortadi.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "1 kg suvni 20 °C dan 100 °C gacha isitish uchun 336 kJ kerak. Uni to‘la bug‘latish uchun necha marta ko‘p issiqlik kerak? (r = 2,3 MJ/kg)",
+   "A": "Taxminan 0,15 marta",
+   "B": "Taxminan 1,5 marta",
+   "C": "Taxminan 23 marta",
+   "D": "Taxminan 6,8 marta",
+   "kalit": "D",
+   "izoh": "Q₂/Q₁ = 2 300/336 ≈ 6,8 — bug‘latish isitishdan deyarli 7 marta ko‘p issiqlik talab qiladi.",
+   "manba_bet": "404",
+   "tekshiruv": "2300/336"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Suv ustidagi berk idishda vaqt birligida kondensatsiyalanayotgan molekulalar bug‘lanayotganlaridan ko‘p bo‘lib qoldi. Bunga nima sabab bo‘lgan?",
+   "A": "Suv massasi ortgan",
+   "B": "Temperatura pasaygan",
+   "C": "Idish hajmi kamaygan, temperatura ortgan",
+   "D": "Temperatura ortgan",
+   "kalit": "B",
+   "izoh": "N_kond > N_bug‘ bo‘lsa, to‘yingan bug‘ kondensatsiyalanmoqda — temperatura pasaygan; N_bug‘ > N_kond bo‘lsa, temperatura ortgan.",
+   "manba_bet": "411",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Terlagan badan shamolda nima uchun tez soviydi?",
+   "A": "Shamol teriga issiqlik beradi",
+   "B": "Shamolda havo bosimi ortib, ter muzlaydi",
+   "C": "Shamol bug‘ni olib ketib, bug‘lanishni tezlashtiradi; bug‘lanishda issiqlik yutiladi",
+   "D": "Shamol teridagi suvni kondensatsiyalaydi",
+   "kalit": "C",
+   "izoh": "Sirt ustida shamol esganda bug‘lanish tezlashadi, bug‘lanayotgan suyuqlik esa soviydi va badandan issiqlik oladi.",
+   "manba_bet": "406",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "100 °C dagi to‘yingan suv bug‘ining zichligi suvnikidan taxminan necha marta kichik?",
+   "A": "16 marta",
+   "B": "16 000 marta",
+   "C": "1 600 marta",
+   "D": "160 marta",
+   "kalit": "C",
+   "izoh": "100 °C da to‘yingan bug‘ zichligi atigi ≈ 0,6 kg/m³, ya’ni suvnikidan ≈ 1 600 marta kichik.",
+   "manba_bet": "410",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "50 °C da to‘yingan suv bug‘ining bosimi 12,2 kPa. Shu temperaturada idishdagi suv bug‘ining bosimi 8 kPa. Bu bug‘ qanday?",
+   "A": "To‘yinmagan",
+   "B": "Qizdirilgan, chunki kritik holatda",
+   "C": "O‘ta to‘yingan",
+   "D": "To‘yingan",
+   "kalit": "A",
+   "izoh": "p < p_T bo‘lgani uchun bug‘ to‘yinmagan: vaqt birligida bug‘lanayotgan molekulalar qaytayotganlaridan ko‘p.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ochiq idishdagi suv ustidagi bug‘ odatda qanday bo‘ladi va nima uchun?",
+   "A": "To‘yingan — ochiq idishda bug‘ bosimi atmosfera bosimiga teng",
+   "B": "To‘yinmagan — bug‘ tarqalib ketadi, muvozanat qaror topmaydi",
+   "C": "To‘yinmagan — ochiq idishda kondensatsiya bo‘lmaydi",
+   "D": "To‘yingan — bug‘lanish va kondensatsiya tenglashadi",
+   "kalit": "B",
+   "izoh": "Ochiq idishda N_bug‘ > N_kond, bug‘ tarqalib ketadi va suv kamayadi. Kondensatsiya ham bo‘ladi, lekin kamroq.",
+   "manba_bet": "407",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "30 °C dagi 0,4 kg suvni to‘la bug‘ga aylantirish uchun qancha issiqlik kerak? (c = 4 200 J/(kg·K), r = 2,3 MJ/kg)",
+   "A": "0,92 MJ",
+   "B": "1,04 MJ",
+   "C": "0,12 MJ",
+   "D": "1,09 MJ",
+   "kalit": "B",
+   "izoh": "Q = cm(100 − 30) + rm = 117,6 kJ + 920 kJ ≈ 1,04 MJ. 0,92 MJ — faqat bug‘latish olingan.",
+   "manba_bet": "404",
+   "tekshiruv": "(0.4*4200*70+0.4*2.3e6)/1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda suv to‘yingan bug‘i bosimining temperaturaga bog‘liqligi berilgan. 100 °C dan 200 °C gacha isitilganda to‘yingan bug‘ bosimi necha marta ortadi?",
+   "A": "Taxminan 1,27 marta",
+   "B": "2 marta",
+   "C": "Taxminan 15,3 marta",
+   "D": "Taxminan 4,7 marta",
+   "kalit": "C",
+   "izoh": "15,54/1,013 ≈ 15,3. Ideal gaz uchun izoxorik isitishda 473/373 ≈ 1,27 marta bo‘lardi — to‘yingan bug‘da massa ham ortadi.",
+   "manba_bet": "405",
+   "tekshiruv": "15.54/1.013",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "p_T, 10⁵ Pa"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0.006
+     ],
+     [
+      50,
+      0.122
+     ],
+     [
+      100,
+      1.013
+     ],
+     [
+      150,
+      4.75
+     ],
+     [
+      200,
+      15.54
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "100 °C dagi to‘yingan suv bug‘ining zichligi qancha? (p_T = 101 325 Pa, M = 0,018 kg/mol, R = 8,31 J/(mol·K))",
+   "A": "1,7 kg/m³",
+   "B": "22 kg/m³",
+   "C": "0,0022 kg/m³",
+   "D": "0,59 kg/m³",
+   "kalit": "D",
+   "izoh": "ρ = p_T M/(RT) = 101 325 · 0,018/(8,31 · 373) ≈ 0,59 kg/m³. 22 — temperatura °C da olingan.",
+   "manba_bet": "408",
+   "tekshiruv": "101325*0.018/(8.31*373)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "100 °C dagi to‘yingan suv bug‘i molekulalarining konsentratsiyasi qancha? (p_T = 101 325 Pa, k = 1,38·10⁻²³ J/K)",
+   "A": "7,3·10²⁵ m⁻³",
+   "B": "1,97·10²⁵ m⁻³",
+   "C": "2,7·10²⁵ m⁻³",
+   "D": "5,1·10⁻²¹ m⁻³",
+   "kalit": "B",
+   "izoh": "n = p_T/(kT) = 101 325/(1,38·10⁻²³ · 373) ≈ 1,97·10²⁵ m⁻³. 7,3·10²⁵ — temperatura 100 deb olingan; 2,7·10²⁵ — 273 K olingan.",
+   "manba_bet": "408",
+   "tekshiruv": "101325/(1.38e-23*373)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Berk silindrda 20 °C da 2 l to‘yingan bug‘ va ozgina suv bor. Hajm izotermik ravishda 0,5 l gacha kamaytirildi (suv qoladi). Bug‘ massasi qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "4 marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 marta ortadi",
+   "kalit": "B",
+   "izoh": "T = const da ρ_T o‘zgarmas: m_bug‘ = ρ_T V — hajm 4 marta kamaysa, bug‘ massasi ham 4 marta kamayadi.",
+   "manba_bet": "408",
+   "tekshiruv": "2/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "100 °C dagi 0,2 kg bug‘ kondensatsiyalanib, hosil bo‘lgan suv 40 °C gacha sovidi. Qancha issiqlik ajralgan? (c = 4 200 J/(kg·K), r = 2,3 MJ/kg)",
+   "A": "494 kJ",
+   "B": "460 kJ",
+   "C": "510 kJ",
+   "D": "50 kJ",
+   "kalit": "C",
+   "izoh": "Q = rm + cmΔt = 460 kJ + 0,2 · 4 200 · 60 = 460 + 50,4 ≈ 510 kJ. 460 kJ — faqat kondensatsiya olingan.",
+   "manba_bet": "404",
+   "tekshiruv": "(0.2*2.3e6+0.2*4200*60)/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir xil issiqlik miqdori bilan qaynash temperaturasidagi efirdan spirtga qaraganda necha marta ko‘p massa bug‘lanadi? (r_efir = 0,4 MJ/kg, r_spirt = 0,9 MJ/kg)",
+   "A": "2,25 marta",
+   "B": "0,44 marta",
+   "C": "5 marta",
+   "D": "1,3 marta",
+   "kalit": "A",
+   "izoh": "m = Q/r: m_efir/m_spirt = r_spirt/r_efir = 0,9/0,4 = 2,25.",
+   "manba_bet": "404",
+   "tekshiruv": "0.9/0.4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 2 kg suvni isitish va qaynatish grafigi berilgan. Grafikdan foydalanib, suvning solishtirma bug‘ hosil bo‘lish issiqligini toping.",
+   "A": "2,55 MJ/kg",
+   "B": "4,6 MJ/kg",
+   "C": "0,25 MJ/kg",
+   "D": "2,3 MJ/kg",
+   "kalit": "D",
+   "izoh": "Gorizontal qism — qaynash: Q = 5 104 − 504 = 4 600 kJ, r = 4 600/2 = 2 300 kJ/kg. 2,55 — butun issiqlik massaga bo‘lingan.",
+   "manba_bet": "405",
+   "tekshiruv": "(5104-504)/2/1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "Q, kJ",
+    "y": "t, °C",
+    "x_min": 0,
+    "x_max": 6000,
+    "y_min": 0,
+    "y_max": 120,
+    "qadam_x": 1000,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        40
+       ],
+       [
+        504,
+        100
+       ],
+       [
+        5104,
+        100
+       ]
+      ],
+      "nom": "suv"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Qaynash oldidan suv tubida hosil bo‘lgan pufakchalar ko‘tarilgan sari nima uchun kichrayadi?",
+   "A": "Yuqorida to‘yingan bug‘ bosimi ortadi",
+   "B": "Yuqorida gidrostatik bosim katta bo‘ladi",
+   "C": "Yuqori qatlam sovuqroq, pufakcha ichidagi bug‘ kondensatsiyalanadi",
+   "D": "Pufakchadagi havo suvda eriydi",
+   "kalit": "C",
+   "izoh": "Qaynash oldidan yuqori qatlam sovuqroq: unda pufak ichidagi bug‘ kondensatsiyalanib, pufak kichrayadi va vijillab yoriladi.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Suv qaynayotganda pufakchalar ko‘tarilgan sari nima uchun kattalashadi?",
+   "A": "Yuqori qatlam sovuqroq bo‘lgani uchun",
+   "B": "Ichidagi bug‘ kondensatsiyalanadi",
+   "C": "Pufakchadagi bug‘ bosimi yuqorida ortadi",
+   "D": "Ichidagi to‘yingan bug‘ bosimi o‘zgarmaydi, gidrostatik bosim esa kamayadi",
+   "kalit": "D",
+   "izoh": "Temperatura tenglashgach, pufak ichidagi to‘yingan bug‘ bosimi o‘zgarmas, ρgh esa ko‘tarilgan sari kamayadi — pufak kattalashadi.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Solishtirma bug‘ hosil bo‘lish issiqligi temperaturaga qanday bog‘liq?",
+   "A": "Temperatura ko‘tarilgan sari kamayadi va kritik temperaturada nolga teng bo‘ladi",
+   "B": "Temperatura ko‘tarilgan sari ortadi",
+   "C": "Temperaturaga bog‘liq emas",
+   "D": "Kritik temperaturada eng katta qiymatga erishadi",
+   "kalit": "A",
+   "izoh": "r temperatura pasaysa kattalashadi, ko‘tarilsa kamayadi; kritik temperaturada suyuqlik va bug‘ farqi yo‘qolgani uchun r = 0.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Suyuqlikni bug‘latishga berilgan issiqlik nimalarga sarflanadi?",
+   "A": "Faqat suyuqlikni qizdirishga",
+   "B": "Faqat molekulalarning kinetik energiyasini oshirishga",
+   "C": "Molekulalarni bir-biridan uzib chiqarishga va bug‘ning tashqi bosimga qarshi kengayish ishiga",
+   "D": "Faqat idishni qizdirishga",
+   "kalit": "C",
+   "izoh": "Qaynash temperaturasida issiqlik temperaturani oshirmaydi: u molekulalarni uzib chiqarishga va bug‘ kengayish ishiga ketadi.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Berk idishda suv va uning bug‘i isitilganda p–T grafigi avval egri chiziq (AB), keyin to‘g‘ri chiziq (BC) bo‘ladi. B nuqta nimani bildiradi?",
+   "A": "Kritik holatni",
+   "B": "Suyuqlik bug‘lanib tugagan holatni",
+   "C": "Suvning qaynay boshlashini",
+   "D": "Bug‘ to‘yinib qolgan holatni",
+   "kalit": "B",
+   "izoh": "B nuqtagacha bug‘ to‘yingan (bosim tez ortadi); B da suv bug‘lanib tugaydi, keyin bug‘ to‘yinmagan va p ∼ T.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Berk idishda suv ustidagi to‘yingan bug‘ bosimi nima uchun absolyut temperaturaga proporsionaldan tezroq ortadi?",
+   "A": "Molekulalar tezlashishidan tashqari, yangi massa bug‘lanib konsentratsiya ham ortadi",
+   "B": "Bug‘ molekulalarining massasi ortadi",
+   "C": "Kondensatsiya tezlashib, bug‘ ko‘payadi",
+   "D": "Idish hajmi isitilganda kamayadi",
+   "kalit": "A",
+   "izoh": "p_T = n_T kT da T bilan birga n_T ham ortadi — shuning uchun egri chiziq izoxoradan tik ko‘tariladi.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "50 °C dagi to‘yingan suv bug‘ining zichligi qancha? (p_T = 12,2 kPa, M = 0,018 kg/mol, R = 8,31 J/(mol·K))",
+   "A": "0,082 kg/m³",
+   "B": "82 kg/m³",
+   "C": "0,059 kg/m³",
+   "D": "0,53 kg/m³",
+   "kalit": "A",
+   "izoh": "ρ = p_T M/(RT) = 12 200 · 0,018/(8,31 · 323) ≈ 0,082 kg/m³. 0,53 — temperatura 50 deb olingan; 82 — g/m³ ni kg/m³ deb yozish xatosi.",
+   "manba_bet": "408",
+   "tekshiruv": "12200*0.018/(8.31*323)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Kritik temperaturadan past temperaturadagi gazni qaysi usul bilan suyultirib bo‘lmaydi?",
+   "A": "Bir vaqtda sovitib va siqib",
+   "B": "O‘zgarmas hajmda shudring nuqtasigacha sovitib",
+   "C": "O‘zgarmas bosimda isitib",
+   "D": "O‘zgarmas temperaturada siqib",
+   "kalit": "C",
+   "izoh": "Qo‘llanmada uch usul ko‘rsatilgan: o‘zgarmas hajmda sovitish, o‘zgarmas temperaturada siqish, sovitish va siqish. Isitish bug‘ni yana ham to‘yinishdan uzoqlashtiradi.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Normal bosimda qaysi suyuqlikning to‘yingan bug‘ bosimi 78 °C da 101,3 kPa ga teng?",
+   "A": "Benzolning",
+   "B": "Suvning",
+   "C": "Etil efirning",
+   "D": "Etil spirtining",
+   "kalit": "D",
+   "izoh": "Normal bosimda qaynayotgan suyuqlikning to‘yingan bug‘ bosimi 101 325 Pa ga teng. 78 °C da etil spirti qaynaydi.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Fakt",
+   "savol": "Bosimi taxminan 15 atm bo‘lgan bug‘ qozonida suv taxminan qanday temperaturada qaynaydi?",
+   "A": "200 °C (473 K)",
+   "B": "100 °C (373 K)",
+   "C": "1 500 °C",
+   "D": "150 °C (423 K)",
+   "kalit": "A",
+   "izoh": "Bosim ortsa, qaynash temperaturasi ko‘tariladi: ≈ 15·10⁵ Pa da suv ≈ 200 °C da qaynaydi.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suv uchun solishtirma bug‘ hosil bo‘lish issiqligi (2,3 MJ/kg) solishtirma erish issiqligidan (330 kJ/kg) necha marta katta?",
+   "A": "Taxminan 2 marta",
+   "B": "Taxminan 0,14 marta",
+   "C": "Taxminan 70 marta",
+   "D": "Taxminan 7 marta",
+   "kalit": "D",
+   "izoh": "2 300/330 ≈ 7. Masalada r va λ belgilarini chalkashtirmaslik kerak.",
+   "manba_bet": "406",
+   "tekshiruv": "2300/330"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki silindrda bir xil temperatura va boshlang‘ich bosim: 1-da suv ustidagi to‘yingan bug‘, 2-da ideal gaz. Ikkalasi izotermik ravishda 3 marta kengaytirildi (1-da suv qoladi). Oxirgi bosimlar nisbati p₁/p₂ qancha?",
+   "A": "9",
+   "B": "3",
+   "C": "0,33",
+   "D": "1",
+   "kalit": "B",
+   "izoh": "To‘yingan bug‘ bosimi o‘zgarmaydi (p₀), ideal gazniki 3 marta kamayadi (p₀/3): p₁/p₂ = 3.",
+   "manba_bet": "410",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Suyuqliksiz silindrdagi to‘yinmagan bug‘ bosimi shu temperaturadagi to‘yingan bug‘ bosimining yarmiga teng. Bug‘ izotermik ravishda hajmi 4 marta kamaytirildi. Bosim necha marta ortdi?",
+   "A": "8 marta",
+   "B": "2 marta",
+   "C": "4 marta",
+   "D": "O‘zgarmadi",
+   "kalit": "B",
+   "izoh": "Hajm 2 marta kamayganda bosim p_T ga yetadi (bug‘ to‘yinadi); keyingi siqishda bosim o‘zgarmaydi, bug‘ kondensatsiyalanadi.",
+   "manba_bet": "408",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "To‘yinmagan bug‘ bosimi p_T/2 ga teng. U izotermik ravishda hajmi 4 marta kamayguncha siqildi. Bug‘ massasining qancha qismi kondensatsiyalanadi?",
+   "A": "50 %",
+   "B": "75 %",
+   "C": "0 %",
+   "D": "25 %",
+   "kalit": "A",
+   "izoh": "Bug‘ V/2 da to‘yinadi; V/4 da to‘yingan bug‘ massasi V/2 dagidan 2 marta kam. Demak, massaning yarmi suvga aylanadi.",
+   "manba_bet": "408",
+   "tekshiruv": "50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda berk idishdagi suv va uning bug‘i isitilganda bosimning temperaturaga bog‘liqligi berilgan. B nuqtada (373 K) suv bug‘lanib tugaydi. 450 K da bosim qancha?",
+   "A": "1,01·10⁵ Pa",
+   "B": "3,1·10⁵ Pa",
+   "C": "1,22·10⁵ Pa",
+   "D": "15,5·10⁵ Pa",
+   "kalit": "C",
+   "izoh": "B dan keyin bug‘ to‘yinmagan, izoxorik p ∼ T: p = 1,013 · 450/373 ≈ 1,22·10⁵ Pa. 15,5·10⁵ Pa — to‘yingan bug‘ egri chizig‘i davom ettirilgan.",
+   "manba_bet": "409",
+   "tekshiruv": "1.013*450/373",
+   "rasm": {
+    "tur": "grafik",
+    "x": "T, K",
+    "y": "p, 10⁵ Pa",
+    "x_min": 280,
+    "x_max": 460,
+    "y_min": 0,
+    "y_max": 1.4,
+    "qadam_x": 20,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        300,
+        0.035
+       ],
+       [
+        320,
+        0.105
+       ],
+       [
+        340,
+        0.27
+       ],
+       [
+        360,
+        0.62
+       ],
+       [
+        373,
+        1.013
+       ]
+      ],
+      "nom": "AB"
+     },
+     {
+      "nuqtalar": [
+       [
+        373,
+        1.013
+       ],
+       [
+        400,
+        1.086
+       ],
+       [
+        450,
+        1.222
+       ]
+      ],
+      "nom": "BC"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 20 °C li suvni isitish va qaynatish grafigi berilgan. Suv massasi qancha? (r = 2,3 MJ/kg)",
+   "A": "0,5 kg",
+   "B": "0,57 kg",
+   "C": "0,07 kg",
+   "D": "1,15 kg",
+   "kalit": "A",
+   "izoh": "Qaynash qismi: Q = 1 318 − 168 = 1 150 kJ, m = Q/r = 1 150/2 300 = 0,5 kg. 0,57 kg — butun issiqlik r ga bo‘lingan.",
+   "manba_bet": "405",
+   "tekshiruv": "(1318-168)/2300",
+   "rasm": {
+    "tur": "grafik",
+    "x": "Q, kJ",
+    "y": "t, °C",
+    "x_min": 0,
+    "x_max": 1400,
+    "y_min": 0,
+    "y_max": 120,
+    "qadam_x": 200,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        20
+       ],
+       [
+        168,
+        100
+       ],
+       [
+        1318,
+        100
+       ]
+      ],
+      "nom": "suv"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Berk idishda suv ustidagi to‘yingan bug‘ 50 °C dan 100 °C gacha isitildi. Bug‘ konsentratsiyasi necha marta ortdi? (p_T: 12,2 kPa va 101,3 kPa)",
+   "A": "Taxminan 8,3 marta",
+   "B": "Taxminan 7,2 marta",
+   "C": "2 marta",
+   "D": "Taxminan 1,15 marta",
+   "kalit": "B",
+   "izoh": "n = p_T/(kT): (101 325/373)/(12 200/323) ≈ 7,2. 8,3 — faqat bosimlar nisbati, temperatura o‘zgarishi hisobga olinmagan.",
+   "manba_bet": "408",
+   "tekshiruv": "(101325/373)/(12200/323)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Suv ustidagi to‘yingan bug‘ 50 °C dan 100 °C gacha isitilganda bosimi 12,2 kPa dan 101,3 kPa ga ortadi. Bu ideal gazning izoxorik isitilishiga qaraganda qanday?",
+   "A": "Taxminan 1,15 marta ortadi — ideal gazdagidek",
+   "B": "2 marta ortadi — ideal gazdagidek",
+   "C": "Taxminan 8,3 marta ortadi — ideal gazda ham shuncha",
+   "D": "Taxminan 8,3 marta ortadi — ideal gazda faqat 1,15 marta ortardi",
+   "kalit": "D",
+   "izoh": "101,3/12,2 ≈ 8,3; ideal gaz uchun p ∼ T: 373/323 ≈ 1,15. To‘yingan bug‘da massa ham ortadi.",
+   "manba_bet": "409",
+   "tekshiruv": "101.3/12.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Suv ustidagi to‘yingan bug‘ izotermik kengaytirilmoqda. Suv to‘liq bug‘lanib bo‘lgach, p–V grafigi qanday davom etadi?",
+   "A": "Giperbola bo‘ylab — lekin bosim ortadi",
+   "B": "Gorizontal chiziq bo‘ylab — bosim o‘zgarmaydi",
+   "C": "Vertikal chiziq bo‘ylab — bosim keskin tushadi",
+   "D": "Giperbola bo‘ylab — bug‘ to‘yinmagan bo‘lib, Boyl–Mariott qonuniga bo‘ysunadi",
+   "kalit": "D",
+   "izoh": "Suv bor ekan, bosim o‘zgarmas (gorizontal qism). Suv tugagach bug‘ to‘yinmagan va pV = const bo‘yicha bosim kamayadi.",
+   "manba_bet": "410",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Berk idishda 100 °C da havo va ozgina suv bor. Umumiy bosim 2·10⁵ Pa. Havoning parsial bosimi qancha? (100 °C da p_T = 1,013·10⁵ Pa)",
+   "A": "0,987·10⁵ Pa",
+   "B": "1,013·10⁵ Pa",
+   "C": "2·10⁵ Pa",
+   "D": "3,01·10⁵ Pa",
+   "kalit": "A",
+   "izoh": "Dalton qonuni: p = p_havo + p_bug‘. Suv bor, demak bug‘ to‘yingan: p_havo = 2 − 1,013 = 0,987·10⁵ Pa.",
+   "manba_bet": "340",
+   "tekshiruv": "2-1.013"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Chuqur idishning tubida suvning qaynash temperaturasi sirtdagiga nisbatan qanday?",
+   "A": "Pastroq — tubda bosim kichik",
+   "B": "Bir xil — qaynash temperaturasi faqat suv turiga bog‘liq",
+   "C": "Yuqoriroq — tubda tashqi bosimga gidrostatik bosim qo‘shiladi",
+   "D": "Pastroq — tubda suv issiqroq bo‘ladi",
+   "kalit": "C",
+   "izoh": "Tubdagi pufakcha ichidagi to‘yingan bug‘ bosimi p_atm + ρgh ga tenglashishi kerak — buning uchun yuqoriroq temperatura zarur.",
+   "manba_bet": "403",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Kritik temperaturalar: suv ≈ 374 °C, CO₂ ≈ 31 °C, kislorod ≈ −119 °C, geliy ≈ 5 K. 40 °C da ulardan qaysi(lar)ini faqat siqib suyultirish mumkin?",
+   "A": "Suv bug‘i va CO₂ ni",
+   "B": "Faqat CO₂ ni",
+   "C": "Faqat suv bug‘ini",
+   "D": "To‘rttasini ham",
+   "kalit": "C",
+   "izoh": "Siqib suyultirish faqat T < T_k da mumkin. 40 °C faqat suvning kritik temperaturasidan past; CO₂ uchun 40 °C > 31 °C.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda suv va uning to‘yingan bug‘i zichligining temperaturaga bog‘liqligi berilgan. Ikki chiziq tutashgan nuqta nimani bildiradi?",
+   "A": "Suv to‘liq bug‘lanib tugaydigan temperaturani",
+   "B": "Suvning normal bosimdagi qaynash temperaturasini",
+   "C": "Kritik temperaturani (≈ 374 °C): suyuqlik va bug‘ farqi yo‘qoladi",
+   "D": "Suv bug‘i qizdirilgan bug‘ga aylanadigan temperaturani",
+   "kalit": "C",
+   "izoh": "Isitilganda suv zichligi kamayadi, bug‘ zichligi ortadi; 374 °C da ikkalasi 329 kg/m³ ga tenglashadi — bu kritik holat.",
+   "manba_bet": "410",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, °C",
+    "y": "ρ, kg/m³",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 1100,
+    "qadam_x": 50,
+    "qadam_y": 100,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1000
+       ],
+       [
+        100,
+        958
+       ],
+       [
+        200,
+        865
+       ],
+       [
+        300,
+        712
+       ],
+       [
+        350,
+        575
+       ],
+       [
+        374,
+        329
+       ]
+      ],
+      "nom": "suv"
+     },
+     {
+      "nuqtalar": [
+       [
+        100,
+        0.6
+       ],
+       [
+        200,
+        7.9
+       ],
+       [
+        300,
+        46
+       ],
+       [
+        350,
+        114
+       ],
+       [
+        374,
+        329
+       ]
+      ],
+      "nom": "to‘yingan bug‘"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Isroflar bo‘lmasa, 1 kVt quvvatli plita 100 °C dagi 1 kg suvni necha minutda to‘la bug‘latadi? (r = 2,3 MJ/kg)",
+   "A": "Taxminan 38 minutda",
+   "B": "Taxminan 5,6 minutda",
+   "C": "Taxminan 2,3 minutda",
+   "D": "Taxminan 23 minutda",
+   "kalit": "A",
+   "izoh": "t = rm/P = 2,3·10⁶/1 000 = 2 300 s ≈ 38 min. 23 min — sekundlarni 100 ga bo‘lish xatosi.",
+   "manba_bet": "404",
+   "tekshiruv": "2.3e6/1000/60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Plitadagi 20 °C li suv 100 °C gacha 8 minutda isidi. Shu plitada suv yana qancha vaqtda to‘la bug‘lanadi? (c = 4 200 J/(kg·K), r = 2,3 MJ/kg, isroflar yo‘q)",
+   "A": "8 minutda",
+   "B": "Taxminan 1,2 minutda",
+   "C": "Taxminan 23 minutda",
+   "D": "Taxminan 55 minutda",
+   "kalit": "D",
+   "izoh": "Vaqt issiqlikka proporsional: t = 8 · rm/(cmΔt) = 8 · 2 300/336 ≈ 55 min. Massa qisqarib ketadi.",
+   "manba_bet": "404",
+   "tekshiruv": "8*2300/336"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "100 °C li bug‘ 100 °C li qaynoq suvga qaraganda nima uchun teriga kuchliroq kuydiradi?",
+   "A": "Bug‘ning solishtirma issiqlik sig‘imi kichik",
+   "B": "Bug‘ teriga tegib kondensatsiyalanganda qo‘shimcha rm issiqlik ajraladi",
+   "C": "Bug‘ning temperaturasi aslida 100 °C dan yuqori bo‘ladi",
+   "D": "Bug‘ molekulalari og‘irroq",
+   "kalit": "B",
+   "izoh": "Kondensatsiyada har bir kilogramm bug‘dan 2,3 MJ ajraladi — bu bir xil temperaturadagi suv beradigan issiqlikka qo‘shiladi.",
+   "manba_bet": "404",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "150 °C dagi to‘yingan suv bug‘ining zichligi qancha? (p_T = 4,75·10⁵ Pa, M = 0,018 kg/mol, R = 8,31 J/(mol·K))",
+   "A": "6,86 kg/m³",
+   "B": "0,59 kg/m³",
+   "C": "1,03 kg/m³",
+   "D": "2,43 kg/m³",
+   "kalit": "D",
+   "izoh": "ρ = p_T M/(RT) = 4,75·10⁵ · 0,018/(8,31 · 423) ≈ 2,43 kg/m³. 6,86 — temperatura 150 deb olingan.",
+   "manba_bet": "408",
+   "tekshiruv": "4.75e5*0.018/(8.31*423)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Porshen ostida 100 °C da 2 l to‘yingan suv bug‘i bor, suyuqlik yo‘q. Bug‘ izotermik ravishda 4 l gacha kengaytirildi. Bosim qancha bo‘ladi? (100 °C da p_T = 101,3 kPa)",
+   "A": "202,6 kPa",
+   "B": "25,3 kPa",
+   "C": "50,7 kPa",
+   "D": "101,3 kPa",
+   "kalit": "C",
+   "izoh": "Suyuqlik yo‘q — kengayishda qo‘shimcha bug‘lanish bo‘lmaydi, bug‘ to‘yinmagan bo‘lib qoladi va pV = const: p = 101,3/2 ≈ 50,7 kPa.",
+   "manba_bet": "408",
+   "tekshiruv": "101.3/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Silindrda 100 °C da 5 l to‘yingan bug‘ va suv bor. Bug‘ izotermik ravishda 2 l gacha siqildi. Qancha bug‘ kondensatsiyalanadi? (ρ_T = p_T M/(RT), p_T = 101 325 Pa, M = 0,018 kg/mol)",
+   "A": "1,76 g",
+   "B": "1,18 g",
+   "C": "0 g",
+   "D": "2,94 g",
+   "kalit": "A",
+   "izoh": "ρ_T ≈ 0,588 kg/m³; Δm = ρ_T ΔV = 0,588 · 3·10⁻³ ≈ 1,76·10⁻³ kg. 2,94 g — butun 5 l dagi bug‘ massasi.",
+   "manba_bet": "408",
+   "tekshiruv": "101325*0.018/(8.31*373)*3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Normal bosimda etil efir 35 °C da qaynaydi. 35 °C da efir to‘yingan bug‘ining bosimi qancha?",
+   "A": "Taxminan 12,2 kPa",
+   "B": "Taxminan 101,3 kPa",
+   "C": "Taxminan 35 kPa",
+   "D": "Nolga teng",
+   "kalit": "B",
+   "izoh": "Qaynash temperaturasida to‘yingan bug‘ bosimi tashqi bosimga teng — normal bosimda 101 325 Pa.",
+   "manba_bet": "403",
+   "tekshiruv": "101.3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "78 °C dagi 0,2 kg etil spirtiga 18 kJ issiqlik berildi. Qancha suyuq spirt qoladi? (r = 0,9 MJ/kg)",
+   "A": "0,02 kg",
+   "B": "0,18 kg",
+   "C": "0,2 kg",
+   "D": "0,11 kg",
+   "kalit": "B",
+   "izoh": "Bug‘langan massa m = Q/r = 18·10³/(0,9·10⁶) = 0,02 kg; qolgani 0,2 − 0,02 = 0,18 kg.",
+   "manba_bet": "404",
+   "tekshiruv": "0.2-18e3/0.9e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "2 kVt quvvatli elektr choynakda 100 °C da qaynayotgan suv bor. 5 minutda qancha suv bug‘lanadi? (r = 2,3 MJ/kg, isroflar yo‘q)",
+   "A": "0,52 kg",
+   "B": "4,3 g",
+   "C": "2,6 kg",
+   "D": "0,26 kg",
+   "kalit": "D",
+   "izoh": "Q = Pt = 2 000 · 300 = 6·10⁵ J, m = Q/r = 6·10⁵/2,3·10⁶ ≈ 0,26 kg. 4,3 g — vaqt sekundga o‘tkazilmagan.",
+   "manba_bet": "404",
+   "tekshiruv": "2000*300/2.3e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "100 °C li 0,1 kg bug‘ 20 °C li 2 kg suvga yuborildi va to‘liq kondensatsiyalandi. Qaror topgan temperatura qancha? (c = 4 200 J/(kg·K), r = 2,3 MJ/kg, isroflar yo‘q)",
+   "A": "≈ 49,9 °C",
+   "B": "≈ 60 °C",
+   "C": "≈ 23,8 °C",
+   "D": "≈ 46,1 °C",
+   "kalit": "A",
+   "izoh": "rm + cm(100 − t) = c·2·(t − 20) ⇒ 230 000 + 42 000 − 420t = 8 400t − 168 000 ⇒ t ≈ 49,9 °C. 23,8 °C — kondensatsiya issiqligi hisobga olinmagan.",
+   "manba_bet": "404",
+   "tekshiruv": "(0.1*2.3e6+0.1*4200*100+2*4200*20)/(4200*2.1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Porshen ostida 100 °C da 1 l to‘yingan suv bug‘i va 1 g suv bor. Silindr izotermik kengaytirilmoqda. Qanday hajmda suv to‘liq bug‘lanib tugaydi? (ρ_T ≈ 0,588 kg/m³)",
+   "A": "≈ 1,7 l",
+   "B": "≈ 2,7 l",
+   "C": "≈ 1 700 l",
+   "D": "≈ 1,6 l",
+   "kalit": "B",
+   "izoh": "1 g suvni bug‘latish uchun qo‘shimcha hajm ΔV = m/ρ_T = 10⁻³/0,588 ≈ 1,7·10⁻³ m³ = 1,7 l. Umumiy hajm 1 + 1,7 ≈ 2,7 l.",
+   "manba_bet": "408",
+   "tekshiruv": "1+1e-3/(101325*0.018/(8.31*373))*1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Silindrda 100 °C da havo va suv ustidagi to‘yingan bug‘ bor; havoning parsial bosimi 1·10⁵ Pa. Hajm izotermik ravishda 2 marta kamaytirildi (suv qoladi). Umumiy bosim qancha bo‘ladi? (p_T = 1,013·10⁵ Pa)",
+   "A": "4,03·10⁵ Pa",
+   "B": "2·10⁵ Pa",
+   "C": "2,01·10⁵ Pa",
+   "D": "3,01·10⁵ Pa",
+   "kalit": "D",
+   "izoh": "Havo bosimi 2 marta ortadi (2·10⁵ Pa), to‘yingan bug‘ bosimi o‘zgarmaydi (1,013·10⁵ Pa). Yig‘indi 3,01·10⁵ Pa. 4,03·10⁵ — bug‘ ham ikki baravar deb olingan.",
+   "manba_bet": "340",
+   "tekshiruv": "2*1+1.013"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "20 l li berk idishga 100 °C da 10 g suv kiritildi. Idishdagi bug‘ bosimi qancha bo‘ladi? (M = 0,018 kg/mol, R = 8,31 J/(mol·K), 100 °C da p_T = 101,3 kPa)",
+   "A": "≈ 862 kPa",
+   "B": "≈ 86 kPa",
+   "C": "≈ 23 kPa",
+   "D": "101,3 kPa",
+   "kalit": "B",
+   "izoh": "20 l dagi to‘yingan bug‘ massasi ≈ 0,588 · 0,02 ≈ 11,8 g > 10 g — hamma suv bug‘lanadi, bug‘ to‘yinmagan: p = mRT/(MV) ≈ 86 kPa.",
+   "manba_bet": "408",
+   "tekshiruv": "0.01*8.31*373/(0.018*0.02)/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Silindrda 100 °C da suv va uning to‘yingan bug‘i bor. Hajm izotermik 3 marta oshirildi: suv to‘liq bug‘landi va bosim 0,6·10⁵ Pa bo‘ldi. Dastlab suv massasi bug‘ massasining qancha qismini tashkil etgan? (p_T = 1,013·10⁵ Pa)",
+   "A": "≈ 0,59",
+   "B": "≈ 1,78",
+   "C": "≈ 2",
+   "D": "≈ 0,78",
+   "kalit": "D",
+   "izoh": "Oxirgi bug‘ massasi (0,6/1,013) · 3 ≈ 1,78 boshlang‘ich bug‘ massasiga teng; demak suv 1,78 − 1 ≈ 0,78 qismni tashkil etgan.",
+   "manba_bet": "408",
+   "tekshiruv": "(0.6/1.013)*3-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Berk idishga ko‘proq suv quyilsa, p–T grafigidagi B nuqta (suv bug‘lanib tugaydigan nuqta) qayerga siljiydi?",
+   "A": "Siljimaydi — u faqat suv turiga bog‘liq",
+   "B": "Pastroq temperatura va bosim tomon",
+   "C": "Yuqoriroq temperatura va bosim tomon",
+   "D": "Faqat bosim ortadi, temperatura o‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Ko‘proq suvni bug‘latish uchun to‘yingan bug‘ zichligi kattaroq bo‘lishi kerak — bunga yuqoriroq temperaturada erishiladi.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Suyuqliksiz silindrdagi bug‘ bosimi to‘yingan bug‘ bosimining 0,4 qismiga teng. Bug‘ izotermik ravishda hajmi 4 marta kamayguncha siqildi. Massaning necha foizi kondensatsiyalanadi?",
+   "A": "60 %",
+   "B": "75 %",
+   "C": "37,5 %",
+   "D": "0 %",
+   "kalit": "C",
+   "izoh": "Bug‘ V/2,5 da to‘yinadi; V/4 da to‘yingan bug‘ massasi m · 2,5/4 = 0,625m. Kondensatsiyalangan qism 1 − 0,625 = 37,5 %.",
+   "manba_bet": "408",
+   "tekshiruv": "(1-2.5/4)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 50 °C da silindrdagi suv va uning bug‘i izotermik kengayishi berilgan. Silindrda dastlab qancha suyuq suv bo‘lgan? (M = 0,018 kg/mol, R = 8,31 J/(mol·K))",
+   "A": "≈ 0,08 g",
+   "B": "≈ 0,49 g",
+   "C": "≈ 0,164 g",
+   "D": "≈ 0,25 g",
+   "kalit": "C",
+   "izoh": "Gorizontal qism (1 dan 3 l gacha) suv bug‘lanayotganini bildiradi. ρ_T = 12 200 · 0,018/(8,31 · 323) ≈ 0,082 kg/m³, suv massasi 0,082 · 2·10⁻³ ≈ 0,164 g.",
+   "manba_bet": "410",
+   "tekshiruv": "12200*0.018/(8.31*323)*2e-3*1000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "V, l",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        12.2
+       ],
+       [
+        3,
+        12.2
+       ],
+       [
+        4,
+        9.15
+       ],
+       [
+        5,
+        7.32
+       ],
+       [
+        6,
+        6.1
+       ]
+      ],
+      "nom": "T = 323 K"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Kritik temperaturadan yuqori temperaturada modda nima uchun «bug‘» emas, «gaz» deb ataladi?",
+   "A": "Uning molekulalari o‘zaro ta’sirlashmaydi",
+   "B": "Uning bosimi har doim normal bosimdan katta bo‘ladi",
+   "C": "U faqat qizdirilgan bug‘ ko‘rinishida bo‘ladi",
+   "D": "Uni hech qanday bosimda siqib suyultirib bo‘lmaydi",
+   "kalit": "D",
+   "izoh": "T > T_k da suyuqlik va bug‘ farqi yo‘q — siqish bilan suyuqlikka aylantirib bo‘lmaydi. Bug‘ — T < T_k dagi gazsimon holat.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "To‘yingan bug‘ haqidagi qaysi tasdiq noto‘g‘ri?",
+   "A": "Izotermik siqilganda uning bosimi Boyl–Mariott qonuni bo‘yicha ortadi",
+   "B": "Uning bosimi berilgan temperaturada eng katta qiymatga ega",
+   "C": "Uning zichligi va konsentratsiyasi faqat temperaturaga bog‘liq",
+   "D": "Uning holatini Mendeleyev–Klapeyron tenglamasi taqriban ifodalaydi",
+   "kalit": "A",
+   "izoh": "To‘yingan bug‘ izotermik siqilganda bosim ortmaydi — bug‘ning bir qismi suyuqlikka aylanadi. pV = const faqat to‘yinmagan bug‘ uchun.",
+   "manba_bet": "411",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Suv ustidagi berk idishda dinamik muvozanat bor edi. Idish isitildi. Dastlab nima bo‘ladi?",
+   "A": "Bug‘lanish kondensatsiyadan ustun bo‘ladi, keyin yangi muvozanat qaror topadi",
+   "B": "Kondensatsiya bug‘lanishdan ustun bo‘ladi",
+   "C": "Bug‘lanish ham, kondensatsiya ham to‘xtaydi",
+   "D": "Muvozanat buzilmaydi, bug‘ massasi o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "Temperatura ortganda N_bug‘ > N_kond bo‘ladi; bug‘ zichligi yangi, kattaroq qiymatga yetgach muvozanat tiklanadi.",
+   "manba_bet": "411",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Suv molekulasini suyuqlikdan uzib chiqarish uchun o‘rtacha qancha energiya sarflanadi? (r = 2,3 MJ/kg, M = 0,018 kg/mol, N_A = 6,02·10²³ mol⁻¹)",
+   "A": "≈ 6,9·10⁻²⁰ J",
+   "B": "≈ 3,8·10⁻¹⁸ J",
+   "C": "≈ 6,9·10⁻²³ J",
+   "D": "≈ 2,5·10⁻²⁷ J",
+   "kalit": "A",
+   "izoh": "Bir molekulaga r · M/N_A = 2,3·10⁶ · 0,018/6,02·10²³ ≈ 6,9·10⁻²⁰ J. 3,8·10⁻¹⁸ — molyar massa hisobga olinmagan.",
+   "manba_bet": "403",
+   "tekshiruv": "2.3e6*0.018/6.02e23"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 0,1 kg suyuqlikni normal bosimda isitish va qaynatish grafigi berilgan. Bu qaysi suyuqlik? (r: suv 2,3; spirt 0,9; efir 0,4 MJ/kg)",
+   "A": "Benzol",
+   "B": "Etil spirti",
+   "C": "Etil efir",
+   "D": "Atseton",
+   "kalit": "B",
+   "izoh": "Qaynash 78 °C da va r = 90 kJ/0,1 kg = 0,9 MJ/kg — bu etil spirti. Benzol 80 °C da, atseton 56,2 °C da, efir 35 °C da qaynaydi.",
+   "manba_bet": "404",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "Q, kJ",
+    "y": "t, °C",
+    "x_min": 0,
+    "x_max": 120,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 20,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        20
+       ],
+       [
+        14,
+        78
+       ],
+       [
+        104,
+        78
+       ]
+      ],
+      "nom": "suyuqlik"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil temperaturada efir va suvning to‘yingan bug‘lari konsentratsiyalarini solishtiring.",
+   "A": "Teng — bir xil temperaturada n_T barcha moddalarda bir xil",
+   "B": "Efir bug‘ining konsentratsiyasi katta — uning to‘yingan bug‘ bosimi katta",
+   "C": "Efir bug‘ining konsentratsiyasi kichik — efir molekulasi og‘ir",
+   "D": "Suv bug‘ining konsentratsiyasi katta — suv molekulasi yengil",
+   "kalit": "B",
+   "izoh": "n_T = p_T/(kT): bir xil T da konsentratsiya bosimga proporsional. Efir past temperaturada qaynaydi — to‘yingan bug‘ bosimi katta.",
+   "manba_bet": "408",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Germetik ampuladagi suyuqlik isitilganda ma’lum temperaturada suyuqlik va bug‘ orasidagi chegara ko‘rinmay qoladi. Sababi nima?",
+   "A": "Bug‘ to‘liq kondensatsiyalanadi",
+   "B": "Suyuqlik qaynab, butunlay bug‘lanib ketadi",
+   "C": "Ampula ichidagi bosim nolga tushadi",
+   "D": "Suyuqlik va to‘yingan bug‘ zichliklari tenglashadi — kritik temperaturaga yetiladi",
+   "kalit": "D",
+   "izoh": "Isitishda suyuqlik zichligi kamayadi, bug‘niki ortadi; T_k da ular tenglashib, suyuqlik bilan bug‘ farqi yo‘qoladi.",
+   "manba_bet": "409",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda suvning to‘yingan bug‘ bosimi berilgan. Berk idishda 100 °C da to‘yinmagan suv bug‘ining bosimi 60 kPa. Idish sovitilsa, kondensatsiya taxminan qaysi temperaturada boshlanadi?",
+   "A": "Taxminan 90 °C da",
+   "B": "Taxminan 50 °C da",
+   "C": "Taxminan 85 °C da",
+   "D": "Taxminan 70 °C da",
+   "kalit": "C",
+   "izoh": "Sovitishda bug‘ bosimi p ∼ T kamayadi: 85 °C da 60 · 358/373 ≈ 57,6 kPa ≈ p_T. 90 °C da bug‘ hali to‘yinmagan, 80 °C da esa bosimi p_T dan katta bo‘lardi.",
+   "manba_bet": "409",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, °C",
+     "p_T, kPa"
+    ],
+    "qatorlar": [
+     [
+      50,
+      12.2
+     ],
+     [
+      70,
+      31.2
+     ],
+     [
+      80,
+      47.4
+     ],
+     [
+      85,
+      57.8
+     ],
+     [
+      90,
+      70.1
+     ],
+     [
+      100,
+      101.3
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ko‘l tubida 10 m chuqurlikda suv pufakchasi qaynab hosil bo‘lishi uchun ichidagi to‘yingan bug‘ bosimi qancha bo‘lishi kerak? (p_atm = 10⁵ Pa, ρg = 10⁴ Pa/m)",
+   "A": "10⁴ Pa",
+   "B": "10⁵ Pa",
+   "C": "2·10⁵ Pa",
+   "D": "1,1·10⁵ Pa",
+   "kalit": "C",
+   "izoh": "Pufakcha ichidagi to‘yingan bug‘ bosimi tashqi bosimga teng bo‘lishi kerak: p_atm + ρgh = 10⁵ + 10⁴ · 10 = 2·10⁵ Pa.",
+   "manba_bet": "403",
+   "tekshiruv": "1e5+1e4*10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Xona temperaturasidagi suv ustidan nasos bilan havo so‘rilsa, suv qaynab ketadi. Qaynash davomida suv temperaturasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi — qaynashda temperatura doim o‘zgarmas",
+   "B": "Pasayadi — bug‘lanish uchun issiqlik suvning o‘zidan olinadi",
+   "C": "Ortadi — bosim kamaygani uchun",
+   "D": "Ortadi — qaynayotgan suyuqlik isiydi",
+   "kalit": "B",
+   "izoh": "Tashqaridan issiqlik berilmaydi; bug‘ hosil bo‘lish issiqligi suvning ichki energiyasidan olinadi, shuning uchun suv soviydi.",
+   "manba_bet": "406",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "100 °C da silindrdagi suv va uning to‘yingan bug‘i izotermik ravishda 2 l dan 5 l gacha kengaydi (suv qoladi). Bug‘ qancha ish bajargan? (p_T = 101 325 Pa)",
+   "A": "≈ 304 J",
+   "B": "≈ 93 J",
+   "C": "≈ 507 J",
+   "D": "0 J",
+   "kalit": "A",
+   "izoh": "Suv bor ekan, bosim o‘zgarmaydi: A = p_T ΔV = 101 325 · 3·10⁻³ ≈ 304 J. Ish ideal gazdagidek ln bilan hisoblanmaydi.",
+   "manba_bet": "408",
+   "tekshiruv": "101325*3e-3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tog‘da suv 90 °C da qaynadi. 90 °C da to‘yingan bug‘ bosimi 70,1 kPa, dengiz sathida bosim 101,3 kPa. Har 12 m ko‘tarilganda bosim 1 mm sim. ust. (133,3 Pa) kamaysa, joy balandligi taxminan qancha?",
+   "A": "≈ 0,23 km",
+   "B": "≈ 0,37 km",
+   "C": "≈ 6,3 km",
+   "D": "≈ 2,8 km",
+   "kalit": "D",
+   "izoh": "Δp = 31,2 kPa ≈ 234 mm sim. ust.; h ≈ 234 · 12 ≈ 2 800 m. Qaynash temperaturasi bo‘yicha tashqi bosim to‘yingan bug‘ bosimiga teng.",
+   "manba_bet": "404",
+   "tekshiruv": "(101.3-70.1)*1000/133.3*12/1000"
+  }
+ ]
+}

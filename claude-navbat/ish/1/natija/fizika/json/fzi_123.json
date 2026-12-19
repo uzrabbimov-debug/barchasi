@@ -1,0 +1,1605 @@
+{
+ "mavzu_id": 801,
+ "mavzu_kodi": "fzi_123",
+ "mavzu": "Yorug‘likning qaytishi",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 17.2 (666–670: yorug‘lik nuri, to‘g‘ri chiziqli tarqalish qonuni, Ferma prinsipi, mustaqillik qonuni, s = ct, soya va yarim soya, Quyosh va Oy tutilishi, tekis va tarqoq qaytish, qaytish qonuni, Δφ = 2β, yassi ko‘zguda tasvir, d′ = d, AA′ = 2d, vnisbiy = 2v, ikki yassi ko‘zgu δ = 2φ, N = 360°/φ − 1, hmin = l/2, H/L = h/l, periskop)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Geometrik optikada yorug‘lik nuri deb nimaga aytiladi?",
+   "A": "Yorug‘lik to‘lqinining bir davrda bosib o‘tgan masofasiga",
+   "B": "Kichik teshikdan o‘tgan yorug‘likning har qanday keng dastasiga",
+   "C": "Yorug‘lik manbaidan chiqqan zarralar oqimining izi bo‘lgan chiziqqa",
+   "D": "Yorug‘lik energiyasi ko‘chadigan yo‘nalishni ko‘rsatuvchi geometrik chiziqqa",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada nur — energiya ko‘chadigan yo‘nalishni ko‘rsatuvchi geometrik chiziq. Dasta (shu’la)ni toraytirish mumkin, lekin nur cheksiz ingichka geometrik tushuncha.",
+   "manba_bet": "666",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday muhit optik bir jinsli muhit deyiladi?",
+   "A": "Yorug‘likni faqat bir yo‘nalishda o‘tkazadigan muhit",
+   "B": "Barcha nuqtalarida yorug‘lik tezligi bir xil bo‘lgan muhit",
+   "C": "Barcha nuqtalarida zichligi har xil bo‘lgan muhit",
+   "D": "Yorug‘likni umuman qaytarmaydigan muhit",
+   "kalit": "B",
+   "izoh": "Optik bir jinsli muhitda yorug‘lik tezligi hamma nuqtada bir xil, shuning uchun nur to‘g‘ri chiziq bo‘ylab tarqaladi.",
+   "manba_bet": "666",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ferma prinsipiga ko‘ra yorug‘lik ikki nuqta orasida qanday yo‘l bo‘ylab tarqaladi?",
+   "A": "Eng kam vaqt ketadigan yo‘l bo‘ylab",
+   "B": "Eng ko‘p qaytishlar bo‘ladigan yo‘l bo‘ylab",
+   "C": "Doimo egri chiziq bo‘ylab",
+   "D": "Eng uzun yo‘l bo‘ylab",
+   "kalit": "A",
+   "izoh": "Ferma prinsipi: yorug‘lik eng kam vaqt ketadigan yo‘ldan boradi; bir jinsli muhitda bu yo‘l to‘g‘ri chiziq.",
+   "manba_bet": "666",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikki projektor nurlari kesishib, so‘ng har biri o‘z yo‘nalishida o‘zgarmay davom etadi. Bu yorug‘likning qaysi qonunini ko‘rsatadi?",
+   "A": "Qaytish qonunini",
+   "B": "Nurlarning mustaqillik qonunini",
+   "C": "Yorug‘likning sinish qonunini",
+   "D": "Ferma prinsipining buzilishini",
+   "kalit": "B",
+   "izoh": "Mustaqillik qonuni: kesishgan nurlar bir-biriga ta’sir qilmaydi. Qaytish va sinish qonunlari muhitlar chegarasidagi hodisalarga tegishli.",
+   "manba_bet": "666",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘likning vakuumdagi tezligi taxminan qancha?",
+   "A": "3·10⁵ m/s",
+   "B": "340 m/s",
+   "C": "3·10⁸ m/s",
+   "D": "3·10⁶ km/s",
+   "kalit": "C",
+   "izoh": "c ≈ 3·10⁸ m/s = 3·10⁵ km/s. 3·10⁵ m/s — km/s ni m/s ga o‘tkazmaslik xatosi, 340 m/s — tovush tezligi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tushish burchagi qaysi chiziqlar orasidagi burchak?",
+   "A": "Tushuvchi nur va ko‘zgu sirti orasidagi",
+   "B": "Qaytgan nur va ko‘zgu sirti orasidagi",
+   "C": "Tushuvchi nur va tushish nuqtasiga o‘tkazilgan normal orasidagi",
+   "D": "Tushuvchi nur va qaytgan nur orasidagi",
+   "kalit": "C",
+   "izoh": "Tushish burchagi normal bilan o‘lchanadi. Nur bilan sirt orasidagi burchak θ bo‘lsa, α = 90° − θ.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaytish qonuniga ko‘ra qaytish burchagi α′ tushish burchagi α bilan qanday bog‘langan?",
+   "A": "α′ = α/2",
+   "B": "α′ = 90° − α",
+   "C": "α′ = α",
+   "D": "α′ = 2α",
+   "kalit": "C",
+   "izoh": "Qaytish burchagi tushish burchagiga teng. 2α — tushgan va qaytgan nurlar orasidagi burchak.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaytish qonunining birinchi qismiga ko‘ra qaysi uch chiziq bir tekislikda yotadi?",
+   "A": "Tushuvchi nur, normal va manbadan ko‘zgugacha bo‘lgan eng qisqa chiziq",
+   "B": "Qaytgan nur, normal va ko‘zguning har qanday qirrasi",
+   "C": "Tushuvchi nur, qaytgan nur va tushish nuqtasiga o‘tkazilgan normal",
+   "D": "Tushuvchi nur, qaytgan nur va ko‘zgu sirtidagi ixtiyoriy to‘g‘ri chiziq",
+   "kalit": "C",
+   "izoh": "1) Tushuvchi nur, qaytgan nur va normal bir tekislikda yotadi; 2) qaytish burchagi tushish burchagiga teng.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yassi ko‘zgu buyumning qanday tasvirini beradi?",
+   "A": "Mavhum, to‘g‘ri, buyumga teng",
+   "B": "Haqiqiy, to‘g‘ri, buyumga teng",
+   "C": "Mavhum, teskari, buyumga teng",
+   "D": "Mavhum, to‘g‘ri, buyumdan kichik",
+   "kalit": "A",
+   "izoh": "Yassi ko‘zgudagi tasvir hamma vaqt mavhum, to‘g‘ri, buyumga teng va ko‘zgu tekisligiga nisbatan simmetrik.",
+   "manba_bet": "668",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Mavhum tasvir qanday hosil bo‘ladi?",
+   "A": "Nurlarning o‘zi ekranda kesishgan nuqtada",
+   "B": "Faqat sferik ko‘zguda nurlar sochilganda",
+   "C": "Nurlar umuman kesishmasa, ko‘zgu sirtida",
+   "D": "Nurlarning o‘zi emas, ularning davomlari kesishgan nuqtada",
+   "kalit": "D",
+   "izoh": "Davomlar kesishgan nuqta — mavhum tasvir, nurlarning o‘zi kesishsa — haqiqiy tasvir. Yassi ko‘zguda davomlar ko‘zgu orqasida kesishadi.",
+   "manba_bet": "668",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday qaytish tekis qaytish deyiladi?",
+   "A": "Nurlar sirtdan har tomonga sochiladigan qaytish",
+   "B": "Parallel dasta qaytgandan keyin ham parallel qoladigan qaytish",
+   "C": "Nur sirtga tushib, to‘liq yutiladigan hol",
+   "D": "Faqat normal bo‘ylab tushgan nur qaytadigan hol",
+   "kalit": "B",
+   "izoh": "Sirt notekisliklari to‘lqin uzunligidan kichik bo‘lsa, parallel dasta parallel qaytadi — tekis qaytish. Har tomonga sochilish — tarqoq qaytish.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nurlar sirtdan har tomonga sochilib qaytsa, bu qaytish qanday ataladi?",
+   "A": "To‘la ichki qaytish",
+   "B": "Tekis qaytish",
+   "C": "Ko‘zgusimon qaytish",
+   "D": "Tarqoq (diffuz) qaytish",
+   "kalit": "D",
+   "izoh": "Notekisliklari katta (g‘adir-budur) sirtda nurlar turli tomonga sochiladi — bu tarqoq yoki diffuz qaytish.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada yorug‘likning to‘lqin uzunligi qaysi oraliqda deb ko‘rsatilgan?",
+   "A": "0,4–0,8 nm",
+   "B": "4–8 mm",
+   "C": "40–80 mkm",
+   "D": "0,4–0,8 mkm",
+   "kalit": "D",
+   "izoh": "Sirt ko‘zgusimon bo‘lishi uchun notekisliklar 0,4–0,8 mkm dan kichik bo‘lishi kerak. Qolgan oraliqlar birlik xatosi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nuqtaviy manba yoritgan noshaffof jism orqasidagi to‘liq soya sohasining xususiyati qanday?",
+   "A": "Unga manbadan yorug‘lik umuman tushmaydi",
+   "B": "U har doim jism o‘lchamiga teng bo‘ladi",
+   "C": "Unga manbaning faqat bir qismidan yorug‘lik tushadi",
+   "D": "Unga manbadan yorug‘lik kuchaygan holda tushadi",
+   "kalit": "A",
+   "izoh": "To‘liq soyaga manbadan yorug‘lik tushmaydi, chegarasi aniq. Manbaning bir qismi ko‘rinadigan soha — yarim soya.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yarim soyada turgan kuzatuvchi manbani qanday ko‘radi?",
+   "A": "Manbani umuman ko‘rmaydi",
+   "B": "Manbaning faqat bir qismini ko‘radi",
+   "C": "Manbani ikki baravar katta ko‘radi",
+   "D": "Manbani butunlay ko‘radi",
+   "kalit": "B",
+   "izoh": "Yarim soyaga manbaning faqat ba’zi nuqtalaridan yorug‘lik tushadi; to‘liq soyada manba butunlay ko‘rinmaydi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Oy tutilishi qachon ro‘y beradi?",
+   "A": "Yer Quyosh bilan Oy orasida bo‘lib, Oy Yer soyasiga kirganda",
+   "B": "Oy Yer bilan Quyosh orasidan o‘tganda",
+   "C": "Oy Yerdan eng uzoq nuqtaga yetganda",
+   "D": "Quyosh Yer bilan Oy orasida bo‘lganda",
+   "kalit": "A",
+   "izoh": "Oy Yer soyasiga kirganda Oy tutiladi. Oy Yer bilan Quyosh orasidan o‘tganda esa Quyosh tutiladi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Periskopda to‘siq ortidagi narsani ko‘rish uchun qanday ko‘zgular ishlatiladi?",
+   "A": "Ikkita parallel yassi ko‘zgu",
+   "B": "Bitta botiq sferik ko‘zgu",
+   "C": "Ikkita o‘zaro 60° li yassi ko‘zgu",
+   "D": "Ikkita o‘zaro perpendikulyar yassi ko‘zgu",
+   "kalit": "A",
+   "izoh": "Periskopda ikki parallel yassi ko‘zgu nurni ikki marta qaytaradi. O‘zaro perpendikulyar ko‘zgular nurni kelgan tomoniga qaytaradi.",
+   "manba_bet": "670",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘likning vakuumda t vaqtda bosib o‘tgan masofasi qaysi formula bilan topiladi?",
+   "A": "s = ct²",
+   "B": "s = ct/2",
+   "C": "s = c/t",
+   "D": "s = ct",
+   "kalit": "D",
+   "izoh": "Vakuumda yorug‘lik o‘zgarmas c tezlik bilan tarqaladi: s = ct. ct/2 — qaytgan signal bo‘yicha masofa topishda ishlatiladi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Geometrik optika (nurni to‘g‘ri chiziq deb qarash) qachon o‘rinli?",
+   "A": "To‘siq o‘lchamlari to‘lqin uzunligiga teng bo‘lganda",
+   "B": "To‘siq o‘lchamlari to‘lqin uzunligidan juda kichik bo‘lganda",
+   "C": "To‘siq o‘lchamlari yorug‘lik to‘lqin uzunligidan juda katta bo‘lganda",
+   "D": "Faqat yorug‘lik vakuumda tarqalganda",
+   "kalit": "C",
+   "izoh": "Nurni to‘g‘ri chiziq deb qarash to‘siq o‘lchamlari to‘lqin uzunligidan juda katta bo‘lganda to‘g‘ri keladi.",
+   "manba_bet": "666",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Nurlarning aylanuvchanligi nimani bildiradi?",
+   "A": "Kesishgan nurlar bir-biri atrofida aylanadi",
+   "B": "Teskari yo‘naltirilgan nur avvalgi yo‘li bo‘ylab qaytadi",
+   "C": "Ko‘zgu aylansa, nur ikki baravar tez aylanadi",
+   "D": "Nur muhitlar chegarasida doimo aylanib qaytadi",
+   "kalit": "B",
+   "izoh": "Qaytgan nur yo‘nalishida yuborilgan nur tushuvchi nur yo‘li bo‘ylab qaytadi. Ikki baravar tez aylanish — ko‘zgu aylanganda nurga tegishli boshqa xossa.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nur yassi ko‘zgu sirtiga 25° burchak ostida tushmoqda. Tushish burchagi necha gradus?",
+   "A": "50°",
+   "B": "130°",
+   "C": "65°",
+   "D": "25°",
+   "kalit": "C",
+   "izoh": "Tushish burchagi normal bilan o‘lchanadi: α = 90° − 25° = 65°. 25° — nur bilan sirt orasidagi burchak.",
+   "manba_bet": "667",
+   "tekshiruv": "90-25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tushish burchagi 32° ga teng. Tushuvchi va qaytgan nurlar orasidagi burchak necha gradus?",
+   "A": "32°",
+   "B": "116°",
+   "C": "64°",
+   "D": "58°",
+   "kalit": "C",
+   "izoh": "φ = 2α = 64°. 58° — ko‘zgu sirti bilan nur orasidagi burchak, 116° — shu burchakning ikkilangani.",
+   "manba_bet": "667",
+   "tekshiruv": "2*32"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tushayotgan nur o‘zgarmagan holda yassi ko‘zgu 12° ga burildi. Qaytgan nur necha gradusga buriladi?",
+   "A": "24°",
+   "B": "12°",
+   "C": "6°",
+   "D": "48°",
+   "kalit": "A",
+   "izoh": "Ko‘zgu β ga burilsa, qaytgan nur 2β = 24° ga buriladi.",
+   "manba_bet": "667",
+   "tekshiruv": "2*12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Buyum yassi ko‘zgudan 45 sm uzoqlikda turibdi. Buyum bilan uning tasviri orasidagi masofa qancha?",
+   "A": "22,5 sm",
+   "B": "45 sm",
+   "C": "135 sm",
+   "D": "90 sm",
+   "kalit": "D",
+   "izoh": "Tasvir ko‘zgu orqasida 45 sm masofada: AA′ = 2d = 90 sm. 45 sm — tasvirdan ko‘zgugacha masofa.",
+   "manba_bet": "668",
+   "tekshiruv": "2*45"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Odam vertikal yassi ko‘zguga 0,8 m/s tezlik bilan yaqinlashmoqda. Uning tasviri ko‘zguga qanday tezlik bilan yaqinlashadi?",
+   "A": "1,6 m/s",
+   "B": "0,8 m/s",
+   "C": "3,2 m/s",
+   "D": "0,4 m/s",
+   "kalit": "B",
+   "izoh": "Tasvir ko‘zguga buyum bilan bir xil v tezlikda yaqinlashadi; 1,6 m/s — tasvirning odamga nisbatan tezligi.",
+   "manba_bet": "668",
+   "tekshiruv": "0.8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bo‘yi 1,8 m bo‘lgan odam o‘zini vertikal ko‘zguda to‘liq ko‘rishi uchun ko‘zgu balandligi kamida qancha bo‘lishi kerak?",
+   "A": "3,6 m",
+   "B": "0,45 m",
+   "C": "1,8 m",
+   "D": "0,9 m",
+   "kalit": "D",
+   "izoh": "hmin = l/2 = 0,9 m. Ko‘zgu odam bo‘yiga teng bo‘lishi shart emas.",
+   "manba_bet": "668",
+   "tekshiruv": "1.8/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki yassi ko‘zgu orasidagi burchak 45°. Ular orasidagi nuqtaviy buyumning nechta tasviri hosil bo‘ladi?",
+   "A": "7 ta",
+   "B": "6 ta",
+   "C": "8 ta",
+   "D": "4 ta",
+   "kalit": "A",
+   "izoh": "N = 360°/φ − 1 = 8 − 1 = 7. 8 ta — «−1» ni unutish xatosi.",
+   "manba_bet": "668",
+   "tekshiruv": "360/45-1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘lik vakuumda 2 s da qancha masofani bosib o‘tadi?",
+   "A": "3·10⁵ km",
+   "B": "6·10⁵ km",
+   "C": "1,5·10⁵ km",
+   "D": "6·10⁸ km",
+   "kalit": "B",
+   "izoh": "s = ct = 3·10⁵ km/s · 2 s = 6·10⁵ km. 6·10⁸ km — metrni kilometrga o‘tkazmaslik xatosi.",
+   "manba_bet": "667",
+   "tekshiruv": "3e5*2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Nur yassi ko‘zguga tik (sirtiga perpendikulyar) tushdi. Tushish burchagi va qaytgan nur yo‘nalishi qanday?",
+   "A": "Tushish burchagi 0°, nur kelgan yo‘li bo‘ylab orqaga qaytadi",
+   "B": "Tushish burchagi 90°, nur ko‘zgu sirti bo‘ylab ketadi",
+   "C": "Tushish burchagi 90°, nur kelgan yo‘li bo‘ylab orqaga qaytadi",
+   "D": "Tushish burchagi 0°, nur ko‘zgu sirti bo‘ylab ketadi",
+   "kalit": "A",
+   "izoh": "Tik tushgan nur normal bo‘ylab ketadi, demak α = 0° va α′ = 0°: nur o‘z yo‘li bo‘ylab qaytadi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Odam yassi ko‘zguga parallel ravishda 2 m yurdi. Odam bilan uning tasviri orasidagi masofa qanday o‘zgaradi?",
+   "A": "2 m ga kamayadi",
+   "B": "2 m ga ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "4 m ga ortadi",
+   "kalit": "C",
+   "izoh": "Ko‘zguga parallel siljishda odamdan ko‘zgugacha masofa o‘zgarmaydi, demak AA′ = 2d ham o‘zgarmaydi.",
+   "manba_bet": "668",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun o‘zi nur chiqarmaydigan kitob yoki devorni xonaning istalgan joyidan ko‘ra olamiz?",
+   "A": "Ulardan yorug‘lik tarqoq qaytib, har tomonga sochiladi",
+   "B": "Ular yorug‘likni tekis qaytarib, bir yo‘nalishga yuboradi",
+   "C": "Ular tushgan yorug‘likni to‘liq yutadi",
+   "D": "Yorug‘lik ulardan o‘tib, orqa tomonga tarqaladi",
+   "kalit": "A",
+   "izoh": "Bunday sirtlar g‘adir-budur, ulardan yorug‘lik tarqoq qaytadi va har tomondan ko‘zga tushadi.",
+   "manba_bet": "670",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Parallel nurlar dastasi silliq ko‘zgusimon sirtga tushdi. Qaytgan dasta qanday bo‘ladi?",
+   "A": "Parallel dasta bo‘lib qoladi",
+   "B": "Har tomonga sochilib ketadi",
+   "C": "Bitta nuqtada yig‘iladi",
+   "D": "Sirt bo‘ylab tarqaladi",
+   "kalit": "A",
+   "izoh": "Ko‘zgusimon sirtda tekis qaytish ro‘y beradi: barcha nurlarda tushish burchagi bir xil, qaytgan nurlar ham parallel.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Quyosh tutilishida osmon jismlari qanday joylashadi?",
+   "A": "Oy va Yer Quyoshning ikki tomonida bo‘ladi",
+   "B": "Oy Yer bilan Quyosh orasida bo‘ladi",
+   "C": "Yer Quyosh bilan Oy orasida bo‘ladi",
+   "D": "Quyosh Yer bilan Oy orasida bo‘ladi",
+   "kalit": "B",
+   "izoh": "Oy Yer bilan Quyosh orasidan o‘tganda Yerga Oyning soyasi tushadi — Quyosh tutiladi. Yer o‘rtada bo‘lsa — Oy tutilishi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Quyosh tutilishida Quyosh to‘la tutilgan (butunlay ko‘rinmaydigan) joylar qayerda bo‘ladi?",
+   "A": "Yerning Quyosh tushmaydigan tungi tomonida",
+   "B": "Yerning Oy tomondagi barcha joylarida",
+   "C": "Oyning yarim soyasi tushgan joyda",
+   "D": "Oyning to‘liq soyasi tushgan joyda",
+   "kalit": "D",
+   "izoh": "Oyning to‘liq soyasidagi joyda Quyosh to‘la tutiladi, yarim soyadagi joyda esa qisman tutiladi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi holda noshaffof jism orqasida to‘liq soya bilan birga yarim soya ham hosil bo‘ladi?",
+   "A": "Manba nuqtaviy bo‘lganda",
+   "B": "Manba nuqtaviy bo‘lmaganda (kengaygan manba)",
+   "C": "Jism shaffof bo‘lganda",
+   "D": "Ekran jismga tegib turganda",
+   "kalit": "B",
+   "izoh": "Kengaygan manbaning har bir nuqtasi alohida soya beradi: umumiy qism — to‘liq soya, atrofi — yarim soya. Nuqtaviy manbada faqat aniq chegarali to‘liq soya bo‘ladi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yassi ko‘zgu 0,5 rad/s burchak tezlik bilan aylanmoqda, tushuvchi nur esa o‘zgarmaydi. Qaytgan nur qanday burchak tezlik bilan aylanadi?",
+   "A": "0,5 rad/s",
+   "B": "2 rad/s",
+   "C": "0,25 rad/s",
+   "D": "1 rad/s",
+   "kalit": "D",
+   "izoh": "Ko‘zgu ω bilan aylansa, qaytgan nur 2ω = 1 rad/s bilan aylanadi.",
+   "manba_bet": "667",
+   "tekshiruv": "2*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir paytda balandligi 2 m bo‘lgan ustun soyasi 3 m, daraxt soyasi esa 12 m. Daraxt balandligi qancha?",
+   "A": "6 m",
+   "B": "18 m",
+   "C": "8 m",
+   "D": "4,5 m",
+   "kalit": "C",
+   "izoh": "Quyosh nurlari parallel: H/L = h/l, H = 12·2/3 = 8 m. 18 m — nisbatni teskari olish xatosi.",
+   "manba_bet": "670",
+   "tekshiruv": "12*2/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘lik vakuumda 0,01 s da qancha masofani bosib o‘tadi?",
+   "A": "3·10⁸ km",
+   "B": "3 000 km",
+   "C": "300 km",
+   "D": "30 000 km",
+   "kalit": "B",
+   "izoh": "s = ct = 3·10⁸ m/s · 0,01 s = 3·10⁶ m = 3 000 km.",
+   "manba_bet": "667",
+   "tekshiruv": "3e5*0.01"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tushish burchagi 40° dan 55° ga oshirildi. Qaytish burchagi necha gradusga oshadi?",
+   "A": "30°",
+   "B": "55°",
+   "C": "7,5°",
+   "D": "15°",
+   "kalit": "D",
+   "izoh": "α′ = α, demak qaytish burchagi ham 15° ga oshadi. 30° — tushgan va qaytgan nurlar orasidagi burchak o‘zgarishi.",
+   "manba_bet": "667",
+   "tekshiruv": "55-40"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "O‘zaro perpendikulyar ikki yassi ko‘zgudan ketma-ket qaytgan nur qanday yo‘naladi?",
+   "A": "Tushuvchi nur yo‘nalishida davom etadi",
+   "B": "Tushuvchi nurga perpendikulyar ketadi",
+   "C": "Kelgan tomoniga parallel ravishda qaytadi",
+   "D": "Ko‘zgular kesishgan chiziq bo‘ylab ketadi",
+   "kalit": "C",
+   "izoh": "Ikki ko‘zgudan qaytgan nur tushgan nur bilan δ = 2φ = 180° hosil qiladi, ya’ni kelgan tomoniga parallel qaytadi.",
+   "manba_bet": "668",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur bilan ko‘zgu sirti orasidagi burchak 28°. Tushuvchi va qaytgan nurlar orasidagi burchak necha gradus?",
+   "A": "56°",
+   "B": "124°",
+   "C": "152°",
+   "D": "62°",
+   "kalit": "B",
+   "izoh": "α = 90° − 28° = 62°, φ = 2α = 124°. 56° — sirt bilan burchakni ikkilash xatosi.",
+   "manba_bet": "667",
+   "tekshiruv": "2*(90-28)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tushuvchi va qaytgan nurlar orasidagi burchak qaytgan nur bilan ko‘zgu sirti orasidagi burchakdan 4 marta katta. Tushish burchagini toping.",
+   "A": "60°",
+   "B": "45°",
+   "C": "72°",
+   "D": "30°",
+   "kalit": "A",
+   "izoh": "2α = 4(90° − α), bundan 6α = 360°, α = 60°. 72° — 2α o‘rniga α ni olish (α = 4(90° − α)).",
+   "manba_bet": "667",
+   "tekshiruv": "360/6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Odam yassi ko‘zgudan 2,5 m uzoqlikda turgan edi. U ko‘zguga 0,7 m yaqinlashdi. Endi odam bilan uning tasviri orasidagi masofa qancha?",
+   "A": "1,8 m",
+   "B": "4,3 m",
+   "C": "5 m",
+   "D": "3,6 m",
+   "kalit": "D",
+   "izoh": "d = 2,5 − 0,7 = 1,8 m, AA′ = 2d = 3,6 m. 1,8 m — ko‘zgugacha masofa, 4,3 m — 5 − 0,7.",
+   "manba_bet": "668",
+   "tekshiruv": "2*(2.5-0.7)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Odam qimirlamay turibdi, vertikal yassi ko‘zgu esa unga 0,4 m/s tezlik bilan tik yaqinlashmoqda. Tasvir odamga qanday tezlik bilan yaqinlashadi?",
+   "A": "1,6 m/s",
+   "B": "0,4 m/s",
+   "C": "0,8 m/s",
+   "D": "0,2 m/s",
+   "kalit": "C",
+   "izoh": "Odamdan ko‘zgugacha masofa d har sekundda 0,4 m kamayadi, AA′ = 2d esa 0,8 m kamayadi: tezlik 0,8 m/s.",
+   "manba_bet": "668",
+   "tekshiruv": "2*0.4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki yassi ko‘zgu orasiga qo‘yilgan nuqtaviy buyumning 11 ta tasviri hosil bo‘ldi. Ko‘zgular orasidagi burchak necha gradus?",
+   "A": "30°",
+   "B": "32,7°",
+   "C": "60°",
+   "D": "36°",
+   "kalit": "A",
+   "izoh": "N + 1 = 360°/φ, 12 = 360°/φ, φ = 30°. 32,7° — 360°/11, «−1» hisobga olinmagan.",
+   "manba_bet": "668",
+   "tekshiruv": "360/12"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘zaro 35° burchak hosil qilgan ikki yassi ko‘zgudan ketma-ket qaytgan nur tushgan nur bilan qanday burchak hosil qiladi?",
+   "A": "35°",
+   "B": "70°",
+   "C": "110°",
+   "D": "145°",
+   "kalit": "B",
+   "izoh": "Ikki ko‘zgudan qaytishda δ = 2φ = 70°. 110° — 180° − 2φ, 145° — 180° − φ.",
+   "manba_bet": "668",
+   "tekshiruv": "2*35"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir paytda 1,5 m li tayoq soyasi 1,2 m, bino soyasi esa 18 m. Bino balandligi qancha?",
+   "A": "21,6 m",
+   "B": "22,5 m",
+   "C": "14,4 m",
+   "D": "27 m",
+   "kalit": "B",
+   "izoh": "H/L = h/l, H = 18·1,5/1,2 = 22,5 m. 14,4 m — nisbatni teskari olish (18·1,2/1,5).",
+   "manba_bet": "670",
+   "tekshiruv": "18*1.5/1.2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Lazer impulsi Oydagi qaytargichga yuborilib, 2,56 s dan keyin qaytib keldi. Yerdan Oygacha masofa qancha?",
+   "A": "3,84·10⁵ m",
+   "B": "7,68·10⁸ m",
+   "C": "3,84·10⁸ m",
+   "D": "1,92·10⁸ m",
+   "kalit": "C",
+   "izoh": "Yorug‘lik masofani ikki marta bosadi: s = ct/2 = 3·10⁸·2,56/2 = 3,84·10⁸ m. 7,68·10⁸ m — ikkiga bo‘lmaslik.",
+   "manba_bet": "667",
+   "tekshiruv": "3e8*2.56/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tushuvchi nur o‘zgarmagan holda yassi ko‘zgu tekis aylanmoqda. Qaytgan nur 3 s da 60° ga burildi. Ko‘zguning burchak tezligi qancha?",
+   "A": "10°/s",
+   "B": "5°/s",
+   "C": "40°/s",
+   "D": "20°/s",
+   "kalit": "A",
+   "izoh": "Qaytgan nur 2ω bilan aylanadi: 2ω = 60°/3 s = 20°/s, ω = 10°/s. 20°/s — nurning burchak tezligi.",
+   "manba_bet": "667",
+   "tekshiruv": "60/3/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur yassi ko‘zguga tik tushmoqda. Tushuvchi nur o‘zgarmagan holda ko‘zgu 18° ga burildi. Tushuvchi va qaytgan nurlar orasidagi burchak qancha bo‘ladi?",
+   "A": "144°",
+   "B": "18°",
+   "C": "36°",
+   "D": "72°",
+   "kalit": "C",
+   "izoh": "Ko‘zgu 18° burilsa, normal ham 18° ga buriladi: α = 18°, φ = 2α = 36°.",
+   "manba_bet": "667",
+   "tekshiruv": "2*18"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bo‘yi 1,7 m bo‘lgan odamning ko‘zlari boshining tepasidan 10 sm pastda. U o‘zini vertikal ko‘zguda to‘liq ko‘rishi uchun ko‘zguning pastki cheti poldan ko‘pi bilan qanday balandlikda bo‘lishi kerak?",
+   "A": "0,8 m",
+   "B": "0,85 m",
+   "C": "0,9 m",
+   "D": "1,6 m",
+   "kalit": "A",
+   "izoh": "Oyoqdan qaytib ko‘zga tushadigan nur ko‘zgu ko‘z balandligining yarmida: (1,7 − 0,1)/2 = 0,8 m. 0,85 m — l/2 ni ko‘z balandligi o‘rniga olish.",
+   "manba_bet": "668",
+   "tekshiruv": "(1.7-0.1)/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Odam yassi ko‘zguga 1,2 m/s tezlik bilan tik yaqinlashmoqda. 3 s da odam bilan uning tasviri orasidagi masofa qanchaga kamayadi?",
+   "A": "14,4 m",
+   "B": "7,2 m",
+   "C": "2,4 m",
+   "D": "3,6 m",
+   "kalit": "B",
+   "izoh": "Tasvir odamga 2v = 2,4 m/s tezlik bilan yaqinlashadi: 2,4·3 = 7,2 m. 3,6 m — odamning ko‘zguga yaqinlashishi.",
+   "manba_bet": "668",
+   "tekshiruv": "2*1.2*3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Ferma prinsipiga ko‘ra nima uchun optik bir jinsli bo‘lmagan muhitda nurlar egiladi?",
+   "A": "Bir jinsli bo‘lmagan muhitda yorug‘lik tezligi c dan oshadi",
+   "B": "Bunday muhitda yorug‘lik faqat qaytadi, to‘g‘ri tarqalmaydi",
+   "C": "Bunday muhitda nurlar bir-biriga ta’sir qilib, yo‘nalishini o‘zgartiradi",
+   "D": "Tezlik har xil bo‘lgani uchun eng kam vaqt yo‘li to‘g‘ri chiziq bo‘lmaydi",
+   "kalit": "D",
+   "izoh": "Nuqtalarda tezlik turlicha bo‘lgani uchun eng tez yo‘l egri chiziq bo‘ladi. Nurlarning bir-biriga ta’siri yo‘q — mustaqillik qonuni.",
+   "manba_bet": "666",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Quyosh tutilishida Oyning yarim soyasidagi kuzatuvchi bilan to‘liq soyasidagi kuzatuvchi nimani ko‘radi?",
+   "A": "Ikkalasi ham Quyoshni to‘liq ko‘radi, faqat yorug‘ligi kamayadi",
+   "B": "Ikkalasi ham Quyoshni qisman tutilgan holda ko‘radi",
+   "C": "Yarim soyadagisi Quyoshni qisman, to‘liq soyadagisi umuman ko‘rmaydi",
+   "D": "Yarim soyadagisi Quyoshni umuman ko‘rmaydi, to‘liq soyadagisi qisman ko‘radi",
+   "kalit": "C",
+   "izoh": "To‘liq soyada Quyosh to‘la tutiladi, yarim soyada uning bir qismi qoraygan ko‘rinadi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Kengaygan lampa o‘rniga xuddi shu joyga nuqtaviy manba qo‘yildi. Jism orqasidagi ekrandagi soyada nima o‘zgaradi?",
+   "A": "Yarim soya kengayib, to‘liq soyani qoplaydi",
+   "B": "Yarim soya yo‘qoladi, soya chegarasi aniq bo‘ladi",
+   "C": "To‘liq soya yo‘qolib, faqat yarim soya qoladi",
+   "D": "Soya umuman hosil bo‘lmaydi",
+   "kalit": "B",
+   "izoh": "Nuqtaviy manbada faqat aniq chegarali to‘liq soya bo‘ladi; yarim soya manba kengaygan bo‘lgani uchun hosil bo‘ladi.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tushish burchagi 50°. Tushuvchi nur o‘zgarmagan holda ko‘zgu tushish burchagini oshiradigan tomonga 8° burildi. Tushuvchi va qaytgan nurlar orasidagi burchak qancha bo‘ladi?",
+   "A": "84°",
+   "B": "100°",
+   "C": "108°",
+   "D": "116°",
+   "kalit": "D",
+   "izoh": "Yangi tushish burchagi 58°, φ = 2·58° = 116°. 84° — burchakni kamaytirish, 108° — faqat 8° qo‘shish.",
+   "manba_bet": "667",
+   "tekshiruv": "2*(50+8)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Buyum yassi ko‘zguga tik yo‘nalishda 1,5 s da 0,9 m yaqinlashdi. Tasvirning buyumga nisbatan tezligi qancha?",
+   "A": "2,4 m/s",
+   "B": "0,6 m/s",
+   "C": "1,2 m/s",
+   "D": "1,8 m/s",
+   "kalit": "C",
+   "izoh": "Buyum tezligi v = 0,9/1,5 = 0,6 m/s, tasvirniki buyumga nisbatan 2v = 1,2 m/s.",
+   "manba_bet": "668",
+   "tekshiruv": "2*0.9/1.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki yassi ko‘zgu o‘zaro perpendikulyar. Nur birinchi ko‘zguga 25° tushish burchagi bilan tushdi. Ikkinchi ko‘zguga tushish burchagi qancha?",
+   "A": "50°",
+   "B": "25°",
+   "C": "115°",
+   "D": "65°",
+   "kalit": "D",
+   "izoh": "Birinchi ko‘zgudan qaytgan nur ikkinchi ko‘zgu sirti bilan 25° hosil qiladi, demak tushish burchagi 90° − 25° = 65°.",
+   "manba_bet": "668",
+   "tekshiruv": "90-25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yorug‘lik vakuumda 1 mks da qancha masofani bosib o‘tadi?",
+   "A": "3 km",
+   "B": "30 m",
+   "C": "300 km",
+   "D": "300 m",
+   "kalit": "D",
+   "izoh": "s = ct = 3·10⁸ m/s · 10⁻⁶ s = 300 m. 300 km — 1 ms uchun javob.",
+   "manba_bet": "667",
+   "tekshiruv": "3e8*1e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Juda silliq ko‘zgu sirti ham yorug‘likni oz bo‘lsa-da sochadi. Bu nimaga olib keladi?",
+   "A": "Ko‘zguning o‘zini ham ko‘ra olamiz",
+   "B": "Ko‘zgu tasvir hosil qila olmaydi",
+   "C": "Ko‘zgu orqasida haqiqiy tasvir hosil bo‘ladi",
+   "D": "Qaytish burchagi tushish burchagidan katta bo‘ladi",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra, juda silliq sirt ham yorug‘likni sochadi, aks holda uni ko‘ra olmas edik.",
+   "manba_bet": "670",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda odamdan vertikal yassi ko‘zgugacha masofaning vaqtga bog‘liqligi berilgan. Odamning tasviri unga qanday tezlik bilan yaqinlashadi?",
+   "A": "4,5 m/s",
+   "B": "2 m/s",
+   "C": "1,5 m/s",
+   "D": "3 m/s",
+   "kalit": "D",
+   "izoh": "Grafikdan v = (6 − 1,5)/3 = 1,5 m/s. Tasvir odamga 2v = 3 m/s tezlik bilan yaqinlashadi; 1,5 m/s — tasvirning ko‘zguga yaqinlashish tezligi.",
+   "manba_bet": "668",
+   "tekshiruv": "2*(6-1.5)/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "d, m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        3,
+        1.5
+       ]
+      ],
+      "nom": "d(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda odam bilan uning yassi ko‘zgudagi tasviri orasidagi masofaning vaqtga bog‘liqligi berilgan. Odam ko‘zguga qanday tezlik bilan yaqinlashgan?",
+   "A": "0,5 m/s",
+   "B": "3 m/s",
+   "C": "0,75 m/s",
+   "D": "1,5 m/s",
+   "kalit": "C",
+   "izoh": "AA′ 4 s da 6 m kamaygan, bu 2Δx ga teng: Δx = 3 m, v = 3/4 = 0,75 m/s. 1,5 m/s — AA′ ning o‘zgarish tezligi.",
+   "manba_bet": "668",
+   "tekshiruv": "(10-4)/2/4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "AA’, m",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        4,
+        4
+       ]
+      ],
+      "nom": "AA’(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir paytda o‘lchangan buyumlar balandligi va soyalari uzunligi berilgan. Soyasi 14 m bo‘lgan bino balandligi qancha?",
+   "A": "11,2 m",
+   "B": "14 m",
+   "C": "35 m",
+   "D": "17,5 m",
+   "kalit": "D",
+   "izoh": "H/L = h/l = 1/0,8 = 1,25; H = 14·1,25 = 17,5 m. 11,2 m — 14·0,8 (nisbatni teskari olish).",
+   "manba_bet": "670",
+   "tekshiruv": "14/0.8",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Buyum",
+     "h, m",
+     "l, m"
+    ],
+    "qatorlar": [
+     [
+      "tayoq",
+      "1",
+      "0,8"
+     ],
+     [
+      "ustun",
+      "2,5",
+      "2"
+     ],
+     [
+      "bino",
+      "?",
+      "14"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki yassi ko‘zgu orasidagi burchak φ va ular orasidagi nuqtaviy buyumning tasvirlari soni N berilgan. Bo‘sh kataklardagi sonlarni toping.",
+   "A": "4 va 10",
+   "B": "5 va 10",
+   "C": "4 va 9",
+   "D": "5 va 9",
+   "kalit": "C",
+   "izoh": "N = 360°/φ − 1: 72° da 5 − 1 = 4, 36° da 10 − 1 = 9. 5 va 10 — «−1» unutilgan.",
+   "manba_bet": "668",
+   "tekshiruv": "360/36-1",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "φ",
+     "180°",
+     "120°",
+     "90°",
+     "72°",
+     "60°",
+     "36°"
+    ],
+    "qatorlar": [
+     [
+      "N",
+      "1",
+      "2",
+      "3",
+      "?",
+      "5",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda tushuvchi va qaytgan nurlar orasidagi burchak φ ning nur bilan ko‘zgu sirti orasidagi burchak θ ga bog‘liqligi berilgan. φ = 100° bo‘lganda θ qancha?",
+   "A": "50°",
+   "B": "40°",
+   "C": "25°",
+   "D": "80°",
+   "kalit": "B",
+   "izoh": "φ = 2α = 2(90° − θ) = 180° − 2θ; 100° = 180° − 2θ, θ = 40°. 50° — tushish burchagi α.",
+   "manba_bet": "667",
+   "tekshiruv": "(180-100)/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "θ, °",
+    "y": "φ, °",
+    "x_min": 0,
+    "x_max": 90,
+    "y_min": 0,
+    "y_max": 180,
+    "qadam_x": 10,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        180
+       ],
+       [
+        90,
+        0
+       ]
+      ],
+      "nom": "φ(θ)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ko‘cha chirog‘i 4,8 m balandlikda. Bo‘yi 1,6 m bo‘lgan bola chiroq ustunidan 4 m uzoqlikda turibdi. Bola soyasining uzunligi qancha?",
+   "A": "1,33 m",
+   "B": "4 m",
+   "C": "3 m",
+   "D": "2 m",
+   "kalit": "D",
+   "izoh": "O‘xshash uchburchaklar: l/(4 + l) = 1,6/4,8, bundan l = 1,6·4/3,2 = 2 m. 1,33 m — l = 1,6·4/4,8 (soyani ustundan hisoblamaslik).",
+   "manba_bet": "670",
+   "tekshiruv": "1.6*4/(4.8-1.6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘zaro φ burchak ostidagi ikki yassi ko‘zgudan ketma-ket qaytgan nur tushgan nur bilan 110° burchak hosil qildi. φ qancha?",
+   "A": "110°",
+   "B": "35°",
+   "C": "70°",
+   "D": "55°",
+   "kalit": "D",
+   "izoh": "δ = 2φ, φ = 110°/2 = 55°. 35° — (180° − 110°)/2.",
+   "manba_bet": "668",
+   "tekshiruv": "110/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yassi ko‘zgu burilish burchagi β ning vaqtga bog‘liqligi berilgan, tushuvchi nur o‘zgarmaydi. Qaytgan nur qanday burchak tezlik bilan aylanadi?",
+   "A": "12°/s",
+   "B": "3°/s",
+   "C": "6°/s",
+   "D": "24°/s",
+   "kalit": "A",
+   "izoh": "Ko‘zgu ω = 30°/5 s = 6°/s bilan buriladi, qaytgan nur esa 2ω = 12°/s bilan.",
+   "manba_bet": "667",
+   "tekshiruv": "2*30/5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "β, °",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        5,
+        30
+       ]
+      ],
+      "nom": "β(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Odam yerga nisbatan 1 m/s tezlik bilan ko‘zguga yaqinlashmoqda, ko‘zgu ham odamga 0,5 m/s tezlik bilan yaqinlashmoqda. Tasvir odamga qanday tezlik bilan yaqinlashadi?",
+   "A": "3 m/s",
+   "B": "2 m/s",
+   "C": "1,5 m/s",
+   "D": "2,5 m/s",
+   "kalit": "A",
+   "izoh": "Odamning ko‘zguga nisbatan tezligi 1 + 0,5 = 1,5 m/s, tasvir odamga 2·1,5 = 3 m/s tezlik bilan yaqinlashadi. 2,5 m/s — faqat odam tezligini ikkilash.",
+   "manba_bet": "668",
+   "tekshiruv": "2*(1+0.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yassi ko‘zgu tekisligi x = 1 m to‘g‘ri chiziq bo‘ylab (y o‘qiga parallel) joylashgan. A nuqta koordinatalari (4; 2) m. Uning tasviri koordinatalari qanday?",
+   "A": "(6; 2)",
+   "B": "(−4; 2)",
+   "C": "(−2; 2)",
+   "D": "(−3; 2)",
+   "kalit": "C",
+   "izoh": "Tasvir ko‘zguga nisbatan simmetrik: A ko‘zgudan 3 m o‘ngda, tasvir 3 m chapda, x′ = 1 − 3 = −2. (−4; 2) — ko‘zguni y o‘qida deb olish, (−3; 2) — masofani koordinata deb olish.",
+   "manba_bet": "668",
+   "tekshiruv": "2*1-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki yassi ko‘zgu orasidagi burchak 90° edi. Burchak ikki marta kamaytirilsa, ular orasidagi buyum tasvirlari soni 3 tadan nechtaga yetadi?",
+   "A": "5 ta",
+   "B": "7 ta",
+   "C": "6 ta",
+   "D": "8 ta",
+   "kalit": "B",
+   "izoh": "φ = 45°: N = 360°/45° − 1 = 7. 6 ta — tasvirlar sonini ikkilash, 8 ta — «−1» unutilgan.",
+   "manba_bet": "668",
+   "tekshiruv": "360/45-1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bo‘yi 1,8 m bo‘lgan odamning ko‘zlari poldan 1,68 m balandlikda. U o‘zini vertikal ko‘zguda to‘liq ko‘rishi uchun ko‘zguning yuqori cheti poldan kamida qanday balandlikda bo‘lishi kerak?",
+   "A": "0,9 m",
+   "B": "1,74 m",
+   "C": "1,68 m",
+   "D": "1,8 m",
+   "kalit": "B",
+   "izoh": "Boshning tepasidan qaytgan nur ko‘zgu ko‘z va bosh balandliklarining o‘rtasida: (1,68 + 1,8)/2 = 1,74 m. 0,9 m — l/2 (ko‘zgu uzunligi bilan aralashtirish).",
+   "manba_bet": "668",
+   "tekshiruv": "(1.68+1.8)/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Periskop quvurida ikki parallel yassi ko‘zgu quvur o‘qiga 45° burchak ostida o‘rnatilgan. Gorizontal kelgan nurning birinchi ko‘zguga tushish burchagi va undagi burilishi qancha?",
+   "A": "90° va 90°",
+   "B": "45° va 45°",
+   "C": "45° va 90°",
+   "D": "45° va 180°",
+   "kalit": "C",
+   "izoh": "Tushish burchagi 45°, tushuvchi va qaytgan nurlar orasidagi burchak 90°, ya’ni nur 90° ga burilib vertikal ketadi.",
+   "manba_bet": "670",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nuqtaviy manbadan 0,5 m da diametri 10 sm bo‘lgan noshaffof disk ekranga parallel turibdi. Ekran manbadan 2 m uzoqda. Ekrandagi to‘liq soya diametri qancha?",
+   "A": "30 sm",
+   "B": "20 sm",
+   "C": "10 sm",
+   "D": "40 sm",
+   "kalit": "D",
+   "izoh": "To‘g‘ri chiziqli tarqalish: D/d = 2/0,5 = 4, D = 40 sm. 30 sm — diskdan ekrangacha 1,5 m ni olish.",
+   "manba_bet": "667",
+   "tekshiruv": "10*2/0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Odam katta yassi ko‘zgu oldida qimirlamay turibdi. Ko‘zgu o‘z tekisligi bo‘ylab 2 m chapga surildi. Odam tasviri qanday o‘zgaradi?",
+   "A": "Tasvir 4 m chapga siljiydi",
+   "B": "Tasvir 2 m chapga siljiydi",
+   "C": "Tasvir joyidan siljimaydi",
+   "D": "Tasvir odamdan 2 m uzoqlashadi",
+   "kalit": "C",
+   "izoh": "Tasvir ko‘zgu tekisligiga nisbatan simmetrik nuqtada. Tekislik o‘z-o‘zi bo‘ylab surilsa o‘zgarmaydi, odamdan ko‘zgugacha masofa ham o‘zgarmaydi.",
+   "manba_bet": "668",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch tajribada tushish burchagi α, nur bilan ko‘zgu sirti orasidagi burchak θ va tushuvchi hamda qaytgan nurlar orasidagi burchak φ berilgan. 2-tajribadagi φ qancha?",
+   "A": "110°",
+   "B": "125°",
+   "C": "70°",
+   "D": "55°",
+   "kalit": "A",
+   "izoh": "α = 90° − 35° = 55°, φ = 2α = 110°. 70° — θ ni ikkilash xatosi.",
+   "manba_bet": "667",
+   "tekshiruv": "2*(90-35)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Tajriba",
+     "α",
+     "θ",
+     "φ"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "20°",
+      "70°",
+      "40°"
+     ],
+     [
+      "2",
+      "?",
+      "35°",
+      "?"
+     ],
+     [
+      "3",
+      "70°",
+      "?",
+      "140°"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Bir vaqtning o‘zida Yerning bir joyida Quyosh to‘la, boshqa joyida qisman tutiladi, uchinchi joyida esa umuman tutilmaydi. Buning sababi nima?",
+   "A": "Bu joylarda Quyosh nurlari turli tezlikda tarqaladi",
+   "B": "Bu joylarga Oyning to‘liq soyasi, yarim soyasi tushadi yoki soya tushmaydi",
+   "C": "Yer atmosferasi Quyosh nurlarini turli joyda turlicha qaytaradi",
+   "D": "Oy Yer soyasiga turli chuqurlikda kiradi",
+   "kalit": "B",
+   "izoh": "Oyning to‘liq soyasi (B1) tushgan joyda Quyosh to‘la, yarim soyasida qisman tutiladi; soya tushmagan joyda tutilish ko‘rinmaydi.",
+   "manba_bet": "669",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yassi ko‘zgu tushuvchi nurga perpendikulyar o‘q atrofida sekundiga 10 marta aylanmoqda. Qaytgan nurning burchak tezligi qancha?",
+   "A": "20 rad/s",
+   "B": "≈ 126 rad/s",
+   "C": "≈ 63 rad/s",
+   "D": "≈ 31 rad/s",
+   "kalit": "B",
+   "izoh": "Ko‘zgu ω = 2π·10 ≈ 63 rad/s bilan aylanadi, qaytgan nur 2ω ≈ 126 rad/s bilan. 20 rad/s — aylanish chastotasini burchak tezlik deb olish.",
+   "manba_bet": "667",
+   "tekshiruv": "2*2*pi*10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Odam yassi ko‘zgudan 3 m uzoqlikda turibdi. Uning orqasida, ko‘zgudan 4 m uzoqlikda devor soati osilgan. Odam soat tasvirini o‘zidan qanday masofada ko‘radi?",
+   "A": "7 m",
+   "B": "8 m",
+   "C": "4 m",
+   "D": "1 m",
+   "kalit": "A",
+   "izoh": "Soat tasviri ko‘zgu orqasida 4 m masofada, odam esa ko‘zgudan 3 m da: 3 + 4 = 7 m. 8 m — soat bilan uning tasviri orasidagi masofa.",
+   "manba_bet": "668",
+   "tekshiruv": "3+4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tushuvchi nur o‘zgarmagan holda yassi ko‘zgu burildi. Natijada tushuvchi va qaytgan nurlar orasidagi burchak 60° dan 100° ga oshdi. Ko‘zgu necha gradusga burilgan?",
+   "A": "20°",
+   "B": "80°",
+   "C": "10°",
+   "D": "40°",
+   "kalit": "A",
+   "izoh": "φ = 2α: α 30° dan 50° ga o‘zgargan, demak normal, ya’ni ko‘zgu 20° ga burilgan. 40° — qaytgan nurning burilishi.",
+   "manba_bet": "667",
+   "tekshiruv": "(100-60)/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ko‘cha chirog‘i 4,5 m balandlikda. Bo‘yi 1,5 m bo‘lgan bola chiroq ustunidan 1,2 m/s tezlik bilan uzoqlashmoqda. Bola soyasining uzunligi qanday tezlik bilan ortadi?",
+   "A": "1,8 m/s",
+   "B": "0,4 m/s",
+   "C": "1,2 m/s",
+   "D": "0,6 m/s",
+   "kalit": "D",
+   "izoh": "l = hx/(H − h) = x/2, demak soya uzunligi 1,2/2 = 0,6 m/s bilan ortadi. 1,8 m/s — soya uchining yerga nisbatan tezligi.",
+   "manba_bet": "670",
+   "tekshiruv": "1.2*1.5/(4.5-1.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bo‘yi 1,6 m bo‘lgan odam soyasi uzunligi l ning ko‘cha chirog‘i ustunidan masofasi x ga bog‘liqligi berilgan. Chiroq qanday balandlikda osilgan?",
+   "A": "5,6 m",
+   "B": "6,4 m",
+   "C": "4,8 m",
+   "D": "4 m",
+   "kalit": "A",
+   "izoh": "l/x = h/(H − h) = 0,4, H − h = 1,6/0,4 = 4 m, H = 5,6 m. 4 m — chiroqning odam boshidan balandligi.",
+   "manba_bet": "670",
+   "tekshiruv": "1.6/0.4+1.6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, m",
+    "y": "l, m",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        0.8
+       ],
+       [
+        4,
+        1.6
+       ],
+       [
+        6,
+        2.4
+       ],
+       [
+        8,
+        3.2
+       ],
+       [
+        10,
+        4
+       ]
+      ],
+      "nom": "l(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tushish burchagi 40°. Tushuvchi nur o‘zgarmagan holda ko‘zgu 15° ga burildi, lekin qaysi tomonga burilgani noma’lum. Endi tushuvchi va qaytgan nurlar orasidagi burchak qancha bo‘lishi mumkin?",
+   "A": "110° yoki 80°",
+   "B": "95° yoki 65°",
+   "C": "Faqat 110°",
+   "D": "110° yoki 50°",
+   "kalit": "D",
+   "izoh": "Yangi tushish burchagi 55° yoki 25° bo‘ladi: φ = 110° yoki 50°. 95° yoki 65° — 2β ni hisobga olmay, faqat 15° qo‘shish yoki ayirish.",
+   "manba_bet": "667",
+   "tekshiruv": "2*(40+15)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yassi ko‘zgu 0,2 rad/s burchak tezlik bilan aylanmoqda. Qaytgan nur ko‘zgudan 5 m uzoqdagi ekranga tik tushgan paytda ekrandagi yorug‘ dog‘ qanday tezlik bilan harakatlanadi?",
+   "A": "2 m/s",
+   "B": "4 m/s",
+   "C": "1 m/s",
+   "D": "0,5 m/s",
+   "kalit": "A",
+   "izoh": "Qaytgan nur 2ω = 0,4 rad/s bilan aylanadi, dog‘ tezligi v = 2ωR = 0,4·5 = 2 m/s. 1 m/s — nur ham ω bilan aylanadi deb olish.",
+   "manba_bet": "667",
+   "tekshiruv": "2*0.2*5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘zaro 60° burchak hosil qilgan ikki yassi ko‘zgu orasida, burchak bissektrisasida, ko‘zgular kesishgan chiziqdan 10 sm uzoqlikda nuqtaviy manba turibdi. Manbadan uning eng uzoq tasvirigacha masofa qancha?",
+   "A": "10 sm",
+   "B": "30 sm",
+   "C": "20 sm",
+   "D": "17,3 sm",
+   "kalit": "C",
+   "izoh": "Manba va uning 5 ta tasviri markazi kesishish chizig‘ida bo‘lgan 10 sm radiusli aylanada 60° oraliqda yotadi; eng uzoq tasvir diametrning qarshi uchida: 20 sm.",
+   "manba_bet": "668",
+   "tekshiruv": "2*10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Odam yassi ko‘zgudan uzoqlashsa, o‘zini to‘liq ko‘rishi uchun zarur eng kichik ko‘zgu balandligi qanday o‘zgaradi?",
+   "A": "Masofaga to‘g‘ri proporsional ravishda ortadi",
+   "B": "O‘zgarmaydi, doim bo‘yining yarmiga teng",
+   "C": "Kamayadi, chunki tasvir kichrayib ko‘rinadi",
+   "D": "Ortadi, chunki tasvir uzoqlashadi",
+   "kalit": "B",
+   "izoh": "hmin = l/2 masofaga bog‘liq emas: o‘xshash uchburchaklarda masofa qisqarib ketadi. Yassi ko‘zgudagi tasvir ham kichraymaydi.",
+   "manba_bet": "668",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir to‘g‘ri chiziq bo‘ylab harakatlanayotgan odam va unga tik turgan yassi ko‘zgu koordinatalarining vaqtga bog‘liqligi berilgan. Tasvirning odamga nisbatan tezligi qancha?",
+   "A": "2 m/s",
+   "B": "1 m/s",
+   "C": "3 m/s",
+   "D": "4 m/s",
+   "kalit": "A",
+   "izoh": "Odam 1,5 m/s, ko‘zgu 0,5 m/s: odamning ko‘zguga nisbatan tezligi 1 m/s, tasvirniki odamga nisbatan 2·1 = 2 m/s. 3 m/s — ko‘zgu harakatini hisobga olmaslik.",
+   "manba_bet": "668",
+   "tekshiruv": "abs(2*(0.5-1.5))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      "nom": "odam"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        10
+       ],
+       [
+        4,
+        12
+       ]
+      ],
+      "nom": "ko‘zgu"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Odam yerga qo‘yilgan kichik yassi ko‘zguda bino tepasini ko‘rmoqda. Uning ko‘zlari yerdan 1,5 m balandlikda, odamdan ko‘zgugacha 2 m, ko‘zgudan binogacha 24 m. Bino balandligi qancha?",
+   "A": "36 m",
+   "B": "32 m",
+   "C": "16 m",
+   "D": "18 m",
+   "kalit": "D",
+   "izoh": "α′ = α bo‘lgani uchun uchburchaklar o‘xshash: H/24 = 1,5/2, H = 18 m. 32 m — nisbatni teskari olish.",
+   "manba_bet": "670",
+   "tekshiruv": "1.5*24/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "O‘zaro φ burchakli ikki yassi ko‘zguning biriga nur tushadi. Birinchi ko‘zguga tushish burchagi biroz oshirilsa (nur ikkala ko‘zgudan qaytaveradi), oxirgi qaytgan nur bilan tushgan nur orasidagi burchak qanday o‘zgaradi?",
+   "A": "Tushish burchagi o‘zgarishining yarmiga ortadi",
+   "B": "Tushish burchagi o‘zgarishiga teng miqdorda kamayadi",
+   "C": "O‘zgarmaydi, doim 2φ ga teng",
+   "D": "Tushish burchagi o‘zgarishining ikki baravariga ortadi",
+   "kalit": "C",
+   "izoh": "δ = 2φ formulada tushish burchagi qatnashmaydi — ikki marta qaytgan nur yo‘nalishi faqat ko‘zgular orasidagi burchakka bog‘liq.",
+   "manba_bet": "668",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Diametri 20 sm bo‘lgan sharsimon lampadan 1 m uzoqda diametri 10 sm bo‘lgan noshaffof disk turibdi. Diskdan 0,5 m orqada parallel ekran bor. Ekrandagi to‘liq soya diametri qancha?",
+   "A": "15 sm",
+   "B": "5 sm",
+   "C": "10 sm",
+   "D": "25 sm",
+   "kalit": "B",
+   "izoh": "To‘liq soya chegarasi lampa va disk chetlarini tutashtiruvchi nurlar bilan aniqlanadi: 5 − (10 − 5)·0,5/1 = 2,5 sm radius, ya’ni 5 sm. 15 sm — lampani nuqtaviy deb olish, 25 sm — yarim soya tashqi chegarasi.",
+   "manba_bet": "667",
+   "tekshiruv": "2*(5-(10-5)*0.5/1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yassi ko‘zgu y o‘qi bo‘ylab joylashgan, A nuqta esa x o‘qi bo‘yicha 3 m/s va y o‘qi bo‘yicha 4 m/s tezlik tashkil etuvchilari bilan harakatlanmoqda. Tasvirning A ga nisbatan tezligi qancha?",
+   "A": "8 m/s",
+   "B": "5 m/s",
+   "C": "6 m/s",
+   "D": "10 m/s",
+   "kalit": "C",
+   "izoh": "Ko‘zguga tik tashkil etuvchi teskari ishorali, parallel tashkil etuvchi bir xil: tasvir tezligi (−3; 4). Nisbiy tezlik faqat x bo‘yicha: 3 + 3 = 6 m/s. 10 m/s — to‘liq tezlikni ikkilash.",
+   "manba_bet": "668",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Odam vertikal yassi ko‘zguga nisbatan 2 m/s tezlik bilan, ko‘zgu sirti bilan 30° burchak hosil qiluvchi yo‘nalishda unga yaqinlashmoqda. Odam bilan tasviri orasidagi masofa qanday tezlik bilan kamayadi?",
+   "A": "1 m/s",
+   "B": "3,46 m/s",
+   "C": "2 m/s",
+   "D": "4 m/s",
+   "kalit": "C",
+   "izoh": "Ko‘zguga tik tashkil etuvchi v·sin 30° = 1 m/s; parallel siljish AA′ ni o‘zgartirmaydi, shuning uchun AA′ 2·1 = 2 m/s bilan kamayadi. 4 m/s — 2v ni to‘liq tezlikdan olish.",
+   "manba_bet": "668",
+   "tekshiruv": "2*2*sin(pi/6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "A va B nuqtalar yassi ko‘zgudan mos ravishda 3 m va 5 m balandlikda, ularning ko‘zgudagi proyeksiyalari orasidagi masofa 8 m. A dan chiqib, ko‘zgudan qaytib B ga tushadigan nur bosib o‘tgan yo‘l qancha?",
+   "A": "≈ 11,3 m",
+   "B": "≈ 8,2 m",
+   "C": "≈ 16 m",
+   "D": "8 m",
+   "kalit": "A",
+   "izoh": "Ferma prinsipi va qaytish qonuni: yo‘l A′B ga teng (A′ — A ning tasviri): √(8² + (3 + 5)²) ≈ 11,3 m. ≈ 8,2 m — √(8² + (5 − 3)²), tasvirsiz to‘g‘ri yo‘l.",
+   "manba_bet": "666",
+   "tekshiruv": "(8**2+8**2)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bo‘yi 1,75 m, ko‘zlari poldan 1,65 m balandlikda bo‘lgan odam vertikal ko‘zguga qaramoqda. Ko‘zgu balandligi 1,2 m, pastki cheti poldan 0,9 m da. Odam o‘zini qanday ko‘radi?",
+   "A": "Oyoqlarining pastki 7,5 sm qismini ko‘rmaydi",
+   "B": "O‘zini to‘liq ko‘radi",
+   "C": "Boshining yuqori 15 sm qismini ko‘rmaydi",
+   "D": "Oyoqlarining pastki 15 sm qismini ko‘rmaydi",
+   "kalit": "D",
+   "izoh": "Ko‘zgu pastki cheti orqali ko‘riladigan eng past nuqta: 2·0,9 − 1,65 = 0,15 m. Yuqori chet 2,1 m da — bosh to‘liq ko‘rinadi. 7,5 sm — ikkilashni unutish.",
+   "manba_bet": "668",
+   "tekshiruv": "(2*0.9-1.65)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ko‘zguga tik harakatlangan odam bilan uning tasviri orasidagi masofaning vaqtga bog‘liqligi berilgan. Odam 8 s da qancha yo‘l bosgan?",
+   "A": "6 m",
+   "B": "12 m",
+   "C": "4 m",
+   "D": "2 m",
+   "kalit": "A",
+   "izoh": "AA′ = 2d: 12 → 4 m da odam 4 m yaqinlashgan, 4 → 8 m da 2 m uzoqlashgan, yo‘l 6 m. 2 m — ko‘chish, 12 m — AA′ o‘zgarishlari yig‘indisi.",
+   "manba_bet": "668",
+   "tekshiruv": "(12-4)/2+(8-4)/2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "AA’, m",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        12
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        6,
+        4
+       ],
+       [
+        8,
+        8
+       ]
+      ],
+      "nom": "AA’(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Qaysi holda yorug‘likni to‘g‘ri chiziqli nur deb qarab, soya chegarasini geometrik optika bilan aniq hisoblab bo‘lmaydi?",
+   "A": "To‘siq diametri 10 sm, ekrangacha 2 m bo‘lganda",
+   "B": "Manba nuqtaviy bo‘lib, to‘siq 1 sm bo‘lganda",
+   "C": "Teshik yoki to‘siq o‘lchami 0,5 mkm atrofida bo‘lganda",
+   "D": "Daraxt soyasi Quyosh nurida kuzatilganda",
+   "kalit": "C",
+   "izoh": "Geometrik optika to‘siq o‘lchami to‘lqin uzunligidan (0,4–0,8 mkm) juda katta bo‘lganda o‘rinli; 0,5 mkm li teshik shu shartni buzadi.",
+   "manba_bet": "666",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tushish burchagi 30°. Tushuvchi nur o‘zgarmagan holda ko‘zgu tushish burchagini kamaytiradigan tomonga 40° ga burildi. Tushuvchi va qaytgan nurlar orasidagi burchak qancha bo‘ladi?",
+   "A": "80°",
+   "B": "140°",
+   "C": "0°",
+   "D": "20°",
+   "kalit": "D",
+   "izoh": "Normal 40° buriladi va nurning boshqa tomoniga o‘tadi: yangi α = 40° − 30° = 10°, φ = 20°. 0° — α ni manfiy chiqqanda nolga tenglash, 140° — 2·(30° + 40°).",
+   "manba_bet": "667",
+   "tekshiruv": "2*(40-30)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir paytda 1,2 m li tik tayoq soyasi 1,5 m. Daraxtdan 10 m uzoqda tik devor bor, daraxt soyasining bir qismi devorga tushib, devorda 2 m balandlikkacha yetgan. Daraxt balandligi qancha?",
+   "A": "14,5 m",
+   "B": "10 m",
+   "C": "12,5 m",
+   "D": "8 m",
+   "kalit": "B",
+   "izoh": "Yerdagi 10 m soyaga 10·1,2/1,5 = 8 m balandlik to‘g‘ri keladi, devordagi 2 m qo‘shiladi: 10 m. 8 m — devordagi qismni unutish, 14,5 m — nisbatni teskari olish.",
+   "manba_bet": "670",
+   "tekshiruv": "10*1.2/1.5+2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Odam yassi ko‘zgudan 1,5 m uzoqlikda turib, telefon kamerasi bilan o‘z tasvirini suratga olmoqchi. Kamerani qanday masofaga fokuslash kerak?",
+   "A": "0,75 m",
+   "B": "3 m",
+   "C": "4,5 m",
+   "D": "1,5 m",
+   "kalit": "B",
+   "izoh": "Tasvir ko‘zgu orqasida 1,5 m da, kameradan esa 1,5 + 1,5 = 3 m uzoqlikda. 1,5 m — ko‘zgu sirtiga fokuslash xatosi.",
+   "manba_bet": "668",
+   "tekshiruv": "2*1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Quyosh nurlari parallel deb hisoblansa ham, baland ustun soyasining uchi aniq emas, xira chegarali ko‘rinadi. Buning sababi nima?",
+   "A": "Yorug‘lik bir jinsli havoda egri chiziq bo‘ylab tarqaladi",
+   "B": "Quyosh nuqtaviy manba emas, soya uchida yarim soya hosil bo‘ladi",
+   "C": "Ustun sirtidan yorug‘lik tekis qaytib, soyani yoritadi",
+   "D": "Kesishgan nurlar bir-biriga ta’sir qilib, chegarani yoyadi",
+   "kalit": "B",
+   "izoh": "Kengaygan manbaning har nuqtasi alohida soya beradi; umumiy qism to‘liq soya, chekkasida yarim soya — shuning uchun chegara xira.",
+   "manba_bet": "667",
+   "tekshiruv": null
+  }
+ ]
+}

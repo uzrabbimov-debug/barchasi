@@ -1,0 +1,562 @@
+{
+ "mavzu_id": null,
+ "mavzu_idlar": [
+  755,
+  756,
+  757,
+  758,
+  759,
+  760,
+  761,
+  762,
+  763,
+  764,
+  765,
+  766
+ ],
+ "mavzu_kodi": "MSP_09",
+ "mavzu": "ELEKTROSTATIKA — MS+ masalalar",
+ "bolim": "ELEKTROSTATIKA",
+ "bolim_no": 9,
+ "manba": "UZZEHN Fizika Premium qo‘llanma",
+ "testlar": [
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bir xil o‘lchamli ikki metall sharcha +6 μC va −2 μC zaryadga ega bo‘lib, bir-biri bilan 0,9 N kuch bilan tortishadi. Sharchalar bir-biriga tekkizilib, avvalgi masofaga qaytarildi. Endi ular qanday kuch bilan ta’sirlashadi?",
+   "A": "0 N",
+   "B": "0,3 N",
+   "C": "0,9 N",
+   "D": "1,2 N",
+   "kalit": "B",
+   "izoh": "Tekkizilganda umumiy zaryad (+6 − 2) = +4 μC teng bo‘linadi: har birida +2 μC. Kuch zaryadlar ko‘paytmasiga proporsional: |6·(−2)| = 12 edi, endi 2·2 = 4. F₂ = 0,9·4/12 = 0,3 N, endi sharchalar itarishadi. Zaryadlar o‘zaro yo‘qolib ketadi degan fikr (0) saqlanish qonuniga zid.",
+   "manba_bet": "452–457",
+   "tekshiruv": "0.9*2*2/(6*2)",
+   "mavzular": [
+    "fzi_077",
+    "fzi_078"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bir-biridan 30 sm masofada +q va +4q nuqtaviy zaryadlar mahkamlangan. Uchinchi zaryadni +q zaryaddan qanday masofaga qo‘yilsa, unga ta’sir etuvchi natijaviy kuch nolga teng bo‘ladi?",
+   "A": "20 sm",
+   "B": "15 sm",
+   "C": "10 sm",
+   "D": "6 sm",
+   "kalit": "C",
+   "izoh": "Kuchlar teng bo‘lishi uchun kq/x² = k·4q/(30 − x)², ya’ni (30 − x)/x = 2. x = 10 sm — kichik zaryadga yaqinroq nuqta. Masofani zaryadlar nisbatida (1 : 4) bo‘lish 6 sm beradi — kvadrat bog‘lanish unutilgan. Natija uchinchi zaryadning kattaligi va ishorasiga bog‘liq emas.",
+   "manba_bet": "452–457",
+   "tekshiruv": "30/3",
+   "mavzular": [
+    "fzi_078"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Massasi 0,9 g bo‘lgan bir xil zaryadlangan ikki sharcha bir nuqtaga osilgan, har birining uzunligi 10√2 sm bo‘lgan iplarda turibdi; iplar orasidagi burchak 90°. Har bir sharcha zaryadini toping. k = 9·10⁹ N·m²/C², g = 10 m/s².",
+   "A": "0,1 μC",
+   "B": "0,141 μC",
+   "C": "0,2 μC",
+   "D": "0,4 μC",
+   "kalit": "C",
+   "izoh": "Har bir ip vertikal bilan 45° hosil qiladi, shuning uchun Kulon kuchi F = mg·tg 45° = 9·10⁻³ N. Sharchalar orasidagi masofa r = 2L sin 45° = 0,2 m. q = r√(F/k) = 0,2·10⁻⁶ C = 0,2 μC. Masofani ip uzunligiga teng deb olish 0,14 μC degan xato javob beradi.",
+   "manba_bet": "452–457",
+   "tekshiruv": "2*0.1*2**0.5*sin(radians(45))*(0.9e-3*10/9e9)**0.5*1e6",
+   "mavzular": [
+    "fzi_078",
+    "fzi_031"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tomoni 10 sm bo‘lgan kvadratning uchlarida 1 nC li zaryadlar joylashgan: bir tomondagi ikki uchida musbat, qarshi tomondagi ikki uchida manfiy. Kvadrat markazidagi maydon kuchlanganligini toping. k = 9·10⁹ N·m²/C².",
+   "A": "7 200 V/m",
+   "B": "5 090 V/m",
+   "C": "3 600 V/m",
+   "D": "0 V/m",
+   "kalit": "B",
+   "izoh": "Har bir zaryadning markazdagi maydoni E₀ = kq/(a²/2) = 1800 V/m. Diagonal bo‘yicha qarama-qarshi turgan +q va −q maydonlari bir tomonga yo‘nalib qo‘shiladi: 2E₀. Ikki diagonal perpendikulyar, shuning uchun E = 2E₀√2 ≈ 5090 V/m. Simmetriya tufayli nol degan javob faqat barcha zaryadlar bir xil ishorali bo‘lganda to‘g‘ri.",
+   "manba_bet": "458–464",
+   "tekshiruv": "4*2**0.5*9e9*1e-9/0.1**2",
+   "mavzular": [
+    "fzi_079"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ikki katta parallel plastinka bir xil ishorali zaryadlangan: sirt zichliklari σ va 3σ, bu yerda σ = 8,85 nC/m². Plastinkalar orasidagi maydon kuchlanganligini toping. ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "500 V/m",
+   "B": "1 000 V/m",
+   "C": "2 000 V/m",
+   "D": "4 000 V/m",
+   "kalit": "B",
+   "izoh": "Har bir cheksiz plastinka E = σ/(2ε₀) maydon hosil qiladi. Plastinkalar orasida maydonlar qarama-qarshi yo‘nalgan: E = (3σ − σ)/(2ε₀) = σ/ε₀ = 1000 V/m. Tashqarida ular qo‘shiladi: 2000 V/m. Kondensator formulasi σ/ε₀ ni har bir plastinkaga qo‘llash 4000 V/m degan xato beradi.",
+   "manba_bet": "465–470",
+   "tekshiruv": "(3-1)*8.85e-9/(2*8.85e-12)",
+   "mavzular": [
+    "fzi_080",
+    "fzi_079"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Radiusi 10 sm bo‘lgan o‘tkazgich sharning sirtidagi potensial 900 V. Shar markazidagi potensialni toping.",
+   "A": "0 V",
+   "B": "450 V",
+   "C": "900 V",
+   "D": "1 800 V",
+   "kalit": "C",
+   "izoh": "Elektrostatik muvozanatda o‘tkazgich ichida maydon nolga teng. Maydon nol bo‘lgan sohada potensial o‘zgarmaydi, shuning uchun markazdagi potensial sirtdagi bilan bir xil: 900 V. «Markazda maydon nol — potensial ham nol» degan fikr E bilan φ ni adashtirishdir. Butun o‘tkazgich ekvipotensial jism.",
+   "manba_bet": "465–470",
+   "tekshiruv": "900",
+   "mavzular": [
+    "fzi_083",
+    "fzi_080"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tinch turgan elektron 100 V potensiallar farqida tezlatildi. Elektron qanday tezlikka erishadi? e = 1,6·10⁻¹⁹ C, mₑ = 9,1·10⁻³¹ kg.",
+   "A": "4,19·10⁶ m/s",
+   "B": "5,93·10⁶ m/s",
+   "C": "8,39·10⁶ m/s",
+   "D": "3,52·10¹³ m/s",
+   "kalit": "B",
+   "izoh": "Maydon ishi elektron kinetik energiyasiga aylanadi: eU = mv²/2. v = √(2eU/m) ≈ 5,9·10⁶ m/s. Ildizni unutish (3,5·10¹³) tezlik emas, uning kvadratini beradi. Bu tezlik yorug‘lik tezligidan ancha kichik, shuning uchun klassik formula o‘rinli.",
+   "manba_bet": "471–476",
+   "tekshiruv": "(2*1.6e-19*100/9.1e-31)**0.5",
+   "mavzular": [
+    "fzi_082"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Elektron yassi kondensator plastinkalariga parallel ravishda 2·10⁷ m/s tezlik bilan uchib kirdi. Plastinkalar uzunligi 5 sm, maydon kuchlanganligi 2·10⁴ V/m. Kondensatordan chiqishda elektron dastlabki yo‘nalishidan qancha og‘adi? e/m = 1,76·10¹¹ C/kg.",
+   "A": "22 sm",
+   "B": "2,2 sm",
+   "C": "1,1 sm",
+   "D": "0,55 sm",
+   "kalit": "C",
+   "izoh": "Plastinkalar bo‘ylab elektron tekis harakatlanadi: t = L/v₀ = 2,5·10⁻⁹ s. Ko‘ndalang yo‘nalishda tezlanish a = eE/m ≈ 3,5·10¹⁵ m/s². Og‘ish y = at²/2 = eEL²/(2mv₀²) ≈ 1,1 sm. Bu gorizontal otilgan jism masalasining aynan o‘xshashi; 1/2 ni unutish 2,2 sm beradi.",
+   "manba_bet": "477–483",
+   "tekshiruv": "1.76e11*2e4*0.05**2/(2*(2e7)**2)*100",
+   "mavzular": [
+    "fzi_082",
+    "fzi_085"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "2 μC li nuqtaviy zaryad maydonida 1 nC li zaryad undan 10 sm masofadan 30 sm masofaga ko‘chirildi. Maydon kuchlari qancha ish bajardi? k = 9·10⁹ N·m²/C².",
+   "A": "1,2·10⁻⁴ J",
+   "B": "1,8·10⁻⁴ J",
+   "C": "3,2·10⁻⁴ J",
+   "D": "1,2·10⁻³ J",
+   "kalit": "A",
+   "izoh": "Maydon ishi potensial energiyalar farqiga teng: A = kQq(1/r₁ − 1/r₂). A = 9·10⁹·2·10⁻⁶·10⁻⁹·(10 − 3,33) ≈ 1,2·10⁻⁴ J. Kuchni o‘zgarmas deb olib, uni yo‘lga ko‘paytirish (kuch kvadrat bog‘lanishli) noto‘g‘ri. Bir xil ishorali zaryadlar itarishgani uchun ish musbat.",
+   "manba_bet": "471–476",
+   "tekshiruv": "9e9*2e-6*1e-9*(1/0.1-1/0.3)",
+   "mavzular": [
+    "fzi_082",
+    "fzi_083"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Tomoni 10 sm bo‘lgan kvadratning uchta uchida +1 nC, to‘rtinchisida −1 nC zaryad bor. Kvadrat markazidagi potensialni toping. k = 9·10⁹ N·m²/C².",
+   "A": "0 V",
+   "B": "127 V",
+   "C": "255 V",
+   "D": "509 V",
+   "kalit": "C",
+   "izoh": "Potensial skalyar: barcha zaryadlar potensiallari ishorasi bilan qo‘shiladi. Markazgacha masofa a/√2 ≈ 7,07 sm, yig‘indi zaryad 3q − q = 2q. φ = k·2q/r ≈ 255 V. Masofani diagonal uzunligiga teng deb olish natijani ikki baravar kamaytiradi.",
+   "manba_bet": "471–476",
+   "tekshiruv": "9e9*2e-9/(0.1/2**0.5)",
+   "mavzular": [
+    "fzi_083"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Kuchlanganligi 200 V/m bo‘lgan bir jinsli maydonda bir-biridan 5 sm uzoqlikdagi A va B nuqtalarni tutashtiruvchi kesma kuch chiziqlari bilan 60° burchak hosil qiladi. Nuqtalar orasidagi potensiallar farqini toping.",
+   "A": "4 000 V",
+   "B": "10 V",
+   "C": "8,66 V",
+   "D": "5 V",
+   "kalit": "D",
+   "izoh": "Bir jinsli maydonda U = E·d, bu yerda d — kuch chizig‘i bo‘ylab masofa. d = 5·cos 60° = 2,5 sm, U = 200·0,025 = 5 V. Kesma uzunligining o‘zini olish (10 V) ekvipotensial sirtlarga parallel tashkil etuvchini ham hisobga oladi. Kuch chiziqlariga perpendikulyar ko‘chishda potensial o‘zgarmaydi.",
+   "manba_bet": "477–483",
+   "tekshiruv": "200*0.05*cos(radians(60))",
+   "mavzular": [
+    "fzi_085",
+    "fzi_084"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Havo kondensatorining sig‘imi 10 pF. Plastinkalar orasiga qalinligi oraliqning yarmiga teng bo‘lgan, dielektrik singdiruvchanligi 4 bo‘lgan plastinka qo‘yildi. Kondensator sig‘imini toping.",
+   "A": "16 pF",
+   "B": "20 pF",
+   "C": "25 pF",
+   "D": "40 pF",
+   "kalit": "A",
+   "izoh": "Kondensatorni ketma-ket ulangan ikki qatlam deb qarash mumkin: havo (d/2) va dielektrik (d/2, ε = 4). C = ε₀S/(d/2 + d/(2ε)) = C₀/(0,5 + 0,125) = 1,6C₀ = 16 pF. ε larning o‘rtacha qiymatini olish (25 pF) qatlamlar ketma-ket joylashganini unutishdir. Dielektrik oraliqni to‘liq to‘ldirganda sig‘im 40 pF bo‘lardi.",
+   "manba_bet": "489–494",
+   "tekshiruv": "10/(0.5+0.5/4)",
+   "mavzular": [
+    "fzi_086",
+    "fzi_081"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sig‘imi 2 μF bo‘lgan kondensator 100 V gacha zaryadlanib, manbadan uzildi. So‘ng plastinkalar orasidagi masofa 2 marta orttirildi. Bunda qancha ish bajarildi?",
+   "A": "20 mJ",
+   "B": "10 mJ",
+   "C": "5 mJ",
+   "D": "0 mJ",
+   "kalit": "B",
+   "izoh": "Manbadan uzilgan kondensatorda zaryad saqlanadi, energiya W = q²/(2C). Masofa 2 marta ortsa, sig‘im 2 marta kamayadi, energiya 2 marta ortadi: 10 mJ dan 20 mJ ga. Tashqi kuchlar ishi energiya o‘zgarishiga teng: 10 mJ. 20 mJ — oxirgi energiyaning o‘zi; plastinkalar tortishgani uchun ularni ajratishda ish bajarish kerak.",
+   "manba_bet": "502–507",
+   "tekshiruv": "2e-6*100**2/2*1000",
+   "mavzular": [
+    "fzi_088",
+    "fzi_086"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sig‘imi 1 μF bo‘lgan havo kondensatori 100 V li manbaga ulangan. Manbadan uzmasdan, oraliq dielektrik singdiruvchanligi 3 bo‘lgan modda bilan to‘liq to‘ldirildi. Manbadan kondensatorga qancha qo‘shimcha zaryad o‘tadi?",
+   "A": "33,3 μC",
+   "B": "66,7 μC",
+   "C": "200 μC",
+   "D": "300 μC",
+   "kalit": "C",
+   "izoh": "Manbaga ulangan kondensatorda kuchlanish saqlanadi. Sig‘im 3 marta ortadi: zaryad 100 μC dan 300 μC ga ko‘payadi. Qo‘shimcha zaryad 200 μC. Zaryad saqlanadi deb o‘ylash (manbadan uzilgan holat) kuchlanish kamayadi degan noto‘g‘ri xulosaga olib keladi.",
+   "manba_bet": "489–494",
+   "tekshiruv": "1e-6*100*(3-1)*1e6",
+   "mavzular": [
+    "fzi_086",
+    "fzi_081"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sig‘imlari 2 μF va 3 μF bo‘lgan kondensatorlar ketma-ket ulanib, 100 V kuchlanishli manbaga ulandi. 2 μF li kondensatordagi kuchlanishni toping.",
+   "A": "100 V",
+   "B": "60 V",
+   "C": "50 V",
+   "D": "40 V",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulanganda kondensatorlar zaryadi bir xil: q = C_um·U = 1,2·100 = 120 μC. 2 μF dagi kuchlanish 120/2 = 60 V, 3 μF dagisi 40 V. Kichik sig‘imli kondensatorda kuchlanish katta bo‘ladi. Kuchlanishni sig‘imga proporsional taqsimlash (40 V) — qarshiliklar bilan adashtirish.",
+   "manba_bet": "495–501",
+   "tekshiruv": "100*3/5",
+   "mavzular": [
+    "fzi_087"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sig‘imi 2 μF bo‘lgan kondensator 100 V gacha, 3 μF li kondensator 200 V gacha zaryadlandi. Ular qarama-qarshi ishorali qoplamalari bilan parallel ulandi. Qaror topgan kuchlanishni toping.",
+   "A": "50 V",
+   "B": "80 V",
+   "C": "150 V",
+   "D": "160 V",
+   "kalit": "B",
+   "izoh": "Qarama-qarshi ishorali qoplamalar ulanganda zaryadlar qisman neytrallashadi: q = 600 − 200 = 400 μC. Bu zaryad umumiy 5 μF sig‘imga taqsimlanadi: U = 400/5 = 80 V. Bir xil ishorali ulash 160 V beradi. Kuchlanishlarning oddiy o‘rtachasi sig‘imlar farqini hisobga olmaydi.",
+   "manba_bet": "495–501",
+   "tekshiruv": "(3*200-2*100)/(2+3)",
+   "mavzular": [
+    "fzi_087",
+    "fzi_077"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sig‘imi 4 μF bo‘lgan kondensator 100 V gacha zaryadlanib, xuddi shunday zaryadsiz kondensatorga parallel ulandi. Bunda qancha energiya issiqlikka aylanadi?",
+   "A": "0 mJ",
+   "B": "5 mJ",
+   "C": "10 mJ",
+   "D": "20 mJ",
+   "kalit": "C",
+   "izoh": "Zaryad saqlanadi: 400 μC ikki kondensatorga teng bo‘linib, kuchlanish 50 V bo‘ladi. Boshlang‘ich energiya 20 mJ, oxirgisi 2·(4·10⁻⁶·50²/2) = 10 mJ. 10 mJ ulash simlaridagi issiqlikka va nurlanishga aylanadi. Energiya saqlanadi degan fikr (0) zaryad saqlanish qonuni bilan zid kelib qoladi.",
+   "manba_bet": "502–507",
+   "tekshiruv": "4e-6*100**2/4*1000",
+   "mavzular": [
+    "fzi_088",
+    "fzi_087"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Havoda elektr teshilish maydon kuchlanganligi 3·10⁶ V/m da boshlanadi. Shu maydonning energiya zichligini toping. ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "1,33·10⁻⁵ J/m³",
+   "B": "13,3 J/m³",
+   "C": "39,8 J/m³",
+   "D": "79,7 J/m³",
+   "kalit": "C",
+   "izoh": "Elektr maydon energiya zichligi w = ε₀E²/2. w = 8,85·10⁻¹²·9·10¹²/2 ≈ 39,8 J/m³. 1/2 ni unutish 79,7 J/m³ beradi. Kuchlanganlikni kvadratga oshirmaslik qiymatni million marta kamaytiradi.",
+   "manba_bet": "502–507",
+   "tekshiruv": "8.85e-12*(3e6)**2/2",
+   "mavzular": [
+    "fzi_088"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ox o‘qi bo‘ylab elektr potensialining koordinataga bog‘liqlik grafigi berilgan. x = 5 sm nuqtadagi maydon kuchlanganligi modulini toping.",
+   "A": "0 V/m",
+   "B": "400 V/m",
+   "C": "2 000 V/m",
+   "D": "3 000 V/m",
+   "kalit": "D",
+   "izoh": "Maydon kuchlanganligi potensial grafigining qiyaligiga teng: E = −Δφ/Δx. 4–6 sm oralig‘ida potensial 40 V dan −20 V gacha, ya’ni 60 V ga 2 sm da kamayadi. E = 60/0,02 = 3000 V/m, maydon x o‘qi yo‘nalishida. Potensialning o‘zini masofaga bo‘lish (400 V/m) — φ bilan E ni adashtirish.",
+   "manba_bet": "477–483",
+   "tekshiruv": "60/0.02",
+   "mavzular": [
+    "fzi_085",
+    "fzi_084"
+   ],
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": -30,
+    "y_max": 50,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        40
+       ],
+       [
+        4,
+        40
+       ],
+       [
+        6,
+        -20
+       ],
+       [
+        7,
+        -20
+       ]
+      ],
+      "nom": "φ"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Gorizontal yassi kondensator plastinkalari orasida massasi 10⁻¹¹ kg bo‘lgan manfiy zaryadlangan chang zarrasi muvozanatda turibdi. Plastinkalar orasidagi masofa 1 sm, kuchlanish 500 V. Zarrada nechta ortiqcha elektron bor? g = 10 m/s².",
+   "A": "1,25·10⁶ ta",
+   "B": "12 500 ta",
+   "C": "6 250 ta",
+   "D": "125 ta",
+   "kalit": "B",
+   "izoh": "Muvozanat sharti: qE = mg, bu yerda E = U/d = 5·10⁴ V/m. q = mg/E = 10⁻¹⁰/5·10⁴ = 2·10⁻¹⁵ C. Elektronlar soni N = q/e = 12 500. Masofani santimetrda qoldirish natijani 100 marta o‘zgartiradi.",
+   "manba_bet": "477–483",
+   "tekshiruv": "1e-11*10*0.01/500/1.6e-19",
+   "mavzular": [
+    "fzi_079",
+    "fzi_077"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bir-biridan 10⁻¹² m masofada tinch turgan ikki proton qo‘yib yuborildi. Ular bir-biridan juda uzoqlashganda har birining tezligi qancha bo‘ladi? k = 9·10⁹, e = 1,6·10⁻¹⁹ C, m_p = 1,67·10⁻²⁷ kg.",
+   "A": "3,71·10⁵ m/s",
+   "B": "2,63·10⁵ m/s",
+   "C": "5,25·10⁵ m/s",
+   "D": "1,38·10¹¹ m/s",
+   "kalit": "A",
+   "izoh": "Tizimning potensial energiyasi ke²/r ≈ 2,3·10⁻¹⁶ J ikkala protonning kinetik energiyasiga teng bo‘linadi. 2·mv²/2 = ke²/r, bundan v = √(ke²/(rm)) ≈ 3,7·10⁵ m/s. Butun energiyani bitta protonga berish (5,3·10⁵ m/s) impuls saqlanishini buzadi. Protonlar teskari yo‘nalishda bir xil tezlik bilan uchadi.",
+   "manba_bet": "471–476",
+   "tekshiruv": "(9e9*(1.6e-19)**2/1e-12/1.67e-27)**0.5",
+   "mavzular": [
+    "fzi_083",
+    "fzi_078"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Radiuslari 2 sm va 6 sm bo‘lgan ikki metall shar bir-biridan uzoqda joylashgan. Kichik sharda 8 nC zaryad bor, kattasi zaryadsiz. Sharlar ingichka sim bilan tutashtirildi. Katta sharda qancha zaryad bo‘ladi?",
+   "A": "2 nC",
+   "B": "4 nC",
+   "C": "7,2 nC",
+   "D": "6 nC",
+   "kalit": "D",
+   "izoh": "Sim bilan tutashgan o‘tkazgichlar potensiallari tenglashadi: kq₁/R₁ = kq₂/R₂. Zaryadlar radiuslarga proporsional taqsimlanadi: q₂ = 8·6/8 = 6 nC, kichik sharda 2 nC qoladi. Teng bo‘linadi degan fikr (4 nC) faqat bir xil sharlar uchun to‘g‘ri. Sirt yuzasiga proporsional taqsimlash (7,2 nC) — tipik xato.",
+   "manba_bet": "465–470",
+   "tekshiruv": "8*6/(2+6)",
+   "mavzular": [
+    "fzi_080",
+    "fzi_083"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Yerni radiusi 6400 km bo‘lgan o‘tkazgich shar deb hisoblab, uning elektr sig‘imini toping. k = 9·10⁹ N·m²/C².",
+   "A": "711 μF",
+   "B": "0,711 μF",
+   "C": "71,1 μF",
+   "D": "1 420 μF",
+   "kalit": "A",
+   "izoh": "Yakkalangan sharning sig‘imi C = 4πε₀R = R/k. C = 6,4·10⁶/9·10⁹ ≈ 7,1·10⁻⁴ F = 711 μF. Bunday ulkan jismning sig‘imi oddiy kondensatornikidan ham kichik — bu yakkalangan o‘tkazgich sig‘imining tabiati. Radiusni kilometrda qoldirish qo‘pol xatoga olib keladi.",
+   "manba_bet": "489–494",
+   "tekshiruv": "6.4e6/9e9*1e6",
+   "mavzular": [
+    "fzi_086"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ketma-ket ulangan ikki kondensatordan birining sig‘imi 1 μF, ikkinchisiniki 2 μF; har biri 100 V gacha kuchlanishga chidaydi. Bu batareyaga eng ko‘pi bilan qanday kuchlanish berish mumkin?",
+   "A": "100 V",
+   "B": "200 V",
+   "C": "300 V",
+   "D": "150 V",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulanishda zaryadlar teng, kuchlanish sig‘imga teskari: U₁ = 2U₂. Kichik sig‘imli kondensator birinchi bo‘lib chegaraga yetadi: U₁ = 100 V da U₂ = 50 V. Batareyaga ko‘pi bilan 150 V berish mumkin. 200 V da 1 μF li kondensator 133 V ostida qolib, teshiladi.",
+   "manba_bet": "495–501",
+   "tekshiruv": "100+100*1/2",
+   "mavzular": [
+    "fzi_087"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Ikki nuqtaviy zaryad kerosinda (ε = 2) bir-biridan 3 sm masofada joylashgan. Havoda ular qanday masofada bo‘lsa, o‘zaro ta’sir kuchi o‘sha qiymatda bo‘ladi?",
+   "A": "4,24 sm",
+   "B": "1,5 sm",
+   "C": "2,12 sm",
+   "D": "6 sm",
+   "kalit": "A",
+   "izoh": "Dielektrikda Kulon kuchi ε marta kamayadi: F = kq₁q₂/(εr²). Havoda bir xil kuch uchun r₀² = εr², ya’ni r₀ = r√ε ≈ 4,24 sm. Masofani ε ga ko‘paytirish (6 sm) kuchning masofa kvadratiga bog‘liqligini unutishdir. Havoda zaryadlar uzoqroq bo‘lishi kerak, chunki u kuchni susaytirmaydi.",
+   "manba_bet": "484–488",
+   "tekshiruv": "3*2**0.5",
+   "mavzular": [
+    "fzi_081",
+    "fzi_078"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Bir-biridan 30 sm masofada +4q va −q zaryadlar joylashgan. Ularni tutashtiruvchi to‘g‘ri chiziqda maydon kuchlanganligi nolga teng bo‘lgan nuqta −q zaryaddan qanday masofada?",
+   "A": "10 sm",
+   "B": "15 sm",
+   "C": "60 sm",
+   "D": "30 sm",
+   "kalit": "D",
+   "izoh": "Turli ishorali zaryadlar orasida maydonlar bir tomonga yo‘naladi, shuning uchun nol nuqta tashqarida, kichik zaryad tomonda yotadi. k·4q/(x + 30)² = kq/x² dan (x + 30)/x = 2, x = 30 sm. 10 sm — bir xil ishorali zaryadlar uchun javob (zaryadlar orasida). 60 sm — shu nuqtaning +4q zaryaddan masofasi.",
+   "manba_bet": "458–464",
+   "tekshiruv": "30",
+   "mavzular": [
+    "fzi_079"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Havo kondensatori plastinkalarining yuzi 200 sm², ular orasidagi maydon kuchlanganligi 5·10⁵ V/m. Kondensator zaryadini toping. ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "88,5 nC",
+   "B": "8,85 nC",
+   "C": "44,2 nC",
+   "D": "177 nC",
+   "kalit": "A",
+   "izoh": "Kondensator ichidagi maydon E = σ/ε₀, bundan σ = ε₀E. q = σS = 8,85·10⁻¹²·5·10⁵·0,02 ≈ 8,85·10⁻⁸ C = 88,5 nC. Bitta plastinka maydoni σ/(2ε₀) formulasini qo‘llash zaryadni ikki baravar oshiradi. Natija oraliq kengligiga bog‘liq emas.",
+   "manba_bet": "489–494",
+   "tekshiruv": "8.85e-12*5e5*0.02*1e9",
+   "mavzular": [
+    "fzi_086",
+    "fzi_080"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "100 eV energiyali elektron kuchlanganligi 1000 V/m bo‘lgan bir jinsli maydonga kuch chiziqlari yo‘nalishida uchib kirdi. Elektron to‘xtaguncha qancha masofa o‘tadi?",
+   "A": "5 sm",
+   "B": "20 sm",
+   "C": "100 sm",
+   "D": "10 sm",
+   "kalit": "D",
+   "izoh": "Elektron manfiy, shuning uchun kuch chiziqlari bo‘ylab harakatda unga maydon kuchi teskari ta’sir qiladi va uni sekinlashtiradi. To‘xtash sharti: eEd = 100 eV, ya’ni Ed = 100 V. d = 100/1000 = 0,1 m = 10 sm. Elektron massasini bilish shart emas — energiya eV da berilgani hisobni qisqartiradi.",
+   "manba_bet": "477–483",
+   "tekshiruv": "100/1000*100",
+   "mavzular": [
+    "fzi_082",
+    "fzi_085"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "5 nC li zaryad potensiali 200 V bo‘lgan A nuqtadan potensiali −100 V bo‘lgan B nuqtaga ixtiyoriy yo‘l bo‘ylab ko‘chirildi. Maydon kuchlari qancha ish bajardi?",
+   "A": "−1,5 μJ",
+   "B": "0 μJ",
+   "C": "0,5 μJ",
+   "D": "1,5 μJ",
+   "kalit": "D",
+   "izoh": "Elektrostatik maydon ishi yo‘lga bog‘liq emas: A = q(φ_A − φ_B). A = 5·10⁻⁹·(200 − (−100)) = 1,5·10⁻⁶ J = 1,5 μJ. Potensiallar ishorasini unutish 0,5 μJ beradi. Musbat zaryad yuqori potensialdan pastga o‘tganda maydon musbat ish bajaradi.",
+   "manba_bet": "471–476",
+   "tekshiruv": "5e-9*(200+100)*1e6",
+   "mavzular": [
+    "fzi_082",
+    "fzi_084"
+   ]
+  },
+  {
+   "daraja": 6,
+   "tur": "MS+",
+   "savol": "Sig‘imi 3 μF bo‘lgan uchta bir xil kondensatordan ikkitasi parallel ulanib, uchinchisi ularga ketma-ket ulangan. Batareyaning umumiy sig‘imini toping.",
+   "A": "2 μF",
+   "B": "1 μF",
+   "C": "4,5 μF",
+   "D": "9 μF",
+   "kalit": "A",
+   "izoh": "Parallel ulangan ikkitasining sig‘imi 3 + 3 = 6 μF. Ketma-ket ulanganda 1/C = 1/6 + 1/3, C = 2 μF. 9 μF — hammasi parallel ulangandagi sig‘im. Ketma-ket ulash umumiy sig‘imni eng kichik sig‘imdan ham kamaytiradi.",
+   "manba_bet": "495–501",
+   "tekshiruv": "6*3/(6+3)",
+   "mavzular": [
+    "fzi_087"
+   ]
+  }
+ ]
+}

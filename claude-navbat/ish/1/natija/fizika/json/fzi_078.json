@@ -1,0 +1,1592 @@
+{
+ "mavzu_id": 756,
+ "mavzu_kodi": "fzi_078",
+ "mavzu": "Kulon qonuni",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.1 (454–456: Kulon qonuni, k va ε₀, kuch yo‘nalishi, F₁₂ = −F₂₁, nisbiy dielektrik singdiruvchanlik, Kulon kuchlarini qo‘shish, teng tomonli uchburchak, ipga osilgan sharlar, F(r) grafigi, tekkizishdan keyingi kuch); 2.5 (85: gravitatsion doimiy); 4.7 (Arximed kuchi)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Nuqtaviy zaryadlarning o‘zaro ta’sir qonunini Sh. Kulon qaysi yili aniqlagan?",
+   "A": "1843-yilda",
+   "B": "1733-yilda",
+   "C": "1785-yilda",
+   "D": "1750-yilda",
+   "kalit": "C",
+   "izoh": "Kulon qonuni 1785-yilda buralma tarozi yordamida aniqlangan. 1733 — Dyufe, 1750 — Franklin, 1843 — Faradey.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sh. Kulon zaryadlarning o‘zaro ta’sir kuchini qanday asbob yordamida o‘lchagan?",
+   "A": "Buralma tarozi",
+   "B": "Dinamometr",
+   "C": "Richagli tarozi",
+   "D": "Elektroskop",
+   "kalit": "A",
+   "izoh": "Kulon buralma tarozida masofa 2, 3, 4 marta ortganda kuch 4, 9, 16 marta kamayishini ko‘rsatgan.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kulon kuchi zaryadlar orasidagi masofaga qanday bog‘liq?",
+   "A": "Masofaga teskari proporsional",
+   "B": "Masofa kvadratiga to‘g‘ri proporsional",
+   "C": "Masofaga bog‘liq emas",
+   "D": "Masofa kvadratiga teskari proporsional",
+   "kalit": "D",
+   "izoh": "F = k|q₁||q₂|/r²: masofa 2 marta ortsa kuch 4 marta kamayadi. «Masofaga teskari» — kvadratni unutish xatosi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kulon kuchi zaryadlar modullariga qanday bog‘liq?",
+   "A": "Zaryadlar modullari ko‘paytmasiga to‘g‘ri proporsional",
+   "B": "Zaryadlar yig‘indisiga to‘g‘ri proporsional",
+   "C": "Zaryadlar ayirmasiga to‘g‘ri proporsional",
+   "D": "Zaryadlar ko‘paytmasiga teskari proporsional",
+   "kalit": "A",
+   "izoh": "F ∼ |q₁||q₂|: zaryadlardan biri 2 marta ortsa, kuch ham 2 marta ortadi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kulon qonunidagi k koeffitsientning vakuumdagi qiymati qancha?",
+   "A": "8,85·10⁻¹² C²/(N·m²)",
+   "B": "9·10⁹ N·m²/C²",
+   "C": "6,67·10⁻¹¹ N·m²/kg²",
+   "D": "1,6·10⁻¹⁹ C",
+   "kalit": "B",
+   "izoh": "k = 1/(4πε₀) = 9·10⁹ N·m²/C². 6,67·10⁻¹¹ — gravitatsion doimiy, 8,85·10⁻¹² — elektr doimiysi ε₀.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr doimiysi ε₀ ning qiymati qancha?",
+   "A": "6,67·10⁻¹¹ N·m²/kg²",
+   "B": "9·10⁹ N·m²/C²",
+   "C": "8,85·10⁻¹² C²/(N·m²)",
+   "D": "1,6·10⁻¹⁹ C",
+   "kalit": "C",
+   "izoh": "ε₀ = 8,85·10⁻¹² C²/(N·m²) (yoki F/m). 9·10⁹ — k ning qiymati.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "k koeffitsient elektr doimiysi ε₀ orqali qanday ifodalanadi?",
+   "A": "k = 1/(4πε₀)",
+   "B": "k = 4πε₀",
+   "C": "k = 1/(2πε₀)",
+   "D": "k = ε₀/4π",
+   "kalit": "A",
+   "izoh": "k = 1/(4πε₀) = 1/(4π·8,85·10⁻¹²) ≈ 9·10⁹ N·m²/C².",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki nuqtaviy zaryadning o‘zaro ta’sir kuchi qanday yo‘nalgan?",
+   "A": "Musbat zaryaddan manfiyga qarab, chiziqqa 45° burchak ostida",
+   "B": "Doim yuqoriga, Yer tortishiga qarshi",
+   "C": "Zaryadlarni tutashtiruvchi chiziqqa perpendikular",
+   "D": "Zaryadlarni tutashtiruvchi to‘g‘ri chiziq bo‘ylab",
+   "kalit": "D",
+   "izoh": "Kulon kuchlari zaryadlarni tutashtiruvchi to‘g‘ri chiziq bo‘ylab yo‘nalgan: q₁q₂ > 0 da itarish, q₁q₂ < 0 da tortish.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "q₁ = 2 μC va q₂ = 8 μC zaryadlar bir-biriga qanday kuchlar bilan ta’sir qiladi?",
+   "A": "q₂ ga 4 marta katta kuch ta’sir qiladi",
+   "B": "Bir xil yo‘nalishdagi teng kuchlar bilan",
+   "C": "Moduli teng, yo‘nalishi qarama-qarshi kuchlar bilan",
+   "D": "q₁ ga 4 marta katta kuch ta’sir qiladi",
+   "kalit": "C",
+   "izoh": "F₁₂ = −F₂₁: zaryadlar har xil bo‘lsa ham bir-biriga teng kuch bilan ta’sir qiladi (Nyutonning uchinchi qonuni).",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Muhitning nisbiy dielektrik singdiruvchanligi ε qanday ta’riflanadi?",
+   "A": "Muhitdagi kuchning vakuumdagi kuchga nisbati",
+   "B": "Muhit zichligining suv zichligiga nisbati",
+   "C": "Zaryadning muhitdagi masofaga nisbati",
+   "D": "Vakuumdagi kuchning shu zaryadlar va masofadagi muhitdagi kuchga nisbati",
+   "kalit": "D",
+   "izoh": "ε = F₀/F — u kuch muhitda necha marta kamayishini ko‘rsatadi; vakuum uchun ε = 1.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vakuumning nisbiy dielektrik singdiruvchanligi nimaga teng?",
+   "A": "1",
+   "B": "0",
+   "C": "9·10⁹",
+   "D": "81",
+   "kalit": "A",
+   "izoh": "Ta’rifga ko‘ra vakuumda F = F₀, demak ε = 1. 81 — toza suv uchun.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Toza suvning nisbiy dielektrik singdiruvchanligi qancha?",
+   "A": "2",
+   "B": "1,0006",
+   "C": "6–10",
+   "D": "81",
+   "kalit": "D",
+   "izoh": "Qo‘llanmadagi qiymatlar: suv — 81, kerosin — 2, havo — 1,0006, shisha — 6–10.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kerosinning nisbiy dielektrik singdiruvchanligi qancha?",
+   "A": "81",
+   "B": "2",
+   "C": "2,5",
+   "D": "6–8",
+   "kalit": "B",
+   "izoh": "Kerosin uchun ε = 2: zaryadlar kuchi kerosinda 2 marta zaiflashadi. 2,5 — moy, 6–8 — slyuda.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Zaryadlar dielektrik muhitga joylashtirilsa, ularning o‘zaro ta’sir kuchi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "ε marta kamayadi",
+   "C": "ε² marta kamayadi",
+   "D": "ε marta ortadi",
+   "kalit": "B",
+   "izoh": "F = F₀/ε (ADASHMANG: muhitda kuch ε marta kichik bo‘ladi, katta emas).",
+   "manba_bet": "456",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nisbiy dielektrik singdiruvchanlik ε qanday birlikda o‘lchanadi?",
+   "A": "N·m²/C²",
+   "B": "C²/(N·m²)",
+   "C": "O‘lchamsiz kattalik",
+   "D": "F/m",
+   "kalit": "C",
+   "izoh": "ε — ikki kuch nisbati, o‘lchamsiz. C²/(N·m²) va F/m — ε₀ ning birliklari.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kulon qonuni qanday zaryadlar uchun yozilgan?",
+   "A": "Tinch turgan (qo‘zg‘almas) nuqtaviy zaryadlar uchun",
+   "B": "Faqat harakatlanayotgan zaryadlar uchun",
+   "C": "Faqat bir xil ishorali zaryadlar uchun",
+   "D": "Har qanday shakldagi katta jismlar uchun",
+   "kalit": "A",
+   "izoh": "Kulon qonuni vakuumdagi ikki qo‘zg‘almas nuqtaviy zaryadning o‘zaro ta’sirini ifodalaydi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "q₁q₂ > 0 bo‘lganda zaryadlar qanday ta’sirlashadi?",
+   "A": "Masofaga qarab goh tortishadi, goh itarishadi",
+   "B": "Tortishadi",
+   "C": "Ta’sirlashmaydi",
+   "D": "Itarishadi",
+   "kalit": "D",
+   "izoh": "q₁q₂ > 0 — zaryadlar bir xil ishorali, ular itarishadi; q₁q₂ < 0 da tortishadi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir zaryadga bir nechta zaryad ta’sir qilsa, teng ta’sir etuvchi kuch qanday topiladi?",
+   "A": "Barcha zaryadlar qo‘shilib, bitta zaryad deb olinadi",
+   "B": "Faqat eng yaqin zaryad ta’siri olinadi",
+   "C": "Har bir juft uchun kuch alohida topilib, vektor qo‘shiladi",
+   "D": "Kuchlar modullari oddiy qo‘shiladi",
+   "kalit": "C",
+   "izoh": "Kulon kuchi vektor kattalik: kuchlar parallelogramm qoidasi yoki proyeksiyalar orqali qo‘shiladi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmaga ko‘ra atomda elektronlarni yadro atrofida qanday kuchlar ushlab turadi?",
+   "A": "Ishqalanish kuchlari",
+   "B": "Kulon kuchlari",
+   "C": "Elastiklik kuchlari",
+   "D": "Gravitatsion kuchlar",
+   "kalit": "B",
+   "izoh": "Kulon kuchlari atomda elektronlarni yadro atrofida ushlab turadi va molekulalarni bog‘laydi.",
+   "manba_bet": "456",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ishqalanish, elastiklik, tayanch reaksiyasi kuchlari aslida qanday tabiatga ega?",
+   "A": "Yadroviy tabiatga",
+   "B": "Elektromagnit tabiatga",
+   "C": "Issiqlik tabiatiga",
+   "D": "Gravitatsion tabiatga",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra bu mexanik kuchlar aslida elektromagnit (Kulon) o‘zaro ta’sir natijasidir.",
+   "manba_bet": "456",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda bir-biridan 30 sm masofadagi 2 μC va 5 μC zaryadlar qanday kuch bilan ta’sirlashadi?",
+   "A": "0,3 N",
+   "B": "100 N",
+   "C": "3 N",
+   "D": "1 N",
+   "kalit": "D",
+   "izoh": "F = 9·10⁹·2·10⁻⁶·5·10⁻⁶/0,3² = 0,09/0,09 = 1 N. 0,3 N — masofa kvadratga oshirilmagan, 100 N — masofa 0,3 m o‘rniga 0,03 m olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*2e-6*5e-6/0.3**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda 6 sm masofadagi 4 nC va 6 nC zaryadlar qanday kuch bilan ta’sirlashadi?",
+   "A": "3,6 μN",
+   "B": "0,6 μN",
+   "C": "60 μN",
+   "D": "6 mN",
+   "kalit": "C",
+   "izoh": "F = 9·10⁹·4·10⁻⁹·6·10⁻⁹/(0,06)² = 2,16·10⁻⁷/3,6·10⁻³ = 6·10⁻⁵ N. 3,6 μN — masofa kvadratga oshirilmagan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*4e-9*6e-9/0.06**2*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki nuqtaviy zaryad orasidagi masofa 3 marta kamaytirildi. Ularning o‘zaro ta’sir kuchi qanday o‘zgaradi?",
+   "A": "9 marta kamayadi",
+   "B": "9 marta ortadi",
+   "C": "3 marta kamayadi",
+   "D": "3 marta ortadi",
+   "kalit": "B",
+   "izoh": "F ∼ 1/r²: r 3 marta kamaysa, F 9 marta ortadi. 3 marta — kvadrat unutilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "3**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki nuqtaviy zaryad orasidagi masofa 4 marta orttirildi. Ularning o‘zaro ta’sir kuchi qanday o‘zgaradi?",
+   "A": "16 marta kamayadi",
+   "B": "4 marta kamayadi",
+   "C": "8 marta kamayadi",
+   "D": "16 marta ortadi",
+   "kalit": "A",
+   "izoh": "F ∼ 1/r²: 4² = 16 marta kamayadi — Kulon tajribasidagi natija.",
+   "manba_bet": "454",
+   "tekshiruv": "4**2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda ikki zaryad 10 mN kuch bilan ta’sirlashadi. Ular xuddi shu masofada kerosinga (ε = 2) joylashtirilsa, kuch qancha bo‘ladi?",
+   "A": "2,5 mN",
+   "B": "20 mN",
+   "C": "10 mN",
+   "D": "5 mN",
+   "kalit": "D",
+   "izoh": "F = F₀/ε = 10/2 = 5 mN. 20 mN — ε ga ko‘paytirilgan, 2,5 mN — ε² ga bo‘lingan.",
+   "manba_bet": "454",
+   "tekshiruv": "10/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki zaryadning vakuumdagi o‘zaro ta’sir kuchi 0,5 N, biror suyuqlikda xuddi shu masofada — 0,2 N. Suyuqlikning nisbiy dielektrik singdiruvchanligi qancha?",
+   "A": "0,3",
+   "B": "2,5",
+   "C": "0,7",
+   "D": "0,4",
+   "kalit": "B",
+   "izoh": "ε = F₀/F = 0,5/0,2 = 2,5 (moy). 0,4 — nisbat teskari olingan, 0,3 — kuchlar ayirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "0.5/0.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikkala nuqtaviy zaryad 2 martadan orttirildi va ular orasidagi masofa ham 2 marta orttirildi. O‘zaro ta’sir kuchi qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "2 marta kamayadi",
+   "C": "4 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Surat 2·2 = 4 marta, maxraj r² ham 4 marta ortadi: F o‘zgarmaydi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zaryadlardan biri 4 marta orttirildi. Kuch o‘zgarmasligi uchun ular orasidagi masofani qanday o‘zgartirish kerak?",
+   "A": "2 marta kamaytirish",
+   "B": "2 marta orttirish",
+   "C": "16 marta orttirish",
+   "D": "4 marta orttirish",
+   "kalit": "B",
+   "izoh": "F ∼ q/r²: q 4 marta ortsa, r² ham 4 marta ortishi kerak, ya’ni r 2 marta ortadi.",
+   "manba_bet": "454",
+   "tekshiruv": "4**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikkala nuqtaviy zaryad 3 martadan kamaytirildi, masofa o‘zgarmadi. O‘zaro ta’sir kuchi qanday o‘zgaradi?",
+   "A": "9 marta kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "3 marta kamayadi",
+   "D": "6 marta kamayadi",
+   "kalit": "A",
+   "izoh": "F ∼ |q₁||q₂|: har biri 3 martadan kamaysa, ko‘paytma 3·3 = 9 marta kamayadi. 6 marta — kamayishlar qo‘shilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "3*3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir xil ikki nuqtaviy zaryad vakuumda 1 m masofada 0,9 N kuch bilan itarishadi. Har bir zaryad qancha?",
+   "A": "100 μC",
+   "B": "1 μC",
+   "C": "10 μC",
+   "D": "0,1 μC",
+   "kalit": "C",
+   "izoh": "q = r√(F/k) = 1·√(0,9/9·10⁹) = √(10⁻¹⁰) = 10⁻⁵ C = 10 μC. Qolgan variantlar — ildizdan chiqarishda daraja ko‘rsatkichi bilan xato qilish natijasi.",
+   "manba_bet": "454",
+   "tekshiruv": "(0.9/9e9)**0.5*1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda 1 μC dan bo‘lgan ikki zaryad 0,1 N kuch bilan ta’sirlashadi. Ular orasidagi masofa qancha?",
+   "A": "90 sm",
+   "B": "9 sm",
+   "C": "3 sm",
+   "D": "30 sm",
+   "kalit": "D",
+   "izoh": "r = √(kq₁q₂/F) = √(9·10⁹·10⁻¹²/0,1) = √0,09 = 0,3 m. 9 sm — ildiz olinmagan (0,09 m).",
+   "manba_bet": "454",
+   "tekshiruv": "(9e9*1e-12/0.1)**0.5*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zaryadlari o‘zgarmas ikki nuqtaviy zaryadning o‘zaro ta’sir kuchi masofaga qarab tasvirlangan (F₀ — r₀ masofadagi kuch). r = 3r₀ da kuch qancha?",
+   "A": "F₀/9",
+   "B": "F₀/3",
+   "C": "3F₀",
+   "D": "F₀/6",
+   "kalit": "A",
+   "izoh": "F = F₀(r₀/r)²: r = 3r₀ da F = F₀/9 (grafikda 0,11). F₀/3 — kvadrat unutilgan.",
+   "manba_bet": "455",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "r/r₀",
+    "y": "F/F₀",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 1.5,
+    "qadam_x": 0.5,
+    "qadam_y": 0.25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.85,
+        1.38
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1.25,
+        0.64
+       ],
+       [
+        1.5,
+        0.44
+       ],
+       [
+        2,
+        0.25
+       ],
+       [
+        2.5,
+        0.16
+       ],
+       [
+        3,
+        0.111
+       ],
+       [
+        4,
+        0.0625
+       ]
+      ],
+      "nom": "F(r)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ba’zi moddalarning nisbiy dielektrik singdiruvchanligi berilgan. Bir xil zaryadlar bir xil masofada qaysi muhitda eng kuchsiz ta’sirlashadi?",
+   "A": "Moyda",
+   "B": "Parafinda",
+   "C": "Toza suvda",
+   "D": "Kerosinda",
+   "kalit": "C",
+   "izoh": "F = F₀/ε: ε eng katta (81) bo‘lgan suvda kuch eng kichik. Kerosinda esa (ε = 2) kuch eng katta.",
+   "manba_bet": "454",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Modda",
+     "ε"
+    ],
+    "qatorlar": [
+     [
+      "Kerosin",
+      "2"
+     ],
+     [
+      "Parafin",
+      "2,2"
+     ],
+     [
+      "Moy",
+      "2,5"
+     ],
+     [
+      "Toza suv",
+      "81"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ipga osilgan zaryadli sharchaga 2 mN gorizontal Kulon kuchi va 2 mN og‘irlik kuchi ta’sir etadi. Ip vertikal bilan qanday burchak hosil qiladi?",
+   "A": "90°",
+   "B": "30°",
+   "C": "45°",
+   "D": "60°",
+   "kalit": "C",
+   "izoh": "tg α = F/(mg) = 2/2 = 1 → α = 45°.",
+   "manba_bet": "455",
+   "tekshiruv": "degrees(atan(2/2))"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Teng tomonli uchburchak uchlaridagi bir xil zaryadlardan biriga qolgan ikkitasi ta’sir qiladi. Bu ikki kuch orasidagi burchak qancha?",
+   "A": "90°",
+   "B": "30°",
+   "C": "60°",
+   "D": "120°",
+   "kalit": "C",
+   "izoh": "Kuchlar uchburchak tomonlari bo‘ylab yo‘nalgan, ular orasidagi burchak 60°: R = 2F cos 30° = √3·F.",
+   "manba_bet": "455",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda bir-biridan 1 m masofadagi 1 C dan bo‘lgan ikki zaryad qanday kuch bilan ta’sirlashardi?",
+   "A": "1 N",
+   "B": "9·10⁹ N",
+   "C": "8,85·10⁻¹² N",
+   "D": "9·10⁻⁹ N",
+   "kalit": "B",
+   "izoh": "F = k·1·1/1² = 9·10⁹ N — shuning uchun 1 C juda katta zaryad, masalalarda μC, nC ishlatiladi.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ikki zaryad tortishib turibdi. Ulardan birining ishorasi qarama-qarshisiga almashtirildi (moduli o‘zgarmadi). Kuch qanday o‘zgaradi?",
+   "A": "Moduli o‘zgarmaydi, tortishish itarishishga almashadi",
+   "B": "Moduli o‘zgarmaydi, tortishishligicha qoladi",
+   "C": "Kuch nolga teng bo‘ladi",
+   "D": "Moduli 2 marta ortadi, itarishadi",
+   "kalit": "A",
+   "izoh": "F = k|q₁||q₂|/r² — modullar o‘zgarmagan; q₁q₂ ishorasi o‘zgargani uchun zaryadlar endi itarishadi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda bir xil 3 nC zaryadlar 9 mm masofada joylashgan. Ular qanday kuch bilan itarishadi?",
+   "A": "10 mN",
+   "B": "1 mN",
+   "C": "9 μN",
+   "D": "1 μN",
+   "kalit": "B",
+   "izoh": "F = 9·10⁹·(3·10⁻⁹)²/(9·10⁻³)² = 8,1·10⁻⁸/8,1·10⁻⁵ = 10⁻³ N. 9 μN — masofa kvadratga oshirilmagan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*(3e-9)**2/(9e-3)**2*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Kulon tajribasida masofa 2, 3, 4 marta orttirilganda kuch qanday o‘zgargan?",
+   "A": "4, 9, 16 marta kamaygan",
+   "B": "4, 9, 16 marta ortgan",
+   "C": "2, 4, 8 marta kamaygan",
+   "D": "2, 3, 4 marta kamaygan",
+   "kalit": "A",
+   "izoh": "Buralma tarozidagi natija: kuch masofa kvadratiga teskari proporsional — 4, 9, 16 marta kamayadi.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda bir-biridan 60 sm masofadagi 2 μC dan bo‘lgan ikki zaryad qanday kuch bilan itarishadi?",
+   "A": "0,06 N",
+   "B": "0,6 N",
+   "C": "1 N",
+   "D": "0,1 N",
+   "kalit": "D",
+   "izoh": "F = 9·10⁹·(2·10⁻⁶)²/0,6² = 0,036/0,36 = 0,1 N. 0,06 N — masofa kvadratga oshirilmagan, 1 N — r² = 0,36 o‘rniga 0,036 olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*4e-12/0.36"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda 3 sm masofadagi 2 μC va 3 nC zaryadlar qanday kuch bilan ta’sirlashadi?",
+   "A": "0,6 μN",
+   "B": "6 N",
+   "C": "60 mN",
+   "D": "1,8 mN",
+   "kalit": "C",
+   "izoh": "F = 9·10⁹·2·10⁻⁶·3·10⁻⁹/(0,03)² = 5,4·10⁻⁵/9·10⁻⁴ = 0,06 N. 6 N — 3 sm = 0,003 m deb olingan, 1,8 mN — masofa kvadratga oshirilmagan.",
+   "manba_bet": "456",
+   "tekshiruv": "9e9*2e-6*3e-9/0.03**2*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Moyda (ε = 2,5) bir-biridan 10 sm masofadagi 2 μC va 5 μC zaryadlar qanday kuch bilan ta’sirlashadi?",
+   "A": "22,5 N",
+   "B": "0,36 N",
+   "C": "9 N",
+   "D": "3,6 N",
+   "kalit": "D",
+   "izoh": "F = kq₁q₂/(εr²) = 9·10⁹·10⁻¹¹/(2,5·0,01) = 3,6 N. 9 N — vakuumdagi kuch, 22,5 N — ε ga ko‘paytirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*2e-6*5e-6/(2.5*0.01)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki zaryad vakuumda r masofada F kuch bilan ta’sirlashadi. Kerosinda (ε = 2) kuch o‘sha F bo‘lishi uchun ular orasidagi masofa qanday bo‘lishi kerak?",
+   "A": "r/2",
+   "B": "2r",
+   "C": "r√2 ≈ 1,41r",
+   "D": "r/√2 ≈ 0,71r",
+   "kalit": "D",
+   "izoh": "kq₁q₂/(εr₁²) = kq₁q₂/r² → r₁ = r/√ε = r/√2. r/2 — ildiz olinmagan.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir zaryadga ikki zaryad tomonidan o‘zaro perpendikular 3 mN va 4 mN kuchlar ta’sir qiladi. Teng ta’sir etuvchi kuch qancha?",
+   "A": "12 mN",
+   "B": "5 mN",
+   "C": "1 mN",
+   "D": "7 mN",
+   "kalit": "B",
+   "izoh": "R = √(F₁² + F₂²) = √(9 + 16) = 5 mN. 7 mN — kuchlar skalyar qo‘shilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "(3**2+4**2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir xil +5q va −q zaryadli ikki metall sharcha tekkizilib, avvalgi masofaga qaytarildi. O‘zaro ta’sir kuchi qanday o‘zgaradi?",
+   "A": "1,8 F, itarishishga almashadi",
+   "B": "0,8 F, tortishish itarishishga almashadi",
+   "C": "1,25 F, itarishishga almashadi",
+   "D": "0,8 F, tortishishligicha qoladi",
+   "kalit": "B",
+   "izoh": "Har biri (5q − q)/2 = 2q: F₂/F₁ = 4q²/5q² = 0,8; endi ikkalasi musbat — itarishadi. 1,8 F — ishora hisobga olinmagan ((5 + 1)/2 = 3q).",
+   "manba_bet": "454",
+   "tekshiruv": "4/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ipga osilgan massasi 0,4 g bo‘lgan zaryadli sharchaga 3 mN gorizontal Kulon kuchi ta’sir qiladi. Ipning taranglik kuchi qancha? g = 10 m/s².",
+   "A": "1 mN",
+   "B": "5 mN",
+   "C": "7 mN",
+   "D": "4 mN",
+   "kalit": "B",
+   "izoh": "mg = 4 mN; T = √(F² + (mg)²) = √(9 + 16) = 5 mN. 7 mN — kuchlar to‘g‘ridan qo‘shilgan.",
+   "manba_bet": "455",
+   "tekshiruv": "(3**2+4**2)**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tomoni 30 sm bo‘lgan teng tomonli uchburchak uchlarida vakuumda 1 μC dan zaryadlar turibdi. Zaryadlardan biriga ta’sir qiluvchi teng ta’sir etuvchi kuch qancha?",
+   "A": "0,2 N",
+   "B": "0,1 N",
+   "C": "≈ 0,17 N",
+   "D": "≈ 0,05 N",
+   "kalit": "C",
+   "izoh": "F = 9·10⁹·10⁻¹²/0,09 = 0,1 N; R = 2F cos 30° = √3·0,1 ≈ 0,173 N. 0,2 N — kuchlar skalyar qo‘shilgan.",
+   "manba_bet": "455",
+   "tekshiruv": "3**0.5*9e9*1e-12/0.09"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki zaryadning ta’sir kuchi 2,25 marta kamayishi uchun ular orasidagi masofani necha marta orttirish kerak?",
+   "A": "2,25 marta",
+   "B": "1,125 marta",
+   "C": "5,06 marta",
+   "D": "1,5 marta",
+   "kalit": "D",
+   "izoh": "F ∼ 1/r²: r² 2,25 marta ortishi kerak — r 1,5 marta. 5,06 — 2,25 kvadratga oshirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "2.25**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki zaryad orasidagi masofa 20 % kamaytirildi. O‘zaro ta’sir kuchi necha foizga ortadi?",
+   "A": "40 % ga",
+   "B": "20 % ga",
+   "C": "25 % ga",
+   "D": "≈ 56 % ga",
+   "kalit": "D",
+   "izoh": "F₂/F₁ = 1/0,8² = 1,5625 → kuch ≈ 56 % ga ortadi. 25 % — kvadrat unutilgan (1/0,8), 40 % — 2·20 %.",
+   "manba_bet": "454",
+   "tekshiruv": "(1/0.8**2-1)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda Kulon tajribasi kabi o‘lchash natijalari berilgan (zaryadlar o‘zgarmas). r = 6 sm da kuch qancha bo‘ladi?",
+   "A": "2 mN",
+   "B": "0,5 mN",
+   "C": "1 mN",
+   "D": "6 mN",
+   "kalit": "C",
+   "izoh": "F·r² = const = 36 mN·sm²: F = 36/36 = 1 mN. 6 mN — kuch masofaga teskari proporsional deb olingan (36/6), 2 mN — r = 3 dan 2 marta kamaytirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "36/6**2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "r, sm",
+     "1",
+     "2",
+     "3",
+     "6"
+    ],
+    "qatorlar": [
+     [
+      "F, mN",
+      "36",
+      "9",
+      "4",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumdagi ikki bir xil nuqtaviy zaryad o‘zaro ta’sir kuchining 1/r² ga bog‘liqligi tasvirlangan. Har bir zaryad qancha?",
+   "A": "≈ 316 nC",
+   "B": "1 nC",
+   "C": "10 nC",
+   "D": "100 nC",
+   "kalit": "C",
+   "izoh": "Qiyalik kq² = 90·10⁻⁶ N / 100 m⁻² = 9·10⁻⁷ N·m², q = √(9·10⁻⁷/9·10⁹) = 10⁻⁸ C. ≈ 316 nC — μN o‘rniga mN olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "(9e-7/9e9)**0.5*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "1/r², m⁻²",
+    "y": "F, μN",
+    "x_min": 0,
+    "x_max": 500,
+    "y_min": 0,
+    "y_max": 400,
+    "qadam_x": 100,
+    "qadam_y": 50,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        100,
+        90
+       ],
+       [
+        200,
+        180
+       ],
+       [
+        300,
+        270
+       ],
+       [
+        400,
+        360
+       ]
+      ],
+      "nom": "F(1/r²)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 2 g bo‘lgan sharcha ipga osilgan va 50 nC zaryadga ega. Uning ostida, 10 sm pastda −20 nC zaryad joylashtirildi. Ipning taranglik kuchi qancha? g = 10 m/s².",
+   "A": "20 mN",
+   "B": "20,9 mN",
+   "C": "19,1 mN",
+   "D": "29 mN",
+   "kalit": "B",
+   "izoh": "Zaryadlar tortishadi, Kulon kuchi pastga: F = 9·10⁹·10⁻¹⁵/0,01 = 0,9 mN, T = mg + F = 20 + 0,9 = 20,9 mN. 19,1 mN — kuch yuqoriga deb olingan.",
+   "manba_bet": "456",
+   "tekshiruv": "(0.02+9e9*50e-9*20e-9/0.01)*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda 2 μC va 8 μC zaryadlar 12 sm masofada. Masofa o‘zgarmasdan ular suvga (ε = 81) tushirilsa, kuch qancha bo‘ladi?",
+   "A": "10 N",
+   "B": "≈ 0,123 N",
+   "C": "≈ 1,1 N",
+   "D": "810 N",
+   "kalit": "B",
+   "izoh": "F₀ = 9·10⁹·16·10⁻¹²/0,0144 = 10 N, suvda F = 10/81 ≈ 0,123 N. 810 N — ε ga ko‘paytirilgan, 1,1 N — ε o‘rniga 9 (√81) olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*16e-12/0.0144/81"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil ikki zaryad avval kerosinda (ε = 2) r masofada, keyin vakuumda 2r masofada joylashtirildi. Qaysi holda kuch katta?",
+   "A": "Kerosinda — vakuumdagidan 2 marta katta",
+   "B": "Vakuumda — kerosindagidan 2 marta katta",
+   "C": "Ikkalasi teng",
+   "D": "Kerosinda — vakuumdagidan 8 marta katta",
+   "kalit": "A",
+   "izoh": "Kerosinda F₁ = kq²/(2r²), vakuumda F₂ = kq²/(4r²): F₁/F₂ = 2. «Teng» — ε va masofa ta’siri bir xil deb o‘ylash.",
+   "manba_bet": "454",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki zaryad vakuumda 40 sm masofada F kuch bilan ta’sirlashadi. Ular moyda (ε = 2,5) qanday masofada xuddi shu F kuch bilan ta’sirlashadi?",
+   "A": "≈ 25 sm",
+   "B": "100 sm",
+   "C": "16 sm",
+   "D": "≈ 63 sm",
+   "kalit": "A",
+   "izoh": "r₁ = r/√ε = 40/√2,5 ≈ 25,3 sm. 16 sm — ildiz olinmagan (40/2,5), 63 sm — √ε ga ko‘paytirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "40/2.5**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda 4 μC va 9 μC zaryadlar 3,6 N kuch bilan ta’sirlashadi. Ular orasidagi masofa qancha?",
+   "A": "3 sm",
+   "B": "90 sm",
+   "C": "9 sm",
+   "D": "30 sm",
+   "kalit": "D",
+   "izoh": "r = √(kq₁q₂/F) = √(9·10⁹·36·10⁻¹²/3,6) = √0,09 = 0,3 m. 9 sm — ildiz olinmagan.",
+   "manba_bet": "454",
+   "tekshiruv": "(9e9*36e-12/3.6)**0.5*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda 20 sm masofadagi ikki zaryaddan biri ikkinchisidan 3 marta katta, ular 2,7 N kuch bilan itarishadi. Katta zaryad qancha?",
+   "A": "6 μC",
+   "B": "2 μC",
+   "C": "3 μC",
+   "D": "18 μC",
+   "kalit": "A",
+   "izoh": "3kq²/r² = 2,7 → q² = 2,7·0,04/(3·9·10⁹) = 4·10⁻¹² → q = 2 μC, katta zaryad 3q = 6 μC. 2 μC — kichik zaryad.",
+   "manba_bet": "454",
+   "tekshiruv": "3*(2.7*0.04/(3*9e9))**0.5*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektron va proton bir-biridan 1 nm masofada. Ular qanday kuch bilan tortishadi?",
+   "A": "≈ 2,3·10⁻¹ N",
+   "B": "≈ 2,3·10⁻¹⁹ N",
+   "C": "≈ 2,3·10⁻¹⁰ N",
+   "D": "≈ 1,4·10⁻¹⁸ N",
+   "kalit": "C",
+   "izoh": "F = ke²/r² = 9·10⁹·2,56·10⁻³⁸/10⁻¹⁸ ≈ 2,3·10⁻¹⁰ N. 2,3·10⁻¹⁹ — masofa kvadratga oshirilmagan, 2,3·10⁻¹ — 1 nm = 10⁻¹² m deb olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*(1.6e-19)**2/1e-18"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlardan biri 2 marta orttirildi, ikkinchisi 2 marta kamaytirildi, masofa esa 2 marta kamaytirildi. Kuch qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta ortadi",
+   "D": "8 marta ortadi",
+   "kalit": "A",
+   "izoh": "Zaryadlar ko‘paytmasi o‘zgarmaydi (2·½ = 1), r² 4 marta kamayadi — kuch 4 marta ortadi. 2 marta — kvadrat unutilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Suvda (ε = 81) ikki zaryad 0,2 mN kuch bilan ta’sirlashadi. Ular xuddi shu masofada vakuumga chiqarilsa, kuch qancha bo‘ladi?",
+   "A": "16,2 mN",
+   "B": "1,8 mN",
+   "C": "0,2 mN",
+   "D": "≈ 2,5 μN",
+   "kalit": "A",
+   "izoh": "F₀ = εF = 81·0,2 = 16,2 mN. 2,5 μN — ε ga bo‘lingan (vakuumda kuch kattaroq bo‘lishi kerak), 1,8 mN — √81 ga ko‘paytirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "81*0.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda vakuumda x o‘qida joylashgan uchta nuqtaviy zaryad berilgan. 2-zaryadga ta’sir qiluvchi teng ta’sir etuvchi kuch qancha va qayerga yo‘nalgan?",
+   "A": "40 μN, 1-zaryad tomonga",
+   "B": "60 μN, 1-zaryad tomonga",
+   "C": "20 μN, 1-zaryad tomonga",
+   "D": "20 μN, 3-zaryad tomonga",
+   "kalit": "C",
+   "izoh": "F₂₁ = 9·10⁹·4·10⁻¹⁸/9·10⁻⁴ = 40 μN (1 ga tortiladi), F₂₃ = 20 μN (3 ga tortiladi); qarama-qarshi: 40 − 20 = 20 μN, 1-zaryad tomonga. 60 μN — kuchlar qo‘shilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "(9e9*4e-18/9e-4-9e9*2e-18/9e-4)*1e6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Zaryad",
+     "q, nC",
+     "x, sm"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "+4",
+      "0"
+     ],
+     [
+      "2",
+      "−1",
+      "3"
+     ],
+     [
+      "3",
+      "+2",
+      "6"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda +4 nC zaryad x = 0 da, +1 nC zaryad x = 3 sm da turibdi. Uchinchi zaryad qayerda bo‘lsa, unga ta’sir qiluvchi kuchlar yig‘indisi nolga teng?",
+   "A": "x = 2,4 sm da",
+   "B": "x = 1 sm da",
+   "C": "x = 1,5 sm da",
+   "D": "x = 2 sm da",
+   "kalit": "D",
+   "izoh": "Bir xil ishorali zaryadlar orasida: 4/x² = 1/(3 − x)² → 2(3 − x) = x → x = 2 sm. 2,4 sm — ildiz olinmagan (4(3 − x) = x).",
+   "manba_bet": "454",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda vakuumdagi zaryadlarning koordinatalari berilgan. O nuqtadagi q₀ zaryadga ta’sir qiluvchi teng ta’sir etuvchi kuch qancha?",
+   "A": "70 μN",
+   "B": "50 μN",
+   "C": "25 μN",
+   "D": "10 μN",
+   "kalit": "B",
+   "izoh": "F₁ = 9·10⁹·4·10⁻¹⁸/9·10⁻⁴ = 40 μN (x bo‘ylab), F₂ = 30 μN (y bo‘ylab) — perpendikular: R = √(40² + 30²) = 50 μN. 70 μN — skalyar qo‘shilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "((9e9*4e-18/9e-4)**2+(9e9*3e-18/9e-4)**2)**0.5*1e6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Zaryad",
+     "q, nC",
+     "x, sm",
+     "y, sm"
+    ],
+    "qatorlar": [
+     [
+      "q₀",
+      "+1",
+      "0",
+      "0"
+     ],
+     [
+      "q₁",
+      "+4",
+      "3",
+      "0"
+     ],
+     [
+      "q₂",
+      "+3",
+      "0",
+      "3"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir xil 2 μC va −8 μC zaryadli metall sharchalar vakuumda 10 sm masofada turibdi. Ular tekkizilib, yana 10 sm ga ajratilsa, o‘zaro ta’sir kuchi qancha bo‘ladi?",
+   "A": "25,6 N",
+   "B": "8,1 N",
+   "C": "3,6 N",
+   "D": "14,4 N",
+   "kalit": "B",
+   "izoh": "q′ = (2 − 8)/2 = −3 μC: F = 9·10⁹·9·10⁻¹²/0,01 = 8,1 N (itarish). 14,4 N — tekkizishdan oldingi kuch, 25,6 N — ishoralar hisobga olinmagan (5 μC dan).",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*9e-12/0.01"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki protonning o‘zaro Kulon kuchi ularning gravitatsion tortishish kuchidan taxminan necha marta katta? mp = 1,67·10⁻²⁷ kg, G = 6,67·10⁻¹¹ N·m²/kg².",
+   "A": "≈ 4,2·10⁴² marta",
+   "B": "≈ 7,7·10¹⁸ marta",
+   "C": "≈ 1,2·10¹⁸ marta",
+   "D": "≈ 1,24·10³⁶ marta",
+   "kalit": "D",
+   "izoh": "Masofa qisqaradi: ke²/(Gmp²) = 9·10⁹·2,56·10⁻³⁸/(6,67·10⁻¹¹·2,79·10⁻⁵⁴) ≈ 1,2·10³⁶. 4,2·10⁴² — elektron massasi olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*(1.6e-19)**2/(6.67e-11*(1.67e-27)**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir nuqtaga osilgan bir xil massali, bir xil zaryadli ikki sharcha itarishib, oralarida 20 sm masofa hosil bo‘ldi; har ip vertikal bilan 45° burchak tashkil etadi. Har bir sharcha massasi 0,9 g. Sharcha zaryadi qancha? g = 10 m/s².",
+   "A": "0,02 μC",
+   "B": "0,1 μC",
+   "C": "2 μC",
+   "D": "0,2 μC",
+   "kalit": "D",
+   "izoh": "F = mg tg 45° = 9·10⁻³ N; q = r√(F/k) = 0,2·√(10⁻¹²) = 2·10⁻⁷ C. 0,1 μC — r o‘rniga ip bo‘ylab masofaning yarmi (10 sm) olingan.",
+   "manba_bet": "455",
+   "tekshiruv": "0.2*(9e-3/9e9)**0.5*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 0,9 g bo‘lgan zaryadli sharcha qo‘zg‘almas bir xil zaryadli sharchadan 3 sm yuqorida muallaq turibdi. Har bir sharchaning zaryadi qancha? g = 10 m/s².",
+   "A": "0,9 nC",
+   "B": "30 nC",
+   "C": "3 nC",
+   "D": "300 nC",
+   "kalit": "B",
+   "izoh": "kq²/r² = mg → q = r√(mg/k) = 0,03·√(9·10⁻³/9·10⁹) = 3·10⁻⁸ C. 0,9 nC — ildiz olinmagan (q² = 9·10⁻¹⁶ ni q deb).",
+   "manba_bet": "455",
+   "tekshiruv": "0.03*(9e-3/9e9)**0.5*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumdagi ikki bir xil nuqtaviy zaryad o‘zaro ta’sir kuchining masofaga bog‘liqligi tasvirlangan. Har bir zaryad qancha?",
+   "A": "≈ 0,32 nC",
+   "B": "100 nC",
+   "C": "10 nC",
+   "D": "1 μC",
+   "kalit": "C",
+   "izoh": "Grafikdan r = 3 sm da F = 1 mN: q = r√(F/k) = 0,03·√(10⁻³/9·10⁹) = 10⁻⁸ C. 1 μC — santimetr metrga o‘tkazilmagan, 0,32 nC — mN o‘rniga μN olingan.",
+   "manba_bet": "455",
+   "tekshiruv": "0.03*(1e-3/9e9)**0.5*1e9",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, sm",
+    "y": "F, mN",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        9
+       ],
+       [
+        1.5,
+        4
+       ],
+       [
+        2,
+        2.25
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        4,
+        0.5625
+       ],
+       [
+        6,
+        0.25
+       ]
+      ],
+      "nom": "F(r)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadlardan biri 44 % ga orttirildi. Kuch o‘zgarmasligi uchun ular orasidagi masofani necha foizga orttirish kerak?",
+   "A": "20 % ga",
+   "B": "22 % ga",
+   "C": "≈ 107 % ga",
+   "D": "44 % ga",
+   "kalit": "A",
+   "izoh": "r² ∼ q: r₂/r₁ = √1,44 = 1,2 — 20 % ga. 22 % — 44 % ning yarmi, 107 % — 1,44² olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "(1.44**0.5-1)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir xil +4q va −q zaryadli metall sharchalar tekkizilib, avvalgi masofaga qaytarildi. Endi o‘zaro ta’sir kuchi oldingi F ga nisbatan qancha?",
+   "A": "3F/4",
+   "B": "4F/9",
+   "C": "25F/16",
+   "D": "9F/16",
+   "kalit": "D",
+   "izoh": "q′ = (4q − q)/2 = 1,5q: F₂/F₁ = (q₁ + q₂)²/(4|q₁q₂|) = 9/16. 25/16 — ishora hisobga olinmagan ((4 + 1)/2).",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda +9 nC zaryad x = 0 da, −1 nC zaryad x = 4 sm da turibdi. Uchinchi zaryadga ta’sir qiluvchi kuchlar yig‘indisi qaysi nuqtada nolga teng?",
+   "A": "x = 2 sm da",
+   "B": "x = 1 sm da",
+   "C": "x = 6 sm da",
+   "D": "x = 3 sm da",
+   "kalit": "C",
+   "izoh": "Turli ishorali zaryadlarda nuqta kichik zaryad tashqarisida: 9/x² = 1/(x − 4)² → 3(x − 4) = x → x = 6 sm. 3 sm — zaryadlar orasidan izlangan.",
+   "manba_bet": "454",
+   "tekshiruv": "6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki zaryad kerosinda (ε = 2) va suvda (ε = 81) bir xil masofada joylashtirildi. Kerosindagi kuch suvdagidan necha marta katta?",
+   "A": "40,5 marta",
+   "B": "≈ 6,4 marta",
+   "C": "162 marta",
+   "D": "79 marta",
+   "kalit": "A",
+   "izoh": "F ∼ 1/ε: 81/2 = 40,5. 79 — ε lar ayirilgan, 162 — ko‘paytirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "81/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vodorod atomida elektron yadrodan 5,3·10⁻¹¹ m masofada. Elektron va proton qanday kuch bilan tortishadi?",
+   "A": "≈ 8,2·10⁻⁸ N",
+   "B": "≈ 2,6·10⁻³⁸ N",
+   "C": "≈ 4,3·10⁻¹⁸ N",
+   "D": "≈ 8,2·10⁻¹⁰ N",
+   "kalit": "A",
+   "izoh": "F = ke²/r² = 9·10⁹·2,56·10⁻³⁸/2,81·10⁻²¹ ≈ 8,2·10⁻⁸ N. 4,3·10⁻¹⁸ N — masofa kvadratga oshirilmagan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*(1.6e-19)**2/(5.3e-11)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Bir nuqtaga bir xil iplarda osilgan bir xil massali sharchalar q va 3q zaryadlandi. Iplarning vertikal bilan burchaklari qanday bo‘ladi?",
+   "A": "3q zaryadli sharchaniki 3 marta katta",
+   "B": "3q zaryadli sharchaniki 9 marta katta",
+   "C": "q zaryadli sharchaniki 3 marta katta",
+   "D": "Teng bo‘ladi",
+   "kalit": "D",
+   "izoh": "Sharchalar bir-biriga teng kuch bilan ta’sir qiladi (F₁₂ = −F₂₁), massalar ham teng — tg α = F/(mg) ikkalasida bir xil.",
+   "manba_bet": "455",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda bir xil 6 nC zaryadlar r masofada 90 μN kuch bilan itarishadi. r ni toping.",
+   "A": "36 sm",
+   "B": "0,6 sm",
+   "C": "6 sm",
+   "D": "3,6 sm",
+   "kalit": "C",
+   "izoh": "r = q√(k/F) = 6·10⁻⁹·√(9·10⁹/9·10⁻⁵) = 6·10⁻⁹·10⁷ = 0,06 m. 3,6 sm — ildiz olinmagan (r² = 3,6·10⁻³).",
+   "manba_bet": "454",
+   "tekshiruv": "6e-9*(9e9/9e-5)**0.5*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ipga osilgan 1 g massali zaryadli sharcha gorizontal Kulon kuchi ta’sirida vertikaldan 30° ga og‘di. Kulon kuchi qancha? g = 10 m/s².",
+   "A": "5 mN",
+   "B": "≈ 5,8 mN",
+   "C": "≈ 17,3 mN",
+   "D": "10 mN",
+   "kalit": "B",
+   "izoh": "F = mg tg 30° = 10·0,577 ≈ 5,77 mN. 5 mN — sin 30° olingan, 17,3 mN — ctg olingan.",
+   "manba_bet": "455",
+   "tekshiruv": "10*tan(radians(30))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda bir xil ikki zaryad 18 sm masofada F kuch bilan ta’sirlashadi. Ular orasiga to‘liq kerosin (ε = 2) quyilsa va masofa 9 sm ga kamaytirilsa, kuch necha marta o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "8 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "r 2 marta kamaysa kuch 4 marta ortadi, kerosinda 2 marta kamayadi: 4/2 = 2 marta ortadi. 8 marta — ε ga ko‘paytirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Umumiy zaryadi 5 μC bo‘lgan ikki musbat nuqtaviy zaryad vakuumda 30 sm masofada 0,6 N kuch bilan itarishadi. Kattaroq zaryad qancha?",
+   "A": "3 μC",
+   "B": "2 μC",
+   "C": "4 μC",
+   "D": "2,5 μC",
+   "kalit": "A",
+   "izoh": "q₁q₂ = Fr²/k = 0,6·0,09/9·10⁹ = 6·10⁻¹² C², q₁ + q₂ = 5 μC → 2 va 3 μC. 2,5 μC — zaryadlar teng deb olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron protondan 1 nm masofada qo‘yib yuborildi. Elektronning shu paytdagi tezlanishi qancha? me = 9,11·10⁻³¹ kg.",
+   "A": "≈ 2,5·10¹¹ m/s²",
+   "B": "≈ 2,5·10²⁰ m/s²",
+   "C": "≈ 2,1·10⁻⁴⁰ m/s²",
+   "D": "≈ 1,4·10¹⁷ m/s²",
+   "kalit": "B",
+   "izoh": "F = ke²/r² ≈ 2,3·10⁻¹⁰ N, a = F/me ≈ 2,5·10²⁰ m/s². 1,4·10¹⁷ — proton massasi olingan, 2,1·10⁻⁴⁰ — massaga ko‘paytirilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*(1.6e-19)**2/1e-18/9.11e-31"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda x = 0 da +1 nC, x = 4 sm da +4 nC zaryad turibdi. x = 2 sm nuqtaga qo‘yilgan +1 nC zaryadga qanday kuch ta’sir qiladi?",
+   "A": "67,5 μN, 1 nC zaryad tomonga",
+   "B": "0",
+   "C": "112,5 μN, 1 nC zaryad tomonga",
+   "D": "67,5 μN, 4 nC zaryad tomonga",
+   "kalit": "A",
+   "izoh": "Har ikkala zaryad itaradi: F₁ = 9·10⁹·10⁻¹⁸/4·10⁻⁴ = 22,5 μN (o‘ngga), F₂ = 90 μN (chapga): R = 67,5 μN, kichik zaryad tomonga. 112,5 — kuchlar qo‘shilgan, 0 — nuqta o‘rtada bo‘lgani uchun deb o‘ylangan.",
+   "manba_bet": "454",
+   "tekshiruv": "(9e9*4e-18/4e-4-9e9*1e-18/4e-4)*1e6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tomoni 10 sm bo‘lgan kvadrat uchlarida vakuumda 1 μC dan zaryadlar turibdi. Zaryadlardan biriga ta’sir qiluvchi teng ta’sir etuvchi kuch qancha?",
+   "A": "≈ 2,7 N",
+   "B": "≈ 1,27 N",
+   "C": "≈ 1,72 N",
+   "D": "≈ 2,15 N",
+   "kalit": "C",
+   "izoh": "kq²/a² = 0,9 N. Ikki qo‘shnidan √2·0,9 ≈ 1,27 N, diagonaldagidan 0,9/2 = 0,45 N — bir yo‘nalishda: R ≈ 1,72 N. 1,27 N — diagonaldagi zaryad unutilgan, 2,7 N — skalyar qo‘shilgan.",
+   "manba_bet": "454",
+   "tekshiruv": "0.9*(2**0.5+0.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda x o‘qida 0 nuqtada q = 9 nC, x = 30 sm da 4q zaryad turibdi. Uchinchi Q zaryad qayerda va qanday bo‘lsa, uchala zaryad muvozanatda bo‘ladi?",
+   "A": "x = 10 sm da, Q = 4 nC (musbat)",
+   "B": "x = 15 sm da, Q = 9 nC (manfiy)",
+   "C": "x = 20 sm da, Q = 4 nC (manfiy)",
+   "D": "x = 10 sm da, Q = 4 nC (manfiy)",
+   "kalit": "D",
+   "izoh": "Q ga kuchlar tengligi: q/x² = 4q/(30 − x)² → x = 10 sm. q ning muvozanati: kQ/x² = k·4q/30² → Q = 4·9·100/900 = 4 nC, ishorasi manfiy (oradagi zaryad chetdagilarni tortishi kerak).",
+   "manba_bet": "454",
+   "tekshiruv": "4*9*10**2/30**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vodorod atomida elektron protondan 5,3·10⁻¹¹ m masofada aylanma orbita bo‘ylab harakatlanadi deb hisoblang. Elektronning tezligi qancha? me = 9,11·10⁻³¹ kg.",
+   "A": "≈ 3·10⁸ m/s",
+   "B": "≈ 2,2·10³ m/s",
+   "C": "≈ 4,8·10¹² m/s",
+   "D": "≈ 2,2·10⁶ m/s",
+   "kalit": "D",
+   "izoh": "ke²/r² = mev²/r → v = √(ke²/(mer)) = √(2,3·10⁻²⁸/4,83·10⁻⁴⁰) ≈ 2,2·10⁶ m/s. 4,8·10¹² — ildiz olinmagan (v²).",
+   "manba_bet": "454",
+   "tekshiruv": "(9e9*(1.6e-19)**2/(9.11e-31*5.3e-11))**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtaga osilgan bir xil zaryadli sharchalar havoda va kerosinda (ε = 2, ρ = 800 kg/m³) iplarning bir xil burchagida turadi. Sharchalar materialining zichligi qancha?",
+   "A": "1 600 kg/m³",
+   "B": "800 kg/m³",
+   "C": "400 kg/m³",
+   "D": "2 400 kg/m³",
+   "kalit": "A",
+   "izoh": "Kerosinda Kulon kuchi 2 marta, «og‘irlik» (mg − Arximed kuchi) ham 2 marta kamayishi kerak: ρ − 800 = ρ/2 → ρ = 1 600 kg/m³. 2 400 — Arximed kuchi qo‘shilgan.",
+   "manba_bet": "455",
+   "tekshiruv": "2*800/(2-1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki bir xil metall sharcha r masofada F kuch bilan tortishadi. Ular tekkizilib, yana r masofaga qaytarilganda xuddi shu F kuch bilan itarishdi. Zaryadlar modullari nisbati (kattasi kichigiga) qancha?",
+   "A": "3",
+   "B": "≈ 5,83",
+   "C": "≈ 2,41",
+   "D": "9",
+   "kalit": "B",
+   "izoh": "(q₁ − q₂)²/4 = q₁q₂ → x² − 6x + 1 = 0, x = 3 + 2√2 ≈ 5,83. 3 — ildizli qism tashlab yuborilgan, 2,41 — 1 + √2.",
+   "manba_bet": "454",
+   "tekshiruv": "3+2*2**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda vakuumdagi ikki juft nuqtaviy zaryadning o‘zaro ta’sir kuchi masofaga qarab tasvirlangan. 1-juftdagi zaryadlar ko‘paytmasi |q₁q₂| 2-juftnikidan necha marta katta?",
+   "A": "4 marta",
+   "B": "2 marta",
+   "C": "1,5 marta",
+   "D": "≈ 1,41 marta",
+   "kalit": "B",
+   "izoh": "Bir xil masofada F ∼ |q₁q₂|: r = 3 sm da 40 va 20 mN — 2 marta. 4 marta — kuch zaryadlar kvadratiga proporsional deb o‘ylangan.",
+   "manba_bet": "455",
+   "tekshiruv": "40/20",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, sm",
+    "y": "F, mN",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        2,
+        90
+       ],
+       [
+        3,
+        40
+       ],
+       [
+        4,
+        22.5
+       ],
+       [
+        6,
+        10
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        45
+       ],
+       [
+        3,
+        20
+       ],
+       [
+        4,
+        11.25
+       ],
+       [
+        6,
+        5
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tomoni 30 sm bo‘lgan teng tomonli uchburchak uchlarida vakuumda +1 μC, +1 μC va −1 μC zaryadlar turibdi. Musbat zaryadlardan biriga ta’sir qiluvchi teng ta’sir etuvchi kuch qancha?",
+   "A": "0",
+   "B": "≈ 0,17 N",
+   "C": "0,1 N",
+   "D": "0,2 N",
+   "kalit": "C",
+   "izoh": "Har juft kuchi 0,1 N; musbatdan itarish va manfiyga tortish orasidagi burchak 120°: R = 2F cos 60° = F = 0,1 N. 0,17 N — burchak 60° deb olingan, 0 — kuchlar qarama-qarshi deb olingan.",
+   "manba_bet": "455",
+   "tekshiruv": "9e9*1e-12/0.09"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Umumiy zaryadi 8 μC bo‘lgan zaryad ikki nuqtaviy zaryadga bo‘linib, vakuumda 30 sm masofaga qo‘yildi. Ular orasidagi itarish kuchi eng ko‘pi bilan qancha bo‘lishi mumkin?",
+   "A": "6,4 N",
+   "B": "0,8 N",
+   "C": "1,2 N",
+   "D": "1,6 N",
+   "kalit": "D",
+   "izoh": "q(Q − q) ko‘paytma q = Q/2 da eng katta: F = 9·10⁹·(4·10⁻⁶)²/0,09 = 1,6 N. 6,4 N — ikkala zaryad 8 μC deb olingan, 1,2 N — 2 va 6 μC ga bo‘lingan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*(4e-6)**2/0.09"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtaga 10 sm uzunlikdagi iplarda osilgan, massasi 0,4 g dan bo‘lgan bir xil zaryadli sharchalar itarishib, har ip vertikal bilan 45° hosil qildi. Sharcha zaryadi qancha? g = 10 m/s².",
+   "A": "≈ 133 nC",
+   "B": "≈ 47 nC",
+   "C": "≈ 94 nC",
+   "D": "≈ 67 nC",
+   "kalit": "C",
+   "izoh": "r = 2ℓ sin 45° ≈ 0,141 m, F = mg tg 45° = 4·10⁻³ N; q = r√(F/k) ≈ 0,141·6,67·10⁻⁷ ≈ 9,4·10⁻⁸ C. 67 nC — r = ℓ (10 sm) olingan, 47 nC — r = ℓ sin α.",
+   "manba_bet": "455",
+   "tekshiruv": "2*0.1*sin(radians(45))*(4e-3/9e9)**0.5*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Kulon qonuni haqidagi fikrlardan qaysilari to‘g‘ri? 1) katta zaryad kichik zaryadga kattaroq kuch bilan ta’sir qiladi; 2) muhitda kuch ε marta kamayadi; 3) masofa 3 marta ortsa kuch 9 marta kamayadi; 4) Kulon kuchi skalyar kattalik.",
+   "A": "1 va 3",
+   "B": "2 va 3",
+   "C": "2, 3 va 4",
+   "D": "1 va 2",
+   "kalit": "B",
+   "izoh": "Zaryadlar bir-biriga teng kuch bilan ta’sir qiladi (1 xato), Kulon kuchi vektor (4 xato). F = F₀/ε va F ∼ 1/r² — to‘g‘ri.",
+   "manba_bet": "456",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda 2 nC va 8 nC zaryadlar 6 sm masofada mahkamlangan. Ular orasidagi qaysi nuqtada joylashgan uchinchi zaryadga kuchlar yig‘indisi nolga teng va bu nuqta 2 nC zaryaddan qancha uzoqlikda?",
+   "A": "1,2 sm",
+   "B": "4 sm",
+   "C": "2 sm",
+   "D": "3 sm",
+   "kalit": "C",
+   "izoh": "2/x² = 8/(6 − x)² → 6 − x = 2x → x = 2 sm (kichik zaryadga yaqinroq). 4 sm — katta zaryaddan masofa, 1,2 sm — ildiz olinmagan.",
+   "manba_bet": "454",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki bir xil sharcha vakuumda 20 sm masofada. Birinchisida 3 μC, ikkinchisi zaryadsiz. Ular tekkizilib, qaytadan 20 sm ga qo‘yildi, so‘ng sistema kerosinga (ε = 2) tushirildi. Endi kuch qancha?",
+   "A": "≈ 1,01 N",
+   "B": "0",
+   "C": "≈ 0,51 N",
+   "D": "≈ 0,25 N",
+   "kalit": "D",
+   "izoh": "q′ = 1,5 μC: F = 9·10⁹·2,25·10⁻¹²/(2·0,04) ≈ 0,253 N. 0,51 N — kerosin hisobga olinmagan, 0 — ikkinchisi zaryadsiz bo‘lgani uchun kuch yo‘q deb o‘ylangan.",
+   "manba_bet": "454",
+   "tekshiruv": "9e9*(1.5e-6)**2/(2*0.04)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda r masofadagi ikki bir xil +q zaryadning o‘rtasiga −q/4 zaryad qo‘yildi. Chetdagi zaryadlardan biriga ta’sir qiluvchi teng ta’sir etuvchi kuch qancha?",
+   "A": "kq²/(4r²)",
+   "B": "kq²/r²",
+   "C": "2kq²/r²",
+   "D": "0",
+   "kalit": "D",
+   "izoh": "Chetki +q ga: itarish kq²/r², o‘rtadagiga tortish k·q·(q/4)/(r/2)² = kq²/r² — teng va qarama-qarshi. kq²/(4r²) — o‘rtadagi zaryadgacha masofa r deb olingan.",
+   "manba_bet": "454",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ipga osilgan 0,2 g massali sharchaning zaryadi 20 nC. Unga gorizontal yo‘nalishda, sharchadan 3 sm masofaga zaryad yaqinlashtirilganda ip vertikal bilan 45° hosil qildi. Yaqinlashtirilgan zaryad moduli qancha? g = 10 m/s².",
+   "A": "100 nC",
+   "B": "10 nC",
+   "C": "5 nC",
+   "D": "20 nC",
+   "kalit": "B",
+   "izoh": "F = mg tg 45° = 2·10⁻³ N; Q = Fr²/(kq) = 2·10⁻³·9·10⁻⁴/(9·10⁹·2·10⁻⁸) = 10⁻⁸ C. 20 nC — zaryadlar teng deb olingan.",
+   "manba_bet": "455",
+   "tekshiruv": "2e-3*9e-4/(9e9*2e-8)*1e9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil ikki shar zaryadlari +2 μC va +8 μC. Ular tekkizilib, oldingi masofadan 1,25 marta uzoqroqqa qo‘yildi. Kuch oldingi F ga nisbatan qanday bo‘ladi?",
+   "A": "1 F (o‘zgarmaydi)",
+   "B": "1,5625 F",
+   "C": "0,8 F",
+   "D": "0,64 F",
+   "kalit": "A",
+   "izoh": "q′ = 5 μC: kuch (25/16) marta ortadi, masofa 1,25 marta ortgani uchun 1,25² = 1,5625 marta kamayadi — natijada o‘zgarmaydi.",
+   "manba_bet": "454",
+   "tekshiruv": "25/16/1.25**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtaga osilgan bir xil zaryadli, zichligi 2 400 kg/m³ bo‘lgan sharchalar havodan kerosinga (ε = 2, ρ = 800 kg/m³) tushirildi; masofa o‘zgarmagan deb hisoblang. Ipning og‘ish burchagi tangensi qanday o‘zgaradi?",
+   "A": "0,75 marta kamayadi (tg α′ = 0,75 tg α)",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta kamayadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "A",
+   "izoh": "Kulon kuchi 2 marta kamayadi, og‘irlik va Arximed kuchi farqi mg(1 − 800/2400) = ⅔mg: tg α′ = (½)/(⅔)·tg α = 0,75 tg α. «2 marta» — Arximed kuchi hisobga olinmagan.",
+   "manba_bet": "455",
+   "tekshiruv": "0.5/(2/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil massali, 1 nC dan zaryadlangan ikki sharcha orasidagi Kulon itarishi gravitatsion tortishishni to‘liq muvozanatlaydi. Har bir sharcha massasi qancha? G = 6,67·10⁻¹¹ N·m²/kg².",
+   "A": "≈ 1,16·10⁻⁸ kg",
+   "B": "≈ 11,6 kg",
+   "C": "≈ 1,35·10²⁰ kg",
+   "D": "≈ 8,6·10⁻¹¹ kg",
+   "kalit": "B",
+   "izoh": "kq²/r² = Gm²/r² → m = q√(k/G) = 10⁻⁹·√(9·10⁹/6,67·10⁻¹¹) ≈ 11,6 kg (masofa qisqaradi). 1,35·10²⁰ — ildiz olinmagan (k/G).",
+   "manba_bet": "454",
+   "tekshiruv": "1e-9*(9e9/6.67e-11)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumdagi ikki zaryad moyga (ε = 2,5) ko‘chirildi va masofa shunday o‘zgartirildiki, kuch 1,6 marta ortdi. Masofa qanday o‘zgartirilgan?",
+   "A": "2 marta kamaytirilgan",
+   "B": "2 marta orttirilgan",
+   "C": "4 marta kamaytirilgan",
+   "D": "1,6 marta kamaytirilgan",
+   "kalit": "A",
+   "izoh": "F′/F = (r/r′)²/ε = 1,6 → (r/r′)² = 4 → r′ = r/2. 4 marta — ildiz olinmagan.",
+   "manba_bet": "454",
+   "tekshiruv": "(1.6*2.5)**0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "+8 μC zaryadli A shar zaryadsiz B sharga tekkizildi, so‘ng B shar zaryadsiz C sharga tekkizildi (sharlar bir xil). Endi A va C sharlar vakuumda 30 sm masofaga qo‘yilsa, ular qanday kuch bilan itarishadi?",
+   "A": "0,4 N",
+   "B": "1,6 N",
+   "C": "0,8 N",
+   "D": "3,2 N",
+   "kalit": "C",
+   "izoh": "A — 4 μC, B va C — 2 μC dan: F = 9·10⁹·4·10⁻⁶·2·10⁻⁶/0,09 = 0,8 N. 1,6 N — C zaryadi 4 μC deb olingan, 3,2 N — A zaryadi 8 μC qolgan deb olingan.",
+   "manba_bet": "453",
+   "tekshiruv": "9e9*4e-6*2e-6/0.09"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kerosinda (ε = 2) x = 0 da +2 nC, x = 6 sm da −2 nC zaryad turibdi. Ularning o‘rtasidagi +1 nC zaryadga qanday kuch ta’sir qiladi?",
+   "A": "20 μN, −2 nC zaryad tomonga",
+   "B": "10 μN, +2 nC zaryad tomonga",
+   "C": "0",
+   "D": "40 μN, −2 nC zaryad tomonga",
+   "kalit": "A",
+   "izoh": "Har biri kq₁q/(εr²) = 9·10⁹·2·10⁻¹⁸/(2·9·10⁻⁴) = 10 μN; itarish va tortish bir tomonga (−2 nC ga) — 20 μN. 40 μN — kerosin hisobga olinmagan, 0 — kuchlar qarama-qarshi deb olingan.",
+   "manba_bet": "454",
+   "tekshiruv": "2*9e9*2e-18/(2*9e-4)*1e6"
+  }
+ ]
+}

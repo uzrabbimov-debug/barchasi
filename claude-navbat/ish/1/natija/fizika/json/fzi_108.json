@@ -1,0 +1,1646 @@
+{
+ "mavzu_id": 786,
+ "mavzu_kodi": "fzi_108",
+ "mavzu": "Magnit oqimi",
+ "bolim": "ELEKTROMAGNIT HODISALAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 14.4 (597–601: Φ = BS cos α, Bn = B cos α, S0 = S cos α, Φ ∼ N, ishora va normal, yopiq sirt, Wb = T·m², bir jinsli maydon sharti, ramka burilganda ΔΦ, A = IΔΦ, «Adashmang» Φ = BS sin β); 14.2 (solenoid B = μ0In), 14.4 (B = μμ0In), 1.8 (aylanma harakat), 2.x–3.x (Amper kuchi, ish)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli maydonda tekis sirt orqali o‘tuvchi magnit oqimi qaysi formula bilan hisoblanadi?",
+   "A": "Φ = BS sin α",
+   "B": "Φ = BS cos α",
+   "C": "Φ = BIS",
+   "D": "Φ = B/(S cos α)",
+   "kalit": "B",
+   "izoh": "Φ = BnS = BS cos α, α — B bilan sirt normali orasidagi burchak; sin faqat burchak sirt tekisligi bilan berilganda ishlatiladi.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Φ = BS cos α formulasida α qaysi burchak?",
+   "A": "B bilan sirt normali orasidagi burchak",
+   "B": "B bilan sirt tekisligi orasidagi burchak",
+   "C": "B bilan konturdagi tok orasidagi burchak",
+   "D": "Sirt normali bilan gorizont orasidagi burchak",
+   "kalit": "A",
+   "izoh": "α — induksiya vektori bilan sirt normali orasidagi burchak; tekislik bilan burchak berilsa, Φ = BS sin β.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 Wb magnit oqimi qaysi birliklar ko‘paytmasiga teng?",
+   "A": "1 A·m²",
+   "B": "1 N/A",
+   "C": "1 T·m²",
+   "D": "1 T·s",
+   "kalit": "C",
+   "izoh": "1 Wb — 1 T induksiyali maydonda chiziqlarga tik 1 m² yuzadan o‘tadigan oqim: 1 Wb = 1 T·m².",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit oqimining birligi — veber kimning sharafiga nomlangan?",
+   "A": "Fransuz fizigi A. Amper",
+   "B": "Daniyalik fizik X. Ersted",
+   "C": "Nemis fizigi V. Veber",
+   "D": "Ingliz fizigi M. Faradey",
+   "kalit": "C",
+   "izoh": "Oqim birligi veber (Wb) nemis fizigi V. Veber sharafiga nomlangan.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit oqimi qanday kattalik?",
+   "A": "B bo‘ylab yo‘nalgan vektor kattalik",
+   "B": "Sirt tekisligida yotuvchi vektor",
+   "C": "Sirt normali bo‘ylab yo‘nalgan vektor",
+   "D": "Skalar kattalik",
+   "kalit": "D",
+   "izoh": "Oqim — skalar kattalik; u ishorali bo‘lishi mumkin, lekin yo‘nalishga ega emas.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektromagnit induksiya hodisasida induksiya EYuK nimaga bog‘liq?",
+   "A": "Magnit oqimining o‘zgarish tezligiga",
+   "B": "Magnit oqimining o‘zining qiymatiga",
+   "C": "Faqat kontur yuziga",
+   "D": "Faqat magnit induksiyaning qiymatiga",
+   "kalit": "A",
+   "izoh": "εi = −ΔΦ/Δt — EYuK oqimning o‘zgarish tezligiga bog‘liq; katta, lekin o‘zgarmas oqim EYuK hosil qilmaydi.",
+   "manba_bet": "601",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ramka yuzidan o‘tuvchi magnit oqimi qachon eng katta bo‘ladi?",
+   "A": "Ramka normali B bilan 45° hosil qilganda",
+   "B": "Ramka tekisligi induksiya chiziqlariga tik bo‘lganda",
+   "C": "Ramka normali B ga tik bo‘lganda",
+   "D": "Ramka tekisligi induksiya chiziqlariga parallel bo‘lganda",
+   "kalit": "B",
+   "izoh": "Sirt chiziqlarga tik bo‘lsa, normal B bo‘ylab (α = 0°) va Φmax = BS; normal B ga tik bo‘lsa, oqim nol.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli maydondagi yopiq sirt (masalan, kub sirti) orqali to‘liq magnit oqimi nimaga teng?",
+   "A": "BS ga, bu yerda S — to‘liq sirt yuzi",
+   "B": "Bitta yog‘idan o‘tuvchi oqimga teng",
+   "C": "Doim nolga teng",
+   "D": "Barcha yoqlaridan o‘tuvchi oqimlar modullari yig‘indisiga",
+   "kalit": "C",
+   "izoh": "Yopiq sirtga kiruvchi va undan chiquvchi chiziqlar soni teng, shuning uchun to‘liq oqim doim nolga teng.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 T induksiyani oqim birligi orqali qanday ifodalash mumkin?",
+   "A": "1 T = 1 Wb·A",
+   "B": "1 T = 1 Wb·s",
+   "C": "1 T = 1 Wb/m",
+   "D": "1 T = 1 Wb/m²",
+   "kalit": "D",
+   "izoh": "1 Wb = 1 T·m², bundan 1 T = 1 Wb/m².",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Φ = BS cos α formulasi qanday maydon uchun o‘rinli?",
+   "A": "Har qanday bir jinsli bo‘lmagan maydon uchun",
+   "B": "Bir jinsli maydon uchun",
+   "C": "Faqat to‘g‘ri tok maydoni uchun",
+   "D": "Faqat Yerning magnit maydoni uchun",
+   "kalit": "B",
+   "izoh": "Formula faqat bir jinsli maydon uchun o‘rinli: sirtning barcha nuqtalarida B va α bir xil bo‘lishi kerak.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "B bilan sirt normali orasidagi burchak α > 90° bo‘lsa, magnit oqimi qanday bo‘ladi?",
+   "A": "Manfiy",
+   "B": "Nolga teng",
+   "C": "Musbat",
+   "D": "Eng katta",
+   "kalit": "A",
+   "izoh": "cos α < 0 bo‘lgani uchun α > 90° da Φ < 0; α < 90° da Φ > 0.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Konturning normali musbat yo‘nalishi qanday tanlanadi?",
+   "A": "Konturdagi tok bilan o‘ng parma qoidasi bo‘yicha",
+   "B": "Doim vertikal yuqoriga",
+   "C": "Chap qo‘l qoidasi bo‘yicha",
+   "D": "Doim B ga qarama-qarshi",
+   "kalit": "A",
+   "izoh": "Normalning musbat yo‘nalishi konturdagi tok bilan o‘ng parma qoidasi bo‘yicha tanlanadi; chap qo‘l qoidasi kuch yo‘nalishini beradi.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bn = B cos α kattalik nimani bildiradi?",
+   "A": "Sirt orqali o‘tuvchi to‘liq oqimni",
+   "B": "Induksiya vektorining sirt tekisligiga proyeksiyasini",
+   "C": "Induksiya chiziqlari sonini",
+   "D": "Induksiya vektorining sirt normaliga proyeksiyasini",
+   "kalit": "D",
+   "izoh": "Bn — B ning normalga proyeksiyasi; oqim Φ = BnS.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Φ = BS0 yozuvida S0 = S cos α nima?",
+   "A": "Konturning perimetri",
+   "B": "Sirtning chiziqlarga parallel tekislikdagi proyeksiyasi",
+   "C": "Sirtning chiziqlarga tik tekislikdagi proyeksiyasi",
+   "D": "Sirtning to‘liq yuzi",
+   "kalit": "C",
+   "izoh": "S0 = S cos α — sirtning chiziqlarga tik tekislikka proyeksiyasi; uni kesib o‘tuvchi chiziqlar soni sirtnikiga teng.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "B bilan sirt tekisligi orasidagi β burchak berilgan. Magnit oqimi qanday hisoblanadi?",
+   "A": "Φ = BS cos β",
+   "B": "Φ = B/(S sin β)",
+   "C": "Φ = BS sin β",
+   "D": "Φ = BS tg β",
+   "kalit": "C",
+   "izoh": "Normal tekislikka tik, shuning uchun α = 90° − β va cos α = sin β: Φ = BS sin β.",
+   "manba_bet": "601",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Tokli o‘tkazgich magnit maydonda ko‘chganda Amper kuchining ishi qaysi formula bilan topiladi?",
+   "A": "A = IΦ²",
+   "B": "A = Φ/(IΔt)",
+   "C": "A = ΔΦ/I",
+   "D": "A = IΔΦ",
+   "kalit": "D",
+   "izoh": "Amper kuchining ishi tok kuchi va oqim o‘zgarishining ko‘paytmasiga teng: A = IΔΦ.",
+   "manba_bet": "601",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Magnit oqimi qaysi hodisaning asosiy kattaligi hisoblanadi?",
+   "A": "Elektromagnit induksiya hodisasining",
+   "B": "Termoelektron emissiyaning",
+   "C": "Elektroliz hodisasining",
+   "D": "Fotoeffektning",
+   "kalit": "A",
+   "izoh": "Magnit oqimi va uning o‘zgarishi elektromagnit induksiya hodisasining asosiy kattaligi.",
+   "manba_bet": "597",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Magnit maydonda ramka aylantirilganda u orqali o‘tuvchi oqim asosan nima tufayli o‘zgaradi?",
+   "A": "Ramka yuzi o‘zgargani uchun",
+   "B": "B bilan ramka normali orasidagi burchak o‘zgargani uchun",
+   "C": "Ramkaning massasi o‘zgargani uchun",
+   "D": "Maydon induksiyasi o‘zgargani uchun",
+   "kalit": "B",
+   "izoh": "Aylanishda B va S o‘zgarmaydi, α o‘zgaradi — Φ = BS cos α ham o‘zgaradi (generatorning ishlash asosi).",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Taqqoslash",
+   "savol": "Magnit induksiya B va magnit oqimi Φ ning ma’nosi qanday farq qiladi?",
+   "A": "B — skalar, Φ — vektor kattalik",
+   "B": "B — induksiya chiziqlari zichligi, Φ — sirtni kesuvchi chiziqlarning umumiy soni",
+   "C": "B va Φ bir xil kattalikning ikki nomi",
+   "D": "B — chiziqlarning umumiy soni, Φ — chiziqlar zichligi",
+   "kalit": "B",
+   "izoh": "B chiziqlar zichligini, Φ esa berilgan sirtni kesib o‘tuvchi chiziqlar umumiy sonini xarakterlaydi (Φ ∼ N); B vektor, Φ skalar.",
+   "manba_bet": "597",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydondagi ramka 180° ga burildi (boshida α = 0°). Oqim qanday o‘zgaradi?",
+   "A": "Hech qanday o‘zgarmaydi",
+   "B": "Nolga teng bo‘lib qoladi",
+   "C": "2 marta ortadi",
+   "D": "Moduli o‘zgarmaydi, ishorasi teskarisiga o‘zgaradi",
+   "kalit": "D",
+   "izoh": "α = 0° da Φ = BS, α = 180° da Φ = −BS: modul bir xil, ishora teskari; oqim o‘zgarishi ΔΦ = 2BS.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Induksiyasi 0,8 T bo‘lgan maydonda yuzi 50 sm² ramka induksiya chiziqlariga tik joylashgan. Ramkadan o‘tuvchi oqim qanday?",
+   "A": "0,4 mWb",
+   "B": "40 Wb",
+   "C": "4 mWb",
+   "D": "16 mWb",
+   "kalit": "C",
+   "izoh": "Φ = BS = 0,8·50·10⁻⁴ = 4·10⁻³ Wb; 40 Wb — sm² ni m² ga o‘tkazmaslik natijasi.",
+   "manba_bet": "598",
+   "tekshiruv": "0.8*50e-4*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 0,3 m² ramka induksiyasi 0,4 T bo‘lgan maydonda turibdi, ramka normali B bilan 60° burchak hosil qiladi. Oqim qanday?",
+   "A": "0,03 Wb",
+   "B": "0,104 Wb",
+   "C": "0,12 Wb",
+   "D": "0,06 Wb",
+   "kalit": "D",
+   "izoh": "Φ = BS cos 60° = 0,4·0,3·0,5 = 0,06 Wb; 0,104 Wb — cos o‘rniga sin olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.4*0.3*cos(pi/3)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 100 sm² ramka induksiyasi 2 T bo‘lgan maydonda; ramka tekisligi B bilan 30° burchak hosil qiladi. Oqim qanday?",
+   "A": "20 mWb",
+   "B": "5 mWb",
+   "C": "10 mWb",
+   "D": "17,3 mWb",
+   "kalit": "C",
+   "izoh": "Burchak tekislik bilan berilgan: Φ = BS sin 30° = 2·10⁻²·0,5 = 10⁻² Wb; 17,3 mWb — cos 30° olinganda.",
+   "manba_bet": "601",
+   "tekshiruv": "2*100e-4*sin(pi/6)*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 0,2 m² ramka normali B bilan 60° hosil qiladi, undan 0,03 Wb oqim o‘tadi. Maydon induksiyasi qanday?",
+   "A": "0,006 T",
+   "B": "0,3 T",
+   "C": "0,17 T",
+   "D": "0,15 T",
+   "kalit": "B",
+   "izoh": "B = Φ/(S cos α) = 0,03/(0,2·0,5) = 0,3 T; 0,15 T — cos α hisobga olinmaganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.03/(0.2*0.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tomoni 10 sm bo‘lgan kvadrat ramka induksiyasi 0,5 T maydonda turibdi, uning normali B bo‘ylab yo‘nalgan. Oqim qanday?",
+   "A": "50 mWb",
+   "B": "20 mWb",
+   "C": "5 mWb",
+   "D": "0,5 mWb",
+   "kalit": "C",
+   "izoh": "S = 0,1² = 0,01 m², Φ = BS = 0,5·0,01 = 5·10⁻³ Wb; 20 mWb — yuz o‘rniga perimetr (0,4 m) olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.5*0.01*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 0,05 m² ramka induksiyasi 0,2 T maydonga tik joylashgan (α = 0°). Ramka 180° ga burilsa, oqim o‘zgarishining moduli qanday?",
+   "A": "0,04 Wb",
+   "B": "0,01 Wb",
+   "C": "0,02 Wb",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Φ₁ = BS = 0,01 Wb, Φ₂ = −BS: |ΔΦ| = 2BS = 0,02 Wb; 0 — faqat modullarga qaralganda.",
+   "manba_bet": "598",
+   "tekshiruv": "2*0.2*0.05"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 200 sm² ramka induksiyasi 0,6 T maydonga tik turgan edi (α = 0°). Ramka 90° ga burildi. Oqim qanchaga o‘zgardi?",
+   "A": "24 mWb",
+   "B": "0",
+   "C": "6 mWb",
+   "D": "12 mWb",
+   "kalit": "D",
+   "izoh": "Φ₁ = BS = 0,6·0,02 = 12 mWb, Φ₂ = 0 (α = 90°); |ΔΦ| = 12 mWb; 24 mWb — 180° ga burilishdagi qiymat.",
+   "manba_bet": "598",
+   "tekshiruv": "0.6*200e-4*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tok kuchi 2 A bo‘lgan kontur ko‘chganda u bilan chegaralangan yuzadan o‘tuvchi oqim 0,03 Wb ga ortdi. Amper kuchining ishi qanday?",
+   "A": "0,06 J",
+   "B": "66,7 J",
+   "C": "0,015 J",
+   "D": "0,03 J",
+   "kalit": "A",
+   "izoh": "A = IΔΦ = 2·0,03 = 0,06 J; 0,015 J — ΔΦ ni I ga bo‘lish xatosi.",
+   "manba_bet": "601",
+   "tekshiruv": "2*0.03"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Solenoid ichidagi induksiya 0,02 T, ko‘ndalang kesim yuzi 10 sm². Solenoid kesimidan o‘tuvchi oqim qanday?",
+   "A": "2·10⁻⁷ Wb",
+   "B": "2·10⁻⁵ Wb",
+   "C": "0,2 Wb",
+   "D": "2·10⁻³ Wb",
+   "kalit": "B",
+   "izoh": "Φ = BS = 0,02·10·10⁻⁴ = 2·10⁻⁵ Wb; 0,2 Wb — sm² ni m² ga o‘tkazmaslik natijasi.",
+   "manba_bet": "598",
+   "tekshiruv": "0.02*10e-4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ramka orqali o‘tuvchi oqimning maydon induksiyasiga bog‘liqligi berilgan; ramka normali B bo‘ylab yo‘nalgan. Ramka yuzi qanday?",
+   "A": "200 sm²",
+   "B": "2000 sm²",
+   "C": "20 sm²",
+   "D": "50 sm²",
+   "kalit": "A",
+   "izoh": "S = Φ/B = 4·10⁻³/0,2 = 0,02 m² = 200 sm²; 50 sm² — B/Φ nisbati olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "4e-3/0.2*1e4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "B, T",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 0.6,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 0.1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        4
+       ],
+       [
+        0.4,
+        8
+       ],
+       [
+        0.6,
+        12
+       ]
+      ],
+      "nom": "Φ(B)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil maydonda chiziqlarga tik joylashgan turli ramkalardan o‘tuvchi oqim keltirilgan. Maydon induksiyasi qanday?",
+   "A": "0,05 T",
+   "B": "5 T",
+   "C": "2 T",
+   "D": "0,5 T",
+   "kalit": "D",
+   "izoh": "B = Φ/S = 0,5·10⁻³/10⁻³ = 0,5 T; 0,05 T va 5 T — birliklarni o‘tkazishdagi xatolar.",
+   "manba_bet": "598",
+   "tekshiruv": "0.5e-3/10e-4",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "S, sm²",
+     "10",
+     "20",
+     "30"
+    ],
+    "qatorlar": [
+     [
+      "Φ, mWb",
+      "0,5",
+      "1",
+      "1,5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Maydon induksiyasi 2 marta orttirildi, ramka yuzi esa 2 marta kamaytirildi; burchak o‘zgarmadi. Oqim qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "4 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Φ = BS cos α: B·S ko‘paytma o‘zgarmagani uchun oqim ham o‘zgarmaydi.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ramka yuzi 2 marta, maydon induksiyasi 3 marta orttirildi; burchak o‘zgarmadi. Oqim qanday o‘zgaradi?",
+   "A": "9 marta ortadi",
+   "B": "6 marta ortadi",
+   "C": "5 marta ortadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "B",
+   "izoh": "Φ ∼ BS: 2·3 = 6 marta ortadi; 5 marta — ko‘paytirish o‘rniga qo‘shish xatosi.",
+   "manba_bet": "598",
+   "tekshiruv": "2*3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tok kuchi 0,5 A bo‘lgan kontur ko‘chganda Amper kuchi 0,02 J ish bajardi. Kontur bilan chegaralangan yuzadan o‘tuvchi oqim qanchaga o‘zgargan?",
+   "A": "0,01 Wb",
+   "B": "0,04 Wb",
+   "C": "0,1 Wb",
+   "D": "25 Wb",
+   "kalit": "B",
+   "izoh": "A = IΔΦ, ΔΦ = A/I = 0,02/0,5 = 0,04 Wb; 0,01 Wb — A ni I ga ko‘paytirish xatosi.",
+   "manba_bet": "601",
+   "tekshiruv": "0.02/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 0,04 m² ramka maydonga tik joylashgan. Maydon induksiyasi 0,2 T dan 0,5 T gacha ortdi. Oqim qanchaga o‘zgardi?",
+   "A": "0,008 Wb",
+   "B": "0,02 Wb",
+   "C": "0,012 Wb",
+   "D": "0,028 Wb",
+   "kalit": "C",
+   "izoh": "ΔΦ = ΔB·S = (0,5 − 0,2)·0,04 = 0,012 Wb; 0,028 Wb — induksiyalar yig‘indisi olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.3*0.04"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ramka tekisligi induksiya chiziqlari bilan 30° burchak hosil qiladi. Φ = BS cos α formulasidagi α nimaga teng?",
+   "A": "30°",
+   "B": "60°",
+   "C": "90°",
+   "D": "120°",
+   "kalit": "B",
+   "izoh": "α — B bilan normal orasidagi burchak; normal tekislikka tik bo‘lgani uchun α = 90° − 30° = 60°.",
+   "manba_bet": "601",
+   "tekshiruv": "90-30"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘lchamlari 20 sm × 30 sm bo‘lgan ramka induksiyasi 0,1 T maydonda; ramka normali B bilan 60° hosil qiladi. Oqim qanday?",
+   "A": "3 mWb",
+   "B": "30 mWb",
+   "C": "6 mWb",
+   "D": "5,2 mWb",
+   "kalit": "A",
+   "izoh": "S = 0,2·0,3 = 0,06 m², Φ = 0,1·0,06·0,5 = 3·10⁻³ Wb; 5,2 mWb — sin 60° olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.1*0.06*0.5*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Diametri 20 sm bo‘lgan halqa induksiyasi 0,5 T maydonga tik joylashgan. Halqadan o‘tuvchi oqim qanday?",
+   "A": "31,4 mWb",
+   "B": "62,8 mWb",
+   "C": "7,85 mWb",
+   "D": "15,7 mWb",
+   "kalit": "D",
+   "izoh": "S = π(d/2)² = π·0,01 m², Φ = 0,5·0,0314 ≈ 15,7 mWb; 62,8 mWb — diametr radius deb olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.5*pi*0.1**2*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ramkani kesib o‘tuvchi induksiya chiziqlari soni 3 marta ortdi. Ramkadan o‘tuvchi oqim qanday o‘zgaradi?",
+   "A": "3 marta ortadi",
+   "B": "9 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "3 marta kamayadi",
+   "kalit": "A",
+   "izoh": "Oqim sirtni kesib o‘tuvchi chiziqlar soniga proporsional (Φ ∼ N): chiziqlar 3 marta ko‘paysa, oqim ham 3 marta ortadi.",
+   "manba_bet": "598",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 25 sm² ramka induksiyasi 20 mT maydonda, normali B bilan 60° hosil qiladi. Oqim qanday?",
+   "A": "2,5·10⁻⁵ Wb",
+   "B": "250 Wb",
+   "C": "4,3·10⁻⁵ Wb",
+   "D": "5·10⁻⁵ Wb",
+   "kalit": "A",
+   "izoh": "Φ = 0,02·25·10⁻⁴·0,5 = 2,5·10⁻⁵ Wb; 5·10⁻⁵ — cos 60° unutilganda, 250 Wb — birliklar o‘tkazilmaganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.02*25e-4*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda yuzi 0,3 m² ramka orqali o‘tuvchi oqimning B bilan normal orasidagi burchakka bog‘liqligi berilgan. Maydon induksiyasi qanday?",
+   "A": "0,4 T",
+   "B": "0,2 T",
+   "C": "2,5 T",
+   "D": "0,036 T",
+   "kalit": "A",
+   "izoh": "α = 0° da Φmax = BS = 0,12 Wb, B = 0,12/0,3 = 0,4 T; 0,2 T — 60° dagi qiymat cos siz olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.12/0.3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "Φ, Wb",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": -0.14,
+    "y_max": 0.14,
+    "qadam_x": 30,
+    "qadam_y": 0.02,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0.12
+       ],
+       [
+        30,
+        0.104
+       ],
+       [
+        60,
+        0.06
+       ],
+       [
+        90,
+        0
+       ],
+       [
+        120,
+        -0.06
+       ],
+       [
+        150,
+        -0.104
+       ],
+       [
+        180,
+        -0.12
+       ]
+      ],
+      "nom": "Φ(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tok kuchi 4 A bo‘lgan yuzi 0,02 m² ramka maydonsiz sohadan induksiyasi 0,5 T sohaga ko‘chirildi, oxirida uning normali B bo‘ylab yo‘nalgan. Amper kuchining ishi qanday?",
+   "A": "0,16 J",
+   "B": "0,01 J",
+   "C": "0,04 J",
+   "D": "0,4 J",
+   "kalit": "C",
+   "izoh": "ΔΦ = BS − 0 = 0,5·0,02 = 0,01 Wb, A = IΔΦ = 4·0,01 = 0,04 J; 0,01 J — tok kuchi hisobga olinmaganda.",
+   "manba_bet": "601",
+   "tekshiruv": "4*0.5*0.02"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ramka maydonga tik edi (α = 0°). Ramka yuzini 3 marta orttirib, uni α = 60° holatga burishdi. Oqim qanday o‘zgaradi?",
+   "A": "2,6 marta ortadi",
+   "B": "1,5 marta kamayadi",
+   "C": "1,5 marta ortadi",
+   "D": "3 marta ortadi",
+   "kalit": "C",
+   "izoh": "Φ₂/Φ₁ = 3·cos 60°/cos 0° = 1,5; 2,6 — cos o‘rniga sin olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "3*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 0,2 m² ramka induksiyasi 0,5 T maydonda, normali B bilan 120° burchak hosil qiladi. Oqim qanday?",
+   "A": "Musbat, 0,05 Wb",
+   "B": "Nolga teng",
+   "C": "Manfiy, moduli 0,087 Wb",
+   "D": "Manfiy, moduli 0,05 Wb",
+   "kalit": "D",
+   "izoh": "Φ = BS cos 120° = 0,5·0,2·(−0,5) = −0,05 Wb; α > 90° da oqim manfiy.",
+   "manba_bet": "598",
+   "tekshiruv": "0.5*0.2*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 0,05 m² ramka induksiyasi 0,4 T maydonda normali B bilan 60° burchak hosil qilib turgan edi. Ramka normali B bo‘ylab yo‘nalguncha burildi. Oqim qanchaga o‘zgardi?",
+   "A": "0,01 Wb",
+   "B": "0,02 Wb",
+   "C": "0,0173 Wb",
+   "D": "0,0027 Wb",
+   "kalit": "A",
+   "izoh": "ΔΦ = BS(cos 0° − cos 60°) = 0,02·0,5 = 0,01 Wb; 0,02 Wb — oxirgi oqimning o‘zi.",
+   "manba_bet": "598",
+   "tekshiruv": "0.4*0.05*(1-0.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Solenoidning har metrida 2000 ta o‘ram bor, undan 1 A tok o‘tadi, kesim yuzi 10 sm². Kesimdan o‘tuvchi oqim qanday? μ0 = 4π·10⁻⁷ N/A².",
+   "A": "2,5·10⁻³ Wb",
+   "B": "2·10⁻³ Wb",
+   "C": "2,5·10⁻⁶ Wb",
+   "D": "2,5·10⁻² Wb",
+   "kalit": "C",
+   "izoh": "B = μ0In = 4π·10⁻⁷·2000·1 ≈ 2,5·10⁻³ T; Φ = BS = 2,5·10⁻³·10⁻³ ≈ 2,5·10⁻⁶ Wb; 2,5·10⁻³ — induksiyaning o‘zi.",
+   "manba_bet": "598",
+   "tekshiruv": "4*pi*1e-7*2000*1*10e-4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Yuzi 0,05 m² ramka normali B bilan 60° hosil qiladi. Jadvalda maydon induksiyasining vaqtga bog‘liqligi keltirilgan. t = 3 s da ramkadan o‘tuvchi oqim qanday?",
+   "A": "7,5 mWb",
+   "B": "13 mWb",
+   "C": "2,5 mWb",
+   "D": "15 mWb",
+   "kalit": "A",
+   "izoh": "t = 3 s da B = 0,3 T, Φ = 0,3·0,05·0,5 = 7,5·10⁻³ Wb; 15 mWb — cos 60° unutilganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.3*0.05*0.5*1e3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "B, T",
+      "0",
+      "0,1",
+      "0,2",
+      "0,3"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki halqa maydonlarga tik joylashgan: ikkinchisining radiusi 2 marta katta, u turgan maydon induksiyasi 2 marta kichik. Ikkinchi halqadan o‘tuvchi oqim birinchisinikidan qanday?",
+   "A": "2 marta katta",
+   "B": "4 marta katta",
+   "C": "Teng",
+   "D": "2 marta kichik",
+   "kalit": "A",
+   "izoh": "Φ = BπR²: R² 4 marta katta, B 2 marta kichik — oqim 4/2 = 2 marta katta; «teng» — radius ham induksiyadek chiziqli ta’sir qiladi deb hisoblash.",
+   "manba_bet": "598",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 0,5 m² sirt induksiyasi 0,2 T maydonda; sirt tekisligi B bilan 60° burchak hosil qiladi. Oqim qanday?",
+   "A": "0,043 Wb",
+   "B": "0,1 Wb",
+   "C": "0,087 Wb",
+   "D": "0,05 Wb",
+   "kalit": "C",
+   "izoh": "Tekislik bilan burchak berilgan: Φ = BS sin 60° = 0,1·0,866 ≈ 0,087 Wb; 0,05 Wb — cos 60° olinganda.",
+   "manba_bet": "601",
+   "tekshiruv": "0.2*0.5*sin(pi/3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Yuzi 0,04 m² ramkaning yarmi induksiyasi 0,6 T bir jinsli maydon ichida, yarmi maydondan tashqarida; normal B bo‘ylab yo‘nalgan. Oqim qanday?",
+   "A": "0,024 Wb",
+   "B": "0,006 Wb",
+   "C": "0",
+   "D": "0,012 Wb",
+   "kalit": "D",
+   "izoh": "Oqim faqat maydon ichidagi qismdan o‘tadi: Φ = B·S/2 = 0,6·0,02 = 0,012 Wb; 0,024 Wb — butun yuz olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.6*0.04/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Halqa maydonga tik joylashgan edi (α = 0°). Halqa o‘z diametri atrofida 60° ga burildi. Oqim qanday o‘zgaradi?",
+   "A": "1,15 marta kamayadi",
+   "B": "2 marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta ortadi",
+   "kalit": "B",
+   "izoh": "Φ₂/Φ₁ = cos 60° = 0,5 — oqim 2 marta kamayadi; 1,15 marta — cos 30° olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "1/cos(pi/3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Qirrasi 10 sm bo‘lgan kub induksiyasi 0,2 T bir jinsli maydonda turibdi, ikki yog‘i B ga tik. B ga tik bitta yog‘dan o‘tuvchi oqim moduli va kubning butun sirtidan o‘tuvchi to‘liq oqim qanday?",
+   "A": "0 va 0",
+   "B": "2 mWb va 0",
+   "C": "2 mWb va 4 mWb",
+   "D": "2 mWb va 12 mWb",
+   "kalit": "B",
+   "izoh": "Bitta yog‘ orqali Φ = 0,2·0,01 = 2 mWb; yopiq sirtga qancha chiziq kirsa, shuncha chiqadi — to‘liq oqim nol.",
+   "manba_bet": "598",
+   "tekshiruv": "0.2*0.01*1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonda tekis aylanayotgan ramkadan o‘tuvchi oqimning vaqtga bog‘liqligi berilgan. Ramkaning aylanish chastotasi qanday?",
+   "A": "2,5 Hz",
+   "B": "15,7 Hz",
+   "C": "0,4 Hz",
+   "D": "5 Hz",
+   "kalit": "A",
+   "izoh": "Grafikdan aylanish davri T = 0,4 s, ν = 1/T = 2,5 Hz; 5 Hz — yarim davr to‘liq davr deb olinganda, 15,7 — siklik chastota.",
+   "manba_bet": "598",
+   "tekshiruv": "1/0.4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 0.4,
+    "y_min": -6,
+    "y_max": 6,
+    "qadam_x": 0.05,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        5
+       ],
+       [
+        0.05,
+        3.54
+       ],
+       [
+        0.1,
+        0
+       ],
+       [
+        0.15,
+        -3.54
+       ],
+       [
+        0.2,
+        -5
+       ],
+       [
+        0.25,
+        -3.54
+       ],
+       [
+        0.3,
+        0
+       ],
+       [
+        0.35,
+        3.54
+       ],
+       [
+        0.4,
+        5
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Halqadan o‘tuvchi oqim 9 marta ortishi uchun (maydon va burchak o‘zgarmas) halqa radiusini necha marta orttirish kerak?",
+   "A": "4,5 marta",
+   "B": "3 marta",
+   "C": "81 marta",
+   "D": "9 marta",
+   "kalit": "B",
+   "izoh": "Φ = BπR² cos α ∼ R²: oqim 9 marta ortishi uchun R 3 marta ortishi kerak.",
+   "manba_bet": "598",
+   "tekshiruv": "9**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir jinsli maydonda ikki ramka turibdi: birinchisining yuzi S, normali B bilan 60° hosil qiladi; ikkinchisining yuzi S/2, normali B bo‘ylab yo‘nalgan. Oqimlar qanday nisbatda?",
+   "A": "Birinchisiniki 2 marta katta",
+   "B": "Teng",
+   "C": "Ikkinchisiniki 2 marta katta",
+   "D": "Birinchisiniki 1,73 marta katta",
+   "kalit": "B",
+   "izoh": "Φ₁ = BS cos 60° = BS/2, Φ₂ = B(S/2)·1 = BS/2 — oqimlar teng.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir jinsli maydonda (B = 1 T) turgan to‘rt ramkaning yuzi va normali bilan B orasidagi burchak keltirilgan. Qaysi ramkadan o‘tuvchi oqim eng katta?",
+   "A": "4-ramka",
+   "B": "2-ramka",
+   "C": "1-ramka",
+   "D": "3-ramka",
+   "kalit": "D",
+   "izoh": "Φ = BS cos α: 0,2; 0,2; 0,26; 0 Wb — eng katta oqim 3-ramkada; 4-ramkaning yuzi katta, lekin α = 90° da oqim nol.",
+   "manba_bet": "598",
+   "tekshiruv": "3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Ramka",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "qatorlar": [
+     [
+      "S, m²",
+      "0,2",
+      "0,4",
+      "0,3",
+      "0,5"
+     ],
+     [
+      "α",
+      "0°",
+      "60°",
+      "30°",
+      "90°"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Ramka va maydon o‘zgarmagan holda normalning musbat yo‘nalishi qarama-qarshisiga tanlansa (konturdagi tok yo‘nalishi teskari bo‘lsa), oqim qanday bo‘ladi?",
+   "A": "Nolga teng bo‘ladi",
+   "B": "Moduli o‘zgarmaydi, ishorasi teskarisiga o‘zgaradi",
+   "C": "Moduli 2 marta ortadi",
+   "D": "Hech narsa o‘zgarmaydi, chunki oqim skalar",
+   "kalit": "B",
+   "izoh": "Normal teskari tanlansa, α o‘rniga 180° − α bo‘ladi va cos ning ishorasi o‘zgaradi; chiziqlar soni (modul) o‘zgarmaydi.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "O‘zaksiz solenoidda birlik uzunlikdagi o‘ramlar soni 2 marta orttirildi, tok kuchi 2 marta kamaytirildi; kesim o‘zgarmadi. Kesimdan o‘tuvchi oqim qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "4 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "B = μ0In, Φ = BS ∼ In: 2·(1/2) = 1 — oqim o‘zgarmaydi.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uzunligi 0,5 m sterjen gorizontal relslar ustida, vertikal B = 0,2 T maydonda; sterjendan 5 A tok o‘tadi. Sterjen relslar bo‘ylab 0,4 m siljiganda Amper kuchi qancha ish bajaradi?",
+   "A": "0,08 J",
+   "B": "0,04 J",
+   "C": "0,2 J",
+   "D": "0,5 J",
+   "kalit": "C",
+   "izoh": "Sterjen chizgan yuz 0,5·0,4 = 0,2 m², ΔΦ = 0,2·0,2 = 0,04 Wb, A = IΔΦ = 0,2 J — bu FA·s = BIl·s bilan mos.",
+   "manba_bet": "601",
+   "tekshiruv": "5*0.2*0.5*0.4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yuzi 50 sm² ramka induksiyasi 40 mT maydonga tik joylashgan. Oqim necha mikroveber?",
+   "A": "2000 μWb",
+   "B": "2 μWb",
+   "C": "20 μWb",
+   "D": "200 μWb",
+   "kalit": "D",
+   "izoh": "Φ = 0,04·50·10⁻⁴ = 2·10⁻⁴ Wb = 200 μWb.",
+   "manba_bet": "598",
+   "tekshiruv": "0.04*50e-4*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yuzi 0,1 m² ramka induksiyasi 0,5 T maydonda; normal B bilan 30° hosil qilgan holatdan 150° hosil qilgan holatga burildi. Oqim o‘zgarishining moduli qanday?",
+   "A": "0,1 Wb",
+   "B": "0,087 Wb",
+   "C": "0",
+   "D": "0,05 Wb",
+   "kalit": "B",
+   "izoh": "ΔΦ = BS(cos 150° − cos 30°) = 0,05·(−1,732) ≈ −0,087 Wb; «0» — faqat modullar teng ekaniga qaralganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.5*0.1*2*cos(pi/6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Solenoidning har metrida 1000 ta o‘ram bor, tok 1 A, kesim yuzi 4 sm², o‘zagining nisbiy magnit singdiruvchanligi 1000. Kesimdan o‘tuvchi oqim qanday? μ0 = 4π·10⁻⁷ N/A².",
+   "A": "1,26 Wb",
+   "B": "5·10⁻⁴ Wb",
+   "C": "5·10⁻⁷ Wb",
+   "D": "5·10⁻² Wb",
+   "kalit": "B",
+   "izoh": "B = μμ0In = 1000·4π·10⁻⁷·1·1000 ≈ 1,26 T, Φ = BS = 1,26·4·10⁻⁴ ≈ 5·10⁻⁴ Wb; 5·10⁻⁷ — o‘zak hisobga olinmaganda.",
+   "manba_bet": "599",
+   "tekshiruv": "1000*4*pi*1e-7*1*1000*4e-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Uzunligi 40 sm sim avval kvadrat, so‘ng aylana shaklida bukildi; ikkala holda kontur B = 0,3 T maydonga tik. Aylana orqali o‘tuvchi oqim kvadratnikidan necha marta katta?",
+   "A": "Taxminan 0,79 marta",
+   "B": "Teng, chunki sim uzunligi bir xil",
+   "C": "Taxminan 1,57 marta",
+   "D": "Taxminan 1,27 marta",
+   "kalit": "D",
+   "izoh": "Kvadrat: S = (0,1)² = 0,01 m²; aylana: S = L²/(4π) ≈ 0,0127 m²; nisbat 4/π ≈ 1,27 — bir xil perimetrda doira yuzi katta.",
+   "manba_bet": "598",
+   "tekshiruv": "4/pi"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda induksiyasi 0,2 T maydonda tekis aylanayotgan ramkadan o‘tuvchi oqimning vaqtga bog‘liqligi berilgan. Ramka yuzi qanday?",
+   "A": "30 sm²",
+   "B": "120 sm²",
+   "C": "300 sm²",
+   "D": "600 sm²",
+   "kalit": "C",
+   "izoh": "Φmax = BS = 6·10⁻³ Wb (α = 0° holat), S = 6·10⁻³/0,2 = 0,03 m² = 300 sm²; 600 sm² — Φmax dan −Φmax gacha o‘zgarish olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "6e-3/0.2*1e4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 0.2,
+    "y_min": -7,
+    "y_max": 7,
+    "qadam_x": 0.05,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        0.025,
+        4.24
+       ],
+       [
+        0.05,
+        0
+       ],
+       [
+        0.075,
+        -4.24
+       ],
+       [
+        0.1,
+        -6
+       ],
+       [
+        0.125,
+        -4.24
+       ],
+       [
+        0.15,
+        0
+       ],
+       [
+        0.175,
+        4.24
+       ],
+       [
+        0.2,
+        6
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tok kuchi 3 A bo‘lgan yuzi 0,05 m² ramka induksiyasi 0,2 T maydonda normali B bo‘ylab turgan edi. Ramka 180° ga burildi. Oqim o‘zgarishining moduli va Amper kuchi ishining moduli qanday?",
+   "A": "0,02 Wb va 0,06 J",
+   "B": "0,02 Wb va 0,0067 J",
+   "C": "0,01 Wb va 0,03 J",
+   "D": "0 va 0",
+   "kalit": "A",
+   "izoh": "|ΔΦ| = 2BS = 0,02 Wb, |A| = I|ΔΦ| = 3·0,02 = 0,06 J; 0,01 Wb — faqat 90° ga burilishdagi o‘zgarish.",
+   "manba_bet": "601",
+   "tekshiruv": "3*2*0.2*0.05"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Uzunligi 10 sm (harakat bo‘ylab) ramka chegarasi tekis bo‘lgan bir jinsli maydon sohasidan o‘tadi. Grafikda oqimning ramka old tomoni koordinatasiga bog‘liqligi berilgan. Maydon sohasining kengligi qanday?",
+   "A": "10 sm",
+   "B": "20 sm",
+   "C": "40 sm",
+   "D": "30 sm",
+   "kalit": "D",
+   "izoh": "Old tomon x = 0 da sohaga kiradi, x = 30 sm da undan chiqa boshlaydi (oqim kamaya boshlaydi) — soha kengligi 30 sm; 20 sm — oqim o‘zgarmas oraliq.",
+   "manba_bet": "598",
+   "tekshiruv": "30",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 12,
+    "qadam_x": 5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        30,
+        10
+       ],
+       [
+        40,
+        0
+       ]
+      ],
+      "nom": "Φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Asosining radiusi 10 sm bo‘lgan yarim sfera induksiyasi 0,2 T bir jinsli maydonda, B asos tekisligiga tik. Yarim sferaning egri sirtidan o‘tuvchi oqim moduli qanday?",
+   "A": "12,6 mWb",
+   "B": "0",
+   "C": "6,3 mWb",
+   "D": "3,1 mWb",
+   "kalit": "C",
+   "izoh": "Egri sirt va asos birgalikda yopiq sirt — to‘liq oqim nol, shuning uchun egri sirtdan asosdagidek oqim o‘tadi: πR²B ≈ 6,3 mWb; 12,6 mWb — egri sirt yuzi 2πR² olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "pi*0.1**2*0.2*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ramkadan o‘tuvchi oqimning normal va B orasidagi burchakka bog‘liqligi keltirilgan. Ramka 0° dan 180° ga burilganda oqim o‘zgarishining moduli qanday?",
+   "A": "6 mWb",
+   "B": "0",
+   "C": "12 mWb",
+   "D": "3 mWb",
+   "kalit": "C",
+   "izoh": "ΔΦ = Φ(180°) − Φ(0°) = −6 − 6 = −12 mWb, moduli 12 mWb; «0» — boshlang‘ich va oxirgi modullar teng ekaniga qarab xato xulosa.",
+   "manba_bet": "598",
+   "tekshiruv": "12",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "α",
+     "0°",
+     "60°",
+     "120°",
+     "180°"
+    ],
+    "qatorlar": [
+     [
+      "Φ, mWb",
+      "6",
+      "3",
+      "−3",
+      "−6"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tok kuchi 2 A bo‘lgan kontur maydondan butunlay chiqarildi; boshida u orqali 0,03 Wb musbat oqim o‘tayotgan edi. Amper kuchining ishi qanday?",
+   "A": "Musbat, 0,06 J",
+   "B": "Nolga teng",
+   "C": "Manfiy, −0,06 J",
+   "D": "Manfiy, −0,015 J",
+   "kalit": "C",
+   "izoh": "A = I(Φ₂ − Φ₁) = 2·(0 − 0,03) = −0,06 J: oqim kamaygani uchun Amper kuchining ishi manfiy, konturni tashqi kuch chiqaradi.",
+   "manba_bet": "601",
+   "tekshiruv": "2*(0-0.03)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Ramka vertikal B maydonda gorizontal o‘q atrofida 0° dan 360° gacha tekis aylantirildi (boshida normal B bo‘ylab). Oqim qanday o‘zgaradi?",
+   "A": "BS dan −BS gacha kamayib, yana BS gacha ortadi (cos qonuni bo‘yicha)",
+   "B": "Doim BS ga teng bo‘lib qoladi",
+   "C": "Chiziqli ortib, 360° da 2BS ga yetadi",
+   "D": "0 dan BS gacha ortib, yana 0 ga tushadi, manfiy bo‘lmaydi",
+   "kalit": "A",
+   "izoh": "Φ = BS cos α: α = 0° da BS, 90° da 0, 180° da −BS, 270° da 0, 360° da yana BS.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Yer magnit maydonining induksiyasi gorizontga 60° og‘gan, shimol tomonga pastga yo‘nalgan. Gorizontal pol va shimolga qaragan vertikal devor yuzlari teng. Pol orqali o‘tuvchi oqim moduli devor orqali o‘tuvchidan necha marta katta?",
+   "A": "1,73 marta",
+   "B": "0,58 marta",
+   "C": "Teng",
+   "D": "2 marta",
+   "kalit": "A",
+   "izoh": "Pol normali vertikal: B bilan 30°, cos 30° = 0,866; devor normali gorizontal: B bilan 60°, cos 60° = 0,5; nisbat 1,73.",
+   "manba_bet": "598",
+   "tekshiruv": "cos(pi/6)/cos(pi/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "O‘zaksiz solenoid kesimidan 0,2 μWb oqim o‘tadi. Solenoidga o‘zak kiritilgach, tok o‘zgarmasdan oqim 1 mWb bo‘ldi. O‘zak qaysi materialdan bo‘lishi mumkin?",
+   "A": "Po‘lat (μ ≈ 8000)",
+   "B": "Temir (μ ≈ 5000)",
+   "C": "Alyuminiy (μ ≈ 1,000023)",
+   "D": "Vismut (μ ≈ 0,999824)",
+   "kalit": "B",
+   "izoh": "Φ ∼ B = μμ0In: μ = 10⁻³/(2·10⁻⁷) = 5000 — temirga mos; alyuminiy va vismut oqimni deyarli o‘zgartirmaydi.",
+   "manba_bet": "599",
+   "tekshiruv": "1e-3/2e-7"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yuzi 0,04 m² ramkaning yarmi induksiyasi 0,3 T maydonda, ikkinchi yarmi qarama-qarshi yo‘nalgan 0,1 T maydonda; ikkala maydon ramka tekisligiga tik. Ramkadan o‘tuvchi oqim moduli qanday?",
+   "A": "4 mWb",
+   "B": "0",
+   "C": "8 mWb",
+   "D": "6 mWb",
+   "kalit": "A",
+   "izoh": "Φ = (B₁ − B₂)·S/2 = (0,3 − 0,1)·0,02 = 4·10⁻³ Wb: qarama-qarshi maydonlar oqimlari ayiriladi; 8 mWb — ular qo‘shilganda.",
+   "manba_bet": "598",
+   "tekshiruv": "(0.3-0.1)*0.02*1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tok kuchi 2 A bo‘lgan ramka induksiyasi 0,4 T maydonda normali B bo‘ylab turgan edi. Ramka 180° ga burilganda Amper kuchi ishining moduli 0,08 J bo‘ldi. Ramka yuzi qanday?",
+   "A": "0,025 m²",
+   "B": "0,1 m²",
+   "C": "0,2 m²",
+   "D": "0,05 m²",
+   "kalit": "D",
+   "izoh": "|A| = I·2BS, S = A/(2IB) = 0,08/(2·2·0,4) = 0,05 m²; 0,1 m² — 180° da ΔΦ = 2BS ekani unutilganda.",
+   "manba_bet": "601",
+   "tekshiruv": "0.08/(2*2*0.4)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "0° dan 180° gacha oraliqda ramka normali B bilan qanday burchaklar hosil qilganda oqim moduli Φmax ning yarmiga teng bo‘ladi?",
+   "A": "30° va 150°",
+   "B": "60° va 120°",
+   "C": "Faqat 60°",
+   "D": "45° va 135°",
+   "kalit": "B",
+   "izoh": "|cos α| = 0,5 bo‘lishi kerak: α = 60° (Φ > 0) va 120° (Φ < 0); 30° va 150° — sin bilan adashtirilganda.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "O‘zaksiz solenoidda kesim radiusi 2 marta orttirildi, tok kuchi 2 marta kamaytirildi, birlik uzunlikdagi o‘ramlar soni o‘zgarmadi. Kesimdan o‘tuvchi oqim qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "2 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "Φ = μ0In·πr²: r² 4 marta ortadi, I 2 marta kamayadi — oqim 2 marta ortadi.",
+   "manba_bet": "598",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Doimiy magnitni to‘liq o‘rab turgan yopiq sirt orqali o‘tuvchi to‘liq magnit oqimi nimaga teng?",
+   "A": "Nolga, chunki induksiya chiziqlari yopiq va sirtdan qancha kirsa, shuncha chiqadi",
+   "B": "Magnit ichidagi oqimning ikki baravariga",
+   "C": "Magnit kuchli bo‘lsa, katta musbat qiymatga",
+   "D": "Shimoliy qutbdan chiquvchi chiziqlar oqimiga",
+   "kalit": "A",
+   "izoh": "Magnit induksiya chiziqlari yopiq, shuning uchun har qanday yopiq sirt orqali to‘liq oqim nol.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ramka maydonga tik edi (α = 0°). 90° ga burilganda oqim 4 mWb ga o‘zgardi. Agar u boshlang‘ich holatdan 60° ga burilsa, oqim qanchaga o‘zgaradi?",
+   "A": "2,67 mWb",
+   "B": "3,46 mWb",
+   "C": "2 mWb",
+   "D": "1 mWb",
+   "kalit": "C",
+   "izoh": "BS = 4 mWb, ΔΦ = BS(1 − cos 60°) = 2 mWb; 2,67 mWb — o‘zgarish burchakka proporsional deb olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "4*(1-0.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yuzi 0,05 m² ramka normali B bilan 60° hosil qiladi, induksiya 0,2 T. So‘ng induksiya 0,6 T gacha orttirildi va ramka normali B bo‘ylab buriladi. Oqim qanchaga o‘zgardi?",
+   "A": "0,02 Wb",
+   "B": "0,01 Wb",
+   "C": "0,03 Wb",
+   "D": "0,025 Wb",
+   "kalit": "D",
+   "izoh": "Φ₁ = 0,2·0,05·0,5 = 0,005 Wb, Φ₂ = 0,6·0,05 = 0,03 Wb; ΔΦ = 0,025 Wb; 0,02 Wb — burchak o‘zgarishi hisobga olinmaganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.6*0.05-0.2*0.05*0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Ramka bir jinsli maydonda, boshida normali B bo‘ylab; u B ga tik o‘q atrofida tekis aylanmoqda. Bir to‘liq aylanishda oqim necha marta nolga teng bo‘ladi?",
+   "A": "1 marta",
+   "B": "Hech qachon",
+   "C": "4 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "Φ = BS cos α nolga α = 90° va 270° da teng bo‘ladi — bir aylanishda 2 marta.",
+   "manba_bet": "598",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yuzi 0,02 m² ramka o‘rtasidan 90° ga bukildi (ikki teng yarim). B = 0,4 T va har bir yarmining normali B bilan 45° hosil qiladi. Ramkadan o‘tuvchi oqim qanday?",
+   "A": "0",
+   "B": "8 mWb",
+   "C": "5,7 mWb",
+   "D": "4 mWb",
+   "kalit": "C",
+   "izoh": "Har yarmi: B·(S/2)·cos 45° = 0,4·0,01·0,707 ≈ 2,83 mWb, jami ≈ 5,7 mWb; 8 mWb — tekis ramka B ga tik deb olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "2*0.4*0.01*cos(pi/4)*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Asos radiusi 5 sm silindr induksiyasi 0,4 T bir jinsli maydonda, silindr o‘qi B bilan 60° hosil qiladi. Silindrning yon sirti orqali o‘tuvchi to‘liq (ishorasi bilan) oqim qanday?",
+   "A": "2,72 mWb",
+   "B": "0",
+   "C": "1,57 mWb",
+   "D": "3,14 mWb",
+   "kalit": "B",
+   "izoh": "Ikki asosdan o‘tuvchi oqimlar teng va qarama-qarshi ishorali (±BπR² cos 60°); yopiq sirt orqali to‘liq oqim nol, demak yon sirt orqali ham nol.",
+   "manba_bet": "598",
+   "tekshiruv": "0"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yuzi 0,06 m² ramkaning yarmi 0,5 T maydonda, ikkinchi yarmi qarama-qarshi yo‘nalgan 0,2 T maydonda; maydonlar ramkaga tik. Ramka 180° ga burilsa (yarmlari maydonlarda qoladi), oqim o‘zgarishining moduli qanday?",
+   "A": "0,042 Wb",
+   "B": "0",
+   "C": "0,018 Wb",
+   "D": "0,009 Wb",
+   "kalit": "C",
+   "izoh": "Φ = (0,5 − 0,2)·0,03 = 0,009 Wb; burilganda −0,009 Wb bo‘ladi, |ΔΦ| = 0,018 Wb; 0,042 Wb — maydonlar qo‘shilganda.",
+   "manba_bet": "598",
+   "tekshiruv": "2*(0.5-0.2)*0.03"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tok kuchi 4 A bo‘lgan yuzi 0,04 m² ramka induksiyasi 0,5 T maydonda normali B bilan 60° hosil qilgan holatdan 180° hosil qilgan holatga burildi. Amper kuchining ishi qanday?",
+   "A": "Musbat, 0,12 J",
+   "B": "Manfiy, −0,12 J",
+   "C": "Manfiy, −0,04 J",
+   "D": "Manfiy, −0,08 J",
+   "kalit": "B",
+   "izoh": "ΔΦ = BS(cos 180° − cos 60°) = 0,02·(−1,5) = −0,03 Wb, A = IΔΦ = −0,12 J; −0,04 J — faqat 60° dan 90° gacha o‘zgarish olinganda.",
+   "manba_bet": "601",
+   "tekshiruv": "4*0.5*0.04*(-1-0.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil uzunlikdagi sim teng tomonli uchburchak va aylana shaklida bukildi; ikkala kontur bir maydonga tik. Aylana orqali o‘tuvchi oqim uchburchaknikidan necha marta katta?",
+   "A": "Taxminan 1,30 marta",
+   "B": "Teng",
+   "C": "Taxminan 1,27 marta",
+   "D": "Taxminan 1,65 marta",
+   "kalit": "D",
+   "izoh": "Uchburchak: S = (L/3)²·√3/4 ≈ 0,048L², aylana: L²/(4π) ≈ 0,080L²; nisbat ≈ 1,65; 1,27 — aylana va kvadrat nisbati.",
+   "manba_bet": "598",
+   "tekshiruv": "(1/(4*pi))/(3**0.5/36)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Biror joyda Yer maydoni induksiyasining gorizontal tashkil etuvchisi 2·10⁻⁵ T, vertikal tashkil etuvchisi 4·10⁻⁵ T. Yuzi 10 m² gorizontal tom orqali o‘tuvchi oqim moduli qanday?",
+   "A": "4,5·10⁻⁴ Wb",
+   "B": "4·10⁻⁴ Wb",
+   "C": "6·10⁻⁴ Wb",
+   "D": "2·10⁻⁴ Wb",
+   "kalit": "B",
+   "izoh": "Gorizontal sirt normali vertikal, oqimni faqat vertikal tashkil etuvchi beradi: 4·10⁻⁵·10 = 4·10⁻⁴ Wb; 4,5·10⁻⁴ — to‘liq B olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "4e-5*10"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Yuzi 0,1 m² ramka normali B bilan 60° hosil qiladi. Grafikda maydon induksiyasining vaqtga bog‘liqligi berilgan (manfiy qiymat — maydon yo‘nalishi teskarisiga o‘zgargan). 0 dan 6 s gacha ramkadan o‘tuvchi oqim o‘zgarishining moduli qanday?",
+   "A": "0,04 Wb",
+   "B": "0,01 Wb",
+   "C": "0",
+   "D": "0,02 Wb",
+   "kalit": "D",
+   "izoh": "ΔΦ = (B₂ − B₁)S cos 60° = (−0,2 − 0,2)·0,1·0,5 = −0,02 Wb; 0 — modullar tengligiga qaralganda, 0,04 Wb — eng katta va eng kichik qiymatlar farqi.",
+   "manba_bet": "598",
+   "tekshiruv": "0.4*0.1*0.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "B, T",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": -0.4,
+    "y_max": 0.8,
+    "qadam_x": 1,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0.2
+       ],
+       [
+        2,
+        0.6
+       ],
+       [
+        4,
+        0.6
+       ],
+       [
+        6,
+        -0.2
+       ]
+      ],
+      "nom": "B(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induksiyasi 0,4 T maydonda asos radiusi 10 sm yarim sfera turibdi; B asos normali bilan 30° burchak hosil qiladi. Yarim sferaning egri sirti orqali o‘tuvchi oqim moduli qanday?",
+   "A": "25,1 mWb",
+   "B": "12,6 mWb",
+   "C": "6,3 mWb",
+   "D": "10,9 mWb",
+   "kalit": "D",
+   "izoh": "Yopiq sirt orqali oqim nol, shuning uchun egri sirtdan asosdagidek oqim o‘tadi: BπR² cos 30° ≈ 10,9 mWb; 25,1 mWb — egri sirt yuzi 2πR² olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.4*pi*0.01*cos(pi/6)*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ramka maydonga tik turibdi (α = 0°). Oqim yarmiga kamayishi uchun ramkani qancha burish kerak va yana qancha burilgach oqim ishorasi o‘zgaradi?",
+   "A": "45° ga; yana 45° dan keyin",
+   "B": "30° ga; yana 60° dan keyin",
+   "C": "60° ga; yana 30° dan keyin",
+   "D": "90° ga; yana 90° dan keyin",
+   "kalit": "C",
+   "izoh": "cos α = 0,5 → α = 60°; ishora α = 90° dan o‘tganda o‘zgaradi — yana 30° burilgach; 30° — sin bilan adashtirilganda.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Kontur gorizontal, undagi tok yuqoridan qaraganda soat strelkasiga teskari oqadi; maydon induksiyasi vertikal pastga yo‘nalgan. Kontur orqali o‘tuvchi oqimning ishorasi qanday?",
+   "A": "Musbat: normal pastga, B ham pastga",
+   "B": "Manfiy: normal yuqoriga, B pastga, α = 180°",
+   "C": "Nolga teng: tok oqimga ta’sir qilmaydi",
+   "D": "Musbat: B konturga tik bo‘lgani uchun",
+   "kalit": "B",
+   "izoh": "O‘ng parma qoidasi bo‘yicha soat strelkasiga teskari tokda normal yuqoriga; B pastga — α = 180°, cos α = −1, oqim manfiy.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Solenoidning har metrida 1000 ta o‘ram, tok 2 A. Solenoid ichida yuzi 20 sm² kichik ramka turibdi, uning normali solenoid o‘qi bilan 60° hosil qiladi. Ramkadan o‘tuvchi oqim qanday? μ0 = 4π·10⁻⁷ N/A².",
+   "A": "2,5·10⁻³ Wb",
+   "B": "5·10⁻⁶ Wb",
+   "C": "4,4·10⁻⁶ Wb",
+   "D": "2,5·10⁻⁶ Wb",
+   "kalit": "D",
+   "izoh": "B = μ0In ≈ 2,5·10⁻³ T, Φ = BS cos 60° = 2,5·10⁻³·2·10⁻³·0,5 ≈ 2,5·10⁻⁶ Wb; 5·10⁻⁶ — cos 60° unutilganda.",
+   "manba_bet": "598",
+   "tekshiruv": "4*pi*1e-7*1000*2*20e-4*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qirrasi 10 sm kub induksiyasi 0,3 T bir jinsli maydonda; B kubning katta diagonali bo‘ylab yo‘nalgan. Chiziqlar kiradigan uchta yoq orqali o‘tuvchi oqimlar modullari yig‘indisi qanday?",
+   "A": "5,2 mWb",
+   "B": "0",
+   "C": "3 mWb",
+   "D": "9 mWb",
+   "kalit": "A",
+   "izoh": "Har bir yoq normali bilan B orasida cos α = 1/√3: bitta yoqdan Ba²/√3, uchtasidan √3·Ba² = 1,732·0,3·0,01 ≈ 5,2 mWb; 0 — butun yopiq sirt uchun.",
+   "manba_bet": "598",
+   "tekshiruv": "3**0.5*0.3*0.01*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Gorizontal relslar ustida uzunligi 0,2 m sterjen, B = 0,4 T vertikal bilan 30° burchak hosil qiladi; sterjendan 5 A tok o‘tadi. Sterjen 0,5 m siljiganda Amper kuchining ishi qanday?",
+   "A": "0,17 J",
+   "B": "0,2 J",
+   "C": "0,1 J",
+   "D": "0,35 J",
+   "kalit": "A",
+   "izoh": "Relslar tekisligi gorizontal, normal vertikal: ΔΦ = B cos 30°·l·s = 0,4·0,866·0,1 ≈ 0,035 Wb, A = IΔΦ ≈ 0,17 J; 0,1 J — sin 30° olinganda.",
+   "manba_bet": "601",
+   "tekshiruv": "5*0.4*cos(pi/6)*0.2*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yuzi 0,04 m² ramka induksiyasi 0,5 T maydonda; normal B bilan 60° hosil qilgan holatdan 120° hosil qilgan holatga burildi. Oqim o‘zgarishining moduli qanday?",
+   "A": "0,01 Wb",
+   "B": "0,035 Wb",
+   "C": "0",
+   "D": "0,02 Wb",
+   "kalit": "D",
+   "izoh": "Φ₁ = BS cos 60° = 0,01 Wb, Φ₂ = BS cos 120° = −0,01 Wb, |ΔΦ| = 0,02 Wb; «0» — oqim modullari tengligiga qaralganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.5*0.04*(0.5+0.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Induksiyasi 0,5 T bo‘lgan maydonda B ning tashkil etuvchilari Bx = 0,3 T, Bz = 0,4 T (By = 0). Yuzi 0,1 m² ramka xy tekisligida yotibdi. Ramkadan o‘tuvchi oqim moduli qanday?",
+   "A": "0,04 Wb",
+   "B": "0,03 Wb",
+   "C": "0",
+   "D": "0,05 Wb",
+   "kalit": "A",
+   "izoh": "Ramka normali z o‘qi bo‘ylab, oqimni faqat Bz beradi: Φ = BzS = 0,4·0,1 = 0,04 Wb; 0,03 Wb — Bx olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.4*0.1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Solenoid kesimi 10 sm², ichidagi induksiya 0,05 T, tashqarisida maydonni nol deb hisoblang. Solenoidni yuzi 100 sm² halqa o‘rab turibdi, halqa tekisligi solenoid o‘qiga tik. Halqadan o‘tuvchi oqim qanday?",
+   "A": "5·10⁻⁵ Wb",
+   "B": "0",
+   "C": "5·10⁻⁴ Wb",
+   "D": "4,5·10⁻⁴ Wb",
+   "kalit": "A",
+   "izoh": "Maydon faqat solenoid ichida, shuning uchun oqim solenoid kesimi orqali hisoblanadi: 0,05·10⁻³ = 5·10⁻⁵ Wb; 5·10⁻⁴ — halqa yuzi olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.05*10e-4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ramka 5 Hz chastota bilan bir jinsli maydonda B ga tik o‘q atrofida tekis aylanmoqda. Oqim Φmax dan birinchi marta 0,5Φmax gacha kamayishi uchun qancha vaqt kerak?",
+   "A": "Taxminan 17 ms",
+   "B": "Taxminan 33 ms",
+   "C": "100 ms",
+   "D": "50 ms",
+   "kalit": "B",
+   "izoh": "0,5Φmax ga α = 60° da erishiladi — bu davrning 1/6 qismi: T = 0,2 s, t = 0,2/6 ≈ 0,033 s; 50 ms — davrning chorak qismi (90°).",
+   "manba_bet": "598",
+   "tekshiruv": "0.2/6*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ramka normali B bilan α burchak hosil qiladi. Ramka o‘z normali atrofida (o‘z tekisligida) 90° ga burilsa, oqim qanday o‘zgaradi?",
+   "A": "Ishorasi teskarisiga o‘zgaradi",
+   "B": "cos α marta kamayadi",
+   "C": "O‘zgarmaydi, chunki B va normal orasidagi burchak o‘zgarmaydi",
+   "D": "Nolga teng bo‘ladi",
+   "kalit": "C",
+   "izoh": "Normal atrofida burishda S va α o‘zgarmaydi, shuning uchun Φ = BS cos α ham o‘zgarmaydi.",
+   "manba_bet": "598",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "O‘lchamlari 10 sm × 20 sm ramka qisqa tomoni oldinda 2 m/s tezlik bilan B = 0,5 T maydon chegarasidan kiradi; maydon ramka tekisligiga tik. Kirishdan 0,03 s o‘tgach ramkadan o‘tuvchi oqim qanday?",
+   "A": "6 mWb",
+   "B": "10 mWb",
+   "C": "3 mWb",
+   "D": "1,5 mWb",
+   "kalit": "C",
+   "izoh": "Ramka 0,06 m kirgan, maydondagi yuz 0,1·0,06 = 6·10⁻³ m², Φ = 0,5·6·10⁻³ = 3 mWb; 6 mWb — oldingi tomon 20 sm deb olinganda.",
+   "manba_bet": "598",
+   "tekshiruv": "0.5*0.1*2*0.03*1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ramka normali B bilan 60° hosil qilganda undan 0,1 Wb oqim o‘tadi. Ramka yuzi 2 marta kamaytirildi, induksiya 3 marta orttirildi, normal bilan B orasidagi burchak 120° qilindi. Oqim qanday bo‘ladi?",
+   "A": "Manfiy, −0,15 Wb",
+   "B": "Musbat, 0,15 Wb",
+   "C": "Musbat, 0,05 Wb",
+   "D": "Manfiy, −0,3 Wb",
+   "kalit": "A",
+   "izoh": "Φ₂/Φ₁ = (3/2)·cos 120°/cos 60° = −1,5: Φ₂ = −0,15 Wb; α > 90° bo‘lgani uchun oqim manfiy.",
+   "manba_bet": "598",
+   "tekshiruv": "0.1*1.5*(-0.5)/0.5"
+  }
+ ]
+}

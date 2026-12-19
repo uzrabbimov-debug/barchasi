@@ -1,0 +1,1647 @@
+{
+ "mavzu_id": 763,
+ "mavzu_kodi": "fzi_085",
+ "mavzu": "E va φ orasidagi bog‘lanish",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.5 (477–482: E = U/d, U = Ed, Ex = −Δφ/Δx, 1 V/m = 1 N/C, E potensial kamayadigan tomonga, a = qE/m, muallaq tomchi q = mgd/U, tezlatuvchi maydon v = √(2eU/m) ≈ 5,93·10⁵√U, maydonga tik uchib kirgan zarra: y = eEl²/(2mv₀²), tg θ = (e/m)·lE/v₀², elektron-nurli trubka, elektrometr)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli maydonning kuchlanganligi va kuchlanishi orasidagi bog‘lanish qaysi formula bilan ifodalanadi?",
+   "A": "E = Ud",
+   "B": "E = U/d²",
+   "C": "E = U/d",
+   "D": "E = d/U",
+   "kalit": "C",
+   "izoh": "Bir jinsli maydonda A = qEd va A = qU tengligidan E = U/d kelib chiqadi; d — kuch chizig‘i bo‘ylab masofa.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "E = U/d formulasiga ko‘ra kuchlanganlik birligi qanday yoziladi?",
+   "A": "V/m",
+   "B": "C/m",
+   "C": "J/C",
+   "D": "V·s",
+   "kalit": "A",
+   "izoh": "Kuchlanish voltda, masofa metrda o‘lchanadi, shuning uchun kuchlanganlik birligi V/m. J/C — voltning o‘zi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 V/m kuchlanganlik birligi qaysi birlikka teng?",
+   "A": "1 N/m",
+   "B": "1 N/C",
+   "C": "1 J/m",
+   "D": "1 C/N",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada ko‘rsatilganidek, 1 V/m = 1 N/C; ikkalasi ham kuchlanganlik birligi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ex = −Δφ/Δx formulasidagi minus ishorasi nimani bildiradi?",
+   "A": "E potensial kamayadigan tomonga yo‘nalganini",
+   "B": "Maydonni manfiy zaryad hosil qilganini",
+   "C": "Kuchlanganlik doim manfiy ekanini",
+   "D": "Potensial doim manfiy ekanini",
+   "kalit": "A",
+   "izoh": "Minus ishorasi kuchlanganlik vektori potensial kamayadigan tomonga yo‘nalganini ko‘rsatadi; E ning moduli doim musbat.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Maydon kuchlanganligi E elektr maydonning qanday xarakteristikasi hisoblanadi?",
+   "A": "Energetik xarakteristikasi",
+   "B": "Kuch xarakteristikasi",
+   "C": "Geometrik xarakteristikasi",
+   "D": "Issiqlik xarakteristikasi",
+   "kalit": "B",
+   "izoh": "Kuchlanganlik — maydonning kuch xarakteristikasi, potensial esa energetik xarakteristikasi.",
+   "manba_bet": "477",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "E = U/d formulasidagi d qanday masofani bildiradi?",
+   "A": "Maydonni hosil qilgan zaryaddan nuqtagacha masofani",
+   "B": "Nuqtalar orasidagi istalgan yo‘nalishdagi masofani",
+   "C": "Kondensator qoplamasining qalinligini",
+   "D": "Nuqtalar orasidagi masofaning maydon yo‘nalishidagi proyeksiyasini",
+   "kalit": "D",
+   "izoh": "d — kuch chizig‘i bo‘ylab olingan masofa, ya’ni ko‘chishning maydon yo‘nalishidagi proyeksiyasi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "E = U/d formulasi qanday maydon uchun to‘g‘ri?",
+   "A": "Faqat zaryadlangan shar maydoni uchun",
+   "B": "Istalgan elektr maydon uchun",
+   "C": "Faqat bir jinsli maydon uchun",
+   "D": "Faqat nuqtaviy zaryad maydoni uchun",
+   "kalit": "C",
+   "izoh": "«Adashmang» bandida E = U/d faqat bir jinsli maydon uchun ekani ta’kidlangan; istalgan maydon uchun Ex = −Δφ/Δx ishlatiladi.",
+   "manba_bet": "482",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli elektr maydonda tinch turgan zaryadli zarra qo‘yib yuborilsa, u qanday harakat qiladi?",
+   "A": "Aylana bo‘ylab tekis",
+   "B": "Tebranma",
+   "C": "Tekis tezlanuvchan to‘g‘ri chiziqli",
+   "D": "To‘g‘ri chiziqli tekis",
+   "kalit": "C",
+   "izoh": "Zarraga o‘zgarmas F = qE kuch ta’sir qiladi, shuning uchun u o‘zgarmas tezlanish bilan to‘g‘ri chiziq bo‘ylab harakat qiladi.",
+   "manba_bet": "477",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli maydonda elektron qaysi tomonga tezlanadi?",
+   "A": "Elektron tezlanmaydi, tinch turadi",
+   "B": "E vektoriga tik tomonga",
+   "C": "E vektori yo‘nalishida",
+   "D": "E vektoriga qarama-qarshi tomonga",
+   "kalit": "D",
+   "izoh": "Elektron manfiy zaryadli, unga ta’sir qiluvchi kuch E ga qarama-qarshi yo‘nalgan.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Musbat zaryadli zarra bir jinsli maydonda qaysi tomonga tezlanadi?",
+   "A": "Maydon kuch chiziqlariga tik yo‘nalishda",
+   "B": "Potensiali kichik nuqtadan potensiali katta nuqta tomon",
+   "C": "Potensiali katta nuqtadan potensiali kichik nuqta tomon",
+   "D": "Ekvipotensial sirt bo‘ylab",
+   "kalit": "C",
+   "izoh": "Musbat zaryad E yo‘nalishida tezlanadi, E esa potensial kamayadigan tomonga yo‘nalgan.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli maydondagi zaryadli zarraning tezlanishi qaysi formula bilan topiladi?",
+   "A": "a = m/(qE)",
+   "B": "a = qE/m²",
+   "C": "a = qE/m",
+   "D": "a = qEm",
+   "kalit": "C",
+   "izoh": "Nyutonning ikkinchi qonuniga ko‘ra ma = qE, demak a = qE/m = qU/(md).",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Gorizontal qoplamalar orasidagi zaryadli tomchi muallaq turishi uchun qanday shart bajarilishi kerak?",
+   "A": "Elektr kuchi og‘irlik kuchidan ikki marta katta bo‘lishi",
+   "B": "Tomchiga og‘irlik kuchi ta’sir qilmasligi",
+   "C": "Elektr kuchi nolga teng bo‘lishi",
+   "D": "Elektr kuchi og‘irlik kuchiga teng va qarama-qarshi bo‘lishi",
+   "kalit": "D",
+   "izoh": "Muallaq turishda tomchiga ta’sir qiluvchi kuchlar muvozanatda: qE = mg, bundan q = mgd/U.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qoplamalarga parallel uchib kirgan zarra yassi kondensator ichida qanday traektoriya bo‘ylab harakatlanadi?",
+   "A": "Giperbola",
+   "B": "Aylana",
+   "C": "To‘g‘ri chiziq",
+   "D": "Parabola",
+   "kalit": "D",
+   "izoh": "Harakat gorizontal otilgan jism harakatiga o‘xshaydi: bir yo‘nalishda tekis, ikkinchisida tekis tezlanuvchan — traektoriya parabola.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zaryadli zarra kondensator maydonidan chiqqandan keyin qanday harakatlanadi?",
+   "A": "To‘g‘ri chiziq bo‘ylab",
+   "B": "Maydon chegarasida to‘xtaydi",
+   "C": "Aylana bo‘ylab",
+   "D": "Parabola bo‘ylab davom etadi",
+   "kalit": "A",
+   "izoh": "Maydondan tashqarida zarraga elektr kuchi ta’sir qilmaydi, u erishgan tezligi bilan to‘g‘ri chiziq bo‘ylab ketadi.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada elektronning solishtirma zaryadi e/m qancha deb berilgan?",
+   "A": "1,76·10¹¹ C/kg",
+   "B": "5,93·10⁵ C/kg",
+   "C": "9,1·10⁻³¹ C/kg",
+   "D": "1,6·10⁻¹⁹ C/kg",
+   "kalit": "A",
+   "izoh": "Elektron uchun e/m = 1,76·10¹¹ C/kg; 1,6·10⁻¹⁹ — elementar zaryad (C), 9,1·10⁻³¹ — elektron massasi (kg).",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatordan chiqqan zarra tezligi yo‘nalishining orqaga davomi qayerdan o‘tadi?",
+   "A": "Zarra kondensatorga kirgan nuqtadan",
+   "B": "Kondensator markazidan (l/2 nuqtadan)",
+   "C": "Kondensatorning chiqish chetidan",
+   "D": "Musbat qoplamaning chetidan",
+   "kalit": "B",
+   "izoh": "Zarra go‘yo kondensator markazidan θ burchak ostida uchib chiqqandek bo‘ladi — bu parabola xossasi.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektron-nurli trubkada elektronlar dastasi og‘diruvchi plastinkalarning qaysi biri tomon og‘adi?",
+   "A": "Yerga ulangan plastinka tomon",
+   "B": "Musbat potensialli plastinka tomon",
+   "C": "Manfiy potensialli plastinka tomon",
+   "D": "Hech qaysi tomonga og‘maydi",
+   "kalit": "B",
+   "izoh": "Elektron manfiy zaryadli, shuning uchun musbat potensialli plastinka tomon tortiladi.",
+   "manba_bet": "481",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada potensiallar farqini o‘lchaydigan asbob sifatida qaysi asbob ko‘rsatilgan?",
+   "A": "Manometr",
+   "B": "Elektrometr",
+   "C": "Dinamometr",
+   "D": "Barometr",
+   "kalit": "B",
+   "izoh": "Elektrometr potensiallar farqini o‘lchaydi; bunda Yerga ulangan o‘tkazgich potensiali nol deb olinadi.",
+   "manba_bet": "481",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatorga qoplamalarga parallel uchib kirgan zarra qoplamalar bo‘ylab qanday harakat qiladi?",
+   "A": "Tekis sekinlanuvchan",
+   "B": "Tebranma",
+   "C": "Tekis tezlanuvchan",
+   "D": "Tekis, vx = v₀ o‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Qoplamalar bo‘ylab kuch ta’sir qilmaydi, shuning uchun bu yo‘nalishda tezlik o‘zgarmaydi; tezlanish faqat maydon bo‘ylab.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda kuch chizig‘i bo‘ylab 0,1 m masofadagi ikki nuqta orasidagi kuchlanish 50 V. Maydon kuchlanganligi qancha?",
+   "A": "500 V/m",
+   "B": "5 V/m",
+   "C": "50 V/m",
+   "D": "5 000 V/m",
+   "kalit": "A",
+   "izoh": "E = U/d = 50 V / 0,1 m = 500 V/m. 5 V/m — U ni d ga ko‘paytirish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "50/0.1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yassi kondensator qoplamalari orasidagi masofa 4 mm, kuchlanish 12 V. Qoplamalar orasidagi maydon kuchlanganligi qancha?",
+   "A": "3 000 V/m",
+   "B": "48 V/m",
+   "C": "300 V/m",
+   "D": "3 V/m",
+   "kalit": "A",
+   "izoh": "E = U/d = 12 V / 0,004 m = 3 000 V/m. 3 V/m — millimetrni metrga o‘tkazmaslik natijasi.",
+   "manba_bet": "478",
+   "tekshiruv": "12/0.004"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 2,5 kV/m bo‘lgan bir jinsli maydonda kuch chizig‘i bo‘ylab 6 sm masofadagi ikki nuqta orasidagi kuchlanish qancha?",
+   "A": "41,7 V",
+   "B": "15 V",
+   "C": "1 500 V",
+   "D": "150 V",
+   "kalit": "D",
+   "izoh": "U = Ed = 2 500 V/m · 0,06 m = 150 V. 41,7 V — E ni d ga bo‘lish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "2500*0.06"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 400 V/m bo‘lgan bir jinsli maydonda kuchlanishi 20 V bo‘lgan ikki nuqta kuch chizig‘i bo‘ylab qancha masofada joylashgan?",
+   "A": "20 sm",
+   "B": "5 sm",
+   "C": "0,5 sm",
+   "D": "50 sm",
+   "kalit": "B",
+   "izoh": "d = U/E = 20/400 = 0,05 m = 5 sm.",
+   "manba_bet": "478",
+   "tekshiruv": "20/400*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydonda potensial x o‘qi bo‘ylab tekis kamaymoqda. Kuchlanganlik vektorining x o‘qiga proyeksiyasi Ex haqida nima deyish mumkin?",
+   "A": "Ex nolga teng",
+   "B": "Ex musbat — E x o‘qi yo‘nalishida",
+   "C": "Ex ishorasini aniqlab bo‘lmaydi",
+   "D": "Ex manfiy — E x o‘qiga qarama-qarshi",
+   "kalit": "B",
+   "izoh": "Δφ < 0 va Δx > 0 bo‘lgani uchun Ex = −Δφ/Δx > 0: E potensial kamayadigan tomonga, ya’ni x o‘qi bo‘ylab yo‘nalgan.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda x o‘qi bo‘ylab 2 sm siljiganda potensial 30 V dan 10 V gacha kamaydi. Kuchlanganlik moduli va yo‘nalishi qanday?",
+   "A": "1 000 V/m, x o‘qi yo‘nalishida",
+   "B": "10 V/m, x o‘qi yo‘nalishida",
+   "C": "1 000 V/m, x o‘qiga qarama-qarshi",
+   "D": "2 000 V/m, x o‘qi yo‘nalishida",
+   "kalit": "A",
+   "izoh": "Ex = −Δφ/Δx = −(10 − 30)/0,02 = 1 000 V/m; musbat ishora E x o‘qi bo‘ylab, potensial kamayadigan tomonga yo‘nalganini bildiradi.",
+   "manba_bet": "478",
+   "tekshiruv": "-(10-30)/0.02"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 1 000 V/m bo‘lgan bir jinsli maydondagi protonga qancha kuch ta’sir qiladi? e = 1,6·10⁻¹⁹ C.",
+   "A": "6,25·10²¹ N",
+   "B": "1,6·10⁻²² N",
+   "C": "1,6·10⁻¹⁹ N",
+   "D": "1,6·10⁻¹⁶ N",
+   "kalit": "D",
+   "izoh": "F = qE = 1,6·10⁻¹⁹ · 10³ = 1,6·10⁻¹⁶ N. 1,6·10⁻²² N — E ga ko‘paytirish o‘rniga bo‘lish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "1.6e-19*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektron kuchlanganligi 9,1 kV/m bo‘lgan bir jinsli maydonda qanday tezlanish oladi? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "1,6·10¹⁸ m/s²",
+   "B": "6,25·10¹⁴ m/s²",
+   "C": "1,6·10¹² m/s²",
+   "D": "1,6·10¹⁵ m/s²",
+   "kalit": "D",
+   "izoh": "a = eE/m = 1,6·10⁻¹⁹ · 9 100 / 9,1·10⁻³¹ = 1,6·10¹⁵ m/s². 1,6·10¹² — kilovoltni voltga o‘tkazmaslik natijasi.",
+   "manba_bet": "478",
+   "tekshiruv": "1.6e-19*9100/9.1e-31"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 4·10⁻¹⁴ kg bo‘lgan moy tomchisi orasidagi masofa 1 sm, kuchlanishi 500 V bo‘lgan gorizontal qoplamalar orasida muallaq turibdi. Tomchi zaryadi qancha? g = 10 m/s².",
+   "A": "8·10⁻²⁰ C",
+   "B": "1,25·10¹⁷ C",
+   "C": "8·10⁻¹⁸ C",
+   "D": "8·10⁻¹⁶ C",
+   "kalit": "C",
+   "izoh": "q = mgd/U = 4·10⁻¹⁴ · 10 · 0,01 / 500 = 8·10⁻¹⁸ C. 8·10⁻¹⁶ C — santimetrni metrga o‘tkazmaslik natijasi.",
+   "manba_bet": "478",
+   "tekshiruv": "4e-14*10*0.01/500"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Qo‘llanmaga ko‘ra, boshlang‘ich tezliksiz elektron 1 V potensiallar farqidan o‘tib ≈ 593 km/s tezlik oladi. 16 V dan o‘tgan elektron tezligi qancha bo‘ladi?",
+   "A": "≈ 2 372 km/s",
+   "B": "≈ 9 488 km/s",
+   "C": "≈ 1 186 km/s",
+   "D": "≈ 148 km/s",
+   "kalit": "A",
+   "izoh": "v ~ √U: kuchlanish 16 marta ortsa, tezlik 4 marta ortadi: 593 · 4 = 2 372 km/s. 9 488 km/s — tezlikni U ga to‘g‘ri proporsional deb olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "593*4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Boshlang‘ich tezliksiz elektronni tezlatuvchi kuchlanish 9 marta oshirilsa, uning maydondan chiqishdagi tezligi qanday o‘zgaradi?",
+   "A": "4,5 marta ortadi",
+   "B": "3 marta ortadi",
+   "C": "81 marta ortadi",
+   "D": "9 marta ortadi",
+   "kalit": "B",
+   "izoh": "eU = mv²/2 dan v ~ √U; √9 = 3. 9 marta deb javob berish tezlikni U ga proporsional deb o‘ylashdan kelib chiqadi.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Yassi kondensator qoplamalari orasidagi kuchlanish o‘zgarmas, qoplamalar orasidagi masofa 2 marta kamaytirildi. Maydon kuchlanganligi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "2 marta ortadi",
+   "C": "4 marta ortadi",
+   "D": "2 marta kamayadi",
+   "kalit": "B",
+   "izoh": "E = U/d: U o‘zgarmas bo‘lganda E masofaga teskari proporsional, d kamaysa E ortadi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydonda ikki nuqta orasidagi masofa 10 sm, lekin ularni tutashtiruvchi kesma kuch chiziqlariga tik. E = 200 V/m. Nuqtalar orasidagi kuchlanish qancha?",
+   "A": "20 V",
+   "B": "10 V",
+   "C": "0 V",
+   "D": "2 000 V",
+   "kalit": "C",
+   "izoh": "Kuch chiziqlariga tik siljishda ko‘chishning maydon yo‘nalishidagi proyeksiyasi nolga teng, shuning uchun U = Ed = 0.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydonda A nuqta potensiali 80 V, B nuqta potensiali 20 V; A va B bitta kuch chizig‘ida yotadi. Kuchlanganlik vektori qayoqqa yo‘nalgan?",
+   "A": "AB kesmaga tik",
+   "B": "B dan A ga",
+   "C": "A dan B ga",
+   "D": "Kesmaning o‘rtasidan ikki tomonga",
+   "kalit": "C",
+   "izoh": "Kuchlanganlik vektori potensial kamayadigan tomonga, ya’ni 80 V li nuqtadan 20 V li nuqtaga yo‘nalgan.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Tinch turgan elektron bir jinsli maydonda potensiallari 10 V va 50 V bo‘lgan nuqtalar orasida qo‘yib yuborildi. U qaysi tomonga harakatlanadi?",
+   "A": "50 V potensialli nuqta tomon",
+   "B": "Kuch chiziqlariga tik yo‘nalishda",
+   "C": "Joyida qoladi",
+   "D": "10 V potensialli nuqta tomon",
+   "kalit": "A",
+   "izoh": "Elektron manfiy, u E ga qarshi — past potensialdan yuqori potensial tomon tezlanadi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonda potensialning x koordinataga bog‘liqligi berilgan. Maydon kuchlanganligi qancha?",
+   "A": "2 000 V/m",
+   "B": "200 V/m",
+   "C": "720 V/m",
+   "D": "20 V/m",
+   "kalit": "A",
+   "izoh": "Potensial 6 sm da 120 V ga kamaygan: E = 120 V / 0,06 m = 2 000 V/m. 20 V/m — santimetrni metrga o‘tkazmaslik natijasi.",
+   "manba_bet": "480",
+   "tekshiruv": "120/0.06",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 120,
+    "qadam_x": 1,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        120
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir jinsli maydonda kuch chizig‘i bo‘ylab olingan nuqtalar potensiali berilgan. Maydon kuchlanganligi qancha?",
+   "A": "45 V/m",
+   "B": "150 V/m",
+   "C": "1 500 V/m",
+   "D": "15 V/m",
+   "kalit": "C",
+   "izoh": "Har 1 sm da potensial 15 V ga kamayadi: E = 15 V / 0,01 m = 1 500 V/m.",
+   "manba_bet": "480",
+   "tekshiruv": "15/0.01",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "x, sm",
+     "φ, V"
+    ],
+    "qatorlar": [
+     [
+      0,
+      90
+     ],
+     [
+      1,
+      75
+     ],
+     [
+      2,
+      60
+     ],
+     [
+      3,
+      45
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 5·10⁴ V/m bo‘lgan vertikal maydonda massasi 1,6·10⁻¹⁵ kg bo‘lgan zarra muallaq turibdi. Uning zaryadi qancha? g = 10 m/s².",
+   "A": "8·10⁻¹¹ C",
+   "B": "3,2·10⁻¹⁹ C",
+   "C": "3,2·10⁻²³ C",
+   "D": "1,6·10⁻¹⁹ C",
+   "kalit": "B",
+   "izoh": "qE = mg dan q = mg/E = 1,6·10⁻¹⁵ · 10 / 5·10⁴ = 3,2·10⁻¹⁹ C, ya’ni ikki elementar zaryad.",
+   "manba_bet": "478",
+   "tekshiruv": "1.6e-15*10/5e4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 1,6·10⁻²⁷ kg, zaryadi 1,6·10⁻¹⁹ C bo‘lgan zarra kuchlanganligi 500 V/m bo‘lgan bir jinsli maydonda qanday tezlanish oladi?",
+   "A": "2·10⁻¹¹ m/s²",
+   "B": "5·10⁻¹⁰ m/s²",
+   "C": "5·10⁻⁴⁴ m/s²",
+   "D": "5·10¹⁰ m/s²",
+   "kalit": "D",
+   "izoh": "a = qE/m = 1,6·10⁻¹⁹ · 500 / 1,6·10⁻²⁷ = 5·10¹⁰ m/s².",
+   "manba_bet": "478",
+   "tekshiruv": "1.6e-19*500/1.6e-27"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Boshqa shartlar o‘zgarmay, kondensator qoplamalarining uzunligi l 2 marta oshirilsa, qoplamalarga parallel uchib kirgan elektronning kondensatordan chiqishdagi og‘ishi y qanday o‘zgaradi?",
+   "A": "8 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "2 marta ortadi",
+   "D": "4 marta ortadi",
+   "kalit": "D",
+   "izoh": "y = eEl²/(2mv₀²), og‘ish l² ga proporsional: 2² = 4.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Boshqa shartlar o‘zgarmay, elektronning kondensatorga uchib kirish tezligi v₀ 2 marta oshirilsa, uning chiqishdagi og‘ishi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "4 marta kamayadi",
+   "D": "2 marta kamayadi",
+   "kalit": "C",
+   "izoh": "y = eEl²/(2mv₀²): og‘ish v₀² ga teskari proporsional — tez elektron maydonda kamroq vaqt bo‘ladi.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 3 kV/m bo‘lgan bir jinsli maydonda A nuqta potensiali 200 V. Kuch chizig‘i bo‘ylab E yo‘nalishida A dan 4 sm uzoqlikdagi B nuqta potensiali qancha?",
+   "A": "120 V",
+   "B": "80 V",
+   "C": "320 V",
+   "D": "192 V",
+   "kalit": "B",
+   "izoh": "E yo‘nalishida potensial kamayadi: φB = φA − Ed = 200 − 3 000 · 0,04 = 80 V. 320 V — potensial E bo‘ylab ortadi deb o‘ylash xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "200-3000*0.04"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 500 V/m bo‘lgan bir jinsli maydonda orasidagi masofa 10 sm bo‘lgan A va B nuqtalar olindi; AB kesma kuch chiziqlari bilan 60° burchak hosil qiladi. Kuchlanish qancha?",
+   "A": "50 V",
+   "B": "25 V",
+   "C": "43,3 V",
+   "D": "5 000 V",
+   "kalit": "B",
+   "izoh": "d — ko‘chishning maydon yo‘nalishidagi proyeksiyasi: d = 0,1 · cos 60° = 0,05 m, U = Ed = 25 V. 43,3 V — sinusni olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "500*0.1*cos(pi/3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi kondensator qoplamalari orasidagi masofa 5 mm, kuchlanish 200 V. Qoplamalar orasidagi elektronning tezlanishi taxminan qancha? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "≈ 7·10¹⁵ m/s²",
+   "B": "≈ 3,5·10¹³ m/s²",
+   "C": "≈ 1,8·10¹⁶ m/s²",
+   "D": "≈ 7·10¹² m/s²",
+   "kalit": "A",
+   "izoh": "E = U/d = 4·10⁴ V/m, a = eE/m ≈ 7·10¹⁵ m/s². 3,5·10¹³ — E o‘rniga U ni olish natijasi.",
+   "manba_bet": "478",
+   "tekshiruv": "1.6e-19*200/0.005/9.1e-31"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 3,2·10⁻¹⁵ kg bo‘lgan moy tomchisi orasidagi masofa 8 mm, kuchlanishi 400 V bo‘lgan gorizontal qoplamalar orasida muallaq turibdi. Tomchi zaryadi nechta elementar zaryadga teng? g = 10 m/s², e = 1,6·10⁻¹⁹ C.",
+   "A": "2 ta",
+   "B": "8 ta",
+   "C": "40 ta",
+   "D": "4 ta",
+   "kalit": "D",
+   "izoh": "q = mgd/U = 3,2·10⁻¹⁵ · 10 · 0,008 / 400 = 6,4·10⁻¹⁹ C; N = q/e = 4.",
+   "manba_bet": "478",
+   "tekshiruv": "3.2e-15*10*0.008/400/1.6e-19"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tinch turgan elektron kuchlanganligi 910 V/m bo‘lgan bir jinsli maydonda 1 ns davomida tezlandi. Uning tezligi qancha bo‘ladi? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "1,6·10⁵ m/s",
+   "B": "1,6·10² m/s",
+   "C": "1,6·10¹⁴ m/s",
+   "D": "8·10⁴ m/s",
+   "kalit": "A",
+   "izoh": "a = eE/m = 1,6·10¹⁴ m/s², v = at = 1,6·10¹⁴ · 10⁻⁹ = 1,6·10⁵ m/s. 8·10⁴ — at²/2 ga o‘xshatib yarmini olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "1.6e-19*910/9.1e-31*1e-9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Boshlang‘ich tezliksiz elektron 400 V potensiallar farqidan o‘tdi. Uning tezligi taxminan qancha? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "≈ 8,4·10⁶ m/s",
+   "B": "≈ 5,93·10⁵ m/s",
+   "C": "≈ 2,37·10⁸ m/s",
+   "D": "≈ 1,19·10⁷ m/s",
+   "kalit": "D",
+   "izoh": "v = √(2eU/m) ≈ 5,93·10⁵ · √400 ≈ 1,19·10⁷ m/s. 8,4·10⁶ — formuladagi 2 ni tushirib qoldirish natijasi.",
+   "manba_bet": "479",
+   "tekshiruv": "sqrt(2*1.6e-19*400/9.1e-31)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Elektron va proton boshlang‘ich tezliksiz bir xil potensiallar farqidan o‘tdi. Elektron tezligining proton tezligiga nisbati taxminan qancha? me = 9,1·10⁻³¹ kg, mp = 1,67·10⁻²⁷ kg.",
+   "A": "≈ 0,023",
+   "B": "1",
+   "C": "≈ 43",
+   "D": "≈ 1 835",
+   "kalit": "C",
+   "izoh": "Ikkalasi bir xil eU energiya oladi, v ~ 1/√m: √(mp/me) ≈ 43. 1 835 — ildizni olmaslik xatosi.",
+   "manba_bet": "482",
+   "tekshiruv": "sqrt(1.67e-27/9.1e-31)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda potensialning x koordinataga bog‘liqligi berilgan. 2 sm dan 4 sm gacha bo‘lgan sohada maydon kuchlanganligi qancha?",
+   "A": "4 000 V/m",
+   "B": "2 000 V/m",
+   "C": "0",
+   "D": "40 V/m",
+   "kalit": "A",
+   "izoh": "Bu sohada 2 sm da potensial 80 V ga kamaygan: E = 80 / 0,02 = 4 000 V/m. Qolgan sohalarda φ o‘zgarmas, u yerda E = 0.",
+   "manba_bet": "480",
+   "tekshiruv": "80/0.02",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 120,
+    "qadam_x": 1,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        100
+       ],
+       [
+        2,
+        100
+       ],
+       [
+        4,
+        20
+       ],
+       [
+        6,
+        20
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rtta yassi kondensator qoplamalari orasidagi kuchlanish va masofa berilgan. Qaysi kondensator ichida maydon kuchlanganligi eng katta?",
+   "A": "2-kondensator",
+   "B": "3-kondensator",
+   "C": "1-kondensator",
+   "D": "4-kondensator",
+   "kalit": "B",
+   "izoh": "E = U/d: 1-da 5 000 V/m, 2-da 6 000 V/m, 3-da 8 000 V/m, 4-da 5 000 V/m. Eng katta kuchlanishli (4-) kondensatorda E eng katta emas.",
+   "manba_bet": "478",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kondensator",
+     "U, V",
+     "d, sm"
+    ],
+    "qatorlar": [
+     [
+      1,
+      100,
+      2
+     ],
+     [
+      2,
+      300,
+      5
+     ],
+     [
+      3,
+      40,
+      0.5
+     ],
+     [
+      4,
+      600,
+      12
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yassi kondensator qoplamalari orasidagi masofa 4 sm, kuchlanish 200 V; pastki qoplama Yerga ulangan. Pastki qoplamadan 1 sm balandlikdagi nuqta potensiali qancha?",
+   "A": "50 V",
+   "B": "150 V",
+   "C": "5 000 V",
+   "D": "200 V",
+   "kalit": "A",
+   "izoh": "E = 200/0,04 = 5 000 V/m; Yerga ulangan qoplama potensiali nol, φ = Ex = 5 000 · 0,01 = 50 V.",
+   "manba_bet": "478",
+   "tekshiruv": "5000*0.01"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda potensial φ = 300 − 2 000x qonun bo‘yicha o‘zgaradi (φ — voltda, x — metrda). Maydon kuchlanganligining moduli qancha?",
+   "A": "0,15 V/m",
+   "B": "1 700 V/m",
+   "C": "2 000 V/m",
+   "D": "300 V/m",
+   "kalit": "C",
+   "izoh": "Ex = −Δφ/Δx = −(−2 000) = 2 000 V/m. 300 V — x = 0 dagi potensial, kuchlanganlik emas.",
+   "manba_bet": "478",
+   "tekshiruv": "2000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Gorizontal qoplamalar orasida zaryadli tomchi muallaq turibdi. Qoplamalar orasidagi kuchlanish 2 marta oshirilsa, tomchi qanday tezlanish oladi? g = 10 m/s².",
+   "A": "Tomchi muallaq qoladi",
+   "B": "20 m/s², yuqoriga",
+   "C": "10 m/s², pastga",
+   "D": "10 m/s², yuqoriga",
+   "kalit": "D",
+   "izoh": "Avval qE = mg edi; E 2 marta ortgach, 2mg − mg = ma, a = g = 10 m/s², yuqoriga.",
+   "manba_bet": "478",
+   "tekshiruv": "10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektron kuchlanganligi 910 V/m bo‘lgan maydonga qoplamalarga parallel 4·10⁷ m/s tezlik bilan uchib kirdi. Qoplamalar uzunligi 8 sm. Chiqishda tezlikning maydon bo‘ylab tashkil etuvchisi qancha? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "1,6·10⁵ m/s",
+   "B": "3,2·10¹⁴ m/s",
+   "C": "6,4·10⁵ m/s",
+   "D": "3,2·10⁵ m/s",
+   "kalit": "D",
+   "izoh": "t = l/v₀ = 2·10⁻⁹ s, a = eE/m = 1,6·10¹⁴ m/s², vy = at = 3,2·10⁵ m/s.",
+   "manba_bet": "479",
+   "tekshiruv": "1.6e-19*910/9.1e-31*0.08/4e7"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 1 500 V/m bo‘lgan bir jinsli maydonda zaryad avval kuch chiziqlariga tik 3 sm, so‘ng E yo‘nalishida 2 sm ko‘chirildi. Boshlang‘ich va oxirgi nuqtalar orasidagi kuchlanish qancha?",
+   "A": "30 V",
+   "B": "45 V",
+   "C": "54 V",
+   "D": "75 V",
+   "kalit": "A",
+   "izoh": "Faqat E yo‘nalishidagi ko‘chish hisobga olinadi: U = 1 500 · 0,02 = 30 V. 54 V — to‘g‘ri chiziqli masofani (√13 sm) olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "1500*0.02"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Ekvipotensial sirtlar bir xil potensiallar farqi oralatib chizilgan. Maydon kuchliroq bo‘lgan sohada ular qanday joylashadi?",
+   "A": "Bir-biridan uzoqroq (siyrakroq)",
+   "B": "Kuchlanganlikka bog‘liq bo‘lmagan teng oraliqda",
+   "C": "Bir-biriga yaqinroq (zichroq)",
+   "D": "Kuch chiziqlariga parallel",
+   "kalit": "C",
+   "izoh": "d = U/E: bir xil U da E qancha katta bo‘lsa, sirtlar orasidagi masofa shuncha kichik.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Boshlang‘ich tezliksiz elektronning maydondan chiqishdagi tezligini 3 marta oshirish uchun tezlatuvchi kuchlanishni necha marta oshirish kerak?",
+   "A": "3 marta",
+   "B": "9 marta",
+   "C": "27 marta",
+   "D": "6 marta",
+   "kalit": "B",
+   "izoh": "v ~ √U, demak U ~ v²: 3² = 9 marta.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Yuqoridagi qoplamasi musbat, pastdagisi manfiy zaryadlangan gorizontal kondensator ichida tomchi muallaq turibdi. Tomchi zaryadining ishorasi qanday?",
+   "A": "Tomchi neytral",
+   "B": "Ishorani aniqlab bo‘lmaydi",
+   "C": "Musbat",
+   "D": "Manfiy",
+   "kalit": "D",
+   "izoh": "E yuqoridan pastga yo‘nalgan; elektr kuchi og‘irlik kuchini muvozanatlashi uchun yuqoriga yo‘nalishi, ya’ni zaryad manfiy bo‘lishi kerak.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tinch turgan elektron kuchlanganligi 2·10⁴ V/m bo‘lgan bir jinsli maydonda kuch chizig‘i bo‘ylab 1 sm yo‘l bosdi. Uning tezligi taxminan qancha? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "≈ 7·10¹³ m/s",
+   "B": "≈ 1,2·10⁷ m/s",
+   "C": "≈ 8,4·10⁶ m/s",
+   "D": "≈ 5,9·10⁶ m/s",
+   "kalit": "C",
+   "izoh": "U = Ed = 200 V, v = √(2eU/m) ≈ 8,4·10⁶ m/s. 7·10¹³ — v² ni javob deb olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "sqrt(2*1.6e-19*2e4*0.01/9.1e-31)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil bir jinsli maydonda elektron tezlanishining proton tezlanishiga nisbati taxminan qancha? me = 9,1·10⁻³¹ kg, mp = 1,67·10⁻²⁷ kg.",
+   "A": "1",
+   "B": "≈ 43",
+   "C": "≈ 1 835",
+   "D": "≈ 5,4·10⁻⁴",
+   "kalit": "C",
+   "izoh": "Zaryadlar moduli teng, kuch bir xil: a = eE/m, nisbat mp/me ≈ 1 835. 43 — tezliklar nisbati, tezlanishlar emas.",
+   "manba_bet": "478",
+   "tekshiruv": "1.67e-27/9.1e-31"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda boshlang‘ich tezliksiz elektronning tezlatuvchi kuchlanishdan o‘tgandan keyingi tezligi berilgan. 144 V dan o‘tgan elektron tezligi qancha bo‘ladi?",
+   "A": "≈ 5,3·10⁶ m/s",
+   "B": "≈ 7,1·10⁶ m/s",
+   "C": "≈ 14,2·10⁶ m/s",
+   "D": "≈ 3,6·10⁶ m/s",
+   "kalit": "B",
+   "izoh": "Grafikdan 36 V da v ≈ 3,56·10⁶ m/s; v ~ √U, U 4 marta ortsa v 2 marta ortadi: ≈ 7,1·10⁶ m/s. 14,2·10⁶ — tezlikni U ga proporsional deb olish xatosi.",
+   "manba_bet": "480",
+   "tekshiruv": "0.593*12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "v, 10⁶ m/s",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 4,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        0.593
+       ],
+       [
+        4,
+        1.186
+       ],
+       [
+        9,
+        1.779
+       ],
+       [
+        16,
+        2.372
+       ],
+       [
+        25,
+        2.965
+       ],
+       [
+        36,
+        3.558
+       ]
+      ],
+      "nom": "v(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda A nuqta potensiali 40 V. Kuchlanganligi 1 000 V/m bo‘lgan maydon B nuqtadan A nuqtaga yo‘nalgan; AB = 3 sm va u kuch chizig‘ida yotadi. B nuqta potensiali qancha?",
+   "A": "40 V",
+   "B": "30 V",
+   "C": "70 V",
+   "D": "10 V",
+   "kalit": "C",
+   "izoh": "E potensial kamayadigan tomonga — B dan A ga yo‘nalgan, demak φB > φA: φB = 40 + 1 000 · 0,03 = 70 V. 10 V — yo‘nalishni e’tiborga olmaslik xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "40+1000*0.03"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda potensialning x koordinataga bog‘liqligi berilgan. 1-soha (0–2 sm) va 2-soha (2–5 sm) dagi kuchlanganliklarni taqqoslang.",
+   "A": "E₂ = 1,5E₁, yo‘nalishlari qarama-qarshi",
+   "B": "E₁ = 1,5E₂, yo‘nalishlari qarama-qarshi",
+   "C": "E₁ = 1,5E₂, yo‘nalishlari bir xil",
+   "D": "E₁ = E₂, yo‘nalishlari qarama-qarshi",
+   "kalit": "B",
+   "izoh": "E₁ = 60/0,02 = 3 000 V/m, E₂ = 60/0,03 = 2 000 V/m; 1-sohada φ ortadi, 2-sohada kamayadi, shuning uchun E lar qarama-qarshi yo‘nalgan.",
+   "manba_bet": "480",
+   "tekshiruv": "3000/2000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 70,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        60
+       ],
+       [
+        5,
+        0
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda orasidagi masofa 1 sm bo‘lgan gorizontal qoplamalar orasida muallaq turgan to‘rtta tomchining massasi va kuchlanish berilgan. Qaysi tomchining zaryadi eng katta? g = 10 m/s².",
+   "A": "1-tomchi",
+   "B": "4-tomchi",
+   "C": "3-tomchi",
+   "D": "2-tomchi",
+   "kalit": "C",
+   "izoh": "q = mgd/U: 1- 8·10⁻¹⁹ C, 2- 6·10⁻¹⁹ C, 3- 10⁻¹⁸ C, 4- 8·10⁻¹⁹ C. Eng og‘ir (2-) tomchi zaryadi eng katta emas — kuchlanish ham hisobga olinadi.",
+   "manba_bet": "478",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Tomchi",
+     "m, 10⁻¹⁵ kg",
+     "U, V"
+    ],
+    "qatorlar": [
+     [
+      1,
+      2,
+      250
+     ],
+     [
+      2,
+      3,
+      500
+     ],
+     [
+      3,
+      4,
+      400
+     ],
+     [
+      4,
+      1,
+      125
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron kuchlanganligi 1 000 V/m bo‘lgan maydonga qoplamalarga parallel 2·10⁷ m/s tezlik bilan uchib kirdi. Qoplamalar uzunligi 5 sm, e/m = 1,76·10¹¹ C/kg. Chiqishdagi og‘ish qancha?",
+   "A": "0,55 mm",
+   "B": "5,5 mm",
+   "C": "0,275 mm",
+   "D": "1,1 mm",
+   "kalit": "A",
+   "izoh": "y = (e/m)El²/(2v₀²) = 1,76·10¹¹ · 10³ · 0,0025 / (2 · 4·10¹⁴) = 5,5·10⁻⁴ m. 1,1 mm — formuladagi 2 ni tushirib qoldirish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "1.76e11*1000*0.05**2/(2*(2e7)**2)*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron kuchlanganligi 2 kV/m bo‘lgan maydonga qoplamalarga parallel 10⁷ m/s tezlik bilan uchib kirdi. Qoplamalar uzunligi 5 sm, e/m = 1,76·10¹¹ C/kg. Chiqishda tezlik dastlabki yo‘nalishdan qanday θ burchakka og‘adi (tg θ)?",
+   "A": "0,352",
+   "B": "0,088",
+   "C": "0,176",
+   "D": "1,76",
+   "kalit": "C",
+   "izoh": "tg θ = (e/m)·lE/v₀² = 1,76·10¹¹ · 0,05 · 2 000 / 10¹⁴ = 0,176. 0,088 — og‘ish formulasidagi 2 ni bu yerga ham qo‘shish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "1.76e11*0.05*2000/1e14"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Gorizontal qoplamalar orasida tomchi muallaq turibdi. Kuchlanishni o‘zgartirmay tomchi zaryadining ishorasi teskarisiga almashtirilsa (modul o‘sha), tomchi qanday tezlanish oladi? g = 10 m/s².",
+   "A": "10 m/s², pastga",
+   "B": "0, muallaq qoladi",
+   "C": "20 m/s², pastga",
+   "D": "20 m/s², yuqoriga",
+   "kalit": "C",
+   "izoh": "Endi elektr kuchi ham pastga yo‘nalgan: ma = mg + qE = 2mg, a = 2g = 20 m/s². 10 m/s² — elektr kuchi yo‘qoladi deb o‘ylash xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tinch turgan elektron 1 kV kuchlanishda tezlatildi, so‘ng kuchlanganligi 2·10⁴ V/m bo‘lgan bir jinsli maydonga E yo‘nalishida uchib kirdi. Elektron bu maydonda qancha masofa o‘tib to‘xtaydi?",
+   "A": "2,5 sm",
+   "B": "20 sm",
+   "C": "5 sm",
+   "D": "0,05 sm",
+   "kalit": "C",
+   "izoh": "Elektronga E ga qarshi kuch ta’sir qiladi, u tormozlanadi: eU = eEs, s = U/E = 1 000 / 2·10⁴ = 0,05 m = 5 sm.",
+   "manba_bet": "479",
+   "tekshiruv": "1000/2e4*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qoplamalari orasidagi masofa 3 sm, kuchlanishi 600 V bo‘lgan yassi kondensatorning musbat qoplamasidan proton tinch holatda qo‘yib yuborildi. U manfiy qoplamaga qancha vaqtda yetadi? mp = 1,67·10⁻²⁷ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "≈ 1,8·10⁻⁷ s",
+   "B": "≈ 3,5·10⁻⁷ s",
+   "C": "≈ 1,25·10⁻⁷ s",
+   "D": "≈ 1,6·10⁻¹⁴ s",
+   "kalit": "A",
+   "izoh": "a = eU/(md) ≈ 1,92·10¹² m/s², d = at²/2 dan t = √(2d/a) ≈ 1,8·10⁻⁷ s. 1,25·10⁻⁷ s — 2 ni tushirib qoldirish natijasi.",
+   "manba_bet": "478",
+   "tekshiruv": "sqrt(2*0.03/(1.6e-19*600/(1.67e-27*0.03)))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda potensialning x koordinataga bog‘liqligi berilgan. x = 5,5 sm nuqtadagi elektronga ta’sir qiluvchi kuchning moduli va yo‘nalishi qanday? e = 1,6·10⁻¹⁹ C.",
+   "A": "4,8·10⁻¹⁶ N, x o‘qi yo‘nalishida",
+   "B": "4,8·10⁻¹⁶ N, x o‘qiga qarama-qarshi",
+   "C": "0",
+   "D": "3,2·10⁻¹⁶ N, x o‘qiga qarama-qarshi",
+   "kalit": "B",
+   "izoh": "5–6 sm da E = 30/0,01 = 3 000 V/m, x o‘qi bo‘ylab (φ kamayadi); elektronga kuch E ga qarshi: F = eE = 4,8·10⁻¹⁶ N. 3,2·10⁻¹⁶ N — birinchi sohaning qiymati.",
+   "manba_bet": "480",
+   "tekshiruv": "1.6e-19*3000",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "φ, V",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 100,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        90
+       ],
+       [
+        3,
+        30
+       ],
+       [
+        5,
+        30
+       ],
+       [
+        6,
+        0
+       ]
+      ],
+      "nom": "φ(x)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda kuch chizig‘i bo‘ylab olingan nuqtalar potensiali berilgan. Qaysi oraliqda maydon kuchlanganligi eng katta va u qancha?",
+   "A": "0–2 sm oraliqda, 2 000 V/m",
+   "B": "2–3 sm oraliqda, 6 000 V/m",
+   "C": "3–4 sm oraliqda, 40 V/m",
+   "D": "3–4 sm oraliqda, 4 000 V/m",
+   "kalit": "D",
+   "izoh": "0–2 sm da E = 20/0,01 = 2 000 V/m, 2–3 sm da φ o‘zgarmas — E = 0, 3–4 sm da E = 40/0,01 = 4 000 V/m.",
+   "manba_bet": "480",
+   "tekshiruv": "40/0.01",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "x, sm",
+     "φ, V"
+    ],
+    "qatorlar": [
+     [
+      0,
+      100
+     ],
+     [
+      1,
+      80
+     ],
+     [
+      2,
+      60
+     ],
+     [
+      3,
+      60
+     ],
+     [
+      4,
+      20
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda potensial x = 0 da 0 V, x = 5 sm da 50 V va ular orasida chiziqli o‘sadi. x = 0 da tinch turgan elektron x = 2 sm nuqtaga yetganda tezligi qancha bo‘ladi? √(2e/m) ≈ 5,93·10⁵ (SI da).",
+   "A": "≈ 1,19·10⁷ m/s",
+   "B": "≈ 2,65·10⁶ m/s",
+   "C": "Elektron bu nuqtaga yetmaydi",
+   "D": "≈ 4,2·10⁶ m/s",
+   "kalit": "B",
+   "izoh": "2 sm da φ = 20 V, elektron yuqori potensial tomon tezlanadi: v = 5,93·10⁵ · √20 ≈ 2,65·10⁶ m/s. 4,2·10⁶ — butun 50 V ni olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "5.93e5*sqrt(20)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Musbat zaryadli zarra bir jinsli maydonga kuch chiziqlari bo‘ylab, lekin E ga qarama-qarshi yo‘nalishda uchib kirdi. U qanday harakat qiladi?",
+   "A": "O‘zgarmas tezlik bilan to‘g‘ri chiziqli",
+   "B": "Sekinlanib to‘xtaydi, so‘ng orqaga tezlanadi",
+   "C": "Tekis tezlanuvchan, tezligi ortib boradi",
+   "D": "Parabola bo‘ylab og‘adi",
+   "kalit": "B",
+   "izoh": "Musbat zaryadga kuch E yo‘nalishida, ya’ni tezlikka qarshi ta’sir qiladi; zarra to‘xtaydi va keyin E bo‘ylab orqaga tezlanadi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Proton va alfa-zarra (zaryadi 2e, massasi 4mp) bir xil v₀ tezlik bilan bitta kondensatorga qoplamalarga parallel uchib kirdi. Alfa-zarra og‘ishining proton og‘ishiga nisbati qancha?",
+   "A": "0,5",
+   "B": "2",
+   "C": "0,25",
+   "D": "1",
+   "kalit": "A",
+   "izoh": "y = qEl²/(2mv₀²) ~ q/m: (2e/4mp)/(e/mp) = 0,5. 2 — massani hisobga olmaslik xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Orasidagi masofa 5 mm, kuchlanishi 300 V bo‘lgan gorizontal qoplamalar orasida zaryadi 3,2·10⁻¹⁸ C bo‘lgan tomchi muallaq turibdi. Tomchi massasi qancha? g = 10 m/s².",
+   "A": "1,92·10⁻¹⁴ kg",
+   "B": "4,8·10⁻¹⁶ kg",
+   "C": "1,92·10⁻¹⁷ kg",
+   "D": "5,3·10⁻²² kg",
+   "kalit": "A",
+   "izoh": "qU/d = mg dan m = qU/(gd) = 3,2·10⁻¹⁸ · 300 / (10 · 0,005) = 1,92·10⁻¹⁴ kg. 1,92·10⁻¹⁷ — millimetrni metrga o‘tkazmaslik natijasi.",
+   "manba_bet": "478",
+   "tekshiruv": "3.2e-18*300/(10*0.005)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 4 kV/m bo‘lgan bir jinsli maydonda orasidagi masofa 5 sm bo‘lgan A va B nuqtalar orasidagi kuchlanish 100 V. AB kesma kuch chiziqlari bilan qanday burchak hosil qiladi?",
+   "A": "30°",
+   "B": "60°",
+   "C": "45°",
+   "D": "0°",
+   "kalit": "B",
+   "izoh": "U = Ed cos α: cos α = 100/(4 000 · 0,05) = 0,5, α = 60°. 30° — kosinus o‘rniga sinusni olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "degrees(acos(100/(4000*0.05)))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda boshlang‘ich tezliksiz elektronning tezlatuvchi kuchlanishdan o‘tgandan keyingi tezligi berilgan. Grafikdagi 100 V nuqtasi bo‘yicha elektronning solishtirma zaryadini hisoblang.",
+   "A": "≈ 1,76·10¹¹ C/kg",
+   "B": "≈ 8,8·10¹⁰ C/kg",
+   "C": "≈ 5,9·10⁴ C/kg",
+   "D": "≈ 3,5·10¹¹ C/kg",
+   "kalit": "A",
+   "izoh": "eU = mv²/2 dan e/m = v²/(2U) = (5,93·10⁶)²/200 ≈ 1,76·10¹¹ C/kg. 3,5·10¹¹ — 2 ga bo‘lishni unutish natijasi.",
+   "manba_bet": "479",
+   "tekshiruv": "(5.93e6)**2/200",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "v, 10⁶ m/s",
+    "x_min": 0,
+    "x_max": 100,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 20,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        1.186
+       ],
+       [
+        16,
+        2.372
+       ],
+       [
+        25,
+        2.965
+       ],
+       [
+        36,
+        3.558
+       ],
+       [
+        49,
+        4.151
+       ],
+       [
+        64,
+        4.744
+       ],
+       [
+        81,
+        5.337
+       ],
+       [
+        100,
+        5.93
+       ]
+      ],
+      "nom": "v(U)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yassi kondensator qoplamalari orasidagi masofa 2 sm, kuchlanish 400 V. Musbat qoplamadan 0,5 sm va manfiy qoplamadan 0,5 sm uzoqlikdagi ikki nuqta orasidagi kuchlanish qancha?",
+   "A": "400 V",
+   "B": "100 V",
+   "C": "300 V",
+   "D": "200 V",
+   "kalit": "D",
+   "izoh": "E = 400/0,02 = 2·10⁴ V/m; nuqtalar orasidagi masofa 2 − 0,5 − 0,5 = 1 sm, U = 2·10⁴ · 0,01 = 200 V.",
+   "manba_bet": "478",
+   "tekshiruv": "400/0.02*0.01"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Manbaga ulangan gorizontal kondensatorda tomchi muallaq turibdi. Kuchlanish o‘zgarmay, qoplamalar orasidagi masofa 2 marta oshirildi. Tomchi qanday harakat qiladi? g = 10 m/s².",
+   "A": "10 m/s² tezlanish bilan pastga tusha boshlaydi",
+   "B": "Muallaq qoladi",
+   "C": "5 m/s² tezlanish bilan yuqoriga ko‘tariladi",
+   "D": "5 m/s² tezlanish bilan pastga tusha boshlaydi",
+   "kalit": "D",
+   "izoh": "E = U/d 2 marta kamayadi, elektr kuchi mg/2 bo‘lib qoladi: ma = mg − mg/2, a = 5 m/s², pastga.",
+   "manba_bet": "478",
+   "tekshiruv": "5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektron 4·10⁶ m/s tezlik bilan bir jinsli maydonga E yo‘nalishida uchib kirdi. U to‘xtaguncha qancha potensiallar farqini o‘tadi? e = 1,6·10⁻¹⁹ C, m = 9,1·10⁻³¹ kg.",
+   "A": "≈ 11,4 V",
+   "B": "≈ 91 V",
+   "C": "≈ 22,8 V",
+   "D": "≈ 45,5 V",
+   "kalit": "D",
+   "izoh": "Elektron E bo‘ylab harakatda tormozlanadi: mv²/2 = eU, U = mv²/(2e) ≈ 45,5 V. 91 V — 2 ga bo‘lmaslik xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "9.1e-31*(4e6)**2/(2*1.6e-19)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda Ex = 500 V/m, x = 0 nuqtaning potensiali nolga teng. x = −4 sm nuqtaning potensiali qancha?",
+   "A": "2 000 V",
+   "B": "Manfiy 20 V",
+   "C": "0",
+   "D": "20 V",
+   "kalit": "D",
+   "izoh": "Ex > 0 bo‘lgani uchun potensial x bo‘ylab kamayadi: φ(x) = −Ex · x = −500 · (−0,04) = 20 V. Manfiy javob — koordinata ishorasini e’tiborga olmaslik natijasi.",
+   "manba_bet": "478",
+   "tekshiruv": "500*0.04"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Proton va alfa-zarra (zaryadi 2e, massasi 4mp) boshlang‘ich tezliksiz bir xil U kuchlanishda tezlatildi, so‘ng bitta kondensatorga qoplamalarga parallel uchib kirdi. Alfa-zarra og‘ishining proton og‘ishiga nisbati qancha?",
+   "A": "2",
+   "B": "0,5",
+   "C": "4",
+   "D": "1",
+   "kalit": "D",
+   "izoh": "mv₀² = 2qU bo‘lgani uchun y = qEl²/(2mv₀²) = El²/(4U) — zarraning q va m iga bog‘liq emas, og‘ishlar teng.",
+   "manba_bet": "479",
+   "tekshiruv": "1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron E = 2 kV/m maydonga qoplamalarga parallel 10⁷ m/s tezlik bilan uchib kirdi; qoplamalar uzunligi 5 sm. Ekran kondensator chiqishidan 17,5 sm uzoqda. e/m = 1,76·10¹¹ C/kg. Ekrandagi dog‘ dastlabki yo‘nalishdan qancha og‘adi?",
+   "A": "≈ 3,52 sm",
+   "B": "≈ 1,76 sm",
+   "C": "≈ 3,08 sm",
+   "D": "≈ 0,44 sm",
+   "kalit": "A",
+   "izoh": "tg θ = (e/m)lE/v₀² = 0,176; chiziq davomi kondensator markazidan o‘tadi: Y = 0,176 · (17,5 + 2,5) ≈ 3,52 sm. 3,08 sm — kondensator ichidagi og‘ishni (0,44 sm) unutish natijasi.",
+   "manba_bet": "479",
+   "tekshiruv": "1.76e11*0.05*2000/1e14*20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron qoplamalar orasidagi masofa 1 sm, kuchlanishi 50 V, uzunligi 10 sm bo‘lgan kondensatorga o‘rtadan, qoplamalarga parallel 10⁷ m/s tezlik bilan uchib kirdi. e/m = 1,76·10¹¹ C/kg. Elektron kirishdan qancha masofada qoplamaga uriladi?",
+   "A": "≈ 2,4 sm",
+   "B": "Urilmaydi, 10 sm dan keyin chiqib ketadi",
+   "C": "≈ 4,8 sm",
+   "D": "≈ 3,4 sm",
+   "kalit": "D",
+   "izoh": "a = (e/m)U/d = 8,8·10¹⁴ m/s²; d/2 = ax²/(2v₀²) dan x = v₀√(d/a) ≈ 3,4 sm. 4,8 sm — d/2 o‘rniga d ni olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "1e7*sqrt(0.01/(1.76e11*50/0.01))*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Manfiy zaryadli moy tomchisi qoplamalar orasida 480 V kuchlanishda muallaq turdi. Bitta ortiqcha elektronini yo‘qotgach, uni muallaq tutish uchun 640 V kerak bo‘ldi. Dastlab tomchida nechta ortiqcha elektron bo‘lgan?",
+   "A": "1",
+   "B": "3",
+   "C": "6",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "q = mgd/U, mg va d o‘zgarmas: n·480 = (n − 1)·640, bundan n = 4. 3 — elektron yo‘qotilgandan keyingi son.",
+   "manba_bet": "478",
+   "tekshiruv": "640/(640-480)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch turgan elektron 400 V kuchlanishda tezlatildi, so‘ng kuchlanganligi 10⁴ V/m, uzunligi 4 sm bo‘lgan kondensatorga qoplamalarga parallel uchib kirdi. Chiqishdagi og‘ish qancha?",
+   "A": "1 sm",
+   "B": "0,5 sm",
+   "C": "2 sm",
+   "D": "4 sm",
+   "kalit": "A",
+   "izoh": "mv₀² = 2eU bo‘lgani uchun y = eEl²/(2mv₀²) = El²/(4U) = 10⁴ · 0,0016 / 1 600 = 0,01 m. 2 sm — mv₀² = eU deb olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "1e4*0.04**2/(4*400)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Proton potensiali 500 V bo‘lgan nuqtada tinch holatda qo‘yib yuborildi va maydon ta’sirida 2·10⁵ m/s tezlikka erishdi. Shu paytda u turgan nuqtaning potensiali qancha? mp = 1,6·10⁻²⁷ kg, e = 1,6·10⁻¹⁹ C.",
+   "A": "200 V",
+   "B": "700 V",
+   "C": "100 V",
+   "D": "300 V",
+   "kalit": "D",
+   "izoh": "U = mv²/(2e) = 200 V; musbat zaryad potensial kamayadigan tomonga harakatlanadi: φ = 500 − 200 = 300 V. 700 V — harakat yo‘nalishini teskari olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "500-1.6e-27*(2e5)**2/(2*1.6e-19)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 6,4·10⁻¹⁵ kg, zaryadi 8·10⁻¹⁹ C bo‘lgan tomchi orasidagi masofa 1 sm bo‘lgan gorizontal qoplamalar orasida 2 m/s² tezlanish bilan yuqoriga ko‘tarilishi uchun qanday kuchlanish kerak? g = 10 m/s².",
+   "A": "96 000 V",
+   "B": "960 V",
+   "C": "640 V",
+   "D": "800 V",
+   "kalit": "B",
+   "izoh": "qU/d − mg = ma, U = m(g + a)d/q = 6,4·10⁻¹⁵ · 12 · 0,01 / 8·10⁻¹⁹ = 960 V. 800 V — faqat muallaq turish sharti, 640 V — (g − a) olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "6.4e-15*12*0.01/8e-19"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "E va φ bog‘lanishi haqidagi qaysi fikr to‘g‘ri?",
+   "A": "Kuchlanganlik vektori potensial ortadigan tomonga yo‘nalgan",
+   "B": "E = 0 bo‘lgan sohada potensial o‘zgarmas, lekin noldan farqli bo‘lishi mumkin",
+   "C": "φ = 0 bo‘lgan nuqtada kuchlanganlik ham albatta nolga teng",
+   "D": "Potensial katta bo‘lgan nuqtada kuchlanganlik ham albatta katta",
+   "kalit": "B",
+   "izoh": "E potensialning o‘zgarish tezligi bilan bog‘langan (Ex = −Δφ/Δx), potensialning qiymati bilan emas: φ o‘zgarmas bo‘lsa E = 0, φ ning o‘zi esa istalgan son.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Elektron va proton bir jinsli maydonda tinch holatdan boshlab kuch chizig‘i bo‘ylab bir xil masofa o‘tdi (yo‘nalishlari qarama-qarshi). Ularning kinetik energiyalari va tezliklari haqida qaysi fikr to‘g‘ri? mp ≈ 1 835me.",
+   "A": "Tezliklari teng, energiyalari 1 835 marta farq qiladi",
+   "B": "Energiyalari teng, elektron tezligi ≈ 43 marta katta",
+   "C": "Elektron energiyasi 1 835 marta katta, tezliklari teng",
+   "D": "Energiyalari teng, elektron tezligi 1 835 marta katta",
+   "kalit": "B",
+   "izoh": "Maydon ishi A = eEd ikkalasi uchun bir xil, demak Ek teng; v ~ 1/√m, √1 835 ≈ 43.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron qoplamalar orasidagi masofa 6 sm, kuchlanishi 2,4 kV, uzunligi 5 sm bo‘lgan kondensatorga o‘rtadan, qoplamalarga parallel 2·10⁷ m/s tezlik bilan uchib kirdi. e/m = 1,76·10¹¹ C/kg. Chiqishdagi tezlik moduli qancha?",
+   "A": "≈ 2,66·10⁷ m/s",
+   "B": "2·10⁷ m/s, o‘zgarmaydi",
+   "C": "≈ 3,76·10⁷ m/s",
+   "D": "≈ 1,76·10⁷ m/s",
+   "kalit": "A",
+   "izoh": "E = 4·10⁴ V/m, a = 7,04·10¹⁵ m/s², t = 2,5·10⁻⁹ s, vy = 1,76·10⁷ m/s (og‘ish 2,2 sm < 3 sm); v = √(v₀² + vy²) ≈ 2,66·10⁷ m/s. 3,76·10⁷ — tashkil etuvchilarni oddiy qo‘shish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "sqrt((2e7)**2+(1.76e11*2400/0.06*0.05/2e7)**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir jinsli maydonda A va B nuqtalar bitta kuch chizig‘ida, AB = 3 sm, φA = 100 V, φB = 40 V. C nuqta B dan AB ga tik yo‘nalishda 4 sm uzoqlikda. A va C nuqtalar orasidagi kuchlanish qancha?",
+   "A": "80 V",
+   "B": "100 V",
+   "C": "60 V",
+   "D": "140 V",
+   "kalit": "C",
+   "izoh": "BC kuch chizig‘iga tik, B va C bir ekvipotensial tekislikda: φC = 40 V, UAC = 60 V. 100 V — AC = 5 sm ni kuch chizig‘i bo‘ylab masofa deb olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "100-40"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Massasi 1 g, zaryadi 100 nC bo‘lgan sharcha ipga osilib, vertikal qoplamalari orasidagi masofa 5 sm, kuchlanishi 5 kV bo‘lgan kondensator ichida turibdi. Ip vertikal bilan qanday burchak hosil qiladi? g = 10 m/s².",
+   "A": "30°",
+   "B": "5,7°",
+   "C": "45°",
+   "D": "60°",
+   "kalit": "C",
+   "izoh": "E = U/d = 10⁵ V/m, qE = 10⁻² N, mg = 10⁻² N; tg α = qE/(mg) = 1, α = 45°. 5,7° (tg α = 0,1) — zaryadni 10 nC deb olish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "degrees(atan(1e-7*5000/0.05/(1e-3*10)))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron 5,93·10⁶ m/s tezlik bilan chap qoplamadagi teshikdan kondensatorga kirdi va o‘ng qoplama tomon harakatlanmoqda; o‘ng qoplama potensiali chapnikidan 60 V past. √(2e/m) ≈ 5,93·10⁵ (SI da). Elektron o‘ng qoplamaga qanday tezlik bilan yetadi?",
+   "A": "≈ 2,37·10⁶ m/s",
+   "B": "Yetib bormay, orqaga qaytadi",
+   "C": "≈ 3,75·10⁶ m/s",
+   "D": "≈ 4,6·10⁶ m/s",
+   "kalit": "C",
+   "izoh": "Elektron tezligi 100 V ga mos; past potensial tomon harakatda u tormozlanadi: 100 − 60 = 40 V qoladi, v = 5,93·10⁵ · √40 ≈ 3,75·10⁶ m/s. 4,6·10⁶ — √60 ni olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "5.93e5*sqrt(40)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Proton va alfa-zarra (zaryadi 2e, massasi 4mp) boshlang‘ich tezliksiz bir xil potensiallar farqidan o‘tdi. Proton tezligining alfa-zarra tezligiga nisbati qancha?",
+   "A": "≈ 1,41",
+   "B": "4",
+   "C": "≈ 0,71",
+   "D": "2",
+   "kalit": "A",
+   "izoh": "v = √(2qU/m): v_p/v_α = √((e/mp)/(2e/4mp)) = √2 ≈ 1,41. 2 — zaryadning ortiqligini hisobga olmay faqat massalar nisbatidan ildiz olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "sqrt(2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 3 kV/m bo‘lgan bir jinsli maydonda zaryad E yo‘nalishida 4 sm, so‘ng E ga qarama-qarshi 1 sm, keyin E ga tik 7 sm ko‘chirildi. Boshlang‘ich va oxirgi nuqtalar orasidagi kuchlanish qancha?",
+   "A": "120 V",
+   "B": "360 V",
+   "C": "90 V",
+   "D": "150 V",
+   "kalit": "C",
+   "izoh": "Faqat E bo‘ylab natijaviy ko‘chish hisobga olinadi: 4 − 1 = 3 sm, U = 3 000 · 0,03 = 90 V. 150 V — teskari ko‘chishni ham qo‘shib yuborish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "3000*0.03"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Vertikal qoplamalar orasidagi gorizontal bir jinsli maydonda zaryadli og‘ir zarra tinch holatda qo‘yib yuborildi. Uning traektoriyasi qanday bo‘ladi?",
+   "A": "Og‘ma to‘g‘ri chiziq, harakat tekis tezlanuvchan",
+   "B": "Parabola",
+   "C": "Vertikal to‘g‘ri chiziq",
+   "D": "Gorizontal to‘g‘ri chiziq",
+   "kalit": "A",
+   "izoh": "Zarraga o‘zgarmas mg va qE kuchlar ta’sir qiladi, ularning teng ta’sir etuvchisi ham o‘zgarmas; boshlang‘ich tezlik nol bo‘lgani uchun zarra shu kuch bo‘ylab to‘g‘ri chiziqli harakat qiladi. Parabola faqat boshlang‘ich tezlik kuchga burchak ostida bo‘lsa hosil bo‘ladi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Kondensator qoplamalari orasidagi kuchlanish 2 marta oshirildi, elektronning uchib kirish tezligi esa √2 marta oshirildi. Elektronning chiqishdagi og‘ishi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "y = eUl²/(2mdv₀²) ~ U/v₀²: 2/(√2)² = 1.",
+   "manba_bet": "479",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron kuchlanishi U, qoplamalar orasidagi masofa 5 sm, uzunligi 4 sm bo‘lgan kondensatorga o‘rtadan, qoplamalarga parallel 1,76·10⁷ m/s tezlik bilan uchib kirdi. e/m = 1,76·10¹¹ C/kg. Elektron 45° burchak ostida chiqishi uchun U qancha bo‘lishi kerak?",
+   "A": "1,1 kV",
+   "B": "2,2 kV",
+   "C": "0,88 kV",
+   "D": "4,4 kV",
+   "kalit": "B",
+   "izoh": "tg θ = (e/m)lE/v₀² = 1 dan E = 4,4·10⁴ V/m, U = Ed = 2,2 kV; og‘ish y = l/2 = 2 sm < 2,5 sm — qoplamaga urilmaydi. 0,88 kV — d o‘rniga l ni olish xatosi.",
+   "manba_bet": "479",
+   "tekshiruv": "(1.76e7)**2/(1.76e11*0.04)*0.05/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydonda A va B nuqtalar orasidagi masofa 5 sm, kuchlanish 30 V. B nuqta qayerga ko‘chirilsa, AB = 10 sm bo‘lib, kuchlanish 30 V ligicha qoladi?",
+   "A": "Kuch chizig‘i bo‘ylab A tomonga",
+   "B": "Kuch chizig‘i bo‘ylab A dan uzoqlashtirib",
+   "C": "B o‘zi yotgan ekvipotensial tekislik bo‘ylab",
+   "D": "Buning iloji yo‘q, U masofaga proporsional",
+   "kalit": "C",
+   "izoh": "U faqat ko‘chishning E bo‘ylab proyeksiyasiga bog‘liq; B ekvipotensial tekislik bo‘ylab siljisa, φB o‘zgarmaydi, masofa esa ortadi.",
+   "manba_bet": "478",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1,6·10⁻²⁷ kg bo‘lgan proton kuchlanganligi 1 000 V/m bo‘lgan bir jinsli maydonga E ga qarama-qarshi yo‘nalishda 10⁵ m/s tezlik bilan uchib kirdi. U to‘xtaguncha qancha masofa o‘tadi? e = 1,6·10⁻¹⁹ C.",
+   "A": "10 sm",
+   "B": "5 sm",
+   "C": "2,5 sm",
+   "D": "50 sm",
+   "kalit": "B",
+   "izoh": "Protonga kuch E yo‘nalishida — tezlikka qarshi: a = eE/m = 10¹¹ m/s², s = v₀²/(2a) = 10¹⁰/(2·10¹¹) = 0,05 m. 10 sm — 2 ga bo‘lishni unutish xatosi.",
+   "manba_bet": "478",
+   "tekshiruv": "(1e5)**2/(2*1.6e-19*1000/1.6e-27)*100"
+  }
+ ]
+}

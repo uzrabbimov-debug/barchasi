@@ -1,0 +1,47 @@
+p='/opt/claude-navbat/ish/3/vosita/src/trd_7_040.txt'
+s=open(p).read()
+R=[
+("- Alp Arslon\nI: Yangi nashr, 63-bet: sulola nomi","- Alp Arslon ibn Chag‘ribek\nI: Yangi nashr, 63-bet: sulola nomi"),
+("- Yustinian\n- Feodosiy\n- Arkadiy","- Yustinian I\n- Feodosiy\n- Konstantin Buyuk"),
+("- Kayxusrav II\n- Malikshoh\n- Alp Arslon\nI: Yangi nashr, 64-bet: Sulton Alouddin","- Kayxusrav II\n- Sulton Malikshoh\n- Alp Arslon\nI: Yangi nashr, 64-bet: Sulton Alouddin"),
+("- «Hujjatul islom»\n- «Shayx ar-rais»","- «Hujjatul islom»\n- «Ikki dunyo sultoni»"),
+("+ Sirdaryo quyi oqimidagi Jand shahri atroflariga","+ Sirdaryo quyi oqimidagi Jand atroflariga"),
+("- Xurosondagi Balx shahri atroflariga","- Xurosondagi Balx va Marv shaharlari atroflariga"),
+("+ Janubiy Qozog‘iston va Sirdaryoning o‘rta oqimida","+ Janubiy Qozog‘iston va Sirdaryo o‘rta oqimida"),
+("- Janubiy Sibir va Mo‘g‘uliston hududlarida","- Janubiy Sibir, Manchjuriya va Mo‘g‘uliston hududlarida"),
+("- mo‘g‘ullarning Movarounnahrga bosqinidan","- mo‘g‘ullarning Movarounnahr va Xurosonga bosqinidan"),
+("- Hindistonga\n- Misrga","- Hindiston va Kobulga\n- Misrga"),
+("- Kichik Osiyo, Bolqon, Qrim va qisman Kavkaz","- Kichik Osiyo, Bolqon yarimoroli, Qrim va qisman Kavkaz"),
+("- Amudaryodan Qizil dengiz va Fors ko‘rfazigacha","- Amudaryodan Qizil dengiz va Fors ko‘rfazi sohillarigacha"),
+("- Vizantiyani salibchilardan himoya qilish","- Vizantiya imperiyasini salibchilardan himoya qilish"),
+("- xalifa hokimiyatni saljuqiylardan qaytarib olgan","- Abbosiy xalifa hokimiyatni saljuqiylardan qayta tortib olgan"),
+("+ rasman sulolani tan olib, amalda mulkini mustaqil boshqargan","+ rasman sulolani tan olib, amalda mustaqil bo‘lgan"),
+("- ular sultonlikka qarshi qo‘zg‘olon ko‘targan","- ular Ko‘niya sultonligiga qarshi qo‘zg‘olon ko‘targan"),
+("+ Eronda jangovar turkiy qabilalarga qarshi tura oladigan kuch yo‘q edi","+ Eronda turkiylarga qarshi tura oladigan kuch yo‘q edi"),
+("+ XIII asrning 20–30-yillarida\n- XI asrning 70–80-yillarida","+ XIII asrning 20–30-yillarida\n- XI asrning 70–80-yillari oxirida"),
+("- Xitoy imperiyasidan\n- mo‘g‘ullardan","- Xitoy imperiyasidan\n- mo‘g‘ullar va qoraxitoylardan"),
+("+ Usmonli turk imperiyasining paydo bo‘lishida asosiy rol o‘ynagan","+ Usmonli turk imperiyasi paydo bo‘lishida asosiy rol o‘ynagan"),
+("- mo‘g‘ullarning Kichik Osiyoga bosqinini to‘xtatgan","- 1243-yilda mo‘g‘ullarning Kichik Osiyoga bosqinini to‘xtatgan"),
+("- Anatoliya, Nikeya va Ko‘niya","- Anatoliya, Nikeya va Ko‘niya atrofi"),
+("+ Al-Qoim hokimiyatni To‘g‘rulbekka topshirishga majbur bo‘lgan","+ Al-Qoim hokimiyatni To‘g‘rulbekka topshirgan"),
+("+ ikkalasi ham xizmat evaziga, dastlab merosiy bo‘lmagan holda berilgan","+ ikkalasi ham xizmat evaziga, merosiy bo‘lmay berilgan"),
+("+ markazi dastlab Ko‘niya bo‘lib, keyin Nikeyaga ko‘chirilgan","+ markazi Ko‘niyadan Nikeyaga ko‘chirilgan"),
+("+ o‘g‘uzlar ko‘chib kelib o‘troqlashgan va tub aholi bilan qo‘shilgan","+ o‘g‘uzlar ko‘chib kelib, tub aholi bilan qo‘shilgan"),
+("+ saljuqiylar Mahmud G‘aznaviy roziligi bilan Xurosonga ko‘chdi","+ saljuqiylar Mahmud G‘aznaviy roziligi bilan ko‘chdi"),
+("- jarayon 1071-yilda boshlanib, 1243-yilda tugallangan","- jarayon 1071-yilda boshlanib, 1243-yilgi bosqin bilan tugallangan"),
+("- bosh vazir devoni faqat moliya ishlari bilan shug‘ullangan".replace("- ","+ "),"+ bosh vazir devoni faqat moliya ishlarini yuritgan"),
+("+ yer egaligiga asoslangan davlatning uzil-kesil shakllanishiga","+ yer egaligiga asoslangan davlatning shakllanishiga"),
+("+ iqto xizmat muddati davomida foydalanish sharti bilan berilgani","+ iqto faqat xizmat muddatiga berilgani"),
+("- Abbosiylar saljuqiylarga tobe bo‘lib qolgan\n- Al-Qoim","- Abbosiylar saljuqiy sultonlarga tobe bo‘lib qolgan\n- Al-Qoim"),
+("+ jangdan keyin turkiy qabilalar Kichik Osiyoga ko‘chib kelgani","+ jangdan keyin turkiylar Kichik Osiyoga kelgani"),
+("+ urug‘-jamoachilik inqirozi bosqichida edi; keyin o‘troq turmushga o‘tish boshlandi","+ urug‘-jamoachilik inqirozi bosqichida edi; keyin o‘troqlashish boshlandi"),
+("+ Saljuqbek 1038-yilda davlatga asos solib, sulton deb e’lon qilingan","+ Saljuqbek 1038-yilda davlatga asos solgan"),
+("+ Malikshoh vafotidan keyingi taxt kurashi; sharqiy va g‘arbiy qismlarga bo‘lingan","+ Malikshoh vafotidan keyingi taxt kurashi; sharqiy va g‘arbiy qismlar"),
+("- 1243-yilgi mo‘g‘ullar bosqini; sharqiy va g‘arbiy qismlarga bo‘lingan","- 1243-yilgi mo‘g‘ullar bosqini; sharqiy va g‘arbiy qismlar"),
+("- Malikshoh vafotidan keyingi taxt kurashi; bir nechta beyliklarga bo‘lingan","- Malikshoh vafotidan keyingi taxt kurashi; bir nechta beyliklar"),
+("- salibchilarning Sharqqa yurishlari; shimoliy va janubiy qismlarga bo‘lingan","- salibchilarning Sharqqa yurishlari; shimoliy va janubiy qismlar"),
+]
+for a,b in R:
+    assert s.count(a)==1,a
+    s=s.replace(a,b)
+open(p,'w').write(s)

@@ -1,0 +1,1670 @@
+{
+ "mavzu_id": 775,
+ "mavzu_kodi": "fzi_097",
+ "mavzu": "Tok manbalarini ketma-ket va parallel ulash",
+ "bolim": "O‘ZGARMAS TOK QONUNLARI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 12.7 (544–548: elementlar batareyasi, I = εum/(R + rum), ketma-ket ulash εum = nε, rum = nr, EYK ishorasi, qarshi ulangan manbalar, parallel ulash εum = ε, rum = r/n, I = nε/(nR + r), turli manbalarni parallel ulash, aralash ulash εum = nε, rum = nr/m, I(n) grafiklari, qo‘llanilishi, «Adashmang»); 12.5 (U = ε − Ir, zaryadlash U = ε + Ir), 12.6 (Q = I²Rt, P = I²R)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Elementlar batareyasi deb nimaga aytiladi?",
+   "A": "Bitta manbaning ichki qarshiligi va EYK i yig‘indisiga",
+   "B": "Bir nechta kondensatorni parallel ulashdan hosil bo‘lgan tizimga",
+   "C": "Bir nechta EYK manbayini jamlab ulashdan hosil bo‘lgan manbaga",
+   "D": "Bir nechta iste’molchini ketma-ket ulashdan hosil bo‘lgan zanjirga",
+   "kalit": "C",
+   "izoh": "Zanjirni zarur energiya bilan ta’minlash uchun bir nechta EYK manbayini jamlab ulash natijasida hosil qilingan manba elementlar batareyasi deyiladi.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Manbalar ketma-ket ulanganda qo‘shni manbalarning qaysi qutblari o‘zaro tutashtiriladi?",
+   "A": "Barcha «+» qutblar bitta tugunga ulanadi",
+   "B": "Turli ismli qutblari: birining «−» qutbi keyingisining «+» qutbiga",
+   "C": "Barcha «−» qutblar yerga ulanadi",
+   "D": "Bir xil ismli qutblari: «+» qutb «+» qutbga",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulashda birining «−» qutbi keyingisining «+» qutbiga ulanadi va tarmoqlanish bo‘lmaydi; barcha «+» qutblarni bir tugunga ulash — parallel ulash.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Manbalar parallel ulanganda qutblar qanday tutashtiriladi?",
+   "A": "Barcha «+» qutblar bir tugunga, barcha «−» qutblar ikkinchi tugunga",
+   "B": "Har bir manbaning «+» qutbi o‘zining «−» qutbiga",
+   "C": "«+» va «−» qutblar navbatma-navbat bitta tugunga",
+   "D": "Birining «−» qutbi keyingisining «+» qutbiga navbatma-navbat",
+   "kalit": "A",
+   "izoh": "Parallel ulashda barcha «+» qutblar bitta tugunga, «−» qutblar ikkinchi tugunga ulanadi; navbatma-navbat ulash — ketma-ket ulash.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "n ta bir xil (EYK i ε) manba ketma-ket ulanganda batareyaning EYK i nimaga teng?",
+   "A": "εum = n²ε",
+   "B": "εum = nε",
+   "C": "εum = ε",
+   "D": "εum = ε/n",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulashda EYK lar qo‘shiladi, shuning uchun n ta bir xil manbada εum = nε.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "n ta bir xil (ichki qarshiligi r) manba ketma-ket ulanganda batareyaning ichki qarshiligi nimaga teng?",
+   "A": "rum = r/n",
+   "B": "rum = r/n²",
+   "C": "rum = nr",
+   "D": "rum = r",
+   "kalit": "C",
+   "izoh": "Tok hamma manbadan ketma-ket o‘tgani uchun ichki qarshiliklar qo‘shiladi: rum = nr.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "n ta bir xil (EYK i ε) manba parallel ulanganda batareyaning EYK i nimaga teng?",
+   "A": "n marta kichik: εum = ε/n",
+   "B": "n² marta katta: εum = n²ε",
+   "C": "n marta katta: εum = nε",
+   "D": "Bitta manbaning EYK iga: εum = ε",
+   "kalit": "D",
+   "izoh": "Parallel ulashda bir xil manbalarning qutblari bir xil potensialda bo‘ladi, shuning uchun εum = ε — EYK lar qo‘shilmaydi.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "n ta bir xil (ichki qarshiligi r) manba parallel ulanganda batareyaning ichki qarshiligi nimaga teng?",
+   "A": "rum = r/n",
+   "B": "rum = n²r",
+   "C": "rum = r",
+   "D": "rum = nr",
+   "kalit": "A",
+   "izoh": "Parallel ulashda o‘tkazuvchanliklar qo‘shiladi, shuning uchun ichki qarshilik n marta kamayadi: rum = r/n.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Batareya tashqi R qarshilikka ulanganda zanjirdagi tok kuchi qanday topiladi?",
+   "A": "Qarshiliklar yig‘indisi natijaviy EYK ga bo‘linadi",
+   "B": "Natijaviy EYK qarshiliklar yig‘indisiga ko‘paytiriladi",
+   "C": "Natijaviy EYK faqat tashqi qarshilikka bo‘linadi",
+   "D": "Natijaviy EYK tashqi va ichki qarshiliklar yig‘indisiga bo‘linadi",
+   "kalit": "D",
+   "izoh": "Batareya uchun ham to‘liq zanjir uchun Om qonuni o‘rinli, faqat unga natijaviy EYK va umumiy ichki qarshilik qo‘yiladi: I = εum/(R + rum).",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Har birida n ta bir xil manba ketma-ket ulangan m ta tarmoq parallel ulansa (aralash ulash), batareyaning ichki qarshiligi nimaga teng?",
+   "A": "rum = nr/m",
+   "B": "rum = nmr",
+   "C": "rum = r/(nm)",
+   "D": "rum = mr/n",
+   "kalit": "A",
+   "izoh": "Har bir tarmoqning ichki qarshiligi nr; m ta bir xil tarmoq parallel ulangani uchun rum = nr/m.",
+   "manba_bet": "547",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aralash ulashda (har tarmoqda n ta manba, m ta tarmoq) manbalarning umumiy soni N nimaga teng?",
+   "A": "n ning m ga nisbatiga",
+   "B": "n va m ning ayirmasiga",
+   "C": "n va m ning ko‘paytmasiga",
+   "D": "n va m ning yig‘indisiga",
+   "kalit": "C",
+   "izoh": "m ta tarmoqning har birida n tadan manba bor, demak jami N = nm ta manba.",
+   "manba_bet": "547",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Cho‘ntak fonariga EYK i 1,5 V dan bo‘lgan 2 ta element ketma-ket qo‘yilgan. Batareyaning EYK i qancha?",
+   "A": "0,75 V",
+   "B": "1,5 V",
+   "C": "3 V",
+   "D": "2,25 V",
+   "kalit": "C",
+   "izoh": "Ketma-ket ulashda EYK lar qo‘shiladi: 2 · 1,5 = 3 V; 1,5 V parallel ulashga xos.",
+   "manba_bet": "548",
+   "tekshiruv": "2*1.5"
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Pultga EYK i 1,5 V dan bo‘lgan 4 ta element ketma-ket qo‘yilgan. Batareyaning EYK i qancha?",
+   "A": "1,5 V",
+   "B": "4,5 V",
+   "C": "0,375 V",
+   "D": "6 V",
+   "kalit": "D",
+   "izoh": "εum = nε = 4 · 1,5 = 6 V; 4,5 V uchta element uchun bo‘lardi.",
+   "manba_bet": "548",
+   "tekshiruv": "4*1.5"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Avtomobil akkumulyatori qanday ulangan bir necha elementdan iborat?",
+   "A": "Bitta elementdan iborat, ulash yo‘q",
+   "B": "Qarshi ulangan elementlardan",
+   "C": "Parallel ulangan elementlardan",
+   "D": "Ketma-ket ulangan elementlardan",
+   "kalit": "D",
+   "izoh": "Kerakli kuchlanishni olish uchun avtomobil akkumulyatori ketma-ket ulangan bir necha elementdan tuziladi.",
+   "manba_bet": "548",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Manbalarni ketma-ket ulashda zanjirda tarmoqlanish bo‘ladimi?",
+   "A": "Ha, ikki tugun hosil bo‘ladi",
+   "B": "Yo‘q, tok hamma manbadan ketma-ket o‘tadi",
+   "C": "Ha, har bir manbadan alohida tarmoq chiqadi",
+   "D": "Faqat manbalar soni juft bo‘lsa bo‘ladi",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulashda manbalar birining ketidan ikkinchisi ulanadi, tarmoqlanish bo‘lmaydi va tok hammasidan ketma-ket o‘tadi.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Odatda qanday manbalar o‘zaro parallel ulanadi?",
+   "A": "Ichki qarshiligi nolga teng manbalar",
+   "B": "Faqat qutblari teskari manbalar",
+   "C": "EYK lari bir xil manbalar",
+   "D": "EYK lari har xil manbalar",
+   "kalit": "C",
+   "izoh": "Odatda bir xil EYK li manbalar parallel ulanadi: ularning qutblari bir xil potensialda bo‘ladi va batareyaning EYK i bitta manbanikiga teng.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket ulangan manbalardan biri teskari ulansa, uning ichki qarshiligi bilan nima bo‘ladi?",
+   "A": "U umumiy ichki qarshilikdan ayiriladi",
+   "B": "U baribir umumiy ichki qarshilikka qo‘shiladi",
+   "C": "U ikki marta qo‘shiladi",
+   "D": "U hisobga olinmaydi",
+   "kalit": "B",
+   "izoh": "Teskari ulangan manbaning EYK i ayiriladi, lekin ichki qarshiligi baribir qo‘shiladi — ichki qarshiliklar har doim qo‘shiladi.",
+   "manba_bet": "548",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ketma-ket ulangan manbalarning har biridan o‘tayotgan tok kuchi haqida qaysi fikr to‘g‘ri?",
+   "A": "Eng katta EYK li manbadan eng katta tok o‘tadi",
+   "B": "Tok har bir manbadan o‘tgach kamayadi",
+   "C": "Tok faqat birinchi manbadan o‘tadi",
+   "D": "Hamma manbadan bir xil tok o‘tadi",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulashda tarmoqlanish yo‘q, shuning uchun hamma manbadan bir xil tok o‘tadi.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "EYK lari ε₁ va ε₂ (ε₁ > ε₂) bo‘lgan ikki manba ketma-ket, bir-biriga qarshi ulansa, natijaviy EYK nimaga teng?",
+   "A": "EYK lar ayirmasiga",
+   "B": "EYK lar yig‘indisiga",
+   "C": "EYK lar ko‘paytmasining yig‘indisiga nisbatiga",
+   "D": "EYK larning o‘rta arifmetigiga",
+   "kalit": "A",
+   "izoh": "Qarshi ulangan manbalarning EYK lari ayiriladi: εum = ε₁ − ε₂.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Turli manbalar parallel ulanganda batareyaning ichki qarshiligi qanday topiladi?",
+   "A": "Ichki qarshiliklarning o‘zi qo‘shiladi",
+   "B": "Ichki qarshiliklarning teskari qiymatlari qo‘shiladi",
+   "C": "Ichki qarshiliklar o‘zaro ko‘paytiriladi",
+   "D": "Ichki qarshiliklarning o‘rta arifmetigi olinadi",
+   "kalit": "B",
+   "izoh": "Parallel ulashda ichki qarshiliklarning teskari qiymatlari qo‘shiladi; oddiy yig‘indi ketma-ket ulashga xos.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "n ta bir xil manba parallel ulanib, tashqi R qarshilikka ulangan. Tok kuchi formulasi qaysi?",
+   "A": "I = nε/(nR + r)",
+   "B": "I = nε/R",
+   "C": "I = nε/(R + nr)",
+   "D": "I = ε/(R + nr)",
+   "kalit": "A",
+   "izoh": "Parallel ulashda I = ε/(R + r/n) = nε/(nR + r); nε/(R + nr) — ketma-ket ulash formulasi, ularni almashtirib yubormaslik kerak.",
+   "manba_bet": "548",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 1,2 V dan bo‘lgan 8 ta akkumulyator ketma-ket ulangan. Batareyaning EYK i qancha?",
+   "A": "0,15 V",
+   "B": "9,6 V",
+   "C": "4,8 V",
+   "D": "1,2 V",
+   "kalit": "B",
+   "izoh": "εum = nε = 8 · 1,2 = 9,6 V; 1,2 V parallel ulashda bo‘lardi.",
+   "manba_bet": "545",
+   "tekshiruv": "8*1.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,25 Ω dan bo‘lgan 8 ta manba ketma-ket ulangan. Batareyaning ichki qarshiligi qancha?",
+   "A": "0,03 Ω",
+   "B": "1 Ω",
+   "C": "2 Ω",
+   "D": "0,25 Ω",
+   "kalit": "C",
+   "izoh": "Ketma-ket ulashda rum = nr = 8 · 0,25 = 2 Ω; 0,03 Ω ≈ r/n — parallel ulashdagi qiymat.",
+   "manba_bet": "545",
+   "tekshiruv": "8*0.25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,8 Ω dan bo‘lgan 4 ta bir xil manba parallel ulangan. Batareyaning ichki qarshiligi qancha?",
+   "A": "0,4 Ω",
+   "B": "3,2 Ω",
+   "C": "0,8 Ω",
+   "D": "0,2 Ω",
+   "kalit": "D",
+   "izoh": "Parallel ulashda rum = r/n = 0,8/4 = 0,2 Ω; 3,2 Ω — ketma-ket ulashdagi qiymat.",
+   "manba_bet": "546",
+   "tekshiruv": "0.8/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V dan bo‘lgan 6 ta bir xil element parallel ulangan. Batareyaning EYK i qancha?",
+   "A": "3 V",
+   "B": "1,5 V",
+   "C": "0,25 V",
+   "D": "9 V",
+   "kalit": "B",
+   "izoh": "Parallel ulashda bir xil manbalarning EYK i qo‘shilmaydi: εum = ε = 1,5 V; 9 V — ketma-ket ulash uchun.",
+   "manba_bet": "546",
+   "tekshiruv": "1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 4 V, ichki qarshiligi 0,5 Ω bo‘lgan 3 ta manba ketma-ket ulanib, 4,5 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "1,5 A",
+   "B": "2 A",
+   "C": "2,67 A",
+   "D": "0,8 A",
+   "kalit": "B",
+   "izoh": "εum = 12 V, rum = 1,5 Ω, I = 12/(4,5 + 1,5) = 2 A; 2,67 A — ichki qarshilik hisobga olinmagan.",
+   "manba_bet": "545",
+   "tekshiruv": "3*4/(4.5+3*0.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 3 V, ichki qarshiligi 2 Ω bo‘lgan 4 ta bir xil manba parallel ulanib, 2,5 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "1,2 A",
+   "B": "1 A",
+   "C": "4 A",
+   "D": "0,67 A",
+   "kalit": "B",
+   "izoh": "εum = 3 V, rum = 2/4 = 0,5 Ω, I = 3/(2,5 + 0,5) = 1 A; 0,67 A — rum = r deb olingan.",
+   "manba_bet": "546",
+   "tekshiruv": "3/(2.5+2/4)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK lari 9 V va 3 V, ichki qarshiliklari 0,5 Ω dan bo‘lgan ikki manba ketma-ket, bir-biriga qarshi ulanib, 5 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "2 A",
+   "B": "1 A",
+   "C": "0,5 A",
+   "D": "1,2 A",
+   "kalit": "B",
+   "izoh": "εum = 9 − 3 = 6 V, ichki qarshiliklar baribir qo‘shiladi: I = 6/(5 + 1) = 1 A; 2 A — EYK lar qo‘shib yuborilgan.",
+   "manba_bet": "546",
+   "tekshiruv": "(9-3)/(5+0.5+0.5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Aralash ulashda har bir tarmoqda 3 tadan manba ketma-ket ulangan, tarmoqlar soni 2 ta. Bitta manbaning ichki qarshiligi 0,6 Ω. Batareyaning ichki qarshiligi qancha?",
+   "A": "0,9 Ω",
+   "B": "1,8 Ω",
+   "C": "0,4 Ω",
+   "D": "3,6 Ω",
+   "kalit": "A",
+   "izoh": "rum = nr/m = 3 · 0,6/2 = 0,9 Ω; 1,8 Ω — bitta tarmoqniki, 0,4 Ω — n va m almashtirilgan.",
+   "manba_bet": "547",
+   "tekshiruv": "3*0.6/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "12 ta bir xil manbadan aralash batareya tuzildi: har bir tarmoqda 4 tadan manba ketma-ket ulangan. Batareyada nechta parallel tarmoq bor?",
+   "A": "8 ta",
+   "B": "48 ta",
+   "C": "4 ta",
+   "D": "3 ta",
+   "kalit": "D",
+   "izoh": "N = nm bo‘lgani uchun m = N/n = 12/4 = 3 ta tarmoq.",
+   "manba_bet": "547",
+   "tekshiruv": "12/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Bir xil manbalarni parallel ulash qaysi holda foydali bo‘ladi?",
+   "A": "Tashqi qarshilik ichki qarshilikka teng bo‘lsa (R = r)",
+   "B": "Manbalar ichki qarshiligi nolga teng bo‘lsa",
+   "C": "Tashqi qarshilik ichki qarshilikdan ancha kichik bo‘lsa (R ≪ r)",
+   "D": "Tashqi qarshilik ichki qarshilikdan ancha katta bo‘lsa (R ≫ r)",
+   "kalit": "C",
+   "izoh": "R ≪ r bo‘lganda I ≈ nε/r — tok deyarli n marta ortadi; R ≫ r da parallel ulash tokni deyarli o‘zgartirmaydi.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK lari 6 V va 4 V, ichki qarshiliklari teng bo‘lgan ikki manba bir xil qutblari bilan parallel ulangan. Batareyaning EYK i qancha?",
+   "A": "10 V",
+   "B": "2 V",
+   "C": "1 V",
+   "D": "5 V",
+   "kalit": "D",
+   "izoh": "r₁ = r₂ bo‘lsa, natijaviy EYK o‘rta arifmetikka teng: (6 + 4)/2 = 5 V; 1 V — qutblar teskari ulangandagi qiymat.",
+   "manba_bet": "546",
+   "tekshiruv": "(6+4)/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 4,5 V dan, ichki qarshiliklari 1 Ω, 2 Ω va 3 Ω bo‘lgan uchta manba bir xil qutblari bilan parallel ulangan. Batareyaning EYK i qancha?",
+   "A": "4,5 V",
+   "B": "13,5 V",
+   "C": "1,5 V",
+   "D": "2,25 V",
+   "kalit": "A",
+   "izoh": "Hamma EYK teng bo‘lsa, ichki qarshiliklar har xil bo‘lsa ham parallel ulashda εum = ε = 4,5 V.",
+   "manba_bet": "546",
+   "tekshiruv": "4.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,4 Ω bo‘lgan 5 ta manba ketma-ket ulangan. Batareya qisqa tutashtirilsa, tok kuchi qancha bo‘ladi?",
+   "A": "10 A",
+   "B": "1 A",
+   "C": "5 A",
+   "D": "25 A",
+   "kalit": "C",
+   "izoh": "Iq.t = nε/(nr) = 10/2 = 5 A — bitta manbaning qisqa tutashuv tokiga teng; 25 A — ichki qarshilik bitta manbaniki deb olingan.",
+   "manba_bet": "545",
+   "tekshiruv": "5*2/(5*0.4)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,4 Ω bo‘lgan 5 ta bir xil manba parallel ulangan. Batareya qisqa tutashtirilsa, tok kuchi qancha bo‘ladi?",
+   "A": "5 A",
+   "B": "125 A",
+   "C": "10 A",
+   "D": "25 A",
+   "kalit": "D",
+   "izoh": "Parallel ulashda εum = 2 V, rum = 0,08 Ω, Iq.t = 2/0,08 = 25 A; 125 A — EYK ham n marta oshirib yuborilgan.",
+   "manba_bet": "546",
+   "tekshiruv": "2/(0.4/5)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V dan bo‘lgan 4 ta element ketma-ket ulanishi kerak edi, lekin bittasi teskari qo‘yilgan. Batareyaning EYK i qancha?",
+   "A": "3 V",
+   "B": "4,5 V",
+   "C": "1,5 V",
+   "D": "6 V",
+   "kalit": "A",
+   "izoh": "Teskari ulangan elementning EYK i ayiriladi: 1,5 + 1,5 + 1,5 − 1,5 = 3 V; 4,5 V — u shunchaki hisobdan chiqarilgan.",
+   "manba_bet": "548",
+   "tekshiruv": "3*1.5-1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ichki qarshiligi 0,5 Ω dan bo‘lgan 4 ta element ketma-ket ulanishi kerak edi, lekin bittasi teskari qo‘yilgan. Batareyaning ichki qarshiligi qancha?",
+   "A": "0,5 Ω",
+   "B": "1 Ω",
+   "C": "2 Ω",
+   "D": "1,5 Ω",
+   "kalit": "C",
+   "izoh": "Teskari ulangan elementning ham ichki qarshiligi qo‘shiladi: rum = 4 · 0,5 = 2 Ω; 1 Ω — u ayirilgan.",
+   "manba_bet": "548",
+   "tekshiruv": "4*0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Berk konturni tanlangan yo‘nalishda aylanib chiqishda manbaning «−» qutbidan «+» qutbiga o‘tilsa, uning EYK i qanday ishora bilan olinadi?",
+   "A": "Nol deb olinadi",
+   "B": "Ishorasi ichki qarshilikka bog‘liq",
+   "C": "Manfiy ishora bilan",
+   "D": "Musbat ishora bilan",
+   "kalit": "D",
+   "izoh": "Tanlangan yo‘nalishda «−» qutbdan «+» qutbga o‘tilsa EYK musbat, aksincha bo‘lsa manfiy olinadi.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun manbalar ketma-ket ulanganda batareyaning EYK i alohida EYK lar yig‘indisiga teng bo‘ladi?",
+   "A": "Manbalar bir-birini zaryadlab, energiyasini oshiradi",
+   "B": "Ichki qarshiliklar qo‘shilib, EYK ni oshiradi",
+   "C": "Tutashtirilgan qutblar bir xil potensialga ega, potensiallar farqlari qo‘shiladi",
+   "D": "Tok har bir manbadan o‘tganda kuchayadi",
+   "kalit": "C",
+   "izoh": "Ulangan qutblar bir xil potensialda bo‘lgani uchun chetki qutblar orasidagi potensiallar farqi alohida EYK lar yig‘indisiga teng bo‘ladi.",
+   "manba_bet": "545",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil manbalar (ε = 1,5 V, r = 0,3 Ω) ketma-ket ulanganda batareyaning EYK i va ichki qarshiligi berilgan. Oxirgi qatorda nechta manba ulangan?",
+   "A": "5 ta",
+   "B": "4 ta",
+   "C": "6 ta",
+   "D": "25 ta",
+   "kalit": "A",
+   "izoh": "εum = nε bo‘yicha n = 7,5/1,5 = 5; rum = 5 · 0,3 = 1,5 Ω ham shuni tasdiqlaydi.",
+   "manba_bet": "545",
+   "tekshiruv": "7.5/1.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Manbalar soni n",
+     "εum, V",
+     "rum, Ω"
+    ],
+    "qatorlar": [
+     [
+      1,
+      1.5,
+      0.3
+     ],
+     [
+      2,
+      3,
+      0.6
+     ],
+     [
+      3,
+      4.5,
+      0.9
+     ],
+     [
+      "?",
+      7.5,
+      1.5
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil manbalar ketma-ket ulanganda batareya EYK ining manbalar soniga bog‘liqligi berilgan. Bitta manbaning EYK i qancha?",
+   "A": "1,2 V",
+   "B": "2,4 V",
+   "C": "0,6 V",
+   "D": "6 V",
+   "kalit": "A",
+   "izoh": "Ketma-ket ulashda εum = nε, grafikda n = 5 da εum = 6 V, demak ε = 6/5 = 1,2 V.",
+   "manba_bet": "545",
+   "tekshiruv": "6/5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "εum, V",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        1.2
+       ],
+       [
+        2,
+        2.4
+       ],
+       [
+        3,
+        3.6
+       ],
+       [
+        4,
+        4.8
+       ],
+       [
+        5,
+        6
+       ]
+      ],
+      "nom": "εum(n)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,5 Ω bo‘lgan 6 ta element ketma-ket ulanib, 6 Ω li lampaga ulangan. Lampadagi kuchlanish qancha?",
+   "A": "6 V",
+   "B": "4,5 V",
+   "C": "9 V",
+   "D": "3 V",
+   "kalit": "A",
+   "izoh": "εum = 9 V, rum = 3 Ω, I = 9/9 = 1 A, U = IR = 6 V; 9 V — EYK, 3 V — batareya ichidagi kuchlanish tushishi.",
+   "manba_bet": "545",
+   "tekshiruv": "6*1.5/(6+6*0.5)*6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 2,5 V, ichki qarshiligi 1 Ω bo‘lgan 4 ta bir xil manba parallel ulanib, 2 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "5 A",
+   "B": "1,25 A",
+   "C": "0,83 A",
+   "D": "1,11 A",
+   "kalit": "D",
+   "izoh": "εum = 2,5 V, rum = 0,25 Ω, I = 2,5/2,25 ≈ 1,11 A; 5 A — EYK lar qo‘shib yuborilgan, 0,83 A — rum = r deb olingan.",
+   "manba_bet": "546",
+   "tekshiruv": "2.5/(2+1/4)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 1 Ω bo‘lgan 6 ta manbadan har birida 3 tadan ketma-ket manba bo‘lgan 2 ta parallel tarmoq tuzildi va 3,5 Ω li rezistorga ulandi. Tok kuchi qancha?",
+   "A": "1,5 A",
+   "B": "1,2 A",
+   "C": "2,4 A",
+   "D": "0,92 A",
+   "kalit": "B",
+   "izoh": "εum = 3 · 2 = 6 V, rum = 3 · 1/2 = 1,5 Ω, I = 6/(3,5 + 1,5) = 1,2 A; 0,92 A — rum = nr deb olingan.",
+   "manba_bet": "547",
+   "tekshiruv": "3*2/(3.5+3*1/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 6 V, ichki qarshiligi 1 Ω bo‘lgan manba va EYK i 3 V, ichki qarshiligi 2 Ω bo‘lgan manba bir xil qutblari bilan parallel ulangan. Batareyaning EYK i qancha?",
+   "A": "5 V",
+   "B": "4,5 V",
+   "C": "4 V",
+   "D": "9 V",
+   "kalit": "A",
+   "izoh": "εum = (ε₁r₂ + ε₂r₁)/(r₁ + r₂) = (6 · 2 + 3 · 1)/3 = 5 V; 4 V — r₁ va r₂ almashtirilgan, 4,5 V — oddiy o‘rta arifmetik.",
+   "manba_bet": "546",
+   "tekshiruv": "(6*2+3*1)/(1+2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 6 V, ichki qarshiligi 1 Ω bo‘lgan manba va EYK i 3 V, ichki qarshiligi 2 Ω bo‘lgan manba qutblari teskari qilib parallel ulangan. Batareyaning EYK i qancha?",
+   "A": "1,5 V",
+   "B": "5 V",
+   "C": "3 V",
+   "D": "0 V",
+   "kalit": "C",
+   "izoh": "Qutblari teskari ulanganda εum = (ε₁r₂ − ε₂r₁)/(r₁ + r₂) = (12 − 3)/3 = 3 V; 1,5 V — r₁ = r₂ deb olingan.",
+   "manba_bet": "546",
+   "tekshiruv": "(6*2-3*1)/(1+2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 1 Ω bo‘lgan 4 ta manba ketma-ket ulanib, 5 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "0,33 A",
+   "B": "0,38 A",
+   "C": "1,6 A",
+   "D": "0,89 A",
+   "kalit": "D",
+   "izoh": "I = nε/(R + nr) = 8/(5 + 4) ≈ 0,89 A; 1,6 A — ichki qarshilik unutilgan, 0,38 A — parallel ulash formulasi.",
+   "manba_bet": "547",
+   "tekshiruv": "4*2/(5+4*1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,25 Ω bo‘lgan 4 ta element ketma-ket ulanib, 2 Ω li rezistorga ulangan. Bitta element qutblaridagi kuchlanish qancha?",
+   "A": "4 V",
+   "B": "1,5 V",
+   "C": "1 V",
+   "D": "0,5 V",
+   "kalit": "C",
+   "izoh": "I = 6/(2 + 1) = 2 A, bitta elementda U₁ = ε − Ir = 1,5 − 2 · 0,25 = 1 V; 4 V — rezistordagi kuchlanish.",
+   "manba_bet": "545",
+   "tekshiruv": "1.5-4*1.5/(2+4*0.25)*0.25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 6 V, ichki qarshiligi 2 Ω bo‘lgan 4 ta bir xil manba parallel ulanib, 2,5 Ω li rezistorga ulangan. Har bir manbadan qancha tok olinadi?",
+   "A": "0,5 A",
+   "B": "2 A",
+   "C": "8 A",
+   "D": "1,33 A",
+   "kalit": "A",
+   "izoh": "rum = 0,5 Ω, I = 6/3 = 2 A; bir xil manbalar tokni teng bo‘ladi, har biridan 2/4 = 0,5 A olinadi.",
+   "manba_bet": "548",
+   "tekshiruv": "6/(2.5+2/4)/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,2 Ω bo‘lgan 5 ta element ketma-ket ulanishi kerak edi, lekin bittasi teskari qo‘yildi. Batareya 5 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "1,67 A",
+   "B": "1 A",
+   "C": "2 A",
+   "D": "1,2 A",
+   "kalit": "B",
+   "izoh": "εum = 4 · 2 − 2 = 6 V, rum = 5 · 0,2 = 1 Ω, I = 6/6 = 1 A; 1,67 A — teskari element hisobga olinmagan.",
+   "manba_bet": "548",
+   "tekshiruv": "(4*2-2)/(5+5*0.2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,5 Ω bo‘lgan bir xil manbalardan nechtasini ketma-ket ulasak, 4 Ω li rezistordan 2 A tok o‘tadi?",
+   "A": "4 ta",
+   "B": "16 ta",
+   "C": "6 ta",
+   "D": "8 ta",
+   "kalit": "D",
+   "izoh": "2 = 2n/(4 + 0,5n) ⇒ 2n = 8 + n ⇒ n = 8; 4 ta — ichki qarshilik hisobga olinmagan.",
+   "manba_bet": "545",
+   "tekshiruv": "4*2/(2-2*0.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,9 Ω bo‘lgan bir xil manbalardan nechtasini parallel ulasak, 0,2 Ω li o‘tkazgichdan 5 A tok o‘tadi?",
+   "A": "5 ta",
+   "B": "3 ta",
+   "C": "7 ta",
+   "D": "9 ta",
+   "kalit": "D",
+   "izoh": "1,5/(0,2 + 0,9/n) = 5 ⇒ 0,9/n = 0,1 ⇒ n = 9; parallel ulashda EYK o‘zgarmaydi, faqat rum kamayadi.",
+   "manba_bet": "546",
+   "tekshiruv": "0.9/(1.5/5-0.2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun bir xil manbalar parallel ulanganda batareyaning EYK i bitta manbanikiga teng bo‘ladi?",
+   "A": "Parallel ulashda ichki qarshilik nolga teng bo‘ladi",
+   "B": "Tok har bir manbadan ketma-ket o‘tadi",
+   "C": "EYK lar o‘zaro ayirilib, bittasi qoladi",
+   "D": "Barcha «+» va barcha «−» qutblar mos ravishda bir xil potensialda bo‘ladi",
+   "kalit": "D",
+   "izoh": "Parallel ulangan bir xil manbalarning qutblari bir xil potensialda bo‘ladi, shuning uchun tugunlar orasidagi potensiallar farqi — bitta manbaning EYK i.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Bir xil EYK li manbalarni parallel ulashning amaliy afzalligi nimada?",
+   "A": "Batareyaning EYK i manbalar soniga mos ravishda ortadi",
+   "B": "Batareyaning ichki qarshiligi manbalar soniga mos ravishda ortadi",
+   "C": "Katta tok olish mumkin, har bir manbadan umumiy tokning bir qismigina olinadi",
+   "D": "Manbalar tashqi zanjirsiz ham tok beradi",
+   "kalit": "C",
+   "izoh": "Parallel ulashda EYK o‘zgarmaydi, ichki qarshilik kamayadi; har bir manbadan umumiy tokning bir qismi olingani uchun ular uzoqroq ishlaydi.",
+   "manba_bet": "548",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 1 Ω bo‘lgan 6 ta manba ketma-ket ulanib, 0,2 Ω li o‘tkazgichga ulangan. Tok kuchi qancha?",
+   "A": "1,94 A",
+   "B": "2 A",
+   "C": "0,32 A",
+   "D": "1,67 A",
+   "kalit": "A",
+   "izoh": "I = 12/(0,2 + 6) ≈ 1,94 A; R ≪ r bo‘lganda ketma-ket ulash tokni bitta manbaning qisqa tutashuv tokidan (2 A) oshira olmaydi.",
+   "manba_bet": "545",
+   "tekshiruv": "6*2/(0.2+6*1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,4 Ω bo‘lgan 8 ta manbadan har birida 4 tadan ketma-ket manba bo‘lgan 2 ta parallel tarmoq tuzildi va 2,2 Ω li rezistorga ulandi. Tok kuchi qancha?",
+   "A": "4 A",
+   "B": "2 A",
+   "C": "1 A",
+   "D": "1,58 A",
+   "kalit": "B",
+   "izoh": "εum = 6 V, rum = 4 · 0,4/2 = 0,8 Ω, I = 6/3 = 2 A; 1,58 A — rum = nr, 4 A — εum = 12 V deb olingan.",
+   "manba_bet": "547",
+   "tekshiruv": "4*1.5/(2.2+4*0.4/2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK lari 9 V va 3 V, ichki qarshiliklari 2 Ω dan bo‘lgan ikki manba bir xil qutblari bilan parallel ulanib, 2 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "2 A",
+   "B": "1 A",
+   "C": "4 A",
+   "D": "3 A",
+   "kalit": "A",
+   "izoh": "εum = (9 + 3)/2 = 6 V, rum = 1 Ω, I = 6/(2 + 1) = 2 A; 4 A — EYK lar qo‘shib yuborilgan.",
+   "manba_bet": "546",
+   "tekshiruv": "((9*2+3*2)/4)/(2+1)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "n = 4 ta bir xil manba avval ketma-ket, keyin parallel ulandi. Ketma-ket ulashdagi ichki qarshilik parallel ulashdagidan necha marta katta?",
+   "A": "8 marta",
+   "B": "4 marta",
+   "C": "16 marta",
+   "D": "1 marta",
+   "kalit": "C",
+   "izoh": "rk = nr, rp = r/n, nisbat n² = 16; 4 marta — faqat bitta ulash hisobga olingan.",
+   "manba_bet": "546",
+   "tekshiruv": "4**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK lari 3 V va 5 V bo‘lgan manbalar bir yo‘nalishda, EYK i 2 V bo‘lgan manba ularga qarshi ketma-ket ulangan. Har birining ichki qarshiligi 0,5 Ω, tashqi qarshilik 4,5 Ω. Tok kuchi qancha?",
+   "A": "1,33 A",
+   "B": "1 A",
+   "C": "1,67 A",
+   "D": "0,5 A",
+   "kalit": "B",
+   "izoh": "εum = 3 + 5 − 2 = 6 V, rum = 1,5 Ω, I = 6/6 = 1 A; 1,67 A — barcha EYK lar qo‘shilgan, 1,33 A — ichki qarshilik unutilgan.",
+   "manba_bet": "546",
+   "tekshiruv": "(3+5-2)/(4.5+1.5)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil manbalar (ε = 3 V, r = 1 Ω) ketma-ket ulanganda tashqi R qarshilikdagi tokning manbalar soniga bog‘liqligi berilgan. Tashqi qarshilik qancha?",
+   "A": "9 Ω",
+   "B": "6 Ω",
+   "C": "8 Ω",
+   "D": "3 Ω",
+   "kalit": "B",
+   "izoh": "n = 3 da I = 1 A: 1 = 9/(R + 3) ⇒ R = 6 Ω; 9 Ω — ichki qarshilik hisobga olinmagan.",
+   "manba_bet": "547",
+   "tekshiruv": "3*3/1-3*1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 2,
+    "qadam_x": 1,
+    "qadam_y": 0.25,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0.43
+       ],
+       [
+        2,
+        0.75
+       ],
+       [
+        3,
+        1
+       ],
+       [
+        4,
+        1.2
+       ],
+       [
+        5,
+        1.36
+       ],
+       [
+        6,
+        1.5
+       ]
+      ],
+      "nom": "ketma-ket"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Fonarda EYK i 1,5 V, ichki qarshiligi 0,2 Ω bo‘lgan 3 ta element ketma-ket qo‘yilgan, lampa qarshiligi 4,4 Ω. Lampadan qancha tok o‘tadi?",
+   "A": "0,33 A",
+   "B": "1,02 A",
+   "C": "0,9 A",
+   "D": "0,98 A",
+   "kalit": "C",
+   "izoh": "εum = 4,5 V, rum = 0,6 Ω, I = 4,5/(4,4 + 0,6) = 0,9 A; 1,02 A — ichki qarshilik unutilgan, 0,33 A — bitta element olingan.",
+   "manba_bet": "548",
+   "tekshiruv": "3*1.5/(4.4+3*0.2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil manbalar (ε = 2 V) parallel ulanib, bir xil tashqi R rezistorga ulanganda o‘lchangan tok kuchlari berilgan. Bitta manbaning ichki qarshiligi qancha?",
+   "A": "1 Ω",
+   "B": "4 Ω",
+   "C": "2 Ω",
+   "D": "5 Ω",
+   "kalit": "B",
+   "izoh": "n = 1: R + r = 2/0,4 = 5 Ω; n = 4: R + r/4 = 2/1 = 2 Ω. Ayirsak, 3r/4 = 3 ⇒ r = 4 Ω (R = 1 Ω).",
+   "manba_bet": "546",
+   "tekshiruv": "(2/0.4-2/1.0)/(1-1/4)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Manbalar soni n",
+     "I, A"
+    ],
+    "qatorlar": [
+     [
+      1,
+      0.4
+     ],
+     [
+      4,
+      1.0
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil manbalar (ε = 2 V, r = 2 Ω) 1 Ω li rezistorga ketma-ket va parallel ulanganda tokning manbalar soniga bog‘liqligi berilgan. n = 4 da parallel ulashdagi tok ketma-ket ulashdagidan necha marta katta?",
+   "A": "1,5 marta",
+   "B": "1,2 marta",
+   "C": "0,67 marta",
+   "D": "2 marta",
+   "kalit": "A",
+   "izoh": "n = 4 da Ip = 8/(4 + 2) ≈ 1,33 A, Ik = 8/(1 + 8) ≈ 0,89 A, nisbat 1,5; R < r bo‘lgani uchun parallel ulash foydali.",
+   "manba_bet": "547",
+   "tekshiruv": "(8/(4*1+2))/(8/(1+4*2))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 1.6,
+    "qadam_x": 1,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        0.67
+       ],
+       [
+        2,
+        0.8
+       ],
+       [
+        3,
+        0.86
+       ],
+       [
+        4,
+        0.89
+       ],
+       [
+        5,
+        0.91
+       ],
+       [
+        6,
+        0.92
+       ]
+      ],
+      "nom": "ketma-ket"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        0.67
+       ],
+       [
+        2,
+        1
+       ],
+       [
+        3,
+        1.2
+       ],
+       [
+        4,
+        1.33
+       ],
+       [
+        5,
+        1.43
+       ],
+       [
+        6,
+        1.5
+       ]
+      ],
+      "nom": "parallel"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 3 ta bir xil manba ketma-ket ulangan batareya qutblaridagi kuchlanishning tok kuchiga bog‘liqligi berilgan. Bitta manbaning ichki qarshiligi qancha?",
+   "A": "0,5 Ω",
+   "B": "3 Ω",
+   "C": "0,75 Ω",
+   "D": "1,5 Ω",
+   "kalit": "A",
+   "izoh": "U = εum − I·rum: rum = (4,5 − 3)/1 = 1,5 Ω — bu uchta manbaniki, bittasining r = 1,5/3 = 0,5 Ω.",
+   "manba_bet": "545",
+   "tekshiruv": "(4.5-3)/1/3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "I, A",
+     "U, V"
+    ],
+    "qatorlar": [
+     [
+      0,
+      4.5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      1.5
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil 4 ta manba (ε = 1,5 V, r = 0,4 Ω) uch xil ulanganda batareyaning ko‘rsatkichlari berilgan. Batareya 0,5 Ω li rezistorga ulanadi. Qaysi ulashda tok eng katta va u qancha?",
+   "A": "Aralash ulashda, ≈3,3 A",
+   "B": "Ketma-ket ulashda, ≈2,9 A",
+   "C": "Ketma-ket ulashda, 12 A",
+   "D": "Parallel ulashda, 2,5 A",
+   "kalit": "A",
+   "izoh": "Ik = 6/2,1 ≈ 2,9 A, Ip = 1,5/0,6 = 2,5 A, Ia = 3/0,9 ≈ 3,3 A; 12 A — ichki qarshilik unutilgan.",
+   "manba_bet": "547",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Ulash",
+     "εum, V",
+     "rum, Ω"
+    ],
+    "qatorlar": [
+     [
+      "ketma-ket",
+      6,
+      1.6
+     ],
+     [
+      "parallel",
+      1.5,
+      0.1
+     ],
+     [
+      "aralash (2 tarmoq)",
+      3,
+      0.4
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil manbalar parallel ulanganda batareya ichki qarshiligining manbalar soniga bog‘liqligi berilgan. Manbaning EYK i 4,5 V. 6 ta manba parallel ulanib, 0,9 Ω li rezistorga ulansa, tok kuchi qancha?",
+   "A": "1 A",
+   "B": "3 A",
+   "C": "5 A",
+   "D": "18 A",
+   "kalit": "B",
+   "izoh": "Grafikdan n = 6 da rum = 0,6 Ω, I = 4,5/(0,9 + 0,6) = 3 A; 1 A — r = 3,6 Ω olingan, 18 A — EYK lar qo‘shib yuborilgan.",
+   "manba_bet": "546",
+   "tekshiruv": "4.5/(0.9+3.6/6)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "rum, Ω",
+    "x_min": 0,
+    "x_max": 7,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        3.6
+       ],
+       [
+        2,
+        1.8
+       ],
+       [
+        3,
+        1.2
+       ],
+       [
+        4,
+        0.9
+       ],
+       [
+        5,
+        0.72
+       ],
+       [
+        6,
+        0.6
+       ]
+      ],
+      "nom": "rum(n)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 3 V, ichki qarshiligi 1 Ω bo‘lgan manba 0,5 Ω li rezistorga ulangan. Unga yana ikkita xuddi shunday manba parallel ulansa, rezistordagi tok necha marta ortadi?",
+   "A": "1 marta",
+   "B": "2,4 marta",
+   "C": "3 marta",
+   "D": "1,8 marta",
+   "kalit": "D",
+   "izoh": "Avval I = 3/1,5 = 2 A, keyin rum = 1/3 Ω, I = 3/(0,5 + 1/3) = 3,6 A — 1,8 marta; 3 marta — EYK ham uch marta ortadi deb o‘ylangan.",
+   "manba_bet": "546",
+   "tekshiruv": "(3/(0.5+1/3))/(3/1.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK lari 12 V va 8 V, ichki qarshiliklari 1 Ω dan bo‘lgan ikki manba ketma-ket, bir-biriga qarshi ulanib, 2 Ω li rezistorga ulangan. EYK i 8 V bo‘lgan manba qutblaridagi kuchlanish qancha?",
+   "A": "8 V",
+   "B": "7 V",
+   "C": "2 V",
+   "D": "9 V",
+   "kalit": "D",
+   "izoh": "I = (12 − 8)/(2 + 2) = 1 A; tok kichik manbadan unga qarshi o‘tib, uni zaryadlaydi: U = ε + Ir = 8 + 1 = 9 V; 7 V — ε − Ir deb olingan.",
+   "manba_bet": "546",
+   "tekshiruv": "8+(12-8)/(2+1+1)*1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK lari 9 V dan, ichki qarshiliklari 1 Ω va 3 Ω bo‘lgan ikki manba bir xil qutblari bilan parallel ulanib, 3,75 Ω li rezistorga ulangan. Ichki qarshiligi 1 Ω bo‘lgan manbadan qancha tok o‘tadi?",
+   "A": "0,5 A",
+   "B": "1,5 A",
+   "C": "1 A",
+   "D": "2 A",
+   "kalit": "B",
+   "izoh": "rum = 0,75 Ω, I = 9/4,5 = 2 A, U = 7,5 V; I₁ = (9 − 7,5)/1 = 1,5 A, I₂ = 0,5 A — ichki qarshiligi kichik manba ko‘proq tok beradi.",
+   "manba_bet": "546",
+   "tekshiruv": "(9-9/(3.75+0.75)*3.75)/1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,5 Ω bo‘lgan bir xil manbalardan nechtasini ketma-ket ulasak, 10 Ω li rezistordan 1 A tok o‘tadi?",
+   "A": "7 ta",
+   "B": "10 ta",
+   "C": "5 ta",
+   "D": "20 ta",
+   "kalit": "B",
+   "izoh": "1 = 1,5n/(10 + 0,5n) ⇒ 10 + 0,5n = 1,5n ⇒ n = 10; 7 ta (≈ 10/1,5) — ichki qarshilik unutilgan.",
+   "manba_bet": "545",
+   "tekshiruv": "10*1/(1.5-1*0.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "EYK i 2 V, ichki qarshiligi 3 Ω bo‘lgan 12 ta bir xil manba 1 Ω li rezistorga ulanadi. Qaysi ulashda rezistordagi tok eng katta bo‘ladi?",
+   "A": "Har tarmoqda 2 tadan, 6 ta parallel tarmoq",
+   "B": "Hammasi ketma-ket ulanganda",
+   "C": "Har tarmoqda 3 tadan, 4 ta parallel tarmoq",
+   "D": "Hammasi parallel ulanganda",
+   "kalit": "A",
+   "izoh": "I = nε/(R + nr/m): 2 × 6 da 4/2 = 2 A; 3 × 4 da ≈ 1,85 A, parallelda 1,6 A, ketma-ketda ≈ 0,65 A.",
+   "manba_bet": "547",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "6 ta bir xil manba ketma-ket ulanib, rezistorga ulangan edi. Keyin bitta manba teskari qo‘yildi. Rezistordagi tok necha marta kamaydi?",
+   "A": "1,2 marta",
+   "B": "1 marta",
+   "C": "1,5 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "Avval εum = 6ε, keyin 6ε − 2ε = 4ε (teskari manba o‘z hissasini yo‘qotib, yana ε ni ayiradi), rum o‘zgarmaydi: 6/4 = 1,5; 1,2 marta — EYK faqat 5ε bo‘ladi deb o‘ylangan.",
+   "manba_bet": "548",
+   "tekshiruv": "6/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 6 V, ichki qarshiligi 2 Ω bo‘lgan ikki bir xil manba 4 Ω li rezistorga avval ketma-ket, keyin parallel ulandi. Rezistordagi quvvat birinchi holda ikkinchidagidan necha marta katta?",
+   "A": "2 marta",
+   "B": "4 marta",
+   "C": "1,56 marta",
+   "D": "1,25 marta",
+   "kalit": "C",
+   "izoh": "Ik = 12/8 = 1,5 A, Ip = 6/5 = 1,2 A; P = I²R bo‘lgani uchun nisbat (1,5/1,2)² ≈ 1,56; 1,25 — tok nisbati.",
+   "manba_bet": "548",
+   "tekshiruv": "(12/8)**2/(6/5)**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK lari 9 V va 3 V, ichki qarshiliklari 2 Ω dan bo‘lgan ikki manba qutblari teskari qilib parallel ulanib, 2 Ω li rezistorga ulangan. Tok kuchi qancha?",
+   "A": "2 A",
+   "B": "0,5 A",
+   "C": "3 A",
+   "D": "1 A",
+   "kalit": "D",
+   "izoh": "εum = (9 − 3)/2 = 3 V, rum = 1 Ω, I = 3/(2 + 1) = 1 A; 2 A — qutblar bir xil deb hisoblangan.",
+   "manba_bet": "546",
+   "tekshiruv": "((9*2-3*2)/4)/(2+1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 6 V, ichki qarshiligi 2 Ω bo‘lgan manba va EYK i 3 V, ichki qarshiligi 1 Ω bo‘lgan manba bir xil qutblari bilan parallel ulangan. Batareya qutblariga ulangan ideal voltmetr nimani ko‘rsatadi?",
+   "A": "4 V",
+   "B": "4,5 V",
+   "C": "5 V",
+   "D": "9 V",
+   "kalit": "A",
+   "izoh": "Tashqi tok yo‘q, U = εum = (6 · 1 + 3 · 2)/3 = 4 V; 5 V — r₁ va r₂ almashtirilgan, 4,5 V — oddiy o‘rta arifmetik.",
+   "manba_bet": "546",
+   "tekshiruv": "(6*1+3*2)/(2+1)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,6 Ω bo‘lgan 12 ta elementdan har birida 4 tadan ketma-ket element bo‘lgan 3 ta parallel tarmoq tuzildi va 1,2 Ω li rezistorga ulandi. Har bir elementdan qancha tok o‘tadi?",
+   "A": "3 A",
+   "B": "0,25 A",
+   "C": "1 A",
+   "D": "0,75 A",
+   "kalit": "C",
+   "izoh": "εum = 6 V, rum = 4 · 0,6/3 = 0,8 Ω, I = 6/2 = 3 A; tok 3 ta tarmoqqa teng bo‘linadi, tarmoqdagi har bir elementdan 1 A o‘tadi.",
+   "manba_bet": "547",
+   "tekshiruv": "4*1.5/(1.2+4*0.6/3)/3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,8 Ω bo‘lgan ikkita bir xil manba bor. Tashqi qarshilik qaysi qiymatda bo‘lganda parallel ulash ketma-ket ulashdan ko‘proq tok beradi?",
+   "A": "1,2 Ω",
+   "B": "2 Ω",
+   "C": "0,8 Ω",
+   "D": "0,5 Ω",
+   "kalit": "D",
+   "izoh": "Parallel ulash R < r bo‘lganda foydali: R = 0,5 Ω da Ip = 1,5/0,9 ≈ 1,67 A, Ik = 3/2,1 ≈ 1,43 A; R = r da toklar teng.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,4 Ω bo‘lgan 5 ta manba ketma-ket ulangan. Batareya qutblaridagi kuchlanish 8 V bo‘lishi uchun tashqi qarshilik qancha bo‘lishi kerak?",
+   "A": "4 Ω",
+   "B": "6 Ω",
+   "C": "8 Ω",
+   "D": "10 Ω",
+   "kalit": "C",
+   "izoh": "Ir = εum − U = 10 − 8 = 2 V, rum = 2 Ω ⇒ I = 1 A, R = U/I = 8 Ω.",
+   "manba_bet": "545",
+   "tekshiruv": "8/((5*2-8)/(5*0.4))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK i 4 V, ichki qarshiligi 1 Ω bo‘lgan 3 ta manba ketma-ket ulanib, 9 Ω li rezistorga ulangan. 10 minutda batareya ichida qancha issiqlik ajraladi?",
+   "A": "5,4 kJ",
+   "B": "7,2 kJ",
+   "C": "1,8 kJ",
+   "D": "0,6 kJ",
+   "kalit": "C",
+   "izoh": "I = 12/(9 + 3) = 1 A, Q = I²·rum·t = 1 · 3 · 600 = 1 800 J; 5,4 kJ — rezistordagi, 0,6 kJ — bitta manbadagi issiqlik.",
+   "manba_bet": "545",
+   "tekshiruv": "(12/12)**2*3*600/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "EYK lari 6 V dan, ichki qarshiliklari 1 Ω va 2 Ω bo‘lgan ikki manba ketma-ket, bir-biriga qarshi ulanib, 3 Ω li rezistorga ulangan. Rezistordan qanday tok o‘tadi?",
+   "A": "1 A: faqat bitta manba ishlaydi",
+   "B": "Tok o‘tmaydi: EYK lar bir-birini yo‘qqa chiqaradi",
+   "C": "2 A: EYK lar qo‘shiladi",
+   "D": "4 A: ichki qarshiliklar ayiriladi",
+   "kalit": "B",
+   "izoh": "εum = 6 − 6 = 0, shuning uchun ichki qarshiliklar har xil bo‘lsa ham I = 0.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bitta manba rezistorga ulanganda tok 1 A, shunday 3 ta manba ketma-ket ulanganda esa 2 A bo‘ldi. Tashqi qarshilik bitta manbaning ichki qarshiligidan necha marta katta?",
+   "A": "1 marta",
+   "B": "1,5 marta",
+   "C": "2 marta",
+   "D": "3 marta",
+   "kalit": "D",
+   "izoh": "ε = R + r, 3ε = 2(R + 3r) ⇒ 3R + 3r = 2R + 6r ⇒ R = 3r.",
+   "manba_bet": "545",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 3 ta bir xil manba ketma-ket va parallel ulanganda tokning tashqi qarshilikka bog‘liqligi berilgan; chiziqlar R = 1 Ω, I = 1,125 A nuqtada kesishadi. Bitta manbaning ichki qarshiligi va EYK i qancha?",
+   "A": "r = 1 Ω, ε = 4,5 V",
+   "B": "r = 3 Ω, ε = 4,5 V",
+   "C": "r = 1 Ω, ε = 1,5 V",
+   "D": "r = 1/3 Ω, ε = 1,5 V",
+   "kalit": "C",
+   "izoh": "Toklar R = r da tenglashadi, demak r = 1 Ω; ketma-ket: 1,125 = 3ε/(1 + 3) ⇒ ε = 1,5 V (R = 0 da ham ε/r = 1,5 A).",
+   "manba_bet": "547",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "R, Ω",
+    "y": "I, A",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1.5
+       ],
+       [
+        1,
+        1.125
+       ],
+       [
+        2,
+        0.9
+       ],
+       [
+        3,
+        0.75
+       ],
+       [
+        4,
+        0.64
+       ],
+       [
+        6,
+        0.5
+       ]
+      ],
+      "nom": "ketma-ket"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        4.5
+       ],
+       [
+        0.5,
+        1.8
+       ],
+       [
+        1,
+        1.125
+       ],
+       [
+        2,
+        0.64
+       ],
+       [
+        3,
+        0.45
+       ],
+       [
+        4,
+        0.35
+       ],
+       [
+        6,
+        0.24
+       ]
+      ],
+      "nom": "parallel"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "6 ta bir xil manba ketma-ket ulanib, rezistorga ulangan edi. Bitta manba teskari qo‘yilgach, rezistorda ajraladigan quvvat necha marta kamaydi?",
+   "A": "1,44 marta",
+   "B": "2,25 marta",
+   "C": "1,5 marta",
+   "D": "9 marta",
+   "kalit": "B",
+   "izoh": "Tok 6ε → 4ε, ya’ni 1,5 marta kamayadi (rum o‘zgarmaydi); P = I²R bo‘lgani uchun quvvat 1,5² = 2,25 marta kamayadi.",
+   "manba_bet": "548",
+   "tekshiruv": "(6/4)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 12 V, ichki qarshiligi 2 Ω bo‘lgan manba va EYK i 6 V, ichki qarshiligi 1 Ω bo‘lgan manba bir xil qutblari bilan parallel ulanib, 4 Ω li rezistorga ulangan. Ikkinchi manbadan qanday tok o‘tadi va u qanday ishlaydi?",
+   "A": "≈0,86 A, manba zaryadlanadi",
+   "B": "≈1,71 A, manba zaryadlanadi",
+   "C": "≈0,86 A, manba energiya beradi",
+   "D": "≈2,57 A, manba energiya beradi",
+   "kalit": "A",
+   "izoh": "εum = (12 · 1 + 6 · 2)/3 = 8 V, rum = 2/3 Ω, U = 8 · 4/(4 + 2/3) ≈ 6,86 V > 6 V, shuning uchun tok ikkinchi manbaga teskari kiradi: (6,86 − 6)/1 ≈ 0,86 A.",
+   "manba_bet": "546",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 1 Ω bo‘lgan 16 ta bir xil manba 1 Ω li rezistorga aralash ulanadi. Eng to‘g‘ri ulashda rezistordan o‘tadigan eng katta tok qancha?",
+   "A": "1,41 A",
+   "B": "6 A",
+   "C": "3 A",
+   "D": "2,4 A",
+   "kalit": "C",
+   "izoh": "I = nε/(R + nr/m), nm = 16: 4 × 4 da 6/(1 + 1) = 3 A; ketma-ket yoki parallelda ≈1,41 A, 2 × 8 da 2,4 A; 6 A — rum unutilgan.",
+   "manba_bet": "547",
+   "tekshiruv": "4*1.5/(1+4*1/4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,5 Ω bo‘lgan 6 ta bir xil manba bor. Tashqi qarshilik qanday bo‘lganda ketma-ket ulashdagi tok parallel ulashdagidan 4 marta katta bo‘ladi?",
+   "A": "3 Ω",
+   "B": "8 Ω",
+   "C": "5,75 Ω",
+   "D": "2,75 Ω",
+   "kalit": "C",
+   "izoh": "12/(R + 3) = 4 · 2/(R + 1/12) ⇒ 12R + 1 = 8R + 24 ⇒ R = 5,75 Ω.",
+   "manba_bet": "546",
+   "tekshiruv": "(24-1)/(12-8)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK lari 6 V va 4 V (ichki qarshiliklari 0,5 Ω dan) manbalar bir yo‘nalishda, EYK i 2 V (ichki qarshiligi 1 Ω) manba ularga qarshi ketma-ket ulangan, tashqi qarshilik 6 Ω. 2 V li manba qutblaridagi kuchlanish qancha?",
+   "A": "2 V",
+   "B": "1 V",
+   "C": "8 V",
+   "D": "3 V",
+   "kalit": "D",
+   "izoh": "I = (6 + 4 − 2)/(6 + 2) = 1 A; tok 2 V li manbadan unga qarshi o‘tib, uni zaryadlaydi: U = ε + Ir = 2 + 1 = 3 V; 1 V — ε − Ir deb olingan.",
+   "manba_bet": "546",
+   "tekshiruv": "2+(6+4-2)/(6+0.5+0.5+1)*1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,5 Ω bo‘lgan 4 ta element ketma-ket ulanishi kerak edi, lekin bittasi teskari qo‘yildi; batareya 4 Ω li rezistorga ulandi. Teskari element qutblaridagi kuchlanish qancha?",
+   "A": "1,25 V",
+   "B": "2 V",
+   "C": "1,5 V",
+   "D": "1,75 V",
+   "kalit": "D",
+   "izoh": "εum = 3 V, rum = 2 Ω, I = 3/6 = 0,5 A; teskari elementda tok unga qarshi o‘tadi: U = ε + Ir = 1,5 + 0,25 = 1,75 V.",
+   "manba_bet": "548",
+   "tekshiruv": "1.5+3/(4+2)*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 1 Ω bo‘lgan 3 ta bir xil manba 1 Ω li rezistorga avval ketma-ket, keyin parallel ulandi. Batareya ichida ajraladigan issiqlik quvvati birinchi holda ikkinchidagidan necha marta katta?",
+   "A": "1 marta",
+   "B": "9 marta",
+   "C": "3 marta",
+   "D": "27 marta",
+   "kalit": "B",
+   "izoh": "R = r bo‘lgani uchun ikkala holda I = 1,5 A; P = I²rum, rum esa 3 Ω va 1/3 Ω — nisbat n² = 9; 1 marta — rezistordagi quvvatlar nisbati.",
+   "manba_bet": "546",
+   "tekshiruv": "(6/4)**2*3/((2/(1+1/3))**2*(1/3))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil manbalar (ε = 2 V) ketma-ket ulangan batareya 2 Ω li rezistorga ulanganda tok 2 A, 6 Ω li rezistorga ulanganda 1 A bo‘ldi. Bitta manbaning ichki qarshiligi qancha?",
+   "A": "0,25 Ω",
+   "B": "2 Ω",
+   "C": "1 Ω",
+   "D": "0,5 Ω",
+   "kalit": "D",
+   "izoh": "2(2 + rum) = 1(6 + rum) ⇒ rum = 2 Ω, εum = 8 V ⇒ n = 4, r = 2/4 = 0,5 Ω; 2 Ω — butun batareyaning ichki qarshiligi.",
+   "manba_bet": "545",
+   "tekshiruv": "((6*1-2*2)/(2-1))/((2*(2+(6*1-2*2)/(2-1)))/2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 12 V, ichki qarshiligi 1 Ω bo‘lgan manba 5 Ω li rezistorga ulangan. Unga bir xil qutblari bilan ikkinchi manba parallel ulanadi. Ikkinchi manbaning EYK i qancha bo‘lsa, undan tok o‘tmaydi?",
+   "A": "8 V",
+   "B": "10 V",
+   "C": "12 V",
+   "D": "6 V",
+   "kalit": "B",
+   "izoh": "Ikkinchi manbadan tok o‘tmasligi uchun uning EYK i qutblardagi kuchlanishga teng bo‘lishi kerak: U = 12 · 5/(5 + 1) = 10 V.",
+   "manba_bet": "546",
+   "tekshiruv": "12*5/(5+1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,5 Ω bo‘lgan 12 ta manbadan 3 × 4 (3 tadan, 4 tarmoq) yoki 4 × 3 (4 tadan, 3 tarmoq) aralash batareya tuziladi. Tashqi qarshilik qanday bo‘lsa, ikkala holda tok bir xil bo‘ladi?",
+   "A": "0,375 Ω",
+   "B": "0,5 Ω",
+   "C": "0,67 Ω",
+   "D": "1 Ω",
+   "kalit": "B",
+   "izoh": "4,5/(R + 0,375) = 6/(R + 0,667) ⇒ 4,5R + 3 = 6R + 2,25 ⇒ R = 0,5 Ω.",
+   "manba_bet": "547",
+   "tekshiruv": "(4.5*(4*0.5/3)-6*(3*0.5/4))/(6-4.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,05 Ω bo‘lgan 6 ta akkumulyatordan iborat ketma-ket batareya 5 A tok bilan zaryadlanmoqda; ulovchi simlar qarshiligi 0,2 Ω. Zaryadlovchi qurilma qutblaridagi kuchlanish qancha?",
+   "A": "13,5 V",
+   "B": "12 V",
+   "C": "14,5 V",
+   "D": "9,5 V",
+   "kalit": "C",
+   "izoh": "Zaryadlashda U = εum + I(rum + Rsim) = 12 + 5 · (0,3 + 0,2) = 14,5 V; 13,5 V — simlar unutilgan, 9,5 V — ε − Ir deb olingan.",
+   "manba_bet": "545",
+   "tekshiruv": "6*2+5*(6*0.05+0.2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 1,2 V, ichki qarshiligi 0,4 Ω bo‘lgan bir xil manbalar 3 Ω li rezistorga ketma-ket ulanmoqda. Manbalar soni juda ko‘p bo‘lganda tok qaysi qiymatga intiladi?",
+   "A": "0,4 A",
+   "B": "0,35 A",
+   "C": "Cheksiz ortib boradi",
+   "D": "3 A",
+   "kalit": "D",
+   "izoh": "I = nε/(R + nr) da n → ∞ bo‘lsa, I → ε/r = 1,2/0,4 = 3 A — bitta manbaning qisqa tutashuv toki; 0,4 A — ε/R.",
+   "manba_bet": "545",
+   "tekshiruv": "1.2/0.4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 1,2 V, ichki qarshiligi 0,4 Ω bo‘lgan bir xil manbalar 3 Ω li rezistorga parallel ulanmoqda. Manbalar soni juda ko‘p bo‘lganda tok qaysi qiymatga intiladi?",
+   "A": "0,4 A",
+   "B": "3 A",
+   "C": "0,35 A",
+   "D": "Cheksiz ortib boradi",
+   "kalit": "A",
+   "izoh": "I = ε/(R + r/n) da n → ∞ bo‘lsa, rum → 0 va I → ε/R = 0,4 A; 3 A — ketma-ket ulashdagi chegara.",
+   "manba_bet": "546",
+   "tekshiruv": "1.2/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 4,5 V, ichki qarshiligi 1,5 Ω bo‘lgan manba va EYK i 1,5 V, ichki qarshiligi 0,5 Ω bo‘lgan manba bir yo‘nalishda ketma-ket ulanib, 2 Ω li rezistorga ulangan. Ikkinchi manba qutblaridagi kuchlanish qancha?",
+   "A": "0,75 V",
+   "B": "1,5 V",
+   "C": "2,25 V",
+   "D": "3 V",
+   "kalit": "A",
+   "izoh": "I = 6/(2 + 2) = 1,5 A; U₂ = ε₂ − Ir₂ = 1,5 − 0,75 = 0,75 V; 2,25 V — ε + Ir, 3 V — rezistordagi kuchlanish.",
+   "manba_bet": "545",
+   "tekshiruv": "1.5-6/(2+1.5+0.5)*0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Manbalarni ulash haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "R ≪ r bo‘lsa, ketma-ket ulash tokni deyarli oshirmaydi",
+   "B": "Aralash ulashda batareyaning EYK i bitta tarmoqnikiga teng",
+   "C": "Teskari ulangan manbaning ichki qarshiligi ham qo‘shiladi",
+   "D": "Bir xil manbalar parallel ulanganda EYK lar qo‘shiladi",
+   "kalit": "D",
+   "izoh": "Parallel ulashda bir xil manbalarning EYK i qo‘shilmaydi (εum = ε), faqat ichki qarshilik n marta kamayadi; qolgan fikrlar qo‘llanmaga mos.",
+   "manba_bet": "548",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 2 V, ichki qarshiligi 0,6 Ω bo‘lgan 6 ta manbadan 3 tadan ketma-ket 2 ta tarmoq tuzilganda rezistordan 2 A tok o‘tdi. Shu manbalardan 2 tadan ketma-ket 3 ta tarmoq tuzilsa, o‘sha rezistordan qancha tok o‘tadi?",
+   "A": "1,6 A",
+   "B": "1,33 A",
+   "C": "2 A",
+   "D": "2,4 A",
+   "kalit": "A",
+   "izoh": "Avval rum = 0,9 Ω, R = 6/2 − 0,9 = 2,1 Ω; keyin εum = 4 V, rum = 0,4 Ω, I = 4/2,5 = 1,6 A.",
+   "manba_bet": "547",
+   "tekshiruv": "4/((6/2-0.9)+2*0.6/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 6 V, ichki qarshiligi 2 Ω bo‘lgan manbaga EYK i 3 V bo‘lgan manba qutblari teskari qilib parallel ulangan. Ikkinchi manbaning ichki qarshiligi qancha bo‘lsa, tashqi rezistordan tok o‘tmaydi?",
+   "A": "1 Ω",
+   "B": "4 Ω",
+   "C": "2 Ω",
+   "D": "0,5 Ω",
+   "kalit": "A",
+   "izoh": "εum = (ε₁r₂ − ε₂r₁)/(r₁ + r₂) = 0 bo‘lishi uchun ε₁r₂ = ε₂r₁: r₂ = 3 · 2/6 = 1 Ω; 4 Ω — nisbat teskari olingan.",
+   "manba_bet": "546",
+   "tekshiruv": "3*2/6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,25 Ω bo‘lgan 4 ta element ketma-ket ulanishi kerak edi, lekin bittasi teskari qo‘yildi. Bu batareyaning qisqa tutashuv toki qancha?",
+   "A": "1,5 A",
+   "B": "6 A",
+   "C": "3 A",
+   "D": "4 A",
+   "kalit": "C",
+   "izoh": "εum = 3 V, rum = 4 · 0,25 = 1 Ω (teskari elementniki ham qo‘shiladi), Iq.t = 3 A; 4 A — rum = 0,75 Ω deb olingan.",
+   "manba_bet": "548",
+   "tekshiruv": "3/1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "EYK i 1,5 V, ichki qarshiligi 0,5 Ω bo‘lgan 3 ta element ketma-ket ulanishi kerak edi. Batareya 4,5 Ω li rezistorga ulanganda tok 0,25 A bo‘ldi. Nechta element teskari qo‘yilgan?",
+   "A": "3 tasi",
+   "B": "1 tasi",
+   "C": "2 tasi",
+   "D": "Teskari qo‘yilgani yo‘q",
+   "kalit": "B",
+   "izoh": "εum = I(R + rum) = 0,25 · 6 = 1,5 V = 1,5 + 1,5 − 1,5, demak bitta element teskari; hammasi to‘g‘ri bo‘lsa, tok 0,75 A bo‘lardi.",
+   "manba_bet": "548",
+   "tekshiruv": null
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "mavzu": "trd_11_004",
+ "tekshirildi": 100,
+ "tuzatishlar": [
+  {
+   "id": "04-03-053",
+   "asl_id": "trd_11_004#086",
+   "turi": "bir_nechta_javob",
+   "muammo": "«ovul va posyolka» varianti ham to‘g‘ri bo‘lib qolardi: posyolka — shaharchaning o‘zi, ovul esa 105-moddada sanalgan; izoh posyolkani tuzoq sifatida ko‘rsatgan.",
+   "tuzatish": "Variant «qishloq va viloyat» bilan almashtirildi; izoh va distraktor izohi qayta yozildi."
+  },
+  {
+   "id": "04-03-043",
+   "asl_id": "trd_11_004#049",
+   "turi": "daraja",
+   "muammo": "3-darajada bitta bilim elementi; javob bitta fikrni eslash bilan topiladi (tekshir_mavzu ogohlantirishi).",
+   "tuzatish": "Savol ikki elementli tahlilga aylantirildi (ko‘ppartiyaviylik sababi + partiya mavqei mezoni, E04-40, E04-50); audit_holati «tahrirlandi», audit.json yangilandi."
+  },
+  {
+   "id": "04-01-017",
+   "asl_id": "trd_11_004#017",
+   "turi": "distraktor",
+   "muammo": "«Saylovlarning faqat nomzodsiz o‘tkazilishi» — bema’ni, darhol chiqarib tashlanadigan distraktor.",
+   "tuzatish": "«Bir partiya ichida bir nechta fraksiyaning faoliyat yuritishi» bilan almashtirildi; audit_holati «tahrirlandi», audit.json yangilandi. Savol matni asl bazadagidan farq qilishi uchun «Ko‘ppartiyaviylik deganda nima tushuniladi?» deb qayta ifodalandi."
+  },
+  {
+   "id": "04-02-026",
+   "asl_id": "trd_11_004#029",
+   "turi": "til",
+   "muammo": "Savolda «Darslikda keltirilgan» iborasi ishlatilgan (yo‘riqnoma bunday havolani cheklaydi).",
+   "tuzatish": "«1992-yilgi Konstitutsiyaga ko‘ra (2018-yil holati)» deb aniqlashtirildi."
+  },
+  {
+   "id": "04-01-014",
+   "asl_id": "trd_11_004#014",
+   "turi": "qamrov",
+   "muammo": "Hujjat nomini so‘raydigan savolning turi «Xronologiya» deb belgilangan.",
+   "tuzatish": "tur «Fakt» ga o‘zgartirildi (matn o‘zgarmadi, holat «saqlandi»)."
+  }
+ ],
+ "xulosa": {
+  "fakt": "100 savol darslik (22–29-betlar) bilan solishtirildi; sana, raqam, shaxs va hujjat nomlarida xato topilmadi, kalitlar to‘g‘ri.",
+  "metodik": "Darajalar umuman mos; 3-darajadagi bitta eslash savoli ikki elementli tahlilga aylantirildi. 04-04-071 (saylov tamoyillari) bitta element bo‘lsa-da ikki holatni ikki tamoyilga bog‘lash talab qilinadi — qoldirildi. 2-darajadagi uchta savol (kognitiv «eslash») ikki qismli fakt sifatida o‘rta darajada qoldirildi.",
+  "qamrov": "56 testga yaroqli elementdan 55 tasi qamralgan; E04-39 (C) istisno bilan qo‘shimcha bankda. A/B elementlar to‘liq qamralgan.",
+  "javob": "Bitta savolda (posyolka/shaharcha) ikkinchi to‘g‘ri javob ehtimoli bartaraf etildi; boshqa savollarda bir ma’noli kalit, variantlarda ishora yo‘q.",
+  "texnik": "yakunla.py va tekshir_mavzu.py qayta ishga tushirildi — natija OK."
+ }
+}

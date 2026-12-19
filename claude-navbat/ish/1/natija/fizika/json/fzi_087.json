@@ -1,0 +1,1644 @@
+{
+ "mavzu_id": 765,
+ "mavzu_kodi": "fzi_087",
+ "mavzu": "Kondensatorlarni parallel va ketma-ket ulash",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.8 (495–500: kondensatorlar batareyasi, Cum = qum/UAB, parallel ulash — U bir xil, q va C qo‘shiladi; ketma-ket ulash — q bir xil, U va 1/C qo‘shiladi, elektrostatik induksiya, U₁/U₂ = C₂/C₁; zaryadlangan kondensatorlarni bir xil ismli qoplamalari bilan ulash U′ = (q₁ + q₂)/(C₁ + C₂), Δq; qisman dielektrik — ketma-ket/parallel, Cum(n) grafigi, yuqori kuchlanishda ishlash, aralash zanjir, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatorlar batareyasi deb nimaga aytiladi?",
+   "A": "Galvanik elementlar to‘plamiga",
+   "B": "Bitta katta sig‘imli kondensatorga",
+   "C": "Bir-biriga ulangan kondensatorlar to‘plamiga",
+   "D": "Kondensator va tok manbaidan iborat zanjirga",
+   "kalit": "C",
+   "izoh": "Sig‘imni orttirish yoki kerakli qiymatini hosil qilish uchun bir-biriga ulangan kondensatorlar to‘plami kondensatorlar batareyasi deyiladi.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Batareyaning umumiy sig‘imi qanday aniqlanadi?",
+   "A": "Kondensatorlar sig‘imlarining o‘rtacha qiymati",
+   "B": "Umumiy zaryadning chetki uchlar orasidagi kuchlanishga nisbati",
+   "C": "Chetki uchlar orasidagi kuchlanishning umumiy zaryadga nisbati",
+   "D": "Umumiy zaryad bilan kuchlanishning ko‘paytmasi",
+   "kalit": "B",
+   "izoh": "Batareya bitta kondensatordek ishlaydi: Cum = qum/UAB.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatorlarni parallel ulash qanday bajariladi?",
+   "A": "Bir kondensatorning manfiy qoplamasi keyingisining musbat qoplamasiga ulanadi",
+   "B": "Manbaga faqat birinchi va oxirgi qoplama ulanadi",
+   "C": "Barcha qoplamalar bitta o‘tkazgichga ulanadi",
+   "D": "Musbat qoplamalar bir o‘tkazgich bilan, manfiy qoplamalar ikkinchi o‘tkazgich bilan ulanadi",
+   "kalit": "D",
+   "izoh": "Parallel ulashda bir xil ismli qoplamalar birga ulanadi; ikkinchi va to‘rtinchi variant ketma-ket ulashni tavsiflaydi.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Parallel ulangan kondensatorlarning qaysi kattaligi barchasida bir xil bo‘ladi?",
+   "A": "Sig‘im",
+   "B": "Kuchlanish",
+   "C": "Qoplama yuzi",
+   "D": "Zaryad",
+   "kalit": "B",
+   "izoh": "Har bir kondensatorning qoplamalari manba qutblariga to‘g‘ridan to‘g‘ri ulangan, shuning uchun hammasida kuchlanish manba kuchlanishiga teng.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan kondensatorlarning qaysi kattaligi barchasida bir xil bo‘ladi?",
+   "A": "Kuchlanish",
+   "B": "Sig‘im",
+   "C": "Zaryad",
+   "D": "Qoplamalar orasidagi masofa",
+   "kalit": "C",
+   "izoh": "Ketma-ket ulashda hamma kondensatorda zaryad bir xil (+q va −q), kuchlanishlar esa qo‘shiladi.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Parallel ulangan kondensatorlar batareyasining sig‘imi ulardagi eng katta sig‘imga nisbatan qanday?",
+   "A": "Eng kichik sig‘imga teng",
+   "B": "Unga teng",
+   "C": "Undan kichik",
+   "D": "Undan katta",
+   "kalit": "D",
+   "izoh": "Parallel ulashda sig‘imlar qo‘shiladi, shuning uchun batareya sig‘imi eng katta sig‘imdan ham katta.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan kondensatorlar batareyasining sig‘imi qanday bo‘ladi?",
+   "A": "Eng kichik sig‘imdan ham kichik",
+   "B": "Eng katta sig‘imdan ham katta",
+   "C": "Eng kichik sig‘imga teng",
+   "D": "Sig‘imlarning o‘rtacha qiymatiga teng",
+   "kalit": "A",
+   "izoh": "Ketma-ket ulashda 1/C lar qo‘shiladi, natijada batareya sig‘imi eng kichik sig‘imdan ham kichik bo‘ladi.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan kondensatorlarning manbaga ulanmagan o‘rtadagi qoplamalari qanday zaryadlanadi?",
+   "A": "Elektrostatik induksiya tufayli",
+   "B": "Ishqalanish orqali",
+   "C": "Manbadan to‘g‘ridan to‘g‘ri",
+   "D": "Ular zaryadlanmaydi",
+   "kalit": "A",
+   "izoh": "Qo‘shni ikki qoplama bitta o‘tkazgichni tashkil qiladi va unda induksiya tufayli teng miqdorli, qarama-qarshi ishorali zaryadlar ajraladi.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Har birining sig‘imi C bo‘lgan n ta kondensator parallel ulansa, batareya sig‘imi qanday ifodalanadi?",
+   "A": "nC",
+   "B": "C",
+   "C": "n²C",
+   "D": "C/n",
+   "kalit": "A",
+   "izoh": "Parallel ulashda sig‘imlar qo‘shiladi: Cum = C + C + … = nC.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kondensatorlarni ulash formulalari rezistorlarnikiga nisbatan qanday?",
+   "A": "Aynan bir xil: parallel ulanganda 1/C lar qo‘shiladi",
+   "B": "Teskari: kondensatorlar parallel ulanganda sig‘imlar qo‘shiladi",
+   "C": "Aynan bir xil: ketma-ket ulanganda sig‘imlar qo‘shiladi",
+   "D": "Teskari: ketma-ket ulanganda sig‘imlar qo‘shiladi",
+   "kalit": "B",
+   "izoh": "«Adashmang» bandida ta’kidlanganidek, kondensatorlarda parallel ulanganda C lar, ketma-ket ulanganda 1/C lar qo‘shiladi — rezistorlarga teskari.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Cum = C₁C₂/(C₁ + C₂) formulasi qaysi hol uchun to‘g‘ri?",
+   "A": "Istalgan sondagi ketma-ket ulangan kondensatorlar uchun",
+   "B": "Ikkita parallel ulangan kondensator uchun",
+   "C": "Faqat ikkita ketma-ket ulangan kondensator uchun",
+   "D": "Uchta ketma-ket ulangan kondensator uchun",
+   "kalit": "C",
+   "izoh": "Bu formula faqat ikki kondensator uchun; uchta kondensatorda C₁C₂C₃/(C₁ + C₂ + C₃) ko‘rinishi noto‘g‘ri.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Parallel ulangan kondensatorlarda zaryad ularga qanday taqsimlanadi?",
+   "A": "Hammasiga teng",
+   "B": "Qoplamalar orasidagi masofaga to‘g‘ri proporsional",
+   "C": "Sig‘imga to‘g‘ri proporsional",
+   "D": "Sig‘imga teskari proporsional",
+   "kalit": "C",
+   "izoh": "Kuchlanish bir xil bo‘lgani uchun qᵢ = CᵢU: katta sig‘imli kondensatorda ko‘proq zaryad yig‘iladi.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan kondensatorlarda umumiy kuchlanish ularga qanday taqsimlanadi?",
+   "A": "Sig‘imga to‘g‘ri proporsional",
+   "B": "Sig‘imga teskari proporsional",
+   "C": "Zaryadga teskari proporsional",
+   "D": "Hammasiga teng",
+   "kalit": "B",
+   "izoh": "Uᵢ = q/Cᵢ, q bir xil: kichik sig‘imli kondensatorga katta kuchlanish to‘g‘ri keladi.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ketma-ket ulangan kondensatorlar batareyasining zaryadi nimaga teng?",
+   "A": "Nolga",
+   "B": "Eng katta sig‘imli kondensator zaryadining ikki baravariga",
+   "C": "Kondensatorlar zaryadlarining yig‘indisiga",
+   "D": "Har bir kondensatordagi zaryadga",
+   "kalit": "D",
+   "izoh": "Ketma-ket ulashda qum = q₁ = q₂ = …; zaryadlar faqat parallel ulashda qo‘shiladi.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Kondensatorlarni manba kuchlanishidan kichik teshilish kuchlanishida ishlatish uchun ular qanday ulanadi va nima uchun?",
+   "A": "Parallel — sig‘im ortadi",
+   "B": "Ketma-ket — zaryad ularga bo‘linadi",
+   "C": "Ketma-ket — umumiy kuchlanish ularga bo‘linadi",
+   "D": "Parallel — umumiy kuchlanish ularga bo‘linadi",
+   "kalit": "C",
+   "izoh": "Ketma-ket ulanganda umumiy kuchlanish kondensatorlarga bo‘linadi, parallel ulashda esa har biri to‘liq manba kuchlanishiga chidashi kerak.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Sanoatda chiqariladigan kondensatorlardan kattaroq sig‘im hosil qilish uchun ular qanday ulanadi?",
+   "A": "Parallel",
+   "B": "Ulardan biri qisqa tutashtiriladi",
+   "C": "Qoplamalari Yerga ulanadi",
+   "D": "Ketma-ket",
+   "kalit": "A",
+   "izoh": "Parallel ulab sig‘im orttiriladi, ketma-ket ulab esa kamaytiriladi.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zaryadlangan kondensatorlar manbadan uzilib, bir xil ismli qoplamalari bilan ulanganda qaysi kattalik saqlanadi?",
+   "A": "Kichik sig‘imli kondensator kuchlanishi",
+   "B": "Har birining zaryadi",
+   "C": "Har birining kuchlanishi",
+   "D": "Ularning umumiy zaryadi",
+   "kalit": "D",
+   "izoh": "Zaryadning saqlanish qonuniga ko‘ra q₁′ + q₂′ = q₁ + q₂; alohida zaryadlar va kuchlanishlar o‘zgaradi.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Zaryadlangan ikki kondensatorning bir xil ismli qoplamalari ulanganda zaryad qaysi yo‘nalishda oqadi?",
+   "A": "Katta sig‘imli kondensatordan kichik sig‘imlisiga",
+   "B": "Zaryad oqmaydi",
+   "C": "Zaryadi ko‘p kondensatordan zaryadi kamiga",
+   "D": "Katta kuchlanishli kondensatordan kichik kuchlanishlisiga",
+   "kalit": "D",
+   "izoh": "Zaryad kuchlanishlar tenglashguncha katta kuchlanishli kondensatordan kichik kuchlanishlisiga oqib o‘tadi.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yassi kondensator qoplamalari orasidagi masofaning yarmi bir dielektrik, yarmi boshqa dielektrik bilan to‘ldirilgan (qatlamlar qoplamalarga parallel). Bu qanday ulanishga keltiriladi?",
+   "A": "Ikki kondensatorning ketma-ket ulanishiga",
+   "B": "To‘rt kondensatorning aralash ulanishiga",
+   "C": "Qisqa tutashtirilgan kondensatorga",
+   "D": "Ikki kondensatorning parallel ulanishiga",
+   "kalit": "A",
+   "izoh": "Har bir qatlam oralig‘i d/2 bo‘lgan alohida kondensator, ular ketma-ket ulangan; yuza bo‘yicha bo‘linsa — parallel.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Aralash ulangan kondensatorlar zanjiri qanday soddalashtiriladi?",
+   "A": "Barcha sig‘imlar birdaniga qo‘shiladi",
+   "B": "Bosqichma-bosqich: parallel guruhlar sig‘imi qo‘shiladi, ketma-ket guruhlar uchun 1/C lar qo‘shiladi",
+   "C": "Eng katta sig‘imli kondensator sig‘imi olinadi",
+   "D": "Barcha 1/C lar birdaniga qo‘shiladi",
+   "kalit": "B",
+   "izoh": "Aralash zanjir bosqichma-bosqich soddalashtiriladi: avval parallel guruhlar, keyin ketma-ket guruhlar.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 0,5 mkF, 300 nF va 200 nF bo‘lgan kondensatorlar parallel ulangan. Batareyaning sig‘imi qancha?",
+   "A": "500,5 mkF",
+   "B": "0,1 mkF",
+   "C": "1 mkF",
+   "D": "0,15 mkF",
+   "kalit": "C",
+   "izoh": "Birliklarni tenglashtiramiz: 0,5 + 0,3 + 0,2 = 1 mkF. 500,5 — nanofaradni mikrofaradga o‘tkazmaslik xatosi.",
+   "manba_bet": "496",
+   "tekshiruv": "0.5+0.3+0.2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 6 mkF va 12 mkF bo‘lgan ikki kondensator ketma-ket ulangan. Batareyaning sig‘imi qancha?",
+   "A": "9 mkF",
+   "B": "0,25 mkF",
+   "C": "4 mkF",
+   "D": "18 mkF",
+   "kalit": "C",
+   "izoh": "Cum = C₁C₂/(C₁ + C₂) = 72/18 = 4 mkF. 0,25 — 1/Cum ni teskarisiga aylantirmaslik xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "6*12/18"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Har birining sig‘imi 1,5 nF bo‘lgan uchta kondensator ketma-ket ulangan. Batareyaning sig‘imi qancha?",
+   "A": "1,5 nF",
+   "B": "0,5 nF",
+   "C": "4,5 nF",
+   "D": "0,17 nF",
+   "kalit": "B",
+   "izoh": "Bir xil kondensatorlar ketma-ket ulanganda Cum = C/n = 1,5/3 = 0,5 nF.",
+   "manba_bet": "497",
+   "tekshiruv": "1.5/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 mkF va 5 mkF bo‘lgan kondensatorlar parallel ulanib, 50 V manbaga ulangan. Batareyaning umumiy zaryadi qancha?",
+   "A": "350 mkC",
+   "B": "250 mkC",
+   "C": "100 mkC",
+   "D": "71 mkC",
+   "kalit": "A",
+   "izoh": "Cum = 7 mkF, q = CumU = 7 · 50 = 350 mkC. 71 mkC — ketma-ket ulash formulasini qo‘llash xatosi.",
+   "manba_bet": "496",
+   "tekshiruv": "7*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 mkF va 3 mkF bo‘lgan kondensatorlar ketma-ket ulanib, 100 V manbaga ulangan. Batareyaning zaryadi qancha?",
+   "A": "200 mkC",
+   "B": "300 mkC",
+   "C": "120 mkC",
+   "D": "500 mkC",
+   "kalit": "C",
+   "izoh": "Cum = 2 · 3/5 = 1,2 mkF, q = 1,2 · 100 = 120 mkC; har bir kondensator zaryadi ham 120 mkC. 500 mkC — parallel ulash formulasi.",
+   "manba_bet": "497",
+   "tekshiruv": "1.2*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 4 mkF va 12 mkF bo‘lgan kondensatorlar ketma-ket ulangan; birinchisidagi kuchlanish 60 V. Ikkinchisidagi kuchlanish qancha?",
+   "A": "20 V",
+   "B": "80 V",
+   "C": "60 V",
+   "D": "180 V",
+   "kalit": "A",
+   "izoh": "U₁/U₂ = C₂/C₁ = 3, U₂ = 60/3 = 20 V. 180 V — kuchlanishni sig‘imga to‘g‘ri proporsional deb olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "60*4/12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 3 mkF va 5 mkF bo‘lgan kondensatorlar parallel ulangan; birinchisining zaryadi 12 mkC. Ikkinchisining zaryadi qancha?",
+   "A": "32 mkC",
+   "B": "7,2 mkC",
+   "C": "12 mkC",
+   "D": "20 mkC",
+   "kalit": "D",
+   "izoh": "U = q₁/C₁ = 4 V, q₂ = C₂U = 20 mkC. 7,2 mkC — zaryadni sig‘imga teskari proporsional deb olish xatosi.",
+   "manba_bet": "496",
+   "tekshiruv": "12*5/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil kondensatorlar parallel ulanganda batareya sig‘imining kondensatorlar soni n ga bog‘liqligi berilgan. Shu kondensatorlardan 4 tasi ketma-ket ulansa, batareya sig‘imi qancha bo‘ladi?",
+   "A": "0,5 mkF",
+   "B": "8 mkF",
+   "C": "0,25 mkF",
+   "D": "2 mkF",
+   "kalit": "A",
+   "izoh": "Grafikdan n = 1 da C = 2 mkF; 4 tasi ketma-ket: Cum = C/n = 2/4 = 0,5 mkF. 8 mkF — parallel ulash qiymati.",
+   "manba_bet": "498",
+   "tekshiruv": "2/4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "Cum, mkF",
+    "x_min": 0,
+    "x_max": 5,
+    "y_min": 0,
+    "y_max": 10,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        2
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        6
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "nom": "parallel"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "1 nF sig‘im hosil qilish uchun 470 pF li kondensatorga qanday sig‘imli kondensator parallel ulash kerak?",
+   "A": "1 470 pF",
+   "B": "0,53 pF",
+   "C": "470 pF",
+   "D": "530 pF",
+   "kalit": "D",
+   "izoh": "Parallel ulashda C₁ + C₂ = 1 000 pF, C₂ = 1 000 − 470 = 530 pF.",
+   "manba_bet": "496",
+   "tekshiruv": "1000-470"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari bir xil bo‘lgan ikki kondensator ketma-ket ulanib, 120 V manbaga ulandi. Har bir kondensatordagi kuchlanish qancha?",
+   "A": "240 V",
+   "B": "120 V",
+   "C": "30 V",
+   "D": "60 V",
+   "kalit": "D",
+   "izoh": "Zaryadlar bir xil, sig‘imlar teng, demak kuchlanish teng taqsimlanadi: 120/2 = 60 V.",
+   "manba_bet": "497",
+   "tekshiruv": "120/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Har birining sig‘imi 4 nF bo‘lgan ikki kondensator parallel ulanib, 10 V manbaga ulandi. Har bir kondensatordagi zaryad qancha?",
+   "A": "80 nC",
+   "B": "40 nC",
+   "C": "20 nC",
+   "D": "4 nC",
+   "kalit": "B",
+   "izoh": "Parallel ulashda har bir kondensatorga to‘liq 10 V tushadi: q = CU = 40 nC. 80 nC — batareyaning umumiy zaryadi.",
+   "manba_bet": "496",
+   "tekshiruv": "4*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bitta manbaga parallel ulangan uchta kondensatorning sig‘imi va ikkitasining zaryadi berilgan. Ikkinchi kondensatordagi zaryad qancha?",
+   "A": "16 mkC",
+   "B": "24 mkC",
+   "C": "36 mkC",
+   "D": "60 mkC",
+   "kalit": "C",
+   "izoh": "U = q₁/C₁ = 24/2 = 12 V (hammasida bir xil), q₂ = C₂U = 3 · 12 = 36 mkC.",
+   "manba_bet": "496",
+   "tekshiruv": "3*12",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kondensator",
+     "C, mkF",
+     "q, mkC"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      2,
+      24
+     ],
+     [
+      "2",
+      3,
+      "?"
+     ],
+     [
+      "3",
+      5,
+      60
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Sig‘imlari 1 nF va 1 mkF bo‘lgan kondensatorlar ketma-ket ulangan. Batareya sig‘imi taxminan qancha?",
+   "A": "≈ 1 mkF",
+   "B": "≈ 0,5 nF",
+   "C": "≈ 1,001 mkF",
+   "D": "≈ 1 nF",
+   "kalit": "D",
+   "izoh": "Cum = C₁C₂/(C₁ + C₂) = 1 000/1 001 nF ≈ 1 nF: ketma-ket ulashda batareya sig‘imi eng kichik sig‘imdan kichik va unga yaqin bo‘ladi.",
+   "manba_bet": "497",
+   "tekshiruv": "1*1000/1001"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imi 4 mkF bo‘lgan kondensator 100 V gacha zaryadlanib, manbadan uzildi va zaryadsiz 1 mkF li kondensatorga parallel ulandi. Qaror topgan kuchlanish qancha?",
+   "A": "100 V",
+   "B": "20 V",
+   "C": "80 V",
+   "D": "50 V",
+   "kalit": "C",
+   "izoh": "U′ = q/(C₁ + C₂) = 400 mkC / 5 mkF = 80 V. 20 V — sig‘imlar nisbatini teskari olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "4*100/5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 0,2 mkF va 0,3 mkF bo‘lgan kondensatorlar ketma-ket ulangan. Batareyaning sig‘imi qancha?",
+   "A": "0,5 mkF",
+   "B": "0,12 mkF",
+   "C": "0,25 mkF",
+   "D": "0,06 mkF",
+   "kalit": "B",
+   "izoh": "Cum = 0,2 · 0,3/(0,2 + 0,3) = 0,12 mkF. 0,06 — maxrajni tushirib qoldirish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "0.2*0.3/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun ketma-ket ulangan kondensatorlarning hammasida zaryad bir xil bo‘ladi?",
+   "A": "Qo‘shni qoplamalar bitta o‘tkazgichni tashkil etib, induksiya bilan teng va qarama-qarshi zaryad oladi",
+   "B": "Ketma-ket ulanadigan kondensatorlar sig‘imi doim teng bo‘ladi",
+   "C": "Ketma-ket ulangan kondensatorlarda kuchlanish bir xil bo‘ladi",
+   "D": "Manba har bir kondensatorga alohida bir xil zaryad beradi",
+   "kalit": "A",
+   "izoh": "O‘rtadagi ikki qoplama ulangan va neytral o‘tkazgich bo‘lib qoladi; induksiya tufayli ularda +q va −q ajraladi, shuning uchun hamma kondensator zaryadi bir xil.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Har biri 200 V gacha kuchlanishga mo‘ljallangan ikki bir xil kondensator ketma-ket ulangan. Bu batareyani qanday eng katta kuchlanishga ulash mumkin?",
+   "A": "800 V",
+   "B": "200 V",
+   "C": "100 V",
+   "D": "400 V",
+   "kalit": "D",
+   "izoh": "Bir xil kondensatorlarda kuchlanish teng bo‘linadi, har biriga 200 V dan tushishi mumkin: 2 · 200 = 400 V.",
+   "manba_bet": "500",
+   "tekshiruv": "2*200"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki kondensator zaryadining kuchlanishga bog‘liqligi berilgan. Ular parallel ulansa, batareya sig‘imi qancha bo‘ladi?",
+   "A": "0,75 mkF",
+   "B": "4 mkF",
+   "C": "2 mkF",
+   "D": "3 mkF",
+   "kalit": "B",
+   "izoh": "Grafikdan C₁ = 10/10 = 1 mkF, C₂ = 30/10 = 3 mkF; parallel ulashda Cum = 1 + 3 = 4 mkF. 0,75 mkF — ketma-ket ulash qiymati.",
+   "manba_bet": "496",
+   "tekshiruv": "1+3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 30,
+    "qadam_x": 2,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        10
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        30
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 nF, 2 nF va 4 nF bo‘lgan kondensatorlar ketma-ket ulangan. Batareyaning sig‘imi qancha?",
+   "A": "8 nF",
+   "B": "0,8 nF",
+   "C": "1,25 nF",
+   "D": "0,5 nF",
+   "kalit": "B",
+   "izoh": "1/Cum = 1/2 + 1/2 + 1/4 = 1,25 nF⁻¹, Cum = 0,8 nF. 1,25 nF — teskarisiga aylantirishni unutish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "1/(1/2+1/2+1/4)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Parallel ulangan kondensatorlar batareyasining zaryadi 90 mkC, uchlaridagi kuchlanish 30 V. Batareyaning sig‘imi qancha?",
+   "A": "3 mkF",
+   "B": "60 mkF",
+   "C": "0,33 mkF",
+   "D": "2 700 mkF",
+   "kalit": "A",
+   "izoh": "Cum = qum/UAB = 90/30 = 3 mkF.",
+   "manba_bet": "496",
+   "tekshiruv": "90/30"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imi 10 nF bo‘lgan kondensatorga yana bittasi ketma-ket ulanganda batareya sig‘imi 6 nF bo‘ldi. Ikkinchi kondensatorning sig‘imi qancha?",
+   "A": "16 nF",
+   "B": "15 nF",
+   "C": "4 nF",
+   "D": "3,75 nF",
+   "kalit": "B",
+   "izoh": "1/C₂ = 1/6 − 1/10 = 1/15, C₂ = 15 nF. 4 nF — sig‘imlarni ayirib, parallel ulash deb olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "1/(1/6-1/10)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "C₁ = 2 mkF va C₂ = 4 mkF kondensatorlar parallel ulangan, ularga C₃ = 3 mkF kondensator ketma-ket ulangan. Batareyaning sig‘imi qancha?",
+   "A": "9 mkF",
+   "B": "4,33 mkF",
+   "C": "0,5 mkF",
+   "D": "2 mkF",
+   "kalit": "D",
+   "izoh": "C₁₂ = 6 mkF, so‘ng C₃ bilan ketma-ket: 6 · 3/9 = 2 mkF. 4,33 mkF — ulash turlarini almashtirib yuborish xatosi.",
+   "manba_bet": "500",
+   "tekshiruv": "6*3/9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "C₁ = 6 mkF va C₂ = 3 mkF kondensatorlar ketma-ket ulangan, bu zanjirga C₃ = 4 mkF kondensator parallel ulangan. Batareyaning sig‘imi qancha?",
+   "A": "2 mkF",
+   "B": "1,44 mkF",
+   "C": "13 mkF",
+   "D": "6 mkF",
+   "kalit": "D",
+   "izoh": "C₁₂ = 6 · 3/9 = 2 mkF, parallel C₃ bilan: 2 + 4 = 6 mkF. 2 mkF — faqat ketma-ket qismning sig‘imi.",
+   "manba_bet": "500",
+   "tekshiruv": "2+4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 mkF va 3 mkF bo‘lgan kondensatorlar ketma-ket ulanib, 250 V manbaga ulandi. Birinchi kondensatordagi kuchlanish qancha?",
+   "A": "250 V",
+   "B": "150 V",
+   "C": "125 V",
+   "D": "100 V",
+   "kalit": "B",
+   "izoh": "U₁ = U·C₂/(C₁ + C₂) = 250 · 3/5 = 150 V — kichik sig‘imli kondensatorga katta kuchlanish. 100 V — formulada C₁ ni olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "250*3/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 nF, 3 nF va 6 nF bo‘lgan kondensatorlar ketma-ket ulanib, 60 V manbaga ulandi. 2 nF li kondensatordagi kuchlanish qancha?",
+   "A": "20 V",
+   "B": "60 V",
+   "C": "30 V",
+   "D": "10 V",
+   "kalit": "C",
+   "izoh": "1/Cum = 1/2 + 1/3 + 1/6 = 1, Cum = 1 nF, q = 60 nC; U₁ = q/C₁ = 30 V. 10 V — 6 nF li kondensator kuchlanishi.",
+   "manba_bet": "497",
+   "tekshiruv": "60/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "C₁ = 3 mkF kondensator 200 V gacha, C₂ = 2 mkF kondensator 50 V gacha zaryadlandi. Manbadan uzilgach, ularning bir xil ismli qoplamalari ulandi. Qaror topgan kuchlanish qancha?",
+   "A": "140 V",
+   "B": "125 V",
+   "C": "250 V",
+   "D": "70 V",
+   "kalit": "A",
+   "izoh": "U′ = (C₁U₁ + C₂U₂)/(C₁ + C₂) = (600 + 100)/5 = 140 V. 125 V — kuchlanishlarning oddiy o‘rtachasi.",
+   "manba_bet": "497",
+   "tekshiruv": "(3*200+2*50)/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "C₁ = 3 mkF kondensator 200 V gacha, C₂ = 2 mkF kondensator 50 V gacha zaryadlanib, bir xil ismli qoplamalari bilan ulandi. Birinchi kondensatordan ikkinchisiga qancha zaryad oqib o‘tadi?",
+   "A": "300 mkC",
+   "B": "600 mkC",
+   "C": "420 mkC",
+   "D": "180 mkC",
+   "kalit": "D",
+   "izoh": "Δq = (U₁ − U₂)C₁C₂/(C₁ + C₂) = 150 · 6/5 = 180 mkC; q₁ 600 mkC dan 420 mkC ga kamayadi. 420 mkC — qolgan zaryad.",
+   "manba_bet": "497",
+   "tekshiruv": "(200-50)*3*2/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Uchta kondensator parallel ulanib, 24 V manbaga ulangan; batareya zaryadi 240 mkC. C₁ = 2 mkF, C₂ = 3 mkF bo‘lsa, C₃ qancha?",
+   "A": "4,8 mkF",
+   "B": "15 mkF",
+   "C": "5 mkF",
+   "D": "10 mkF",
+   "kalit": "C",
+   "izoh": "Cum = 240/24 = 10 mkF, C₃ = 10 − 2 − 3 = 5 mkF. 10 mkF — umumiy sig‘imning o‘zi.",
+   "manba_bet": "496",
+   "tekshiruv": "240/24-5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil kondensatorlar ketma-ket ulanganda batareya sig‘imining kondensatorlar soni n ga bog‘liqligi berilgan. Shu kondensatorlardan 3 tasi parallel ulansa, batareya sig‘imi qancha bo‘ladi?",
+   "A": "36 mkF",
+   "B": "4 mkF",
+   "C": "12 mkF",
+   "D": "1,33 mkF",
+   "kalit": "A",
+   "izoh": "n = 1 da C = 12 mkF; 3 tasi parallel: 3 · 12 = 36 mkF. 4 mkF — grafikdagi n = 3 qiymati (ketma-ket).",
+   "manba_bet": "498",
+   "tekshiruv": "3*12",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "Cum, mkF",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 14,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        12
+       ],
+       [
+        2,
+        6
+       ],
+       [
+        3,
+        4
+       ],
+       [
+        4,
+        3
+       ],
+       [
+        6,
+        2
+       ]
+      ],
+      "nom": "ketma-ket"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 1 mkF va 4 mkF bo‘lgan kondensatorlar ketma-ket ulanib, 100 V manbaga ulandi. 4 mkF li kondensatordagi zaryad qancha?",
+   "A": "80 mkC",
+   "B": "500 mkC",
+   "C": "100 mkC",
+   "D": "400 mkC",
+   "kalit": "A",
+   "izoh": "Cum = 0,8 mkF, q = 80 mkC — ketma-ket ulashda har bir kondensator zaryadi shu. 400 mkC — unga butun 100 V tushadi deb olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "0.8*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Manbaga parallel ulangan uchta kondensatordan biri zanjirdan uzib olindi. Qolgan ikkitasidagi zaryad qanday o‘zgaradi?",
+   "A": "Kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Nolga tushadi",
+   "D": "Ortadi",
+   "kalit": "B",
+   "izoh": "Parallel ulashda har bir kondensator kuchlanishi manba kuchlanishiga teng, u o‘zgarmaydi; q = CU ham o‘zgarmaydi. Batareyaning umumiy zaryadi esa kamayadi.",
+   "manba_bet": "496",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ketma-ket ulangan uchta kondensatorning sig‘imi va kuchlanishi berilgan. Uchinchi kondensatorning sig‘imi qancha?",
+   "A": "2 nF",
+   "B": "0,5 nF",
+   "C": "8 nF",
+   "D": "800 nF",
+   "kalit": "C",
+   "izoh": "Zaryad bir xil: q = C₁U₁ = 2 · 40 = 80 nC; C₃ = q/U₃ = 80/10 = 8 nF.",
+   "manba_bet": "497",
+   "tekshiruv": "80/10",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kondensator",
+     "C, nF",
+     "U, V"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      2,
+      40
+     ],
+     [
+      "2",
+      4,
+      20
+     ],
+     [
+      "3",
+      "?",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki kondensator parallel ulanganda batareya sig‘imi 9 mkF, ketma-ket ulanganda 2 mkF. Kondensatorlarning sig‘imlari qancha?",
+   "A": "3 mkF va 6 mkF",
+   "B": "1 mkF va 8 mkF",
+   "C": "2 mkF va 7 mkF",
+   "D": "4 mkF va 5 mkF",
+   "kalit": "A",
+   "izoh": "C₁ + C₂ = 9, C₁C₂/(C₁ + C₂) = 2, demak C₁C₂ = 18: 3 va 6 mkF. Boshqa juftlar yig‘indisi 9 bo‘lsa ham, ketma-ket sig‘imi 2 mkF emas.",
+   "manba_bet": "497",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Har birining sig‘imi 6 mkF bo‘lgan uchta kondensatordan ikkitasi parallel ulanib, ularga uchinchisi ketma-ket ulandi. Batareyaning sig‘imi qancha?",
+   "A": "9 mkF",
+   "B": "18 mkF",
+   "C": "4 mkF",
+   "D": "2 mkF",
+   "kalit": "C",
+   "izoh": "Parallel juft: 12 mkF; uchinchisi bilan ketma-ket: 12 · 6/18 = 4 mkF. 9 mkF — ikkitasi ketma-ket, uchinchisi parallel bo‘lgan hol.",
+   "manba_bet": "500",
+   "tekshiruv": "12*6/18"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ketma-ket ulangan ikki kondensatordan birinchisidagi kuchlanish ikkinchisidagidan 3 marta katta. Batareya sig‘imi 1,5 mkF. Birinchi kondensator sig‘imi qancha?",
+   "A": "4,5 mkF",
+   "B": "0,5 mkF",
+   "C": "2 mkF",
+   "D": "6 mkF",
+   "kalit": "C",
+   "izoh": "U₁/U₂ = C₂/C₁ = 3, C₂ = 3C₁; Cum = 3C₁²/(4C₁) = 0,75C₁ = 1,5, C₁ = 2 mkF. 6 mkF — ikkinchi kondensator sig‘imi.",
+   "manba_bet": "497",
+   "tekshiruv": "1.5*4/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sig‘imlari bir xil bo‘lgan ikki kondensator 100 V va 300 V gacha zaryadlanib, bir xil ismli qoplamalari bilan ulandi. Qaror topgan kuchlanish qancha?",
+   "A": "400 V",
+   "B": "200 V",
+   "C": "150 V",
+   "D": "100 V",
+   "kalit": "B",
+   "izoh": "U′ = (CU₁ + CU₂)/(2C) = (100 + 300)/2 = 200 V — sig‘imlar teng bo‘lganda kuchlanishlarning o‘rtachasi.",
+   "manba_bet": "497",
+   "tekshiruv": "(100+300)/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki kondensator parallel ulangan, C₁ = 2C₂; batareya zaryadi 60 mkC. Birinchi kondensatordagi zaryad qancha?",
+   "A": "40 mkC",
+   "B": "20 mkC",
+   "C": "60 mkC",
+   "D": "30 mkC",
+   "kalit": "A",
+   "izoh": "Zaryad sig‘imga proporsional: q₁ : q₂ = 2 : 1, q₁ = 60 · 2/3 = 40 mkC.",
+   "manba_bet": "496",
+   "tekshiruv": "60*2/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki kondensator ketma-ket ulangan, C₁ = 2C₂; umumiy kuchlanish 90 V. Birinchi kondensatordagi kuchlanish qancha?",
+   "A": "60 V",
+   "B": "45 V",
+   "C": "90 V",
+   "D": "30 V",
+   "kalit": "D",
+   "izoh": "Kuchlanish sig‘imga teskari proporsional: U₁ : U₂ = 1 : 2, U₁ = 90/3 = 30 V. 60 V — ikkinchi kondensator kuchlanishi.",
+   "manba_bet": "497",
+   "tekshiruv": "90/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "C₁ = 2 mkF va C₂ = 3 mkF kondensatorlar ketma-ket ulangan. C₁ ning qoplamalari sim bilan tutashtirilsa, batareya sig‘imi qancha bo‘ladi?",
+   "A": "1,2 mkF",
+   "B": "3 mkF",
+   "C": "2 mkF",
+   "D": "5 mkF",
+   "kalit": "B",
+   "izoh": "Tutashtirilgan kondensator qoplamalari orasida kuchlanish bo‘lmaydi — u zanjirdan chiqadi, faqat C₂ = 3 mkF qoladi.",
+   "manba_bet": "497",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Har birining sig‘imi 4 mkF bo‘lgan uchta kondensator ketma-ket ulanib, 60 V manbaga ulandi. Har bir kondensatordagi zaryad qancha?",
+   "A": "20 mkC",
+   "B": "720 mkC",
+   "C": "240 mkC",
+   "D": "80 mkC",
+   "kalit": "D",
+   "izoh": "Cum = 4/3 mkF, q = CumU = 80 mkC — ketma-ket ulashda har bir kondensatorda shu zaryad. 240 mkC — bitta kondensatorga butun 60 V tushadi deb olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "4/3*60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Har biri 10 mkF va 100 V ga mo‘ljallangan kondensatorlardan sig‘imi 40 mkF, 300 V ga chidamli batareya tuzish kerak. Eng kamida nechta kondensator kerak?",
+   "A": "36",
+   "B": "48",
+   "C": "12",
+   "D": "4",
+   "kalit": "A",
+   "izoh": "300 V uchun 3 tadan ketma-ket ulash kerak (10/3 mkF li zanjir); 40 mkF uchun 12 ta shunday zanjir parallel: 3 · 12 = 36.",
+   "manba_bet": "500",
+   "tekshiruv": "3*12"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "C₁ = 3 mkF va C₂ = 6 mkF kondensatorlar ketma-ket ulanib, 90 V gacha zaryadlandi. So‘ng ular manbadan uzilib, bir-biridan ajratildi va bir xil ismli qoplamalari bilan parallel ulandi. Qaror topgan kuchlanish qancha?",
+   "A": "20 V",
+   "B": "45 V",
+   "C": "40 V",
+   "D": "90 V",
+   "kalit": "C",
+   "izoh": "Ketma-ket: Cum = 2 mkF, har birida q = 180 mkC; parallel ulanganda U′ = (180 + 180)/(3 + 6) = 40 V.",
+   "manba_bet": "497",
+   "tekshiruv": "2*2*90/9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 2 mkF va 4 mkF bo‘lgan, har biri 300 V gacha kuchlanishga chidaydigan kondensatorlar ketma-ket ulangan. Batareyani qanday eng katta kuchlanishga ulash mumkin?",
+   "A": "300 V",
+   "B": "600 V",
+   "C": "900 V",
+   "D": "450 V",
+   "kalit": "D",
+   "izoh": "U₁ : U₂ = C₂ : C₁ = 2 : 1; kichik sig‘imli kondensatorga 300 V tushganda ikkinchisiga 150 V: jami 450 V. 600 V — kuchlanish teng bo‘linadi deb olish xatosi.",
+   "manba_bet": "500",
+   "tekshiruv": "300+150"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "C₁ = 2 mkF va C₂ = 4 mkF kondensatorlar parallel ulangan, ularga C₃ = 3 mkF ketma-ket ulangan; zanjir 90 V manbaga ulangan. C₁ dagi zaryad qancha?",
+   "A": "180 mkC",
+   "B": "60 mkC",
+   "C": "120 mkC",
+   "D": "30 mkC",
+   "kalit": "B",
+   "izoh": "Cum = 6 · 3/9 = 2 mkF, q = 180 mkC; parallel qismdagi kuchlanish 180/6 = 30 V, q₁ = 2 · 30 = 60 mkC. 180 mkC — butun batareya zaryadi.",
+   "manba_bet": "500",
+   "tekshiruv": "2*30"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda har biri bir xil sig‘imli n ta kondensator parallel va ketma-ket ulanganda batareya sig‘imi berilgan. Qaysi n da parallel batareya sig‘imi ketma-ket batareyanikidan 16 marta katta bo‘ladi?",
+   "A": "2",
+   "B": "8",
+   "C": "16",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "Cparallel/Cketma-ket = nC/(C/n) = n² = 16, n = 4: grafikda n = 4 da 4 mkF va 0,25 mkF.",
+   "manba_bet": "498",
+   "tekshiruv": "4",
+   "rasm": {
+    "tur": "grafik",
+    "x": "n",
+    "y": "Cum, mkF",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        3
+       ],
+       [
+        4,
+        4
+       ],
+       [
+        5,
+        5
+       ],
+       [
+        6,
+        6
+       ]
+      ],
+      "nom": "parallel"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        0.5
+       ],
+       [
+        3,
+        0.333
+       ],
+       [
+        4,
+        0.25
+       ],
+       [
+        5,
+        0.2
+       ],
+       [
+        6,
+        0.167
+       ]
+      ],
+      "nom": "ketma-ket"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 2 mkF bo‘lgan kondensator 100 V gacha zaryadlanib, zaryadsiz kondensatorga parallel ulandi. Shundan keyin ikkinchi kondensatordagi zaryad 120 mkC bo‘ldi. Ikkinchi kondensator sig‘imi qancha?",
+   "A": "1,2 mkF",
+   "B": "1,5 mkF",
+   "C": "0,6 mkF",
+   "D": "3 mkF",
+   "kalit": "D",
+   "izoh": "Birinchisida 200 − 120 = 80 mkC qoldi, U′ = 80/2 = 40 V; C₂ = 120/40 = 3 mkF.",
+   "manba_bet": "497",
+   "tekshiruv": "120/((200-120)/2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Sig‘imlari 1, 2, 3 va 6 mkF bo‘lgan to‘rtta kondensator bor. Ulardan qaysi uchtasini ketma-ket ulab, 1 mkF sig‘imli batareya olish mumkin?",
+   "A": "2, 3 va 6 mkF",
+   "B": "1, 2 va 3 mkF",
+   "C": "1, 2 va 6 mkF",
+   "D": "1, 3 va 6 mkF",
+   "kalit": "A",
+   "izoh": "1/2 + 1/3 + 1/6 = 1, demak Cum = 1 mkF. 1 mkF li kondensator qatnashsa, ketma-ket batareya sig‘imi 1 mkF dan kichik bo‘ladi.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 30 pF bo‘lgan yassi havo kondensatori qoplamalari orasidagi masofaning 1/3 qismi qoplamalarga parallel ε = 3 dielektrik qatlam bilan to‘ldirildi. Yangi sig‘im taxminan qancha?",
+   "A": "≈ 38,6 pF",
+   "B": "90 pF",
+   "C": "30 pF",
+   "D": "315 pF",
+   "kalit": "A",
+   "izoh": "Dielektrik qatlam: 3 · 3C = 9C, havo qatlami (2d/3): 1,5C; ketma-ket: 9 · 1,5/10,5 C ≈ 1,29C ≈ 38,6 pF. 315 pF — qatlamlarni parallel deb qo‘shish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "9*1.5/10.5*30"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imi 20 pF bo‘lgan yassi havo kondensatori qoplama yuzining 1/4 qismi ε = 5 dielektrik bilan to‘ldirildi (chegara qoplamalarga tik). Yangi sig‘im qancha?",
+   "A": "32 pF",
+   "B": "25 pF",
+   "C": "40 pF",
+   "D": "100 pF",
+   "kalit": "C",
+   "izoh": "Bu yuzalari S/4 va 3S/4 bo‘lgan ikki parallel kondensator: 5 · C/4 + 3C/4 = 2C = 40 pF.",
+   "manba_bet": "498",
+   "tekshiruv": "20*(5*0.25+0.75)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikkita bir xil havo kondensatori ketma-ket ulanib, 120 V manbaga ulangan. Manbadan uzmay, ulardan birining ichi ε = 3 dielektrik bilan to‘ldirildi. Dielektrikli kondensatordagi kuchlanish qancha bo‘ladi?",
+   "A": "60 V",
+   "B": "90 V",
+   "C": "30 V",
+   "D": "40 V",
+   "kalit": "C",
+   "izoh": "Sig‘imlar 3C va C; kuchlanish sig‘imga teskari: U = 120 · C/(3C + C) = 30 V. 90 V — havoli kondensatordagi kuchlanish.",
+   "manba_bet": "497",
+   "tekshiruv": "120/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Har birining sig‘imi 1 mkF bo‘lgan to‘rtta kondensatorni qanday ulasak, batareya sig‘imi 0,75 mkF bo‘ladi?",
+   "A": "Uchtasi parallel, ularga to‘rtinchisi ketma-ket",
+   "B": "To‘rttasi ham ketma-ket",
+   "C": "Ikkitadan ketma-ket ulangan ikki juft parallel",
+   "D": "Ikkitasi parallel, ularga qolgan ikkitasi ketma-ket",
+   "kalit": "A",
+   "izoh": "3 mkF va 1 mkF ketma-ket: 3/4 = 0,75 mkF. Qolgan sxemalar 0,4; 0,25 va 1 mkF beradi.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "C₁ = 4 mkF kondensator 150 V gacha, C₂ = 2 mkF kondensator 30 V gacha zaryadlanib, bir xil ismli qoplamalari bilan ulandi. Shundan keyin ikkinchi kondensatordagi zaryad qancha bo‘ladi?",
+   "A": "440 mkC",
+   "B": "60 mkC",
+   "C": "330 mkC",
+   "D": "220 mkC",
+   "kalit": "D",
+   "izoh": "U′ = (600 + 60)/6 = 110 V, q₂′ = 2 · 110 = 220 mkC. 330 mkC — umumiy zaryadni teng bo‘lish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "2*(4*150+2*30)/6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 1 mkF va 3 mkF bo‘lgan kondensatorlar ketma-ket ulanib, 200 V manbaga ulandi. 1 mkF li kondensator 120 V gacha chidaydi. U teshiladimi?",
+   "A": "Yo‘q, unga 100 V tushadi",
+   "B": "Ha, unga 200 V tushadi",
+   "C": "Ha, unga 150 V tushadi",
+   "D": "Yo‘q, unga 50 V tushadi",
+   "kalit": "C",
+   "izoh": "U₁ = 200 · 3/(1 + 3) = 150 V > 120 V — kichik sig‘imli kondensatorga katta kuchlanish tushadi va u teshiladi.",
+   "manba_bet": "500",
+   "tekshiruv": "200*3/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 2 mkF va 6 mkF bo‘lgan kondensatorlar parallel ulanganda manbadan 400 mkC zaryad oldi. Ular shu manbaga ketma-ket ulansa, batareya zaryadi qancha bo‘ladi?",
+   "A": "400 mkC",
+   "B": "100 mkC",
+   "C": "50 mkC",
+   "D": "75 mkC",
+   "kalit": "D",
+   "izoh": "U = 400/8 = 50 V; ketma-ket Cum = 12/8 = 1,5 mkF, q = 1,5 · 50 = 75 mkC.",
+   "manba_bet": "497",
+   "tekshiruv": "1.5*400/8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki kondensator zaryadining kuchlanishga bog‘liqligi berilgan. Ular ketma-ket ulanib, 40 V manbaga ulansa, batareya zaryadi qancha bo‘ladi?",
+   "A": "60 mkC",
+   "B": "80 mkC",
+   "C": "320 mkC",
+   "D": "240 mkC",
+   "kalit": "A",
+   "izoh": "Grafikdan C₁ = 12/6 = 2 mkF, C₂ = 36/6 = 6 mkF; ketma-ket Cum = 1,5 mkF, q = 60 mkC. 320 mkC — parallel ulash qiymati.",
+   "manba_bet": "497",
+   "tekshiruv": "1.5*40",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 1,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        12
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        6,
+        36
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "C₁ = C₂ = 4 mkF kondensatorlar ketma-ket ulangan, bu zanjirga C₃ = 3 mkF parallel ulangan; batareya 50 V manbaga ulangan. Batareyaning zaryadi qancha?",
+   "A": "550 mkC",
+   "B": "250 mkC",
+   "C": "100 mkC",
+   "D": "150 mkC",
+   "kalit": "B",
+   "izoh": "Ketma-ket juft: 2 mkF, parallel C₃ bilan Cum = 5 mkF, q = 250 mkC. 550 mkC — barcha sig‘imlarni qo‘shish xatosi.",
+   "manba_bet": "500",
+   "tekshiruv": "5*50"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki kondensator ketma-ket ulanib, 100 V manbaga ulangan; C₁ = 1 mkF dagi kuchlanish 80 V. Ikkinchi kondensator sig‘imi qancha?",
+   "A": "0,25 mkF",
+   "B": "5 mkF",
+   "C": "4 mkF",
+   "D": "1,25 mkF",
+   "kalit": "C",
+   "izoh": "q = C₁U₁ = 80 mkC, U₂ = 20 V, C₂ = 80/20 = 4 mkF.",
+   "manba_bet": "497",
+   "tekshiruv": "80/20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Ikkita bir xil yassi havo kondensatori ketma-ket ulangan. Batareya sig‘imi qanday bitta kondensator sig‘imiga teng?",
+   "A": "Dielektrik singdiruvchanligi 2 marta katta bo‘lgan kondensatornikiga",
+   "B": "Qoplamalar orasidagi masofa 2 marta katta bo‘lgan kondensatornikiga",
+   "C": "Qoplama yuzi 2 marta katta bo‘lgan kondensatornikiga",
+   "D": "Qoplamalar orasidagi masofa 2 marta kichik bo‘lgan kondensatornikiga",
+   "kalit": "B",
+   "izoh": "Ketma-ket ulashda Cum = C/2 = ε₀S/(2d) — qoplamalar orasi 2d bo‘lgan kondensator. Yuzni yoki ε ni oshirish parallel ulashga mos.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "C₁ = 2 mkF va C₂ = 5 mkF kondensatorlarning ikkalasi ham 60 V gacha zaryadlangan. Bir xil ismli qoplamalari ulansa, bir kondensatordan ikkinchisiga qancha zaryad oqib o‘tadi?",
+   "A": "300 mkC",
+   "B": "0",
+   "C": "120 mkC",
+   "D": "180 mkC",
+   "kalit": "B",
+   "izoh": "Zaryad faqat kuchlanishlar farqi tufayli oqadi: Δq = (U₁ − U₂)C₁C₂/(C₁ + C₂) = 0. Zaryadlar har xil bo‘lsa ham kuchlanishlar teng.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "C₁ = 3 mkF va C₂ = 6 mkF kondensatorlar ketma-ket ulanib, 90 V manbaga ulangan. Manbadan uzmay, C₂ ga C₃ = 3 mkF kondensator parallel ulandi. Endi C₁ dagi kuchlanish qancha?",
+   "A": "60 V",
+   "B": "67,5 V",
+   "C": "22,5 V",
+   "D": "45 V",
+   "kalit": "B",
+   "izoh": "C₂₃ = 9 mkF; ketma-ket: U₁ = 90 · 9/(3 + 9) = 67,5 V. 60 V — C₃ ulanmasdan oldingi qiymat.",
+   "manba_bet": "497",
+   "tekshiruv": "90*9/12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "C₁ = 1 mkF kondensator 300 V gacha, C₂ = 2 mkF kondensator 150 V gacha zaryadlangan, C₃ = 3 mkF zaryadsiz. Uchalasi bir xil ismli qoplamalari bilan parallel ulandi. C₃ dagi zaryad qancha bo‘ladi?",
+   "A": "450 mkC",
+   "B": "200 mkC",
+   "C": "300 mkC",
+   "D": "150 mkC",
+   "kalit": "C",
+   "izoh": "Umumiy zaryad 300 + 300 = 600 mkC, Cum = 6 mkF, U′ = 100 V; q₃ = 3 · 100 = 300 mkC. 200 mkC — zaryadni teng uchga bo‘lish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "3*(300+300)/6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "C₁ = 1 mkF va C₂ = 2 mkF kondensatorlar ketma-ket ulanib, 300 V gacha zaryadlandi. So‘ng C₁ ajratib olinib, zaryadsiz 2 mkF li kondensatorga bir xil ismli qoplamalari bilan ulandi. Qaror topgan kuchlanish qancha?",
+   "A": "100 V",
+   "B": "≈ 66,7 V",
+   "C": "200 V",
+   "D": "≈ 133 V",
+   "kalit": "B",
+   "izoh": "Cum = 2/3 mkF, q = 200 mkC (C₁ da U₁ = 200 V); ulangandan keyin U′ = 200/(1 + 2) ≈ 66,7 V. 200 V — C₁ dagi dastlabki kuchlanish.",
+   "manba_bet": "497",
+   "tekshiruv": "200/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Har biri 2 mkF va 200 V ga mo‘ljallangan kondensatorlardan sig‘imi 2 mkF, 600 V ga chidamli batareya tuzish uchun eng kamida nechta kondensator kerak?",
+   "A": "9",
+   "B": "27",
+   "C": "6",
+   "D": "3",
+   "kalit": "A",
+   "izoh": "600 V uchun 3 tadan ketma-ket ulash kerak (2/3 mkF li zanjir); 2 mkF uchun 3 ta shunday zanjir parallel: 3 · 3 = 9. 3 ta — sig‘imni hisobga olmaslik xatosi.",
+   "manba_bet": "500",
+   "tekshiruv": "9"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 50 pF bo‘lgan yassi havo kondensatori qoplama yuzining yarmida qoplamalarga parallel, qalinligi d/2, ε = 4 bo‘lgan dielektrik plastina joylashtirildi; qolgan yarmi havo. Yangi sig‘im qancha?",
+   "A": "130 pF",
+   "B": "80 pF",
+   "C": "65 pF",
+   "D": "90 pF",
+   "kalit": "C",
+   "izoh": "Havo yarmi: C/2. Plastinali yarmi: havo (d/2) — C va dielektrik (d/2) — 4C ketma-ket, 0,8C. Ular parallel: 0,5C + 0,8C = 1,3C = 65 pF.",
+   "manba_bet": "498",
+   "tekshiruv": "50*(0.5+0.8)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 2 mkF bo‘lgan havo kondensatori 100 V gacha zaryadlangan. U xuddi shunday, lekin ichi ε = 3 dielektrik bilan to‘ldirilgan zaryadsiz kondensatorga bir xil ismli qoplamalari bilan ulandi. Qaror topgan kuchlanish qancha?",
+   "A": "33,3 V",
+   "B": "25 V",
+   "C": "50 V",
+   "D": "75 V",
+   "kalit": "B",
+   "izoh": "Ikkinchi kondensator sig‘imi 6 mkF; U′ = 200 mkC / 8 mkF = 25 V. 50 V — dielektrikni hisobga olmaslik xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "2*100/8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikkita bir xil havo kondensatori ketma-ket ulanib, manbaga ulangan. Manbadan uzmay, ulardan biri ε = 3 dielektrik bilan to‘ldirildi. Batareya zaryadi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "2 marta ortadi",
+   "C": "3 marta ortadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "Avval Cum = C/2, keyin 3C · C/(4C) = 0,75C; U o‘zgarmas, q ham 0,75/0,5 = 1,5 marta ortadi.",
+   "manba_bet": "497",
+   "tekshiruv": "0.75/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yuqori shoxda C₁ = 1 mkF va C₂ = 2 mkF, pastki shoxda C₃ = 2 mkF va C₄ = 4 mkF ketma-ket ulangan; shoxlar A va B nuqtalar orasida parallel. Shoxlarning o‘rta nuqtalari C₅ = 5 mkF bilan tutashtirilgan. A va B orasidagi sig‘im qancha?",
+   "A": "2,6 mkF",
+   "B": "7 mkF",
+   "C": "1,5 mkF",
+   "D": "2 mkF",
+   "kalit": "D",
+   "izoh": "C₁/C₂ = C₃/C₄ bo‘lgani uchun o‘rta nuqtalar potensiali teng (C₁ va C₃ da 2U/3), C₅ zaryadlanmaydi; Cum = 2/3 + 4/3 = 2 mkF.",
+   "manba_bet": "500",
+   "tekshiruv": "2/3+4/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imlari 1 mkF (100 V gacha chidaydi), 2 mkF (150 V gacha) va 3 mkF (200 V gacha) bo‘lgan kondensatorlar ketma-ket ulangan. Batareyani qanday eng katta kuchlanishga ulash mumkin?",
+   "A": "≈ 183 V",
+   "B": "≈ 550 V",
+   "C": "100 V",
+   "D": "450 V",
+   "kalit": "A",
+   "izoh": "Ruxsat etilgan zaryadlar: 100, 300 va 600 mkC; umumiy zaryad eng kichigidan oshmasligi kerak — q = 100 mkC; U = 100 + 50 + 33,3 ≈ 183 V. 450 V — chegaraviy kuchlanishlarni qo‘shish xatosi.",
+   "manba_bet": "500",
+   "tekshiruv": "100+50+100/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda zaryadlangan uchta kondensatorning sig‘imi va kuchlanishi berilgan. Ular manbadan uzilib, bir xil ismli qoplamalari bilan parallel ulandi. Qaror topgan kuchlanish qancha?",
+   "A": "70 V",
+   "B": "100 V",
+   "C": "560 V",
+   "D": "40 V",
+   "kalit": "A",
+   "izoh": "Zaryadlar: 160, 200 va 200 mkC, jami 560 mkC; Cum = 8 mkF, U′ = 70 V. 100 V — kuchlanishlarning oddiy o‘rtachasi.",
+   "manba_bet": "497",
+   "tekshiruv": "560/8",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Kondensator",
+     "C, mkF",
+     "U, V"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      1,
+      160
+     ],
+     [
+      "2",
+      2,
+      100
+     ],
+     [
+      "3",
+      5,
+      40
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki kondensatordan tuzilgan batareya zaryadining kuchlanishga bog‘liqligi berilgan: 1-chiziq — parallel, 2-chiziq — ketma-ket ulanganda. Kondensatorlar sig‘imlari qancha?",
+   "A": "3 mkF va 5 mkF",
+   "B": "1 mkF va 7 mkF",
+   "C": "2 mkF va 6 mkF",
+   "D": "4 mkF va 4 mkF",
+   "kalit": "C",
+   "izoh": "Grafikdan C₁ + C₂ = 80/10 = 8 mkF, C₁C₂/(C₁ + C₂) = 15/10 = 1,5 mkF, demak C₁C₂ = 12: 2 va 6 mkF.",
+   "manba_bet": "497",
+   "tekshiruv": "2",
+   "rasm": {
+    "tur": "grafik",
+    "x": "U, V",
+    "y": "q, mkC",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 2,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        80
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        15
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "100 V gacha zaryadlangan kondensator xuddi shunday zaryadsiz kondensatorga parallel ulanib, so‘ng ajratildi. Bu amal har safar yangi zaryadsiz kondensator bilan yana ikki marta takrorlandi. Birinchi kondensatorda qanday kuchlanish qoladi?",
+   "A": "33,3 V",
+   "B": "50 V",
+   "C": "12,5 V",
+   "D": "25 V",
+   "kalit": "C",
+   "izoh": "Har safar zaryad teng ikkiga bo‘linadi va kuchlanish 2 marta kamayadi: 100/2³ = 12,5 V. 33,3 V — barcha kondensatorlar birdaniga ulangan deb olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "100/8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Har birining sig‘imi 3 mkF bo‘lgan oltita kondensator ikkitadan parallel ulanib, hosil bo‘lgan uchta juft ketma-ket ulandi va 90 V manbaga ulandi. Har bir kondensatordagi zaryad qancha?",
+   "A": "270 mkC",
+   "B": "90 mkC",
+   "C": "180 mkC",
+   "D": "45 mkC",
+   "kalit": "B",
+   "izoh": "Juft: 6 mkF, uchta juft ketma-ket: 2 mkF, q = 180 mkC; har bir juftda 30 V, bitta kondensatorda q = 3 · 30 = 90 mkC. 180 mkC — juft zaryadi.",
+   "manba_bet": "500",
+   "tekshiruv": "3*30"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sig‘imi 4 mkF bo‘lgan kondensator 120 V gacha zaryadlanib, zaryadsiz C₂ kondensatorga parallel ulandi va ajratildi. C₂ zaryadsizlantirilib, amal yana bir marta takrorlandi; birinchi kondensatorda 30 V qoldi. C₂ qancha?",
+   "A": "8 mkF",
+   "B": "4 mkF",
+   "C": "2 mkF",
+   "D": "12 mkF",
+   "kalit": "B",
+   "izoh": "Har safar U ko‘paytuvchi C₁/(C₁ + C₂) ga kamayadi: (4/(4 + C₂))² = 30/120 = 1/4, 4/(4 + C₂) = 1/2, C₂ = 4 mkF. 12 mkF — bir martalik kamayish deb olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Sig‘imi C bo‘lgan uchta bir xil kondensatorning uchalasini ham ishlatib, nechta turli umumiy sig‘im hosil qilish mumkin?",
+   "A": "2",
+   "B": "6",
+   "C": "3",
+   "D": "4",
+   "kalit": "D",
+   "izoh": "3C (hammasi parallel), C/3 (hammasi ketma-ket), 3C/2 (ikkitasi ketma-ket, uchinchisi parallel), 2C/3 (ikkitasi parallel, uchinchisi ketma-ket) — 4 xil.",
+   "manba_bet": "500",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikkita bir xil havo kondensatori parallel ulanib, 90 V gacha zaryadlandi va manbadan uzildi. So‘ng ulardan birining qoplamalari orasidagi masofa 2 marta oshirildi. Batareya kuchlanishi qancha bo‘ladi?",
+   "A": "90 V",
+   "B": "135 V",
+   "C": "180 V",
+   "D": "120 V",
+   "kalit": "D",
+   "izoh": "q = 2C · 90 o‘zgarmas, yangi sig‘im C + C/2 = 1,5C: U = 180C/1,5C = 120 V. 180 V — ikkala kondensatorda ham d oshgan deb olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "2*90/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikkita bir xil havo kondensatori ketma-ket ulanib, 90 V manbaga ulangan. Manbadan uzmay, ulardan birining qoplamalari orasidagi masofa 2 marta oshirildi. Shu kondensatordagi kuchlanish qancha bo‘ladi?",
+   "A": "60 V",
+   "B": "90 V",
+   "C": "30 V",
+   "D": "45 V",
+   "kalit": "A",
+   "izoh": "Sig‘imlar C/2 va C; kuchlanish sig‘imga teskari: U = 90 · C/(C/2 + C) = 60 V. 30 V — ikkinchi kondensatordagi kuchlanish.",
+   "manba_bet": "497",
+   "tekshiruv": "90/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Nima uchun uchta ketma-ket kondensator uchun Cum = C₁C₂C₃/(C₁ + C₂ + C₃) formulasi noto‘g‘ri?",
+   "A": "U faqat qatlamli dielektrik uchun to‘g‘ri",
+   "B": "Bu formula parallel ulash uchun to‘g‘ri",
+   "C": "Uning o‘lchamligi F² chiqadi, sig‘im birligi esa F",
+   "D": "U faqat bir xil sig‘imli kondensatorlar uchun to‘g‘ri",
+   "kalit": "C",
+   "izoh": "Surat F³, maxraj F — natija F², sig‘im bo‘la olmaydi. To‘g‘ri yo‘l: 1/Cum = 1/C₁ + 1/C₂ + 1/C₃.",
+   "manba_bet": "500",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Zaryadlangan ikki kondensator bir xil ismli qoplamalari bilan ulanganda, qaror topgan kuchlanish qaysi holda dastlabki kuchlanishlarning o‘rtacha arifmetigiga teng bo‘ladi?",
+   "A": "Katta kuchlanishli kondensator sig‘imi kichik bo‘lsa",
+   "B": "Zaryadlari teng bo‘lsa",
+   "C": "Har doim",
+   "D": "Sig‘imlari teng bo‘lsa",
+   "kalit": "D",
+   "izoh": "U′ = (C₁U₁ + C₂U₂)/(C₁ + C₂) faqat C₁ = C₂ bo‘lganda (U₁ + U₂)/2 ga aylanadi; aks holda katta sig‘imli kondensator kuchlanishiga yaqin bo‘ladi.",
+   "manba_bet": "497",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikkita bir xil havo kondensatoridan biri ε = 5 dielektrik bilan to‘ldirilgan. Ular parallel ulanib, 60 V gacha zaryadlandi va manbadan uzildi. Dielektrik sug‘urib olinsa, batareya kuchlanishi qancha bo‘ladi?",
+   "A": "180 V",
+   "B": "100 V",
+   "C": "60 V",
+   "D": "300 V",
+   "kalit": "A",
+   "izoh": "Avval Cum = 5C + C = 6C, keyin 2C; q o‘zgarmas: U = 60 · 6/2 = 180 V. 300 V — faqat dielektrikli kondensatorni hisobga olish xatosi.",
+   "manba_bet": "497",
+   "tekshiruv": "60*6/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki kondensator ketma-ket ulanib, 120 V manbaga ulangan; C₁ = 2 mkF dagi zaryad 160 mkC. Ikkinchi kondensator sig‘imi va undagi kuchlanish qancha?",
+   "A": "2 mkF; 40 V",
+   "B": "4 mkF; 40 V",
+   "C": "1,33 mkF; 120 V",
+   "D": "4 mkF; 80 V",
+   "kalit": "B",
+   "izoh": "U₁ = 160/2 = 80 V, U₂ = 120 − 80 = 40 V; zaryad bir xil: C₂ = 160/40 = 4 mkF.",
+   "manba_bet": "497",
+   "tekshiruv": "160/40"
+  }
+ ]
+}

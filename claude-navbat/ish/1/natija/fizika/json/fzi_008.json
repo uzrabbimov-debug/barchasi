@@ -1,0 +1,1705 @@
+{
+ "mavzu_id": 686,
+ "mavzu_kodi": "fzi_008",
+ "mavzu": "Ikki jismning harakati",
+ "bolim": "KINEMATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 1.3, 1.5–1.6-mavzular",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir to‘g‘ri chiziq bo‘ylab harakatlanayotgan ikki jism uchrashishining sharti qanday?",
+   "A": "Ularning tezliklari teng: v₁ = v₂",
+   "B": "Ularning koordinatalari teng: x₁ = x₂",
+   "C": "Ularning tezlanishlari teng: a₁ = a₂",
+   "D": "Ular bosgan yo‘llar teng: s₁ = s₂",
+   "kalit": "B",
+   "izoh": "Uchrashuvda jismlar bir nuqtada bo‘ladi, ya’ni koordinatalari teng. Bosib o‘tilgan yo‘llar esa jismlar turli nuqtalardan jo‘nagan bo‘lsa, teng bo‘lmaydi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki jismning x(t) grafiklari bitta koordinata tekisligida chizilgan. Ularning uchrashish payti va joyi qayerdan aniqlanadi?",
+   "A": "Grafiklarning koordinata o‘qini kesgan nuqtalaridan",
+   "B": "Grafiklarning vaqt o‘qini kesgan nuqtalaridan",
+   "C": "Grafiklar o‘zaro parallel bo‘lgan qismidan",
+   "D": "Grafiklarning kesishish nuqtasidan",
+   "kalit": "D",
+   "izoh": "Kesishish nuqtasida ikkala jismning koordinatasi bir xil paytda teng — bu uchrashuv. Nuqtaning abssissasi vaqtni, ordinatasi joyni beradi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki jismning v(t) grafiklari kesishgan nuqta nimani bildiradi?",
+   "A": "Shu paytda jismlar uchrashadi",
+   "B": "Shu paytda jismlarning tezlanishlari teng",
+   "C": "Shu paytda jismlarning tezliklari teng",
+   "D": "Shu paytda jismlar to‘xtaydi",
+   "kalit": "C",
+   "izoh": "v(t) grafiklarining kesishishi faqat tezliklar tengligini ko‘rsatadi; uchrashuv x(t) grafiklari kesishganda bo‘ladi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir to‘g‘ri chiziq bo‘ylab bir-biriga qarab v₁ va v₂ tezlik bilan tekis harakatlanayotgan ikki jismning nisbiy tezligi moduli qancha?",
+   "A": "Tezliklar yig‘indisiga: v₁ + v₂",
+   "B": "Tezliklarning o‘rta arifmetigiga: (v₁ + v₂)/2",
+   "C": "Tezliklar ayirmasiga: |v₁ − v₂|",
+   "D": "Tezliklar ko‘paytmasiga: v₁·v₂",
+   "kalit": "A",
+   "izoh": "Qarama-qarshi harakatda tezliklar qo‘shiladi: jismlar orasidagi masofa har sekundda v₁ + v₂ ga kamayadi.",
+   "manba_bet": "12",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir to‘g‘ri chiziq bo‘ylab bir tomonga v₁ va v₂ tezlik bilan tekis harakatlanayotgan ikki jismning nisbiy tezligi moduli qancha?",
+   "A": "Tezliklarning o‘rta arifmetigiga: (v₁ + v₂)/2",
+   "B": "Tezliklar ayirmasiga: |v₁ − v₂|",
+   "C": "Tezliklar yig‘indisiga: v₁ + v₂",
+   "D": "Kvadratlar yig‘indisining ildiziga: √(v₁² + v₂²)",
+   "kalit": "B",
+   "izoh": "Bir tomonga harakatda tezliklar ayiriladi: masofa har sekundda |v₁ − v₂| ga o‘zgaradi. √(v₁² + v₂²) — o‘zaro tik harakatlar uchun.",
+   "manba_bet": "12",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Oralig‘i d bo‘lgan ikki jism bir-biriga qarab v₁ va v₂ tezlik bilan tekis harakatlanmoqda. Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "Masofani tezliklar yig‘indisiga bo‘lib: t = d/(v₁ + v₂)",
+   "B": "Tezliklar yig‘indisini masofaga bo‘lib: t = (v₁ + v₂)/d",
+   "C": "Masofani tezliklar ayirmasiga bo‘lib: t = d/(v₁ − v₂)",
+   "D": "Masofani tezliklar yig‘indisiga ko‘paytirib: t = d·(v₁ + v₂)",
+   "kalit": "A",
+   "izoh": "Masofa v₁ + v₂ nisbiy tezlik bilan yopiladi, shuning uchun t = d/(v₁ + v₂).",
+   "manba_bet": "12",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikkinchi jism birinchisidan τ vaqt keyin jo‘nasa, uning harakat tenglamasida t o‘rniga nima yoziladi?",
+   "A": "Vaqtlar yig‘indisi (t + τ)",
+   "B": "Faqat kechikish vaqti τ",
+   "C": "Vaqtlar nisbati t/τ",
+   "D": "Vaqtlar ayirmasi (t − τ)",
+   "kalit": "D",
+   "izoh": "Ikkinchi jism t paytgacha faqat (t − τ) vaqt harakatlangan bo‘ladi; vaqt birinchi jism jo‘nagan paytdan hisoblanadi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ox o‘qiga qarshi harakatlanayotgan jism harakat tenglamasida boshlang‘ich tezlik proyeksiyasi qanday ishora bilan yoziladi?",
+   "A": "Minus ishora bilan",
+   "B": "Proyeksiya doimo nolga teng",
+   "C": "Ishorasi tezlanishga qarab tanlanadi",
+   "D": "Plyus ishora bilan",
+   "kalit": "A",
+   "izoh": "Tezlik vektori Ox ga qarshi yo‘nalgan bo‘lsa, v₀ₓ < 0. Bir-biriga qarab harakatda jismlardan biri shunday yoziladi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir o‘q bo‘ylab harakatlanayotgan ikki jism orasidagi masofa qanday topiladi?",
+   "A": "Koordinatalar ko‘paytmasi",
+   "B": "Koordinatalar yig‘indisi: x₁ + x₂",
+   "C": "Bosib o‘tilgan yo‘llar yig‘indisi",
+   "D": "Koordinatalar ayirmasining moduli: |x₂ − x₁|",
+   "kalit": "D",
+   "izoh": "Ikki nuqta orasidagi masofa ular koordinatalarining ayirmasi moduliga teng. Yo‘llar yig‘indisi faqat qarama-qarshi tomonga bir nuqtadan jo‘naganda masofaga teng.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Uchrashuv paytida ikki jismning qaysi kattaliklari albatta teng bo‘ladi?",
+   "A": "Tezliklari",
+   "B": "Koordinatalari",
+   "C": "Tezlanishlari",
+   "D": "Bosib o‘tgan yo‘llari",
+   "kalit": "B",
+   "izoh": "Uchrashuvda jismlar bir nuqtada — koordinatalari teng. Tezlik, tezlanish va yo‘llar umuman olganda turlicha bo‘ladi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "x₁(t) = x₂(t) kvadrat tenglamasi ikkita musbat ildizga ega bo‘lsa, bu nimani bildiradi?",
+   "A": "Jismlar bir marta uchrashadi",
+   "B": "Jismlar doimo yonma-yon harakatlanadi",
+   "C": "Jismlar ikki marta uchrashadi",
+   "D": "Jismlar uchrashmaydi",
+   "kalit": "C",
+   "izoh": "Har bir musbat ildiz — koordinatalar teng bo‘lgan payt. Masalan, avval biri ikkinchisini quvib o‘tadi, keyin ikkinchisi yana uni quvib yetadi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "x₁(t) = x₂(t) tenglamasi haqiqiy ildizga ega bo‘lmasa, bu nimani bildiradi?",
+   "A": "Jismlar cheksiz ko‘p marta uchrashadi",
+   "B": "Jismlar t = 0 da uchrashadi",
+   "C": "Jismlar uchrashmaydi",
+   "D": "Jismlar bir marta uchrashadi",
+   "kalit": "C",
+   "izoh": "Ildiz yo‘q — koordinatalar hech qachon tenglashmaydi. Bunday holda jismlar orasidagi eng kichik masofani topish mumkin.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Uchrashuv tenglamasining ildizlaridan biri manfiy chiqdi. Uni qanday baholash kerak?",
+   "A": "Ildizning moduli olinib, javob sifatida yoziladi",
+   "B": "Jismlar orqaga qarab uchrashgan payt",
+   "C": "Harakat boshlanishidan oldingi payt — masala sharti bo‘yicha yaroqsiz",
+   "D": "Tenglama noto‘g‘ri tuzilgan",
+   "kalit": "C",
+   "izoh": "Vaqt t = 0 dan hisoblanadi; manfiy ildiz kuzatish boshlanishidan oldingi paytga mos keladi va javobga olinmaydi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri o‘zgarmas v tezlik bilan, ikkinchisi tinch holatdan tekis tezlanuvchan. Quvib yetguncha ular orasidagi masofa qachon eng katta bo‘ladi?",
+   "A": "Ular uchrashishidan bir oz oldin",
+   "B": "Ularning tezliklari tenglashganda",
+   "C": "Tezlanuvchan jism to‘xtaganda",
+   "D": "Harakat boshlanganda",
+   "kalit": "B",
+   "izoh": "Tezliklar teng bo‘lguncha tekis jism tezroq, masofa ortadi; keyin tezlanuvchan jism tezroq bo‘lib, masofa kamaya boshlaydi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki jism bir tomonga bir xil tezlanish bilan harakatlanmoqda. Ularning nisbiy tezligi vaqt o‘tishi bilan qanday o‘zgaradi?",
+   "A": "Tekis kamayadi",
+   "B": "O‘zgarmaydi",
+   "C": "Avval ortib, keyin kamayadi",
+   "D": "Tekis ortadi",
+   "kalit": "B",
+   "izoh": "v₁ − v₂ = (v₀₁ + at) − (v₀₂ + at) = v₀₁ − v₀₂ — vaqtga bog‘liq emas.",
+   "manba_bet": "12",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Uchrashish vaqti t topilgach, uchrashish joyi qanday aniqlanadi?",
+   "A": "Boshlang‘ich masofani ikkiga bo‘lib",
+   "B": "t ni tezlanishlar ayirmasiga ko‘paytirib",
+   "C": "t ni ikkala jism tezliklari yig‘indisiga ko‘paytirib",
+   "D": "t ni jismlardan istalganining harakat tenglamasiga qo‘yib",
+   "kalit": "D",
+   "izoh": "Uchrashuvda x₁ = x₂, shuning uchun t ni istalgan jism tenglamasiga qo‘yish bir xil koordinatani beradi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki jismning x(t) grafiklari hech bir nuqtada kesishmaydi. Bu nimani bildiradi?",
+   "A": "Jismlar uchrashmaydi",
+   "B": "Jismlar tinch turibdi",
+   "C": "Jismlar albatta bir tomonga harakatlanadi",
+   "D": "Jismlar bir xil tezlik bilan harakatlanadi",
+   "kalit": "A",
+   "izoh": "Kesishish nuqtasi bo‘lmasa, hech bir paytda koordinatalar teng emas — uchrashuv yo‘q.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Ikki jism harakatini tavsiflashda sanoq boshi boshqa nuqtaga ko‘chirilsa, uchrashish vaqti qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "Kamayadi",
+   "C": "Sanoq boshigacha bo‘lgan masofaga proporsional o‘zgaradi",
+   "D": "Ortadi",
+   "kalit": "A",
+   "izoh": "Sanoq boshi o‘zgarganda ikkala tenglamaga bir xil son qo‘shiladi; x₁ = x₂ tenglamasi va undan topiladigan vaqt o‘zgarmaydi. Uchrashish koordinatasi esa o‘zgaradi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Oldindagi jism v₂, orqadagi jism v₁ (v₁ > v₂) tezlik bilan bir tomonga tekis harakatlanmoqda; oraliq d. Orqadagisi qancha vaqtda yetib oladi?",
+   "A": "Masofani oldindagi jism tezligiga bo‘lib: t = d/v₂",
+   "B": "Masofani orqadagi jism tezligiga bo‘lib: t = d/v₁",
+   "C": "Masofani tezliklar ayirmasiga bo‘lib: t = d/(v₁ − v₂)",
+   "D": "Masofani tezliklar yig‘indisiga bo‘lib: t = d/(v₁ + v₂)",
+   "kalit": "C",
+   "izoh": "Bir tomonga harakatda masofa nisbiy tezlik v₁ − v₂ bilan qisqaradi. d/v₁ — oldindagi jismni tinch turibdi deb olish xatosi.",
+   "manba_bet": "12",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Bir nuqtadan bir vaqtda qarama-qarshi tomonlarga jo‘nagan ikki jism orasidagi masofa nimaga teng?",
+   "A": "Ular bosgan yo‘llar ayirmasiga",
+   "B": "Yo‘llar ko‘paytmasining ildiziga",
+   "C": "Kattaroq yo‘lga",
+   "D": "Ular bosgan yo‘llar yig‘indisiga",
+   "kalit": "D",
+   "izoh": "Jismlar bir nuqtadan qarama-qarshi tomonlarga uzoqlashadi, shuning uchun masofa s₁ + s₂.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 5t va x₂ = 60 − 7t (SI birliklarida). Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "≈ 8,6 s",
+   "B": "5 s",
+   "C": "12 s",
+   "D": "30 s",
+   "kalit": "B",
+   "izoh": "5t = 60 − 7t, 12t = 60, t = 5 s. 30 s — tezliklarni ayirish (60/2), 8,6 s — 60/7.",
+   "manba_bet": "35",
+   "tekshiruv": "60/12"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 3t va x₂ = 40 − 5t (SI birliklarida). Ular qayerda uchrashadi?",
+   "A": "x = 25 m nuqtada",
+   "B": "x = 20 m nuqtada",
+   "C": "x = 5 m nuqtada",
+   "D": "x = 15 m nuqtada",
+   "kalit": "D",
+   "izoh": "3t = 40 − 5t dan t = 5 s; x = 3 · 5 = 15 m. 5 — uchrashish vaqti, 25 m — ikkinchi jism bosgan yo‘l.",
+   "manba_bet": "35",
+   "tekshiruv": "3*40/8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Oralig‘i 1 km bo‘lgan ikki avtomobil bir-biriga qarab 54 km/soat va 36 km/soat tezlik bilan harakatlanmoqda. Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "200 s",
+   "B": "≈ 11 s",
+   "C": "100 s",
+   "D": "40 s",
+   "kalit": "D",
+   "izoh": "54 km/soat = 15 m/s, 36 km/soat = 10 m/s; t = 1000/25 = 40 s. 200 s — tezliklarni ayirish, 11 s — km/soat ni o‘tkazmaslik.",
+   "manba_bet": "29",
+   "tekshiruv": "1000/25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Oldinda 10 m/s tezlikli avtomobil, undan 200 m orqada xuddi shu tomonga 14 m/s tezlikli avtomobil ketmoqda. Orqadagisi qancha vaqtda yetib oladi?",
+   "A": "20 s",
+   "B": "≈ 14,3 s",
+   "C": "50 s",
+   "D": "≈ 8,3 s",
+   "kalit": "C",
+   "izoh": "Nisbiy tezlik 14 − 10 = 4 m/s; t = 200/4 = 50 s. 8,3 s — tezliklarni qo‘shish xatosi.",
+   "manba_bet": "12",
+   "tekshiruv": "200/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism tinch holatdan x = t² tenglama bo‘yicha harakatlana boshladi (SI birliklarida). x = 9 m nuqtada boshqa jism tinch turibdi. Birinchi jism unga qachon yetib boradi?",
+   "A": "3 s da",
+   "B": "9 s da",
+   "C": "4,5 s da",
+   "D": "81 s da",
+   "kalit": "A",
+   "izoh": "t² = 9, t = 3 s. 9 s — ildiz chiqarmaslik, 81 s — kvadratga oshirish xatosi.",
+   "manba_bet": "35",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism tinch holatdan 3 m/s² va 1 m/s² tezlanish bilan jo‘nadi. 4 s dan keyin ular orasidagi masofa qancha?",
+   "A": "8 m",
+   "B": "24 m",
+   "C": "16 m",
+   "D": "32 m",
+   "kalit": "C",
+   "izoh": "s₁ = 3 · 16/2 = 24 m, s₂ = 1 · 16/2 = 8 m; masofa 16 m. 32 m — yo‘llarni qo‘shish (qarama-qarshi harakat uchun).",
+   "manba_bet": "26",
+   "tekshiruv": "2*16/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda qarama-qarshi tomonlarga ikki jism tinch holatdan 1 m/s² va 2 m/s² tezlanish bilan jo‘nadi. 6 s dan keyin ular orasidagi masofa qancha?",
+   "A": "54 m",
+   "B": "36 m",
+   "C": "108 m",
+   "D": "18 m",
+   "kalit": "A",
+   "izoh": "s₁ = 18 m, s₂ = 36 m; qarama-qarshi tomonga uzoqlashgani uchun masofa 54 m. 18 m — yo‘llar ayirmasi, 108 m — 2 ga bo‘lmaslik.",
+   "manba_bet": "26",
+   "tekshiruv": "3*36/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jism koordinatasining vaqtga bog‘liqligi berilgan. Jismlar qaysi paytda uchrashadi?",
+   "A": "16 s da",
+   "B": "8 s da",
+   "C": "10 s da",
+   "D": "5 s da",
+   "kalit": "B",
+   "izoh": "x₁ = 5t, x₂ = 80 − 5t; 5t = 80 − 5t, t = 8 s (x = 40 m). 16 s — nisbiy tezlik o‘rniga bitta jism tezligini olish (80/5).",
+   "manba_bet": "35",
+   "tekshiruv": "80/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 80,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        50
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        80
+       ],
+       [
+        10,
+        30
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki avtomobil bir tomonga bir xil 2 m/s² tezlanish bilan harakatlanmoqda; boshlang‘ich tezliklari 5 m/s va 12 m/s. 10 s dan keyin ularning nisbiy tezligi qancha?",
+   "A": "7 m/s",
+   "B": "0",
+   "C": "17 m/s",
+   "D": "27 m/s",
+   "kalit": "A",
+   "izoh": "v₁ = 25 m/s, v₂ = 32 m/s; nisbiy tezlik 7 m/s — boshlang‘ich tezliklar farqiga teng, chunki tezlanishlar bir xil.",
+   "manba_bet": "12",
+   "tekshiruv": "12-5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Velosipedchi A nuqtadan 4 m/s tezlik bilan jo‘nadi. 10 s dan keyin shu nuqtadan xuddi shu tomonga ikkinchi velosipedchi 6 m/s tezlik bilan jo‘nadi. Ikkinchisi jo‘nagandan qancha vaqt o‘tgach birinchisiga yetib oladi?",
+   "A": "30 s",
+   "B": "4 s",
+   "C": "20 s",
+   "D": "10 s",
+   "kalit": "C",
+   "izoh": "Ikkinchisi jo‘nagan paytda oraliq 40 m, nisbiy tezlik 2 m/s; t = 40/2 = 20 s. 30 s — birinchisi jo‘nagan paytdan hisoblangan vaqt.",
+   "manba_bet": "12",
+   "tekshiruv": "40/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 2t² va x₂ = 32 − 2t² (SI birliklarida). Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "2 s",
+   "B": "4 s",
+   "C": "8 s",
+   "D": "≈ 2,8 s",
+   "kalit": "D",
+   "izoh": "4t² = 32, t² = 8, t ≈ 2,8 s. 4 s — x₂ dagi t² hadini hisobga olmaslik, 8 s — ildiz chiqarmaslik.",
+   "manba_bet": "35",
+   "tekshiruv": "sqrt(8)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri 8 m/s o‘zgarmas tezlik bilan, ikkinchisi tinch holatdan 2 m/s² tezlanish bilan. Qancha vaqtdan keyin ularning tezliklari tenglashadi?",
+   "A": "4 s",
+   "B": "8 s",
+   "C": "2 s",
+   "D": "16 s",
+   "kalit": "A",
+   "izoh": "2t = 8, t = 4 s. 8 s — ikkinchi jism birinchisiga yetib oladigan payt.",
+   "manba_bet": "35",
+   "tekshiruv": "8/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri 6 m/s o‘zgarmas tezlik bilan, ikkinchisi tinch holatdan 3 m/s² tezlanish bilan. Ikkinchisi birinchisiga qachon yetib oladi?",
+   "A": "2 s da",
+   "B": "4 s da",
+   "C": "≈ 1,4 s da",
+   "D": "8 s da",
+   "kalit": "B",
+   "izoh": "6t = 1,5t², t = 4 s. 2 s — tezliklar tenglashgan payt, bu paytda jismlar hali uchrashmagan.",
+   "manba_bet": "35",
+   "tekshiruv": "2*6/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki jism tezligi v₁ = 2t va v₂ = 10 − t qonunlar bo‘yicha o‘zgaradi (SI birliklarida). Qaysi paytda ularning tezliklari teng bo‘ladi?",
+   "A": "5 s da",
+   "B": "≈ 3,3 s da",
+   "C": "2 s da",
+   "D": "10 s da",
+   "kalit": "B",
+   "izoh": "2t = 10 − t, 3t = 10, t ≈ 3,3 s. 5 s — birinchi jism tezligi 10 m/s ga yetadigan payt.",
+   "manba_bet": "32",
+   "tekshiruv": "10/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Ikkinchi jism t = 0 da x₀ = 100 m nuqtadan Ox o‘qiga qarshi 5 m/s tezlik bilan tekis harakatlana boshladi. Uning harakat tenglamasi qanday?",
+   "A": "x₂ = −5t",
+   "B": "x₂ = 100t − 5",
+   "C": "x₂ = 100 − 5t",
+   "D": "x₂ = 5 − 100t",
+   "kalit": "C",
+   "izoh": "x = x₀ + vₓt, bunda x₀ = 100 m, vₓ = −5 m/s. Boshlang‘ich koordinata bilan tezlikni almashtirish — tipik xato.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Jism birinchi jismdan 3 s keyin, x = 0 nuqtadan tinch holatdan 2 m/s² tezlanish bilan jo‘nadi. Vaqt birinchi jism jo‘nagan paytdan hisoblansa, uning harakat tenglamasi qanday (t ≥ 3 s)?",
+   "A": "x = t² − 9",
+   "B": "x = (t − 3)²",
+   "C": "x = t² − 3",
+   "D": "x = 2(t − 3)²",
+   "kalit": "B",
+   "izoh": "x = a(t − τ)²/2 = 2(t − 3)²/2 = (t − 3)². 2(t − 3)² — tezlanishni 2 ga bo‘lmaslik xatosi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir to‘g‘ri chiziq bo‘ylab tekis harakatlanayotgan ikki jismning koordinatalari berilgan. Ular qayerda uchrashadi?",
+   "A": "x = 9 m nuqtada",
+   "B": "x = 15 m nuqtada",
+   "C": "x = 7,5 m nuqtada",
+   "D": "x = 6 m nuqtada",
+   "kalit": "C",
+   "izoh": "x₁ = 3t, x₂ = 15 − 3t; t = 2,5 s da x = 7,5 m. 9 va 6 m — jadvaldagi qo‘shni qiymatlar, jismlar ular orasida uchrashadi.",
+   "manba_bet": "35",
+   "tekshiruv": "7.5",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "x₁, m",
+     "x₂, m"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0,
+      15
+     ],
+     [
+      1,
+      3,
+      12
+     ],
+     [
+      2,
+      6,
+      9
+     ],
+     [
+      3,
+      9,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Oralig‘i 100 m bo‘lgan ikki jism bir vaqtda tinch holatdan bir-biriga qarab 2 m/s² va 3 m/s² tezlanish bilan harakatlana boshladi. Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "40 s",
+   "B": "10 s",
+   "C": "20 s",
+   "D": "≈ 6,3 s",
+   "kalit": "D",
+   "izoh": "t² + 1,5t² = 100, t² = 40, t ≈ 6,3 s. 40 s — ildiz chiqarmaslik, 20 s — tezlanishlar yig‘indisiga bo‘lish.",
+   "manba_bet": "35",
+   "tekshiruv": "sqrt(40)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Oldindagi avtomobil 20 m/s, orqadagi 30 m/s tezlik bilan bir tomonga ketmoqda. 10 s ichida ular orasidagi masofa qanchaga kamayadi?",
+   "A": "100 m ga",
+   "B": "200 m ga",
+   "C": "300 m ga",
+   "D": "500 m ga",
+   "kalit": "A",
+   "izoh": "Nisbiy tezlik 30 − 20 = 10 m/s; 10 s da masofa 100 m ga kamayadi. 500 m — tezliklarni qo‘shish xatosi.",
+   "manba_bet": "12",
+   "tekshiruv": "10*10"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 4 + 2t va x₂ = 10 − t (SI birliklarida). t = 1 s paytda ular orasidagi masofa qancha?",
+   "A": "6 m",
+   "B": "9 m",
+   "C": "15 m",
+   "D": "3 m",
+   "kalit": "D",
+   "izoh": "x₁ = 6 m, x₂ = 9 m; masofa 3 m. 15 m — koordinatalarni qo‘shish xatosi.",
+   "manba_bet": "35",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 2t² va x₂ = 24 + 2t (SI birliklarida). Ular qayerda uchrashadi?",
+   "A": "x = 32 m nuqtada",
+   "B": "x = 4 m nuqtada",
+   "C": "x = 24 m nuqtada",
+   "D": "x = 16 m nuqtada",
+   "kalit": "A",
+   "izoh": "2t² − 2t − 24 = 0, t² − t − 12 = 0, t = 4 s; x = 2 · 16 = 32 m. 4 — vaqt, 16 m — t² ni koordinata deb olish.",
+   "manba_bet": "35",
+   "tekshiruv": "2*16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri 12 m/s o‘zgarmas tezlik bilan, ikkinchisi tinch holatdan 3 m/s² tezlanish bilan. Ikkinchisi yetib olguncha ular orasidagi eng katta masofa qancha bo‘ladi?",
+   "A": "96 m",
+   "B": "24 m",
+   "C": "12 m",
+   "D": "48 m",
+   "kalit": "B",
+   "izoh": "Masofa tezliklar tenglashganda (t = 4 s) eng katta: 12 · 4 − 1,5 · 16 = 24 m. 48 m — faqat tekis jism yo‘li, 96 m — yetib olish nuqtasi.",
+   "manba_bet": "35",
+   "tekshiruv": "12**2/(2*3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Oralig‘i 250 m bo‘lgan ikki jism bir-biriga qarab harakatlana boshladi: biri 10 m/s boshlang‘ich tezlik va 1 m/s² tezlanish bilan, ikkinchisi 15 m/s o‘zgarmas tezlik bilan. Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "10 s",
+   "B": "≈ 22,4 s",
+   "C": "≈ 8,5 s",
+   "D": "6,25 s",
+   "kalit": "C",
+   "izoh": "10t + 0,5t² + 15t = 250, t² + 50t − 500 = 0, t = −25 + √1125 ≈ 8,5 s. 10 s — tezlanishni hisobga olmaslik (250/25).",
+   "manba_bet": "35",
+   "tekshiruv": "-25+sqrt(1125)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri 4 m/s boshlang‘ich tezlik va 1 m/s² tezlanish bilan, ikkinchisi tinch holatdan 3 m/s² tezlanish bilan. Ikkinchisi birinchisiga qachon yetib oladi?",
+   "A": "4 s da",
+   "B": "8 s da",
+   "C": "1 s da",
+   "D": "2 s da",
+   "kalit": "A",
+   "izoh": "4t + 0,5t² = 1,5t², t² = 4t, t = 4 s. 2 s — tezliklar tenglashgan payt (4 + t = 3t).",
+   "manba_bet": "26",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir nuqtadan bir vaqtda bir tomonga jo‘nagan ikki jism tezligining qiymatlari berilgan. 4 s dan keyin qaysi jism oldinda va qanchaga?",
+   "A": "1-jism, 8 m ga",
+   "B": "2-jism, 8 m ga",
+   "C": "Jismlar yonma-yon",
+   "D": "2-jism, 2 m ga",
+   "kalit": "B",
+   "izoh": "s₁ = 8 · 4/2 = 16 m, s₂ = 6 · 4 = 24 m; 2-jism 8 m oldinda. 4 s da 1-jism tezroq bo‘lsa ham, u hali yetib olmagan.",
+   "manba_bet": "32",
+   "tekshiruv": "24-16",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "v₁, m/s",
+     "v₂, m/s"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0,
+      6
+     ],
+     [
+      2,
+      4,
+      6
+     ],
+     [
+      4,
+      8,
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki jism bir nuqtadan tinch holatdan bir xil 2 m/s² tezlanish bilan bir tomonga jo‘nadi, ikkinchisi birinchisidan 2 s keyin. Ikkinchisi jo‘nagandan keyin ularning nisbiy tezligi qanday?",
+   "A": "O‘zgarmas, 4 m/s",
+   "B": "Nolga teng",
+   "C": "Vaqt o‘tishi bilan tekis ortadi",
+   "D": "O‘zgarmas, 2 m/s",
+   "kalit": "A",
+   "izoh": "v₁ − v₂ = 2t − 2(t − 2) = 4 m/s — vaqtga bog‘liq emas. Tezlanishlar teng bo‘lsa, jismlar bir-biriga nisbatan tekis harakatlanadi.",
+   "manba_bet": "26",
+   "tekshiruv": "2*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Birinchi jism x₁ = 10t − t² tenglama bo‘yicha o‘zgarmas tezlanish bilan harakatlanmoqda, ikkinchi jism x₂ = 16 m nuqtada tinch turibdi (SI birliklarida). Birinchi jism ikkinchisi yonidan qachon o‘tadi?",
+   "A": "2 s va 8 s da",
+   "B": "5 s da",
+   "C": "Faqat 2 s da",
+   "D": "Faqat 8 s da",
+   "kalit": "A",
+   "izoh": "10t − t² = 16, t² − 10t + 16 = 0, t = 2 s va 8 s: jism borishda va qaytishda o‘tadi. 5 s da u to‘xtaydi (x = 25 m).",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda qarama-qarshi tomonlarga ikki jism jo‘nadi: biri 4 m/s o‘zgarmas tezlik bilan, ikkinchisi tinch holatdan 2 m/s² tezlanish bilan. 5 s dan keyin ular orasidagi masofa qancha?",
+   "A": "70 m",
+   "B": "45 m",
+   "C": "25 m",
+   "D": "5 m",
+   "kalit": "B",
+   "izoh": "s₁ = 20 m, s₂ = 2 · 25/2 = 25 m; masofa 45 m. 5 m — yo‘llar ayirmasi, 70 m — at² ni 2 ga bo‘lmaslik.",
+   "manba_bet": "26",
+   "tekshiruv": "20+25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Oralig‘i 2,1 km bo‘lgan A va B punktlardan bir vaqtda bir-biriga qarab 72 km/soat va 54 km/soat tezlikli avtomobillar jo‘nadi. Ular A punktdan qancha uzoqlikda uchrashadi?",
+   "A": "600 m",
+   "B": "1200 m",
+   "C": "1050 m",
+   "D": "900 m",
+   "kalit": "B",
+   "izoh": "t = 2100/(20 + 15) = 60 s; A dan 20 · 60 = 1200 m. 900 m — B dan masofa, 1050 m — yo‘lning yarmi.",
+   "manba_bet": "29",
+   "tekshiruv": "20*60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "A punktdan B tomon 10 m/s tezlik bilan velosipedchi jo‘nadi. 20 s dan keyin B dan A tomon 15 m/s tezlik bilan mototsiklchi jo‘nadi. AB = 700 m. Ular A dan qancha uzoqlikda uchrashadi?",
+   "A": "280 m",
+   "B": "400 m",
+   "C": "200 m",
+   "D": "300 m",
+   "kalit": "B",
+   "izoh": "Mototsiklchi jo‘naganda oraliq 700 − 200 = 500 m, 500/25 = 20 s da uchrashadi; velosipedchi jami 40 s yurgan: 400 m. 200 m — kechikishni hisobga olmaslik.",
+   "manba_bet": "12",
+   "tekshiruv": "10*40"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki jism bir nuqtadan tinch holatdan bir vaqtda bir tomonga jo‘nadi; ikkinchisining tezlanishi birinchisinikidan 3 marta katta. 4 s dan keyin ular orasidagi masofa 32 m bo‘ldi. Tezlanishlar qancha?",
+   "A": "a₁ = 8 m/s², a₂ = 24 m/s²",
+   "B": "a₁ = 4 m/s², a₂ = 12 m/s²",
+   "C": "a₁ = 2 m/s², a₂ = 6 m/s²",
+   "D": "a₁ = 1 m/s², a₂ = 3 m/s²",
+   "kalit": "C",
+   "izoh": "Δs = (3a − a)t²/2 = a · 16 = 32, a = 2 m/s². 1 m/s² — t² ni 2 ga bo‘lishni ikki marta qo‘llash xatosi.",
+   "manba_bet": "26",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jism koordinatasining vaqtga bog‘liqligi berilgan (1-jism tinch holatdan tekis tezlanuvchan, 2-jism tekis). Qaysi paytda ularning tezliklari teng bo‘ladi?",
+   "A": "3 s da",
+   "B": "5 s da",
+   "C": "6 s da",
+   "D": "2,5 s da",
+   "kalit": "D",
+   "izoh": "x₁ = t² dan v₁ = 2t; x₂ = 6 + 5t dan v₂ = 5 m/s. 2t = 5, t = 2,5 s. 6 s — grafiklar kesishgan, ya’ni uchrashuv payti.",
+   "manba_bet": "32",
+   "tekshiruv": "2.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 36,
+    "qadam_x": 1,
+    "qadam_y": 6,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        2,
+        4
+       ],
+       [
+        3,
+        9
+       ],
+       [
+        4,
+        16
+       ],
+       [
+        5,
+        25
+       ],
+       [
+        6,
+        36
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        36
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Oralig‘i 75 m bo‘lgan ikki jism bir-biriga qarab 5 m/s dan boshlang‘ich tezlik va 1 m/s² dan tezlanish bilan bir vaqtda harakatlana boshladi. Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "3,75 s",
+   "B": "7,5 s",
+   "C": "5 s",
+   "D": "≈ 8,7 s",
+   "kalit": "C",
+   "izoh": "2 · (5t + 0,5t²) = 75, t² + 10t − 75 = 0, t = 5 s. 7,5 s — tezlanishni hisobga olmaslik (75/10).",
+   "manba_bet": "35",
+   "tekshiruv": "5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun v(t) grafiklari kesishgan paytda jismlar odatda uchrashmaydi?",
+   "A": "Kesishish nuqtasida tezlanishlar teng bo‘ladi",
+   "B": "Kesishish nuqtasida jismlar to‘xtaydi",
+   "C": "v(t) grafiklari hech qachon kesishmaydi",
+   "D": "Bu paytda faqat tezliklar teng, koordinatalar esa turlicha bo‘lishi mumkin",
+   "kalit": "D",
+   "izoh": "Uchrashuv koordinatalar tengligini talab qiladi; v(t) grafigi esa koordinata haqida to‘g‘ridan-to‘g‘ri ma’lumot bermaydi. Ko‘pincha shu paytda jismlar orasidagi masofa eng katta bo‘ladi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = −20 + 4t va x₂ = 30 − 6t (SI birliklarida). Qaysi paytlarda ular orasidagi masofa 10 m bo‘ladi?",
+   "A": "Faqat 4 s da",
+   "B": "5 s da",
+   "C": "4 s va 6 s da",
+   "D": "Faqat 6 s da",
+   "kalit": "C",
+   "izoh": "|x₂ − x₁| = |50 − 10t| = 10: t = 4 s (uchrashuvdan oldin) va t = 6 s (keyin). 5 s — uchrashuv payti.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Oldinda tekis 4 m/s tezlik bilan velosipedchi ketmoqda. Undan 36 m orqada turgan mototsiklchi shu paytda tinch holatdan 2 m/s² tezlanish bilan jo‘nadi. Qancha vaqtdan keyin u velosipedchiga yetib oladi?",
+   "A": "9 s",
+   "B": "6 s",
+   "C": "≈ 8,3 s",
+   "D": "≈ 4,2 s",
+   "kalit": "C",
+   "izoh": "t² = 36 + 4t, t² − 4t − 36 = 0, t = 2 + √40 ≈ 8,3 s. 6 s — velosipedchi harakatini hisobga olmaslik (√36).",
+   "manba_bet": "35",
+   "tekshiruv": "2+sqrt(40)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 6t va x₂ = 2t² (SI birliklarida). Qancha vaqtdan keyin ikkinchi jism birinchisidan 8 m oldinda bo‘ladi?",
+   "A": "4 s",
+   "B": "1 s",
+   "C": "2 s",
+   "D": "3 s",
+   "kalit": "A",
+   "izoh": "2t² − 6t = 8, t² − 3t − 4 = 0, t = 4 s (t = −1 s yaroqsiz). 3 s — jismlar uchrashgan payt.",
+   "manba_bet": "35",
+   "tekshiruv": "4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki velosipedchi bir-biriga qarab tekis harakatlanmoqda; birinchisining tezligi ikkinchisinikidan 2 marta katta. Ular orasidagi 300 m masofa 20 s da yopildi. Birinchi velosipedchining tezligi qancha?",
+   "A": "5 m/s",
+   "B": "15 m/s",
+   "C": "7,5 m/s",
+   "D": "10 m/s",
+   "kalit": "D",
+   "izoh": "v₁ + v₂ = 300/20 = 15 m/s, v₁ = 2v₂: v₂ = 5 m/s, v₁ = 10 m/s. 15 m/s — nisbiy tezlik.",
+   "manba_bet": "12",
+   "tekshiruv": "300/20*2/3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 5 + t² va x₂ = 5 + 4t (SI birliklarida). Jismlar qaysi paytlarda bir nuqtada bo‘ladi?",
+   "A": "t = 2 s va t = 4 s da",
+   "B": "Faqat t = 4 s da",
+   "C": "Faqat t = 2 s da",
+   "D": "t = 0 va t = 4 s da",
+   "kalit": "D",
+   "izoh": "t² = 4t dan t = 0 va t = 4 s. Jismlar bir nuqtadan jo‘nab, 4 s da yana uchrashadi. 2 s — tezliklar teng bo‘lgan payt.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir xil 1,5 m/s² tezlanishli ikki jism bir nuqtadan bir vaqtda bir tomonga 3 m/s va 7 m/s boshlang‘ich tezliklar bilan jo‘nadi. 5 s dan keyin ular orasidagi masofa qancha?",
+   "A": "50 m",
+   "B": "37,5 m",
+   "C": "10 m",
+   "D": "20 m",
+   "kalit": "D",
+   "izoh": "Tezlanishlar teng, shuning uchun masofa faqat boshlang‘ich tezliklar farqiga bog‘liq: (7 − 3) · 5 = 20 m. 37,5 m — at²/2 ni masofaga qo‘shish xatosi.",
+   "manba_bet": "12",
+   "tekshiruv": "4*5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Avtobus bekatdan tinch holatdan 1 m/s² tezlanish bilan jo‘nadi. Shu paytda bekatdan 20 m orqada yo‘lovchi avtobus tomon 6 m/s o‘zgarmas tezlik bilan yugurmoqda. Yo‘lovchi avtobusga eng ko‘pi bilan qancha yaqinlashadi?",
+   "A": "0 — u avtobusga yetib oladi",
+   "B": "2 m gacha",
+   "C": "20 m gacha",
+   "D": "8 m gacha",
+   "kalit": "B",
+   "izoh": "d = 20 + 0,5t² − 6t; eng kichik qiymat tezliklar tenglashganda (t = 6 s): 20 + 18 − 36 = 2 m. t² − 12t + 40 = 0 ning ildizi yo‘q — yo‘lovchi yetolmaydi.",
+   "manba_bet": "35",
+   "tekshiruv": "20+18-36"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir nuqtadan bir vaqtda bir tomonga jo‘nagan ikki jism tezligining vaqtga bog‘liqligi berilgan. 4 s paytda ular orasidagi masofa qancha?",
+   "A": "32 m",
+   "B": "8 m",
+   "C": "16 m",
+   "D": "0 — jismlar uchrashadi",
+   "kalit": "D",
+   "izoh": "Ikkala grafik ostidagi uchburchak yuzalari teng: s₁ = s₂ = 16 m. Bir nuqtadan jo‘nagani uchun 4 s da jismlar yana bir nuqtada.",
+   "manba_bet": "32",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "v, m/s",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        4,
+        8
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        8
+       ],
+       [
+        4,
+        0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Birinchi jism tinch holatdan 2 m/s² tezlanish bilan jo‘nadi. 3 s dan keyin shu nuqtadan xuddi shu tomonga ikkinchi jism 8 m/s o‘zgarmas tezlik bilan jo‘nadi. Ular orasidagi eng kichik masofa qancha bo‘ladi?",
+   "A": "9 m",
+   "B": "8 m",
+   "C": "16 m",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "d = t² − 8(t − 3) = t² − 8t + 24; eng kichik qiymat t = 4 s da: 8 m. Tenglama t² − 8t + 24 = 0 ning ildizi yo‘q — ikkinchi jism yetolmaydi. 9 m — ikkinchi jism jo‘nagan paytdagi masofa.",
+   "manba_bet": "35",
+   "tekshiruv": "16-32+24"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 20t − t² va x₂ = 64 + 4t (SI birliklarida). Jismlar necha marta uchrashadi?",
+   "A": "Ikki marta — t = 8 s va t = 16 s da",
+   "B": "Bir marta — t = 8 s da, shu paytda tezliklari ham teng",
+   "C": "Uchrashmaydi",
+   "D": "Bir marta — t = 16 s da",
+   "kalit": "B",
+   "izoh": "t² − 16t + 64 = 0, (t − 8)² = 0 — yagona ildiz. t = 8 s da v₁ = 20 − 16 = 4 m/s = v₂: birinchi jism ikkinchisiga yetib, o‘tib ketmaydi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir to‘g‘ri chiziq bo‘ylab harakatlanayotgan ikki jismning koordinatalari berilgan (1-jism tinch holatdan tekis tezlanuvchan, 2-jism tekis). Ular qachon uchrashadi?",
+   "A": "5 s da",
+   "B": "≈ 2,9 s da",
+   "C": "4 s da",
+   "D": "≈ 3,2 s da",
+   "kalit": "D",
+   "izoh": "x₁ = t², x₂ = 20 − 3t; t² + 3t − 20 = 0, t = (−3 + √89)/2 ≈ 3,2 s. 5 s — 1-jismni tekis harakatlanadi deb olish.",
+   "manba_bet": "35",
+   "tekshiruv": "(-3+sqrt(89))/2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "x₁, m",
+     "x₂, m"
+    ],
+    "qatorlar": [
+     [
+      0,
+      0,
+      20
+     ],
+     [
+      1,
+      1,
+      17
+     ],
+     [
+      2,
+      4,
+      14
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Chorrahadan bir vaqtda o‘zaro tik yo‘llar bo‘ylab ikki avtomobil tinch holatdan 3 m/s² va 4 m/s² tezlanish bilan jo‘nadi. 10 s dan keyin ular orasidagi masofa qancha?",
+   "A": "350 m",
+   "B": "50 m",
+   "C": "500 m",
+   "D": "250 m",
+   "kalit": "D",
+   "izoh": "s₁ = 150 m, s₂ = 200 m; masofa √(150² + 200²) = 250 m. 350 m — yo‘llarni qo‘shish, 50 m — ayirish.",
+   "manba_bet": "26",
+   "tekshiruv": "0.5*5*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir nuqtadan bir vaqtda bir tomonga jo‘nagan ikki jism koordinatasining vaqtga bog‘liqligi berilgan (1-jism tinch holatdan tekis tezlanuvchan). Uchrashuv paytida 1-jismning tezligi qancha?",
+   "A": "5 m/s",
+   "B": "50 m/s",
+   "C": "10 m/s",
+   "D": "2,5 m/s",
+   "kalit": "C",
+   "izoh": "x₁ = 0,5t² dan a = 1 m/s²; 10 s da v₁ = 10 m/s. 5 m/s — 2-jism tezligi, ya’ni 1-jismning o‘rtacha tezligi: tinch holatdan boshlagani uchun oxirgi tezlik ikki marta katta.",
+   "manba_bet": "32",
+   "tekshiruv": "10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 10,
+    "y_min": 0,
+    "y_max": 50,
+    "qadam_x": 1,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        8
+       ],
+       [
+        6,
+        18
+       ],
+       [
+        8,
+        32
+       ],
+       [
+        10,
+        50
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        50
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Oralig‘i 1,2 km bo‘lgan A va B punktlardan bir vaqtda bir-biriga qarab A dan tinch holatdan 0,5 m/s² tezlanish bilan avtomobil, B dan 10 m/s o‘zgarmas tezlik bilan velosipedchi jo‘nadi. Ular A dan qancha uzoqlikda uchrashadi?",
+   "A": "400 m",
+   "B": "≈ 521 m",
+   "C": "≈ 679 m",
+   "D": "600 m",
+   "kalit": "C",
+   "izoh": "0,25t² + 10t = 1200, t = −20 + √5200 ≈ 52,1 s; A dan 0,25 · 52,1² ≈ 679 m. 521 m — velosipedchi bosgan yo‘l (B dan masofa).",
+   "manba_bet": "35",
+   "tekshiruv": "0.25*(-20+sqrt(5200))**2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Oralig‘i 90 m bo‘lgan ikki jism tinch holatdan bir-biriga qarab bir vaqtda jo‘nadi. Uchrashguncha birinchi jism ikkinchisidan 2 marta ko‘p yo‘l bosdi. Birinchisining tezlanishi 2 m/s² bo‘lsa, ikkinchisiniki qancha?",
+   "A": "0,5 m/s²",
+   "B": "1 m/s²",
+   "C": "2 m/s²",
+   "D": "4 m/s²",
+   "kalit": "B",
+   "izoh": "Bir xil vaqtda tinch holatdan bosilgan yo‘l tezlanishga proporsional: a₂ = a₁/2 = 1 m/s². 4 m/s² — nisbatni teskari olish.",
+   "manba_bet": "35",
+   "tekshiruv": "1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir-biriga qarab 20 m/s va 15 m/s tezlik bilan ketayotgan ikki avtomobil orasidagi masofa 100 m bo‘lganda ikkalasi bir vaqtda 4 m/s² sekinlanish bilan tormozlandi. To‘xtagach ular orasida qancha masofa qoladi?",
+   "A": "≈ 21,9 m",
+   "B": "50 m",
+   "C": "≈ 78,1 m",
+   "D": "0 — ular to‘qnashadi",
+   "kalit": "A",
+   "izoh": "Tormozlanish yo‘llari 400/8 = 50 m va 225/8 ≈ 28,1 m; jami ≈ 78,1 m < 100 m. Qolgan masofa ≈ 21,9 m.",
+   "manba_bet": "28",
+   "tekshiruv": "100-400/8-225/8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun bir tomonga bir xil tezlanish bilan harakatlanayotgan ikki jism bir-biriga nisbatan tekis harakatlanadi?",
+   "A": "Ularning tezliklari farqi vaqt o‘tishi bilan o‘zgarmaydi",
+   "B": "Ular orasidagi masofa o‘zgarmaydi",
+   "C": "Tezlanish nisbiy harakatda doimo nolga teng",
+   "D": "Ularning tezliklari doimo teng bo‘ladi",
+   "kalit": "A",
+   "izoh": "v₁ − v₂ = (v₀₁ + at) − (v₀₂ + at) = v₀₁ − v₀₂ = const. Masofa esa shu o‘zgarmas nisbiy tezlik bilan tekis o‘zgaradi.",
+   "manba_bet": "12",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = t² + 2t va x₂ = 0,5t² + 2t + 8 (SI birliklarida). Uchrashuv paytida birinchi jismning ikkinchisiga nisbatan tezligi qancha?",
+   "A": "0",
+   "B": "4 m/s",
+   "C": "10 m/s",
+   "D": "6 m/s",
+   "kalit": "B",
+   "izoh": "0,5t² = 8, t = 4 s; v₁ = 2t + 2 = 10 m/s, v₂ = t + 2 = 6 m/s; nisbiy tezlik 4 m/s. 0 — uchrashuvda tezliklar ham teng deb o‘ylash.",
+   "manba_bet": "33",
+   "tekshiruv": "10-6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Poyezd tinch holatdan 0,5 m/s² tezlanish bilan jo‘nadi. Shu paytda oxirgi vagon eshigidan 15 m orqada bo‘lgan kechikkan yo‘lovchi 5 m/s tezlik bilan yugura boshladi. U qancha vaqtda eshikka yetib oladi?",
+   "A": "≈ 3,7 s da",
+   "B": "3 s da",
+   "C": "≈ 7,7 s da",
+   "D": "≈ 16,3 s da",
+   "kalit": "A",
+   "izoh": "5t = 15 + 0,25t², t² − 20t + 60 = 0, t = 10 − √40 ≈ 3,7 s (birinchi uchrashuv). 16,3 s — ikkinchi ildiz, yo‘lovchi undan oldin yetib boradi. 3 s — poyezd harakatini hisobga olmaslik.",
+   "manba_bet": "35",
+   "tekshiruv": "10-sqrt(40)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir nuqtadan bir vaqtda jo‘nagan ikki jism tezlik proyeksiyasining vaqtga bog‘liqligi berilgan. 6 s dan keyin ular orasidagi masofa qancha?",
+   "A": "6 m",
+   "B": "48 m",
+   "C": "66 m",
+   "D": "36 m",
+   "kalit": "C",
+   "izoh": "1-jism Ox bo‘ylab 6 · 6 = 36 m, 2-jism qarama-qarshi tomonga (2 + 8) · 6/2 = 30 m yurdi; masofa 66 m. 6 m — yo‘llar ayirmasi.",
+   "manba_bet": "32",
+   "tekshiruv": "36+30",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "vₓ, m/s",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": -8,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        6,
+        6
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        -2
+       ],
+       [
+        6,
+        -8
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Oralig‘i 100 m bo‘lgan ikki jism bir-biriga qarab tekis harakatlansa, 10 s da uchrashadi; bir tomonga harakatlansa, tezroq jism sekinrog‘iga 50 s da yetib oladi. Jismlarning tezliklari qancha?",
+   "A": "6 m/s va 4 m/s",
+   "B": "5 m/s va 5 m/s",
+   "C": "10 m/s va 2 m/s",
+   "D": "8 m/s va 2 m/s",
+   "kalit": "A",
+   "izoh": "v₁ + v₂ = 100/10 = 10 m/s, v₁ − v₂ = 100/50 = 2 m/s; v₁ = 6 m/s, v₂ = 4 m/s.",
+   "manba_bet": "12",
+   "tekshiruv": "6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir-biriga qarab tekis harakatlanayotgan ikki jism orasidagi masofa dastlab 150 m edi. Uchrashgandan 4 s keyin ular orasidagi masofa 60 m bo‘ldi. Ular harakat boshlanganidan qancha vaqtdan keyin uchrashgan?",
+   "A": "6 s",
+   "B": "2,5 s",
+   "C": "14 s",
+   "D": "10 s",
+   "kalit": "D",
+   "izoh": "Nisbiy tezlik 60/4 = 15 m/s; uchrashuvgacha 150/15 = 10 s. 14 s — uchrashuvdan keyingi 4 s ni qo‘shish.",
+   "manba_bet": "12",
+   "tekshiruv": "150/15"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Oralig‘i 300 m bo‘lgan ikki jism bir-biriga qarab jo‘nadi: velosipedchi 18 km/soat o‘zgarmas tezlik bilan, avtomobil tinch holatdan 2 m/s² tezlanish bilan. Uchrashuv paytida avtomobil tezligi qancha?",
+   "A": "30 m/s",
+   "B": "15 m/s",
+   "C": "≈ 34,6 m/s",
+   "D": "20 m/s",
+   "kalit": "A",
+   "izoh": "t² + 5t = 300, t = 15 s; v = 2 · 15 = 30 m/s. 34,6 m/s — velosipedchi harakatini hisobga olmaslik (t = √300).",
+   "manba_bet": "29",
+   "tekshiruv": "2*15"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Oldinda 10 m/s o‘zgarmas tezlik bilan avtomobil ketmoqda. Undan 50 m orqada turgan mototsiklchi 10 s da unga yetib olishi uchun tinch holatdan qanday tezlanish bilan jo‘nashi kerak?",
+   "A": "1,5 m/s²",
+   "B": "2 m/s²",
+   "C": "1 m/s²",
+   "D": "3 m/s²",
+   "kalit": "D",
+   "izoh": "a · 100/2 = 50 + 10 · 10 = 150, a = 3 m/s². 1 m/s² — avtomobil harakatini hisobga olmaslik (a · 50 = 50).",
+   "manba_bet": "35",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda qarama-qarshi tomonlarga ikki jism jo‘nadi: biri 6 m/s boshlang‘ich tezlik va 1 m/s² sekinlanish bilan (to‘xtagach joyida qoladi), ikkinchisi 2 m/s o‘zgarmas tezlik bilan. 10 s dan keyin ular orasidagi masofa qancha?",
+   "A": "18 m",
+   "B": "30 m",
+   "C": "38 m",
+   "D": "70 m",
+   "kalit": "C",
+   "izoh": "Birinchisi 6 s da to‘xtaydi, s₁ = 36/2 = 18 m; s₂ = 20 m; masofa 38 m. 30 m — s₁ = 6 · 10 − 50 = 10 m deb, to‘xtashni hisobga olmaslik.",
+   "manba_bet": "26",
+   "tekshiruv": "18+20"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda qarama-qarshi tomonlarga 10 m/s dan tezlik bilan ikki jism jo‘nadi. Birinchisi 1 m/s² tezlanish bilan tezlanadi, ikkinchisi 1 m/s² sekinlanish bilan sekinlanadi. 4 s dan keyin ular orasidagi masofa qancha?",
+   "A": "96 m",
+   "B": "64 m",
+   "C": "80 m",
+   "D": "48 m",
+   "kalit": "C",
+   "izoh": "s₁ = 40 + 8 = 48 m, s₂ = 40 − 8 = 32 m (ikkinchisi hali to‘xtamagan); masofa 80 m — tezlanishlar ta’siri o‘zaro yo‘qoladi.",
+   "manba_bet": "26",
+   "tekshiruv": "2*10*4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Oldinda 20 m/s tezlik bilan ketayotgan avtomobil 4 m/s² sekinlanish bilan tormozlanib, to‘xtab qoldi. Shu paytda undan 30 m orqada 10 m/s o‘zgarmas tezlik bilan ikkinchi avtomobil ketayotgan edi. Orqadagisi qancha vaqtda oldingisiga yetib keladi?",
+   "A": "5 s da",
+   "B": "8 s da",
+   "C": "3 s da",
+   "D": "≈ 7,1 s da",
+   "kalit": "B",
+   "izoh": "Oldingisi 5 s da to‘xtaydi, 50 m yuradi: u orqadagidan 80 m oldinda qoladi; 80/10 = 8 s. 7,1 s — to‘xtashni hisobga olmay, kvadrat tenglamani yechish natijasi.",
+   "manba_bet": "35",
+   "tekshiruv": "8"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Oralig‘i 300 m bo‘lgan ikki jism bir-biriga qarab jo‘nadi: biri 10 m/s o‘zgarmas tezlik bilan, ikkinchisi 20 m/s boshlang‘ich tezlik va 2 m/s² sekinlanish bilan (to‘xtagach joyida qoladi). Ular qancha vaqtdan keyin uchrashadi?",
+   "A": "15 s",
+   "B": "20 s",
+   "C": "10 s",
+   "D": "Uchrashmaydi",
+   "kalit": "B",
+   "izoh": "30t − t² = 300 ning ildizi yo‘q, lekin ikkinchisi 10 s da to‘xtab, 100 m yuradi. Qolgan 300 − 100 = 200 m ni birinchisi 20 s da bosadi.",
+   "manba_bet": "35",
+   "tekshiruv": "20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "20 m/s tezlik bilan ketayotgan avtomobil oldinda 40 m masofada xuddi shu tomonga ketayotgan va shu paytdan 10 m/s dan 1 m/s² tezlanish bilan tezlana boshlagan mashinaga yetib keldi. Qancha vaqt davomida orqadagi avtomobil oldinda bo‘ladi?",
+   "A": "≈ 5,5 s",
+   "B": "≈ 8,9 s",
+   "C": "≈ 14,5 s",
+   "D": "10 s",
+   "kalit": "B",
+   "izoh": "20t = 40 + 10t + 0,5t², t² − 20t + 80 = 0, t = 10 ∓ √20: ≈ 5,5 s da quvib o‘tadi, ≈ 14,5 s da yana ortda qoladi. Oraliq 2√20 ≈ 8,9 s.",
+   "manba_bet": "35",
+   "tekshiruv": "2*sqrt(20)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri 12 m/s boshlang‘ich tezlik va 2 m/s² sekinlanish bilan (to‘xtagach joyida qoladi), ikkinchisi tinch holatdan 1 m/s² tezlanish bilan. Ular qachon uchrashadi?",
+   "A": "8 s da",
+   "B": "6 s da",
+   "C": "≈ 8,5 s da",
+   "D": "12 s da",
+   "kalit": "C",
+   "izoh": "12t − t² = 0,5t² dan t = 8 s, lekin birinchisi 6 s da x = 36 m da to‘xtaydi. Ikkinchisi 36 m ga 0,5t² = 36, t = √72 ≈ 8,5 s da yetadi.",
+   "manba_bet": "35",
+   "tekshiruv": "sqrt(72)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir avtomobil chorrahadan 40 m sharqda turib g‘arbga, ikkinchisi chorrahadan 30 m janubda turib shimolga bir vaqtda 10 m/s dan tekis harakatlana boshladi. Ular orasidagi eng kichik masofa qancha bo‘ladi?",
+   "A": "0",
+   "B": "10 m",
+   "C": "50 m",
+   "D": "≈ 7,1 m",
+   "kalit": "D",
+   "izoh": "d² = (40 − 10t)² + (10t − 30)², eng kichik qiymat t = 3,5 s da: d = √(5² + 5²) ≈ 7,1 m. 10 m — t = 3 s yoki 4 s dagi masofa.",
+   "manba_bet": "12",
+   "tekshiruv": "5*sqrt(2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki jismning harakat tenglamalari: x₁ = 5 + 2t + 1,5t² va x₂ = 20 − 4t + 1,5t² (SI birliklarida). Ular qachon va qayerda uchrashadi?",
+   "A": "Uchrashmaydi, chunki tezlanishlar teng",
+   "B": "t = 2,5 s da, x = 10 m nuqtada",
+   "C": "t = 2,5 s da, x ≈ 19,4 m nuqtada",
+   "D": "t ≈ 3,2 s da, x ≈ 26 m nuqtada",
+   "kalit": "C",
+   "izoh": "1,5t² hadlari qisqaradi: 5 + 2t = 20 − 4t, t = 2,5 s; x = 5 + 5 + 9,375 ≈ 19,4 m. 10 m — 1,5t² hadini joyni hisoblashda tashlab yuborish.",
+   "manba_bet": "35",
+   "tekshiruv": "5+5+1.5*6.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Birinchi avtomobil tinch holatdan 1 m/s² tezlanish bilan jo‘nadi. 4 s dan keyin shu joydan xuddi shu tomonga ikkinchisi tinch holatdan 1,5 m/s² tezlanish bilan jo‘nadi. Ikkinchisi yetib olguncha ular orasidagi eng katta masofa qancha?",
+   "A": "8 m",
+   "B": "16 m",
+   "C": "48 m",
+   "D": "24 m",
+   "kalit": "D",
+   "izoh": "d = 0,5t² − 0,75(t − 4)²; tezliklar tenglashganda t = 1,5(t − 4), t = 12 s: d = 72 − 48 = 24 m. 8 m — ikkinchisi jo‘nagan paytdagi masofa.",
+   "manba_bet": "35",
+   "tekshiruv": "24"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga ikki jism jo‘nadi: biri 6 m/s o‘zgarmas tezlik bilan, ikkinchisi 2 m/s boshlang‘ich tezlik va 1 m/s² tezlanish bilan. Ular orasidagi eng katta masofa qancha va ikkinchisi birinchisiga qachon yetib oladi?",
+   "A": "16 m; 8 s da",
+   "B": "8 m; 4 s da",
+   "C": "4 m; 8 s da",
+   "D": "8 m; 8 s da",
+   "kalit": "D",
+   "izoh": "d = 4t − 0,5t²: eng katta qiymat t = 4 s da 8 m; d = 0 dan t = 8 s. 4 s — tezliklar tenglashgan payt, uchrashuv emas.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "A va B oralig‘i 400 m. A dan avtomobil tinch holatdan 1 m/s² tezlanish bilan jo‘nab, yo‘lning o‘rtasidan boshlab xuddi shunday sekinlanish bilan B da to‘xtaydi. Bir vaqtda B dan A tomon 5 m/s tezlik bilan velosipedchi jo‘nadi. Ular qachon uchrashadi?",
+   "A": "≈ 24,4 s da",
+   "B": "20 s da",
+   "C": "≈ 23,7 s da",
+   "D": "32 s da",
+   "kalit": "A",
+   "izoh": "Avtomobil 20 s da yo‘l o‘rtasiga yetadi (20 m/s); 0,5t² + 5t = 400 ning ildizi 23,7 s > 20 s — yaroqsiz. τ = t − 20 uchun 200 + 20τ − 0,5τ² = 300 − 5τ, τ ≈ 4,4 s; t ≈ 24,4 s.",
+   "manba_bet": "35",
+   "tekshiruv": "20+25-sqrt(425)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jism koordinatasining vaqtga bog‘liqligi berilgan: 1-jism tekis sekinlanib, t = 4 s da to‘xtaydi va joyida qoladi. Jismlar ikkinchi marta qachon uchrashadi?",
+   "A": "4 s da",
+   "B": "6 s da",
+   "C": "8 s da",
+   "D": "≈ 5,2 s da",
+   "kalit": "B",
+   "izoh": "x₁ = 8t − t² (t ≤ 4 s), keyin x₁ = 16 m; x₂ = 4 + 2t. 8t − t² = 4 + 2t ning ikkinchi ildizi ≈ 5,2 s — to‘xtagandan keyin yaroqsiz; 4 + 2t = 16 dan t = 6 s.",
+   "manba_bet": "35",
+   "tekshiruv": "6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "x, m",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 20,
+    "qadam_x": 1,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        7
+       ],
+       [
+        2,
+        12
+       ],
+       [
+        3,
+        15
+       ],
+       [
+        4,
+        16
+       ],
+       [
+        8,
+        16
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        4
+       ],
+       [
+        8,
+        20
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir nuqtadan bir vaqtda bir tomonga jo‘nagan ikki jism tezligining qiymatlari berilgan. Jismlar qachon uchrashadi?",
+   "A": "8 s da",
+   "B": "10 s da",
+   "C": "6 s da",
+   "D": "4 s da",
+   "kalit": "A",
+   "izoh": "a₁ = −1 m/s², a₂ = 1,5 m/s²; 10t − 0,5t² = 0,75t², t = 8 s (bu paytda v₁ = 2 m/s, birinchisi hali to‘xtamagan). 4 s — tezliklar tenglashgan payt.",
+   "manba_bet": "35",
+   "tekshiruv": "8",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, s",
+     "v₁, m/s",
+     "v₂, m/s"
+    ],
+    "qatorlar": [
+     [
+      0,
+      10,
+      0
+     ],
+     [
+      2,
+      8,
+      3
+     ],
+     [
+      4,
+      6,
+      6
+     ],
+     [
+      6,
+      4,
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Tormozlanayotgan va tekis harakatlanayotgan ikki jism uchun uchrashuv tenglamasi t₁ = 2 s va t₂ = 12 s ildizlarni berdi. Tormozlanayotgan jism 7 s da to‘xtashi ma’lum. Qaysi xulosa to‘g‘ri?",
+   "A": "Faqat 12 s dagi uchrashuv haqiqiy",
+   "B": "Ikkala ildiz ham haqiqiy uchrashuv paytlari",
+   "C": "2 s dagi uchrashuv haqiqiy; ikkinchi uchrashuvni to‘xtagan jism holatidan qayta hisoblash kerak",
+   "D": "Ikkala ildiz ham yaroqsiz, jismlar uchrashmaydi",
+   "kalit": "C",
+   "izoh": "Tenglama tezlanish o‘zgarmas deb tuzilgan; t > 7 s da bu shart buziladi, shuning uchun t₂ = 12 s ishonchsiz. To‘xtagandan keyin jism koordinatasi o‘zgarmaydi — ikkinchi uchrashuv shu holatdan topiladi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki jism bir nuqtadan 4 s farq bilan bir tomonga 20 m/s boshlang‘ich tezlik va 2 m/s² o‘zgarmas sekinlanish bilan jo‘nadi (to‘xtagach, shu tezlanish bilan orqaga qaytadi). Birinchisi jo‘nagandan qancha vaqt o‘tgach ular uchrashadi?",
+   "A": "8 s",
+   "B": "6 s",
+   "C": "10 s",
+   "D": "12 s",
+   "kalit": "D",
+   "izoh": "20t − t² = 20(t − 4) − (t − 4)² dan 8t = 96, t = 12 s (x = 96 m). 10 s — birinchisining to‘xtash payti; bunda u hali uchrashmagan.",
+   "manba_bet": "26",
+   "tekshiruv": "12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 100 m bo‘lgan poyezd tinch holatdan 0,5 m/s² tezlanish bilan jo‘nadi. Shu paytda parallel yo‘lda poyezd oxiri bilan tenglashgan velosipedchi xuddi shu tomonga 10 m/s tezlik bilan ketmoqda. Velosipedchi poyezd boshiga yetadimi?",
+   "A": "Yo‘q, eng kichik oraliq 10 m bo‘ladi",
+   "B": "Ha, 20 s da poyezd boshi bilan tenglashadi, lekin o‘zib keta olmaydi",
+   "C": "Ha, 10 s da yetib, o‘zib ketadi",
+   "D": "Ha, ikki marta: 10 s va 30 s da",
+   "kalit": "B",
+   "izoh": "10t = 100 + 0,25t², t² − 40t + 400 = 0, (t − 20)² = 0 — yagona ildiz: shu paytda tezliklar teng (10 m/s), velosipedchi poyezd boshiga faqat «tegib» o‘tadi.",
+   "manba_bet": "35",
+   "tekshiruv": "20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Avtobus bekatdan tinch holatdan 1 m/s² tezlanish bilan jo‘nadi. Shu paytda bekatdan 20 m orqada yo‘lovchi yugura boshladi. Avtobusga yetib olishi uchun yo‘lovchining o‘zgarmas tezligi kamida qancha bo‘lishi kerak?",
+   "A": "≈ 6,3 m/s",
+   "B": "≈ 4,5 m/s",
+   "C": "20 m/s",
+   "D": "10 m/s",
+   "kalit": "A",
+   "izoh": "vt = 20 + 0,5t² tenglamasi ildizga ega bo‘lishi uchun diskriminant ≥ 0: v² ≥ 2 · 1 · 20, v ≥ √40 ≈ 6,3 m/s. 4,5 m/s — √20, 2 ko‘paytuvchini unutish.",
+   "manba_bet": "35",
+   "tekshiruv": "sqrt(40)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Bir nuqtadan bir vaqtda bir tomonga jo‘nagan ikki jismdan biri o‘zgarmas tezlik bilan, ikkinchisi tinch holatdan tekis tezlanuvchan harakatlanadi. Yetib olgunga qadar o‘tgan vaqtning qaysi paytida ular orasidagi masofa eng katta bo‘ladi?",
+   "A": "Yetib olishdan oldingi oxirgi sekundda",
+   "B": "Birinchi chorak oxirida",
+   "C": "Uchdan ikki qismi o‘tganda",
+   "D": "Roppa-rosa yarmida",
+   "kalit": "D",
+   "izoh": "Yetib olish vaqti t = 2v/a, tezliklar tenglashish vaqti v/a — aynan uning yarmi. Masofa shu paytda eng katta.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir-biriga qarab 15 m/s va 25 m/s tezlik bilan ketayotgan ikki avtomobil orasidagi masofa 85 m bo‘lganda ikkalasi bir xil sekinlanish bilan tormozlana boshladi. To‘qnashmaslik uchun sekinlanish kamida qancha bo‘lishi kerak?",
+   "A": "2,5 m/s²",
+   "B": "≈ 9,4 m/s²",
+   "C": "5 m/s²",
+   "D": "10 m/s²",
+   "kalit": "C",
+   "izoh": "Tormozlanish yo‘llari yig‘indisi 85 m dan oshmasligi kerak: (225 + 625)/(2a) ≤ 85, a ≥ 5 m/s². 10 m/s² — maxrajdagi 2 ni unutish.",
+   "manba_bet": "28",
+   "tekshiruv": "5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Qo‘llash",
+   "savol": "Ikki jism bir tomonga harakatlanmoqda: birinchisining tezlanishi 3 m/s², ikkinchisiniki 1 m/s² (ikkalasi ham harakat yo‘nalishida). Birinchi jismga nisbatan ikkinchisining tezlanishi qanday?",
+   "A": "2 m/s², birinchisining harakatiga qarama-qarshi",
+   "B": "2 m/s², birinchisining harakati yo‘nalishida",
+   "C": "4 m/s², birinchisining harakatiga qarama-qarshi",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "Nisbiy tezlanish a₂ − a₁ = 1 − 3 = −2 m/s²: birinchi jism bilan bog‘langan sanoq sistemasida ikkinchisi orqaga qarab tezlanadi.",
+   "manba_bet": "12",
+   "tekshiruv": "3-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Birinchi jism 10 m/s o‘zgarmas tezlik bilan jo‘nadi. 5 s dan keyin shu nuqtadan xuddi shu tomonga ikkinchi jism tinch holatdan 4 m/s² tezlanish bilan jo‘nadi. Yetib olgan paytda ikkinchi jismning tezligi qancha?",
+   "A": "≈ 32,4 m/s",
+   "B": "≈ 26 m/s",
+   "C": "10 m/s",
+   "D": "20 m/s",
+   "kalit": "A",
+   "izoh": "2τ² = 10(τ + 5) dan τ² − 5τ − 25 = 0, τ ≈ 8,1 s; v = 4τ ≈ 32,4 m/s. 20 m/s — «yetib olganda tezlik 2v» qoidasi, u faqat bir vaqtda jo‘nashda o‘rinli.",
+   "manba_bet": "35",
+   "tekshiruv": "2*(5+sqrt(125))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Ikki jismning uchrashuv tenglamasi x₁(t) = x₂(t) yagona ildizga (diskriminant nolga teng) ega bo‘ldi. Bu holat nimani bildiradi?",
+   "A": "Jismlar shu paytdan boshlab birga harakatlanadi",
+   "B": "Jismlar uchrashmaydi, faqat eng kichik masofaga yaqinlashadi",
+   "C": "Jismlar bir marta uchrashadi va shu paytda tezliklari teng — biri ikkinchisidan o‘zib ketmaydi",
+   "D": "Jismlar ikki marta uchrashadi",
+   "kalit": "C",
+   "izoh": "Ikki ildiz qo‘shilib ketgan: koordinatalar faqat bir paytda tenglashadi, x₂ − x₁ ayirmasi esa ishorasini o‘zgartirmaydi — bu tezliklar tengligini bildiradi.",
+   "manba_bet": "35",
+   "tekshiruv": null
+  }
+ ]
+}

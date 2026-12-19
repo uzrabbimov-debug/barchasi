@@ -1,0 +1,1665 @@
+{
+ "mavzu_id": 759,
+ "mavzu_kodi": "fzi_081",
+ "mavzu": "Elektr maydondagi dielektriklar",
+ "bolim": "ELEKTROSTATIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 11.6 (484–488: dielektriklar, uch turi, qutblanish (elektron, dipolli, ionli), bog‘langan zaryadlar, qutblanganlik P = ε₀χE, ε = E₀/E = F₀/F = 1 + χ, ε qiymatlari, segnetoelektriklar, pyezoelektriklar, elektr dipol p = ql, M = pE sin α, A = pE); 11.1–11.3 (Kulon qonuni, kuchlanganlik muhitda)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi qatorda faqat dielektriklar keltirilgan?",
+   "A": "Shisha, chinni, ebonit, kauchuk",
+   "B": "Mis, grafit, tuz eritmasi",
+   "C": "Simob, alyuminiy, ko‘mir",
+   "D": "Germaniy, kremniy, selen",
+   "kalit": "A",
+   "izoh": "Dielektriklarda erkin zaryad deyarli yo‘q: shisha, chinni, ebonit, kauchuk, toza suv, kerosin, parafin, moylar, gazlar.",
+   "manba_bet": "484",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi moddalar qutbsiz dielektriklarga kiradi?",
+   "A": "Mis, temir, alyuminiy",
+   "B": "NaCl, KCl, KBr",
+   "C": "Suv, spirt, aseton",
+   "D": "Parafin, benzol, polietilen",
+   "kalit": "D",
+   "izoh": "Qutbsiz dielektrik molekulasida zaryad markazlari ustma-ust tushadi: parafin, benzol, polietilen, H₂, O₂, N₂. Suv, spirt — qutbli.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi moddalar qutbli dielektriklarga kiradi?",
+   "A": "Parafin, benzol, polietilen",
+   "B": "Vodorod, kislorod, azot",
+   "C": "Suv, spirt, aseton, ammiak",
+   "D": "NaCl, KCl, KBr",
+   "kalit": "C",
+   "izoh": "Qutbli molekula maydonsiz ham dipol: suv, spirt, aseton, ammiak. NaCl, KCl, KBr — ionli kristallar.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ionli kristall dielektriklarga qaysi moddalar misol bo‘ladi?",
+   "A": "H₂, O₂, N₂",
+   "B": "NaCl, KCl, KBr",
+   "C": "Suv, spirt, aseton",
+   "D": "Germaniy, kremniy",
+   "kalit": "B",
+   "izoh": "Ionli kristallar — turli ishorali ionlar panjarasi: NaCl, KCl, KBr.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qutbsiz dielektrik molekulasining xususiyati qanday?",
+   "A": "Musbat va manfiy zaryad markazlari ustma-ust tushmaydi",
+   "B": "Molekulada faqat musbat zaryad bor",
+   "C": "Molekula erkin elektronga ega",
+   "D": "Musbat va manfiy zaryad markazlari ustma-ust tushadi",
+   "kalit": "D",
+   "izoh": "Qutbsiz molekulada zaryad markazlari ustma-ust — maydonsiz dipol momenti nol.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Dielektrikning qutblanishi deb nimaga aytiladi?",
+   "A": "Dielektrikka tashqaridan zaryad berilishi",
+   "B": "Dielektrikning eritilib o‘tkazgichga aylanishi",
+   "C": "Tashqi maydonda dipollarning vujudga kelishi yoki maydon bo‘ylab tartibli joylashishi",
+   "D": "Erkin elektronlarning dielektrik sirtiga siljishi",
+   "kalit": "C",
+   "izoh": "Qutblanishda molekulalar dipolga aylanadi yoki mavjud dipollar maydon bo‘ylab buriladi; erkin elektron siljishi — o‘tkazgichga xos.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektron qutblanish qaysi dielektriklarga xos?",
+   "A": "Ionli kristallarga",
+   "B": "Qutbli dielektriklarga",
+   "C": "Qutbsiz dielektriklarga",
+   "D": "Metallarga",
+   "kalit": "C",
+   "izoh": "Qutbsiz molekulada maydon zaryad markazlarini qarama-qarshi siljitib, uni dipolga aylantiradi — elektron qutblanish.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Dipolli (yo‘nalish bo‘yicha) qutblanish qaysi dielektriklarda kuzatiladi?",
+   "A": "Qutbli dielektriklarda",
+   "B": "Yarimo‘tkazgichlarda",
+   "C": "Qutbsiz dielektriklarda",
+   "D": "Ionli kristallarda",
+   "kalit": "A",
+   "izoh": "Qutbli molekulalar tayyor dipol; maydon ularni o‘z yo‘nalishi bo‘ylab buradi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nisbiy dielektrik singdiruvchanlikning ta’rif formulasi qaysi?",
+   "A": "ε = F/F₀",
+   "B": "ε = E₀/E",
+   "C": "ε = E/E₀",
+   "D": "ε = E₀/F₀",
+   "kalit": "B",
+   "izoh": "ε = E₀/E = F₀/F: dielektrik vakuumdagi maydonni necha marta susaytirishini ko‘rsatadi.",
+   "manba_bet": "487",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nisbiy dielektrik singdiruvchanlik ε qanday birlikda o‘lchanadi?",
+   "A": "F/m",
+   "B": "V/m",
+   "C": "C²/(N·m²)",
+   "D": "Birliksiz kattalik",
+   "kalit": "D",
+   "izoh": "ε — bir xil kattaliklar nisbati (E₀/E), birligi yo‘q. F/m — elektr doimiysi ε₀ ning birligi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Dielektrik singdiruvchanlik ε va dielektrik qabul qiluvchanlik χ qanday bog‘langan?",
+   "A": "ε = χ/ε₀",
+   "B": "ε = χ − 1",
+   "C": "ε = 1 + χ",
+   "D": "ε = ε₀χ",
+   "kalit": "C",
+   "izoh": "ε = 1 + χ. Vakuumda χ = 0, ε = 1.",
+   "manba_bet": "487",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Toza suvning nisbiy dielektrik singdiruvchanligi qancha?",
+   "A": "2,2",
+   "B": "81",
+   "C": "1,0006",
+   "D": "9",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada toza suv uchun ε = 81 berilgan; 2,2 — parafin, 1,0006 — havo.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Havoning nisbiy dielektrik singdiruvchanligi qancha?",
+   "A": "1,0006",
+   "B": "0,9994",
+   "C": "81",
+   "D": "2,2",
+   "kalit": "A",
+   "izoh": "Havo uchun ε = 1,0006 — vakuumdagidan juda kam farq qiladi, shuning uchun havoda ko‘pincha ε ≈ 1 olinadi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi modda segnetoelektriklarga kiradi va uning ε si taxminan qancha?",
+   "A": "Kvars, ε ≈ 4,5",
+   "B": "Parafin, ε ≈ 2,2",
+   "C": "Toza suv, ε ≈ 81",
+   "D": "Segnet tuzi, ε ≈ 10 000",
+   "kalit": "D",
+   "izoh": "Segnetoelektriklarda (segnet tuzi, bariy titanati) ε bir necha mingga yetadi; segnet tuzida ≈ 10 000.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qutblanganlik P ning SI dagi birligi qaysi?",
+   "A": "C/m³",
+   "B": "C·m",
+   "C": "V/m",
+   "D": "C/m²",
+   "kalit": "D",
+   "izoh": "P = Σp/V: (C·m)/m³ = C/m². C·m — dipol momenti birligi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektr dipol momenti qaysi formula bilan aniqlanadi?",
+   "A": "p = ql",
+   "B": "p = ql²",
+   "C": "p = q/l",
+   "D": "p = qE",
+   "kalit": "A",
+   "izoh": "Dipol momenti zaryad moduli va zaryadlar orasidagi masofa (elka) ko‘paytmasiga teng: p = ql, birligi C·m.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Dipol momenti vektori qanday yo‘nalgan?",
+   "A": "Dipol o‘qiga tik",
+   "B": "Dipol o‘qi bo‘ylab manfiy zaryaddan musbat zaryad tomon",
+   "C": "Dipol o‘qi bo‘ylab musbat zaryaddan manfiy zaryad tomon",
+   "D": "Doim tashqi maydon bo‘ylab",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada p o‘q bo‘ylab manfiy zaryaddan musbat zaryad tomon yo‘nalgan deb berilgan.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli maydondagi dipolga ta’sir etuvchi juft kuch momenti qaysi formula bilan hisoblanadi?",
+   "A": "M = pE sin α",
+   "B": "M = qE sin α",
+   "C": "M = pE cos α",
+   "D": "M = pE tg α",
+   "kalit": "A",
+   "izoh": "M = qEl sin α = pE sin α; α — p va E orasidagi burchak. p ⊥ E da moment eng katta.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Dielektrik qabul qiluvchanlik χ haqida qaysi fikr to‘g‘ri?",
+   "A": "Hamma moddalar uchun bir xil",
+   "B": "Birliksiz, doim musbat, modda tuzilishi va temperaturaga bog‘liq",
+   "C": "Birligi F/m, manfiy bo‘lishi mumkin",
+   "D": "Doim 1 dan katta va temperaturaga bog‘liq emas",
+   "kalit": "B",
+   "izoh": "Qo‘llanmada χ birliksiz, doim χ > 0, modda tuzilishi va temperaturasiga bog‘liq deyilgan.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Dielektrikdagi bog‘langan zaryadlar maydoni E′ tashqi E₀ maydonga nisbatan qanday yo‘nalgan?",
+   "A": "Bog‘langan zaryadlar maydon hosil qilmaydi",
+   "B": "Unga tik",
+   "C": "Unga qarama-qarshi",
+   "D": "U bilan bir yo‘nalishda",
+   "kalit": "C",
+   "izoh": "E′ tashqi maydonga qarshi, shuning uchun dielektrikda E = E₀ − E′ kichrayadi, lekin nolga tushmaydi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 12 kV/m bo‘lgan bir jinsli maydonga unga tik kvars plastinka (ε = 4,5) qo‘yildi. Plastinka ichidagi kuchlanganlik qancha?",
+   "A": "7,5 kV/m",
+   "B": "54 kV/m",
+   "C": "≈ 2,7 kV/m",
+   "D": "12 kV/m",
+   "kalit": "C",
+   "izoh": "E = E₀/ε = 12/4,5 ≈ 2,7 kV/m. 54 kV/m — ε ga ko‘paytirilgan, 7,5 — ayirilgan.",
+   "manba_bet": "487",
+   "tekshiruv": "12/4.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ebonitning nisbiy dielektrik singdiruvchanligi 3 ga teng. Uning dielektrik qabul qiluvchanligi qancha?",
+   "A": "3",
+   "B": "2",
+   "C": "4",
+   "D": "1/3",
+   "kalit": "B",
+   "izoh": "ε = 1 + χ dan χ = ε − 1 = 2. 4 — χ = ε + 1 deb olingan.",
+   "manba_bet": "487",
+   "tekshiruv": "3-1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Kahrabo uchun dielektrik qabul qiluvchanlik χ = 1,8. Uning nisbiy dielektrik singdiruvchanligi qancha?",
+   "A": "2,8",
+   "B": "0,8",
+   "C": "3,6",
+   "D": "1,8",
+   "kalit": "A",
+   "izoh": "ε = 1 + χ = 2,8 — qo‘llanmadagi kahrabo qiymati. 0,8 — ayirilgan, 1,8 — χ ning o‘zi.",
+   "manba_bet": "487",
+   "tekshiruv": "1+1.8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Dipol zaryadlari ±2 nC, ular orasidagi masofa 3 mm. Dipol momenti qancha?",
+   "A": "6,7·10⁻⁷ C·m",
+   "B": "1,2·10⁻¹¹ C·m",
+   "C": "6·10⁻⁹ C·m",
+   "D": "6·10⁻¹² C·m",
+   "kalit": "D",
+   "izoh": "p = ql = 2·10⁻⁹·3·10⁻³ = 6·10⁻¹² C·m. 1,2·10⁻¹¹ — ikki zaryad yig‘indisi (4 nC) olingan, 6,7·10⁻⁷ — q/l.",
+   "manba_bet": "485",
+   "tekshiruv": "2e-9*3e-3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Momenti 4·10⁻¹² C·m bo‘lgan dipol kuchlanganligi 5 kV/m bo‘lgan bir jinsli maydonga tik joylashgan. Unga ta’sir etuvchi juft kuch momenti qancha?",
+   "A": "8·10⁻¹⁶ N·m",
+   "B": "1·10⁻⁸ N·m",
+   "C": "2·10⁻⁸ N·m",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "α = 90°: M = pE sin 90° = 4·10⁻¹²·5·10³ = 2·10⁻⁸ N·m. 0 — p ∥ E holati bilan adashtirish.",
+   "manba_bet": "485",
+   "tekshiruv": "4e-12*5e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Dipol momenti bir jinsli maydon kuchlanganligi bilan bir yo‘nalishda (p ∥ E). Dipolga ta’sir etuvchi juft kuch momenti qanday?",
+   "A": "pE ga teng",
+   "B": "Nolga teng",
+   "C": "Eng katta qiymatga ega",
+   "D": "pE/2 ga teng",
+   "kalit": "B",
+   "izoh": "M = pE sin α: α = 0° da sin α = 0, moment nol. Eng katta moment p ⊥ E da.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun qutbli dielektrikda tashqi maydon bo‘lmaganda natijaviy dipol momenti nolga teng?",
+   "A": "Issiqlik harakati tufayli dipollar tartibsiz yo‘nalgan",
+   "B": "Dipollar ionlarga ajralib ketadi",
+   "C": "Molekulalarda zaryad markazlari ustma-ust tushadi",
+   "D": "Qutbli molekulalar dipol emas",
+   "kalit": "A",
+   "izoh": "Qutbli molekula o‘zi dipol, lekin issiqlik harakati ularni tartibsiz yo‘naltiradi — yig‘indi moment nol.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Qutbli dielektrik isitilsa, bir xil maydonda uning dipolli qutblanishi qanday o‘zgaradi?",
+   "A": "Nolga tushadi, chunki dipollar yo‘qoladi",
+   "B": "O‘zgarmaydi, chunki dipollar soni o‘zgarmaydi",
+   "C": "Ortadi, chunki molekulalar tezroq buriladi",
+   "D": "Kamayadi, chunki issiqlik harakati dipollar tartibini buzadi",
+   "kalit": "D",
+   "izoh": "Dipolli qutblanishga issiqlik harakati xalaqit beradi; temperatura ortsa tartiblanish susayadi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Pyezoelektriklardan (kvars, segnet tuzi) nima yasaladi?",
+   "A": "Faradey qafaslari",
+   "B": "Elektr tokini o‘tkazuvchi simlar",
+   "C": "Elektroskop yaproqchalari",
+   "D": "Ultratovush generatorlari va elektroakustik asboblar",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada pyezoelektriklardan ultratovush generatorlari va elektroakustik asboblar yasalishi aytilgan.",
+   "manba_bet": "488",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Dielektrik qabul qiluvchanligi χ = 2 bo‘lgan dielektrik ichida kuchlanganlik 1 kV/m. Qutblanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "1,77·10⁻⁵ C/m²",
+   "B": "1,77·10⁻⁸ C/m²",
+   "C": "2,66·10⁻⁸ C/m²",
+   "D": "8,85·10⁻⁹ C/m²",
+   "kalit": "B",
+   "izoh": "P = ε₀χE = 8,85·10⁻¹²·2·10³ = 1,77·10⁻⁸ C/m². 2,66·10⁻⁸ — χ o‘rniga ε = 3 olingan.",
+   "manba_bet": "486",
+   "tekshiruv": "8.85e-12*2*1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ba’zi dielektriklarning ε qiymatlari berilgan. 9 kV/m tashqi maydonga tik qo‘yilgan qaysi plastinka ichida kuchlanganlik 3 kV/m bo‘ladi?",
+   "A": "Ebonit",
+   "B": "Kahrabo",
+   "C": "Parafin",
+   "D": "Kvars",
+   "kalit": "A",
+   "izoh": "ε = E₀/E = 9/3 = 3 — ebonit. Kahrabo (2,8) yaqin, lekin unda E ≈ 3,2 kV/m bo‘ladi.",
+   "manba_bet": "486",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Modda",
+     "ε"
+    ],
+    "qatorlar": [
+     [
+      "Parafin",
+      "2,2"
+     ],
+     [
+      "Kahrabo",
+      "2,8"
+     ],
+     [
+      "Ebonit",
+      "3"
+     ],
+     [
+      "Kvars",
+      "4,5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Sluda (ε = 6) plastinka ichida kuchlanganlik 400 V/m. Tashqi maydon kuchlanganligi qancha?",
+   "A": "≈ 67 V/m",
+   "B": "2,8 kV/m",
+   "C": "2,4 kV/m",
+   "D": "400 V/m",
+   "kalit": "C",
+   "izoh": "E₀ = εE = 6·400 = 2 400 V/m. 67 V/m — ε ga bo‘lingan.",
+   "manba_bet": "487",
+   "tekshiruv": "6*400/1e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tashqi maydon 10 kV/m, unga tik qo‘yilgan dielektrik plastinka ichida 2 kV/m. Dielektrik qabul qiluvchanlik qancha?",
+   "A": "8",
+   "B": "4",
+   "C": "5",
+   "D": "0,25",
+   "kalit": "B",
+   "izoh": "ε = E₀/E = 5, χ = ε − 1 = 4. 5 — ε ning o‘zi.",
+   "manba_bet": "487",
+   "tekshiruv": "10/2-1"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Momenti 3·10⁻¹² C·m bo‘lgan dipol kuchlanganligi 2 kV/m bo‘lgan maydonga tik turibdi. U maydon bo‘ylab burilganda maydon qancha ish bajaradi?",
+   "A": "6·10⁻⁹ J",
+   "B": "3·10⁻⁹ J",
+   "C": "0",
+   "D": "1,5·10⁻¹⁵ J",
+   "kalit": "A",
+   "izoh": "Maydonga tik dipolni maydon bo‘ylab burishda A = pE = 3·10⁻¹²·2·10³ = 6·10⁻⁹ J.",
+   "manba_bet": "485",
+   "tekshiruv": "3e-12*2e3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ionli kristallarda qutblanish qanday sodir bo‘ladi?",
+   "A": "Faqat erkin elektronlar maydonga qarshi siljiydi",
+   "B": "Musbat ionlar maydon bo‘ylab, manfiylari maydonga qarshi siljiydi",
+   "C": "Ionlar o‘z o‘qi atrofida maydon bo‘ylab buriladi",
+   "D": "Ikkala ishorali ionlar maydon bo‘ylab siljiydi",
+   "kalit": "B",
+   "izoh": "Ionli qutblanishda musbat va manfiy ionlar qarama-qarshi tomonlarga siljiydi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Segnet tuzidan (ε ≈ 10 000) yasalgan plastinka kuchlanganligi 50 kV/m bo‘lgan maydonga tik qo‘yildi. Plastinka ichidagi kuchlanganlik qancha?",
+   "A": "500 MV/m",
+   "B": "50 V/m",
+   "C": "5 V/m",
+   "D": "0,5 V/m",
+   "kalit": "C",
+   "izoh": "E = E₀/ε = 5·10⁴/10⁴ = 5 V/m — segnetoelektrik maydonni juda kuchli susaytiradi.",
+   "manba_bet": "486",
+   "tekshiruv": "50e3/1e4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil tashqi maydonga shisha (ε = 7) va toza suv (ε = 81) qatlamlari kiritildi. Qaysi birida maydon kuchsizroq va necha marta?",
+   "A": "Suvda, ≈ 11,6 marta",
+   "B": "Shishada, ≈ 11,6 marta",
+   "C": "Ikkalasida bir xil",
+   "D": "Suvda, 74 marta",
+   "kalit": "A",
+   "izoh": "E = E₀/ε: E_shisha/E_suv = 81/7 ≈ 11,6 — suvda kuchsizroq. 74 — ε lar ayirmasi olingan.",
+   "manba_bet": "486",
+   "tekshiruv": "81/7"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Shisha qachon o‘tkazgichga aylanadi?",
+   "A": "Sovitilganda",
+   "B": "Qutblanganda",
+   "C": "Elektr maydonga kiritilganda",
+   "D": "Eritilganda",
+   "kalit": "D",
+   "izoh": "Bo‘linish shartli: shisha nam havoda izolatorlik xossasini yo‘qotadi, eritilsa o‘tkazgich bo‘ladi.",
+   "manba_bet": "484",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Qutbsiz dielektrik molekulasi elektr maydonga kiritilsa, unga nima bo‘ladi?",
+   "A": "Molekula ionlarga ajraladi",
+   "B": "Molekulaga hech narsa bo‘lmaydi",
+   "C": "Zaryad markazlari siljib, molekula dipolga aylanadi",
+   "D": "Molekula maydon bo‘ylab buriladi, lekin dipol bo‘lmaydi",
+   "kalit": "C",
+   "izoh": "Elektron qutblanish: maydon musbat va manfiy zaryad markazlarini qarama-qarshi siljitadi — induksiyalangan dipol hosil bo‘ladi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Dielektrikning 1 sm³ hajmidagi molekulalar dipol momentlarining geometrik yig‘indisi 2·10⁻¹⁰ C·m. Qutblanganlik qancha?",
+   "A": "2·10⁻¹⁰ C/m²",
+   "B": "2·10⁻⁷ C/m²",
+   "C": "2·10⁻¹⁶ C/m²",
+   "D": "2·10⁻⁴ C/m²",
+   "kalit": "D",
+   "izoh": "P = Σp/V = 2·10⁻¹⁰/10⁻⁶ = 2·10⁻⁴ C/m². 2·10⁻¹⁶ — hajmga bo‘lish o‘rniga ko‘paytirilgan.",
+   "manba_bet": "486",
+   "tekshiruv": "2e-10/1e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "5 nC nuqtaviy zaryad suyuq dielektrikka botirilgan. Undan 5 sm uzoqlikda kuchlanganlik 6 kV/m. Dielektrikning ε si qancha?",
+   "A": "6",
+   "B": "1/3",
+   "C": "2",
+   "D": "3",
+   "kalit": "D",
+   "izoh": "Vakuumda E₀ = kq/r² = 45/0,0025 = 18 kV/m; ε = E₀/E = 3. 1/3 — nisbat teskari olingan.",
+   "manba_bet": "487",
+   "tekshiruv": "9e9*5e-9/0.05**2/6e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 9 kV/m bo‘lgan tashqi maydonga ebonit plastinka (ε = 3) tik qo‘yildi. Plastinkaning qutblanganligi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "5,31·10⁻⁸ C/m²",
+   "B": "7,97·10⁻⁸ C/m²",
+   "C": "1,59·10⁻⁷ C/m²",
+   "D": "2,66·10⁻⁸ C/m²",
+   "kalit": "A",
+   "izoh": "Ichkarida E = 9/3 = 3 kV/m, χ = 2: P = ε₀χE = 8,85·10⁻¹²·2·3·10³ = 5,31·10⁻⁸ C/m². 1,59·10⁻⁷ — tashqi E₀ olingan.",
+   "manba_bet": "486",
+   "tekshiruv": "8.85e-12*2*3e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Momenti 5·10⁻¹² C·m bo‘lgan dipol kuchlanganligi 4 kV/m bo‘lgan maydonda; p va E orasidagi burchak 30°. Juft kuch momenti qancha?",
+   "A": "≈ 1,73·10⁻⁸ N·m",
+   "B": "1·10⁻⁸ N·m",
+   "C": "2·10⁻⁸ N·m",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "M = pE sin 30° = 5·10⁻¹²·4·10³·0,5 = 10⁻⁸ N·m. 1,73·10⁻⁸ — sinus o‘rniga kosinus olingan.",
+   "manba_bet": "485",
+   "tekshiruv": "5e-12*4e3*sin(pi/6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlari ±3 nC, elkasi 2 sm bo‘lgan dipol kuchlanganligi 10 kV/m bo‘lgan maydonga tik joylashgan. Har bir zaryadga ta’sir etuvchi kuch va juft kuch momenti qancha?",
+   "A": "60 μN; 6·10⁻⁷ N·m",
+   "B": "30 μN; 6·10⁻⁷ N·m",
+   "C": "0; 6·10⁻⁷ N·m",
+   "D": "30 μN; 1,2·10⁻⁶ N·m",
+   "kalit": "B",
+   "izoh": "F = qE = 3·10⁻⁹·10⁴ = 3·10⁻⁵ N har biriga (qarama-qarshi yo‘nalishda); M = qEl = 6·10⁻⁷ N·m. 1,2·10⁻⁶ — elka 2 marta olingan.",
+   "manba_bet": "485",
+   "tekshiruv": "3e-9*1e4*0.02"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi +26,55 nC/m² va −26,55 nC/m² zaryadlangan parallel tekisliklar orasi ebonit (ε = 3) bilan to‘ldirildi. Ular orasidagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "3 kV/m",
+   "B": "9 kV/m",
+   "C": "0,5 kV/m",
+   "D": "1 kV/m",
+   "kalit": "D",
+   "izoh": "E = σ/(ε₀ε) = 3 000/3 = 1 000 V/m. 3 kV/m — dielektrik hisobga olinmagan, 0,5 — bitta tekislik formulasi.",
+   "manba_bet": "487",
+   "tekshiruv": "26.55e-9/(8.85e-12*3)/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun qutbli dielektriklarning (masalan, suvning) ε si qutbsizlarnikidan ancha katta?",
+   "A": "Qutbli dielektriklar ionlardan tashkil topgan",
+   "B": "Tayyor dipollar maydon bo‘ylab burilib, kuchli bog‘langan zaryadlar maydonini hosil qiladi",
+   "C": "Qutbli dielektriklar zichligi katta",
+   "D": "Qutbli dielektriklarda erkin zaryadlar ko‘p",
+   "kalit": "B",
+   "izoh": "Qutbli molekulalar maydonsiz ham dipol; ularning burilishi kuchli qarshi maydon E′ beradi — maydon ko‘proq susayadi (suvda 81 marta).",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tashqi maydon 8 kV/m, unga tik qo‘yilgan dielektrik plastinkada ε = 4. Bog‘langan zaryadlar hosil qilgan maydon E′ qancha?",
+   "A": "2 kV/m",
+   "B": "6 kV/m",
+   "C": "32 kV/m",
+   "D": "8 kV/m",
+   "kalit": "B",
+   "izoh": "Plastinkada E = E₀/ε = 2 kV/m; E = E₀ − E′ dan E′ = 8 − 2 = 6 kV/m. 2 kV/m — plastinka ichidagi natijaviy maydon.",
+   "manba_bet": "486",
+   "tekshiruv": "8-8/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "ε = 5 bo‘lgan dielektrikda bog‘langan zaryadlar maydoni tashqi maydonning necha foizini yo‘qotadi?",
+   "A": "50 %",
+   "B": "25 %",
+   "C": "80 %",
+   "D": "20 %",
+   "kalit": "C",
+   "izoh": "E = E₀/5 = 0,2E₀, demak E′ = E₀ − 0,2E₀ = 0,8E₀ — 80 %. 20 % — qolgan maydon ulushi.",
+   "manba_bet": "486",
+   "tekshiruv": "(1-1/5)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda dielektrik qutblanganligining undagi maydon kuchlanganligiga bog‘liqligi tasvirlangan. Dielektrikning ε si qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "3",
+   "B": "1,77",
+   "C": "0,5",
+   "D": "2",
+   "kalit": "A",
+   "izoh": "Qiyalik ε₀χ = 1,77·10⁻⁸/10³ = 1,77·10⁻¹¹ F/m, χ = 2, ε = 1 + χ = 3. 2 — χ ning o‘zi.",
+   "manba_bet": "486",
+   "tekshiruv": "1.77e-8/1e3/8.85e-12+1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "E, kV/m",
+    "y": "P, 10⁻⁸ C/m²",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 8,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1.77
+       ],
+       [
+        2,
+        3.54
+       ],
+       [
+        4,
+        7.08
+       ]
+      ],
+      "nom": "P(E)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda X va Y plastinkalar tik qo‘yilgan tashqi maydon va plastinka ichidagi kuchlanganlik berilgan. X va Y qanday moddalar? (ε: kvars 4,5; ebonit 3; kahrabo 2,8; parafin 2,2)",
+   "A": "X — kvars, Y — kahrabo",
+   "B": "X — kvars, Y — ebonit",
+   "C": "X — kahrabo, Y — parafin",
+   "D": "X — ebonit, Y — kvars",
+   "kalit": "B",
+   "izoh": "ε_X = 9/2 = 4,5 — kvars; ε_Y = 6/2 = 3 — ebonit.",
+   "manba_bet": "487",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Plastinka",
+     "E₀, kV/m",
+     "E, kV/m"
+    ],
+    "qatorlar": [
+     [
+      "X",
+      "9",
+      "2"
+     ],
+     [
+      "Y",
+      "6",
+      "2"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlari ±1,6·10⁻¹⁹ C, oralig‘i 10⁻¹⁰ m bo‘lgan dipol kuchlanganligi 10⁶ V/m bo‘lgan maydonda. Unga ta’sir etuvchi eng katta juft kuch momenti qancha?",
+   "A": "1,6·10⁻²³ N·m",
+   "B": "1,6·10⁻²⁹ N·m",
+   "C": "1,6·10⁻¹³ N·m",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "p = ql = 1,6·10⁻²⁹ C·m; M_max = pE = 1,6·10⁻²³ N·m (p ⊥ E da). 1,6·10⁻²⁹ — bu dipol momenti, moment emas.",
+   "manba_bet": "485",
+   "tekshiruv": "1.6e-19*1e-10*1e6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zaryadlari ±2 nC, elkasi 5 mm bo‘lgan dipol kuchlanganligi 3 kV/m bo‘lgan maydonga tik turibdi. U maydon bo‘ylab burilganda maydon qancha ish bajaradi?",
+   "A": "6·10⁻⁸ J",
+   "B": "3·10⁻¹¹ J",
+   "C": "3·10⁻⁸ J",
+   "D": "1,5·10⁻⁸ J",
+   "kalit": "C",
+   "izoh": "A = pE = qlE = 2·10⁻⁹·5·10⁻³·3·10³ = 3·10⁻⁸ J. 6·10⁻⁸ — ikki zaryad yig‘indisi olingan.",
+   "manba_bet": "485",
+   "tekshiruv": "2e-9*5e-3*3e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Qaysi qatorda moddalar nisbiy dielektrik singdiruvchanligining ortib borish tartibida joylashgan?",
+   "A": "Havo, ebonit, parafin, shisha, toza suv",
+   "B": "Parafin, havo, ebonit, shisha, toza suv",
+   "C": "Havo, parafin, ebonit, shisha, toza suv",
+   "D": "Havo, parafin, toza suv, ebonit, shisha",
+   "kalit": "C",
+   "izoh": "Qo‘llanmadagi qiymatlar: havo 1,0006; parafin 2,2; ebonit 3; shisha 6–10; toza suv 81.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumdagi zaryadlangan parallel tekisliklar orasidagi maydon 162 kV/m. Zaryadlar o‘zgarmagan holda orasi toza suv (ε = 81) bilan to‘ldirildi. Endi kuchlanganlik qancha?",
+   "A": "2 kV/m",
+   "B": "162 kV/m",
+   "C": "18 kV/m",
+   "D": "13 122 kV/m",
+   "kalit": "A",
+   "izoh": "E = E₀/ε = 162/81 = 2 kV/m. 18 kV/m — √81 ga bo‘lingan, 13 122 — ε ga ko‘paytirilgan.",
+   "manba_bet": "487",
+   "tekshiruv": "162/81"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun dielektrik ichida maydon o‘tkazgichdagidek nolga tushmaydi?",
+   "A": "Dielektrikda umuman zaryad bo‘lmaydi",
+   "B": "Dielektrik tashqi maydonni kuchaytiradi",
+   "C": "Dielektrikning ε si cheksiz katta",
+   "D": "Bog‘langan zaryadlar faqat molekula ichida siljiydi va ularning maydoni E₀ dan kichik bo‘ladi",
+   "kalit": "D",
+   "izoh": "Erkin zaryadlar yo‘q: bog‘langan zaryadlar molekula chegarasida siljiydi, E′ < E₀ — maydon faqat ε marta susayadi.",
+   "manba_bet": "488",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 4 kV/m bo‘lgan tekisliklar orasidagi maydonning yarmiga ularga parallel dielektrik plastinka (ε = 2) qo‘yildi. Plastinkada va havo qatlamida kuchlanganlik qancha?",
+   "A": "Ikkalasida 3 kV/m",
+   "B": "Ikkalasida 2 kV/m",
+   "C": "Plastinkada 2 kV/m, havoda 4 kV/m",
+   "D": "Plastinkada 4 kV/m, havoda 2 kV/m",
+   "kalit": "C",
+   "izoh": "Tekisliklar zaryadi o‘zgarmaydi: havoda E₀ = 4 kV/m saqlanadi, plastinkada E = E₀/ε = 2 kV/m. O‘rtacha 3 kV/m — xato yondashuv.",
+   "manba_bet": "487",
+   "tekshiruv": "4/2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Kondensator qoplamalari orasiga dielektrik nima maqsadda qo‘yiladi?",
+   "A": "Qoplamalarni magnitlash uchun",
+   "B": "Qoplamalar orasidan tok o‘tishi uchun",
+   "C": "Kondensator massasini kamaytirish uchun",
+   "D": "ε katta bo‘lsa, kondensator sig‘imi katta bo‘ladi",
+   "kalit": "D",
+   "izoh": "Qo‘llanmada dielektrik kondensator qoplamalari orasiga qo‘yilishi, ε katta bo‘lsa sig‘im katta bo‘lishi aytilgan.",
+   "manba_bet": "488",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Vakuumda +19,47 nC/m² va −19,47 nC/m² zaryadlangan tekisliklar orasi transformator moyi (ε = 2,2) bilan to‘ldirildi. Ular orasidagi kuchlanganlik qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "1 kV/m",
+   "B": "≈ 0,45 kV/m",
+   "C": "0,5 kV/m",
+   "D": "2,2 kV/m",
+   "kalit": "A",
+   "izoh": "E = σ/(ε₀ε) = 19,47·10⁻⁹/(8,85·10⁻¹²·2,2) = 1 000 V/m. 2,2 kV/m — moy hisobga olinmagan, 0,5 — bitta tekislik formulasi.",
+   "manba_bet": "487",
+   "tekshiruv": "19.47e-9/(8.85e-12*2.2)/1e3"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Zaryadsiz qog‘oz bo‘lakchasi zaryadlangan tayoqchaga nima sababdan tortiladi?",
+   "A": "Qog‘oz tayoqchadan erkin elektronlar oladi",
+   "B": "Qog‘oz o‘tkazgich bo‘lgani uchun to‘la zaryadlanadi",
+   "C": "Qog‘oz qutblanadi: yaqin tomonida qarama-qarshi ishorali bog‘langan zaryad hosil bo‘ladi va u yaqinroq",
+   "D": "Tayoqcha va qog‘oz orasida gravitatsion tortishish kuchayadi",
+   "kalit": "C",
+   "izoh": "Qutblanishda yaqin sirtda qarama-qarshi, uzoq sirtda bir xil ishorali bog‘langan zaryad paydo bo‘ladi; tortishish itarishdan kuchli.",
+   "manba_bet": "488",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Dielektrik qabul qiluvchanligi χ = 1,2 bo‘lgan muhitda ikki nuqtaviy zaryad 5 mN kuch bilan ta’sirlashadi. Vakuumda xuddi shu masofada ular qanday kuch bilan ta’sirlashadi?",
+   "A": "6 mN",
+   "B": "≈ 4,2 mN",
+   "C": "≈ 2,3 mN",
+   "D": "11 mN",
+   "kalit": "D",
+   "izoh": "ε = 1 + χ = 2,2; F₀ = εF = 11 mN. 6 mN — χ ga ko‘paytirilgan (5·1,2), 2,3 — ε ga bo‘lingan.",
+   "manba_bet": "487",
+   "tekshiruv": "5*2.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "ε = 5 bo‘lgan dielektrik plastinkaning qutblanganligi 3,54·10⁻⁸ C/m². Plastinka tik qo‘yilgan tashqi maydon kuchlanganligi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "5 kV/m",
+   "B": "4 kV/m",
+   "C": "1 kV/m",
+   "D": "1,25 kV/m",
+   "kalit": "A",
+   "izoh": "χ = 4: ichkarida E = P/(ε₀χ) = 3,54·10⁻⁸/3,54·10⁻¹¹ = 1 000 V/m; tashqarida E₀ = εE = 5 kV/m. 1 kV/m — plastinka ichidagi maydon.",
+   "manba_bet": "486",
+   "tekshiruv": "3.54e-8/(8.85e-12*4)*5/1e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadlari ±4 nC, elkasi 1 sm bo‘lgan dipol kuchlanganligi 5 kV/m bo‘lgan maydon bo‘ylab joylashgan. Uni maydonga tik holatga burish uchun tashqi kuch qancha ish bajarishi kerak?",
+   "A": "4·10⁻⁷ J",
+   "B": "1·10⁻⁷ J",
+   "C": "2·10⁻⁷ J",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Tik holatdan maydon bo‘ylab burishda maydon pE ish bajaradi; teskari burishda tashqi kuch shuncha ish bajaradi: pE = 4·10⁻¹¹·5·10³ = 2·10⁻⁷ J.",
+   "manba_bet": "485",
+   "tekshiruv": "4e-9*0.01*5e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Momenti 2·10⁻¹¹ C·m bo‘lgan dipol kuchlanganligi 50 kV/m bo‘lgan maydonda; p va E orasidagi burchak 37° (sin 37° = 0,6). Juft kuch momenti qancha?",
+   "A": "8·10⁻⁷ N·m",
+   "B": "1·10⁻⁶ N·m",
+   "C": "0",
+   "D": "6·10⁻⁷ N·m",
+   "kalit": "D",
+   "izoh": "M = pE sin α = 2·10⁻¹¹·5·10⁴·0,6 = 6·10⁻⁷ N·m. 8·10⁻⁷ — kosinus (0,8) olingan.",
+   "manba_bet": "485",
+   "tekshiruv": "2e-11*5e4*0.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zaryadlari ±2 nC bo‘lgan dipolga kuchlanganligi 4 kV/m bo‘lgan maydonda ta’sir etuvchi juft kuch momentining p va E orasidagi burchakka bog‘liqligi tasvirlangan. Dipol elkasi qancha?",
+   "A": "5 mm",
+   "B": "0,5 mm",
+   "C": "2,5 mm",
+   "D": "10 mm",
+   "kalit": "A",
+   "izoh": "Eng katta moment (α = 90°) M = qEl = 4·10⁻⁸ N·m: l = 4·10⁻⁸/(2·10⁻⁹·4·10³) = 5·10⁻³ m. 10 mm — α = 30° dagi qiymat M_max deb olingan.",
+   "manba_bet": "485",
+   "tekshiruv": "4e-8/(2e-9*4e3)*1e3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "M, 10⁻⁸ N·m",
+    "x_min": 0,
+    "x_max": 180,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 30,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        30,
+        2
+       ],
+       [
+        60,
+        3.46
+       ],
+       [
+        90,
+        4
+       ],
+       [
+        120,
+        3.46
+       ],
+       [
+        150,
+        2
+       ],
+       [
+        180,
+        0
+       ]
+      ],
+      "nom": "M(α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 12 kV/m bo‘lgan maydonga χ = 3 bo‘lgan suyuq dielektrik solingan idish qo‘yildi. Suyuqlikdagi 2 nC zaryadga qanday kuch ta’sir qiladi?",
+   "A": "24 μN",
+   "B": "6 μN",
+   "C": "72 μN",
+   "D": "8 μN",
+   "kalit": "B",
+   "izoh": "ε = 1 + χ = 4, E = 12/4 = 3 kV/m, F = qE = 6·10⁻⁶ N. 8 μN — ε o‘rniga χ olingan, 24 μN — dielektrik hisobga olinmagan.",
+   "manba_bet": "487",
+   "tekshiruv": "2e-9*12e3/(1+3)*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir jinsli maydonga tik qo‘yilgan dielektrik plastinka (2 sm ≤ x ≤ 4 sm) ichida va tashqarisida kuchlanganlik tasvirlangan. Dielektrik qabul qiluvchanlik qancha?",
+   "A": "3",
+   "B": "0,4",
+   "C": "1,5",
+   "D": "2,5",
+   "kalit": "C",
+   "izoh": "ε = E₀/E = 5/2 = 2,5; χ = ε − 1 = 1,5. 2,5 — ε ning o‘zi, 3 — E₀ − E olingan.",
+   "manba_bet": "487",
+   "tekshiruv": "5/2-1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "E, kV/m",
+    "x_min": 0,
+    "x_max": 6,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        5
+       ],
+       [
+        2,
+        5
+       ]
+      ],
+      "nom": "havo"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        2
+       ],
+       [
+        4,
+        2
+       ]
+      ],
+      "nom": "plastinka"
+     },
+     {
+      "nuqtalar": [
+       [
+        4,
+        5
+       ],
+       [
+        6,
+        5
+       ]
+      ],
+      "nom": "havo "
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tashqi maydon 10 kV/m, unga tik qo‘yilgan dielektrik plastinka ichida 2,5 kV/m. Plastinkaning qutblanganligi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 2,7·10⁻⁷ C/m²",
+   "B": "≈ 2,2·10⁻⁸ C/m²",
+   "C": "≈ 6,6·10⁻⁸ C/m²",
+   "D": "≈ 8,85·10⁻⁸ C/m²",
+   "kalit": "C",
+   "izoh": "ε = 4, χ = 3: P = ε₀χE = 8,85·10⁻¹²·3·2 500 ≈ 6,6·10⁻⁸ C/m². 2,7·10⁻⁷ — tashqi E₀ olingan.",
+   "manba_bet": "486",
+   "tekshiruv": "8.85e-12*3*2.5e3"
+  },
+  {
+   "daraja": 4,
+   "tur": "Qo‘llash",
+   "savol": "Nima uchun segnetoelektriklardan ixcham, katta sig‘imli kondensatorlar yasaladi?",
+   "A": "Ular maydonni ichida to‘la yo‘qotadi",
+   "B": "Ularda erkin zaryadlar ko‘p",
+   "C": "Ular pyezoelektrik xossaga ega emas",
+   "D": "Ularning ε si bir necha mingga yetadi, sig‘im esa ε ga proporsional ortadi",
+   "kalit": "D",
+   "izoh": "Segnetoelektriklarda ε bir necha ming; dielektrik ε katta bo‘lsa sig‘im katta — kichik hajmda katta sig‘im olinadi.",
+   "manba_bet": "488",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zaryadlari ±2 nC, elkasi 3 mm bo‘lgan dipol transformator moyi (ε = 2,2) ichida. Moy solingan idish kuchlanganligi 11 kV/m bo‘lgan maydonga qo‘yilgan. Dipolga ta’sir etuvchi eng katta juft kuch momenti qancha?",
+   "A": "6,6·10⁻⁸ N·m",
+   "B": "1,45·10⁻⁷ N·m",
+   "C": "3·10⁻⁸ N·m",
+   "D": "1,5·10⁻⁸ N·m",
+   "kalit": "C",
+   "izoh": "Moyda E = 11/2,2 = 5 kV/m; M_max = qlE = 6·10⁻¹²·5·10³ = 3·10⁻⁸ N·m. 6,6·10⁻⁸ — moy hisobga olinmagan.",
+   "manba_bet": "485",
+   "tekshiruv": "2e-9*3e-3*11e3/2.2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Qutbsiz va qutbli dielektriklar qutblanishining asosiy farqi nimada?",
+   "A": "Qutbsiz dielektrik umuman qutblanmaydi",
+   "B": "Qutbsizda maydon dipollarni hosil qiladi, qutblida mavjud dipollarni buradi",
+   "C": "Qutbsizda dipollar buriladi, qutblida yangi dipollar hosil bo‘ladi",
+   "D": "Ikkalasida ham faqat ionlar siljiydi",
+   "kalit": "B",
+   "izoh": "Qutbsizda elektron qutblanish (induksiyalangan dipol), qutblida dipolli (yo‘nalish bo‘yicha) qutblanish.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydondagi dipolga ta’sir etuvchi juft kuch momenti qaysi holatlarda nolga teng?",
+   "A": "Faqat α = 90° da",
+   "B": "α = 0° va α = 180° da",
+   "C": "α = 90° va α = 270° da",
+   "D": "Faqat α = 0° da",
+   "kalit": "B",
+   "izoh": "M = pE sin α: sin α = 0 bo‘lganda — p maydon bo‘ylab yoki unga qarama-qarshi yo‘nalganda. 90° da moment eng katta.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Transformator moyida (ε = 2,2) 11 nC nuqtaviy zaryaddan 3 sm uzoqlikka 2 nC sinov zaryadi kiritildi. Sinov zaryadiga qanday kuch ta’sir qiladi?",
+   "A": "220 μN",
+   "B": "100 μN",
+   "C": "≈ 45 μN",
+   "D": "3 μN",
+   "kalit": "B",
+   "izoh": "E = kq/(εr²) = 99/(2,2·9·10⁻⁴) = 5·10⁴ V/m; F = q₀E = 10⁻⁴ N. 220 μN — moy hisobga olinmagan, 3 μN — r kvadratga oshirilmagan.",
+   "manba_bet": "487",
+   "tekshiruv": "2e-9*9e9*11e-9/(2.2*0.03**2)*1e6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda tashqi maydonga tik qo‘yilgan dielektrik plastinka ichidagi kuchlanganlik va qutblanganlik berilgan. Plastinka ichida E = 3 kV/m bo‘lganda tashqi maydon qancha bo‘lgan? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "12 kV/m",
+   "B": "0,75 kV/m",
+   "C": "3 kV/m",
+   "D": "9 kV/m",
+   "kalit": "A",
+   "izoh": "χ = P/(ε₀E) = 2,655·10⁻⁸/8,85·10⁻⁹ = 3, ε = 4; E₀ = εE = 12 kV/m. 9 kV/m — χ ga ko‘paytirilgan.",
+   "manba_bet": "486",
+   "tekshiruv": "3*(1+7.965e-8/(8.85e-12*3e3))",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "E, kV/m",
+     "1",
+     "2",
+     "3"
+    ],
+    "qatorlar": [
+     [
+      "P, 10⁻⁸ C/m²",
+      "2,655",
+      "5,31",
+      "7,965"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tekisliklar orasidagi 12 kV/m maydonga ikki dielektrik qatlam (ε₁ = 2 va ε₂ = 3) tekisliklarga parallel qilib joylandi. Birinchi va ikkinchi qatlamdagi kuchlanganliklar nisbati E₁/E₂ qancha?",
+   "A": "6",
+   "B": "1",
+   "C": "2/3",
+   "D": "1,5",
+   "kalit": "D",
+   "izoh": "E₁ = 12/2 = 6 kV/m, E₂ = 12/3 = 4 kV/m; nisbat 6/4 = 1,5. 2/3 — nisbat teskari olingan.",
+   "manba_bet": "487",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Isitilgan toza suvda ikki nuqtaviy zaryadning ta’sir kuchi sovuq suvdagiga nisbatan qanday bo‘ladi (masofa bir xil)?",
+   "A": "Kichikroq, chunki isishda ε ortadi",
+   "B": "Bir xil, chunki ε temperaturaga bog‘liq emas",
+   "C": "Nolga teng, chunki issiq suv o‘tkazgich",
+   "D": "Kattaroq, chunki isishda dipolli qutblanish va ε kamayadi",
+   "kalit": "D",
+   "izoh": "Suv qutbli dielektrik: issiqlik harakati dipollar tartibini buzadi, χ va ε kamayadi; F = F₀/ε esa ortadi.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dielektrikning har 1 m³ hajmida 10²⁵ ta molekula bor, maydonda har birining induksiyalangan dipol momenti 1,77·10⁻³³ C·m. Dielektrik ichidagi maydon 1 kV/m bo‘lsa, ε qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "1,77",
+   "B": "0,5",
+   "C": "3",
+   "D": "2",
+   "kalit": "C",
+   "izoh": "P = np = 1,77·10⁻⁸ C/m²; χ = P/(ε₀E) = 2, ε = 1 + χ = 3. 2 — χ ning o‘zi.",
+   "manba_bet": "486",
+   "tekshiruv": "1e25*1.77e-33/(8.85e-12*1e3)+1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki nuqtaviy zaryad o‘zaro ta’sir kuchining masofaga bog‘liqligi vakuumda (1) va suyuq dielektrikda (2) tasvirlangan. Dielektrikning qabul qiluvchanligi χ qancha?",
+   "A": "24",
+   "B": "3",
+   "C": "1/3",
+   "D": "2",
+   "kalit": "D",
+   "izoh": "Bir xil masofada F₀/F = 36/12 = 3 = ε; χ = ε − 1 = 2. 3 — ε ning o‘zi, 24 — kuchlar ayirmasi.",
+   "manba_bet": "487",
+   "tekshiruv": "36/12-1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "r, sm",
+    "y": "F, mN",
+    "x_min": 0,
+    "x_max": 3,
+    "y_min": 0,
+    "y_max": 40,
+    "qadam_x": 0.5,
+    "qadam_y": 5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        1,
+        36
+       ],
+       [
+        1.5,
+        16
+       ],
+       [
+        2,
+        9
+       ],
+       [
+        3,
+        4
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        12
+       ],
+       [
+        1.5,
+        5.33
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        3,
+        1.33
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dipolga kuchlanganligi 6 kV/m bo‘lgan maydonda ta’sir etuvchi eng katta juft kuch momenti 3·10⁻⁸ N·m. Dipol elkasi 2,5 mm bo‘lsa, uning zaryadi qancha?",
+   "A": "2 nC",
+   "B": "0,5 nC",
+   "C": "1,25·10⁻¹⁴ C",
+   "D": "4 nC",
+   "kalit": "A",
+   "izoh": "p = M_max/E = 5·10⁻¹² C·m; q = p/l = 5·10⁻¹²/2,5·10⁻³ = 2·10⁻⁹ C. 4 nC — p ni l ga bo‘lishda 2 marta xato.",
+   "manba_bet": "485",
+   "tekshiruv": "3e-8/6e3/2.5e-3*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Dielektrikning qabul qiluvchanligi 1 dan 2 ga ortdi (tashqi maydon o‘zgarmas). Dielektrik ichidagi kuchlanganlik qanday o‘zgaradi?",
+   "A": "2 marta kamayadi",
+   "B": "1,5 marta kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta ortadi",
+   "kalit": "B",
+   "izoh": "ε = 1 + χ: 2 dan 3 ga ortadi; E = E₀/ε, demak 3/2 = 1,5 marta kamayadi. 2 marta — χ ni ε deb olish xatosi.",
+   "manba_bet": "487",
+   "tekshiruv": "3/2"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tashqi maydonga tik qo‘yilgan dielektrik plastinkada kuchlanganlik tashqaridagidan 25 % kam. Dielektrikning ε si qancha?",
+   "A": "≈ 1,33",
+   "B": "4",
+   "C": "1,25",
+   "D": "0,75",
+   "kalit": "A",
+   "izoh": "E = 0,75E₀, ε = E₀/E = 1/0,75 ≈ 1,33. 1,25 — 25 % qo‘shilgan, 4 — 1/0,25 olingan.",
+   "manba_bet": "487",
+   "tekshiruv": "1/0.75"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumdagi ±26,55 nC/m² zaryadlangan tekisliklar orasi ebonit (ε = 3) bilan to‘la to‘ldirildi. Ebonit sirtlaridagi bog‘langan zaryadlarning sirt zichligi qancha?",
+   "A": "26,55 nC/m²",
+   "B": "79,65 nC/m²",
+   "C": "17,7 nC/m²",
+   "D": "8,85 nC/m²",
+   "kalit": "C",
+   "izoh": "E₀ = σ/ε₀ = 3 kV/m, E = 1 kV/m; bog‘langan zaryadlar E′ = σ′/ε₀ = 2 kV/m maydon beradi: σ′ = σ(1 − 1/ε) = 17,7 nC/m². 8,85 — dielektrikdagi E dan hisoblangan.",
+   "manba_bet": "486",
+   "tekshiruv": "26.55*(1-1/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda qarama-qarshi zaryadlangan gorizontal tekisliklar orasida tomchi muallaq turibdi. Tekisliklar zaryadi o‘zgarmagan holda orasi transformator moyi (ε = 2,2) bilan to‘ldirildi. Tomchi qanday tezlanish oladi (Arximed kuchi va qarshilikni hisobga olmang)? g = 10 m/s².",
+   "A": "12 m/s², yuqoriga",
+   "B": "≈ 4,5 m/s², pastga",
+   "C": "0",
+   "D": "≈ 5,5 m/s², pastga",
+   "kalit": "D",
+   "izoh": "Avval qE₀ = mg. Moyda E = E₀/2,2: elektr kuch mg/2,2 ≈ 0,45mg; a = g(1 − 1/2,2) ≈ 5,5 m/s², pastga. 4,5 — elektr kuch tezlanishi olingan.",
+   "manba_bet": "469",
+   "tekshiruv": "10*(1-1/2.2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryadlari ±1 nC, elkasi 4 mm bo‘lgan dipol kuchlanganligi 5 kV/m bo‘lgan maydon bo‘ylab joylashgan. Uni maydonga qarama-qarshi yo‘nalishgacha (180°) burish uchun tashqi kuch qancha ish bajaradi?",
+   "A": "2·10⁻⁸ J",
+   "B": "0",
+   "C": "8·10⁻⁸ J",
+   "D": "4·10⁻⁸ J",
+   "kalit": "D",
+   "izoh": "0° dan 90° gacha burishda pE, 90° dan 180° gacha simmetriya bo‘yicha yana pE ish kerak: A = 2pE = 2·4·10⁻¹²·5·10³ = 4·10⁻⁸ J.",
+   "manba_bet": "485",
+   "tekshiruv": "2*1e-9*4e-3*5e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Dielektriklar haqidagi qaysi fikr noto‘g‘ri?",
+   "A": "Bog‘langan zaryadlarni molekuladan ajratib bo‘lmaydi",
+   "B": "Qutbli dielektrikda maydonsiz natijaviy dipol momenti nol",
+   "C": "Dielektrik maydonni ε marta susaytiradi, lekin to‘la yo‘qotmaydi",
+   "D": "Qutbsiz molekula maydon bo‘lmaganda ham dipol momentiga ega",
+   "kalit": "D",
+   "izoh": "Qutbsiz molekulada zaryad markazlari ustma-ust — maydonsiz dipol momenti nol. Qolgan fikrlar qo‘llanmaga mos.",
+   "manba_bet": "486",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumdagi ikki nuqtaviy zaryad dielektrik qabul qiluvchanligi χ = 3 bo‘lgan muhitga ko‘chirildi va ular orasidagi masofa 2 marta qisqartirildi. O‘zaro ta’sir kuchi vakuumdagiga nisbatan qanday?",
+   "A": "≈ 1,33 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "4 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "ε = 1 + χ = 4; F = kq₁q₂/(ε(r/2)²) = 4F₀/4 = F₀. 1,33 marta — ε o‘rniga χ = 3 olingan.",
+   "manba_bet": "487",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zaryadlangan tekisliklar orasidagi maydon tasvirlangan: 0–1 sm va 3–4 sm — vakuum, 1–2 sm — A dielektrik, 2–3 sm — B dielektrik qatlami. A va B ning ε si qancha?",
+   "A": "ε_A = 0,5, ε_B = 0,25",
+   "B": "ε_A = 3, ε_B = 1,5",
+   "C": "ε_A = 2, ε_B = 4",
+   "D": "ε_A = 1, ε_B = 3",
+   "kalit": "C",
+   "izoh": "Tekisliklar zaryadi bir xil: ε = E₀/E — A uchun 6/3 = 2, B uchun 6/1,5 = 4. 1 va 3 — χ qiymatlari.",
+   "manba_bet": "487",
+   "tekshiruv": "6/1.5",
+   "rasm": {
+    "tur": "grafik",
+    "x": "x, sm",
+    "y": "E, kV/m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 7,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        6
+       ],
+       [
+        1,
+        6
+       ]
+      ],
+      "nom": "vakuum"
+     },
+     {
+      "nuqtalar": [
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        3
+       ]
+      ],
+      "nom": "A"
+     },
+     {
+      "nuqtalar": [
+       [
+        2,
+        1.5
+       ],
+       [
+        3,
+        1.5
+       ]
+      ],
+      "nom": "B"
+     },
+     {
+      "nuqtalar": [
+       [
+        3,
+        6
+       ],
+       [
+        4,
+        6
+       ]
+      ],
+      "nom": "vakuum "
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Dielektrikning 1 m³ hajmida 2,5·10²⁵ ta molekula bor. Dielektrik ichidagi maydon 2 kV/m, ε = 3. Har bir molekulaning o‘rtacha dipol momenti qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 3,5·10⁻⁸ C·m",
+   "B": "≈ 1,4·10⁻³³ C·m",
+   "C": "≈ 2,1·10⁻³³ C·m",
+   "D": "≈ 7,1·10⁻³⁴ C·m",
+   "kalit": "B",
+   "izoh": "P = ε₀χE = 8,85·10⁻¹²·2·2·10³ = 3,54·10⁻⁸ C/m²; p = P/n ≈ 1,4·10⁻³³ C·m. 2,1·10⁻³³ — χ o‘rniga ε olingan, 3,5·10⁻⁸ — bu P ning o‘zi.",
+   "manba_bet": "486",
+   "tekshiruv": "8.85e-12*2*2e3/2.5e25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1 g, zaryadi 2 μC bo‘lgan sharcha ipga osilgan va transformator moyiga (ε = 2,2) botirilgan. Idish kuchlanganligi 11 kV/m bo‘lgan gorizontal maydonda. Ip vertikaldan qanday burchakka og‘adi (Arximed kuchini hisobga olmang)? g = 10 m/s².",
+   "A": "45°",
+   "B": "0",
+   "C": "≈ 24,4°",
+   "D": "≈ 65,6°",
+   "kalit": "A",
+   "izoh": "Moyda E = 11/2,2 = 5 kV/m; qE = 10 mN = mg; tg α = 1, α = 45°. 65,6° — moy hisobga olinmagan (tg α = 2,2).",
+   "manba_bet": "487",
+   "tekshiruv": "degrees(atan(2e-6*11e3/2.2/(1e-3*10)))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kuchlanganligi 12 kV/m bo‘lgan tashqi maydonga qabul qiluvchanligi χ = 2 bo‘lgan dielektrik plastinka tik qo‘yildi. Plastinkaning qutblanganligi qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "≈ 3,5·10⁻⁸ C/m²",
+   "B": "≈ 1,06·10⁻⁷ C/m²",
+   "C": "≈ 2,1·10⁻⁷ C/m²",
+   "D": "≈ 7,1·10⁻⁸ C/m²",
+   "kalit": "D",
+   "izoh": "ε = 3, ichkarida E = 4 kV/m: P = ε₀χE ≈ 7,1·10⁻⁸ C/m². 2,1·10⁻⁷ — tashqi E₀ qo‘yilgan, 1,06·10⁻⁷ — ε = χ = 2 deb olingan.",
+   "manba_bet": "486",
+   "tekshiruv": "8.85e-12*2*12e3/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda bir xil zaryadlarning bir xil masofadagi o‘zaro ta’sir kuchi vakuumda va to‘rt muhitda berilgan. Muhitlarni ε ning kamayish tartibida joylashtiring.",
+   "A": "D, B, C, A",
+   "B": "B, D, C, A",
+   "C": "B, C, D, A",
+   "D": "A, C, D, B",
+   "kalit": "B",
+   "izoh": "ε = F₀/F: A ≈ 2,2; B = 4,5; C ≈ 2,8; D = 3. Kamayish tartibi: B, D, C, A. Ikkinchi variant — kuch qancha katta bo‘lsa ε shuncha katta deb olingan.",
+   "manba_bet": "487",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Muhit",
+     "Vakuum",
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "qatorlar": [
+     [
+      "F, mN",
+      "18",
+      "8,2",
+      "4",
+      "6,4",
+      "6"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Bir jinsli maydondagi dipol qaysi holatda turg‘un muvozanatda bo‘ladi?",
+   "A": "p maydon bo‘ylab yo‘nalganda (α = 0°)",
+   "B": "p maydonga tik bo‘lganda (α = 90°)",
+   "C": "Istalgan holatda, chunki natijaviy kuch nol",
+   "D": "p maydonga qarama-qarshi yo‘nalganda (α = 180°)",
+   "kalit": "A",
+   "izoh": "α = 0° va 180° da M = 0, lekin faqat α = 0° dan ozgina og‘dirilganda moment dipolni qaytaradi. 180° dagi muvozanat turg‘unmas.",
+   "manba_bet": "485",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zaryaddan 6 sm uzoqlikdagi vakuumdagi kuchlanganlik shu zaryad dielektrikka botirilganda 3 sm uzoqlikdagi kuchlanganlikka teng bo‘ldi. Dielektrikning ε si qancha?",
+   "A": "0,25",
+   "B": "2",
+   "C": "4",
+   "D": "16",
+   "kalit": "C",
+   "izoh": "kq/(6)² = kq/(ε·3²) dan ε = 36/9 = 4. 2 — masofalar nisbati kvadratga oshirilmagan.",
+   "manba_bet": "487",
+   "tekshiruv": "(6/3)**2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikki nuqtaviy 4 nC zaryad qabul qiluvchanligi χ = 3 bo‘lgan suyuq dielektrikda 10 μN kuch bilan itarishadi. Ular orasidagi masofa qancha?",
+   "A": "12 sm",
+   "B": "6 sm",
+   "C": "≈ 6,9 sm",
+   "D": "3,6 sm",
+   "kalit": "B",
+   "izoh": "ε = 4: r = √(kq²/(εF)) = √(1,44·10⁻⁷/4·10⁻⁵) = 0,06 m. 6,9 sm — ε o‘rniga χ olingan, 12 sm — dielektrik hisobga olinmagan.",
+   "manba_bet": "487",
+   "tekshiruv": "(9e9*16e-18/(4*1e-5))**0.5*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch dielektrik haqida turlicha ma’lumot berilgan. Qaysi biri kvars (ε = 4,5)?",
+   "A": "C",
+   "B": "Jadvalda kvars yo‘q",
+   "C": "A",
+   "D": "B",
+   "kalit": "A",
+   "izoh": "A: ε = 3 (ebonit); B: ε = 2,2 (parafin); C: ε = 1 + χ = 4,5 — kvars. «Kvars yo‘q» — χ ni ε deb olish xatosi.",
+   "manba_bet": "487",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Dielektrik",
+     "Berilgan"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "F₀/F = 3"
+     ],
+     [
+      "B",
+      "E₀/E = 2,2"
+     ],
+     [
+      "C",
+      "χ = 3,5"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Tashqi maydonga tik qo‘yilgan ε = 4 bo‘lgan dielektrik plastinkaga kirgan kuch chiziqlarining qanday qismi uning sirtidagi bog‘langan zaryadlarda tugaydi?",
+   "A": "3/4 qismi",
+   "B": "Birortasi ham tugamaydi",
+   "C": "1/4 qismi",
+   "D": "Hammasi",
+   "kalit": "A",
+   "izoh": "Plastinkada E = E₀/4 — kuch chiziqlarining faqat 1/4 qismi davom etadi, 3/4 qismi bog‘langan manfiy zaryadlarda tugaydi.",
+   "manba_bet": "487",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Segnet tuzidan (ε ≈ 10 000) yasalgan plastinka kuchlanganligi 20 kV/m bo‘lgan maydonga tik qo‘yildi. Bog‘langan zaryadlar hosil qilgan maydon E′ qancha?",
+   "A": "≈ 20 kV/m (aniqrog‘i 19 998 V/m)",
+   "B": "2 V/m",
+   "C": "0",
+   "D": "200 MV/m",
+   "kalit": "A",
+   "izoh": "Ichkarida E = E₀/ε = 2 V/m; E′ = E₀ − E = 19 998 V/m ≈ E₀. 2 V/m — natijaviy maydon bilan adashtirish.",
+   "manba_bet": "486",
+   "tekshiruv": "(20e3-20e3/1e4)/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Vakuumda ikki nuqtaviy zaryad 9 mN kuch bilan ta’sirlashadi. Ular dielektrikka ko‘chirilib, masofa 1,5 marta orttirilganda kuch 1 mN bo‘ldi. Dielektrikning qabul qiluvchanligi qancha?",
+   "A": "8",
+   "B": "4",
+   "C": "3",
+   "D": "2,25",
+   "kalit": "C",
+   "izoh": "F = F₀/(ε·1,5²) dan ε = 9/(1·2,25) = 4, χ = ε − 1 = 3. 4 — ε ning o‘zi, 8 — masofa hisobga olinmagan (χ = 9 − 1).",
+   "manba_bet": "487",
+   "tekshiruv": "9/1/1.5**2-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Dielektrik plastinka 3 kV/m tashqi maydonga tik qo‘yilgan, uning qutblanganligi 1,77·10⁻⁸ C/m². Dielektrikning ε si qancha? ε₀ = 8,85·10⁻¹² F/m.",
+   "A": "1,5",
+   "B": "0,67",
+   "C": "3",
+   "D": "2",
+   "kalit": "C",
+   "izoh": "P = ε₀χE = ε₀(ε − 1)E = ε₀(E₀ − E): E₀ − E = 2 000 V/m, E = 1 000 V/m, ε = 3. 1,5 — P/ε₀ ni ichki E deb olish xatosi.",
+   "manba_bet": "486",
+   "tekshiruv": "3e3/(3e3-1.77e-8/8.85e-12)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Momenti 1,2·10⁻¹¹ C·m bo‘lgan dipol ε = 3 bo‘lgan suyuq dielektrikda maydonga tik turibdi. U maydon bo‘ylab burilganda maydon 6·10⁻⁸ J ish bajardi. Idish qo‘yilgan tashqi maydon kuchlanganligi qancha?",
+   "A": "≈ 1,67 kV/m",
+   "B": "15 kV/m",
+   "C": "10 kV/m",
+   "D": "5 kV/m",
+   "kalit": "B",
+   "izoh": "A = pE dan dielektrikdagi E = 6·10⁻⁸/1,2·10⁻¹¹ = 5 kV/m; tashqi E₀ = εE = 15 kV/m. 5 kV/m — dielektrik ichidagi maydon.",
+   "manba_bet": "485",
+   "tekshiruv": "6e-8/1.2e-11*3/1e3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tashqi maydon 8 kV/m, unga tik qo‘yilgan 5 mm qalinlikdagi dielektrik plastinka ichida 2 kV/m. 1 nC zaryad plastinka ichida maydon bo‘ylab uning bir sirtidan ikkinchisigacha ko‘chirilsa, maydon qancha ish bajaradi?",
+   "A": "4·10⁻⁸ J",
+   "B": "1·10⁻⁸ J",
+   "C": "0",
+   "D": "2,5·10⁻⁹ J",
+   "kalit": "B",
+   "izoh": "Plastinka ichida F = qE = 2·10⁻⁶ N; A = Fd = 2·10⁻⁶·5·10⁻³ = 10⁻⁸ J. 4·10⁻⁸ — tashqi maydon olingan, 2,5·10⁻⁹ — E₀ ε ga ikki marta bo‘lingan.",
+   "manba_bet": "487",
+   "tekshiruv": "1e-9*2e3*5e-3"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "mavzu": "trd_11_005",
+ "tekshirildi": 100,
+ "tuzatishlar": [
+  {
+   "id": "05-03-041",
+   "asl_id": "trd_11_005#022",
+   "turi": "takror",
+   "muammo": "Almashtirma savol #078 (05-03-055) bilan bir faktni — vazifa «davlatchilik asoslarini mustahkamlab, bosqichma-bosqich o‘tish» ekanini — yana so‘rardi; asl savol aynan shu takror uchun almashtirilgan edi.",
+   "tuzatish": "Yangi 3-darajali savol: bosqichdagi axborot va so‘z erkinligi yo‘nalishi → Konsepsiya natijasi (10 ga yaqin qonun hujjati); be_idlar E05-05, E05-21, E05-20; holat «almashtirildi» o‘zgarmadi."
+  },
+  {
+   "id": "05-03-053",
+   "asl_id": "trd_11_005#075",
+   "turi": "bir_nechta_javob",
+   "muammo": "Distraktor «Xalq hokimiyatini amalda joriy qilishni; qabulxonalar orqali yuz mingdan ortiq murojaat ko‘rilganini» mantiqan to‘g‘ri bo‘lib qolardi: milliondan ortiq fuqaro muammosi hal etilgan bo‘lsa, yuz mingdan ortiq murojaat ham ko‘rilgan bo‘ladi.",
+   "tuzatish": "Dalil qismi mavzudagi boshqa faktga (29 ta xorijiy tashkilot filiali) almashtirildi; holat «ko‘chirildi» saqlandi."
+  },
+  {
+   "id": "05-05-091",
+   "asl_id": "trd_11_005#058",
+   "turi": "daraja",
+   "muammo": "5-darajali xronologik savolda kognitiv «qo‘llash» belgilangan (5-daraja — tahlil/baholash).",
+   "tuzatish": "kognitiv «tahlil» qilindi; savol matni o‘zgarmadi."
+  },
+  {
+   "id": "05-05-085",
+   "asl_id": "trd_11_005#035",
+   "turi": "til",
+   "muammo": "O‘zak g‘aliz: «islohotlarga oid mavzudagi faktlarni umumlashtirib, ularning … jihatini aniqlang» — «ularning» kimga qaytishi noaniq.",
+   "tuzatish": "O‘zak ikki aniq gapga ajratildi; variantlar va kalit o‘zgarmadi."
+  }
+ ],
+ "xulosa": {
+  "fakt": "100 savol o‘quvchi kabi yechib chiqildi; barcha kalitlar darslik (30–34-betlar, atamalar izohi 35-bet) bilan mos, fakt xatosi topilmadi. Jadvalli savollar (05-04-…, 3 ta) ma’lumoti darslikdan olingan.",
+  "metodik": "Darajalar asosan mos. 5-darajadagi bitta kognitiv yorliq tuzatildi (#058). #021 (5-daraja, manba) chegaraviy — parchani bosqich va prinsip bilan bog‘lash ikki faktni eslashga yaqin; qoldirildi. 2-darajadagi #028, #073, #081, #085, #088 kognitiv «eslash» deb to‘g‘ri belgilangan, lekin amalda 1-darajaga yaqin — chegaraviy.",
+  "qamrov": "56 testga yaroqli elementning 56 tasi qamralgan (100%); be_idlar savol mazmuniga mos, istisno kerak bo‘lmadi.",
+  "javob": "Har savolda bitta to‘g‘ri javob qoldi: #075 dagi mantiqan to‘g‘ri bo‘lib qolgan distraktor almashtirildi. #022 almashtirmasi #078 bilan bir faktni takrorlardi — boshqa element bo‘yicha qayta yozildi. Virtual qabulxona → farmon → strategiya → agentlik xronologiyasi 7–8 savolda turli ko‘nikmada (tartib, juftlash, oraliq, jadval, faraz) so‘ralgan — takror emas, lekin ortiqcha yuklama.",
+  "texnik": "Savollar tartibi va ID lar o‘zgarmadi; audit_holati o‘zgarishsiz (#022 almashtirildi, #075 ko‘chirildi, #035 almashtirildi, #058 almashtirildi); audit.json da #022 sababi yangilandi. yakunla.py + tekshir_mavzu.py — OK."
+ }
+}

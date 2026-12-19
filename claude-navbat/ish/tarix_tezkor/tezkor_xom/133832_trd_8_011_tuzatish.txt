@@ -1,0 +1,23 @@
+ necha metr?
++ 0,5 metr
+- 1 metr
+- 0,35 metr
+- 2 metr
+I: 3,5 : 7 = 0,5 metr.
+T: 3.5/7
+XATO: izoh juda qisqa
+
+[34]
+# 2 Masala Q
+S: Amir Temurning ahvoli 11-fevralda og‘irlashdi, 18-fevralda u vafot etdi. Bu necha kun?
++ 7 kun
+- 6 kun
+- 8 kun
+- 9 kun
+I: 18 – 11 = 7 kun.
+T: 18-11
+XATO: izoh juda qisqa
+
+
+===== JAVOB =====
+{"duration_api_ms":183389,"stop_reason":"end_turn","session_id":"67e01d19-1fa7-4b49-96ab-406dc05f9cbb","total_cost_usd":0.6324647999999999,"usage":{"input_tokens":4,"cache_creation_input_tokens":10607,"cache_read_input_tokens":20183,"output_tokens":445,"output_tokens_details":{"thinking_tokens":0},"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":10607,"ephemeral_5m_input_tokens":0},"inference_geo":"global","iterations":[{"input_tokens":4,"output_tokens":445,"cache_read_input_tokens":20183,"cache_creation_input_tokens":10607,"cache_creation":{"ephemeral_5m_input_tokens":0,"ephemeral_1h_input_tokens":10607},"type":"message"}],"speed":"standard","fallback_credit":null},"modelUsage":{"claude-opus-5-5":{"inputTokens":10,"outputTokens":18985,"thinkingTokens":5569,"cacheReadInputTokens":32024,"cacheCreationInputTokens":30790,"cacheCreationEphemeral5mInputTokens":0,"cacheCreationEphemeral1hInputTokens":30790,"webSearchRequests":0,"costUSD":0.6324647999999999,"contextWindow":1000000,"maxOutputTokens":128000,"canonicalModel":"claude-opus-5-5","provider":"firstParty","costBasis":"list"}},"permission_denials":[],"terminal_reason":"completed","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subagent_stats":{"spawned":0,"requested":{"background":0,"foreground":0,"unset":0},"started_in_background":0,"max_depth":0,"spawned_by_subagents":0,"completed":0,"failed":0,"killed":{"parent":0,"user":0,"system":0},"refused":{"depth_limit":0,"concurrency_limit":0,"budget":0},"by_type":{}},"safety_stops":0,"is_error":false,"num_turns":1,"subtype":"success","api_error_status":null,"result":"[26]\n# 2 Masala Q\nS: Ali Yazdiyning yozishicha, masjid ustunining uzunligi yetti qari, ya’ni 3,5 metr bo‘lgan. Bir qari necha metrga teng?\n+ 0,5 metr\n- 1 metr\n- 0,35 metr\n- 2 metr\nI: Yetti qari 3,5 metrga teng, demak, 3,5 : 7 = 0,5 metr. 0,35 – 10 ga bo‘lishdan, 2 – teskari bo‘lishdan (7 : 3,5) chiqadigan xato javob.\nT: 3.5/7\n\n[34]\n# 2 Masala Q\nS: 1405-yil 11-fevralda Amir Temurning ahvoli og‘irlashdi, 18-fevralda esa u O‘trorda vafot etdi. Ahvoli og‘irlashganidan vafotigacha necha kun o‘tgan?\n+ 7 kun\n- 6 kun\n- 8 kun\n- 9 kun\nI: 18 − 11 = 7 kun. 8 – boshlang‘ich kunni ham qo‘shib sanaganda, 6 – ikki chetki kunni ham tashlab ketganda chiqadigan xato javob.\nT: 18-11","ttft_ms":5257,"type":"result","duration_ms":5287,"uuid":"3efa5c08-01e2-42cc-93d9-38fc4fe17bb8","ttft_stream_ms":1445,"time_to_request_ms":212,"first_content_frame_ms":1445,"queued_turn_count":0,"result_index":0}

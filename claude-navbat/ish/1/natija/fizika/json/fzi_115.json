@@ -1,0 +1,3268 @@
+{
+ "mavzu_id": 793,
+ "mavzu_kodi": "fzi_115",
+ "mavzu": "O‘zgaruvchan tok generatori",
+ "bolim": "ELEKTROMAGNIT TEBRANISHLAR VA TO‘LQINLAR",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 16.2 (628–632: o‘zgaruvchan tok, generator, Φ = BS cos ωt, E = −Φ′ = NBSω sin ωt, Em = NBSω, halqa va cho‘tkalar, oniy va amplituda qiymatlar, T, ν, ω = 2πν, faza, 50 Hz, E = 2Blv sin ωt, Eef = Em/√2, elektrodvigatel); 15.1 (Faradey qonuni, o‘rtacha EYK)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tok generatori qanday vazifani bajaradi?",
+   "A": "Kuchlanishni oshirib yoki pasaytirib beradi",
+   "B": "Elektr energiyasini mexanik energiyaga aylantiradi",
+   "C": "O‘zgaruvchan tokni o‘zgarmas tokka aylantiradi",
+   "D": "Mexanik energiyani elektr energiyasiga aylantiradi",
+   "kalit": "D",
+   "izoh": "Generator aylanma harakat energiyasini elektr energiyasiga aylantiradi; teskari ishni elektrodvigatel, kuchlanishni o‘zgartirishni transformator bajaradi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tok generatorining ishi qaysi hodisaga asoslangan?",
+   "A": "Elektrolitik dissotsiatsiyaga",
+   "B": "Elektromagnit induksiya hodisasiga",
+   "C": "Termoelektron emissiyaga",
+   "D": "O‘zinduksiya hodisasiga",
+   "kalit": "B",
+   "izoh": "Aylanayotgan ramkadan o‘tuvchi magnit oqimi davriy o‘zgaradi va unda induksiya EYK hosil bo‘ladi — bu elektromagnit induksiya.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qanday tok o‘zgaruvchan tok deyiladi?",
+   "A": "Faqat kattaligi o‘zgarib, yo‘nalishi saqlanadigan tok",
+   "B": "Kattaligi va yo‘nalishi vaqt davomida davriy o‘zgarib turadigan tok",
+   "C": "Kattaligi va yo‘nalishi o‘zgarmaydigan tok",
+   "D": "Faqat tutashtirish va uzish paytida paydo bo‘ladigan tok",
+   "kalit": "B",
+   "izoh": "O‘zgaruvchan tokda kattalik ham, yo‘nalish ham davriy o‘zgaradi; faqat kattaligi o‘zgaradigan tok yo‘nalishini saqlaydi.",
+   "manba_bet": "628",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "N o‘ramli ramkali generatorda induksiya EYK amplitudasi qaysi formula bilan topiladi?",
+   "A": "Em = NBS/ω",
+   "B": "Em = BSω/N",
+   "C": "Em = NBSω",
+   "D": "Em = NBω/S",
+   "kalit": "C",
+   "izoh": "E = NBSω sin ωt bo‘lgani uchun amplituda Em = NBSω; u N, B, S va ω ning har biriga to‘g‘ri proporsional.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jinsli magnit maydonda tekis aylanayotgan ramkaning bir o‘ramidan o‘tuvchi magnit oqimi qanday o‘zgaradi (t = 0 da α = 0)?",
+   "A": "Φ = BS cos ωt",
+   "B": "Φ = BSω cos ωt",
+   "C": "Φ = BS sin ωt",
+   "D": "Φ = BS tg ωt",
+   "kalit": "A",
+   "izoh": "α = ωt — normal bilan B orasidagi burchak, Φ = BS cos α; sinus qonuni bo‘yicha EYK o‘zgaradi, oqim emas.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Generator ramkasidagi induksiya EYK ning oniy qiymati qanday qonun bo‘yicha o‘zgaradi?",
+   "A": "E = Em sin² ωt",
+   "B": "E = Em sin ωt",
+   "C": "E = Em ωt",
+   "D": "E = Em tg ωt",
+   "kalit": "B",
+   "izoh": "Oqim kosinus qonuni bo‘yicha o‘zgargani uchun uning hosilasidan topiladigan EYK sinus qonuni bo‘yicha o‘zgaradi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Generator ramkasida hosil bo‘lgan kuchlanish tashqi zanjirga nima yordamida olinadi?",
+   "A": "Halqa va cho‘tkalar yordamida",
+   "B": "Doimiy magnit yordamida",
+   "C": "Transformator yordamida",
+   "D": "Kondensator yordamida",
+   "kalit": "A",
+   "izoh": "Ramka uchlari aylanuvchi halqalarga ulanadi, ularga tegib turgan cho‘tkalar orqali kuchlanish tashqi zanjirga beriladi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Xalq xo‘jaligida ishlatiladigan o‘zgaruvchan tokning chastotasi qancha?",
+   "A": "100 Hz",
+   "B": "314 Hz",
+   "C": "50 Hz",
+   "D": "220 Hz",
+   "kalit": "C",
+   "izoh": "Standart chastota 50 Hz; 314 — siklik chastota ω (rad/s), 100 — tok yo‘nalishining sekundiga o‘zgarishlari soni.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "EYK, kuchlanish yoki tok kuchining eng katta qiymati qanday ataladi?",
+   "A": "Oniy qiymat",
+   "B": "Ta’sir etuvchi qiymat",
+   "C": "Amplituda qiymat",
+   "D": "O‘rtacha qiymat",
+   "kalit": "C",
+   "izoh": "Ixtiyoriy paytdagi qiymat — oniy, eng katta qiymat — amplituda (Em, Um, Im).",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tok kuchining ixtiyoriy vaqtdagi qiymati qanday ataladi va qanday belgilanadi?",
+   "A": "O‘rtacha qiymat, I₀",
+   "B": "Ta’sir etuvchi qiymat, I",
+   "C": "Amplituda qiymat, Im",
+   "D": "Oniy qiymat, i",
+   "kalit": "D",
+   "izoh": "Kichik harf (i, u) bilan oniy qiymat belgilanadi; Im — amplituda, I — ta’sir etuvchi qiymat.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ramkaning siklik (aylanma) chastotasi ω qanday birlikda o‘lchanadi?",
+   "A": "rad/s",
+   "B": "Hz",
+   "C": "ayl/min",
+   "D": "s",
+   "kalit": "A",
+   "izoh": "ω — burchak tezlik, birligi rad/s; Hz — chastota ν ning, s — davrning birligi.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi qurilma ishlash tamoyili bo‘yicha generatorga teskari qurilma hisoblanadi?",
+   "A": "Transformator",
+   "B": "Elektrodvigatel",
+   "C": "Ampermetr",
+   "D": "Kondensator",
+   "kalit": "B",
+   "izoh": "Magnit maydondagi ramkadan tok o‘tkazilsa, unga aylantiruvchi moment ta’sir qiladi: elektr energiyasi mexanik energiyaga aylanadi.",
+   "manba_bet": "632",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "E = Em sin ωt ifodadagi sinus belgisi ostidagi ωt kattalik nima deyiladi?",
+   "A": "Amplituda",
+   "B": "Davr",
+   "C": "Chastota",
+   "D": "Faza",
+   "kalit": "D",
+   "izoh": "ωt — o‘zgaruvchan tokning fazasi; u istalgan paytdagi EYK qiymatini aniqlaydi.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Siklik chastota ω bilan chastota ν orasidagi bog‘lanish qaysi?",
+   "A": "ω = ν/2π",
+   "B": "ω = 2πν",
+   "C": "ω = πν",
+   "D": "ω = 2π/ν",
+   "kalit": "B",
+   "izoh": "Bir davrda faza 2π ga o‘zgaradi: ω = 2π/T = 2πν.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "O‘zgaruvchan tokning chastotasi ν bilan davri T qanday bog‘langan?",
+   "A": "ν = 1/T",
+   "B": "ν = T/2π",
+   "C": "ν = 2πT",
+   "D": "ν = 2π/T",
+   "kalit": "A",
+   "izoh": "Chastota — bir sekunddagi to‘la tebranishlar soni, davrga teskari: ν = 1/T; 2π/T esa siklik chastota.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Uyimizdagi rozetkaga keladigan o‘zgaruvchan tok qayerda hosil qilinadi?",
+   "A": "Elektr stansiyalari (GES, IES, AES) generatorlarida",
+   "B": "Transformator podstansiyalarida",
+   "C": "Akkumulyator batareyalarida",
+   "D": "Elektr hisoblagichlarida",
+   "kalit": "A",
+   "izoh": "Tokni stansiyalardagi generatorlar hosil qiladi; transformatorlar faqat uning kuchlanishini o‘zgartiradi.",
+   "manba_bet": "628",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Generator ramkasidan o‘tuvchi magnit oqimi qanday birlikda o‘lchanadi?",
+   "A": "V",
+   "B": "H",
+   "C": "Wb",
+   "D": "T",
+   "kalit": "C",
+   "izoh": "Magnit oqimi — veber (Wb = T·m²); T — magnit induksiya, V — EYK birligi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Generatorda EYK amplitudasini oshirish uchun amalda nima qilinadi?",
+   "A": "Cho‘tkalar soni oshiriladi",
+   "B": "Ramkaning aylanish chastotasi oshiriladi",
+   "C": "Ramka simining qarshiligi oshiriladi",
+   "D": "Magnit induksiya va o‘ramlar soni oshiriladi",
+   "kalit": "D",
+   "izoh": "Chastota standart (50 Hz) bo‘lgani uchun ω o‘zgartirilmaydi; kuchli magnitlar, o‘zaklar va ko‘p o‘ram ishlatiladi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sinusoidal o‘zgaruvchan tok kuchining bir davrdagi o‘rtacha qiymati nimaga teng?",
+   "A": "Amplitudaga",
+   "B": "Ta’sir etuvchi qiymatga",
+   "C": "Nolga",
+   "D": "Amplitudaning yarmiga",
+   "kalit": "C",
+   "izoh": "Davrning bir yarmida tok bir yo‘nalishda, ikkinchi yarmida teskari yo‘nalishda oqadi — o‘rtachasi nol.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sinusoidal EYK ning ta’sir etuvchi qiymati amplituda orqali qanday ifodalanadi?",
+   "A": "Eef = 0,5·Em",
+   "B": "Eef = Em²/2",
+   "C": "Eef = √2·Em",
+   "D": "Eef = Em/√2",
+   "kalit": "D",
+   "izoh": "Ta’sir etuvchi qiymat amplitudadan √2 marta kichik; Em/2 — keng tarqalgan xato.",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘zgaruvchan tokning chastotasi 50 Hz. Uning davri qancha?",
+   "A": "50 s",
+   "B": "0,02 s",
+   "C": "0,2 s",
+   "D": "0,05 s",
+   "kalit": "B",
+   "izoh": "T = 1/ν = 1/50 = 0,02 s.",
+   "manba_bet": "630",
+   "tekshiruv": "1/50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastotasi 50 Hz bo‘lgan o‘zgaruvchan tokning siklik chastotasi taxminan qancha?",
+   "A": "314 rad/s",
+   "B": "50 rad/s",
+   "C": "100 rad/s",
+   "D": "157 rad/s",
+   "kalit": "A",
+   "izoh": "ω = 2πν = 100π ≈ 314 rad/s; 157 rad/s — 2 ga ko‘paytirilmagan qiymat.",
+   "manba_bet": "630",
+   "tekshiruv": "2*pi*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Chastotasi 50 Hz bo‘lgan tok bir sekundda yo‘nalishini necha marta o‘zgartiradi?",
+   "A": "100 marta",
+   "B": "314 marta",
+   "C": "25 marta",
+   "D": "50 marta",
+   "kalit": "A",
+   "izoh": "Bir davrda tok yo‘nalishini ikki marta o‘zgartiradi: 2·50 = 100 marta.",
+   "manba_bet": "630",
+   "tekshiruv": "2*50"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Generator EYK si E = 120 sin 100πt (V) qonun bo‘yicha o‘zgaradi. EYK amplitudasi qancha?",
+   "A": "100 V",
+   "B": "120 V",
+   "C": "240 V",
+   "D": "85 V",
+   "kalit": "B",
+   "izoh": "Sinus oldidagi ko‘paytuvchi — amplituda: Em = 120 V; 85 V — ta’sir etuvchi qiymat.",
+   "manba_bet": "629",
+   "tekshiruv": "120"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ramkadagi EYK E = 50 sin 314t (V) qonun bo‘yicha o‘zgaradi. Tokning chastotasi qancha?",
+   "A": "100 Hz",
+   "B": "50 Hz",
+   "C": "157 Hz",
+   "D": "314 Hz",
+   "kalit": "B",
+   "izoh": "ω = 314 rad/s, ν = ω/2π ≈ 50 Hz; 314 — siklik chastota, 50 esa bu yerda amplituda bilan tasodifan bir xil son.",
+   "manba_bet": "630",
+   "tekshiruv": "314/(2*pi)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "100 o‘ramli ramka induksiyasi 0,2 T bo‘lgan maydonda 100 rad/s burchak tezlik bilan aylanadi. Ramka yuzi 0,01 m². EYK amplitudasi qancha?",
+   "A": "2 V",
+   "B": "0,2 V",
+   "C": "200 V",
+   "D": "20 V",
+   "kalit": "D",
+   "izoh": "Em = NBSω = 100·0,2·0,01·100 = 20 V.",
+   "manba_bet": "629",
+   "tekshiruv": "100*0.2*0.01*100"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Aylanayotgan ramkada EYK eng katta bo‘lgan paytda ramka tekisligi magnit induksiya chiziqlariga nisbatan qanday joylashgan?",
+   "A": "Induksiya chiziqlari bilan 30° burchak hosil qiladi",
+   "B": "Induksiya chiziqlari bilan 45° burchak hosil qiladi",
+   "C": "Induksiya chiziqlariga perpendikulyar",
+   "D": "Induksiya chiziqlariga parallel",
+   "kalit": "D",
+   "izoh": "sin ωt = 1 da normal B ga perpendikulyar, ramka tekisligi esa kuch chiziqlariga parallel — oqim nol, uning o‘zgarish tezligi esa eng katta.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Ramkadan o‘tuvchi magnit oqimi eng katta bo‘lgan paytda ramkadagi induksiya EYK qanday bo‘ladi?",
+   "A": "Ta’sir etuvchi qiymatga teng",
+   "B": "Eng katta",
+   "C": "Nolga teng",
+   "D": "Amplitudaning yarmiga teng",
+   "kalit": "C",
+   "izoh": "EYK oqimning o‘zgarish tezligiga bog‘liq; oqim maksimal paytda u o‘zgarmay turadi, shuning uchun E = 0.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Generator ramkasidagi o‘ramlar soni 3 marta oshirildi, qolgan kattaliklar o‘zgarmadi. EYK amplitudasi qanday o‘zgaradi?",
+   "A": "9 marta ortadi",
+   "B": "6 marta ortadi",
+   "C": "3 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Em = NBSω — o‘ramlar soniga to‘g‘ri proporsional.",
+   "manba_bet": "629",
+   "tekshiruv": "3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda generator ramkasidagi EYK ning vaqtga bog‘liqligi berilgan. EYK amplitudasi qancha?",
+   "A": "20 V",
+   "B": "60 V",
+   "C": "120 V",
+   "D": "42 V",
+   "kalit": "B",
+   "izoh": "Amplituda — EYK ning eng katta qiymati: 60 V; 120 V — eng katta va eng kichik qiymatlar farqi, 20 — davr (ms).",
+   "manba_bet": "629",
+   "tekshiruv": "60",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "E, V",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -80,
+    "y_max": 80,
+    "qadam_x": 5,
+    "qadam_y": 20,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        15.5291
+       ],
+       [
+        1.6667,
+        30.0
+       ],
+       [
+        2.5,
+        42.4264
+       ],
+       [
+        3.3333,
+        51.9615
+       ],
+       [
+        4.1667,
+        57.9555
+       ],
+       [
+        5.0,
+        60.0
+       ],
+       [
+        5.8333,
+        57.9555
+       ],
+       [
+        6.6667,
+        51.9615
+       ],
+       [
+        7.5,
+        42.4264
+       ],
+       [
+        8.3333,
+        30.0
+       ],
+       [
+        9.1667,
+        15.5291
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -15.5291
+       ],
+       [
+        11.6667,
+        -30.0
+       ],
+       [
+        12.5,
+        -42.4264
+       ],
+       [
+        13.3333,
+        -51.9615
+       ],
+       [
+        14.1667,
+        -57.9555
+       ],
+       [
+        15.0,
+        -60.0
+       ],
+       [
+        15.8333,
+        -57.9555
+       ],
+       [
+        16.6667,
+        -51.9615
+       ],
+       [
+        17.5,
+        -42.4264
+       ],
+       [
+        18.3333,
+        -30.0
+       ],
+       [
+        19.1667,
+        -15.5291
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        15.5291
+       ],
+       [
+        21.6667,
+        30.0
+       ],
+       [
+        22.5,
+        42.4264
+       ],
+       [
+        23.3333,
+        51.9615
+       ],
+       [
+        24.1667,
+        57.9555
+       ],
+       [
+        25.0,
+        60.0
+       ],
+       [
+        25.8333,
+        57.9555
+       ],
+       [
+        26.6667,
+        51.9615
+       ],
+       [
+        27.5,
+        42.4264
+       ],
+       [
+        28.3333,
+        30.0
+       ],
+       [
+        29.1667,
+        15.5291
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -15.5291
+       ],
+       [
+        31.6667,
+        -30.0
+       ],
+       [
+        32.5,
+        -42.4264
+       ],
+       [
+        33.3333,
+        -51.9615
+       ],
+       [
+        34.1667,
+        -57.9555
+       ],
+       [
+        35.0,
+        -60.0
+       ],
+       [
+        35.8333,
+        -57.9555
+       ],
+       [
+        36.6667,
+        -51.9615
+       ],
+       [
+        37.5,
+        -42.4264
+       ],
+       [
+        38.3333,
+        -30.0
+       ],
+       [
+        39.1667,
+        -15.5291
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "E(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Generator EYK sining amplitudasi 311 V. Uning ta’sir etuvchi qiymati taxminan qancha?",
+   "A": "311 V",
+   "B": "440 V",
+   "C": "155 V",
+   "D": "220 V",
+   "kalit": "D",
+   "izoh": "Eef = Em/√2 = 311/1,41 ≈ 220 V; 155 V — 2 ga bo‘lishdan chiqqan xato.",
+   "manba_bet": "630",
+   "tekshiruv": "311/2**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "t = 0 da α = 0 deb olingan. Shu paytda ramka normali B ga nisbatan qanday joylashgan va oqim qanday?",
+   "A": "Normal B ga perpendikulyar, oqim nolga teng",
+   "B": "Normal B bo‘ylab yo‘nalgan, oqim eng katta",
+   "C": "Normal B ga perpendikulyar, oqim eng katta",
+   "D": "Normal B bo‘ylab yo‘nalgan, oqim nolga teng",
+   "kalit": "B",
+   "izoh": "α — normal bilan B orasidagi burchak; α = 0 da Φ = BS cos 0 = BS — eng katta, EYK esa nol.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yuzi 0,02 m² bo‘lgan ramka induksiyasi 0,5 T bo‘lgan maydonda aylanadi. Bir o‘ramdan o‘tuvchi magnit oqimining eng katta qiymati qancha?",
+   "A": "0,1 Wb",
+   "B": "0,025 Wb",
+   "C": "0,01 Wb",
+   "D": "0,04 Wb",
+   "kalit": "C",
+   "izoh": "Φm = BS = 0,5·0,02 = 0,01 Wb (cos ωt = 1 bo‘lgan paytda).",
+   "manba_bet": "629",
+   "tekshiruv": "0.5*0.02"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Elektr stansiyalari generatorlarida EYK ni oshirish uchun nega aylanish chastotasi o‘zgartirilmaydi?",
+   "A": "Tok chastotasi standart — 50 Hz bo‘lishi kerak",
+   "B": "Chastota EYK ga ta’sir qilmaydi",
+   "C": "Chastota oshsa, magnit maydon yo‘qoladi",
+   "D": "Chastota oshsa, EYK kamayadi",
+   "kalit": "A",
+   "izoh": "Em ∼ ω bo‘lsa ham, tarmoq chastotasi 50 Hz da saqlanishi shart; shuning uchun B va N oshiriladi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Generator ramkasining bir to‘la aylanishi davomida EYK necha marta nolga teng bo‘ladi (boshlang‘ich va oxirgi paytni bitta hisoblang)?",
+   "A": "4 marta",
+   "B": "3 marta",
+   "C": "1 marta",
+   "D": "2 marta",
+   "kalit": "D",
+   "izoh": "Bir davrda sin ωt ikki marta (ωt = 0 va π da) nolga aylanadi; shu paytlarda EYK ishorasini o‘zgartiradi.",
+   "manba_bet": "631",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Aylanayotgan ramkada magnit oqimi Φ va induksiya EYK si E ning o‘zgarishi qanday farqlanadi?",
+   "A": "Φ sinus, E kosinus qonuni bo‘yicha o‘zgaradi, ular yarim davrga siljigan",
+   "B": "Ikkalasi ham sinus qonuni bo‘yicha bir fazada o‘zgaradi",
+   "C": "Φ kosinus, E sinus qonuni bo‘yicha o‘zgaradi, ular chorak davrga siljigan",
+   "D": "Φ o‘zgarmaydi, E sinus qonuni bo‘yicha o‘zgaradi",
+   "kalit": "C",
+   "izoh": "Φ = BS cos ωt, E = NBSω sin ωt: biri maksimal bo‘lganda ikkinchisi nol — siljish T/4.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "Tarmoqqa ulangan voltmetr 220 V ni ko‘rsatmoqda. Bu kuchlanishning qaysi qiymati?",
+   "A": "Ta’sir etuvchi qiymati",
+   "B": "Amplituda qiymati",
+   "C": "Oniy qiymati",
+   "D": "Bir davrdagi o‘rtacha qiymati",
+   "kalit": "A",
+   "izoh": "Voltmetr va ampermetrlar ta’sir etuvchi qiymatni ko‘rsatadi; amplituda ≈ 311 V.",
+   "manba_bet": "631",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "O‘zgaruvchan tokning davri 0,01 s. Uning chastotasi qancha?",
+   "A": "100 Hz",
+   "B": "628 Hz",
+   "C": "50 Hz",
+   "D": "10 Hz",
+   "kalit": "A",
+   "izoh": "ν = 1/T = 1/0,01 = 100 Hz; 628 — siklik chastota (rad/s).",
+   "manba_bet": "630",
+   "tekshiruv": "1/0.01"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Ramkadagi EYK E = 36 sin 20πt (V) qonun bo‘yicha o‘zgaradi. EYK ning davri qancha?",
+   "A": "10 s",
+   "B": "0,05 s",
+   "C": "0,1 s",
+   "D": "20 s",
+   "kalit": "C",
+   "izoh": "ω = 20π rad/s, T = 2π/ω = 0,1 s; 0,05 s — 2π o‘rniga π olish, 10 s — ν va T ni almashtirish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "2*pi/(20*pi)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Bitta o‘ramli, yuzi 0,04 m² bo‘lgan ramka induksiyasi 0,5 T bo‘lgan maydonda 314 rad/s burchak tezlik bilan aylanadi. EYK amplitudasi qancha?",
+   "A": "3,14 V",
+   "B": "0,02 V",
+   "C": "1 V",
+   "D": "6,28 V",
+   "kalit": "D",
+   "izoh": "Em = BSω = 0,5·0,04·314 ≈ 6,28 V; 0,02 V — ω ni hisobga olmay faqat oqim amplitudasini olish xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "0.5*0.04*314"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "50 o‘ramli, yuzi 200 sm² bo‘lgan ramka induksiyasi 0,1 T bo‘lgan maydonda 50 Hz chastota bilan aylanadi. EYK amplitudasi qancha?",
+   "A": "31,4 V",
+   "B": "314 V",
+   "C": "5 V",
+   "D": "3,14 V",
+   "kalit": "A",
+   "izoh": "S = 0,02 m², ω = 2π·50 ≈ 314 rad/s; Em = 50·0,1·0,02·314 ≈ 31,4 V. 5 V — ν ni ω o‘rniga qo‘yish xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "50*0.1*0.02*2*pi*50"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Generator ramkasi minutiga 1 200 marta aylanadi. Ramkaning siklik chastotasi qancha?",
+   "A": "7 540 rad/s",
+   "B": "40 rad/s",
+   "C": "126 rad/s",
+   "D": "20 rad/s",
+   "kalit": "C",
+   "izoh": "ν = 1200/60 = 20 Hz, ω = 2πν ≈ 126 rad/s; 7 540 — minutni sekundga o‘tkazmaslik xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "2*pi*1200/60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ramkadagi EYK E = 100 sin 50πt (V) qonun bo‘yicha o‘zgaradi. t = 1/300 s paytdagi EYK ning oniy qiymati qancha?",
+   "A": "25 V",
+   "B": "50 V",
+   "C": "86,6 V",
+   "D": "100 V",
+   "kalit": "B",
+   "izoh": "Faza 50π/300 = π/6, sin 30° = 0,5: E = 100·0,5 = 50 V.",
+   "manba_bet": "629",
+   "tekshiruv": "100*sin(50*pi/300)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "50 o‘ramli ramkaning bir o‘ramidan o‘tuvchi magnit oqimi Φ = 0,004 cos 250t (Wb) qonun bo‘yicha o‘zgaradi. Ramkadagi EYK amplitudasi qancha?",
+   "A": "1 V",
+   "B": "0,2 V",
+   "C": "5 V",
+   "D": "50 V",
+   "kalit": "D",
+   "izoh": "Em = NΦmω = 50·0,004·250 = 50 V; 1 V — o‘ramlar sonini hisobga olmaslik xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "50*0.004*250"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "EYK amplitudasi 60 V, hisob boshida E = 0 va EYK ortib bormoqda. t = T/12 paytda EYK ning oniy qiymati qancha?",
+   "A": "52 V",
+   "B": "15 V",
+   "C": "60 V",
+   "D": "30 V",
+   "kalit": "D",
+   "izoh": "ωt = 2π/12 = π/6, E = 60 sin 30° = 30 V; 52 V — sin bilan cos ni almashtirish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "60*sin(2*pi/12)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Generatorda magnit induksiya 1,5 marta oshirildi, ramkaning aylanish chastotasi esa 2 marta kamaytirildi. EYK amplitudasi qanday o‘zgaradi?",
+   "A": "25 % ga kamayadi",
+   "B": "25 % ga ortadi",
+   "C": "33 % ga kamayadi",
+   "D": "3 marta ortadi",
+   "kalit": "A",
+   "izoh": "Em ∼ Bω: 1,5·(1/2) = 0,75 — amplituda 25 % ga kamayadi.",
+   "manba_bet": "629",
+   "tekshiruv": "(1-1.5/2)*100"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 100 o‘ramli ramkaning bir o‘ramidan o‘tuvchi magnit oqimining vaqtga bog‘liqligi berilgan. Ramkadagi EYK amplitudasi qancha?",
+   "A": "3,14 V",
+   "B": "100 V",
+   "C": "314 V",
+   "D": "31,4 V",
+   "kalit": "C",
+   "izoh": "Φm = 0,01 Wb, T = 0,02 s, ω = 2π/T ≈ 314 rad/s; Em = NΦmω = 100·0,01·314 ≈ 314 V.",
+   "manba_bet": "629",
+   "tekshiruv": "100*0.01*2*pi/0.02",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -12,
+    "y_max": 12,
+    "qadam_x": 5,
+    "qadam_y": 2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        10.0
+       ],
+       [
+        0.8333,
+        9.6592
+       ],
+       [
+        1.6667,
+        8.6602
+       ],
+       [
+        2.5,
+        7.071
+       ],
+       [
+        3.3333,
+        5.0
+       ],
+       [
+        4.1667,
+        2.5882
+       ],
+       [
+        5.0,
+        -0.0
+       ],
+       [
+        5.8333,
+        -2.5882
+       ],
+       [
+        6.6667,
+        -5.0
+       ],
+       [
+        7.5,
+        -7.0711
+       ],
+       [
+        8.3333,
+        -8.6603
+       ],
+       [
+        9.1667,
+        -9.6593
+       ],
+       [
+        10.0,
+        -10.0
+       ],
+       [
+        10.8333,
+        -9.6592
+       ],
+       [
+        11.6667,
+        -8.6602
+       ],
+       [
+        12.5,
+        -7.071
+       ],
+       [
+        13.3333,
+        -5.0
+       ],
+       [
+        14.1667,
+        -2.5882
+       ],
+       [
+        15.0,
+        0.0
+       ],
+       [
+        15.8333,
+        2.5882
+       ],
+       [
+        16.6667,
+        5.0
+       ],
+       [
+        17.5,
+        7.0711
+       ],
+       [
+        18.3333,
+        8.6603
+       ],
+       [
+        19.1667,
+        9.6593
+       ],
+       [
+        20.0,
+        10.0
+       ],
+       [
+        20.8333,
+        9.6592
+       ],
+       [
+        21.6667,
+        8.6602
+       ],
+       [
+        22.5,
+        7.071
+       ],
+       [
+        23.3333,
+        5.0
+       ],
+       [
+        24.1667,
+        2.5882
+       ],
+       [
+        25.0,
+        -0.0
+       ],
+       [
+        25.8333,
+        -2.5882
+       ],
+       [
+        26.6667,
+        -5.0
+       ],
+       [
+        27.5,
+        -7.0711
+       ],
+       [
+        28.3333,
+        -8.6603
+       ],
+       [
+        29.1667,
+        -9.6593
+       ],
+       [
+        30.0,
+        -10.0
+       ],
+       [
+        30.8333,
+        -9.6592
+       ],
+       [
+        31.6667,
+        -8.6602
+       ],
+       [
+        32.5,
+        -7.071
+       ],
+       [
+        33.3333,
+        -5.0
+       ],
+       [
+        34.1667,
+        -2.5882
+       ],
+       [
+        35.0,
+        0.0
+       ],
+       [
+        35.8333,
+        2.5882
+       ],
+       [
+        36.6667,
+        5.0
+       ],
+       [
+        37.5,
+        7.0711
+       ],
+       [
+        38.3333,
+        8.6603
+       ],
+       [
+        39.1667,
+        9.6593
+       ],
+       [
+        40.0,
+        10.0
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Generator EYK si amplitudasi 200 V, chastotasi 50 Hz; t = 0 da E = 0. t = 2,5 ms paytdagi EYK qancha?",
+   "A": "100 V",
+   "B": "141 V",
+   "C": "173 V",
+   "D": "200 V",
+   "kalit": "B",
+   "izoh": "ωt = 100π·0,0025 = π/4, E = 200 sin 45° ≈ 141 V.",
+   "manba_bet": "629",
+   "tekshiruv": "200*sin(100*pi*0.0025)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ramka normali magnit induksiya bilan 30° burchak hosil qilgan paytda ramkadagi EYK qancha (Em = 80 V, E = Em sin α)?",
+   "A": "69,3 V",
+   "B": "20 V",
+   "C": "40 V",
+   "D": "80 V",
+   "kalit": "C",
+   "izoh": "E = Em sin 30° = 80·0,5 = 40 V; 69,3 V — cos 30° bilan hisoblash xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "80*sin(pi/6)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ramkaning induksiya chiziqlarini kesuvchi har bir tomoni uzunligi 0,2 m, chiziqli tezligi 5 m/s, B = 0,5 T. Bitta o‘ramdagi EYK amplitudasi qancha (E = 2Blv sin ωt)?",
+   "A": "1 V",
+   "B": "0,25 V",
+   "C": "0,5 V",
+   "D": "2 V",
+   "kalit": "A",
+   "izoh": "Ikki tomonning EYK lari qo‘shiladi: Em = 2Blv = 2·0,5·0,2·5 = 1 V; 0,5 V — faqat bitta tomonni hisoblash xatosi.",
+   "manba_bet": "632",
+   "tekshiruv": "2*0.5*0.2*5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Generator EYK si E = 170 sin 100πt (V) qonun bo‘yicha o‘zgaradi. EYK ning ta’sir etuvchi qiymati taxminan qancha?",
+   "A": "120 V",
+   "B": "170 V",
+   "C": "85 V",
+   "D": "240 V",
+   "kalit": "A",
+   "izoh": "Eef = Em/√2 = 170/1,41 ≈ 120 V; 240 V — √2 ga bo‘lish o‘rniga ko‘paytirish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "170/2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘zgaruvchan tok bir sekundda yo‘nalishini 120 marta o‘zgartiradi. Tokning davri qancha?",
+   "A": "20 ms",
+   "B": "16,7 ms",
+   "C": "33,3 ms",
+   "D": "8,3 ms",
+   "kalit": "B",
+   "izoh": "Bir davrda yo‘nalish 2 marta o‘zgaradi: ν = 60 Hz, T = 1/60 ≈ 16,7 ms; 8,3 ms — 120 ni chastota deb olish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "1000/60"
+  },
+  {
+   "daraja": 3,
+   "tur": "Qo‘llash",
+   "savol": "Tarmoqdagi kuchlanishning ta’sir etuvchi qiymati 380 V. Shu tarmoqqa ulanadigan kondensator kamida qanday kuchlanishga chidashi kerak?",
+   "A": "269 V",
+   "B": "537 V",
+   "C": "380 V",
+   "D": "760 V",
+   "kalit": "B",
+   "izoh": "Izolyatsiya amplituda qiymatga chidashi kerak: Um = √2·380 ≈ 537 V.",
+   "manba_bet": "632",
+   "tekshiruv": "380*2**0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda generator EYK sining bir necha paytdagi qiymatlari berilgan (t = 0 da E = 0, EYK sinus qonuni bo‘yicha o‘zgaradi). Tokning chastotasi qancha?",
+   "A": "200 Hz",
+   "B": "25 Hz",
+   "C": "100 Hz",
+   "D": "50 Hz",
+   "kalit": "D",
+   "izoh": "E noldan 5 ms da amplitudaga yetadi: T/4 = 5 ms, T = 20 ms, ν = 50 Hz; 100 Hz — 10 ms ni davr deb olish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "1/(4*0.005)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, ms",
+     "0",
+     "2,5",
+     "5",
+     "7,5",
+     "10"
+    ],
+    "qatorlar": [
+     [
+      "E, V",
+      "0",
+      "70,7",
+      "100",
+      "70,7",
+      "0"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "40 o‘ramli, yuzi 0,01 m² bo‘lgan ramka induksiyasi 0,25 T bo‘lgan maydonda aylanadi, EYK amplitudasi 12 V. Ramkaning burchak tezligi qancha?",
+   "A": "12 rad/s",
+   "B": "1 200 rad/s",
+   "C": "19 rad/s",
+   "D": "120 rad/s",
+   "kalit": "D",
+   "izoh": "ω = Em/(NBS) = 12/(40·0,25·0,01) = 120 rad/s; 19 — bu chastota (Hz), burchak tezlik emas.",
+   "manba_bet": "629",
+   "tekshiruv": "12/(40*0.25*0.01)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Vaqt hisobi ramka tekisligi induksiya chiziqlariga parallel bo‘lgan paytdan boshlansa, ramkadagi EYK qanday ifodalanadi?",
+   "A": "E = Em sin 2ωt",
+   "B": "E = Em cos ωt",
+   "C": "E = Em sin ωt",
+   "D": "E = Em cos 2ωt",
+   "kalit": "B",
+   "izoh": "Bu paytda oqim nol, EYK esa eng katta; shuning uchun t = 0 da E = Em bo‘lishi kerak — bu kosinus ko‘rinishi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda generator EYK sining vaqtga bog‘liqligi berilgan. Qaysi tenglama shu grafikka mos?",
+   "A": "E = 24 sin 50πt (V)",
+   "B": "E = 12 sin 50πt (V)",
+   "C": "E = 24 sin 40πt (V)",
+   "D": "E = 24 sin 25πt (V)",
+   "kalit": "A",
+   "izoh": "Grafikdan Em = 24 V, T = 40 ms; ω = 2π/0,04 = 50π rad/s.",
+   "manba_bet": "630",
+   "tekshiruv": "2*pi/0.04/pi",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "E, V",
+    "x_min": 0,
+    "x_max": 80,
+    "y_min": -30,
+    "y_max": 30,
+    "qadam_x": 10,
+    "qadam_y": 6,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.6667,
+        6.2117
+       ],
+       [
+        3.3333,
+        12.0
+       ],
+       [
+        5.0,
+        16.9706
+       ],
+       [
+        6.6667,
+        20.7846
+       ],
+       [
+        8.3333,
+        23.1822
+       ],
+       [
+        10.0,
+        24.0
+       ],
+       [
+        11.6667,
+        23.1822
+       ],
+       [
+        13.3333,
+        20.7846
+       ],
+       [
+        15.0,
+        16.9706
+       ],
+       [
+        16.6667,
+        12.0
+       ],
+       [
+        18.3333,
+        6.2117
+       ],
+       [
+        20.0,
+        0.0
+       ],
+       [
+        21.6667,
+        -6.2117
+       ],
+       [
+        23.3333,
+        -12.0
+       ],
+       [
+        25.0,
+        -16.9706
+       ],
+       [
+        26.6667,
+        -20.7846
+       ],
+       [
+        28.3333,
+        -23.1822
+       ],
+       [
+        30.0,
+        -24.0
+       ],
+       [
+        31.6667,
+        -23.1822
+       ],
+       [
+        33.3333,
+        -20.7846
+       ],
+       [
+        35.0,
+        -16.9706
+       ],
+       [
+        36.6667,
+        -12.0
+       ],
+       [
+        38.3333,
+        -6.2117
+       ],
+       [
+        40.0,
+        -0.0
+       ],
+       [
+        41.6667,
+        6.2117
+       ],
+       [
+        43.3333,
+        12.0
+       ],
+       [
+        45.0,
+        16.9706
+       ],
+       [
+        46.6667,
+        20.7846
+       ],
+       [
+        48.3333,
+        23.1822
+       ],
+       [
+        50.0,
+        24.0
+       ],
+       [
+        51.6667,
+        23.1822
+       ],
+       [
+        53.3333,
+        20.7846
+       ],
+       [
+        55.0,
+        16.9706
+       ],
+       [
+        56.6667,
+        12.0
+       ],
+       [
+        58.3333,
+        6.2117
+       ],
+       [
+        60.0,
+        0.0
+       ],
+       [
+        61.6667,
+        -6.2117
+       ],
+       [
+        63.3333,
+        -12.0
+       ],
+       [
+        65.0,
+        -16.9706
+       ],
+       [
+        66.6667,
+        -20.7846
+       ],
+       [
+        68.3333,
+        -23.1822
+       ],
+       [
+        70.0,
+        -24.0
+       ],
+       [
+        71.6667,
+        -23.1822
+       ],
+       [
+        73.3333,
+        -20.7846
+       ],
+       [
+        75.0,
+        -16.9706
+       ],
+       [
+        76.6667,
+        -12.0
+       ],
+       [
+        78.3333,
+        -6.2117
+       ],
+       [
+        80.0,
+        -0.0
+       ]
+      ],
+      "nom": "E(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Generator ramkasi oldingidan 2 marta tez aylantirildi. EYK amplitudasi va chastotasi qanday o‘zgaradi?",
+   "A": "Chastota 2 marta ortadi, amplituda o‘zgarmaydi",
+   "B": "Amplituda 2 marta ortadi, chastota o‘zgarmaydi",
+   "C": "Ikkalasi ham 2 marta ortadi",
+   "D": "Amplituda 4 marta, chastota 2 marta ortadi",
+   "kalit": "C",
+   "izoh": "Em = NBSω — ω ga proporsional; EYK chastotasi esa aylanish chastotasiga teng, u ham 2 marta ortadi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "100 o‘ramli generator ramkasida EYK amplitudasi 157 V, chastota 50 Hz. Bir o‘ramdan o‘tuvchi magnit oqimining amplitudasi qancha?",
+   "A": "0,5 Wb",
+   "B": "31 mWb",
+   "C": "1,57 Wb",
+   "D": "5 mWb",
+   "kalit": "D",
+   "izoh": "Φm = Em/(Nω) = 157/(100·314) = 0,005 Wb; 0,5 Wb — N ni hisobga olmaslik, 31 mWb — ω o‘rniga ν olish xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "157/(100*2*pi*50)*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tarmoq kuchlanishi u = 311 sin 100πt (V). t = 0 dan keyin kuchlanish birinchi marta 155,5 V ga yetadigan payt qachon?",
+   "A": "5 ms",
+   "B": "10 ms",
+   "C": "1,67 ms",
+   "D": "3,33 ms",
+   "kalit": "C",
+   "izoh": "sin 100πt = 0,5 → 100πt = π/6, t = 1/600 s ≈ 1,67 ms; 5 ms — kuchlanish amplitudaga yetadigan payt.",
+   "manba_bet": "630",
+   "tekshiruv": "1000/600"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "200 o‘ramli 20 sm × 10 sm o‘lchamli ramka induksiyasi 0,05 T bo‘lgan maydonda minutiga 1 500 marta aylanadi. EYK ning ta’sir etuvchi qiymati qancha?",
+   "A": "44,4 V",
+   "B": "15,7 V",
+   "C": "31,4 V",
+   "D": "22,2 V",
+   "kalit": "D",
+   "izoh": "S = 0,02 m², ω = 2π·25 = 50π rad/s; Em = 200·0,05·0,02·157 ≈ 31,4 V; Eef = Em/√2 ≈ 22,2 V.",
+   "manba_bet": "629",
+   "tekshiruv": "200*0.05*0.02*2*pi*25/2**0.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bir xil magnit maydonda aylanayotgan, yuzlari teng ikki ramkadagi EYK ning vaqtga bog‘liqligi berilgan. 2-ramka 1-ramkaga nisbatan qanday?",
+   "A": "Aylanish chastotasi bir xil, o‘ramlar soni 2 marta kam",
+   "B": "Aylanish chastotasi 2 marta kichik, o‘ramlar soni bir xil",
+   "C": "Aylanish chastotasi 2 marta katta, o‘ramlar soni bir xil",
+   "D": "Aylanish chastotasi 2 marta kichik, o‘ramlar soni 2 marta kam",
+   "kalit": "B",
+   "izoh": "T₂ = 40 ms = 2T₁, ya’ni ω₂ = ω₁/2. Em ∼ Nω: Em₂/Em₁ = 1/2 = (N₂/N₁)·(1/2), demak N₂ = N₁.",
+   "manba_bet": "629",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "E, V",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -50,
+    "y_max": 50,
+    "qadam_x": 5,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        0.8333,
+        10.3528
+       ],
+       [
+        1.6667,
+        20.0
+       ],
+       [
+        2.5,
+        28.2843
+       ],
+       [
+        3.3333,
+        34.641
+       ],
+       [
+        4.1667,
+        38.637
+       ],
+       [
+        5.0,
+        40.0
+       ],
+       [
+        5.8333,
+        38.637
+       ],
+       [
+        6.6667,
+        34.641
+       ],
+       [
+        7.5,
+        28.2843
+       ],
+       [
+        8.3333,
+        20.0
+       ],
+       [
+        9.1667,
+        10.3528
+       ],
+       [
+        10.0,
+        0.0
+       ],
+       [
+        10.8333,
+        -10.3528
+       ],
+       [
+        11.6667,
+        -20.0
+       ],
+       [
+        12.5,
+        -28.2843
+       ],
+       [
+        13.3333,
+        -34.641
+       ],
+       [
+        14.1667,
+        -38.637
+       ],
+       [
+        15.0,
+        -40.0
+       ],
+       [
+        15.8333,
+        -38.637
+       ],
+       [
+        16.6667,
+        -34.641
+       ],
+       [
+        17.5,
+        -28.2843
+       ],
+       [
+        18.3333,
+        -20.0
+       ],
+       [
+        19.1667,
+        -10.3528
+       ],
+       [
+        20.0,
+        -0.0
+       ],
+       [
+        20.8333,
+        10.3528
+       ],
+       [
+        21.6667,
+        20.0
+       ],
+       [
+        22.5,
+        28.2843
+       ],
+       [
+        23.3333,
+        34.641
+       ],
+       [
+        24.1667,
+        38.637
+       ],
+       [
+        25.0,
+        40.0
+       ],
+       [
+        25.8333,
+        38.637
+       ],
+       [
+        26.6667,
+        34.641
+       ],
+       [
+        27.5,
+        28.2843
+       ],
+       [
+        28.3333,
+        20.0
+       ],
+       [
+        29.1667,
+        10.3528
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        30.8333,
+        -10.3528
+       ],
+       [
+        31.6667,
+        -20.0
+       ],
+       [
+        32.5,
+        -28.2843
+       ],
+       [
+        33.3333,
+        -34.641
+       ],
+       [
+        34.1667,
+        -38.637
+       ],
+       [
+        35.0,
+        -40.0
+       ],
+       [
+        35.8333,
+        -38.637
+       ],
+       [
+        36.6667,
+        -34.641
+       ],
+       [
+        37.5,
+        -28.2843
+       ],
+       [
+        38.3333,
+        -20.0
+       ],
+       [
+        39.1667,
+        -10.3528
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        0.0
+       ],
+       [
+        1.6667,
+        5.1764
+       ],
+       [
+        3.3333,
+        10.0
+       ],
+       [
+        5.0,
+        14.1421
+       ],
+       [
+        6.6667,
+        17.3205
+       ],
+       [
+        8.3333,
+        19.3185
+       ],
+       [
+        10.0,
+        20.0
+       ],
+       [
+        11.6667,
+        19.3185
+       ],
+       [
+        13.3333,
+        17.3205
+       ],
+       [
+        15.0,
+        14.1421
+       ],
+       [
+        16.6667,
+        10.0
+       ],
+       [
+        18.3333,
+        5.1764
+       ],
+       [
+        20.0,
+        0.0
+       ],
+       [
+        21.6667,
+        -5.1764
+       ],
+       [
+        23.3333,
+        -10.0
+       ],
+       [
+        25.0,
+        -14.1421
+       ],
+       [
+        26.6667,
+        -17.3205
+       ],
+       [
+        28.3333,
+        -19.3185
+       ],
+       [
+        30.0,
+        -20.0
+       ],
+       [
+        31.6667,
+        -19.3185
+       ],
+       [
+        33.3333,
+        -17.3205
+       ],
+       [
+        35.0,
+        -14.1421
+       ],
+       [
+        36.6667,
+        -10.0
+       ],
+       [
+        38.3333,
+        -5.1764
+       ],
+       [
+        40.0,
+        -0.0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda 50 o‘ramli ramkaning bir o‘ramidan o‘tuvchi magnit oqimining vaqtga bog‘liqligi berilgan. t = 2 ms paytda ramkadagi EYK moduli qancha?",
+   "A": "157 V",
+   "B": "25 V",
+   "C": "0",
+   "D": "78,5 V",
+   "kalit": "A",
+   "izoh": "t = 2 ms = T/4 da Φ = 0, lekin oqimning o‘zgarish tezligi eng katta: E = NΦmω = 50·0,004·2π/0,008 ≈ 157 V. «Oqim nol — EYK nol» — asosiy xato.",
+   "manba_bet": "629",
+   "tekshiruv": "50*0.004*2*pi/0.008",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 16,
+    "y_min": -5,
+    "y_max": 5,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        4.0
+       ],
+       [
+        0.3333,
+        3.8637
+       ],
+       [
+        0.6667,
+        3.4641
+       ],
+       [
+        1.0,
+        2.8284
+       ],
+       [
+        1.3333,
+        2.0
+       ],
+       [
+        1.6667,
+        1.0353
+       ],
+       [
+        2.0,
+        -0.0
+       ],
+       [
+        2.3333,
+        -1.0353
+       ],
+       [
+        2.6667,
+        -2.0
+       ],
+       [
+        3.0,
+        -2.8284
+       ],
+       [
+        3.3333,
+        -3.4641
+       ],
+       [
+        3.6667,
+        -3.8637
+       ],
+       [
+        4.0,
+        -4.0
+       ],
+       [
+        4.3333,
+        -3.8637
+       ],
+       [
+        4.6667,
+        -3.4641
+       ],
+       [
+        5.0,
+        -2.8284
+       ],
+       [
+        5.3333,
+        -2.0
+       ],
+       [
+        5.6667,
+        -1.0353
+       ],
+       [
+        6.0,
+        0.0
+       ],
+       [
+        6.3333,
+        1.0353
+       ],
+       [
+        6.6667,
+        2.0
+       ],
+       [
+        7.0,
+        2.8284
+       ],
+       [
+        7.3333,
+        3.4641
+       ],
+       [
+        7.6667,
+        3.8637
+       ],
+       [
+        8.0,
+        4.0
+       ],
+       [
+        8.3333,
+        3.8637
+       ],
+       [
+        8.6667,
+        3.4641
+       ],
+       [
+        9.0,
+        2.8284
+       ],
+       [
+        9.3333,
+        2.0
+       ],
+       [
+        9.6667,
+        1.0353
+       ],
+       [
+        10.0,
+        -0.0
+       ],
+       [
+        10.3333,
+        -1.0353
+       ],
+       [
+        10.6667,
+        -2.0
+       ],
+       [
+        11.0,
+        -2.8284
+       ],
+       [
+        11.3333,
+        -3.4641
+       ],
+       [
+        11.6667,
+        -3.8637
+       ],
+       [
+        12.0,
+        -4.0
+       ],
+       [
+        12.3333,
+        -3.8637
+       ],
+       [
+        12.6667,
+        -3.4641
+       ],
+       [
+        13.0,
+        -2.8284
+       ],
+       [
+        13.3333,
+        -2.0
+       ],
+       [
+        13.6667,
+        -1.0353
+       ],
+       [
+        14.0,
+        0.0
+       ],
+       [
+        14.3333,
+        1.0353
+       ],
+       [
+        14.6667,
+        2.0
+       ],
+       [
+        15.0,
+        2.8284
+       ],
+       [
+        15.3333,
+        3.4641
+       ],
+       [
+        15.6667,
+        3.8637
+       ],
+       [
+        16.0,
+        4.0
+       ]
+      ],
+      "nom": "Φ(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "20 o‘ramli ramkaning bir o‘ramidan o‘tuvchi oqim Φ = 0,05 cos 100t (Wb). Ramka va unga ulangan zanjirning umumiy qarshiligi 10 Ω. Tok kuchining amplitudasi qancha?",
+   "A": "1 A",
+   "B": "10 A",
+   "C": "0,5 A",
+   "D": "100 A",
+   "kalit": "B",
+   "izoh": "Em = NΦmω = 20·0,05·100 = 100 V, Im = Em/R = 10 A; 0,5 A — o‘ramlar sonini hisobga olmaslik xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "20*0.05*100/10"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Ramkadan o‘tuvchi oqim amplitudasi 8 mWb. Ramkadagi EYK amplitudasining yarmiga teng bo‘lgan paytda bir o‘ramdan o‘tuvchi oqim moduli qancha?",
+   "A": "6,93 mWb",
+   "B": "0",
+   "C": "4 mWb",
+   "D": "8 mWb",
+   "kalit": "A",
+   "izoh": "E = Em sin α = Em/2 → α = 30°; Φ = Φm cos 30° ≈ 6,93 mWb. 4 mWb — oqim ham yarmiga tushadi deb o‘ylash xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "8*cos(pi/6)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Generator ramkasi B = 0,8 T maydonda 50 Hz chastota bilan aylanadi, yuzi 0,05 m². EYK amplitudasi 311 V bo‘lishi uchun ramkada nechta o‘ram bo‘lishi kerak?",
+   "A": "25",
+   "B": "18",
+   "C": "35",
+   "D": "155",
+   "kalit": "A",
+   "izoh": "N = Em/(BSω) = 311/(0,8·0,05·314) ≈ 25; 155 — ω o‘rniga ν, 18 — amplituda o‘rniga 220 V olish xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "311/(0.8*0.05*2*pi*50)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda generator EYK sining t = 0 dan boshlab o‘lchangan qiymatlari berilgan (EYK sinus qonuni bo‘yicha o‘zgaradi, T = 12 ms). t = 8 ms paytdagi EYK qancha?",
+   "A": "0",
+   "B": "−50 V",
+   "C": "−25 V",
+   "D": "−43,3 V",
+   "kalit": "D",
+   "izoh": "E = 50 sin(2πt/T); t = 8 ms da faza 240°, sin 240° = −0,866: E ≈ −43,3 V.",
+   "manba_bet": "630",
+   "tekshiruv": "50*sin(2*pi*8/12)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "t, ms",
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "qatorlar": [
+     [
+      "E, V",
+      "0",
+      "25",
+      "43,3",
+      "50",
+      "43,3"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Generator ramkasining aylanish chastotasi 2 marta kamaytirildi. Hosil bo‘ladigan EYK ga bu qanday ta’sir qiladi?",
+   "A": "Amplitudasi 4 marta, chastotasi 2 marta kamayadi",
+   "B": "Amplitudasi ham, chastotasi ham 2 marta kamayadi",
+   "C": "Faqat amplitudasi 2 marta kamayadi, chastotasi o‘zgarmaydi",
+   "D": "Faqat chastotasi 2 marta kamayadi, amplitudasi o‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "Em = NBSω, EYK chastotasi esa aylanish chastotasiga teng — ikkalasi ham ω ga proporsional.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "50 o‘ramli ramkaning har bir tomoni 25 sm, aylanish o‘qidan tomonlargacha 5 sm. Ramka B = 0,4 T maydonda 100 rad/s tezlik bilan aylanadi. EYK amplitudasi qancha?",
+   "A": "100 V",
+   "B": "25 V",
+   "C": "50 V",
+   "D": "1 V",
+   "kalit": "C",
+   "izoh": "v = ωr = 5 m/s; bir o‘ramda 2Blv = 2·0,4·0,25·5 = 1 V; N = 50 da 50 V. Tekshiruv: S = 0,25·0,1 = 0,025 m², NBSω = 50 V.",
+   "manba_bet": "632",
+   "tekshiruv": "50*2*0.4*0.25*100*0.05"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Generator 50 Hz chastotali tok beradi. Ramkadan o‘tuvchi oqim eng katta bo‘lgan paytdan qancha vaqt o‘tib EYK eng katta qiymatga erishadi?",
+   "A": "5 ms",
+   "B": "20 ms",
+   "C": "10 ms",
+   "D": "2,5 ms",
+   "kalit": "A",
+   "izoh": "Oqim maksimal bo‘lganda E = 0; EYK chorak davrdan keyin maksimal: T/4 = 0,02/4 = 5 ms.",
+   "manba_bet": "630",
+   "tekshiruv": "1000*0.02/4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "200 o‘ramli generator ramkasida EYK E = 62,8 sin 100πt (V) qonun bo‘yicha o‘zgaradi. Bir o‘ramdan o‘tuvchi oqimning amplitudasi qancha?",
+   "A": "0,2 Wb",
+   "B": "0,31 Wb",
+   "C": "6,28 mWb",
+   "D": "1 mWb",
+   "kalit": "D",
+   "izoh": "Φm = Em/(Nω) = 62,8/(200·314) = 0,001 Wb; 0,2 Wb — o‘ramlar sonini, 6,28 mWb — ω ni ν bilan almashtirish xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "62.8/(200*100*pi)*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki generatorning ramkalari bir xil (N va S teng). Birinchisida B = 0,2 T, ν = 50 Hz; ikkinchisida B = 0,5 T, ν = 20 Hz. EYK amplitudalari qanday nisbatda?",
+   "A": "Amplitudalar teng",
+   "B": "Ikkinchisiniki 6,25 marta katta",
+   "C": "Ikkinchisiniki 2,5 marta katta",
+   "D": "Birinchisiniki 2,5 marta katta",
+   "kalit": "A",
+   "izoh": "Em ∼ Bν: 0,2·50 = 10 va 0,5·20 = 10 — amplitudalar teng.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Generatorda qaysi o‘zgarish EYK amplitudasini eng ko‘p oshiradi?",
+   "A": "Yuzini ham, burchak tezlikni ham 1,5 martadan oshirish",
+   "B": "O‘ramlar sonini 2 marta oshirish",
+   "C": "Burchak tezlikni 4 marta oshirib, o‘ramlar sonini 2 marta kamaytirish",
+   "D": "Magnit induksiyani 3 marta oshirish",
+   "kalit": "D",
+   "izoh": "Em = NBSω bo‘yicha: 3; 2; 1,5·1,5 = 2,25; 4/2 = 2 — eng kattasi 3 marta.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Generator EYK si E = 220√2 sin 100πt (V). Qaysi fikr noto‘g‘ri?",
+   "A": "EYK amplitudasi ≈ 311 V",
+   "B": "EYK chastotasi 50 Hz",
+   "C": "EYK ning davri 0,01 s",
+   "D": "EYK ning ta’sir etuvchi qiymati 220 V",
+   "kalit": "C",
+   "izoh": "ω = 100π → ν = 50 Hz, T = 0,02 s; 0,01 s — tok yo‘nalishini o‘zgartirishlar orasidagi vaqt (yarim davr).",
+   "manba_bet": "630",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Generator EYK si amplitudasi 157 V. Ramka oqim eng katta bo‘lgan holatdan chorak aylanishga burilguncha o‘tgan vaqtdagi o‘rtacha EYK qancha?",
+   "A": "111 V",
+   "B": "100 V",
+   "C": "78,5 V",
+   "D": "157 V",
+   "kalit": "B",
+   "izoh": "ΔΦ = NBS, Δt = T/4: ⟨E⟩ = 4NBS/T = 2NBSω/π = 2Em/π ≈ 100 V; 111 V — ta’sir etuvchi qiymat bilan adashtirish.",
+   "manba_bet": "604",
+   "tekshiruv": "2*157/pi"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "t = 0 da ramka tekisligi induksiya chiziqlariga parallel bo‘lgan. EYK amplitudasi 120 V bo‘lsa, t = T/6 paytdagi EYK qancha?",
+   "A": "120 V",
+   "B": "104 V",
+   "C": "60 V",
+   "D": "0",
+   "kalit": "C",
+   "izoh": "Bu holda E = Em cos ωt; ωt = 60°, E = 120·0,5 = 60 V. 104 V — sinus bilan hisoblash xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "120*cos(pi/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "EYK E = Em sin ωt, Em = 100 V. Faza 4π/3 ga teng bo‘lgan paytdagi EYK qancha?",
+   "A": "−50 V",
+   "B": "−86,6 V",
+   "C": "0",
+   "D": "−100 V",
+   "kalit": "B",
+   "izoh": "sin(4π/3) = sin 240° = −√3/2: E ≈ −86,6 V; −50 V — cos 240° ni olish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "100*sin(4*pi/3)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Generator va elektrodvigatelda energiya qanday aylanadi?",
+   "A": "Generatorda elektr energiyasi mexanik energiyaga, dvigatelda aksincha",
+   "B": "Ikkalasida ham mexanik energiya elektr energiyasiga aylanadi",
+   "C": "Generatorda mexanik energiya elektr energiyasiga, dvigatelda elektr energiyasi mexanik energiyaga",
+   "D": "Ikkalasida ham elektr energiyasi issiqlikka aylanadi",
+   "kalit": "C",
+   "izoh": "Dvigatel — generatorga teskari qurilma: maydondagi tokli ramkaga aylantiruvchi moment ta’sir qiladi.",
+   "manba_bet": "632",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Generator ramkasining yuzi 2 marta oshirildi, o‘ramlar soni 2 marta kamaytirildi, burchak tezlik 1,5 marta oshirildi. EYK amplitudasi qanday o‘zgaradi?",
+   "A": "3 marta ortadi",
+   "B": "O‘zgarmaydi",
+   "C": "6 marta ortadi",
+   "D": "1,5 marta ortadi",
+   "kalit": "D",
+   "izoh": "Em = NBSω: 2·(1/2)·1,5 = 1,5 marta.",
+   "manba_bet": "629",
+   "tekshiruv": "2*0.5*1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tarmoq kuchlanishi u = 311 sin 100πt (V). Bir sekundda kuchlanish necha marta +311 V ga erishadi?",
+   "A": "100 marta",
+   "B": "200 marta",
+   "C": "50 marta",
+   "D": "25 marta",
+   "kalit": "C",
+   "izoh": "+Um ga har davrda bir marta erishiladi: ν = 50 Hz → 50 marta; 100 — modul bo‘yicha (±311 V) maksimumlar soni.",
+   "manba_bet": "630",
+   "tekshiruv": "100*pi/(2*pi)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "100 o‘ramli, tomoni 10 sm bo‘lgan kvadrat ramka B = 0,2 T maydonda 50 Hz chastota bilan aylanadi. Ramka tekisligi B bilan 60° burchak hosil qilgan paytdagi EYK qancha?",
+   "A": "54,4 V",
+   "B": "31,4 V",
+   "C": "62,8 V",
+   "D": "0",
+   "kalit": "B",
+   "izoh": "Em = 100·0,2·0,01·314 ≈ 62,8 V. Formuladagi α — normal bilan B orasidagi burchak: α = 90° − 60° = 30°, E = Em sin 30° ≈ 31,4 V. 54,4 V — 60° ni to‘g‘ridan-to‘g‘ri qo‘yish xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "100*0.2*0.01*2*pi*50*sin(pi/6)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "8 m simdan avval bitta o‘ramli kvadrat ramka, keyin 4 o‘ramli kvadrat ramka yasaldi. Bir xil maydonda bir xil ω bilan aylantirilganda EYK amplitudasi qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "16 marta kamayadi",
+   "C": "4 marta kamayadi",
+   "D": "4 marta ortadi",
+   "kalit": "C",
+   "izoh": "N = 1: a = 2 m, NS = 4 m²; N = 4: a = 0,5 m, NS = 4·0,25 = 1 m². Em ∼ NS — 4 marta kamayadi.",
+   "manba_bet": "629",
+   "tekshiruv": "(1*2**2)/(4*0.5**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "50 o‘ramli ramkaning bir o‘ramidan o‘tuvchi oqim amplitudasi 2 mWb, chastota 50 Hz. Oqim Φm/2 ga teng bo‘lgan paytdagi EYK moduli qancha?",
+   "A": "27,2 V",
+   "B": "22,2 V",
+   "C": "15,7 V",
+   "D": "31,4 V",
+   "kalit": "A",
+   "izoh": "cos α = 0,5 → α = 60°, E = NΦmω sin 60° = 31,4·0,866 ≈ 27,2 V. 15,7 V — EYK ham yarmiga tushadi deb o‘ylash xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "50*0.002*2*pi*50*sin(pi/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Generatorda magnit induksiya 2 marta kamaytirildi, o‘ramlar soni va burchak tezlik 2 martadan oshirildi. Qaysi xulosa to‘g‘ri?",
+   "A": "EYK amplitudasi 2 marta ortadi, chastotasi o‘zgarmaydi",
+   "B": "EYK amplitudasi o‘zgarmaydi, chastotasi 2 marta ortadi",
+   "C": "EYK amplitudasi 8 marta ortadi, chastotasi 2 marta ortadi",
+   "D": "EYK amplitudasi ham, chastotasi ham 2 martadan ortadi",
+   "kalit": "D",
+   "izoh": "Em ∼ NBω: 2·(1/2)·2 = 2; EYK chastotasi aylanish chastotasiga teng — u ham 2 marta ortadi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Generatorga ulangan voltmetr 127 V ni ko‘rsatmoqda (ramka qarshiligi hisobga olinmaydi). B = 0,4 T, S = 0,03 m², ν = 50 Hz. Ramkada nechta o‘ram bor?",
+   "A": "96",
+   "B": "24",
+   "C": "34",
+   "D": "48",
+   "kalit": "D",
+   "izoh": "Voltmetr ta’sir etuvchi qiymatni ko‘rsatadi: Em = 127·√2 ≈ 180 V; N = Em/(BSω) = 180/(0,4·0,03·314) ≈ 48. 34 — 127 V ni amplituda deb olish xatosi.",
+   "manba_bet": "630",
+   "tekshiruv": "127*2**0.5/(0.4*0.03*2*pi*50)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda generator EYK sining vaqtga bog‘liqligi berilgan. t = 0 paytda ramka tekisligi magnit induksiya chiziqlariga nisbatan qanday joylashgan?",
+   "A": "Induksiya chiziqlari bilan 45° burchak ostida",
+   "B": "Induksiya chiziqlariga perpendikulyar",
+   "C": "Induksiya chiziqlariga parallel",
+   "D": "Induksiya chiziqlari bilan 60° burchak ostida",
+   "kalit": "C",
+   "izoh": "t = 0 da E = Em = 36 V — oqim nol va eng tez o‘zgarmoqda; bu ramka tekisligi B ga parallel bo‘lgan holat (E = 36 cos 50πt).",
+   "manba_bet": "629",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "E, V",
+    "x_min": 0,
+    "x_max": 80,
+    "y_min": -40,
+    "y_max": 40,
+    "qadam_x": 10,
+    "qadam_y": 8,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        36.0
+       ],
+       [
+        1.6667,
+        34.7733
+       ],
+       [
+        3.3333,
+        31.1768
+       ],
+       [
+        5.0,
+        25.4558
+       ],
+       [
+        6.6667,
+        17.9999
+       ],
+       [
+        8.3333,
+        9.3174
+       ],
+       [
+        10.0,
+        -0.0001
+       ],
+       [
+        11.6667,
+        -9.3176
+       ],
+       [
+        13.3333,
+        -18.0001
+       ],
+       [
+        15.0,
+        -25.4559
+       ],
+       [
+        16.6667,
+        -31.177
+       ],
+       [
+        18.3333,
+        -34.7734
+       ],
+       [
+        20.0,
+        -36.0
+       ],
+       [
+        21.6667,
+        -34.7733
+       ],
+       [
+        23.3333,
+        -31.1768
+       ],
+       [
+        25.0,
+        -25.4558
+       ],
+       [
+        26.6667,
+        -17.9999
+       ],
+       [
+        28.3333,
+        -9.3174
+       ],
+       [
+        30.0,
+        0.0001
+       ],
+       [
+        31.6667,
+        9.3176
+       ],
+       [
+        33.3333,
+        18.0001
+       ],
+       [
+        35.0,
+        25.4559
+       ],
+       [
+        36.6667,
+        31.177
+       ],
+       [
+        38.3333,
+        34.7734
+       ],
+       [
+        40.0,
+        36.0
+       ],
+       [
+        41.6667,
+        34.7733
+       ],
+       [
+        43.3333,
+        31.1768
+       ],
+       [
+        45.0,
+        25.4558
+       ],
+       [
+        46.6667,
+        17.9999
+       ],
+       [
+        48.3333,
+        9.3174
+       ],
+       [
+        50.0,
+        -0.0001
+       ],
+       [
+        51.6667,
+        -9.3176
+       ],
+       [
+        53.3333,
+        -18.0001
+       ],
+       [
+        55.0,
+        -25.4559
+       ],
+       [
+        56.6667,
+        -31.177
+       ],
+       [
+        58.3333,
+        -34.7734
+       ],
+       [
+        60.0,
+        -36.0
+       ],
+       [
+        61.6667,
+        -34.7733
+       ],
+       [
+        63.3333,
+        -31.1768
+       ],
+       [
+        65.0,
+        -25.4558
+       ],
+       [
+        66.6667,
+        -17.9999
+       ],
+       [
+        68.3333,
+        -9.3174
+       ],
+       [
+        70.0,
+        0.0001
+       ],
+       [
+        71.6667,
+        9.3176
+       ],
+       [
+        73.3333,
+        18.0001
+       ],
+       [
+        75.0,
+        25.4559
+       ],
+       [
+        76.6667,
+        31.177
+       ],
+       [
+        78.3333,
+        34.7734
+       ],
+       [
+        80.0,
+        36.0
+       ]
+      ],
+      "nom": "E(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Generator EYK si amplitudasi 314 V. Oqim eng katta bo‘lgan holatdan boshlab yarim aylanish davomidagi o‘rtacha EYK qancha?",
+   "A": "200 V",
+   "B": "222 V",
+   "C": "157 V",
+   "D": "0",
+   "kalit": "A",
+   "izoh": "Yarim aylanishda oqim +BS dan −BS gacha o‘zgaradi: ⟨E⟩ = N·2BS/(T/2) = 2Em/π ≈ 200 V. Nol — butun davr uchun o‘rtacha, 222 V — ta’sir etuvchi qiymat.",
+   "manba_bet": "604",
+   "tekshiruv": "2*314/pi"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "200 o‘ramli ramkaning bir o‘ramidan o‘tuvchi oqim Φ = 2,5·10⁻³ cos 100πt (Wb). t = 1/400 s paytdagi EYK moduli qancha?",
+   "A": "111 V",
+   "B": "157 V",
+   "C": "78,5 V",
+   "D": "0,5 V",
+   "kalit": "A",
+   "izoh": "Em = NΦmω = 200·2,5·10⁻³·314 ≈ 157 V; faza 100π/400 = π/4, E = 157·sin 45° ≈ 111 V.",
+   "manba_bet": "629",
+   "tekshiruv": "200*2.5e-3*100*pi*sin(pi/4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda 60 o‘ramli, yuzi 100 sm² bo‘lgan ramkaning turli aylanish chastotalaridagi EYK amplitudasi berilgan. Magnit induksiya qancha?",
+   "A": "1 T",
+   "B": "0,32 T",
+   "C": "0,16 T",
+   "D": "0,016 T",
+   "kalit": "C",
+   "izoh": "Em/ν = 0,6 V/Hz; B = Em/(NS·2πν) = 6/(60·0,01·62,8) ≈ 0,16 T. 1 T — ω o‘rniga ν olish, 0,016 T — sm² ni m² ga noto‘g‘ri o‘tkazish xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "6/(60*0.01*2*pi*10)",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "ν, Hz",
+     "10",
+     "20",
+     "30"
+    ],
+    "qatorlar": [
+     [
+      "Em, V",
+      "6",
+      "12",
+      "18"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "To‘g‘ri to‘rtburchak ramka avval o‘rtasidan, keyin bir tomoni bo‘ylab o‘tgan (B ga perpendikulyar) o‘q atrofida bir xil ω bilan aylantirildi. EYK amplitudasi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "2 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Em = NBSω — faqat yuz, o‘ramlar, B va ω ga bog‘liq. Endi bitta tomon 2 marta tez harakatlansa ham, ikkinchisi chiziqlarni kesmaydi.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ramkadagi EYK amplitudasining yarmiga teng bo‘lgan paytda ramka tekisligi bilan magnit induksiya orasidagi burchak qancha?",
+   "A": "60°",
+   "B": "90°",
+   "C": "45°",
+   "D": "30°",
+   "kalit": "A",
+   "izoh": "E = Em sin α = Em/2 → normal bilan B orasidagi α = 30°; ramka tekisligi normalga perpendikulyar, demak u B bilan 60° hosil qiladi.",
+   "manba_bet": "629",
+   "tekshiruv": "90-30"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "50 o‘ramli ramkaning bir o‘ramidan o‘tuvchi oqim Φ = 0,01 cos 100πt (Wb). Qaysi fikr noto‘g‘ri?",
+   "A": "EYK ning ta’sir etuvchi qiymati ≈ 111 V",
+   "B": "t = 0 paytda ramkadagi EYK eng katta",
+   "C": "EYK amplitudasi ≈ 157 V",
+   "D": "EYK chastotasi 50 Hz",
+   "kalit": "B",
+   "izoh": "t = 0 da oqim eng katta, EYK esa nol (E = Em sin ωt); Em = 50·0,01·100π ≈ 157 V, Eef ≈ 111 V.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Generator EYK si E = Em sin ωt. Bir davrning qancha qismida EYK moduli Em/2 dan kichik emas?",
+   "A": "≈ 0,67 qismida",
+   "B": "0,5 qismida",
+   "C": "≈ 0,83 qismida",
+   "D": "≈ 0,33 qismida",
+   "kalit": "A",
+   "izoh": "|sin α| ≥ 0,5 — har yarim davrda α ∈ [30°; 150°], ya’ni 120° dan 180° — 2/3 qism.",
+   "manba_bet": "630",
+   "tekshiruv": "2/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tarmoq kuchlanishi u = Um sin 100πt. t = 0 dan keyin kuchlanish birinchi marta −Um/2 ga teng bo‘ladigan payt qachon?",
+   "A": "8,3 ms",
+   "B": "11,7 ms",
+   "C": "13,3 ms",
+   "D": "10,8 ms",
+   "kalit": "B",
+   "izoh": "sin α = −0,5 ning birinchi yechimi α = 7π/6: t = 7T/12 = 7·20/12 ≈ 11,7 ms. 8,3 ms (5T/12) — kuchlanish +Um/2 ga qaytgan payt.",
+   "manba_bet": "630",
+   "tekshiruv": "7*20/12"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘ramlar soni bir xil ikki ramkaning bir o‘ramidan o‘tuvchi oqimning vaqtga bog‘liqligi berilgan. Qaysi ramkada EYK amplitudasi katta va necha marta?",
+   "A": "1-ramkada, 3 marta katta",
+   "B": "2-ramkada, 1,33 marta katta",
+   "C": "2-ramkada, 4 marta katta",
+   "D": "Ikkalasida bir xil",
+   "kalit": "B",
+   "izoh": "Em ∼ Φm/T: 1-ramka 6/40 = 0,15; 2-ramka 2/10 = 0,2. Nisbat 0,2/0,15 ≈ 1,33.",
+   "manba_bet": "629",
+   "tekshiruv": "(2/10)/(6/40)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, ms",
+    "y": "Φ, mWb",
+    "x_min": 0,
+    "x_max": 40,
+    "y_min": -7,
+    "y_max": 7,
+    "qadam_x": 5,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        6.0
+       ],
+       [
+        1.6667,
+        5.7955
+       ],
+       [
+        3.3333,
+        5.1961
+       ],
+       [
+        5.0,
+        4.2426
+       ],
+       [
+        6.6667,
+        3.0
+       ],
+       [
+        8.3333,
+        1.5529
+       ],
+       [
+        10.0,
+        -0.0
+       ],
+       [
+        11.6667,
+        -1.5529
+       ],
+       [
+        13.3333,
+        -3.0
+       ],
+       [
+        15.0,
+        -4.2427
+       ],
+       [
+        16.6667,
+        -5.1962
+       ],
+       [
+        18.3333,
+        -5.7956
+       ],
+       [
+        20.0,
+        -6.0
+       ],
+       [
+        21.6667,
+        -5.7955
+       ],
+       [
+        23.3333,
+        -5.1961
+       ],
+       [
+        25.0,
+        -4.2426
+       ],
+       [
+        26.6667,
+        -3.0
+       ],
+       [
+        28.3333,
+        -1.5529
+       ],
+       [
+        30.0,
+        0.0
+       ],
+       [
+        31.6667,
+        1.5529
+       ],
+       [
+        33.3333,
+        3.0
+       ],
+       [
+        35.0,
+        4.2427
+       ],
+       [
+        36.6667,
+        5.1962
+       ],
+       [
+        38.3333,
+        5.7956
+       ],
+       [
+        40.0,
+        6.0
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.0,
+        2.0
+       ],
+       [
+        0.4167,
+        1.9318
+       ],
+       [
+        0.8333,
+        1.732
+       ],
+       [
+        1.25,
+        1.4142
+       ],
+       [
+        1.6667,
+        1.0
+       ],
+       [
+        2.0833,
+        0.5176
+       ],
+       [
+        2.5,
+        -0.0
+       ],
+       [
+        2.9167,
+        -0.5176
+       ],
+       [
+        3.3333,
+        -1.0
+       ],
+       [
+        3.75,
+        -1.4142
+       ],
+       [
+        4.1667,
+        -1.7321
+       ],
+       [
+        4.5833,
+        -1.9319
+       ],
+       [
+        5.0,
+        -2.0
+       ],
+       [
+        5.4167,
+        -1.9318
+       ],
+       [
+        5.8333,
+        -1.732
+       ],
+       [
+        6.25,
+        -1.4142
+       ],
+       [
+        6.6667,
+        -1.0
+       ],
+       [
+        7.0833,
+        -0.5176
+       ],
+       [
+        7.5,
+        0.0
+       ],
+       [
+        7.9167,
+        0.5176
+       ],
+       [
+        8.3333,
+        1.0
+       ],
+       [
+        8.75,
+        1.4142
+       ],
+       [
+        9.1667,
+        1.7321
+       ],
+       [
+        9.5833,
+        1.9319
+       ],
+       [
+        10.0,
+        2.0
+       ],
+       [
+        10.4167,
+        1.9318
+       ],
+       [
+        10.8333,
+        1.732
+       ],
+       [
+        11.25,
+        1.4142
+       ],
+       [
+        11.6667,
+        1.0
+       ],
+       [
+        12.0833,
+        0.5176
+       ],
+       [
+        12.5,
+        -0.0
+       ],
+       [
+        12.9167,
+        -0.5176
+       ],
+       [
+        13.3333,
+        -1.0
+       ],
+       [
+        13.75,
+        -1.4142
+       ],
+       [
+        14.1667,
+        -1.7321
+       ],
+       [
+        14.5833,
+        -1.9319
+       ],
+       [
+        15.0,
+        -2.0
+       ],
+       [
+        15.4167,
+        -1.9318
+       ],
+       [
+        15.8333,
+        -1.732
+       ],
+       [
+        16.25,
+        -1.4142
+       ],
+       [
+        16.6667,
+        -1.0
+       ],
+       [
+        17.0833,
+        -0.5176
+       ],
+       [
+        17.5,
+        0.0
+       ],
+       [
+        17.9167,
+        0.5176
+       ],
+       [
+        18.3333,
+        1.0
+       ],
+       [
+        18.75,
+        1.4142
+       ],
+       [
+        19.1667,
+        1.7321
+       ],
+       [
+        19.5833,
+        1.9319
+       ],
+       [
+        20.0,
+        2.0
+       ],
+       [
+        20.4167,
+        1.9318
+       ],
+       [
+        20.8333,
+        1.732
+       ],
+       [
+        21.25,
+        1.4142
+       ],
+       [
+        21.6667,
+        1.0
+       ],
+       [
+        22.0833,
+        0.5176
+       ],
+       [
+        22.5,
+        -0.0
+       ],
+       [
+        22.9167,
+        -0.5176
+       ],
+       [
+        23.3333,
+        -1.0
+       ],
+       [
+        23.75,
+        -1.4142
+       ],
+       [
+        24.1667,
+        -1.7321
+       ],
+       [
+        24.5833,
+        -1.9319
+       ],
+       [
+        25.0,
+        -2.0
+       ],
+       [
+        25.4167,
+        -1.9318
+       ],
+       [
+        25.8333,
+        -1.732
+       ],
+       [
+        26.25,
+        -1.4142
+       ],
+       [
+        26.6667,
+        -1.0
+       ],
+       [
+        27.0833,
+        -0.5176
+       ],
+       [
+        27.5,
+        0.0
+       ],
+       [
+        27.9167,
+        0.5176
+       ],
+       [
+        28.3333,
+        1.0
+       ],
+       [
+        28.75,
+        1.4142
+       ],
+       [
+        29.1667,
+        1.7321
+       ],
+       [
+        29.5833,
+        1.9319
+       ],
+       [
+        30.0,
+        2.0
+       ],
+       [
+        30.4167,
+        1.9318
+       ],
+       [
+        30.8333,
+        1.732
+       ],
+       [
+        31.25,
+        1.4142
+       ],
+       [
+        31.6667,
+        1.0
+       ],
+       [
+        32.0833,
+        0.5176
+       ],
+       [
+        32.5,
+        -0.0
+       ],
+       [
+        32.9167,
+        -0.5176
+       ],
+       [
+        33.3333,
+        -1.0
+       ],
+       [
+        33.75,
+        -1.4142
+       ],
+       [
+        34.1667,
+        -1.7321
+       ],
+       [
+        34.5833,
+        -1.9319
+       ],
+       [
+        35.0,
+        -2.0
+       ],
+       [
+        35.4167,
+        -1.9318
+       ],
+       [
+        35.8333,
+        -1.732
+       ],
+       [
+        36.25,
+        -1.4142
+       ],
+       [
+        36.6667,
+        -1.0
+       ],
+       [
+        37.0833,
+        -0.5176
+       ],
+       [
+        37.5,
+        0.0
+       ],
+       [
+        37.9167,
+        0.5176
+       ],
+       [
+        38.3333,
+        1.0
+       ],
+       [
+        38.75,
+        1.4142
+       ],
+       [
+        39.1667,
+        1.7321
+       ],
+       [
+        39.5833,
+        1.9319
+       ],
+       [
+        40.0,
+        2.0
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Generator ramkasi minutiga 600 marta aylanadi. Bir sekundda ramkadagi EYK necha marta nolga teng bo‘ladi?",
+   "A": "600 marta",
+   "B": "1 200 marta",
+   "C": "10 marta",
+   "D": "20 marta",
+   "kalit": "D",
+   "izoh": "ν = 600/60 = 10 Hz, har davrda EYK 2 marta nolga teng: 20 marta. 1 200 — minutdagi son.",
+   "manba_bet": "630",
+   "tekshiruv": "2*600/60"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "10 o‘ramli 40 sm × 20 sm ramka 40 sm li tomonlariga parallel, o‘rtasidan o‘tgan o‘q atrofida aylanadi. Bu tomonlarning chiziqli tezligi 3,14 m/s, B = 0,5 T. EYK amplitudasi qancha?",
+   "A": "25,1 V",
+   "B": "6,3 V",
+   "C": "12,6 V",
+   "D": "1,26 V",
+   "kalit": "C",
+   "izoh": "Bir o‘ramda 2Blv = 2·0,5·0,4·3,14 ≈ 1,26 V, N = 10 da 12,6 V. Tekshiruv: ω = v/r = 31,4 rad/s, NBSω = 10·0,5·0,08·31,4 ≈ 12,6 V.",
+   "manba_bet": "632",
+   "tekshiruv": "10*2*0.5*0.4*3.14"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Generator haqidagi fikrlardan qaysilari to‘g‘ri? I. Oqim eng katta bo‘lganda EYK nolga teng. II. E = −Φ′. III. Em burchak tezlik kvadratiga proporsional. IV. Oqim va EYK bir fazada o‘zgaradi.",
+   "A": "I va IV",
+   "B": "II va III",
+   "C": "I va II",
+   "D": "I, II va III",
+   "kalit": "C",
+   "izoh": "E = −Φ′ = NBSω sin ωt: Em ∼ ω (kvadratiga emas), oqim va EYK chorak davrga siljigan.",
+   "manba_bet": "629",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Generatorda EYK amplitudasi 40 V, davri 20 ms edi. Ramka 2 marta sekin aylantirildi, magnit induksiya esa 3 marta oshirildi. Endi EYK qaysi tenglama bilan ifodalanadi?",
+   "A": "E = 60 sin 200πt (V)",
+   "B": "E = 60 sin 50πt (V)",
+   "C": "E = 30 sin 100πt (V)",
+   "D": "E = 120 sin 50πt (V)",
+   "kalit": "B",
+   "izoh": "Em ∼ Bω: 40·3/2 = 60 V; T = 40 ms → ω = 2π/0,04 = 50π rad/s. 120 V — ω kamayishini hisobga olmaslik xatosi.",
+   "manba_bet": "629",
+   "tekshiruv": "40*3/2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi bir xil sim bilan bitta o‘ramli kvadrat va bitta o‘ramli doiraviy ramka yasaldi. Bir xil maydonda bir xil ω bilan aylantirilganda doiraviy ramkaning EYK amplitudasi kvadratnikidan necha marta katta?",
+   "A": "1 marta (teng)",
+   "B": "1,57 marta",
+   "C": "0,79 marta",
+   "D": "1,27 marta",
+   "kalit": "D",
+   "izoh": "Sim uzunligi L: kvadrat S = L²/16, doira S = L²/(4π). Nisbat 16/(4π) = 4/π ≈ 1,27; Em ∼ S.",
+   "manba_bet": "629",
+   "tekshiruv": "4/pi"
+  }
+ ]
+}

@@ -1,0 +1,1715 @@
+{
+ "mavzu_id": 812,
+ "mavzu_kodi": "fzi_134",
+ "mavzu": "Massa va energiya orasidagi bog‘lanish",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 19.2 (733–738: 1901-yil tajribalari, relyativistik massa m = γm0, xususiy massa, foton, relyativistik zichlik ρ = γ²ρ0, zaryad invariantligi, relyativistik impuls p = γm0v, F = dp/dt, E = mc², E0 = m0c², 0,511 MeV, annigilyatsiya, ΔE = Δmc², Δm = Q/c², mgh/c², kx²/2c², Ek = (γ − 1)m0c², E² = E0² + (pc)², foton E = pc, m/m0, p/(m0c), Ek/(m0c²) grafiklari, qo‘llanilishi, «Adashmang»)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Harakatlanayotgan elektronning tezligi ortgan sari massasi ham ortishini ko‘rsatgan tajribalar qachon o‘tkazilgan?",
+   "A": "1905-yilda",
+   "B": "1901-yilda",
+   "C": "1887-yilda",
+   "D": "1915-yilda",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra, elektron massasining tezlikka bog‘liqligini 1901-yildagi tajribalar ko‘rsatgan. 1905-yil — MNN yaratilgan yil.",
+   "manba_bet": "733",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Tinchlikdagi (xususiy) massa deb qanday massaga aytiladi?",
+   "A": "Jism tinch turgan sanoq sistemasida o‘lchangan massaga",
+   "B": "Jism eng katta tezlikka erishgandagi massasiga",
+   "C": "Harakatdagi massaning Lorens ko‘paytuvchisiga ko‘paytmasiga",
+   "D": "Jism yorug‘lik tezligida harakatlanganda o‘lchangan massaga",
+   "kalit": "A",
+   "izoh": "m0 — jism tinch turgan sanoq sistemasida o‘lchangan massa. Harakatdagi massa m = γm0 undan katta.",
+   "manba_bet": "734",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bir jismning qaysi holatdagi massasi eng kichik bo‘ladi?",
+   "A": "0,99c tezlikdagi massasi",
+   "B": "Tinch turgandagi massasi",
+   "C": "0,9c tezlikdagi massasi",
+   "D": "0,5c tezlikdagi massasi",
+   "kalit": "B",
+   "izoh": "Tinchlikdagi massa eng kichik massadir; tezlik ortgan sari m = γm0 ham ortadi.",
+   "manba_bet": "734",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qaysi zarra yorug‘likning vakuumdagi tezligi c bilan harakatlanadi?",
+   "A": "Neytron",
+   "B": "Elektron",
+   "C": "Proton",
+   "D": "Foton",
+   "kalit": "D",
+   "izoh": "c tezlik bilan faqat tinchlikdagi massasi nolga teng zarra — foton harakatlanadi. m0 ≠ 0 bo‘lgan zarra c ga faqat yaqinlasha oladi.",
+   "manba_bet": "734",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Eynshteyn aniqlagan fundamental qonunga ko‘ra, jismning to‘la energiyasi uning massasi bilan qanday bog‘langan?",
+   "A": "E = mv²/2",
+   "B": "E = mc²/2",
+   "C": "E = mc",
+   "D": "E = mc²",
+   "kalit": "D",
+   "izoh": "To‘la energiya massa bilan yorug‘lik tezligi kvadratining ko‘paytmasiga teng: E = mc². mv²/2 — klassik kinetik energiya.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Masala",
+   "savol": "Massasi 1 kg bo‘lgan tinch turgan jismning tinchlikdagi energiyasi qancha? c = 3·10⁸ m/s.",
+   "A": "4,5·10¹⁶ J",
+   "B": "9·10¹⁶ J",
+   "C": "9·10⁸ J",
+   "D": "3·10⁸ J",
+   "kalit": "B",
+   "izoh": "E0 = m0c² = 1 · (3·10⁸)² = 9·10¹⁶ J. 3·10⁸ J — c kvadratga ko‘tarilmagan, 4,5·10¹⁶ J — ortiqcha 1/2.",
+   "manba_bet": "735",
+   "tekshiruv": "1*(3e8)**2"
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektronning tinchlikdagi energiyasi taxminan qancha?",
+   "A": "5,11 MeV",
+   "B": "0,511 MeV",
+   "C": "51,1 MeV",
+   "D": "0,511 keV",
+   "kalit": "B",
+   "izoh": "Qo‘llanmaga ko‘ra, elektronning tinchlikdagi energiyasi ≈ 0,511 MeV. Qolganlari — birlik yoki vergul xatosi.",
+   "manba_bet": "735",
+   "tekshiruv": "0.511"
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Annigilyatsiya deb qanday hodisaga aytiladi?",
+   "A": "Og‘ir yadroning ikki bo‘lakka bo‘linishiga",
+   "B": "Elektronning atomdan ajralib chiqishiga",
+   "C": "Zarra va antizarra uchrashib, massa butunlay nurlanishga aylanishiga",
+   "D": "Ikki yengil yadroning qo‘shilib, og‘irroq yadro hosil qilishiga",
+   "kalit": "C",
+   "izoh": "Annigilyatsiyada zarra va antizarra uchrashadi va ularning massasi butunlay nurlanishga aylanadi (masalan, e⁻ + e⁺ → 2γ).",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Elektron va pozitron annigilyatsiyasida nima hosil bo‘ladi?",
+   "A": "Proton va neytron",
+   "B": "Ikkita neytron",
+   "C": "Ikkita γ-kvant",
+   "D": "Bitta γ-kvant",
+   "kalit": "C",
+   "izoh": "e⁻ + e⁺ → 2γ: har biri 0,511 MeV energiyali ikkita γ-kvant hosil bo‘ladi.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Klassik mexanikada qaysi energiya umuman hisobga olinmaydi?",
+   "A": "Siqilgan prujinaning potensial energiyasi",
+   "B": "Tinchlikdagi (xususiy) energiya",
+   "C": "Yer ustiga ko‘tarilgan jismning potensial energiyasi",
+   "D": "Kinetik energiya",
+   "kalit": "B",
+   "izoh": "Tinch turgan jism ham E0 = m0c² energiyaga ega, lekin klassik mexanikada bu energiya hisobga olinmaydi.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Jism energiyasining o‘zgarishi ΔE va massasining o‘zgarishi Δm qanday bog‘langan?",
+   "A": "ΔE = Δm/c²",
+   "B": "ΔE = Δmc²/2",
+   "C": "ΔE = Δmc²",
+   "D": "ΔE = Δmc",
+   "kalit": "C",
+   "izoh": "Jismga ΔE energiya berilsa, massasi Δm = ΔE/c² ga ortadi, ya’ni ΔE = Δmc².",
+   "manba_bet": "736",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Relyativistik mexanikada jismning to‘la energiyasi nimaga teng?",
+   "A": "Kinetik va tinchlikdagi energiyalar yig‘indisiga",
+   "B": "Kinetik va tinchlikdagi energiyalar ayirmasiga",
+   "C": "Kinetik energiyaning ikkilanganiga",
+   "D": "Faqat tinchlikdagi energiyaga",
+   "kalit": "A",
+   "izoh": "E = Ek + E0. Kinetik energiya esa to‘la va tinchlikdagi energiyalar farqi: Ek = E − E0.",
+   "manba_bet": "736",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Relyativistik kinetik energiya qaysi formula bilan ifodalanadi?",
+   "A": "Ek = (γ − 1)m0c²",
+   "B": "Ek = γm0c²",
+   "C": "Ek = m0c²",
+   "D": "Ek = γm0v²",
+   "kalit": "A",
+   "izoh": "Ek = mc² − m0c² = (γ − 1)m0c². γm0c² — to‘la energiya, m0c² — tinchlikdagi energiya.",
+   "manba_bet": "736",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Fotonning energiyasi E va impulsi p qanday bog‘langan?",
+   "A": "E = p²/2m",
+   "B": "E = p/c",
+   "C": "E = pc",
+   "D": "E = pc²",
+   "kalit": "C",
+   "izoh": "Foton uchun m0 = 0, E0 = 0, shuning uchun E² = E0² + (pc)² dan E = pc.",
+   "manba_bet": "736",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Lorens ko‘paytuvchisi γ qanday qiymatlarni qabul qiladi?",
+   "A": "U 1 dan katta bo‘lmaydi",
+   "B": "U manfiy ham bo‘lishi mumkin",
+   "C": "U doim 0 va 1 orasida bo‘ladi",
+   "D": "U 1 dan kichik bo‘lmaydi",
+   "kalit": "D",
+   "izoh": "γ = 1/√(1 − v²/c²) ≥ 1: v = 0 da γ = 1, tezlik ortsa γ ortadi.",
+   "manba_bet": "734",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Relyativistik impuls qaysi formula bilan hisoblanadi?",
+   "A": "p = γ²m0v",
+   "B": "p = m0v/γ",
+   "C": "p = γm0v",
+   "D": "p = γm0c",
+   "kalit": "C",
+   "izoh": "p = mv = γm0v. Klassik impuls m0v dan farqli, u v → c da cheksiz ortadi.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Relyativistik dinamikaning asosiy tenglamasi nimani ifodalaydi?",
+   "A": "Impulsning vaqt bo‘yicha o‘zgarishi jismga ta’sir etuvchi kuchga teng",
+   "B": "Kuch energiyaning vaqt bo‘yicha o‘zgarishiga teng",
+   "C": "Kuch impuls bilan vaqtning ko‘paytmasiga teng",
+   "D": "Tinchlikdagi massa bilan tezlanish ko‘paytmasi doim kuchga teng",
+   "kalit": "A",
+   "izoh": "F = dp/dt — Nyuton mexanikasidagi kabi, lekin impuls relyativistik (p = γm0v).",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Massa, impuls va energiyaning relyativistik formulalari qayerda albatta qo‘llaniladi?",
+   "A": "Gidravlik press hisobida",
+   "B": "Avtomobilning tormozlanish yo‘lini hisoblashda",
+   "C": "Matematik mayatnik davrini hisoblashda",
+   "D": "Zaryadli zarralar tezlatgichlarida",
+   "kalit": "D",
+   "izoh": "Tezlatgichlarda zarralar yorug‘lik tezligiga yaqin tezlikda harakatlanadi, shuning uchun relyativistik formulalar ishlatiladi.",
+   "manba_bet": "737",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "v ≪ c bo‘lganda relyativistik kinetik energiya qaysi formulaga o‘tadi?",
+   "A": "Ek ≈ m0c²",
+   "B": "Ek ≈ m0v²",
+   "C": "Ek ≈ m0vc",
+   "D": "Ek ≈ m0v²/2",
+   "kalit": "D",
+   "izoh": "Kichik tezliklarda (γ − 1)m0c² ≈ m0v²/2 — klassik formula hosil bo‘ladi.",
+   "manba_bet": "736",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Kimyoviy reaksiyalarda moddaning tinchlikdagi energiyasining qancha qismi ajraladi?",
+   "A": "Juda kichik ulushi",
+   "B": "Hammasi",
+   "C": "Taxminan yarmi",
+   "D": "Taxminan o‘ndan biri",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra, kimyoviy reaksiyalarda tinchlikdagi energiyaning juda kichik ulushi ajraladi (1 kg benzinda Δm ≈ 5,11·10⁻¹⁰ kg).",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi massasi 12 kg bo‘lgan jism 0,6c tezlik bilan harakatlanmoqda. Uning relyativistik massasi qancha?",
+   "A": "18,75 kg",
+   "B": "15 kg",
+   "C": "12 kg",
+   "D": "9,6 kg",
+   "kalit": "B",
+   "izoh": "γ = 1/√(1 − 0,36) = 1,25; m = 1,25 · 12 = 15 kg. 9,6 kg — γ ga bo‘lish, 18,75 kg — γ² ga ko‘paytirish.",
+   "manba_bet": "734",
+   "tekshiruv": "12/sqrt(1-0.36)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda massa nisbati m/m0 ning v/c ga bog‘liqligi berilgan. Tinchlikdagi massasi 6 kg bo‘lgan jism 0,8c tezlikda harakatlanmoqda. Grafikdan foydalanib, jismning massasini toping.",
+   "A": "10 kg",
+   "B": "3,6 kg",
+   "C": "4,8 kg",
+   "D": "16,7 kg",
+   "kalit": "A",
+   "izoh": "Grafikdan v = 0,8c da m/m0 ≈ 1,667; m = 1,667 · 6 = 10 kg. 16,7 kg — γ² ga ko‘paytirish.",
+   "manba_bet": "737",
+   "tekshiruv": "6/0.6",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v/c",
+    "y": "m/m0",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 0.2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        1
+       ],
+       [
+        0.2,
+        1.02
+       ],
+       [
+        0.4,
+        1.09
+       ],
+       [
+        0.6,
+        1.25
+       ],
+       [
+        0.8,
+        1.667
+       ],
+       [
+        0.9,
+        2.294
+       ],
+       [
+        0.95,
+        3.2
+       ],
+       [
+        0.97,
+        4.11
+       ]
+      ],
+      "nom": "m = γm0"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektronning tinchlikdagi energiyasi 0,511 MeV. Lorens ko‘paytuvchisi γ = 3 bo‘lganda elektronning to‘la energiyasi qancha?",
+   "A": "1,022 MeV",
+   "B": "0,170 MeV",
+   "C": "4,599 MeV",
+   "D": "1,533 MeV",
+   "kalit": "D",
+   "izoh": "E = γE0 = 3 · 0,511 = 1,533 MeV. 1,022 MeV — kinetik energiya (γ − 1)E0, 4,599 MeV — γ² ga ko‘paytirish.",
+   "manba_bet": "735",
+   "tekshiruv": "3*0.511"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 5 g bo‘lgan jismning tinchlikdagi energiyasi qancha? c = 3·10⁸ m/s.",
+   "A": "4,5·10¹⁴ J",
+   "B": "2,25·10¹⁴ J",
+   "C": "1,5·10⁶ J",
+   "D": "4,5·10¹⁷ J",
+   "kalit": "A",
+   "izoh": "E0 = 0,005 · 9·10¹⁶ = 4,5·10¹⁴ J. 4,5·10¹⁷ J — grammni kilogrammga o‘tkazmaslik.",
+   "manba_bet": "735",
+   "tekshiruv": "0.005*9e16"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismga 1,8·10¹⁴ J energiya berildi. Uning massasi qanchaga ortadi? c = 3·10⁸ m/s.",
+   "A": "6·10⁸ g",
+   "B": "20 g",
+   "C": "0,2 g",
+   "D": "2 g",
+   "kalit": "D",
+   "izoh": "Δm = ΔE/c² = 1,8·10¹⁴ : 9·10¹⁶ = 2·10⁻³ kg = 2 g. 6·10⁸ g — c ning kvadrati olinmagan.",
+   "manba_bet": "736",
+   "tekshiruv": "1.8e14/9e16*1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Relyativistik massasi 5 kg bo‘lgan jism 2·10⁸ m/s tezlik bilan harakatlanmoqda. Uning impulsi qancha?",
+   "A": "1,5·10⁹ kg·m/s",
+   "B": "1·10⁹ kg·m/s",
+   "C": "7,45·10⁸ kg·m/s",
+   "D": "1,34·10⁹ kg·m/s",
+   "kalit": "B",
+   "izoh": "Massa allaqachon relyativistik: p = mv = 5 · 2·10⁸ = 10⁹ kg·m/s. 1,34·10⁹ — 5 kg ni tinchlikdagi massa deb γ ga yana ko‘paytirish.",
+   "manba_bet": "735",
+   "tekshiruv": "5*2e8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jismga 4,5·10⁶ J issiqlik miqdori berildi. Jism massasi qanchaga ortadi? c = 3·10⁸ m/s.",
+   "A": "2,5·10⁻¹¹ kg",
+   "B": "1,5·10⁻² kg",
+   "C": "5·10⁻¹¹ kg",
+   "D": "4,05·10²³ kg",
+   "kalit": "C",
+   "izoh": "Δm = Q/c² = 4,5·10⁶ : 9·10¹⁶ = 5·10⁻¹¹ kg. 1,5·10⁻² kg — c ga bir marta bo‘lish.",
+   "manba_bet": "736",
+   "tekshiruv": "4.5e6/9e16"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "3 kg benzin to‘liq yonganda massa qanchaga kamayadi? Benzinning yonish issiqligi 46 MJ/kg, c = 3·10⁸ m/s.",
+   "A": "5,11·10⁻¹⁰ kg",
+   "B": "0,46 kg",
+   "C": "1,53·10⁻⁹ kg",
+   "D": "1,53·10⁻¹⁵ kg",
+   "kalit": "C",
+   "izoh": "Q = 3 · 46·10⁶ = 1,38·10⁸ J; Δm = Q/c² ≈ 1,53·10⁻⁹ kg. 5,11·10⁻¹⁰ kg — 1 kg uchun, 1,53·10⁻¹⁵ kg — MJ ni J ga o‘tkazmaslik.",
+   "manba_bet": "736",
+   "tekshiruv": "3*46e6/9e16"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinch turgan elektron va pozitron annigilyatsiyasida hammasi bo‘lib qancha energiya ajraladi? Elektronning tinchlikdagi energiyasi 0,511 MeV.",
+   "A": "1,022 MeV",
+   "B": "2,044 MeV",
+   "C": "0,256 MeV",
+   "D": "0,511 MeV",
+   "kalit": "A",
+   "izoh": "Har biri 0,511 MeV energiyali ikkita γ-kvant hosil bo‘ladi: 2 · 0,511 = 1,022 MeV. 0,511 MeV — faqat bitta zarra hisobga olingan.",
+   "manba_bet": "735",
+   "tekshiruv": "2*0.511"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Fotonning impulsi 2·10⁻²⁷ kg·m/s. Uning energiyasi qancha? c = 3·10⁸ m/s.",
+   "A": "1,8·10⁻¹⁰ J",
+   "B": "6,7·10⁻³⁶ J",
+   "C": "6·10⁻¹⁹ J",
+   "D": "3·10⁻¹⁹ J",
+   "kalit": "C",
+   "izoh": "Foton uchun E = pc = 2·10⁻²⁷ · 3·10⁸ = 6·10⁻¹⁹ J. 6,7·10⁻³⁶ J — c ga bo‘lish, 1,8·10⁻¹⁰ J — c² ga ko‘paytirish.",
+   "manba_bet": "736",
+   "tekshiruv": "2e-27*3e8"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Qaysi holda jismning massasi biroz ortadi?",
+   "A": "Muz erib, suvga aylanganda",
+   "B": "Siqilgan prujina bo‘shatilganda",
+   "C": "Yurib kelayotgan avtomobil to‘xtaganda",
+   "D": "Choynakdagi suv soviganda",
+   "kalit": "A",
+   "izoh": "Muz erishi uchun energiya beriladi, shuning uchun suvning massasi muznikidan biroz katta. Qolgan hollarda jism energiya beradi — massa kamayadi.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Uran yadrosi neytron ta’sirida bo‘linganda hosil bo‘lgan zarralar massalari yig‘indisi dastlabki massaga nisbatan qanday bo‘ladi?",
+   "A": "Ikki marta katta — ikki bo‘lak hosil bo‘ladi",
+   "B": "Katta — energiya massaga aylanadi",
+   "C": "Kichik — farqi energiya bo‘lib ajraladi",
+   "D": "Teng — massa doim saqlanadi",
+   "kalit": "C",
+   "izoh": "Bo‘linishda energiya ajraladi, shuning uchun bo‘laklar massalari yig‘indisi kichik: ΔE = Δmc².",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun tinchlikdagi massasi noldan farqli jismni yorug‘lik tezligigacha tezlatib bo‘lmaydi?",
+   "A": "Tezlik ortganda jism impulsi kamayadi",
+   "B": "Tezlik ortganda jism massasi nolga intiladi",
+   "C": "Tezlik ortganda jism zaryadi cheksiz ortadi",
+   "D": "Buning uchun cheksiz katta energiya kerak bo‘ladi",
+   "kalit": "D",
+   "izoh": "v → c da γ va Ek = (γ − 1)m0c² cheksiz ortadi, ya’ni cheksiz katta energiya kerak bo‘ladi.",
+   "manba_bet": "733",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Tezlik yorug‘lik tezligiga yaqinlashganda (v → c) klassik va relyativistik impulslar qanday o‘zgaradi?",
+   "A": "Ikkalasi ham chekli m0c qiymatga intiladi",
+   "B": "Relyativistik impuls cheksiz ortadi, klassik impuls m0c ga intiladi",
+   "C": "Relyativistik impuls m0c ga intiladi, klassik impuls cheksiz ortadi",
+   "D": "Ikkalasi ham cheksiz ortadi",
+   "kalit": "B",
+   "izoh": "Klassik p = m0v chekli m0c ga intiladi, relyativistik p = γm0v esa massa ortishi hisobiga cheksiz ortadi.",
+   "manba_bet": "734",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi massasi 2 g bo‘lgan zarra 0,99c tezlik bilan harakatlanmoqda. Uning massasi qancha?",
+   "A": "100,5 g",
+   "B": "14,2 g",
+   "C": "0,28 g",
+   "D": "2 g",
+   "kalit": "B",
+   "izoh": "γ = 1/√(1 − 0,9801) ≈ 7,09; m ≈ 7,09 · 2 ≈ 14,2 g. 100,5 g — γ² ga ko‘paytirish, 2 g — massa o‘zgarmaydi deb o‘ylash.",
+   "manba_bet": "734",
+   "tekshiruv": "2/sqrt(1-0.99**2)"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Harakatlanayotgan jismning zichligi nega γ² marta ortadi?",
+   "A": "Massasi γ² marta ortadi, hajmi o‘zgarmaydi",
+   "B": "Massasi γ marta ortadi, hajmi esa γ marta kamayadi",
+   "C": "Massasi ham, hajmi ham γ marta ortadi",
+   "D": "Massasi o‘zgarmaydi, hajmi γ² marta kamayadi",
+   "kalit": "B",
+   "izoh": "ρ = m/V: massa γ marta ortadi, hajm harakat yo‘nalishida qisqarish hisobiga γ marta kamayadi — zichlik γ² marta ortadi.",
+   "manba_bet": "734",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Zarraning tinchlikdagi energiyasi 4,5·10⁻¹⁰ J. Uning tinchlikdagi massasi qancha? c = 3·10⁸ m/s.",
+   "A": "1,5·10⁻¹⁸ kg",
+   "B": "4,05·10⁷ kg",
+   "C": "2,5·10⁻²⁷ kg",
+   "D": "5·10⁻²⁷ kg",
+   "kalit": "D",
+   "izoh": "m0 = E0/c² = 4,5·10⁻¹⁰ : 9·10¹⁶ = 5·10⁻²⁷ kg. 1,5·10⁻¹⁸ kg — c ga bir marta bo‘lish.",
+   "manba_bet": "735",
+   "tekshiruv": "4.5e-10/9e16"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Tinch holatda 2 C zaryadga ega zarra 0,8c tezlik bilan harakatlanmoqda. Harakatdagi zarraning zaryadi qancha?",
+   "A": "2 C",
+   "B": "1,2 C",
+   "C": "3,33 C",
+   "D": "5,56 C",
+   "kalit": "A",
+   "izoh": "Elektr zaryadi tezlikka bog‘liq emas — 2 C. 3,33 C — zaryadni massa kabi γ ga ko‘paytirish.",
+   "manba_bet": "734",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Elektronning tinchlikdagi massasi 9,1·10⁻³¹ kg. Elektron 0,8c tezlik bilan harakatlanganda massasi qancha bo‘ladi?",
+   "A": "2,53·10⁻³⁰ kg",
+   "B": "9,1·10⁻³¹ kg",
+   "C": "5,46·10⁻³¹ kg",
+   "D": "1,52·10⁻³⁰ kg",
+   "kalit": "D",
+   "izoh": "γ = 1/0,6 ≈ 1,667; m = 1,667 · 9,1·10⁻³¹ ≈ 1,52·10⁻³⁰ kg. 5,46·10⁻³¹ kg — γ ga bo‘lish.",
+   "manba_bet": "734",
+   "tekshiruv": "9.1e-31/0.6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yo‘lda ketayotgan avtomobilning massasi xuddi shu avtomobil tinch turgandagi massasiga nisbatan qanday?",
+   "A": "Ikki marta katta, chunki u harakatda",
+   "B": "Aynan teng, chunki massa energiyaga bog‘liq emas",
+   "C": "Biroz katta, chunki u qo‘shimcha kinetik energiyaga ega",
+   "D": "Biroz kichik, chunki u yoqilg‘i sarflagan",
+   "kalit": "C",
+   "izoh": "Energiya qaysi usulda berilganidan qat’i nazar Δm = ΔE/c² ga massa ortadi; yurgan avtomobil massasi biroz katta.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi massasi 1 g bo‘lgan zarra 0,8c tezlik bilan harakatlanmoqda. Uning kinetik energiyasi qancha? c = 3·10⁸ m/s.",
+   "A": "9·10¹³ J",
+   "B": "6·10¹³ J",
+   "C": "2,88·10¹³ J",
+   "D": "1,5·10¹⁴ J",
+   "kalit": "B",
+   "izoh": "γ ≈ 1,667; Ek = (γ − 1)m0c² = 0,667 · 10⁻³ · 9·10¹⁶ = 6·10¹³ J. 2,88·10¹³ J — klassik m0v²/2, 1,5·10¹⁴ J — to‘la energiya.",
+   "manba_bet": "736",
+   "tekshiruv": "(1/0.6-1)*1e-3*9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi massasi 6 kg bo‘lgan jismning harakatdagi massasi 7,5 kg. Uning kinetik energiyasi qancha? c = 3·10⁸ m/s.",
+   "A": "6,75·10¹⁷ J",
+   "B": "1,35·10¹⁷ J",
+   "C": "9,72·10¹⁶ J",
+   "D": "5,4·10¹⁷ J",
+   "kalit": "B",
+   "izoh": "Ek = (m − m0)c² = 1,5 · 9·10¹⁶ = 1,35·10¹⁷ J. 6,75·10¹⁷ J — to‘la energiya, 9,72·10¹⁶ J — 0,6c tezlikda klassik formula.",
+   "manba_bet": "736",
+   "tekshiruv": "1.5*9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zarraning massasi tinchlikdagi massasidan 2,5 marta katta. Zarraning tezligi qancha?",
+   "A": "≈ 0,917c",
+   "B": "0,6c",
+   "C": "0,84c",
+   "D": "0,4c",
+   "kalit": "A",
+   "izoh": "v = c√(1 − (m0/m)²) = c√(1 − 0,16) ≈ 0,917c. 0,84c — ildiz olinmagan, 0,4c — m0/m ni tezlik deb olish.",
+   "manba_bet": "737",
+   "tekshiruv": "sqrt(1-0.4**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Choynakdagi 2 kg suv 20 °C dan 100 °C gacha isitildi. Suv massasi qanchaga ortdi? Suvning solishtirma issiqlik sig‘imi 4 200 J/(kg·K), c = 3·10⁸ m/s.",
+   "A": "3,73·10⁻¹² kg",
+   "B": "9,33·10⁻¹² kg",
+   "C": "7,47·10⁻¹² kg",
+   "D": "2,24·10⁻³ kg",
+   "kalit": "C",
+   "izoh": "Q = 4 200 · 2 · 80 = 6,72·10⁵ J; Δm = Q/c² ≈ 7,47·10⁻¹² kg. 9,33·10⁻¹² kg — ΔT o‘rniga 100 °C olish.",
+   "manba_bet": "736",
+   "tekshiruv": "4200*2*80/9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 2 t bo‘lgan yuk 450 m balandlikka ko‘tarildi. Yuk massasi qanchaga ortdi? g = 10 m/s², c = 3·10⁸ m/s.",
+   "A": "3·10⁻² kg",
+   "B": "5·10⁻¹¹ kg",
+   "C": "1·10⁻¹³ kg",
+   "D": "1·10⁻¹⁰ kg",
+   "kalit": "D",
+   "izoh": "Δm = mgh/c² = 2 000 · 10 · 450 : 9·10¹⁶ = 10⁻¹⁰ kg. 10⁻¹³ kg — tonnani kilogrammga o‘tkazmaslik.",
+   "manba_bet": "736",
+   "tekshiruv": "2000*10*450/9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bikrligi 1,8·10⁵ N/m bo‘lgan prujina 10 sm ga siqildi. Prujina massasi qanchaga ortdi? c = 3·10⁸ m/s.",
+   "A": "1·10⁻¹⁰ kg",
+   "B": "2·10⁻¹⁴ kg",
+   "C": "1·10⁻¹⁴ kg",
+   "D": "3·10⁻⁶ kg",
+   "kalit": "C",
+   "izoh": "Δm = kx²/(2c²) = 1,8·10⁵ · 0,01 : (2 · 9·10¹⁶) = 10⁻¹⁴ kg. 2·10⁻¹⁴ kg — 1/2 unutilgan, 10⁻¹⁰ kg — santimetrni metrga o‘tkazmaslik.",
+   "manba_bet": "736",
+   "tekshiruv": "1.8e5*0.1**2/2/9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "0 °C dagi 3 kg muz to‘liq erib, 0 °C dagi suvga aylandi. Massa qanday o‘zgardi? Muzning solishtirma erish issiqligi 3,3·10⁵ J/kg, c = 3·10⁸ m/s.",
+   "A": "1,1·10⁻¹¹ kg ga kamaydi",
+   "B": "3,3·10⁻³ kg ga ortdi",
+   "C": "3,67·10⁻¹² kg ga ortdi",
+   "D": "1,1·10⁻¹¹ kg ga ortdi",
+   "kalit": "D",
+   "izoh": "Erish uchun Q = λm = 9,9·10⁵ J energiya beriladi; Δm = Q/c² = 1,1·10⁻¹¹ kg ga ortadi. 3,67·10⁻¹² kg — massa 3 kg ga ko‘paytirilmagan.",
+   "manba_bet": "736",
+   "tekshiruv": "3.3e5*3/9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Issiqlik quvvati 1,8 GW bo‘lgan reaktor bir sutkada ajratgan energiyaga mos massa kamayishi qancha? c = 3·10⁸ m/s.",
+   "A": "3,46 g",
+   "B": "1,73 g",
+   "C": "0,072 g",
+   "D": "1 730 g",
+   "kalit": "B",
+   "izoh": "E = 1,8·10⁹ · 86 400 ≈ 1,56·10¹⁴ J; Δm = E/c² ≈ 1,73·10⁻³ kg = 1,73 g. 0,072 g — bir soat uchun hisob.",
+   "manba_bet": "736",
+   "tekshiruv": "1.8e9*86400/9e16*1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektron 0,9c tezlik bilan harakatlanmoqda. Uning kinetik energiyasi qancha? Elektronning tinchlikdagi energiyasi 0,511 MeV.",
+   "A": "0,511 MeV",
+   "B": "0,207 MeV",
+   "C": "0,661 MeV",
+   "D": "1,172 MeV",
+   "kalit": "C",
+   "izoh": "γ = 1/√(1 − 0,81) ≈ 2,294; Ek = (γ − 1)E0 ≈ 1,294 · 0,511 ≈ 0,661 MeV. 1,172 MeV — to‘la energiya, 0,207 MeV — klassik formula.",
+   "manba_bet": "736",
+   "tekshiruv": "(1/sqrt(1-0.81)-1)*0.511"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zarraning to‘la energiyasi 5 MeV, tinchlikdagi energiyasi 3 MeV. Zarraning tezligi qancha?",
+   "A": "0,6c",
+   "B": "0,4c",
+   "C": "0,8c",
+   "D": "0,64c",
+   "kalit": "C",
+   "izoh": "γ = E/E0 = 5/3; v = c√(1 − 9/25) = 0,8c. 0,6c — E0/E nisbatni tezlik deb olish, 0,64c — ildiz olinmagan.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(1-(3/5)**2)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Zarraning to‘la energiyasi 5 MeV, tinchlikdagi energiyasi 3 MeV. Impulsining yorug‘lik tezligiga ko‘paytmasi pc qancha?",
+   "A": "8 MeV",
+   "B": "2 MeV",
+   "C": "5,83 MeV",
+   "D": "4 MeV",
+   "kalit": "D",
+   "izoh": "E² = E0² + (pc)² dan pc = √(25 − 9) = 4 MeV. 2 MeV — kinetik energiya, 5,83 MeV — kvadratlarni qo‘shish.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(25-9)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi zichligi 2 000 kg/m³ bo‘lgan jism 0,6c tezlik bilan harakatlanmoqda. Uning zichligi qancha?",
+   "A": "3 125 kg/m³",
+   "B": "1 600 kg/m³",
+   "C": "2 500 kg/m³",
+   "D": "1 280 kg/m³",
+   "kalit": "A",
+   "izoh": "ρ = ρ0/(1 − v²/c²) = 2 000 : 0,64 = 3 125 kg/m³. 2 500 kg/m³ — zichlik γ marta ortadi deb o‘ylash.",
+   "manba_bet": "734",
+   "tekshiruv": "2000/0.64"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "0,6c tezlikdagi zarra uchun relyativistik kinetik energiya klassik formula m0v²/2 bilan hisoblanganidan necha marta katta?",
+   "A": "≈ 1,39 marta",
+   "B": "2 marta",
+   "C": "1,25 marta",
+   "D": "0,72 marta",
+   "kalit": "A",
+   "izoh": "Relyativistik Ek = 0,25m0c², klassik — 0,18m0c²; nisbat ≈ 1,39. 1,25 — faqat γ, 0,72 — teskari nisbat.",
+   "manba_bet": "736",
+   "tekshiruv": "0.25/0.18"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "To‘lqin uzunligi 500 nm bo‘lgan fotonning impulsi qancha? h = 6,63·10⁻³⁴ J·s.",
+   "A": "1,33·10⁻²⁷ kg·m/s",
+   "B": "1,33·10⁻³⁶ kg·m/s",
+   "C": "4,42·10⁻³⁶ kg·m/s",
+   "D": "3,98·10⁻¹⁹ kg·m/s",
+   "kalit": "A",
+   "izoh": "p = h/λ = 6,63·10⁻³⁴ : 5·10⁻⁷ ≈ 1,33·10⁻²⁷ kg·m/s. 1,33·10⁻³⁶ — nanometrni metrga o‘tkazmaslik, 3,98·10⁻¹⁹ — foton energiyasining soni.",
+   "manba_bet": "736",
+   "tekshiruv": "6.63e-34/5e-7"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Protonning tinchlikdagi massasi 1,67·10⁻²⁷ kg. Proton 0,8c tezlik bilan harakatlanganda impulsi qancha? c = 3·10⁸ m/s.",
+   "A": "6,68·10⁻¹⁹ kg·m/s",
+   "B": "4,01·10⁻¹⁹ kg·m/s",
+   "C": "8,35·10⁻¹⁹ kg·m/s",
+   "D": "1,11·10⁻¹⁸ kg·m/s",
+   "kalit": "A",
+   "izoh": "p = γm0v = 1,667 · 1,67·10⁻²⁷ · 2,4·10⁸ ≈ 6,68·10⁻¹⁹ kg·m/s. 4,01·10⁻¹⁹ — klassik impuls, 8,35·10⁻¹⁹ — v o‘rniga c olingan.",
+   "manba_bet": "735",
+   "tekshiruv": "1.67e-27*2.4e8/0.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Jismning zichligi tinchlikdagi zichligidan 4 marta katta bo‘lishi uchun u qanday tezlik bilan harakatlanishi kerak?",
+   "A": "0,75c",
+   "B": "≈ 0,866c",
+   "C": "≈ 0,968c",
+   "D": "0,5c",
+   "kalit": "B",
+   "izoh": "v = c√(1 − ρ0/ρ) = c√(1 − 0,25) ≈ 0,866c. 0,968c — zichlikni γ marta ortadi deb hisoblash (γ = 4).",
+   "manba_bet": "737",
+   "tekshiruv": "sqrt(1-0.25)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 1,5 t bo‘lgan avtomobil 72 km/soat tezlik bilan harakatlanmoqda. Uning massasi tinch turgandagiga nisbatan qanchaga katta? c = 3·10⁸ m/s.",
+   "A": "6,67·10⁻¹² kg",
+   "B": "4,32·10⁻¹¹ kg",
+   "C": "3,33·10⁻¹² kg",
+   "D": "1·10⁻³ kg",
+   "kalit": "C",
+   "izoh": "Ek = mv²/2 = 1 500 · 20² : 2 = 3·10⁵ J; Δm = Ek/c² ≈ 3,33·10⁻¹² kg. 4,32·10⁻¹¹ kg — km/soat ni m/s ga o‘tkazmaslik.",
+   "manba_bet": "736",
+   "tekshiruv": "1500*20**2/2/9e16"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil zarra avval 0,6c, keyin 0,8c tezlik bilan harakatlandi. Ikkinchi holdagi impuls birinchi holdagidan necha marta katta?",
+   "A": "≈ 2,37 marta",
+   "B": "≈ 0,56 marta",
+   "C": "≈ 1,33 marta",
+   "D": "≈ 1,78 marta",
+   "kalit": "D",
+   "izoh": "p = γm0v: 0,6c da γβ = 0,75, 0,8c da γβ = 1,333; nisbat ≈ 1,78. 1,33 — faqat tezliklar nisbati (klassik impuls).",
+   "manba_bet": "735",
+   "tekshiruv": "(0.8/0.6)/(0.6/0.8)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Moslashtiring: 1) vaqtning bir jinsliligi; 2) fazoning bir jinsliligi. a) yopiq sistema impulsining saqlanishi; b) yopiq sistema to‘la energiyasining saqlanishi.",
+   "A": "1 — b, 2 — b",
+   "B": "1 — a, 2 — b",
+   "C": "1 — a, 2 — a",
+   "D": "1 — b, 2 — a",
+   "kalit": "D",
+   "izoh": "Qo‘llanmaga ko‘ra, to‘la energiyaning saqlanishi vaqtning, impulsning saqlanishi esa fazoning bir jinsliligi natijasidir.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Elektronning kinetik energiyasi uning tinchlikdagi energiyasiga teng. Shu holda elektronning massasi qancha? Elektronning tinchlikdagi massasi 9,1·10⁻³¹ kg.",
+   "A": "1,37·10⁻³⁰ kg",
+   "B": "1,82·10⁻³⁰ kg",
+   "C": "9,1·10⁻³¹ kg",
+   "D": "3,64·10⁻³⁰ kg",
+   "kalit": "B",
+   "izoh": "E = Ek + E0 = 2E0, demak m = 2m0 = 1,82·10⁻³⁰ kg. 3,64·10⁻³⁰ kg — γ² ga ko‘paytirish.",
+   "manba_bet": "736",
+   "tekshiruv": "2*9.1e-31"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kinetik energiyaning Ek/(m0c²) birliklarida v/c ga bog‘liqligi berilgan (1 — relyativistik, 2 — klassik). Tinchlikdagi massasi 2 g bo‘lgan jism 0,8c tezlik bilan harakatlanmoqda. Uning kinetik energiyasi qancha? c = 3·10⁸ m/s.",
+   "A": "5,76·10¹³ J",
+   "B": "3·10¹⁴ J",
+   "C": "1,8·10¹⁴ J",
+   "D": "1,2·10¹⁴ J",
+   "kalit": "D",
+   "izoh": "1-chiziqdan 0,8c da Ek ≈ 0,667m0c² = 0,667 · 2·10⁻³ · 9·10¹⁶ ≈ 1,2·10¹⁴ J. 5,76·10¹³ J — klassik chiziqdan olingan qiymat.",
+   "manba_bet": "737",
+   "tekshiruv": "(1/0.6-1)*2e-3*9e16",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v/c",
+    "y": "Ek/(m0c²)",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 0.2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.02
+       ],
+       [
+        0.4,
+        0.091
+       ],
+       [
+        0.6,
+        0.25
+       ],
+       [
+        0.8,
+        0.667
+       ],
+       [
+        0.866,
+        1
+       ],
+       [
+        0.9,
+        1.294
+       ],
+       [
+        0.95,
+        2.2
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.02
+       ],
+       [
+        0.4,
+        0.08
+       ],
+       [
+        0.6,
+        0.18
+       ],
+       [
+        0.8,
+        0.32
+       ],
+       [
+        0.9,
+        0.405
+       ],
+       [
+        0.95,
+        0.451
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda jism massasining tezlikka bog‘liqligi berilgan. Jism 0,9c tezlik bilan harakatlanganda zichligi tinchlikdagi zichligidan necha marta katta bo‘ladi?",
+   "A": "≈ 1,51 marta",
+   "B": "≈ 4,59 marta",
+   "C": "≈ 2,29 marta",
+   "D": "≈ 5,26 marta",
+   "kalit": "D",
+   "izoh": "Zichlik γ² marta ortadi: 2,294² ≈ 5,26. 2,29 — zichlik ham massa kabi γ marta ortadi deb o‘ylash.",
+   "manba_bet": "734",
+   "tekshiruv": "2.294**2",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v/c",
+     "0,6",
+     "0,8",
+     "0,9"
+    ],
+    "qatorlar": [
+     [
+      "m/m0",
+      "1,25",
+      "1,667",
+      "2,294"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda elektronning to‘la energiyasi turli tezliklar uchun berilgan. Bo‘sh katakdagi qiymat qancha?",
+   "A": "≈ 1,825 MeV",
+   "B": "≈ 6,52 MeV",
+   "C": "≈ 0,491 MeV",
+   "D": "≈ 1,314 MeV",
+   "kalit": "A",
+   "izoh": "Jadvaldan E0 = 0,511 MeV; 0,96c da γ = 1/√(1 − 0,9216) = 1/0,28 ≈ 3,571; E = γE0 ≈ 1,825 MeV. 1,314 MeV — kinetik energiya.",
+   "manba_bet": "735",
+   "tekshiruv": "0.511/0.28",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "v/c",
+     "0",
+     "0,6",
+     "0,8",
+     "0,96"
+    ],
+    "qatorlar": [
+     [
+      "E, MeV",
+      "0,511",
+      "0,639",
+      "0,852",
+      "?"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda impulsning p/(m0c) birliklarida v/c ga bog‘liqligi berilgan (1 — klassik, 2 — relyativistik). Qanday tezlikda relyativistik impuls klassik impulsdan 2 marta katta bo‘ladi?",
+   "A": "0,9c",
+   "B": "≈ 0,707c",
+   "C": "≈ 0,866c",
+   "D": "0,5c",
+   "kalit": "C",
+   "izoh": "Nisbat γm0v/m0v = γ = 2 bo‘lishi kerak: v = c√(1 − 1/4) ≈ 0,866c (grafikda 1,732 va 0,866). 0,9c da relyativistik impuls 2 dan oshadi, lekin nisbat 2,29.",
+   "manba_bet": "737",
+   "tekshiruv": "sqrt(1-1/4)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v/c",
+    "y": "p/(m0c)",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 3.5,
+    "qadam_x": 0.2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.95,
+        0.95
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.204
+       ],
+       [
+        0.4,
+        0.436
+       ],
+       [
+        0.6,
+        0.75
+       ],
+       [
+        0.8,
+        1.333
+       ],
+       [
+        0.866,
+        1.732
+       ],
+       [
+        0.9,
+        2.065
+       ],
+       [
+        0.95,
+        3.04
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zarraning tinchlikdagi energiyasi 0,6 MeV, impulsining yorug‘lik tezligiga ko‘paytmasi pc = 0,8 MeV. Zarraning kinetik energiyasi qancha?",
+   "A": "1 MeV",
+   "B": "0,53 MeV",
+   "C": "0,4 MeV",
+   "D": "0,2 MeV",
+   "kalit": "C",
+   "izoh": "E = √(0,6² + 0,8²) = 1 MeV; Ek = E − E0 = 0,4 MeV. 1 MeV — to‘la energiya, 0,53 MeV — klassik p²/(2m0).",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(0.36+0.64)-0.6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Zarraning massasi tinchlikdagi massasiga nisbatan 60 % ga ortdi. Zarraning tezligi qancha?",
+   "A": "0,625c",
+   "B": "≈ 0,781c",
+   "C": "0,6c",
+   "D": "≈ 0,609c",
+   "kalit": "B",
+   "izoh": "γ = 1,6; v = c√(1 − 1/1,6²) ≈ 0,781c. 0,6c — foizni tezlik deb olish, 0,609c — ildiz olinmagan.",
+   "manba_bet": "738",
+   "tekshiruv": "sqrt(1-1/1.6**2)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "0,6c tezlik bilan harakatlanayotgan jismning to‘la energiyasi 9·10¹⁷ J. Jismning tinchlikdagi massasi qancha? c = 3·10⁸ m/s.",
+   "A": "10 kg",
+   "B": "6,4 kg",
+   "C": "12,5 kg",
+   "D": "8 kg",
+   "kalit": "D",
+   "izoh": "m = E/c² = 10 kg — bu harakatdagi massa; m0 = m/γ = 10 : 1,25 = 8 kg. 10 kg — harakatdagi massani tinchlikdagi deb olish.",
+   "manba_bet": "735",
+   "tekshiruv": "9e17/9e16*0.8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Bitta uran yadrosi bo‘linganda 200 MeV energiya ajraladi. Bunda massa qanchaga kamayadi? 1 MeV = 1,6·10⁻¹³ J, c = 3·10⁸ m/s.",
+   "A": "1,07·10⁻¹⁹ kg",
+   "B": "3,56·10⁻²⁸ kg",
+   "C": "2,22·10⁻⁹ kg",
+   "D": "1,78·10⁻²⁸ kg",
+   "kalit": "B",
+   "izoh": "ΔE = 200 · 1,6·10⁻¹³ = 3,2·10⁻¹¹ J; Δm = ΔE/c² ≈ 3,56·10⁻²⁸ kg. 2,22·10⁻⁹ kg — MeV ni J ga o‘tkazmaslik.",
+   "manba_bet": "736",
+   "tekshiruv": "200*1.6e-13/9e16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qancha benzin yonganda ajralgan energiya 1 mg massaga mos keladi? Benzinning yonish issiqligi 46 MJ/kg, c = 3·10⁸ m/s.",
+   "A": "≈ 1,96 t",
+   "B": "≈ 1 960 t",
+   "C": "≈ 1,96 kg",
+   "D": "≈ 6,5 kg",
+   "kalit": "A",
+   "izoh": "ΔE = 10⁻⁶ · 9·10¹⁶ = 9·10¹⁰ J; m = ΔE/q = 9·10¹⁰ : 4,6·10⁷ ≈ 1 960 kg ≈ 1,96 t. 1 960 t — milligrammni gramm deb olish.",
+   "manba_bet": "736",
+   "tekshiruv": "1e-6*9e16/46e6/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Elektr quvvati 1 GW, FIK 30 % bo‘lgan atom elektr stansiyasi reaktorida bir sutkada qancha massa energiyaga aylanadi? c = 3·10⁸ m/s.",
+   "A": "0,29 g",
+   "B": "2,24 g",
+   "C": "0,96 g",
+   "D": "3,2 g",
+   "kalit": "D",
+   "izoh": "Reaktor quvvati 1 : 0,3 ≈ 3,33 GW; E = 3,33·10⁹ · 86 400 ≈ 2,88·10¹⁴ J; Δm ≈ 3,2 g. 0,96 g — FIK hisobga olinmagan.",
+   "manba_bet": "736",
+   "tekshiruv": "1e9/0.3*86400/9e16*1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Massasi 1 kg bo‘lgan to‘rt jism bilan quyidagilar qilindi. Qaysi holda jism massasi eng ko‘p ortadi? g = 10 m/s², suv uchun c = 4 200 J/(kg·K).",
+   "A": "Suv 1 K ga isitildi",
+   "B": "Jism 400 m balandlikka ko‘tarildi",
+   "C": "Jism tinch holatdan 80 m/s gacha tezlatildi",
+   "D": "Bikrligi 5 000 N/m prujina 1 m ga siqildi",
+   "kalit": "A",
+   "izoh": "Berilgan energiyalar: 4 200 J, 4 000 J, 3 200 J va 2 500 J. Δm = ΔE/c², demak eng ko‘p energiya olgan — isitilgan suv.",
+   "manba_bet": "736",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tinch holatdagi proton 1 mks davomida 0,6c tezlikkacha tezlatildi. Protonga ta’sir etgan o‘rtacha kuch qancha? m0 = 1,67·10⁻²⁷ kg, c = 3·10⁸ m/s.",
+   "A": "4,7·10⁻¹³ N",
+   "B": "3,01·10⁻¹³ N",
+   "C": "3,76·10⁻¹³ N",
+   "D": "5,01·10⁻¹³ N",
+   "kalit": "C",
+   "izoh": "F = Δp/Δt = γm0v/Δt = 1,25 · 1,67·10⁻²⁷ · 1,8·10⁸ : 10⁻⁶ ≈ 3,76·10⁻¹³ N. 3,01·10⁻¹³ N — klassik impuls bilan hisob.",
+   "manba_bet": "735",
+   "tekshiruv": "1.25*1.67e-27*1.8e8/1e-6"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda uch jismning massasi, solishtirma issiqlik sig‘imi va isitilgandagi harorat o‘zgarishi berilgan. Massasi eng ko‘p ortgan jism uchun Δm qancha? c = 3·10⁸ m/s.",
+   "A": "≈ 5,11·10⁻¹² kg",
+   "B": "≈ 4,67·10⁻¹² kg",
+   "C": "4·10⁻¹² kg",
+   "D": "≈ 1,53·10⁻³ kg",
+   "kalit": "A",
+   "izoh": "Q: suv — 4,2·10⁵ J, alyuminiy — 4,6·10⁵ J, mis — 3,6·10⁵ J. Eng ko‘pi alyuminiyda: Δm = 4,6·10⁵ : 9·10¹⁶ ≈ 5,11·10⁻¹² kg. 4,67·10⁻¹² kg — suv uchun.",
+   "manba_bet": "736",
+   "tekshiruv": "5*920*100/9e16",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Jism",
+     "m, kg",
+     "ciss, J/(kg·K)",
+     "ΔT, K"
+    ],
+    "qatorlar": [
+     [
+      "suv",
+      "2",
+      "4 200",
+      "50"
+     ],
+     [
+      "alyuminiy",
+      "5",
+      "920",
+      "100"
+     ],
+     [
+      "mis",
+      "10",
+      "400",
+      "90"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tinch holatdagi elektron 1,022 MV potensiallar farqida tezlatildi. Uning massasi necha marta ortadi? Elektronning tinchlikdagi energiyasi 0,511 MeV.",
+   "A": "9 marta",
+   "B": "1,5 marta",
+   "C": "3 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "Ek = eU = 1,022 MeV = 2E0; E = Ek + E0 = 3E0, ya’ni m = 3m0. 2 marta — Ek/E0 nisbatini massa nisbati deb olish.",
+   "manba_bet": "736",
+   "tekshiruv": "(1.022+0.511)/0.511"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Tinch turgan elektron va pozitron annigilyatsiyasida hosil bo‘lgan har bir γ-kvantning impulsi qancha? Har bir kvant energiyasi 0,511 MeV, 1 eV = 1,6·10⁻¹⁹ J, c = 3·10⁸ m/s.",
+   "A": "8,18·10⁻¹⁴ kg·m/s",
+   "B": "2,73·10⁻²² kg·m/s",
+   "C": "1,36·10⁻²² kg·m/s",
+   "D": "5,45·10⁻²² kg·m/s",
+   "kalit": "B",
+   "izoh": "E = 0,511·10⁶ · 1,6·10⁻¹⁹ ≈ 8,18·10⁻¹⁴ J; p = E/c ≈ 2,73·10⁻²² kg·m/s. 8,18·10⁻¹⁴ — energiya soni, 5,45·10⁻²² — ikkala kvant jami.",
+   "manba_bet": "736",
+   "tekshiruv": "0.511e6*1.6e-19/3e8"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "0 °C dagi 1 kg muz eritildi va hosil bo‘lgan suv 100 °C gacha isitildi. Massa qanchaga ortdi? λ = 3,3·10⁵ J/kg, suv uchun ciss = 4 200 J/(kg·K), c = 3·10⁸ m/s.",
+   "A": "≈ 3,67·10⁻¹² kg",
+   "B": "≈ 8,33·10⁻¹² kg",
+   "C": "≈ 4,67·10⁻¹² kg",
+   "D": "2,5·10⁻³ kg",
+   "kalit": "B",
+   "izoh": "Q = 3,3·10⁵ + 4 200 · 100 = 7,5·10⁵ J; Δm = Q/c² ≈ 8,33·10⁻¹² kg. 4,67·10⁻¹² — faqat isitish, 3,67·10⁻¹² — faqat erish.",
+   "manba_bet": "736",
+   "tekshiruv": "(3.3e5+4200*100)/9e16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Harakatlanayotgan jismning massasi tinchlikdagiga nisbatan 20 % ga ortdi. Jismning zichligi necha foizga ortgan?",
+   "A": "40 %",
+   "B": "44 %",
+   "C": "73 %",
+   "D": "20 %",
+   "kalit": "B",
+   "izoh": "γ = 1,2; zichlik γ² = 1,44 marta, ya’ni 44 % ga ortadi. 40 % — 20 % ni ikkiga ko‘paytirish, 73 % — γ³.",
+   "manba_bet": "738",
+   "tekshiruv": "(1.2**2-1)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Jismning tezligi 0,6c dan 0,8c gacha oshdi. Uning zichligi necha marta ortdi?",
+   "A": "≈ 1,15 marta",
+   "B": "≈ 1,33 marta",
+   "C": "≈ 2,78 marta",
+   "D": "≈ 1,78 marta",
+   "kalit": "D",
+   "izoh": "ρ ∼ γ²: (1,667/1,25)² = 0,64 : 0,36 ≈ 1,78. 1,33 — γ lar nisbati, 2,78 — faqat 0,8c dagi γ².",
+   "manba_bet": "734",
+   "tekshiruv": "0.64/0.36"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sun’iy yo‘ldosh 7,9 km/s tezlik bilan uchmoqda. Kinetik energiyasi hisobiga massasining nisbiy ortishi Δm/m0 qancha? c = 3·10⁸ m/s.",
+   "A": "≈ 3,47·10⁻¹⁰",
+   "B": "≈ 6,93·10⁻¹⁰",
+   "C": "≈ 2,63·10⁻⁵",
+   "D": "≈ 1,32·10⁻⁵",
+   "kalit": "A",
+   "izoh": "Δm/m0 = (m0v²/2)/(m0c²) = v²/(2c²) = (7,9·10³)² : (2 · 9·10¹⁶) ≈ 3,47·10⁻¹⁰. 6,93·10⁻¹⁰ — 1/2 unutilgan, 2,63·10⁻⁵ — v/c nisbati.",
+   "manba_bet": "736",
+   "tekshiruv": "(7.9e3)**2/2/9e16"
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Kimyoviy reaksiyada ham energiya ajraladi va massa kamayadi. Nima uchun bu massa o‘zgarishini oddiy tarozida sezib bo‘lmaydi?",
+   "A": "Massa kamayishi gazlarning havoga chiqishi bilan qoplanadi",
+   "B": "Ajralgan energiya bilan massa o‘rtasida bog‘lanish yo‘q",
+   "C": "Ajralgan energiya tinchlikdagi energiyaning juda kichik ulushi, Δm = ΔE/c² juda kichik",
+   "D": "Kimyoviy reaksiyada massa umuman o‘zgarmaydi, faqat yadro reaksiyasida o‘zgaradi",
+   "kalit": "C",
+   "izoh": "Energiya qaysi usulda ajralmasin, massa Δm = ΔE/c² ga kamayadi, lekin c² juda katta bo‘lgani uchun Δm sezilmas darajada kichik.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "0,6c tezlikdagi zarraning kinetik energiyasini klassik formula m0v²/2 bilan hisoblaganda haqiqiy qiymatdan necha foiz kam chiqadi?",
+   "A": "39 %",
+   "B": "28 %",
+   "C": "18 %",
+   "D": "25 %",
+   "kalit": "B",
+   "izoh": "Haqiqiy Ek = 0,25m0c², klassik — 0,18m0c²; (0,25 − 0,18) : 0,25 = 28 %. 39 % — farqni klassik qiymatga bo‘lish.",
+   "manba_bet": "736",
+   "tekshiruv": "(0.25-0.18)/0.25*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch turgan zarra o‘z-o‘zidan ikkita bir xil bo‘lakka parchalandi. Bo‘laklar 0,6c tezlik bilan qarama-qarshi tomonga uchdi. Bitta bo‘lakning tinchlikdagi massasi dastlabki zarra massasining qancha qismini tashkil etadi?",
+   "A": "0,5",
+   "B": "0,32",
+   "C": "0,4",
+   "D": "0,625",
+   "kalit": "C",
+   "izoh": "Energiya saqlanadi: Mc² = 2γmc², m/M = 1/(2 · 1,25) = 0,4. 0,5 — massa saqlanadi deb o‘ylash (klassik).",
+   "manba_bet": "735",
+   "tekshiruv": "1/(2*1.25)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zarraning impulsi p = 2,4m0c. Uning kinetik energiyasi qancha?",
+   "A": "2,6m0c²",
+   "B": "1,6m0c²",
+   "C": "2,88m0c²",
+   "D": "1,4m0c²",
+   "kalit": "B",
+   "izoh": "E = √(E0² + (pc)²) = m0c²√(1 + 5,76) = 2,6m0c²; Ek = E − E0 = 1,6m0c². 2,88m0c² — klassik p²/(2m0), 2,6m0c² — to‘la energiya.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(1+2.4**2)-1"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zarraning kinetik energiyasi 0,25 MeV, impulsining yorug‘lik tezligiga ko‘paytmasi pc = 0,75 MeV. Zarraning tinchlikdagi energiyasi qancha?",
+   "A": "1 MeV",
+   "B": "1,125 MeV",
+   "C": "0,5 MeV",
+   "D": "0,79 MeV",
+   "kalit": "A",
+   "izoh": "(E0 + Ek)² = E0² + (pc)² dan 2E0Ek + Ek² = (pc)²: E0 = (0,5625 − 0,0625) : 0,5 = 1 MeV. 1,125 MeV — klassik (pc)²/(2Ek).",
+   "manba_bet": "736",
+   "tekshiruv": "(0.5625-0.0625)/0.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Zarraning to‘la energiyasi 2,5 MeV, impulsining yorug‘lik tezligiga ko‘paytmasi pc = 2 MeV. Zarraning tezligi qancha?",
+   "A": "0,6c",
+   "B": "0,8c",
+   "C": "0,64c",
+   "D": "0,75c",
+   "kalit": "B",
+   "izoh": "p = mv, E = mc² ⇒ v/c = pc/E = 2 : 2,5 = 0,8. 0,6c — E0/E (E0 = 1,5 MeV), 0,75c — E0/(pc).",
+   "manba_bet": "736",
+   "tekshiruv": "2/2.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi zichligi 2 700 kg/m³ bo‘lgan alyuminiy kub 0,6c tezlik bilan harakatlanmoqda. Uning zichligi qanchaga ortadi?",
+   "A": "≈ 4 219 kg/m³",
+   "B": "675 kg/m³",
+   "C": "1 350 kg/m³",
+   "D": "≈ 1 519 kg/m³",
+   "kalit": "D",
+   "izoh": "ρ = 2 700 : 0,64 ≈ 4 219 kg/m³; Δρ = 4 219 − 2 700 ≈ 1 519 kg/m³. 675 — zichlik γ marta ortadi deb hisoblash, 4 219 — zichlikning o‘zi.",
+   "manba_bet": "734",
+   "tekshiruv": "2700/0.64-2700"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinch turgan zarrani 0,99c gacha tezlatish uchun kerak bo‘lgan ish 0,9c gacha tezlatish uchun kerak bo‘lgan ishdan necha marta katta? 0,9c da γ ≈ 2,294, 0,99c da γ ≈ 7,09.",
+   "A": "≈ 4,71 marta",
+   "B": "≈ 7,09 marta",
+   "C": "≈ 1,21 marta",
+   "D": "≈ 3,09 marta",
+   "kalit": "A",
+   "izoh": "A = Ek = (γ − 1)m0c²: (7,09 − 1) : (2,294 − 1) ≈ 4,71. 3,09 — γ lar nisbati, 1,21 — v² lar nisbati (klassik).",
+   "manba_bet": "736",
+   "tekshiruv": "(7.09-1)/(2.294-1)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi massasi 1 g bo‘lgan zarraning tezligi 0,6c dan 0,8c gacha oshirildi. Buning uchun qancha ish bajarildi? c = 3·10⁸ m/s.",
+   "A": "1,26·10¹³ J",
+   "B": "2,25·10¹³ J",
+   "C": "3,75·10¹³ J",
+   "D": "6·10¹³ J",
+   "kalit": "C",
+   "izoh": "A = (γ2 − γ1)m0c² = (1,667 − 1,25) · 9·10¹³ ≈ 3,75·10¹³ J. 1,26·10¹³ J — klassik hisob, 6·10¹³ J — faqat 0,8c dagi kinetik energiya.",
+   "manba_bet": "736",
+   "tekshiruv": "(1/0.6-1/0.8)*1e-3*9e16"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda ikki zarraning tinchlikdagi va kinetik energiyalari berilgan. A zarra tezligining B zarra tezligiga nisbati qancha?",
+   "A": "2",
+   "B": "≈ 0,69",
+   "C": "≈ 1,44",
+   "D": "1,6",
+   "kalit": "C",
+   "izoh": "A: γ = 2, v ≈ 0,866c; B: γ = 1,25, v = 0,6c; nisbat ≈ 1,44. 2 — kinetik energiyalar nisbati, 1,6 — γ lar nisbati.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(0.75)/0.6",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Zarra",
+     "E0, MeV",
+     "Ek, MeV"
+    ],
+    "qatorlar": [
+     [
+      "A",
+      "0,5",
+      "0,5"
+     ],
+     [
+      "B",
+      "1",
+      "0,25"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda zarra to‘la energiyasining v/c ga bog‘liqligi berilgan. Zarra 0,8c tezlik bilan harakatlanganda uning impulsining yorug‘lik tezligiga ko‘paytmasi pc qancha?",
+   "A": "≈ 3,33 MeV",
+   "B": "≈ 1,33 MeV",
+   "C": "1,6 MeV",
+   "D": "≈ 2,67 MeV",
+   "kalit": "D",
+   "izoh": "Grafikdan E0 = 2 MeV, 0,8c da E ≈ 3,333 MeV; pc = Ev/c ≈ 2,67 MeV (yoki √(E² − E0²)). 1,6 MeV — klassik m0vc, 1,33 MeV — kinetik energiya.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(3.333**2-4)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v/c",
+    "y": "E, MeV",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 5,
+    "qadam_x": 0.2,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2
+       ],
+       [
+        0.2,
+        2.04
+       ],
+       [
+        0.4,
+        2.18
+       ],
+       [
+        0.6,
+        2.5
+       ],
+       [
+        0.8,
+        3.333
+       ],
+       [
+        0.9,
+        4.588
+       ]
+      ],
+      "nom": "E(v)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Massa va energiya bog‘lanishi haqidagi qaysi tasdiq noto‘g‘ri?",
+   "A": "Fotonning tinchlikdagi massasi nolga teng",
+   "B": "Zarraning elektr zaryadi uning tezligiga bog‘liq emas",
+   "C": "1 kg benzinning tinchlikdagi energiyasi 1 kg toshnikidan katta, chunki benzin yonadi",
+   "D": "Isitilgan jismning massasi isitilmaganidan biroz katta",
+   "kalit": "C",
+   "izoh": "Tinchlikdagi energiya moddaning turiga bog‘liq emas: 1 kg har qanday jism 9·10¹⁶ J ga ega. Qolgan tasdiqlar qo‘llanmaga mos.",
+   "manba_bet": "735",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Tinchlikdagi massasi 1 kg bo‘lgan jismni tezlatish uchun 2,7·10¹⁷ J ish bajarildi. Jism qanday tezlikka erishdi? c = 3·10⁸ m/s.",
+   "A": "≈ 2,45c",
+   "B": "≈ 0,943c",
+   "C": "0,75c",
+   "D": "≈ 0,968c",
+   "kalit": "D",
+   "izoh": "Ek = 3m0c², γ = 4; v = c√(1 − 1/16) ≈ 0,968c. 2,45c — klassik formula (c dan katta bo‘lishi mumkin emas), 0,943c — γ = 3 deb olish.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(1-1/16)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 1 kg dan bo‘lgan ikki plastilin bo‘lagi 300 m/s tezlik bilan bir-biriga qarab uchib, urilib yopishdi va to‘xtadi. Hosil bo‘lgan bo‘lakning massasi 2 kg dan qanchaga farq qiladi? c = 3·10⁸ m/s.",
+   "A": "5·10⁻¹³ kg ga katta",
+   "B": "3·10⁻⁴ kg ga kichik",
+   "C": "Farq qilmaydi",
+   "D": "1·10⁻¹² kg ga katta",
+   "kalit": "D",
+   "izoh": "Kinetik energiya 2 · 1 · 300² : 2 = 9·10⁴ J ichki energiyaga aylanadi va massa bo‘lib qoladi: Δm = 9·10⁴ : 9·10¹⁶ = 10⁻¹² kg. 5·10⁻¹³ — bitta bo‘lak hisobga olingan.",
+   "manba_bet": "736",
+   "tekshiruv": "9e4/9e16"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda kinetik energiyaning Ek/(m0c²) birliklarida v/c ga bog‘liqligi berilgan (1 — relyativistik, 2 — klassik). m0 = 4 g bo‘lgan zarra 0,8c tezlikda bo‘lsa, klassik formula kinetik energiyani qanchaga kam ko‘rsatadi? c = 3·10⁸ m/s.",
+   "A": "3,6·10¹⁴ J",
+   "B": "≈ 1,15·10¹⁴ J",
+   "C": "2,4·10¹⁴ J",
+   "D": "≈ 1,25·10¹⁴ J",
+   "kalit": "D",
+   "izoh": "m0c² = 3,6·10¹⁴ J; grafikdan 0,8c da 0,667 va 0,32: farq 0,347 · 3,6·10¹⁴ ≈ 1,25·10¹⁴ J. 2,4·10¹⁴ J — relyativistik Ek ning o‘zi.",
+   "manba_bet": "737",
+   "tekshiruv": "(0.667-0.32)*4e-3*9e16",
+   "rasm": {
+    "tur": "grafik",
+    "x": "v/c",
+    "y": "Ek/(m0c²)",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 2.5,
+    "qadam_x": 0.2,
+    "qadam_y": 0.5,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.02
+       ],
+       [
+        0.4,
+        0.091
+       ],
+       [
+        0.6,
+        0.25
+       ],
+       [
+        0.8,
+        0.667
+       ],
+       [
+        0.866,
+        1
+       ],
+       [
+        0.9,
+        1.294
+       ],
+       [
+        0.95,
+        2.2
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.02
+       ],
+       [
+        0.4,
+        0.08
+       ],
+       [
+        0.6,
+        0.18
+       ],
+       [
+        0.8,
+        0.32
+       ],
+       [
+        0.9,
+        0.405
+       ],
+       [
+        0.95,
+        0.451
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektron va pozitron har biri 0,511 MeV kinetik energiya bilan to‘qnashib annigilyatsiyalandi. Hosil bo‘lgan ikki γ-kvantning umumiy energiyasi qancha? Tinchlikdagi energiya 0,511 MeV.",
+   "A": "1,022 MeV",
+   "B": "2,044 MeV",
+   "C": "4,088 MeV",
+   "D": "1,533 MeV",
+   "kalit": "B",
+   "izoh": "Har bir zarraning to‘la energiyasi E = Ek + E0 = 1,022 MeV; jami 2,044 MeV nurlanishga aylanadi. 1,022 MeV — faqat tinchlikdagi energiyalar.",
+   "manba_bet": "735",
+   "tekshiruv": "2*(0.511+0.511)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Elektronning kinetik energiyasi tinchlikdagi energiyasidan 1,5 marta katta. Uning impulsining yorug‘lik tezligiga ko‘paytmasi pc qancha? E0 = 0,511 MeV.",
+   "A": "≈ 1,17 MeV",
+   "B": "≈ 1,28 MeV",
+   "C": "≈ 0,767 MeV",
+   "D": "≈ 0,885 MeV",
+   "kalit": "A",
+   "izoh": "γ = 2,5; pc = E0√(γ² − 1) = 0,511 · √5,25 ≈ 1,17 MeV. 0,885 MeV — klassik √(2EkE0), 1,28 MeV — to‘la energiya.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(2.5**2-1)*0.511"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi m0 bo‘lgan zarra 0,8c tezlik bilan tinch turgan xuddi shunday zarraga urilib, unga yopishib qoldi. Hosil bo‘lgan zarraning tinchlikdagi massasi qancha?",
+   "A": "≈ 2,31m0",
+   "B": "≈ 1,67m0",
+   "C": "≈ 2,67m0",
+   "D": "2m0",
+   "kalit": "A",
+   "izoh": "E = (γ + 1)m0c² ≈ 2,667m0c², p = γm0v ≈ 1,333m0c; M = √(2,667² − 1,333²)m0 ≈ 2,31m0. 2,67m0 — to‘la energiyani c² ga bo‘lish (impuls unutilgan).",
+   "manba_bet": "735",
+   "tekshiruv": "sqrt((1/0.6+1)**2-(0.8/0.6)**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Zarraning kinetik energiyasi tinchlikdagi energiyasining 25 % iga teng. Klassik formula m0v²/2 bilan topilgan tezlik haqiqiy tezlikdan necha marta katta chiqadi?",
+   "A": "1,25 marta",
+   "B": "≈ 0,85 marta",
+   "C": "≈ 1,18 marta",
+   "D": "≈ 1,41 marta",
+   "kalit": "C",
+   "izoh": "Haqiqiy: γ = 1,25, v = 0,6c. Klassik: v²/(2c²) = 0,25, v ≈ 0,707c. Nisbat ≈ 1,18. 0,85 — teskari nisbat, 1,25 — γ.",
+   "manba_bet": "736",
+   "tekshiruv": "sqrt(0.5)/0.6"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "0,6c tezlik bilan harakatlanayotgan zarraning impulsi 2 marta oshirildi. Zarraning yangi tezligi qancha?",
+   "A": "1,2c",
+   "B": "≈ 0,832c",
+   "C": "≈ 0,9c",
+   "D": "0,8c",
+   "kalit": "B",
+   "izoh": "γβ = 0,75 edi, endi 1,5; β = 1,5/√(1 + 2,25) ≈ 0,832. 1,2c — klassik hisob (c dan katta bo‘lishi mumkin emas).",
+   "manba_bet": "735",
+   "tekshiruv": "1.5/sqrt(1+1.5**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun zarrani 0,99c dan 0,999c gacha tezlatish uchun uni tinch holatdan 0,99c gacha tezlatishdagidan ko‘proq energiya kerak? (0,99c da γ ≈ 7,09, 0,999c da γ ≈ 22,4)",
+   "A": "Ek = (γ − 1)m0c², γ esa v → c da keskin ortadi: qo‘shimcha ish taxminan 2,5 marta ko‘p",
+   "B": "Aslida kamroq energiya kerak, chunki tezlik orttirmasi atigi 0,009c",
+   "C": "Chunki ikkinchi holda tezlik orttirmasi kattaroq",
+   "D": "Chunki tezlik ortganda tinchlikdagi massa kamayadi",
+   "kalit": "A",
+   "izoh": "Birinchi bosqichda 6,09m0c², ikkinchisida (22,4 − 7,09)m0c² ≈ 15,3m0c² ish kerak — taxminan 2,5 marta ko‘p. Tezlik orttirmasi kichik bo‘lsa ham, γ keskin ortadi.",
+   "manba_bet": "736",
+   "tekshiruv": null
+  }
+ ]
+}

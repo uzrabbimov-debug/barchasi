@@ -1,0 +1,883 @@
+mavzu_id: 750
+mavzu_kodi: fzi_072
+mavzu: Termodinamikada ish
+bolim: TERMODINAMIKA ASOSLARI
+manba: UZZEHN Fizika Premium qo'llanma, 8.2 (352–356: ish ta'rifi, A' = pΔV = pSΔl, A = −A', ishning grafik ma'nosi, izobarik, izoxorik, izotermik va adiabatik jarayondagi ish, jarayonlarni taqqoslash, sikl ishi, qo'llanilishi); 8.1 (ichki energiya); 2.8 (prujina energiyasi)
+
+# 1 Fakt 352
+S: Gazning ichki energiyasini qanday ikki usulda o'zgartirish mumkin?
++ Ish bajarish va issiqlik uzatish
+- Massani o'zgartirish va bosimni o'lchash
+- Faqat isitish va sovitish
+- Hajmni o'lchash va temperaturani o'lchash
+I: Qo'llanmaga ko'ra ichki energiya ikki usulda o'zgaradi: ish bajarish va issiqlik uzatish orqali.
+
+# 1 Tushuncha 352
+S: Termodinamikada ish deganda nima tushuniladi?
++ Gaz hajmi o'zgarganda tashqi kuchlarga qarshi bajariladigan ish
+- Gaz molekulalarining issiqlik harakati energiyasi
+- Gazni isitish uchun berilgan issiqlik miqdori
+- Gaz bosimining temperaturaga ko'paytmasi
+I: Termodinamikada ish — gaz hajmi o'zgarganda tashqi kuchlarga qarshi (masalan, porshenni surib) bajariladigan ish.
+
+# 1 Tushuncha 353
+S: O'zgarmas bosimda gaz bajargan ish qaysi formula bilan hisoblanadi?
++ A' = pΔV
+- A' = VΔp
+- A' = p/ΔV
+- A' = pV/T
+I: p = const da A' = p(V₂ − V₁) = pΔV. VΔp — hajm o'zgarmasdan bosim o'zgarganda, u holda ish bajarilmaydi.
+
+# 1 Sabab-oqibat 353
+S: Gaz kengayganda (ΔV > 0) gaz bajargan ish A' qanday ishorali bo'ladi?
++ Musbat
+- Manfiy
+- Nolga teng
+- Ishorasi gaz turiga bog'liq
+I: A' = pΔV, ΔV > 0 bo'lsa, A' > 0. Bunda tashqi kuchlar ishi A = −A' manfiy.
+
+# 1 Sabab-oqibat 353
+S: Gaz siqilganda tashqi kuchlarning gaz ustida bajargan ishi A qanday ishorali bo'ladi?
++ Musbat
+- Manfiy
+- Nolga teng
+- Ishorasi bosimga bog'liq
+I: Siqilishda ΔV < 0, gaz ishi A' < 0, tashqi kuchlar ishi A = −A' > 0.
+
+# 1 Tushuncha 353
+S: Izoxorik jarayonda gaz bajargan ish nimaga teng?
++ Nolga
+- pV ga
+- νRΔT ga
+- VΔp ga
+I: V = const da porshen siljimaydi, ΔV = 0, demak A' = 0. VΔp — tipik xato: bosim o'zgarsa ham ish bajarilmaydi.
+
+# 1 Tushuncha 353
+S: Gazning ishi A' bilan tashqi kuchlarning gaz ustidagi ishi A qanday bog'langan?
++ A = −A' — son jihatdan teng, ishorasi qarama-qarshi
+- A = A' — son qiymati ham, ishorasi ham bir xil
+- A = 2A' — tashqi kuchlar ishi ikki marta katta
+- A = 1/A' — ular teskari kattaliklar
+I: Ular son jihatdan teng, ishorasi qarama-qarshi: A = −A'.
+
+# 1 Tushuncha 352
+S: Ish va issiqlik miqdori haqidagi qaysi fikr qo'llanmaga mos?
++ Ular energiyaning ko'rinishi emas, balki uni uzatish shakli; faqat jarayon davomida mavjud
+- Ular gaz holatining funksiyasi, har bir holatda aniq qiymatga ega
+- Ish — energiya ko'rinishi, issiqlik esa temperaturaning o'zi
+- Ular faqat kaloriyada o'lchanadi
+I: Ish va issiqlik — energiyani uzatish shakli, holatga emas, jarayonga tegishli. Ikkalasi ham joulda o'lchanadi.
+
+# 1 Fakt 353
+S: 1 J ish qaysi ifodaga teng?
++ 1 Pa · 1 m³ (bosim va hajm ko'paytmasi)
+- 1 Pa/1 m³ (bosimning hajmga nisbati)
+- 1 N/1 m² (kuchning yuzaga nisbati)
+- 1 Pa · 1 m² (bosim va yuza ko'paytmasi)
+I: A' = pΔV: 1 Pa bosimdagi gaz hajmi 1 m³ ga ortsa, 1 J ish bajaradi. Pa · m² — kuch birligi (N).
+
+# 1 Tushuncha 353
+S: Ixtiyoriy jarayonda gaz bajargan ish p–V grafigida nimaga teng?
++ p(V) grafigi ostidagi yuzaga (V₁ dan V₂ gacha)
+- Grafik chizig'ining uzunligiga
+- Grafik qiyaligiga
+- p o'qi bilan grafik orasidagi yuzaga
+I: A' = ∫p dV — p(V) grafigi va V o'qi orasidagi yuza. p o'qi bo'yicha olingan yuza ishni bermaydi.
+
+# 1 Tushuncha 353
+S: Izobarik jarayonda gaz ishi p–V grafikda qanday shakl yuzasiga teng?
++ To'g'ri to'rtburchak
+- Uchburchak
+- Giperbola ostidagi egri chiziqli trapetsiya
+- Nol yuzali kesma
+I: p = const — gorizontal kesma, uning ostidagi yuza to'g'ri to'rtburchak: A' = pΔV. Giperbola — izoterma.
+
+# 1 Fakt 353
+S: Porshenni Δl masofaga surgan gaz ishi qaysi formula bilan topiladi (S — porshen yuzi)?
++ A' = pSΔl
+- A' = pΔl/S
+- A' = SΔl/p
+- A' = pS/Δl
+I: Gaz porshenga F = pS kuch bilan ta'sir qiladi, porshen Δl ga siljiydi: A' = FΔl = pSΔl = pΔV.
+
+# 1 Tushuncha 354
+S: Izotermik jarayonda gaz bajargan ish qaysi formula bilan topiladi?
++ A' = νRT ln(V₂/V₁)
+- A' = νRT(V₂ − V₁)
+- A' = νRΔT
+- A' = 0
+I: T = const da A' = νRT ln(V₂/V₁) = νRT ln(p₁/p₂) — giperbola ostidagi yuza. νRΔT — izobarik ish.
+
+# 1 Tushuncha 354
+S: Qanday jarayon adiabatik jarayon deyiladi?
++ Gaz tashqi muhit bilan issiqlik almashmaydigan (Q = 0) jarayon
+- Temperatura o'zgarmaydigan jarayon
+- Hajm o'zgarmaydigan jarayon
+- Bosim o'zgarmaydigan jarayon
+I: Adiabatik jarayonda Q = 0 (masalan, juda tez kengayish yoki siqilish). T = const — izotermik jarayon.
+
+# 1 Sabab-oqibat 354
+S: Gaz adiabatik kengayganda uning temperaturasi qanday o'zgaradi?
++ Pasayadi — gaz soviydi
+- Ortadi — gaz isiydi
+- O'zgarmaydi
+- Avval ortadi, keyin pasayadi
+I: Adiabatik kengayishda gaz ishni faqat o'z ichki energiyasi hisobiga bajaradi: A' = −ΔU, U kamayadi, gaz soviydi.
+
+# 1 Tushuncha 355
+S: Termodinamikada sikl (aylanma jarayon) deb nimaga aytiladi?
++ Sistema bir qancha holatlardan o'tib, dastlabki holatiga qaytadigan jarayonga
+- Faqat izotermik kengayishdan iborat jarayonga
+- Gaz hajmi o'zgarmay qoladigan jarayonga
+- Gaz bir marta isitilib sovitilmaydigan jarayonga
+I: Sikl — sistema bir necha holatdan o'tib, yana boshlang'ich holatga qaytadigan jarayon.
+
+# 1 Tushuncha 355
+S: p–V diagrammada sikl soat strelkasi bo'ylab bajarilsa, siklda gaz bajargan ish qanday bo'ladi?
++ Musbat; issiqlik mashinalari shunday siklda ishlaydi
+- Manfiy; sovitgichlar shunday siklda ishlaydi
+- Nolga teng, chunki gaz boshlang'ich holatga qaytadi
+- Ishorasi sikl shakliga bog'liq
+I: To'g'ri siklda gaz oldin kengayadi (yuqori bosimda), keyin siqiladi: A'_sikl > 0. Siklda ish emas, ΔU nolga teng bo'ladi.
+
+# 1 Tushuncha 354
+S: Gaz ishi haqida qaysi fikr to'g'ri?
++ Ish holatga emas, jarayonga bog'liq kattalik
+- Ish faqat boshlang'ich va oxirgi holatga bog'liq
+- Ish ichki energiya kabi holat funksiyasi
+- Ish hech qachon manfiy bo'lmaydi
+I: Bir holatdan bir xil V₂ gacha turli jarayonlarda turlicha ish bajariladi, demak ish jarayonga bog'liq.
+
+# 1 Qo'llash 356
+S: Choynakdagi suv qaynaganda qopqoq ko'tarilib-tushib turadi. Qaysi fikr to'g'ri?
++ Suv bug'i qopqoq og'irligiga qarshi ish bajaradi
+- Qopqoq bug' ustida musbat ish bajaradi
+- Bug' hech qanday ish bajarmaydi
+- Qopqoqni havo bosimi ko'taradi
+I: Kengayayotgan bug' qopqoqni ko'taradi — tashqi kuchga (og'irlikka) qarshi ish bajaradi.
+
+# 1 Fakt 354
+S: Bir atomli ideal gaz uchun Puasson koeffitsiyenti γ nechaga teng?
++ 5/3
+- 7/5
+- 4/3
+- 3/2
+I: Qo'llanmada: bir atomli gaz uchun γ = 5/3, ikki atomli uchun 7/5, uch va ko'p atomli uchun 4/3.
+
+# 2 Masala 353
+S: Gaz 300 kPa o'zgarmas bosimda kengayib, hajmi 4 l ga ortdi. Gaz qancha ish bajardi?
++ 1 200 J
+- 75 J
+- 1,2 MJ
+- 120 J
+I: A' = pΔV = 3·10⁵ · 4·10⁻³ = 1 200 J. 1,2 MJ — litr m³ ga o'tkazilmagan.
+T: 3e5*4e-3
+
+# 2 Masala 353
+S: Yuzi 50 sm² bo'lgan porshen 200 kPa bosimli gaz ta'sirida 10 sm ga surildi. Gaz qancha ish bajardi?
++ 100 J
+- 1 000 J
+- 10 J
+- 10 kJ
+I: A' = pSΔl = 2·10⁵ · 5·10⁻³ · 0,1 = 100 J. 10 kJ — sm² va sm SI ga o'tkazilmagan.
+T: 2e5*50e-4*0.1
+
+# 2 Masala 353
+S: Gaz 100 kPa o'zgarmas bosimda 8 l dan 3 l gacha siqildi. Gaz bajargan ish A' nimaga teng?
++ −500 J
+- 800 J
+- −300 J
+- 1 100 J
+I: A' = p(V₂ − V₁) = 10⁵ · (3 − 8)·10⁻³ = −500 J. Siqilishda gaz ishi manfiy.
+T: 1e5*(3-8)*1e-3
+
+# 2 Masala 353
+S: Gaz 150 kPa o'zgarmas bosimda 6 l dan 2 l gacha siqildi. Tashqi kuchlarning gaz ustida bajargan ishi A qancha?
++ 600 J
+- 300 J
+- 900 J
+- 1 200 J
+I: A' = 1,5·10⁵ · (2 − 6)·10⁻³ = −600 J, A = −A' = 600 J. 900 J — oxirgi hajm olingan (pV₁).
+T: 1.5e5*4e-3
+
+# 2 Masala 353
+S: 1 mol ideal gaz izobarik ravishda 50 K ga isitildi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).
++ 415,5 J
+- 623 J
+- 166 J
+- 831 J
+I: A' = νRΔT = 1 · 8,31 · 50 ≈ 415,5 J. 623 J — (3/2)νRΔT, ya'ni ichki energiya o'zgarishi.
+T: 8.31*50
+
+# 2 Masala 353
+S: Yopiq ballondagi gaz isitilib, bosimi 100 kPa dan 300 kPa gacha oshdi. Ballon hajmi 10 l. Gaz qancha ish bajardi?
++ 0
+- 2 000 J
+- 3 000 J
+- 1 000 J
+I: Ballon hajmi o'zgarmaydi — izoxorik jarayon, A' = 0. 2 000 J — VΔp ni ish deb olish xatosi.
+T: 0
+
+# 2 Masala 353
+S: Gaz 150 kPa o'zgarmas bosimda kengayib, 600 J ish bajardi. Gaz hajmi qanchaga ortgan?
++ 4 l
+- 0,4 l
+- 2,5 l
+- 40 l
+I: ΔV = A'/p = 600/(1,5·10⁵) = 4·10⁻³ m³ = 4 l. 2,5 l — p/A' nisbati olingan.
+T: 600/1.5e5*1000
+
+# 2 Masala 353
+S: Gaz izobarik kengayishda hajmi 3 l ga ortib, 900 J ish bajardi. Gaz bosimi qancha?
++ 300 kPa
+- 2,7 kPa
+- 30 kPa
+- 3 MPa
+I: p = A'/ΔV = 900/(3·10⁻³) = 3·10⁵ Pa = 300 kPa. 2,7 kPa — ish hajmga ko'paytirilgan.
+T: 900/3e-3/1000
+
+# 2 Grafik/jadval 353
+S: Gaz holatining p–V grafigi berilgan. 1 → 2 o'tishda gaz qancha ish bajargan?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":5,"y_min":0,"y_max":300,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[1,200],[4,200]],"nom":"1→2"}]}
++ 600 J
+- 800 J
+- 200 J
+- 1 000 J
+I: Izobarik kengayish: A' = pΔV = 2·10⁵ · 3·10⁻³ = 600 J — to'g'ri to'rtburchak yuzi. 800 J — V₂ = 4 l olingan (pV₂).
+T: 2e5*3e-3
+
+# 2 Grafik/jadval 353
+S: Grafikda gaz holatining p–V koordinatalardagi o'zgarishi tasvirlangan. 1 → 2 jarayonda gaz ishini toping.
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":5,"y_min":0,"y_max":450,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[3,100],[3,400]],"nom":"1→2"}]}
++ 0
+- 900 J
+- 1 200 J
+- 300 J
+I: Grafik — vertikal kesma, hajm o'zgarmagan (izoxorik jarayon): yuza nol, A' = 0. 900 J — VΔp ni ish deb olish xatosi.
+T: 0
+
+# 2 Masala 353
+S: 3 mol ideal gaz o'zgarmas bosimda 20 K ga isitildi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).
++ 498,6 J
+- 166,2 J
+- 747,9 J
+- 1 496 J
+I: A' = νRΔT = 3 · 8,31 · 20 ≈ 498,6 J. 166,2 J — ν hisobga olinmagan.
+T: 3*8.31*20
+
+# 2 Masala 353
+S: 2 mol ideal gaz o'zgarmas bosimda 27 °C dan 127 °C gacha isitildi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).
++ 1 662 J
+- 2 493 J
+- 6 648 J
+- 831 J
+I: ΔT = Δt = 100 K, A' = νRΔT = 2 · 8,31 · 100 = 1 662 J. 6 648 J — oxirgi temperatura 400 K olingan (νRT₂).
+T: 2*8.31*100
+
+# 2 Sabab-oqibat 354
+S: Ideal gaz izobarik kengayganda uning temperaturasi qanday o'zgaradi?
++ Ortadi
+- Kamayadi
+- O'zgarmaydi
+- Avval kamayib, keyin ortadi
+I: p = const da V ∼ T: hajm ortsa, temperatura ham ortadi — izobarik kengayishda gaz isiydi.
+
+# 2 Taqqoslash 354
+S: Ideal gaz izotermik kengayib ish bajardi. Bunda gaz temperaturasi va ichki energiyasi qanday o'zgaradi?
++ Ikkalasi ham o'zgarmaydi
+- Temperatura o'zgarmaydi, ichki energiya kamayadi
+- Ikkalasi ham kamayadi
+- Temperatura ortadi, ichki energiya o'zgarmaydi
+I: T = const, ideal gazda U faqat T ga bog'liq — ΔU = 0. Ichki energiya kamayadi deyish adiabatik jarayonga xos.
+
+# 2 Qo'llash 356
+S: Ichki yonish dvigatelida qizigan gaz kengayib, porshenni suradi. Bunda qanday energiya aylanishi sodir bo'ladi?
++ Gaz kengayishi ishi porshenning mexanik ishiga aylanadi
+- Mexanik energiya gaz ichki energiyasiga aylanadi
+- Gaz ichki energiyasi o'zgarmaydi
+- Porshen gaz ustida musbat ish bajaradi
+I: Issiqlik mashinalarida qizigan gaz kengayib (A' > 0) porshen yoki turbina parraklarini suradi — gaz ishi mexanik ishga aylanadi.
+
+# 2 Sabab-oqibat 356
+S: Velosiped nasosida havo tez siqilganda nasos qiziydi. Buning sababi nima?
++ Tashqi kuchlar ishi hisobiga gazning ichki energiyasi ortadi
+- Gaz o'zi musbat ish bajaradi
+- Siqilishda gazdan issiqlik ajralmaydi, shuning uchun soviydi
+- Havo massasi ortadi
+I: Tez siqilishda issiqlik almashishga ulgurmaydi, tashqi kuchlar ishi (A > 0) gaz ichki energiyasini oshiradi — u qiziydi.
+
+# 2 Taqqoslash 353
+S: Ikki gaz bir xil ΔV ga izobarik kengaydi; birinchi gaz bosimi ikkinchisinikidan 2 marta katta. Birinchi gaz ishi ikkinchisinikidan necha marta katta?
++ 2 marta
+- 4 marta
+- 0,5 marta
+- Teng
+I: A' = pΔV, ΔV bir xil bo'lgani uchun A'₁/A'₂ = p₁/p₂ = 2.
+T: 2
+
+# 2 Sabab-oqibat 353
+S: Gaz kengayib, musbat ish bajardi (A' > 0). Tashqi kuchlar ishi A haqida nima deyish mumkin?
++ Manfiy, moduli A' ga teng
+- Musbat va A' ga teng
+- Nolga teng
+- Musbat va A' dan katta
+I: A = −A': gaz ishi musbat bo'lsa, tashqi kuchlar ishi manfiy, modullari teng.
+
+# 2 Fakt 354
+S: Ikki atomli ideal gaz uchun Puasson koeffitsiyenti γ nechaga teng?
++ 7/5
+- 5/3
+- 4/3
+- 5/2
+I: Ikki atomli gaz uchun γ = 7/5. 5/3 — bir atomli, 4/3 — uch va ko'p atomli gaz uchun.
+
+# 2 Masala 353
+S: 250 kPa bosimli gaz izobarik kengayib, hajmi 2 l ga ortdi. Gaz ishi qancha?
++ 500 J
+- 125 J
+- 500 kJ
+- 50 J
+I: A' = pΔV = 2,5·10⁵ · 2·10⁻³ = 500 J. Qulay qoida: kPa · l = J.
+T: 2.5e5*2e-3
+
+# 3 Masala 353
+S: 6 l hajmli gaz 200 kPa o'zgarmas bosimda 300 K dan 450 K gacha isitildi. Gaz qancha ish bajardi?
++ 600 J
+- 1 800 J
+- 1 200 J
+- 900 J
+I: V₂ = V₁T₂/T₁ = 9 l, ΔV = 3 l, A' = 2·10⁵ · 3·10⁻³ = 600 J. 1 800 J — oxirgi hajm olingan (pV₂).
+T: 2e5*(6*450/300-6)*1e-3
+
+# 3 Masala 353
+S: 56 g azot o'zgarmas bosimda 50 K ga isitildi. Gaz qancha ish bajardi? M(N₂) = 28 g/mol, R = 8,31 J/(mol·K).
++ 831 J
+- 415,5 J
+- 2 078 J
+- 1 662 J
+I: ν = 56/28 = 2 mol, A' = νRΔT = 2 · 8,31 · 50 = 831 J. 2 078 J — (5/2)νRΔT, ya'ni ΔU.
+T: 2*8.31*50
+
+# 3 Grafik/jadval 353
+S: Gaz holatining p–V grafigi berilgan. Bosim hajmga chiziqli bog'liq o'zgargan 1 → 2 jarayonda gaz qancha ish bajargan?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":7,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,100],[6,300]],"nom":"1→2"}]}
++ 800 J
+- 1 200 J
+- 400 J
+- 1 800 J
+I: Trapetsiya yuzi: A' = (p₁ + p₂)/2 · ΔV = 200 · 4 = 800 J. 1 200 J — eng katta bosim olingan; 400 J — eng kichik bosim olingan.
+T: (100+300)/2*4
+
+# 3 Masala 353
+S: Gaz (1 l; 400 kPa) holatdan (5 l; 200 kPa) holatga p–V diagrammada to'g'ri chiziq bo'ylab o'tdi. Gaz qancha ish bajardi?
++ 1 200 J
+- 800 J
+- 1 600 J
+- 600 J
+I: Bosim chiziqli o'zgaradi: A' = (400 + 200)/2 · 4 = 1 200 J. 800 J — oxirgi bosim olingan; 1 600 J — boshlang'ich bosim olingan.
+T: (400+200)/2*4
+
+# 3 Masala 354
+S: 2 mol ideal gaz 300 K da izotermik kengayib, hajmi 2 marta ortdi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K), ln 2 ≈ 0,69.
++ 3,46 kJ
+- 4,99 kJ
+- 2,49 kJ
+- 1,73 kJ
+I: A' = νRT ln(V₂/V₁) = 2 · 8,31 · 300 · 0,693 ≈ 3 456 J. 4,99 kJ — ln tushib qolgan (νRT).
+T: 2*8.31*300*log(2)/1000
+
+# 3 Masala 354
+S: 1 mol ideal gaz 400 K da izotermik kengayib, bosimi 300 kPa dan 100 kPa gacha kamaydi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.
++ 3,65 kJ
+- 3,32 kJ
+- 6,65 kJ
+- 0,8 kJ
+I: A' = νRT ln(p₁/p₂) = 8,31 · 400 · 1,0986 ≈ 3 652 J. 3,32 kJ — ln tushib qolgan; 6,65 kJ — bosimlar nisbati 2 deb olingan.
+T: 8.31*400*log(3)/1000
+
+# 3 Taqqoslash 354
+S: Bir holatdan bir xil V₂ hajmgacha kengayishda gaz ishlari to'g'ri tartiblangan javobni toping.
++ A'izoxor < A'adiabat < A'izoterm < A'izobar
+- A'izoxor < A'izoterm < A'adiabat < A'izobar
+- A'adiabat < A'izoxor < A'izobar < A'izoterm
+- A'izobar < A'izoterm < A'adiabat < A'izoxor
+I: p–V da izobara eng yuqorida, so'ng izoterma, eng pastda adiabata yotadi; izoxorik jarayonda ish nol.
+
+# 3 Masala 353
+S: Gaz avval 200 kPa o'zgarmas bosimda 1 l dan 3 l gacha kengaydi, so'ng izoxorik ravishda sovitildi. Ikki bosqichda gaz jami qancha ish bajardi?
++ 400 J
+- 600 J
+- 200 J
+- 800 J
+I: Izobarik bosqich: A' = 2·10⁵ · 2·10⁻³ = 400 J; izoxorik bosqichda ish nol. 600 J — pV₂ olingan.
+T: 2e5*2e-3
+
+# 3 Grafik/jadval 355
+S: Gaz p–V diagrammada 1 → 2 → 3 → 4 → 1 siklini bajardi. Bir siklda gaz bajargan ish qancha?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":7,"y_min":0,"y_max":300,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,100],[2,250],[6,250],[6,100],[2,100]],"nom":"1→2→3→4→1"}]}
++ 600 J
+- 1 000 J
+- 1 500 J
+- 400 J
+I: Sikl ishi — sikl o'ragan yuza: (250 − 100) · (6 − 2) = 150 · 4 = 600 J. 1 000 J — yuqori izobara ostidagi yuza (faqat kengayish ishi).
+T: 150*4
+
+# 3 Tushuncha 355
+S: Ideal gaz sikl bajarib, dastlabki holatga qaytdi. Siklda ichki energiya o'zgarishi va gaz ishi haqida qaysi fikr to'g'ri?
++ ΔU_sikl nolga teng, gaz ishi esa nolga teng bo'lmasligi mumkin
+- Ikkalasi ham doim nolga teng
+- ΔU_sikl musbat, ish nolga teng
+- Ikkalasi ham doim musbat
+I: U — holat funksiyasi, siklda ΔU = 0. Ish jarayonga bog'liq: u sikl o'ragan yuzaga teng.
+
+# 3 Tushuncha 355
+S: p–V diagrammada sikl soat strelkasiga qarshi yo'nalishda bajariladi. Qaysi fikr to'g'ri?
++ Gaz bir siklda manfiy ish bajaradi; bunday sikl sovitgichlarda ishlatiladi
+- Gaz musbat ish bajaradi; issiqlik mashinalari shunday ishlaydi
+- Bunday siklda gaz ishi nolga teng
+- Bunday sikl faqat izotermik jarayonlardan iborat bo'ladi
+I: Teskari siklda gaz yuqori bosimda siqiladi, past bosimda kengayadi: A'_sikl < 0. Bunday sikl sovitgichlarda ishlatiladi.
+
+# 3 Masala 353
+S: 120 kPa bosimli gaz isitilganda yuzi 0,04 m² bo'lgan porshen 5 sm ko'tarildi. Gaz qancha ish bajardi?
++ 240 J
+- 24 J
+- 2 400 J
+- 600 J
+I: A' = pSΔl = 1,2·10⁵ · 0,04 · 0,05 = 240 J. 2 400 J — 5 sm o'rniga 0,5 m olingan.
+T: 1.2e5*0.04*0.05
+
+# 3 Masala 353
+S: Azot izobarik ravishda 20 K ga isitilganda 1 662 J ish bajardi. Azot massasini toping. M(N₂) = 28 g/mol, R = 8,31 J/(mol·K).
++ 280 g
+- 28 g
+- 140 g
+- 2,8 kg
+I: ν = A'/(RΔT) = 1 662/(8,31 · 20) = 10 mol, m = νM = 280 g.
+T: 1662/(8.31*20)*28
+
+# 3 Masala 349
+S: Bir atomli ideal gaz izobarik kengayganda ichki energiyasi 900 J ga ortdi. Gaz qancha ish bajardi?
++ 600 J
+- 900 J
+- 1 350 J
+- 360 J
+I: Izobarik jarayonda A' = νRΔT, ΔU = (3/2)νRΔT, demak A' = (2/3)ΔU = 600 J. 1 350 J — 3/2 ga bo'lish o'rniga ko'paytirilgan.
+T: 2/3*900
+
+# 3 Masala 354
+S: Gaz adiabatik siqildi, tashqi kuchlar uning ustida 500 J ish bajardi. Gaz ichki energiyasi qanday o'zgardi?
++ 500 J ga ortdi
+- 500 J ga kamaydi
+- O'zgarmadi
+- 250 J ga ortdi
+I: Adiabatik jarayonda Q = 0, A' = −ΔU. Gaz ishi A' = −500 J, demak ΔU = +500 J — gaz qiziydi.
+T: 500
+
+# 3 Masala 353
+S: Ideal gaz izobarik isitildi: boshlang'ich holatda pV₁ = 400 J, absolyut temperatura 1,5 marta ortdi. Gaz qancha ish bajardi?
++ 200 J
+- 600 J
+- 400 J
+- 267 J
+I: p = const da V ∼ T: V₂ = 1,5V₁, A' = p(V₂ − V₁) = 0,5pV₁ = 200 J. 600 J — pV₂ olingan.
+T: 0.5*400
+
+# 3 Masala 353
+S: 2 mol ideal gaz o'zgarmas bosimda 100 K ga sovitildi. Gaz bajargan ish A' nimaga teng? R = 8,31 J/(mol·K).
++ −1 662 J
+- 831 J
+- −2 493 J
+- 4 155 J
+I: A' = νRΔT = 2 · 8,31 · (−100) = −1 662 J: izobarik sovishda gaz siqiladi, uning ishi manfiy.
+T: -2*8.31*100
+
+# 3 Masala 353
+S: 4 g vodorod o'zgarmas bosimda 1 K ga isitildi. Gaz qancha ish bajardi? M(H₂) = 2 g/mol, R = 8,31 J/(mol·K).
++ 16,6 J
+- 8,31 J
+- 33,2 J
+- 41,6 J
+I: ν = 2 mol, A' = νRΔT = 2 · 8,31 · 1 ≈ 16,6 J. R ning ma'nosi: 1 mol gaz izobarik 1 K ga isiganda bajargan ish.
+T: 2*8.31*1
+
+# 3 Sabab-oqibat 353
+S: Ideal gaz izobarik siqildi. Gaz ishi va temperaturasi haqida qaysi fikr to'g'ri?
++ Gaz ishi manfiy, temperatura pasayadi
+- Gaz ishi musbat, temperatura ortadi
+- Gaz ishi manfiy, temperatura ortadi
+- Gaz ishi nolga teng, temperatura pasayadi
+I: ΔV < 0 bo'lgani uchun A' = pΔV < 0; p = const da V ∼ T, hajm kamaysa, temperatura ham pasayadi.
+
+# 3 Masala 353
+S: Atmosferaga ochiq gorizontal silindrda yengil porshen ostidagi 6 l havo 27 °C dan 127 °C gacha isitildi. Atmosfera bosimi 100 kPa. Havo qancha ish bajardi?
++ 200 J
+- 2 222 J
+- 800 J
+- 600 J
+I: p = 100 kPa o'zgarmas, V₂ = 6 · 400/300 = 8 l, A' = 10⁵ · 2·10⁻³ = 200 J. 2 222 J — temperaturalar Selsiyda olingan (6 · 127/27).
+T: 1e5*(6*400/300-6)*1e-3
+
+# 4 Grafik/jadval 353
+S: Gaz 1-holatdan 2-holatga ikki usulda o'tkazildi: 1 → a → 2 va 1 → b → 2. a-yo'ldagi ish b-yo'ldagidan necha marta katta?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":6,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[2,100],[2,300],[5,300]],"nom":"1→a→2"},{"nuqtalar":[[2,100],[5,100],[5,300]],"nom":"1→b→2"}]}
++ 3 marta
+- 1 marta (teng)
+- 1,5 marta
+- 9 marta
+I: a: izoxor (ish nol) + 300 kPa da kengayish: 900 J; b: 100 kPa da kengayish (300 J) + izoxor. Nisbat 3. Ish jarayonga bog'liq, shuning uchun «teng» noto'g'ri.
+T: 900/300
+
+# 4 Masala 353
+S: Gaz p–V diagrammada (1 l; 200 kPa) → (2 l; 400 kPa) → (5 l; 400 kPa) siniq chiziq bo'ylab (har bo'lagi to'g'ri chiziq) o'tdi. Gaz jami qancha ish bajardi?
++ 1 500 J
+- 1 200 J
+- 1 600 J
+- 1 400 J
+I: 1-bo'lak trapetsiya: (200 + 400)/2 · 1 = 300 J; 2-bo'lak to'rtburchak: 400 · 3 = 1 200 J; jami 1 500 J. 1 600 J — butun yo'lda 400 kPa olingan.
+T: (200+400)/2*1+400*3
+
+# 4 Grafik/jadval 355
+S: Gaz p–V diagrammada uchburchak sikl bajardi. Bir siklda gaz bajargan ish qancha?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":5,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[1,100],[4,300],[4,100],[1,100]],"nom":"sikl"}]}
++ 300 J
+- 600 J
+- 900 J
+- 200 J
+I: Sikl ishi — uchburchak yuzi: (1/2) · 3·10⁻³ · 2·10⁵ = 300 J. 600 J — yarim ko'paytuvchi unutilgan (to'rtburchak yuzi).
+T: 0.5*3e-3*2e5
+
+# 4 Masala 355
+S: Gaz 1 (2 l; 100 kPa) → 2 (2 l; 300 kPa) → 3 (6 l; 300 kPa) → 4 (6 l; 100 kPa) → 1 sikl bajardi. Bir siklda gaz qancha ish bajaradi?
++ 800 J
+- 1 600 J
+- 1 200 J
+- 400 J
+I: Sikl soat strelkasi bo'ylab: yuqori bosimda kengayish (1 200 J), past bosimda siqilish (−400 J), jami 800 J — to'rtburchak yuzi. 1 200 J — faqat kengayish ishi; 1 600 J — kengayish va siqilish ishlari modullari qo'shilgan.
+T: 200*4
+
+# 4 Grafik/jadval 353
+S: 2 mol ideal gaz holatining o'zgarmas bosimdagi V–T grafigi berilgan. 1 → 2 o'tishda gaz qancha ish bajargan? R = 8,31 J/(mol·K).
+R: {"tur":"grafik","x":"T, K","y":"V, l","x_min":0,"x_max":600,"y_min":0,"y_max":12,"qadam_x":100,"qadam_y":2,"chiziqlar":[{"nuqtalar":[[300,6],[500,10]],"nom":"1→2"}]}
++ 3,32 kJ
+- 1,66 kJ
+- 8,31 kJ
+- 4,99 kJ
+I: A' = νRΔT = 2 · 8,31 · 200 ≈ 3 324 J. Tekshiruv: p = νRT/V = 831 kPa, A' = 831 kPa · 4 l. 8,31 kJ — ΔU (ikki atomli gaz) bilan aralashtirish.
+T: 2*8.31*200/1000
+
+# 4 Grafik/jadval 353
+S: Ideal gaz p–T grafigida koordinata boshidan o'tuvchi to'g'ri chiziq bo'ylab 1-holatdan 2-holatga o'tdi. Gaz qancha ish bajargan?
+R: {"tur":"grafik","x":"T, K","y":"p, kPa","x_min":0,"x_max":600,"y_min":0,"y_max":300,"qadam_x":100,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[0,0],[200,100],[500,250]],"nom":"1→2"}]}
++ 0, chunki jarayon izoxorik
+- p–T grafigi ostidagi yuzaga teng
+- νRΔT ga teng
+- 150 kPa · ΔT ga teng
+I: p–T da koordinata boshidan o'tuvchi to'g'ri chiziq — izoxora (p ∼ T, V = const). Hajm o'zgarmagani uchun A' = 0; p–T grafigi ostidagi yuza ish emas.
+
+# 4 Masala 353
+S: Bir atomli ideal gaz izobarik kengaydi. Ichki energiya o'zgarishining gaz ishiga nisbati ΔU/A' nechaga teng?
++ 1,5
+- 0,67
+- 2,5
+- 1
+I: A' = νRΔT, ΔU = (3/2)νRΔT, nisbat 3/2. 2,5 — ikki atomli gaz uchun.
+T: 1.5
+
+# 4 Masala 353
+S: Ikki atomli ideal gaz izobarik kengayib, 400 J ish bajardi. Ichki energiyasi qanchaga ortdi?
++ 1 000 J
+- 600 J
+- 400 J
+- 1 400 J
+I: ΔU/A' = (5/2)νRΔT/(νRΔT) = 2,5, ΔU = 2,5 · 400 = 1 000 J. 600 J — bir atomli gaz uchun nisbat; 1 400 J — ΔU + A'.
+T: 2.5*400
+
+# 4 Masala 353
+S: Vertikal silindrdagi gaz massasi 10 kg, yuzi 10 sm² bo'lgan porshen ostida. Atmosfera bosimi 100 kPa, g = 10 m/s². Gaz isitilib, porshen 10 sm ko'tarildi. Gaz qancha ish bajardi?
++ 20 J
+- 10 J
+- 2 J
+- 200 J
+I: p = p_atm + mg/S = 10⁵ + 100/10⁻³ = 2·10⁵ Pa; A' = p · SΔl = 2·10⁵ · 10⁻⁴ = 20 J. 10 J — faqat yukni ko'tarish ishi (atmosfera bosimi unutilgan).
+T: (1e5+10*10/1e-3)*1e-3*0.1
+
+# 4 Masala 354
+S: 2 mol bir atomli ideal gaz adiabatik kengayib, 50 K ga soviydi. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).
++ 1 247 J
+- 831 J
+- 2 078 J
+- 0
+I: Adiabatik jarayonda A' = −ΔU = (3/2)νR(T₁ − T₂) = 1,5 · 2 · 8,31 · 50 ≈ 1 247 J. 831 J — izobarik ish formulasi νRΔT qo'llangan.
+T: 1.5*2*8.31*50
+
+# 4 Masala 354
+S: 1 mol ideal gaz 300 K da izotermik siqilib, hajmi 3 marta kamaydi. Tashqi kuchlar gaz ustida qancha ish bajardi? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.
++ 2,74 kJ
+- 2,49 kJ
+- 7,48 kJ
+- 0,83 kJ
+I: A' = νRT ln(V₂/V₁) = 8,31 · 300 · ln(1/3) ≈ −2 739 J; A = −A' ≈ 2,74 kJ. 7,48 kJ — ln o'rniga 3 ga ko'paytirilgan.
+T: 8.31*300*log(3)/1000
+
+# 4 Masala 353
+S: Gaz bosimi hajmiga to'g'ri proporsional ravishda o'zgarib (p ∼ V), (1 l; 100 kPa) holatdan (3 l; 300 kPa) holatga o'tdi. Gaz qancha ish bajardi?
++ 400 J
+- 600 J
+- 900 J
+- 200 J
+I: p(V) — koordinata boshidan o'tuvchi to'g'ri chiziq, ostidagi trapetsiya yuzi: (100 + 300)/2 · 2 = 400 J. 600 J — oxirgi bosim olingan.
+T: (100+300)/2*2
+
+# 4 Grafik/jadval 353
+S: Jadvalda gaz ketma-ket o'tgan holatlar berilgan (har bosqich p–V diagrammada to'g'ri kesma). 1 → 2 → 3 → 4 o'tishda gaz jami qancha ish bajargan?
+R: {"tur":"jadval","ustunlar":["Holat","V, l","p, kPa"],"qatorlar":[["1",1,300],["2",2,300],["3",2,100],["4",4,100]]}
++ 500 J
+- 900 J
+- 300 J
+- 400 J
+I: 1 → 2: 300 · 1 = 300 J; 2 → 3 izoxor: 0; 3 → 4: 100 · 2 = 200 J; jami 500 J. 900 J — butun ΔV = 3 l ni 300 kPa ga ko'paytirish xatosi.
+T: 300*1+100*2
+
+# 4 Taqqoslash 354
+S: 1 mol ideal gaz bir marta 300 K da, ikkinchi marta 600 K da izotermik kengayib, ikkala holda ham hajmi 2 marta ortdi. Ikkinchi holdagi ish birinchisidan necha marta katta?
++ 2 marta
+- 4 marta
+- 1 marta (teng)
+- 1,41 marta
+I: A' = νRT ln 2 — hajmlar nisbati bir xil, ish T ga proporsional: 600/300 = 2.
+T: 600/300
+
+# 4 Masala 353
+S: 1 mol ideal gaz o'zgarmas bosimda isitilib, hajmi 3 marta ortdi. Boshlang'ich temperatura 300 K. Gaz qancha ish bajardi? R = 8,31 J/(mol·K).
++ 4,99 kJ
+- 2,49 kJ
+- 7,48 kJ
+- 1,66 kJ
+I: T₂ = 3T₁ = 900 K, A' = νR(T₂ − T₁) = 8,31 · 600 ≈ 4 986 J. 7,48 kJ — T₂ ning o'zi olingan (νRT₂).
+T: 8.31*600/1000
+
+# 4 Masala 353
+S: 100 kPa o'zgarmas bosimdagi 3 l gaz 300 J ish bajardi. Boshlang'ich temperatura 300 K bo'lsa, oxirgi temperatura qancha?
++ 600 K
+- 400 K
+- 900 K
+- 450 K
+I: ΔV = A'/p = 3 l, V₂ = 6 l, T₂ = T₁V₂/V₁ = 600 K. 900 K — V₂ = 9 l deb olish xatosi.
+T: 300*(3+300/1e5*1000)/3
+
+# 4 Masala 353
+S: Bir atomli ideal gaz izobarik kengaydi va uning ichki energiyasi 1,5 kJ ga ortdi. Gaz bosimi 200 kPa bo'lsa, hajmi qanchaga ortgan?
++ 5 l
+- 7,5 l
+- 3 l
+- 12,5 l
+I: A' = (2/3)ΔU = 1 000 J, ΔV = A'/p = 1 000/(2·10⁵) = 5·10⁻³ m³ = 5 l. 7,5 l — ΔU ni ish deb olish xatosi.
+T: 2/3*1500/2e5*1000
+
+# 4 Masala 353
+S: Silindrdagi gaz 1,2 MPa o'rtacha bosimda porshenni bir marta 15 sm ga surdi. Porshen yuzi 80 sm². Bir yurishda gaz bajargan ishni toping.
++ 1,44 kJ
+- 14,4 kJ
+- 0,144 kJ
+- 1,44 MJ
+I: A' = pSΔl = 1,2·10⁶ · 8·10⁻³ · 0,15 = 1 440 J. Birliklar: 80 sm² = 8·10⁻³ m², 15 sm = 0,15 m.
+T: 1.2e6*80e-4*0.15/1000
+
+# 5 Masala 353
+S: Vertikal silindrda porshen va yukning jami massasi 50 kg, porshen yuzi 0,01 m². Atmosfera bosimi 100 kPa, g = 10 m/s². Gaz isitilib, porshen 20 sm ko'tarildi. Gaz ishining qancha qismi porshen va yukni ko'tarishga ketgan?
++ Uchdan bir qismi (≈ 33 %)
+- Yarmi (50 %)
+- Uchdan ikki qismi (≈ 67 %)
+- Hammasi (100 %)
+I: p = 10⁵ + 500/0,01 = 1,5·10⁵ Pa; A' = pSΔh = 300 J; mgΔh = 500 · 0,2 = 100 J — 1/3 qism. Qolgan 200 J atmosfera bosimiga qarshi sarflangan.
+T: 100*(50*10*0.2)/((1e5+500/0.01)*0.01*0.2)
+
+# 5 Masala 355
+S: 1 mol ideal gaz p–T diagrammada to'g'ri to'rtburchak sikl bajardi: (300 K; 100 kPa) → (300 K; 200 kPa) → (600 K; 200 kPa) → (600 K; 100 kPa) → boshlang'ich holat. Siklda gaz bajargan ish qancha? R = 8,31 J/(mol·K), ln 2 ≈ 0,69.
++ 1,73 kJ
+- 2,49 kJ
+- 0
+- 3,46 kJ
+I: Izobaralardagi ishlar ±νR · 300 bir-birini yo'qotadi. Izotermalar: 600 K da kengayish +R · 600 ln 2, 300 K da siqilish −R · 300 ln 2. Jami R · 300 ln 2 ≈ 1 728 J.
+T: 8.31*300*log(2)/1000
+
+# 5 Taqqoslash 354
+S: 1 mol ideal gaz 300 K dan boshlab hajmi 2 marta ortguncha bir marta izobarik, bir marta izotermik kengaydi. Izobarik ish izotermik ishdan necha marta katta? ln 2 ≈ 0,69.
++ 1,44 marta
+- 2 marta
+- 0,69 marta
+- 1 marta (teng)
+I: Izobarik: A' = pΔV = pV₁ = RT₁; izotermik: A' = RT₁ ln 2. Nisbat 1/ln 2 ≈ 1,44 — izobara izotermadan yuqorida yotadi.
+T: 1/log(2)
+
+# 5 Masala 353
+S: Gaz p–V diagrammada (6 l; 100 kPa) holatdan (2 l; 300 kPa) holatga to'g'ri chiziq bo'ylab o'tdi. Tashqi kuchlarning gaz ustidagi ishi A qancha?
++ 800 J
+- 0
+- 1 200 J
+- 400 J
+I: Gaz siqiladi: A' = −(100 + 300)/2 · 4 = −800 J, tashqi kuchlar ishi A = −A' = 800 J. 1 200 J — eng katta bosim olingan; 0 — p₁V₁ = p₂V₂ ekanidan ishni ham nol deb o'ylash.
+T: (100+300)/2*4
+
+# 5 Grafik/jadval 353
+S: Bir atomli ideal gaz p–V diagrammada 1 → 2 to'g'ri chiziq bo'ylab o'tdi. Gaz ishi va ichki energiya o'zgarishi haqida qaysi javob to'g'ri?
+R: {"tur":"grafik","x":"V, l","y":"p, kPa","x_min":0,"x_max":4,"y_min":0,"y_max":350,"qadam_x":1,"qadam_y":50,"chiziqlar":[{"nuqtalar":[[1,300],[3,100]],"nom":"1→2"}]}
++ A' = 400 J, ΔU = 0
+- A' = 400 J, ΔU = 400 J
+- A' = 200 J, ΔU = 0
+- A' = 0, ΔU = −300 J
+I: A' = (300 + 100)/2 · 2 = 400 J. p₁V₁ = p₂V₂ = 300 J, demak T₁ = T₂ va ΔU = 0, ammo jarayon izotermik emas — ish nolga teng emas.
+T: (300+100)/2*2
+
+# 5 Masala 355
+S: 1 mol ideal gaz V–T diagrammada to'g'ri to'rtburchak sikl bajardi: hajm 2 l va 6 l (izoxoralar), temperatura 300 K va 600 K (izotermalar). Bir siklda gaz ishining moduli qancha? R = 8,31 J/(mol·K), ln 3 ≈ 1,1.
++ 2,74 kJ
+- 2,49 kJ
+- 5,48 kJ
+- 0
+I: Izoxoralarda ish nol. Izotermalar: |A'| = R · 600 ln 3 − R · 300 ln 3 = R · 300 ln 3 ≈ 2 739 J. 5,48 kJ — faqat 600 K dagi izoterma ishi.
+T: 8.31*300*log(3)/1000
+
+# 5 Masala 353
+S: Gaz silindrda prujinaga ulangan porshenni surib kengaydi; bosim 100 kPa dan 300 kPa gacha hajmga chiziqli bog'liq ortdi, hajm 1 l dan 3 l gacha ortdi. Atmosfera bosimi 100 kPa, ishqalanish yo'q. Prujinaning potensial energiyasi qanchaga ortdi?
++ 200 J
+- 400 J
+- 600 J
+- 100 J
+I: A' = (100 + 300)/2 · 2 = 400 J; atmosferaga qarshi ish p_atm · ΔV = 200 J; qolgan 200 J prujinaga o'tadi. 400 J — gazning to'la ishi.
+T: (100+300)/2*2-100*2
+
+# 5 Masala 354
+S: 0,5 mol bir atomli gaz adiabatik siqilib, temperaturasi 300 K dan 900 K gacha ko'tarildi. Tashqi kuchlar gaz ustida qancha ish bajardi? R = 8,31 J/(mol·K).
++ 3,74 kJ
+- 2,49 kJ
+- 6,23 kJ
+- 11,2 kJ
+I: Q = 0 bo'lgani uchun A = ΔU = (3/2)νRΔT = 1,5 · 0,5 · 8,31 · 600 ≈ 3 740 J. 2,49 kJ — νRΔT (izobarik formulasi); 11,2 kJ — T₂ olingan.
+T: 1.5*0.5*8.31*600/1000
+
+# 5 Masala 354
+S: 1 mol ikki atomli ideal gaz adiabatik kengayib, 1 kJ ish bajardi. Gaz temperaturasi qanchaga pasaydi? R = 8,31 J/(mol·K).
++ 48 K
+- 80 K
+- 120 K
+- 34 K
+I: A' = −ΔU = (5/2)R(T₁ − T₂), ΔT = 1 000/(2,5 · 8,31) ≈ 48 K. 80 K — bir atomli gaz koeffitsienti; 120 K — 1 000/8,31.
+T: 1000/(2.5*8.31)
+
+# 5 Sabab-oqibat 353
+S: Ideal gaz izotermik siqildi. Qaysi javobda barcha xulosalar to'g'ri?
++ Tashqi kuchlar ishi musbat, gaz ishi manfiy, ichki energiya o'zgarmaydi
+- Tashqi kuchlar ishi manfiy, gaz ishi musbat, ichki energiya o'zgarmaydi
+- Tashqi kuchlar ishi musbat, gaz ishi manfiy, ichki energiya ortadi
+- Ikkala ish ham nolga teng, ichki energiya o'zgarmaydi
+I: Siqilishda tashqi kuchlar musbat ish bajaradi (A > 0), gaz ishi manfiy; T = const bo'lgani uchun ΔU = 0. ΔU > 0 — adiabatik siqilishga xos.
+
+# 5 Taqqoslash 353
+S: Teng massali geliy va azot bir xil bosimda bir xil ΔT ga izobarik isitildi. Geliy bajargan ish azotnikidan necha marta katta? M(He) = 4 g/mol, M(N₂) = 28 g/mol.
++ 7 marta
+- 1 marta (teng)
+- 4,2 marta
+- 11,7 marta
+I: A' = (m/M)RΔT — ish faqat ν ga bog'liq, erkinlik darajalariga emas: 28/4 = 7. 4,2 — i nisbati (3/5) ham qo'shilgan; 11,7 — 7 · 5/3.
+T: 28/4
+
+# 5 Masala 353
+S: Gaz p–V diagrammada 1 (1 l; 100 kPa) → 2 (3 l; 300 kPa) to'g'ri chiziq bo'ylab kengayib, so'ng 2 → 3 (3 l; 100 kPa) izoxorik va 3 → 1 izobarik qaytdi. Bir siklda gaz ishi qancha?
++ 200 J
+- 400 J
+- 600 J
+- 0
+I: 1 → 2: (100 + 300)/2 · 2 = 400 J; 2 → 3: 0; 3 → 1: 100 · (−2) = −200 J. Jami 200 J — uchburchak yuzi (1/2 · 2 · 200). Sikl soat strelkasi bo'ylab, ish musbat; 0 — siklda ΔU = 0 ni ish bilan aralashtirish.
+T: 400-200
+
+# 5 Masala 353
+S: Gaz izobarik ravishda 300 K dan 400 K gacha isitilib, 500 J ish bajardi. Shu gaz xuddi shu bosimda 400 K dan 700 K gacha isitilsa, qancha ish bajaradi?
++ 1 500 J
+- 875 J
+- 500 J
+- 1 750 J
+I: A' = νRΔT ∼ ΔT: 300/100 · 500 = 1 500 J. 875 J — T₂ nisbatidan (700/400) hisoblash xatosi.
+T: 500*300/100
+
+# 5 Masala 353
+S: Gaz izobarik kengayishda 2 kJ ish bajardi, bunda uning hajmi 1,5 marta ortdi. Boshlang'ich holatda gaz bosimi 200 kPa bo'lgan. Gazning boshlang'ich hajmi qancha?
++ 20 l
+- 10 l
+- 30 l
+- 6,7 l
+I: A' = p(1,5V₁ − V₁) = 0,5pV₁, V₁ = 2A'/p = 4 000/(2·10⁵) = 0,02 m³ = 20 l. 10 l — 0,5 ko'paytuvchi unutilgan.
+T: 2*2000/2e5*1000
+
+# 5 Masala 353
+S: Ikki atomli ideal gaz izobarik kengayib, ichki energiyasi 2,5 kJ ga ortdi. Gaz bajargan ish va ΔU ning yig'indisi qancha?
++ 3,5 kJ
+- 4,17 kJ
+- 2,5 kJ
+- 5 kJ
+I: Ikki atomli gazda A' = (2/5)ΔU = 1 kJ, yig'indi ΔU + A' = 3,5 kJ. 4,17 kJ — bir atomli gaz nisbati (A' = (2/3)ΔU) qo'llangan.
+T: 2.5+0.4*2.5
+
+# 4 Masala 353
+S: 2 mol ideal gaz 300 K dan boshlab avval izoxorik isitilib, bosimi 2 marta ortdi, so'ng izobarik isitilib, hajmi 2 marta ortdi. Ikki bosqichda gaz jami qancha ish bajardi? R = 8,31 J/(mol·K).
++ 9,97 kJ
+- 4,99 kJ
+- 14,96 kJ
+- 19,9 kJ
+I: Izoxorik bosqichda ish nol, T = 600 K bo'ladi. Izobarik bosqichda T 600 K dan 1 200 K gacha: A' = νRΔT = 2 · 8,31 · 600 ≈ 9 972 J. 4,99 kJ — ΔT = 300 K deb olingan.
+T: 2*8.31*600/1000
+
+# 4 Masala 353
+S: Dvigatel silindrida gaz har siklda 1,44 kJ ish bajaradi, sekundiga 25 ta sikl bo'ladi. Gaz ishi hisobidagi quvvat qancha?
++ 36 kW
+- 57,6 W
+- 3,6 kW
+- 1,44 kW
+I: N = A/t = 25 · 1 440/1 = 36 000 W = 36 kW. 57,6 W — sikllar soniga bo'lish xatosi.
+T: 25*1440/1000
+
+# 5 Masala 353
+S: Bir atomli ideal gaz izobarik isitilganda 600 J ish bajardi. Xuddi shu gaz xuddi shuncha ΔT ga izoxorik isitilsa, ichki energiyasi qanchaga ortadi?
++ 900 J
+- 600 J
+- 0
+- 1 500 J
+I: Izobarik bosqichdan νRΔT = 600 J; ΔU = (3/2)νRΔT = 900 J va u jarayonga bog'liq emas. 0 — izoxorik jarayonda ish nolligini ΔU bilan aralashtirish.
+T: 1.5*600
+
+# 5 Masala 353
+S: Vertikal silindrdagi gaz ustida massasi 4 kg, yuzi 20 sm² bo'lgan porshen bor, atmosfera bosimi 100 kPa, g = 10 m/s². Gaz sovitilib, porshen 5 sm pastga tushdi. Tashqi kuchlarning gaz ustidagi ishi qancha?
++ 12 J
+- 2 J
+- 10 J
+- 120 J
+I: p = 10⁵ + 40/(2·10⁻³) = 1,2·10⁵ Pa, |ΔV| = 2·10⁻³ · 0,05 = 10⁻⁴ m³; A = p|ΔV| = 12 J. 2 J — faqat porshen og'irligi ishi; 10 J — faqat atmosfera ishi.
+T: (1e5+40/2e-3)*2e-3*0.05
+
+# 5 Masala 353
+S: Ideal gaz 100 kPa o'zgarmas bosimda kengayib, 831 J ish bajardi, temperaturasi 100 K ga ortdi. Boshlang'ich hajm 24,93 l bo'lsa, boshlang'ich temperatura qancha? R = 8,31 J/(mol·K).
++ 300 K
+- 400 K
+- 200 K
+- 30 K
+I: ν = A'/(RΔT) = 831/(8,31 · 100) = 1 mol; T₁ = pV₁/(νR) = 10⁵ · 0,02493/8,31 = 300 K. 400 K — oxirgi temperatura.
+T: 1e5*0.02493/(831/(8.31*100)*8.31)
+
+# 5 Masala 354
+S: 200 kPa bosimli, 5 l hajmli gaz izotermik kengayib, hajmi 4 marta ortdi. Gaz qancha ish bajardi? ln 4 ≈ 1,39.
++ 1 386 J
+- 3 000 J
+- 750 J
+- 4 000 J
+I: A' = νRT ln(V₂/V₁) = p₁V₁ ln 4 = 1 000 · 1,386 ≈ 1 386 J. 3 000 J — p₁ΔV (izobarik deb olingan); 750 J — p₂ΔV.
+T: 2e5*5e-3*log(4)
+
+# 5 Taqqoslash 353
+S: 1 mol bir atomli va 1 mol ikki atomli ideal gaz izobarik isitildi, ikkalasining ichki energiyasi bir xil miqdorga ortdi. Ikki atomli gaz ishining bir atomli gaz ishiga nisbati qancha?
++ 0,6
+- 1,67
+- 1
+- 0,4
+I: (3/2)RΔT₁ = (5/2)RΔT₂ dan ΔT₂/ΔT₁ = 3/5; ish A' = RΔT ∼ ΔT, nisbat 0,6. 1 — ishni ΔU ga teng deb o'ylash.
+T: 3/5

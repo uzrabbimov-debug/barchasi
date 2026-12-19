@@ -1,0 +1,1629 @@
+{
+ "mavzu_id": 720,
+ "mavzu_kodi": "fzi_042",
+ "mavzu": "Bosim. Paskal qonuni",
+ "bolim": "SUYUQLIK VA GAZLAR MEXANIKASI",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 4.4-mavzu (213–217-betlar) va 4.5-mavzu (219–222-betlar)",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bosim qanday fizik kattalik?",
+   "A": "Skalyar kattalik",
+   "B": "Vektor kattalik, yo‘nalishi sirtga parallel",
+   "C": "Faqat yo‘nalishga ega, son qiymati yo‘q kattalik",
+   "D": "Vektor kattalik, yo‘nalishi kuch bilan bir xil",
+   "kalit": "A",
+   "izoh": "Qo‘llanmada bosim skalyar kattalik deb ta’riflangan: u faqat son qiymat bilan xarakterlanadi.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sirtga tik ta’sir etuvchi kuch va sirt yuzi ma’lum bo‘lsa, bosim qanday topiladi?",
+   "A": "Yuzani kuchga bo‘lish orqali",
+   "B": "Kuchni yuzaga bo‘lish orqali",
+   "C": "Kuchni yuza kvadratiga bo‘lish orqali",
+   "D": "Kuchni yuzaga ko‘paytirish orqali",
+   "kalit": "B",
+   "izoh": "p = F/S: bosim — birlik yuzaga to‘g‘ri keladigan tik kuch. Ko‘paytma F·S bosim emas.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Xalqaro birliklar sistemasida (SI) bosim qanday birlikda o‘lchanadi?",
+   "A": "Joulda (J)",
+   "B": "Paskalda (Pa)",
+   "C": "Vattda (Vt)",
+   "D": "Nyutonda (N)",
+   "kalit": "B",
+   "izoh": "Bosim birligi — paskal: 1 Pa = 1 N/m². Nyuton — kuch, joul — ish, vatt — quvvat birligi.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 kPa necha paskalga teng?",
+   "A": "100 Pa",
+   "B": "0,001 Pa",
+   "C": "1 000 000 Pa",
+   "D": "1 000 Pa",
+   "kalit": "D",
+   "izoh": "«Kilo» qo‘shimchasi 10³ ni bildiradi: 1 kPa = 1 000 Pa. 1 000 000 Pa — bu 1 MPa.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 MPa (megapaskal) necha paskalga teng?",
+   "A": "10⁹ Pa",
+   "B": "10⁻³ Pa",
+   "C": "10³ Pa",
+   "D": "10⁶ Pa",
+   "kalit": "D",
+   "izoh": "1 MPa = 10⁶ Pa. 10⁻³ Pa — millipaskal (mPa), 10⁹ Pa — gigapaskal (GPa).",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 mPa (millipaskal) necha paskalga teng?",
+   "A": "10³ Pa",
+   "B": "10⁻⁶ Pa",
+   "C": "10⁶ Pa",
+   "D": "10⁻³ Pa",
+   "kalit": "D",
+   "izoh": "«Milli» — 10⁻³: 1 mPa = 10⁻³ Pa. Kichik m bilan katta M (mega) ni adashtirmang.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bosimning suyuqlik va gazda uzatilishi haqidagi qonunni ta’riflagan Blez Paskal qaysi mamlakat olimi?",
+   "A": "Nemis olimi",
+   "B": "Italyan olimi",
+   "C": "Fransuz olimi",
+   "D": "Ingliz olimi",
+   "kalit": "C",
+   "izoh": "Qo‘llanmada: fransuz olimi Blez Paskal (1623–1662) tajribalar asosida qonunni ta’riflagan.",
+   "manba_bet": "219",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Xronologiya",
+   "savol": "Blez Paskal qaysi yillarda yashagan?",
+   "A": "1571–1630",
+   "B": "1623–1662",
+   "C": "1642–1727",
+   "D": "1564–1642",
+   "kalit": "B",
+   "izoh": "Blez Paskal 1623–1662-yillarda yashagan. 1564–1642 — Galiley, 1642–1727 — Nyuton yashagan yillar.",
+   "manba_bet": "219",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qattiq jism unga berilgan bosimni qanday uzatadi?",
+   "A": "Hamma yo‘nalishda birday",
+   "B": "Umuman uzatmaydi",
+   "C": "Faqat kuch ta’sir qilgan yo‘nalishda",
+   "D": "Faqat kuchga tik yo‘nalishda",
+   "kalit": "C",
+   "izoh": "Qattiq jism zarralari erkin siljiy olmaydi, shuning uchun bosim faqat kuch yo‘nalishida uzatiladi.",
+   "manba_bet": "213",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Paskal qonuni qaysi moddalar uchun o‘rinli?",
+   "A": "Faqat suyuqliklar uchun",
+   "B": "Faqat gazlar uchun",
+   "C": "Qattiq jismlar, suyuqliklar va gazlar uchun",
+   "D": "Suyuqliklar va gazlar uchun",
+   "kalit": "D",
+   "izoh": "Qonun suyuqliklar uchun ham, gazlar uchun ham o‘rinli; qattiq jismga qo‘llanilmaydi.",
+   "manba_bet": "220",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kuch sirtga burchak ostida ta’sir etsa, bosimni kuchning qaysi tashkil etuvchisi hosil qiladi?",
+   "A": "Sirtga parallel tashkil etuvchisi",
+   "B": "Ikkala tashkil etuvchisining yig‘indisi",
+   "C": "Faqat gorizontal tashkil etuvchisi",
+   "D": "Sirtga perpendikulyar (normal) tashkil etuvchisi",
+   "kalit": "D",
+   "izoh": "Bosimni faqat normal tashkil etuvchi Fn beradi: p = Fn/S; sirtga parallel tashkil etuvchi bosim bermaydi.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Kuch o‘zgarmagan holda tayanch yuzasi kamaytirilsa, bosim qanday o‘zgaradi?",
+   "A": "Ortadi",
+   "B": "Kamayadi",
+   "C": "O‘zgarmaydi",
+   "D": "Avval ortib, so‘ng kamayadi",
+   "kalit": "A",
+   "izoh": "p = F/S: kuch o‘zgarmasa, bosim yuzaga teskari proporsional — yuza kichraysa, bosim ortadi.",
+   "manba_bet": "213",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "1 GPa (gigapaskal) necha paskalga teng?",
+   "A": "10³ Pa",
+   "B": "10⁹ Pa",
+   "C": "10¹² Pa",
+   "D": "10⁶ Pa",
+   "kalit": "B",
+   "izoh": "«Giga» — 10⁹: 1 GPa = 10⁹ Pa. 10⁶ Pa — megapaskal.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Bosim va sirt yuzi ma’lum bo‘lsa, sirtga ta’sir etuvchi bosim kuchi qanday topiladi?",
+   "A": "Bosimni yuzaga ko‘paytirib",
+   "B": "Bosimni yuza kvadratiga ko‘paytirib",
+   "C": "Yuzani bosimga bo‘lib",
+   "D": "Bosimni yuzaga bo‘lib",
+   "kalit": "A",
+   "izoh": "p = F/S dan F = pS: bosim kuchi bosim bilan yuza ko‘paytmasiga teng.",
+   "manba_bet": "215",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Paskal qonuni qanday holatdagi suyuqlik yoki gaz uchun ta’riflangan?",
+   "A": "Muvozanatda (tinch) turgan suyuqlik yoki gaz uchun",
+   "B": "Faqat qaynayotgan suyuqlik uchun",
+   "C": "Faqat tez oqayotgan suyuqlik uchun",
+   "D": "Faqat qizdirilayotgan gaz uchun",
+   "kalit": "A",
+   "izoh": "Ta’rifda: muvozanatda (tinch) turgan suyuqlik yoki gazga berilgan tashqi bosim har bir nuqtaga o‘zgarishsiz uzatiladi.",
+   "manba_bet": "220",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Avtomobil g‘ildiraklari va poyabzal tagining tayanch yuzasi kattaroq qilinishidan maqsad nima?",
+   "A": "Tayanchga beriladigan bosimni kamaytirish",
+   "B": "Bosimni hamma yo‘nalishda uzatish",
+   "C": "Jism og‘irligini kamaytirish",
+   "D": "Tayanchga beriladigan bosimni oshirish",
+   "kalit": "A",
+   "izoh": "Katta yuzali tayanch bosimni kamaytiradi: p = F/S da S ortsa, p kamayadi. Og‘irlik esa o‘zgarmaydi.",
+   "manba_bet": "217",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Qo‘llash",
+   "savol": "Igna uchi va yirtqich hayvon tishining yuzasi juda kichik bo‘lishi nimaga imkon beradi?",
+   "A": "Bosim kuchini kamaytirishga",
+   "B": "Bosimni hamma yo‘nalishda uzatishga",
+   "C": "Kichik kuchda ham juda katta bosim hosil qilishga",
+   "D": "Katta kuchda ham kichik bosim hosil qilishga",
+   "kalit": "C",
+   "izoh": "Juda kichik yuza kichik kuchda ham juda katta bosim beradi (p = F/S) — qo‘llanmadagi misol.",
+   "manba_bet": "217",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Gidravlik pressning ishlashi qaysi qonunga asoslanadi?",
+   "A": "Guk qonuniga",
+   "B": "Arximed qonuniga",
+   "C": "Paskal qonuniga",
+   "D": "Butun olam tortishish qonuniga",
+   "kalit": "C",
+   "izoh": "Gidravlik press Paskal qonuni va mexanikaning oltin qoidasiga asoslanadi: bosim ikkala porshen ostida bir xil.",
+   "manba_bet": "220",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada bosim qaysi harf bilan belgilanadi?",
+   "A": "ρ",
+   "B": "p",
+   "C": "F",
+   "D": "S",
+   "kalit": "B",
+   "izoh": "Bosim p harfi bilan belgilanadi; F — kuch, S — yuza, ρ — zichlik.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yopiq idishdagi gaz porshen bilan siqildi. Gazning idish devorlariga bosimi qanday o‘zgaradi?",
+   "A": "Faqat yon devorlarda ortadi",
+   "B": "Faqat porshen qarshisidagi devorda ortadi",
+   "C": "Barcha devorlarda birday ortadi",
+   "D": "Porshen yaqinida ortib, uzoqda kamayadi",
+   "kalit": "C",
+   "izoh": "Paskal qonuniga ko‘ra gazga berilgan tashqi bosim uning har bir nuqtasiga birday uzatiladi.",
+   "manba_bet": "220",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "600 N kuch 0,3 m² yuzaga tik ta’sir qilmoqda. Kuchning bosimi qancha?",
+   "A": "2 000 Pa",
+   "B": "20 000 Pa",
+   "C": "180 Pa",
+   "D": "200 Pa",
+   "kalit": "A",
+   "izoh": "p = F/S = 600/0,3 = 2 000 Pa. 180 Pa — kuch yuzaga ko‘paytirilgan (xato).",
+   "manba_bet": "214",
+   "tekshiruv": "600/0.3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "50 kPa bosim 0,04 m² yuzaga qanday bosim kuchi bilan ta’sir qiladi?",
+   "A": "1,25 kN",
+   "B": "2 kN",
+   "C": "0,2 kN",
+   "D": "20 kN",
+   "kalit": "B",
+   "izoh": "F = pS = 50 000·0,04 = 2 000 N = 2 kN. 1,25 kN — bosim yuzaga bo‘lingan (birlik ham noto‘g‘ri chiqadi).",
+   "manba_bet": "215",
+   "tekshiruv": "50000*0.04/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "300 N kuch sirtga tik ta’sir qilib, 1 500 Pa bosim hosil qildi. Sirt yuzi qancha?",
+   "A": "5 m²",
+   "B": "2 m²",
+   "C": "0,02 m²",
+   "D": "0,2 m²",
+   "kalit": "D",
+   "izoh": "S = F/p = 300/1 500 = 0,2 m². 5 m² — teskari nisbat olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "300/1500"
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "1 sm² necha kvadrat metrga teng?",
+   "A": "10⁻⁴ m²",
+   "B": "10⁻⁶ m²",
+   "C": "10⁻² m²",
+   "D": "10⁻³ m²",
+   "kalit": "A",
+   "izoh": "1 sm = 10⁻² m, demak 1 sm² = (10⁻² m)² = 10⁻⁴ m². 10⁻² m² — kvadratga oshirish unutilgan.",
+   "manba_bet": "217",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "1 N/mm² bosim necha megapaskalga teng?",
+   "A": "1 MPa",
+   "B": "1 Pa",
+   "C": "1 kPa",
+   "D": "1 GPa",
+   "kalit": "A",
+   "izoh": "1 mm² = 10⁻⁶ m², shuning uchun 1 N/mm² = 10⁶ N/m² = 10⁶ Pa = 1 MPa.",
+   "manba_bet": "214",
+   "tekshiruv": "1/1e-6/1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Massasi 60 kg bo‘lgan odam ikki oyoqda turibdi. Ikkala poyabzal tagining yuzi jami 0,04 m². Odam polga qanday bosim beradi? g = 10 m/s².",
+   "A": "150 kPa",
+   "B": "1,5 kPa",
+   "C": "15 kPa",
+   "D": "7,5 kPa",
+   "kalit": "C",
+   "izoh": "p = mg/S = 600/0,04 = 15 000 Pa = 15 kPa. 7,5 kPa — umumiy yuza yana ikkiga ko‘paytirilgan.",
+   "manba_bet": "214",
+   "tekshiruv": "60*10/0.04/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun suyuqlik va gaz o‘ziga berilgan bosimni hamma yo‘nalishda uzatadi?",
+   "A": "Zarralari bir-biriga nisbatan istalgan tomonga erkin siljiy oladi",
+   "B": "Ular Yerga tortilmaydi",
+   "C": "Ularning zichligi qattiq jismnikidan katta",
+   "D": "Zarralari bir-biri bilan qattiq bog‘langan",
+   "kalit": "A",
+   "izoh": "Suyuqlik va gaz zarralari erkin siljiydi, shuning uchun tashqi bosim hamma yo‘nalishda uzatiladi.",
+   "manba_bet": "213",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Kuch sirtga parallel yo‘nalgan bo‘lsa, u sirtga qanday bosim beradi?",
+   "A": "Kuchni yuzaga bo‘lganiga teng bosim beradi",
+   "B": "Bosim bermaydi",
+   "C": "Tik kuch beradigan bosimning yarmiga teng bosim beradi",
+   "D": "Eng katta bosim beradi",
+   "kalit": "B",
+   "izoh": "Bosimni faqat sirtga tik tashkil etuvchi beradi; parallel kuchda Fn = 0, demak p = 0.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil kuch avval 2 sm², so‘ng 8 sm² yuzaga tik ta’sir qildi. Birinchi holatdagi bosim ikkinchisidan necha marta katta?",
+   "A": "2 marta",
+   "B": "4 marta",
+   "C": "6 marta",
+   "D": "16 marta",
+   "kalit": "B",
+   "izoh": "Kuch bir xil bo‘lsa, p₁/p₂ = S₂/S₁ = 8/2 = 4. 16 — yuzalar nisbati kvadratga oshirilgan.",
+   "manba_bet": "214",
+   "tekshiruv": "8/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Barmoq knopkaga 20 N kuch bilan bosmoqda. Knopka uchining yuzi 0,1 mm². Knopka uchi qanday bosim beradi?",
+   "A": "2 MPa",
+   "B": "2 000 MPa",
+   "C": "20 MPa",
+   "D": "200 MPa",
+   "kalit": "D",
+   "izoh": "S = 0,1 mm² = 10⁻⁷ m²; p = 20/10⁻⁷ = 2·10⁸ Pa = 200 MPa. Xato javoblar mm² ni m² ga noto‘g‘ri o‘tkazishdan chiqadi.",
+   "manba_bet": "214",
+   "tekshiruv": "20/0.1e-6/1e6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "O‘tkir pichoq bilan non kesish o‘tmas pichoqqa qaraganda oson. Buning sababi nima?",
+   "A": "O‘tkir pichoqning massasi kichikroq",
+   "B": "O‘tkir pichoqda bosim kuchi kattaroq bo‘ladi",
+   "C": "O‘tkir pichoqda bosim kamroq bo‘ladi",
+   "D": "Tig‘ yuzasi kichik, bir xil kuchda bosim katta bo‘ladi",
+   "kalit": "D",
+   "izoh": "Qo‘l kuchi bir xil, lekin o‘tkir tig‘ning yuzasi kichik — p = F/S katta bo‘ladi.",
+   "manba_bet": "217",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Qirrasi 10 sm, massasi 8 kg bo‘lgan kub stol ustida turibdi. Kub stolga qanday bosim beradi? g = 10 m/s².",
+   "A": "0,8 kPa",
+   "B": "800 kPa",
+   "C": "80 kPa",
+   "D": "8 kPa",
+   "kalit": "D",
+   "izoh": "S = 0,1² = 0,01 m², p = 80/0,01 = 8 000 Pa = 8 kPa. Ko‘pincha 10 sm ni metrga o‘tkazishda adashiladi.",
+   "manba_bet": "214",
+   "tekshiruv": "8*10/0.01/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Yopiq idishdagi suyuqlikka porshen orqali qo‘shimcha Δp bosim berildi. Idish tubidagi bosim qanchaga ortadi?",
+   "A": "2Δp ga",
+   "B": "Ortmaydi, faqat porshen ostida ortadi",
+   "C": "Δp ning yarmiga",
+   "D": "Δp ga",
+   "kalit": "D",
+   "izoh": "Paskal qonuniga ko‘ra tashqi bosim suyuqlikning har bir nuqtasiga o‘zgarishsiz uzatiladi — tubda ham Δp ga ortadi.",
+   "manba_bet": "220",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yopiq idishdagi suyuqlikka yuzi 4 sm² bo‘lgan porshen 20 N kuch bilan bosmoqda. Suyuqlik ichidagi bosim qanchaga ortadi?",
+   "A": "5 kPa",
+   "B": "8 kPa",
+   "C": "50 kPa",
+   "D": "500 kPa",
+   "kalit": "C",
+   "izoh": "Δp = F/S = 20/(4·10⁻⁴) = 50 000 Pa = 50 kPa va u Paskal qonuniga ko‘ra butun suyuqlikka uzatiladi.",
+   "manba_bet": "220",
+   "tekshiruv": "20/4e-4/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Chang‘ichi qorga botmaydi, chang‘isiz odam esa botib ketadi. Buning sababi nima?",
+   "A": "Chang‘i tayanch yuzini oshirib, qorga bosimni kamaytiradi",
+   "B": "Chang‘ida bosim faqat kuch yo‘nalishida uzatilmaydi",
+   "C": "Chang‘i qorga bosim kuchini oshiradi",
+   "D": "Chang‘i odam og‘irligini kamaytiradi",
+   "kalit": "A",
+   "izoh": "Og‘irlik bir xil, lekin chang‘ining yuzasi katta — p = F/S kichik bo‘ladi.",
+   "manba_bet": "217",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "2 kPa bosim 3 m² yuzaga qanday bosim kuchi bilan ta’sir qiladi?",
+   "A": "0,67 kN",
+   "B": "6 kN",
+   "C": "1,5 kN",
+   "D": "6 N",
+   "kalit": "B",
+   "izoh": "F = pS = 2 000·3 = 6 000 N = 6 kN. 6 N — kilopaskal paskalga o‘tkazilmagan.",
+   "manba_bet": "215",
+   "tekshiruv": "2000*3/1000"
+  },
+  {
+   "daraja": 2,
+   "tur": "Fakt",
+   "savol": "1 Pa bosim qanday ta’riflanadi?",
+   "A": "1 m yo‘lda 1 N kuch bajargan ish",
+   "B": "1 sm² yuzaga tik ta’sir etuvchi 1 N kuch bosimi",
+   "C": "1 m² yuzaga tik ta’sir etuvchi 1 N kuch bosimi",
+   "D": "1 m² yuzaga parallel ta’sir etuvchi 1 N kuch ta’siri",
+   "kalit": "C",
+   "izoh": "1 Pa — 1 m² yuzaga tik ta’sir etuvchi 1 N kuch bosimi. 1 N·m — bu joul (ish birligi).",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Qo‘llash",
+   "savol": "Kuch o‘zgarmagan holda bosimni 2 marta oshirish uchun nima qilish kerak?",
+   "A": "Yuzani o‘zgartirmay, kuchni 2 marta kamaytirish",
+   "B": "Yuzani 4 marta kamaytirish",
+   "C": "Yuzani 2 marta kamaytirish",
+   "D": "Yuzani 2 marta oshirish",
+   "kalit": "C",
+   "izoh": "p = F/S: F o‘zgarmasa, p ni 2 marta oshirish uchun S ni 2 marta kamaytirish yetarli.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Qaysi juftlikda kattalik va uning birligi to‘g‘ri moslangan?",
+   "A": "bosim — N·m",
+   "B": "bosim — N/m²",
+   "C": "yuza — N/m",
+   "D": "bosim kuchi — Pa",
+   "kalit": "B",
+   "izoh": "1 Pa = 1 N/m², bosim kuchi esa nyutonda o‘lchanadi. N·m — ish birligi (joul).",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Jism tayanchga 25 kPa bosim beradi, tayanch yuzi 0,2 m². Jismning massasi qancha? g = 10 m/s².",
+   "A": "50 kg",
+   "B": "125 kg",
+   "C": "500 kg",
+   "D": "5 000 kg",
+   "kalit": "C",
+   "izoh": "F = pS = 25 000·0,2 = 5 000 N, m = F/g = 500 kg. 5 000 — bu kuch (N), massa emas.",
+   "manba_bet": "215",
+   "tekshiruv": "25000*0.2/10"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "100 N kuch yuzi 0,5 m² bo‘lgan sirtga sirt bilan 30° burchak hosil qilib ta’sir qilmoqda. Kuchning bosimi qancha?",
+   "A": "50 Pa",
+   "B": "200 Pa",
+   "C": "100 Pa",
+   "D": "173 Pa",
+   "kalit": "C",
+   "izoh": "Fn = F sin 30° = 50 N, p = 50/0,5 = 100 Pa. 200 Pa — butun kuch olingan, 173 Pa — kosinus olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "100*sin(radians(30))/0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "200 N kuch yuzi 0,25 m² bo‘lgan sirtga ta’sir qiladi; kuch sirtga o‘tkazilgan perpendikulyar bilan 60° burchak hosil qiladi. Bosim qancha?",
+   "A": "200 Pa",
+   "B": "693 Pa",
+   "C": "400 Pa",
+   "D": "800 Pa",
+   "kalit": "C",
+   "izoh": "Burchak normaldan o‘lchangan: Fn = F cos 60° = 100 N, p = 100/0,25 = 400 Pa. 693 Pa — sinus olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "200*cos(radians(60))/0.25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda to‘rt jismning tayanchga bosim kuchi va tayanch yuzi keltirilgan. Qaysi jism tayanchga eng katta bosim beradi?",
+   "A": "3-jism",
+   "B": "2-jism",
+   "C": "1-jism",
+   "D": "4-jism",
+   "kalit": "A",
+   "izoh": "p = F/S: 1 — 2 N/sm², 2 — 1,5 N/sm², 3 — 3 N/sm², 4 — 2,4 N/sm². Eng katta kuch (4-jism) eng katta bosim degani emas.",
+   "manba_bet": "214",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Jism",
+     "F, N",
+     "S, sm²"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "40",
+      "20"
+     ],
+     [
+      "2",
+      "90",
+      "60"
+     ],
+     [
+      "3",
+      "30",
+      "10"
+     ],
+     [
+      "4",
+      "120",
+      "50"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "O‘lchamlari 25 sm × 12 sm × 6 sm, massasi 3,6 kg bo‘lgan g‘isht stolga eng ko‘pi bilan qanday bosim berishi mumkin? g = 10 m/s².",
+   "A": "0,5 kPa",
+   "B": "5 kPa",
+   "C": "2,4 kPa",
+   "D": "1,2 kPa",
+   "kalit": "B",
+   "izoh": "Eng katta bosim eng kichik yoqda: S = 0,12·0,06 = 0,0072 m², p = 36/0,0072 = 5 000 Pa. 1,2 kPa — eng katta yoqdagi bosim.",
+   "manba_bet": "214",
+   "tekshiruv": "3.6*10/(0.12*0.06)/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir jinsli kub stol ustida turibdi. Xuddi shu materialdan qirrasi 2 marta katta kub yasalsa, uning stolga bosimi qanday o‘zgaradi?",
+   "A": "4 marta ortadi",
+   "B": "8 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Og‘irlik a³ ga, yuza a² ga proporsional: p = ρga — qirra 2 marta ortsa, bosim ham 2 marta ortadi.",
+   "manba_bet": "214",
+   "tekshiruv": "2**3/2**2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Muz eng ko‘pi bilan 15 kPa bosimga chidaydi. Og‘irligi 600 N bo‘lgan odam muz ustidan xavfsiz o‘tishi uchun tayanch yuzi kamida qancha bo‘lishi kerak?",
+   "A": "4 000 sm²",
+   "B": "250 sm²",
+   "C": "40 sm²",
+   "D": "400 sm²",
+   "kalit": "D",
+   "izoh": "S = F/p = 600/15 000 = 0,04 m² = 400 sm². 1 m² = 10⁴ sm² ekanini unutmaslik kerak.",
+   "manba_bet": "214",
+   "tekshiruv": "600/15000*1e4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Balandligi 5 m bo‘lgan bir jinsli marmar ustun tik turibdi (ρ = 2 700 kg/m³). Ustun poydevorga qanday bosim beradi? g = 10 m/s².",
+   "A": "27 kPa",
+   "B": "135 kPa",
+   "C": "13,5 kPa",
+   "D": "1 350 kPa",
+   "kalit": "B",
+   "izoh": "p = mg/S = ρShg/S = ρgh = 2 700·10·5 = 135 000 Pa. Asos yuzi qisqarib ketadi.",
+   "manba_bet": "214",
+   "tekshiruv": "2700*10*5/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Massalari bir xil ikki kubning qirralari a va 2a. Kichik kubning stolga bosimi kattasinikidan necha marta katta?",
+   "A": "8 marta",
+   "B": "16 marta",
+   "C": "2 marta",
+   "D": "4 marta",
+   "kalit": "D",
+   "izoh": "Og‘irliklar teng, yuzalar nisbati (2a)²/a² = 4, demak bosimlar nisbati ham 4.",
+   "manba_bet": "214",
+   "tekshiruv": "(2**2)/1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yopiq idishdagi suyuqlikda bosim 30 kPa ga ortishi uchun yuzi 5 sm² bo‘lgan porshenga qanday kuch qo‘yish kerak?",
+   "A": "6 N",
+   "B": "15 N",
+   "C": "60 N",
+   "D": "150 N",
+   "kalit": "B",
+   "izoh": "F = Δp·S = 30 000·5·10⁻⁴ = 15 N. 150 N — sm² ni m² ga o‘tkazishda bir daraja xato qilingan.",
+   "manba_bet": "220",
+   "tekshiruv": "30000*5e-4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "3 kN kuch 150 sm² yuzaga tik ta’sir qilmoqda. Bosim qancha?",
+   "A": "0,2 kPa",
+   "B": "2 kPa",
+   "C": "20 kPa",
+   "D": "200 kPa",
+   "kalit": "D",
+   "izoh": "p = 3 000/(150·10⁻⁴) = 200 000 Pa = 200 kPa. kN va sm² ni SI ga o‘tkazish shart.",
+   "manba_bet": "214",
+   "tekshiruv": "3000/150e-4/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda o‘zgarmas kuch hosil qilgan bosimning tayanch yuziga bog‘liqligi berilgan. Bu kuch nimaga teng?",
+   "A": "1 200 N",
+   "B": "60 N",
+   "C": "12 N",
+   "D": "120 N",
+   "kalit": "D",
+   "izoh": "Istalgan nuqtadan F = pS: 1 200·0,1 = 600·0,2 = 120 N. Grafik giperbola — bosim yuzaga teskari proporsional.",
+   "manba_bet": "214",
+   "tekshiruv": "1200*0.1",
+   "rasm": {
+    "tur": "grafik",
+    "x": "S, m²",
+    "y": "p, Pa",
+    "x_min": 0,
+    "x_max": 0.6,
+    "y_min": 0,
+    "y_max": 1400,
+    "qadam_x": 0.1,
+    "qadam_y": 200,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.1,
+        1200
+       ],
+       [
+        0.2,
+        600
+       ],
+       [
+        0.3,
+        400
+       ],
+       [
+        0.4,
+        300
+       ],
+       [
+        0.5,
+        240
+       ],
+       [
+        0.6,
+        200
+       ]
+      ],
+      "nom": "p(S)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda bitta sirtga beriladigan bosimning tik kuchga bog‘liqligi berilgan. Sirt yuzi qancha?",
+   "A": "0,2 m²",
+   "B": "0,02 m²",
+   "C": "5 m²",
+   "D": "2 m²",
+   "kalit": "A",
+   "izoh": "S = F/p = 500/2 500 = 0,2 m². 5 m² — grafik qiyaligi (p/F) yuza deb olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "500/2500",
+   "rasm": {
+    "tur": "grafik",
+    "x": "F, N",
+    "y": "p, Pa",
+    "x_min": 0,
+    "x_max": 500,
+    "y_min": 0,
+    "y_max": 2500,
+    "qadam_x": 100,
+    "qadam_y": 500,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        500,
+        2500
+       ]
+      ],
+      "nom": "p(F)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Og‘ir yuk mashinalarida g‘ildiraklar soni ko‘p qilinadi. Buning asosiy sababi nima?",
+   "A": "Bosim yo‘lga hamma yo‘nalishda uzatiladi",
+   "B": "Tayanch yuzi ortib, yo‘lga bosim kamayadi",
+   "C": "G‘ildiraklarning yo‘lga umumiy bosim kuchi kamayadi",
+   "D": "Mashinaning og‘irligi kamayadi",
+   "kalit": "B",
+   "izoh": "Umumiy bosim kuchi og‘irlikka teng va o‘zgarmaydi, lekin yuza ortgani uchun p = F/S kamayadi.",
+   "manba_bet": "217",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Tinch suyuqlik ichidagi bir nuqtaga turli yo‘nalishda kichik plastinka qo‘yildi. Plastinkaga suyuqlik bosimi uning yo‘nalishiga qanday bog‘liq?",
+   "A": "Hamma yo‘nalishda bir xil",
+   "B": "Gorizontal plastinkaga eng katta",
+   "C": "Vertikal plastinkaga eng katta",
+   "D": "Plastinka shakliga bog‘liq ravishda o‘zgaradi",
+   "kalit": "A",
+   "izoh": "Tinch suyuqlikning istalgan joyidagi bosim hamma yo‘nalishda bir xil — Paskal qonunining natijasi.",
+   "manba_bet": "220",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kuch o‘zgarmagan holda tayanch yuzi o‘zgartirilgach, bosim 20 kPa dan 5 kPa ga kamaydi. Yuza qanday o‘zgartirilgan?",
+   "A": "4 marta oshirilgan",
+   "B": "2 marta oshirilgan",
+   "C": "16 marta oshirilgan",
+   "D": "4 marta kamaytirilgan",
+   "kalit": "A",
+   "izoh": "Bosim yuzaga teskari proporsional: 20/5 = 4, demak yuza 4 marta oshirilgan.",
+   "manba_bet": "214",
+   "tekshiruv": "20/5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Sirtga ta’sir etuvchi tik kuch 3 marta oshirildi, tayanch yuzi esa 2 marta kamaytirildi. Bosim qanday o‘zgardi?",
+   "A": "1,5 marta ortdi",
+   "B": "6 marta kamaydi",
+   "C": "6 marta ortdi",
+   "D": "1,5 marta kamaydi",
+   "kalit": "C",
+   "izoh": "p = F/S: p′ = 3F/(S/2) = 6p. 1,5 — kuch va yuza o‘zgarishi bo‘lingan (xato).",
+   "manba_bet": "214",
+   "tekshiruv": "3*2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Massasi 50 kg bo‘lgan odamning bitta poyabzal tagi yuzi 125 sm². Odam bir oyoqda turganda polga bosimi ikki oyoqda turgandagidan qanchaga katta? g = 10 m/s².",
+   "A": "60 kPa",
+   "B": "20 kPa",
+   "C": "40 kPa",
+   "D": "10 kPa",
+   "kalit": "B",
+   "izoh": "Bir oyoqda p₁ = 500/0,0125 = 40 kPa, ikki oyoqda p₂ = 500/0,025 = 20 kPa; farq 20 kPa. 40 kPa — bir oyoqdagi bosimning o‘zi.",
+   "manba_bet": "214",
+   "tekshiruv": "500/0.0125/1000-500/0.025/1000"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil silindrlarning birida qattiq tiqin, ikkinchisida suyuqlik bor; ikkalasi ustidan porshen bilan bir xil kuchda bosildi. Qaysi silindrning yon devorlariga qo‘shimcha bosim tushadi?",
+   "A": "Ikkala holatda ham tushmaydi",
+   "B": "Faqat qattiq tiqin solingan silindrning",
+   "C": "Faqat suyuqlik solingan silindrning",
+   "D": "Ikkalasining yon devorlariga birday",
+   "kalit": "C",
+   "izoh": "Qattiq jism bosimni faqat kuch yo‘nalishida (pastga) uzatadi, suyuqlik esa hamma yo‘nalishda — yon devorga ham.",
+   "manba_bet": "220",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Mato eng ko‘pi bilan 50 MPa bosimga chidaydi. Uchining yuzi 0,2 mm² bo‘lgan igna matoni teshishi uchun unga kamida qanday kuch qo‘yish kerak?",
+   "A": "1 N",
+   "B": "250 N",
+   "C": "100 N",
+   "D": "10 N",
+   "kalit": "D",
+   "izoh": "F = pS = 50·10⁶·0,2·10⁻⁶ = 10 N. 250 N — bosim yuzaga bo‘lingan.",
+   "manba_bet": "214",
+   "tekshiruv": "50e6*0.2e-6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Ikki bir xil g‘isht stolga avval bir xil yoqi bilan yonma-yon, so‘ng shu yoqi bilan ustma-ust qo‘yildi. Ikkinchi holatda stolga bosim birinchisiga nisbatan qanday o‘zgaradi?",
+   "A": "2 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "O‘zgarmaydi",
+   "D": "2 marta kamayadi",
+   "kalit": "A",
+   "izoh": "Ikkala holatda og‘irlik bir xil, ustma-ust qo‘yilganda tayanch yuzi 2 marta kichik — bosim 2 marta ortadi.",
+   "manba_bet": "214",
+   "tekshiruv": "2/1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "G‘isht uch xil holatda stolga qo‘yilib, tayanch yuzi va bosim o‘lchandi (jadval). G‘ishtning massasi qancha? g = 10 m/s².",
+   "A": "0,24 kg",
+   "B": "4,8 kg",
+   "C": "24 kg",
+   "D": "2,4 kg",
+   "kalit": "D",
+   "izoh": "Har bir holatda F = pS = 1 200·0,02 = 24 N, m = 24/10 = 2,4 kg. 24 — bu og‘irlik (N).",
+   "manba_bet": "214",
+   "tekshiruv": "1200*0.02/10",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Holat",
+     "S, sm²",
+     "p, kPa"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "200",
+      "1,2"
+     ],
+     [
+      "2",
+      "100",
+      "2,4"
+     ],
+     [
+      "3",
+      "50",
+      "4,8"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki sirtga beriladigan bosimning tik kuchga bog‘liqligi berilgan (1 va 2). Ikkinchi sirt yuzi birinchisinikidan necha marta katta?",
+   "A": "0,4 marta",
+   "B": "5 marta",
+   "C": "2,5 marta",
+   "D": "1,6 marta",
+   "kalit": "C",
+   "izoh": "S₁ = 400/2 000 = 0,2 m², S₂ = 400/800 = 0,5 m², S₂/S₁ = 2,5. Qiyaroq chiziq kichik yuzaga tegishli.",
+   "manba_bet": "214",
+   "tekshiruv": "(400/800)/(400/2000)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "F, N",
+    "y": "p, Pa",
+    "x_min": 0,
+    "x_max": 400,
+    "y_min": 0,
+    "y_max": 2000,
+    "qadam_x": 100,
+    "qadam_y": 500,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        400,
+        2000
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        400,
+        800
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qirrasi 20 sm, massasi 16 kg bo‘lgan kub stolda turibdi, uning ustiga qirrasi 10 sm, massasi 4 kg bo‘lgan kub qo‘yildi. Pastki kubning stolga bosimi yuqori kubning pastki kubga bosimidan necha marta katta?",
+   "A": "5 marta",
+   "B": "1,25 marta",
+   "C": "4 marta",
+   "D": "0,8 marta",
+   "kalit": "B",
+   "izoh": "Stolga: 200/0,04 = 5 000 Pa; yuqori kubdan: 40/0,01 = 4 000 Pa. Nisbat 1,25. 4 — faqat og‘irliklar nisbati.",
+   "manba_bet": "214",
+   "tekshiruv": "(200/0.04)/(40/0.01)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 10 kg, asos yuzi 0,04 m² bo‘lgan yashik stolda turibdi. Unga bog‘langan ip 40 N kuch bilan tik yuqoriga tortilmoqda, yashik joyidan qo‘zg‘almaydi. Yashikning stolga bosimi qancha? g = 10 m/s².",
+   "A": "3,5 kPa",
+   "B": "1 kPa",
+   "C": "2,5 kPa",
+   "D": "1,5 kPa",
+   "kalit": "D",
+   "izoh": "Stolga bosuvchi kuch: mg − T = 100 − 40 = 60 N, p = 60/0,04 = 1 500 Pa. 3,5 kPa — kuchlar qo‘shilgan.",
+   "manba_bet": "214",
+   "tekshiruv": "(100-40)/0.04/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1 kg, yon yoqi 25 sm² bo‘lgan brusok vertikal devorga 50 N gorizontal kuch bilan bosib turilibdi. Brusok devorga qanday bosim beradi? g = 10 m/s².",
+   "A": "2 kPa",
+   "B": "4 kPa",
+   "C": "20 kPa",
+   "D": "24 kPa",
+   "kalit": "C",
+   "izoh": "Devorga tik faqat gorizontal kuch: p = 50/0,0025 = 20 kPa. Og‘irlik devorga parallel, bosim bermaydi — 24 kPa shu xatodan.",
+   "manba_bet": "214",
+   "tekshiruv": "50/25e-4/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 4 kg, tagi 0,1 m² bo‘lgan qutini polda 50 N kuch bilan itarishmoqda; kuch gorizontga 30° burchak ostida pastga yo‘nalgan. Qutining polga bosimi qancha? g = 10 m/s².",
+   "A": "400 Pa",
+   "B": "150 Pa",
+   "C": "650 Pa",
+   "D": "833 Pa",
+   "kalit": "C",
+   "izoh": "Polga tik kuch: mg + F sin 30° = 40 + 25 = 65 N, p = 650 Pa. 150 Pa — kuchning tik tashkil etuvchisi ayirilgan.",
+   "manba_bet": "214",
+   "tekshiruv": "(4*10+50*sin(radians(30)))/0.1"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 6 kg, tagi 0,05 m² bo‘lgan qutini 40 N kuch bilan tortishmoqda; kuch gorizontga 30° burchak ostida yuqoriga yo‘nalgan. Qutining polga bosimi qancha? g = 10 m/s².",
+   "A": "1 200 Pa",
+   "B": "1 600 Pa",
+   "C": "507 Pa",
+   "D": "800 Pa",
+   "kalit": "D",
+   "izoh": "Polga tik kuch: mg − F sin 30° = 60 − 20 = 40 N, p = 40/0,05 = 800 Pa. 507 Pa — sinus o‘rniga kosinus olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "(60-40*sin(radians(30)))/0.05"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Yuzi 0,5 m² bo‘lgan yengil taxta ustiga qum bir tekis to‘kilmoqda; taxtaning yerga bosimi grafikda berilgan. Har sekundda qancha qum to‘kiladi? Taxta massasini hisobga olmang, g = 10 m/s².",
+   "A": "20 kg/s",
+   "B": "2 kg/s",
+   "C": "4 kg/s",
+   "D": "40 kg/s",
+   "kalit": "B",
+   "izoh": "20 s da F = pS = 800·0,5 = 400 N, m = 40 kg; 40/20 = 2 kg/s. 20 — og‘irlikning o‘sish tezligi (N/s).",
+   "manba_bet": "214",
+   "tekshiruv": "800*0.5/10/20",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "p, Pa",
+    "x_min": 0,
+    "x_max": 20,
+    "y_min": 0,
+    "y_max": 800,
+    "qadam_x": 5,
+    "qadam_y": 200,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        20,
+        800
+       ]
+      ],
+      "nom": "p(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Suvga to‘la shisha idish bo‘g‘zi yuzi 2 sm² bo‘lgan tiqin bilan berkitilgan. Tiqinga 10 N kuch bilan bosildi. Yuzi 100 sm² bo‘lgan idish tubiga ta’sir etuvchi bosim kuchi qanchaga ortadi?",
+   "A": "500 N",
+   "B": "5 000 N",
+   "C": "50 N",
+   "D": "10 N",
+   "kalit": "A",
+   "izoh": "Δp = 10/(2·10⁻⁴) = 50 kPa tubga o‘zgarishsiz uzatiladi: ΔF = 50 000·0,01 = 500 N. 10 N — Paskal qonuni unutilgan.",
+   "manba_bet": "220",
+   "tekshiruv": "10/2e-4*100e-4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘lchamlari 2 m × 1 m × 0,5 m bo‘lgan beton blok (ρ = 2 500 kg/m³) turli yoqlari bilan yerga qo‘yiladi. Eng katta bosim eng kichik bosimdan necha marta katta?",
+   "A": "2 marta",
+   "B": "16 marta",
+   "C": "4 marta",
+   "D": "8 marta",
+   "kalit": "C",
+   "izoh": "Og‘irlik bir xil, bosimlar yuzalarga teskari: eng katta yoq 2 m², eng kichigi 0,5 m², nisbat 4.",
+   "manba_bet": "214",
+   "tekshiruv": "(2*1)/(1*0.5)"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "To‘rt jism: 1) 2 kg, tayanch yuzi 40 sm²; 2) 6 kg, 150 sm²; 3) 1,5 kg, 30 sm²; 4) 10 kg, 160 sm². Qaysi ikki jism tayanchga bir xil bosim beradi?",
+   "A": "3 va 4",
+   "B": "1 va 2",
+   "C": "1 va 3",
+   "D": "2 va 4",
+   "kalit": "C",
+   "izoh": "p = mg/S: 1 — 5 kPa, 2 — 4 kPa, 3 — 5 kPa, 4 — 6,25 kPa. Bosimi teng — 1 va 3.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "O‘lchamlari 20 × 10 × 5 sm, massasi 2 kg bo‘lgan ikki bir xil g‘isht ustma-ust qo‘yilgan: pastkisi eng katta yoqi bilan stolda, ustkisi eng kichik yoqi bilan pastkisi ustida turibdi. Pastki g‘ishtning stolga bosimi qancha? g = 10 m/s².",
+   "A": "8 kPa",
+   "B": "2 kPa",
+   "C": "4 kPa",
+   "D": "1 kPa",
+   "kalit": "B",
+   "izoh": "Stolga ikkala g‘isht og‘irligi: 40 N, yuza 0,02 m², p = 2 kPa. 1 kPa — ustki g‘isht unutilgan, 4 kPa — ustki g‘ishtning pastkisiga bosimi.",
+   "manba_bet": "214",
+   "tekshiruv": "2*2*10/(0.2*0.1)/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Bir jinsli silindr asosi bilan stolda tik turibdi; balandligi 0,5 m, stolga bosimi 39 kPa. Jadvaldan foydalanib, silindr qanday moddadan yasalganini aniqlang. g = 10 m/s².",
+   "A": "Temir",
+   "B": "Alyuminiy",
+   "C": "Mis",
+   "D": "Qo‘rg‘oshin",
+   "kalit": "A",
+   "izoh": "Tik silindr uchun p = ρgh, ρ = 39 000/(10·0,5) = 7 800 kg/m³ — temir.",
+   "manba_bet": "214",
+   "tekshiruv": null,
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Modda",
+     "ρ, kg/m³"
+    ],
+    "qatorlar": [
+     [
+      "Alyuminiy",
+      "2 700"
+     ],
+     [
+      "Temir",
+      "7 800"
+     ],
+     [
+      "Mis",
+      "8 900"
+     ],
+     [
+      "Qo‘rg‘oshin",
+      "11 300"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Sabab-oqibat",
+   "savol": "Nima uchun tik turgan bir jinsli silindrning stolga bosimi uning asos yuziga bog‘liq emas?",
+   "A": "Og‘irlik ham asos yuziga proporsional, nisbatda yuza qisqarib ketadi",
+   "B": "Qattiq jism bosimni hamma yo‘nalishda uzatadi",
+   "C": "Silindrning og‘irligi asos yuziga bog‘liq emas",
+   "D": "Bosim faqat jism massasiga bog‘liq",
+   "kalit": "A",
+   "izoh": "mg = ρShg, shuning uchun p = mg/S = ρgh: yuza qisqaradi, bosim faqat zichlik va balandlikka bog‘liq.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 1,2 t bo‘lgan avtomobil to‘rt g‘ildiragiga teng tayanadi, shinalardagi havo bosimi 200 kPa. G‘ildirak yo‘lga shu bosimga teng bosim beradi deb, bitta g‘ildirakning yo‘lga tegish yuzini toping. g = 10 m/s².",
+   "A": "60 sm²",
+   "B": "150 sm²",
+   "C": "15 sm²",
+   "D": "600 sm²",
+   "kalit": "B",
+   "izoh": "Bitta g‘ildirakka 3 000 N; S = 3 000/200 000 = 0,015 m² = 150 sm². 600 sm² — to‘rt g‘ildirakning umumiy yuzi.",
+   "manba_bet": "214",
+   "tekshiruv": "1200*10/4/200000*1e4"
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda ikki jism (1 va 2) tayanchga beradigan bosimning tayanch yuziga bog‘liqligi berilgan. 2-jismning og‘irligi 1-jismnikidan necha marta katta?",
+   "A": "9 marta",
+   "B": "1,5 marta",
+   "C": "2 marta",
+   "D": "3 marta",
+   "kalit": "D",
+   "izoh": "F = pS: F₁ = 6 000·0,01 = 60 N, F₂ = 6 000·0,03 = 180 N; nisbat 3. Bir xil S = 0,03 m² da ham p₂/p₁ = 6/2 = 3.",
+   "manba_bet": "214",
+   "tekshiruv": "(6000*0.03)/(6000*0.01)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "S, m²",
+    "y": "p, kPa",
+    "x_min": 0,
+    "x_max": 0.06,
+    "y_min": 0,
+    "y_max": 6,
+    "qadam_x": 0.01,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0.01,
+        6
+       ],
+       [
+        0.02,
+        3
+       ],
+       [
+        0.03,
+        2
+       ],
+       [
+        0.04,
+        1.5
+       ],
+       [
+        0.06,
+        1
+       ]
+      ],
+      "nom": "1"
+     },
+     {
+      "nuqtalar": [
+       [
+        0.03,
+        6
+       ],
+       [
+        0.04,
+        4.5
+       ],
+       [
+        0.06,
+        3
+       ]
+      ],
+      "nom": "2"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Massasi 72 kg bo‘lgan chang‘ichi ikki chang‘ida turibdi; har bir chang‘ining uzunligi 1,8 m, eni 10 sm. Chang‘ichi qorga qanday bosim beradi? g = 10 m/s².",
+   "A": "1 kPa",
+   "B": "2 kPa",
+   "C": "20 kPa",
+   "D": "4 kPa",
+   "kalit": "B",
+   "izoh": "S = 2·1,8·0,1 = 0,36 m², p = 720/0,36 = 2 000 Pa. 4 kPa — faqat bitta chang‘i yuzi olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "72*10/(2*1.8*0.1)/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Muz 90 kPa bosimga chidaydi. Massasi 5,4 t bo‘lgan traktorning ikki zanjiri bor, har birining yerga tegib turgan uzunligi 2,5 m. Traktor muzdan o‘tishi uchun zanjir eni kamida qancha bo‘lishi kerak? g = 10 m/s².",
+   "A": "12 sm",
+   "B": "6 sm",
+   "C": "24 sm",
+   "D": "1,2 sm",
+   "kalit": "A",
+   "izoh": "S = F/p = 54 000/90 000 = 0,6 m²; b = 0,6/(2·2,5) = 0,12 m. 24 sm — zanjirlar ikkita ekani hisobga olinmagan.",
+   "manba_bet": "214",
+   "tekshiruv": "54000/90000/(2*2.5)*100"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qirrasi 10 sm bo‘lgan po‘lat kub (ρ = 8 000 kg/m³) ichida qirrasi 5 sm bo‘lgan kub shaklidagi bo‘shliq bor. Kub stolga qanday bosim beradi? g = 10 m/s².",
+   "A": "8 kPa",
+   "B": "9,3 kPa",
+   "C": "1 kPa",
+   "D": "7 kPa",
+   "kalit": "D",
+   "izoh": "m = 8 000·(0,001 − 0,000125) = 7 kg, p = 70/0,01 = 7 000 Pa. 8 kPa — bo‘shliq hisobga olinmagan.",
+   "manba_bet": "214",
+   "tekshiruv": "8000*(0.1**3-0.05**3)*10/0.01/1000"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Suvga to‘la yopiq idish tubidagi yuzi 4 sm² teshik tiqin bilan berkitilgan, tiqin 100 N gacha kuchga chidaydi. Ustki porshen yuzi 20 sm². Porshenga eng ko‘pi bilan qanday kuch qo‘yish mumkin? Suv og‘irligini hisobga olmang.",
+   "A": "500 N",
+   "B": "100 N",
+   "C": "20 N",
+   "D": "1 000 N",
+   "kalit": "A",
+   "izoh": "Δpmax = 100/(4·10⁻⁴) = 250 kPa; porshenga F = 250 000·20·10⁻⁴ = 500 N. 20 N — yuzalar nisbati teskari olingan.",
+   "manba_bet": "220",
+   "tekshiruv": "100/4e-4*20e-4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Balandligi 0,6 m bo‘lgan bir jinsli beton konus (ρ = 2 500 kg/m³) asosi bilan yerda turibdi. Konus yerga qanday bosim beradi? g = 10 m/s².",
+   "A": "15 kPa",
+   "B": "5 kPa",
+   "C": "2,5 kPa",
+   "D": "7,5 kPa",
+   "kalit": "B",
+   "izoh": "V = Sh/3, p = ρShg/(3S) = ρgh/3 = 5 000 Pa. 15 kPa — konus silindr deb olingan (ρgh).",
+   "manba_bet": "214",
+   "tekshiruv": "2500*10*0.6/3/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 5 kg, tagi 0,05 m² bo‘lgan yashikni 100 N kuch bilan polga bosishmoqda; kuch gorizontga 60° burchak ostida pastga yo‘nalgan. Yashikning polga bosimi qancha? g = 10 m/s².",
+   "A": "2 kPa",
+   "B": "1 kPa",
+   "C": "2,73 kPa",
+   "D": "3 kPa",
+   "kalit": "C",
+   "izoh": "Polga tik kuch: mg + F sin 60° = 50 + 86,6 = 136,6 N, p ≈ 2,73 kPa. 2 kPa — sinus o‘rniga kosinus olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "(5*10+100*sin(radians(60)))/0.05/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qirrasi 10 sm, massasi 5 kg bo‘lgan kub stol chetida turibdi: asos yuzining chorak qismi stol chetidan tashqarida qolgan. Kub stolga qanday bosim beradi? g = 10 m/s².",
+   "A": "5 kPa",
+   "B": "3,75 kPa",
+   "C": "6,7 kPa",
+   "D": "20 kPa",
+   "kalit": "C",
+   "izoh": "Tayanch yuzi faqat tegib turgan qism: 75 sm². p = 50/0,0075 ≈ 6 667 Pa. 5 kPa — butun asos yuzi olingan (tuzoq).",
+   "manba_bet": "214",
+   "tekshiruv": "50/0.0075/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 60 kg bo‘lgan odam liftda turibdi, poyabzallari tagi jami 0,03 m². Lift 2 m/s² tezlanish bilan tezlanib ko‘tarilmoqda. Odam lift poliga qanday bosim beradi? g = 10 m/s².",
+   "A": "20 kPa",
+   "B": "4 kPa",
+   "C": "16 kPa",
+   "D": "24 kPa",
+   "kalit": "D",
+   "izoh": "Tezlanish yuqoriga: N = m(g + a) = 720 N, p = 720/0,03 = 24 kPa. 20 kPa — tinch holatdagi bosim.",
+   "manba_bet": "214",
+   "tekshiruv": "60*(10+2)/0.03/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Massasi 40 kg, tagi 0,05 m² bo‘lgan yashik liftda turibdi. Lift 2,5 m/s² tezlanish bilan sekinlanib pastga tushmoqda. Yashikning lift poliga bosimi qancha? g = 10 m/s².",
+   "A": "10 kPa",
+   "B": "6 kPa",
+   "C": "8 kPa",
+   "D": "2 kPa",
+   "kalit": "A",
+   "izoh": "Sekinlanib tushishda tezlanish yuqoriga: N = m(g + a) = 500 N, p = 10 kPa. 6 kPa — tezlanish pastga deb olingan (tuzoq).",
+   "manba_bet": "214",
+   "tekshiruv": "40*(10+2.5)/0.05/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil materialdan (ρ = 2 000 kg/m³) yasalgan, qirralari 30 sm, 20 sm va 10 sm bo‘lgan kublar kattasidan boshlab ustma-ust terildi. Pastki kubning yerga bosimi qancha? g = 10 m/s².",
+   "A": "8 kPa",
+   "B": "16 kPa",
+   "C": "6 kPa",
+   "D": "12 kPa",
+   "kalit": "A",
+   "izoh": "m = 2 000·(0,027 + 0,008 + 0,001) = 72 kg, p = 720/0,09 = 8 kPa. 12 kPa — har bir kubning ρga bosimi qo‘shilgan (tuzoq).",
+   "manba_bet": "214",
+   "tekshiruv": "2000*(0.3**3+0.2**3+0.1**3)*10/0.3**2/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir jinsli kub 8 ta teng kubchaga bo‘lindi va kubchalar bir-birining ustiga minora qilib terildi. Minoraning stolga bosimi dastlabki kubnikiga nisbatan qanday o‘zgardi?",
+   "A": "2 marta ortdi",
+   "B": "4 marta ortdi",
+   "C": "8 marta ortdi",
+   "D": "O‘zgarmadi",
+   "kalit": "B",
+   "izoh": "Og‘irlik o‘zgarmaydi, kubcha qirrasi a/2 bo‘lgani uchun tayanch yuzi 4 marta kichrayadi — bosim 4 marta ortadi.",
+   "manba_bet": "214",
+   "tekshiruv": "1/(0.5**2)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir jinsli parallelepiped (ρ = 2 000 kg/m³) uch xil yoqi bilan stolga qo‘yilganda 1 kPa, 2 kPa va 4 kPa bosim beradi. Uning massasi qancha? g = 10 m/s².",
+   "A": "8 kg",
+   "B": "4 kg",
+   "C": "1 kg",
+   "D": "2 kg",
+   "kalit": "D",
+   "izoh": "p = ρg·(balandlik), demak qirralar 0,05 m, 0,1 m va 0,2 m; V = 0,001 m³, m = ρV = 2 kg.",
+   "manba_bet": "214",
+   "tekshiruv": "2000*(1000/20000)*(2000/20000)*(4000/20000)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Tagi 0,05 m² bo‘lgan yashikka bog‘langan ipni tik yuqoriga tobora kuchliroq tortishmoqda; yashikning polga bosimi grafikda berilgan. t = 6 s da ipning taranglik kuchi qancha?",
+   "A": "75 N",
+   "B": "25 N",
+   "C": "50 N",
+   "D": "100 N",
+   "kalit": "A",
+   "izoh": "Og‘irlik = 2 000·0,05 = 100 N; t = 6 s da p = 500 Pa, polga 25 N bosim kuchi qoladi; T = 100 − 25 = 75 N. 25 N — bosim kuchining o‘zi.",
+   "manba_bet": "214",
+   "tekshiruv": "(2000-500)*0.05",
+   "rasm": {
+    "tur": "grafik",
+    "x": "t, s",
+    "y": "p, Pa",
+    "x_min": 0,
+    "x_max": 8,
+    "y_min": 0,
+    "y_max": 2000,
+    "qadam_x": 1,
+    "qadam_y": 500,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        2000
+       ],
+       [
+        8,
+        0
+       ]
+      ],
+      "nom": "p(t)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Suyuqlikka to‘la yopiq idishning ustida yuzi 10 sm² bo‘lgan porshen, yon devorida esa yuzi 30 sm² bo‘lgan gorizontal porshen bor. Ustki porshenga 20 N kuch qo‘yildi. Yon porshenni joyida ushlab turish uchun qanday kuch kerak? Suyuqlik og‘irligini hisobga olmang.",
+   "A": "20 N",
+   "B": "60 N",
+   "C": "6,7 N",
+   "D": "0 N, chunki kuch tik yo‘nalgan",
+   "kalit": "B",
+   "izoh": "Δp = 20/0,001 = 20 kPa hamma yo‘nalishda uzatiladi; yon porshenga F = 20 000·0,003 = 60 N. «0 N» — qattiq jism kabi fikrlash xatosi.",
+   "manba_bet": "220",
+   "tekshiruv": "20/10e-4*30e-4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Muz 50 kPa bosimga chidaydi. Massasi 20 kg bo‘lgan chananing ikki tozi bor, har birining muzga tegib turgan qismi 1,2 m × 5 sm. Chanaga eng ko‘pi bilan qancha yuk ortish mumkin? g = 10 m/s².",
+   "A": "300 kg",
+   "B": "600 kg",
+   "C": "580 kg",
+   "D": "280 kg",
+   "kalit": "C",
+   "izoh": "S = 2·1,2·0,05 = 0,12 m², Fmax = 6 000 N — chana bilan birga 600 kg; yuk 580 kg. 600 kg — chana massasi ayirilmagan.",
+   "manba_bet": "214",
+   "tekshiruv": "50000*2*1.2*0.05/10-20"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Brusok vertikal devorga 40 N kuch bilan bosib turilibdi; kuch gorizontga 30° burchak ostida yuqoriga yo‘nalgan. Brusokning devorga tegib turgan yoqi 0,01 m². Devorga bosim qancha?",
+   "A": "4 kPa",
+   "B": "1,73 kPa",
+   "C": "3,46 kPa",
+   "D": "2 kPa",
+   "kalit": "C",
+   "izoh": "Devorga tik — kuchning gorizontal tashkil etuvchisi: F cos 30° = 34,6 N, p ≈ 3,46 kPa. 2 kPa — tik (sinus) tashkil etuvchi olingan.",
+   "manba_bet": "214",
+   "tekshiruv": "40*cos(radians(30))/0.01/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yopiq idishdagi suyuqlik ustida massasi 2 kg, yuzi 20 sm² bo‘lgan porshen turibdi, porshenga yana 30 N kuch bilan bosilmoqda. Porshen suyuqlikda qanday qo‘shimcha bosim hosil qiladi? g = 10 m/s².",
+   "A": "15 kPa",
+   "B": "10 kPa",
+   "C": "35 kPa",
+   "D": "25 kPa",
+   "kalit": "D",
+   "izoh": "Porshen og‘irligi ham bosadi: Δp = (20 + 30)/(20·10⁻⁴) = 25 000 Pa. 15 kPa — porshen og‘irligi unutilgan.",
+   "manba_bet": "220",
+   "tekshiruv": "(2*10+30)/20e-4/1000"
+  },
+  {
+   "daraja": 5,
+   "tur": "Taqqoslash",
+   "savol": "Bir xil materialdan qirrasi a bo‘lgan kub, balandligi a bo‘lgan silindr va balandligi a bo‘lgan konus yasalib, asoslari bilan stolga qo‘yildi. Ularning stolga bosimlari haqida qaysi fikr to‘g‘ri?",
+   "A": "Uchalasining bosimi teng",
+   "B": "Kub va silindr bosimi teng, konusniki 3 marta kichik",
+   "C": "Konus bosimi eng katta, chunki u o‘tkir uchli",
+   "D": "Kub bosimi eng katta, silindr va konusniki teng",
+   "kalit": "B",
+   "izoh": "Kub va silindr uchun p = ρga, konus uchun hajm Sh/3 bo‘lgani sabab p = ρga/3. Asos yuzi ahamiyatsiz.",
+   "manba_bet": "214",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Tarozi pallasi ustidagi jismga qo‘shimcha tik kuch bilan bosilmoqda; jismning pallaga bosimi bu kuchga bog‘liq ravishda grafikda berilgan. Jismning massasi qancha? g = 10 m/s².",
+   "A": "0,4 kg",
+   "B": "20 kg",
+   "C": "4 kg",
+   "D": "2 kg",
+   "kalit": "D",
+   "izoh": "Qiyalikdan S = 60/(1 600 − 400) = 0,05 m²; F = 0 da p = 400 Pa, og‘irlik 400·0,05 = 20 N, m = 2 kg. 20 — og‘irlik (N).",
+   "manba_bet": "214",
+   "tekshiruv": "400*(60/(1600-400))/10",
+   "rasm": {
+    "tur": "grafik",
+    "x": "F, N",
+    "y": "p, Pa",
+    "x_min": 0,
+    "x_max": 60,
+    "y_min": 0,
+    "y_max": 1600,
+    "qadam_x": 10,
+    "qadam_y": 400,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        400
+       ],
+       [
+        60,
+        1600
+       ]
+      ],
+      "nom": "p(F)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Qirrasi 20 sm bo‘lgan yog‘och kub (ρ = 500 kg/m³) ustiga po‘lat kub (ρ = 8 000 kg/m³) qo‘yilgach, yog‘och kubning stolga bosimi 3 kPa bo‘ldi. Po‘lat kubning qirrasi qancha? g = 10 m/s².",
+   "A": "20 sm",
+   "B": "15 sm",
+   "C": "5 sm",
+   "D": "10 sm",
+   "kalit": "D",
+   "izoh": "Umumiy kuch 3 000·0,04 = 120 N, yog‘och 40 N, po‘lat 80 N → 8 kg, V = 0,001 m³, qirra 0,1 m.",
+   "manba_bet": "214",
+   "tekshiruv": "((3000*0.04-500*0.2**3*10)/10/8000)**(1/3)*100"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Bosim va Paskal qonuni haqidagi qaysi fikr NOTO‘G‘RI?",
+   "A": "Gidravlik press kuchdan ham, ishdan ham yutuq beradi",
+   "B": "Kuchning sirtga parallel tashkil etuvchisi bosim bermaydi",
+   "C": "Paskal qonuni gazlar uchun ham o‘rinli",
+   "D": "Qattiq jismda bosim faqat kuch yo‘nalishida uzatiladi",
+   "kalit": "A",
+   "izoh": "Gidravlik press faqat kuchdan yutuq beradi: kuchdan necha marta yutilsa, masofadan shuncha yutqaziladi (oltin qoida).",
+   "manba_bet": "222",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir jinsli tik ustunning balandligi 2 marta oshirildi, ko‘ndalang kesim yuzi esa 2 marta kamaytirildi. Ustunning poydevorga bosimi qanday o‘zgaradi?",
+   "A": "8 marta ortadi",
+   "B": "4 marta ortadi",
+   "C": "2 marta ortadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "C",
+   "izoh": "Tik ustun uchun p = ρgh — kesim yuziga bog‘liq emas. Balandlik 2 marta ortgani uchun bosim 2 marta ortadi; 4 — yuza ham hisobga olingan (tuzoq).",
+   "manba_bet": "214",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yopiq idishdagi suyuqlikka yuzi 5 sm² bo‘lgan porshen orqali 40 N kuch ta’sir qilmoqda; kuch porshen sirti bilan 30° burchak hosil qiladi. Idish devoridagi yuzi 2 sm² bo‘lgan tiqinga qo‘shimcha qanday kuch ta’sir qiladi?",
+   "A": "8 N",
+   "B": "4 N",
+   "C": "16 N",
+   "D": "13,9 N",
+   "kalit": "A",
+   "izoh": "Porshenga tik tashkil etuvchi: 40 sin 30° = 20 N, Δp = 20/(5·10⁻⁴) = 40 kPa; tiqinga 40 000·2·10⁻⁴ = 8 N. 16 N — butun kuch olingan.",
+   "manba_bet": "220",
+   "tekshiruv": "40*sin(radians(30))/5e-4*2e-4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Bir xil 27 ta kubchadan 3 × 3 × 3 shaklida katta kub yig‘ildi. Uning eng yuqori qatlamidagi 9 ta kubcha olib tashlansa, stolga bosim qanday o‘zgaradi?",
+   "A": "3 marta kamayadi",
+   "B": "1,5 marta kamayadi",
+   "C": "9 marta kamayadi",
+   "D": "O‘zgarmaydi",
+   "kalit": "B",
+   "izoh": "Tayanch yuzi o‘zgarmaydi, og‘irlik 27 dan 18 kubchaga tushadi: 27/18 = 1,5 marta kamayadi.",
+   "manba_bet": "214",
+   "tekshiruv": "27/18"
+  }
+ ]
+}

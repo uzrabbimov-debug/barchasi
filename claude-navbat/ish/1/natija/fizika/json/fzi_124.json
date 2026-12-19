@@ -1,0 +1,1559 @@
+{
+ "mavzu_id": 802,
+ "mavzu_kodi": "fzi_124",
+ "mavzu": "Yorug‘likning sinishi",
+ "bolim": "OPTIKA",
+ "manba": "UZZEHN Fizika Premium qo‘llanma, 17.4 (677–681: sinish ta’rifi va sababi, sinish qonuni sin α/sin β = n2/n1, n1 sin α = n2 sin β, absolyut va nisbiy sindirish ko‘rsatkichi n = c/v = √(εμ), n21 = v1/v2, optik zich va siyrak muhit, chastota o‘zgarmasligi, λ = λ0/n, β(α) grafigi, yassi parallel plastinka y = d sin(α − β)/cos β, ko‘rinma chuqurlik h1 = h/n, prizma θ = α + β′ − φ, θ ≈ (n − 1)φ). To‘liq ichki qaytish fzi_126 ga qoldirildi",
+ "testlar": [
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Yorug‘likning sinishi deb nimaga aytiladi?",
+   "A": "Yorug‘likning to‘siq chetini aylanib o‘tishiga",
+   "B": "Bir shaffof muhitdan ikkinchisiga o‘tganda tarqalish yo‘nalishining o‘zgarishiga",
+   "C": "Muhitlar chegarasidan yorug‘likning birinchi muhitga qaytishiga",
+   "D": "Yorug‘likning muhitda yutilib, kuchsizlanishiga",
+   "kalit": "B",
+   "izoh": "Sinish — muhitlar chegarasida tarqalish yo‘nalishining o‘zgarishi. Birinchi muhitga qaytish — yorug‘likning qaytishi.",
+   "manba_bet": "677",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Sabab-oqibat",
+   "savol": "Yorug‘lik sinishining sababi nima?",
+   "A": "Yorug‘lik tezligi muhitga bog‘liq",
+   "B": "Yorug‘lik nurlari bir-biriga ta’sir qiladi",
+   "C": "Yorug‘lik chastotasi muhitda ortadi",
+   "D": "Muhitlar chegarasida yorug‘lik yutiladi",
+   "kalit": "A",
+   "izoh": "Qo‘llanmaga ko‘ra sinish sababi — yorug‘lik tezligining muhitga bog‘liqligi. Chastota esa o‘zgarmaydi.",
+   "manba_bet": "677",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Sinish burchagi qaysi chiziqlar orasidagi burchak?",
+   "A": "Singan nur va tushgan nur orasidagi",
+   "B": "Singan nur va tushish nuqtasiga o‘tkazilgan normal orasidagi",
+   "C": "Singan nur va qaytgan nur orasidagi",
+   "D": "Singan nur va muhitlar chegarasi orasidagi",
+   "kalit": "B",
+   "izoh": "Barcha burchaklar normaldan o‘lchanadi: sinish burchagi β — singan nur bilan normal orasidagi burchak.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘likning sinish qonuni qaysi formula bilan ifodalanadi?",
+   "A": "Sinuslar nisbati sin α/sin β birinchi va ikkinchi muhit ko‘rsatkichlari nisbati n1/n2 ga teng",
+   "B": "Burchaklarning o‘zi nisbati α/β ko‘rsatkichlar nisbati n2/n1 ga teng",
+   "C": "Sinuslar nisbati sin α/sin β ikkinchi va birinchi muhit ko‘rsatkichlari nisbati n2/n1 ga teng",
+   "D": "Sinuslar ko‘paytmasi sin α·sin β ko‘rsatkichlar nisbati n2/n1 ga teng",
+   "kalit": "C",
+   "izoh": "Tushish burchagi sinusining sinish burchagi sinusiga nisbati n21 = n2/n1 ga teng; boshqacha yozuvi n1 sin α = n2 sin β.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Muhitning absolyut sindirish ko‘rsatkichi qanday aniqlanadi?",
+   "A": "Vakuumdagi va muhitdagi tezliklarni ko‘paytirib",
+   "B": "Vakuumdagi tezlikni muhitdagi tezlikka bo‘lib: n = c/v",
+   "C": "Muhitdagi to‘lqin uzunligini vakuumdagisiga bo‘lib",
+   "D": "Muhitdagi tezlikni vakuumdagi tezlikka bo‘lib: n = v/c",
+   "kalit": "B",
+   "izoh": "Absolyut sindirish ko‘rsatkichi — vakuumdagi tezlikning muhitdagi tezlikka nisbati. v/c — teskari nisbat, u 1 dan kichik chiqadi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Vakuum va havoning sindirish ko‘rsatkichi nimaga teng deb olinadi?",
+   "A": "0 ga",
+   "B": "4/3 ga",
+   "C": "1,5 ga",
+   "D": "1 ga",
+   "kalit": "D",
+   "izoh": "Vakuum va havo uchun n = 1, boshqa shaffof muhitlarda n > 1. 4/3 — suv uchun.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Qo‘llanmada suvning sindirish ko‘rsatkichi qancha deb berilgan?",
+   "A": "4/3",
+   "B": "3/2",
+   "C": "2/3",
+   "D": "3/4",
+   "kalit": "A",
+   "izoh": "Suv uchun n = 4/3 ≈ 1,33. 3/4 — teskari kasr, 3/2 — misoldagi shisha uchun.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sindirish ko‘rsatkichining SI dagi birligi qanday?",
+   "A": "m/s",
+   "B": "1/m",
+   "C": "O‘lchamsiz kattalik",
+   "D": "Gradus",
+   "kalit": "C",
+   "izoh": "n ikki tezlik nisbati, shuning uchun o‘lchamsiz.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Qaysi muhit optik zichroq deyiladi?",
+   "A": "Sindirish ko‘rsatkichi kattaroq, yorug‘lik sekinroq tarqaladigan muhit",
+   "B": "Sindirish ko‘rsatkichi kichikroq, yorug‘lik tezroq tarqaladigan muhit",
+   "C": "Massa zichligi kattaroq bo‘lgan har qanday muhit",
+   "D": "Yorug‘likni ko‘proq qaytaradigan muhit",
+   "kalit": "A",
+   "izoh": "n katta muhit optik zichroq, unda yorug‘lik sekinroq tarqaladi. Optik zichlik massa zichligi bilan bir xil narsa emas.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Optik siyrakroq muhitdan zichroq muhitga o‘tgan nur qanday sinadi?",
+   "A": "Normalga yaqinlashadi (β < α)",
+   "B": "Sinmay o‘tadi (β = α)",
+   "C": "Normaldan uzoqlashadi (β > α)",
+   "D": "Chegara bo‘ylab ketadi (β = 90°)",
+   "kalit": "A",
+   "izoh": "Siyrakdan zichga o‘tganda β < α — nur normalga yaqinlashadi. Zichdan siyrakka o‘tganda aksincha.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Optik zichroq muhitdan siyrakroq muhitga o‘tgan nur qanday sinadi?",
+   "A": "Normalga yaqinlashadi",
+   "B": "Normaldan uzoqlashadi",
+   "C": "Doim normal bo‘ylab ketadi",
+   "D": "Doim to‘la qaytadi",
+   "kalit": "B",
+   "izoh": "Zichdan siyrakka o‘tganda β > α, singan nur normaldan uzoqlashadi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yorug‘lik bir muhitdan ikkinchisiga o‘tganda qaysi kattalik o‘zgarmaydi?",
+   "A": "Tarqalish yo‘nalishi",
+   "B": "Tezlik",
+   "C": "To‘lqin uzunligi",
+   "D": "Chastota",
+   "kalit": "D",
+   "izoh": "Muhitga o‘tganda chastota (rang) saqlanadi, tezlik va to‘lqin uzunligi o‘zgaradi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Nisbiy sindirish ko‘rsatkichi n21 yorug‘likning muhitlardagi tezliklari bilan qanday bog‘langan?",
+   "A": "n21 = v2/v1",
+   "B": "n21 = c/v1",
+   "C": "n21 = v1·v2/c",
+   "D": "n21 = v1/v2",
+   "kalit": "D",
+   "izoh": "n21 = n2/n1 = (c/v2)/(c/v1) = v1/v2 — tezliklarning teskari nisbati.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Sinish qonunining birinchi qismiga ko‘ra qaysi chiziqlar bir tekislikda yotadi?",
+   "A": "Tushgan nur, singan nur va normal",
+   "B": "Tushgan nur, singan nur va muhitlar chegarasi",
+   "C": "Faqat tushgan nur va normal",
+   "D": "Singan nur, muhitlar chegarasi va qaytgan nur",
+   "kalit": "A",
+   "izoh": "1) Tushgan nur, singan nur va normal bir tekislikda yotadi; 2) sinuslar nisbati o‘zgarmas.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Ikki shaffof muhit chegarasiga tushgan nur odatda qanday bo‘ladi?",
+   "A": "Hammasi sinib ikkinchi muhitga o‘tadi",
+   "B": "Hammasi qaytib birinchi muhitga qaytadi",
+   "C": "Bir qismi qaytadi, qolgani sinib ikkinchi muhitga o‘tadi",
+   "D": "Hammasi chegarada yutiladi",
+   "kalit": "C",
+   "izoh": "Qo‘llanmaga ko‘ra chegaraga tushgan nur odatda ikkiga ajraladi: bir qismi qaytadi, qolgani sinadi.",
+   "manba_bet": "677",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Yassi parallel plastinkadan o‘tgan nur qanday chiqadi?",
+   "A": "Tushgan nurga perpendikulyar",
+   "B": "Plastinka asosi tomonga og‘ib",
+   "C": "Tushgan nur bilan bir to‘g‘ri chiziqda, siljimay",
+   "D": "Tushgan nurga parallel, lekin yon tomonga siljigan",
+   "kalit": "D",
+   "izoh": "Nur ikki marta sinib, tushgan burchagi ostida, dastlabki yo‘nalishiga parallel, lekin y ga siljib chiqadi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Suv to‘ldirilgan idish tubiga tik qaralganda tub qanday ko‘rinadi?",
+   "A": "Haqiqiy chuqurlikda",
+   "B": "Haqiqiydan sayozroq (h/n chuqurlikda)",
+   "C": "Ikki baravar sayozroq",
+   "D": "Haqiqiydan chuqurroq (nh chuqurlikda)",
+   "kalit": "B",
+   "izoh": "Sinish tufayli tub n marta sayozroq ko‘rinadi: h1 = h/n.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Havodagi shisha uchburchakli prizma nurni qaysi tomonga og‘diradi?",
+   "A": "Doimo nur kelgan tomonga qaytaradi",
+   "B": "Prizmaning sindiruvchi burchagi (uchi) tomonga",
+   "C": "Prizmaning katta asosi tomonga",
+   "D": "Og‘dirmaydi, faqat siljitadi",
+   "kalit": "C",
+   "izoh": "Havodagi shisha prizma nurni katta asosi tomonga og‘diradi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Tushuncha",
+   "savol": "Prizmadagi og‘ish burchagi θ qaysi yo‘nalishlar orasidagi burchak?",
+   "A": "Prizmaning ikki sindiruvchi yog‘i orasidagi",
+   "B": "Nur va prizma asosi orasidagi",
+   "C": "Tushish va sinish burchaklari orasidagi",
+   "D": "Nurning prizmaga kirguncha va chiqqandan keyingi yo‘nalishlari orasidagi",
+   "kalit": "D",
+   "izoh": "Og‘ish burchagi — prizmaga kirguncha va undan chiqqandan keyingi yo‘nalishlar orasidagi burchak. Yoqlar orasidagi burchak — sindiruvchi burchak φ.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 1,
+   "tur": "Fakt",
+   "savol": "Absolyut sindirish ko‘rsatkichi muhitning dielektrik va magnit singdiruvchanligi bilan qanday bog‘langan?",
+   "A": "ε va μ ning ko‘paytmasiga teng",
+   "B": "ε va μ ko‘paytmasi ildiziga teskari kattalikka teng",
+   "C": "ε va μ ko‘paytmasidan olingan kvadrat ildizga teng",
+   "D": "ε ning μ ga nisbatiga teng",
+   "kalit": "C",
+   "izoh": "Qo‘llanmada n = c/v = √(εμ). 1/√(εμ) — v/c nisbatini ifodalaydi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shishaning sindirish ko‘rsatkichi 1,5. Yorug‘likning shishadagi tezligi qancha?",
+   "A": "2·10⁸ m/s",
+   "B": "3·10⁸ m/s",
+   "C": "1,5·10⁸ m/s",
+   "D": "4,5·10⁸ m/s",
+   "kalit": "A",
+   "izoh": "v = c/n = 3·10⁸/1,5 = 2·10⁸ m/s. 4,5·10⁸ m/s — c ni n ga ko‘paytirish xatosi.",
+   "manba_bet": "678",
+   "tekshiruv": "3e8/1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘likning suvdagi tezligini toping (n = 4/3).",
+   "A": "2,25·10⁸ m/s",
+   "B": "1,33·10⁸ m/s",
+   "C": "4·10⁸ m/s",
+   "D": "2·10⁸ m/s",
+   "kalit": "A",
+   "izoh": "v = c/n = 3·10⁸·3/4 = 2,25·10⁸ m/s. 4·10⁸ m/s — c·n.",
+   "manba_bet": "678",
+   "tekshiruv": "3e8*3/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘likning muhitdagi tezligi 1,25·10⁸ m/s. Muhitning absolyut sindirish ko‘rsatkichi qancha?",
+   "A": "2,4",
+   "B": "3,75",
+   "C": "0,42",
+   "D": "1,25",
+   "kalit": "A",
+   "izoh": "n = c/v = 3·10⁸/1,25·10⁸ = 2,4. 0,42 — v/c nisbati.",
+   "manba_bet": "678",
+   "tekshiruv": "3/1.25"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shishaning sindirish ko‘rsatkichi 1,5, suvniki 4/3. Suvning shishaga nisbatan nisbiy sindirish ko‘rsatkichi qancha?",
+   "A": "0,75",
+   "B": "≈ 0,89",
+   "C": "2",
+   "D": "1,125",
+   "kalit": "B",
+   "izoh": "n21 = n2/n1 = (4/3)/1,5 ≈ 0,89. 1,125 — shishaning suvga nisbatan ko‘rsatkichi.",
+   "manba_bet": "678",
+   "tekshiruv": "(4/3)/1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nur havodan shaffof muhitga o‘tganda sin α = 0,8, sin β = 0,5 bo‘ldi. Muhitning sindirish ko‘rsatkichi qancha?",
+   "A": "0,4",
+   "B": "0,625",
+   "C": "1,6",
+   "D": "1,3",
+   "kalit": "C",
+   "izoh": "n = sin α/sin β = 0,8/0,5 = 1,6. 0,625 — nisbatni teskari olish.",
+   "manba_bet": "678",
+   "tekshiruv": "0.8/0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Nur havodan suvga 30° tushish burchagi bilan o‘tdi (n = 4/3). Sinish burchagining sinusi qancha?",
+   "A": "0,375",
+   "B": "0,667",
+   "C": "0,5",
+   "D": "0,25",
+   "kalit": "A",
+   "izoh": "sin β = sin α/n = 0,5·3/4 = 0,375. 0,667 — sin α ga n ni ko‘paytirish.",
+   "manba_bet": "678",
+   "tekshiruv": "0.5*3/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Hovuz chuqurligi 2 m. Suv sirtidan tik qaralganda hovuz tubi qanday chuqurlikda ko‘rinadi (n = 4/3)?",
+   "A": "1,5 m",
+   "B": "2,67 m",
+   "C": "2 m",
+   "D": "1,33 m",
+   "kalit": "A",
+   "izoh": "h1 = h/n = 2·3/4 = 1,5 m. 2,67 m — h·n, tub chuqurroq ko‘rinadi deb o‘ylash.",
+   "manba_bet": "679",
+   "tekshiruv": "2*3/4"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Shisha prizmaning sindiruvchi burchagi 6°, sindirish ko‘rsatkichi 1,5. Prizma nurni qanchaga og‘diradi?",
+   "A": "9°",
+   "B": "6°",
+   "C": "4°",
+   "D": "3°",
+   "kalit": "D",
+   "izoh": "Kichik burchakda θ ≈ (n − 1)φ = 0,5·6° = 3°. 9° — n·φ.",
+   "manba_bet": "679",
+   "tekshiruv": "(1.5-1)*6"
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Chastotasi 5·10¹⁴ Hz bo‘lgan yorug‘lik havodan suvga o‘tdi. Suvdagi chastota qancha?",
+   "A": "2,5·10¹⁴ Hz",
+   "B": "5·10¹⁴ Hz",
+   "C": "3,75·10¹⁴ Hz",
+   "D": "6,67·10¹⁴ Hz",
+   "kalit": "B",
+   "izoh": "Muhitga o‘tganda chastota o‘zgarmaydi; o‘zgaradigani tezlik va to‘lqin uzunligi.",
+   "manba_bet": "678",
+   "tekshiruv": "5e14"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Vakuumda to‘lqin uzunligi 600 nm bo‘lgan yorug‘lik sindirish ko‘rsatkichi 1,5 bo‘lgan shishaga o‘tdi. Shishadagi to‘lqin uzunligi qancha?",
+   "A": "900 nm",
+   "B": "400 nm",
+   "C": "300 nm",
+   "D": "600 nm",
+   "kalit": "B",
+   "izoh": "λ = λ0/n = 600/1,5 = 400 nm. 900 nm — λ0·n.",
+   "manba_bet": "678",
+   "tekshiruv": "600/1.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Sabab-oqibat",
+   "savol": "Suvga qiya botirilgan tayoqcha suv sirtida singandek ko‘rinadi. Bunga nima sabab?",
+   "A": "Yorug‘lik chastotasining suvda o‘zgarishi",
+   "B": "Tayoqchaning suvda haqiqatan egilishi",
+   "C": "Suvdan havoga chiqayotgan nurlarning sinishi",
+   "D": "Nurlarning suv sirtidan tarqoq qaytishi",
+   "kalit": "C",
+   "izoh": "Suvdagi qismdan kelayotgan nurlar chegarada sinadi, shuning uchun u yuqoriroqda ko‘rinadi va tayoqcha singandek tuyuladi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Nur havodan shishaga 40° tushish burchagi bilan tushdi. Sinish burchagi qaysi biri bo‘lishi mumkin?",
+   "A": "55°",
+   "B": "40°",
+   "C": "90°",
+   "D": "25°",
+   "kalit": "D",
+   "izoh": "Siyrakdan zichga o‘tganda β < α, faqat 25° bu shartga mos. 40° — sinmaslik, 55° — zichdan siyrakka o‘tish holi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Nur shishadan havoga 20° tushish burchagi bilan chiqmoqda. Sinish burchagi qaysi biri bo‘lishi mumkin?",
+   "A": "0°",
+   "B": "31°",
+   "C": "13°",
+   "D": "20°",
+   "kalit": "B",
+   "izoh": "Zichdan siyrakka o‘tganda β > α, demak faqat 31° mos. 13° — havodan shishaga o‘tish holi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘likning birinchi muhitdagi tezligi 2,4·10⁸ m/s, ikkinchisida 2·10⁸ m/s. Ikkinchi muhitning birinchisiga nisbatan sindirish ko‘rsatkichi qancha?",
+   "A": "1,5",
+   "B": "1,25",
+   "C": "0,83",
+   "D": "1,2",
+   "kalit": "D",
+   "izoh": "n21 = v1/v2 = 2,4/2 = 1,2. 0,83 — tezliklarning to‘g‘ri nisbati, 1,5 — ikkinchi muhitning absolyut ko‘rsatkichi.",
+   "manba_bet": "678",
+   "tekshiruv": "2.4/2"
+  },
+  {
+   "daraja": 2,
+   "tur": "Taqqoslash",
+   "savol": "Ikki muhitning sindirish ko‘rsatkichlari 1,33 va 1,5. Qaysi muhit optik zichroq va qaysi birida yorug‘lik tezroq tarqaladi?",
+   "A": "1,5 li muhit zichroq va unda tezroq",
+   "B": "1,33 li muhit zichroq va unda tezroq",
+   "C": "1,5 li muhit zichroq, 1,33 li muhitda tezroq",
+   "D": "1,33 li muhit zichroq, 1,5 li muhitda tezroq",
+   "kalit": "C",
+   "izoh": "n katta muhit optik zichroq, v = c/n bo‘lgani uchun unda yorug‘lik sekinroq; tezroq tarqaladigan muhit 1,33 li.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Ikkinchi muhitning birinchisiga nisbatan sindirish ko‘rsatkichi 1 ga teng. Nur ular chegarasidan qanday o‘tadi?",
+   "A": "Normaldan uzoqlashadi",
+   "B": "To‘la qaytadi",
+   "C": "Normalga yaqinlashadi",
+   "D": "Sinmay o‘tadi (β = α)",
+   "kalit": "D",
+   "izoh": "n21 = 1 bo‘lsa sin α = sin β, ya’ni β = α — nur yo‘nalishi o‘zgarmaydi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Tushuncha",
+   "savol": "Nur havodagi yassi parallel shisha plastinkaga 35° tushish burchagi bilan tushdi. Plastinkadan havoga chiqqan nur normal bilan qanday burchak hosil qiladi?",
+   "A": "55°",
+   "B": "70°",
+   "C": "35°",
+   "D": "0°",
+   "kalit": "C",
+   "izoh": "Plastinkadan chiqqan nur tushgan nurga parallel, ya’ni tushgan burchagi ostida — 35° chiqadi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Muhitning dielektrik singdiruvchanligi 4, magnit singdiruvchanligi 1. Uning sindirish ko‘rsatkichi qancha?",
+   "A": "4",
+   "B": "0,5",
+   "C": "16",
+   "D": "2",
+   "kalit": "D",
+   "izoh": "n = √(εμ) = √4 = 2. 4 — ildizni unutish.",
+   "manba_bet": "678",
+   "tekshiruv": "(4*1)**0.5"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘lik suvda vakuumdagidan necha marta sekin tarqaladi (n = 4/3)?",
+   "A": "4 marta",
+   "B": "≈ 1,33 marta",
+   "C": "3 marta",
+   "D": "≈ 0,75 marta",
+   "kalit": "B",
+   "izoh": "c/v = n = 4/3 ≈ 1,33. 0,75 — v/c nisbati.",
+   "manba_bet": "678",
+   "tekshiruv": "4/3"
+  },
+  {
+   "daraja": 2,
+   "tur": "Masala",
+   "savol": "Yorug‘likning shaffof muhitdagi tezligi vakuumdagidan 2 marta kichik. Muhitning absolyut sindirish ko‘rsatkichi qancha?",
+   "A": "0,5",
+   "B": "4",
+   "C": "2",
+   "D": "1",
+   "kalit": "C",
+   "izoh": "n = c/v = 2. 0,5 — v/c nisbati.",
+   "manba_bet": "678",
+   "tekshiruv": "2"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur havodan sindirish ko‘rsatkichi 1,2 bo‘lgan muhitga 37° tushish burchagi bilan tushdi (sin 37° = 0,6). Sinish burchagi qancha?",
+   "A": "≈ 31°",
+   "B": "≈ 46°",
+   "C": "37°",
+   "D": "30°",
+   "kalit": "D",
+   "izoh": "sin β = 0,6/1,2 = 0,5, β = 30°. ≈ 46° — sin β = 0,6·1,2 (zichdan siyrakka o‘tish formulasi), ≈ 31° — 37°/1,2.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(0.6/1.2))"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yorug‘likning shishadagi (n = 1,5) to‘lqin uzunligi 500 nm. Uning vakuumdagi to‘lqin uzunligi qancha?",
+   "A": "750 nm",
+   "B": "≈ 333 nm",
+   "C": "1 000 nm",
+   "D": "500 nm",
+   "kalit": "A",
+   "izoh": "λ0 = nλ = 1,5·500 = 750 nm. ≈ 333 nm — λ ni yana n ga bo‘lish.",
+   "manba_bet": "678",
+   "tekshiruv": "1.5*500"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikki moddaning sindirish ko‘rsatkichlari 2,4 va 1,5. Birinchi moddadagi yorug‘lik tezligining ikkinchisidagi tezlikka nisbati qancha?",
+   "A": "1,6",
+   "B": "0,9",
+   "C": "0,625",
+   "D": "3,6",
+   "kalit": "C",
+   "izoh": "v = c/n bo‘lgani uchun v1/v2 = n2/n1 = 1,5/2,4 = 0,625. 1,6 — ko‘rsatkichlarning to‘g‘ri nisbati.",
+   "manba_bet": "678",
+   "tekshiruv": "1.5/2.4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur shisha sirtiga sirt bilan 60° burchak hosil qilib tushdi (n = 1,6). Sinish burchagining sinusi qancha?",
+   "A": "≈ 0,54",
+   "B": "0,5",
+   "C": "0,8",
+   "D": "≈ 0,31",
+   "kalit": "D",
+   "izoh": "Tushish burchagi 90° − 60° = 30°: sin β = 0,5/1,6 ≈ 0,31. ≈ 0,54 — 60° ni tushish burchagi deb olish.",
+   "manba_bet": "681",
+   "tekshiruv": "0.5/1.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur havodan sindirish ko‘rsatkichi 1,6 bo‘lgan shishaga 53° tushish burchagi bilan tushdi (sin 53° = 0,8). Sinish burchagi qancha?",
+   "A": "37°",
+   "B": "53°",
+   "C": "60°",
+   "D": "30°",
+   "kalit": "D",
+   "izoh": "sin β = 0,8/1,6 = 0,5, β = 30°. 37° — sin β = 0,6 (n ni hisobga olmay 53° ning to‘ldiruvchisi).",
+   "manba_bet": "678",
+   "tekshiruv": "30"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur suvdan havoga 30° tushish burchagi bilan chiqmoqda (n = 4/3). Sinish burchagining sinusi qancha?",
+   "A": "0,75",
+   "B": "≈ 0,67",
+   "C": "0,5",
+   "D": "0,375",
+   "kalit": "B",
+   "izoh": "n sin α = sin β: sin β = 4/3·0,5 ≈ 0,67. 0,375 — havodan suvga o‘tish formulasini qo‘llash.",
+   "manba_bet": "678",
+   "tekshiruv": "4/3*0.5"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur shishadan (n = 1,5) suvga (n = 4/3) o‘tmoqda, sin α = 0,6. Sinish burchagining sinusi qancha?",
+   "A": "0,675",
+   "B": "≈ 0,53",
+   "C": "0,9",
+   "D": "0,6",
+   "kalit": "A",
+   "izoh": "n1 sin α = n2 sin β: sin β = 1,5·0,6·3/4 = 0,675. ≈ 0,53 — ko‘rsatkichlar nisbatini teskari olish.",
+   "manba_bet": "678",
+   "tekshiruv": "1.5*0.6*3/4"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yorug‘likning birinchi muhitdagi tezligi 2,25·10⁸ m/s, ikkinchisida 2·10⁸ m/s. Tushish burchagi sinusi 0,6 bo‘lsa, sinish burchagining sinusi qancha?",
+   "A": "0,675",
+   "B": "≈ 0,45",
+   "C": "≈ 0,53",
+   "D": "0,6",
+   "kalit": "C",
+   "izoh": "sin α/sin β = v1/v2: sin β = 0,6·2/2,25 ≈ 0,53. 0,675 — tezliklar nisbatini teskari olish.",
+   "manba_bet": "678",
+   "tekshiruv": "0.6*2/2.25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur havodan shaffof muhitga 50° tushish burchagi bilan tushib, 30° sinish burchagi ostida sindi. Nur dastlabki yo‘nalishidan qanchaga og‘gan?",
+   "A": "50°",
+   "B": "20°",
+   "C": "30°",
+   "D": "80°",
+   "kalit": "B",
+   "izoh": "Og‘ish α − β = 50° − 30° = 20°. 80° — burchaklarni qo‘shish.",
+   "manba_bet": "678",
+   "tekshiruv": "50-30"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ko‘lga tik qaraganda tosh suv sirtidan 0,9 m chuqurlikda ko‘rinadi (n = 4/3). Tosh haqiqatda qanday chuqurlikda?",
+   "A": "0,9 m",
+   "B": "1,2 m",
+   "C": "1,8 m",
+   "D": "0,675 m",
+   "kalit": "B",
+   "izoh": "h = n·h1 = 4/3·0,9 = 1,2 m. 0,675 m — ko‘rinma chuqurlikni yana n ga bo‘lish.",
+   "manba_bet": "679",
+   "tekshiruv": "4/3*0.9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Bir xil yorug‘likning suvdagi (n = 4/3) to‘lqin uzunligi shishadagidan (n = 1,5) necha marta katta?",
+   "A": "≈ 0,89 marta",
+   "B": "O‘zgarmaydi",
+   "C": "1,125 marta",
+   "D": "2 marta",
+   "kalit": "C",
+   "izoh": "λ = λ0/n: λsuv/λshisha = 1,5/(4/3) = 1,125. 0,89 — nisbatni teskari olish.",
+   "manba_bet": "678",
+   "tekshiruv": "1.5/(4/3)"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Kichik sindiruvchi burchagi 4° bo‘lgan prizma nurni 2,4° ga og‘dirdi. Prizma moddasining sindirish ko‘rsatkichi qancha?",
+   "A": "0,6",
+   "B": "2,4",
+   "C": "1,6",
+   "D": "1,67",
+   "kalit": "C",
+   "izoh": "θ = (n − 1)φ: n − 1 = 2,4/4 = 0,6, n = 1,6. 0,6 — 1 ni qo‘shishni unutish, 1,67 — φ/θ.",
+   "manba_bet": "679",
+   "tekshiruv": "2.4/4+1"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Yorug‘lik sindirish ko‘rsatkichi 1,5 bo‘lgan shishada 1 m yo‘lni qancha vaqtda bosib o‘tadi?",
+   "A": "5 ns",
+   "B": "4,5 ns",
+   "C": "3,3 ns",
+   "D": "2 ns",
+   "kalit": "A",
+   "izoh": "v = c/n = 2·10⁸ m/s, t = 1/(2·10⁸) = 5·10⁻⁹ s. 3,3 ns — vakuumdagi vaqt.",
+   "manba_bet": "678",
+   "tekshiruv": "1/(3e8/1.5)*1e9"
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Birinchi muhitning absolyut sindirish ko‘rsatkichi 1,2, ikkinchisiniki 1,6. Birinchi muhitning ikkinchisiga nisbatan sindirish ko‘rsatkichi qancha?",
+   "A": "0,4",
+   "B": "1,92",
+   "C": "≈ 1,33",
+   "D": "0,75",
+   "kalit": "D",
+   "izoh": "n12 = n1/n2 = 1,2/1,6 = 0,75. ≈ 1,33 — ikkinchi muhitning birinchisiga nisbatan ko‘rsatkichi n21.",
+   "manba_bet": "678",
+   "tekshiruv": "1.2/1.6"
+  },
+  {
+   "daraja": 3,
+   "tur": "Taqqoslash",
+   "savol": "Yorug‘lik havodan suvga o‘tganda uning tezligi, to‘lqin uzunligi va chastotasi qanday o‘zgaradi?",
+   "A": "Tezlik va to‘lqin uzunligi kamayadi, chastota o‘zgarmaydi",
+   "B": "Uchala kattalik ham n marta kamayadi",
+   "C": "Tezlik va chastota kamayadi, to‘lqin uzunligi o‘zgarmaydi",
+   "D": "Tezlik kamayadi, to‘lqin uzunligi va chastota o‘zgarmaydi",
+   "kalit": "A",
+   "izoh": "n katta muhitda tezlik ham, to‘lqin uzunligi ham kichik; chastota (rang) saqlanadi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Ikkinchi muhitning birinchisiga nisbatan sindirish ko‘rsatkichi 1,2, birinchi muhitning absolyut sindirish ko‘rsatkichi 1,25. Ikkinchi muhitning absolyut sindirish ko‘rsatkichi qancha?",
+   "A": "0,96",
+   "B": "2,45",
+   "C": "1,5",
+   "D": "≈ 1,04",
+   "kalit": "C",
+   "izoh": "n21 = n2/n1, n2 = 1,2·1,25 = 1,5. ≈ 1,04 — 1,25/1,2.",
+   "manba_bet": "678",
+   "tekshiruv": "1.2*1.25"
+  },
+  {
+   "daraja": 3,
+   "tur": "Tushuncha",
+   "savol": "Nur suvdan (n = 1,33) shishaga (n = 1,5) qiya o‘tmoqda. Singan nur qanday yo‘naladi?",
+   "A": "Sinmaydi, chunki ikkalasi ham shaffof",
+   "B": "Normaldan uzoqlashadi, chunki shishada yorug‘lik sekinroq",
+   "C": "Normaldan uzoqlashadi, chunki suv suyuqlik",
+   "D": "Normalga yaqinlashadi, chunki shisha optik zichroq",
+   "kalit": "D",
+   "izoh": "Ikkinchi muhit (shisha) optik zichroq bo‘lgani uchun β < α. Agregat holat ahamiyatsiz, faqat n solishtiriladi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Masala",
+   "savol": "Nur havodan sindirish ko‘rsatkichi 1,6 bo‘lgan shishaga 53° tushish burchagi bilan tushdi (sin 53° = 0,8). Shishada nur dastlabki yo‘nalishidan qanchaga og‘adi?",
+   "A": "30°",
+   "B": "23°",
+   "C": "7°",
+   "D": "37°",
+   "kalit": "B",
+   "izoh": "sin β = 0,8/1,6 = 0,5, β = 30°; og‘ish α − β = 53° − 30° = 23°. 30° — sinish burchagining o‘zi.",
+   "manba_bet": "678",
+   "tekshiruv": "53-30"
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Oq yorug‘lik shishaga o‘tganda turli rangli nurlar turlicha sinadi. Bunga nima sabab?",
+   "A": "Turli rangli nurlar shishaga turli burchak ostida tushadi",
+   "B": "Sindirish ko‘rsatkichi to‘lqin uzunligiga bog‘liq",
+   "C": "Turli rangli nurlarning chastotasi shishada turlicha o‘zgaradi",
+   "D": "Shisha ba’zi ranglarni qaytarib, boshqalarini o‘tkazadi",
+   "kalit": "B",
+   "izoh": "n to‘lqin uzunligiga ham bog‘liq (dispersiya), shuning uchun bir xil α da β turlicha. Chastota muhitda o‘zgarmaydi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 3,
+   "tur": "Sabab-oqibat",
+   "savol": "Qirg‘oqdagi odam suvdagi baliqni qayerda ko‘radi?",
+   "A": "Haqiqiy joyidan yuqoriroqda (sayozroqda)",
+   "B": "Haqiqiy joyidan chuqurroqda",
+   "C": "Aynan haqiqiy joyida",
+   "D": "Suv sirtida, chegarada",
+   "kalit": "A",
+   "izoh": "Baliqdan kelayotgan nurlar suvdan havoga chiqishda normaldan uzoqlashadi, ularning davomi yuqoriroqda kesishadi — baliq sayozroqda ko‘rinadi.",
+   "manba_bet": "681",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nur havodan shaffof muhitga o‘tganda sinish burchagi sinusining tushish burchagi sinusiga bog‘liqligi berilgan. Muhitning sindirish ko‘rsatkichi qancha?",
+   "A": "1,6",
+   "B": "1,25",
+   "C": "1,5",
+   "D": "0,625",
+   "kalit": "A",
+   "izoh": "sin β = sin α/n, grafik qiyaligi 1/n = 0,625, demak n = 1,6. 0,625 — qiyalikning o‘zi.",
+   "manba_bet": "678",
+   "tekshiruv": "1/0.625",
+   "rasm": {
+    "tur": "grafik",
+    "x": "sin α",
+    "y": "sin β",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 0.2,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.4,
+        0.25
+       ],
+       [
+        0.8,
+        0.5
+       ],
+       [
+        1,
+        0.625
+       ]
+      ],
+      "nom": "sin β(sin α)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda nur havodan shaffof moddaga o‘tgandagi tushish va sinish burchaklari berilgan. Moddaning sindirish ko‘rsatkichi qancha?",
+   "A": "1,33",
+   "B": "≈ 0,67",
+   "C": "1,5",
+   "D": "≈ 1,7",
+   "kalit": "C",
+   "izoh": "n = sin α/sin β: sin 40°/sin 25,4° ≈ 0,643/0,429 ≈ 1,5 (boshqa juftlarda ham shunday). ≈ 1,7 — burchaklarning o‘zini bo‘lish (α/β).",
+   "manba_bet": "678",
+   "tekshiruv": "sin(radians(40))/sin(radians(25.4))",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "α",
+     "20°",
+     "40°",
+     "60°"
+    ],
+    "qatorlar": [
+     [
+      "β",
+      "13,2°",
+      "25,4°",
+      "35,3°"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Jadvalda yorug‘likning turli muhitlardagi tezliklari berilgan. X moddaning absolyut sindirish ko‘rsatkichi qancha?",
+   "A": "≈ 2,42",
+   "B": "≈ 1,61",
+   "C": "≈ 0,41",
+   "D": "≈ 1,81",
+   "kalit": "A",
+   "izoh": "n = c/v = 3/1,24 ≈ 2,42. ≈ 1,81 — suvdagi tezlikka nisbatan, ≈ 1,61 — shishadagi tezlikka nisbatan olingan ko‘rsatkich.",
+   "manba_bet": "678",
+   "tekshiruv": "3/1.24",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "Muhit",
+     "v, 10⁸ m/s"
+    ],
+    "qatorlar": [
+     [
+      "suv",
+      "2,25"
+     ],
+     [
+      "shisha",
+      "2"
+     ],
+     [
+      "X modda",
+      "1,24"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda suyuqlik solingan idishlar tubining tik qaralgandagi ko‘rinma chuqurligi h1 ning haqiqiy chuqurlik h ga bog‘liqligi berilgan. Suyuqlikning sindirish ko‘rsatkichi qancha?",
+   "A": "1,5",
+   "B": "≈ 1,33",
+   "C": "0,75",
+   "D": "3",
+   "kalit": "B",
+   "izoh": "h1 = h/n: 4 m da h1 = 3 m, n = 4/3 ≈ 1,33. 0,75 — grafik qiyaligi (1/n).",
+   "manba_bet": "679",
+   "tekshiruv": "4/3",
+   "rasm": {
+    "tur": "grafik",
+    "x": "h, m",
+    "y": "h₁, m",
+    "x_min": 0,
+    "x_max": 4,
+    "y_min": 0,
+    "y_max": 4,
+    "qadam_x": 1,
+    "qadam_y": 1,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        2,
+        1.5
+       ],
+       [
+        4,
+        3
+       ]
+      ],
+      "nom": "h₁(h)"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qalinligi 3 sm bo‘lgan yassi parallel shisha plastinkaga (n = 1,6) nur 53° burchak ostida tushdi (sin 53° = 0,8). Plastinkadan chiqqan nur qanchaga siljiydi?",
+   "A": "≈ 1,18 sm",
+   "B": "3 sm",
+   "C": "≈ 1,36 sm",
+   "D": "≈ 1,73 sm",
+   "kalit": "C",
+   "izoh": "β = 30°; y = d sin(α − β)/cos β = 3·sin 23°/cos 30° ≈ 1,36 sm. ≈ 1,18 sm — cos β ga bo‘lishni unutish.",
+   "manba_bet": "679",
+   "tekshiruv": "3*sin(radians(23.13))/cos(radians(30))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Sindiruvchi burchagi 60° bo‘lgan prizmaga nur 50° burchak ostida tushib, ikkinchi yog‘idan 40° burchak ostida chiqdi. Og‘ish burchagi qancha?",
+   "A": "150°",
+   "B": "90°",
+   "C": "10°",
+   "D": "30°",
+   "kalit": "D",
+   "izoh": "θ = α + β′ − φ = 50° + 40° − 60° = 30°. 90° — φ ni ayirmaslik.",
+   "manba_bet": "679",
+   "tekshiruv": "50+40-60"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Yorug‘lik avval 3 m qalinlikdagi suv qatlamidan (n = 4/3), keyin 2 m shishadan (n = 1,5) o‘tdi. Umumiy vaqt qancha?",
+   "A": "≈ 12,5 ns",
+   "B": "≈ 16,7 ns",
+   "C": "≈ 23,3 ns",
+   "D": "≈ 25 ns",
+   "kalit": "C",
+   "izoh": "t = 3/2,25·10⁸ + 2/2·10⁸ ≈ 13,3 + 10 = 23,3 ns. ≈ 16,7 ns — vakuumdagi tezlik bilan hisoblash.",
+   "manba_bet": "678",
+   "tekshiruv": "(3/(3e8*3/4)+2/(3e8/1.5))*1e9"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur suvdan (n = 4/3) shishaga (n = 1,5) 45° tushish burchagi bilan o‘tdi. Sinish burchagi taxminan qancha?",
+   "A": "≈ 39°",
+   "B": "45°",
+   "C": "≈ 28°",
+   "D": "≈ 52°",
+   "kalit": "A",
+   "izoh": "sin β = (4/3)·0,707/1,5 ≈ 0,63, β ≈ 39°. ≈ 52° — ko‘rsatkichlar nisbatini teskari olish.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin((4/3)*sin(radians(45))/1.5))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Vakuumda to‘lqin uzunligi 600 nm bo‘lgan yorug‘likning muhitdagi to‘lqin uzunligi 450 nm. Yorug‘likning shu muhitdagi tezligi qancha?",
+   "A": "2,25·10⁸ m/s",
+   "B": "4·10⁸ m/s",
+   "C": "1,5·10⁸ m/s",
+   "D": "3·10⁸ m/s",
+   "kalit": "A",
+   "izoh": "n = λ0/λ = 4/3, v = c/n = 2,25·10⁸ m/s. 4·10⁸ m/s — c·n.",
+   "manba_bet": "678",
+   "tekshiruv": "3e8*450/600"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur havodan sindirish ko‘rsatkichi 1,5 bo‘lgan shishaga tushmoqda. Sinish burchagi 30° bo‘lishi uchun tushish burchagi qancha bo‘lishi kerak?",
+   "A": "45°",
+   "B": "≈ 48,6°",
+   "C": "≈ 19,5°",
+   "D": "60°",
+   "kalit": "B",
+   "izoh": "sin α = n sin β = 1,5·0,5 = 0,75, α ≈ 48,6°. ≈ 19,5° — sin α = 0,5/1,5 deb olish.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(0.75))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Havodagi ustma-ust qo‘yilgan ikki yassi parallel plastinkaga (n = 1,5 va n = 2) nur 40° burchak ostida tushdi. Pastki plastinkadan havoga chiqqan nur normal bilan qanday burchak hosil qiladi?",
+   "A": "40° dan katta, chunki ikkinchi plastinka zichroq",
+   "B": "n = 2 plastinkada sinish burchagiga teng",
+   "C": "40° dan kichik, chunki nur ikki marta sinadi",
+   "D": "40°",
+   "kalit": "D",
+   "izoh": "Parallel chegaralarda n1 sin α1 = n2 sin α2 = … saqlanadi; oxirgi muhit yana havo, demak chiqish burchagi 40°.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur havodan shaffof muhitga 60° tushish burchagi bilan tushib, dastlabki yo‘nalishidan 15° ga og‘di. Muhitning sindirish ko‘rsatkichi qancha?",
+   "A": "≈ 1,22",
+   "B": "≈ 3,35",
+   "C": "4",
+   "D": "≈ 1,41",
+   "kalit": "A",
+   "izoh": "β = 60° − 15° = 45°, n = sin 60°/sin 45° ≈ 1,22. ≈ 3,35 — 15° ni sinish burchagi deb olish.",
+   "manba_bet": "678",
+   "tekshiruv": "sin(radians(60))/sin(radians(45))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur birinchi muhitdan ikkinchisiga o‘tganda tezligi 25 % ga kamaydi. Ikkinchi muhitning birinchisiga nisbatan sindirish ko‘rsatkichi qancha?",
+   "A": "1,25",
+   "B": "0,25",
+   "C": "≈ 1,33",
+   "D": "0,75",
+   "kalit": "C",
+   "izoh": "v2 = 0,75v1, n21 = v1/v2 = 1/0,75 ≈ 1,33. 1,25 — foizni to‘g‘ridan qo‘shish.",
+   "manba_bet": "678",
+   "tekshiruv": "1/0.75"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur havodan shishaga (n = 1,6) va suvga (n = 4/3) bir xil 53° tushish burchagi bilan tushdi (sin 53° = 0,8). Suvdagi sinish burchagi shishadagidan qanchaga katta?",
+   "A": "0°",
+   "B": "≈ 16°",
+   "C": "≈ 23°",
+   "D": "≈ 7°",
+   "kalit": "D",
+   "izoh": "Shishada sin β = 0,5 → 30°, suvda sin β = 0,6 → ≈ 37°. Farq ≈ 7°. 0° — ikkala holda bir xil sinadi deb o‘ylash.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(0.6))-30"
+  },
+  {
+   "daraja": 4,
+   "tur": "Tushuncha",
+   "savol": "Yassi parallel plastinkaning qalinligi 2 marta oshirildi, tushish burchagi o‘zgarmadi. Nurning siljishi y qanday o‘zgaradi?",
+   "A": "O‘zgarmaydi",
+   "B": "4 marta ortadi",
+   "C": "2 marta kamayadi",
+   "D": "2 marta ortadi",
+   "kalit": "D",
+   "izoh": "y = d sin(α − β)/cos β: burchaklar o‘zgarmagani uchun y qalinlik d ga to‘g‘ri proporsional.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Qalinligi 6 sm bo‘lgan shisha kubning (n = 1,5) pastki yog‘idagi nuqtaga yuqoridan tik qaralmoqda. Nuqta haqiqiy joyidan qancha yuqoriroqda ko‘rinadi?",
+   "A": "3 sm",
+   "B": "9 sm",
+   "C": "2 sm",
+   "D": "4 sm",
+   "kalit": "C",
+   "izoh": "h1 = h/n = 4 sm, ko‘tarilish 6 − 4 = 2 sm. 4 sm — ko‘rinma chuqurlikning o‘zi.",
+   "manba_bet": "679",
+   "tekshiruv": "6-6/1.5"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur shishadan (n = 1,5) havoga 30° tushish burchagi bilan chiqmoqda. Sinish burchagi qancha?",
+   "A": "≈ 19,5°",
+   "B": "45°",
+   "C": "30°",
+   "D": "≈ 48,6°",
+   "kalit": "D",
+   "izoh": "sin β = n sin α = 1,5·0,5 = 0,75, β ≈ 48,6°. ≈ 19,5° — havodan shishaga o‘tish formulasini qo‘llash.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(0.75))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Taqqoslash",
+   "savol": "Ikki muhit uchun n21 va n12 nisbiy sindirish ko‘rsatkichlari qanday bog‘langan?",
+   "A": "Ular har doim o‘zaro teng",
+   "B": "Ko‘paytmasi 1 ga teng (o‘zaro teskari)",
+   "C": "Ayirmasi 1 ga teng",
+   "D": "Yig‘indisi 1 ga teng",
+   "kalit": "B",
+   "izoh": "n21 = n2/n1 va n12 = n1/n2 — o‘zaro teskari kattaliklar, ko‘paytmasi 1 ga teng.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur havodan sindirish ko‘rsatkichi 1,5 bo‘lgan shishaga sirtga deyarli sirpanib (α ≈ 90°) tushmoqda. Sinish burchagi taxminan qancha?",
+   "A": "≈ 33,7°",
+   "B": "≈ 41,8°",
+   "C": "60°",
+   "D": "90°",
+   "kalit": "B",
+   "izoh": "sin β = 1/1,5, β ≈ 41,8°: havodan shishaga o‘tganda β 90° da ham atigi 41,8°. 60° — 90°/1,5.",
+   "manba_bet": "680",
+   "tekshiruv": "degrees(asin(1/1.5))"
+  },
+  {
+   "daraja": 4,
+   "tur": "Masala",
+   "savol": "Nur havodan suv qatlamiga (n = 4/3), undan uning ostidagi shishaga (n = 1,5) o‘tdi; chegaralar parallel. Havodagi tushish burchagi 53° (sin 53° = 0,8). Shishadagi sinish burchagi taxminan qancha?",
+   "A": "≈ 30°",
+   "B": "≈ 32°",
+   "C": "≈ 37°",
+   "D": "≈ 45°",
+   "kalit": "B",
+   "izoh": "Parallel chegaralarda sin α = n sin β ketma-ket saqlanadi: sin β = 0,8/1,5 ≈ 0,53, β ≈ 32°. ≈ 37° — suvdagi sinish burchagi.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(0.8/1.5))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Idishda 1,2 m suv (n = 4/3), uning ustida 0,6 m qalinlikdagi shaffof moy (n = 1,5) qatlami bor. Yuqoridan tik qaralganda idish tubi qanday chuqurlikda ko‘rinadi?",
+   "A": "1,3 m",
+   "B": "0,9 m",
+   "C": "1,8 m",
+   "D": "1,2 m",
+   "kalit": "A",
+   "izoh": "Har qatlam o‘z h/n ini beradi: 1,2·3/4 + 0,6/1,5 = 0,9 + 0,4 = 1,3 m. 1,2 m — butun qalinlikni 1,5 ga bo‘lish.",
+   "manba_bet": "679",
+   "tekshiruv": "1.2*3/4+0.6/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Baliq suv ostidan suv sirtidan 3 m balandlikda uchib turgan qushga tik yuqoriga qarayapti (n = 4/3). Qush baliqqa suv sirtidan qanday balandlikda ko‘rinadi?",
+   "A": "3 m",
+   "B": "2,25 m",
+   "C": "4 m",
+   "D": "5,33 m",
+   "kalit": "C",
+   "izoh": "Nur siyrakdan zichga o‘tib normalga yaqinlashadi, davomi uzoqroqda kesishadi: h1 = nh = 4 m. 2,25 m — h/n formulasini teskari yo‘nalishda qo‘llash.",
+   "manba_bet": "679",
+   "tekshiruv": "3*4/3"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Sindiruvchi burchagi 40° bo‘lgan shisha prizmaning (n = 1,5) birinchi yog‘iga nur tik tushdi. Prizmadan chiqqan nurning og‘ish burchagi taxminan qancha?",
+   "A": "20°",
+   "B": "40°",
+   "C": "≈ 75°",
+   "D": "≈ 35°",
+   "kalit": "D",
+   "izoh": "Ikkinchi yoqqa tushish burchagi 40°, sin β′ = 1,5 sin 40° ≈ 0,96, β′ ≈ 75°. θ = 0° + 75° − 40° ≈ 35°. 20° — (n − 1)φ, katta burchakda yaramaydi.",
+   "manba_bet": "679",
+   "tekshiruv": "degrees(asin(1.5*sin(radians(40))))-40"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nur havodan A va B muhitlarga o‘tganda sin β ning sin α ga bog‘liqligi berilgan. B muhitning A muhitga nisbatan sindirish ko‘rsatkichi qancha?",
+   "A": "1,125",
+   "B": "1,5",
+   "C": "0,75",
+   "D": "≈ 0,89",
+   "kalit": "D",
+   "izoh": "Qiyalik 1/n: nA = 0,9/0,6 = 1,5, nB = 0,8/0,6 = 4/3. nBA = nB/nA ≈ 0,89. 1,125 — A ning B ga nisbatan ko‘rsatkichi.",
+   "manba_bet": "678",
+   "tekshiruv": "(0.8/0.6)/(0.9/0.6)",
+   "rasm": {
+    "tur": "grafik",
+    "x": "sin α",
+    "y": "sin β",
+    "x_min": 0,
+    "x_max": 1,
+    "y_min": 0,
+    "y_max": 1,
+    "qadam_x": 0.2,
+    "qadam_y": 0.2,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.6,
+        0.4
+       ],
+       [
+        0.9,
+        0.6
+       ]
+      ],
+      "nom": "A"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        0.4,
+        0.3
+       ],
+       [
+        0.8,
+        0.6
+       ]
+      ],
+      "nom": "B"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yorug‘lik havoda 30 sm yo‘l bosgan vaqt ichida sindirish ko‘rsatkichi 1,5 bo‘lgan shishada qancha yo‘l bosadi?",
+   "A": "45 sm",
+   "B": "15 sm",
+   "C": "20 sm",
+   "D": "30 sm",
+   "kalit": "C",
+   "izoh": "Shishada tezlik n marta kichik: s = 30/1,5 = 20 sm. 45 sm — n ga ko‘paytirish.",
+   "manba_bet": "678",
+   "tekshiruv": "30/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Uzunligi 1 m bo‘lgan tayoqning yarmi suvga tik botirilgan (n = 4/3). Yuqoridan tik qaralganda tayoq qanday uzunlikda ko‘rinadi?",
+   "A": "1 m",
+   "B": "0,875 m",
+   "C": "1,17 m",
+   "D": "0,75 m",
+   "kalit": "B",
+   "izoh": "Suvdagi 0,5 m qism 0,5·3/4 = 0,375 m bo‘lib ko‘rinadi: 0,5 + 0,375 = 0,875 m. 0,75 m — butun tayoqni 4/3 ga bo‘lish.",
+   "manba_bet": "679",
+   "tekshiruv": "0.5+0.5*3/4"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "O‘quvchi nurni havodan bitta shaffof moddaga yuborib, to‘rt marta o‘lchash o‘tkazdi. Qaysi o‘lchashda xato qilingan?",
+   "A": "3-o‘lchashda",
+   "B": "2-o‘lchashda",
+   "C": "1-o‘lchashda",
+   "D": "4-o‘lchashda",
+   "kalit": "A",
+   "izoh": "sin α/sin β: 1-, 2- va 4-o‘lchashda 1,5 chiqadi, 3-o‘lchashda sin 50°/sin 35° ≈ 1,34. To‘g‘risi β ≈ 30,7° bo‘lishi kerak edi.",
+   "manba_bet": "678",
+   "tekshiruv": "3",
+   "rasm": {
+    "tur": "jadval",
+    "ustunlar": [
+     "O‘lchash",
+     "α",
+     "β"
+    ],
+    "qatorlar": [
+     [
+      "1",
+      "20°",
+      "13,2°"
+     ],
+     [
+      "2",
+      "40°",
+      "25,4°"
+     ],
+     [
+      "3",
+      "50°",
+      "35,0°"
+     ],
+     [
+      "4",
+      "60°",
+      "35,3°"
+     ]
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Chastotasi 5·10¹⁴ Hz bo‘lgan yorug‘likning shaffof muhitdagi to‘lqin uzunligi 400 nm. Muhitning sindirish ko‘rsatkichi qancha?",
+   "A": "1,5",
+   "B": "1,33",
+   "C": "≈ 0,67",
+   "D": "2",
+   "kalit": "A",
+   "izoh": "λ0 = c/ν = 600 nm, n = λ0/λ = 600/400 = 1,5. ≈ 0,67 — λ/λ0 nisbati.",
+   "manba_bet": "678",
+   "tekshiruv": "3e8/(400e-9*5e14)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Tushuncha",
+   "savol": "Yassi parallel plastinkada tushish burchagi 0° dan 90° ga yaqin qiymatgacha oshirilsa, nurning siljishi y qanday o‘zgaradi?",
+   "A": "0 dan boshlab cheksiz ortadi",
+   "B": "0 dan boshlab ortadi va plastinka qalinligi d ga yaqinlashadi",
+   "C": "Doimo d ga teng bo‘lib qoladi",
+   "D": "d dan boshlab kamayib, 0 ga yaqinlashadi",
+   "kalit": "B",
+   "izoh": "α = 0 da y = 0; α → 90° da sin(α − β)/cos β → cos β/cos β = 1, ya’ni y → d. Siljish qalinlikdan oshmaydi.",
+   "manba_bet": "679",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yorug‘likning suvdagi (n = 4/3) to‘lqin uzunligi 450 nm. Shu yorug‘lik shishaga (n = 1,5) o‘tsa, to‘lqin uzunligi qancha bo‘ladi?",
+   "A": "450 nm",
+   "B": "400 nm",
+   "C": "300 nm",
+   "D": "≈ 506 nm",
+   "kalit": "B",
+   "izoh": "λsuv·nsuv = λshisha·nshisha = λ0: λshisha = 450·(4/3)/1,5 = 400 nm. ≈ 506 nm — nisbatni teskari olish.",
+   "manba_bet": "678",
+   "tekshiruv": "450*(4/3)/1.5"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Idishga suv quyilmoqda, suv sathi 0,4 sm/s tezlik bilan ko‘tarilmoqda (n = 4/3). Yuqoridan tik qaralganda idish tubidagi tanga qanday tezlik bilan ko‘tarilayotgandek ko‘rinadi?",
+   "A": "0,1 sm/s",
+   "B": "0,53 sm/s",
+   "C": "0,3 sm/s",
+   "D": "0,4 sm/s",
+   "kalit": "A",
+   "izoh": "Tanganing ko‘rinma ko‘tarilishi h − h/n = h/4: tezlik 0,4/4 = 0,1 sm/s. 0,3 sm/s — ko‘rinma chuqurlikning ortish tezligi (h/n).",
+   "manba_bet": "679",
+   "tekshiruv": "0.4*(1-3/4)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Grafik/jadval",
+   "savol": "Grafikda nur havodan shaffof moddaga o‘tganda sinish burchagining tushish burchagiga bog‘liqligi berilgan. Moddaning sindirish ko‘rsatkichi taxminan qancha?",
+   "A": "1,33",
+   "B": "≈ 2,1",
+   "C": "≈ 2,3",
+   "D": "1,6",
+   "kalit": "D",
+   "izoh": "Grafikdan α = 30° da β ≈ 18,2°: n = sin 30°/sin 18,2° ≈ 1,6. ≈ 2,3 — 90°/38,7° (burchaklar nisbati), ≈ 2,1 — 80°/38° kabi burchaklarni bo‘lish.",
+   "manba_bet": "680",
+   "tekshiruv": "sin(radians(30))/sin(radians(18.21))",
+   "rasm": {
+    "tur": "grafik",
+    "x": "α, °",
+    "y": "β, °",
+    "x_min": 0,
+    "x_max": 90,
+    "y_min": 0,
+    "y_max": 90,
+    "qadam_x": 10,
+    "qadam_y": 10,
+    "chiziqlar": [
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        10,
+        6.23
+       ],
+       [
+        20,
+        12.34
+       ],
+       [
+        30,
+        18.21
+       ],
+       [
+        40,
+        23.69
+       ],
+       [
+        50,
+        28.61
+       ],
+       [
+        60,
+        32.77
+       ],
+       [
+        70,
+        35.97
+       ],
+       [
+        80,
+        37.99
+       ],
+       [
+        90,
+        38.68
+       ]
+      ],
+      "nom": "β(α)"
+     },
+     {
+      "nuqtalar": [
+       [
+        0,
+        0
+       ],
+       [
+        90,
+        90
+       ]
+      ],
+      "nom": "β = α"
+     }
+    ]
+   }
+  },
+  {
+   "daraja": 5,
+   "tur": "Sabab-oqibat",
+   "savol": "Suv ostidagi g‘avvos qizil buyumni qanday rangda ko‘radi va nima uchun?",
+   "A": "Qizil, chunki suvda to‘lqin uzunligi o‘zgarmaydi",
+   "B": "To‘q sariq, chunki suvda to‘lqin uzunligi qisqaradi",
+   "C": "Binafsha, chunki suvda chastota ortadi",
+   "D": "Qizil, chunki rang chastotaga bog‘liq va u suvda o‘zgarmaydi",
+   "kalit": "D",
+   "izoh": "Muhitga o‘tganda to‘lqin uzunligi o‘zgaradi, lekin chastota (rang) saqlanadi. Shuning uchun buyum qizil ko‘rinadi.",
+   "manba_bet": "678",
+   "tekshiruv": null
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yorug‘likning birinchi muhitdagi tezligi 2,4·10⁸ m/s, ikkinchisida 1,8·10⁸ m/s. Tushish burchagi 53° (sin 53° = 0,8). Sinish burchagi taxminan qancha?",
+   "A": "Nur ikkinchi muhitga o‘tmaydi",
+   "B": "≈ 30°",
+   "C": "≈ 53°",
+   "D": "≈ 37°",
+   "kalit": "D",
+   "izoh": "sin β = sin α·v2/v1 = 0,8·0,75 = 0,6, β ≈ 37°. «O‘tmaydi» — sin β = 0,8·4/3 > 1 chiqaradigan teskari nisbat xatosi.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(0.8*1.8/2.4))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Ikkinchi muhitning birinchisiga nisbatan sindirish ko‘rsatkichi 1,25, uchinchisiniki birinchisiga nisbatan 1,5. Uchinchi muhitning ikkinchisiga nisbatan sindirish ko‘rsatkichi qancha?",
+   "A": "1,2",
+   "B": "≈ 0,83",
+   "C": "0,25",
+   "D": "1,875",
+   "kalit": "A",
+   "izoh": "n32 = n3/n2 = (n3/n1)/(n2/n1) = 1,5/1,25 = 1,2. 1,875 — ko‘rsatkichlarni ko‘paytirish, ≈ 0,83 — n23.",
+   "manba_bet": "678",
+   "tekshiruv": "1.5/1.25"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Yorug‘lik 3 sm qalinlikdagi shishadan (n = 1,5) qancha vaqtda o‘tsa, suv qatlamidan (n = 4/3) ham shuncha vaqtda o‘tishi uchun suv qatlami qalinligi qancha bo‘lishi kerak?",
+   "A": "3 sm",
+   "B": "4 sm",
+   "C": "3,375 sm",
+   "D": "2,67 sm",
+   "kalit": "C",
+   "izoh": "Vaqtlar teng: d·n bir xil, dsuv = 3·1,5/(4/3) = 3,375 sm. 2,67 sm — nisbatni teskari olish.",
+   "manba_bet": "678",
+   "tekshiruv": "3*1.5/(4/3)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Kitob ustiga qo‘yilgan shisha plastinka (n = 1,5) orqali tik qaralganda yozuv 1 sm yuqoriroq ko‘rindi. Plastinka qalinligi qancha?",
+   "A": "2 sm",
+   "B": "0,67 sm",
+   "C": "3 sm",
+   "D": "1,5 sm",
+   "kalit": "C",
+   "izoh": "Ko‘tarilish d − d/n = d/3 = 1 sm, d = 3 sm. 1,5 sm — 1 sm ni n ga ko‘paytirish.",
+   "manba_bet": "679",
+   "tekshiruv": "1/(1-1/1.5)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nur havodan sindirish ko‘rsatkichi 1,5 bo‘lgan shishaga 30° burchak bilan tushganda sinish burchagi ≈ 19,5° bo‘ldi. Tushish burchagi 60° ga oshirilsa, sinish burchagi taxminan qancha bo‘ladi?",
+   "A": "≈ 41,8°",
+   "B": "≈ 35,3°",
+   "C": "39°",
+   "D": "≈ 30,5°",
+   "kalit": "B",
+   "izoh": "sin β = sin 60°/1,5 ≈ 0,577, β ≈ 35,3°. 39° — burchaklarni proporsional deb ikkilash; sinuslar proporsional, burchaklar emas.",
+   "manba_bet": "678",
+   "tekshiruv": "degrees(asin(sin(radians(60))/1.5))"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Shisha prizma (n = 1,5) havoda nurni 4° ga og‘diradi. Shu prizma suyuqlikka botirilganda og‘ish 1° ga tushdi. Suyuqlikning sindirish ko‘rsatkichi qancha (burchaklar kichik)?",
+   "A": "1,25",
+   "B": "≈ 1,33",
+   "C": "1,5",
+   "D": "1,125",
+   "kalit": "B",
+   "izoh": "Havoda (1,5 − 1)φ = 4°, φ = 8°. Suyuqlikda (1,5/nc − 1)·8° = 1°, 1,5/nc = 1,125, nc ≈ 1,33. 1,125 — nisbiy ko‘rsatkichning o‘zi.",
+   "manba_bet": "679",
+   "tekshiruv": "1.5/(1+1/8)"
+  },
+  {
+   "daraja": 5,
+   "tur": "Masala",
+   "savol": "Nur 1-muhitdan 2-muhitga 53° tushish burchagi bilan o‘tib 37° burchak bilan sindi, so‘ng parallel chegaradan 3-muhitga o‘tib 30° burchak bilan sindi (sin 53° = 0,8, sin 37° = 0,6). 3-muhitning 1-muhitga nisbatan sindirish ko‘rsatkichi qancha?",
+   "A": "≈ 1,33",
+   "B": "≈ 1,78",
+   "C": "1,6",
+   "D": "1,2",
+   "kalit": "C",
+   "izoh": "n1 sin 53° = n3 sin 30° (oraliq muhit qisqaradi): n31 = 0,8/0,5 = 1,6. ≈ 1,33 — n21, 1,2 — n32.",
+   "manba_bet": "678",
+   "tekshiruv": "0.8/0.5"
+  }
+ ]
+}
