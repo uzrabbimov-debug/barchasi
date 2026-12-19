@@ -153,4 +153,9 @@ def hisobot(kun: int = 7, faqat_belgili: bool = False) -> str:
              "Tol — to‘lovi tasdiqlangan. Har odam davr ichidagi birinchi manbasiga yoziladi.</i>")
     if boshi and boshi > dan:
         m.append(f"<i>Kuzatuv {boshi[:10]} dan boshlangan.</i>")
+    try:
+        from bot.services.sotuv import manba_moliya
+        m.append(manba_moliya.matn_bloki(kun))
+    except Exception:
+        log.exception("manba: reklama bloki")
     return "\n".join(m)

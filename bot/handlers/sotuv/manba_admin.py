@@ -6,12 +6,22 @@ import html
 
 from aiogram import F, Router
 from aiogram.filters import Command, CommandObject
-from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
+from aiogram.types import BufferedInputFile, CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
 from bot.config import settings
 from bot.services.sotuv import manba
 
 router = Router(name="manba_admin")
+
+
+async def _grafik(message: Message, kun: int):
+    try:
+        from bot.services.sotuv import manba_moliya
+        png = await asyncio.to_thread(manba_moliya.grafik, kun)
+        await message.answer_photo(BufferedInputFile(png, "manbalar.png"))
+    except Exception:
+        import logging
+        logging.getLogger(__name__).exception("manba grafik")
 
 
 def _admin(tg_id: int) -> bool:
@@ -30,6 +40,7 @@ async def cmd_manbalar(message: Message, command: CommandObject):
         return
     arg = (command.args or "").strip()
     kun = int(arg) if arg.isdigit() else 7
+    await _grafik(message, kun)
     matn = await asyncio.to_thread(manba.hisobot, kun)
     await message.answer(matn, reply_markup=_kb(kun))
 
@@ -41,11 +52,13 @@ async def cb_manbalar(cb: CallbackQuery):
         return
     kun = int(cb.data.split(":")[1])
     matn = await asyncio.to_thread(manba.hisobot, kun)
+    await cb.answer()
     try:
-        await cb.message.edit_text(matn, reply_markup=_kb(kun))
+        await cb.message.delete()
     except Exception:
         pass
-    await cb.answer()
+    await _grafik(cb.message, kun)
+    await cb.message.answer(matn, reply_markup=_kb(kun))
 
 
 YORDAM = (

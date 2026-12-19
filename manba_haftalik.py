@@ -7,7 +7,8 @@ from aiogram import Bot  # noqa: E402
 from aiogram.client.default import DefaultBotProperties  # noqa: E402
 
 from bot.config import settings  # noqa: E402
-from bot.services.sotuv import manba  # noqa: E402
+from bot.services.sotuv import manba, manba_moliya  # noqa: E402
+from aiogram.types import BufferedInputFile  # noqa: E402
 
 
 async def main():
@@ -20,6 +21,10 @@ async def main():
     try:
         for tg in kimga:
             try:
+                try:
+                    await bot.send_photo(tg, BufferedInputFile(manba_moliya.grafik(7), "manbalar.png"))
+                except Exception as ex:
+                    print("grafik xato", ex)
                 await bot.send_message(tg, "🗓 <b>Haftalik</b>\n" + matn, disable_web_page_preview=True)
                 print("yuborildi", tg)
             except Exception as ex:
