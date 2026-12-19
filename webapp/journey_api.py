@@ -395,10 +395,23 @@ async def javob(req: JavobSorovi, auth: AuthUser = Depends(get_current_user)):
             session, user, test, req.tanlov, req.soniya,
             solution_used=req.birga)
 
+        # Darhol nishon: shu javobdan keyin yangi nishon ochilgan bo'lsa qaytaramiz.
+        yangi_nishonlar = []
+        try:
+            from datetime import datetime as _dt
+            from zoneinfo import ZoneInfo as _Z
+            from bot.services.umumiy import nishonlar as _nishon
+            _soat = _dt.now(_Z("Asia/Tashkent")).hour
+            _b = await _nishon.tekshir(session, user, soat=_soat)
+            yangi_nishonlar = [{"icon": x.icon, "nom": x.name, "xp": x.xp_reward} for x in _b]
+        except Exception:
+            yangi_nishonlar = []
+
         return {
             "togri": togri,
             "togri_id": test.correct_option_id,
             "zehncoin": zehncoin,
+            "yangi_nishonlar": yangi_nishonlar,
             # Xato javobda yechim darrov ko'rsatiladi — botdagi qoidaning
             # o'zi (journey.py, 04.09.2026). To'g'ri javobda yuborilmaydi.
             "izoh": (None if togri

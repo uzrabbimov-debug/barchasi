@@ -552,6 +552,15 @@ async function jJavob(tanlov) {
              ${r.izoh ? `<div class="v2-izoh math">💡 <b>Yechim</b><br>${jMd(r.izoh)}</div>` : ''}</div>`;
 
     // Ketma-ket 5 ta xato — darsga qaytaramiz (botdagi qoida). Takrorda emas.
+    // Darhol nishon tabrigi — test paytida (Rivojim'ni kutmaymiz).
+    if (r.yangi_nishonlar && r.yangi_nishonlar.length) {
+        const _nb = r.yangi_nishonlar[0];
+        const _nxp = _nb.xp ? ' · +' + _nb.xp + ' Zehan Coin' : '';
+        setTimeout(function () {
+            toast('🏅 Yangi nishon: ' + (_nb.icon || '🏅') + ' ' + _nb.nom + _nxp, 'success');
+            if (window.haptic) haptic('success');
+        }, 700);
+    }
     if (J.ketma_ket_xato >= 5 && J.turi !== 'takror') {
         J.ketma_ket_xato = 0;
         const qism = J.qism_id || (J.qismlar[0] && J.qismlar[0].id);
