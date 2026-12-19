@@ -100,7 +100,8 @@ async def start_handler(message: Message, bot: Bot, state: FSMContext, command: 
 
     # Kanal postidagi havola: t.me/<bot>?start=K1234 — kino to'g'ridan-to'g'ri ochiladi.
     payload = normalize_code(command.args) if command and command.args else ""
-    if payload and not is_valid_code(payload):
+    # Faqat kodga o'xshash (raqamli) havola kino ochadi; "menu" kabilar oddiy /start bo'ladi.
+    if payload and not (is_valid_code(payload) and any(ch.isdigit() for ch in payload)):
         payload = ""
     if payload:
         await state.update_data(pending_code=payload)
