@@ -32,6 +32,7 @@ class MovieEditState(StatesGroup):
     title = State()
     part = State()
     file = State()
+    poster = State()
 
 
 def _kb_for(user_id: int):
@@ -51,8 +52,9 @@ def movie_card_kb(movie: dict) -> InlineKeyboardMarkup:
         [InlineKeyboardButton(text="✏️ Nomini o‘zgartirish", callback_data=f"x:t:{code}"),
          InlineKeyboardButton(text="🆓 Tekin qilish" if paid else "💎 Pulli qilish", callback_data=f"x:p:{code}")],
         [InlineKeyboardButton(text="♻️ Faylni almashtirish", callback_data=f"x:f:{code}")],
-        [InlineKeyboardButton(text="🔗 Post uchun havola", callback_data=f"x:l:{code}"),
-         InlineKeyboardButton(text="🗑 O‘chirish", callback_data=f"a:d:{code}")],
+        [InlineKeyboardButton(text="📣 Kanal posti", callback_data=f"x:post:{code}"),
+         InlineKeyboardButton(text="🔗 Havola", callback_data=f"x:l:{code}")],
+        [InlineKeyboardButton(text="🗑 O‘chirish", callback_data=f"a:d:{code}")],
     ])
 
 
@@ -356,3 +358,86 @@ async def user_view(message: Message, state: FSMContext) -> None:
         main_menu_text(message.from_user.full_name) + "\n\n🛠 <i>Admin panelga qaytish: /admin</i>",
         reply_markup=user_main_kb(),
     )
+
+
+async def _post_parts(bot: Bot, code: str) -> tuple[str, InlineKeyboardMarkup] | None:
+    """Kanal uchun tayyor post: matn + «Kinoni ko'rish» tugmasi (deep link)."""
+    movie = await db.get_movie_by_code(code)
+    if not movie:
+        return None
+    parts = await db.get_movie_parts_full(code)
+    rating = (await db.get_rating_stats()).get(code)
+    lines = [f"🎬 <b>{escape(display_title(movie))}</b>", ""]
+    lines.append("🇺🇿 O‘zbek tilida" + (f" · {len(parts)} qism" if len(parts) > 1 else ""))
+    lines.append(f"📂 {category_label(movie.get('category') or 'other')}")
+    if rating and rating[1] >= 3:
+        lines.append(f"⭐ {rating[0]:.1f} ({rating[1]} baho)")
+    if movie.get("paid"):
+        lines.append("💎 Premium")
+    lines += ["", "▶️ Ko‘rish uchun pastdagi tugmani bosing", f"🔑 Kod: <code>{code}</code>"]
+    link = f"https://t.me/{await _username(bot)}?start={code}"
+    kb = InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="▶️ Kinoni ko‘rish", url=link)]])
+    return "\n".join(lines), kb
+
+
+@router.callback_query(F.data.startswith("x:post:"))
+async def post_start(callback: CallbackQuery, state: FSMContext) -> None:
+    if not await is_admin(callback.from_user.id):
+        await callback.answer("⛔ Ruxsat yo‘q", show_alert=True)
+        return
+    code = callback.data.split(":", 2)[2]
+    await state.set_state(MovieEditState.poster)
+    await state.update_data(edit_code=code)
+    await callback.answer()
+    await callback.message.answer(
+        f"📣 <code>{code}</code> uchun kanal posti.\n\n"
+        "🖼 Kino posterini (rasm) yuboring — post rasmli chiqadi.\n"
+        "Rasm bo‘lmasa, pastdagi tugmani bosing.",
+        reply_markup=InlineKeyboardMarkup(inline_keyboard=[[
+            InlineKeyboardButton(text="⏭ Rasmsiz post", callback_data=f"x:postnp:{code}")
+        ]]),
+    )
+
+
+async def _send_post_preview(target: Message, bot: Bot, code: str, photo_id: str | None) -> None:
+    built = await _post_parts(bot, code)
+    if not built:
+        await target.answer("❌ Kino topilmadi.")
+        return
+    text, kb = built
+    if photo_id:
+        await target.answer_photo(photo_id, caption=text, reply_markup=kb)
+    else:
+        await target.answer(text, reply_markup=kb, disable_web_page_preview=True)
+    await target.answer(
+        "👆 Post tayyor. Uni kanalga <b>forward</b> qiling — «Kinoni ko‘rish» tugmasi saqlanadi.\n"
+        "Bosgan odamga kino botda darhol ochiladi."
+    )
+
+
+@router.message(MovieEditState.poster, F.photo)
+async def post_photo(message: Message, state: FSMContext, bot: Bot) -> None:
+    if not await is_admin(message.from_user.id):
+        return
+    code = (await state.get_data()).get("edit_code")
+    await state.clear()
+    await _send_post_preview(message, bot, code, message.photo[-1].file_id)
+
+
+@router.callback_query(F.data.startswith("x:postnp:"))
+async def post_no_photo(callback: CallbackQuery, state: FSMContext, bot: Bot) -> None:
+    if not await is_admin(callback.from_user.id):
+        await callback.answer("⛔ Ruxsat yo‘q", show_alert=True)
+        return
+    await state.clear()
+    await callback.answer()
+    await _send_post_preview(callback.message, bot, callback.data.split(":", 2)[2], None)
+
+
+@router.message(MovieEditState.poster)
+async def post_photo_invalid(message: Message, state: FSMContext) -> None:
+    if message.text and (message.text.startswith("/") or message.text.startswith("🏠")):
+        await state.clear()
+        await message.answer("Bekor qilindi.", reply_markup=_kb_for(message.from_user.id))
+        return
+    await message.answer("🖼 Rasm yuboring yoki «⏭ Rasmsiz post» tugmasini bosing.")
