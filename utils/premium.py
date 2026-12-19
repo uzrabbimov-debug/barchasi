@@ -11,10 +11,10 @@ PREMIUM_CARD_NAME = "Sohibjon Rabbimov"
 
 # VIP tariflar (muddatli). kalit -> (nom, standart narx, kun soni)
 PREMIUM_TIERS = {
-    "week": {"label": "VIP 7 KUN", "price": "19 999 so‘m", "days": 7},
-    "month": {"label": "VIP 1 OY", "price": "29 999 so‘m", "days": 31},
-    "3month": {"label": "VIP 3 OY", "price": "59 999 so‘m", "days": 90},
-    "full": {"label": "VIP FULL", "price": "99 999 so‘m", "days": 360},
+    "week": {"label": "Premium 7 kun", "price": "19 999 so‘m", "days": 7},
+    "month": {"label": "Premium 1 oy", "price": "29 999 so‘m", "days": 31},
+    "3month": {"label": "Premium 3 oy", "price": "59 999 so‘m", "days": 90},
+    "full": {"label": "Premium 1 yil", "price": "99 999 so‘m", "days": 360},
 }
 
 SINGLE_PRICE = "7 000 so‘m"
@@ -34,18 +34,21 @@ async def get_single_price() -> str:
     return await db.get_setting("premium_price_single", SINGLE_PRICE)
 
 
+TIER_SHORT = {"week": "7 kun", "month": "1 oy", "3month": "3 oy", "full": "1 yil"}
+
+
 async def premium_offer_text() -> str:
-    lines = ["👑 <b>VIP Tarif</b>", "➖➖➖➖➖➖➖➖➖➖"]
-    for key, tier in PREMIUM_TIERS.items():
-        price = await get_tier_price(key)
-        lines.append(f"🏷 <b>{tier['label']}</b>")
-        lines.append(f"📅 Muddati: {tier['days']} kun")
-        lines.append(f"💵 Narxi: <b>{price}</b>")
-        lines.append("➖➖➖➖➖➖➖➖➖➖")
-    single = await get_single_price()
-    lines.append(f"🎬 Yoki faqat bitta kino — <b>{single}</b>")
-    lines.append("\n✅ VIP: barcha pulli kinolar + majburiy obunasiz")
-    lines.append("👇 Quyidan tanlang")
+    lines = [
+        "💎 <b>Premium — kinolar cheklovsiz</b>",
+        "",
+        "✅ Barcha pulli kinolar va seriallar",
+        "✅ Kanalga obuna bo‘lmasdan kirish",
+        "",
+    ]
+    for key in PREMIUM_TIERS:
+        lines.append(f"🗓 {TIER_SHORT[key]} — <b>{await get_tier_price(key)}</b>")
+    lines.append(f"🎬 Faqat bitta kino — <b>{await get_single_price()}</b>")
+    lines.append("\n👇 Tarifni tanlang")
     return "\n".join(lines)
 
 
@@ -54,7 +57,7 @@ async def premium_pay_text(tier_key: str) -> str:
     price = await get_tier_price(tier_key)
     card, name = await get_card()
     return (
-        f"👑 <b>{tier['label']}</b>\n"
+        f"💎 <b>{tier['label']}</b>\n"
         f"📅 Muddati: {tier['days']} kun\n"
         f"💵 Narxi: <b>{price}</b>\n"
         "➖➖➖➖➖➖➖➖➖➖\n"
@@ -62,7 +65,7 @@ async def premium_pay_text(tier_key: str) -> str:
         f"👤 Egasi: <b>{name}</b>\n"
         "➖➖➖➖➖➖➖➖➖➖\n"
         "To‘laganingizdan so‘ng <b>chek (skrinshot)</b> ni shu yerga yuboring.\n"
-        "Admin tasdiqlagach VIP darhol yoqiladi 🚀"
+        "Admin tasdiqlagach Premium darhol yoqiladi 🚀"
     )
 
 

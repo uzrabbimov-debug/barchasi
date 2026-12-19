@@ -175,10 +175,10 @@ def premium_tiers_kb(code: str | None = None) -> InlineKeyboardMarkup:
             callback_data=f"{UserCB.BUY_SINGLE}:{code}",
         )])
     rows.extend([
-        [InlineKeyboardButton(text="👑 VIP 7 KUN", callback_data=f"{UserCB.BUY_PREFIX}:week")],
-        [InlineKeyboardButton(text="👑 VIP 1 OY", callback_data=f"{UserCB.BUY_PREFIX}:month")],
-        [InlineKeyboardButton(text="👑 VIP 3 OY", callback_data=f"{UserCB.BUY_PREFIX}:3month")],
-        [InlineKeyboardButton(text="👑 VIP FULL", callback_data=f"{UserCB.BUY_PREFIX}:full")],
+        [InlineKeyboardButton(text="💎 7 kun", callback_data=f"{UserCB.BUY_PREFIX}:week"),
+         InlineKeyboardButton(text="💎 1 oy", callback_data=f"{UserCB.BUY_PREFIX}:month")],
+        [InlineKeyboardButton(text="💎 3 oy", callback_data=f"{UserCB.BUY_PREFIX}:3month"),
+         InlineKeyboardButton(text="💎 1 yil", callback_data=f"{UserCB.BUY_PREFIX}:full")],
     ])
     return InlineKeyboardMarkup(inline_keyboard=rows)
 

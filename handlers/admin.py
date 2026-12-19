@@ -314,6 +314,8 @@ async def finalize_movie(message: Message, state: FSMContext, user_id: int,
     except Exception:
         logger.exception("Failed to send uploaded movie preview: %s", code)
         await message.answer(caption, reply_markup=kb)
+    from handlers.admin_extra import _show_card
+    await _show_card(message, code)
 
 
 async def _ask_duration(target: Message) -> None:
@@ -565,6 +567,8 @@ async def finalize_series(target: Message, state: FSMContext, user_id: int,
     caption = f"🎬 <b>{escape(title)}</b>\n" if title else ""
     caption += f"🔑 Kod: <code>{code}</code>"
     await target.answer(caption, reply_markup=admin_kb_for(user_id))
+    from handlers.admin_extra import _show_card
+    await _show_card(target, code)
 
 
 @router.callback_query(F.data == AdminCB.SERIES_CANCEL)

@@ -15,7 +15,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
 from database.db import db
-from keyboards.admin_kb import BTN_HEALTH, admin_basic_kb, admin_main_kb
+from keyboards.admin_kb import BTN_HEALTH, BTN_USER_VIEW, admin_basic_kb, admin_main_kb
 from services import health
 from utils.categories import category_label, detect_category
 from utils.misc import clean_caption, extract_file, is_valid_code, normalize_code
@@ -342,3 +342,17 @@ async def weekly_now(message: Message) -> None:
         return
     from services.weekly import build_report
     await message.answer(await build_report())
+
+
+@router.message(F.text == BTN_USER_VIEW)
+async def user_view(message: Message, state: FSMContext) -> None:
+    """Admin botni oddiy foydalanuvchi ko'zi bilan ko'radi. Qaytish: /admin."""
+    if not await is_admin(message.from_user.id):
+        return
+    await state.clear()
+    from handlers.start import main_menu_text
+    from keyboards.user_kb import user_main_kb
+    await message.answer(
+        main_menu_text(message.from_user.full_name) + "\n\n🛠 <i>Admin panelga qaytish: /admin</i>",
+        reply_markup=user_main_kb(),
+    )
