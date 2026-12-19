@@ -34,6 +34,7 @@ class UserCB:
     AGE_NO = "u:ageno"
     PART_PREFIX = "u:part"
     PARTS_LIST = "u:pl"
+    CATS = "u:cats"
 
 
 def user_main_kb() -> ReplyKeyboardMarkup:
@@ -76,7 +77,10 @@ def join_channel_kb(channels=None) -> InlineKeyboardMarkup:
     rows = []
     for index, channel in enumerate(channels, start=1):
         url = _channel_url(channel.get("username", ""), channel.get("link") or "")
-        rows.append([InlineKeyboardButton(text=f"📢 Kanal {index}", url=url)])
+        title = (channel.get("title") or "").strip()
+        if len(title) > 36:
+            title = title[:35] + "…"
+        rows.append([InlineKeyboardButton(text=f"📢 {title}" if title else f"📢 Kanal {index}", url=url)])
 
     if not rows:
         rows.append([InlineKeyboardButton(text="📢 Kanal", url="https://t.me/")])
@@ -186,7 +190,8 @@ def promo_kb(button_text: str, url: str) -> InlineKeyboardMarkup:
 
 
 def part_kb(code: str, next_index: int | None = None, promo: tuple | None = None,
-            prev_index: int | None = None, total: int = 1) -> InlineKeyboardMarkup | None:
+            prev_index: int | None = None, total: int = 1,
+            share_url: str | None = None) -> InlineKeyboardMarkup | None:
     """Kino qismi tagidagi tugmalar: konkurs, oldingi/keyingi qism, qismlar ro'yxati."""
     rows = []
     if promo:
@@ -203,7 +208,17 @@ def part_kb(code: str, next_index: int | None = None, promo: tuple | None = None
         rows.append(nav)
     if total > 2:
         rows.append([InlineKeyboardButton(text=f"📑 Barcha qismlar ({total})", callback_data=f"{UserCB.PARTS_LIST}:{code}:0")])
+    if share_url:
+        rows.append([InlineKeyboardButton(text="📤 Do‘stga ulashish", url=share_url)])
     return InlineKeyboardMarkup(inline_keyboard=rows) if rows else None
+
+
+def rating_with_recs_kb(movie_code: str, recs: list[dict]) -> InlineKeyboardMarkup:
+    """Baho qatori + tavsiya etilgan kinolar — bitta xabarda (chat to'lib ketmasin)."""
+    rows = rating_kb(movie_code).inline_keyboard
+    if recs:
+        rows = rows + movies_buttons_kb(recs).inline_keyboard
+    return InlineKeyboardMarkup(inline_keyboard=rows)
 
 
 def parts_grid_kb(code: str, total: int, page: int = 0, current: int | None = None,

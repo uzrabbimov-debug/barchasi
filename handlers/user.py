@@ -6,7 +6,9 @@ from aiogram import Bot, F, Router
 from aiogram.filters import StateFilter
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
-from aiogram.types import CallbackQuery, Message
+from urllib.parse import quote
+
+from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
 from config import ADMINS, BOT_NAME, BOT_USERNAME
 from database.db import db
@@ -35,6 +37,7 @@ from keyboards.user_kb import (
     premium_tiers_kb,
     promo_kb,
     rating_kb,
+    rating_with_recs_kb,
     user_main_kb,
 )
 from utils.categories import category_label
@@ -274,11 +277,22 @@ async def show_category(callback: CallbackQuery) -> None:
 
     text = f"{category_label(key)} — {len(movies)} ta\n\nTanlang 👇"
     markup = paginated_movies_kb(movies, page, f"{UserCB.CATEGORY_PREFIX}:{key}")
+    markup.inline_keyboard.append([InlineKeyboardButton(text="⬅️ Kategoriyalar", callback_data=UserCB.CATS)])
     try:
         await callback.message.edit_text(text, reply_markup=markup)
     except Exception:
         await callback.message.answer(text, reply_markup=markup)
     await callback.answer()
+
+
+@router.callback_query(F.data == UserCB.CATS)
+async def categories_back(callback: CallbackQuery) -> None:
+    cats = await db.get_categories()
+    await callback.answer()
+    try:
+        await callback.message.edit_text("📂 <b>Kategoriyalar</b>\n\nQaysi turdagi kino qiziq? 👇", reply_markup=categories_kb(cats))
+    except Exception:
+        await callback.message.answer("📂 <b>Kategoriyalar</b>\n\nQaysi turdagi kino qiziq? 👇", reply_markup=categories_kb(cats))
 
 
 @router.callback_query(F.data.startswith(f"{UserCB.NEW_PREFIX}:"))
@@ -584,7 +598,11 @@ async def _deliver_part(target: Message, bot: Bot, movie: dict, code: str, index
 
     next_index = index + 1 if index < total else None
     prev_index = index - 1 if index > 1 else None
-    markup = part_kb(code, next_index, promo_tuple, prev_index, total)
+    share_url = None
+    if index == 1 and BOT_USERNAME:
+        link = f"https://t.me/{BOT_USERNAME.strip().lstrip('@')}?start={code}"
+        share_url = f"https://t.me/share/url?url={quote(link)}&text={quote('🎬 ' + title + ' — o‘zbek tilida, shu botda ko‘ring 🍿')}"
+    markup = part_kb(code, next_index, promo_tuple, prev_index, total, share_url)
 
     try:
         await bot.send_chat_action(target.chat.id, "upload_video")
@@ -616,13 +634,12 @@ async def _deliver_part(target: Message, bot: Bot, movie: dict, code: str, index
         asyncio.create_task(_delete_later(bot, target.chat.id, [sent.message_id], auto_min))
 
     if index == total:
-        await target.answer(
-            "⭐ <b>Kino qanday ekan?</b>\n\nBaholang — bu bizga yaxshilashga yordam beradi 👇",
-            reply_markup=rating_kb(movie["code"]),
-        )
         recs = await _recommendations(movie, code)
-        if recs:
-            await target.answer("🍿 <b>Sizga yoqishi mumkin</b> 👇", reply_markup=movies_buttons_kb(recs))
+        await target.answer(
+            "⭐ <b>Kino qanday ekan?</b> Baholang 👇"
+            + ("\n\n🍿 Pastda — sizga yoqishi mumkin bo‘lgan kinolar" if recs else ""),
+            reply_markup=rating_with_recs_kb(movie["code"], recs),
+        )
     return True
 
 
@@ -781,10 +798,13 @@ async def rate_movie(callback: CallbackQuery, state: FSMContext) -> None:
     await state.set_state(FeedbackState.waiting_for_movie_feedback)
     await state.update_data(movie_code=movie_code, rating=rating)
 
+    rest = (callback.message.reply_markup.inline_keyboard[1:]
+            if callback.message.reply_markup else [])
     await callback.message.edit_text(
-        f"✅ Baho qabul qilindi: <b>{rating}⭐</b>\n\n"
-        "💬 Endi shu kino haqida fikringizni yozishingiz mumkin.\n"
-        "O‘tkazib yuborish uchun <b>🏠 Bosh menu</b> tugmasini bosing."
+        f"✅ Rahmat! Bahoingiz: <b>{rating}⭐</b>\n\n"
+        "💬 Xohlasangiz, kino haqida fikringizni yozing."
+        + ("\n\n🍿 Yoki keyingi kinoni tanlang 👇" if rest else ""),
+        reply_markup=InlineKeyboardMarkup(inline_keyboard=rest) if rest else None,
     )
     await callback.answer("Rahmat!")
 

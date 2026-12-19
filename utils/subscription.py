@@ -34,12 +34,27 @@ async def get_channels_for_kb() -> list[dict]:
     return list(CHANNELS_SEED)
 
 
+_titles: dict[str, str | None] = {}
+
+
+async def _channel_title(bot: Bot, username: str) -> str | None:
+    """Kanal nomi (tugmada "Kanal 1" o'rniga ko'rinadi). Bir marta olinadi."""
+    if username not in _titles:
+        try:
+            _titles[username] = (await bot.get_chat(_chat_id(username))).title
+        except Exception:
+            _titles[username] = None
+    return _titles[username]
+
+
 async def get_missing_channels_for_kb(bot: Bot, user_id: int) -> list[dict]:
-    """Foydalanuvchi hali a'zo/so'rov yubormagan kanallar (username + link)."""
+    """Foydalanuvchi hali a'zo/so'rov yubormagan kanallar (username + link + nomi)."""
     missing = []
     for channel in await get_channels_for_kb():
         if not await check_channel_subscription(bot, user_id, channel.get("username", "")):
-            missing.append(channel)
+            item = dict(channel)
+            item["title"] = await _channel_title(bot, item.get("username", ""))
+            missing.append(item)
     return missing
 
 

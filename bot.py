@@ -122,8 +122,20 @@ async def main() -> None:
         await blocklist.load(db)
         try:
             await bot.set_my_commands([
-                BotCommand(command="start", description="🎬 Bosh menyu"),
+                BotCommand(command="start", description="🏠 Bosh menyu"),
+                BotCommand(command="qidirish", description="🔎 Kino qidirish"),
+                BotCommand(command="yangi", description="🆕 Yangi kinolar"),
+                BotCommand(command="top", description="🔥 Eng ko‘p ko‘rilganlar"),
+                BotCommand(command="premium", description="💎 Premium"),
+                BotCommand(command="yordam", description="ℹ️ Yordam"),
             ])
+            await bot.set_my_short_description("O‘zbek tilidagi kino va seriallar — kodi yoki nomi bilan toping 🍿")
+            await bot.set_my_description(
+                "🍿 O‘zbek tilidagi kino va seriallar.\n\n"
+                "🔑 Kanaldagi kodni yuboring yoki kino nomini yozing — bot darhol topib beradi.\n"
+                "📺 Seriallarda qaysi qismda qolganingizni eslab qoladi.\n\n"
+                "▶️ Boshlash uchun «Start» tugmasini bosing."
+            )
         except Exception:
             logger.exception("set_my_commands failed")
         logger.info("Bot started")

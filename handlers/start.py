@@ -3,7 +3,7 @@ import logging
 from html import escape
 
 from aiogram import Bot, F, Router
-from aiogram.filters import CommandObject, CommandStart
+from aiogram.filters import Command, CommandObject, CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.types import CallbackQuery, ChatJoinRequest, Message
 
@@ -168,3 +168,34 @@ async def set_gender(callback: CallbackQuery) -> None:
         pass
 
     await callback.message.answer(main_menu_text(user.full_name), reply_markup=user_main_kb())
+
+
+# Buyruqlar menyusi (19.12.2026): /top /yangi /qidirish /premium /yordam
+@router.message(Command("top"))
+async def cmd_top(message: Message, state: FSMContext) -> None:
+    from handlers.user import top_movies
+    await top_movies(message, state)
+
+
+@router.message(Command("yangi"))
+async def cmd_new(message: Message, state: FSMContext) -> None:
+    from handlers.user import show_new_movies
+    await show_new_movies(message, state)
+
+
+@router.message(Command("qidirish"))
+async def cmd_search(message: Message, state: FSMContext) -> None:
+    from handlers.user import ask_search
+    await ask_search(message, state)
+
+
+@router.message(Command("premium"))
+async def cmd_premium(message: Message, state: FSMContext) -> None:
+    from handlers.user import show_premium
+    await show_premium(message, state)
+
+
+@router.message(Command("yordam", "help"))
+async def cmd_help(message: Message, state: FSMContext) -> None:
+    from handlers.user import help_message
+    await help_message(message, state)
