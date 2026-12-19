@@ -3,13 +3,15 @@ import logging
 from html import escape
 
 from aiogram import Bot, F, Router
-from aiogram.filters import CommandStart
+from aiogram.filters import CommandObject, CommandStart
+from aiogram.fsm.context import FSMContext
 from aiogram.types import CallbackQuery, ChatJoinRequest, Message
 
 from config import BOT_NAME
 from database.db import db
 from keyboards.admin_kb import admin_basic_kb, admin_main_kb
 from keyboards.user_kb import UserCB, gender_kb, join_channel_kb, user_main_kb
+from utils.misc import is_valid_code, normalize_code
 from utils.roles import is_admin, is_super_admin
 from utils.subscription import check_user_subscribed, get_channels_for_kb, get_missing_channels_for_kb
 
@@ -59,17 +61,17 @@ def main_menu_text(full_name: str) -> str:
     name = escape((full_name or "").strip()) or "do‘stim"
     return (
         f"👋 Salom, <b>{name}</b>!\n"
-        f"✨ <b>{BOT_NAME}</b> — kino olamiga xush kelibsiz!\n"
+        f"🍿 <b>{BOT_NAME}</b> — o‘zbek tilidagi kino va seriallar shu yerda.\n"
         "➖➖➖➖➖➖➖➖➖➖\n"
-        "🎬 Minglab kino — bir necha tugma narida.\n\n"
-        "🔎 <b>Qidirish</b> — nomi bo‘yicha toping\n"
-        "🆕 <b>Yangi kinolar</b> — so‘nggi qo‘shilganlar\n"
-        "🔥 <b>Top</b> — eng ko‘p ko‘rilganlar\n"
-        "🎁 <b>Konkurs</b> — sovrin va aksiyalar\n"
+        "🔑 <b>Kino olish</b> — kanaldagi kodni yuboring\n"
+        "🔎 <b>Qidirish</b> — nomini yozing, xato bo‘lsa ham topamiz\n"
+        "🆕 <b>Yangi</b> · 🔥 <b>Top</b> · 📂 <b>Kategoriyalar</b>\n"
+        "📺 Seriallarda qaysi qismda qolganingizni eslab qolamiz\n"
+        "💎 <b>Premium</b> — obunasiz kirish va pulli kinolar\n"
         "➖➖➖➖➖➖➖➖➖➖\n"
         "🎓 Milliy Sertifikat yoki DTM'ga tayyorlanyapsizmi? "
         "<a href=\"https://t.me/uzzehn_bot?start=kino\">Bepul daraja testi — @uzzehn_bot</a>\n\n"
-        "📥 Kino <b>kodini</b> yuboring yoki menyudan tanlang 👇"
+        "📥 Kino kodini yoki nomini yozing 👇"
     )
 
 
@@ -92,13 +94,31 @@ async def on_chat_join_request(request: ChatJoinRequest) -> None:
 
 
 @router.message(CommandStart())
-async def start_handler(message: Message, bot: Bot) -> None:
+async def start_handler(message: Message, bot: Bot, state: FSMContext, command: CommandObject | None = None) -> None:
     user = message.from_user
     await db.add_user(user.id, user.username, user.full_name)
 
+    # Kanal postidagi havola: t.me/<bot>?start=K1234 — kino to'g'ridan-to'g'ri ochiladi.
+    payload = normalize_code(command.args) if command and command.args else ""
+    if payload and not is_valid_code(payload):
+        payload = ""
+    if payload:
+        await state.update_data(pending_code=payload)
+
     if not await db.is_premium(user.id) and not await check_user_subscribed(bot, user.id):
         channels = await get_missing_channels_for_kb(bot, user.id)
-        await message.answer(subscribe_text(), reply_markup=join_channel_kb(channels))
+        text = subscribe_text()
+        if payload:
+            text += "\n\n🎬 Obunadan so‘ng so‘ragan kinongiz avtomatik yuboriladi."
+        await message.answer(text, reply_markup=join_channel_kb(channels))
+        return
+
+    if payload:
+        await state.update_data(pending_code=None)
+        await message.answer("🎬 Kinongiz yuborilmoqda…", reply_markup=user_main_kb())
+        from handlers.user import deliver_movie
+        await deliver_movie(message, user.id, bot, state, payload)
+        logger.info("Started with code %s: %s", payload, user.id)
         return
 
     await show_menu_for(message, user)
@@ -106,7 +126,7 @@ async def start_handler(message: Message, bot: Bot) -> None:
 
 
 @router.callback_query(lambda c: c.data == UserCB.CHECK_SUB)
-async def check_subscription(callback: CallbackQuery, bot: Bot) -> None:
+async def check_subscription(callback: CallbackQuery, bot: Bot, state: FSMContext) -> None:
     user = callback.from_user
 
     if not await db.is_premium(user.id) and not await check_user_subscribed(bot, user.id):
@@ -120,6 +140,13 @@ async def check_subscription(callback: CallbackQuery, bot: Bot) -> None:
 
     await db.add_user(user.id, user.username, user.full_name)
     await callback.answer("✅ Obuna tasdiqlandi")
+    pending = (await state.get_data()).get("pending_code")
+    if pending:
+        await state.update_data(pending_code=None)
+        await callback.message.answer("✅ Rahmat! Kinongiz yuborilmoqda…", reply_markup=user_main_kb())
+        from handlers.user import deliver_movie
+        await deliver_movie(callback.message, user.id, bot, state, pending)
+        return
     await show_menu_for(callback.message, user)
 
 

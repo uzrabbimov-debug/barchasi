@@ -686,22 +686,13 @@ async def search_movie_code(message: Message, state: FSMContext) -> None:
     if not valid:
         await message.answer(result)
         return
-
-    movie = await db.get_movie_by_code(result)
     await state.clear()
-    if not movie:
-        await message.answer(f"❌ <code>{result}</code> kodi bazada yo‘q.")
+    # 19.12.2026: kod bo'yicha qidiruv endi to'liq kino kartasini ochadi
+    from handlers.admin_extra import _show_card
+    await _show_card(message, result)
+    movie = await db.get_movie_by_code(result)
+    if not movie or movie.get("broken"):
         return
-
-    await message.answer(
-        "✅ <b>Kino topildi</b>\n\n"
-        f"🔑 Kod: <code>{movie['code']}</code>\n"
-        f"📝 Nomi: <b>{escape(movie.get('title')) if movie.get('title') else '-'}</b>\n"
-        f"📁 Fayl turi: <b>{movie.get('file_type') or '-'}</b>\n"
-        f"🆔 File ID: <code>{movie['file_id']}</code>\n"
-        f"🕒 Qo‘shilgan vaqt: <b>{movie.get('created_at') or '-'}</b>"
-    )
-
     caption = f"🎬 <b>Kino fayli</b>\n🔑 Kod: <code>{movie['code']}</code>"
     try:
         if movie.get("file_type") == "document":
@@ -710,10 +701,6 @@ async def search_movie_code(message: Message, state: FSMContext) -> None:
             await message.answer_video(movie["file_id"], caption=caption)
     except Exception:
         logger.exception("Failed to send searched movie %s", movie["code"])
-        await message.answer(
-            "❌ Kino ma’lumoti topildi, lekin faylni yuborib bo‘lmadi.\n"
-            "File ID eskirgan yoki Telegram faylga ruxsat bermayapti."
-        )
 
 
 BROADCAST_TARGET_LABELS = {

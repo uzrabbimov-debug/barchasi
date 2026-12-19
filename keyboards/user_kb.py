@@ -3,6 +3,7 @@ from aiogram.types import KeyboardButton, ReplyKeyboardMarkup
 
 from config import CHANNEL_LINKS, CHANNELS
 from utils.categories import category_label
+from utils.titles import display_title
 
 
 BTN_GET_MOVIE = "🎬 Kino olish"
@@ -32,16 +33,19 @@ class UserCB:
     AGE_OK = "u:age"
     AGE_NO = "u:ageno"
     PART_PREFIX = "u:part"
+    PARTS_LIST = "u:pl"
 
 
 def user_main_kb() -> ReplyKeyboardMarkup:
     return ReplyKeyboardMarkup(
         keyboard=[
-            [KeyboardButton(text=BTN_GET_MOVIE)],
-            [KeyboardButton(text=BTN_PREMIUM)],
+            [KeyboardButton(text=BTN_GET_MOVIE), KeyboardButton(text=BTN_SEARCH)],
+            [KeyboardButton(text=BTN_NEW), KeyboardButton(text=BTN_TOP)],
+            [KeyboardButton(text=BTN_CATEGORIES), KeyboardButton(text=BTN_PREMIUM)],
+            [KeyboardButton(text=BTN_HELP), KeyboardButton(text=BTN_FEEDBACK)],
         ],
         resize_keyboard=True,
-        input_field_placeholder="Kino kodini kiriting...",
+        input_field_placeholder="Kino kodi yoki nomini yozing...",
     )
 
 
@@ -82,14 +86,26 @@ def join_channel_kb(channels=None) -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
 
+def _movie_labels(movies: list[dict]) -> list[str]:
+    """Toza nomlar; ro'yxatda bir xil nom takrorlansa, farqlash uchun kod qo'shiladi."""
+    base = [display_title(m, 34) for m in movies]
+    counts: dict[str, int] = {}
+    for label in base:
+        counts[label] = counts.get(label, 0) + 1
+    out = []
+    for movie, label in zip(movies, base):
+        if counts[label] > 1 and movie["code"] not in label:
+            label = f"{label} · {movie['code']}"
+        if movie.get("paid"):
+            label = "💎 " + label
+        out.append(label)
+    return out
+
+
 def movies_buttons_kb(movies: list[dict]) -> InlineKeyboardMarkup:
     """Kino ro'yxati uchun bosiladigan tugmalar (bosilganda kino yuboriladi)."""
     rows = []
-    for movie in movies:
-        title = movie.get("title")
-        label = title if title else movie["code"]
-        if len(label) > 40:
-            label = label[:37] + "…"
+    for movie, label in zip(movies, _movie_labels(movies)):
         rows.append([InlineKeyboardButton(
             text=f"🎬 {label}",
             callback_data=f"{UserCB.GET_PREFIX}:{movie['code']}",
@@ -102,12 +118,9 @@ def paginated_movies_kb(movies: list[dict], page: int, nav_prefix: str, per_page
     total = len(movies)
     pages = max((total + per_page - 1) // per_page, 1)
     page = max(0, min(page, pages - 1))
+    chunk = movies[page * per_page:(page + 1) * per_page]
     rows = []
-    for movie in movies[page * per_page:(page + 1) * per_page]:
-        title = movie.get("title")
-        label = title if title else movie["code"]
-        if len(label) > 40:
-            label = label[:37] + "…"
+    for movie, label in zip(chunk, _movie_labels(chunk)):
         rows.append([InlineKeyboardButton(
             text=f"🎬 {label}",
             callback_data=f"{UserCB.GET_PREFIX}:{movie['code']}",
@@ -172,17 +185,67 @@ def promo_kb(button_text: str, url: str) -> InlineKeyboardMarkup:
     )
 
 
-def part_kb(code: str, next_index: int | None = None, promo: tuple | None = None) -> InlineKeyboardMarkup | None:
-    """Kino qismi tagidagi tugmalar: konkurs (ixtiyoriy) + keyingi qism."""
+def part_kb(code: str, next_index: int | None = None, promo: tuple | None = None,
+            prev_index: int | None = None, total: int = 1) -> InlineKeyboardMarkup | None:
+    """Kino qismi tagidagi tugmalar: konkurs, oldingi/keyingi qism, qismlar ro'yxati."""
     rows = []
     if promo:
         rows.append([InlineKeyboardButton(text=promo[0], url=promo[1])])
+    nav = []
+    if prev_index:
+        nav.append(InlineKeyboardButton(text="⏮ Oldingi", callback_data=f"{UserCB.PART_PREFIX}:{code}:{prev_index}"))
     if next_index:
-        rows.append([InlineKeyboardButton(
-            text=f"▶️ Keyingi qism ({next_index}-qism)",
+        nav.append(InlineKeyboardButton(
+            text=f"▶️ Keyingi ({next_index}-qism)",
             callback_data=f"{UserCB.PART_PREFIX}:{code}:{next_index}",
-        )])
+        ))
+    if nav:
+        rows.append(nav)
+    if total > 2:
+        rows.append([InlineKeyboardButton(text=f"📑 Barcha qismlar ({total})", callback_data=f"{UserCB.PARTS_LIST}:{code}:0")])
     return InlineKeyboardMarkup(inline_keyboard=rows) if rows else None
+
+
+def parts_grid_kb(code: str, total: int, page: int = 0, current: int | None = None,
+                  broken: set | None = None, per_page: int = 25) -> InlineKeyboardMarkup:
+    """Serial qismlari jadvali (5 ustun). 📍 — oxirgi ko'rilgan, ⚠️ — vaqtincha yo'q."""
+    broken = broken or set()
+    pages = max((total + per_page - 1) // per_page, 1)
+    page = max(0, min(page, pages - 1))
+    start = page * per_page + 1
+    end = min(total, start + per_page - 1)
+    rows, row = [], []
+    for n in range(start, end + 1):
+        mark = "📍" if n == current else ("⚠️" if n in broken else "")
+        row.append(InlineKeyboardButton(text=f"{mark}{n}", callback_data=f"{UserCB.PART_PREFIX}:{code}:{n}"))
+        if len(row) == 5:
+            rows.append(row)
+            row = []
+    if row:
+        rows.append(row)
+    if pages > 1:
+        nav = []
+        if page > 0:
+            nav.append(InlineKeyboardButton(text="⬅️", callback_data=f"{UserCB.PARTS_LIST}:{code}:{page - 1}:e"))
+        nav.append(InlineKeyboardButton(text=f"{start}–{end} / {total}", callback_data=UserCB.NOOP))
+        if page < pages - 1:
+            nav.append(InlineKeyboardButton(text="➡️", callback_data=f"{UserCB.PARTS_LIST}:{code}:{page + 1}:e"))
+        rows.append(nav)
+    return InlineKeyboardMarkup(inline_keyboard=rows)
+
+
+def continue_kb(code: str, last: int, total: int) -> InlineKeyboardMarkup:
+    rows = []
+    if last < total:
+        rows.append([InlineKeyboardButton(text=f"▶️ {last + 1}-qismdan davom etish",
+                                          callback_data=f"{UserCB.PART_PREFIX}:{code}:{last + 1}")])
+    rows.append([InlineKeyboardButton(text=f"🔁 {last}-qismni qayta ko‘rish",
+                                      callback_data=f"{UserCB.PART_PREFIX}:{code}:{last}")])
+    rows.append([
+        InlineKeyboardButton(text="⏪ 1-qismdan", callback_data=f"{UserCB.PART_PREFIX}:{code}:1"),
+        InlineKeyboardButton(text="📑 Qismlar", callback_data=f"{UserCB.PARTS_LIST}:{code}:{(last - 1) // 25}"),
+    ])
+    return InlineKeyboardMarkup(inline_keyboard=rows)
 
 
 def gender_kb() -> InlineKeyboardMarkup:

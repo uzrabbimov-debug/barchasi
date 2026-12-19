@@ -11,9 +11,13 @@ from aiogram.types import BotCommand, ErrorEvent
 
 from config import ADMINS, BOT_TOKEN, CHANNELS_SEED
 from database.db import db
-from handlers import admin, start, user
+from handlers import admin, admin_extra, start, user
+from services import health
 from keyboards.user_kb import premium_tiers_kb
 from utils import blocklist
+
+
+_last_seen: dict[int, float] = {}
 
 
 class BlockMiddleware(BaseMiddleware):
@@ -23,6 +27,15 @@ class BlockMiddleware(BaseMiddleware):
         user_obj = data.get("event_from_user")
         if user_obj and user_obj.id not in ADMINS and blocklist.is_blocked(user_obj.id):
             return None
+        if user_obj:
+            # Faollik statistikasi uchun: har foydalanuvchiga 10 daqiqada bir marta yoziladi.
+            now = time.monotonic()
+            if now - _last_seen.get(user_obj.id, -1e9) > 600:
+                _last_seen[user_obj.id] = now
+                try:
+                    await db.touch_user(user_obj.id)
+                except Exception:
+                    pass
         return await handler(event, data)
 
 
@@ -65,6 +78,7 @@ async def main() -> None:
     dp = Dispatcher()
     dp.update.outer_middleware(BlockMiddleware())
     dp.include_router(start.router)
+    dp.include_router(admin_extra.router)
     dp.include_router(admin.router)
     dp.include_router(user.router)
 
@@ -103,6 +117,7 @@ async def main() -> None:
 
     try:
         await db.init_db()
+        await db.ensure_premium_schema()
         await db.seed_channels(CHANNELS_SEED)
         await blocklist.load(db)
         try:
@@ -113,6 +128,7 @@ async def main() -> None:
             logger.exception("set_my_commands failed")
         logger.info("Bot started")
         asyncio.create_task(premium_reminder_loop(bot))
+        asyncio.create_task(health.health_loop(bot))
         # drop_pending_updates=True — restartdan keyin eski xabarlar "bo'roni" bo'lmasin.
         await dp.start_polling(bot, drop_pending_updates=True)
     finally:

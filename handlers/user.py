@@ -26,10 +26,12 @@ from keyboards.user_kb import (
     UserCB,
     age_confirm_kb,
     categories_kb,
+    continue_kb,
     join_channel_kb,
     movies_buttons_kb,
     paginated_movies_kb,
     part_kb,
+    parts_grid_kb,
     premium_tiers_kb,
     promo_kb,
     rating_kb,
@@ -46,6 +48,8 @@ from utils.premium import (
     single_pay_text,
 )
 from utils.promo import get_promo
+from utils.titles import display_title, search_movies
+from services import health
 from utils.subscription import check_user_subscribed, get_channels_for_kb, get_missing_channels_for_kb
 
 logger = logging.getLogger(__name__)
@@ -80,19 +84,22 @@ def bot_info_text() -> str:
 
 async def _send_movie_file(message: Message, file_id: str, file_type: str, caption: str,
                            reply_markup=None):
-    """Bitta kino faylini yuboradi (video bo'lmasa document'ga qaytadi),
-    forward/saqlashni cheklaydi. Yuborilgan Message ni (yoki None) qaytaradi."""
-    try:
-        if file_type == "document":
-            return await message.answer_document(file_id, caption=caption, protect_content=True, reply_markup=reply_markup)
-        return await message.answer_video(file_id, caption=caption, protect_content=True, reply_markup=reply_markup)
-    except Exception:
-        logger.exception("Failed to send movie file as %s", file_type)
+    """Bitta kino faylini yuboradi (avval o'z turida, bo'lmasa ikkinchi turda),
+    forward/saqlashni cheklaydi. (Message yoki None, xato matni) qaytaradi."""
+    first = "document" if file_type == "document" else "video"
+    order = [first, "video" if first == "document" else "document"]
+    last_error = ""
+    for kind in order:
         try:
-            return await message.answer_document(file_id, caption=caption, protect_content=True, reply_markup=reply_markup)
-        except Exception:
-            logger.exception("Failed to send movie file as fallback document")
-            return None
+            if kind == "document":
+                sent = await message.answer_document(file_id, caption=caption, protect_content=True, reply_markup=reply_markup)
+            else:
+                sent = await message.answer_video(file_id, caption=caption, protect_content=True, reply_markup=reply_markup)
+            return sent, ""
+        except Exception as exc:
+            last_error = str(exc)
+            logger.warning("Send as %s failed: %s", kind, exc)
+    return None, last_error
 
 
 async def _delete_later(bot: Bot, chat_id: int, message_ids: list, minutes: int) -> None:
@@ -224,14 +231,16 @@ async def top_movies(message: Message, state: FSMContext) -> None:
     if not movies:
         await message.answer("🔥 <b>Top kinolar</b>\n\nHozircha kinolar mavjud emas.")
         return
-
-    lines = ["🔥 <b>TOP kinolar</b> — eng ko‘p ko‘rilganlar\n➖➖➖➖➖➖➖➖➖➖"]
+    stats = await db.get_rating_stats()
+    medals = {1: "🥇", 2: "🥈", 3: "🥉"}
+    lines = ["🔥 <b>TOP-10</b> — eng ko‘p ko‘rilganlar\n➖➖➖➖➖➖➖➖➖➖"]
     for index, movie in enumerate(movies, start=1):
-        title = movie.get("title")
-        label = f"{escape(title)} — " if title else ""
-        views = movie.get("views", 0)
-        lines.append(f"{index}. 🎬 {label}<code>{movie['code']}</code>  📥 {views}")
-    await message.answer("\n".join(lines))
+        title = escape(display_title(movie, 40))
+        rating = stats.get(movie["code"])
+        star = f" · ⭐ {rating[0]:.1f}" if rating and rating[1] >= 3 else ""
+        lines.append(f"{medals.get(index, f'{index}.')} {title}{star} · 👁 {movie.get('views', 0)}")
+    lines.append("\nKo‘rish uchun bosing 👇")
+    await message.answer("\n".join(lines), reply_markup=movies_buttons_kb(movies))
 
 
 @router.message(F.text == BTN_CATEGORIES)
@@ -412,11 +421,12 @@ async def do_search(message: Message, state: FSMContext) -> None:
     if len(query) < 2:
         await message.answer("❗ Kamida 2 ta harf yozing.")
         return
-    movies = await db.search_movies_by_title(query, 20)
+    movies = search_movies(await db.get_searchable_movies(), query, 20)
     if not movies:
         await message.answer(
-            "❌ <b>Hech narsa topilmadi.</b>\n\n"
-            "Boshqa nom bilan urinib ko‘ring yoki kodni kiriting."
+            "😕 <b>Hech narsa topilmadi.</b>\n\n"
+            "Nomni boshqacharoq yozib ko‘ring (kirill yoki lotin — farqi yo‘q) "
+            "yoki 🆕 <b>Yangi kinolar</b> va 🔥 <b>Top</b> dan tanlang."
         )
         return
     await state.clear()
@@ -465,15 +475,18 @@ async def show_premium_offer(target: Message, paid_movie: bool = False, code: st
 
 
 async def deliver_movie(target: Message, user_id: int, bot: Bot, state: FSMContext,
-                        code: str, skip_age: bool = False) -> None:
+                        code: str, skip_age: bool = False, start_part: int | None = None) -> None:
     """Kodi bo'yicha kinoni yetkazadi (kod yozish ham, tugma bosish ham shu yerga keladi)."""
     premium = await db.is_premium(user_id)
 
     if not premium and not await check_user_subscribed(bot, user_id):
         channels = await get_missing_channels_for_kb(bot, user_id)
+        # Obunadan keyin "Tekshirish" bosilganda shu kino avtomatik yuboriladi.
+        await state.update_data(pending_code=normalize_code(code))
         await target.answer(
             "📢 <b>Majburiy obuna</b>\n\n"
-            "Kino olish uchun avval kanal(lar)ga obuna bo‘ling.",
+            "Kino olish uchun avval kanal(lar)ga obuna bo‘ling.\n"
+            "✅ Obunadan so‘ng <b>“Tekshirish”</b>ni bosing — kino o‘zi keladi.",
             reply_markup=join_channel_kb(channels),
         )
         return
@@ -483,60 +496,122 @@ async def deliver_movie(target: Message, user_id: int, bot: Bot, state: FSMConte
         alt = await db.get_movie_by_code(f"K{code}")
         if alt:
             movie = alt
-            code = movie["code"]
     if not movie:
         await target.answer(
             "❌ <b>Bunday kodli kino topilmadi.</b>\n\n"
-            "🔁 Iltimos, kodni qayta tekshiring yoki boshqa kino tanlang.",
+            "🔁 Kodni qayta tekshiring yoki 🔎 <b>Qidirish</b> orqali nomi bilan toping.",
             reply_markup=user_main_kb(),
         )
         await state.clear()
         return
 
     code = movie["code"]
+    if movie.get("broken"):
+        await state.clear()
+        recs = await _recommendations(movie, code)
+        await target.answer(
+            "😔 <b>Bu kino vaqtincha mavjud emas.</b>\n\n"
+            "Fayli yangilanmoqda — admin xabardor qilindi.\n"
+            + ("Hozircha shularni ko‘ring 👇" if recs else "Birozdan so‘ng qayta urinib ko‘ring."),
+            reply_markup=movies_buttons_kb(recs) if recs else user_main_kb(),
+        )
+        await health.alert_broken(bot, code, display_title(movie), "Foydalanuvchi so‘radi, fayl buzilgan")
+        return
+
     if movie.get("paid") and not premium and not await db.has_purchased(user_id, code):
         await state.clear()
         await show_premium_offer(target, paid_movie=True, code=code)
         return
 
-    await db.increment_views(code)
+    age = int(movie.get("age_limit") or 0)
+    if age and not skip_age:
+        await state.clear()
+        await target.answer(
+            f"🔞 <b>Bu kino {age}+ yoshdagilar uchun.</b>\n\nSiz {age} yoshdan kattamisiz?",
+            reply_markup=age_confirm_kb(code, age),
+        )
+        return
+
     await state.clear()
-    await _deliver_part(target, bot, movie, code, 1)
-    logger.info("Movie sent: %s -> %s", code, user_id)
-
-
-async def _deliver_part(target: Message, bot: Bot, movie: dict, code: str, index: int) -> None:
-    """Bitta qismni yuboradi. Qism ko'p bo'lsa tagida 'Keyingi qism' tugmasi bo'ladi."""
     parts = await db.get_movie_parts(code)
+    if start_part is None and len(parts) > 1:
+        last = await db.get_progress(user_id, code)
+        if last and 1 <= last <= len(parts):
+            await target.answer(
+                f"📺 <b>{escape(display_title(movie))}</b>\n\n"
+                f"Oxirgi marta <b>{last}-qism</b>ni ko‘rgansiz. Qayerdan davom etamiz?",
+                reply_markup=continue_kb(code, last, len(parts)),
+            )
+            return
+
+    ok = await _deliver_part(target, bot, movie, code, start_part or 1, user_id=user_id, parts=parts)
+    if ok:
+        await db.increment_views(code)
+        logger.info("Movie sent: %s -> %s", code, user_id)
+    else:
+        logger.warning("Movie NOT sent: %s -> %s", code, user_id)
+
+
+async def _deliver_part(target: Message, bot: Bot, movie: dict, code: str, index: int,
+                        user_id: int | None = None, parts: list | None = None) -> bool:
+    """Bitta qismni yuboradi. Yetib borsa True. Qism ko'p bo'lsa tagida navigatsiya bo'ladi."""
+    if parts is None:
+        parts = await db.get_movie_parts(code)
     if not parts:
-        parts = [{"file_id": movie["file_id"], "file_type": movie.get("file_type")}]
+        parts = [{"part_number": 1, "file_id": movie["file_id"], "file_type": movie.get("file_type")}]
     total = len(parts)
     if index < 1 or index > total:
-        return
+        return False
     part = parts[index - 1]
 
+    title = display_title(movie)
+    caption = f"🎬 <b>{escape(title)}</b>\n"
+    if total > 1:
+        caption += f"📺 <b>{index}-qism</b> / {total}\n"
+    promo_tuple = None
     if index == 1:
-        title = movie.get("title")
-        caption = f"🎬 <b>{escape(title)}</b>\n" if title else ""
-        caption += f"🔑 Kod: <code>{code}</code>"
+        rating = (await db.get_rating_stats()).get(code)
+        if rating and rating[1] >= 3:
+            caption += f"⭐ {rating[0]:.1f} ({rating[1]} baho)\n"
         promo = await get_promo()
         promo_tuple = (promo["btn"], promo["url"]) if promo["enabled"] else None
-    else:
-        caption = f"🎬 <b>{index}-qism / {total}</b>"
-        promo_tuple = None
+    caption += f"🔑 Kod: <code>{code}</code>"
+    auto_min = int(movie.get("auto_delete_min") or 0)
+    if auto_min:
+        caption += f"\n⏳ {auto_min} daqiqadan so‘ng o‘chiriladi"
 
     next_index = index + 1 if index < total else None
-    markup = part_kb(code, next_index, promo_tuple)
+    prev_index = index - 1 if index > 1 else None
+    markup = part_kb(code, next_index, promo_tuple, prev_index, total)
 
     try:
         await bot.send_chat_action(target.chat.id, "upload_video")
     except Exception:
         pass
 
-    sent = await _send_movie_file(target, part["file_id"], part.get("file_type"), caption, markup)
+    sent, error = await _send_movie_file(target, part["file_id"], part.get("file_type"), caption, markup)
     if not sent:
-        await target.answer("❌ Kino yuborishda xatolik yuz berdi. Keyinroq urinib ko‘ring.")
-        return
+        if health.is_bad_file_error(error):
+            if total > 1:
+                await db.set_part_broken(code, part.get("part_number", index), True)
+            if total == 1 or index == 1:
+                await db.set_movie_broken(code, True)
+            reason = f"{index}-qism fayli buzilgan" if total > 1 else "Fayl buzilgan"
+            await health.alert_broken(bot, code, title, reason)
+            skip_kb = part_kb(code, next_index, None, prev_index, total) if total > 1 else None
+            await target.answer(
+                "😔 <b>Bu " + ("qism" if total > 1 else "kino") + " vaqtincha mavjud emas.</b>\n\n"
+                "Fayli yangilanmoqda — admin xabardor qilindi.",
+                reply_markup=skip_kb or user_main_kb(),
+            )
+        else:
+            await target.answer("❌ Kino yuborishda xatolik yuz berdi. Bir ozdan so‘ng qayta urinib ko‘ring.")
+        return False
+
+    if user_id and total > 1:
+        await db.save_progress(user_id, code, index)
+    if auto_min:
+        asyncio.create_task(_delete_later(bot, target.chat.id, [sent.message_id], auto_min))
 
     if index == total:
         await target.answer(
@@ -546,6 +621,40 @@ async def _deliver_part(target: Message, bot: Bot, movie: dict, code: str, index
         recs = await _recommendations(movie, code)
         if recs:
             await target.answer("🍿 <b>Sizga yoqishi mumkin</b> 👇", reply_markup=movies_buttons_kb(recs))
+    return True
+
+
+@router.callback_query(F.data.startswith(f"{UserCB.PARTS_LIST}:"))
+async def parts_list(callback: CallbackQuery) -> None:
+    data = callback.data.split(":")  # u:pl:CODE:PAGE[:e]
+    if len(data) < 4:
+        await callback.answer()
+        return
+    code = data[2]
+    try:
+        page = int(data[3])
+    except ValueError:
+        page = 0
+    movie = await db.get_movie_by_code(code)
+    parts = await db.get_movie_parts_full(code) if movie else []
+    if not movie or len(parts) < 2:
+        await callback.answer("Qismlar topilmadi", show_alert=True)
+        return
+    current = await db.get_progress(callback.from_user.id, code)
+    broken = {p["part_number"] for p in parts if p.get("broken")}
+    markup = parts_grid_kb(code, len(parts), page, current, broken)
+    await callback.answer()
+    if len(data) > 4 and data[4] == "e":
+        try:
+            await callback.message.edit_reply_markup(reply_markup=markup)
+            return
+        except Exception:
+            pass
+    note = f"\n📍 — oxirgi ko‘rganingiz ({current}-qism)" if current else ""
+    await callback.message.answer(
+        f"📑 <b>{escape(display_title(movie))}</b> — {len(parts)} qism\n\nQaysi qismni ko‘ramiz? 👇{note}",
+        reply_markup=markup,
+    )
 
 
 @router.callback_query(F.data.startswith(f"{UserCB.PART_PREFIX}:"))
@@ -577,7 +686,10 @@ async def next_part(callback: CallbackQuery, bot: Bot) -> None:
         await callback.message.edit_reply_markup(reply_markup=None)
     except Exception:
         pass
-    await _deliver_part(callback.message, bot, movie, code, index)
+    if movie.get("broken") and index == 1 and len(await db.get_movie_parts(code)) <= 1:
+        await callback.message.answer("😔 Bu kino vaqtincha mavjud emas. Admin xabardor qilindi.")
+        return
+    await _deliver_part(callback.message, bot, movie, code, index, user_id=user_id)
 
 
 @router.message(UserMovieState.waiting_for_code, F.text)
@@ -585,18 +697,32 @@ async def next_part(callback: CallbackQuery, bot: Bot) -> None:
 async def send_movie_by_code(message: Message, bot: Bot, state: FSMContext) -> None:
     if message.text in NAV_BUTTONS:
         return
-
-    code = normalize_code(message.text)
-    if not is_valid_code(code):
-        if await state.get_state() == UserMovieState.waiting_for_code:
-            await message.answer(
-                "❌ <b>Kod formati noto‘g‘ri.</b>\n\n"
-                "Kod faqat lotin harflari va raqamlardan iborat bo‘lsin.\n"
-                "Masalan: <code>A123</code> yoki <code>MOVIE01</code>"
-            )
+    text = message.text.strip()
+    if text.startswith("/"):
         return
 
-    await deliver_movie(message, message.from_user.id, bot, state, code)
+    code = normalize_code(text)
+    looks_like_code = is_valid_code(code) and any(ch.isdigit() for ch in code)
+    if looks_like_code:
+        await deliver_movie(message, message.from_user.id, bot, state, code)
+        return
+
+    # Kod emas — kino nomi bo'lishi mumkin: qidiramiz (kirill/lotin, xatoli yozuv ham).
+    if len(text) >= 2:
+        movies = search_movies(await db.get_searchable_movies(), text, 10)
+        if movies:
+            await state.clear()
+            await message.answer(
+                f"🔎 «{escape(text[:40])}» bo‘yicha <b>{len(movies)}</b> ta topildi 👇",
+                reply_markup=movies_buttons_kb(movies),
+            )
+            return
+
+    await message.answer(
+        "🤔 <b>Topilmadi.</b>\n\n"
+        "Kino <b>kodini</b> (masalan <code>K1234</code>) yoki <b>nomini</b> yozing.\n"
+        "Yoki menyudan 🆕 <b>Yangi</b> / 🔥 <b>Top</b> ni tanlang."
+    )
 
 
 @router.callback_query(F.data.startswith(f"{UserCB.GET_PREFIX}:"))

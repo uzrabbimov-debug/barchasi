@@ -1,0 +1,5 @@
+[Unit]
+Description=Kino bot bazasi zaxirasi
+[Service]
+Type=oneshot
+ExecStart=/root/kinobot/backup.sh

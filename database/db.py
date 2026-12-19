@@ -359,7 +359,8 @@ class Database:
             """
             SELECT id, code, file_id, file_type, title, category,
                    COALESCE(views, 0) AS views, COALESCE(paid, 0) AS paid,
-                   COALESCE(auto_delete_min, 0) AS auto_delete_min, COALESCE(age_limit, 0) AS age_limit, created_at
+                   COALESCE(auto_delete_min, 0) AS auto_delete_min, COALESCE(age_limit, 0) AS age_limit, created_at,
+                   COALESCE(broken, 0) AS broken
             FROM movies
             WHERE code = ?
             """,
@@ -426,8 +427,9 @@ class Database:
         await self.connect()
         cursor = await self._conn.execute(
             """
-            SELECT id, code, title, COALESCE(views, 0) AS views
+            SELECT id, code, title, category, COALESCE(views, 0) AS views
             FROM movies
+            WHERE COALESCE(broken, 0) = 0
             ORDER BY COALESCE(views, 0) DESC, id DESC
             LIMIT ?
             """,
@@ -456,6 +458,7 @@ class Database:
             """
             SELECT COALESCE(category, 'other') AS category, COUNT(*) AS count
             FROM movies
+            WHERE COALESCE(broken, 0) = 0
             GROUP BY COALESCE(category, 'other')
             ORDER BY count DESC
             """
@@ -468,7 +471,7 @@ class Database:
             """
             SELECT id, code, title, COALESCE(views, 0) AS views
             FROM movies
-            WHERE COALESCE(category, 'other') = ?
+            WHERE COALESCE(category, 'other') = ? AND COALESCE(broken, 0) = 0
             ORDER BY COALESCE(views, 0) DESC, id DESC
             LIMIT ?
             """,
@@ -482,6 +485,7 @@ class Database:
             """
             SELECT id, code, file_id, file_type, title, created_at
             FROM movies
+            WHERE COALESCE(broken, 0) = 0
             ORDER BY id DESC
             LIMIT ?
             """,
@@ -935,6 +939,178 @@ class Database:
 
     async def get_users_count(self) -> int:
         return await self.count_users()
+
+
+    # ---- 19.12.2026: premium yangilanish (fayl nazorati, faollik, serial davomi) ----
+    async def ensure_premium_schema(self) -> None:
+        await self.connect()
+        await self._migrate_table("movies", {"broken": "INTEGER DEFAULT 0", "checked_at": "TEXT"})
+        await self._migrate_table("movie_parts", {"broken": "INTEGER DEFAULT 0"})
+        await self._migrate_table("users", {"last_seen": "TEXT"})
+        await self._conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS watch_progress (
+                user_id INTEGER NOT NULL,
+                code TEXT NOT NULL,
+                part INTEGER NOT NULL,
+                updated_at TEXT,
+                PRIMARY KEY (user_id, code)
+            )
+            """
+        )
+        await self._conn.execute("CREATE INDEX IF NOT EXISTS idx_users_last_seen ON users(last_seen)")
+        await self._conn.commit()
+
+    async def get_movies_for_check(self) -> List[Dict[str, Any]]:
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT code, file_id, file_type, title, COALESCE(broken, 0) AS broken FROM movies ORDER BY id"
+        )
+        return [dict(r) for r in await cur.fetchall()]
+
+    async def get_movie_parts_full(self, code: str) -> List[Dict[str, Any]]:
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT part_number, file_id, file_type, COALESCE(broken, 0) AS broken "
+            "FROM movie_parts WHERE code = ? ORDER BY part_number",
+            (self.normalize_code(code),),
+        )
+        return [dict(r) for r in await cur.fetchall()]
+
+    async def set_movie_broken(self, code: str, value: bool) -> None:
+        await self.connect()
+        await self._conn.execute(
+            "UPDATE movies SET broken = ?, checked_at = ? WHERE code = ?",
+            (1 if value else 0, self._now(), self.normalize_code(code)),
+        )
+        await self._conn.commit()
+
+    async def set_part_broken(self, code: str, part_number: int, value: bool) -> None:
+        await self.connect()
+        await self._conn.execute(
+            "UPDATE movie_parts SET broken = ? WHERE code = ? AND part_number = ?",
+            (1 if value else 0, self.normalize_code(code), part_number),
+        )
+        await self._conn.commit()
+
+    async def get_broken_movies(self) -> List[Dict[str, Any]]:
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT code, title, COALESCE(views, 0) AS views FROM movies "
+            "WHERE COALESCE(broken, 0) = 1 ORDER BY COALESCE(views, 0) DESC"
+        )
+        return [dict(r) for r in await cur.fetchall()]
+
+    async def get_broken_parts_summary(self) -> Dict[str, List[int]]:
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT code, part_number FROM movie_parts WHERE COALESCE(broken, 0) = 1 ORDER BY code, part_number"
+        )
+        out: Dict[str, List[int]] = {}
+        for r in await cur.fetchall():
+            out.setdefault(r["code"], []).append(r["part_number"])
+        return out
+
+    async def get_untitled_movies(self) -> List[Dict[str, Any]]:
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT code, title, COALESCE(views, 0) AS views, COALESCE(broken, 0) AS broken FROM movies "
+            "WHERE title IS NULL OR TRIM(title) = '' ORDER BY id DESC"
+        )
+        return [dict(r) for r in await cur.fetchall()]
+
+    async def get_searchable_movies(self) -> List[Dict[str, Any]]:
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT code, title, category, COALESCE(views, 0) AS views, COALESCE(paid, 0) AS paid "
+            "FROM movies WHERE COALESCE(broken, 0) = 0"
+        )
+        return [dict(r) for r in await cur.fetchall()]
+
+    async def update_movie_title(self, code: str, title: Optional[str], category: Optional[str]) -> None:
+        await self.connect()
+        if category:
+            await self._conn.execute(
+                "UPDATE movies SET title = ?, category = ? WHERE code = ?",
+                (title, category, self.normalize_code(code)),
+            )
+        else:
+            await self._conn.execute(
+                "UPDATE movies SET title = ? WHERE code = ?", (title, self.normalize_code(code))
+            )
+        await self._conn.commit()
+
+    async def set_movie_paid(self, code: str, paid: bool) -> None:
+        await self.connect()
+        await self._conn.execute(
+            "UPDATE movies SET paid = ? WHERE code = ?", (1 if paid else 0, self.normalize_code(code))
+        )
+        await self._conn.commit()
+
+    async def replace_movie_file(self, code: str, file_id: str, file_type: str) -> None:
+        await self.connect()
+        await self._conn.execute(
+            "UPDATE movies SET file_id = ?, file_type = ?, broken = 0, checked_at = ? WHERE code = ?",
+            (file_id, file_type, self._now(), self.normalize_code(code)),
+        )
+        await self._conn.commit()
+
+    async def replace_part_file(self, code: str, part_number: int, file_id: str, file_type: str) -> bool:
+        await self.connect()
+        code = self.normalize_code(code)
+        cur = await self._conn.execute(
+            "UPDATE movie_parts SET file_id = ?, file_type = ?, broken = 0 WHERE code = ? AND part_number = ?",
+            (file_id, file_type, code, part_number),
+        )
+        if part_number == 1:
+            await self._conn.execute(
+                "UPDATE movies SET file_id = ?, file_type = ?, broken = 0, checked_at = ? WHERE code = ?",
+                (file_id, file_type, self._now(), code),
+            )
+        await self._conn.commit()
+        return cur.rowcount > 0
+
+    async def touch_user(self, telegram_id: int) -> None:
+        await self.connect()
+        await self._conn.execute(
+            "UPDATE users SET last_seen = ? WHERE telegram_id = ?", (self._now(), telegram_id)
+        )
+        await self._conn.commit()
+
+    async def count_active_since(self, since: str) -> int:
+        await self.connect()
+        cur = await self._conn.execute("SELECT COUNT(*) AS c FROM users WHERE last_seen >= ?", (since,))
+        row = await cur.fetchone()
+        return int(row["c"]) if row else 0
+
+    async def save_progress(self, user_id: int, code: str, part: int) -> None:
+        await self.connect()
+        await self._conn.execute(
+            """
+            INSERT INTO watch_progress (user_id, code, part, updated_at) VALUES (?, ?, ?, ?)
+            ON CONFLICT(user_id, code) DO UPDATE SET part = excluded.part, updated_at = excluded.updated_at
+            """,
+            (user_id, self.normalize_code(code), part, self._now()),
+        )
+        await self._conn.commit()
+
+    async def get_progress(self, user_id: int, code: str) -> Optional[int]:
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT part FROM watch_progress WHERE user_id = ? AND code = ?",
+            (user_id, self.normalize_code(code)),
+        )
+        row = await cur.fetchone()
+        return int(row["part"]) if row else None
+
+    async def get_rating_stats(self) -> Dict[str, tuple]:
+        """{kod: (o'rtacha baho, baholar soni)} — faqat yulduzcha baholar."""
+        await self.connect()
+        cur = await self._conn.execute(
+            "SELECT movie_code, AVG(rating) AS avg_r, COUNT(*) AS cnt FROM feedback "
+            "WHERE feedback_type = 'rating' AND rating IS NOT NULL GROUP BY movie_code"
+        )
+        return {r["movie_code"]: (float(r["avg_r"]), int(r["cnt"])) for r in await cur.fetchall()}
 
 
 db = Database()

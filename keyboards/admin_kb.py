@@ -19,6 +19,7 @@ BTN_BANNER = "🖼 Banner"
 BTN_TARIFF = "💳 Tariflar"
 BTN_USERS = "👤 Foydalanuvchi"
 BTN_HOME = "🏠 Bosh menu"
+BTN_HEALTH = "🩺 Kino nazorati"
 
 
 class AdminCB:
@@ -72,6 +73,7 @@ def admin_main_kb() -> ReplyKeyboardMarkup:
             [KeyboardButton(text=BTN_ADD_MOVIE), KeyboardButton(text=BTN_ADD_SERIES)],
             [KeyboardButton(text=BTN_LIST_MOVIES), KeyboardButton(text=BTN_DELETE_MOVIE)],
             [KeyboardButton(text=BTN_SEARCH_MOVIE), KeyboardButton(text=BTN_STATS)],
+            [KeyboardButton(text=BTN_HEALTH)],
             [KeyboardButton(text=BTN_EXPORT_DB), KeyboardButton(text=BTN_BROADCAST)],
             [KeyboardButton(text=BTN_SEND_USER), KeyboardButton(text=BTN_CONTEST)],
             [KeyboardButton(text=BTN_PROMO_ADMIN), KeyboardButton(text=BTN_MANAGE_ADMINS)],
@@ -90,7 +92,7 @@ def admin_basic_kb() -> ReplyKeyboardMarkup:
         keyboard=[
             [KeyboardButton(text=BTN_ADD_MOVIE), KeyboardButton(text=BTN_ADD_SERIES)],
             [KeyboardButton(text=BTN_LIST_MOVIES), KeyboardButton(text=BTN_DELETE_MOVIE)],
-            [KeyboardButton(text=BTN_SEARCH_MOVIE)],
+            [KeyboardButton(text=BTN_SEARCH_MOVIE), KeyboardButton(text=BTN_HEALTH)],
             [KeyboardButton(text=BTN_HOME)],
         ],
         resize_keyboard=True,
