@@ -258,15 +258,33 @@ async def select_package(callback: CallbackQuery, state: FSMContext, session, us
     await session.commit()
 
     narx = f"{pkg['price']:,}".replace(",", " ")      # 199 000
+    # 19.12.2026: to'lov yana bot ichida — karta katalogdan (bot_premium
+    # bilan bir manba), chek shu chatga keladi, admin tugma bilan tasdiqlaydi.
+    # Karta sozlanmagan bo'lsa, avvalgidek adminga yo'naltiramiz.
+    import html as _h
+    from bot.handlers.sotuv.bot_premium import _karta
+    karta = _karta()
     text = (
         f"📦 <b>{pkg['name']}</b>\n\n"
         f"💰 Narxi: <b>{narx} so'm</b>\n"
         f"📅 Muddati: <b>{pkg['days']} kun</b>\n\n"
-        "To'lov uchun adminga murojaat qiling — u to'lov usulini aytadi "
-        "va tasdiqlangach premium darhol ochiladi."
     )
-
-    await state.clear()
+    if karta:
+        k_raqam, _, k_egasi = karta.partition(" — ")
+        text += (
+            f"💳 Karta: <code>{_h.escape(k_raqam.strip())}</code>\n"
+            + (f"👤 {_h.escape(k_egasi.strip())}\n" if k_egasi.strip() else "")
+            + "<i>(raqam ustiga bossangiz, nusxa olinadi)</i>\n\n"
+            "1️⃣ Shu summani kartaga o'tkazing\n"
+            "2️⃣ Chekni (skrinshot yoki PDF) <b>shu chatga</b> yuboring\n\n"
+            "Admin chekni tekshirgach, kurs ochiladi va yopiq guruh havolasi shu yerga keladi."
+        )
+        await state.set_state(PaymentFlow.awaiting_receipt)
+        await state.update_data(payment_id=payment.id)
+    else:
+        text += ("To'lov uchun adminga murojaat qiling — u to'lov usulini aytadi "
+                 "va tasdiqlangach kurs darhol ochiladi.")
+        await state.clear()
     try:
         await callback.message.edit_text(text, reply_markup=admin_aloqa_kb())
     except Exception:
@@ -274,7 +292,7 @@ async def select_package(callback: CallbackQuery, state: FSMContext, session, us
     await callback.answer()
 
 
-@router.message(PaymentFlow.awaiting_receipt, F.photo)
+@router.message(PaymentFlow.awaiting_receipt, F.photo | F.document)
 async def receive_receipt(message: Message, state: FSMContext, session, user: User):
     data = await state.get_data()
     payment_id = data.get("payment_id")
@@ -286,8 +304,8 @@ async def receive_receipt(message: Message, state: FSMContext, session, user: Us
         await state.clear()
         return
 
-    largest = message.photo[-1]
-    payment.receipt_file_id = largest.file_id
+    fayl_id = message.photo[-1].file_id if message.photo else message.document.file_id
+    payment.receipt_file_id = fayl_id
     payment.status = "pending_review"
     await session.commit()
 
@@ -318,12 +336,12 @@ async def receive_receipt(message: Message, state: FSMContext, session, user: Us
     bot: Bot = message.bot
     for admin_id in settings.admin_ids_list:
         try:
-            await bot.send_photo(
-                admin_id,
-                photo=largest.file_id,
-                caption=admin_text,
-                reply_markup=payment_verify_kb(payment.id),
-            )
+            if message.photo:
+                await bot.send_photo(admin_id, photo=fayl_id, caption=admin_text,
+                                     reply_markup=payment_verify_kb(payment.id))
+            else:
+                await bot.send_document(admin_id, document=fayl_id, caption=admin_text,
+                                        reply_markup=payment_verify_kb(payment.id))
         except Exception:
             pass
 
