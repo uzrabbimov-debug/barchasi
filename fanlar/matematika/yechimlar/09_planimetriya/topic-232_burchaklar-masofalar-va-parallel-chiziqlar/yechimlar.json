@@ -1,0 +1,2158 @@
+{
+ "_meta": {
+  "mavzu_id": 232,
+  "mavzu": "Burchaklar, masofalar va parallel chiziqlar",
+  "kitob_yechimi": 149,
+  "usul_namunasi": 37
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 41955,
+   "kitob": "Muallif - IDC Geometriya 1-mavzu shabloni asosida",
+   "raqam": null,
+   "savol": "$210^{\\circ}$ burchakni radianda ifodalang.",
+   "javob": "B",
+   "usul_id": 1451,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $\\alpha=210^{\\circ}$. \\quad \\textbf{Topish:} $\\alpha$ radianda -- ?",
+    "Gradusdan radianga o'tish: $\\alpha_{\\text{rad}}=\\alpha^{\\circ}\\cdot\\dfrac{\\pi}{180}$.",
+    "$210\\cdot\\dfrac{\\pi}{180}=\\dfrac{210\\pi}{180}$.",
+    "Kasrni qisqartiramiz: $\\dfrac{210}{180}=\\dfrac{7}{6}$.",
+    "$\\alpha=\\dfrac{7\\pi}{6}$ rad. Tekshirish: $\\dfrac{7\\pi}{6}$ $-$ bu $\\pi$ dan katta, ya'ni $180^{\\circ}$ dan katta burchak -- shartga mos."
+   ]
+  },
+  {
+   "savol_id": 41956,
+   "kitob": "Muallif - IDC Geometriya 1-mavzu shabloni asosida",
+   "raqam": null,
+   "savol": "$\\dfrac{5\\pi}{12}$ radian burchak necha gradusga teng?",
+   "javob": "C",
+   "usul_id": 1451,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $\\alpha=\\dfrac{5\\pi}{12}$ rad. \\quad \\textbf{Topish:} $\\alpha$ gradusda -- ?",
+    "Radiandan gradusga o'tish: $\\alpha^{\\circ}=\\alpha_{\\text{rad}}\\cdot\\dfrac{180}{\\pi}$.",
+    "$\\dfrac{5\\pi}{12}\\cdot\\dfrac{180}{\\pi}$ -- $\\pi$ qisqaradi.",
+    "$\\dfrac{5\\cdot180}{12}=\\dfrac{900}{12}$.",
+    "$\\alpha=75^{\\circ}$. Tekshirish: $\\dfrac{\\pi}{12}=15^{\\circ}$, demak $\\dfrac{5\\pi}{12}=5\\cdot15^{\\circ}=75^{\\circ}$."
+   ]
+  },
+  {
+   "savol_id": 42053,
+   "kitob": "IDC Geometriya",
+   "raqam": "1",
+   "savol": "$AB=12$, $BC=8$, $AC=?$",
+   "javob": "$AC=20$",
+   "usul_id": 10217,
+   "qadamlar": [
+    "Berilgan: $AB=12$, $BC=8$. Topish kerak: $AC$.",
+    "$B$ nuqta $A$ va $C$ orasida yotadi, shuning uchun $AC=AB+BC$.",
+    "$AC=12+8=20$."
+   ]
+  },
+  {
+   "savol_id": 42054,
+   "kitob": "IDC Geometriya",
+   "raqam": "2",
+   "savol": "$AB=18$, $AC=30$, $BC=?$",
+   "javob": "$BC=12$",
+   "usul_id": 10217,
+   "qadamlar": [
+    "Berilgan: $AB=18$, $AC=30$. Topish kerak: $BC$.",
+    "$AC=AB+BC$ dan $BC=AC-AB$.",
+    "$BC=30-18=12$."
+   ]
+  },
+  {
+   "savol_id": 42055,
+   "kitob": "IDC Geometriya",
+   "raqam": "3",
+   "savol": "$AB:BC=4:3$, $AC=42$, $BC=?$",
+   "javob": "$BC=18$",
+   "usul_id": 10218,
+   "qadamlar": [
+    "Berilgan: $AB:BC=4:3$, $AC=42$. Topish kerak: $BC$.",
+    "$AB=4k$, $BC=3k$ deb olamiz; $AC=AB+BC=7k$.",
+    "$7k=42$, demak $k=6$.",
+    "$BC=3k=18$."
+   ]
+  },
+  {
+   "savol_id": 42056,
+   "kitob": "IDC Geometriya",
+   "raqam": "4",
+   "savol": "$AB:BC=5:4$, $AC=36$, $AB=?$",
+   "javob": "$AB=20$",
+   "usul_id": 10218,
+   "qadamlar": [
+    "Berilgan: $AB:BC=5:4$, $AC=36$. Topish kerak: $AB$.",
+    "$AB=5k$, $BC=4k$; $AC=9k$.",
+    "$9k=36$, demak $k=4$.",
+    "$AB=5k=20$."
+   ]
+  },
+  {
+   "savol_id": 42057,
+   "kitob": "IDC Geometriya",
+   "raqam": "5",
+   "savol": "$AB:BD:DC=2:2:3$, $\\dfrac{AB}{BC}=?$",
+   "javob": "$\\dfrac{2}{5}$",
+   "usul_id": 10218,
+   "qadamlar": [
+    "Berilgan: $AB:BD:DC=2:2:3$. Topish kerak: $\\dfrac{AB}{BC}$.",
+    "$AB=2k$, $BD=2k$, $DC=3k$ deb olamiz.",
+    "$D$ nuqta $B$ va $C$ orasida: $BC=BD+DC=5k$.",
+    "$\\dfrac{AB}{BC}=\\dfrac{2k}{5k}=\\dfrac{2}{5}$."
+   ]
+  },
+  {
+   "savol_id": 42058,
+   "kitob": "IDC Geometriya",
+   "raqam": "6",
+   "savol": "$AB:BD:DC=2:2:3$, $\\dfrac{AB+CD}{BD}=?$",
+   "javob": "$\\dfrac{5}{2}$",
+   "usul_id": 10218,
+   "qadamlar": [
+    "Berilgan: $AB:BD:DC=2:2:3$. Topish kerak: $\\dfrac{AB+CD}{BD}$.",
+    "$AB=2k$, $BD=2k$, $CD=DC=3k$.",
+    "$\\dfrac{AB+CD}{BD}=\\dfrac{2k+3k}{2k}=\\dfrac{5}{2}$."
+   ]
+  },
+  {
+   "savol_id": 42059,
+   "kitob": "IDC Geometriya",
+   "raqam": "7",
+   "savol": "$AD=DE$, $EC=CB$, $AB=48$, $DC=?$",
+   "javob": "$DC=24$",
+   "usul_id": 10219,
+   "qadamlar": [
+    "Berilgan: $AD=DE$, $EC=CB$, $AB=48$. Topish kerak: $DC$.",
+    "$AB=AD+DE+EC+CB$.",
+    "$AD=DE$ va $EC=CB$ bo'lgani uchun $AB=2(DE+EC)=2\\cdot DC$.",
+    "$DC=48:2=24$."
+   ]
+  },
+  {
+   "savol_id": 42060,
+   "kitob": "IDC Geometriya",
+   "raqam": "8",
+   "savol": "$AD=DE$, $EC=CB$, $CD=20$, $AB=?$",
+   "javob": "$AB=40$",
+   "usul_id": 10219,
+   "qadamlar": [
+    "Berilgan: $AD=DE$, $EC=CB$, $CD=20$. Topish kerak: $AB$.",
+    "$AB=2\\cdot DC$ (7-masaladagi kabi).",
+    "$AB=2\\cdot20=40$."
+   ]
+  },
+  {
+   "savol_id": 42061,
+   "kitob": "IDC Geometriya",
+   "raqam": "9",
+   "savol": "$AC=34$, $x=?$",
+   "javob": "$x=6$",
+   "usul_id": 10217,
+   "qadamlar": [
+    "Berilgan: $AB=2x+1$, $BD=2x+3$, $DC=x$, $AC=34$. Topish kerak: $x$.",
+    "$AC=AB+BD+DC$.",
+    "$(2x+1)+(2x+3)+x=34$, ya'ni $5x+4=34$.",
+    "$5x=30$, demak $x=6$."
+   ]
+  },
+  {
+   "savol_id": 42062,
+   "kitob": "IDC Geometriya",
+   "raqam": "10",
+   "savol": "$AC=29$, $BD=?$",
+   "javob": "$BD=13$",
+   "usul_id": 10217,
+   "qadamlar": [
+    "Berilgan: $AB=2x+1$, $BD=2x+3$, $DC=x$, $AC=29$. Topish kerak: $BD$.",
+    "$5x+4=29$, demak $x=5$.",
+    "$BD=2x+3=13$."
+   ]
+  },
+  {
+   "savol_id": 42063,
+   "kitob": "IDC Geometriya",
+   "raqam": "11",
+   "savol": "$AD=24$, $BC=?$",
+   "javob": "$BC=18$",
+   "usul_id": 10217,
+   "qadamlar": [
+    "Berilgan: $AB=2x+1$, $BD=2x+3$, $DC=x$, $AD=24$. Topish kerak: $BC$.",
+    "$AD=AB+BD=(2x+1)+(2x+3)=4x+4$.",
+    "$4x+4=24$, demak $x=5$.",
+    "$BC=BD+DC=(2x+3)+x=3x+3=18$."
+   ]
+  },
+  {
+   "savol_id": 42064,
+   "kitob": "IDC Geometriya",
+   "raqam": "12",
+   "savol": "$AC:CB=AD:DC=2:1$, $AB=45$, $CD=?$",
+   "javob": "$CD=10$",
+   "usul_id": 10218,
+   "qadamlar": [
+    "Berilgan: $AC:CB=AD:DC=2:1$, $AB=45$. Topish kerak: $CD$.",
+    "$C$ nuqta $AB$ ni $2:1$ nisbatda bo'ladi: $AC=\\dfrac{2}{3}\\cdot45=30$.",
+    "$D$ nuqta $AC$ ni $2:1$ nisbatda bo'ladi: $DC=\\dfrac{1}{3}\\cdot30=10$."
+   ]
+  },
+  {
+   "savol_id": 42065,
+   "kitob": "IDC Geometriya",
+   "raqam": "13",
+   "savol": "$AC:CB=AD:DC=2:1$, $AB=54$, $BD=?$",
+   "javob": "$BD=30$",
+   "usul_id": 10218,
+   "qadamlar": [
+    "Berilgan: $AC:CB=AD:DC=2:1$, $AB=54$. Topish kerak: $BD$.",
+    "$AC=\\dfrac{2}{3}\\cdot54=36$, demak $CB=18$.",
+    "$DC=\\dfrac{1}{3}\\cdot36=12$.",
+    "$BD=DC+CB=12+18=30$."
+   ]
+  },
+  {
+   "savol_id": 42066,
+   "kitob": "IDC Geometriya",
+   "raqam": "14",
+   "savol": "$AB=30$, $AG=15$, $EB=20$, $EG=?$",
+   "javob": "$EG=5$",
+   "usul_id": 10220,
+   "qadamlar": [
+    "Berilgan: $AB=30$, $AG=15$, $EB=20$. Topish kerak: $EG$.",
+    "$AG$ va $EB$ kesmalar $EG$ bo'lagida ustma-ust tushadi:",
+    "$AG+EB=AB+EG$.",
+    "$EG=15+20-30=5$."
+   ]
+  },
+  {
+   "savol_id": 42067,
+   "kitob": "IDC Geometriya",
+   "raqam": "15",
+   "savol": "$AD=5$, $AG=15$, $EB=20$, $AB=30$, $DE=?$",
+   "javob": "$DE=5$",
+   "usul_id": 10220,
+   "qadamlar": [
+    "Berilgan: $AD=5$, $AG=15$, $EB=20$, $AB=30$. Topish kerak: $DE$.",
+    "$AE=AB-EB=30-20=10$.",
+    "$DE=AE-AD=10-5=5$."
+   ]
+  },
+  {
+   "savol_id": 42068,
+   "kitob": "IDC Geometriya",
+   "raqam": "16",
+   "savol": "$\\angle AOB=30^{\\circ}$, $\\angle BOC=20^{\\circ}$, $\\angle AOC=?$",
+   "javob": "$50^\\circ$",
+   "usul_id": 1453,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=30^\\circ$, $\\angle BOC=20^\\circ$. Topish kerak: $\\angle AOC$.",
+    "$OB$ nur $\\angle AOC$ ning ichida: $\\angle AOC=\\angle AOB+\\angle BOC$.",
+    "$\\angle AOC=30^\\circ+20^\\circ=50^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42069,
+   "kitob": "IDC Geometriya",
+   "raqam": "17",
+   "savol": "$\\angle AOC=57^{\\circ}$, $\\angle BOC=25^{\\circ}$, $\\angle AOB=?$",
+   "javob": "$32^\\circ$",
+   "usul_id": 1453,
+   "qadamlar": [
+    "Berilgan: $\\angle AOC=57^\\circ$, $\\angle BOC=25^\\circ$. Topish kerak: $\\angle AOB$.",
+    "$\\angle AOB=\\angle AOC-\\angle BOC$.",
+    "$\\angle AOB=57^\\circ-25^\\circ=32^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42070,
+   "kitob": "IDC Geometriya",
+   "raqam": "18",
+   "savol": "$\\angle AOC=63^{\\circ}$, $x=?$",
+   "javob": "$x=21^\\circ$",
+   "usul_id": 1453,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=2x$, $\\angle BOC=x$, $\\angle AOC=63^\\circ$. Topish kerak: $x$.",
+    "$2x+x=63^\\circ$, ya'ni $3x=63^\\circ$.",
+    "$x=21^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42071,
+   "kitob": "IDC Geometriya",
+   "raqam": "19",
+   "savol": "$\\angle AOC=110^{\\circ}$, $x=?$",
+   "javob": "$x=45^\\circ$",
+   "usul_id": 1453,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=x$, $\\angle BOC=x+20^\\circ$, $\\angle AOC=110^\\circ$. Topish kerak: $x$.",
+    "$x+(x+20^\\circ)=110^\\circ$, ya'ni $2x=90^\\circ$.",
+    "$x=45^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42072,
+   "kitob": "IDC Geometriya",
+   "raqam": "20",
+   "savol": "$\\angle AOC=120^{\\circ}$, $\\angle BOC=?$",
+   "javob": "$\\angle BOC=75^\\circ$",
+   "usul_id": 1453,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=x-10^\\circ$, $\\angle BOC=x+20^\\circ$, $\\angle AOC=120^\\circ$. Topish kerak: $\\angle BOC$.",
+    "$(x-10^\\circ)+(x+20^\\circ)=120^\\circ$, ya'ni $2x+10^\\circ=120^\\circ$.",
+    "$x=55^\\circ$.",
+    "$\\angle BOC=x+20^\\circ=75^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42073,
+   "kitob": "IDC Geometriya",
+   "raqam": "21",
+   "savol": "$\\angle BOC=50^{\\circ}$, $\\angle AOB=?$",
+   "javob": "$130^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: $A$, $O$, $C$ bir to'g'ri chiziqda; $\\angle BOC=50^\\circ$. Topish kerak: $\\angle AOB$.",
+    "$\\angle AOB$ va $\\angle BOC$ qo'shni burchaklar: yig'indisi $180^\\circ$.",
+    "$\\angle AOB=180^\\circ-50^\\circ=130^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42074,
+   "kitob": "IDC Geometriya",
+   "raqam": "22",
+   "savol": "$x=?$",
+   "javob": "$x=60^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=2x$, $\\angle BOC=x$, qo'shni burchaklar. Topish kerak: $x$.",
+    "$2x+x=180^\\circ$, ya'ni $3x=180^\\circ$.",
+    "$x=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42075,
+   "kitob": "IDC Geometriya",
+   "raqam": "23",
+   "savol": "$x=?$",
+   "javob": "$x=75^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=x+20^\\circ$, $\\angle BOC=x+10^\\circ$, qo'shni burchaklar. Topish kerak: $x$.",
+    "$(x+20^\\circ)+(x+10^\\circ)=180^\\circ$, ya'ni $2x+30^\\circ=180^\\circ$.",
+    "$x=75^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42076,
+   "kitob": "IDC Geometriya",
+   "raqam": "24",
+   "savol": "$x=?$",
+   "javob": "$x=20^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: Yoyilgan burchak $4x$, $3x$, $2x$ ga bo'lingan. Topish kerak: $x$.",
+    "$4x+3x+2x=180^\\circ$, ya'ni $9x=180^\\circ$.",
+    "$x=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42077,
+   "kitob": "IDC Geometriya",
+   "raqam": "25",
+   "savol": "$\\dfrac{\\alpha}{4}=\\dfrac{\\beta}{5}=\\dfrac{\\gamma}{3}$,\\ \\ $\\alpha=?$, $\\beta=?$, $\\gamma=?$",
+   "javob": "$\\alpha=60^\\circ$, $\\beta=75^\\circ$, $\\gamma=45^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: $\\dfrac{\\alpha}{4}=\\dfrac{\\beta}{5}=\\dfrac{\\gamma}{3}$, yoyilgan burchak. Topish kerak: $\\alpha$, $\\beta$, $\\gamma$.",
+    "$\\alpha=4k$, $\\beta=5k$, $\\gamma=3k$ deb olamiz.",
+    "$4k+5k+3k=180^\\circ$, ya'ni $12k=180^\\circ$, $k=15^\\circ$.",
+    "$\\alpha=60^\\circ$, $\\beta=75^\\circ$, $\\gamma=45^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42078,
+   "kitob": "IDC Geometriya",
+   "raqam": "26",
+   "savol": "$DO\\perp OC$, $\\angle AOD=?$",
+   "javob": "$160^\\circ$",
+   "usul_id": 1448,
+   "qadamlar": [
+    "Berilgan: $DO\\perp OC$, $\\angle AOC=110^\\circ$. Topish kerak: $\\angle AOD$.",
+    "$DO\\perp OC$ bo'lgani uchun $\\angle DOC=90^\\circ$.",
+    "$O$ dan uchta nur chiqadi, ular atrofidagi to'liq burchak $360^\\circ$.",
+    "$\\angle AOD=360^\\circ-\\angle DOC-\\angle COA=360^\\circ-90^\\circ-110^\\circ=160^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42079,
+   "kitob": "IDC Geometriya",
+   "raqam": "27",
+   "savol": "$DO\\perp OC$, $x=?$",
+   "javob": "$x=120^\\circ$",
+   "usul_id": 1452,
+   "qadamlar": [
+    "Berilgan: $DO\\perp OC$, $\\angle DOA=x+40^\\circ$, $\\angle AOC=x-10^\\circ$. Topish kerak: $x$.",
+    "Uchala burchak $O$ atrofida to'la burchakni tashkil qiladi.",
+    "$90^\\circ+(x+40^\\circ)+(x-10^\\circ)=360^\\circ$.",
+    "$2x+120^\\circ=360^\\circ$, demak $x=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42080,
+   "kitob": "IDC Geometriya",
+   "raqam": "28",
+   "savol": "$x=?$",
+   "javob": "$x=36^\\circ$",
+   "usul_id": 1452,
+   "qadamlar": [
+    "Berilgan: $O$ atrofidagi burchaklar $4x$, $3x$, $2x$, $x$. Topish kerak: $x$.",
+    "$4x+3x+2x+x=360^\\circ$, ya'ni $10x=360^\\circ$.",
+    "$x=36^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42081,
+   "kitob": "IDC Geometriya",
+   "raqam": "29",
+   "savol": "$x=?$",
+   "javob": "$x=105^\\circ$",
+   "usul_id": 1452,
+   "qadamlar": [
+    "Berilgan: $O$ atrofidagi burchaklar $x+15^\\circ$, $x+10^\\circ$, $x+20^\\circ$. Topish kerak: $x$.",
+    "$3x+45^\\circ=360^\\circ$.",
+    "$3x=315^\\circ$, demak $x=105^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42082,
+   "kitob": "IDC Geometriya",
+   "raqam": "30",
+   "savol": "$AO\\perp OC$, $\\angle AOB=20^{\\circ}$, $\\angle DOC=?$",
+   "javob": "$110^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: $D$, $O$, $B$ bir to'g'ri chiziqda; $AO\\perp OC$, $\\angle AOB=20^\\circ$. Topish kerak: $\\angle DOC$.",
+    "$\\angle BOC=\\angle AOC-\\angle AOB=90^\\circ-20^\\circ=70^\\circ$.",
+    "$\\angle DOC$ va $\\angle BOC$ qo'shni: $\\angle DOC=180^\\circ-70^\\circ=110^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42083,
+   "kitob": "IDC Geometriya",
+   "raqam": "31",
+   "savol": "$x=?$",
+   "javob": "$x=30^\\circ$",
+   "usul_id": 1447,
+   "qadamlar": [
+    "Berilgan: $2x-40^\\circ$ va $x-10^\\circ$ vertikal burchaklar. Topish kerak: $x$.",
+    "Vertikal burchaklar teng: $2x-40^\\circ=x-10^\\circ$.",
+    "$x=30^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42084,
+   "kitob": "IDC Geometriya",
+   "raqam": "32",
+   "savol": "$\\angle AOC+\\angle BOD=50^{\\circ}$, $\\angle AOD=?$",
+   "javob": "$155^\\circ$",
+   "usul_id": 1447,
+   "qadamlar": [
+    "Berilgan: $\\angle AOC+\\angle BOD=50^\\circ$. Topish kerak: $\\angle AOD$.",
+    "$\\angle AOC$ va $\\angle BOD$ vertikal burchaklar, demak teng.",
+    "Har biri $50^\\circ:2=25^\\circ$.",
+    "$\\angle AOD$ ularning qo'shnisi: $180^\\circ-25^\\circ=155^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42085,
+   "kitob": "IDC Geometriya",
+   "raqam": "33",
+   "savol": "$OC$ nur $\\angle AOB$ ning bissektrisasi, $\\angle BOC=25^{\\circ}$ $\\angle AOB=?$",
+   "javob": "$50^\\circ$",
+   "usul_id": 1449,
+   "qadamlar": [
+    "Berilgan: $OC$ -- $\\angle AOB$ bissektrisasi, $\\angle BOC=25^\\circ$. Topish kerak: $\\angle AOB$.",
+    "Bissektrisa burchakni teng ikkiga bo'ladi.",
+    "$\\angle AOB=2\\cdot25^\\circ=50^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42086,
+   "kitob": "IDC Geometriya",
+   "raqam": "34",
+   "savol": "$OD$ nur $\\angle COB$ ning bissektrisasi, $\\angle BOD=30^{\\circ}$, $\\angle AOC=?$",
+   "javob": "$120^\\circ$",
+   "usul_id": 1449,
+   "qadamlar": [
+    "Berilgan: $A$, $O$, $B$ bir to'g'ri chiziqda; $OD$ -- $\\angle COB$ bissektrisasi, $\\angle BOD=30^\\circ$. Topish kerak: $\\angle AOC$.",
+    "$\\angle COB=2\\cdot30^\\circ=60^\\circ$.",
+    "$\\angle AOC=180^\\circ-60^\\circ=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42087,
+   "kitob": "IDC Geometriya",
+   "raqam": "35",
+   "savol": "$\\angle COB=32^{\\circ}$; $\\angle DOC=86^{\\circ}$, $OE-\\angle AOD$ ning bissektrisasi. $\\alpha=?$",
+   "javob": "$\\alpha=31^\\circ$",
+   "usul_id": 1449,
+   "qadamlar": [
+    "Berilgan: $\\angle COB=32^\\circ$, $\\angle DOC=86^\\circ$, $OE$ -- $\\angle AOD$ bissektrisasi. Topish kerak: $\\alpha$.",
+    "$\\angle AOD=180^\\circ-86^\\circ-32^\\circ=62^\\circ$.",
+    "$\\alpha=62^\\circ:2=31^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42088,
+   "kitob": "IDC Geometriya",
+   "raqam": "36",
+   "savol": "$OE$ nur $\\angle AOC$ ning, $OD$ nur $\\angle COB$ ning bissektrisasi. $\\angle EOD=?$",
+   "javob": "$90^\\circ$",
+   "usul_id": 1454,
+   "qadamlar": [
+    "Berilgan: $A$, $O$, $B$ bir to'g'ri chiziqda; $OE$ -- $\\angle AOC$ ning, $OD$ -- $\\angle COB$ ning bissektrisasi. Topish kerak: $\\angle EOD$.",
+    "$\\angle EOD=\\dfrac{\\angle AOC}{2}+\\dfrac{\\angle COB}{2}=\\dfrac{\\angle AOC+\\angle COB}{2}$.",
+    "$\\angle AOC+\\angle COB=180^\\circ$, demak $\\angle EOD=90^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42089,
+   "kitob": "IDC Geometriya",
+   "raqam": "37",
+   "savol": "$\\angle AOB=130^{\\circ}$,\\ \\ $OE$ nur $\\angle AOC$ ning, $OD$ nur $\\angle COB$ ning bissektrisasi. $\\angle EOD=?$",
+   "javob": "$65^\\circ$",
+   "usul_id": 1454,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=130^\\circ$; $OE$ -- $\\angle AOC$ ning, $OD$ -- $\\angle COB$ ning bissektrisasi. Topish kerak: $\\angle EOD$.",
+    "$\\angle EOD=\\dfrac{\\angle AOC}{2}+\\dfrac{\\angle COB}{2}=\\dfrac{\\angle AOB}{2}$.",
+    "$\\angle EOD=130^\\circ:2=65^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42090,
+   "kitob": "IDC Geometriya",
+   "raqam": "38",
+   "savol": "$\\angle AOB=140^{\\circ}$, $\\angle GOC=40^{\\circ}$, $OE$ nur $\\angle AOG$ ning, $OD$ nur $\\angle COB$ ning bissektrisasi. $\\angle EOD=?$",
+   "javob": "$90^\\circ$",
+   "usul_id": 1454,
+   "qadamlar": [
+    "Berilgan: $\\angle AOB=140^\\circ$, $\\angle GOC=40^\\circ$; $OE$ -- $\\angle AOG$ ning, $OD$ -- $\\angle COB$ ning bissektrisasi. Topish kerak: $\\angle EOD$.",
+    "$\\angle AOG+\\angle COB=\\angle AOB-\\angle GOC=140^\\circ-40^\\circ=100^\\circ$.",
+    "$\\angle EOG+\\angle COD=\\dfrac{100^\\circ}{2}=50^\\circ$.",
+    "$\\angle EOD=50^\\circ+\\angle GOC=50^\\circ+40^\\circ=90^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42091,
+   "kitob": "IDC Geometriya",
+   "raqam": "39",
+   "savol": "$A$, $B$, $C$ nuqtalar berilgan tartibda bir to'g'ri chiziqda yotadi. Agar $AB=500$ cm, $BC=400$ cm bo'lsa, $AC$ masofani (cm) toping.",
+   "javob": "$AC=900$ cm",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $A$, $B$, $C$ shu tartibda; $AB=500$ cm, $BC=400$ cm. Topish kerak: $AC$.",
+    "$B$ nuqta $A$ va $C$ orasida: $AC=AB+BC$.",
+    "$AC=500+400=900$ (cm)."
+   ]
+  },
+  {
+   "savol_id": 42092,
+   "kitob": "IDC Geometriya",
+   "raqam": "40",
+   "savol": "$A$, $C$, $B$ nuqtalar berilgan tartibda bir to'g'ri chiziqda yotadi. Agar $AB=600$ cm, $BC=200$ cm bo'lsa, $AC$ masofani (cm) toping.",
+   "javob": "$AC=400$ cm",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $A$, $C$, $B$ shu tartibda; $AB=600$ cm, $BC=200$ cm. Topish kerak: $AC$.",
+    "$C$ nuqta $A$ va $B$ orasida: $AB=AC+CB$.",
+    "$AC=600-200=400$ (cm)."
+   ]
+  },
+  {
+   "savol_id": 42093,
+   "kitob": "IDC Geometriya",
+   "raqam": "41",
+   "savol": "$C$, $A$, $B$ nuqtalar berilgan tartibda bir to'g'ri chiziqda yotadi. Agar $AB=500$ cm, $BC=700$ cm bo'lsa, $AC$ masofani (cm) toping.",
+   "javob": "$AC=200$ cm",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $C$, $A$, $B$ shu tartibda; $AB=500$ cm, $BC=700$ cm. Topish kerak: $AC$.",
+    "$A$ nuqta $C$ va $B$ orasida: $BC=AC+AB$.",
+    "$AC=700-500=200$ (cm)."
+   ]
+  },
+  {
+   "savol_id": 42094,
+   "kitob": "IDC Geometriya",
+   "raqam": "42",
+   "savol": "$A$, $B$, $C$ nuqtalar bir to'g'ri chiziqda yotadi. Agar $AB=600$ cm, $BC=400$ cm bo'lsa, $AC$ masofani(cm) toping.",
+   "javob": "$AC=1000$ cm yoki $AC=200$ cm",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $A$, $B$, $C$ bir to'g'ri chiziqda; $AB=600$ cm, $BC=400$ cm. Topish kerak: $AC$.",
+    "Nuqtalar tartibi berilmagan, shuning uchun ikki hol bor.",
+    "$C$ nuqta $B$ dan tashqarida: $AC=600+400=1000$ (cm).",
+    "$C$ nuqta $A$ va $B$ orasida: $AC=600-400=200$ (cm)."
+   ]
+  },
+  {
+   "savol_id": 42095,
+   "kitob": "IDC Geometriya",
+   "raqam": "43",
+   "savol": "$A$, $B$, $C$ nuqtalar bir to'g'ri chiziqda yotadi. Agar $AB=900$ cm, $BC=400$ cm bo'lsa, $AC$ masofani (cm) toping.",
+   "javob": "$AC=1300$ cm yoki $AC=500$ cm",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $A$, $B$, $C$ bir to'g'ri chiziqda; $AB=900$ cm, $BC=400$ cm. Topish kerak: $AC$.",
+    "Ikki hol: $AC=900+400=1300$ (cm) yoki $AC=900-400=500$ (cm)."
+   ]
+  },
+  {
+   "savol_id": 42096,
+   "kitob": "IDC Geometriya",
+   "raqam": "44",
+   "savol": "$A$, $B$, $C$ nuqtalar bir to'g'ri chiziqda yotadi. Agar $AB=1200$ cm, $BC=400$ cm bo'lsa, $AC$ masofani (cm) toping.",
+   "javob": "$AC=1600$ cm yoki $AC=800$ cm",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $A$, $B$, $C$ bir to'g'ri chiziqda; $AB=1200$ cm, $BC=400$ cm. Topish kerak: $AC$.",
+    "Ikki hol: $AC=1200+400=1600$ (cm) yoki $AC=1200-400=800$ (cm)."
+   ]
+  },
+  {
+   "savol_id": 42097,
+   "kitob": "IDC Geometriya",
+   "raqam": "45",
+   "savol": "$A$ va $B$ nuqtalar orasidagi masofa $500$, $B$ va $C$ nuqtalar orasidagi masofa $400$ bo'lsa, $A$ va $C$ nuqtalar orasidagi masofani (cm) toping.",
+   "javob": "Aniqlab bo'lmaydi",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $AB=500$, $BC=400$. Topish kerak: $AC$.",
+    "Masalada $A$, $B$, $C$ nuqtalar bir to'g'ri chiziqda yotishi aytilmagan.",
+    "Ular uchburchak uchlari ham bo'lishi mumkin: u holda $100<AC<900$ oralig'idagi istalgan qiymat bo'ladi.",
+    "Shuning uchun $AC$ ning aniq qiymati topilmaydi."
+   ]
+  },
+  {
+   "savol_id": 42098,
+   "kitob": "IDC Geometriya",
+   "raqam": "46",
+   "savol": "$A$ va $B$ nuqtalar orasidagi masofa $700$, $B$ va $C$ nuqtalar orasidagi masofa $800$ bo'lsa, $A$ va $C$ nuqtalar orasidagi masofani toping.",
+   "javob": "Aniqlab bo'lmaydi",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $AB=700$, $BC=800$. Topish kerak: $AC$.",
+    "Masalada $A$, $B$, $C$ nuqtalar bir to'g'ri chiziqda yotishi aytilmagan.",
+    "Ular uchburchak uchlari ham bo'lishi mumkin: u holda $100<AC<1500$ oralig'idagi istalgan qiymat bo'ladi.",
+    "Shuning uchun $AC$ ning aniq qiymati topilmaydi."
+   ]
+  },
+  {
+   "savol_id": 42099,
+   "kitob": "IDC Geometriya",
+   "raqam": "47",
+   "savol": "$A$ va $B$ nuqtalar orasidagi masofa $300$, $B$ va $C$ nuqtalar orasidagi masofa $200$ bo'lsa, $A$ va $C$ nuqtalar orasidagi (cm) masofani toping.",
+   "javob": "Aniqlab bo'lmaydi",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $AB=300$, $BC=200$. Topish kerak: $AC$.",
+    "Masalada $A$, $B$, $C$ nuqtalar bir to'g'ri chiziqda yotishi aytilmagan.",
+    "Ular uchburchak uchlari ham bo'lishi mumkin: u holda $100<AC<500$ oralig'idagi istalgan qiymat bo'ladi.",
+    "Shuning uchun $AC$ ning aniq qiymati topilmaydi."
+   ]
+  },
+  {
+   "savol_id": 42100,
+   "kitob": "IDC Geometriya",
+   "raqam": "48",
+   "savol": "$A$ va $B$ nuqtalar orasidagi masofa $500$, $B$ va $C$ nuqtalar orasidagi masofa $200$ bo'lsa, $A$ va $C$ nuqtalar orasidagi (cm) masofa qanday qiymatlar qabul qilishi mumkin?",
+   "javob": "$[300;700]$",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $AB=500$, $BC=200$. Topish kerak: $AC$ ning mumkin bo'lgan qiymatlari.",
+    "Nuqtalar bir to'g'ri chiziqda deyilmagan, shuning uchun uchburchak tengsizligi ishlatiladi: $|AB-BC|\\le AC\\le AB+BC$.",
+    "$300\\le AC\\le 700$; chegaralar nuqtalar bir to'g'ri chiziqda yotgan holda hosil bo'ladi."
+   ]
+  },
+  {
+   "savol_id": 42101,
+   "kitob": "IDC Geometriya",
+   "raqam": "49",
+   "savol": "To'g'ri chiziqdagi $A$, $B$, $C$ nuqtalar uchun $AB=8,3\\ cm$, $AC=10,6 cm$ va $BC=2,3\\ cm$ ekani ma'lum. $A$, $B$, $C$ nuqtalarning qaysi biri qolgan ikkitasining o'rtasida yotadi?",
+   "javob": "$B$",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $AB=8{,}3$ cm, $AC=10{,}6$ cm, $BC=2{,}3$ cm. Topish kerak: qaysi nuqta o'rtada.",
+    "Qaysi uzunlik qolgan ikkitasining yig'indisiga tengligini tekshiramiz.",
+    "$AB+BC=8{,}3+2{,}3=10{,}6=AC$.",
+    "Demak $B$ nuqta $A$ va $C$ orasida yotadi."
+   ]
+  },
+  {
+   "savol_id": 42102,
+   "kitob": "IDC Geometriya",
+   "raqam": "50",
+   "savol": "To'g'ri chiziqdagi $A$, $B$, $C$ nuqtalar uchun $AB=20\\ cm$, $AC=7\\ cm$ va $BC=13\\ cm$ ekani ma'lum. $A$, $B$, $C$ nuqtalarning qaysi biri qolgan ikkitasining o'rtasida yotadi?",
+   "javob": "$C$",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $AB=20$ cm, $AC=7$ cm, $BC=13$ cm. Topish kerak: qaysi nuqta o'rtada.",
+    "$AC+CB=7+13=20=AB$.",
+    "Demak $C$ nuqta $A$ va $B$ orasida yotadi."
+   ]
+  },
+  {
+   "savol_id": 42103,
+   "kitob": "IDC Geometriya",
+   "raqam": "51",
+   "savol": "To'g'ri chiziqdagi $A$, $B$, $C$ nuqtalar uchun $AB=15\\ cm$, $AC=20\\ cm$ va $BC=35\\ cm$ ekani ma'lum. $A$, $B$, $C$ nuqtalarning qaysi biri qolgan ikkitasining o'rtasida yotadi?",
+   "javob": "$A$",
+   "usul_id": 10221,
+   "qadamlar": [
+    "Berilgan: $AB=15$ cm, $AC=20$ cm, $BC=35$ cm. Topish kerak: qaysi nuqta o'rtada.",
+    "$BA+AC=15+20=35=BC$.",
+    "Demak $A$ nuqta $B$ va $C$ orasida yotadi."
+   ]
+  },
+  {
+   "savol_id": 42104,
+   "kitob": "IDC Geometriya",
+   "raqam": "52",
+   "savol": "Soatning minut mili $8$ minutda necha gradusga buriladi?",
+   "javob": "$48^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: minut mili, $t=8$ minut. Topish kerak: burilish burchagi.",
+    "Minut mili $1$ minutda $360^\\circ:60=6^\\circ$ ga buriladi.",
+    "$8\\cdot6^\\circ=48^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42105,
+   "kitob": "IDC Geometriya",
+   "raqam": "53",
+   "savol": "Soatning minut mili $42$ minutda necha gradusga buriladi?",
+   "javob": "$252^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: minut mili, $t=42$ minut. Topish kerak: burilish burchagi.",
+    "$42\\cdot6^\\circ=252^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42106,
+   "kitob": "IDC Geometriya",
+   "raqam": "54",
+   "savol": "Soatning minut mili $30$ minutda necha gradusga buriladi?",
+   "javob": "$180^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: minut mili, $t=30$ minut. Topish kerak: burilish burchagi.",
+    "$30\\cdot6^\\circ=180^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42107,
+   "kitob": "IDC Geometriya",
+   "raqam": "55",
+   "savol": "Soatning soat mili $2$ soatda necha gradusga buriladi?",
+   "javob": "$60^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat mili, $t=2$ soat. Topish kerak: burilish burchagi.",
+    "Soat mili $1$ soatda $360^\\circ:12=30^\\circ$ ga buriladi.",
+    "$2\\cdot30^\\circ=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42108,
+   "kitob": "IDC Geometriya",
+   "raqam": "56",
+   "savol": "Soatning soat mili $40$ minutda necha gradusga buriladi?",
+   "javob": "$20^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat mili, $t=40$ minut. Topish kerak: burilish burchagi.",
+    "Soat mili $1$ minutda $30^\\circ:60=0{,}5^\\circ$ ga buriladi.",
+    "$40\\cdot0{,}5^\\circ=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42109,
+   "kitob": "IDC Geometriya",
+   "raqam": "57",
+   "savol": "Soatning soat mili $72$ minutda necha gradusga buriladi?",
+   "javob": "$36^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat mili, $t=72$ minut. Topish kerak: burilish burchagi.",
+    "$72\\cdot0{,}5^\\circ=36^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42110,
+   "kitob": "IDC Geometriya",
+   "raqam": "58",
+   "savol": "Soat $1{:}20$ bo'lganda, soatning minut va soat mili orasidagi burchakni toping.",
+   "javob": "$80^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat $1{:}20$. Topish kerak: millar orasidagi burchak.",
+    "Soat mili: $30^\\circ\\cdot1+0{,}5^\\circ\\cdot20=40^\\circ$.",
+    "Minut mili: $6^\\circ\\cdot20=120^\\circ$.",
+    "Farq: $120^\\circ-40^\\circ=80^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42111,
+   "kitob": "IDC Geometriya",
+   "raqam": "59",
+   "savol": "Soat $2{:}50$ bo'lganda, soatning minut va soat mili orasidagi burchakni toping.",
+   "javob": "$145^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat $2{:}50$. Topish kerak: millar orasidagi burchak.",
+    "Soat mili: $30^\\circ\\cdot2+0{,}5^\\circ\\cdot50=85^\\circ$.",
+    "Minut mili: $6^\\circ\\cdot50=300^\\circ$.",
+    "Farq: $300^\\circ-85^\\circ=215^\\circ$; $215^\\circ>180^\\circ$, shuning uchun $360^\\circ-215^\\circ=145^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42112,
+   "kitob": "IDC Geometriya",
+   "raqam": "60",
+   "savol": "Soat $3{:}30$ bo'lganda, soatning minut va soat mili orasidagi burchakni toping.",
+   "javob": "$75^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat $3{:}30$. Topish kerak: millar orasidagi burchak.",
+    "Soat mili: $30^\\circ\\cdot3+0{,}5^\\circ\\cdot30=105^\\circ$.",
+    "Minut mili: $6^\\circ\\cdot30=180^\\circ$.",
+    "Farq: $180^\\circ-105^\\circ=75^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42113,
+   "kitob": "IDC Geometriya",
+   "raqam": "61",
+   "savol": "Soat $4{:}40$ bo'lganda, soatning minut va soat mili orasidagi burchakni toping.",
+   "javob": "$100^\\circ$",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat $4{:}40$. Topish kerak: millar orasidagi burchak.",
+    "Soat mili: $30^\\circ\\cdot4+0{,}5^\\circ\\cdot40=140^\\circ$.",
+    "Minut mili: $6^\\circ\\cdot40=240^\\circ$.",
+    "Farq: $240^\\circ-140^\\circ=100^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42114,
+   "kitob": "IDC Geometriya",
+   "raqam": "62",
+   "savol": "Yoyiq burchakning $\\dfrac{3}{4}$ qismi necha gradusni tashkil qiladi?",
+   "javob": "$135^\\circ$",
+   "usul_id": 10223,
+   "qadamlar": [
+    "Berilgan: yoyiq burchakning $\\dfrac{3}{4}$ qismi. Topish kerak: burchak.",
+    "Yoyiq burchak $180^\\circ$ ga teng.",
+    "$\\dfrac{3}{4}\\cdot180^\\circ=135^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42115,
+   "kitob": "IDC Geometriya",
+   "raqam": "63",
+   "savol": "Yoyiq burchakning $\\dfrac{5}{6}$ qismi necha gradusni tashkil qiladi?",
+   "javob": "$150^\\circ$",
+   "usul_id": 10223,
+   "qadamlar": [
+    "Berilgan: yoyiq burchakning $\\dfrac{5}{6}$ qismi. Topish kerak: burchak.",
+    "$\\dfrac{5}{6}\\cdot180^\\circ=150^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42116,
+   "kitob": "IDC Geometriya",
+   "raqam": "64",
+   "savol": "To'g'ri burchakning $\\dfrac{2}{5}$ qismi necha gradusni tashkil qiladi?",
+   "javob": "$36^\\circ$",
+   "usul_id": 10223,
+   "qadamlar": [
+    "Berilgan: to'g'ri burchakning $\\dfrac{2}{5}$ qismi. Topish kerak: burchak.",
+    "To'g'ri burchak $90^\\circ$ ga teng.",
+    "$\\dfrac{2}{5}\\cdot90^\\circ=36^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42117,
+   "kitob": "IDC Geometriya",
+   "raqam": "65",
+   "savol": "To'g'ri burchakning $\\dfrac{2}{3}$ qismi necha gradusni tashkil qiladi?",
+   "javob": "$60^\\circ$",
+   "usul_id": 10223,
+   "qadamlar": [
+    "Berilgan: to'g'ri burchakning $\\dfrac{2}{3}$ qismi. Topish kerak: burchak.",
+    "$\\dfrac{2}{3}\\cdot90^\\circ=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42118,
+   "kitob": "IDC Geometriya",
+   "raqam": "66",
+   "savol": "Qo'shni burchaklardan birining $40\\%$i ikkinchisining $80\\%$ini tashkil qiladi. Shu burchaklarni toping.",
+   "javob": "$60^\\circ$; $120^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: qo'shni $\\alpha$ va $\\beta$; $\\alpha$ ning $40\\%$i $\\beta$ ning $80\\%$iga teng. Topish kerak: $\\alpha$ va $\\beta$.",
+    "$0{,}4\\alpha=0{,}8\\beta$, demak $\\alpha=2\\beta$.",
+    "$\\alpha+\\beta=180^\\circ$: $3\\beta=180^\\circ$, $\\beta=60^\\circ$.",
+    "$\\alpha=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42119,
+   "kitob": "IDC Geometriya",
+   "raqam": "67",
+   "savol": "Qo'shni burchaklardan birining $\\dfrac{2}{5}$ qismi ikkinchisining $10\\%$ini tashkil qiladi. Shu burchaklarni toping.",
+   "javob": "$36^\\circ$ va $144^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: qo'shni $\\alpha$ va $\\beta$; $\\alpha$ ning $\\dfrac{2}{5}$ qismi $\\beta$ ning $10\\%$iga teng. Topish kerak: $\\alpha$ va $\\beta$.",
+    "$0{,}4\\alpha=0{,}1\\beta$, demak $\\beta=4\\alpha$.",
+    "$\\alpha+\\beta=180^\\circ$: $5\\alpha=180^\\circ$, $\\alpha=36^\\circ$.",
+    "$\\beta=144^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42120,
+   "kitob": "IDC Geometriya",
+   "raqam": "68",
+   "savol": "$\\alpha$ va $\\beta$ qo'shni burchaklar uchun $\\alpha+\\dfrac{\\alpha}{2}+\\dfrac{\\alpha}{4}+\\ldots+\\beta+\\dfrac{\\beta}{2} +\\dfrac{\\beta}{4}+\\ldots$ ning qiymatini toping.",
+   "javob": "$360^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: $\\alpha$ va $\\beta$ qo'shni burchaklar. Topish kerak: yig'indi.",
+    "$\\alpha+\\dfrac{\\alpha}{2}+\\dfrac{\\alpha}{4}+\\ldots=2\\alpha$ (cheksiz kamayuvchi geometrik progressiya).",
+    "Xuddi shunday ikkinchi yig'indi $2\\beta$ ga teng.",
+    "$2\\alpha+2\\beta=2(\\alpha+\\beta)=2\\cdot180^\\circ=360^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42121,
+   "kitob": "IDC Geometriya",
+   "raqam": "69",
+   "savol": "$\\alpha$ va $\\beta$ qo'shni burchaklar uchun $\\alpha+\\dfrac{2\\alpha}{3}+\\dfrac{4\\alpha}{9}+\\ldots+\\beta +\\dfrac{2\\beta}{3}+\\dfrac{4\\beta}{9}+\\ldots$ ning qiymatini toping.",
+   "javob": "$540^\\circ$",
+   "usul_id": 1446,
+   "qadamlar": [
+    "Berilgan: $\\alpha$ va $\\beta$ qo'shni burchaklar. Topish kerak: yig'indi.",
+    "Maxraji $\\dfrac{2}{3}$: $\\alpha+\\dfrac{2\\alpha}{3}+\\dfrac{4\\alpha}{9}+\\ldots=\\dfrac{\\alpha}{1-\\frac{2}{3}}=3\\alpha$.",
+    "Ikkinchisi $3\\beta$.",
+    "$3\\alpha+3\\beta=3\\cdot180^\\circ=540^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42122,
+   "kitob": "IDC Geometriya",
+   "raqam": "70",
+   "savol": "Burchakning sinusi $\\dfrac{3}{5}$ ga teng. Bu burchakka qo'shni burchakning sinusini toping.",
+   "javob": "$\\dfrac{3}{5}$",
+   "usul_id": 10224,
+   "qadamlar": [
+    "Berilgan: $\\sin\\alpha=\\dfrac{3}{5}$. Topish kerak: qo'shni burchak sinusi.",
+    "$\\beta=180^\\circ-\\alpha$ va $\\sin(180^\\circ-\\alpha)=\\sin\\alpha$.",
+    "$\\sin\\beta=\\dfrac{3}{5}$."
+   ]
+  },
+  {
+   "savol_id": 42123,
+   "kitob": "IDC Geometriya",
+   "raqam": "71",
+   "savol": "Burchakning kosinusi $\\dfrac{5}{13}$ ga teng. Bu burchakka qo'shni burchakning tangensini toping.",
+   "javob": "$-\\dfrac{12}{5}$",
+   "usul_id": 10224,
+   "qadamlar": [
+    "Berilgan: $\\cos\\alpha=\\dfrac{5}{13}$. Topish kerak: qo'shni burchak tangensi.",
+    "$\\sin\\alpha=\\sqrt{1-\\dfrac{25}{169}}=\\dfrac{12}{13}$.",
+    "$\\mathrm{tg}\\,\\alpha=\\dfrac{12}{13}:\\dfrac{5}{13}=\\dfrac{12}{5}$.",
+    "$\\mathrm{tg}(180^\\circ-\\alpha)=-\\mathrm{tg}\\,\\alpha=-\\dfrac{12}{5}$."
+   ]
+  },
+  {
+   "savol_id": 42124,
+   "kitob": "IDC Geometriya",
+   "raqam": "72",
+   "savol": "Burchakning bissektrisasi uning bir tomoni bilan $24^{\\circ}$ li burchak tashkil qiladi. Burchakning o'zini toping.",
+   "javob": "$48^\\circ$",
+   "usul_id": 1449,
+   "qadamlar": [
+    "Berilgan: bissektrisa tomon bilan $24^\\circ$ li burchak hosil qiladi. Topish kerak: burchak.",
+    "Bissektrisa burchakni teng ikkiga bo'ladi.",
+    "Burchak $=2\\cdot24^\\circ=48^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42125,
+   "kitob": "IDC Geometriya",
+   "raqam": "73",
+   "savol": "Burchakning bissektrisasi uning bir tomoni bilan $25^{\\circ}$ li burchak tashkil qiladi. Burchakning o'zini toping.",
+   "javob": "$50^\\circ$",
+   "usul_id": 1449,
+   "qadamlar": [
+    "Berilgan: bissektrisa tomon bilan $25^\\circ$ li burchak hosil qiladi. Topish kerak: burchak.",
+    "Burchak $=2\\cdot25^\\circ=50^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42126,
+   "kitob": "IDC Geometriya",
+   "raqam": "74",
+   "savol": "$A$, $B$, $C$ nuqtalar ko'rsatilgan tartibda bir to'g'ri chiziqda yotadi. $AB:AC=3:7$ bo'lsa, $BC:AB$ ni toping.",
+   "javob": "$4:3$",
+   "usul_id": 10218,
+   "qadamlar": [
+    "Berilgan: $A$, $B$, $C$ shu tartibda; $AB:AC=3:7$. Topish kerak: $BC:AB$.",
+    "$AB=3k$, $AC=7k$ deb olamiz.",
+    "$BC=AC-AB=7k-3k=4k$.",
+    "$BC:AB=4k:3k=4:3$."
+   ]
+  },
+  {
+   "savol_id": 42127,
+   "kitob": "IDC Geometriya",
+   "raqam": "75",
+   "savol": "$A$, $B$, $C$, $D$ nuqtalar to'g'ri chiziqda ko'rsatilgan tartibda olingan. Agar $AB=BC=CD=8$ bo'lsa, AB va CD kesmalar o'rtalari orasidagi masofani toping.",
+   "javob": "$16$",
+   "usul_id": 10222,
+   "qadamlar": [
+    "Berilgan: $A$, $B$, $C$, $D$ shu tartibda; $AB=BC=CD=8$. Topish kerak: kesmalar o'rtalari orasidagi masofa.",
+    "$AB$ ning o'rtasi $A$ dan $4$ masofada.",
+    "$CD$ ning o'rtasi $A$ dan $8+8+4=20$ masofada.",
+    "Masofa: $20-4=16$."
+   ]
+  },
+  {
+   "savol_id": 42128,
+   "kitob": "IDC Geometriya",
+   "raqam": "76",
+   "savol": "$A$, $B$, $C$, $D$ nuqtalar to'g'ri chiziqda ko'rsatilgan tartibda olingan. Agar $AB=BC=CD=12$ bo'lsa, AB va CD kesmalar o'rtalari orasidagi masofani toping.",
+   "javob": "$24$",
+   "usul_id": 10222,
+   "qadamlar": [
+    "Berilgan: $A$, $B$, $C$, $D$ shu tartibda; $AB=BC=CD=12$. Topish kerak: kesmalar o'rtalari orasidagi masofa.",
+    "$AB$ ning o'rtasi $A$ dan $6$ masofada.",
+    "$CD$ ning o'rtasi $A$ dan $12+12+6=30$ masofada.",
+    "Masofa: $30-6=24$."
+   ]
+  },
+  {
+   "savol_id": 42129,
+   "kitob": "IDC Geometriya",
+   "raqam": "77",
+   "savol": "$AOB$ burchak ichida $D$ nuqta olingan. $OC$ nur $AOB$ burchakning bissektrisasi bo'lsin. $\\angle AOD=42^{\\circ}$, $\\angle DOB=32^{\\circ}$ bo'lsa, $\\angle DOC$ ni toping.",
+   "javob": "$5^\\circ$",
+   "usul_id": 1449,
+   "qadamlar": [
+    "Berilgan: $\\angle AOD=42^\\circ$, $\\angle DOB=32^\\circ$; $OC$ -- $\\angle AOB$ bissektrisasi. Topish kerak: $\\angle DOC$.",
+    "$\\angle AOB=42^\\circ+32^\\circ=74^\\circ$.",
+    "$\\angle AOC=74^\\circ:2=37^\\circ$.",
+    "$\\angle DOC=\\angle AOD-\\angle AOC=42^\\circ-37^\\circ=5^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42130,
+   "kitob": "IDC Geometriya",
+   "raqam": "78",
+   "savol": "$AOB$ burchak ichida $D$ nuqta olingan. $OC$ nur $AOB$ burchakning bissektrisasi bo'lsin. $\\angle AOD=48^{\\circ}$, $\\angle DOB=36^{\\circ}$ bo'lsa, $\\angle DOC$ ni toping.",
+   "javob": "$6^\\circ$",
+   "usul_id": 1449,
+   "qadamlar": [
+    "Berilgan: $\\angle AOD=48^\\circ$, $\\angle DOB=36^\\circ$; $OC$ -- $\\angle AOB$ bissektrisasi. Topish kerak: $\\angle DOC$.",
+    "$\\angle AOB=48^\\circ+36^\\circ=84^\\circ$.",
+    "$\\angle AOC=84^\\circ:2=42^\\circ$.",
+    "$\\angle DOC=48^\\circ-42^\\circ=6^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42131,
+   "kitob": "IDC Geometriya",
+   "raqam": "79",
+   "savol": "To'g'ri chiziqda qandaydir tartibda $A,B,C,D$ nuqtalar olindi va $AB$, $AC$, $AD$, $BC$, $BD$, $CD$ kesmalarning uzunliklari o'lchandi. Kesmalarning uzunliklari o'sish tartibida joylashtirilganda, $1$, $2$, $3$, $4$, $5$, $6$ ga teng kesmalar hosil bo'lishi mumkinmi?",
+   "javob": "Ha",
+   "usul_id": 10209,
+   "qadamlar": [
+    "Berilgan: to'g'ri chiziqdagi $A$, $B$, $C$, $D$ nuqtalar; oltita kesma. Topish kerak: $1,2,3,4,5,6$ hosil bo'lishi mumkinmi.",
+    "Qo'shni bo'laklarni $g_1$, $g_2$, $g_3$ deb belgilaymiz.",
+    "Oltita kesma: $g_1$, $g_2$, $g_3$, $g_1+g_2$, $g_2+g_3$, $g_1+g_2+g_3$.",
+    "$g_1=1$, $g_2=3$, $g_3=2$ olsak: $1$, $3$, $2$, $4$, $5$, $6$.",
+    "Bu aynan $1,2,3,4,5,6$ to'plami."
+   ]
+  },
+  {
+   "savol_id": 42132,
+   "kitob": "IDC Geometriya",
+   "raqam": "80",
+   "savol": "Soat $03:00$. Qancha vaqtdan keyin, soat va minut millari orasidagi burchak birinchi marta $24^{\\circ}$ ga teng bo'ladi.",
+   "javob": "$12$ minutdan keyin",
+   "usul_id": 1450,
+   "qadamlar": [
+    "Berilgan: soat $03{:}00$; izlangan burchak $24^\\circ$. Topish kerak: vaqt.",
+    "$03{:}00$ da millar orasidagi burchak $90^\\circ$.",
+    "Minut mili soat milidan $1$ minutda $6^\\circ-0{,}5^\\circ=5{,}5^\\circ$ tez buriladi.",
+    "$90^\\circ-5{,}5^\\circ t=24^\\circ$, demak $5{,}5^\\circ t=66^\\circ$.",
+    "$t=12$ minut."
+   ]
+  },
+  {
+   "savol_id": 42133,
+   "kitob": "IDC Geometriya",
+   "raqam": "81",
+   "savol": "$19^{\\circ}$ li burchak yordamida $1^{\\circ}$ li burchakni hosil qilish mumkinmi? Javobingizni izohlang.",
+   "javob": "Ha",
+   "usul_id": 10210,
+   "qadamlar": [
+    "Berilgan: $19^\\circ$ li burchak. Topish kerak: $1^\\circ$ hosil qilish mumkinmi.",
+    "Burchakni $k$ marta qo'ysak, natija $19^\\circ k$ dan to'la aylanalar ayirilgandagi qoldiqqa teng.",
+    "$19\\cdot19=361=360+1$.",
+    "Demak $19$ marta qo'yilganda $1^\\circ$ qoladi."
+   ]
+  },
+  {
+   "savol_id": 42134,
+   "kitob": "IDC Geometriya",
+   "raqam": "82",
+   "savol": "$23^{\\circ}$ li burchak yordamida $8^{\\circ}$ li burchakni hosil qilish mumkinmi? Javobingizni izohlang.",
+   "javob": "Ha",
+   "usul_id": 10210,
+   "qadamlar": [
+    "Berilgan: $23^\\circ$ li burchak. Topish kerak: $8^\\circ$ hosil qilish mumkinmi.",
+    "$23\\cdot16=368=360+8$.",
+    "Demak $16$ marta qo'yilganda $8^\\circ$ qoladi."
+   ]
+  },
+  {
+   "savol_id": 42135,
+   "kitob": "IDC Geometriya",
+   "raqam": "1",
+   "savol": "$a\\parallel b$, \\quad $\\alpha=?,\\ \\beta=?$",
+   "javob": "$\\alpha=40^\\circ$, $\\beta=140^\\circ$",
+   "usul_id": 1460,
+   "qadamlar": [
+    "$40^\\circ$ va $\\alpha$ --- mos burchaklar, shuning uchun $\\alpha=40^\\circ$.",
+    "$\\beta$ va $\\alpha$ qo'shni burchaklar: $\\beta=180^\\circ-40^\\circ=140^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42136,
+   "kitob": "IDC Geometriya",
+   "raqam": "2",
+   "savol": "$a\\parallel b$, \\quad $\\beta=?$",
+   "javob": "$\\beta=140^\\circ$",
+   "usul_id": 1463,
+   "qadamlar": [
+    "$4x$ va $2x+20^\\circ$ --- ichki almashinuvchi burchaklar: $4x=2x+20^\\circ$.",
+    "$2x=20^\\circ$, ya'ni $x=10^\\circ$ va $4x=40^\\circ$.",
+    "$\\beta=180^\\circ-40^\\circ=140^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42137,
+   "kitob": "IDC Geometriya",
+   "raqam": "3",
+   "savol": "$a\\parallel b$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=60^\\circ$",
+   "usul_id": 1456,
+   "qadamlar": [
+    "$2x$ va $\\alpha$ --- mos burchaklar: $\\alpha=2x$.",
+    "$\\alpha$ va $4x$ qo'shni: $2x+4x=180^\\circ$, $x=30^\\circ$.",
+    "$\\alpha=2\\cdot 30^\\circ=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42138,
+   "kitob": "IDC Geometriya",
+   "raqam": "4",
+   "savol": "$a\\parallel b$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=75^\\circ$",
+   "usul_id": 1456,
+   "qadamlar": [
+    "$3x$ va $\\alpha$ --- mos burchaklar: $\\alpha=3x$.",
+    "$\\alpha$ va $5x-20^\\circ$ qo'shni: $3x+5x-20^\\circ=180^\\circ$.",
+    "$8x=200^\\circ$, $x=25^\\circ$, $\\alpha=75^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42139,
+   "kitob": "IDC Geometriya",
+   "raqam": "5",
+   "savol": "$a\\parallel b$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=120^\\circ$",
+   "usul_id": 1463,
+   "qadamlar": [
+    "$4x$ va $3x+15^\\circ$ --- ichki almashinuvchi burchaklar: $4x=3x+15^\\circ$, $x=15^\\circ$.",
+    "$4x=60^\\circ$, $\\alpha$ unga qo'shni: $\\alpha=180^\\circ-60^\\circ=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42140,
+   "kitob": "IDC Geometriya",
+   "raqam": "6",
+   "savol": "$a\\parallel b$, \\quad $\\alpha=?,\\ \\beta=?$",
+   "javob": "$\\alpha=130^\\circ$, $\\beta=50^\\circ$",
+   "usul_id": 1459,
+   "qadamlar": [
+    "$\\alpha$ va $50^\\circ$ --- ichki bir tomonli burchaklar: $\\alpha=180^\\circ-50^\\circ=130^\\circ$.",
+    "$\\beta$ va $50^\\circ$ --- ichki almashinuvchi burchaklar: $\\beta=50^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42141,
+   "kitob": "IDC Geometriya",
+   "raqam": "7",
+   "savol": "$a\\parallel b$, \\quad $x=?$",
+   "javob": "$x=30^\\circ$",
+   "usul_id": 1459,
+   "qadamlar": [
+    "$4x+10^\\circ$ va $x+20^\\circ$ --- ichki bir tomonli burchaklar, yig'indisi $180^\\circ$.",
+    "$5x+30^\\circ=180^\\circ$, $5x=150^\\circ$, $x=30^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42142,
+   "kitob": "IDC Geometriya",
+   "raqam": "8",
+   "savol": "$a\\parallel b$, \\quad $\\beta=?$",
+   "javob": "$\\beta=70^\\circ$",
+   "usul_id": 1459,
+   "qadamlar": [
+    "$4x+10^\\circ$ va $2x+20^\\circ$ --- ichki bir tomonli burchaklar: $6x+30^\\circ=180^\\circ$, $x=25^\\circ$.",
+    "$4x+10^\\circ=110^\\circ$, $\\beta$ unga qo'shni: $\\beta=70^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42143,
+   "kitob": "IDC Geometriya",
+   "raqam": "9",
+   "savol": "$l\\parallel AB$, \\quad $\\alpha-\\beta=?$",
+   "javob": "$20^\\circ$",
+   "usul_id": 10225,
+   "qadamlar": [
+    "$l\\parallel AB$, $\\alpha$ va $\\angle B$ --- ichki almashinuvchi: $\\alpha=50^\\circ$.",
+    "$\\beta$ va $\\angle A$ --- ichki almashinuvchi: $\\beta=30^\\circ$.",
+    "$\\alpha-\\beta=50^\\circ-30^\\circ=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42144,
+   "kitob": "IDC Geometriya",
+   "raqam": "10",
+   "savol": "$l\\parallel AB$, \\quad $2\\alpha+\\beta=?$",
+   "javob": "$160^\\circ$",
+   "usul_id": 10225,
+   "qadamlar": [
+    "$\\alpha=\\angle B=60^\\circ$, $\\beta=\\angle A=40^\\circ$ (ichki almashinuvchi burchaklar).",
+    "$2\\alpha+\\beta=120^\\circ+40^\\circ=160^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42145,
+   "kitob": "IDC Geometriya",
+   "raqam": "11",
+   "savol": "$l\\parallel AB$, \\quad $2\\alpha=3\\beta$, \\quad $x=?$",
+   "javob": "$x=10^\\circ$",
+   "usul_id": 10225,
+   "qadamlar": [
+    "$\\alpha=\\angle B=2x+10^\\circ$, $\\beta=\\angle A=x+10^\\circ$.",
+    "$2\\alpha=3\\beta$: $2(2x+10^\\circ)=3(x+10^\\circ)$.",
+    "$4x+20^\\circ=3x+30^\\circ$, $x=10^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42146,
+   "kitob": "IDC Geometriya",
+   "raqam": "12",
+   "savol": "$l\\parallel AB$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=70^\\circ$",
+   "usul_id": 10225,
+   "qadamlar": [
+    "$C$ dagi chap burchak $x+20^\\circ$ va $\\angle A=2x-10^\\circ$ --- ichki almashinuvchi: $x+20^\\circ=2x-10^\\circ$.",
+    "$x=30^\\circ$.",
+    "$\\alpha=\\angle B=x+40^\\circ=70^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42147,
+   "kitob": "IDC Geometriya",
+   "raqam": "13",
+   "savol": "$d_1\\parallel d_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=32^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "Yuqoridagi burchak ikkita teng $\\alpha$ ga bo'lingan, shuning uchun to'liq burchak $2\\alpha$.",
+    "$2\\alpha$ va $64^\\circ$ --- ichki almashinuvchi burchaklar: $2\\alpha=64^\\circ$.",
+    "$\\alpha=32^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42148,
+   "kitob": "IDC Geometriya",
+   "raqam": "14",
+   "savol": "$d_1\\parallel d_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=25^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "$50^\\circ$ va quyi uchdagi to'liq burchak --- ichki almashinuvchi: to'liq burchak $50^\\circ$.",
+    "U ikkita teng qismga bo'lingan: $\\alpha=50^\\circ:2=25^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42149,
+   "kitob": "IDC Geometriya",
+   "raqam": "15",
+   "savol": "$d_1\\parallel d_2$, \\quad $x=?$",
+   "javob": "$x=20^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "Yuqoridagi to'liq burchak $2x$, u $3x-20^\\circ$ ga almashinuvchi: $2x=3x-20^\\circ$.",
+    "$x=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42150,
+   "kitob": "IDC Geometriya",
+   "raqam": "16",
+   "savol": "$d_1\\parallel d_2$, \\quad $x=?$",
+   "javob": "$x=20^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "Quyidagi to'liq burchak $2(x+20^\\circ)$, u $4x$ ga almashinuvchi: $4x=2x+40^\\circ$.",
+    "$2x=40^\\circ$, $x=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42151,
+   "kitob": "IDC Geometriya",
+   "raqam": "17",
+   "savol": "$d_1\\parallel d_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=100^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "$d_1$ bilan kesma orasidagi burchak $40^\\circ$, ikkinchi burchak ham unga teng: to'liq burchak $80^\\circ$.",
+    "$\\alpha$ va $80^\\circ$ --- ichki bir tomonli: $\\alpha=180^\\circ-80^\\circ=100^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42152,
+   "kitob": "IDC Geometriya",
+   "raqam": "18",
+   "savol": "$d_1\\parallel d_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=120^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "$30^\\circ$ ichki almashinuvchi bo'yicha yuqoridagi birinchi burchakka teng, ikkinchisi ham $30^\\circ$: to'liq $60^\\circ$.",
+    "$\\alpha=180^\\circ-60^\\circ=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42153,
+   "kitob": "IDC Geometriya",
+   "raqam": "19",
+   "savol": "$d_1\\parallel d_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=120^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "$x+10^\\circ$ va $2x-10^\\circ$ --- ichki almashinuvchi: $x+10^\\circ=2x-10^\\circ$, $x=20^\\circ$.",
+    "Har bir burchak $30^\\circ$, to'liq burchak $60^\\circ$.",
+    "$\\alpha=180^\\circ-60^\\circ=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42154,
+   "kitob": "IDC Geometriya",
+   "raqam": "20",
+   "savol": "$d_1\\parallel d_2$, \\quad $\\alpha+x=?$",
+   "javob": "$80^\\circ$",
+   "usul_id": 10226,
+   "qadamlar": [
+    "$2x+20^\\circ$ va $60^\\circ$ --- ichki almashinuvchi: $2x+20^\\circ=60^\\circ$, $x=20^\\circ$.",
+    "To'liq burchak $2\\cdot 60^\\circ=120^\\circ$, $\\alpha=180^\\circ-120^\\circ=60^\\circ$.",
+    "$\\alpha+x=60^\\circ+20^\\circ=80^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42155,
+   "kitob": "IDC Geometriya",
+   "raqam": "21",
+   "savol": "$l_1\\parallel l_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=60^\\circ$",
+   "usul_id": 1461,
+   "qadamlar": [
+    "Uchdan parallel yordamchi chiziq o'tkazilsa, o'rtadagi burchak ikki chekka burchak yig'indisiga teng.",
+    "$\\alpha=40^\\circ+20^\\circ=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42156,
+   "kitob": "IDC Geometriya",
+   "raqam": "22",
+   "savol": "$l_1\\parallel l_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=30^\\circ$",
+   "usul_id": 1461,
+   "qadamlar": [
+    "$80^\\circ=50^\\circ+\\alpha$.",
+    "$\\alpha=30^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42157,
+   "kitob": "IDC Geometriya",
+   "raqam": "23",
+   "savol": "$l_1\\parallel l_2$, \\quad $x=?$",
+   "javob": "$x=20^\\circ$",
+   "usul_id": 1461,
+   "qadamlar": [
+    "$70^\\circ=(x+20^\\circ)+(x+10^\\circ)$.",
+    "$2x=40^\\circ$, $x=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42158,
+   "kitob": "IDC Geometriya",
+   "raqam": "24",
+   "savol": "$l_1\\parallel l_2$, \\quad $x=?$",
+   "javob": "$x=30^\\circ$",
+   "usul_id": 1461,
+   "qadamlar": [
+    "$80^\\circ+2x=(x+50^\\circ)+60^\\circ$.",
+    "$2x-x=110^\\circ-80^\\circ$, $x=30^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42159,
+   "kitob": "IDC Geometriya",
+   "raqam": "25",
+   "savol": "$l_1\\parallel l_2$, \\quad $x=?$",
+   "javob": "$x=30^\\circ$",
+   "usul_id": 1461,
+   "qadamlar": [
+    "$4x+20^\\circ=(2x+10^\\circ)+(x+40^\\circ)$.",
+    "$4x+20^\\circ=3x+50^\\circ$, $x=30^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42160,
+   "kitob": "IDC Geometriya",
+   "raqam": "26",
+   "savol": "$d_1\\parallel d_2\\parallel d_3$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=20^\\circ$",
+   "usul_id": 10227,
+   "qadamlar": [
+    "$100^\\circ$ va yuqoridagi birinchi burchak --- ichki bir tomonli: birinchi burchak $180^\\circ-100^\\circ=80^\\circ$.",
+    "Ikkinchisi ham $80^\\circ$, to'liq burchak $160^\\circ$.",
+    "$\\alpha=180^\\circ-160^\\circ=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42161,
+   "kitob": "IDC Geometriya",
+   "raqam": "27",
+   "savol": "$d_1\\parallel d_2\\parallel d_3$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=120^\\circ$",
+   "usul_id": 10227,
+   "qadamlar": [
+    "$60^\\circ$ bo'yicha to'liq burchak $180^\\circ-60^\\circ=120^\\circ$.",
+    "Uning yarmi $60^\\circ$, $\\alpha$ unga ichki bir tomonli: $\\alpha=180^\\circ-60^\\circ=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42162,
+   "kitob": "IDC Geometriya",
+   "raqam": "28",
+   "savol": "$m_1\\parallel m_2\\parallel m_3$, \\quad $x=?$",
+   "javob": "$x=70^\\circ$",
+   "usul_id": 10227,
+   "qadamlar": [
+    "Yuqoridagi har bir burchak $x$, to'liq burchak $2x$.",
+    "$x-30^\\circ$ va $2x$ --- ichki bir tomonli: $x-30^\\circ=180^\\circ-2x$.",
+    "$3x=210^\\circ$, $x=70^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42163,
+   "kitob": "IDC Geometriya",
+   "raqam": "29",
+   "savol": "$m_1\\parallel m_2\\parallel m_3$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=115^\\circ$",
+   "usul_id": 10227,
+   "qadamlar": [
+    "To'liq burchak $2(x+20^\\circ)$, quyidagi burchak bilan ichki bir tomonli: $x+5^\\circ=180^\\circ-2(x+20^\\circ)$.",
+    "$3x=135^\\circ$, $x=45^\\circ$.",
+    "$\\alpha=180^\\circ-(x+20^\\circ)=180^\\circ-65^\\circ=115^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42164,
+   "kitob": "IDC Geometriya",
+   "raqam": "30",
+   "savol": "$m_1\\parallel m_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=140^\\circ$",
+   "usul_id": 10228,
+   "qadamlar": [
+    "Ikki bukilishli siniq chiziqda uch burchak yig'indisi $360^\\circ$.",
+    "$120^\\circ+\\alpha+100^\\circ=360^\\circ$, $\\alpha=140^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42165,
+   "kitob": "IDC Geometriya",
+   "raqam": "31",
+   "savol": "$m_1\\parallel m_2$, \\quad $x=?$",
+   "javob": "$x=75^\\circ$",
+   "usul_id": 10228,
+   "qadamlar": [
+    "$(x+60^\\circ)+(x+30^\\circ)+120^\\circ=360^\\circ$.",
+    "$2x=150^\\circ$, $x=75^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42166,
+   "kitob": "IDC Geometriya",
+   "raqam": "32",
+   "savol": "$m_1\\parallel m_2$, \\quad $x=?$",
+   "javob": "$x=60^\\circ$",
+   "usul_id": 10228,
+   "qadamlar": [
+    "$2x+(x+10^\\circ)+(3x-10^\\circ)=360^\\circ$.",
+    "$6x=360^\\circ$, $x=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42167,
+   "kitob": "IDC Geometriya",
+   "raqam": "33",
+   "savol": "$l_1\\parallel l_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=40^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "Cho'qqi burchagi: $\\alpha=\\alpha_1+\\alpha_2-180^\\circ$.",
+    "$\\alpha=100^\\circ+120^\\circ-180^\\circ=40^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42168,
+   "kitob": "IDC Geometriya",
+   "raqam": "34",
+   "savol": "$l_1\\parallel l_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=120^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$50^\\circ=110^\\circ+\\alpha-180^\\circ$.",
+    "$\\alpha=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42169,
+   "kitob": "IDC Geometriya",
+   "raqam": "35",
+   "savol": "$l_1\\parallel l_2$, \\quad $\\beta=?$",
+   "javob": "$\\beta=100^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$60^\\circ=\\beta+140^\\circ-180^\\circ$.",
+    "$\\beta=100^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42170,
+   "kitob": "IDC Geometriya",
+   "raqam": "36",
+   "savol": "$l_1\\parallel l_2$, \\quad $x=?$",
+   "javob": "$x=40^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$50^\\circ=(70^\\circ+x)+(x+80^\\circ)-180^\\circ$.",
+    "$50^\\circ=2x-30^\\circ$, $x=40^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42171,
+   "kitob": "IDC Geometriya",
+   "raqam": "37",
+   "savol": "$l_1\\parallel l_2$, \\quad $x=?$",
+   "javob": "$x=45^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$50^\\circ=(x+60^\\circ)+(x+80^\\circ)-180^\\circ$.",
+    "$50^\\circ=2x-40^\\circ$, $x=45^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42172,
+   "kitob": "IDC Geometriya",
+   "raqam": "38",
+   "savol": "$m_1\\parallel m_2$, \\quad $a=?$",
+   "javob": "$a=160^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "Pog'onasimon siniq chiziqda: $\\alpha=180^\\circ+\\alpha_{\\text{yuq}}-\\alpha_{\\text{quyi}}$.",
+    "$\\alpha=180^\\circ+120^\\circ-140^\\circ=160^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42173,
+   "kitob": "IDC Geometriya",
+   "raqam": "39",
+   "savol": "$m_1\\parallel m_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=150^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$130^\\circ=180^\\circ+100^\\circ-\\alpha$.",
+    "$\\alpha=150^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42174,
+   "kitob": "IDC Geometriya",
+   "raqam": "40",
+   "savol": "$m_1\\parallel m_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=100^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$150^\\circ=180^\\circ+\\alpha-130^\\circ$.",
+    "$\\alpha=100^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42175,
+   "kitob": "IDC Geometriya",
+   "raqam": "41",
+   "savol": "$m_1\\parallel m_2$, \\quad $x=?$",
+   "javob": "$x=60^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$2x+30^\\circ=180^\\circ+(x+20^\\circ)-(x+50^\\circ)$.",
+    "$2x+30^\\circ=150^\\circ$, $x=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42176,
+   "kitob": "IDC Geometriya",
+   "raqam": "42",
+   "savol": "$m_1\\parallel m_2$, \\quad $x=?$",
+   "javob": "$x=70^\\circ$",
+   "usul_id": 10229,
+   "qadamlar": [
+    "$2x+10^\\circ=180^\\circ+(x+20^\\circ)-120^\\circ$.",
+    "$2x+10^\\circ=x+80^\\circ$, $x=70^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42177,
+   "kitob": "IDC Geometriya",
+   "raqam": "43",
+   "savol": "$n_1\\parallel n_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=50^\\circ$",
+   "usul_id": 10230,
+   "qadamlar": [
+    "Yuqoridagi teng burchaklarning har biri $t$ bo'lsin.",
+    "Uzun siniq chiziq uchun: $70^\\circ=2t+30^\\circ$, $t=20^\\circ$.",
+    "$\\alpha=t+30^\\circ=50^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42178,
+   "kitob": "IDC Geometriya",
+   "raqam": "44",
+   "savol": "$n_1\\parallel n_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=20^\\circ$",
+   "usul_id": 10230,
+   "qadamlar": [
+    "Yuqoridagi teng burchaklarning har biri $t$ bo'lsin.",
+    "$80^\\circ=2t+\\alpha$ va $50^\\circ=t+\\alpha$.",
+    "Ayirsak $30^\\circ=t$, demak $\\alpha=50^\\circ-30^\\circ=20^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42179,
+   "kitob": "IDC Geometriya",
+   "raqam": "45",
+   "savol": "$n_1\\parallel n_2$, \\quad $\\alpha=?$",
+   "javob": "$\\alpha=70^\\circ$",
+   "usul_id": 10230,
+   "qadamlar": [
+    "Yuqoridagi ikki burchak teng, har biri $20^\\circ$, birgalikda $40^\\circ$.",
+    "$90^\\circ=40^\\circ+p$, bunda $p$ --- quyidagi burchak: $p=50^\\circ$.",
+    "$\\alpha=20^\\circ+50^\\circ=70^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42180,
+   "kitob": "IDC Geometriya",
+   "raqam": "46",
+   "savol": "$n_1\\parallel n_2$, \\quad $\\dfrac{x}{y}=\\dfrac{1}{2}$, $\\alpha=?$",
+   "javob": "$\\alpha=45^\\circ$",
+   "usul_id": 10230,
+   "qadamlar": [
+    "$\\dfrac{x}{y}=\\dfrac{1}{2}$, ya'ni $y=2x$.",
+    "$75^\\circ=2y+x=4x+x=5x$, demak $x=15^\\circ$, $y=30^\\circ$.",
+    "$\\alpha=y+x=45^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42181,
+   "kitob": "IDC Geometriya",
+   "raqam": "47",
+   "savol": "$a$ va $b$ to'g'ri chiziqlar parallelmi?",
+   "javob": "Yo'q",
+   "usul_id": 1462,
+   "qadamlar": [
+    "Parallel bo'lsa, bu burchaklar yig'indisi $180^\\circ$ bo'lishi kerak edi.",
+    "$135^\\circ+35^\\circ=170^\\circ\\ne 180^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42182,
+   "kitob": "IDC Geometriya",
+   "raqam": "48",
+   "savol": "$a,b$ va $c$ to'g'ri chiziqlar orasidan parallel bo'lganlarini aniqlang.",
+   "javob": "$b$ va $c$",
+   "usul_id": 1462,
+   "qadamlar": [
+    "$b$ dagi $120^\\circ$ ga qarama-qarshi tomondagi burchak $60^\\circ$, $c$ dagi burchak ham $60^\\circ$ --- mos burchaklar teng.",
+    "$a$ dagi burchak $50^\\circ$, u $60^\\circ$ ga teng emas."
+   ]
+  },
+  {
+   "savol_id": 42183,
+   "kitob": "IDC Geometriya",
+   "raqam": "49",
+   "savol": "$m_1,m_2,m_3,l_1,l_2$ va $l_3$ to'g'ri chiziqlar orasidan parallel bo'lganlarini aniqlang.",
+   "javob": "$l_1$ va $l_2$; $m_1$ va $m_3$",
+   "usul_id": 1462,
+   "qadamlar": [
+    "$m_3$ kesuvchi uchun $l_1$ dagi $110^\\circ$ ning mos burchagi $70^\\circ$, $l_2$ dagi burchak ham $70^\\circ$.",
+    "$l_3$ kesuvchi uchun $m_1$ dagi $80^\\circ$ va $m_3$ dagi $100^\\circ$ ning mos burchagi $80^\\circ$ --- teng.",
+    "$m_2$ dagi $80^\\circ$ boshqa tomonda o'lchangan, shuning uchun $m_2$ hech biriga parallel emas."
+   ]
+  },
+  {
+   "savol_id": 42184,
+   "kitob": "IDC Geometriya",
+   "raqam": "50",
+   "savol": "$m_1$, \\ $m_2,m_3,l_1,l_2,l_3$ va $l_4$ to'g'ri chiziqlar orasidan parallel bo'lganlarini aniqlang.",
+   "javob": "$l_2$ va $l_3$; $m_1$ va $m_2$",
+   "usul_id": 1462,
+   "qadamlar": [
+    "$m_2$ kesuvchi uchun $l_2$ dagi $110^\\circ$ va $l_3$ dagi $70^\\circ$ ning qo'shnisi $110^\\circ$ --- teng.",
+    "$l_3$ kesuvchi uchun $m_1$ va $m_2$ dagi burchaklar $70^\\circ$ va $70^\\circ$ --- mos burchaklar teng.",
+    "Qolgan juftlarda burchaklar mos kelmaydi."
+   ]
+  },
+  {
+   "savol_id": 42185,
+   "kitob": "IDC Geometriya",
+   "raqam": "51",
+   "savol": "Ikki parallel to'g'ri chiziqni uchinchi to'g'ri chiziq kesishidan hosil bo'lgan ichki almashinuvchi burchaklar yig'indisi $84^\\circ$ ga teng. Bu burchaklarni toping.",
+   "javob": "$42^\\circ$ va $42^\\circ$",
+   "usul_id": 1457,
+   "qadamlar": [
+    "Ichki almashinuvchi burchaklar teng, demak ikkalasi ham bir xil.",
+    "$84^\\circ:2=42^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42186,
+   "kitob": "IDC Geometriya",
+   "raqam": "52",
+   "savol": "Ikki parallel to'g'ri chiziqni uchinchi to'g'ri chiziq kesishidan hosil bo'lgan ichki almashinuvchi burchaklar yig'indisi $96^\\circ$ ga teng. Bu burchaklarni toping.",
+   "javob": "$48^\\circ$ va $48^\\circ$",
+   "usul_id": 1457,
+   "qadamlar": [
+    "Ichki almashinuvchi burchaklar teng: $96^\\circ:2=48^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42187,
+   "kitob": "IDC Geometriya",
+   "raqam": "53",
+   "savol": "Ikki parallel to'g'ri chiziqni uchinchi to'g'ri chiziq kesishidan hosil bo'lgan ichki bir tomonli burchaklar ayirmasi $80^\\circ$ ga teng. Bu burchaklardan kattasini toping.",
+   "javob": "$130^\\circ$",
+   "usul_id": 1459,
+   "qadamlar": [
+    "Ichki bir tomonli burchaklar yig'indisi $180^\\circ$, ayirmasi $80^\\circ$.",
+    "Kattasi $=(180^\\circ+80^\\circ):2=130^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42188,
+   "kitob": "IDC Geometriya",
+   "raqam": "54",
+   "savol": "Ikki parallel to'g'ri chiziqni uchinchi to'g'ri chiziq kesishidan hosil bo'lgan ichki bir tomonli burchaklar ayirmasi $100^\\circ$ ga teng. Bu burchaklardan kattasini toping.",
+   "javob": "$140^\\circ$",
+   "usul_id": 1459,
+   "qadamlar": [
+    "Kattasi $=(180^\\circ+100^\\circ):2=140^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42189,
+   "kitob": "IDC Geometriya",
+   "raqam": "55",
+   "savol": "Ikki parallel to'g'ri chiziqni uchinchi to'g'ri chiziq kesishidan hosil bo'lgan ichki bir tomonli burchaklar nisbati $\\dfrac{2}{7}$ ga teng. Bu burchaklardan kichigini toping.",
+   "javob": "$40^\\circ$",
+   "usul_id": 1459,
+   "qadamlar": [
+    "Burchaklar $2k$ va $7k$ bo'lsin: $2k+7k=180^\\circ$.",
+    "$k=20^\\circ$, kichigi $2k=40^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42190,
+   "kitob": "IDC Geometriya",
+   "raqam": "56",
+   "savol": "Ikki parallel to'g'ri chiziqni uchinchi to'g'ri chiziq kesishidan hosil bo'lgan ichki bir tomonli burchaklar nisbati $\\dfrac{4}{5}$ ga teng. Bu burchaklardan kichigini toping.",
+   "javob": "$80^\\circ$",
+   "usul_id": 1459,
+   "qadamlar": [
+    "Burchaklar $4k$ va $5k$: $9k=180^\\circ$, $k=20^\\circ$.",
+    "Kichigi $4k=80^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42191,
+   "kitob": "IDC Geometriya",
+   "raqam": "57",
+   "savol": "$a\\parallel b$ to'g'ri chiziq berilgan. $a$ to'g'ri chiziqda ko'rsatilgan tartibda $A;B;C$ nuqtalar, $b$ to'g'ri chiziqda esa $D$ nuqta olingan. Agar $\\angle ABD=80^\\circ$ va $\\angle ACD=35^\\circ$ bo'lsa, $\\angle BDC$ ni toping.",
+   "javob": "$45^\\circ$",
+   "usul_id": 10231,
+   "qadamlar": [
+    "$a\\parallel b$ bo'lgani uchun $BD$ va $CD$ kesmalar $b$ bilan hosil qilgan burchaklar $80^\\circ$ va $35^\\circ$ ga teng (ichki almashinuvchi).",
+    "$\\angle BDC=80^\\circ-35^\\circ=45^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42192,
+   "kitob": "IDC Geometriya",
+   "raqam": "58",
+   "savol": "$a\\parallel b$ to'g'ri chiziq berilgan. $a$ to'g'ri chiziqda ko'rsatilgan tartibda $A;B;C$ nuqtalar, $b$ to'g'ri chiziqda esa $D$ nuqta olingan. Agar $\\angle ABD=70^\\circ$ va $\\angle ACD=45^\\circ$ bo'lsa, $\\angle BDC$ ni toping.",
+   "javob": "$25^\\circ$",
+   "usul_id": 10231,
+   "qadamlar": [
+    "$\\angle BDC=70^\\circ-45^\\circ=25^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42193,
+   "kitob": "IDC Geometriya",
+   "raqam": "59",
+   "savol": "$a\\parallel b$ to'g'ri chiziqlar berilgan. $a$ to'g'ri chiziqda $A$ va $B$ nuqtalar olingan, $A$ nuqtadan $b$ to'g'ri chiziqqa $AC$ va $AD$ kesma o'tkazildi. Agar $\\angle BAD=60^\\circ$ va $\\angle CAD=20^\\circ$ bo'lsa, $\\angle ACD$ va $\\angle ADC$ burchaklarni aniqlang.",
+   "javob": "$\\angle ACD=100^\\circ$, $\\angle ADC=60^\\circ$",
+   "usul_id": 10231,
+   "qadamlar": [
+    "$\\angle ADC=\\angle BAD=60^\\circ$ (ichki almashinuvchi).",
+    "$\\angle BAC=\\angle BAD+\\angle CAD=60^\\circ+20^\\circ=80^\\circ$.",
+    "$\\angle ACD=180^\\circ-80^\\circ=100^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42194,
+   "kitob": "IDC Geometriya",
+   "raqam": "60",
+   "savol": "$a\\parallel b$ to'g'ri chiziqlar berilgan. $a$ to'g'ri chiziqda $A$ va $B$ nuqtalar olingan, $A$ nuqtadan $b$ to'g'ri chiziqqa $AC$ va $AD$ kesma o'tkazildi. Agar $\\angle CAD=80^\\circ$ va $\\angle BAC=120^\\circ$ bo'lsa, $\\angle ACD$ va $\\angle ADC$ burchaklarni aniqlang.",
+   "javob": "$\\angle ACD=60^\\circ$, $\\angle ADC=40^\\circ$",
+   "usul_id": 10231,
+   "qadamlar": [
+    "$\\angle BAD=\\angle BAC-\\angle CAD=120^\\circ-80^\\circ=40^\\circ$, demak $\\angle ADC=40^\\circ$.",
+    "$\\angle ACD=180^\\circ-\\angle BAC=180^\\circ-120^\\circ=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42195,
+   "kitob": "IDC Geometriya",
+   "raqam": "61",
+   "savol": "$a\\parallel b$ to'g'ri chiziqlar berilgan. $a$ to'g'ri chiziqda $A$ va $B$ nuqtalar, $b$ to'g'ri chiziqda esa $C$ nuqta olingan. $\\angle BAC$ ning bissektrisasi $b$ to'g'ri chiziqni $D$ nuqtada kesadi. Agar $\\angle ADC=30^\\circ$ bo'lsa, $\\angle ACD$ ni aniqlang.",
+   "javob": "$120^\\circ$",
+   "usul_id": 10232,
+   "qadamlar": [
+    "$\\angle BAD=\\angle ADC=30^\\circ$ (ichki almashinuvchi).",
+    "$AD$ bissektrisa, shuning uchun $\\angle BAC=2\\cdot 30^\\circ=60^\\circ$.",
+    "$\\angle ACD=180^\\circ-60^\\circ=120^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42196,
+   "kitob": "IDC Geometriya",
+   "raqam": "62",
+   "savol": "$a\\parallel b$ to'g'ri chiziqlar berilgan. $a$ to'g'ri chiziqda $A$ va $B$ nuqtalar, $b$ to'g'ri chiziqda esa $C$ nuqta olingan. $\\angle BAC$ ning bissektrisasi $b$ to'g'ri chiziqni $D$ nuqtada kesadi. Agar $\\angle ADC=50^\\circ$ bo'lsa, $\\angle ACD$ ni aniqlang.",
+   "javob": "$80^\\circ$",
+   "usul_id": 10232,
+   "qadamlar": [
+    "$\\angle BAD=\\angle ADC=50^\\circ$, $\\angle BAC=100^\\circ$.",
+    "$\\angle ACD=180^\\circ-100^\\circ=80^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42197,
+   "kitob": "IDC Geometriya",
+   "raqam": "63",
+   "savol": "$a\\parallel b$ to'g'ri chiziq berilgan. $a$ to'g'ri chiziqda $A$ va $B$ nuqtalar, $b$ to'g'ri chiziqda esa $C$ nuqta olingan. $\\angle ABC$ ning bissektrisasi $b$ to'g'ri chiziqni $D$ nuqtada kesadi. $AC$ va $BD$ kesmalar $E$ nuqtada kesishadi. Agar $\\angle BDC=20^\\circ$ va $\\angle BAC=75^\\circ$ bo'lsa, $\\angle ACB$ ni toping.",
+   "javob": "$65^\\circ$",
+   "usul_id": 10232,
+   "qadamlar": [
+    "$\\angle ABD=\\angle BDC=20^\\circ$ (ichki almashinuvchi).",
+    "$BD$ bissektrisa: $\\angle ABC=40^\\circ$.",
+    "$ABC$ uchburchakda $\\angle ACB=180^\\circ-75^\\circ-40^\\circ=65^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42198,
+   "kitob": "IDC Geometriya",
+   "raqam": "64",
+   "savol": "$a\\parallel b$ to'g'ri chiziq berilgan. $a$ to'g'ri chiziqda $A$ va $B$ nuqtalar, $b$ to'g'ri chiziqda esa $C$ nuqta olingan. $\\angle ABC$ ning bissektrisasi $b$ to'g'ri chiziqni $D$ nuqtada kesadi. $AC$ va $BD$ kesmalar $E$ nuqtada kesishadi. Agar $\\angle BDC=25^\\circ$ va $\\angle BAC=70^\\circ$ bo'lsa, $\\angle ACB$ ni toping.",
+   "javob": "$60^\\circ$",
+   "usul_id": 10232,
+   "qadamlar": [
+    "$\\angle ABD=\\angle BDC=25^\\circ$, $\\angle ABC=50^\\circ$.",
+    "$\\angle ACB=180^\\circ-70^\\circ-50^\\circ=60^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42199,
+   "kitob": "IDC Geometriya",
+   "raqam": "65",
+   "savol": "Ikkita to'g'ri chiziqni uchinchi to'g'ri chiziq kesishidan hosil bo'lgan burchaklardan 4 tasi $70^\\circ$, qolgan 4 tasi $110^\\circ$ bo'lishidan bu ikki to'g'ri chiziq o'zaro parallel bo'lishi kelib chiqadimi?",
+   "javob": "Yo'q",
+   "usul_id": 1462,
+   "qadamlar": [
+    "Burchaklar shunday joylashishi mumkinki, bir chiziqda $70^\\circ$ lar kesuvchining bir tomonida, ikkinchisida esa boshqa tomonida bo'ladi.",
+    "U holda mos burchaklar teng bo'lmaydi, demak parallellik kelib chiqmaydi."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 1446,
+   "usul": "Qo'shni (yonma-yon) burchaklar yig'indisi 180°",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Ikki qo'shni burchakdan biri ikkinchisidan 3 marta katta. Ularni toping. Yechim: α + 3α = 180° ⇒ 4α = 180° ⇒ α = 45°, katta burchak 135°. Javob: 45° va 135°."
+  },
+  {
+   "usul_id": 1456,
+   "usul": "Mos burchaklar tengligi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: a∥b, kesuvchi bilan hosil bo'lgan bir burchak 65°. Unga mos burchakni toping. Yechim: mos burchaklar teng ⇒ 65°. Javob: 65°."
+  },
+  {
+   "usul_id": 1447,
+   "usul": "Vertikal burchaklar tengligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Vertikal burchaklar 5x−10 va 3x+20 ko'rinishda. Burchakni toping. Yechim: 5x−10 = 3x+20 ⇒ 2x = 30 ⇒ x = 15; burchak 5·15−10 = 65°. Javob: 65°."
+  },
+  {
+   "usul_id": 1457,
+   "usul": "Ichki almashinuvchi burchaklar tengligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: a∥b, ichki almashinuvchi burchaklar 3x va x+40. x ni toping. Yechim: 3x = x+40 ⇒ 2x = 40 ⇒ x = 20; burchak 60°. Javob: x = 20, burchak 60°."
+  },
+  {
+   "usul_id": 1448,
+   "usul": "To'ldiruvchi burchaklar yig'indisi 90°",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Ikki to'ldiruvchi burchak ayirmasi 20°. Ularni toping. Yechim: α+β = 90°, α−β = 20° ⇒ α = 55°, β = 35°. Javob: 55° va 35°."
+  },
+  {
+   "usul_id": 1458,
+   "usul": "Tashqi almashinuvchi burchaklar tengligi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: a∥b, bitta tashqi burchak 118°. Unga tashqi almashinuvchi burchakni toping. Yechim: tashqi almashinuvchilar teng ⇒ 118°. Javob: 118°."
+  },
+  {
+   "usul_id": 1449,
+   "usul": "Burchak bissektrisasi burchakni teng ikkiga bo'lishi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: OC nuri ∠AOB = 80° burchakni teng bo'ladi. Bissektrisa bilan tomon orasidagi burchakni toping. Yechim: ∠AOC = 80°/2 = 40°. Javob: 40°."
+  },
+  {
+   "usul_id": 1459,
+   "usul": "Ichki bir tomonli burchaklar yig'indisi 180°",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: a∥b, ichki bir tomonli burchaklardan biri 70°. Ikkinchisini toping. Yechim: 180°−70° = 110°. Javob: 110°."
+  },
+  {
+   "usul_id": 1450,
+   "usul": "Soat strelkalari orasidagi burchak",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Soat 3:20 da strelkalar orasidagi burchakni toping. Yechim: soat strelkasi 3·30+20·0.5 = 100°, daqiqa strelkasi 20·6 = 120°; ayirma |120−100| = 20°. Javob: 20°."
+  },
+  {
+   "usul_id": 1460,
+   "usul": "Bitta burchak orqali barcha burchaklarni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: a∥b, kesuvchi bilan bir burchak 110°. Unga qo'shni va mos burchaklarni toping. Yechim: qo'shni 180°−110° = 70°, mos 110°. Javob: 70° va 110°."
+  },
+  {
+   "usul_id": 1451,
+   "usul": "Gradusni radianga (yoki teskari) o'tkazish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 135° ni radianda ifodalang. Yechim: 135·π/180 = 3π/4. Javob: 3π/4."
+  },
+  {
+   "usul_id": 1461,
+   "usul": "Ikki parallel orasidagi nuqta (yordamchi parallel chiziq)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a∥b, ular orasida P nuqta bor. P dan a ga boruvchi nur a bilan 35°, P dan b ga boruvchi nur b bilan 25° burchak hosil qiladi. P dagi burchakni toping. Yechim: P orqali yordamchi parallel chiziq o'tkazamiz; almashinuvchi burchaklar bo'yicha ∠P = 35°+25° = 60°. Javob: 60°."
+  },
+  {
+   "usul_id": 1452,
+   "usul": "Nuqta atrofidagi burchaklar yig'indisi 360°",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Bir nuqta atrofidagi uch burchak 2:3:4 nisbatda. Ularni toping. Yechim: 2x+3x+4x = 360° ⇒ 9x = 360° ⇒ x = 40°; burchaklar 80°, 120°, 160°. Javob: 80°, 120°, 160°."
+  },
+  {
+   "usul_id": 1462,
+   "usul": "Parallellik shartini topish (ichki bir tomonli 180°)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Ichki bir tomonli burchaklar (2x+10)° va (3x−30)°. Chiziqlar parallel bo'lishi uchun x ni toping. Yechim: 2x+10+3x−30 = 180 ⇒ 5x−20 = 180 ⇒ x = 40. Javob: x = 40."
+  },
+  {
+   "usul_id": 1453,
+   "usul": "Burchak ichidagi nur (burchakning qismlari)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: ∠AOB = 110°, ichki OC nuri uchun ∠AOC = 45°. ∠COB ni toping. Yechim: ∠COB = 110°−45° = 65°. Javob: 65°."
+  },
+  {
+   "usul_id": 1463,
+   "usul": "Almashinuvchi burchaklar tengligidan tenglama",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a∥b, ichki almashinuvchi burchaklar (5x−20)° va (2x+40)°. Burchakni toping. Yechim: 5x−20 = 2x+40 ⇒ 3x = 60 ⇒ x = 20; burchak 80°. Javob: 80°."
+  },
+  {
+   "usul_id": 1454,
+   "usul": "Qo'shni burchaklar bissektrisalari orasidagi burchak",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AOC yoyilgan burchak, OB ichki nur. ∠AOB va ∠BOC bissektrisalari orasidagi burchakni toping. Yechim: (1/2)∠AOB + (1/2)∠BOC = (1/2)·180° = 90°. Javob: 90°."
+  },
+  {
+   "usul_id": 1464,
+   "usul": "Tomonlari parallel burchaklar (teng yoki to'ldiruvchi)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Ikki burchakning tomonlari mos ravishda parallel, biri 50°. Ikkinchisi qanday bo'lishi mumkin? Yechim: yo teng 50°, yo to'ldiruvchi 130°. Javob: 50° yoki 130°."
+  },
+  {
+   "usul_id": 1455,
+   "usul": "Nuqtadan to'g'ri chiziqqacha masofa (koordinatalar)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: M(0;0) nuqtadan 3x+4y−10 = 0 chiziqqacha masofani toping. Yechim: d = |3·0+4·0−10|/√(9+16) = 10/5 = 2. Javob: 2."
+  },
+  {
+   "usul_id": 10225,
+   "usul": "Uchburchak uchidan parallel to'g'ri chiziq o'tkazish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: l || AB, A = 30 daraja, B = 50 daraja, alfa - beta =? Yechim: alfa = 50, beta = 30. Javob: 20 daraja."
+  },
+  {
+   "usul_id": 10209,
+   "usul": "To'g'ri chiziqdagi nuqtalar hosil qilgan kesmalar to'plami",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: To'g'ri chiziqdagi A, B, C, D nuqtalarning 6 ta kesmasi 1, 2, 3, 4, 5, 6 bo'la oladimi? Yechim: qo'shni bo'laklar 1, 3, 2 bo'lsa uzunliklar 1, 3, 2, 4, 5, 6 - talab bajariladi. Javob: ha."
+  },
+  {
+   "usul_id": 10226,
+   "usul": "Parallellar orasida teng burchaklarga bo'lingan burchak",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: d1 || d2, quyi burchak 64 daraja, yuqori burchak ikkiga bo'lingan, alfa =? Yechim: 2*alfa = 64. Javob: 32 daraja."
+  },
+  {
+   "usul_id": 10210,
+   "usul": "Berilgan burchakni takroran qo'yib yangi burchak hosil qilish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 19 gradusli burchak yordamida 1 gradusli burchakni necha marta qo'yib hosil qilamiz? Yechim: 19k = 1 (mod 360); 19*19 = 361 = 360+1, demak k = 19. Javob: 19 marta."
+  },
+  {
+   "usul_id": 10227,
+   "usul": "Uchta parallel to'g'ri chiziq orasidagi burchaklar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: d1 || d2 || d3, o'rtadagi burchak 100 daraja, teng ikki burchak, alfa =? Yechim: 180 - 2*(180-100). Javob: 20 daraja."
+  },
+  {
+   "usul_id": 10217,
+   "usul": "Kesma qismlari: AC = AB + BC",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: AB = 15, BC = 9, AC =? Yechim: B nuqta A va C orasida, shuning uchun AC = AB + BC = 15 + 9. Javob: AC = 24."
+  },
+  {
+   "usul_id": 10228,
+   "usul": "Ikki bukilishli siniq chiziq (yig'indi 360 daraja)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: m1 || m2, burchaklar 120, alfa va 100 daraja. Yechim: alfa = 360 - 120 - 100. Javob: 140 daraja."
+  },
+  {
+   "usul_id": 10218,
+   "usul": "Kesmalar nisbati bo'yicha bo'laklarni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AB : BC = 5 : 2, AC = 42, BC =? Yechim: 5k + 2k = 42, k = 6. Javob: BC = 12."
+  },
+  {
+   "usul_id": 10229,
+   "usul": "Zinapoyasimon siniq chiziq burchagi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: l1 || l2, chekka burchaklar 100 va 120 daraja, cho'qqi burchagi alfa =? Yechim: 100 + 120 - 180. Javob: 40 daraja."
+  },
+  {
+   "usul_id": 10219,
+   "usul": "Teng bo'laklarga ega kesma (AD = DE, EC = CB)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AD = DE, EC = CB, AB = 60, DC =? Yechim: AB = 2*DC, demak DC = 30. Javob: DC = 30."
+  },
+  {
+   "usul_id": 10230,
+   "usul": "Ikkita nurli murakkab siniq chiziq",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: n1 || n2, teng ikki burchak, o'rtadagi burchak 90 daraja, quyi burchak 20 daraja, alfa =? Javob: 70 daraja."
+  },
+  {
+   "usul_id": 10220,
+   "usul": "Ustma-ust tushuvchi kesmalar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB = 40, AG = 22, EB = 26, EG =? Yechim: EG = 22 + 26 - 40. Javob: EG = 8."
+  },
+  {
+   "usul_id": 10231,
+   "usul": "Parallel chiziqlardagi burchaklar ayirmasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a || b, ABD = 80 daraja, ACD = 35 daraja, BDC =? Yechim: 80 - 35. Javob: 45 daraja."
+  },
+  {
+   "usul_id": 10221,
+   "usul": "Nuqtalar orasidagi masofa va nuqtalar tartibi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AB = 600 cm, BC = 200 cm, AC =? Yechim: tartib noma'lum, shuning uchun AC = 800 cm yoki AC = 400 cm."
+  },
+  {
+   "usul_id": 10232,
+   "usul": "Bissektrisa va parallel to'g'ri chiziq",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: a || b, BAC bissektrisasi b ni D da kesadi, ADC = 30 daraja, ACD =? Yechim: BAC = 60, ACD = 180 - 60. Javob: 120 daraja."
+  },
+  {
+   "usul_id": 10222,
+   "usul": "Kesma o'rtalari orasidagi masofa",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB = BC = CD = 10, AB va CD o'rtalari orasidagi masofa? Yechim: 25 - 5. Javob: 20."
+  },
+  {
+   "usul_id": 10223,
+   "usul": "Yoyiq yoki to'g'ri burchakning berilgan qismi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Yoyiq burchakning 2/3 qismi necha gradus? Yechim: (2/3)*180 = 120. Javob: 120 daraja."
+  },
+  {
+   "usul_id": 10224,
+   "usul": "Qo'shni burchaklarning trigonometrik funksiyalari",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Burchakning sinusi 4/5. Qo'shni burchakning sinusi? Yechim: sin(180 - alfa) = sin alfa. Javob: 4/5."
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "_meta": {
+  "mavzu_id": 209,
+  "mavzu": "Funksiyalar kompozitsiyasi va funksional tenglamalar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 18
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1016,
+   "usul": "f(g(a)) sonli qiymati",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: f(x)=x+2, g(x)=x². f(g(3)) ni toping. Yechim: g(3)=9; f(9)=11. Javob: 11."
+  },
+  {
+   "usul_id": 1026,
+   "usul": "f(x) va f(1/x) sistemasini yechish",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: f(x)+2f(1/x)=x dan f(x) ni toping. Yechim: x → 1/x: f(1/x)+2f(x)=1/x; sistemadan 3f(x)=2/x−x ⇒ f(x)=(2−x²)/(3x). Javob: (2−x²)/(3x)."
+  },
+  {
+   "usul_id": 1017,
+   "usul": "g(f(a)) sonli qiymati (tartib muhim)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: f(x)=2x, g(x)=x−1. g(f(4)) ni toping. Yechim: f(4)=8; g(8)=7. Javob: 7."
+  },
+  {
+   "usul_id": 1027,
+   "usul": "af(x)+bf(1/x)=g(x) dan qiymat topish",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: 3f(x)−f(1/x)=2x dan f(2) ni toping. Yechim: x → 1/x: 3f(1/x)−f(x)=2/x; 8f(x)=6x+2/x ⇒ f(x)=(3x²+1)/(4x); f(2)=13/8. Javob: 13/8."
+  },
+  {
+   "usul_id": 1018,
+   "usul": "f(g(x)) ifodasini tuzish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²+1, g(x)=x−3. f(g(x)) ni toping. Yechim: (x−3)²+1=x²−6x+10. Javob: x²−6x+10."
+  },
+  {
+   "usul_id": 1028,
+   "usul": "f(x)+f(−x) yig'indisini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x³+x²+x da f(x)+f(−x) ni toping. Yechim: f(−x)=−x³+x²−x; yig'indi=2x². Javob: 2x²."
+  },
+  {
+   "usul_id": 1019,
+   "usul": "g(f(x)) ifodasini tuzish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x+2, g(x)=x². g(f(x)) ni toping. Yechim: (x+2)²=x²+4x+4. Javob: x²+4x+4."
+  },
+  {
+   "usul_id": 1029,
+   "usul": "af(x)+bf(−x)=g(x) sistemasini yechish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2f(x)+f(−x)=3x+1 dan f(x) ni toping. Yechim: x → −x: 2f(−x)+f(x)=−3x+1; sistemadan 3f(x)=9x+1 ⇒ f(x)=3x+1/3. Javob: 3x+1/3."
+  },
+  {
+   "usul_id": 1020,
+   "usul": "f(f(x)) — o'z-o'ziga kompozitsiya",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=2x−1. f(f(x)) ni toping. Yechim: 2(2x−1)−1=4x−3. Javob: 4x−3."
+  },
+  {
+   "usul_id": 1030,
+   "usul": "Additiv (Koshi) tenglamadan qiymat",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x+y)=f(x)+f(y) va f(1)=3. f(5) ni toping. Yechim: f(5)=5f(1)=15. Javob: 15."
+  },
+  {
+   "usul_id": 1021,
+   "usul": "Almashtirishdan f(x) ni tiklash",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x−1)=x²+1 bo'lsa f(x) ni toping. Yechim: t=x−1 ⇒ x=t+1; f(t)=(t+1)²+1=t²+2t+2. Javob: x²+2x+2."
+  },
+  {
+   "usul_id": 1031,
+   "usul": "Multiplikativ tenglamadan qiymat",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x+y)=f(x)·f(y), f(1)=2. f(3) ni toping. Yechim: f(3)=f(1)³=8. Javob: 8."
+  },
+  {
+   "usul_id": 1022,
+   "usul": "Kompozitsiyadan ichki funksiyani topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x+3 va f(g(x))=2x+5. g(x) ni toping. Yechim: g(x)+3=2x+5 ⇒ g(x)=2x+2. Javob: 2x+2."
+  },
+  {
+   "usul_id": 1032,
+   "usul": "Rekurrent bog'lanishdan qiymat",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x+1)=f(x)+2, f(0)=1. f(4) ni toping. Yechim: f(4)=f(0)+4·2=1+8=9. Javob: 9."
+  },
+  {
+   "usul_id": 1023,
+   "usul": "Murakkab funksiya aniqlanish sohasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=√x, g(x)=x−4. f(g(x)) sohasini toping. Yechim: √(x−4), x−4≥0 ⇒ x≥4. Javob: [4; +∞)."
+  },
+  {
+   "usul_id": 1033,
+   "usul": "Qiymat qo'yib f(1) ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)−2f(1/x)=x+1 dan f(1) ni toping. Yechim: x=1: f(1)−2f(1)=2 ⇒ −f(1)=2 ⇒ f(1)=−2. Javob: −2."
+  },
+  {
+   "usul_id": 1024,
+   "usul": "Uch funksiya kompozitsiyasi qiymati",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x+1, g(x)=2x, h(x)=x². f(g(h(2))) ni toping. Yechim: h(2)=4; g(4)=8; f(8)=9. Javob: 9."
+  },
+  {
+   "usul_id": 1025,
+   "usul": "Kasr funksiya ikki karra kompozitsiyasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=1/(1−x). f(f(2)) ni toping. Yechim: f(2)=1/(1−2)=−1; f(−1)=1/(1+1)=1/2. Javob: 1/2."
+  }
+ ]
+}

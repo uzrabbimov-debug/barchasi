@@ -1,0 +1,119 @@
+{
+ "_meta": {
+  "mavzu_id": 225,
+  "mavzu": "Hosila. Sodda funksiyalar hosilasi",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 18
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1305,
+   "usul": "Hosila ta'rifi (limit orqali)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x² funksiyaning hosilasini ta'rif bo'yicha toping. Yechim: f'(x)=lim(Δx→0)[(x+Δx)²−x²]/Δx=lim(Δx→0)(2x+Δx)=2x. Javob: 2x."
+  },
+  {
+   "usul_id": 1314,
+   "usul": "Yig'indi va ayirma hosilasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=x³+x² hosilasini toping. Yechim: (x³)'+(x²)'=3x²+2x. Javob: 3x²+2x."
+  },
+  {
+   "usul_id": 1306,
+   "usul": "Darajali funksiya hosilasi (xⁿ)'",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: y=x⁵ hosilasini toping. Yechim: (x⁵)'=5x⁴. Javob: 5x⁴."
+  },
+  {
+   "usul_id": 1315,
+   "usul": "O'zgarmas ko'paytuvchini chiqarish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: y=5x⁴ hosilasini toping. Yechim: 5·(x⁴)'=5·4x³=20x³. Javob: 20x³."
+  },
+  {
+   "usul_id": 1307,
+   "usul": "O'zgarmas funksiya hosilasi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: y=7 hosilasini toping. Yechim: o'zgarmasning hosilasi nolga teng. Javob: 0."
+  },
+  {
+   "usul_id": 1316,
+   "usul": "Ko'phad hosilasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=2x³−4x²+7x−1 hosilasini toping. Yechim: 6x²−8x+7. Javob: 6x²−8x+7."
+  },
+  {
+   "usul_id": 1308,
+   "usul": "Chiziqli funksiya hosilasi (kx)'",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: y=3x hosilasini toping. Yechim: (3x)'=3·(x)'=3. Javob: 3."
+  },
+  {
+   "usul_id": 1317,
+   "usul": "Ko'paytma hosilasi qoidasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=(2x+1)(x²−3) hosilasini toping. Yechim: 2·(x²−3)+(2x+1)·2x=2x²−6+4x²+2x=6x²+2x−6. Javob: 6x²+2x−6."
+  },
+  {
+   "usul_id": 1309,
+   "usul": "Kvadrat ildiz hosilasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: f(x)=√x da f'(4) ni toping. Yechim: f'(x)=1/(2√x), f'(4)=1/(2·2)=1/4. Javob: 1/4."
+  },
+  {
+   "usul_id": 1318,
+   "usul": "Bo'linma hosilasi qoidasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=(x+1)/(x−1) hosilasini toping. Yechim: [(x−1)−(x+1)]/(x−1)²=−2/(x−1)². Javob: −2/(x−1)²."
+  },
+  {
+   "usul_id": 1310,
+   "usul": "Teskari (1/x) funksiya hosilasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=1/x hosilasini toping. Yechim: 1/x=x⁻¹, (x⁻¹)'=−x⁻²=−1/x². Javob: −1/x²."
+  },
+  {
+   "usul_id": 1319,
+   "usul": "Teskari funksiya hosilasi (1/v)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=1/(x²+1) hosilasini toping. Yechim: −(x²+1)'/(x²+1)²=−2x/(x²+1)². Javob: −2x/(x²+1)²."
+  },
+  {
+   "usul_id": 1311,
+   "usul": "Kasr ko'rsatkichli daraja hosilasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=x^(3/2) hosilasini toping. Yechim: (x^(3/2))'=(3/2)·x^(1/2)=(3/2)√x. Javob: (3/2)√x."
+  },
+  {
+   "usul_id": 1320,
+   "usul": "Kasr funksiya hosilasini nuqtada",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=(2x−1)/(x+3) da f'(−1) ni toping. Yechim: f'(x)=[2(x+3)−(2x−1)]/(x+3)²=7/(x+3)²; f'(−1)=7/4. Javob: 7/4."
+  },
+  {
+   "usul_id": 1312,
+   "usul": "Kub ildiz hosilasi (daraja ko'rinishida)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=³√x hosilasini toping. Yechim: ³√x=x^(1/3), hosila=(1/3)·x^(−2/3). Javob: (1/3)x^(−2/3)."
+  },
+  {
+   "usul_id": 1321,
+   "usul": "Ko'phad va kasr yig'indisi hosilasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=x²+1/x hosilasini toping. Yechim: 2x+(−1/x²)=2x−1/x². Javob: 2x−1/x²."
+  },
+  {
+   "usul_id": 1313,
+   "usul": "Hosilani berilgan nuqtada hisoblash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: f(x)=x³ da f'(2) ni toping. Yechim: f'(x)=3x², f'(2)=3·4=12. Javob: 12."
+  },
+  {
+   "usul_id": 1322,
+   "usul": "Ko'paytma hosilasini nuqtada",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=(x²+1)(2x−3) da f'(1) ni toping. Yechim: f'(x)=2x(2x−3)+(x²+1)·2=6x²−6x+2; f'(1)=6−6+2=2. Javob: 2."
+  }
+ ]
+}

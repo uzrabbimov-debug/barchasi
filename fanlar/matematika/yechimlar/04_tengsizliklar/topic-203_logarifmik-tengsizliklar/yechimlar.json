@@ -1,0 +1,113 @@
+{
+ "_meta": {
+  "mavzu_id": 203,
+  "mavzu": "Logarifmik tengsizliklar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 17
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 890,
+   "usul": "logₐf>logₐg, a>1 (ODZ bilan)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log₂(x−1)>log₂3 ni yeching. Yechim: ODZ x>1; x−1>3 ⇒ x>4. Javob: x∈(4;+∞)."
+  },
+  {
+   "usul_id": 899,
+   "usul": "t=log₂x kvadrat almashtirish (yopiq oraliq)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log₂²x−3log₂x+2≤0 ni yeching. Yechim: t=log₂x, t²−3t+2≤0 ⇒ 1≤t≤2 ⇒ 2≤x≤4. Javob: x∈[2;4]."
+  },
+  {
+   "usul_id": 891,
+   "usul": "logₐf<logₐg, 0<a<1 (belgi teskari)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log_(1/2)(x+3)<log_(1/2)(2x−1) ni yeching. Yechim: ODZ x>1/2; x+3>2x−1 ⇒ x<4. Javob: x∈(1/2;4)."
+  },
+  {
+   "usul_id": 900,
+   "usul": "t=lg x kvadrat (ikki oraliq, tashqarida)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: lg²x−lg x−2>0 ni yeching. Yechim: t=lg x, t²−t−2>0 ⇒ t<−1 yoki t>2 ⇒ 0<x<0,1 yoki x>100. Javob: x∈(0;0,1)∪(100;+∞)."
+  },
+  {
+   "usul_id": 892,
+   "usul": "logₐf≥b, a>1 (konstanta bilan)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log₃(2x−1)≥2 ni yeching. Yechim: 2x−1≥9 ⇒ x≥5. Javob: x∈[5;+∞)."
+  },
+  {
+   "usul_id": 901,
+   "usul": "Ratsional-logarifmik (t−m)/(t−n)≤0",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (log₂x−2)/(log₂x+1)≤0 ni yeching. Yechim: t=log₂x, (t−2)/(t+1)≤0 ⇒ −1<t≤2 ⇒ 1/2<x≤4. Javob: x∈(1/2;4]."
+  },
+  {
+   "usul_id": 893,
+   "usul": "logₐf<b, a>1 (ikki tomonlama ODZ)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log₂(x−3)<4 ni yeching. Yechim: 0<x−3<16 ⇒ 3<x<19. Javob: x∈(3;19)."
+  },
+  {
+   "usul_id": 902,
+   "usul": "Koeffitsientli kvadrat almashtirish (log)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2log₂²x−5log₂x+2<0 ni yeching. Yechim: t=log₂x, 2t²−5t+2<0 ⇒ 1/2<t<2 ⇒ √2<x<4. Javob: x∈(√2;4)."
+  },
+  {
+   "usul_id": 894,
+   "usul": "logₐf>b, 0<a<1",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_(1/3)x>−2 ni yeching. Yechim: 0<x<(1/3)^(−2)=9. Javob: x∈(0;9)."
+  },
+  {
+   "usul_id": 903,
+   "usul": "Turli asosli logarifmlarni birlashtirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log₂x+log₄x<3 ni yeching. Yechim: (3/2)log₂x<3 ⇒ log₂x<2 ⇒ 0<x<4. Javob: x∈(0;4)."
+  },
+  {
+   "usul_id": 895,
+   "usul": "logₐf≤b, 0<a<1",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_(1/2)(x−1)≤3 ni yeching. Yechim: x−1≥(1/2)³=1/8 ⇒ x≥9/8. Javob: x∈[9/8;+∞)."
+  },
+  {
+   "usul_id": 904,
+   "usul": "Ratsional-logarifmik (t+m)/(t−n)>0",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (log₃x+1)/(log₃x−2)>0 ni yeching. Yechim: t=log₃x, (t+1)/(t−2)>0 ⇒ t<−1 yoki t>2 ⇒ 0<x<1/3 yoki x>9. Javob: x∈(0;1/3)∪(9;+∞)."
+  },
+  {
+   "usul_id": 896,
+   "usul": "logₐf≥logₐg, a>1, ODZ kesuvchi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log₃(5−x)≥log₃(x−1) ni yeching. Yechim: ODZ 1<x<5; 5−x≥x−1 ⇒ x≤3. Javob: x∈(1;3]."
+  },
+  {
+   "usul_id": 905,
+   "usul": "log²x≥k (t² ikki oraliq)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log₂²x≥4 ni yeching. Yechim: t=log₂x, t²≥4 ⇒ t≤−2 yoki t≥2 ⇒ 0<x≤1/4 yoki x≥4. Javob: x∈(0;1/4]∪[4;+∞)."
+  },
+  {
+   "usul_id": 897,
+   "usul": "O'nli/natural logarifm (lg, ln)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: lg(x−2)<1 ni yeching. Yechim: 0<x−2<10 ⇒ 2<x<12. Javob: x∈(2;12)."
+  },
+  {
+   "usul_id": 906,
+   "usul": "t=lg x, yagona oraliq (yopiq)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: lg²x−3lg x+2<0 ni yeching. Yechim: t=lg x, t²−3t+2<0 ⇒ 1<t<2 ⇒ 10<x<100. Javob: x∈(10;100)."
+  },
+  {
+   "usul_id": 898,
+   "usul": "Argument kvadrat/ratsional (ODZ+tengsizlik)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log₂(x²−4)≤log₂(3x) ni yeching. Yechim: ODZ x>2; x²−4≤3x ⇒ x²−3x−4≤0 ⇒ x≤4. Javob: x∈(2;4]."
+  }
+ ]
+}

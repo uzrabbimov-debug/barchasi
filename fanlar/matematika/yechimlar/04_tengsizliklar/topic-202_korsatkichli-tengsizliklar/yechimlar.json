@@ -1,0 +1,113 @@
+{
+ "_meta": {
+  "mavzu_id": 202,
+  "mavzu": "Ko'rsatkichli tengsizliklar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 17
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 873,
+   "usul": "a^f>a^g, a>1 (belgi saqlanadi)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 2^(x+1)>8 ni yeching. Yechim: 2^(x+1)>2³ ⇒ x+1>3 ⇒ x>2. Javob: x∈(2;+∞)."
+  },
+  {
+   "usul_id": 882,
+   "usul": "t=a^x almashtirish (kvadrat, yopiq oraliq)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2^(2x)−5·2^x+4≤0 ni yeching. Yechim: t=2^x, t²−5t+4≤0 ⇒ 1≤t≤4 ⇒ 0≤x≤2. Javob: x∈[0;2]."
+  },
+  {
+   "usul_id": 874,
+   "usul": "a^f<a^g, 0<a<1 (belgi teskari)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (1/2)^x<1/8 ni yeching. Yechim: (1/2)^x<(1/2)³ ⇒ x>3. Javob: x∈(3;+∞)."
+  },
+  {
+   "usul_id": 883,
+   "usul": "4^x va 2^x aralash almashtirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 4^x−3·2^x−4>0 ni yeching. Yechim: t=2^x, t²−3t−4>0 ⇒ t>4 ⇒ 2^x>4 ⇒ x>2. Javob: x∈(2;+∞)."
+  },
+  {
+   "usul_id": 875,
+   "usul": "Turli asoslarni umumiy asosga keltirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 4^x>2^(x+3) ni yeching. Yechim: 2^(2x)>2^(x+3) ⇒ 2x>x+3 ⇒ x>3. Javob: x∈(3;+∞)."
+  },
+  {
+   "usul_id": 884,
+   "usul": "9^x va 3^x aralash almashtirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 9^x−4·3^x+3<0 ni yeching. Yechim: t=3^x, t²−4t+3<0 ⇒ 1<t<3 ⇒ 0<x<1. Javob: x∈(0;1)."
+  },
+  {
+   "usul_id": 876,
+   "usul": "Kvadrat ko'rsatkichli tengsizlik",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2^(x²−1)≤8 ni yeching. Yechim: x²−1≤3 ⇒ x²≤4 ⇒ −2≤x≤2. Javob: x∈[−2;2]."
+  },
+  {
+   "usul_id": 885,
+   "usul": "Simmetrik a^x+a^(−x) tipi",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: 2^x+2^(2−x)>5 ni yeching. Yechim: t=2^x, t+4/t>5 ⇒ t²−5t+4>0 ⇒ t<1 yoki t>4 ⇒ x<0 yoki x>2. Javob: x∈(−∞;0)∪(2;+∞)."
+  },
+  {
+   "usul_id": 877,
+   "usul": "a^f>1 ⇒ f>0 (a>1)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 5^(2x−6)>1 ni yeching. Yechim: 5^(2x−6)>5⁰ ⇒ 2x−6>0 ⇒ x>3. Javob: x∈(3;+∞)."
+  },
+  {
+   "usul_id": 886,
+   "usul": "Kasr ko'rinishida almashtirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (2^x−4)/(2^x−1)≤0 ni yeching. Yechim: t=2^x, (t−4)/(t−1)≤0 ⇒ 1<t≤4 ⇒ 0<x≤2. Javob: x∈(0;2]."
+  },
+  {
+   "usul_id": 878,
+   "usul": "a^f<1 ⇒ f>0 (0<a<1)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (1/3)^(x−2)<1 ni yeching. Yechim: (1/3)^(x−2)<(1/3)⁰ ⇒ x−2>0 ⇒ x>2. Javob: x∈(2;+∞)."
+  },
+  {
+   "usul_id": 887,
+   "usul": "Koeffitsientli kvadrat almashtirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 3·9^x−10·3^x+3≤0 ni yeching. Yechim: t=3^x, 3t²−10t+3≤0 ⇒ 1/3≤t≤3 ⇒ −1≤x≤1. Javob: x∈[−1;1]."
+  },
+  {
+   "usul_id": 879,
+   "usul": "Kasr asosli tengsizlik (2/3)^x",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (2/3)^x≥27/8 ni yeching. Yechim: 27/8=(2/3)^(−3) ⇒ x≤−3. Javob: x∈(−∞;−3]."
+  },
+  {
+   "usul_id": 888,
+   "usul": "Kasr asosli almashtirish (1/2)^x",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: (1/4)^x−(1/2)^x−2>0 ni yeching. Yechim: t=(1/2)^x, t²−t−2>0 ⇒ t>2 ⇒ (1/2)^x>2 ⇒ x<−1. Javob: x∈(−∞;−1)."
+  },
+  {
+   "usul_id": 880,
+   "usul": "Ildizli asos (√2)^x",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (√2)^x>4 ni yeching. Yechim: 2^(x/2)>2² ⇒ x/2>2 ⇒ x>4. Javob: x∈(4;+∞)."
+  },
+  {
+   "usul_id": 889,
+   "usul": "t=a^x, kvadrat tashqarida (>0)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 4^x+2^x−6>0 ni yeching. Yechim: t=2^x, t²+t−6>0 ⇒ t>2 ⇒ 2^x>2 ⇒ x>1. Javob: x∈(1;+∞)."
+  },
+  {
+   "usul_id": 881,
+   "usul": "Ikki tomon ham ko'rsatkichli (chiziqli ko'rsatkich)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3^(x+2)≥3^(2x−1) ni yeching. Yechim: x+2≥2x−1 ⇒ x≤3. Javob: x∈(−∞;3]."
+  }
+ ]
+}

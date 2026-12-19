@@ -1,0 +1,1030 @@
+{
+ "_meta": {
+  "mavzu_id": 170,
+  "mavzu": "Natural sonlar va ular ustida amallar",
+  "kitob_yechimi": 52,
+  "usul_namunasi": 40
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 303,
+   "kitob": "Mock 1-40",
+   "raqam": "2",
+   "savol": "a va b raqamlar uchun ab + ba yig'indi qaysi biriga teng bo'la olmaydi?",
+   "javob": "C",
+   "usul_id": 8,
+   "qadamlar": [
+    "$\\overline{ab}=10a+b$, \\ $\\overline{ba}=10b+a$.",
+    "Qo'shamiz: $11a+11b=11(a+b)$.",
+    "Demak bunday yig'indi doim $11$ ga bo'linadi.",
+    "Variantlarni tekshiramiz: $44=11\\cdot4$, \\ $55=11\\cdot5$, \\ $88=11\\cdot8$ - bo'linadi.",
+    "$67:11$ butun emas ($11\\cdot6=66$).",
+    "Demak $67$ hech qachon hosil bo'lmaydi."
+   ]
+  },
+  {
+   "savol_id": 380,
+   "kitob": "IDC-1",
+   "raqam": "1",
+   "savol": "Hisoblang: 18 - 3*2",
+   "javob": "A",
+   "usul_id": 11,
+   "qadamlar": [
+    "Qavs yo'q, lekin ikkala bosqich amali bor.",
+    "Qoida: avval II bosqich (ko'paytirish/bo'lish), keyin I bosqich (qo'shish/ayirish).",
+    "Avval $3\\cdot2=6$.",
+    "So'ng $18-6=12$.",
+    "Agar chapdan o'ngga hisoblasak $15\\cdot2=30$ chiqardi - bu keng tarqalgan xato."
+   ]
+  },
+  {
+   "savol_id": 381,
+   "kitob": "IDC-1",
+   "raqam": "2",
+   "savol": "Hisoblang: 5*6 + 7*8",
+   "javob": "A",
+   "usul_id": 11,
+   "qadamlar": [
+    "Ikkita ko'paytma va bitta qo'shish bor. Avval ko'paytmalar.",
+    "$5\\cdot6=30$.",
+    "$7\\cdot8=56$.",
+    "Endi qo'shamiz: $30+56=86$."
+   ]
+  },
+  {
+   "savol_id": 384,
+   "kitob": "IDC-1",
+   "raqam": "5",
+   "savol": "Hisoblang: 27:3 + 4*7",
+   "javob": "A",
+   "usul_id": 17,
+   "qadamlar": [
+    "Bo'lish va ko'paytirish - ikkalasi ham II bosqich, ular qo'shishdan oldin bajariladi.",
+    "$27:3=9$.",
+    "$4\\cdot7=28$.",
+    "$9+28=37$."
+   ]
+  },
+  {
+   "savol_id": 385,
+   "kitob": "IDC-1",
+   "raqam": "6",
+   "savol": "Hisoblang: 4*7*25 - 5*6*20",
+   "javob": "A",
+   "usul_id": 14,
+   "qadamlar": [
+    "Har ikki ko'paytmani qulay guruhlaymiz.",
+    "$4\\cdot25=100$, shuning uchun $4\\cdot7\\cdot25=(4\\cdot25)\\cdot7=100\\cdot7=700$.",
+    "$5\\cdot20=100$, shuning uchun $5\\cdot6\\cdot20=(5\\cdot20)\\cdot6=100\\cdot6=600$.",
+    "$700-600=100$."
+   ]
+  },
+  {
+   "savol_id": 386,
+   "kitob": "IDC-1",
+   "raqam": "7",
+   "savol": "Hisoblang: 20:5*4",
+   "javob": "A",
+   "usul_id": 17,
+   "qadamlar": [
+    "Faqat II bosqich amallari bor, qavs yo'q.",
+    "Bunday holda amallar \\textbf{chapdan o'ngga} ketma-ket bajariladi.",
+    "$20:5=4$.",
+    "$4\\cdot4=16$.",
+    "Agar avval $5\\cdot4=20$ deb hisoblasak $1$ chiqardi - bu xato."
+   ]
+  },
+  {
+   "savol_id": 387,
+   "kitob": "IDC-1",
+   "raqam": "8",
+   "savol": "Hisoblang: 23 - (18+2)",
+   "javob": "A",
+   "usul_id": 16,
+   "qadamlar": [
+    "Qavs ichini hisoblaymiz: $18+2=20$.",
+    "$23-20=3$.",
+    "Xossa bilan ham bo'ladi: $a-(b+c)=a-b-c$, ya'ni $23-18-2=3$."
+   ]
+  },
+  {
+   "savol_id": 388,
+   "kitob": "IDC-1",
+   "raqam": "9",
+   "savol": "Hisoblang: 6*(25-17)",
+   "javob": "A",
+   "usul_id": 12,
+   "qadamlar": [
+    "Qavs bor - eng avval qavs ichi hisoblanadi.",
+    "$25-17=8$.",
+    "Keyin ko'paytiramiz: $6\\cdot8=48$.",
+    "Taqsimot qonuni bilan tekshirish mumkin: $6\\cdot25-6\\cdot17=150-102=48$."
+   ]
+  },
+  {
+   "savol_id": 389,
+   "kitob": "IDC-1",
+   "raqam": "10",
+   "savol": "Hisoblang: 18*7 - 13*(12-5)",
+   "javob": "A",
+   "usul_id": 12,
+   "qadamlar": [
+    "Avval qavs ichi: $12-5=7$.",
+    "Endi ifoda $18\\cdot7-13\\cdot7$ ko'rinishida.",
+    "Ikkala qo'shiluvchida $7$ umumiy - uni qavsdan chiqaramiz: $(18-13)\\cdot7$.",
+    "$=5\\cdot7=35$.",
+    "Oddiy yo'l bilan ham xuddi shu: $126-91=35$."
+   ]
+  },
+  {
+   "savol_id": 390,
+   "kitob": "IDC-1",
+   "raqam": "11",
+   "savol": "Hisoblang: 122 + (83 - (25-12))",
+   "javob": "A",
+   "usul_id": 20,
+   "qadamlar": [
+    "Ichma-ich qavs bo'lsa, eng ichkaridan boshlanadi.",
+    "Ichki qavs: $25-12=13$.",
+    "Tashqi qavs: $83-13=70$.",
+    "$122+70=192$."
+   ]
+  },
+  {
+   "savol_id": 396,
+   "kitob": "IDC-1",
+   "raqam": "17",
+   "savol": "Hisoblang: 84 - 48:4 + 15*(2+3*0)",
+   "javob": "A",
+   "usul_id": 18,
+   "qadamlar": [
+    "Ifodada qavs, ko'paytirish, bo'lish va ayirish bor - tartibga qat'iy amal qilamiz.",
+    "Eng ichkarisi: $3\\cdot0=0$ (nolga ko'paytirilgan har narsa nol).",
+    "Qavs: $2+0=2$.",
+    "II bosqich amallari: $48:4=12$ va $15\\cdot2=30$.",
+    "I bosqich, chapdan o'ngga: $84-12=72$, keyin $72+30=102$."
+   ]
+  },
+  {
+   "savol_id": 410,
+   "kitob": "IDC-1",
+   "raqam": "31",
+   "savol": "Qulay usulda hisoblang: 28+148+72+52",
+   "javob": "A",
+   "usul_id": 15,
+   "qadamlar": [
+    "«Qulay usul» - yaxlit son ($100$, $1000$) beradigan juftlarni izlash demakdir.",
+    "$28+72=100$ - birinchi juft.",
+    "$148+52=200$ - ikkinchi juft.",
+    "Qo'shishning o'rin almashtirish va guruhlash qonunlari buni ruxsat etadi.",
+    "$100+200=300$."
+   ]
+  },
+  {
+   "savol_id": 411,
+   "kitob": "IDC-1",
+   "raqam": "32",
+   "savol": "Qulay usulda hisoblang: 19+32+81+168",
+   "javob": "A",
+   "usul_id": 15,
+   "qadamlar": [
+    "Yaxlit natija beradigan juftlarni qidiramiz.",
+    "$19+81=100$.",
+    "$32+168=200$.",
+    "$100+200=300$."
+   ]
+  },
+  {
+   "savol_id": 415,
+   "kitob": "IDC-1",
+   "raqam": "36",
+   "savol": "Qulay usulda hisoblang: 47*52 + 47*48",
+   "javob": "A",
+   "usul_id": 13,
+   "qadamlar": [
+    "Ikkala qo'shiluvchida $47$ umumiy ko'paytuvchi.",
+    "Taqsimot qonunini teskari yo'nalishda qo'llaymiz: $47\\cdot52+47\\cdot48=47\\cdot(52+48)$.",
+    "Qavs ichi: $52+48=100$.",
+    "$47\\cdot100=4700$."
+   ]
+  },
+  {
+   "savol_id": 416,
+   "kitob": "IDC-1",
+   "raqam": "37",
+   "savol": "Qulay usulda hisoblang: 157*43 - 147*43",
+   "javob": "A",
+   "usul_id": 13,
+   "qadamlar": [
+    "Bu safar umumiy ko'paytuvchi $43$.",
+    "$157\\cdot43-147\\cdot43=(157-147)\\cdot43$.",
+    "$157-147=10$.",
+    "$10\\cdot43=430$."
+   ]
+  },
+  {
+   "savol_id": 488,
+   "kitob": "IDC-1",
+   "raqam": "14",
+   "savol": "Hisoblang: 4^2 - 2^4",
+   "javob": "A",
+   "usul_id": 21,
+   "qadamlar": [
+    "Daraja qo'shish-ayirishdan oldin hisoblanadi.",
+    "$4^2=4\\cdot4=16$.",
+    "$2^4=2\\cdot2\\cdot2\\cdot2=16$.",
+    "$16-16=0$.",
+    "Eslatma: $a^b$ va $b^a$ har doim teng bo'lmaydi, bu yerda tasodifan teng chiqdi."
+   ]
+  },
+  {
+   "savol_id": 491,
+   "kitob": "IDC-1",
+   "raqam": "15",
+   "savol": "Hisoblang: 12 * 2^3",
+   "javob": "B",
+   "usul_id": 21,
+   "qadamlar": [
+    "Avval daraja, keyin ko'paytirish.",
+    "$2^3=8$.",
+    "$12\\cdot8=96$."
+   ]
+  },
+  {
+   "savol_id": 519,
+   "kitob": "IDC-1",
+   "raqam": "71",
+   "savol": "Hisoblang: 8*10000+5*1000+3*100+7*10+9",
+   "javob": "D",
+   "usul_id": 1,
+   "qadamlar": [
+    "Bu ifoda sonning \\textbf{xona qo'shiluvchilari} ko'rinishi. Har ko'paytma bitta xonani beradi.",
+    "$8\\cdot10000=80\\,000$ - o'n minglar xonasida $8$.",
+    "$5\\cdot1000=5000$ - minglar xonasida $5$.",
+    "$3\\cdot100=300$ - yuzlar xonasida $3$; $7\\cdot10=70$ - o'nlar xonasida $7$; oxirgi $9$ - birlar.",
+    "Raqamlarni chapdan o'ngga terib yozamiz: $8\\,5\\,3\\,7\\,9$.",
+    "Tekshirish: $80000+5000+300+70+9=85\\,379$."
+   ]
+  },
+  {
+   "savol_id": 525,
+   "kitob": "IDC-1",
+   "raqam": "72",
+   "savol": "Hisoblang: 6*10000+9*1000+100+5*10+7",
+   "javob": "A",
+   "usul_id": 1,
+   "qadamlar": [
+    "Yana xona qo'shiluvchilari, faqat bu safar $100$ oldida ko'paytuvchi yozilmagan - u $1\\cdot100$ demakdir.",
+    "$6\\cdot10000=60\\,000$, \\ $9\\cdot1000=9000$, \\ $100=1\\cdot100$, \\ $5\\cdot10=50$, \\ $7$ - birlar.",
+    "Demak raqamlar: o'n minglar $6$, minglar $9$, yuzlar $1$, o'nlar $5$, birlar $7$.",
+    "Son: $69\\,157$.",
+    "\\textbf{Diqqat:} yuzlar xonasi $0$ emas, $1$ - shuning uchun B javobi noto'g'ri."
+   ]
+  },
+  {
+   "savol_id": 580,
+   "kitob": "IDC-1",
+   "raqam": "82",
+   "savol": "Turli raqamlar bilan yozilgan eng katta ikki xonali sonni yozing.",
+   "javob": "C",
+   "usul_id": 22,
+   "qadamlar": [
+    "«Turli raqamlar bilan yozilgan» degani ikki raqam bir xil bo'lmasin.",
+    "Son eng katta bo'lishi uchun eng og'ir xona - o'nlar xonasi - eng katta bo'lsin: $9$.",
+    "Endi birlar xonasiga $9$ dan boshqa eng katta raqam: $8$.",
+    "Son $98$.",
+    "$99$ yaramaydi - raqamlari bir xil."
+   ]
+  },
+  {
+   "savol_id": 590,
+   "kitob": "IDC-1",
+   "raqam": "84",
+   "savol": "Turli raqamlar bilan yozilgan eng katta uch xonali sonni yozing.",
+   "javob": "B",
+   "usul_id": 22,
+   "qadamlar": [
+    "Uch xona bor, raqamlar takrorlanmasin, son eng katta bo'lsin.",
+    "Eng og'ir xonadan boshlab eng katta raqamni qo'yamiz: yuzlar $9$.",
+    "O'nlar: qolganlarning eng kattasi $8$.",
+    "Birlar: $7$.",
+    "Son $987$."
+   ]
+  },
+  {
+   "savol_id": 595,
+   "kitob": "IDC-1",
+   "raqam": "85",
+   "savol": "Turli raqamlar bilan yozilgan eng kichik uch xonali sonni yozing.",
+   "javob": "D",
+   "usul_id": 24,
+   "qadamlar": [
+    "Eng kichik uch xonali sonni qidiryapmiz, raqamlari har xil bo'lsin.",
+    "Yuzlar xonasi imkon qadar kichik, lekin $0$ bo'la olmaydi - $1$.",
+    "O'nlar xonasi endi $0$ bo'lishi mumkin, bu eng kichigi - $0$.",
+    "Birlar: qolganlarning eng kichigi $2$ ($1$ va $0$ band).",
+    "Son $102$. \\ $100$ yaramaydi - ikkita $0$ takrorlangan."
+   ]
+  },
+  {
+   "savol_id": 608,
+   "kitob": "IDC-1",
+   "raqam": "88",
+   "savol": "Barcha raqamlar yordamida, ularni takrorlamasdan yozilgan eng katta va eng kichik 10 xonali sonni yozing.",
+   "javob": "C",
+   "usul_id": 24,
+   "qadamlar": [
+    "$0$ dan $9$ gacha o'nta raqamning hammasi bir martadan ishlatiladi.",
+    "Eng katta son: raqamlar kamayish tartibida - $9876543210$.",
+    "Eng kichik son: o'sish tartibi $0123456789$ bo'lardi, lekin son $0$ bilan boshlanmaydi.",
+    "Shuning uchun boshiga eng kichik nolmas raqam $1$ ni qo'yamiz, keyin $0$, keyin qolganlari o'sish tartibida.",
+    "Eng kichigi: $1023456789$."
+   ]
+  },
+  {
+   "savol_id": 648,
+   "kitob": "IDC-1",
+   "raqam": "98",
+   "savol": "O'quvchi birinchi kuni 1 ta, ikkinchi kuni 2 ta, uchinchi kuni 3 ta masala yechdi va hokazo. U dastlabki 20 kunda jami nechta masala yechgan?",
+   "javob": "C",
+   "usul_id": 31,
+   "qadamlar": [
+    "Har kuni yechilgan masalalar: $1,2,3,\\dots,20$ - bu ketma-ket natural sonlar.",
+    "Jami $=1+2+\\dots+20$.",
+    "Gauss formulasi: $1+2+\\dots+n=\\dfrac{n(n+1)}{2}$.",
+    "$n=20$: \\ $\\dfrac{20\\cdot21}{2}=\\dfrac{420}{2}=210$.",
+    "Nega ishlaydi: chekkadan juftlaymiz - $1{+}20=21$, $2{+}19=21$, \\dots; $10$ ta juft, har biri $21$; $10\\cdot21=210$."
+   ]
+  },
+  {
+   "savol_id": 657,
+   "kitob": "IDC-1",
+   "raqam": "101",
+   "savol": "Hisoblang: 1+2+3+...+200",
+   "javob": "A",
+   "usul_id": 31,
+   "qadamlar": [
+    "Yana $1$ dan $n$ gacha yig'indi, $n=200$.",
+    "$S=\\dfrac{200\\cdot201}{2}$.",
+    "Avval $200:2=100$, keyin $100\\cdot201=20\\,100$."
+   ]
+  },
+  {
+   "savol_id": 757,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "1 (a1-g1-1)",
+   "savol": "Bir necha natural sonlarning yig'indisi 46 ga teng. Har biriga 3 qo'shilsa yig'indi 73 bo'ladi. Nechta son ishtirok etgan?",
+   "javob": "C",
+   "usul_id": 40,
+   "qadamlar": [
+    "Yig'indida nechta son borligini $k$ deylik.",
+    "Har bir songa $3$ qo'shilsa, yig'indi $3$ ni $k$ marta oladi, ya'ni $3k$ ga ortadi.",
+    "Ortish: $73-46=27$.",
+    "Demak $3k=27$, \\ $k=9$."
+   ]
+  },
+  {
+   "savol_id": 783,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "14 (a3-g13-1)",
+   "savol": "k, l va m raqamlar. klm + mlk = 746 bo'lsa, (m+k)*l ning qiymatini toping.",
+   "javob": "D",
+   "usul_id": 3,
+   "qadamlar": [
+    "Uch xonali sonni ochib yozamiz: $\\overline{klm}=100k+10l+m$, \\ $\\overline{mlk}=100m+10l+k$.",
+    "Qo'shamiz: $101k+101m+20l=101(k+m)+20l=746$.",
+    "$l$ raqam, ya'ni $l\\leq9$, demak $20l\\leq180$.",
+    "U holda $101(k+m)\\geq746-180=566$, bundan $k+m\\geq6$ (chunki $101\\cdot5=505<566$).",
+    "$k+m=6$: $101\\cdot6=606$, qolgani $746-606=140=20l\\Rightarrow l=7$. Mos keladi.",
+    "$k+m=7$: $746-707=39$, bu $20$ ga bo'linmaydi - mos emas.",
+    "Demak $(m+k)\\cdot l=6\\cdot7=42$."
+   ]
+  },
+  {
+   "savol_id": 797,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "23 (a4-g4-1)",
+   "savol": "abc va ab uch va ikki xonali sonlar. abc + ab = 1073 bo'lsa, a + b + c yig'indini hisoblang.",
+   "javob": "B",
+   "usul_id": 3,
+   "qadamlar": [
+    "$\\overline{abc}=100a+10b+c$, \\ $\\overline{ab}=10a+b$.",
+    "Yig'indisi: $110a+11b+c=1073$.",
+    "$110a+11b=11(10a+b)$ - bu son $11$ ga karrali.",
+    "$1073$ ni $11$ ga bo'lamiz: $1073=11\\cdot97+6$. Demak qoldiq $c=6$.",
+    "Qolgani: $11(10a+b)=1067$, ya'ni $10a+b=97$, bundan $a=9$, $b=7$.",
+    "$a+b+c=9+7+6=22$."
+   ]
+  },
+  {
+   "savol_id": 835,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "14 (a3-g19-14)",
+   "savol": "Ikki xonali sonning raqamlari yig'indisi 10; almashtirilganda 54 ga kichik bo'ladi. Raqamlar ko'paytmasini toping.",
+   "javob": "A",
+   "usul_id": 8,
+   "qadamlar": [
+    "Son $\\overline{ab}=10a+b$, sharti $a+b=10$.",
+    "O'rin almashtirilgan son $10b+a$ va u dastlabkisidan $54$ ga \\textbf{kichik}.",
+    "Ayirma: $(10a+b)-(10b+a)=9(a-b)=54$, demak $a-b=6$.",
+    "Ikki tenglama: $a+b=10$ va $a-b=6$. Ularni qo'shsak $2a=16$, $a=8$; u holda $b=2$.",
+    "Son $82$. Tekshirish: $82-28=54$. To'g'ri.",
+    "Raqamlar ko'paytmasi: $8\\cdot2=16$."
+   ]
+  },
+  {
+   "savol_id": 882,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "22 (a5-g2-13)",
+   "savol": "Raqamlari yig'indisi o'zining 1/4 iga teng eng katta ikki xonali sonning birlar raqamini toping.",
+   "javob": "D",
+   "usul_id": 2,
+   "qadamlar": [
+    "Ikki xonali sonni $\\overline{ab}=10a+b$ deb yozamiz ($a$ - o'nlar, $b$ - birlar).",
+    "Shart: raqamlar yig'indisi sonning $\\tfrac14$ qismiga teng, ya'ni $a+b=\\dfrac{10a+b}{4}$.",
+    "Maxrajdan qutulamiz - ikkala tomonni $4$ ga ko'paytiramiz: $4a+4b=10a+b$.",
+    "$a$ larni bir tomonga, $b$ larni ikkinchisiga: $3b=6a$, demak $b=2a$.",
+    "Endi $a$ ni birma-bir sinaymiz: $a=1\\Rightarrow b=2$ (son $12$), $a=2\\Rightarrow 24$, $a=3\\Rightarrow 36$, $a=4\\Rightarrow 48$.",
+    "$a=5$ bo'lsa $b=10$ chiqadi - raqam $9$ dan katta bo'la olmaydi, to'xtaymiz.",
+    "Eng kattasi $48$; uning birlar raqami $8$."
+   ]
+  },
+  {
+   "savol_id": 890,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "30 (a6-g18-20)",
+   "savol": "Uch xonali sonda birlar va o'nlar almashtirilganda 45 ga ortadigan nechta son bor?",
+   "javob": "B",
+   "usul_id": 9,
+   "qadamlar": [
+    "Son $\\overline{abc}=100a+10b+c$; birlar va o'nlar almashsa $\\overline{acb}=100a+10c+b$.",
+    "Ayirma: $(100a+10c+b)-(100a+10b+c)=9(c-b)$.",
+    "Shart: $9(c-b)=45$, demak $c-b=5$.",
+    "$b$ va $c$ raqamlar: $b=0,c=5$; $b=1,c=6$; $b=2,c=7$; $b=3,c=8$; $b=4,c=9$ - $5$ ta juftlik.",
+    "$a$ esa bosh raqam, $1$ dan $9$ gacha - $9$ ta imkon.",
+    "Jami: $9\\cdot5=45$ ta son."
+   ]
+  },
+  {
+   "savol_id": 914,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "2-mavzu 5 (a2-g14-2)",
+   "savol": "a, b, c ketma-ket toq sonlar bo'lsa, (2b-c)/a = ?",
+   "javob": "A",
+   "usul_id": 37,
+   "qadamlar": [
+    "Ketma-ket toq sonlar $2$ qadam bilan o'sadi.",
+    "$a$ dan boshlasak: $b=a+2$, \\ $c=a+4$.",
+    "Suratni hisoblaymiz: $2b-c=2(a+2)-(a+4)=2a+4-a-4=a$.",
+    "Demak kasr $\\dfrac{a}{a}=1$.",
+    "Javob $a$ ning qiymatiga bog'liq emas - har qanday uchta ketma-ket toq son uchun $1$."
+   ]
+  },
+  {
+   "savol_id": 918,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "2-mavzu 9 (a2-g22-14)",
+   "savol": "Ikki xonali sonning o'ngiga 4 yozilsa, sonning 1/4 i bilan 511 yig'indisiga teng son hosil bo'ladi. Sonni toping.",
+   "javob": "D",
+   "usul_id": 10,
+   "qadamlar": [
+    "Berilgan ikki xonali son $N$ bo'lsin.",
+    "O'ng tomoniga $4$ yozilsa son $10$ marta kattalashib, ustiga $4$ qo'shiladi: $10N+4$.",
+    "Shart: $10N+4=\\dfrac{N}{4}+511$.",
+    "Kasrdan qutulish uchun ikkala tomonni $4$ ga ko'paytiramiz: $40N+16=N+2044$.",
+    "$39N=2028$, \\ $N=52$.",
+    "Tekshirish: $524=\\dfrac{52}{4}+511=13+511=524$. To'g'ri."
+   ]
+  },
+  {
+   "savol_id": 1077,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "70 (a7-g23-20)",
+   "savol": "Raqamlari yig'indisi 20 bo'ladigan eng kichik natural sonni 4 ga bo'lgandagi qoldiqni toping.",
+   "javob": "C",
+   "usul_id": 29,
+   "qadamlar": [
+    "Avval raqamlari yig'indisi $20$ bo'lgan eng kichik sonni topamiz.",
+    "Ikki xonada maksimal yig'indi $9+9=18<20$, demak kamida uch xona kerak.",
+    "Son eng kichik bo'lishi uchun bosh raqam eng kichik bo'lsin - quyi xonalarga $9$ va $9$ yozamiz, boshiga $20-18=2$ qoladi.",
+    "Son $299$.",
+    "Endi $299$ ni $4$ ga bo'lamiz: $299=4\\cdot74+3$.",
+    "Qoldiq $3$."
+   ]
+  },
+  {
+   "savol_id": 1214,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "13 (a2-g18-14)",
+   "savol": "Ikki xonali sonning o'nlar xonasiga 3, birlar xonasiga 1 ni qo'shib hosil bo'lgan son bilan dastlabki son qo'shilganda yig'indi 135 ga teng. Dastlabki sonni toping.",
+   "javob": "A",
+   "usul_id": 2,
+   "qadamlar": [
+    "Dastlabki sonni $N=\\overline{ab}=10a+b$ deylik.",
+    "O'nlar raqamiga $3$ qo'shilsa son $30$ ga ortadi (chunki o'nlar xonasi $10$ marta og'ir), birlarga $1$ qo'shilsa $1$ ga ortadi.",
+    "Demak yangi son $N+31$.",
+    "Shart: $N+(N+31)=135$, ya'ni $2N=104$, $N=52$.",
+    "Tekshiramiz: $52$ dan $83$ hosil bo'ladi ($5{+}3=8$, $2{+}1=3$) va $52+83=135$. To'g'ri."
+   ]
+  },
+  {
+   "savol_id": 1220,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "19 (a3-g6-1)",
+   "savol": "Hisoblang: 5 - 2*(5 - 2*(5 - 2*(5 - 2)))",
+   "javob": "D",
+   "usul_id": 20,
+   "qadamlar": [
+    "To'rt qavat qavs bor - eng ichkaridan yechamiz.",
+    "$1$-qadam: $5-2=3$.",
+    "$2$-qadam: $5-2\\cdot3=5-6=-1$.",
+    "$3$-qadam: $5-2\\cdot(-1)=5+2=7$.",
+    "$4$-qadam: $5-2\\cdot7=5-14=-9$."
+   ]
+  },
+  {
+   "savol_id": 1390,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "81 (a5-g10-1)",
+   "savol": "Ustunli ko'paytirishda (ab x 23) ikkinchi qo'shiluvchi o'ngga bir xona siljib qolgan, natija 285 chiqqan. To'g'ri bajarilganda natija nechaga teng bo'lar edi?",
+   "javob": "C",
+   "usul_id": 10,
+   "qadamlar": [
+    "To'g'ri ustunli ko'paytirishda ikkinchi qismiy ko'paytma bir xona \\textbf{chapga} suriladi, ya'ni aslida $10$ ga ko'paytiriladi.",
+    "To'g'ri natija: $\\overline{ab}\\cdot23=3\\cdot\\overline{ab}+20\\cdot\\overline{ab}$.",
+    "Bu yerda surish yo'qolgan, shuning uchun ikkinchi qismiy ko'paytma $20\\cdot\\overline{ab}$ emas, $2\\cdot\\overline{ab}$ holida qo'shilgan.",
+    "Demak xato yig'indi: $3\\cdot\\overline{ab}+2\\cdot\\overline{ab}=5\\cdot\\overline{ab}=285$.",
+    "Bundan $\\overline{ab}=57$.",
+    "Tekshirish: $57\\cdot3=171$ va $57\\cdot2=114$; $171+114=285$ - mos.",
+    "To'g'ri natija: $57\\cdot23=1311$."
+   ]
+  },
+  {
+   "savol_id": 1435,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "94 (a5-g24-2)",
+   "savol": "Hisoblang: (2-32/1)*(2-32/2)*(2-32/3)*...*(2-32/32)",
+   "javob": "B",
+   "usul_id": 18,
+   "qadamlar": [
+    "Bu $32$ ta ko'paytuvchidan iborat uzun ko'paytma. Hammasini hisoblash shart emas.",
+    "Ko'paytma nolga teng bo'lishi uchun \\textbf{bitta} ko'paytuvchi nol bo'lsa kifoya.",
+    "Qaysi $k$ da $2-\\dfrac{32}{k}=0$? Bu $\\dfrac{32}{k}=2$, ya'ni $k=16$.",
+    "$k=16$ ko'paytuvchilar orasida bor ($1$ dan $32$ gacha).",
+    "Demak butun ko'paytma $0$ ga teng."
+   ]
+  },
+  {
+   "savol_id": 7649,
+   "kitob": "IDC-1",
+   "raqam": "92",
+   "savol": "a+b+c=12 bolsa abc+bca+cab ning qiymatini toping",
+   "javob": "B",
+   "usul_id": 9,
+   "qadamlar": [
+    "Har bir sonni ochib yozamiz:",
+    "$\\overline{abc}=100a+10b+c$, \\ $\\overline{bca}=100b+10c+a$, \\ $\\overline{cab}=100c+10a+b$.",
+    "Qo'shamiz va bir xil harflarni yig'amiz: $a$ oldida $100+1+10=111$, $b$ oldida ham $111$, $c$ oldida ham $111$.",
+    "Demak yig'indi $=111(a+b+c)$.",
+    "$a+b+c=12$ bo'lgani uchun: $111\\cdot12=1332$."
+   ]
+  },
+  {
+   "savol_id": 11997,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "56 (a7-g26-1)",
+   "savol": "2, 4, 5, 6, 0 raqamlarini takrorlamasdan tuzilgan to'rt xonali sonlardan eng kattasi va eng kichigining ayirmasini toping.",
+   "javob": "A",
+   "usul_id": 25,
+   "qadamlar": [
+    "Raqamlar: $2,4,5,6,0$; ulardan \\textbf{to'rt xonali} son tuziladi, takrorlanmasin.",
+    "Eng katta son: eng katta to'rtta raqamni kamayish tartibida - $6542$.",
+    "Eng kichik son: bosh raqam $0$ bo'lmasligi kerak, shuning uchun $2$; keyin $0$, so'ng $4$, $5$.",
+    "Eng kichigi: $2045$.",
+    "Ayirma: $6542-2045=4497$."
+   ]
+  },
+  {
+   "savol_id": 12988,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "22 (a5-g9-13)",
+   "savol": "O'zidan oldin kelgan barcha natural sonlar yig'indisining 2/51 qismiga teng bo'lgan sonni toping.",
+   "javob": "B",
+   "usul_id": 32,
+   "qadamlar": [
+    "Izlanayotgan son $n$ bo'lsin.",
+    "«O'zidan oldin kelgan barcha natural sonlar» - bu $1,2,\\dots,n-1$; ularning yig'indisi $\\dfrac{(n-1)n}{2}$.",
+    "Shart: $n=\\dfrac{2}{51}\\cdot\\dfrac{(n-1)n}{2}=\\dfrac{n(n-1)}{51}$.",
+    "$n\\neq0$ bo'lgani uchun ikkala tomonni $n$ ga bo'lamiz: $1=\\dfrac{n-1}{51}$.",
+    "$n-1=51$, demak $n=52$.",
+    "Tekshirish: $1+2+\\dots+51=\\dfrac{51\\cdot52}{2}=1326$ va $\\dfrac{2}{51}\\cdot1326=52$. To'g'ri."
+   ]
+  },
+  {
+   "savol_id": 13783,
+   "kitob": "IDC-1",
+   "raqam": "30",
+   "savol": "8^7 * 225 * 25^8 + 1234 sonining raqamlar yig'indisi",
+   "javob": "B",
+   "usul_id": 6,
+   "qadamlar": [
+    "Avval ko'paytmani sodda ko'rinishga keltiramiz - barchasini $2$ va $5$ darajalariga ajratamiz.",
+    "$8^7=(2^3)^7=2^{21}$, \\ $25^8=(5^2)^8=5^{16}$, \\ $225=9\\cdot25=3^2\\cdot5^2$.",
+    "Ko'paytma $=2^{21}\\cdot3^2\\cdot5^{16}\\cdot5^2=2^{21}\\cdot3^2\\cdot5^{18}$.",
+    "$2^{21}=2^3\\cdot2^{18}$, shuning uchun $=9\\cdot8\\cdot(2^{18}5^{18})=72\\cdot10^{18}$.",
+    "Ya'ni son $72$ dan keyin $18$ ta nol.",
+    "Unga $1234$ qo'shsak, oxirgi to'rtta nol o'rniga $1234$ turadi: $72\\underbrace{0\\dots0}_{14}1234$.",
+    "Raqamlar yig'indisi: $7+2+1+2+3+4=19$ (nollar hech narsa qo'shmaydi)."
+   ]
+  },
+  {
+   "savol_id": 14337,
+   "kitob": "Mock 1-40",
+   "raqam": "1",
+   "savol": "945 dan kichik 3 xonali sonning raqamlar yigindisi eng kopi bilan",
+   "javob": "D",
+   "usul_id": 6,
+   "qadamlar": [
+    "Uch xonali son $\\overline{abc}$, sharti $\\overline{abc}<945$. Raqamlar yig'indisi $a+b+c$ ni eng katta qilmoqchimiz.",
+    "Eng katta yig'indi $9+9+9=27$, lekin $999>945$ - yaramaydi.",
+    "Yuzlar raqami $9$ bo'lsa, son $945$ dan kichik bo'lishi uchun $\\overline{bc}<45$ kerak. Eng yaxshisi $939$: yig'indi $9+3+9=21$.",
+    "Yuzlar raqami $8$ bo'lsa, son avtomatik $945$ dan kichik. Qolgan ikki xonaga eng kattasi: $899$.",
+    "Yig'indi $8+9+9=26$.",
+    "$26>21$, demak eng katta qiymat $26$."
+   ]
+  },
+  {
+   "savol_id": 16390,
+   "kitob": "IDC-1",
+   "raqam": "6",
+   "savol": "Uchta ketma-ket natural sonlarning yigindisi 150 ga teng. Kattasini toping",
+   "javob": "C",
+   "usul_id": 36,
+   "qadamlar": [
+    "Ketma-ket uchta sonni o'rtadagisi orqali belgilash qulay: $n-1,\\ n,\\ n+1$.",
+    "Yig'indisi: $(n-1)+n+(n+1)=3n$.",
+    "$3n=150\\Rightarrow n=50$ - bu o'rtadagi son.",
+    "Sonlar: $49,50,51$; eng kattasi $51$.",
+    "Foydali kuzatuv: uchta ketma-ket sonning yig'indisi doim o'rtadagisining uch barobari."
+   ]
+  },
+  {
+   "savol_id": 16392,
+   "kitob": "IDC-1",
+   "raqam": "7",
+   "savol": "Uchta ketma-ket natural sonlarning yigindisi 210 ga teng. Kichigini toping",
+   "javob": "B",
+   "usul_id": 36,
+   "qadamlar": [
+    "Sonlarni $n-1,\\ n,\\ n+1$ deb olamiz.",
+    "Yig'indi $3n=210$, demak $n=70$.",
+    "Sonlar: $69,70,71$.",
+    "Eng kichigi $69$."
+   ]
+  },
+  {
+   "savol_id": 16393,
+   "kitob": "IDC-1",
+   "raqam": "8",
+   "savol": "Uchta ketma-ket toq sonlarning yigindisi 51 ga teng. Kichigini toping",
+   "javob": "D",
+   "usul_id": 37,
+   "qadamlar": [
+    "Uchta ketma-ket toq son: $n-2,\\ n,\\ n+2$ (o'rtadagisi $n$).",
+    "Yig'indi: $(n-2)+n+(n+2)=3n$.",
+    "$3n=51\\Rightarrow n=17$.",
+    "Sonlar: $15,17,19$; eng kichigi $15$."
+   ]
+  },
+  {
+   "savol_id": 18899,
+   "kitob": "Mock 1-40",
+   "raqam": "1",
+   "savol": "Eng katta tort xonali juft sonning raqamlar yigindisi.",
+   "javob": "C",
+   "usul_id": 28,
+   "qadamlar": [
+    "Eng katta to'rt xonali son $9999$, lekin u toq.",
+    "Juft bo'lishi uchun oxirgi raqam juft bo'lishi kerak. Sonni imkon qadar kam kamaytiramiz - faqat birlar xonasini o'zgartiramiz.",
+    "$9999\\to9998$: bu juft va eng katta juft to'rt xonali son.",
+    "Raqamlar yig'indisi: $9+9+9+8=35$."
+   ]
+  },
+  {
+   "savol_id": 41914,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$0$, $4$, $7$, $2$ raqamlaridan foydalanib (har biri bir martadan) eng kichik to'rt xonali sonni tuzing.",
+   "javob": "D",
+   "usul_id": 24,
+   "qadamlar": [
+    "\\textbf{Berilgan:} raqamlar: $0$, $4$, $7$, $2$. \\quad \\textbf{Topish:} eng kichik to'rt xonali son -- ?",
+    "Son $0$ bilan boshlanmaydi -- aks holda u to'rt xonali bo'lmaydi.",
+    "Birinchi o'ringa noldan keyingi eng kichik raqam qo'yiladi: $2$.",
+    "Qolganlari o'sish tartibida: $0$, $4$, $7$.",
+    "Javob: D) $2047$"
+   ]
+  },
+  {
+   "savol_id": 41915,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$2+4+6+\\ldots+100$ yig'indini hisoblang.",
+   "javob": "A",
+   "usul_id": 33,
+   "qadamlar": [
+    "\\textbf{Berilgan:} juft sonlar $2$ dan $100$ gacha. \\quad \\textbf{Topish:} yig'indi -- ?",
+    "Hadlar soni: $100:2 = 50$ ta.",
+    "Ularni $2$ ga qavsdan chiqaramiz: $2(1+2+\\ldots+50)$.",
+    "$1+2+\\ldots+50 = \\dfrac{50\\cdot 51}{2} = 1275$.",
+    "Yig'indi: $2\\cdot 1275 = 2550$",
+    "Javob: A) $2550$"
+   ]
+  },
+  {
+   "savol_id": 41916,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Birinchi $n$ ta juft natural sonning yig'indisi qanday formuladan topiladi?",
+   "javob": "C",
+   "usul_id": 33,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $2+4+\\ldots+2n$. \\quad \\textbf{Topish:} formula -- ?",
+    "$2+4+\\ldots+2n = 2(1+2+\\ldots+n)$",
+    "$1+2+\\ldots+n = \\dfrac{n(n+1)}{2}$, uni $2$ ga ko'paytiramiz.",
+    "Javob: C) $n(n+1)$"
+   ]
+  },
+  {
+   "savol_id": 41917,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1+3+5+\\ldots+99$ yig'indini hisoblang.",
+   "javob": "C",
+   "usul_id": 34,
+   "qadamlar": [
+    "\\textbf{Berilgan:} toq sonlar $1$ dan $99$ gacha. \\quad \\textbf{Topish:} yig'indi -- ?",
+    "Hadlar soni: $(99-1):2+1 = 50$ ta.",
+    "Birinchi $n$ ta toq sonning yig'indisi $n^2$ ga teng.",
+    "$50^2 = 2500$",
+    "Javob: C) $2500$"
+   ]
+  },
+  {
+   "savol_id": 41918,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Birinchi $n$ ta toq natural sonning yig'indisi nimaga teng?",
+   "javob": "C",
+   "usul_id": 34,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1+3+5+\\ldots+(2n-1)$. \\quad \\textbf{Topish:} formula -- ?",
+    "Tekshiramiz: $1 = 1^2$, $1+3 = 4 = 2^2$, $1+3+5 = 9 = 3^2$.",
+    "Umumiy holda yig'indi $n^2$ ga teng.",
+    "Javob: C) $n^2$"
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 1,
+   "usul": "Sonni xona qo'shiluvchilariga yoyish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 4805 sonini xona qo'shiluvchilariga yoying. Yechim: 4805 = 4·1000+8·100+0·10+5 = 4000+800+5. Javob: 4000+800+5."
+  },
+  {
+   "usul_id": 11,
+   "usul": "Amallar tartibi (ko'paytirish oldin)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 5+3·4−6 ni hisoblang. Yechim: 3·4=12; 5+12−6 = 11. Javob: 11."
+  },
+  {
+   "usul_id": 22,
+   "usul": "Raqamlardan eng katta sonni tuzish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 3, 7, 1, 5 raqamlaridan eng katta to'rt xonali sonni tuzing (raqamlar takrorlanmasin). Yechim: kamayish tartibi: 7, 5, 3, 1 ⇒ 7531. Javob: 7531."
+  },
+  {
+   "usul_id": 31,
+   "usul": "1 dan n gacha natural sonlar yig'indisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1+2+3+...+50 yig'indisini toping. Yechim: 50·51/2 = 2550/2 = 1275. Javob: 1275."
+  },
+  {
+   "usul_id": 2,
+   "usul": "Ikki xonali sonni 10a+b ko'rinishida yozish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: O'nliklar raqami 6, birliklar raqami 3 bo'lgan ikki xonali sonni yozing. Yechim: 10·6+3 = 63. Javob: 63."
+  },
+  {
+   "usul_id": 12,
+   "usul": "Qavsli ifodani hisoblash",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: (12−4)·3+7 ni hisoblang. Yechim: (12−4)=8; 8·3=24; 24+7 = 31. Javob: 31."
+  },
+  {
+   "usul_id": 23,
+   "usul": "Raqamlardan eng kichik sonni tuzish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 3, 7, 1, 5 raqamlaridan eng kichik to'rt xonali sonni tuzing. Yechim: o'sish tartibi: 1, 3, 5, 7 ⇒ 1357. Javob: 1357."
+  },
+  {
+   "usul_id": 32,
+   "usul": "a dan b gacha ketma-ket sonlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 20+21+...+30 yig'indisini toping. Yechim: hadlar soni 30−20+1=11; (20+30)·11/2 = 275. Javob: 275."
+  },
+  {
+   "usul_id": 3,
+   "usul": "Uch xonali sonni 100a+10b+c bo'yicha hisoblash",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: a=2, b=7, c=4 bo'lsa 100a+10b+c ni toping. Yechim: 200+70+4 = 274. Javob: 274."
+  },
+  {
+   "usul_id": 13,
+   "usul": "Distributivlik bilan qulay hisoblash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 37·8+37·2 ni hisoblang. Yechim: 37·(8+2) = 37·10 = 370. Javob: 370."
+  },
+  {
+   "usul_id": 24,
+   "usul": "Nol ishtirokida eng kichik sonni tuzish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0, 4, 2, 6 raqamlaridan eng kichik to'rt xonali sonni tuzing. Yechim: bosh raqam 2, keyin 0, 4, 6 ⇒ 2046. Javob: 2046."
+  },
+  {
+   "usul_id": 33,
+   "usul": "Juft sonlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2+4+6+...+40 yig'indisini toping. Yechim: n=20; 20·21 = 420. Javob: 420."
+  },
+  {
+   "usul_id": 4,
+   "usul": "Berilgan xonadagi raqamni aniqlash",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 58347 sonida yuzlar xonasidagi raqam nechchi? Yechim: 58347 sonida yuzlar xonasi 3. Javob: 3."
+  },
+  {
+   "usul_id": 14,
+   "usul": "Assotsiativlik bilan qulay guruhlash (ko'paytirish)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 4·17·25 ni qulay hisoblang. Yechim: (4·25)·17 = 100·17 = 1700. Javob: 1700."
+  },
+  {
+   "usul_id": 25,
+   "usul": "Eng katta va eng kichik son ayirmasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 5, 2, 8 raqamlaridan tuzilgan eng katta va eng kichik uch xonali sonlar ayirmasini toping (takrorsiz). Yechim: max=852, min=258; 852−258 = 594. Javob: 594."
+  },
+  {
+   "usul_id": 34,
+   "usul": "Toq sonlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1+3+5+...+19 yig'indisini toping. Yechim: hadlar soni 10; 10² = 100. Javob: 100."
+  },
+  {
+   "usul_id": 5,
+   "usul": "Raqamning xona qiymatini topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 27650 sonida 7 raqamining xona qiymati nechchi? Yechim: 7 minglar xonasida ⇒ 7·1000 = 7000. Javob: 7000."
+  },
+  {
+   "usul_id": 15,
+   "usul": "Qo'shishda qulay guruhlash",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 68+45+32 ni qulay hisoblang. Yechim: (68+32)+45 = 100+45 = 145. Javob: 145."
+  },
+  {
+   "usul_id": 26,
+   "usul": "Takrorlanmas raqamli sonlar sonini sanash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1, 2, 3 raqamlaridan nechta uch xonali son tuzish mumkin (raqamlar takrorlanmasin)? Yechim: 3·2·1 = 6. Javob: 6."
+  },
+  {
+   "usul_id": 35,
+   "usul": "Barcha ikki xonali sonlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Barcha ikki xonali sonlar yig'indisini toping. Yechim: 90 ta had; (10+99)·90/2 = 109·45 = 4905. Javob: 4905."
+  },
+  {
+   "usul_id": 6,
+   "usul": "Raqamlar yig'indisini topish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 3856 sonining raqamlari yig'indisini toping. Yechim: 3+8+5+6 = 22. Javob: 22."
+  },
+  {
+   "usul_id": 16,
+   "usul": "Yig'indini ayirish xossasi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 100−(37+23) ni hisoblang. Yechim: 37+23=60; 100−60 = 40. Javob: 40."
+  },
+  {
+   "usul_id": 27,
+   "usul": "Nol bilan takrorlanmas raqamli sonlar soni",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 0, 1, 2, 3 raqamlaridan nechta uch xonali son tuzish mumkin (takrorsiz)? Yechim: birinchi o'rin 0 emas: 3·3·2 = 18. Javob: 18."
+  },
+  {
+   "usul_id": 36,
+   "usul": "Yig'indisi berilgan ketma-ket sonlarni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Uchta ketma-ket natural sonning yig'indisi 72. Sonlarni toping. Yechim: o'rtasi 72/3=24 ⇒ 23, 24, 25. Javob: 23, 24, 25."
+  },
+  {
+   "usul_id": 7,
+   "usul": "Raqamlar o'rnini almashtirish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 47 sonining raqamlari o'rnini almashtiring. Yechim: 47 soni 74 ga aylanadi. Javob: 74."
+  },
+  {
+   "usul_id": 17,
+   "usul": "Bo'lish va ko'paytirish aralash ifoda",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 48:6+7·3 ni hisoblang. Yechim: 48:6=8; 7·3=21; 8+21 = 29. Javob: 29."
+  },
+  {
+   "usul_id": 28,
+   "usul": "Shartli (juft) eng katta sonni tuzish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 4, 7, 2, 9 raqamlaridan eng katta juft to'rt xonali sonni tuzing (takrorsiz). Yechim: juftlik uchun oxiri 2; qolganlari kamayishda 9, 7, 4 ⇒ 9742. Javob: 9742."
+  },
+  {
+   "usul_id": 37,
+   "usul": "Yig'indisi berilgan ketma-ket toq sonlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Ikkita ketma-ket toq sonning yig'indisi 56. Sonlarni toping. Yechim: n+(n+2)=56 ⇒ 2n=54 ⇒ n=27 ⇒ 27, 29. Javob: 27 va 29."
+  },
+  {
+   "usul_id": 8,
+   "usul": "Ikki xonali sonda raqamlar o'rnini almashtirganda ayirma",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Ikki xonali sondan raqamlari almashgan sonni ayirsak, ayirma nimaga karrali? Yechim: (10a+b)−(10b+a) = 9(a−b) ⇒ 9 ga karrali. Javob: 9 ga bo'linadi."
+  },
+  {
+   "usul_id": 18,
+   "usul": "Nol va bir bilan amallar xossasi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 235·0+178·1 ni hisoblang. Yechim: 235·0=0; 178·1=178; 0+178 = 178. Javob: 178."
+  },
+  {
+   "usul_id": 29,
+   "usul": "Raqamlar yig'indisi berilgan eng kichik son",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Raqamlari yig'indisi 20 ga teng eng kichik natural sonni toping. Yechim: 3 xona kerak; bosh raqam 2, qolgani 9, 9 ⇒ 299 (2+9+9=20). Javob: 299."
+  },
+  {
+   "usul_id": 38,
+   "usul": "Berilgan sondan boshlab n ta ketma-ket son yig'indisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 5 dan boshlab 6 ta ketma-ket natural sonning yig'indisini toping. Yechim: 5+6+7+8+9+10 = 45. Javob: 45."
+  },
+  {
+   "usul_id": 9,
+   "usul": "Uch xonali sonda raqamlar o'rnini almashtirganda ayirma",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 100a+10b+c sonidan 100c+10b+a ni ayiring. Yechim: 100a−100c+c−a = 99(a−c). Javob: 99(a−c)."
+  },
+  {
+   "usul_id": 19,
+   "usul": "Ketma-ket bo'lish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 720:8:9 ni hisoblang. Yechim: 720:8=90; 90:9 = 10. Javob: 10."
+  },
+  {
+   "usul_id": 30,
+   "usul": "Raqamlari har xil ikki xonali sonlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Nechta ikki xonali sonda raqamlar bir-biridan farq qiladi? Yechim: jami 90 ta; raqamlari teng 9 ta (11..99); 90−9 = 81. Javob: 81."
+  },
+  {
+   "usul_id": 39,
+   "usul": "Raqamlari yig'indisi berilgan ikki xonali sonlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Raqamlari yig'indisi 5 ga teng nechta ikki xonali son bor? Yechim: 14, 23, 32, 41, 50 ⇒ 5 ta. Javob: 5."
+  },
+  {
+   "usul_id": 10,
+   "usul": "10 ga ko'paytirishda xonalar siljishi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 356 sonini 10 ga ko'paytiring va xonalar o'zgarishini tushuntiring. Yechim: 356·10 = 3560, har bir raqam bir xona chapga siljidi. Javob: 3560."
+  },
+  {
+   "usul_id": 20,
+   "usul": "Ichma-ich qavsli ifoda",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 3·(20−(4+6)) ni hisoblang. Yechim: 4+6=10; 20−10=10; 3·10 = 30. Javob: 30."
+  },
+  {
+   "usul_id": 40,
+   "usul": "Yig'indi berilgan — hadlar sonini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1+2+...+n = 210 bo'lsa n ni toping. Yechim: n(n+1)=420 ⇒ 20·21=420 ⇒ n=20. Javob: 20."
+  },
+  {
+   "usul_id": 21,
+   "usul": "Darajali qo'shiluvchili ifoda tartibi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2+3²·2 ni hisoblang. Yechim: 3²=9; 9·2=18; 2+18 = 20. Javob: 20."
+  }
+ ]
+}

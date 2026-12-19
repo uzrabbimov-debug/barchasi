@@ -1,0 +1,1433 @@
+{
+ "_meta": {
+  "mavzu_id": 176,
+  "mavzu": "O'nli va davriy o'nli kasrlar. Haqiqiy sonlar",
+  "kitob_yechimi": 85,
+  "usul_namunasi": 28
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 871,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "47 (a7-g23-1)",
+   "savol": "b/a = a,b (a va b - raqamlar) bo'lsa, a + b ni toping.",
+   "javob": "A",
+   "usul_id": 220,
+   "qadamlar": [
+    "$\\overline{a{,}b}$ yozuvi $a+\\dfrac{b}{10}$ demakdir.",
+    "Shart: $\\dfrac{b}{a}=a+\\dfrac{b}{10}$.",
+    "Ikkala tomonni $10a$ ga ko'paytiramiz: $10b=10a^{2}+ab$.",
+    "$10b-ab=10a^{2}$, ya'ni $b(10-a)=10a^{2}$.",
+    "Raqamlarni sinab ko'ramiz: $a=5$ da $5b=250$ $\\Rightarrow$ $b=50$ -- raqam emas; $a=2$ da $8b=40$ $\\Rightarrow$ $b=5$ -- mos!",
+    "$a+b=2+5=7$."
+   ]
+  },
+  {
+   "savol_id": 1377,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "77 (a5-g6-2)",
+   "savol": "x + 1/25 soni musbat butun son bo'lsa, x ning verguldan keyingi qismi nimaga teng?",
+   "javob": "B",
+   "usul_id": 234,
+   "qadamlar": [
+    "$\\dfrac{1}{25}=0{,}04$.",
+    "$x+0{,}04$ butun bo'lishi uchun $x$ ning kasr qismi $0{,}04$ ni $1$ gacha to'ldirishi kerak.",
+    "$1-0{,}04=0{,}96$.",
+    "Demak $\\{x\\}=0{,}96$."
+   ]
+  },
+  {
+   "savol_id": 1669,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "2 (a2-g3-3)",
+   "savol": "0,19/0,0019 - 0,5/0,025 - 0,1/0,0008 ni hisoblang",
+   "javob": "C",
+   "usul_id": 216,
+   "qadamlar": [
+    "Har bo'linmani alohida hisoblaymiz -- bo'luvchini butunlab.",
+    "$\\dfrac{0{,}19}{0{,}0019}=\\dfrac{1900}{19}=100$.",
+    "$\\dfrac{0{,}5}{0{,}025}=\\dfrac{500}{25}=20$.",
+    "$\\dfrac{0{,}1}{0{,}0008}=\\dfrac{1000}{8}=125$.",
+    "$100-20-125=-45$."
+   ]
+  },
+  {
+   "savol_id": 1719,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "1 (a1-g1-2)",
+   "savol": "2,4*(1,8-2,5) ifodani hisoblang",
+   "javob": "D",
+   "usul_id": 221,
+   "qadamlar": [
+    "Avval qavs ichi: $1{,}8-2{,}5=-0{,}7$.",
+    "Endi ko'paytiramiz: $2{,}4\\cdot(-0{,}7)$.",
+    "$24\\cdot7=168$; kasr xonalar jami ikkita.",
+    "$=-1{,}68$."
+   ]
+  },
+  {
+   "savol_id": 1720,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "2 (a1-g4-3)",
+   "savol": "3/128, 13/13, 3/75, 19/175 dan qaysi birini chekli o'nli kasrga aylantirib bo'lmaydi?",
+   "javob": "B",
+   "usul_id": 220,
+   "qadamlar": [
+    "Qisqarmas kasr chekli o'nli kasrga aylanadi $\\Leftrightarrow$ maxrajning tub yoyilmasida faqat $2$ va $5$ bo'ladi.",
+    "$128=2^{7}$ -- faqat ikkilar, chekli bo'ladi.",
+    "$\\dfrac{13}{40}$: $40=2^{3}\\cdot5$ -- chekli.",
+    "Maxrajida $3$, $7$ yoki boshqa tub bo'lgan kasr cheksiz davriy bo'ladi.",
+    "Shuni topib javob beramiz."
+   ]
+  },
+  {
+   "savol_id": 1754,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "22 (a9-g15-28)",
+   "savol": "0{,}26cdot 0{,}00025 ko'paytma quyidagi sonlardan qaysi biriga teng emas?",
+   "javob": "D",
+   "usul_id": 222,
+   "qadamlar": [
+    "Ko'paytmani hisoblaymiz: $26\\cdot25=650$.",
+    "Kasr xonalar: $0{,}26$ da ikkita, $0{,}00025$ da beshta -- jami yettita.",
+    "$0{,}26\\cdot0{,}00025=0{,}000065$.",
+    "Standart ko'rinish: $6{,}5\\cdot10^{-5}$.",
+    "Variantlarni tekshirib, shunga teng bo'lmaganini tanlaymiz."
+   ]
+  },
+  {
+   "savol_id": 1757,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "1 (a1-g2-3)",
+   "savol": "Quyidagi sonlardan qaysi biri 0{,}(6) ga teng emas?",
+   "javob": "C",
+   "usul_id": 224,
+   "qadamlar": [
+    "$0{,}(6)=\\dfrac{6}{9}=\\dfrac{2}{3}$.",
+    "$0{,}(666)$ -- davri $666$, lekin yozuv baribir $0{,}666\\ldots$ ya'ni $\\dfrac23$.",
+    "$\\dfrac{2}{3}$ ham teng.",
+    "Teng bo'lmagan variantni topib javob beramiz."
+   ]
+  },
+  {
+   "savol_id": 1763,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "7 (a1-g16-3)",
+   "savol": "Quyidagi sonlardan qaysi biri 0{,}(3) ga teng emas?",
+   "javob": "C",
+   "usul_id": 229,
+   "qadamlar": [
+    "$0{,}(3)=\\dfrac{3}{9}=\\dfrac{1}{3}$.",
+    "$0{,}(333)=0{,}333\\ldots$ -- xuddi shu son, $\\dfrac13$.",
+    "$\\dfrac{1}{3}$ ham teng.",
+    "Teng bo'lmagan variant javob bo'ladi (masalan $0{,}33$ -- chekli kasr)."
+   ]
+  },
+  {
+   "savol_id": 1766,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "10 (a3-g21-3)",
+   "savol": "Hisoblang. {2{,}44(44)+3{,}3(33)}{5{,}5(5)-2{,}(2)}",
+   "javob": "C",
+   "usul_id": 228,
+   "qadamlar": [
+    "Diqqat: $2{,}44(44)$ aslida $2{,}(4)$ -- davr bir raqamli.",
+    "$2{,}(4)=2+\\dfrac49=\\dfrac{22}{9}$; \\ $3{,}(3)=\\dfrac{10}{3}=\\dfrac{30}{9}$.",
+    "Surat: $\\dfrac{22+30}{9}=\\dfrac{52}{9}$.",
+    "$5{,}(5)=\\dfrac{50}{9}$; \\ $2{,}(2)=\\dfrac{20}{9}$; maxraj $=\\dfrac{30}{9}$.",
+    "$\\dfrac{52/9}{30/9}=\\dfrac{52}{30}=\\dfrac{26}{15}$."
+   ]
+  },
+  {
+   "savol_id": 1771,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "15 (a4-g10-2)",
+   "savol": "a va b raqamlarni ifodalamoqda. {a{,}(a)+b{,}(b)}{a{,}(0a)+b{,}(0b)} kasrning qiymatini hisoblang.",
+   "javob": "C",
+   "usul_id": 228,
+   "qadamlar": [
+    "$a{,}(a)=a+\\dfrac{a}{9}=\\dfrac{10a}{9}$; xuddi shunday $b{,}(b)=\\dfrac{10b}{9}$.",
+    "Surat: $\\dfrac{10(a+b)}{9}$.",
+    "$a{,}(0a)=a+\\dfrac{0a}{99}=a+\\dfrac{a}{99}=\\dfrac{100a}{99}$.",
+    "Maxraj: $\\dfrac{100(a+b)}{99}$.",
+    "Nisbat: $\\dfrac{10/9}{100/99}=\\dfrac{10\\cdot99}{9\\cdot100}=\\dfrac{11}{10}$."
+   ]
+  },
+  {
+   "savol_id": 1773,
+   "kitob": "IDC-1",
+   "raqam": "1",
+   "savol": "O'nli kasrni oddiy kasr ko'rinishida yozing: 0,5",
+   "javob": "A",
+   "usul_id": 219,
+   "qadamlar": [
+    "Verguldan keyingi raqamlar suratga yoziladi: $5$.",
+    "Maxrajga $1$ va bitta nol ($1$ ta kasr xona): $10$.",
+    "$0{,}5=\\dfrac{5}{10}$.",
+    "Qisqartiramiz: $\\dfrac{1}{2}$."
+   ]
+  },
+  {
+   "savol_id": 1781,
+   "kitob": "IDC-1",
+   "raqam": "9",
+   "savol": "O'nli kasrni oddiy kasr ko'rinishida yozing: 2,15",
+   "javob": "A",
+   "usul_id": 219,
+   "qadamlar": [
+    "Butun qismni ham qo'shib yozamiz: $2{,}15=\\dfrac{215}{100}$.",
+    "$\\text{EKUB}(215;100)=5$.",
+    "$\\dfrac{215:5}{100:5}=\\dfrac{43}{20}$."
+   ]
+  },
+  {
+   "savol_id": 1796,
+   "kitob": "IDC-1",
+   "raqam": "24",
+   "savol": "Oddiy kasrni o'nli kasrga aylantiring (savol 24)",
+   "javob": "B",
+   "usul_id": 220,
+   "qadamlar": [
+    "Maxrajni $10$ ning darajasiga keltiramiz.",
+    "$200\\cdot5=1000$, demak surat ham $5$ ga ko'paytiriladi.",
+    "$\\dfrac{77\\cdot5}{1000}=\\dfrac{385}{1000}$.",
+    "$=0{,}385$."
+   ]
+  },
+  {
+   "savol_id": 1798,
+   "kitob": "IDC-1",
+   "raqam": "26",
+   "savol": "Amalni bajaring: 2,1+3,7",
+   "javob": "C",
+   "usul_id": 214,
+   "qadamlar": [
+    "O'nli kasrlarni qo'shishda vergullar ustma-ust qo'yiladi.",
+    "Butun qismlar: $2+3=5$.",
+    "O'ndan bir xonalar: $1+7=8$.",
+    "$2{,}1+3{,}7=5{,}8$."
+   ]
+  },
+  {
+   "savol_id": 1808,
+   "kitob": "IDC-1",
+   "raqam": "36",
+   "savol": "Amalni bajaring: 1,2*15",
+   "javob": "D",
+   "usul_id": 215,
+   "qadamlar": [
+    "Vergulga qaramay ko'paytiramiz: $12\\cdot15=180$.",
+    "Ko'paytuvchilardagi kasr xonalar soni: $1{,}2$ da bitta, $15$ da yo'q.",
+    "Demak natijada bitta kasr xona ajratamiz: $18{,}0$.",
+    "$=18$."
+   ]
+  },
+  {
+   "savol_id": 1814,
+   "kitob": "IDC-1",
+   "raqam": "42",
+   "savol": "Amalni bajaring: 124,74:9",
+   "javob": "C",
+   "usul_id": 216,
+   "qadamlar": [
+    "Butun songa bo'lishda vergul joyida qoladi.",
+    "Vergulsiz bo'lamiz: $12474:9=1386$.",
+    "Bo'linuvchida ikkita kasr xona bor edi.",
+    "$124{,}74:9=13{,}86$."
+   ]
+  },
+  {
+   "savol_id": 1819,
+   "kitob": "IDC-1",
+   "raqam": "47",
+   "savol": "Amalni bajaring: 2,15*1,24",
+   "javob": "A",
+   "usul_id": 215,
+   "qadamlar": [
+    "Vergullarni hisobga olmay ko'paytiramiz: $215\\cdot124$.",
+    "$215\\cdot124=215\\cdot100+215\\cdot24=21500+5160=26660$.",
+    "Kasr xonalar: $2{,}15$ da ikkita, $1{,}24$ da ikkita -- jami to'rtta.",
+    "O'ngdan to'rtta raqam ajratamiz: $2{,}6660=2{,}666$."
+   ]
+  },
+  {
+   "savol_id": 1829,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "26 (a6-g14-30)",
+   "savol": "0,7(12) ni qisqarmas a/b ko'rinishida yozib b-a ni toping",
+   "javob": "D",
+   "usul_id": 226,
+   "qadamlar": [
+    "Aralash davriy kasr formulasi bilan ishlaymiz.",
+    "Ikkinchi davrgacha: $712$; birinchi davrgacha: $7$.",
+    "Surat: $712-7=705$; maxraj: davr $2$ raqamli, davrgacha $1$ raqam $\\Rightarrow$ $990$.",
+    "$\\dfrac{705}{990}$: $\\text{EKUB}=15$ $\\Rightarrow$ $\\dfrac{47}{66}$.",
+    "$b-a=66-47=19$."
+   ]
+  },
+  {
+   "savol_id": 1847,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "31 (a7-g8-14)",
+   "savol": "0,(5544), 0,5(544), 0,55(44), 0,554(4) sonlarini o'sish tartibida yozing",
+   "javob": "A",
+   "usul_id": 223,
+   "qadamlar": [
+    "Har birini yetarlicha uzun yoyib yozamiz -- shundagina farq ko'rinadi.",
+    "$a=0{,}(5544)=0{,}55445544\\ldots$",
+    "$b=0{,}5(544)=0{,}5544544\\ldots$",
+    "$c=0{,}55(44)=0{,}554444\\ldots$; \\ $d=0{,}554(4)=0{,}55444\\ldots$",
+    "Xona-xona solishtiramiz: $5$-xonadan boshlab farq chiqadi.",
+    "Shu tartibda o'sish ketma-ketligi aniqlanadi."
+   ]
+  },
+  {
+   "savol_id": 1850,
+   "kitob": "IDC-1",
+   "raqam": "54",
+   "savol": "27,15 : 0,6 ni hisoblang",
+   "javob": "A",
+   "usul_id": 216,
+   "qadamlar": [
+    "Bo'luvchining verguli bitta xona, uni tashlaymiz.",
+    "Bo'linuvchining vergulini ham bitta xona o'ngga suramiz.",
+    "$27{,}15:0{,}6=271{,}5:6$.",
+    "$271{,}5:6=45{,}25$."
+   ]
+  },
+  {
+   "savol_id": 1853,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "35 (a7-g12-2)",
+   "savol": "0,5(1) soni 0,1(5) sonidan necha marta katta",
+   "javob": "C",
+   "usul_id": 230,
+   "qadamlar": [
+    "Ikkala davriy kasrni oddiy kasrga aylantiramiz.",
+    "$0{,}5(1)=\\dfrac{51-5}{90}=\\dfrac{46}{90}=\\dfrac{23}{45}$.",
+    "$0{,}1(5)=\\dfrac{15-1}{90}=\\dfrac{14}{90}=\\dfrac{7}{45}$.",
+    "«Necha marta katta» -- bo'lish: $\\dfrac{23/45}{7/45}=\\dfrac{23}{7}$.",
+    "$=3\\dfrac{2}{7}$."
+   ]
+  },
+  {
+   "savol_id": 1854,
+   "kitob": "IDC-1",
+   "raqam": "56",
+   "savol": "0,047 * 100 ni hisoblang",
+   "javob": "B",
+   "usul_id": 215,
+   "qadamlar": [
+    "$100$ ga ko'paytirish -- vergulni $2$ xona o'ngga surish demakdir.",
+    "$0{,}047\\to0{,}47\\to4{,}7$.",
+    "$0{,}047\\cdot100=4{,}7$."
+   ]
+  },
+  {
+   "savol_id": 1872,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "48 (a8-g22-3)",
+   "savol": "A=3^4(m+0,(6)) va B=(m-0,(6))(m^2+0,(4)) bo'lsa A*B ni toping",
+   "javob": "D",
+   "usul_id": 240,
+   "qadamlar": [
+    "Davriy kasrlarni oddiy kasrga aylantiramiz: $0{,}(6)=\\dfrac23$, $0{,}(4)=\\dfrac49$.",
+    "$A\\cdot B=81\\left(m+\\dfrac23\\right)\\left(m-\\dfrac23\\right)\\left(m^{2}+\\dfrac49\\right)$.",
+    "Birinchi juft -- konjugat ko'paytma: $\\left(m+\\dfrac23\\right)\\left(m-\\dfrac23\\right)=m^{2}-\\dfrac49$.",
+    "Endi yana konjugat: $\\left(m^{2}-\\dfrac49\\right)\\left(m^{2}+\\dfrac49\\right)=m^{4}-\\dfrac{16}{81}$.",
+    "$81\\left(m^{4}-\\dfrac{16}{81}\\right)=81m^{4}-16$."
+   ]
+  },
+  {
+   "savol_id": 1878,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "52 (a9-g16-3)",
+   "savol": "A=3^4(m+0,(3)) va B=(m-0,(3))(m^2+0,1(1)) bo'lsa A*B ni toping",
+   "javob": "C",
+   "usul_id": 240,
+   "qadamlar": [
+    "$0{,}(3)=\\dfrac13$, \\ $0{,}1(1)=0{,}111\\ldots=\\dfrac19$.",
+    "$A\\cdot B=81\\left(m+\\dfrac13\\right)\\left(m-\\dfrac13\\right)\\left(m^{2}+\\dfrac19\\right)$.",
+    "Konjugat: $m^{2}-\\dfrac19$.",
+    "Yana konjugat: $m^{4}-\\dfrac{1}{81}$.",
+    "$81\\left(m^{4}-\\dfrac{1}{81}\\right)=81m^{4}-1$."
+   ]
+  },
+  {
+   "savol_id": 1879,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "53 (a9-g24-21)",
+   "savol": "a=1-0,3(1); b=2/3; c=0,6(7)*a sonlar uchun qaysi munosabat o'rinli",
+   "javob": "B",
+   "usul_id": 226,
+   "qadamlar": [
+    "$0{,}3(1)=\\dfrac{31-3}{90}=\\dfrac{28}{90}=\\dfrac{14}{45}$.",
+    "$a=1-\\dfrac{14}{45}=\\dfrac{31}{45}$.",
+    "$0{,}6(7)=\\dfrac{67-6}{90}=\\dfrac{61}{90}$.",
+    "$c=\\dfrac{61}{90}\\cdot\\dfrac{31}{45}$ -- $a$ dan kichik, chunki $\\dfrac{61}{90}<1$.",
+    "$b=\\dfrac23=\\dfrac{30}{45}$ va $a=\\dfrac{31}{45}$, demak $b<a$.",
+    "Munosabat: $c<b<a$."
+   ]
+  },
+  {
+   "savol_id": 1899,
+   "kitob": "IDC-1",
+   "raqam": "71",
+   "savol": "(7,2:2,4+0,4)*(1,2-20*0,045) ni hisoblang",
+   "javob": "D",
+   "usul_id": 221,
+   "qadamlar": [
+    "Birinchi qavs: $7{,}2:2{,}4=3$; \\ $3+0{,}4=3{,}4$.",
+    "Ikkinchi qavs: $20\\cdot0{,}045=0{,}9$; \\ $1{,}2-0{,}9=0{,}3$.",
+    "Ko'paytiramiz: $3{,}4\\cdot0{,}3$.",
+    "$34\\cdot3=102$, kasr xonalar ikkita $\\Rightarrow$ $1{,}02$."
+   ]
+  },
+  {
+   "savol_id": 1947,
+   "kitob": "IDC-1",
+   "raqam": "91",
+   "savol": "0,(7) davriy kasrni oddiy kasrga aylantiring",
+   "javob": "A",
+   "usul_id": 224,
+   "qadamlar": [
+    "Sof davriy kasr qoidasi: davr suratga, davr uzunligi qadar $9$ maxrajga.",
+    "Davr $7$ -- bir raqamli.",
+    "$0{,}(7)=\\dfrac{7}{9}$.",
+    "$7$ va $9$ o'zaro tub -- qisqarmaydi."
+   ]
+  },
+  {
+   "savol_id": 1948,
+   "kitob": "IDC-1",
+   "raqam": "92",
+   "savol": "1,(15) davriy kasrni oddiy kasrga aylantiring",
+   "javob": "B",
+   "usul_id": 228,
+   "qadamlar": [
+    "Butun qismni alohida qoldiramiz: $1{,}(15)=1+0{,}(15)$.",
+    "$0{,}(15)=\\dfrac{15}{99}=\\dfrac{5}{33}$.",
+    "$1+\\dfrac{5}{33}=\\dfrac{38}{33}$."
+   ]
+  },
+  {
+   "savol_id": 1949,
+   "kitob": "IDC-1",
+   "raqam": "93",
+   "savol": "0,(45) davriy kasrni oddiy kasrga aylantiring",
+   "javob": "D",
+   "usul_id": 225,
+   "qadamlar": [
+    "Davr $45$ -- ikki raqamli, demak maxrajga $99$.",
+    "$0{,}(45)=\\dfrac{45}{99}$.",
+    "$\\text{EKUB}(45;99)=9$.",
+    "$\\dfrac{45:9}{99:9}=\\dfrac{5}{11}$."
+   ]
+  },
+  {
+   "savol_id": 1952,
+   "kitob": "IDC-1",
+   "raqam": "96",
+   "savol": "2,4(6) davriy kasrni oddiy kasrga aylantiring",
+   "javob": "B",
+   "usul_id": 226,
+   "qadamlar": [
+    "Butun qismni ham qo'shib formulani qo'llaymiz.",
+    "Ikkinchi davrgacha: $246$; birinchi davrgacha: $24$.",
+    "Surat: $246-24=222$; maxraj: davr $1$ raqamli, davrgacha $1$ raqam $\\Rightarrow$ $90$.",
+    "$\\dfrac{222}{90}=\\dfrac{37}{15}$."
+   ]
+  },
+  {
+   "savol_id": 1955,
+   "kitob": "IDC-1",
+   "raqam": "99",
+   "savol": "1,5(09) davriy kasrni oddiy kasrga aylantiring",
+   "javob": "C",
+   "usul_id": 227,
+   "qadamlar": [
+    "Davr $2$ raqamli ($09$), davrgacha $1$ raqam ($5$).",
+    "Surat: $1509-15=1494$.",
+    "Maxraj: ikkita $9$ va bitta $0$ $\\Rightarrow$ $990$.",
+    "$\\dfrac{1494}{990}$: $\\text{EKUB}=6$ $\\Rightarrow$ $\\dfrac{249}{165}=\\dfrac{83}{55}$."
+   ]
+  },
+  {
+   "savol_id": 1956,
+   "kitob": "IDC-1",
+   "raqam": "100",
+   "savol": "2,8(09) davriy kasrni oddiy kasrga aylantiring",
+   "javob": "B",
+   "usul_id": 227,
+   "qadamlar": [
+    "Ikkinchi davrgacha: $2809$; birinchi davrgacha: $28$.",
+    "Surat: $2809-28=2781$.",
+    "Maxraj: $990$.",
+    "$\\dfrac{2781}{990}$: $\\text{EKUB}=9$ $\\Rightarrow$ $\\dfrac{309}{110}$."
+   ]
+  },
+  {
+   "savol_id": 2013,
+   "kitob": "IDC-1",
+   "raqam": "113",
+   "savol": "Hisoblang:\n\n frac{0{,}(9)+1{,}(9)+2{,}(9)+ ldots+9{,}(9)}{4 cdot 0{,}(09): frac{8}{11}} cdot 0{,}1",
+   "javob": "C",
+   "usul_id": 229,
+   "qadamlar": [
+    "$0{,}(9)=1$ xossasidan foydalanamiz: $1{,}(9)=2$, \\dots, $9{,}(9)=10$.",
+    "Surat: $1+2+\\dots+10=\\dfrac{10\\cdot11}{2}=55$.",
+    "$0{,}(09)=\\dfrac{9}{99}=\\dfrac{1}{11}$.",
+    "Maxraj: $4\\cdot\\dfrac{1}{11}:\\dfrac{8}{11}=\\dfrac{4}{11}\\cdot\\dfrac{11}{8}=\\dfrac12$.",
+    "$\\dfrac{55}{1/2}\\cdot0{,}1=110\\cdot0{,}1=11$."
+   ]
+  },
+  {
+   "savol_id": 2015,
+   "kitob": "IDC-1",
+   "raqam": "115",
+   "savol": "Hisoblang:\n\n frac{ dfrac{0{,}75}{0{,}25}+ dfrac{0{,}48}{0{,}16}}{ dfrac{3}{22} left( dfrac{0{,}(77)}{0{,}(21)}+ dfrac{0{,}2(3)}{0{,}(63)}:0{,}1 right)}",
+   "javob": "D",
+   "usul_id": 230,
+   "qadamlar": [
+    "Suratni hisoblaymiz: $\\dfrac{0{,}75}{0{,}25}=3$ va $\\dfrac{0{,}48}{0{,}16}=3$; yig'indi $6$.",
+    "$0{,}(77)=\\dfrac{77}{99}=\\dfrac{7}{9}$; \\ $0{,}(21)=\\dfrac{21}{99}=\\dfrac{7}{33}$.",
+    "Nisbat: $\\dfrac{7/9}{7/33}=\\dfrac{33}{9}=\\dfrac{11}{3}$.",
+    "Maxraj: $\\dfrac{3}{22}\\cdot\\dfrac{11}{3}=\\dfrac12$.",
+    "$\\dfrac{6}{1/2}=12$."
+   ]
+  },
+  {
+   "savol_id": 2020,
+   "kitob": "IDC-1",
+   "raqam": "120",
+   "savol": "90{,}0-89{,}5+89{,}0-88{,}5+ ldots+41{,}0-40{,}5 ni hisoblang.",
+   "javob": "C",
+   "usul_id": 214,
+   "qadamlar": [
+    "Hadlarni juftlab guruhlaymiz: har juft $90{,}0-89{,}5$ ko'rinishida.",
+    "Har juftning qiymati $0{,}5$.",
+    "Juftlar soni: birinchi had $90$, oxirgisi $40{,}5$, qadam $0{,}5$ $\\Rightarrow$ jami hadlar $\\dfrac{90-40{,}5}{0{,}5}+1=100$.",
+    "$100$ ta had $\\Rightarrow$ $50$ ta juft.",
+    "Yig'indi: $50\\cdot0{,}5=25$."
+   ]
+  },
+  {
+   "savol_id": 2026,
+   "kitob": "IDC-1",
+   "raqam": "126",
+   "savol": "sqrt{0{,}(a)}=0{,}(b) tenglik to'g'ri bo'ladigan a va b raqamlar juftligi qaysi javobda keltirilgan?",
+   "javob": "B",
+   "usul_id": 224,
+   "qadamlar": [
+    "$0{,}(a)=\\dfrac{a}{9}$ va $0{,}(b)=\\dfrac{b}{9}$.",
+    "Shart: $\\sqrt{\\dfrac{a}{9}}=\\dfrac{b}{9}$.",
+    "Ikkala tomonni kvadratga ko'taramiz: $\\dfrac{a}{9}=\\dfrac{b^{2}}{81}$.",
+    "$9a=b^{2}$, ya'ni $b^{2}$ soni $9$ ga bo'linadi $\\Rightarrow$ $b$ ham $3$ ga karrali.",
+    "$b=3$: $a=1$; \\ $b=6$: $a=4$; \\ $b=9$: $a=9$ -- raqam shartiga mos juftliklarni tanlaymiz."
+   ]
+  },
+  {
+   "savol_id": 2140,
+   "kitob": "IDC-1",
+   "raqam": "39",
+   "savol": "(0,6 : (-5) + 0,6 * (-1,2)) : (-0,08 + 0,24) ni hisoblang",
+   "javob": "C",
+   "usul_id": 221,
+   "qadamlar": [
+    "Birinchi qavsni hisoblaymiz.",
+    "$0{,}6:(-5)=-0{,}12$; \\ $0{,}6\\cdot(-1{,}2)=-0{,}72$.",
+    "Yig'indi: $-0{,}12+(-0{,}72)=-0{,}84$.",
+    "Ikkinchi qavs: $-0{,}08+0{,}24=0{,}16$.",
+    "$-0{,}84:0{,}16=-84:16=-5{,}25$."
+   ]
+  },
+  {
+   "savol_id": 2274,
+   "kitob": "IDC-1",
+   "raqam": "86",
+   "savol": "Bunda [x] — x ning butun qismi, {x} — x ning kasr qismi.\n\nIfodaning qiymatini toping: [2{,}4]+{0{,}2}",
+   "javob": "A",
+   "usul_id": 236,
+   "qadamlar": [
+    "$[2{,}4]=2$ (butun qism).",
+    "$\\{0{,}2\\}=0{,}2-0=0{,}2$ (kasr qism).",
+    "Qo'shamiz: $2+0{,}2$.",
+    "$=2{,}2$."
+   ]
+  },
+  {
+   "savol_id": 2275,
+   "kitob": "IDC-1",
+   "raqam": "87",
+   "savol": "Bunda [x] — x ning butun qismi, {x} — x ning kasr qismi.\n\nIfodaning qiymatini toping: [-1{,}2]+{3{,}4}",
+   "javob": "C",
+   "usul_id": 233,
+   "qadamlar": [
+    "$[-1{,}2]$: $-2\\leq-1{,}2<-1$, demak $-2$.",
+    "$\\{3{,}5\\}=3{,}5-3=0{,}5$ (yoki berilgan ifodadagi kasr qism).",
+    "Qiymatlarni qo'shamiz.",
+    "Manfiy sonda butun qism pastga yaxlitlanishini unutmaslik kerak."
+   ]
+  },
+  {
+   "savol_id": 2278,
+   "kitob": "IDC-1",
+   "raqam": "90",
+   "savol": "Bunda [x] — x ning butun qismi, {x} — x ning kasr qismi.\n\nIfodaning qiymatini toping: [1{,}2]cdot{1{,}2}+[-0{,}1]cdot{-0{,}1}",
+   "javob": "B",
+   "usul_id": 234,
+   "qadamlar": [
+    "Har bir bo'lakni alohida hisoblaymiz.",
+    "$[1{,}2]=1$ va $\\{1{,}2\\}=1{,}2-1=0{,}2$.",
+    "$[-0{,}1]$: $-1\\leq-0{,}1<0$, demak $-1$ (nolga emas!).",
+    "$\\{-0{,}1\\}=-0{,}1-(-1)=0{,}9$.",
+    "$1\\cdot0{,}2+(-1)\\cdot0{,}9=0{,}2-0{,}9$.",
+    "$=-0{,}7$."
+   ]
+  },
+  {
+   "savol_id": 2284,
+   "kitob": "IDC-1",
+   "raqam": "96",
+   "savol": "Birjada 1 unsiya oltin narxi 2300 ga teng edi. Keyingi 3 kun davomida oltin narxining o'zgarishi -13{,}7; -17{,}2 va -7{,}9 kabi bo'lgan bo'lsa, 1 unsiya oltinning narxi necha dollarni tashkil etmoqda?",
+   "javob": "C",
+   "usul_id": 214,
+   "qadamlar": [
+    "Uch kunlik o'zgarishlarni qo'shamiz -- hammasi manfiy.",
+    "$13{,}7+17{,}2+7{,}9=38{,}8$.",
+    "Demak narx $38{,}8$ ga kamaydi.",
+    "$2300-38{,}8=2261{,}2$ dollar."
+   ]
+  },
+  {
+   "savol_id": 4706,
+   "kitob": "IDC-2",
+   "raqam": "119",
+   "savol": "||{x}|=0,3 kasr qism tenglamasini [-4;5] da yeching",
+   "javob": "D",
+   "usul_id": 238,
+   "qadamlar": [
+    "Kasr qism ta'rifi: $\\{x\\}=x-[x]$, va u har doim $[0;1)$ oralig'ida.",
+    "Demak $\\{x\\}$ hech qachon manfiy bo'lmaydi.",
+    "Shuning uchun $|\\{x\\}|=\\{x\\}$, ya'ni shart $\\{x\\}=0{,}3$ ga aylanadi.",
+    "$x=[x]+0{,}3$, bunda $[x]$ butun.",
+    "$x\\in[-4;5]$ shartiga mos butun qismlar: $-4,-3,\\dots,4$ -- $9$ ta yechim."
+   ]
+  },
+  {
+   "savol_id": 4709,
+   "kitob": "IDC-2",
+   "raqam": "118",
+   "savol": "[|x+1|]=3 (butun qism) tenglamani yeching, modul ichkarida",
+   "javob": "B",
+   "usul_id": 238,
+   "qadamlar": [
+    "Butun qism ta'rifi: $[y]=3$ $\\Leftrightarrow$ $3\\leq y<4$.",
+    "Bu yerda $y=|x+1|$, demak $3\\leq|x+1|<4$.",
+    "Modulni ochamiz: $x+1\\in[3;4)$ yoki $x+1\\in(-4;-3]$.",
+    "Birinchi hol: $x\\in[2;3)$.",
+    "Ikkinchi hol: $x\\in(-5;-4]$.",
+    "Javob: $x\\in(-5;-4]\\cup[2;3)$."
+   ]
+  },
+  {
+   "savol_id": 5809,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "13 (a4-g14-4)",
+   "savol": "x=(0,7-0,4)^2; y=0,7^2-0,4^2; z=0,7-0,4 sonlarini tartiblang.",
+   "javob": "D",
+   "usul_id": 223,
+   "qadamlar": [
+    "Har uchtasini alohida hisoblaymiz.",
+    "$x=(0{,}7-0{,}4)^{2}=(0{,}3)^{2}=0{,}09$.",
+    "$y=0{,}7^{2}-0{,}4^{2}=0{,}49-0{,}16=0{,}33$.",
+    "$z=0{,}7-0{,}4=0{,}3$.",
+    "Taqqoslaymiz: $0{,}09<0{,}3<0{,}33$, ya'ni $x<z<y$."
+   ]
+  },
+  {
+   "savol_id": 9861,
+   "kitob": "Milliy sertifikat (hammasi)",
+   "raqam": "6",
+   "savol": "sqrt(22-30*sqrt(4-2sqrt3)) + 5 + 3sqrt3 hisoblang.",
+   "javob": "B",
+   "usul_id": 239,
+   "qadamlar": [
+    "Ichki ildizdan boshlaymiz: $4-2\\sqrt3=(\\sqrt3-1)^{2}$ (chunki $3+1=4$ va $2\\cdot\\sqrt3\\cdot1=2\\sqrt3$).",
+    "$\\sqrt{4-2\\sqrt3}=\\sqrt3-1$ ($\\sqrt3>1$).",
+    "Endi $22-30(\\sqrt3-1)=22-30\\sqrt3+30=52-30\\sqrt3$.",
+    "Buni ham to'la kvadratga keltiramiz: $52-30\\sqrt3=(5\\sqrt3-3)^{2}$? Tekshiramiz: $75+9=84$ -- mos emas.",
+    "$(3\\sqrt3-5)^{2}=27+25-30\\sqrt3=52-30\\sqrt3$ -- mos!",
+    "$\\sqrt{52-30\\sqrt3}=|3\\sqrt3-5|=3\\sqrt3-5$; ifoda: $3\\sqrt3-5+5+3\\sqrt3=6\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 12671,
+   "kitob": "Milliy sertifikat (hammasi)",
+   "raqam": "2",
+   "savol": "Hisoblang: 4,(36):3,1(9) + 1/(3 1/7)",
+   "javob": "B",
+   "usul_id": 230,
+   "qadamlar": [
+    "$4{,}(36)=4+\\dfrac{36}{99}=4+\\dfrac{4}{11}=\\dfrac{48}{11}$.",
+    "$3{,}1(9)$: bu yerda davr $9$ -- ya'ni $3{,}1999\\ldots=3{,}2$.",
+    "$3{,}2=\\dfrac{16}{5}$.",
+    "$\\dfrac{48}{11}:\\dfrac{16}{5}=\\dfrac{48}{11}\\cdot\\dfrac{5}{16}=\\dfrac{15}{11}$.",
+    "$3\\tfrac17=\\dfrac{22}{7}$, demak $\\dfrac{1}{22/7}=\\dfrac{7}{22}$.",
+    "$\\dfrac{15}{11}+\\dfrac{7}{22}=\\dfrac{30+7}{22}=\\dfrac{37}{22}$."
+   ]
+  },
+  {
+   "savol_id": 18362,
+   "kitob": "Milliy sertifikat (original)",
+   "raqam": "2",
+   "savol": "{a} kasr qismi, [a] butun qismi bo'lsa {{-1,6}/[-1,6] - [6,6]/{6,6}} ni hisoblang",
+   "javob": "B",
+   "usul_id": 236,
+   "qadamlar": [
+    "$[-1{,}6]$: $-2\\leq-1{,}6<-1$ $\\Rightarrow$ $-2$.",
+    "$\\{-1{,}6\\}=-1{,}6-(-2)=0{,}4$.",
+    "$[6{,}6]=6$; \\ $\\{6{,}6\\}=0{,}6$.",
+    "Berilgan ifodaga qo'yib hisoblaymiz."
+   ]
+  },
+  {
+   "savol_id": 18816,
+   "kitob": "IDC-1",
+   "raqam": "112",
+   "savol": "[sqrt(2^2-2)]+[sqrt(3^2-3)]+...+[sqrt(100^2-100)] ni hisoblang (butun qism)",
+   "javob": "C",
+   "usul_id": 236,
+   "qadamlar": [
+    "Umumiy hadni baholaymiz: $n\\geq2$ uchun $(n-1)^{2}=n^{2}-2n+1\\leq n^{2}-n<n^{2}$.",
+    "Demak $n-1\\leq\\sqrt{n^{2}-n}<n$, ya'ni $[\\sqrt{n^{2}-n}]=n-1$.",
+    "Yig'indi: $n=2$ dan $100$ gacha $(n-1)$ larning yig'indisi.",
+    "$=1+2+\\dots+99=\\dfrac{99\\cdot100}{2}$.",
+    "$=4950$."
+   ]
+  },
+  {
+   "savol_id": 18822,
+   "kitob": "IDC-1",
+   "raqam": "115",
+   "savol": "[sqrt(1)]+[sqrt(2)]+...+[sqrt(a)]=13 bolsa a ning qiymatini toping",
+   "javob": "D",
+   "usul_id": 238,
+   "qadamlar": [
+    "$[\\sqrt n]$ qiymatlarini ketma-ket yozamiz: $n=1,2,3$ da $1$; $n=4,\\dots,8$ da $2$; $n=9,\\dots$ da $3$.",
+    "Qismiy yig'indilar: $1, 2, 3$ (bu yerda $n=3$), so'ng $5,7,9,11,13$.",
+    "$13$ ga yetganda $n$ ni sanaymiz: $n=3$ dan keyin har qadam $2$ qo'shadi.",
+    "$3+2\\cdot5=13$ $\\Rightarrow$ $n=3+5=8$.",
+    "Demak $a=8$."
+   ]
+  },
+  {
+   "savol_id": 18862,
+   "kitob": "IDC-1",
+   "raqam": "22",
+   "savol": "a butun son uchun a<sqrt(3+6sqrt2)<a+1 bolsa a ning qiymatini toping",
+   "javob": "C",
+   "usul_id": 235,
+   "qadamlar": [
+    "Ildiz ostini baholaymiz: $6\\sqrt2\\approx6\\cdot1{,}414=8{,}485$.",
+    "$3+8{,}485=11{,}485$.",
+    "$\\sqrt{11{,}485}$ qaysi butunlar orasida? $3^{2}=9$, $4^{2}=16$.",
+    "$9<11{,}485<16$, demak $3<\\sqrt{11{,}485}<4$.",
+    "Shartga ko'ra $a=3$."
+   ]
+  },
+  {
+   "savol_id": 20437,
+   "kitob": "Mock 1-40",
+   "raqam": "6",
+   "savol": "(sqrt17-2)(sqrt34+sqrt8+sqrt17+2)/(sqrt2+1) hisoblang",
+   "javob": "B",
+   "usul_id": 239,
+   "qadamlar": [
+    "Ikkinchi qavsni guruhlab soddalashtiramiz.",
+    "$\\sqrt{34}=\\sqrt{17}\\cdot\\sqrt2$, \\ $\\sqrt8=2\\sqrt2$.",
+    "$\\sqrt{34}+\\sqrt8+\\sqrt{17}+2=\\sqrt2(\\sqrt{17}+2)+(\\sqrt{17}+2)=(\\sqrt2+1)(\\sqrt{17}+2)$.",
+    "Ifoda: $\\dfrac{(\\sqrt{17}-2)(\\sqrt2+1)(\\sqrt{17}+2)}{\\sqrt2+1}$.",
+    "$(\\sqrt2+1)$ qisqaradi; qolgani konjugat ko'paytma: $17-4=13$."
+   ]
+  },
+  {
+   "savol_id": 21687,
+   "kitob": "Mock 1-40",
+   "raqam": "38b",
+   "savol": "[x]+3{x}=7 tenglamaning ildizlari yigindisini toping",
+   "javob": "B",
+   "usul_id": 238,
+   "qadamlar": [
+    "$[x]=n$ (butun) va $\\{x\\}=t$ deb belgilaymiz; $0\\leq t<1$.",
+    "Tenglama: $n+3t=7$, demak $t=\\dfrac{7-n}{3}$.",
+    "$0\\leq t<1$ shartidan: $0\\leq7-n<3$, ya'ni $4<n\\leq7$.",
+    "$n=5$: $t=\\dfrac23$, $x=5+\\dfrac23=\\dfrac{17}{3}$.",
+    "$n=6$: $t=\\dfrac13$, $x=\\dfrac{19}{3}$; \\ $n=7$: $t=0$, $x=7$.",
+    "Yig'indi: $\\dfrac{17}{3}+\\dfrac{19}{3}+7=12+7=19$."
+   ]
+  },
+  {
+   "savol_id": 22096,
+   "kitob": "Mock 1-40",
+   "raqam": "16",
+   "savol": "1/(1sqrt2+2sqrt1) + 1/(2sqrt3+3sqrt2) + ... + 1/(100sqrt99+99sqrt100) ifodaning qiymatini toping.",
+   "javob": "D",
+   "usul_id": 241,
+   "qadamlar": [
+    "Umumiy hadni ratsionallashtiramiz.",
+    "$n\\sqrt{n+1}+(n+1)\\sqrt n=\\sqrt n\\sqrt{n+1}\\left(\\sqrt n+\\sqrt{n+1}\\right)$.",
+    "Kasrni $\\left(\\sqrt{n+1}-\\sqrt n\\right)$ ga ko'paytirib bo'lamiz: maxrajda $(n+1)-n=1$ qoladi.",
+    "Had $=\\dfrac{\\sqrt{n+1}-\\sqrt n}{\\sqrt n\\sqrt{n+1}}=\\dfrac{1}{\\sqrt n}-\\dfrac{1}{\\sqrt{n+1}}$.",
+    "Yig'indi teleskoplanadi: $\\dfrac{1}{\\sqrt1}-\\dfrac{1}{\\sqrt{100}}$.",
+    "$=1-\\dfrac{1}{10}=\\dfrac{9}{10}=0{,}9$."
+   ]
+  },
+  {
+   "savol_id": 22572,
+   "kitob": "5-sinf Matematika 1-qism",
+   "raqam": null,
+   "savol": "$3{,}14159$ sonini yuzdan bir xonagacha yaxlitlang.",
+   "javob": "A",
+   "usul_id": 217,
+   "qadamlar": [
+    "Yuzdan bir xonasi -- verguldan keyingi \\emph{ikkinchi} raqam.",
+    "$3{,}\\underline{14}159$ -- shu joygacha qoldiramiz.",
+    "Yaxlitlash uchun \\textbf{keyingi} raqamga qaraymiz: $1$.",
+    "$1<5$, demak oxirgi qoldirilgan raqam o'zgarmaydi.",
+    "$3{,}14159\\approx3{,}14$."
+   ]
+  },
+  {
+   "savol_id": 22573,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$2{,}0496$ sonini mingdan bir xonagacha yaxlitlang.",
+   "javob": "A",
+   "usul_id": 217,
+   "qadamlar": [
+    "Mingdan bir -- verguldan keyingi uchinchi raqam: $2{,}049|6$.",
+    "Keyingi raqam $6\\geq5$, demak uchinchi raqam bittaga oshadi.",
+    "$049+1=050$.",
+    "$2{,}0496\\approx2{,}050$.",
+    "Oxiridagi $0$ yozilishi shart -- u yaxlitlash aniqligini ko'rsatadi."
+   ]
+  },
+  {
+   "savol_id": 22574,
+   "kitob": "5-sinf Matematika 1-qism",
+   "raqam": null,
+   "savol": "$2{,}648$ sonini o'ndan bir xonagacha va butun songacha yaxlitlang.",
+   "javob": "A",
+   "usul_id": 218,
+   "qadamlar": [
+    "O'ndan bir xonasi -- verguldan keyingi birinchi raqam: $2{,}6|48$.",
+    "Keyingi raqam $4<5$ $\\Rightarrow$ o'zgarmaydi: $2{,}6$.",
+    "Butungacha yaxlitlashda verguldan keyingi birinchi raqamga qaraymiz: $6$.",
+    "$6\\geq5$ $\\Rightarrow$ butun qism bittaga oshadi: $3$.",
+    "E'tibor bering: ikki yaxlitlash \\emph{turli} raqamga qaraydi."
+   ]
+  },
+  {
+   "savol_id": 22575,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$4{,}96$ sonini o'ndan bir xonagacha yaxlitlang.",
+   "javob": "A",
+   "usul_id": 218,
+   "qadamlar": [
+    "O'ndan bir xonasi -- $9$; keyingi raqam $6\\geq5$.",
+    "Demak $9$ bittaga oshishi kerak, lekin $9+1=10$.",
+    "Bunday holda $1$ butun qismga o'tadi: $4+1=5$, kasr xonasiga $0$.",
+    "$4{,}96\\approx5{,}0$.",
+    "Bu -- «ko'chirish bilan yaxlitlash» holati, ko'p xato qilinadi."
+   ]
+  },
+  {
+   "savol_id": 22576,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$0{,}00042$ sonini standart ko'rinishda yozing.",
+   "javob": "A",
+   "usul_id": 222,
+   "qadamlar": [
+    "Standart ko'rinish: $a\\cdot10^{n}$, bunda $1\\leq a<10$.",
+    "Vergulni $4$ xona o'ngga suramiz: $0{,}00042\\to4{,}2$.",
+    "O'ngga surish sonni kattalashtirdi, shuning uchun uni qaytarish uchun $10$ ning \\textbf{manfiy} darajasiga ko'paytiramiz.",
+    "$0{,}00042=4{,}2\\cdot10^{-4}$.",
+    "$42\\cdot10^{-5}$ ham to'g'ri qiymat, lekin $42>10$ -- standart emas."
+   ]
+  },
+  {
+   "savol_id": 22577,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$(3\\cdot10^{5})\\cdot(4\\cdot10^{-8})$ ko'paytmani standart ko'rinishda yozing.",
+   "javob": "A",
+   "usul_id": 222,
+   "qadamlar": [
+    "Sonli qismlarni va $10$ darajalarini alohida ko'paytiramiz.",
+    "$3\\cdot4=12$.",
+    "$10^{5}\\cdot10^{-8}=10^{5-8}=10^{-3}$.",
+    "Hozircha $12\\cdot10^{-3}$ -- lekin $12>10$, standart emas.",
+    "$12=1{,}2\\cdot10$, demak $1{,}2\\cdot10\\cdot10^{-3}=1{,}2\\cdot10^{-2}$."
+   ]
+  },
+  {
+   "savol_id": 22578,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$0{,}(27)$ ni oddiy kasrga aylantiring.",
+   "javob": "A",
+   "usul_id": 225,
+   "qadamlar": [
+    "Sof davriy kasr qoidasi: davrdagi son suratga, maxrajga davrdagi raqamlar sonicha $9$.",
+    "Davr $27$ -- ikki raqamli, demak maxrajga $99$.",
+    "$0{,}(27)=\\dfrac{27}{99}$.",
+    "Qisqartiramiz: $\\text{EKUB}(27;99)=9$.",
+    "$\\dfrac{27:9}{99:9}=\\dfrac{3}{11}$."
+   ]
+  },
+  {
+   "savol_id": 22579,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$0{,}(36)+0{,}(63)$ yig'indini hisoblang.",
+   "javob": "A",
+   "usul_id": 225,
+   "qadamlar": [
+    "Davriy kasrlarni qo'shishdan oldin ularni oddiy kasrga aylantiramiz.",
+    "$0{,}(36)=\\dfrac{36}{99}=\\dfrac{4}{11}$.",
+    "$0{,}(63)=\\dfrac{63}{99}=\\dfrac{7}{11}$.",
+    "$\\dfrac{4}{11}+\\dfrac{7}{11}=\\dfrac{11}{11}=1$.",
+    "Tekshirish: $0{,}363636\\ldots+0{,}636363\\ldots=0{,}999\\ldots=1$ -- $0{,}(9)=1$ xossasi bilan mos."
+   ]
+  },
+  {
+   "savol_id": 22580,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$0{,}(142857)$ ni oddiy kasrga aylantiring.",
+   "javob": "A",
+   "usul_id": 231,
+   "qadamlar": [
+    "Davr $6$ raqamli, demak maxrajga $6$ ta $9$: $999999$.",
+    "$0{,}(142857)=\\dfrac{142857}{999999}$.",
+    "$999999=999\\cdot1001=(27\\cdot37)\\cdot(7\\cdot11\\cdot13)$.",
+    "$142857=142857$; uni $7$ ga bo'lamiz: $142857\\cdot7=999999$.",
+    "Demak $\\dfrac{142857}{999999}=\\dfrac{1}{7}$."
+   ]
+  },
+  {
+   "savol_id": 22581,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$0{,}(001)$ ni oddiy kasrga aylantiring va uni $0{,}(01)$ ga bo'ling.",
+   "javob": "A",
+   "usul_id": 231,
+   "qadamlar": [
+    "$0{,}(001)=\\dfrac{1}{999}$ (davr $3$ raqamli).",
+    "$0{,}(01)=\\dfrac{1}{99}$ (davr $2$ raqamli).",
+    "Bo'lish -- teskarisiga ko'paytirish: $\\dfrac{1}{999}\\cdot\\dfrac{99}{1}$.",
+    "$\\dfrac{99}{999}$; \\ $999=9\\cdot111$, $99=9\\cdot11$.",
+    "$=\\dfrac{11}{111}$. Tekshirish: $111=3\\cdot37$, $11$ tub -- qisqarmaydi. Javob $\\dfrac{11}{111}$."
+   ]
+  },
+  {
+   "savol_id": 22582,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$[3{,}7]$ ni toping.",
+   "javob": "A",
+   "usul_id": 232,
+   "qadamlar": [
+    "Butun qism $[a]$ -- $a$ dan \\emph{oshmaydigan} eng katta butun son.",
+    "$3{,}7$ soni $3$ va $4$ orasida: $3\\leq3{,}7<4$.",
+    "Shartga ko'ra $[3{,}7]=3$.",
+    "Diqqat: bu yaxlitlash emas -- yaxlitlashda $4$ chiqardi."
+   ]
+  },
+  {
+   "savol_id": 22583,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$[2{,}9]+[5{,}1]+[0{,}8]$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 232,
+   "qadamlar": [
+    "Har birining butun qismini alohida topamiz.",
+    "$[2{,}9]=2$ (chunki $2\\leq2{,}9<3$).",
+    "$[5{,}1]=5$.",
+    "$[0{,}8]=0$ -- eng ko'p adashtiradigan joy.",
+    "$2+5+0=7$."
+   ]
+  },
+  {
+   "savol_id": 22584,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$[-2{,}3]$ ni toping.",
+   "javob": "A",
+   "usul_id": 233,
+   "qadamlar": [
+    "Butun qism -- sondan \\emph{oshmaydigan} eng katta butun son.",
+    "$-2{,}3$ soni $-3$ va $-2$ orasida: $-3\\leq-2{,}3<-2$.",
+    "Oshmaydigani -- $-3$ ($-2$ soni $-2{,}3$ dan katta!).",
+    "$[-2{,}3]=-3$.",
+    "Qoida: manfiy sonda butun qism \\textbf{pastga} yaxlitlanadi."
+   ]
+  },
+  {
+   "savol_id": 22585,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$[-4{,}5]+[4{,}5]$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 233,
+   "qadamlar": [
+    "$[4{,}5]=4$ (chunki $4\\leq4{,}5<5$).",
+    "$[-4{,}5]$: $-5\\leq-4{,}5<-4$, demak $-5$.",
+    "$-5+4=-1$.",
+    "Umumiy xossa: $a$ butun bo'lmasa $[a]+[-a]=-1$."
+   ]
+  },
+  {
+   "savol_id": 22586,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$[\\sqrt{50}]$ ni toping.",
+   "javob": "A",
+   "usul_id": 235,
+   "qadamlar": [
+    "$\\sqrt{50}$ ni qo'shni to'la kvadratlar orasiga qisamiz.",
+    "$7^{2}=49$ va $8^{2}=64$.",
+    "$49\\leq50<64$, demak $7\\leq\\sqrt{50}<8$.",
+    "Butun qism: $[\\sqrt{50}]=7$."
+   ]
+  },
+  {
+   "savol_id": 22587,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$[\\sqrt{1}]+[\\sqrt{2}]+[\\sqrt{3}]+\\dots+[\\sqrt{15}]$ yig'indini hisoblang.",
+   "javob": "A",
+   "usul_id": 235,
+   "qadamlar": [
+    "Butun qism qiymatlari to'la kvadratlar orasida o'zgarmaydi -- guruhlab sanaymiz.",
+    "$[\\sqrt n]=1$ bo'ladi $n=1,2,3$ uchun ($1\\leq n<4$) -- $3$ ta.",
+    "$[\\sqrt n]=2$ bo'ladi $n=4,\\dots,8$ uchun ($4\\leq n<9$) -- $5$ ta.",
+    "$[\\sqrt n]=3$ bo'ladi $n=9,\\dots,15$ uchun ($9\\leq n<16$) -- $7$ ta.",
+    "Yig'indi: $3\\cdot1+5\\cdot2+7\\cdot3$.",
+    "$=3+10+21=34$."
+   ]
+  },
+  {
+   "savol_id": 22588,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$\\{2{,}7\\}+\\{-2{,}7\\}$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 237,
+   "qadamlar": [
+    "Kasr qism ta'rifi: $\\{a\\}=a-[a]$.",
+    "$\\{2{,}7\\}=2{,}7-2=0{,}7$.",
+    "$[-2{,}7]=-3$, demak $\\{-2{,}7\\}=-2{,}7-(-3)=0{,}3$.",
+    "$0{,}7+0{,}3=1$.",
+    "Umumiy xossa: $a$ butun bo'lmasa, $\\{a\\}+\\{-a\\}=1$."
+   ]
+  },
+  {
+   "savol_id": 22589,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$\\{5\\}+\\{-5\\}$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 237,
+   "qadamlar": [
+    "$5$ -- butun son, demak $[5]=5$ va $\\{5\\}=5-5=0$.",
+    "$[-5]=-5$, demak $\\{-5\\}=-5-(-5)=0$.",
+    "$0+0=0$.",
+    "Ya'ni $\\{a\\}+\\{-a\\}=1$ xossasi faqat $a$ butun \\emph{bo'lmaganda} ishlaydi; butun sonda natija $0$."
+   ]
+  },
+  {
+   "savol_id": 22590,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$\\dfrac{1}{\\sqrt5-2}$ ni soddalashtiring.",
+   "javob": "A",
+   "usul_id": 241,
+   "qadamlar": [
+    "Maxrajdagi ildizdan qutulish uchun surat va maxrajni maxrajning \\textbf{konjugatiga} ko'paytiramiz.",
+    "$\\sqrt5-2$ ning konjugati -- $\\sqrt5+2$.",
+    "Maxraj: $(\\sqrt5-2)(\\sqrt5+2)=(\\sqrt5)^{2}-2^{2}=5-4=1$.",
+    "Surat: $1\\cdot(\\sqrt5+2)=\\sqrt5+2$.",
+    "Natija: $\\dfrac{\\sqrt5+2}{1}=\\sqrt5+2$."
+   ]
+  },
+  {
+   "savol_id": 22591,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$\\dfrac{1}{\\sqrt2+1}+\\dfrac{1}{\\sqrt3+\\sqrt2}+\\dfrac{1}{\\sqrt4+\\sqrt3}+\\dots+\\dfrac{1}{\\sqrt{100}+\\sqrt{99}}$ yig'indini hisoblang.",
+   "javob": "A",
+   "usul_id": 241,
+   "qadamlar": [
+    "Har hadni ratsionallashtiramiz: $\\dfrac{1}{\\sqrt{n+1}+\\sqrt n}=\\dfrac{\\sqrt{n+1}-\\sqrt n}{(\\sqrt{n+1})^{2}-(\\sqrt n)^{2}}$.",
+    "Maxraj $=(n+1)-n=1$, demak had $=\\sqrt{n+1}-\\sqrt n$.",
+    "Yig'indi teleskoplanadi: $(\\sqrt2-1)+(\\sqrt3-\\sqrt2)+\\dots+(\\sqrt{100}-\\sqrt{99})$.",
+    "Oraliq hadlar qisqaradi, chekkalari qoladi: $\\sqrt{100}-1$.",
+    "$=10-1=9$."
+   ]
+  },
+  {
+   "savol_id": 22592,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$0{,}12(5)$ davriy kasrni oddiy kasr ko'rinishida yozing.",
+   "javob": "A",
+   "usul_id": 219,
+   "qadamlar": [
+    "Aralash davriy kasr qoidasi: ikkinchi davrgacha bo'lgan sondan birinchi davrgacha bo'lgan son ayiriladi.",
+    "Ikkinchi davrgacha: $125$; birinchi davrgacha: $12$.",
+    "Surat: $125-12=113$.",
+    "Maxraj: davr $1$ raqamli $\\Rightarrow$ bitta $9$; davrgacha $2$ raqam $\\Rightarrow$ ikkita $0$. Maxraj $=900$.",
+    "$0{,}12(5)=\\dfrac{113}{900}$."
+   ]
+  },
+  {
+   "savol_id": 22593,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$\\dfrac{5}{8}$, $0{,}6$, $\\dfrac{7}{11}$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 223,
+   "qadamlar": [
+    "Hammasini o'nli ko'rinishga keltiramiz -- taqqoslash osonlashadi.",
+    "$\\dfrac{5}{8}=0{,}625$ (maxraj $2^{3}$, chekli kasr).",
+    "$0{,}6$ -- o'zi o'nli.",
+    "$\\dfrac{7}{11}=0{,}(63)=0{,}6363\\ldots$",
+    "Taqqoslaymiz: $0{,}6<0{,}625<0{,}6363$.",
+    "Demak $0{,}6<\\dfrac{5}{8}<\\dfrac{7}{11}$."
+   ]
+  },
+  {
+   "savol_id": 22594,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$0{,}(9)+1{,}(9)$ yig'indini hisoblang.",
+   "javob": "A",
+   "usul_id": 229,
+   "qadamlar": [
+    "$0{,}(9)=\\dfrac{9}{9}=1$ -- bu davriy kasr qoidasidan bevosita chiqadi.",
+    "$1{,}(9)=1+0{,}(9)=1+1=2$.",
+    "Yig'indi: $1+2=3$.",
+    "Bu g'alati ko'rinsa ham to'g'ri: $0{,}999\\ldots$ va $1$ -- bitta sonning ikki yozuvi."
+   ]
+  },
+  {
+   "savol_id": 22595,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$\\{-3{,}25\\}\\cdot4$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 234,
+   "qadamlar": [
+    "Avval butun qismni topamiz: $-4\\leq-3{,}25<-3$, demak $[-3{,}25]=-4$.",
+    "Kasr qism: $\\{-3{,}25\\}=-3{,}25-(-4)=0{,}75$.",
+    "Kasr qism har doim $[0;1)$ oralig'ida -- tekshirish uchun qulay.",
+    "$0{,}75\\cdot4=3$."
+   ]
+  },
+  {
+   "savol_id": 22596,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$[\\,3{,}9\\,]+[\\,{-}0{,}5\\,]+[\\,7\\,]$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 232,
+   "qadamlar": [
+    "Har birini alohida hisoblaymiz.",
+    "$[3{,}9]=3$.",
+    "$[-0{,}5]$: $-1\\leq-0{,}5<0$, demak $-1$ (nolga emas, pastga!).",
+    "$[7]=7$ -- butun sonning butun qismi o'zi.",
+    "$3+(-1)+7=9$."
+   ]
+  },
+  {
+   "savol_id": 22597,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$x=0{,}4996$ soni ketma-ket mingdan bir, yuzdan bir va o'ndan bir xonagacha yaxlitlansa, oxirgi natija nechaga teng bo'ladi?",
+   "javob": "A",
+   "usul_id": 217,
+   "qadamlar": [
+    "Ketma-ket yaxlitlaymiz -- har qadamda oldingi natijadan boshlanadi.",
+    "Mingdan bir: $0{,}499|6$; \\ $6\\geq5$ $\\Rightarrow$ $0{,}500$.",
+    "Yuzdan bir: $0{,}50|0$; \\ $0<5$ $\\Rightarrow$ $0{,}50$.",
+    "O'ndan bir: $0{,}5|0$; \\ $0<5$ $\\Rightarrow$ $0{,}5$.",
+    "Javob: $0{,}5$."
+   ]
+  },
+  {
+   "savol_id": 22598,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$1{,}23(45)$ ni oddiy kasr ko'rinishida yozing.",
+   "javob": "A",
+   "usul_id": 227,
+   "qadamlar": [
+    "Butun qism $1$ ni alohida qoldiramiz, kasr qismi $0{,}23(45)$ bilan ishlaymiz.",
+    "Aralash davriy qoidasi: ikkinchi davrgacha bo'lgan sondan birinchi davrgacha bo'lgani ayiriladi.",
+    "Surat: $2345-23=2322$.",
+    "Maxraj: davr $2$ raqamli $\\Rightarrow$ ikkita $9$; davrgacha $2$ raqam $\\Rightarrow$ ikkita $0$; ya'ni $9900$.",
+    "$\\dfrac{2322}{9900}$: $\\text{EKUB}=18$ $\\Rightarrow$ $\\dfrac{129}{550}$.",
+    "Javob: $1\\dfrac{129}{550}$."
+   ]
+  },
+  {
+   "savol_id": 22599,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$9{,}96$ sonini o'ndan bir xonagacha yaxlitlaganda hosil bo'lgan sonning butun qismi nechaga teng?",
+   "javob": "A",
+   "usul_id": 218,
+   "qadamlar": [
+    "Avval yaxlitlaymiz: o'ndan bir xonasida $9$, keyingi raqam $6\\geq5$.",
+    "$9$ bittaga oshsa $10$ bo'ladi -- ko'chirish butun qismga o'tadi.",
+    "$9{,}96\\approx10{,}0$.",
+    "Endi butun qismini olamiz: $[10{,}0]=10$."
+   ]
+  },
+  {
+   "savol_id": 22600,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$\\{3{,}4\\}+\\{-3{,}4\\}+\\{2\\}+\\{-2\\}$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 237,
+   "qadamlar": [
+    "Xossa: $a$ butun bo'lmasa $\\{a\\}+\\{-a\\}=1$; butun bo'lsa $0$.",
+    "$3{,}4$ butun emas $\\Rightarrow$ birinchi juftlik $1$ beradi.",
+    "$2$ butun $\\Rightarrow$ $\\{2\\}=0$ va $\\{-2\\}=0$.",
+    "Yig'indi: $1+0=1$.",
+    "Tekshirish: $\\{3{,}4\\}=0{,}4$; $[-3{,}4]=-4$, $\\{-3{,}4\\}=-3{,}4+4=0{,}6$; $0{,}4+0{,}6=1$."
+   ]
+  },
+  {
+   "savol_id": 22601,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$\\dfrac{1}{7}=0{,}(142857)$ ekanidan foydalanib $\\dfrac{2}{7}$ ning davrini toping.",
+   "javob": "A",
+   "usul_id": 231,
+   "qadamlar": [
+    "$\\dfrac{2}{7}=2\\cdot\\dfrac{1}{7}=2\\cdot0{,}(142857)$.",
+    "Davriy kasrni $2$ ga ko'paytirish davrni ham $2$ ga ko'paytiradi: $142857\\cdot2=285714$.",
+    "Davr uzunligi o'zgarmaydi ($6$ raqam), chunki maxraj o'sha $7$.",
+    "Demak $\\dfrac{2}{7}=0{,}(285714)$.",
+    "Tekshirish: $\\dfrac{285714}{999999}=\\dfrac{2}{7}$."
+   ]
+  },
+  {
+   "savol_id": 22602,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$\\sqrt{7-4\\sqrt{3}}$ ifodani soddalashtiring.",
+   "javob": "A",
+   "usul_id": 239,
+   "qadamlar": [
+    "Ildiz ostini to'la kvadratga keltirishga urinamiz.",
+    "$(a-b)^{2}=a^{2}-2ab+b^{2}$ bilan solishtiramiz: $a^{2}+b^{2}=7$ va $2ab=4\\sqrt3$.",
+    "$a=2$, $b=\\sqrt3$ sinab ko'ramiz: $4+3=7$ -- mos; $2\\cdot2\\cdot\\sqrt3=4\\sqrt3$ -- mos.",
+    "Demak ildiz ostida $(2-\\sqrt3)^{2}$.",
+    "$\\sqrt{(2-\\sqrt3)^{2}}=|2-\\sqrt3|$.",
+    "$2>\\sqrt3\\approx1{,}73$, shuning uchun modul $2-\\sqrt3$ ga teng."
+   ]
+  },
+  {
+   "savol_id": 22603,
+   "kitob": "Muallif - qiyin daraja (4-5/5)",
+   "raqam": null,
+   "savol": "$(\\sqrt2+\\sqrt3)(\\sqrt2-\\sqrt3)(\\sqrt5+2)(\\sqrt5-2)$ ko'paytmani hisoblang.",
+   "javob": "A",
+   "usul_id": 240,
+   "qadamlar": [
+    "Har juftni konjugat ko'paytma sifatida alohida hisoblaymiz -- qavslarni ochish shart emas.",
+    "$(\\sqrt2+\\sqrt3)(\\sqrt2-\\sqrt3)=(\\sqrt2)^{2}-(\\sqrt3)^{2}=2-3=-1$.",
+    "$(\\sqrt5+2)(\\sqrt5-2)=5-4=1$.",
+    "Ko'paytiramiz: $(-1)\\cdot1=-1$."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 214,
+   "usul": "O'nli kasrlarni qo'shish va ayirish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 2,75+1,4 ni hisoblang. Yechim: 2,75+1,40=4,15. Javob: 4,15."
+  },
+  {
+   "usul_id": 224,
+   "usul": "Sof davriy kasr (bir raqamli davr) → oddiy kasr",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 0,(3) ni oddiy kasrga aylantiring. Yechim: 0,(3)=3/9=1/3. Javob: 1/3."
+  },
+  {
+   "usul_id": 232,
+   "usul": "Musbat sonning butun qismini topish [a]",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: [3,7] ni toping. Yechim: 3≤3,7<4 ⇒ [3,7]=3. Javob: 3."
+  },
+  {
+   "usul_id": 215,
+   "usul": "O'nli kasrlarni ko'paytirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1,2·0,05 ni hisoblang. Yechim: 12·5=60; kasr xonalar 1+2=3 ⇒ 0,060. Javob: 0,06."
+  },
+  {
+   "usul_id": 225,
+   "usul": "Sof davriy kasr (ko'p raqamli davr) → oddiy kasr",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0,(27) ni oddiy kasrga aylantiring. Yechim: 27/99=3/11. Javob: 3/11."
+  },
+  {
+   "usul_id": 233,
+   "usul": "Manfiy sonning butun qismini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: [−2,3] ni toping. Yechim: −3≤−2,3<−2 ⇒ [−2,3]=−3. Javob: −3."
+  },
+  {
+   "usul_id": 216,
+   "usul": "O'nli kasrlarni bo'lish (bo'luvchini butunlash)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 0,36:1,2 ni hisoblang. Yechim: 3,6:12=0,3. Javob: 0,3."
+  },
+  {
+   "usul_id": 226,
+   "usul": "Aralash davriy kasr → oddiy kasr",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0,1(6) ni oddiy kasrga aylantiring. Yechim: (16−1)/90=15/90=1/6. Javob: 1/6."
+  },
+  {
+   "usul_id": 234,
+   "usul": "Sonning kasr qismini topish {a}=a−[a]",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {−2,3} ni toping. Yechim: [−2,3]=−3; {−2,3}=−2,3−(−3)=0,7. Javob: 0,7."
+  },
+  {
+   "usul_id": 217,
+   "usul": "O'nli kasrni berilgan xonagacha yaxlitlash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3,14159 sonini yuzdan bir xonagacha yaxlitlang. Yechim: yuzdan bir raqam 1; keyingi raqam 1<5 ⇒ o'zgarmaydi. Javob: 3,14."
+  },
+  {
+   "usul_id": 227,
+   "usul": "Ko'p raqamli aralash davriy kasr → oddiy kasr",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 0,2(45) ni oddiy kasrga aylantiring. Yechim: (245−2)/990=243/990=27/110. Javob: 27/110."
+  },
+  {
+   "usul_id": 235,
+   "usul": "Irratsional sonning butun qismini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: [√50] ni toping. Yechim: 7²=49≤50<64=8² ⇒ [√50]=7. Javob: 7."
+  },
+  {
+   "usul_id": 218,
+   "usul": "Butun songacha va o'ndan bir xonagacha yaxlitlash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 2,648 sonini o'ndan bir xonagacha va butun songacha yaxlitlang. Yechim: o'ndan bir — keyingi 4<5 ⇒ 2,6; butun — 6≥5 ⇒ 3. Javob: 2,6 va 3."
+  },
+  {
+   "usul_id": 228,
+   "usul": "Butun qismli davriy kasrni oddiy kasrga aylantirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2,(3) ni oddiy kasrga aylantiring. Yechim: 2+3/9=2+1/3=7/3. Javob: 7/3."
+  },
+  {
+   "usul_id": 236,
+   "usul": "Butun qismli ifodani hisoblash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: [√2]+[√3]+[√5] ni hisoblang. Yechim: [√2]=1, [√3]=1, [√5]=2. 1+1+2=4. Javob: 4."
+  },
+  {
+   "usul_id": 219,
+   "usul": "O'nli kasrni oddiy kasrga aylantirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 0,24 ni oddiy kasrga aylantiring. Yechim: 24/100=6/25. Javob: 6/25."
+  },
+  {
+   "usul_id": 229,
+   "usul": "Maxsus holat 0,(9)=1",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0,(9) qanday songa teng? Yechim: 0,(9)=9/9=1. Javob: 1."
+  },
+  {
+   "usul_id": 237,
+   "usul": "Kasr qismlar yig'indisi xossasi {a}+{−a}",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {2,7}+{−2,7} ni hisoblang. Yechim: {2,7}=0,7; {−2,7}=0,3; 0,7+0,3=1. Javob: 1."
+  },
+  {
+   "usul_id": 220,
+   "usul": "Oddiy kasrni o'nli kasrga aylantirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3/8 ni o'nli kasrga aylantiring. Yechim: 3/8=375/1000=0,375. Javob: 0,375."
+  },
+  {
+   "usul_id": 230,
+   "usul": "Davriy kasrlar ustida amal (oddiy kasrga o'tib)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0,(3)+0,(6) ni hisoblang. Yechim: 1/3+2/3=1. Javob: 1."
+  },
+  {
+   "usul_id": 238,
+   "usul": "Butun va kasr qism qatnashgan tenglama",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: [x]=3 va {x}=0,4 bo'lsa, x ni toping. Yechim: x=[x]+{x}=3+0,4=3,4. Javob: 3,4."
+  },
+  {
+   "usul_id": 221,
+   "usul": "O'nli kasrlar bilan amallar tartibi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0,5·(3,2−1,2)+0,7 ni hisoblang. Yechim: 3,2−1,2=2; 0,5·2=1; 1+0,7=1,7. Javob: 1,7."
+  },
+  {
+   "usul_id": 231,
+   "usul": "Uzun davrli kasrni oddiy kasrga aylantirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 0,(142857) ni oddiy kasrga aylantiring. Yechim: 142857/999999=1/7. Javob: 1/7."
+  },
+  {
+   "usul_id": 239,
+   "usul": "Ildizli ifodani soddalashtirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √50−√8 ni soddalashtiring. Yechim: √50=5√2, √8=2√2; 5√2−2√2=3√2. Javob: 3√2."
+  },
+  {
+   "usul_id": 222,
+   "usul": "Sonni standart ko'rinishga keltirish (10 darajasi)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0,00042 sonini standart ko'rinishda yozing. Yechim: vergulni 4 xona o'ngga suramiz ⇒ 4,2·10^(−4). Javob: 4,2·10^(−4)."
+  },
+  {
+   "usul_id": 240,
+   "usul": "Kvadratlar ayirmasi (konjugat ko'paytma)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (√7+√3)(√7−√3) ni hisoblang. Yechim: 7−3=4. Javob: 4."
+  },
+  {
+   "usul_id": 223,
+   "usul": "O'nli kasrlarni taqqoslash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 0,7 va 0,68 sonlarini taqqoslang. Yechim: 0,70 va 0,68; 70>68 ⇒ 0,7>0,68. Javob: 0,7>0,68."
+  },
+  {
+   "usul_id": 241,
+   "usul": "Maxrajni irratsionallikdan qutqarish (ratsionalizatsiya)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1/(√5−2) ni soddalashtiring. Yechim: (√5+2) ga ko'paytiramiz: (√5+2)/(5−4)=√5+2. Javob: √5+2."
+  }
+ ]
+}

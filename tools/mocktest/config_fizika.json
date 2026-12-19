@@ -1,0 +1,246 @@
+{
+ "Y1": {
+  "1": 40203,
+  "2": 25833,
+  "3": 34305,
+  "4": 24416,
+  "5": 39286,
+  "6": 31494,
+  "7": 28012,
+  "8": 30270,
+  "9": 36764,
+  "10": 37753,
+  "11": 32028,
+  "12": 32226,
+  "13": 33257,
+  "14": 24254,
+  "15": 25349,
+  "16": 31685,
+  "17": 25449,
+  "18": 25400,
+  "19": 23881,
+  "20": 39765,
+  "21": 38164,
+  "22": 24857,
+  "23": 24908,
+  "24": 31147,
+  "25": 24306,
+  "26": 25806,
+  "27": 24865,
+  "28": 39300,
+  "29": 37176,
+  "30": 25103,
+  "31": 36396,
+  "32": 29213
+ },
+ "O": {
+  "36": 33589,
+  "37": 37256,
+  "38": 24447,
+  "39": 24710,
+  "40": 25141,
+  "41": 31306,
+  "42": 25004,
+  "43": 33482,
+  "44": 37925,
+  "45": 23993
+ },
+ "Y2_SRC": 33153,
+ "Y2_INTRO": "Garmonik tebranayotgan jismning harakat tenglamasi $X=0{,}5\\cos(10\\pi t)$ ko'rinishga ega (SI birliklarida).",
+ "Y2_POOL": [
+  "$0{,}1$ m",
+  "$0{,}2$ s",
+  "$0{,}4$ s",
+  "$0{,}5$ m",
+  "$5$ Hz",
+  "$10$ Hz"
+ ],
+ "Y2": {
+  "33": [
+   "Tebranish amplitudasini toping.",
+   "D"
+  ],
+  "34": [
+   "Tebranish chastotasini toping.",
+   "E"
+  ],
+  "35": [
+   "Tebranish davrini toping.",
+   "B"
+  ]
+ },
+ "Y2_SOLUTION": "Garmonik tebranish umumiy ko'rinishi $X=A\\cos(\\omega t)$ bilan solishtiramiz:\n\n$$A=0{,}5\\ \\text{m},\\qquad \\omega=10\\pi\\ \\text{rad/s}.$$\n\nChastota: $\\nu=\\dfrac{\\omega}{2\\pi}=\\dfrac{10\\pi}{2\\pi}=5$ Hz.\n\nDavr: $T=\\dfrac{1}{\\nu}=\\dfrac{1}{5}=0{,}2$ s.\n",
+ "STEM_FIX": {
+  "5": "Yog'och shar menzurkadagi suvda suzib yuribdi. Bunda menzurkadagi suv sathi $120$ cm$^{3}$ dan $145$ cm$^{3}$ gacha ko'tarilgan bo'lsa, yog'och sharning og'irligini (N) toping. Suv zichligi $\\rho=1000$ kg/m$^{3}$, $g=10$ N/kg.",
+  "6": "To'g'ri chiziqli bir yo'lda $t=0$ ondagi impulsi $20$ kg$\\cdot$m/s bo'lgan $4$ kg massali jism o'zgarmas $2$ m/s$^{2}$ tezlanish bilan tezlashmoqda. Grafikka asosan, jismning $5$ s ondagi impulsi necha kg$\\cdot$m/s ga teng?",
+  "11": "$15$ mol CO$_{2}$ ning massasi necha gramm?",
+  "12": "Hajmi $10$ litr, temperaturasi $50\\,^{\\circ}$C bo'lgan gaz o'zgarmas bosimda $0\\,^{\\circ}$C gacha sovitilsa, uning hajmi qanday bo'ladi (litr)?",
+  "14": "$12$ mol bir atomli ideal gazning temperaturasi $60$ K ga ortdi. Uning ichki energiyasi qanday (kJ) o'zgargan? Universal gaz doimiysi $R=8{,}31$ J/(mol$\\cdot$K).",
+  "15": "Absolyut deformatsiyasi $8$ mm bo'lgan prujinaning nisbiy deformatsiyasi $0{,}2\\%$ ga teng bo'lsa, uning dastlabki uzunligini toping (m).",
+  "16": "Chizmada keltirilgan zanjirning $K$ va $L$ nuqtalari orasidagi umumiy qarshilikni ($\\Omega$) aniqlang.",
+  "20": "Alyuminiydan yasalgan simning $0\\,^{\\circ}$C dagi qarshiligi $3{,}5$ $\\Omega$ ga teng. Uning qarshiligi $200\\,^{\\circ}$C da qanchaga ($\\Omega$) ortishini aniqlang. Qarshilikning temperatura koeffitsiyenti $\\alpha=0{,}0028$ K$^{-1}$.",
+  "22": "Transformatorning birinchi chulg'amidagi tok kuchi $2$ A, uning uchlaridagi kuchlanish $220$ V. Ikkinchi chulg'am uchlaridagi kuchlanish $40$ V. Ikkinchi chulg'amdagi tok kuchini (A) aniqlang. Transformatordagi yo'qotishlar inobatga olinmasin.",
+  "29": "Chastotasi $2\\cdot10^{15}$ Hz bo'lgan fotonning impulsini aniqlang (kg$\\cdot$m/s). Plank doimiysi $h=6{,}62\\cdot10^{-34}$ J$\\cdot$s, yorug'lik tezligi $c=3\\cdot10^{8}$ m/s.",
+  "30": "$^{210}_{84}$Po poloniy atomi yadrosining tarkibini aniqlang.",
+  "32": "Harakatdagi jismning massasi $m=\\dfrac{5}{3}m_{0}$ ga teng, bunda $m_{0}$ — jismning tinchlikdagi massasi. Jismning tezligini toping.",
+  "24": "Qoplamalari orasidagi masofa $1{,}5$ mm bo'lgan yassi kondensator $100$ V kuchlanishga ulangan. Qoplamalardagi zaryadning sirt zichligini (nC/m$^{2}$) aniqlang. Elektr doimiysi $\\varepsilon_{0}=8{,}85\\cdot10^{-12}$ F/m.",
+  "4": "Gorizontga burchak ostida otilgan jismning maksimal potensial energiyasi to'la energiyaning $75\\%$ ini tashkil qiladi. Jismning uloqtirish burchagini aniqlang.",
+  "3": "Har $6$ s da $2$ marta aylanadigan jismning burchak tezligini (rad/s) toping.",
+  "23": "O'zgaruvchan tok zanjiriga $40$ $\\Omega$ aktiv qarshilik ulangan, tok kuchining ta'sir etuvchi qiymati $5$ A ga teng. Zanjirdagi kuchlanishning maksimal qiymatini (V) aniqlang.",
+  "21": "O'zgaruvchan tok manbaiga rezistor, kondensator va g'altak ketma-ket ulandi. Kuchlanish tebranishlarining amplitudasi rezistorda $U_{R}=20$ V, kondensatorda $U_{C}=30$ V, g'altakda esa $U_{L}=15$ V. Manba qisqichlaridagi kuchlanish amplitudasini (V) toping.",
+  "19": "Zaryadli jismga ta'sir etuvchi ikkita kuchning natijaviysi $32$ mN ga teng va gorizontal yo'nalgan. Agar og'irlik kuchi $24$ mN bo'lsa, elektr maydon kuchining modulini (mN) aniqlang."
+ },
+ "CROPPED": [
+  1,
+  2,
+  6,
+  7,
+  8,
+  16,
+  26,
+  38
+ ],
+ "OPT_FIX": {
+  "13": {
+   "D": "To'g'ri javob yo'q"
+  },
+  "18": {
+   "A": "$5\\cdot10^{19}$",
+   "B": "$5\\cdot10^{12}$",
+   "C": "$5\\cdot10^{18}$",
+   "D": "$5\\cdot10^{13}$"
+  },
+  "29": {
+   "A": "$4{,}41\\cdot10^{-27}$",
+   "B": "$4\\cdot10^{-27}$",
+   "C": "$5{,}76\\cdot10^{-27}$",
+   "D": "$1{,}25\\cdot10^{-27}$"
+  },
+  "31": {
+   "D": "To'g'ri javob yo'q"
+  },
+  "3": {
+   "A": "$\\dfrac{\\pi}{3}$",
+   "B": "$\\dfrac{\\pi}{2}$",
+   "C": "$\\dfrac{2\\pi}{3}$",
+   "D": "$\\dfrac{4\\pi}{3}$"
+  },
+  "28": {
+   "A": "$30^{\\circ}$",
+   "B": "$45^{\\circ}$",
+   "C": "$60^{\\circ}$",
+   "D": "kuzatilmaydi"
+  },
+  "7": {
+   "A": "$\\vartheta = 30 - t$",
+   "B": "$\\vartheta = 10 - 5t$",
+   "C": "$\\vartheta = 30 - 5t$",
+   "D": "$\\vartheta = 30 + 5t$"
+  },
+  "23": {
+   "A": "$425$",
+   "B": "$324$",
+   "C": "$283$",
+   "D": "$182$"
+  }
+ },
+ "OPEN_FIX": {
+  "36": [
+   "Jism $20$ m/s tezlik bilan vertikal yuqoriga otilgan. Erkin tushish tezlanishi $g=10$ m/s$^{2}$.",
+   "Jism qancha vaqtda (s) otilish nuqtasiga qaytib tushadi?",
+   "Jism qanday maksimal balandlikka (m) ko'tariladi?",
+   "$4$ s",
+   "$20$ m"
+  ],
+  "37": [
+   "Massasi $5$ kg bo'lgan blokka gorizontal yo'nalishda uchta kuch qo'yilgan: $F_{1}=12$ N o'ngga, $F_{2}=4$ N chapga va $F_{3}=2$ N o'ngga.",
+   "Teng ta'sir etuvchi kuchni (N) toping.",
+   "Blokning tezlanishini (m/s$^{2}$) toping.",
+   "$10$ N",
+   "$2$ m/s$^{2}$"
+  ],
+  "39": [
+   "Adiabatik jarayonda bir atomli ideal gaz tashqi kuchlarga qarshi $150$ kJ ish bajardi. Gaz miqdori $\\nu=50$ mol, universal gaz doimiysi $R=8{,}31$ J/(mol$\\cdot$K).",
+   "Gazning ichki energiyasi o'zgarishini (kJ) aniqlang.",
+   "Gaz temperaturasi necha K ga o'zgarganini aniqlang.",
+   "$-150$ kJ",
+   "$\\approx-241$ K"
+  ],
+  "40": [
+   "Havo pufakchasi suv havzasining tubidan suv yuziga chiqquncha hajmi $4$ marta kattalashdi. Havzaning sirti va tubida haroratlar bir xil. Atmosfera bosimi $p_{0}=10^{5}$ Pa, suv zichligi $\\rho=1000$ kg/m$^{3}$, $g=10$ m/s$^{2}$.",
+   "Havzaning chuqurligini (m) toping.",
+   "Havza tubidagi to'la bosimni (kPa) toping.",
+   "$30$ m",
+   "$400$ kPa"
+  ],
+  "41": [
+   "O'zgaruvchan tok zanjirining aktiv qarshiligi $12$ $\\Omega$ ga, to'la qarshiligi esa $18$ $\\Omega$ ga teng. Zanjirdagi kuchlanishning effektiv qiymati $27$ V.",
+   "Quvvat koeffitsiyenti $\\cos\\varphi$ ni toping.",
+   "Zanjirdagi effektiv tok kuchini (A) toping.",
+   "$\\approx0{,}67$",
+   "$1{,}5$ A"
+  ],
+  "42": [
+   "O'tkazgich uchlariga $12$ V kuchlanish qo'yilgan. O'tkazgichning qarshiligi $R=10$ $\\Omega$.",
+   "Shu o'tkazgichdan $t=20$ s vaqt ichida qancha zaryad (C) o'tadi?",
+   "Shu vaqt ichida bajarilgan ishni (J) aniqlang.",
+   "$24$ C",
+   "$288$ J"
+  ],
+  "43": [
+   "Monoxromatik yorug'likning interferensiyalanuvchi ikkita to'lqini orasidagi optik yo'llar farqi $0{,}25\\lambda$ ga teng.",
+   "Fazalar farqi $\\Delta\\varphi$ ni (rad) aniqlang.",
+   "Har bir to'lqinning intensivligi $I_{0}$ bo'lsa, qo'shilishdan hosil bo'lgan natijaviy intensivlik $I_{0}$ ning necha barobariga teng?",
+   "$\\dfrac{\\pi}{2}$",
+   "$2$"
+  ],
+  "44": [
+   "Aktivligi $1600$ Bq bo'lgan radioaktiv moddaning aktivligi $12$ soatdan so'ng $25$ Bq bo'lib qoldi.",
+   "Yarim yemirilish davrini (soat) toping.",
+   "Yana $6$ soatdan keyin moddaning aktivligi necha Bq bo'ladi?",
+   "$2$ soat",
+   "$3{,}125$ Bq"
+  ],
+  "45": [
+   "Qaytarish koeffitsiyenti $0{,}5$ bo'lgan sirtga intensivligi $1200$ W/m$^{2}$ bo'lgan yorug'lik tik tushmoqda. Yorug'lik tezligi $c=3\\cdot10^{8}$ m/s.",
+   "Yorug'likning sirtga beradigan bosimini ($\\mu$Pa) toping.",
+   "Shu yorug'likning $40$ m$^{2}$ yuzaga beradigan bosim kuchini ($\\mu$N) toping.",
+   "$6$ $\\mu$Pa",
+   "$240$ $\\mu$N"
+  ]
+ },
+ "SOL_FIX": {
+  "1": "Teng vaqt oraliqlarida teng yo'l bosib o'tilgan — bu **tekis harakat**.",
+  "13": "Psixrometr quruq va ho'l termometrlardan iborat. Ho'l termometrdan suv bug'lanadi va uni sovitadi. Havo namligi ortsa, bug'lanish sekinlashadi va ho'l termometr kamroq soviydi — demak ikki termometr ko'rsatkichi orasidagi farq **kamayadi**. Namlik $100\\%$ bo'lganda bug'lanish to'xtaydi va farq nolga aylanadi.",
+  "29": "Fotonning impulsi $p=\\dfrac{h\\nu}{c}$ formulasi bilan topiladi.\n\n$p=\\dfrac{6{,}62\\cdot10^{-34}\\cdot 2\\cdot10^{15}}{3\\cdot10^{8}}=\\dfrac{1{,}324\\cdot10^{-18}}{3\\cdot10^{8}}\\approx 4{,}41\\cdot10^{-27}$ kg$\\cdot$m/s.",
+  "31": "Bor orbitalarining radiusi $r_{n}=n^{2}r_{1}$ qonuniga bo'ysunadi.\n\n$r_{2}=4r_{1}$,  $r_{3}=9r_{1}$.\n\nFarqi: $r_{3}-r_{2}=(9-4)r_{1}=5\\cdot 0{,}53\\cdot10^{-10}=2{,}65\\cdot10^{-10}$ m $=265$ pm.",
+  "39": "Adiabatik jarayonda issiqlik almashinuvi yo'q: $Q=0$. Termodinamikaning birinchi qonuni $Q=\\Delta U+A$.\n\n**a)** $0=\\Delta U+150$ kJ, bundan $\\Delta U=-150$ kJ — gazning ichki energiyasi $150$ kJ ga kamayadi.\n\n**b)** Bir atomli ideal gaz uchun $\\Delta U=\\dfrac{3}{2}\\nu R\\Delta T$. Bundan\n\n$\\Delta T=\\dfrac{2\\Delta U}{3\\nu R}=\\dfrac{2\\cdot(-150000)}{3\\cdot 50\\cdot 8{,}31}=\\dfrac{-300000}{1246{,}5}\\approx -241$ K.",
+  "43": "**a)** Optik yo'l farqi va fazalar farqi bog'lanishi: $\\Delta\\varphi=\\dfrac{2\\pi}{\\lambda}\\Delta$. $\\Delta=0{,}25\\lambda$ bo'lgani uchun $\\Delta\\varphi=2\\pi\\cdot 0{,}25=\\dfrac{\\pi}{2}$ rad ($=90^{\\circ}$).\n\n**b)** Ikki to'lqin qo'shilganda natijaviy intensivlik\n\n$I=I_{1}+I_{2}+2\\sqrt{I_{1}I_{2}}\\cos\\Delta\\varphi$.\n\n$I_{1}=I_{2}=I_{0}$ va $\\cos\\dfrac{\\pi}{2}=0$ bo'lgani uchun $I=I_{0}+I_{0}+0=2I_{0}$ — ya'ni $I_{0}$ ning $2$ barobari.",
+  "44": "Aktivlik yadrolar soniga proporsional, shuning uchun u ham yemirilish qonuniga bo'ysunadi: $A=A_{0}\\cdot 2^{-t/T}$.\n\n**a)** $\\dfrac{A_{0}}{A}=\\dfrac{1600}{25}=64=2^{6}$, demak $\\dfrac{t}{T}=6$ va $T=\\dfrac{12}{6}=2$ soat.\n\n**b)** Yana $6$ soat — bu $\\dfrac{6}{2}=3$ ta yarim yemirilish davri: $A'=25\\cdot 2^{-3}=\\dfrac{25}{8}=3{,}125$ Bq.",
+  "37": "Barcha kuchlar bir to'g'ri chiziq (gorizontal) bo'ylab yo'nalgan, shuning uchun ularni ishorasi bilan algebraik qo'shish mumkin. O'ng tomonni musbat deb olamiz: $F_{1}=+12$ N, $F_{3}=+2$ N, $F_{2}=-4$ N.\n\n**a)** $F_{\\text{nat}}=12+2-4=10$ N (o'ngga yo'nalgan).\n\n**b)** Nyutonning ikkinchi qonuni: $a=\\dfrac{F_{\\text{nat}}}{m}=\\dfrac{10}{5}=2$ m/s$^{2}$ — tezlanish ham o'ngga yo'nalgan.",
+  "3": "$6$ s da $2$ marta aylanadi, demak bitta aylanish davri $T=\\dfrac{6}{2}=3$ s.\n\nBurchak tezlik: $\\omega=\\dfrac{2\\pi}{T}=\\dfrac{2\\pi}{3}$ rad/s $\\approx 2{,}09$ rad/s.\n\n(Chalg'ituvchilar: A) $\\dfrac{\\pi}{3}$ — $2$ marta aylanishni hisobga olmaslik; D) $\\dfrac{4\\pi}{3}$ — davrni $T=1{,}5$ s deb adashish.)",
+  "21": "Ketma-ket RLC zanjirida rezistordagi kuchlanish tok bilan fazada, kondensatordagi tokdan $90^{\\circ}$ orqada, g'altakdagi esa $90^{\\circ}$ oldinda. Shuning uchun $U_{C}$ va $U_{L}$ qarama-qarshi yo'nalgan va ular avval ayiriladi:\n\n$U=\\sqrt{U_{R}^{2}+(U_{C}-U_{L})^{2}}=\\sqrt{20^{2}+(30-15)^{2}}=\\sqrt{400+225}=\\sqrt{625}=25$ V.\n\n(Chalg'ituvchilar: $65$ — uchalasini oddiy qo'shish; $50=U_{R}+U_{C}$; $35=U_{R}+U_{C}-U_{L}$.)"
+ },
+ "MAVZU_FIX": {
+  "19": "11. Elektrostatika / Zaryadli jismga ta'sir etuvchi kuchlar",
+  "8": "2. Dinamika. Nyuton qonunlari va kuchlar / Kuchlarni vektor qo'shish"
+ },
+ "PERM": {
+  "2": [
+   "A",
+   "C"
+  ],
+  "4": [
+   "B",
+   "C"
+  ],
+  "6": [
+   "C",
+   "D"
+  ],
+  "12": [
+   "B",
+   "C"
+  ]
+ }
+}

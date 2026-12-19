@@ -1,0 +1,107 @@
+{
+ "_meta": {
+  "mavzu_id": 259,
+  "mavzu": "Nyuton binomi",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 16
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1984,
+   "usul": "(a+b)ⁿ ni to'liq yoyish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (a+b)³ ni yoying. Yechim: C(3,0)a³+C(3,1)a²b+C(3,2)ab²+C(3,3)b³. Javob: a³+3a²b+3ab²+b³."
+  },
+  {
+   "usul_id": 1992,
+   "usul": "Umumiy (k+1)-had formulasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (x+2)⁵ yoyilmasining 3-hadini toping. Yechim: k=2: T₃=C(5,2)·x³·2²=10·4·x³=40x³. Javob: 40x³."
+  },
+  {
+   "usul_id": 1985,
+   "usul": "Binomial koeffitsient C(n,k) ni hisoblash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: C(6,2) ni hisoblang. Yechim: (6·5)/(2·1)=30/2=15. Javob: 15."
+  },
+  {
+   "usul_id": 1993,
+   "usul": "Berilgan x darajali hadni topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (x+1/x)⁶ yoyilmasida x² li hadni toping. Yechim: umumiy had C(6,k)x⁶⁻ᵏ·x⁻ᵏ=C(6,k)x⁶⁻²ᵏ; 6−2k=2 ⇒ k=2; C(6,2)=15. Javob: 15x²."
+  },
+  {
+   "usul_id": 1986,
+   "usul": "(a−b)ⁿ ni yoyish (ishoralar navbatlashadi)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (x−2)³ ni yoying. Yechim: x³−3·x²·2+3·x·4−8=x³−6x²+12x−8. Javob: x³−6x²+12x−8."
+  },
+  {
+   "usul_id": 1994,
+   "usul": "Ozod had (x⁰ li had)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (x+1/x)⁶ yoyilmasining ozod hadini toping. Yechim: 6−2k=0 ⇒ k=3; C(6,3)=20. Javob: 20."
+  },
+  {
+   "usul_id": 1987,
+   "usul": "Paskal uchburchagi qatori",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Paskal uchburchagining n=4 qatorini yozing. Yechim: C(4,0)..C(4,4) qiymatlari. Javob: 1,4,6,4,1."
+  },
+  {
+   "usul_id": 1995,
+   "usul": "Berilgan hadning koeffitsientini topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (2x+1)⁴ yoyilmasida x² li had koeffitsientini toping. Yechim: T=C(4,k)(2x)⁴⁻ᵏ; x² uchun 4−k=2 ⇒ k=2; C(4,2)·2²=6·4=24. Javob: 24."
+  },
+  {
+   "usul_id": 1988,
+   "usul": "Paskal ayniyati C(n,k)+C(n,k+1)=C(n+1,k+1)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: C(5,2)+C(5,3) yig'indisini C(6,3) bilan solishtiring. Yechim: 10+10=20=C(6,3). Javob: 20."
+  },
+  {
+   "usul_id": 1996,
+   "usul": "Koeffitsientlar yig'indisi (x=1 qo'yish)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (2x−1)⁵ yoyilmasi koeffitsientlari yig'indisini toping. Yechim: x=1: (2·1−1)⁵=1⁵=1. Javob: 1."
+  },
+  {
+   "usul_id": 1989,
+   "usul": "(1+x)ⁿ yoyilmasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (1+x)⁴ ni yoying. Yechim: C(4,0)+C(4,1)x+C(4,2)x²+C(4,3)x³+C(4,4)x⁴. Javob: 1+4x+6x²+4x³+x⁴."
+  },
+  {
+   "usul_id": 1997,
+   "usul": "Binomial koeffitsientlar yig'indisi 2ⁿ",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: C(10,0)+C(10,1)+...+C(10,10) ni hisoblang. Yechim: 2¹⁰=1024. Javob: 1024."
+  },
+  {
+   "usul_id": 1990,
+   "usul": "Binomial koeffitsientlar simmetriyasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: C(8,3) va C(8,5) ni solishtiring. Yechim: 3+5=8 bo'lgani uchun C(8,3)=C(8,5)=56. Javob: 56."
+  },
+  {
+   "usul_id": 1998,
+   "usul": "Juft/toq o'rindagi koeffitsientlar yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (1+x)⁶ da juft o'rindagi C(6,0)+C(6,2)+C(6,4)+C(6,6) yig'indisini toping. Yechim: 2⁶⁻¹=2⁵=32. Javob: 32."
+  },
+  {
+   "usul_id": 1991,
+   "usul": "Yoyilmadagi hadlar soni (n+1)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: (a+b)¹⁰ yoyilmasida nechta had bor? Yechim: n+1=10+1=11. Javob: 11."
+  },
+  {
+   "usul_id": 1999,
+   "usul": "O'rta had (n juft bo'lganda)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (a+b)⁸ yoyilmasining o'rta hadini toping. Yechim: 5-had, k=4: C(8,4)a⁴b⁴=70a⁴b⁴. Javob: 70a⁴b⁴."
+  }
+ ]
+}

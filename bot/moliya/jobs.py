@@ -1,0 +1,116 @@
+"""Sinxron va tekshiruv natijalari, navbatdagi bot bildirishnomasi."""
+from contextlib import closing
+import datetime as dt
+import json
+from pathlib import Path
+import sqlite3
+
+from . import integrations as I
+from .core import _now
+
+
+def integrity(m, source):
+    c = m.con
+    debit, credit = m.trial_balance()
+    sqlite_result = [r[0] for r in c.execute("PRAGMA integrity_check")]
+    fk_errors = len(c.execute("PRAGMA foreign_key_check").fetchall())
+    duplicates = c.execute("""SELECT count(*) FROM (SELECT source_key FROM revenue_records
+        WHERE source_key IS NOT NULL GROUP BY source_key HAVING COUNT(*)>1)""").fetchone()[0]
+    with closing(sqlite3.connect(Path(source).resolve().as_uri() + "?mode=ro", uri=True)) as src:
+        src.row_factory = sqlite3.Row
+        expected = set()
+        for adapter in I.PRODUCT_ADAPTERS.values():
+            expected.update(row["source_key"] for row in adapter(src, "0001-01-01",
+                            {"otkazildi": 0, "boglangan": 0}))
+    actual = {r[0] for r in c.execute("""SELECT r.source_key FROM revenue_records r
+        JOIN journal_entries e ON e.id=r.entry_id WHERE e.status='posted' AND e.reversed_by_id IS NULL
+        AND (r.source_key LIKE 'bot_sales:%' OR r.source_key LIKE 'bot_payments:%' OR r.source_key LIKE 'bot_guide:%')""")}
+    missing, extra = sorted(expected - actual), sorted(actual - expected)
+    result = dict(farq=debit-credit, sqlite=sqlite_result, tashqi_kalit_xatosi=fk_errors,
+                  takror=duplicates, manbada=len(expected), moliyada=len(actual), yetishmaydi=missing, ortiqcha=extra)
+    error = ("Jurnal, baza yoki manbadagi kirimlar mos kelmadi"
+             if debit != credit or sqlite_result != ["ok"] or fk_errors or duplicates or missing or extra else None)
+    return result, error
+
+
+def record_job(m, name, result, error):
+    with m.tx():
+        m.con.execute("""INSERT INTO fin_jobs(name,last_run,ok,result,error,consecutive_failures)
+            VALUES (?,?,?,?,?,?) ON CONFLICT(name) DO UPDATE SET last_run=excluded.last_run,
+            ok=excluded.ok,result=excluded.result,error=excluded.error,
+            consecutive_failures=CASE WHEN excluded.ok THEN 0 ELSE fin_jobs.consecutive_failures+1 END,
+            notified_at=CASE WHEN excluded.ok THEN NULL ELSE fin_jobs.notified_at END,
+            notification_claim=CASE WHEN excluded.ok THEN NULL ELSE fin_jobs.notification_claim END""",
+            (name, _now(), int(error is None), json.dumps(result, ensure_ascii=False), error, int(error is not None)))
+        m.audit("avtomatika_natijasi", "fin_jobs", name=name, error=error)
+
+
+def run_job(m, name, work, *, every=None, is_check=False):
+    failure = None
+    with m.tx():
+        previous = m.con.execute("SELECT last_run FROM fin_jobs WHERE name=?", (name,)).fetchone()
+        if every is not None and previous:
+            elapsed = dt.datetime.fromisoformat(_now()) - dt.datetime.fromisoformat(previous[0])
+            if elapsed.total_seconds() < every:
+                return None
+        m.con.execute("SAVEPOINT fin_job_work")
+        result = None
+        error = None
+        try:
+            if is_check:
+                result, error = work()
+            else:
+                result = work()
+        except Exception as exc:
+            m.con.execute("ROLLBACK TO fin_job_work")
+            failure = exc
+            error = str(exc) or type(exc).__name__
+        finally:
+            m.con.execute("RELEASE fin_job_work")
+        record_job(m, name, result, error)
+    if failure:
+        raise failure
+    return result
+
+
+def due_jobs(m, source):
+    for name, interval, work, is_check in (
+        ("sinxron", 600, lambda: I.sync_work(m, source), False),
+        ("yaxlitlik", 86400, lambda: integrity(m, source), True),
+    ):
+        try:
+            run_job(m, name, work, every=interval, is_check=is_check)
+        except Exception:
+            # run_job recorded the traceback's exception; the other job still runs.
+            continue
+
+
+async def notify_failures(m, send):
+    """send(tg_id, message) bot adapter; send once per failure streak."""
+    names = [r[0] for r in m.con.execute("""SELECT name FROM fin_jobs
+        WHERE consecutive_failures>=2 AND notified_at IS NULL""")]
+    recipients = [r[0] for r in m.con.execute("SELECT tg_id FROM fin_roles WHERE role='super' ORDER BY tg_id")]
+    if not recipients:
+        return
+    for name in names:
+        claim = _now()
+        cutoff = (dt.datetime.fromisoformat(claim) - dt.timedelta(minutes=15)).isoformat()
+        with m.tx():
+            job = m.con.execute("""UPDATE fin_jobs SET notification_claim=? WHERE name=?
+                AND consecutive_failures>=2 AND notified_at IS NULL
+                AND (notification_claim IS NULL OR notification_claim<?) RETURNING consecutive_failures,error""",
+                                (claim, name, cutoff)).fetchone()
+            if job:
+                m.audit("bildirishnoma_band", "fin_jobs", name=name)
+        if not job:
+            continue
+        failures = []
+        for recipient in recipients:
+            try:
+                await send(recipient, f"Moliya: {name} ketma-ket {job[0]} marta bajarilmadi. Paneldagi Avtomatika holatini tekshiring.")
+            except Exception:
+                failures.append(recipient)
+        with m.tx():
+            m.con.execute("""UPDATE fin_jobs SET notification_claim=NULL,notified_at=?
+                WHERE name=? AND notification_claim=?""", (None if failures else _now(), name, claim))
+            m.audit("bildirishnoma_natijasi", "fin_jobs", name=name, failed=failures)

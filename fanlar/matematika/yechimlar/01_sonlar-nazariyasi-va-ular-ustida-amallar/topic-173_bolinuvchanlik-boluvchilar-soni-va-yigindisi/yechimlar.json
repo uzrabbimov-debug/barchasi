@@ -1,0 +1,1018 @@
+{
+ "_meta": {
+  "mavzu_id": 173,
+  "mavzu": "Bo'linuvchanlik. Bo'luvchilar soni va yig'indisi",
+  "kitob_yechimi": 56,
+  "usul_namunasi": 27
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 162,
+   "kitob": "Mock 1-40",
+   "raqam": "3",
+   "savol": "6! sonining natural bo'luvchilari soni nechta?",
+   "javob": "B",
+   "usul_id": 120,
+   "qadamlar": [
+    "Avval $6!$ ni hisoblaymiz: $6!=1\\cdot2\\cdot3\\cdot4\\cdot5\\cdot6=720$.",
+    "Endi $720$ ni tub ko'paytuvchilarga ajratamiz.",
+    "$720=16\\cdot45=2^{4}\\cdot3^{2}\\cdot5$.",
+    "Bo'luvchilar soni formulasi: har darajaga $1$ qo'shib ko'paytiramiz.",
+    "$d=(4+1)(2+1)(1+1)=5\\cdot3\\cdot2=30$."
+   ]
+  },
+  {
+   "savol_id": 700,
+   "kitob": "IDC-1",
+   "raqam": "11",
+   "savol": "40 sonining natural bo'luvchilari yig'indisini toping.",
+   "javob": "C",
+   "usul_id": 129,
+   "qadamlar": [
+    "$40=2^{3}\\cdot5$.",
+    "$2$ uchun: $1+2+4+8=15$.",
+    "$5$ uchun: $1+5=6$.",
+    "$\\sigma(40)=15\\cdot6=90$."
+   ]
+  },
+  {
+   "savol_id": 702,
+   "kitob": "IDC-1",
+   "raqam": "13",
+   "savol": "60 sonining natural bo'luvchilari yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 135,
+   "qadamlar": [
+    "$60=2^{2}\\cdot3\\cdot5$.",
+    "Har bir tub uchun yig'indi tuzamiz.",
+    "$2$: $1+2+4=7$; \\ $3$: $1+3=4$; \\ $5$: $1+5=6$.",
+    "$\\sigma(60)=7\\cdot4\\cdot6=168$."
+   ]
+  },
+  {
+   "savol_id": 767,
+   "kitob": "IDC-1",
+   "raqam": "33",
+   "savol": "Hisoblash natijasida hosil bo'lgan sonning natural bo'luvchilari sonini toping: 48*70*144",
+   "javob": "B",
+   "usul_id": 128,
+   "qadamlar": [
+    "Har bir ko'paytuvchini ajratamiz.",
+    "$48=2^{4}\\cdot3$, \\ $70=2\\cdot5\\cdot7$, \\ $144=2^{4}\\cdot3^{2}$.",
+    "Ko'paytmada bir xil tublarning darajalari qo'shiladi.",
+    "$2$: $4+1+4=9$; \\ $3$: $1+2=3$; \\ $5$: $1$; \\ $7$: $1$.",
+    "Ko'paytma $=2^{9}\\cdot3^{3}\\cdot5\\cdot7$.",
+    "$d=(9+1)(3+1)(1+1)(1+1)=10\\cdot4\\cdot2\\cdot2=160$."
+   ]
+  },
+  {
+   "savol_id": 770,
+   "kitob": "IDC-1",
+   "raqam": "36",
+   "savol": "Hisoblash natijasida hosil bo'lgan sonning natural bo'luvchilari sonini toping: 5*10*15*...*35*40",
+   "javob": "C",
+   "usul_id": 128,
+   "qadamlar": [
+    "Ko'paytma: $5\\cdot10\\cdot15\\cdots40$ -- bu $5$ ga karralilar, $8$ ta had.",
+    "Har biridan $5$ ni chiqaramiz: $5^{8}\\cdot(1\\cdot2\\cdot3\\cdots8)=5^{8}\\cdot8!$.",
+    "$8!=40320=2^{7}\\cdot3^{2}\\cdot5\\cdot7$.",
+    "Umumiy yoyilma: $2^{7}\\cdot3^{2}\\cdot5^{9}\\cdot7$.",
+    "$d=(7+1)(2+1)(9+1)(1+1)=8\\cdot3\\cdot10\\cdot2=480$."
+   ]
+  },
+  {
+   "savol_id": 859,
+   "kitob": "IDC-1",
+   "raqam": "84",
+   "savol": "100; 121; 120; 144 va 154 sonlaridan nechtasining natural bo'luvchilari soni toq?",
+   "javob": "D",
+   "usul_id": 126,
+   "qadamlar": [
+    "Bo'luvchilar soni \\textbf{toq} bo'ladi faqat to'la kvadratlarda.",
+    "Sabab: bo'luvchilar $d$ va $n/d$ juftlashadi; faqat $d=\\sqrt{n}$ o'ziga juft bo'ladi.",
+    "$100=10^{2}$ -- to'la kvadrat.",
+    "$121=11^{2}$ -- to'la kvadrat. \\ $144=12^{2}$ -- to'la kvadrat.",
+    "$120$ va $154$ to'la kvadrat emas.",
+    "Demak $3$ ta son."
+   ]
+  },
+  {
+   "savol_id": 860,
+   "kitob": "IDC-1",
+   "raqam": "85",
+   "savol": "96; 125; 196; 256 va 324 sonlaridan nechtasining natural bo'luvchilari soni toq?",
+   "javob": "A",
+   "usul_id": 126,
+   "qadamlar": [
+    "Yana to'la kvadratlarni izlaymiz.",
+    "$96$: $9^{2}=81$, $10^{2}=100$ -- oralig'ida, kvadrat emas.",
+    "$125=5^{3}$ -- kvadrat emas.",
+    "$196=14^{2}$, \\ $256=16^{2}$, \\ $324=18^{2}$ -- uchalasi to'la kvadrat.",
+    "Demak $3$ ta."
+   ]
+  },
+  {
+   "savol_id": 867,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "43 (a7-g12-1)",
+   "savol": "Olti xonali abcabc natural soni quyidagilardan qaysi biriga doimo bo'linadi?",
+   "javob": "A",
+   "usul_id": 138,
+   "qadamlar": [
+    "Sonni ochib yozamiz: $\\overline{abcabc}=\\overline{abc}\\cdot1000+\\overline{abc}$.",
+    "Umumiy ko'paytuvchini chiqaramiz: $=\\overline{abc}\\cdot1001$.",
+    "$1001=7\\cdot11\\cdot13$.",
+    "Demak son $7$ ga ham, $11$ ga ham, $13$ ga ham bo'linadi.",
+    "Masalan $123123=123\\cdot1001$."
+   ]
+  },
+  {
+   "savol_id": 921,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "7 (a1-g14-1)",
+   "savol": "Quyidagi fikrlarning qaysi biri noto'g'ri? (4 va 2 ga bo'linish, 12 ga bo'linuvchilar yig'indisi, ko'paytma va 3, 13 ga bo'linish)",
+   "javob": "A",
+   "usul_id": 142,
+   "qadamlar": [
+    "A) «Son $4$ ga va $2$ ga bo'linsa, $8$ ga bo'linadi».",
+    "Qarshi misol: $4$ soni $4$ ga ham, $2$ ga ham bo'linadi, lekin $8$ ga yo'q.",
+    "Sabab: $4$ va $2$ o'zaro tub emas -- ularning EKUKi $8$ emas, $4$.",
+    "To'g'ri qoida: son $\\text{EKUK}(4;2)=4$ ga bo'linadi.",
+    "Demak A noto'g'ri."
+   ]
+  },
+  {
+   "savol_id": 931,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "12 (a2-g6-1)",
+   "savol": "Quyidagi tasdiqlarning qaysi biri noto'g'ri? (oxirgi ikki raqam va 2, raqamlar yig'indisi 6 ga, 15 va 9 ga bo'linish, oxirgi ikki raqam va 10)",
+   "javob": "C",
+   "usul_id": 142,
+   "qadamlar": [
+    "C) «$15$ ga va $9$ ga bo'linsa, $105$ ga bo'linadi».",
+    "$15=3\\cdot5$ va $9=3^{2}$ -- umumiy ko'paytuvchi $3$ bor, o'zaro tub emas.",
+    "Shuning uchun ko'paytmaga emas, EKUK ga bo'linadi: $\\text{EKUK}(15;9)=45$.",
+    "$105=3\\cdot5\\cdot7$ -- bunda $7$ qayerdan chiqdi? Hech qayerdan.",
+    "Demak C noto'g'ri."
+   ]
+  },
+  {
+   "savol_id": 940,
+   "kitob": "IDC-1",
+   "raqam": "100",
+   "savol": "42 ga bo'linadigan va aniq 42 ta natural bo'luvchiga ega bo'lgan sonlar nechta?",
+   "javob": "D",
+   "usul_id": 127,
+   "qadamlar": [
+    "$42=2\\cdot3\\cdot7$, demak $N$ da $2$, $3$, $7$ darajalari kamida $1$.",
+    "$N=2^{a}3^{b}7^{c}\\cdots$ va $d(N)=(a+1)(b+1)(c+1)\\cdots=42$.",
+    "$a,b,c\\geq1$ bo'lgani uchun har bir qavs kamida $2$.",
+    "$42=2\\cdot3\\cdot7$ -- uchta ko'paytuvchiga yoyish yagona yo'l (qavslar $\\geq2$).",
+    "Qavslarni $(a+1,b+1,c+1)$ ga taqsimlash: $3!=6$ ta tartib.",
+    "Demak $6$ ta son."
+   ]
+  },
+  {
+   "savol_id": 949,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "6 (a6-g8-1)",
+   "savol": "Quyidagi mulohazalardan nechtasi to'g'ri? 1) ikkita ketma-ket toq son kvadratlarining ayirmasi 8 ga bo'linadi; 2) ketma-ket kelgan uchta natural sonlar ko'paytmasi 4 ga qoldiqsiz bo'linadi; 3) bir vaqtda 3 ga va 6 ga bo'lingan son 18 ga bo'linadi; 4) 100 dan kichik barcha tub sonlar ko'paytmasi nol raqami bilan tugaydi.",
+   "javob": "B",
+   "usul_id": 143,
+   "qadamlar": [
+    "Har bir mulohazani alohida tekshiramiz.",
+    "1) Ikkita ketma-ket toq son: $2k+1$ va $2k+3$.",
+    "$(2k+3)^{2}-(2k+1)^{2}=(4k+4)\\cdot2=8(k+1)$ -- $8$ ga bo'linadi, to'g'ri.",
+    "2) Ketma-ket uch son ko'paytmasi $4$ ga bo'linadi -- noto'g'ri: $1\\cdot2\\cdot3=6$.",
+    "Faqat $6$ ga bo'linishi kafolatlangan.",
+    "To'g'ri mulohazalar sonini sanaymiz."
+   ]
+  },
+  {
+   "savol_id": 952,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "20 (a2-g22-1)",
+   "savol": "Quyidagi mulohazalardan qaysi biri noto'g'ri? (37 ga bo'linmaslik, raqamlar yig'indisi 9 ga bo'lingan juft sonlar, 9 va 7 ga bo'linish, EKUB)",
+   "javob": "A",
+   "usul_id": 141,
+   "qadamlar": [
+    "Har bir mulohazani tekshiramiz.",
+    "A) «Har bir qo'shiluvchi $37$ ga bo'linmasa, yig'indi ham bo'linmaydi» -- bu \\textbf{noto'g'ri}.",
+    "Qarshi misol: $36+1=37$; na $36$, na $1$ soni $37$ ga bo'linmaydi, lekin yig'indi bo'linadi.",
+    "Qolgan variantlar bo'linuvchanlik xossalaridan bevosita kelib chiqadi.",
+    "Muhim: xossa faqat bir yo'nalishda ishlaydi -- «bo'linsa $\\Rightarrow$ yig'indi bo'linadi», teskarisi emas."
+   ]
+  },
+  {
+   "savol_id": 975,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "30 (a3-g23-1)",
+   "savol": "Quyidagi mulohazalardan qaysi biri noto'g'ri? (17 ga bo'linmaslik, raqamlar yig'indisi 9 ga, 7 va 5 ga bo'linish, 24 ning bo'luvchilari soni)",
+   "javob": "A",
+   "usul_id": 141,
+   "qadamlar": [
+    "A) «Har bir qo'shiluvchi $17$ ga bo'linmasa, yig'indi ham bo'linmaydi».",
+    "Qarshi misol: $10+7=17$.",
+    "Na $10$, na $7$ soni $17$ ga bo'linadi, lekin yig'indi $17$ ga teng.",
+    "Demak A noto'g'ri."
+   ]
+  },
+  {
+   "savol_id": 1082,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "6 (a2-g23-1)",
+   "savol": "22^2+55^2+66^2 sonining natural bo'luvchilari sonini toping.",
+   "javob": "C",
+   "usul_id": 122,
+   "qadamlar": [
+    "Avval sonni hisoblaymiz.",
+    "$22^{2}=484$, \\ $55^{2}=3025$, \\ $66^{2}=4356$.",
+    "Yig'indi: $484+3025+4356=7865$.",
+    "Ajratamiz: $7865=5\\cdot1573$; \\ $1573=11\\cdot143$; \\ $143=11\\cdot13$.",
+    "$7865=5\\cdot11^{2}\\cdot13$.",
+    "$d=(1+1)(2+1)(1+1)=2\\cdot3\\cdot2=12$."
+   ]
+  },
+  {
+   "savol_id": 1184,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "26 (a5-g17-13)",
+   "savol": "Bir necha sonning EKUBi 30 ga teng. Bu sonlarning hammasi quyidagilardan qaysi biriga bo'linmaydi.",
+   "javob": "D",
+   "usul_id": 139,
+   "qadamlar": [
+    "EKUB $=30$ bo'lsa, har bir son $30$ ga bo'linadi.",
+    "Tranzitivlik: $30$ ning har bir bo'luvchisiga ham bo'linadi.",
+    "$30=2\\cdot3\\cdot5$; bo'luvchilari $1,2,3,5,6,10,15,30$.",
+    "Bu ro'yxatda bo'lmagan son -- masalan $4$ yoki $9$ -- ga bo'linishi shart emas.",
+    "Demak javob $30$ ning bo'luvchisi bo'lmagan variant."
+   ]
+  },
+  {
+   "savol_id": 1202,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "35 (a7-g17-2)",
+   "savol": "2016 ning juft natural bo'luvchilari sonini toping.",
+   "javob": "B",
+   "usul_id": 124,
+   "qadamlar": [
+    "$2016=2^{5}\\cdot3^{2}\\cdot7$.",
+    "Bo'luvchi juft bo'lishi uchun unda $2$ kamida bir marta bo'lishi kerak.",
+    "$2$ ning darajasi $1$ dan $5$ gacha -- $5$ ta tanlov ($0$ olinmaydi, aks holda toq bo'ladi).",
+    "$3$: $0..2$ -- $3$ ta; \\ $7$: $0..1$ -- $2$ ta.",
+    "Juft bo'luvchilar soni: $5\\cdot3\\cdot2=30$."
+   ]
+  },
+  {
+   "savol_id": 1226,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "43 (a9-g1-4)",
+   "savol": "Qandaydir A sonni butun bo'luvchilari ko'paytmasini toping (bu yerda A! birdan A gacha sonlar ko'paytmasi).",
+   "javob": "A",
+   "usul_id": 131,
+   "qadamlar": [
+    "Bo'luvchilar $d$ va $\\dfrac{A}{d}$ juft-juft bo'lib keladi.",
+    "Har juftning ko'paytmasi $A$ ga teng.",
+    "Juftlar soni $\\dfrac{d(A)}{2}$.",
+    "Demak barcha bo'luvchilar ko'paytmasi $A^{d(A)/2}$.",
+    "Bu formula $d(A)$ toq bo'lganda ham ishlaydi -- o'rtada $\\sqrt{A}$ qoladi."
+   ]
+  },
+  {
+   "savol_id": 1407,
+   "kitob": "IDC-1",
+   "raqam": "6",
+   "savol": "120 ning natural bo'luvchilar yig'indisini toping.",
+   "javob": "D",
+   "usul_id": 135,
+   "qadamlar": [
+    "$120=2^{3}\\cdot3\\cdot5$.",
+    "$2$: $1+2+4+8=15$.",
+    "$3$: $1+3=4$; \\ $5$: $1+5=6$.",
+    "$\\sigma(120)=15\\cdot4\\cdot6=360$."
+   ]
+  },
+  {
+   "savol_id": 1496,
+   "kitob": "IDC-1",
+   "raqam": "17",
+   "savol": "p q r turli tub sonlar bolsa pqr sonining natural boluvchilar sonini toping",
+   "javob": "B",
+   "usul_id": 122,
+   "qadamlar": [
+    "$p$, $q$, $r$ turli tub sonlar, demak kanonik yoyilma $p^{1}q^{1}r^{1}$.",
+    "Har bir tubning darajasi $1$.",
+    "$d=(1+1)(1+1)(1+1)$.",
+    "$=2\\cdot2\\cdot2=8$.",
+    "Masalan $2\\cdot3\\cdot5=30$: bo'luvchilari $1,2,3,5,6,10,15,30$ -- $8$ ta."
+   ]
+  },
+  {
+   "savol_id": 1505,
+   "kitob": "IDC-1",
+   "raqam": "23",
+   "savol": "1250 sonining juft boluvchilar sonini toping",
+   "javob": "C",
+   "usul_id": 124,
+   "qadamlar": [
+    "$1250=2\\cdot5^{4}$.",
+    "Juft bo'luvchida $2$ albatta qatnashadi, uning darajasi faqat $1$ bo'lishi mumkin ($2$ ning darajasi yoyilmada $1$).",
+    "Qolgan qism $5^{4}$ ning bo'luvchisi: $5$ ta tanlov ($5^0..5^4$).",
+    "Juft bo'luvchilar soni: $1\\cdot5=5$.",
+    "Ular: $2, 10, 50, 250, 1250$."
+   ]
+  },
+  {
+   "savol_id": 9497,
+   "kitob": "Milliy sertifikat (original)",
+   "raqam": "1",
+   "savol": "(2x+3y)/6=z bo'lsa x qaysi songa qoldiqsiz bo'linadi",
+   "javob": "B",
+   "usul_id": 144,
+   "qadamlar": [
+    "Tenglikdan: $2x+3y=6z$.",
+    "$x$ ni ajratamiz: $2x=6z-3y=3(2z-y)$.",
+    "O'ng tomon $3$ ga bo'linadi, demak $2x$ ham $3$ ga bo'linadi.",
+    "$2$ va $3$ o'zaro tub, shuning uchun $x$ ning o'zi $3$ ga bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 11872,
+   "kitob": "Mock 1-40",
+   "raqam": "1",
+   "savol": "2m+3n=72, m,n natural bolsa n ning eng katta qiymati",
+   "javob": "C",
+   "usul_id": 137,
+   "qadamlar": [
+    "$2m+3n=72$ tenglikdan $3n=72-2m$.",
+    "$72$ soni $3$ ga bo'linadi va $3n$ ham $3$ ga bo'linadi.",
+    "Demak $2m$ ham $3$ ga bo'linishi kerak; $2$ va $3$ o'zaro tub, shuning uchun $m$ soni $3$ ga karrali.",
+    "$n$ eng katta bo'lishi uchun $m$ eng kichik bo'lsin: $m=3$.",
+    "$3n=72-6=66 \\Rightarrow n=22$."
+   ]
+  },
+  {
+   "savol_id": 18351,
+   "kitob": "Mock 1-40",
+   "raqam": "1",
+   "savol": "m,n natural sonlar uchun (m+n)/(m-n)=2 bo'lsa, m qaysi songa har doim bo'linadi?",
+   "javob": "B",
+   "usul_id": 138,
+   "qadamlar": [
+    "Tenglamani ochamiz: $m+n=2(m-n)$.",
+    "$m+n=2m-2n$.",
+    "$3n=m$, ya'ni $m=3n$.",
+    "Demak $m$ har doim $3$ ga bo'linadi.",
+    "Tekshirish: $n=2$ da $m=6$; $\\dfrac{6+2}{6-2}=2$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 19483,
+   "kitob": "Mock 1-40",
+   "raqam": "1",
+   "savol": "2^2 * 3^m sonning natural bo'luvchilari yig'indisi 91 ga teng bo'ladigan m.",
+   "javob": "B",
+   "usul_id": 129,
+   "qadamlar": [
+    "$\\sigma(2^{2}\\cdot3^{m})=(1+2+4)\\cdot(1+3+\\dots+3^{m})$.",
+    "Birinchi qavs: $7$.",
+    "Demak $7\\cdot(1+3+\\dots+3^{m})=91$, ya'ni $1+3+\\dots+3^{m}=13$.",
+    "$m=1$: $1+3=4$; \\ $m=2$: $1+3+9=13$ -- mos!",
+    "$m=2$."
+   ]
+  },
+  {
+   "savol_id": 22084,
+   "kitob": "Mock 1-40",
+   "raqam": "2",
+   "savol": "a va b bir-biridan farqli tub sonlar va N=a^2*b^3 bolsa, N ning eng kichik qiymatini toping.",
+   "javob": "D",
+   "usul_id": 127,
+   "qadamlar": [
+    "$N=a^{2}b^{3}$, bunda $a$ va $b$ har xil tub sonlar.",
+    "$N$ eng kichik bo'lishi uchun eng kichik tubni eng katta darajaga berish kerak.",
+    "Darajalar: $3$ (kattaroq) va $2$. Eng kichik tublar: $2$ va $3$.",
+    "$b=2$ (daraja $3$), $a=3$ (daraja $2$).",
+    "$N=3^{2}\\cdot2^{3}=9\\cdot8=72$.",
+    "Teskarisi ($a=2$, $b=3$) $4\\cdot27=108$ berardi -- kattaroq."
+   ]
+  },
+  {
+   "savol_id": 22505,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$64$ sonining nechta natural bo'luvchisi bor?",
+   "javob": "B",
+   "usul_id": 121,
+   "qadamlar": [
+    "Avval sonni tub ko'paytuvchilarga ajratamiz.",
+    "$64=2\\cdot2\\cdot2\\cdot2\\cdot2\\cdot2=2^{6}$.",
+    "Bo'luvchilar soni formulasi: darajaga $1$ qo'shiladi.",
+    "$d(64)=6+1=7$.",
+    "Tekshirish: bo'luvchilari $1,2,4,8,16,32,64$ -- rostdan $7$ ta."
+   ]
+  },
+  {
+   "savol_id": 22506,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$p$ tub son bo'lsa, $p^{5}$ sonining nechta bo'luvchisi bor?",
+   "javob": "B",
+   "usul_id": 121,
+   "qadamlar": [
+    "Tub daraja $p^{a}$ ning bo'luvchilari faqat $p$ ning darajalari: $1, p, p^{2},\\dots,p^{a}$.",
+    "Ular $a+1$ ta.",
+    "Bu yerda $a=5$.",
+    "$d(p^{5})=5+1=6$.",
+    "Masalan $p=2$: $32$ ning bo'luvchilari $1,2,4,8,16,32$ -- $6$ ta."
+   ]
+  },
+  {
+   "savol_id": 22507,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$72$ sonining nechta toq bo'luvchisi bor?",
+   "javob": "A",
+   "usul_id": 123,
+   "qadamlar": [
+    "$72=2^{3}\\cdot3^{2}$.",
+    "Bo'luvchi toq bo'lishi uchun unda $2$ ko'paytuvchisi bo'lmasligi kerak.",
+    "Demak yoyilmadan $2^{3}$ ni butunlay tashlaymiz.",
+    "Qoladi $3^{2}$; uning bo'luvchilari soni $2+1=3$.",
+    "Tekshirish: toq bo'luvchilar $1, 3, 9$ -- $3$ ta."
+   ]
+  },
+  {
+   "savol_id": 22508,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$1800$ sonining nechta toq bo'luvchisi bor?",
+   "javob": "A",
+   "usul_id": 123,
+   "qadamlar": [
+    "$1800=18\\cdot100=2\\cdot3^{2}\\cdot2^{2}\\cdot5^{2}=2^{3}\\cdot3^{2}\\cdot5^{2}$.",
+    "Toq bo'luvchilarda $2$ qatnashmaydi -- $2^{3}$ ni tashlaymiz.",
+    "Qolgan qism: $3^{2}\\cdot5^{2}$.",
+    "$d=(2+1)(2+1)=9$.",
+    "Solishtirish uchun: $d(1800)=(3+1)(2+1)(2+1)=36$, ya'ni juft bo'luvchilar $36-9=27$ ta."
+   ]
+  },
+  {
+   "savol_id": 22509,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "Roppa-rosa $3$ ta bo'luvchisi bo'lgan sonlar qanday ko'rinishda bo'ladi?",
+   "javob": "B",
+   "usul_id": 125,
+   "qadamlar": [
+    "$d(n)=(a_1+1)(a_2+1)\\cdots$ ko'paytma $3$ ga teng bo'lishi kerak.",
+    "$3$ tub son, shuning uchun uni faqat $3\\cdot1\\cdot1\\cdots$ ko'rinishida yozish mumkin.",
+    "Demak yoyilmada bitta tub bor va $a+1=3$, ya'ni $a=2$.",
+    "$n=p^{2}$.",
+    "Misollar: $4=2^{2}$ (bo'luvchilari $1,2,4$), $9$, $25$, $49$."
+   ]
+  },
+  {
+   "savol_id": 22510,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$100$ dan kichik, roppa-rosa $3$ ta bo'luvchisi bo'lgan nechta son bor?",
+   "javob": "B",
+   "usul_id": 125,
+   "qadamlar": [
+    "Oldingi qoidaga ko'ra bunday sonlar $p^{2}$ ko'rinishida.",
+    "$p^{2}<100$ bo'lishi kerak, ya'ni $p<10$.",
+    "$10$ dan kichik tublar: $2,3,5,7$.",
+    "Sonlar: $4, 9, 25, 49$.",
+    "Jami $4$ ta."
+   ]
+  },
+  {
+   "savol_id": 22511,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "Roppa-rosa $4$ ta bo'luvchisi bo'lgan eng kichik natural sonni toping.",
+   "javob": "A",
+   "usul_id": 127,
+   "qadamlar": [
+    "$d(n)=4$ bo'lishi uchun ikkita imkon bor: $4=4$ yoki $4=2\\cdot2$.",
+    "Birinchi hol: $a+1=4 \\Rightarrow n=p^{3}$; eng kichigi $2^{3}=8$.",
+    "Ikkinchi hol: $n=p\\cdot q$ (ikki xil tub); eng kichigi $2\\cdot3=6$.",
+    "$6<8$, demak eng kichik son $6$.",
+    "Tekshirish: $6$ ning bo'luvchilari $1,2,3,6$ -- $4$ ta."
+   ]
+  },
+  {
+   "savol_id": 22512,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$16$ sonining barcha natural bo'luvchilari yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 130,
+   "qadamlar": [
+    "$16=2^{4}$.",
+    "Bo'luvchilari -- $2$ ning barcha darajalari: $1,2,4,8,16$.",
+    "Yig'indi: $1+2+4+8+16=31$.",
+    "Formula bilan: $\\sigma(p^{a})=1+p+\\dots+p^{a}$; bu geometrik progressiya yig'indisi."
+   ]
+  },
+  {
+   "savol_id": 22513,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$81$ sonining barcha bo'luvchilari yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 130,
+   "qadamlar": [
+    "$81=3^{4}$.",
+    "Bo'luvchilari: $1, 3, 9, 27, 81$.",
+    "Yig'indi: $1+3+9+27+81$.",
+    "$1+3=4$, $4+9=13$, $13+27=40$, $40+81=121$.",
+    "$\\sigma(81)=121$."
+   ]
+  },
+  {
+   "savol_id": 22514,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$12$ sonining barcha natural bo'luvchilari ko'paytmasini toping.",
+   "javob": "B",
+   "usul_id": 131,
+   "qadamlar": [
+    "Bo'luvchilarni juftlab yozamiz: $1\\cdot12$, $2\\cdot6$, $3\\cdot4$.",
+    "Har juftning ko'paytmasi $12$ ga teng.",
+    "Juftlar soni $\\dfrac{d(12)}{2}=\\dfrac{6}{2}=3$.",
+    "Ko'paytma: $12^{3}=1728$.",
+    "Umumiy formula: $P(n)=n^{d(n)/2}$."
+   ]
+  },
+  {
+   "savol_id": 22515,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$9$ sonining barcha bo'luvchilari ko'paytmasini toping.",
+   "javob": "A",
+   "usul_id": 132,
+   "qadamlar": [
+    "$9$ ning bo'luvchilari: $1, 3, 9$.",
+    "Ko'paytma: $1\\cdot3\\cdot9=27$.",
+    "Formula bilan tekshiramiz: $d(9)=3$, $P=9^{3/2}=(\\sqrt{9})^{3}=3^{3}=27$.",
+    "To'la kvadratda bo'luvchilar soni toq bo'ladi, o'rtadagi $\\sqrt{n}$ juftsiz qoladi -- formula baribir ishlaydi."
+   ]
+  },
+  {
+   "savol_id": 22516,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$36$ sonining barcha bo'luvchilari ko'paytmasini toping.",
+   "javob": "A",
+   "usul_id": 132,
+   "qadamlar": [
+    "$36=2^{2}\\cdot3^{2}$, \\ $d(36)=(2+1)(2+1)=9$ ta bo'luvchi.",
+    "$P=n^{d/2}=36^{9/2}$.",
+    "$36^{9/2}=(\\sqrt{36})^{9}=6^{9}$.",
+    "Tekshirish: bo'luvchilar $1,2,3,4,6,9,12,18,36$; ular $6$ atrofida juftlashadi: $1\\cdot36=36=6^{2}$, $2\\cdot18=6^{2}$, $3\\cdot12=6^{2}$, $4\\cdot9=6^{2}$ va o'rtada $6$.",
+    "Jami: $(6^{2})^{4}\\cdot6=6^{9}$."
+   ]
+  },
+  {
+   "savol_id": 22517,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$12$ sonining o'zidan boshqa barcha bo'luvchilari yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 133,
+   "qadamlar": [
+    "Avval barcha bo'luvchilar yig'indisini topamiz.",
+    "$12$ ning bo'luvchilari: $1,2,3,4,6,12$; \\ $\\sigma(12)=28$.",
+    "Xos bo'luvchilar -- sonning o'zidan boshqalari.",
+    "$\\sigma(n)-n=28-12=16$.",
+    "Tekshirish: $1+2+3+4+6=16$."
+   ]
+  },
+  {
+   "savol_id": 22518,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$28$ sonining xos bo'luvchilari yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 133,
+   "qadamlar": [
+    "$28=2^{2}\\cdot7$.",
+    "$\\sigma(28)=(1+2+4)(1+7)=7\\cdot8=56$.",
+    "Xos bo'luvchilar yig'indisi: $56-28=28$.",
+    "E'tibor bering: natija sonning o'ziga teng chiqdi -- $28$ mukammal son."
+   ]
+  },
+  {
+   "savol_id": 22519,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "Quyidagi sonlardan qaysi biri mukammal son?",
+   "javob": "A",
+   "usul_id": 134,
+   "qadamlar": [
+    "Mukammal son -- xos bo'luvchilari yig'indisi o'ziga teng son.",
+    "$6$: xos bo'luvchilari $1,2,3$; yig'indi $6$ -- teng!",
+    "$8$: $1+2+4=7\\neq8$.",
+    "$10$: $1+2+5=8\\neq10$.",
+    "$12$: $1+2+3+4+6=16\\neq12$.",
+    "Demak faqat $6$ mukammal."
+   ]
+  },
+  {
+   "savol_id": 22520,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$496$ soni mukammal ekanini bildik. Uning barcha bo'luvchilari yig'indisi $\\sigma(496)$ nechaga teng?",
+   "javob": "B",
+   "usul_id": 134,
+   "qadamlar": [
+    "Mukammal son ta'rifi: xos bo'luvchilar yig'indisi $=n$.",
+    "Xos bo'luvchilar yig'indisi $=\\sigma(n)-n$.",
+    "Demak $\\sigma(n)-n=n$.",
+    "Bundan $\\sigma(n)=2n$.",
+    "$\\sigma(496)=2\\cdot496=992$."
+   ]
+  },
+  {
+   "savol_id": 22521,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$12$ sonining juft bo'luvchilari yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 136,
+   "qadamlar": [
+    "$12$ ning bo'luvchilari: $1,2,3,4,6,12$.",
+    "Ulardan juftlari: $2,4,6,12$.",
+    "Yig'indi: $2+4+6+12=24$.",
+    "Formula bilan: $\\sigma(12)=28$, toq bo'luvchilar $1+3=4$; $28-4=24$."
+   ]
+  },
+  {
+   "savol_id": 22522,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$180$ sonining juft bo'luvchilari yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 136,
+   "qadamlar": [
+    "$180=2^{2}\\cdot3^{2}\\cdot5$.",
+    "Avval barcha bo'luvchilar yig'indisini topamiz:",
+    "$\\sigma(180)=(1{+}2{+}4)(1{+}3{+}9)(1{+}5)=7\\cdot13\\cdot6=546$.",
+    "Toq bo'luvchilarda $2$ qatnashmaydi -- yoyilmadan $2^{2}$ ni tashlaymiz.",
+    "$\\sigma_{\\text{toq}}=(1{+}3{+}9)(1{+}5)=13\\cdot6=78$.",
+    "Juft bo'luvchilar yig'indisi: $546-78=468$."
+   ]
+  },
+  {
+   "savol_id": 22523,
+   "kitob": "6-sinf Matematika",
+   "raqam": null,
+   "savol": "$15$ va $21$ sonlari $3$ ga bo'linadi. $15+21$ yig'indi $3$ ga bo'linadimi?",
+   "javob": "A",
+   "usul_id": 137,
+   "qadamlar": [
+    "1-xossa: agar har bir qo'shiluvchi $c$ ga bo'linsa, yig'indi ham $c$ ga bo'linadi.",
+    "$15=3\\cdot5$ va $21=3\\cdot7$ -- ikkalasi ham $3$ ga bo'linadi.",
+    "Yig'indi: $15+21=36$.",
+    "$36:3=12$ -- butun, demak bo'linadi.",
+    "Umumiy holda: $15+21=3(5+7)$ -- $3$ qavsdan chiqadi."
+   ]
+  },
+  {
+   "savol_id": 22524,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$24$ soni $12$ ga, $12$ soni esa $3$ ga bo'linadi. $24$ soni $3$ ga bo'linadimi?",
+   "javob": "A",
+   "usul_id": 139,
+   "qadamlar": [
+    "Bu bo'linuvchanlikning \\textbf{tranzitivlik} xossasi.",
+    "$24=12\\cdot2$ va $12=3\\cdot4$.",
+    "O'rniga qo'yamiz: $24=(3\\cdot4)\\cdot2=3\\cdot8$.",
+    "Demak $24$ soni $3$ ga bo'linadi: $24:3=8$.",
+    "Umumiy qoida: $a\\;\\vdots\\;b$ va $b\\;\\vdots\\;c$ bo'lsa, $a\\;\\vdots\\;c$."
+   ]
+  },
+  {
+   "savol_id": 22525,
+   "kitob": "6-sinf Matematika",
+   "raqam": null,
+   "savol": "$45$ va $27$ sonlari $9$ ga bo'linadi. $45-27$ ayirma $9$ ga bo'linadimi?",
+   "javob": "A",
+   "usul_id": 140,
+   "qadamlar": [
+    "2-xossa: kamayuvchi ham, ayriluvchi ham $c$ ga bo'linsa, ayirma ham $c$ ga bo'linadi.",
+    "$45=9\\cdot5$, \\ $27=9\\cdot3$.",
+    "Ayirma: $45-27=18$.",
+    "$18:9=2$ -- butun.",
+    "Umumiy holda: $45-27=9(5-3)$."
+   ]
+  },
+  {
+   "savol_id": 22526,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$a$ va $b$ sonlari $7$ ga bo'linadi. Quyidagilardan qaysi biri \\textbf{doim} $7$ ga bo'linadi?",
+   "javob": "B",
+   "usul_id": 140,
+   "qadamlar": [
+    "$a=7m$, $b=7n$ deb yozamiz.",
+    "$3a-2b=3\\cdot7m-2\\cdot7n=7(3m-2n)$.",
+    "Qavs ichi butun son, demak ifoda $7$ ga bo'linadi.",
+    "$a+b+1=7(m+n)+1$ -- qoldiq $1$, bo'linmaydi.",
+    "Umumiy qoida: $c$ ga bo'linadigan sonlarning har qanday butun chiziqli birikmasi ham $c$ ga bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 22527,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "Bir son ham $3$ ga, ham $5$ ga bo'linadi. U yana qaysi songa albatta bo'linadi?",
+   "javob": "B",
+   "usul_id": 143,
+   "qadamlar": [
+    "$3$ va $5$ o'zaro tub sonlar -- umumiy bo'luvchisi yo'q.",
+    "Bunday holda son ularning ko'paytmasiga ham bo'linadi.",
+    "$3\\cdot5=15$.",
+    "$30$ ga bo'linishi shart emas: masalan $15$ soni $3$ va $5$ ga bo'linadi, lekin $30$ ga yo'q.",
+    "Umumiy qoida: $n\\;\\vdots\\;m$, $n\\;\\vdots\\;k$ va $(m;k)=1$ bo'lsa, $n\\;\\vdots\\;mk$."
+   ]
+  },
+  {
+   "savol_id": 22528,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$a+b$ yig'indi $5$ ga bo'linadi va $a$ soni $5$ ga bo'linadi. $b$ soni $5$ ga bo'linadimi?",
+   "javob": "A",
+   "usul_id": 144,
+   "qadamlar": [
+    "$b$ ni yig'indi orqali ifodalaymiz: $b=(a+b)-a$.",
+    "$(a+b)$ soni $5$ ga bo'linadi.",
+    "$a$ soni ham $5$ ga bo'linadi.",
+    "Ayirmaning bo'linuvchanlik xossasiga ko'ra $b$ ham $5$ ga bo'linadi.",
+    "Masalan $a=10$, $a+b=25$ $\\Rightarrow$ $b=15$ -- $5$ ga bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 22529,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "Ketma-ket ikki natural sonning ko'paytmasi doim qaysi songa bo'linadi?",
+   "javob": "A",
+   "usul_id": 145,
+   "qadamlar": [
+    "Ketma-ket sonlar $n$ va $n+1$.",
+    "Ulardan biri albatta juft: agar $n$ toq bo'lsa, $n+1$ juft.",
+    "Juft ko'paytuvchi bo'lgani uchun ko'paytma $2$ ga bo'linadi.",
+    "$n(n+1)\\;\\vdots\\;2$.",
+    "$4$ ga bo'linishi shart emas: $2\\cdot3=6$ soni $4$ ga bo'linmaydi."
+   ]
+  },
+  {
+   "savol_id": 22530,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "$n$ natural son bo'lsa, $n^{2}+n$ ifoda doim qaysi songa bo'linadi?",
+   "javob": "A",
+   "usul_id": 145,
+   "qadamlar": [
+    "Ifodani ko'paytmaga keltiramiz: $n^{2}+n=n(n+1)$.",
+    "Bu ketma-ket ikki sonning ko'paytmasi.",
+    "Ulardan biri albatta juft.",
+    "Demak ifoda har doim $2$ ga bo'linadi.",
+    "Tekshirish: $n=3$ da $12$, $n=4$ da $20$ -- ikkalasi juft."
+   ]
+  },
+  {
+   "savol_id": 22531,
+   "kitob": "Muallif - standart formula asosida",
+   "raqam": null,
+   "savol": "Ketma-ket uch natural sonning ko'paytmasi doim qaysi songa bo'linadi?",
+   "javob": "B",
+   "usul_id": 146,
+   "qadamlar": [
+    "Sonlar $n$, $n+1$, $n+2$.",
+    "Uchtadan kamida bittasi juft -- demak ko'paytma $2$ ga bo'linadi.",
+    "Ketma-ket uch sondan aynan bittasi $3$ ga bo'linadi (qoldiqlar $0,1,2$ ni qamrab oladi).",
+    "$2$ va $3$ o'zaro tub, shuning uchun ko'paytma $2\\cdot3=6$ ga bo'linadi.",
+    "$12$ ga bo'linishi shart emas: $1\\cdot2\\cdot3=6$."
+   ]
+  },
+  {
+   "savol_id": 22532,
+   "kitob": "Muallif - mavzu doirasida, 5/5 daraja",
+   "raqam": null,
+   "savol": "$2^{10}\\cdot3^{6}\\cdot5^{4}$ sonining nechta bo'luvchisi to'la kvadrat bo'ladi?",
+   "javob": "A",
+   "usul_id": 120,
+   "qadamlar": [
+    "Bo'luvchi to'la kvadrat bo'lishi uchun uning yoyilmasidagi \\textbf{barcha} darajalar juft bo'lishi kerak.",
+    "Bo'luvchi $2^{x}3^{y}5^{z}$ ko'rinishida, bunda $0\\leq x\\leq10$, $0\\leq y\\leq6$, $0\\leq z\\leq4$.",
+    "$x$ juft bo'lsin: $0,2,4,6,8,10$ -- $6$ ta tanlov ($\\frac{10}{2}+1=6$).",
+    "$y$ juft: $0,2,4,6$ -- $4$ ta. \\ $z$ juft: $0,2,4$ -- $3$ ta.",
+    "Tanlovlar mustaqil, shuning uchun ko'paytiriladi: $6\\cdot4\\cdot3=72$.",
+    "Solishtirish: umumiy bo'luvchilar soni $11\\cdot7\\cdot5=385$ -- to'la kvadratlar ulardan ancha kam."
+   ]
+  },
+  {
+   "savol_id": 22533,
+   "kitob": "Muallif - mavzu doirasida, 5/5 daraja",
+   "raqam": null,
+   "savol": "Barcha natural bo'luvchilari yig'indisi $31$ ga teng bo'lgan nechta natural son bor?",
+   "javob": "B",
+   "usul_id": 129,
+   "qadamlar": [
+    "$\\sigma(n)=31$ bo'ladigan $n$ larni izlaymiz.",
+    "$31$ tub son, shuning uchun $\\sigma$ ning ko'paytma ko'rinishi bitta ko'paytuvchidan iborat -- ya'ni $n=p^{a}$ (bitta tub daraja).",
+    "$\\sigma(p^{a})=1+p+\\dots+p^{a}=31$.",
+    "$p=2$: $1+2+4+8+16=31$ -- mos, $n=16$.",
+    "$p=5$: $1+5+25=31$ -- mos, $n=25$.",
+    "$p=3$: $1+3+9=13$, $1+3+9+27=40$ -- mos emas. $p=30$: tub emas.",
+    "Demak ikkita son: $16$ va $25$."
+   ]
+  },
+  {
+   "savol_id": 22534,
+   "kitob": "Muallif - mavzu doirasida, 5/5 daraja",
+   "raqam": null,
+   "savol": "Ketma-ket to'rtta natural sonning ko'paytmasi doim qaysi songa bo'linadi? (Shunday sonlarning eng kattasini toping.)",
+   "javob": "B",
+   "usul_id": 146,
+   "qadamlar": [
+    "Sonlar $n$, $n+1$, $n+2$, $n+3$.",
+    "To'rttadan kamida ikkitasi juft, ularning biri $4$ ga bo'linadi.",
+    "Demak ko'paytmada $2$ ning darajasi kamida $3$: $2\\cdot4=8$ ga bo'linadi.",
+    "To'rtta ketma-ket son ichida albatta bittasi $3$ ga bo'linadi.",
+    "$8$ va $3$ o'zaro tub, shuning uchun ko'paytma $8\\cdot3=24$ ga bo'linadi.",
+    "$48$ ga bo'linishi shart emas: $1\\cdot2\\cdot3\\cdot4=24$.",
+    "Demak kafolatlangan eng katta son -- $24$."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 120,
+   "usul": "Bo'luvchilar sonini formula bilan topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 36 ning nechta natural bo'luvchisi bor? Yechim: 36=2²·3² ⇒ (2+1)(2+1)=9. Javob: 9."
+  },
+  {
+   "usul_id": 129,
+   "usul": "Barcha bo'luvchilar yig'indisi formulasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 12 ning barcha natural bo'luvchilari yig'indisini toping. Yechim: 12=2²·3; (2³−1)/(2−1)·(3²−1)/(3−1)=7·4=28. Javob: 28."
+  },
+  {
+   "usul_id": 137,
+   "usul": "Yig'indining bo'linuvchanligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 15 va 21 sonlari 3 ga bo'linadi. 15+21 3 ga bo'linadimi? Yechim: a⋮c, b⋮c ⇒ (a+b)⋮c; 36:3=12. Javob: Ha."
+  },
+  {
+   "usul_id": 121,
+   "usul": "Tub daraja bo'luvchilari soni",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 64 ning nechta bo'luvchisi bor? Yechim: 64=2⁶ ⇒ 6+1=7. Javob: 7."
+  },
+  {
+   "usul_id": 130,
+   "usul": "Tub daraja bo'luvchilari yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 16 ning barcha bo'luvchilari yig'indisini toping. Yechim: 16=2⁴; 1+2+4+8+16=31. Javob: 31."
+  },
+  {
+   "usul_id": 138,
+   "usul": "Ko'paytmaning bo'linuvchanligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 14 soni 7 ga bo'linadi. 14·9 7 ga bo'linadimi? Yechim: a⋮c ⇒ ab⋮c; 126:7=18. Javob: Ha."
+  },
+  {
+   "usul_id": 122,
+   "usul": "Uch tublik son bo'luvchilari soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 60 ning nechta natural bo'luvchisi bor? Yechim: 60=2²·3·5 ⇒ 3·2·2=12. Javob: 12."
+  },
+  {
+   "usul_id": 131,
+   "usul": "Barcha bo'luvchilar ko'paytmasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 12 ning barcha natural bo'luvchilari ko'paytmasini toping. Yechim: d(12)=6; 12^(6/2)=12³=1728. Javob: 1728."
+  },
+  {
+   "usul_id": 139,
+   "usul": "Bo'linuvchanlik tranzitivligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 24 soni 12 ga, 12 esa 3 ga bo'linadi. 24 3 ga bo'linadimi? Yechim: tranzitivlik ⇒ ha; 24:3=8. Javob: Ha."
+  },
+  {
+   "usul_id": 123,
+   "usul": "Toq bo'luvchilar sonini topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 72 ning nechta toq bo'luvchisi bor? Yechim: 72=2³·3²; toq qismi 3² ⇒ 2+1=3. Javob: 3."
+  },
+  {
+   "usul_id": 132,
+   "usul": "To'liq kvadrat bo'luvchilari ko'paytmasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 9 ning barcha bo'luvchilari ko'paytmasini toping. Yechim: bo'luvchilari 1,3,9; ko'paytma 1·3·9=27. Javob: 27."
+  },
+  {
+   "usul_id": 140,
+   "usul": "Ayirmaning bo'linuvchanligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 45 va 27 sonlari 9 ga bo'linadi. 45−27 9 ga bo'linadimi? Yechim: (a−b)⋮c; 18:9=2. Javob: Ha."
+  },
+  {
+   "usul_id": 124,
+   "usul": "Juft bo'luvchilar sonini topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 72 ning nechta juft bo'luvchisi bor? Yechim: jami (3+1)(2+1)=12; toq 3; juft 12−3=9. Javob: 9."
+  },
+  {
+   "usul_id": 133,
+   "usul": "Xos bo'luvchilar yig'indisi (o'zidan tashqari)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 12 ning o'zidan boshqa barcha bo'luvchilari yig'indisini toping. Yechim: sigma(12)=28; 28−12=16. Javob: 16."
+  },
+  {
+   "usul_id": 141,
+   "usul": "Bittasi bo'linmaganda yig'indi bo'linmasligi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 20 soni 5 ga bo'linadi, 7 esa bo'linmaydi. 20+7 5 ga bo'linadimi? Yechim: bir qism bo'linmasa yig'indi ham bo'linmaydi; 27:5 emas. Javob: Yo'q."
+  },
+  {
+   "usul_id": 125,
+   "usul": "Aniq 3 ta bo'luvchisi bo'lgan sonlar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Roppa-rosa 3 ta bo'luvchisi bo'lgan sonlar qanday tuzilgan? Yechim: (a+1)=3 ⇒ a=2 ⇒ n=p²; masalan 4, 9, 25. Javob: tub sonlar kvadratlari."
+  },
+  {
+   "usul_id": 134,
+   "usul": "Mukammal sonni tekshirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 6 mukammal sonmi? Yechim: xos bo'luvchilar 1+2+3=6=6 ⇒ mukammal. Javob: Ha."
+  },
+  {
+   "usul_id": 142,
+   "usul": "Ham a ham b ga bo'linsa EKUK ga bo'linishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Bir son ham 4 ga, ham 6 ga bo'linadi. U yana qaysi songa albatta bo'linadi? Yechim: EKUK(4,6)=12 ⇒ 12 ga. Javob: 12."
+  },
+  {
+   "usul_id": 126,
+   "usul": "Bo'luvchilar soni toq bo'lgan sonlar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Qaysi sonlarning natural bo'luvchilari soni toq bo'ladi? Yechim: faqat to'liq kvadratlarning (masalan 36 ⇒ 9 ta). Javob: to'liq kvadratlar."
+  },
+  {
+   "usul_id": 135,
+   "usul": "Uch tublik son bo'luvchilari yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 30 ning barcha bo'luvchilari yig'indisini toping. Yechim: 30=2·3·5; (1+2)(1+3)(1+5)=3·4·6=72. Javob: 72."
+  },
+  {
+   "usul_id": 143,
+   "usul": "O'zaro tublarga bo'linsa ko'paytmaga bo'linishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Bir son ham 3 ga, ham 5 ga bo'linadi. U yana qaysi songa bo'linadi? Yechim: 3 va 5 o'zaro tub ⇒ 3·5=15 ga. Javob: 15."
+  },
+  {
+   "usul_id": 127,
+   "usul": "Berilgan bo'luvchilar sonidan eng kichik son",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Roppa-rosa 4 ta bo'luvchisi bo'lgan eng kichik natural son qaysi? Yechim: 4=2·2 ⇒ p·q=2·3=6 (bo'luvchilari 1,2,3,6). Javob: 6."
+  },
+  {
+   "usul_id": 136,
+   "usul": "Juft bo'luvchilar yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 12 ning juft bo'luvchilari yig'indisini toping. Yechim: juft bo'luvchilar 2,4,6,12; 2+4+6+12=24. Javob: 24."
+  },
+  {
+   "usul_id": 144,
+   "usul": "Yig'indi va qism bo'linsa qolgani ham bo'linishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a+b yig'indi 5 ga bo'linadi va a soni 5 ga bo'linadi. b soni 5 ga bo'linadimi? Yechim: b=(a+b)−a, ikkalasi 5 ga bo'linadi ⇒ b⋮5. Javob: Ha."
+  },
+  {
+   "usul_id": 128,
+   "usul": "Katta sonning bo'luvchilari soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1000 ning nechta natural bo'luvchisi bor? Yechim: 1000=2³·5³ ⇒ 4·4=16. Javob: 16."
+  },
+  {
+   "usul_id": 145,
+   "usul": "Ketma-ket ikki son ko'paytmasining bo'linuvchanligi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Ketma-ket ikki natural sonning ko'paytmasi doimo qaysi songa bo'linadi? Yechim: ikkitadan biri albatta juft ⇒ 2 ga. Javob: 2."
+  },
+  {
+   "usul_id": 146,
+   "usul": "Ketma-ket uch son ko'paytmasining bo'linuvchanligi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Ketma-ket uch natural sonning ko'paytmasi doimo qaysi songa bo'linadi? Yechim: ichida 2 ga va 3 ga bo'linuvchi bor ⇒ 2·3=6 ga. Javob: 6."
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "_meta": {
+  "mavzu_id": 210,
+  "mavzu": "Ko'rsatkichli va logarifmik funksiya",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 23
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1034,
+   "usul": "Aniqlanish va qiymatlar sohasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=3ˣ aniqlanish va qiymatlar sohasini toping. Yechim: D=R; 3ˣ>0 ⇒ E=(0; +∞). Javob: D=R, E=(0; +∞)."
+  },
+  {
+   "usul_id": 1045,
+   "usul": "Aniqlanish sohasi (x>0)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=log₂x aniqlanish sohasini toping. Yechim: x>0 ⇒ D=(0; +∞). Javob: (0; +∞)."
+  },
+  {
+   "usul_id": 1035,
+   "usul": "Monotonlik (a>1)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: y=5ˣ o'suvchimi kamayuvchimi? Yechim: asos 5>1 ⇒ o'suvchi. Javob: o'suvchi."
+  },
+  {
+   "usul_id": 1046,
+   "usul": "Qiymatlar sohasi (R)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=log₃x qiymatlar sohasini toping. Yechim: logarifm barcha haqiqiy qiymatlarni oladi ⇒ E=R. Javob: R."
+  },
+  {
+   "usul_id": 1036,
+   "usul": "Monotonlik (0<a<1)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=(0.3)ˣ monotonligini aniqlang. Yechim: 0<0.3<1 ⇒ kamayuvchi. Javob: kamayuvchi."
+  },
+  {
+   "usul_id": 1047,
+   "usul": "Monotonlik (a>1)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: y=log₅x o'suvchimi? Yechim: asos 5>1 ⇒ o'suvchi. Javob: o'suvchi."
+  },
+  {
+   "usul_id": 1037,
+   "usul": "Barcha grafiklar (0;1) dan o'tishi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=aˣ (a>0) grafigi qaysi nuqtadan doim o'tadi? Yechim: a⁰=1 ⇒ (0;1). Javob: (0;1)."
+  },
+  {
+   "usul_id": 1048,
+   "usul": "Monotonlik (0<a<1)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=log₀.₂x monotonligini aniqlang. Yechim: 0<0.2<1 ⇒ kamayuvchi. Javob: kamayuvchi."
+  },
+  {
+   "usul_id": 1038,
+   "usul": "Grafik nuqtasidan asosni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=aˣ grafigi (2;9) dan o'tadi. a ni toping (a>0). Yechim: a²=9 ⇒ a=3. Javob: a=3."
+  },
+  {
+   "usul_id": 1049,
+   "usul": "Barcha grafiklar (1;0) dan o'tishi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=logₐx grafigi qaysi nuqtadan doim o'tadi? Yechim: logₐ1=0 ⇒ (1;0). Javob: (1;0)."
+  },
+  {
+   "usul_id": 1039,
+   "usul": "Qiymatlarni solishtirish (a>1)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 2³ va 2⁴ ni solishtiring. Yechim: 2ˣ o'suvchi, 3<4 ⇒ 2³<2⁴ (8<16). Javob: 2³<2⁴."
+  },
+  {
+   "usul_id": 1050,
+   "usul": "Vertikal asimptota",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=log₂x vertikal asimptotasi qaysi? Yechim: x → 0 da qiymat cheksizlikka intiladi ⇒ x=0. Javob: x=0 (Oy o'qi)."
+  },
+  {
+   "usul_id": 1040,
+   "usul": "Qiymatlarni solishtirish (0<a<1)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (1/2)² va (1/2)³ ni solishtiring. Yechim: asos <1 ⇒ kamayuvchi; 2<3 ⇒ (1/2)²>(1/2)³. Javob: (1/2)²>(1/2)³."
+  },
+  {
+   "usul_id": 1051,
+   "usul": "Qiymatlarni solishtirish (a>1)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log₂5 va log₂7 ni solishtiring. Yechim: log₂ o'suvchi, 5<7 ⇒ log₂5<log₂7. Javob: log₂5<log₂7."
+  },
+  {
+   "usul_id": 1041,
+   "usul": "Gorizontal asimptota",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=2ˣ gorizontal asimptotasi qaysi? Yechim: x → −∞ da 2ˣ → 0 ⇒ y=0. Javob: y=0."
+  },
+  {
+   "usul_id": 1052,
+   "usul": "Qiymatlarni solishtirish (0<a<1)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log₀.₅3 va log₀.₅5 ni solishtiring. Yechim: asos <1 ⇒ kamayuvchi; 3<5 ⇒ log₀.₅3>log₀.₅5. Javob: log₀.₅3>log₀.₅5."
+  },
+  {
+   "usul_id": 1042,
+   "usul": "Grafik siljishi va qiymatlar sohasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=2ˣ+3 qiymatlar sohasini toping. Yechim: 2ˣ>0 ⇒ 2ˣ+3>3 ⇒ E=(3; +∞). Javob: (3; +∞)."
+  },
+  {
+   "usul_id": 1053,
+   "usul": "Grafik nuqtasidan asosni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=logₐx grafigi (8;3) dan o'tadi. a ni toping. Yechim: logₐ8=3 ⇒ a³=8 ⇒ a=2. Javob: a=2."
+  },
+  {
+   "usul_id": 1043,
+   "usul": "Nuqtaning grafikka tegishliligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (−1; 1/4) nuqta y=4ˣ grafigidami? Yechim: 4⁻¹=1/4 ⇒ ha. Javob: ha."
+  },
+  {
+   "usul_id": 1054,
+   "usul": "Berilgan qiymatdan argumentni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=log₃x, y=2 bo'lganda x ni toping. Yechim: log₃x=2 ⇒ x=3²=9. Javob: x=9."
+  },
+  {
+   "usul_id": 1044,
+   "usul": "Berilgan qiymatdan ko'rsatkichni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: y=2ˣ, y=8 bo'lganda x ni toping. Yechim: 2ˣ=8=2³ ⇒ x=3. Javob: x=3."
+  },
+  {
+   "usul_id": 1055,
+   "usul": "Siljigan logarifm aniqlanish sohasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=log₂(x−3) aniqlanish sohasini toping. Yechim: x−3>0 ⇒ x>3 ⇒ D=(3; +∞). Javob: (3; +∞)."
+  },
+  {
+   "usul_id": 1056,
+   "usul": "Ko'rsatkichli funksiya bilan teskari bog'liqlik",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=log₂x va y=2ˣ o'zaro qanday? Yechim: o'zaro teskari; grafiklari y=x ga nisbatan simmetrik. Javob: o'zaro teskari funksiyalar."
+  }
+ ]
+}

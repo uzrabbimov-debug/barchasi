@@ -1,0 +1,113 @@
+{
+ "_meta": {
+  "mavzu_id": 200,
+  "mavzu": "Modulli tengsizliklar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 17
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 847,
+   "usul": "|x|<a ko'rinishi (a>0)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: |x|<5 ni yeching. Yechim: −5<x<5. Javob: x∈(−5;5)."
+  },
+  {
+   "usul_id": 856,
+   "usul": "Ikki tomonlama modul a<|x|<b",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1<|x|<4 ni yeching. Yechim: (x<−1 yoki x>1) va −4<x<4. Javob: x∈(−4;−1)∪(1;4)."
+  },
+  {
+   "usul_id": 848,
+   "usul": "|x|>a ko'rinishi (a>0)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: |x|≥3 ni yeching. Yechim: x≤−3 yoki x≥3. Javob: x∈(−∞;−3]∪[3;+∞)."
+  },
+  {
+   "usul_id": 857,
+   "usul": "a≤|x−c|≤b ko'rinishi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2≤|x−3|≤5 ni yeching. Yechim: (x≤1 yoki x≥5) va −2≤x≤8. Javob: x∈[−2;1]∪[5;8]."
+  },
+  {
+   "usul_id": 849,
+   "usul": "|ax+b|<c ko'rinishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: |2x−1|<5 ni yeching. Yechim: −5<2x−1<5 ⇒ −4<2x<6 ⇒ −2<x<3. Javob: x∈(−2;3)."
+  },
+  {
+   "usul_id": 858,
+   "usul": "Ikki modul yig'indisi |x−a|+|x−b|<c",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |x−1|+|x+2|<5 ni yeching. Yechim: kritik −2;1 bo'yicha ⇒ −3<x<2. Javob: x∈(−3;2)."
+  },
+  {
+   "usul_id": 850,
+   "usul": "|ax+b|>c ko'rinishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: |3x+2|≥4 ni yeching. Yechim: 3x+2≤−4 yoki 3x+2≥4 ⇒ x≤−2 yoki x≥2/3. Javob: x∈(−∞;−2]∪[2/3;+∞)."
+  },
+  {
+   "usul_id": 859,
+   "usul": "Ikki modul yig'indisi |x−a|+|x−b|>c",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |x−2|+|x+1|>5 ni yeching. Yechim: kritik −1;2 bo'yicha ⇒ x<−2 yoki x>3. Javob: x∈(−∞;−2)∪(3;+∞)."
+  },
+  {
+   "usul_id": 851,
+   "usul": "Maxsus hollar (|f|>0, |f|≤0)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: |x−3|>0 ni yeching. Yechim: modul faqat x=3 da nol ⇒ x≠3. Javob: x∈(−∞;3)∪(3;+∞)."
+  },
+  {
+   "usul_id": 860,
+   "usul": "|f(x)|≤|g(x)| keltirilgan kvadratga",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |2x−1|≤|x+3| ni yeching. Yechim: (2x−1)²≤(x+3)² ⇒ 3x²−10x−8≤0 ⇒ −2/3≤x≤4. Javob: x∈[−2/3;4]."
+  },
+  {
+   "usul_id": 852,
+   "usul": "|f(x)|<g(x) — o'ng tomon o'zgaruvchili",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |x−2|<x ni yeching. Yechim: −x<x−2<x ⇒ x>1 (o'ng qism −2<0 doim). Javob: x∈(1;+∞)."
+  },
+  {
+   "usul_id": 861,
+   "usul": "Modulli kasr |f/g|<1",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |(x−1)/(x+1)|<1 ni yeching. Yechim: (x−1)²<(x+1)² ⇒ −4x<0 ⇒ x>0. Javob: x∈(0;+∞)."
+  },
+  {
+   "usul_id": 853,
+   "usul": "|f(x)|>g(x) — o'ng tomon o'zgaruvchili",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |x−3|>x−1 ni yeching. Yechim: x−3<−(x−1) yoki x−3>x−1 (yolg'on) ⇒ 2x<4 ⇒ x<2. Javob: x∈(−∞;2)."
+  },
+  {
+   "usul_id": 862,
+   "usul": "Modul ichida kvadrat |x²−a|≤b",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |x²−5|≤4 ni yeching. Yechim: 1≤x²≤9 ⇒ 1≤|x|≤3. Javob: x∈[−3;−1]∪[1;3]."
+  },
+  {
+   "usul_id": 854,
+   "usul": "|f(x)|<|g(x)| — kvadratga ko'tarish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: |x−1|<|x+3| ni yeching. Yechim: (x−1)²<(x+3)² ⇒ −8x<8 ⇒ x>−1. Javob: x∈(−1;+∞)."
+  },
+  {
+   "usul_id": 863,
+   "usul": "Murakkab modulli butun yechimlar a<|x+c|≤b",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 3<|x+1|≤6 ning butun yechimlari? Yechim: (x<−4 yoki x>2) va −7≤x≤5 ⇒ −7,−6,−5,3,4,5. Javob: 6 ta."
+  },
+  {
+   "usul_id": 855,
+   "usul": "Modulli tengsizlik butun yechimlari",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: |x−2|≤3 ning butun yechimlari soni? Yechim: −1≤x≤5 ⇒ −1,0,1,2,3,4,5. Javob: 7 ta."
+  }
+ ]
+}

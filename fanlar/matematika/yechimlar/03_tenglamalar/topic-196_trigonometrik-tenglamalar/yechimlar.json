@@ -1,0 +1,179 @@
+{
+ "_meta": {
+  "mavzu_id": 196,
+  "mavzu": "Trigonometrik tenglamalar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 28
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 764,
+   "usul": "sin x=a — umumiy yechim",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: sin x=1/2 ni yeching. Yechim: arcsin(1/2)=π/6 ⇒ x=(−1)ⁿ·π/6+πn. Javob: x=(−1)ⁿ·π/6+πn, n∈Z."
+  },
+  {
+   "usul_id": 775,
+   "usul": "Kvadrat almashtirish t=sin x",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2sin²x−3sin x+1=0 ni yeching. Yechim: t=sin x: 2t²−3t+1=0⇒t=1; t=1/2⇒sin x=1⇒x=π/2+2πn; sin x=1/2⇒x=(−1)ⁿ·π/6+πn. Javob: x=π/2+2πn; x=(−1)ⁿ·π/6+πn, n∈Z."
+  },
+  {
+   "usul_id": 783,
+   "usul": "sin x=a — oraliqdagi ildizlar soni va yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x=1/2 tenglamaning [0;2π] oralig'idagi ildizlari sonini va yig'indisini toping. Yechim: x=π/6; x=5π/6. Soni 2, yig'indisi π/6+5π/6=π. Javob: 2 ta; yig'indi π."
+  },
+  {
+   "usul_id": 765,
+   "usul": "cos x=a — umumiy yechim",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: cos x=1/2 ni yeching. Yechim: arccos(1/2)=π/3 ⇒ x=±π/3+2πn. Javob: x=±π/3+2πn, n∈Z."
+  },
+  {
+   "usul_id": 776,
+   "usul": "sin²=1−cos² orqali bitta funksiyaga keltirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2cos²x+sin x−1=0 ni yeching. Yechim: 2(1−sin²x)+sin x−1=0⇒2sin²x−sin x−1=0; t=sin x: 2t²−t−1=0⇒t=1; t=−1/2⇒sin x=1⇒x=π/2+2πn; sin x=−1/2⇒x=(−1)^(n+1)·π/6+πn. Javob: x=π/2+2πn; x=(−1)^(n+1)·π/6+πn, n∈Z."
+  },
+  {
+   "usul_id": 784,
+   "usul": "cos x=a — oraliqdagi ildizlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: cos x=√2/2 tenglamaning [0;2π] oralig'idagi ildizlarini toping. Yechim: x=π/4; x=7π/4. Soni 2, yig'indisi π/4+7π/4=2π. Javob: 2 ta; yig'indi 2π."
+  },
+  {
+   "usul_id": 766,
+   "usul": "tg x=a — umumiy yechim",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: tg x=1 ni yeching. Yechim: arctg(1)=π/4 ⇒ x=π/4+πn. Javob: x=π/4+πn, n∈Z."
+  },
+  {
+   "usul_id": 777,
+   "usul": "Birinchi tartibli bir jinsli a·sin x+b·cos x=0",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: sin x−cos x=0 ni yeching. Yechim: cos x ga bo'lamiz: tg x−1=0⇒tg x=1⇒x=π/4+πn. Javob: x=π/4+πn, n∈Z."
+  },
+  {
+   "usul_id": 785,
+   "usul": "tg x=a — oraliqdagi ildizlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: tg x=1 tenglamaning [0;2π] oralig'idagi ildizlarini toping. Yechim: x=π/4; x=5π/4. Soni 2, yig'indisi π/4+5π/4=3π/2. Javob: 2 ta; yig'indi 3π/2."
+  },
+  {
+   "usul_id": 767,
+   "usul": "ctg x=a — umumiy yechim",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: ctg x=√3 ni yeching. Yechim: arcctg(√3)=π/6 ⇒ x=π/6+πn. Javob: x=π/6+πn, n∈Z."
+  },
+  {
+   "usul_id": 778,
+   "usul": "Ikkinchi tartibli bir jinsli (cos²x ga bo'lish)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: sin²x−3sin x cos x+2cos²x=0 ni yeching. Yechim: cos²x ga bo'lamiz: tg²x−3tg x+2=0⇒tg x=1; tg x=2⇒x=π/4+πn; x=arctg 2+πn. Javob: x=π/4+πn; x=arctg 2+πn, n∈Z."
+  },
+  {
+   "usul_id": 786,
+   "usul": "sin x=−1/2 — manfiy qiymat oraliqdagi ildizlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x=−1/2 tenglamaning [0;2π] oralig'idagi ildizlarini toping. Yechim: x=7π/6; x=11π/6. Soni 2, yig'indisi 7π/6+11π/6=3π. Javob: 2 ta; yig'indi 3π."
+  },
+  {
+   "usul_id": 768,
+   "usul": "sin x=1 (maxsus hol)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: sin x=1 ni yeching. Yechim: eng katta qiymat 1 faqat x=π/2+2πn da. Javob: x=π/2+2πn, n∈Z."
+  },
+  {
+   "usul_id": 779,
+   "usul": "Yordamchi burchak usuli a·sin x+b·cos x=c",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: sin x+cos x=1 ni yeching. Yechim: √2·sin(x+π/4)=1⇒sin(x+π/4)=√2/2⇒x+π/4=π/4+2πk yoki 3π/4+2πk⇒x=2πk; x=π/2+2πk. Javob: x=2πk; x=π/2+2πk, k∈Z."
+  },
+  {
+   "usul_id": 787,
+   "usul": "Maxsus qiymatda bitta ildiz (sin x=1)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: sin x=1 tenglamaning [0;2π) oralig'idagi ildizlari sonini toping. Yechim: faqat x=π/2. Soni 1. Javob: 1 ta (x=π/2)."
+  },
+  {
+   "usul_id": 769,
+   "usul": "cos x=−1 (maxsus hol)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: cos x=−1 ni yeching. Yechim: eng kichik qiymat −1 faqat x=π+2πn da. Javob: x=π+2πn, n∈Z."
+  },
+  {
+   "usul_id": 780,
+   "usul": "cos 2x formulasi bilan bir funksiyaga keltirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: cos 2x+cos x=0 ni yeching. Yechim: 2cos²x−1+cos x=0; t=cos x: 2t²+t−1=0⇒t=1/2; t=−1⇒cos x=1/2⇒x=±π/3+2πn; cos x=−1⇒x=π+2πn. Javob: x=±π/3+2πn; x=π+2πn, n∈Z."
+  },
+  {
+   "usul_id": 788,
+   "usul": "Umumiy yechimdan n ni tanlab oraliqni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x=π/6+2πn yechimning [0;4π] oralig'idagi ildizlarini toping. Yechim: n=0⇒π/6; n=1⇒13π/6; ikkalasi [0;4π] da. Soni 2. Javob: 2 ta (π/6; 13π/6)."
+  },
+  {
+   "usul_id": 770,
+   "usul": "sin x=0, cos x=0 (nol qiymatlar)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: cos x=0 ni yeching. Yechim: cos ordinata o'qida nol ⇒ x=π/2+πn. Javob: x=π/2+πn, n∈Z."
+  },
+  {
+   "usul_id": 781,
+   "usul": "To'liq bir jinsli (o'ng tomonni sin²+cos² bilan almashtirish)",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: 2sin²x+3sin x cos x+cos²x=1 ni yeching. Yechim: 1=sin²x+cos²x⇒sin²x+3sin x cos x=0⇒sin x(sin x+3cos x)=0⇒sin x=0⇒x=πn; tg x=−3⇒x=−arctg 3+πn. Javob: x=πn; x=−arctg 3+πn, n∈Z."
+  },
+  {
+   "usul_id": 789,
+   "usul": "[−π;π] kabi simmetrik oraliqdagi ildizlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x=1/2 tenglamaning [−π;π] oralig'idagi ildizlarini toping. Yechim: x=π/6; x=5π/6. Soni 2, yig'indisi π. Javob: 2 ta; yig'indi π."
+  },
+  {
+   "usul_id": 771,
+   "usul": "sin x=a, |a|>1 — yechim yo'q",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: sin x=2 ni yeching. Yechim: sin x hech qachon 1 dan katta bo'lmaydi. Javob: yechim yo'q."
+  },
+  {
+   "usul_id": 782,
+   "usul": "t=cos x almashtirish, |t|≤1 sharti bilan ildiz filtri",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2cos²x−cos x−1=0 ni yeching. Yechim: t=cos x: 2t²−t−1=0⇒t=1; t=−1/2⇒cos x=1⇒x=2πn; cos x=−1/2⇒x=±2π/3+2πn. Javob: x=2πn; x=±2π/3+2πn, n∈Z."
+  },
+  {
+   "usul_id": 790,
+   "usul": "Kvadrat trig tenglama ildizlari oraliqda (sin²x=1/2)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2sin²x−1=0 tenglamaning [0;π] oralig'idagi ildizlarini toping. Yechim: sin x=±√2/2, [0;π] da sin x≥0 ⇒ x=π/4; x=3π/4. Soni 2, yig'indisi π. Javob: 2 ta; yig'indi π."
+  },
+  {
+   "usul_id": 772,
+   "usul": "cos x=−1/2 (manfiy qiymat)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: cos x=−1/2 ni yeching. Yechim: arccos(−1/2)=2π/3 ⇒ x=±2π/3+2πn. Javob: x=±2π/3+2πn, n∈Z."
+  },
+  {
+   "usul_id": 791,
+   "usul": "cos 2x=a — argument 2x bo'lganda ildizlar soni ortadi",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: cos 2x=1/2 tenglamaning [0;2π) oralig'idagi ildizlarini toping. Yechim: 2x=±π/3+2πk⇒x=±π/6+πk; [0;2π): x=π/6; 5π/6; 7π/6; 11π/6. Soni 4, yig'indisi 4π. Javob: 4 ta; yig'indi 4π."
+  },
+  {
+   "usul_id": 773,
+   "usul": "sin x=−√3/2 (manfiy qiymat)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x=−√3/2 ni yeching. Yechim: arcsin(√3/2)=π/3 ⇒ x=(−1)^(n+1)·π/3+πn. Javob: x=(−1)^(n+1)·π/3+πn, n∈Z."
+  },
+  {
+   "usul_id": 774,
+   "usul": "tg x=−1 (manfiy qiymat)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: tg x=−1 ni yeching. Yechim: arctg(1)=π/4 ⇒ x=−π/4+πn. Javob: x=−π/4+πn, n∈Z."
+  }
+ ]
+}

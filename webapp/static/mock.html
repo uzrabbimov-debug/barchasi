@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Javob varaqasi</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="/css/mock.css">
+    <script src="/js/tg-auth.js"></script>
+</head>
+<body>
+
+<!-- ============ Kod kiritish ============ -->
+<section id="ekran-kod" class="ekran">
+    <div class="kod-quti">
+        <div class="kod-belgi">📋</div>
+        <h1>Javoblarni tekshirish</h1>
+        <p class="kod-izoh">Test kodini kiriting — u test e'lon qilingan postda bo'ladi.</p>
+        <input id="kod-input" class="kod-input" inputmode="numeric" placeholder="275"
+               autocomplete="off" maxlength="16">
+        <button id="kod-btn" class="asosiy-tugma">Ochish</button>
+        <div id="kod-xato" class="xato"></div>
+    </div>
+</section>
+
+<!-- ============ Ism va telefon ============ -->
+<!-- Havola bilan kelgan o'quvchi shu yerda ro'yxatdan o'tadi: botga
+     qaytib borish shart emas, test darhol boshlanadi. -->
+<section id="ekran-profil" class="ekran yashirin">
+    <div class="kod-quti">
+        <div class="kod-belgi">👤</div>
+        <h1>Bir qadam qoldi</h1>
+        <p class="kod-izoh">Ism reyting jadvalida ko'rinadi, telefon esa
+            natija va sertifikat masalasida kerak bo'ladi.</p>
+        <input id="profil-ism" class="kod-input" placeholder="Ism familiya"
+               autocomplete="name" maxlength="64">
+        <input id="profil-tel" class="kod-input" inputmode="tel"
+               placeholder="+998901234567" autocomplete="tel" maxlength="20">
+        <button id="profil-kontakt" class="ikkilamchi-tugma yashirin">
+            📱 Telegramdagi raqamim
+        </button>
+        <button id="profil-btn" class="asosiy-tugma">Saqlash va boshlash</button>
+        <div id="profil-xato" class="xato"></div>
+    </div>
+</section>
+
+<!-- ============ Javob varaqasi ============ -->
+<section id="ekran-varaqa" class="ekran yashirin">
+    <header class="sarlavha">
+        <div class="sarlavha-qator">
+            <span id="mock-nomi" class="mock-nomi"></span>
+            <span id="taymer" class="taymer"></span>
+        </div>
+        <div class="sarlavha-qator kichik">
+            <span id="fan-nomi"></span>
+            <span id="hisob"></span>
+        </div>
+        <div class="progress"><div id="progress-chiziq"></div></div>
+    </header>
+
+    <div id="varaqa" class="varaqa"></div>
+
+    <div class="pastki-panel">
+        <button id="yakun-btn" class="asosiy-tugma">🏁 Yakunlash</button>
+    </div>
+</section>
+
+<!-- ============ Ko'rib chiqish ============ -->
+<div id="korik" class="modal yashirin">
+    <div class="modal-quti">
+        <h2>Yakunlashdan oldin</h2>
+        <div id="korik-matn"></div>
+        <button id="korik-tasdiq" class="asosiy-tugma">Ha, yakunlansin</button>
+        <button id="korik-bekor" class="ikkilamchi-tugma">Davom etaman</button>
+    </div>
+</div>
+
+<!-- ============ Natija ============ -->
+<section id="ekran-natija" class="ekran yashirin">
+    <div id="natija-tana"></div>
+</section>
+
+<!-- ============ Javob klaviaturasi ============ -->
+<!-- Ikki ko'rinishi bor: matematik (tugmalar bilan, maydon readonly) va
+     tarix (telefon klaviaturasi + `oʻ gʻ ʼ` va rim raqamlari yordamchisi).
+     Qaysi biri — serverdan kelgan `mock.keyboard` hal qiladi. -->
+<div id="klaviatura" class="klaviatura yashirin">
+    <div class="klav-sarlavha">
+        <span id="klav-savol"></span>
+        <div class="klav-oʻng">
+            <button id="klav-matn" class="klav-rejim" title="Matn yozish">⌨️ matn</button>
+            <button id="klav-yopish" class="klav-yopish">✕</button>
+        </div>
+    </div>
+    <input id="klav-maydon" class="klav-maydon" autocomplete="off" readonly>
+    <div id="klav-tugmalar" class="klav-tugmalar"></div>
+    <button id="klav-tayyor" class="asosiy-tugma">Tayyor</button>
+</div>
+
+<script src="/js/mock.js?v=20261013"></script>
+<script src="/js/mock_ui.js"></script>
+</body>
+</html>

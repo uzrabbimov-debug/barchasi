@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#F4F5FA" id="meta-rang">
+    <title>UZZEHN — Milliy Sertifikatga tayyorgarlik</title>
+
+    <!-- Yagona dizayn tizimi (02.12.2026): eski 4 qatlam o‘rniga bitta fayl -->
+    <link rel="stylesheet" href="/css/uzzehn.css?v=12190114">
+    <link rel="stylesheet" href="/css/archa_panel.css">
+
+    <!-- KaTeX endi DANGASA yuklanadi (app.js → renderMath): formulasi bor
+         savol chiqqandagina. Tarix, geografiya va biologiya savollarida
+         ~280 KB skript umuman yuklanmaydi. -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="/js/tg-auth.js"></script>
+</head>
+<body>
+
+<div id="app">
+
+    <!-- ===== HOME ===== -->
+    <section class="page page-home active" data-page="home">
+        <div class="header">
+            <div class="header-bg-pattern"></div>
+            <div class="user-card">
+                <div class="user-avatar" id="user-avatar">👤</div>
+                <div class="user-info">
+                    <div class="user-greeting">Salom,</div>
+                    <div class="user-name" id="user-name">...</div>
+                    <div class="user-role-row">
+                        <span class="user-role" id="user-role">Bepul tarif</span>
+                        <span class="user-role" id="user-subject" hidden></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card stat-streak" onclick="haptic('light')">
+                    <div class="stat-emoji">🔥</div>
+                    <div class="stat-value" id="stat-streak">0</div>
+                    <div class="stat-label">kun ketma-ket</div>
+                </div>
+                <div class="stat-card stat-xp" onclick="openCoin()" role="button" aria-label="Zehan Coin balansi">
+                    <div class="stat-emoji">💎</div>
+                    <div class="stat-value" id="stat-xp">0</div>
+                    <div class="stat-label">Zehan Coin</div>
+                </div>
+                <div class="stat-card stat-acc">
+                    <div class="stat-emoji">🎯</div>
+                    <div class="stat-value" id="stat-acc">0%</div>
+                    <div class="stat-label">Aniqlik</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-card" id="daily-card" onclick="journeyStart()" role="button">
+            <div class="cta-emoji">🧭</div>
+            <div class="cta-text">
+                <div class="cta-title">O‘rganishni davom ettiring</div>
+                <div class="cta-subtitle" id="daily-info">Yuklanmoqda…</div>
+            </div>
+            <div class="cta-arrow">→</div>
+            <!-- O‘quv yo‘li: botdagi tartibning o‘zi — mavzu → nazariya → video → test → natija -->
+            <div class="v2-yol" aria-label="O‘quv yo‘li">
+                <div class="v2-yol-qadam hozir"><i>📚</i>Mavzu</div><span class="v2-yol-chiziq"></span>
+                <div class="v2-yol-qadam"><i>📖</i>Nazariya</div><span class="v2-yol-chiziq"></span>
+                <div class="v2-yol-qadam"><i>🎬</i>Video</div><span class="v2-yol-chiziq"></span>
+                <div class="v2-yol-qadam"><i>✍️</i>Test</div><span class="v2-yol-chiziq"></span>
+                <div class="v2-yol-qadam"><i>🏁</i>Natija</div>
+            </div>
+        </div>
+
+        <button class="ar-banner" onclick="archaOch()">
+            <span class="ar-yangi">YANGI</span>
+            <span class="ar-b-ikon">🎄</span>
+            <span class="ar-b-mat"><span class="ar-b-nom">Yangi yil archasi</span><span class="ar-b-sub">Milliy sertifikat mock savollari: tarix, fizika, geografiya, matematika — kim tepaga chiqadi?</span></span>
+            <span class="ar-b-btn">Kirish</span>
+        </button>
+
+        <div class="quick-actions">
+            <button class="quick-btn" onclick="navigate('mock')">
+                <div class="quick-icon">🎯</div>
+                <div class="quick-label">Mock test</div>
+            </button>
+            <!-- «Tutor» olib tashlandi: AI o'quvchiga javob bermaydi
+                 (02.09.2026 qarori). O'rniga o'quv oqimi — o'quvchi shu
+                 yerdan boshlaydi, xuddi botdagi «🚀 O'rganish» kabi. -->
+            <button class="quick-btn" onclick="journeyStart()">
+                <div class="quick-icon">🚀</div>
+                <div class="quick-label">O‘rganish</div>
+            </button>
+            <button class="quick-btn" onclick="navigate('leaderboard')">
+                <div class="quick-icon">🏆</div>
+                <div class="quick-label">Reyting</div>
+            </button>
+        </div>
+
+        <!-- 📚 Kitoblar: pastki panel 4 tugmali qoladi (5-si 360px da siqiladi) —
+             bo'lim bosh sahifadagi katta karta va Menyu orqali ochiladi. -->
+        <button class="ktb-bosh-karta" onclick="navigate('kitoblar')">
+            <span class="ktb-bosh-ikon">📚</span>
+            <span class="ktb-bosh-mat">
+                <span class="ktb-bosh-nom">Kitoblar</span>
+                <span class="ktb-bosh-sub" style="display:block">Darslik va qo‘llanmalarni o‘qing</span>
+            </span>
+            <span class="ktb-bosh-btn">Ochish</span>
+        </button>
+
+        <div class="section-title">
+            <span>📚 Mavzular</span>
+            <span class="section-link" onclick="navigate('topics')">Barchasi →</span>
+        </div>
+        <div class="topics-grid" id="topics-grid">
+            <div class="skeleton-loader"></div>
+        </div>
+
+        <div class="section-title">
+            <span>📊 Mavzular bo‘yicha natijangiz</span>
+        </div>
+        <div class="progress-list" id="progress-list">
+            <div class="empty-state">
+                <div class="empty-emoji">📝</div>
+                <div>Hali test ishlanmagan</div>
+                <button class="btn btn-primary btn-small" onclick="journeyStart()" style="margin-top:12px;">Boshlash</button>
+            </div>
+        </div>
+
+        <div class="section-title">
+            <span>⚠️ Zaif mavzular</span>
+        </div>
+        <div class="weak-topics" id="weak-topics">
+            <div class="empty-state">Kamida 5 ta savol ishlangan mavzular shu yerda ko‘rinadi</div>
+        </div>
+
+        <div class="premium-banner" id="premium-banner" onclick="showPremium()">
+            <div class="premium-content">
+                <div class="premium-emoji">💎</div>
+                <div>
+                    <div class="premium-title">Kurs a’zoligi — Premium</div>
+                    <div class="premium-sub">Video darslar • Nazariya • Har savolning yechimi</div>
+                </div>
+            </div>
+            <div class="premium-arrow">→</div>
+        </div>
+
+        <div class="admin-info">
+            👨‍💼 Admin: <a href="https://t.me/uzzehnadmin1" target="_blank">UZZEHN admin (@uzzehnadmin1)</a>
+        </div>
+    </section>
+
+    <!-- ===== TOPICS PAGE ===== -->
+    <section class="page page-topics" data-page="topics">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga()">←</button>
+            <h2>📚 Barcha mavzular</h2>
+        </div>
+        <div class="topics-grid topics-grid-full" id="topics-grid-full"></div>
+    </section>
+
+    <!-- ===== O'RGANISH (botdagi oqim) ===== -->
+    <section class="page page-journey" data-page="journey">
+        <div id="journey-root"><div class="loading">Yuklanmoqda…</div></div>
+    </section>
+
+    <!-- ===== TEST (eski erkin mashq) ===== -->
+    <section class="page page-test" data-page="test">
+        <div class="test-header">
+            <button class="btn-icon" onclick="exitTest()">←</button>
+            <div class="test-progress">
+                <div class="test-progress-text" id="test-progress-text">Savol 1</div>
+                <div class="test-progress-bar"><div class="test-progress-fill" id="test-progress-fill"></div></div>
+            </div>
+            <div class="test-timer" id="test-timer">⏱ 0s</div>
+        </div>
+
+        <div class="test-topic" id="test-topic">📚 Mavzu</div>
+
+        <!-- Mavzu videosi. Talab (06.09.2026): mavzu ochilganda o'sha
+             mavzuga yuklangan video shu yerda ochilsin. Video yo'q
+             bo'lsa blok yashirin qoladi. -->
+        <div class="mavzu-video" id="mavzu-video" hidden></div>
+        <div class="test-question math" id="test-question">Yuklanmoqda...</div>
+
+        <div class="test-options" id="test-options"></div>
+
+        <div class="test-feedback" id="test-feedback">
+            <div class="feedback-header" id="feedback-header"></div>
+            <div class="feedback-explanation math" id="feedback-explanation"></div>
+            <div class="feedback-actions">
+                <button class="btn btn-primary btn-full" onclick="nextQuestion()">
+                    <span>Keyingi savol</span>
+                    <span>→</span>
+                </button>
+                <button class="btn btn-ghost btn-full" onclick="finishSession()">🏁 Tugatish</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TEST RESULT ===== -->
+    <section class="page page-result" data-page="result">
+        <!-- Natija app.js → finishSession() da chiziladi: halqa, Zehan Coin,
+             xatolar tahlili, zaif mavzular va «takrorlash» yo‘li. -->
+        <div id="result-root"></div>
+    </section>
+
+    <!-- ===== LEADERBOARD ===== -->
+    <section class="page page-leaderboard" data-page="leaderboard">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga()">←</button>
+            <h2>🏆 Reyting</h2>
+        </div>
+        <div id="lb-ozim"></div>
+        <div id="lb-podium"></div>
+        <div class="leaderboard-list" id="leaderboard-list">
+            <div class="skeleton-loader"></div>
+        </div>
+    </section>
+
+    <!-- ===== PROFILE ===== -->
+    <section class="page page-profile" data-page="profile">
+        <div class="page-header">
+            <h2>👤 Profil</h2>
+        </div>
+        <div class="profile-card" id="profile-card"></div>
+        <div class="section-title"><span>📊 Mavzular bo'yicha</span></div>
+        <div class="profile-topics" id="profile-topics"></div>
+
+        <div class="section-title"><span>⚙️ Sozlamalar</span></div>
+        <div class="settings-list">
+            <div class="setting-item" onclick="openCoin()">
+                <div class="setting-icon">💎</div>
+                <div class="setting-label">Zehan Coin va daraja</div>
+                <div class="setting-value">›</div>
+            </div>
+            <div class="setting-item" onclick="toggleTheme()">
+                <div class="setting-icon">🌗</div>
+                <div class="setting-label">Mavzu (Dark/Light)</div>
+                <div class="setting-value" id="theme-value">Auto</div>
+            </div>
+            <div class="setting-item" onclick="openAdmin()">
+                <div class="setting-icon">💬</div>
+                <div class="setting-label">Admin bilan bog‘lanish</div>
+                <div class="setting-value">@uzzehnadmin1</div>
+            </div>
+            <div class="setting-item" onclick="showAbout()">
+                <div class="setting-icon">ℹ️</div>
+                <div class="setting-label">Dastur haqida</div>
+                <div class="setting-value">v1.0</div>
+            </div>
+        </div>
+
+        <div class="admin-info">
+            👨‍💼 Admin: <a href="https://t.me/uzzehnadmin1" target="_blank">UZZEHN admin (@uzzehnadmin1)</a>
+            <br>📞 +998 50 807 92 77
+        </div>
+    </section>
+
+    <!-- ===== TUTOR ===== -->
+    <section class="page page-tutor" data-page="tutor">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga()">←</button>
+            <h2>👨‍🏫 Tutor</h2>
+        </div>
+
+        <div class="tutor-premium-lock" id="tutor-lock">
+            <div class="lock-emoji">🔒</div>
+            <div class="lock-title">Premium funksiya</div>
+            <div class="lock-sub">Shaxsiy tutor bilan cheksiz suhbat — Premium tarifda mavjud</div>
+            <button class="btn btn-primary btn-full" onclick="showPremium()">💎 Premium olish</button>
+        </div>
+
+        <div class="tutor-container" id="tutor-container">
+            <div class="tutor-messages" id="tutor-messages">
+                <div class="tutor-msg tutor-msg-ai">
+                    <div class="tutor-avatar">👨‍🏫</div>
+                    <div class="tutor-bubble">
+                        Salom! Men matematika tutor'ingiz.<br><br>
+                        Menga matematika bo'yicha istalgan savol berishingiz mumkin. Misol:<br>
+                        • Trigonometriyada $\sin^2x + \cos^2x = ?$<br>
+                        • Limit qanday hisoblanadi?<br>
+                        • Hosila qoidalari
+                    </div>
+                </div>
+            </div>
+            <div class="tutor-input-row">
+                <input type="text" class="tutor-input" id="tutor-input" placeholder="Savolingizni yozing..." maxlength="500">
+                <button class="tutor-send-btn" onclick="sendTutorMessage()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ZEHAN COIN ===== -->
+    <section class="page page-coin" data-page="coin">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga()" aria-label="Orqaga">←</button>
+            <h2>💎 Zehan Coin</h2>
+        </div>
+        <div id="coin-root"></div>
+    </section>
+
+    <!-- ===== MOCK TEST INTRO ===== -->
+    <section class="page page-mock" data-page="mock">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga()">←</button>
+            <h2>🎯 Sinov imtihoni</h2>
+        </div>
+
+        <div class="mock-premium-lock" id="mock-lock" style="display:none;">
+            <div class="lock-emoji">🔒</div>
+            <div class="lock-title">Premium funksiya</div>
+            <div class="lock-sub">Vaqtli sinov imtihoni — Premium tarifda</div>
+            <button class="btn btn-primary btn-full" onclick="showPremium()">💎 Premium olish</button>
+        </div>
+
+        <div class="mock-intro" id="mock-intro">
+            <div class="mock-hero">
+                <div class="mock-hero-emoji">🎯</div>
+                <div class="mock-hero-title">Vaqtli sinov imtihoni</div>
+            </div>
+            <div class="mock-rules">
+                <div class="mock-rule">
+                    <div class="mock-rule-icon">📊</div>
+                    <div><b>10 ta savol</b> turli mavzulardan</div>
+                </div>
+                <div class="mock-rule">
+                    <div class="mock-rule-icon">⏱</div>
+                    <div><b>20 daqiqa</b> vaqt</div>
+                </div>
+                <div class="mock-rule">
+                    <div class="mock-rule-icon">🎓</div>
+                    <div>To‘g‘ri javoblar soni va foizi</div>
+                </div>
+                <div class="mock-rule">
+                    <div class="mock-rule-icon">📈</div>
+                    <div>Mavzular bo'yicha tahlil</div>
+                </div>
+            </div>
+            <button class="btn btn-primary btn-full btn-large" onclick="startMockInWebApp()">🚀 Boshlash</button>
+            <div class="mock-note">⚠️ Bot orqali to'liq versiya: <a href="javascript:openBotMock()">Bot'da ochish →</a></div>
+        </div>
+    </section>
+
+    <!-- ===== ADMIN ===== -->
+    <section class="page page-admin" data-page="admin">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga()">←</button>
+            <h2>👑 Boshqaruv</h2>
+        </div>
+
+        <div class="adm-tabs">
+            <button class="adm-tab active" data-tab="dash" onclick="admTab('dash')">📊 Umumiy</button>
+            <button class="adm-tab" data-tab="topics" onclick="admTab('topics')">📚 Mavzular</button>
+            <button class="adm-tab" data-tab="users" onclick="admTab('users')">👥 Odamlar</button>
+            <button class="adm-tab" data-tab="kitoblar" onclick="admTab('kitoblar'); kitobAdminYukla()">📖 Kitoblar</button>
+        </div>
+
+        <!-- Umumiy -->
+        <div class="adm-pane active" id="adm-dash">
+            <div class="adm-cards" id="adm-cards"><div class="skeleton-loader"></div></div>
+            <div class="adm-block">
+                <div class="adm-block-title">📈 Faollik (14 kun)</div>
+                <div class="adm-chart" id="adm-chart"></div>
+            </div>
+            <div class="adm-block">
+                <div class="adm-block-title">🎬 Kontent qoplami</div>
+                <div id="adm-coverage"></div>
+            </div>
+        </div>
+
+        <!-- Mavzular jadvali -->
+        <div class="adm-pane" id="adm-topics">
+            <div class="adm-toolbar">
+                <input class="adm-search" id="adm-tsearch" placeholder="Mavzu qidirish..." oninput="admRenderTopics()">
+                <select class="adm-select" id="adm-tfilter" onchange="admRenderTopics()">
+                    <option value="all">Barchasi</option>
+                    <option value="none">Videosi yo'q</option>
+                    <option value="ok">Videosi bor</option>
+                    <option value="notest">Testi yo'q</option>
+                </select>
+            </div>
+            <div class="adm-table-wrap"><table class="adm-table" id="adm-ttable"></table></div>
+        </div>
+
+        <!-- Foydalanuvchilar -->
+        <div class="adm-pane" id="adm-users">
+            <div class="adm-toolbar">
+                <input class="adm-search" id="adm-usearch" placeholder="Ism yoki @username..." oninput="admLoadUsersDebounced()">
+                <select class="adm-select" id="adm-ufilter" onchange="admLoadUsers()">
+                    <option value="all">Barchasi</option>
+                    <option value="members">Kurs a'zolari</option>
+                    <option value="active">Faol (7 kun)</option>
+                    <option value="experts">Mutaxassislar</option>
+                </select>
+            </div>
+            <div class="adm-table-wrap"><table class="adm-table" id="adm-utable"></table></div>
+        </div>
+
+        <!-- Kitoblar: qo'shish, nashr/qoralama, PDF almashtirish (versiya — eskisi saqlanadi) -->
+        <div class="adm-pane" id="adm-kitoblar">
+            <form class="ktb-adm-forma" onsubmit="event.preventDefault(); kitobAdmQosh(this)">
+                <label>Fan<select name="fan" id="ktb-adm-fan" required></select></label>
+                <label>Sinf<input name="sinf" type="number" min="1" max="11" inputmode="numeric"></label>
+                <label class="ktb-keng">Kitob nomi<input name="nom" required maxlength="255"></label>
+                <label class="ktb-keng">Izoh (ixtiyoriy)<input name="tavsif" maxlength="500"></label>
+                <label>Tartib<input name="tartib" type="number" value="0" inputmode="numeric"></label>
+                <label>Holat<select name="holat"><option value="draft">Qoralama</option><option value="published">Nashr</option></select></label>
+                <label class="ktb-keng">PDF<input name="pdf" type="file" accept="application/pdf" required></label>
+                <label class="ktb-keng">Muqova (ixtiyoriy — bo'lmasa PDF 1-sahifasi)<input name="muqova" type="file" accept="image/jpeg,image/png,image/webp"></label>
+                <button class="btn btn-primary ktb-keng" type="submit">➕ Kitob qo'shish</button>
+            </form>
+            <div id="ktb-adm-royxat"></div>
+        </div>
+    </section>
+
+    <!-- ===== KITOBLAR ===== -->
+    <section class="page page-kitoblar" data-page="kitoblar">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga()" aria-label="Orqaga">←</button>
+            <h2>📚 Kitoblar</h2>
+        </div>
+        <div class="section-title" id="ktb-davom-sarlavha" hidden><span>📖 DAVOM ETTIRISH</span></div>
+        <div class="ktb-davom-list" id="ktb-davom"></div>
+        <div class="ktb-fanlar" id="ktb-fanlar"><div class="skeleton-loader"></div></div>
+    </section>
+
+    <section class="page page-kitob-fan" data-page="kitob-fan">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga('kitoblar')" aria-label="Orqaga">←</button>
+            <h2 id="ktb-fan-sarlavha">📚</h2>
+        </div>
+        <div id="ktb-sinflar"><div class="skeleton-loader"></div></div>
+    </section>
+
+    <!-- ===== MENYU (botdagi ⚙️ Menyu bilan bir xil tarkib) ===== -->
+    <!-- ===== YANGI YIL ARCHASI ===== -->
+    <section class="page page-archa" data-page="archa">
+        <div class="ar-hero"><div class="ar-yulduz">⭐</div><h2>Yangi yil <span>archasi</span></h2>
+        <p>Har fanda bitta umumiy archa: 10 ta savolga javob bering va archa tepasiga chiqing. Natijangiz shu yerda ko‘rinadi.</p></div>
+        <div id="ar-ro"></div>
+        <div class="ar-yarat"><h3>✨ O‘z archangizni yarating</h3><p>Do‘stlaringiz yoki sinfingiz uchun alohida archa oching — havolani yuboring, kim ko‘p topsa, o‘sha tepada.</p>
+        <button class="ar-btn oq" style="--c:#D9962E" onclick="archaKir('/','🎄 Archa yaratish')">Archa yaratish</button></div>
+    </section>
+
+    <section class="page page-menyu" data-page="menyu">
+        <div class="page-header">
+            <h2>⚙️ Menyu</h2>
+        </div>
+        <div class="settings-list">
+            <div class="setting-item" onclick="navigate('leaderboard')">
+                <span class="setting-icon">🏆</span>
+                <span class="setting-label">Reyting</span>
+                <span class="setting-arrow">›</span>
+            </div>
+            <div class="setting-item" onclick="openCoin()">
+                <span class="setting-icon">💎</span>
+                <span class="setting-label">Zehan Coin</span>
+                <span class="setting-arrow">›</span>
+            </div>
+            <div class="setting-item" onclick="navigate('topics')">
+                <span class="setting-icon">📚</span>
+                <span class="setting-label">Barcha mavzular</span>
+                <span class="setting-arrow">›</span>
+            </div>
+            <div class="setting-item" onclick="navigate('kitoblar')">
+                <span class="setting-icon">📖</span>
+                <span class="setting-label">Kitoblar</span>
+                <span class="setting-arrow">›</span>
+            </div>
+            <div class="setting-item" onclick="navigate('mock')">
+                <span class="setting-icon">📝</span>
+                <span class="setting-label">Mock test</span>
+                <span class="setting-arrow">›</span>
+            </div>
+            <div class="setting-item" onclick="toggleTheme()">
+                <span class="setting-icon">🌗</span>
+                <span class="setting-label">Mavzu (yorug‘/qorong‘i)</span>
+                <span class="setting-arrow">›</span>
+            </div>
+            <div class="setting-item" id="menyu-tahlil"
+                 onclick="navigate('tahlil')" style="display:none;">
+                <span class="setting-icon">📉</span>
+                <span class="setting-label">Kim oqsayapti</span>
+                <span class="setting-arrow">›</span>
+            </div>
+            <div class="setting-item" id="menyu-admin"
+                 onclick="navigate('admin')" style="display:none;">
+                <span class="setting-icon">👑</span>
+                <span class="setting-label">Admin paneli</span>
+                <span class="setting-arrow">›</span>
+            </div>
+        </div>
+        <div class="section-title"><span>ℹ️ Yordam</span></div>
+        <div class="help-box" id="menyu-yordam"></div>
+    </section>
+
+    <!-- ===== MUTAXASSIS TAHLILI ===== -->
+    <!-- Botdagi «Kim oqsayapti» va «Zaif savollar» kesimlari.
+         Telegram xabarida uzun ro'yxat o'qilmaydi — bu yerda jadval. -->
+    <section class="page page-tahlil" data-page="tahlil">
+        <div class="page-header">
+            <button class="btn-icon" onclick="orqaga('menyu')">←</button>
+            <h2>📉 Tahlil</h2>
+        </div>
+        <div class="adm-tabs">
+            <button class="adm-tab active" data-tab="oqsayotganlar"
+                    onclick="tahlilTab('oqsayotganlar')">📉 Kim oqsayapti</button>
+            <button class="adm-tab" data-tab="savollar"
+                    onclick="tahlilTab('savollar')">🧪 Zaif savollar</button>
+        </div>
+        <div id="tahlil-root"><div class="skeleton-loader"></div></div>
+    </section>
+
+    <!-- ===== BOTTOM NAV ===== -->
+    <nav class="bottom-nav" aria-label="Asosiy bo‘limlar">
+            <button class="nav-item active" data-target="home" onclick="navigate('home')">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Bosh sahifa</span>
+            </button>
+            <button class="nav-item" data-target="journey" onclick="journeyStart()">
+                <span class="nav-icon">🚀</span>
+                <span class="nav-label">O‘rganish</span>
+            </button>
+            <button class="nav-item" data-target="profile" onclick="navigate('profile')">
+                <span class="nav-icon">📈</span>
+                <span class="nav-label">Rivojim</span>
+            </button>
+            <button class="nav-item" data-target="menyu" onclick="navigate('menyu')">
+                <span class="nav-icon">☰</span>
+                <span class="nav-label">Menyu</span>
+            </button>
+        </nav>
+
+</div>
+
+<!-- 📖 Kitob o'quvchi (to'liq ekran). Yuklab olish / ulashish / asl PDF tugmalari ATAYLAB yo'q. -->
+<div class="ktb-reader" id="ktb-reader" hidden>
+    <div class="ktb-r-tepa">
+        <button class="btn-icon" id="ktb-r-orqaga" aria-label="Kitoblarga qaytish">←</button>
+        <div class="ktb-r-nom" id="ktb-r-nom"></div>
+        <div class="ktb-r-hisob" id="ktb-r-hisob"></div>
+    </div>
+    <div class="ktb-sahifalar" id="ktb-sahifalar"></div>
+    <div class="ktb-r-past">
+        <button id="ktb-r-oldingi" aria-label="Oldingi sahifa">‹</button>
+        <div class="ktb-r-zoomlar">
+            <button id="ktb-r-kichik" aria-label="Kichiklashtirish">−</button>
+            <button id="ktb-r-zoom" aria-label="100% ga qaytarish">100%</button>
+            <button id="ktb-r-katta" aria-label="Kattalashtirish">+</button>
+        </div>
+        <button id="ktb-r-keyingi" aria-label="Keyingi sahifa">›</button>
+    </div>
+</div>
+
+<!-- Toast notifications -->
+<div id="toast" class="toast"></div>
+
+<!-- About modal -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <div class="modal-close" onclick="closeModal()">×</div>
+        <div id="modal-body"></div>
+    </div>
+</div>
+
+<!-- Brand updated: USTOZ (no AI mentioned) -->
+
+<script src="/js/app.js?v=12190102"></script>
+<script src="/js/journey.js?v=12190114"></script>
+<script src="/js/kitoblar.js?v=12190114"></script>
+<script src="/js/v2.js"></script>
+<script src="/js/archa_panel.js"></script>
+<div class="ar-ovl" id="ar-ovl"><div class="ar-ovl-bar"><span id="ar-ovl-nom">🎄 Yangi yil archasi</span><button onclick="archaYop()" aria-label="Yopish">✕</button></div><iframe id="ar-ifr" title="Yangi yil archasi"></iframe></div>
+</body>
+</html>

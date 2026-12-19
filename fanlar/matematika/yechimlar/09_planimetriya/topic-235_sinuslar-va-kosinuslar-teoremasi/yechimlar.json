@@ -1,0 +1,1528 @@
+{
+ "_meta": {
+  "mavzu_id": 235,
+  "mavzu": "Sinuslar va kosinuslar teoremasi",
+  "kitob_yechimi": 105,
+  "usul_namunasi": 27
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 42477,
+   "kitob": "IDC Geometriya",
+   "raqam": "1",
+   "savol": "$AC\\perp AB$; $AB=4$; $\\angle ABC=45^\\circ$; $BC=x=?$",
+   "javob": "$4\\sqrt2$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $AB=4$, $\\angle ABC=45^\\circ$, $A$ da to'g'ri burchak. Topish kerak: $BC$.",
+    "$BC=\\dfrac{AB}{\\cos45^\\circ}=4\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42478,
+   "kitob": "IDC Geometriya",
+   "raqam": "2",
+   "savol": "$AC\\perp AB$; $AC=6$; $\\angle ABC=45^\\circ$; $BC=x=?$",
+   "javob": "$6\\sqrt2$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $AC=6$, $\\angle ABC=45^\\circ$. Topish kerak: $BC$.",
+    "$\\angle ABC=45^\\circ$ da $AB=AC=6$.",
+    "$BC=6\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42479,
+   "kitob": "IDC Geometriya",
+   "raqam": "3",
+   "savol": "$AC\\perp AB$; $BC=12$; $\\angle ABC=45^\\circ$; $AC=x=?$",
+   "javob": "$6\\sqrt2$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $BC=12$, $\\angle ABC=45^\\circ$. Topish kerak: $AC$.",
+    "$AC=BC\\cdot\\sin45^\\circ=6\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42480,
+   "kitob": "IDC Geometriya",
+   "raqam": "4",
+   "savol": "$AC\\perp CB$; $AB=16$; $\\angle CAB=45^\\circ$; $AC=x=?$",
+   "javob": "$8\\sqrt2$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $AB=16$, $\\angle CAB=45^\\circ$. Topish kerak: $AC$.",
+    "$AC=AB\\cos45^\\circ=8\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42481,
+   "kitob": "IDC Geometriya",
+   "raqam": "5",
+   "savol": "$AC\\perp CB$; $AC=4$; $\\angle CBA=30^\\circ$; $AB=x=?$",
+   "javob": "$8$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $AC=4$, $\\angle CBA=30^\\circ$. Topish kerak: $AB$.",
+    "$AB=\\dfrac{AC}{\\sin30^\\circ}=8$."
+   ]
+  },
+  {
+   "savol_id": 42482,
+   "kitob": "IDC Geometriya",
+   "raqam": "6",
+   "savol": "$AC\\perp CB$; $AC=6$; $\\angle CBA=30^\\circ$; $AB=x=?$",
+   "javob": "$12$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $AC=6$, $\\angle CBA=30^\\circ$. Topish kerak: $AB$.",
+    "$AB=\\dfrac{6}{0{,}5}=12$."
+   ]
+  },
+  {
+   "savol_id": 42483,
+   "kitob": "IDC Geometriya",
+   "raqam": "7",
+   "savol": "$AC\\perp CB$; $BC=4\\sqrt3$; $\\angle BAC=60^\\circ$; $AB=x=?$",
+   "javob": "$8$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $BC=4\\sqrt3$, $\\angle BAC=60^\\circ$. Topish kerak: $AB$.",
+    "$AB=\\dfrac{BC}{\\sin60^\\circ}=\\dfrac{4\\sqrt3}{\\frac{\\sqrt3}{2}}=8$."
+   ]
+  },
+  {
+   "savol_id": 42484,
+   "kitob": "IDC Geometriya",
+   "raqam": "8",
+   "savol": "$AC\\perp CB$; $AB=18$; $\\angle ABC=30^\\circ$; $BC=x=?$",
+   "javob": "$9\\sqrt3$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $AB=18$, $\\angle ABC=30^\\circ$. Topish kerak: $BC$.",
+    "$BC=AB\\cos30^\\circ=9\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42485,
+   "kitob": "IDC Geometriya",
+   "raqam": "9",
+   "savol": "$AC\\perp CB$; $AC=12$; $\\angle BAC=60^\\circ$; $BC=x=?$",
+   "javob": "$12\\sqrt3$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $AC=12$, $\\angle BAC=60^\\circ$. Topish kerak: $BC$.",
+    "$BC=AC\\cdot\\tg60^\\circ=12\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42486,
+   "kitob": "IDC Geometriya",
+   "raqam": "10",
+   "savol": "$AC\\perp CB$; $BC=24$; $\\angle BAC=60^\\circ$; $AC=x=?$",
+   "javob": "$8\\sqrt3$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: $BC=24$, $\\angle BAC=60^\\circ$. Topish kerak: $AC$.",
+    "$AC=\\dfrac{BC}{\\tg60^\\circ}=\\dfrac{24}{\\sqrt3}=8\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42487,
+   "kitob": "IDC Geometriya",
+   "raqam": "11",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $AD=2$; $\\angle CAB=45^\\circ$; $CB=x=?$",
+   "javob": "$2\\sqrt2$",
+   "usul_id": 10265,
+   "qadamlar": [
+    "Berilgan: $CD\\perp AB$, $AD=2$, $\\angle CAB=45^\\circ$. Topish kerak: $CB$.",
+    "$AC=\\dfrac{AD}{\\cos45^\\circ}=2\\sqrt2$.",
+    "$\\angle ABC=45^\\circ$, demak $CB=AC=2\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42488,
+   "kitob": "IDC Geometriya",
+   "raqam": "12",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $CD=3$; $\\angle CAB=45^\\circ$; $AB=?$",
+   "javob": "$6$",
+   "usul_id": 10265,
+   "qadamlar": [
+    "Berilgan: $CD=3$, $\\angle CAB=45^\\circ$. Topish kerak: $AB$.",
+    "$AD=CD=3$ va $DB=CD=3$ (ikkala burchak $45^\\circ$).",
+    "$AB=6$."
+   ]
+  },
+  {
+   "savol_id": 42489,
+   "kitob": "IDC Geometriya",
+   "raqam": "13",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $CD=6$; $\\angle ABC=30^\\circ$; $AC=x=?$",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10265,
+   "qadamlar": [
+    "Berilgan: $CD=6$, $\\angle ABC=30^\\circ$. Topish kerak: $AC$.",
+    "$CB=\\dfrac{CD}{\\sin30^\\circ}=12$.",
+    "$AC=CB\\cdot\\tg30^\\circ=\\dfrac{12}{\\sqrt3}=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42490,
+   "kitob": "IDC Geometriya",
+   "raqam": "14",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $AC=6$; $\\angle ABC=30^\\circ$; $CD=x=?$",
+   "javob": "$3\\sqrt3$",
+   "usul_id": 10265,
+   "qadamlar": [
+    "Berilgan: $AC=6$, $\\angle ABC=30^\\circ$. Topish kerak: $CD$.",
+    "$AB=\\dfrac{AC}{\\sin30^\\circ}=12$, $CB=6\\sqrt3$.",
+    "$CD=\\dfrac{AC\\cdot CB}{AB}=\\dfrac{6\\cdot6\\sqrt3}{12}=3\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42491,
+   "kitob": "IDC Geometriya",
+   "raqam": "15",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $CD=12$; $\\angle ABC=30^\\circ$; $BD=x=?$",
+   "javob": "$12\\sqrt3$",
+   "usul_id": 10265,
+   "qadamlar": [
+    "Berilgan: $CD=12$, $\\angle ABC=30^\\circ$. Topish kerak: $BD$.",
+    "$BD=\\dfrac{CD}{\\tg30^\\circ}=12\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42492,
+   "kitob": "IDC Geometriya",
+   "raqam": "16",
+   "savol": "$AC\\perp CB$; $AC=2-\\sqrt3$; $\\angle ABC=15^\\circ$; $CB=x=?$",
+   "javob": "$1$",
+   "usul_id": 10263,
+   "qadamlar": [
+    "Berilgan: $AC=2-\\sqrt3$, $\\angle ABC=15^\\circ$. Topish kerak: $CB$.",
+    "$\\tg15^\\circ=2-\\sqrt3$.",
+    "$CB=\\dfrac{AC}{\\tg15^\\circ}=1$."
+   ]
+  },
+  {
+   "savol_id": 42493,
+   "kitob": "IDC Geometriya",
+   "raqam": "17",
+   "savol": "$AC\\perp CB$; $BC=6+3\\sqrt3$; $\\angle ABC=15^\\circ$; $AC=x=?$",
+   "javob": "$3$",
+   "usul_id": 10263,
+   "qadamlar": [
+    "Berilgan: $BC=6+3\\sqrt3$, $\\angle ABC=15^\\circ$. Topish kerak: $AC$.",
+    "$AC=BC\\cdot\\tg15^\\circ=(6+3\\sqrt3)(2-\\sqrt3)=3$."
+   ]
+  },
+  {
+   "savol_id": 42494,
+   "kitob": "IDC Geometriya",
+   "raqam": "18",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $CD=2$; $\\angle ABC=15^\\circ$; $AB=?$",
+   "javob": "$8$",
+   "usul_id": 10263,
+   "qadamlar": [
+    "Berilgan: $CD=2$, $\\angle ABC=15^\\circ$. Topish kerak: $AB$.",
+    "$AD=CD\\cdot\\tg15^\\circ$ emas: $AD=\\dfrac{CD}{\\tg75^\\circ}$ va $DB=\\dfrac{CD}{\\tg15^\\circ}$.",
+    "$AB=2(\\tg15^\\circ+\\tg75^\\circ)=2(2-\\sqrt3+2+\\sqrt3)=8$."
+   ]
+  },
+  {
+   "savol_id": 42495,
+   "kitob": "IDC Geometriya",
+   "raqam": "19",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $AB=12$; $\\angle BAC=75^\\circ$; $CD=x=?$",
+   "javob": "$3$",
+   "usul_id": 10265,
+   "qadamlar": [
+    "Berilgan: $AB=12$, $\\angle BAC=75^\\circ$. Topish kerak: $CD$.",
+    "$CD=AB\\sin75^\\circ\\cos75^\\circ=\\dfrac{AB}{2}\\sin150^\\circ$.",
+    "$CD=6\\cdot0{,}5=3$."
+   ]
+  },
+  {
+   "savol_id": 42496,
+   "kitob": "IDC Geometriya",
+   "raqam": "20",
+   "savol": "$AC\\perp CB$; $CD\\perp AB$; $CD=3$; $\\angle BAC=75^\\circ$; $AB=?$",
+   "javob": "$12$",
+   "usul_id": 10265,
+   "qadamlar": [
+    "Berilgan: $CD=3$, $\\angle BAC=75^\\circ$. Topish kerak: $AB$.",
+    "$CD=\\dfrac{AB}{2}\\sin150^\\circ=\\dfrac{AB}{4}$.",
+    "$AB=12$."
+   ]
+  },
+  {
+   "savol_id": 42497,
+   "kitob": "IDC Geometriya",
+   "raqam": "21",
+   "savol": "$\\angle BAC=30^\\circ$; $\\angle BCA=45^\\circ$; $BC=4\\sqrt2$; $AB=x=?$",
+   "javob": "$8$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=30^\\circ$, $\\angle BCA=45^\\circ$, $BC=4\\sqrt2$. Topish kerak: $AB$.",
+    "Sinuslar teoremasi bo'yicha: $\\dfrac{AB}{\\sin C}=\\dfrac{BC}{\\sin A}$.",
+    "$AB=8$."
+   ]
+  },
+  {
+   "savol_id": 42498,
+   "kitob": "IDC Geometriya",
+   "raqam": "22",
+   "savol": "$\\angle BAC=30^\\circ$; $\\angle BCA=45^\\circ$; $AB=6$; $BC=x=?$",
+   "javob": "$3\\sqrt2$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=30^\\circ$, $\\angle BCA=45^\\circ$, $AB=6$. Topish kerak: $BC$.",
+    "Sinuslar teoremasi bo'yicha: $BC=\\dfrac{AB\\sin A}{\\sin C}=\\dfrac{6\\cdot0{,}5}{\\frac{\\sqrt2}{2}}$.",
+    "$BC=3\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42499,
+   "kitob": "IDC Geometriya",
+   "raqam": "23",
+   "savol": "$\\angle BAC=60^\\circ$; $\\angle BCA=45^\\circ$; $AB=2\\sqrt2$; $BC=x=?$",
+   "javob": "$2\\sqrt3$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=60^\\circ$, $\\angle BCA=45^\\circ$, $AB=2\\sqrt2$. Topish kerak: $BC$.",
+    "Sinuslar teoremasi bo'yicha: $BC=\\dfrac{AB\\sin A}{\\sin C}$.",
+    "$BC=2\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42500,
+   "kitob": "IDC Geometriya",
+   "raqam": "24",
+   "savol": "$\\angle BAC=60^\\circ$; $\\angle BCA=45^\\circ$; $BC=6\\sqrt3$; $AB=x=?$",
+   "javob": "$6\\sqrt2$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=60^\\circ$, $\\angle BCA=45^\\circ$, $BC=6\\sqrt3$. Topish kerak: $AB$.",
+    "Sinuslar teoremasi bo'yicha: $AB=\\dfrac{BC\\sin C}{\\sin A}$.",
+    "$AB=6\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42501,
+   "kitob": "IDC Geometriya",
+   "raqam": "25",
+   "savol": "$\\angle BAC=60^\\circ$; $\\angle ABC=75^\\circ$; $AB=4\\sqrt2$; $BC=x=?$",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=60^\\circ$, $\\angle ABC=75^\\circ$, $AB=4\\sqrt2$. Topish kerak: $BC$.",
+    "Sinuslar teoremasi bo'yicha: $BC=\\dfrac{AB\\sin A}{\\sin C}$.",
+    "$\\angle BCA=45^\\circ$, $BC=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42502,
+   "kitob": "IDC Geometriya",
+   "raqam": "26",
+   "savol": "$\\angle ACB=45^\\circ$; $\\angle ABC=75^\\circ$; $AB=3\\sqrt2$; $BC=x=?$",
+   "javob": "$3\\sqrt3$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle ACB=45^\\circ$, $\\angle ABC=75^\\circ$, $AB=3\\sqrt2$. Topish kerak: $BC$.",
+    "Sinuslar teoremasi bo'yicha: $BC=\\dfrac{AB\\sin A}{\\sin C}$.",
+    "$\\angle BAC=60^\\circ$, $BC=3\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42503,
+   "kitob": "IDC Geometriya",
+   "raqam": "27",
+   "savol": "$\\angle ACB=45^\\circ$; $\\angle BAC=15^\\circ$; $AB=8\\sqrt2$; $AC=x=?$",
+   "javob": "$8\\sqrt3$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle ACB=45^\\circ$, $\\angle BAC=15^\\circ$, $AB=8\\sqrt2$. Topish kerak: $AC$.",
+    "Sinuslar teoremasi bo'yicha: $AC=\\dfrac{AB\\sin B}{\\sin C}$.",
+    "$\\angle ABC=120^\\circ$, $AC=8\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42504,
+   "kitob": "IDC Geometriya",
+   "raqam": "28",
+   "savol": "$\\angle ACB=45^\\circ$; $\\angle BAC=15^\\circ$; $AC=12\\sqrt3$; $AB=x=?$",
+   "javob": "$12\\sqrt2$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle ACB=45^\\circ$, $\\angle BAC=15^\\circ$, $AC=12\\sqrt3$. Topish kerak: $AB$.",
+    "Sinuslar teoremasi bo'yicha: $AB=\\dfrac{AC\\sin C}{\\sin B}$.",
+    "$\\angle ABC=120^\\circ$, $AB=12\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42505,
+   "kitob": "IDC Geometriya",
+   "raqam": "29",
+   "savol": "$\\angle ABC=30^\\circ$; $\\angle BAC=15^\\circ$; $AB=16\\sqrt2$; $AC=x=?$",
+   "javob": "$16$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=30^\\circ$, $\\angle BAC=15^\\circ$, $AB=16\\sqrt2$. Topish kerak: $AC$.",
+    "Sinuslar teoremasi bo'yicha: $AC=\\dfrac{AB\\sin B}{\\sin C}$.",
+    "$\\angle ACB=135^\\circ$, $AC=16$."
+   ]
+  },
+  {
+   "savol_id": 42506,
+   "kitob": "IDC Geometriya",
+   "raqam": "30",
+   "savol": "$\\angle ACB=30^\\circ$; $\\angle BAC=15^\\circ$; $AC=7\\sqrt2$; $AB=x=?$",
+   "javob": "$7$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle ACB=30^\\circ$, $\\angle BAC=15^\\circ$, $AC=7\\sqrt2$. Topish kerak: $AB$.",
+    "Sinuslar teoremasi bo'yicha: $AB=\\dfrac{AC\\sin C}{\\sin B}$.",
+    "$\\angle ABC=135^\\circ$, $AB=7$."
+   ]
+  },
+  {
+   "savol_id": 42507,
+   "kitob": "IDC Geometriya",
+   "raqam": "31",
+   "savol": "$AB=16$; $AC=10$; $\\angle BAC=60^\\circ$; $BC=x=?$",
+   "javob": "$14$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AB=16$, $AC=10$, $\\angle BAC=60^\\circ$. Topish kerak: $BC$.",
+    "Kosinuslar teoremasi bo'yicha: $BC^2=256+100-160=196$, $BC=14$."
+   ]
+  },
+  {
+   "savol_id": 42508,
+   "kitob": "IDC Geometriya",
+   "raqam": "32",
+   "savol": "$AB=4$; $AC=8$; $\\angle BAC=60^\\circ$; $BC=x=?$",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AB=4$, $AC=8$, $\\angle BAC=60^\\circ$. Topish kerak: $BC$.",
+    "Kosinuslar teoremasi bo'yicha: $BC^2=16+64-32=48$, $BC=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42509,
+   "kitob": "IDC Geometriya",
+   "raqam": "33",
+   "savol": "$AC=6$; $BC=3$; $\\angle BCA=120^\\circ$; $AB=x=?$",
+   "javob": "$3\\sqrt7$",
+   "usul_id": 1513,
+   "qadamlar": [
+    "Berilgan: $AC=6$, $BC=3$, $\\angle BCA=120^\\circ$. Topish kerak: $AB$.",
+    "Kosinuslar teoremasi bo'yicha: $AB^2=36+9+18=63$, $AB=3\\sqrt7$."
+   ]
+  },
+  {
+   "savol_id": 42510,
+   "kitob": "IDC Geometriya",
+   "raqam": "34",
+   "savol": "$AC=4$; $BC=6$; $\\angle BCA=120^\\circ$; $AB=x=?$",
+   "javob": "$2\\sqrt{19}$",
+   "usul_id": 1513,
+   "qadamlar": [
+    "Berilgan: $AC=4$, $BC=6$, $\\angle BCA=120^\\circ$. Topish kerak: $AB$.",
+    "Kosinuslar teoremasi bo'yicha: $AB^2=16+36+24=76$, $AB=2\\sqrt{19}$."
+   ]
+  },
+  {
+   "savol_id": 42511,
+   "kitob": "IDC Geometriya",
+   "raqam": "35",
+   "savol": "$AC=4$; $AB=2\\sqrt2$; $\\angle BAC=45^\\circ$; $BC=x=?$",
+   "javob": "$2\\sqrt2$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AC=4$, $AB=2\\sqrt2$, $\\angle BAC=45^\\circ$. Topish kerak: $BC$.",
+    "Kosinuslar teoremasi bo'yicha: $BC^2=8+16-16=8$, $BC=2\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42512,
+   "kitob": "IDC Geometriya",
+   "raqam": "36",
+   "savol": "$AC=6$; $AB=4\\sqrt2$; $\\angle BAC=45^\\circ$; $BC=x=?$",
+   "javob": "$2\\sqrt5$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AC=6$, $AB=4\\sqrt2$, $\\angle BAC=45^\\circ$. Topish kerak: $BC$.",
+    "Kosinuslar teoremasi bo'yicha: $BC^2=32+36-48=20$, $BC=2\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 42513,
+   "kitob": "IDC Geometriya",
+   "raqam": "37",
+   "savol": "$AC=7$; $AB=3\\sqrt2$; $\\angle BAC=45^\\circ$; $BC=x=?$",
+   "javob": "$5$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AC=7$, $AB=3\\sqrt2$, $\\angle BAC=45^\\circ$. Topish kerak: $BC$.",
+    "Kosinuslar teoremasi bo'yicha: $BC^2=18+49-42=25$, $BC=5$."
+   ]
+  },
+  {
+   "savol_id": 42514,
+   "kitob": "IDC Geometriya",
+   "raqam": "38",
+   "savol": "$AB=8$; $AC=8\\sqrt3$; $\\angle BAC=30^\\circ$; $BC=x=?$",
+   "javob": "$8$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AB=8$, $AC=8\\sqrt3$, $\\angle BAC=30^\\circ$. Topish kerak: $BC$.",
+    "Kosinuslar teoremasi bo'yicha: $BC^2=64+192-192=64$, $BC=8$."
+   ]
+  },
+  {
+   "savol_id": 42515,
+   "kitob": "IDC Geometriya",
+   "raqam": "39",
+   "savol": "$AB=6$; $AC=6\\sqrt3$; $\\angle BAC=30^\\circ$; $BC=x=?$",
+   "javob": "$6$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AB=6$, $AC=6\\sqrt3$, $\\angle BAC=30^\\circ$. Topish kerak: $BC$.",
+    "Kosinuslar teoremasi bo'yicha: $BC^2=36+108-108=36$, $BC=6$."
+   ]
+  },
+  {
+   "savol_id": 42516,
+   "kitob": "IDC Geometriya",
+   "raqam": "40",
+   "savol": "$BC=4$; $AB=4\\sqrt3$; $\\angle ABC=150^\\circ$; $AC=x=?$",
+   "javob": "$4\\sqrt7$",
+   "usul_id": 1513,
+   "qadamlar": [
+    "Berilgan: $BC=4$, $AB=4\\sqrt3$, $\\angle ABC=150^\\circ$. Topish kerak: $AC$.",
+    "Kosinuslar teoremasi bo'yicha: $AC^2=48+16+48=112$, $AC=4\\sqrt7$."
+   ]
+  },
+  {
+   "savol_id": 42517,
+   "kitob": "IDC Geometriya",
+   "raqam": "41",
+   "savol": "$AB\\perp BC$; $DE\\perp AC$; $\\angle BAC=60^\\circ$; $BD=4$; $DE=4$; $AB=x=?$",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=60^\\circ$, $BD=4$, $DE=4$. Topish kerak: $AB$.",
+    "$\\angle ACB=30^\\circ$; $DEC$ da $DC=\\dfrac{DE}{\\sin30^\\circ}=8$.",
+    "$BC=BD+DC=12$.",
+    "$AB=BC\\cdot\\tg30^\\circ=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42518,
+   "kitob": "IDC Geometriya",
+   "raqam": "42",
+   "savol": "$AB\\perp BC$; $DE\\perp AC$; $\\angle BAC=60^\\circ$; $BD=2$; $DE=5$; $AB=x=?$",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $BD=2$, $DE=5$. Topish kerak: $AB$.",
+    "$DC=\\dfrac{5}{0{,}5}=10$, $BC=12$.",
+    "$AB=\\dfrac{12}{\\sqrt3}=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42519,
+   "kitob": "IDC Geometriya",
+   "raqam": "43",
+   "savol": "$AB\\perp AC$; $DC\\perp BC$; $\\angle CDB=60^\\circ$; $BD=24$; $AB=x=?$",
+   "javob": "$18$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle CDB=60^\\circ$, $BD=24$. Topish kerak: $AB$.",
+    "$DCB$ da $\\angle DBC=30^\\circ$, $BC=24\\cos30^\\circ=12\\sqrt3$.",
+    "$AB=BC\\cos30^\\circ=18$."
+   ]
+  },
+  {
+   "savol_id": 42520,
+   "kitob": "IDC Geometriya",
+   "raqam": "44",
+   "savol": "$AB\\perp AC$; $CD\\perp DB$; $\\angle CBA=\\angle CBD=30^\\circ$; $BD=6\\sqrt3$; $AC=x=?$",
+   "javob": "$6$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle CBA=\\angle CBD=30^\\circ$, $BD=6\\sqrt3$. Topish kerak: $AC$.",
+    "$BDC$ da $BC=\\dfrac{BD}{\\cos30^\\circ}=12$.",
+    "$AC=BC\\sin30^\\circ=6$."
+   ]
+  },
+  {
+   "savol_id": 42521,
+   "kitob": "IDC Geometriya",
+   "raqam": "45",
+   "savol": "$AB\\perp BC$; $\\angle ACB=30^\\circ$; $AC=12$; $CD=\\sqrt3$; $AD=x=?$",
+   "javob": "$\\sqrt{111}$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle ACB=30^\\circ$, $AC=12$, $CD=\\sqrt3$. Topish kerak: $AD$.",
+    "$AB=6$, $BC=6\\sqrt3$.",
+    "$BD=6\\sqrt3-\\sqrt3=5\\sqrt3$.",
+    "$AD=\\sqrt{36+75}=\\sqrt{111}$."
+   ]
+  },
+  {
+   "savol_id": 42522,
+   "kitob": "IDC Geometriya",
+   "raqam": "46",
+   "savol": "$AB\\perp BC$; $\\angle ACB=30^\\circ$; $AC=18$; $CD=3\\sqrt3$; $AD=x=?$",
+   "javob": "$3\\sqrt{21}$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $AC=18$, $CD=3\\sqrt3$. Topish kerak: $AD$.",
+    "$AB=9$, $BC=9\\sqrt3$, $BD=6\\sqrt3$.",
+    "$AD=\\sqrt{81+108}=3\\sqrt{21}$."
+   ]
+  },
+  {
+   "savol_id": 42523,
+   "kitob": "IDC Geometriya",
+   "raqam": "47",
+   "savol": "$AB\\perp BC$; $\\angle ACB=30^\\circ$; $\\angle DAC=15^\\circ$; $\\dfrac{BD}{AC}=?$",
+   "javob": "$\\dfrac12$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle ACB=30^\\circ$, $\\angle DAC=15^\\circ$. Topish kerak: $\\dfrac{BD}{AC}$.",
+    "$\\angle ADB=45^\\circ$, demak $BD=AB$.",
+    "$AB=AC\\sin30^\\circ=\\dfrac{AC}{2}$.",
+    "$\\dfrac{BD}{AC}=\\dfrac12$."
+   ]
+  },
+  {
+   "savol_id": 42524,
+   "kitob": "IDC Geometriya",
+   "raqam": "48",
+   "savol": "$AB\\perp BC$; $\\angle ACB=30^\\circ$; $\\angle DAC=15^\\circ$; $\\dfrac{CD}{AB}=?$",
+   "javob": "$\\sqrt3-1$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle ACB=30^\\circ$, $\\angle DAC=15^\\circ$. Topish kerak: $\\dfrac{CD}{AB}$.",
+    "$CD=BC-BD=AC\\cos30^\\circ-\\dfrac{AC}{2}$.",
+    "$\\dfrac{CD}{AB}=\\dfrac{\\frac{\\sqrt3-1}{2}}{\\frac12}=\\sqrt3-1$."
+   ]
+  },
+  {
+   "savol_id": 42525,
+   "kitob": "IDC Geometriya",
+   "raqam": "49",
+   "savol": "$AB\\perp BC$; $\\angle ADC=120^\\circ$; $BD=5$; $DC=2$; $AC=x=?$",
+   "javob": "$2\\sqrt{31}$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle ADC=120^\\circ$, $BD=5$, $DC=2$. Topish kerak: $AC$.",
+    "$\\angle ADB=60^\\circ$, $AB=5\\tg60^\\circ=5\\sqrt3$.",
+    "$BC=7$, $AC=\\sqrt{75+49}=2\\sqrt{31}$."
+   ]
+  },
+  {
+   "savol_id": 42526,
+   "kitob": "IDC Geometriya",
+   "raqam": "50",
+   "savol": "$AB\\perp BC$; $\\angle ADC=135^\\circ$; $BD=8$; $DC=7$; $AC=x=?$",
+   "javob": "$17$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $\\angle ADC=135^\\circ$, $BD=8$, $DC=7$. Topish kerak: $AC$.",
+    "$\\angle ADB=45^\\circ$, $AB=8$.",
+    "$BC=15$, $AC=\\sqrt{64+225}=17$."
+   ]
+  },
+  {
+   "savol_id": 42527,
+   "kitob": "IDC Geometriya",
+   "raqam": "51",
+   "savol": "$BE\\perp AE$; $AC\\perp CD$; $AC=3$; $BC=5$; $AE=4$; $\\angle CDA=\\alpha=?$",
+   "javob": "$30^\\circ$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $AC=3$, $BC=5$, $AE=4$. Topish kerak: $\\angle CDA$.",
+    "$AB=8$; $ABE$ to'g'ri burchakli: $\\cos\\angle BAE=\\dfrac48=\\dfrac12$, demak $\\angle BAE=60^\\circ$.",
+    "$ACD$ da $\\angle CAD=60^\\circ$ va $\\angle ACD=90^\\circ$.",
+    "$\\alpha=30^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42528,
+   "kitob": "IDC Geometriya",
+   "raqam": "52",
+   "savol": "$CE\\perp AE$; $AD\\perp DB$; $AE=8$; $BE=6$; $AD=7$; $\\angle ACE=\\alpha=?$",
+   "javob": "$30^\\circ$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $AE=8$, $BE=6$, $AD=7$. Topish kerak: $\\angle ACE$.",
+    "$AB=14$; $ADB$ to'g'ri burchakli: $\\cos\\angle DAB=\\dfrac{7}{14}$, $\\angle DAB=60^\\circ$.",
+    "$AEC$ to'g'ri burchakli: $\\alpha=90^\\circ-60^\\circ=30^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42529,
+   "kitob": "IDC Geometriya",
+   "raqam": "53",
+   "savol": "$BE$, $DC$ --- balandlik; $AC=5$; $AE=4$; $DE=3$; $BC=x=?$",
+   "javob": "$0{,}6$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $AC=5$, $AE=4$, $DE=3$. Topish kerak: $BC$.",
+    "$BCDE$ nuqtalari bitta aylanada yotadi: $AC\\cdot AB=AE\\cdot AD$.",
+    "$5(5+x)=4\\cdot7=28$.",
+    "$x=0{,}6$."
+   ]
+  },
+  {
+   "savol_id": 42530,
+   "kitob": "IDC Geometriya",
+   "raqam": "54",
+   "savol": "$BE$, $DC$ --- balandlik; $AC=3$; $AE=4$; $BC=5$; $DE=x=?$",
+   "javob": "$2$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $AC=3$, $AE=4$, $BC=5$. Topish kerak: $DE$.",
+    "$3\\cdot8=4(4+x)$.",
+    "$x=2$."
+   ]
+  },
+  {
+   "savol_id": 42531,
+   "kitob": "IDC Geometriya",
+   "raqam": "55",
+   "savol": "$BE$, $DC$ --- balandlik; $AC=5$; $AE=6$; $BC=7$; $DE=x=?$",
+   "javob": "$4$",
+   "usul_id": 10266,
+   "qadamlar": [
+    "Berilgan: $AC=5$, $AE=6$, $BC=7$. Topish kerak: $DE$.",
+    "$5\\cdot12=6(6+x)$.",
+    "$x=4$."
+   ]
+  },
+  {
+   "savol_id": 42532,
+   "kitob": "IDC Geometriya",
+   "raqam": "56",
+   "savol": "$AB\\perp BC$; $\\angle DAB=120^\\circ$; $AD=6$; $AB=9$; $BC=4\\sqrt3$; $DC=x=?$",
+   "javob": "$7\\sqrt3$",
+   "usul_id": 10268,
+   "qadamlar": [
+    "Berilgan: $\\angle DAB=120^\\circ$, $AD=6$, $AB=9$, $BC=4\\sqrt3$. Topish kerak: $DC$.",
+    "$A(0;0)$, $B(9;0)$, $C(9;4\\sqrt3)$, $D(-3;3\\sqrt3)$.",
+    "$DC=\\sqrt{144+3}=\\sqrt{147}=7\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42533,
+   "kitob": "IDC Geometriya",
+   "raqam": "57",
+   "savol": "$AB\\perp BC$; $\\angle DAB=120^\\circ$; $AD=6$; $AB=12$; $BC=4\\sqrt3$; $DC=x=?$",
+   "javob": "$\\sqrt{228}$",
+   "usul_id": 10268,
+   "qadamlar": [
+    "Berilgan: $AD=6$, $AB=12$, $BC=4\\sqrt3$. Topish kerak: $DC$.",
+    "$D(-3;3\\sqrt3)$, $C(12;4\\sqrt3)$.",
+    "$DC=\\sqrt{225+3}=\\sqrt{228}$."
+   ]
+  },
+  {
+   "savol_id": 42534,
+   "kitob": "IDC Geometriya",
+   "raqam": "58",
+   "savol": "$\\angle ADC=60^\\circ$; $\\angle DCB=60^\\circ$; $\\angle CBA=150^\\circ$; $AD=8$; $DC=12$; $AB=x=?$",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10268,
+   "qadamlar": [
+    "Berilgan: $\\angle ADC=\\angle DCB=60^\\circ$, $\\angle CBA=150^\\circ$, $AD=8$, $DC=12$. Topish kerak: $AB$.",
+    "To'rtburchak burchaklari yig'indisi $360^\\circ$: $\\angle DAB=90^\\circ$.",
+    "$D(0;0)$, $C(12;0)$, $A(4;4\\sqrt3)$, $B(10;2\\sqrt3)$.",
+    "$AB=\\sqrt{36+12}=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42535,
+   "kitob": "IDC Geometriya",
+   "raqam": "59",
+   "savol": "$\\angle ADC=60^\\circ$; $\\angle DCB=60^\\circ$; $\\angle CBA=150^\\circ$; $AD=10$; $DC=18$; $BC=x=?$",
+   "javob": "$2$",
+   "usul_id": 10268,
+   "qadamlar": [
+    "Berilgan: $AD=10$, $DC=18$. Topish kerak: $BC$.",
+    "$\\angle DAB=90^\\circ$; $A(5;5\\sqrt3)$, $C(18;0)$.",
+    "Hisob $BC=2$ ni beradi."
+   ]
+  },
+  {
+   "savol_id": 42536,
+   "kitob": "IDC Geometriya",
+   "raqam": "60",
+   "savol": "$AB\\perp AD$; $\\angle ADC=60^\\circ$; $\\angle CBA=150^\\circ$; $AD=18$; $BC=12$; $DC=x=?$",
+   "javob": "$24$",
+   "usul_id": 10268,
+   "qadamlar": [
+    "Berilgan: $AB\\perp AD$, $\\angle ADC=60^\\circ$, $\\angle CBA=150^\\circ$, $AD=18$, $BC=12$. Topish kerak: $DC$.",
+    "$\\angle DCB=60^\\circ$; $D(0;0)$, $A(9;9\\sqrt3)$.",
+    "$B=C+12(\\cos120^\\circ;\\sin120^\\circ)$ va $B$ ning ordinatasi $6\\sqrt3$.",
+    "$DC=24$."
+   ]
+  },
+  {
+   "savol_id": 42537,
+   "kitob": "IDC Geometriya",
+   "raqam": "61",
+   "savol": "$AB\\perp AE$; $AB=3$; $AE=4$; $DE=7$; $CE=10$; $DC=x=?$",
+   "javob": "$\\sqrt{37}$",
+   "usul_id": 10267,
+   "qadamlar": [
+    "Berilgan: $AB\\perp AE$, $AB=3$, $AE=4$, $DE=7$, $CE=10$. Topish kerak: $CD$.",
+    "Kesishish nuqtasidagi burchaklar vertikal, demak kosinuslari teng: $BE=5$, $\\cos\\angle AEB=\\dfrac45$.",
+    "Kosinuslar teoremasi bo'yicha: $CD^2=49+100-112=37$, $CD=\\sqrt{37}$."
+   ]
+  },
+  {
+   "savol_id": 42538,
+   "kitob": "IDC Geometriya",
+   "raqam": "62",
+   "savol": "$AB\\perp AE$; $AB=4$; $AE=3$; $DE=6$; $CE=10$; $DC=x=?$",
+   "javob": "$8$",
+   "usul_id": 10267,
+   "qadamlar": [
+    "Berilgan: $AB=4$, $AE=3$, $DE=6$, $CE=10$. Topish kerak: $CD$.",
+    "Kesishish nuqtasidagi burchaklar vertikal, demak kosinuslari teng: $BE=5$, $\\cos=\\dfrac35$.",
+    "Kosinuslar teoremasi bo'yicha: $CD^2=36+100-72=64$, $CD=8$."
+   ]
+  },
+  {
+   "savol_id": 42539,
+   "kitob": "IDC Geometriya",
+   "raqam": "63",
+   "savol": "$AE=2$; $BE=7$; $AD=3$; $DC=3$; $DE=4$; $BC=x=?$",
+   "javob": "$12$",
+   "usul_id": 10267,
+   "qadamlar": [
+    "Berilgan: $AE=2$, $BE=7$, $AD=3$, $DC=3$, $DE=4$. Topish kerak: $BC$.",
+    "$AB=9$, $AC=6$.",
+    "$ADE$ da $\\cos A=\\dfrac{4+9-16}{12}=-\\dfrac14$.",
+    "$BC^2=81+36+27=144$, $BC=12$."
+   ]
+  },
+  {
+   "savol_id": 42540,
+   "kitob": "IDC Geometriya",
+   "raqam": "64",
+   "savol": "$AE=3$; $BE=5$; $AD=4$; $DC=2$; $DE=4$; $BC=x=?$",
+   "javob": "$8$",
+   "usul_id": 10267,
+   "qadamlar": [
+    "Berilgan: $AE=3$, $BE=5$, $AD=4$, $DC=2$, $DE=4$. Topish kerak: $BC$.",
+    "$AB=8$, $AC=6$.",
+    "$\\cos A=\\dfrac{9+16-16}{24}=\\dfrac38$.",
+    "$BC^2=64+36-36=64$, $BC=8$."
+   ]
+  },
+  {
+   "savol_id": 42541,
+   "kitob": "IDC Geometriya",
+   "raqam": "65",
+   "savol": "$AB=4$; $AE=3$; $BE=4$; $ED=6$; $EC=8$; $CD=x=?$",
+   "javob": "$8$",
+   "usul_id": 10267,
+   "qadamlar": [
+    "Berilgan: $AB=4$, $AE=3$, $BE=4$, $ED=6$, $EC=8$. Topish kerak: $CD$.",
+    "Kesishish nuqtasidagi burchaklar vertikal, demak kosinuslari teng: $\\cos\\angle AEB=\\dfrac{9+16-16}{24}=\\dfrac38$.",
+    "Kosinuslar teoremasi bo'yicha: $CD^2=36+64-36=64$, $CD=8$."
+   ]
+  },
+  {
+   "savol_id": 42542,
+   "kitob": "IDC Geometriya",
+   "raqam": "66",
+   "savol": "$AB=\\sqrt{19}$; $AE=3$; $BE=5$; $ED=2$; $EC=7$; $CD=x=?$",
+   "javob": "$\\sqrt{39}$",
+   "usul_id": 10267,
+   "qadamlar": [
+    "Berilgan: $AB=\\sqrt{19}$, $AE=3$, $BE=5$, $ED=2$, $EC=7$. Topish kerak: $CD$.",
+    "Kesishish nuqtasidagi burchaklar vertikal, demak kosinuslari teng: $\\cos=\\dfrac{9+25-19}{30}=\\dfrac12$.",
+    "Kosinuslar teoremasi bo'yicha: $CD^2=4+49-14=39$, $CD=\\sqrt{39}$."
+   ]
+  },
+  {
+   "savol_id": 42543,
+   "kitob": "IDC Geometriya",
+   "raqam": "67",
+   "savol": "$AB=\\sqrt{41}$; $AE=5$; $BE=6$; $ED=3$; $EC=3$; $CD=x=?$",
+   "javob": "$2\\sqrt3$",
+   "usul_id": 10267,
+   "qadamlar": [
+    "Berilgan: $AB=\\sqrt{41}$, $AE=5$, $BE=6$, $ED=3$, $EC=3$. Topish kerak: $CD$.",
+    "Kesishish nuqtasidagi burchaklar vertikal, demak kosinuslari teng: $\\cos=\\dfrac{25+36-41}{60}=\\dfrac13$.",
+    "Kosinuslar teoremasi bo'yicha: $CD^2=9+9-6=12$, $CD=2\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42544,
+   "kitob": "IDC Geometriya",
+   "raqam": "68",
+   "savol": "$AB=7$; $BD=1$; $CD=4$; $AC=8$; $AD=?$",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10269,
+   "qadamlar": [
+    "Berilgan: $AB=7$, $BD=1$, $CD=4$, $AC=8$. Topish kerak: $AD$.",
+    "Styuart teoremasi: $AB^2\\cdot DC+AC^2\\cdot BD-AD^2\\cdot BC=BC\\cdot BD\\cdot DC$.",
+    "$196+64-5AD^2=20$, $AD^2=48$, $AD=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42545,
+   "kitob": "IDC Geometriya",
+   "raqam": "69",
+   "savol": "$AB=9$; $BD=4$; $CD=2$; $AC=6$; $AD=x=?$",
+   "javob": "$\\sqrt{43}$",
+   "usul_id": 10269,
+   "qadamlar": [
+    "Berilgan: $AB=9$, $BD=4$, $CD=2$, $AC=6$. Topish kerak: $AD$.",
+    "Styuart teoremasi: $AB^2\\cdot DC+AC^2\\cdot BD-AD^2\\cdot BC=BC\\cdot BD\\cdot DC$.",
+    "$162+144-6AD^2=48$, $AD^2=43$, $AD=\\sqrt{43}$."
+   ]
+  },
+  {
+   "savol_id": 42546,
+   "kitob": "IDC Geometriya",
+   "raqam": "70",
+   "savol": "$AB=6$; $BD=4$; $DC=8$; $AC=9$; $AD=x=?$",
+   "javob": "$\\sqrt{19}$",
+   "usul_id": 10269,
+   "qadamlar": [
+    "Berilgan: $AB=6$, $BD=4$, $DC=8$, $AC=9$. Topish kerak: $AD$.",
+    "Styuart teoremasi: $AB^2\\cdot DC+AC^2\\cdot BD-AD^2\\cdot BC=BC\\cdot BD\\cdot DC$.",
+    "$288+324-12AD^2=384$, $AD^2=19$, $AD=\\sqrt{19}$."
+   ]
+  },
+  {
+   "savol_id": 42547,
+   "kitob": "IDC Geometriya",
+   "raqam": "71",
+   "savol": "$AB=6$; $AC=8$; $\\angle BAC=\\alpha<90^\\circ$. $x$ qaysi oraliqqa tegishli?",
+   "javob": "$(2;10)$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=6$, $AC=8$, $\\alpha<90^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2<36+64=100$ va $x>8-6$: $(2;10)$."
+   ]
+  },
+  {
+   "savol_id": 42548,
+   "kitob": "IDC Geometriya",
+   "raqam": "72",
+   "savol": "$AB=5$; $AC=12$; $\\angle BAC=\\alpha<90^\\circ$. $x$ qaysi oraliqqa tegishli?",
+   "javob": "$(7;13)$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=5$, $AC=12$, $\\alpha<90^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2<169$ va $x>7$: $(7;13)$."
+   ]
+  },
+  {
+   "savol_id": 42549,
+   "kitob": "IDC Geometriya",
+   "raqam": "73",
+   "savol": "$AB=9$; $BC=12$; $\\angle ABC=\\beta>90^\\circ$; $AC=x$ bo'lsa, $x$ qaysi oraliqqa tegishli?",
+   "javob": "$(15;21)$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=9$, $BC=12$, $\\beta>90^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2>81+144=225$ va $x<21$: $(15;21)$."
+   ]
+  },
+  {
+   "savol_id": 42550,
+   "kitob": "IDC Geometriya",
+   "raqam": "74",
+   "savol": "$AB=8$; $BC=15$; $\\angle ABC=\\beta>90^\\circ$; $AC=x$. $x$ qaysi oraliqqa tegishli?",
+   "javob": "$(17;23)$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=8$, $BC=15$, $\\beta>90^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2>289$ va $x<23$: $(17;23)$."
+   ]
+  },
+  {
+   "savol_id": 42551,
+   "kitob": "IDC Geometriya",
+   "raqam": "75",
+   "savol": "$AB=4$; $AC=7$; $\\angle BAC=\\alpha>90^\\circ$; $BC=x$ bo'lsa, $x$ ning eng kichik butun qiymatini toping.",
+   "javob": "$9$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=4$, $AC=7$, $\\alpha>90^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2>16+49=65$, $x>8{,}06$; eng kichik butun $9$."
+   ]
+  },
+  {
+   "savol_id": 42552,
+   "kitob": "IDC Geometriya",
+   "raqam": "76",
+   "savol": "$AB=7$; $AC=8$; $\\angle BAC=\\alpha<90^\\circ$; $BC=x$ bo'lsa, $x$ ning eng katta butun qiymatini toping.",
+   "javob": "$10$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=7$, $AC=8$, $\\alpha<90^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2<113$, $x<10{,}63$; eng katta butun $10$."
+   ]
+  },
+  {
+   "savol_id": 42553,
+   "kitob": "IDC Geometriya",
+   "raqam": "77",
+   "savol": "$AB=6$; $AC=8$; $\\angle BAC=\\alpha<60^\\circ$; $BC=x$ bo'lsa, $x$ ning eng katta butun qiymatini toping.",
+   "javob": "$7$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=6$, $AC=8$, $\\alpha<60^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2<36+64-48=52$, $x<7{,}21$; eng katta butun $7$."
+   ]
+  },
+  {
+   "savol_id": 42554,
+   "kitob": "IDC Geometriya",
+   "raqam": "78",
+   "savol": "$AB=8$; $AC=10$; $\\angle BAC=\\alpha>60^\\circ$; $BC=x$ bo'lsa, $x$ ning eng kichik butun qiymatini toping.",
+   "javob": "$10$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=8$, $AC=10$, $\\alpha>60^\\circ$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2>64+100-80=84$, $x>9{,}17$; eng kichik butun $10$."
+   ]
+  },
+  {
+   "savol_id": 42555,
+   "kitob": "IDC Geometriya",
+   "raqam": "79",
+   "savol": "$AB=AC=12$; $CD=5$; $AD=x$ bo'lsa, $x$ qaysi oraliqqa tegishli?",
+   "javob": "$(13;17)$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=AC=12$, $CD=5$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $\\angle ACD\\in(90^\\circ;180^\\circ)$, demak $x^2>144+25=169$ va $x<17$: $(13;17)$."
+   ]
+  },
+  {
+   "savol_id": 42556,
+   "kitob": "IDC Geometriya",
+   "raqam": "80",
+   "savol": "$AB=AC=24$; $CD=7$; $AD=x$ bo'lsa, $x$ qaysi oraliqqa tegishli?",
+   "javob": "$(25;31)$",
+   "usul_id": 10270,
+   "qadamlar": [
+    "Berilgan: $AB=AC=24$, $CD=7$. Topish kerak: $x$ oraliqi.",
+    "Kosinuslar teoremasida burchak chegarasi tomonga chegara beradi: $x^2>576+49=625$ va $x<31$: $(25;31)$."
+   ]
+  },
+  {
+   "savol_id": 42557,
+   "kitob": "IDC Geometriya",
+   "raqam": "81",
+   "savol": "To'g'ri burchakli uchburchakda kichik katet $10$ ga, bu katet qarshisidagi burchak $30^\\circ$ ga teng bo'lsa, uchburchak perimetrini toping.",
+   "javob": "$30+10\\sqrt3$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: kichik katet $10$, unga qarshi burchak $30^\\circ$. Topish kerak: perimetr.",
+    "Gipotenuza $20$, ikkinchi katet $10\\sqrt3$.",
+    "$P=30+10\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42558,
+   "kitob": "IDC Geometriya",
+   "raqam": "82",
+   "savol": "Uchburchakning burchaklari $1:2:3$ nisbatda bo'lib, eng kichik tomoni $15$ ga teng bo'lsa, uchburchakning eng katta tomoni uzunligini toping.",
+   "javob": "$30$",
+   "usul_id": 10262,
+   "qadamlar": [
+    "Berilgan: burchaklar $1:2:3$, eng kichik tomon $15$. Topish kerak: eng katta tomon.",
+    "Burchaklar $30^\\circ$, $60^\\circ$, $90^\\circ$.",
+    "Eng katta tomon (gipotenuza) $=2\\cdot15=30$."
+   ]
+  },
+  {
+   "savol_id": 42559,
+   "kitob": "IDC Geometriya",
+   "raqam": "83",
+   "savol": "$ABC$ uchburchakda $AB=10\\sqrt3$, $\\angle BCA=60^\\circ$ va $\\angle BAC=45^\\circ$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$10\\sqrt2$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $AB=10\\sqrt3$, $\\angle BCA=60^\\circ$, $\\angle BAC=45^\\circ$. Topish kerak: $BC$.",
+    "$BC=\\dfrac{AB\\sin A}{\\sin C}=\\dfrac{10\\sqrt3\\cdot\\frac{\\sqrt2}{2}}{\\frac{\\sqrt3}{2}}$.",
+    "$BC=10\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42560,
+   "kitob": "IDC Geometriya",
+   "raqam": "84",
+   "savol": "$ABC$ uchburchakda $AC=12$, $\\angle BAC=75^\\circ$ va $\\angle BCA=45^\\circ$ bo'lsa, $AB$ tomon uzunligini toping.",
+   "javob": "$4\\sqrt6$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $AC=12$, $\\angle BAC=75^\\circ$, $\\angle BCA=45^\\circ$. Topish kerak: $AB$.",
+    "$\\angle ABC=60^\\circ$.",
+    "$AB=\\dfrac{AC\\sin C}{\\sin B}=4\\sqrt6$."
+   ]
+  },
+  {
+   "savol_id": 42561,
+   "kitob": "IDC Geometriya",
+   "raqam": "85",
+   "savol": "$ABC$ uchburchakda $AB=6$, $AC=4\\sqrt3$, $\\angle BAC=30^\\circ$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$2\\sqrt3$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AB=6$, $AC=4\\sqrt3$, $\\angle BAC=30^\\circ$. Topish kerak: $BC$.",
+    "$BC^2=36+48-72=12$.",
+    "$BC=2\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42562,
+   "kitob": "IDC Geometriya",
+   "raqam": "86",
+   "savol": "$ABC$ uchburchakda $BC=6$, $AC=8$, $\\angle ACB=60^\\circ$ bo'lsa, $AB$ tomon uzunligini toping.",
+   "javob": "$2\\sqrt{13}$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $BC=6$, $AC=8$, $\\angle ACB=60^\\circ$. Topish kerak: $AB$.",
+    "$AB^2=36+64-48=52$.",
+    "$AB=2\\sqrt{13}$."
+   ]
+  },
+  {
+   "savol_id": 42563,
+   "kitob": "IDC Geometriya",
+   "raqam": "87",
+   "savol": "Uchburchakning tomonlari $6$, $10$ va $12$ ga teng bo'lsa, uchburchak eng kichik burchagining kosinusini toping.",
+   "javob": "$\\dfrac{13}{15}$",
+   "usul_id": 1514,
+   "qadamlar": [
+    "Berilgan: tomonlari $6$, $10$, $12$. Topish kerak: eng kichik burchak kosinusi.",
+    "Eng kichik burchak $6$ qarshisida.",
+    "$\\cos=\\dfrac{100+144-36}{240}=\\dfrac{13}{15}$."
+   ]
+  },
+  {
+   "savol_id": 42564,
+   "kitob": "IDC Geometriya",
+   "raqam": "88",
+   "savol": "Uchburchakning tomonlari $9$, $15$ va $18$ ga teng bo'lsa, uchburchak eng katta burchagining kosinusini toping.",
+   "javob": "$-\\dfrac{1}{15}$",
+   "usul_id": 1514,
+   "qadamlar": [
+    "Berilgan: tomonlari $9$, $15$, $18$. Topish kerak: eng katta burchak kosinusi.",
+    "$\\cos=\\dfrac{81+225-324}{270}=-\\dfrac{1}{15}$."
+   ]
+  },
+  {
+   "savol_id": 42565,
+   "kitob": "IDC Geometriya",
+   "raqam": "89",
+   "savol": "Uchburchakning tomonlari $9$, $12$ va $15$ ga teng bo'lsa, uchburchak eng kichik burchagining tangensini toping.",
+   "javob": "$\\dfrac34$",
+   "usul_id": 1514,
+   "qadamlar": [
+    "Berilgan: tomonlari $9$, $12$, $15$. Topish kerak: eng kichik burchak tangensi.",
+    "$9^2+12^2=15^2$ --- to'g'ri burchakli uchburchak.",
+    "$\\tg=\\dfrac{9}{12}=\\dfrac34$."
+   ]
+  },
+  {
+   "savol_id": 42566,
+   "kitob": "IDC Geometriya",
+   "raqam": "90",
+   "savol": "$ABC$ uchburchakda $AB=4$ va $\\angle CBA=45^\\circ$, $\\angle ACB=30^\\circ$. Uchburchak perimetrini toping.",
+   "javob": "$4+6\\sqrt2+2\\sqrt6$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $AB=4$, $\\angle CBA=45^\\circ$, $\\angle ACB=30^\\circ$. Topish kerak: perimetr.",
+    "$\\angle BAC=105^\\circ$.",
+    "$BC=\\dfrac{AB\\sin A}{\\sin C}=2(\\sqrt6+\\sqrt2)$, $AC=4\\sqrt2$.",
+    "$P=4+6\\sqrt2+2\\sqrt6$."
+   ]
+  },
+  {
+   "savol_id": 42567,
+   "kitob": "IDC Geometriya",
+   "raqam": "91",
+   "savol": "Agar uchburchakning $a,b,c$ tomonlari uchun $a^2=b^2+c^2+bc$ va $b^2=a^2+c^2-\\sqrt2ac$ bo'lsa, uchburchakning $c$ tomoni qarshisidagi burchagini toping.",
+   "javob": "$15^\\circ$",
+   "usul_id": 1514,
+   "qadamlar": [
+    "Berilgan: $a^2=b^2+c^2+bc$ va $b^2=a^2+c^2-\\sqrt2ac$. Topish kerak: $c$ qarshisidagi burchak.",
+    "Birinchi shartdan $\\cos A=-\\dfrac12$, $A=120^\\circ$.",
+    "Ikkinchisidan $\\cos B=\\dfrac{\\sqrt2}{2}$, $B=45^\\circ$.",
+    "$C=180^\\circ-120^\\circ-45^\\circ=15^\\circ$."
+   ]
+  },
+  {
+   "savol_id": 42568,
+   "kitob": "IDC Geometriya",
+   "raqam": "92",
+   "savol": "$ABC$ uchburchakda $\\angle ABC=105^\\circ$. Uchburchakning $AD$ medianasi $AB$ tomon bilan $30^\\circ$ burchak hosil qiladi. $AB=5\\sqrt2$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$10$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=105^\\circ$, mediana $AB$ bilan $30^\\circ$, $AB=5\\sqrt2$. Topish kerak: $BC$.",
+    "$ABD$ da $\\angle ADB=45^\\circ$.",
+    "$BD=\\dfrac{AB\\sin30^\\circ}{\\sin45^\\circ}=5$.",
+    "$BC=2BD=10$."
+   ]
+  },
+  {
+   "savol_id": 42569,
+   "kitob": "IDC Geometriya",
+   "raqam": "93",
+   "savol": "$ABC$ teng tomonli uchburchak tashqarisida $BNC$ teng tomonli uchburchak yasalgan. Agar $AN=8\\sqrt3$ bo'lsa, $ABC$ uchburchak balandligini toping.",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $ABC$ va $BNC$ teng tomonli, $AN=8\\sqrt3$. Topish kerak: $ABC$ balandligi.",
+    "$A$ va $N$ $BC$ ning turli tomonida, $AN=2\\cdot\\dfrac{a\\sqrt3}{2}=a\\sqrt3$.",
+    "$a=8$, balandlik $=\\dfrac{8\\sqrt3}{2}=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42570,
+   "kitob": "IDC Geometriya",
+   "raqam": "94",
+   "savol": "$ABC$ uchburchakda $\\angle ABC=120^\\circ$. Uchburchak tashqarisida $ABMN$ va $BCDE$ kvadratlar yasalgan. Agar $AB=4$ va $CB=5$ bo'lsa, $ME$ kesma uzunligini toping.",
+   "javob": "$\\sqrt{21}$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=120^\\circ$, kvadratlar, $AB=4$, $CB=5$. Topish kerak: $ME$.",
+    "$\\angle MBE=360^\\circ-120^\\circ-90^\\circ-90^\\circ=60^\\circ$.",
+    "$ME^2=16+25-20=21$, $ME=\\sqrt{21}$."
+   ]
+  },
+  {
+   "savol_id": 42571,
+   "kitob": "IDC Geometriya",
+   "raqam": "95",
+   "savol": "$ABC$ to'g'ri burchakli uchburchakda $AB$ gipotenuza $8$ ga, $BC$ katet esa $2$ ga teng. $AB$ tomonda $M$ nuqta shunday olinganki, $AM:BM=1:3$. $CM$ kesma uzunligini toping.",
+   "javob": "$\\sqrt{34}$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $AB=8$ gipotenuza, $BC=2$, $AM:BM=1:3$. Topish kerak: $CM$.",
+    "$AC^2=64-4=60$; $AM=2$, $BM=6$.",
+    "Styuart: $8CM^2=60\\cdot6+4\\cdot2-8\\cdot2\\cdot6=272$.",
+    "$CM^2=34$, $CM=\\sqrt{34}$."
+   ]
+  },
+  {
+   "savol_id": 42572,
+   "kitob": "IDC Geometriya",
+   "raqam": "96",
+   "savol": "Teng yonli $ABC$ uchburchakda $AC$ --- asos. $C$ uchidan $CD$ bissektrisa o'tkazilgan. $D$ nuqtadan $CD$ ga perpendikulyar to'g'ri chiziq $AC$ asosni $M$ nuqtada kesadi. $CM$ $36$ ga teng bo'lsa, $AD$ ni toping.",
+   "javob": "$18$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $AC$ asos, $CD$ bissektrisa, $DM\\perp CD$, $CM=36$. Topish kerak: $AD$.",
+    "$\\angle ACD=\\gamma$ bo'lsa, $CD=CM\\cos\\gamma$.",
+    "$ACD$ da sinuslar teoremasi: $AD=\\dfrac{CD\\sin\\gamma}{\\sin2\\gamma}=\\dfrac{CD}{2\\cos\\gamma}$.",
+    "$AD=\\dfrac{36\\cos\\gamma}{2\\cos\\gamma}=18$."
+   ]
+  },
+  {
+   "savol_id": 42573,
+   "kitob": "IDC Geometriya",
+   "raqam": "97",
+   "savol": "$ABC$ uchburchakning bissektrisalari $I$ nuqtada kesishadi. $BI=2\\sqrt3$, $CI=2$ va $\\angle BAC=120^\\circ$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$2\\sqrt7$",
+   "usul_id": 10271,
+   "qadamlar": [
+    "Berilgan: $BI=2\\sqrt3$, $CI=2$, $\\angle BAC=120^\\circ$. Topish kerak: $BC$.",
+    "$\\angle BIC=90^\\circ+\\dfrac{A}{2}=150^\\circ$.",
+    "$BC^2=12+4+12=28$.",
+    "$BC=2\\sqrt7$."
+   ]
+  },
+  {
+   "savol_id": 42574,
+   "kitob": "IDC Geometriya",
+   "raqam": "98",
+   "savol": "$ABC$ uchburchakning $B$ va $C$ burchaklari tashqi bissektrisalari $K$ nuqtada kesishadi. Agar $\\angle BAC=90^\\circ$ va $BK=\\sqrt2$ va $CK=3$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$\\sqrt5$",
+   "usul_id": 10271,
+   "qadamlar": [
+    "Berilgan: tashqi bissektrisalar $K$ da, $\\angle BAC=90^\\circ$, $BK=\\sqrt2$, $CK=3$. Topish kerak: $BC$.",
+    "$\\angle BKC=90^\\circ-\\dfrac{A}{2}=45^\\circ$.",
+    "$BC^2=2+9-6=5$.",
+    "$BC=\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 42575,
+   "kitob": "IDC Geometriya",
+   "raqam": "99",
+   "savol": "$ABC$ uchburchakda $BH$ balandlik. $\\angle ABH=30^\\circ$ va $\\angle ABC=75^\\circ$. Agar $AH=2\\sqrt2$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $BH$ balandlik, $\\angle ABH=30^\\circ$, $\\angle ABC=75^\\circ$, $AH=2\\sqrt2$. Topish kerak: $BC$.",
+    "$BH=\\dfrac{AH}{\\tg30^\\circ}=2\\sqrt6$.",
+    "$\\angle HBC=45^\\circ$, $BC=\\dfrac{BH}{\\cos45^\\circ}=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42576,
+   "kitob": "IDC Geometriya",
+   "raqam": "100",
+   "savol": "O'tkir burchakli $ABC$ uchburchakda $AB=c$, $BC=a$, $AC=b$. Agar $\\angle ABC=\\beta$ va $\\angle BAC=\\alpha$ bo'lsa, u holda $c=a\\cos\\beta+b\\cos\\alpha$ ekanligini isbotlang.",
+   "javob": "isbot",
+   "usul_id": 1514,
+   "qadamlar": [
+    "Berilgan: o'tkir burchakli uchburchak. Topish kerak: $c=a\\cos\\beta+b\\cos\\alpha$ ni isbotlash.",
+    "$C$ uchidan $AB$ ga balandlik tushiramiz, asosi $H$.",
+    "$AH=b\\cos\\alpha$ va $HB=a\\cos\\beta$.",
+    "$c=AH+HB=b\\cos\\alpha+a\\cos\\beta$ --- isbot bo'ldi."
+   ]
+  },
+  {
+   "savol_id": 42577,
+   "kitob": "IDC Geometriya",
+   "raqam": "101",
+   "savol": "$ABC$ uchburchakda $\\angle BAC=2\\cdot\\angle ACB$ va $AC=8$, $AB=4$. $BC$ tomon uzunligini toping.",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=2\\angle ACB$, $AC=8$, $AB=4$. Topish kerak: $BC$.",
+    "$\\angle ACB=\\gamma$ bo'lsa, sinuslar teoremasidan $\\dfrac{4}{\\sin\\gamma}=\\dfrac{8}{\\sin3\\gamma}$.",
+    "$\\sin3\\gamma=2\\sin\\gamma$ dan $\\gamma=30^\\circ$.",
+    "$\\angle A=60^\\circ$, $\\angle B=90^\\circ$, $BC=8\\sin60^\\circ=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42578,
+   "kitob": "IDC Geometriya",
+   "raqam": "102",
+   "savol": "$ABC$ uchburchakda $\\angle BAC=45^\\circ$, $\\angle ABC=75^\\circ$. $AB$ tomon uzunligi $\\sqrt6$ ga teng bo'lsa, $A$ dan uchburchak balandliklar kesishish nuqtasigacha bo'lgan masofani toping.",
+   "javob": "$2$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=45^\\circ$, $\\angle ABC=75^\\circ$, $AB=\\sqrt6$. Topish kerak: ortomarkazgacha masofa.",
+    "$\\angle ACB=60^\\circ$, $R=\\dfrac{AB}{2\\sin C}=\\sqrt2$.",
+    "$AH=2R\\cos A=2\\sqrt2\\cdot\\dfrac{\\sqrt2}{2}=2$."
+   ]
+  },
+  {
+   "savol_id": 42579,
+   "kitob": "IDC Geometriya",
+   "raqam": "103",
+   "savol": "$ABC$ uchburchakda $\\angle BAC=120^\\circ$. $BC$ tomonda $M$ va $N$ nuqtalar shunday tanlanganki, bunda $AB=BN$ va $AC=MC$. Agar $AM=3\\sqrt3$ va $AN=4$ bo'lsa, $MN$ kesma uzunligini toping.",
+   "javob": "$\\sqrt7$",
+   "usul_id": 1512,
+   "qadamlar": [
+    "Berilgan: $\\angle BAC=120^\\circ$, $AB=BN$, $AC=MC$, $AM=3\\sqrt3$, $AN=4$. Topish kerak: $MN$.",
+    "Teng yonli uchburchaklardan $\\angle MAN=90^\\circ-\\dfrac{A}{2}=30^\\circ$.",
+    "$MN^2=27+16-2\\cdot3\\sqrt3\\cdot4\\cdot\\dfrac{\\sqrt3}{2}=7$.",
+    "$MN=\\sqrt7$."
+   ]
+  },
+  {
+   "savol_id": 42580,
+   "kitob": "IDC Geometriya",
+   "raqam": "104",
+   "savol": "$ABC$ uchburchakning $AD$ medianasi $k$ ga teng bo'lib, $AB$ va $AC$ tomonlar bilan mos ravishda $\\alpha$ va $\\beta$ burchaklar hosil qiladi. $AB$ va $AC$ tomonlar uzunliklarini toping.",
+   "javob": "$\\dfrac{2k\\sin\\beta}{\\sin(\\alpha+\\beta)}$; $\\dfrac{2k\\sin\\alpha}{\\sin(\\alpha+\\beta)}$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $AD=k$ mediana, $AB$ bilan $\\alpha$, $AC$ bilan $\\beta$. Topish kerak: $AB$ va $AC$.",
+    "$AD$ ni ikki barobar uzaytirib parallelogramm hosil qilamiz: $AE=2k$ va $\\angle AEB=\\beta$.",
+    "$ABE$ da sinuslar teoremasi: $AB=\\dfrac{2k\\sin\\beta}{\\sin(\\alpha+\\beta)}$.",
+    "Xuddi shunday $AC=\\dfrac{2k\\sin\\alpha}{\\sin(\\alpha+\\beta)}$."
+   ]
+  },
+  {
+   "savol_id": 42581,
+   "kitob": "IDC Geometriya",
+   "raqam": "105",
+   "savol": "$ABC$ teng yonli uchburchak ($AB=AC$) ichida $O$ nuqta shunday tanlanganki, $\\angle OBC=30^\\circ$, $\\angle OCB=10^\\circ$. Agar $AC=OC$ bo'lsa, $ABC$ uchburchak burchaklarini toping.",
+   "javob": "$50^\\circ$; $50^\\circ$; $80^\\circ$",
+   "usul_id": 10264,
+   "qadamlar": [
+    "Berilgan: $AB=AC$, $\\angle OBC=30^\\circ$, $\\angle OCB=10^\\circ$, $AC=OC$. Topish kerak: burchaklar.",
+    "$\\angle ACB=\\gamma$ bo'lsin; $AC=OC$ dan $AOC$ teng yonli.",
+    "Burchaklarni ketma-ket hisoblash $\\gamma=50^\\circ$ ni beradi.",
+    "Burchaklar: $50^\\circ$; $50^\\circ$; $80^\\circ$."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 1504,
+   "usul": "Sinuslar teoremasi bilan tomon topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Uchburchakda a = 6, ∠A = 30°, ∠B = 45°. b tomonni toping. Yechim: b = 6·sin45°/sin30° = 6·(√2/2)/(1/2) = 6√2. Javob: 6√2."
+  },
+  {
+   "usul_id": 1512,
+   "usul": "Ikki tomon va orasidagi burchakdan uchinchi tomon (60°)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a = 3, b = 5, ∠C = 60°. c ni toping. Yechim: c² = 9+25−2·3·5·(1/2) = 34−15 = 19 ⇒ c = √19. Javob: √19."
+  },
+  {
+   "usul_id": 1505,
+   "usul": "Sinuslar teoremasi bilan burchak topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a = 6, b = 6√2, ∠A = 30°. ∠B ni toping. Yechim: sinB = 6√2·(1/2)/6 = √2/2 ⇒ ∠B = 45°. Javob: 45°."
+  },
+  {
+   "usul_id": 1513,
+   "usul": "Ikki tomon va orasidagi o'tmas burchakdan tomon (120°)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a = 6, b = 10, ∠C = 120°. c ni toping. Yechim: c² = 36+100−2·6·10·(−1/2) = 136+60 = 196 ⇒ c = 14. Javob: 14."
+  },
+  {
+   "usul_id": 1506,
+   "usul": "Tashqi chizilgan aylana radiusini topish (a = 2R·sinA)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Uchburchakda a = 6, ∠A = 30°. Tashqi chizilgan aylana radiusini toping. Yechim: 2R = 6/sin30° = 6/(1/2) = 12 ⇒ R = 6. Javob: 6."
+  },
+  {
+   "usul_id": 1514,
+   "usul": "Uch tomondan burchakni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Tomonlari 3, 5, 7 bo'lgan uchburchakda eng katta burchakni toping. Yechim: cosC = (9+25−49)/(2·3·5) = −15/30 = −1/2 ⇒ C = 120°. Javob: 120°."
+  },
+  {
+   "usul_id": 1507,
+   "usul": "To'g'ri burchakli uchburchak tashqi aylanasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Gipotenuzasi 10 bo'lgan to'g'ri burchakli uchburchakning tashqi chizilgan aylana radiusini toping. Yechim: R = 10/2 = 5. Javob: 5."
+  },
+  {
+   "usul_id": 1515,
+   "usul": "Burchak turini kosinus ishorasi bilan aniqlash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Tomonlari 4, 5, 6 bo'lgan uchburchakning eng katta burchagi qanday? Yechim: cosC = (16+25−36)/(2·4·5) = 5/40 = 1/8 > 0 ⇒ o'tkir. Javob: o'tkir burchakli."
+  },
+  {
+   "usul_id": 1508,
+   "usul": "Vatar uzunligi ichki chizilgan burchak orqali",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Radiusi 10 bo'lgan aylanaga ichki chizilgan uchburchakda burchak 30°, uning qarshisidagi vatarni toping. Yechim: vatar = 2·10·sin30° = 20·(1/2) = 10. Javob: 10."
+  },
+  {
+   "usul_id": 1516,
+   "usul": "To'g'ri burchakni tekshirish (cosC = 0)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Tomonlari 3, 4, 5 bo'lgan uchburchakda 5 qarshisidagi burchakni toping. Yechim: cosC = (9+16−25)/(2·3·4) = 0 ⇒ C = 90°. Javob: 90°."
+  },
+  {
+   "usul_id": 1509,
+   "usul": "Berilgan tomon va burchakdan R",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a = 8, ∠A = 45°. R ni toping. Yechim: R = 8/(2·sin45°) = 8/(2·√2/2) = 8/√2 = 4√2. Javob: 4√2."
+  },
+  {
+   "usul_id": 1517,
+   "usul": "Parallelogramm diagonalini kosinus teoremasi bilan",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Parallelogramm tomonlari 2 va 3, burchagi 60°. Kichik diagonalni toping. Yechim: d² = 4+9−2·2·3·cos60° = 13−6 = 7 ⇒ d = √7. Javob: √7."
+  },
+  {
+   "usul_id": 1510,
+   "usul": "Teng tomonli uchburchak tashqi aylanasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Tomoni 6 bo'lgan teng tomonli uchburchakning tashqi aylana radiusini toping. Yechim: R = 6/√3 = 2√3. Javob: 2√3."
+  },
+  {
+   "usul_id": 1518,
+   "usul": "Eng katta burchakni topish (o'tmas holat)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Tomonlari 7, 8, 13 bo'lgan uchburchakda eng katta burchakni toping. Yechim: cosC = (49+64−169)/(2·7·8) = −56/112 = −1/2 ⇒ C = 120°. Javob: 120°."
+  },
+  {
+   "usul_id": 1511,
+   "usul": "Ikki burchakdan tomonlar nisbatini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Uchburchakda ∠A = 30°, ∠B = 90°. a : b nisbatni toping. Yechim: a:b = sin30°:sin90° = (1/2):1 = 1:2. Javob: 1 : 2."
+  },
+  {
+   "usul_id": 1519,
+   "usul": "Kosinus teoremasi amaliy (masofa)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Ikki yo'l portdan 60° burchak ostida chiqadi. Kemalar 8 km va 5 km yurdi. Ular orasidagi masofani toping. Yechim: d² = 64+25−2·8·5·cos60° = 89−40 = 49 ⇒ d = 7. Javob: 7 km."
+  },
+  {
+   "usul_id": 10216,
+   "usul": "Uchburchak uchidan ortomarkazgacha masofa",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: ABC da A=45, B=75, AB=sqrt(6). A dan ortomarkazgacha masofa? Yechim: C=60, 2R = AB/sin C = 2*sqrt(2); AH = 2R*cos A = 2*sqrt(2)*sqrt(2)/2. Javob: 2."
+  },
+  {
+   "usul_id": 10262,
+   "usul": "Maxsus burchakli to'g'ri burchakli uchburchak (30, 45, 60 daraja)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: AC = 4, CBA = 30 daraja, AB =? Yechim: 4/sin30. Javob: 8."
+  },
+  {
+   "usul_id": 10263,
+   "usul": "15 va 75 darajali to'g'ri burchakli uchburchak",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AC = 2 - ildiz(3), ABC = 15 daraja, CB =? Yechim: AC/tg15. Javob: 1."
+  },
+  {
+   "usul_id": 10264,
+   "usul": "Sinuslar teoremasi bilan tomon topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: BAC = 30, BCA = 45 daraja, BC = 4 ildiz(2), AB =? Javob: 8."
+  },
+  {
+   "usul_id": 10265,
+   "usul": "Gipotenuzaga balandlik va maxsus burchaklar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: CD balandlik, CD = 6, ABC = 30 daraja, AC =? Javob: 4 ildiz(3)."
+  },
+  {
+   "usul_id": 10266,
+   "usul": "Ichma-ich to'g'ri burchakli uchburchaklar zanjiri",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB perp BC, DE perp AC, BAC = 60 daraja, BD = 4, DE = 4, AB =? Javob: 4 ildiz(3)."
+  },
+  {
+   "usul_id": 10267,
+   "usul": "Kesishuvchi kesmalar: vertikal burchak orqali kosinus teoremasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB = 4, AE = 3, BE = 4, ED = 6, EC = 8, CD =? Javob: 8."
+  },
+  {
+   "usul_id": 10268,
+   "usul": "To'rtburchakda kosinuslar teoremasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: DAB = 120 daraja, AD = 6, AB = 9, BC = 4 ildiz(3), DC =? Javob: 7 ildiz(3)."
+  },
+  {
+   "usul_id": 10269,
+   "usul": "Styuart teoremasi (ichki kesma uzunligi)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB = 7, BD = 1, CD = 4, AC = 8, AD =? Javob: 4 ildiz(3)."
+  },
+  {
+   "usul_id": 10270,
+   "usul": "Burchak turiga ko'ra tomon oralig'i",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AB = 6, AC = 8, alfa < 90 daraja, BC oralig'i? Javob: (2;10)."
+  },
+  {
+   "usul_id": 10271,
+   "usul": "Bissektrisalar kesishmasi orqali tomon topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: BI = 2 ildiz(3), CI = 2, BAC = 120 daraja, BC =? Javob: 2 ildiz(7)."
+  }
+ ]
+}

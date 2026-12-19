@@ -1,0 +1,40 @@
+<svg width="920" height="300" viewBox="0 0 920 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI USTOZ">
+  <defs>
+    <linearGradient id="hbg" x1="40" y1="46" x2="266" y2="262" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#5145E5"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="hboard" x1="153" y1="105" x2="153" y2="163" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E8ECFF"/>
+    </linearGradient>
+    <linearGradient id="word" x1="320" y1="120" x2="760" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#0EA5C0"/>
+    </linearGradient>
+    <filter id="hsoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0B1020" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Belgi (icon) — chap tomonda -->
+  <g transform="translate(40,46)">
+    <rect x="0" y="0" width="216" height="216" rx="52" fill="url(#hbg)"/>
+    <circle cx="108" cy="98" r="82" fill="#FFFFFF" opacity="0.06"/>
+    <g filter="url(#hsoft)" transform="translate(108,108) scale(0.42) translate(-256,-232)">
+      <path d="M198 252 L314 252 L314 300 Q314 338 256 338 Q198 338 198 300 Z" fill="#C7CFFF"/>
+      <polygon points="256,150 410,212 256,274 102,212" fill="url(#hboard)"/>
+      <circle cx="256" cy="212" r="13" fill="#4338CA"/>
+      <path d="M256 212 L392 212 L392 298" fill="none" stroke="#FBBF24" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="392" cy="300" r="12" fill="#FBBF24"/>
+      <path d="M392 300 L383 346 M392 300 L392 350 M392 300 L401 346" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <path d="M44 36 l7 19 19 7 -19 7 -7 19 -7 -19 -19 -7 19 -7 z" fill="#FBBF24"/>
+  </g>
+
+  <!-- So'z belgisi (wordmark) -->
+  <text x="300" y="158" font-family="'Segoe UI', 'Trebuchet MS', Arial, sans-serif" font-size="92" font-weight="800" letter-spacing="1" fill="url(#word)">AI USTOZ</text>
+  <!-- Shior (tagline) -->
+  <text x="304" y="212" font-family="'Segoe UI', 'Trebuchet MS', Arial, sans-serif" font-size="31" font-weight="500" letter-spacing="3" fill="#64748B">Bilimga — ishonch bilan</text>
+</svg>

@@ -1,0 +1,167 @@
+{
+ "_meta": {
+  "mavzu_id": 258,
+  "mavzu": "Kombinatorika",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 26
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1958,
+   "usul": "Ko'paytma qoidasi (ikki bosqichli tanlash)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3 xil ko'ylak va 4 xil shim bor. Necha xil kiyim to'plami tuzish mumkin? Yechim: 3·4=12. Javob: 12."
+  },
+  {
+   "usul_id": 1965,
+   "usul": "O'rin almashtirish P(n)=n!",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 5 kishi bitta qatorga necha xil joylashishi mumkin? Yechim: P(5)=5!=120. Javob: 120."
+  },
+  {
+   "usul_id": 1976,
+   "usul": "Takrorsiz raqamlardan n xonali son (A(m,k))",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1,2,3,4,5 raqamlaridan takrorlanmaydigan nechta 3 xonali son tuzish mumkin? Yechim: A(5,3)=5·4·3=60. Javob: 60."
+  },
+  {
+   "usul_id": 1959,
+   "usul": "Yig'indi qoidasi (o'zaro inkor variantlar)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: Javonda 5 ta roman va 3 ta detektiv kitob bor. Bitta kitobni necha xil tanlash mumkin? Yechim: 5+3=8. Javob: 8."
+  },
+  {
+   "usul_id": 1966,
+   "usul": "Joylashtirish A(n,k)=n!/(n−k)!",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 10 sportchidan 1-, 2-, 3-o'rinlar necha xil taqsimlanishi mumkin? Yechim: A(10,3)=10·9·8=720. Javob: 720."
+  },
+  {
+   "usul_id": 1977,
+   "usul": "Takrorlanish bilan n xonali son (mᵏ)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1,2,3,4,5 raqamlaridan takrorlanishi mumkin bo'lgan nechta 3 xonali son bor? Yechim: 5·5·5=125. Javob: 125."
+  },
+  {
+   "usul_id": 1960,
+   "usul": "Marshrutlar soni (ko'p bosqichli ko'paytma)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: A shahardan B ga 3 yo'l, B dan C ga 2 yo'l bor. A dan C ga (B orqali) necha xil borish mumkin? Yechim: 3·2=6. Javob: 6."
+  },
+  {
+   "usul_id": 1967,
+   "usul": "Guruhlash C(n,k)=n!/(k!(n−k)!)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 10 kishidan 3 kishilik guruh necha xil tuzish mumkin? Yechim: C(10,3)=(10·9·8)/(3·2·1)=120. Javob: 120."
+  },
+  {
+   "usul_id": 1978,
+   "usul": "Nol qatnashgan holat (birinchi raqam ≠0)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 0,1,2,3,4 raqamlaridan takrorlanmaydigan nechta 3 xonali son tuzish mumkin? Yechim: birinchi o'rin 4 xil (0 emas), keyingilari 4·3: 4·4·3=48. Javob: 48."
+  },
+  {
+   "usul_id": 1961,
+   "usul": "Yig'indi va ko'paytma qoidasi birgalikda",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Tushlik uchun 2 xil birinchi, 3 xil ikkinchi taom va 2 xil shirinlik bor. Har biridan bittadan tanlab necha xil tushlik tuzish mumkin? Yechim: 2·3·2=12. Javob: 12."
+  },
+  {
+   "usul_id": 1968,
+   "usul": "Takroriy o'rin almashtirish (so'z harflari)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: MATEMATIKA so'zi harflarini necha xil almashtirish mumkin? Yechim: 10 harf; A-3, M-2, T-2 marta: 10!/(3!·2!·2!)=3628800/24=151200. Javob: 151200."
+  },
+  {
+   "usul_id": 1979,
+   "usul": "Juft son tuzish (oxirgi raqam juft)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1,2,3,4,5 raqamlaridan takrorsiz nechta 3 xonali JUFT son tuzish mumkin? Yechim: oxiri {2,4} — 2 xil; qolgan ikki o'rin 4·3: 2·4·3=24. Javob: 24."
+  },
+  {
+   "usul_id": 1962,
+   "usul": "Takrorlanish bilan kod tuzish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Raqamlardan (0-9) iborat 3 xonali necha xil kod tuzish mumkin (raqamlar takrorlanishi mumkin)? Yechim: 10·10·10=1000. Javob: 1000."
+  },
+  {
+   "usul_id": 1969,
+   "usul": "Aylanma o'rin almashtirish (n−1)!",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 6 kishi dumaloq stol atrofida necha xil o'tirishi mumkin? Yechim: (6−1)!=5!=120. Javob: 120."
+  },
+  {
+   "usul_id": 1980,
+   "usul": "Toq son tuzish (oxirgi raqam toq)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1,2,3,4,5 raqamlaridan takrorsiz nechta 3 xonali TOQ son bor? Yechim: oxiri {1,3,5} — 3 xil; qolganlari 4·3: 3·4·3=36. Javob: 36."
+  },
+  {
+   "usul_id": 1963,
+   "usul": "Qo'shni sohalarni turli rangga bo'yash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 5 xil rang bilan bayroqning 3 gorizontal yo'lini qo'shni yo'llar har xil rangda bo'ladigan qilib necha xil bo'yash mumkin? Yechim: 5·4·4=80. Javob: 80."
+  },
+  {
+   "usul_id": 1970,
+   "usul": "Ba'zi elementlar yonma-yon (yelim usuli)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 5 kishidan 2 tasi (A va B) doim yonma-yon turadigan qilib qatorga necha xil joylashtirish mumkin? Yechim: blok bilan 4 obyekt: 4!·2!=24·2=48. Javob: 48."
+  },
+  {
+   "usul_id": 1981,
+   "usul": "5 ga bo'linadigan son tuzish",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: 0,1,2,3,4,5 raqamlaridan takrorsiz nechta 3 xonali 5 ga bo'linadigan son bor? Yechim: oxiri 0 bo'lsa 5·4=20; oxiri 5 bo'lsa birinchi 0 emas 4·4=16; jami 20+16=36. Javob: 36."
+  },
+  {
+   "usul_id": 1964,
+   "usul": "Guruhlardan juftlik tuzish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 4 o'g'il va 5 qizdan bitta juftlik (bir o'g'il, bir qiz) necha xil tuzish mumkin? Yechim: 4·5=20. Javob: 20."
+  },
+  {
+   "usul_id": 1971,
+   "usul": "Ba'zi elementlar yonma-yon EMAS (to'ldiruvchi)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 5 kishidan A va B yonma-yon TURMAYDIGAN qilib necha xil qatorga joylash mumkin? Yechim: 5!−48=120−48=72. Javob: 72."
+  },
+  {
+   "usul_id": 1982,
+   "usul": "Harflardan so'z tuzish (P=n!)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: KITOB so'zi harflaridan (barchasi turli) nechta 5 harfli so'z tuzish mumkin? Yechim: P(5)=5!=120. Javob: 120."
+  },
+  {
+   "usul_id": 1972,
+   "usul": "Faktorialli ifodani soddalashtirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 8!/6! ni hisoblang. Yechim: 8!/6!=8·7=56. Javob: 56."
+  },
+  {
+   "usul_id": 1983,
+   "usul": "Berilgan sondan katta sonlar soni",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1,2,3 raqamlaridan takrorsiz tuzilgan 3 xonali sonlardan nechtasi 200 dan katta? Yechim: birinchi raqam 2 yoki 3 (2 xil), qolganlari 2!=2: 2·2=4. Javob: 4."
+  },
+  {
+   "usul_id": 1973,
+   "usul": "C(n,k) li tenglamani yechish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: C(n,2)=15 tenglamani yeching. Yechim: n(n−1)/2=15 ⇒ n(n−1)=30 ⇒ n=6. Javob: 6."
+  },
+  {
+   "usul_id": 1974,
+   "usul": "C(n,k)=C(n,n−k) xossasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: C(n,2)=C(n,7) bo'lsa, n ni toping. Yechim: 2+7=n ⇒ n=9. Javob: 9."
+  },
+  {
+   "usul_id": 1975,
+   "usul": "Aralash guruhlash (ikki guruhdan tanlash)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 5 o'g'il va 4 qizdan 2 o'g'il va 2 qizdan iborat guruh necha xil tuziladi? Yechim: C(5,2)·C(4,2)=10·6=60. Javob: 60."
+  }
+ ]
+}

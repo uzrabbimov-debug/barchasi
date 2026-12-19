@@ -1,0 +1,858 @@
+{
+  "meta": {
+    "slug": "ms-o-14",
+    "name": "Ona tili va adabiyot · MS mock №14",
+    "daraja": "o‘rta"
+  },
+  "items": [
+    {
+      "slot_no": 1,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Imlo qoidalari",
+      "question_text": "Imloviy jihatdan to‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+      "options_json": {
+        "A": "tadorrik, taraddud, taraqqiy",
+        "B": "tajovuz, tarovat, ta’zarru",
+        "C": "metall, minerall, minimal",
+        "D": "muassasa, mutasaddi, muarrix"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:1",
+      "izoh": "Muassasa, mutasaddi va muarrix to‘g‘ri yozilgan. Boshqa qatorlarda tadoruk, tazarru va mineral so‘zlari xato shaklda berilgan."
+    },
+    {
+      "slot_no": 2,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Imlo qoidalari",
+      "question_text": "Qo‘shma va juft otlar qanday qatorda to‘g‘ri yozilgan?",
+      "options_json": {
+        "A": "o‘rinbosar, gilos-zor, qozon-tovoq",
+        "B": "o‘rinbosar, giloszor, qozon tovoq",
+        "C": "o‘rinbosar, giloszor, qozon-tovoq",
+        "D": "o‘rin bosar, giloszor, qozon-tovoq"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:2",
+      "izoh": "O‘rinbosar yaxlit yoziladi, -zor asosga qo‘shiladi, juft qozon-tovoq chiziqcha oladi."
+    },
+    {
+      "slot_no": 3,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Lug‘at boyligi",
+      "question_text": "Qaysi gapda ajratilgan so‘zni «kuchli» bilan almashtirib bo‘lmaydi?",
+      "options_json": {
+        "A": "Sodiqjon taxtaday **qattiq** o‘ringa yotdi.",
+        "B": "**Qudratli** armiyamiz bor ekan, chegaramiz xavfdan xoli.",
+        "C": "Tog‘am, haqiqatan ham, **zabardast** polvon bo‘lganlar.",
+        "D": "E, qoyilman, juda **baquvvat** yigit ekansiz."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:3",
+      "izoh": "Qattiq o‘rin yumshoq bo‘lmagan joyni bildiradi. Qolgan uch belgi kontekstda kuchli so‘zi bilan berilishi mumkin."
+    },
+    {
+      "slot_no": 4,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Lug‘at boyligi",
+      "question_text": "Qaysi juftlik paronimlarni o‘z ichiga olgan?",
+      "options_json": {
+        "A": "botir — jasur",
+        "B": "kecha — kunduz",
+        "C": "amr — amir",
+        "D": "ot — ot"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:4",
+      "izoh": "Amr buyruq, amir hukmdor demakdir. Juftlik talaffuz jihatidan yaqin, qolgan juftlar sinonim, antonim yoki shakldosh bo‘la oladi."
+    },
+    {
+      "slot_no": 5,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Til birliklari uslubiyati",
+      "question_text": "Qaysi gapda qo‘shimcha qo‘llash bilan bog‘liq uslubiy xatolik mavjud EMAS?",
+      "options_json": {
+        "A": "So‘zlarimizning ma’noviy bo‘yoqdorliligi nutqimiz jozibasini yanada oshiradi.",
+        "B": "Qadriyatlarimizga nopisandsizlik bilan munosabatda bo‘lish milliy fojiamizdir.",
+        "C": "Iqtisodiy islohotlarning sersamaradorligini ta’minlash uchun ishlar olib borilmoqda.",
+        "D": "Olimlarimiz havola etayotgan ushbu loyiha yashash sifatini oshirishga qaratilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:5",
+      "izoh": "Havola etayotgan va yashash sifati birikmalaridagi shakllar o‘rinli. Birinchi gapda ser- ortiqcha, ikkinchisida bo‘yoqdorlik shakli yetarli, uchinchisida nopisandlik shakli kifoya."
+    },
+    {
+      "slot_no": 6,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Til birliklari uslubiyati",
+      "question_text": "Qaysi gapda «yuz» so‘zi salbiy uslubiy bo‘yoqsiz qo‘llangan?",
+      "options_json": {
+        "A": "U aftini bujmaytirib kuldi.",
+        "B": "U basharasini burib oldi.",
+        "C": "Bolaning yuzi oftobda qizardi.",
+        "D": "U turqini ko‘rsatmay ketdi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:6",
+      "izoh": "Yuz betaraf muqobil. Bashara, aft va turq ushbu gaplarda salbiy baho yuklaydi."
+    },
+    {
+      "slot_no": 7,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Grammatika",
+      "question_text": "To‘quvchining ustozidan yangi andaza olishdi.\n\nQaysi so‘z ikki sintaktik shakl yasovchi qo‘shimchani olgan?",
+      "options_json": {
+        "A": "olishdi",
+        "B": "ustozidan",
+        "C": "to‘quvchining",
+        "D": "andaza"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:7",
+      "izoh": "Ustoz+i+dan tarkibida egalik va chiqish kelishigi ketma-ket kelgan."
+    },
+    {
+      "slot_no": 8,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Grammatika",
+      "question_text": "Xonaga kirishdan oldin eshikni taqillat.\n\n«Kirishdan» shaklini aniqlang.",
+      "options_json": {
+        "A": "jo‘nalish kelishigidagi sifatdosh",
+        "B": "o‘tgan zamon ravishdoshi",
+        "C": "shart maylidagi sof fe’l",
+        "D": "chiqish kelishigidagi harakat nomi"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:8",
+      "izoh": "Kir+ish+dan tarkibida -ish harakat nomi, -dan chiqish kelishigi qo‘shimchasi."
+    },
+    {
+      "slot_no": 9,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Grammatika",
+      "question_text": "«Gapimni tasdiqlash uchun o‘zim **bilan** ikkita guvoh olib keldim».\nAjratilgan ko‘makchi qaysi ma’noni bildiradi?",
+      "options_json": {
+        "A": "birgalik",
+        "B": "vosita",
+        "C": "holat",
+        "D": "sabab"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:9",
+      "izoh": "Guvohlar so‘zlovchiga hamroh bo‘lib kelgan. Bilan bu yerda harakat vositasi emas, birgalikni bildiradi."
+    },
+    {
+      "slot_no": 10,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Grammatika",
+      "question_text": "Qo‘shni qishloqdan kelgan mehmonlar zaldagi suratlarni sinchkovlik bilan tomosha qilishdi.\n\nQaysi birikmadagi tobe bo‘lak ravish holi vazifasida?",
+      "options_json": {
+        "A": "sinchkovlik bilan tomosha qilishdi",
+        "B": "qo‘shni qishloq",
+        "C": "zaldagi suratlar",
+        "D": "qishloqdan kelgan"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:10",
+      "izoh": "Sinchkovlik bilan ko‘rishning tarzini bildiradi. Qolgan tobe qismlar chiqish o‘rni yoki belgi anglatadi."
+    },
+    {
+      "slot_no": 11,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Grammatika",
+      "question_text": "«Har bir millatning dunyoda borligini ko‘rsatadigan oyinayi hayoti til va adabiyotdir».\nGapdagi bog‘lanishlar haqidagi to‘g‘ri fikrni toping.",
+      "options_json": {
+        "A": "Gapda hokim qism bo‘lgan ikkita ko‘makchi bor.",
+        "B": "Gapda aniqlovchi qatnashmagan.",
+        "C": "Ikki olmosh o‘zaro tobe bog‘langan.",
+        "D": "So‘zlarning teng bog‘lanishi kuzatilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:11",
+      "izoh": "Til va adabiyot teng bog‘langan. Har bir va millatning kabi aniqlovchilar ham qatnashgan."
+    },
+    {
+      "slot_no": 12,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Punktuatsiya",
+      "question_text": "Qaysi gaplarda tire o‘zaro bir xil punktuatsion qoida asosida qo‘yilgan? 1. Negadir o‘z noroziligini keskin ifodaladi: \"Soni bor − sifati yo‘q\". 2. Biroz o‘ylanib javob berdi: \"Islohotlardan maqsad − sifatli ta’lim\". 3. \"Avvalo, Vatan muqaddas sajdagohdir\", − derdi adabiyot ustozimiz. 4. Insonning qattiqqo‘l ustozi − hayot, aqlli tarbiyachisi esa kitobdir. 5. Til, adabiyot va madaniyat − barchasi millatning borligidan dalolatdir. 6. Rassom inson ruhiyatini − uning qalbini o‘z ijodida aks ettiradi.",
+      "options_json": {
+        "A": "2 va 3",
+        "B": "5 va 6",
+        "C": "2 va 4",
+        "D": "1 va 2"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:12",
+      "izoh": "2- va 4-gaplarda tire ega bilan ot kesim orasida. 1-gapdagi tire zidlikni, 3-gapdagisi muallif gapiga o‘tishni, 5- va 6-gapdagisi izohlashni bildiradi."
+    },
+    {
+      "slot_no": 13,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "«Osmonda tiniq oy edi,\nDilim bir keng joy edi.»\nQofiya va radif juftligini aniqlang.",
+      "options_json": {
+        "A": "osmonda — dilim; radif «joy»",
+        "B": "tiniq — keng; radif «oy»",
+        "C": "edi — edi; radif yo‘q",
+        "D": "oy — joy; radif «edi»"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:13",
+      "izoh": "Oy va joy qofiyadosh, ulardan keyingi edi takrorlangan radifdir."
+    },
+    {
+      "slot_no": 14,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "«Shu bir qarashdan osmon qulab tushganday bo‘ldi». Hisning miqyosi qanday berilgan?",
+      "options_json": {
+        "A": "talmeh orqali",
+        "B": "mubolag‘a orqali",
+        "C": "tajnis orqali",
+        "D": "tardi aks orqali"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:14",
+      "izoh": "Bir qarash ta’siri osmon qulashidek imkonsiz darajada kuchaytirilgan."
+    },
+    {
+      "slot_no": 15,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "“Temir xotin” asaridan olingan ushbu parcha mazmuni haqida to‘g‘ri mulohazani aniqlang. “Alomat: — Yig‘laysiz... (Qo‘llarini Qo‘chqorning boshi uzra harakatlantirib.) Yig‘laysiz... Chunki, juda ezilgansiz... Yuragingizga qil sig‘maydi... Ich- ichingizdan bir nima toshib kelyapti... Hech kimning rahmi kelmaydi, birov dardingizga sherik ham bo‘lmaydi... O‘z yog‘ingizga o‘zingiz qovrilib yashayapsiz... Aft-angoringizga bir qarang, qirqqa kirgan qirchillama yigisiz-u, ko‘rgan odam sizni ellikka kirgan deb o‘ylaydi. Qurib-qaqshab boryapsiz... Esingizni tanibsizki, tinmay mehnat qilasiz, lekin hech biringiz ikki bo‘lmaydi. Ro‘zg‘or, bola-chaqa tashvishi deysiz, afsuski, bu tashvishlarning cheki yo‘q. Ertalabdan kechgacha chumoliday g‘imir-g‘imir qilasiz-u, rohatini ko‘rmaysiz. Kiyib olgan kiyimingizga qarang, yengil sanoat yetishtirayotgan hamma brak mahsulot siz va sizga o‘xshaganlarga nasib qiladi. Bu nima? Shu issiqda kim neylon ko‘ylak kiyadi?”",
+      "options_json": {
+        "A": "Mehnatkash odamning xor bo‘lmasligi, albatta, uning xizmatlari munosib taqdirlanishi qalamga olingan.",
+        "B": "Qo‘chqor timsolida dangasa, mana shu holatga ko‘nib yashaydigan loqayd insonlar ko‘rsatilgan.",
+        "C": "To‘xstovsiz mehnat qiladigan, ammo bu mehnatning rohatini ko‘ra olmayotgan millatning fojeaviy taqdiri ochib berilgan.",
+        "D": "O‘sha vaqtlarda aholi orasida neylon ko‘ylak urf bo‘lgani keltirilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:15",
+      "izoh": "Alomat Qo‘chqorning tongdan kechgacha ishlashi, ammo rohat ko‘rmasligini aytadi. Kiyim misol, Qo‘chqorning dangasaligi yoki taqdirlanishi esa parchada aks etmagan."
+    },
+    {
+      "slot_no": 16,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "Abdulla Qahhorning «O‘g‘ri» hikoyasi qaysi voqea bilan boshlanadi?",
+      "options_json": {
+        "A": "Otabekning oti o‘g‘irlangani uchun savdo to‘xtaydi.",
+        "B": "Mo‘min chol otini qidirib, amaldorlarga murojaat qiladi.",
+        "C": "Qobil bobo otini sotib, tergovchiga pul beradi.",
+        "D": "Qobil boboning ho‘kizi o‘g‘irlanadi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:16",
+      "izoh": "Hikoya Qobil boboning ho‘kizi yo‘qolgani va bundan amaldorlar foydalanganiga qurilgan."
+    },
+    {
+      "slot_no": 17,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "Asar, muallif va janr mosligi buzilgan javobni toping.",
+      "options_json": {
+        "A": "«Qiyomat» — Chingiz Aytmatov — roman",
+        "B": "«Kichkina shahzoda» — Antuan de Sent-Ekzyuperi — drama",
+        "C": "«Chinor» — Asqad Muxtor — roman",
+        "D": "«Muzqaymoq» — Odil Yoqubov — hikoya"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:17",
+      "izoh": "Kichkina shahzoda qissa. Qolgan uch javobda muallif va janr mos."
+    },
+    {
+      "slot_no": 18,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Qo‘ng‘iroqning aksi\n\nBo‘sh sinfda aytilgan so‘z cho‘zilib eshitilar, shu xonaga bolalar kirib, javonlarga daftarlar terilgach ovoz ancha tiniqlashardi. Darsda bir-birini yaxshi eshita olmay qolgan o‘quvchilar buni dastlab qo‘ng‘iroqning qattiq jarangiga yo‘yishdi. Musiqa o‘qituvchisi esa bolalarga farqni payqash uchun boshqa misol ko‘rsatdi. Avval ular bo‘sh yo‘lakda, keyin derazalariga qalin parda tutilgan kichik xonada kaftlarini bir marta urishdi. Yo‘lakda tars etgan tovushdan so‘ng yana qisqa jarang eshitildi. Kichik xonada u darrov tindi.\n\nYassi, qattiq devorga urilgan tovushning bir qismi qaytadi. Tovush bir necha sirtdan turli vaqtda qaytsa, uning aksi oldingi tovushga qo‘shilib ketishi mumkin. Qalin parda yoki yumshoq buyumlar tovush energiyasining bir qismini yutadi. O‘qituvchi bu hodisani xonaga tashqaridan ovoz kirishi bilan chalkashtirmaslikni aytdi. Parda osilgan xonada ko‘chadagi mashina ovozi baribir eshitilishi mumkin, ammo xonaning ichida aytilgan so‘zning jarangi avvalgiga qaraganda kamroq davom etadi.\n\nBolalar sinfda devorning qaysi qismi ochiq qolganini ko‘rib chiqishdi. Doska yoniga parda tortish yozishga xalaqit berishini anglashdi. O‘rniga orqa devor yaqinida turgan bo‘sh javonni kitob bilan to‘ldirib, o‘sha joyga qalin mato osilgan kichik ko‘rgazma burchagi qilishdi. Ertasi kuni bir o‘quvchi doska oldida, boshqasi orqa qatorda turdi. Bir xil matn bir xil ovozda o‘qildi. Orqa qatordagi bola avval noaniq eshitilgan so‘zlarni bu safar adashtirmay qaytara oldi.\n\nYo‘lakdagi qo‘shimcha jarangni qaysi sabab izohlaydi?",
+      "options_json": {
+        "A": "Pardaning tovushni to‘liq yutishi",
+        "B": "Tovushning qattiq sirtlardan qaytishi",
+        "C": "Tashqaridan mashina o‘tishi",
+        "D": "Kaft urilgan paytda qo‘ng‘iroq chalishi"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:18",
+      "izoh": "Kaft urishdan keyingi jarang devorlardan qaytgan tovush bilan bog‘langan."
+    },
+    {
+      "slot_no": 19,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Qo‘ng‘iroqning aksi\n\nBo‘sh sinfda aytilgan so‘z cho‘zilib eshitilar, shu xonaga bolalar kirib, javonlarga daftarlar terilgach ovoz ancha tiniqlashardi. Darsda bir-birini yaxshi eshita olmay qolgan o‘quvchilar buni dastlab qo‘ng‘iroqning qattiq jarangiga yo‘yishdi. Musiqa o‘qituvchisi esa bolalarga farqni payqash uchun boshqa misol ko‘rsatdi. Avval ular bo‘sh yo‘lakda, keyin derazalariga qalin parda tutilgan kichik xonada kaftlarini bir marta urishdi. Yo‘lakda tars etgan tovushdan so‘ng yana qisqa jarang eshitildi. Kichik xonada u darrov tindi.\n\nYassi, qattiq devorga urilgan tovushning bir qismi qaytadi. Tovush bir necha sirtdan turli vaqtda qaytsa, uning aksi oldingi tovushga qo‘shilib ketishi mumkin. Qalin parda yoki yumshoq buyumlar tovush energiyasining bir qismini yutadi. O‘qituvchi bu hodisani xonaga tashqaridan ovoz kirishi bilan chalkashtirmaslikni aytdi. Parda osilgan xonada ko‘chadagi mashina ovozi baribir eshitilishi mumkin, ammo xonaning ichida aytilgan so‘zning jarangi avvalgiga qaraganda kamroq davom etadi.\n\nBolalar sinfda devorning qaysi qismi ochiq qolganini ko‘rib chiqishdi. Doska yoniga parda tortish yozishga xalaqit berishini anglashdi. O‘rniga orqa devor yaqinida turgan bo‘sh javonni kitob bilan to‘ldirib, o‘sha joyga qalin mato osilgan kichik ko‘rgazma burchagi qilishdi. Ertasi kuni bir o‘quvchi doska oldida, boshqasi orqa qatorda turdi. Bir xil matn bir xil ovozda o‘qildi. Orqa qatordagi bola avval noaniq eshitilgan so‘zlarni bu safar adashtirmay qaytara oldi.\n\nQaysi fikr matnga mos?",
+      "options_json": {
+        "A": "Xona ichidagi aks kamayishi ko‘cha ovozi butunlay yo‘qolishini anglatmaydi.",
+        "B": "Qattiq devor parda bilan bir xil ta’sir qiladi.",
+        "C": "Parda sinfdagi tovushning barchasini yutadi.",
+        "D": "Tovush faqat bir marta aks etishi mumkin."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:19",
+      "izoh": "Ikkinchi xatboshida mashina ovozi eshitilishi mumkinligi aytilgan."
+    },
+    {
+      "slot_no": 20,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Qo‘ng‘iroqning aksi\n\nBo‘sh sinfda aytilgan so‘z cho‘zilib eshitilar, shu xonaga bolalar kirib, javonlarga daftarlar terilgach ovoz ancha tiniqlashardi. Darsda bir-birini yaxshi eshita olmay qolgan o‘quvchilar buni dastlab qo‘ng‘iroqning qattiq jarangiga yo‘yishdi. Musiqa o‘qituvchisi esa bolalarga farqni payqash uchun boshqa misol ko‘rsatdi. Avval ular bo‘sh yo‘lakda, keyin derazalariga qalin parda tutilgan kichik xonada kaftlarini bir marta urishdi. Yo‘lakda tars etgan tovushdan so‘ng yana qisqa jarang eshitildi. Kichik xonada u darrov tindi.\n\nYassi, qattiq devorga urilgan tovushning bir qismi qaytadi. Tovush bir necha sirtdan turli vaqtda qaytsa, uning aksi oldingi tovushga qo‘shilib ketishi mumkin. Qalin parda yoki yumshoq buyumlar tovush energiyasining bir qismini yutadi. O‘qituvchi bu hodisani xonaga tashqaridan ovoz kirishi bilan chalkashtirmaslikni aytdi. Parda osilgan xonada ko‘chadagi mashina ovozi baribir eshitilishi mumkin, ammo xonaning ichida aytilgan so‘zning jarangi avvalgiga qaraganda kamroq davom etadi.\n\nBolalar sinfda devorning qaysi qismi ochiq qolganini ko‘rib chiqishdi. Doska yoniga parda tortish yozishga xalaqit berishini anglashdi. O‘rniga orqa devor yaqinida turgan bo‘sh javonni kitob bilan to‘ldirib, o‘sha joyga qalin mato osilgan kichik ko‘rgazma burchagi qilishdi. Ertasi kuni bir o‘quvchi doska oldida, boshqasi orqa qatorda turdi. Bir xil matn bir xil ovozda o‘qildi. Orqa qatordagi bola avval noaniq eshitilgan so‘zlarni bu safar adashtirmay qaytara oldi.\n\nBolalarning doska yoniga parda osmagani qanday yechimga olib keldi?",
+      "options_json": {
+        "A": "Tinglovchini faqat birinchi qatorga ko‘chirishga",
+        "B": "Doska o‘rniga faqat javondan foydalanishga",
+        "C": "Yutuvchi matoni orqa tarafdagi ko‘rgazma burchagiga joylashga",
+        "D": "Mashg‘ulotni doim bo‘sh yo‘lakda o‘tkazishga"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:20",
+      "izoh": "Doska ochiq qoldi va orqa devorga yaqin joydan foydalanildi."
+    },
+    {
+      "slot_no": 21,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Qo‘ng‘iroqning aksi\n\nBo‘sh sinfda aytilgan so‘z cho‘zilib eshitilar, shu xonaga bolalar kirib, javonlarga daftarlar terilgach ovoz ancha tiniqlashardi. Darsda bir-birini yaxshi eshita olmay qolgan o‘quvchilar buni dastlab qo‘ng‘iroqning qattiq jarangiga yo‘yishdi. Musiqa o‘qituvchisi esa bolalarga farqni payqash uchun boshqa misol ko‘rsatdi. Avval ular bo‘sh yo‘lakda, keyin derazalariga qalin parda tutilgan kichik xonada kaftlarini bir marta urishdi. Yo‘lakda tars etgan tovushdan so‘ng yana qisqa jarang eshitildi. Kichik xonada u darrov tindi.\n\nYassi, qattiq devorga urilgan tovushning bir qismi qaytadi. Tovush bir necha sirtdan turli vaqtda qaytsa, uning aksi oldingi tovushga qo‘shilib ketishi mumkin. Qalin parda yoki yumshoq buyumlar tovush energiyasining bir qismini yutadi. O‘qituvchi bu hodisani xonaga tashqaridan ovoz kirishi bilan chalkashtirmaslikni aytdi. Parda osilgan xonada ko‘chadagi mashina ovozi baribir eshitilishi mumkin, ammo xonaning ichida aytilgan so‘zning jarangi avvalgiga qaraganda kamroq davom etadi.\n\nBolalar sinfda devorning qaysi qismi ochiq qolganini ko‘rib chiqishdi. Doska yoniga parda tortish yozishga xalaqit berishini anglashdi. O‘rniga orqa devor yaqinida turgan bo‘sh javonni kitob bilan to‘ldirib, o‘sha joyga qalin mato osilgan kichik ko‘rgazma burchagi qilishdi. Ertasi kuni bir o‘quvchi doska oldida, boshqasi orqa qatorda turdi. Bir xil matn bir xil ovozda o‘qildi. Orqa qatordagi bola avval noaniq eshitilgan so‘zlarni bu safar adashtirmay qaytara oldi.\n\n«U darrov tindi» gapida «u» nimani almashtirgan?",
+      "options_json": {
+        "A": "Kichik xonani",
+        "B": "Kaft urishdan hosil bo‘lgan tovushni",
+        "C": "Qalin pardani",
+        "D": "Musiqa o‘qituvchisini"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:21",
+      "izoh": "Olmosh oldingi gapda tilga olingan tovush yoki uning jarangiga qaytadi."
+    },
+    {
+      "slot_no": 22,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Qo‘ng‘iroqning aksi\n\nBo‘sh sinfda aytilgan so‘z cho‘zilib eshitilar, shu xonaga bolalar kirib, javonlarga daftarlar terilgach ovoz ancha tiniqlashardi. Darsda bir-birini yaxshi eshita olmay qolgan o‘quvchilar buni dastlab qo‘ng‘iroqning qattiq jarangiga yo‘yishdi. Musiqa o‘qituvchisi esa bolalarga farqni payqash uchun boshqa misol ko‘rsatdi. Avval ular bo‘sh yo‘lakda, keyin derazalariga qalin parda tutilgan kichik xonada kaftlarini bir marta urishdi. Yo‘lakda tars etgan tovushdan so‘ng yana qisqa jarang eshitildi. Kichik xonada u darrov tindi.\n\nYassi, qattiq devorga urilgan tovushning bir qismi qaytadi. Tovush bir necha sirtdan turli vaqtda qaytsa, uning aksi oldingi tovushga qo‘shilib ketishi mumkin. Qalin parda yoki yumshoq buyumlar tovush energiyasining bir qismini yutadi. O‘qituvchi bu hodisani xonaga tashqaridan ovoz kirishi bilan chalkashtirmaslikni aytdi. Parda osilgan xonada ko‘chadagi mashina ovozi baribir eshitilishi mumkin, ammo xonaning ichida aytilgan so‘zning jarangi avvalgiga qaraganda kamroq davom etadi.\n\nBolalar sinfda devorning qaysi qismi ochiq qolganini ko‘rib chiqishdi. Doska yoniga parda tortish yozishga xalaqit berishini anglashdi. O‘rniga orqa devor yaqinida turgan bo‘sh javonni kitob bilan to‘ldirib, o‘sha joyga qalin mato osilgan kichik ko‘rgazma burchagi qilishdi. Ertasi kuni bir o‘quvchi doska oldida, boshqasi orqa qatorda turdi. Bir xil matn bir xil ovozda o‘qildi. Orqa qatordagi bola avval noaniq eshitilgan so‘zlarni bu safar adashtirmay qaytara oldi.\n\nYakuniy mashq natijasi nimani ko‘rsatgan?",
+      "options_json": {
+        "A": "Sinfdagi o‘zgarishdan so‘ng orqa qatorda so‘zlarni farqlash osonlashganini",
+        "B": "O‘quvchining doska oldida balandroq o‘qiganini",
+        "C": "Yangi joyda birorta tovush aks etmaganini",
+        "D": "Qo‘ng‘iroq ovozi balandroq qilinganini"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:22",
+      "izoh": "Ovoz sharti teng tutilgan, orqa qatordagi bola esa so‘zlarni aniq takrorlagan."
+    },
+    {
+      "slot_no": 23,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ko‘k tugma\n\nSaida eski sandiqdan buvisining moviy kamzulini oldi. Ertaga mahalla ko‘rgazmasida har kim oilasidan qolgan bir buyumni olib kelishi kerak edi. Kamzul orasidan bitta ko‘k tugma tushdi. Saida uni kaftiga olib, kamzul yoqasidagi bo‘sh o‘ringa tutdi. Ranglari deyarli bir xil, katta-kichikligi ham mos edi. U igna qidirib, oshxona tokchasini titkilay boshladi.\n\nBuvisi supada yong‘oq chaqib o‘tirgan ekan. Saida kamzulni yoyganida kampirning qo‘llari bir lahza ishidan to‘xtadi. «U tugma bu kamzuldan emas», dedi u va tashqaridan yuvilgan ro‘molni olib kirishni so‘radi. Saida ro‘molni keltirib bersa-da, tugmani qo‘lidan qo‘ymadi. «Mos ekan-ku», dedi yana. «Rangi mos», deb javob berdi buvisi. So‘ng sandiq haqidagi eski voqeani aytdi. Bir qish mahallaga ko‘chib kelgan ayolning bolasi ko‘ylaksiz qolgan, buvisi kamzulga atalgan matoning ortganidan unga kiyim tikkan ekan. Ko‘k tugma aynan o‘sha ko‘ylakdan ortib qolibdi.\n\nErtalab Saida kamzulni alohida o‘radi, tugmani esa kichik qutichaga soldi. Ko‘rgazmada qo‘shnisi qutini ochib ko‘rib, «Qop-quruq tugmani nima qilasan?» dedi. Saida kamzuldagi bo‘sh o‘rinni ko‘rsatdi, lekin tugmani u yerga tutmadi. Avval kamzul haqida, keyin qishda tikilgan ko‘ylak haqida gapirdi. Tinglovchilar orasida bir keksa kishi bor edi. U qutichaga engashib, «Onam mening bolaligimdagi bir ko‘k ko‘ylakni ko‘p eslardi», dedi. Saida qutichaning qopqog‘ini ochiq qoldirdi.\n\nBuvisining «Rangi mos» javobida qanday ma’no bor?",
+      "options_json": {
+        "A": "Ko‘k tugmani kamzulga tikishga rozilik beradi.",
+        "B": "Kamzulning rangini o‘zgartirishni taklif qiladi.",
+        "C": "Tashqi moslik buyumlarning bir tarixga tegishli ekanini anglatmasligini bildiradi.",
+        "D": "Ortiqcha tugmani yashirishga undaydi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:23",
+      "izoh": "Buvi rang mosligini tan oladi, lekin tugmaning asli boshqa buyumdan ekanini tushuntiradi."
+    },
+    {
+      "slot_no": 24,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ko‘k tugma\n\nSaida eski sandiqdan buvisining moviy kamzulini oldi. Ertaga mahalla ko‘rgazmasida har kim oilasidan qolgan bir buyumni olib kelishi kerak edi. Kamzul orasidan bitta ko‘k tugma tushdi. Saida uni kaftiga olib, kamzul yoqasidagi bo‘sh o‘ringa tutdi. Ranglari deyarli bir xil, katta-kichikligi ham mos edi. U igna qidirib, oshxona tokchasini titkilay boshladi.\n\nBuvisi supada yong‘oq chaqib o‘tirgan ekan. Saida kamzulni yoyganida kampirning qo‘llari bir lahza ishidan to‘xtadi. «U tugma bu kamzuldan emas», dedi u va tashqaridan yuvilgan ro‘molni olib kirishni so‘radi. Saida ro‘molni keltirib bersa-da, tugmani qo‘lidan qo‘ymadi. «Mos ekan-ku», dedi yana. «Rangi mos», deb javob berdi buvisi. So‘ng sandiq haqidagi eski voqeani aytdi. Bir qish mahallaga ko‘chib kelgan ayolning bolasi ko‘ylaksiz qolgan, buvisi kamzulga atalgan matoning ortganidan unga kiyim tikkan ekan. Ko‘k tugma aynan o‘sha ko‘ylakdan ortib qolibdi.\n\nErtalab Saida kamzulni alohida o‘radi, tugmani esa kichik qutichaga soldi. Ko‘rgazmada qo‘shnisi qutini ochib ko‘rib, «Qop-quruq tugmani nima qilasan?» dedi. Saida kamzuldagi bo‘sh o‘rinni ko‘rsatdi, lekin tugmani u yerga tutmadi. Avval kamzul haqida, keyin qishda tikilgan ko‘ylak haqida gapirdi. Tinglovchilar orasida bir keksa kishi bor edi. U qutichaga engashib, «Onam mening bolaligimdagi bir ko‘k ko‘ylakni ko‘p eslardi», dedi. Saida qutichaning qopqog‘ini ochiq qoldirdi.\n\nSaida tugmani nega alohida qutiga solgan?",
+      "options_json": {
+        "A": "Uni ko‘rgazmada hech kimga ko‘rsatmaslik uchun",
+        "B": "Tugmaning boshqa kiyimga oid xotirasini alohida ko‘rsatish uchun",
+        "C": "Qo‘shnisiga tugma sotish uchun",
+        "D": "Kamzuldagi yoqa o‘rniga atlas tikish uchun"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:24",
+      "izoh": "Saida endi tugmani kamzulning yo‘qolgan bo‘lagi sifatida ko‘rmaydi. U ko‘ylak haqidagi alohida voqeani aytadi."
+    },
+    {
+      "slot_no": 25,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ko‘k tugma\n\nSaida eski sandiqdan buvisining moviy kamzulini oldi. Ertaga mahalla ko‘rgazmasida har kim oilasidan qolgan bir buyumni olib kelishi kerak edi. Kamzul orasidan bitta ko‘k tugma tushdi. Saida uni kaftiga olib, kamzul yoqasidagi bo‘sh o‘ringa tutdi. Ranglari deyarli bir xil, katta-kichikligi ham mos edi. U igna qidirib, oshxona tokchasini titkilay boshladi.\n\nBuvisi supada yong‘oq chaqib o‘tirgan ekan. Saida kamzulni yoyganida kampirning qo‘llari bir lahza ishidan to‘xtadi. «U tugma bu kamzuldan emas», dedi u va tashqaridan yuvilgan ro‘molni olib kirishni so‘radi. Saida ro‘molni keltirib bersa-da, tugmani qo‘lidan qo‘ymadi. «Mos ekan-ku», dedi yana. «Rangi mos», deb javob berdi buvisi. So‘ng sandiq haqidagi eski voqeani aytdi. Bir qish mahallaga ko‘chib kelgan ayolning bolasi ko‘ylaksiz qolgan, buvisi kamzulga atalgan matoning ortganidan unga kiyim tikkan ekan. Ko‘k tugma aynan o‘sha ko‘ylakdan ortib qolibdi.\n\nErtalab Saida kamzulni alohida o‘radi, tugmani esa kichik qutichaga soldi. Ko‘rgazmada qo‘shnisi qutini ochib ko‘rib, «Qop-quruq tugmani nima qilasan?» dedi. Saida kamzuldagi bo‘sh o‘rinni ko‘rsatdi, lekin tugmani u yerga tutmadi. Avval kamzul haqida, keyin qishda tikilgan ko‘ylak haqida gapirdi. Tinglovchilar orasida bir keksa kishi bor edi. U qutichaga engashib, «Onam mening bolaligimdagi bir ko‘k ko‘ylakni ko‘p eslardi», dedi. Saida qutichaning qopqog‘ini ochiq qoldirdi.\n\nBuvi ro‘molni olib kirishni so‘rashdan oldin nima qilgan?",
+      "options_json": {
+        "A": "Kamzulni ko‘rganda yong‘oq chaqishdan bir lahza to‘xtagan.",
+        "B": "Ko‘k tugmani tikib bo‘lgan.",
+        "C": "Keksa kishini ko‘rgazmaga taklif qilgan.",
+        "D": "Kamzulni sandiqqa qaytarib qo‘ygan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:25",
+      "izoh": "Qo‘llarning to‘xtashi kamzul unga ta’sir qilganini ko‘rsatadigan dastlabki detal."
+    },
+    {
+      "slot_no": 26,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ko‘k tugma\n\nSaida eski sandiqdan buvisining moviy kamzulini oldi. Ertaga mahalla ko‘rgazmasida har kim oilasidan qolgan bir buyumni olib kelishi kerak edi. Kamzul orasidan bitta ko‘k tugma tushdi. Saida uni kaftiga olib, kamzul yoqasidagi bo‘sh o‘ringa tutdi. Ranglari deyarli bir xil, katta-kichikligi ham mos edi. U igna qidirib, oshxona tokchasini titkilay boshladi.\n\nBuvisi supada yong‘oq chaqib o‘tirgan ekan. Saida kamzulni yoyganida kampirning qo‘llari bir lahza ishidan to‘xtadi. «U tugma bu kamzuldan emas», dedi u va tashqaridan yuvilgan ro‘molni olib kirishni so‘radi. Saida ro‘molni keltirib bersa-da, tugmani qo‘lidan qo‘ymadi. «Mos ekan-ku», dedi yana. «Rangi mos», deb javob berdi buvisi. So‘ng sandiq haqidagi eski voqeani aytdi. Bir qish mahallaga ko‘chib kelgan ayolning bolasi ko‘ylaksiz qolgan, buvisi kamzulga atalgan matoning ortganidan unga kiyim tikkan ekan. Ko‘k tugma aynan o‘sha ko‘ylakdan ortib qolibdi.\n\nErtalab Saida kamzulni alohida o‘radi, tugmani esa kichik qutichaga soldi. Ko‘rgazmada qo‘shnisi qutini ochib ko‘rib, «Qop-quruq tugmani nima qilasan?» dedi. Saida kamzuldagi bo‘sh o‘rinni ko‘rsatdi, lekin tugmani u yerga tutmadi. Avval kamzul haqida, keyin qishda tikilgan ko‘ylak haqida gapirdi. Tinglovchilar orasida bir keksa kishi bor edi. U qutichaga engashib, «Onam mening bolaligimdagi bir ko‘k ko‘ylakni ko‘p eslardi», dedi. Saida qutichaning qopqog‘ini ochiq qoldirdi.\n\nKeksa kishining gapi qanday badiiy vazifani bajaradi?",
+      "options_json": {
+        "A": "Buvining hikoyasini to‘qima deb e’lon qiladi.",
+        "B": "Buyumlarning oiladan tashqaridagi xotiralarni ham uyg‘otishini ko‘rsatadi.",
+        "C": "Ko‘rgazma tugashini bildiruvchi rasmiy e’lon bo‘ladi.",
+        "D": "Tugma aynan uning ko‘ylagidan ekanini uzil-kesil isbotlaydi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:26",
+      "izoh": "U ko‘k ko‘ylakni eslaydi, ammo tugmaning egasi ekanini tasdiqlamaydi. Xotira boshqalarga ham daxldor bo‘lib chiqadi."
+    },
+    {
+      "slot_no": 27,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ko‘k tugma\n\nSaida eski sandiqdan buvisining moviy kamzulini oldi. Ertaga mahalla ko‘rgazmasida har kim oilasidan qolgan bir buyumni olib kelishi kerak edi. Kamzul orasidan bitta ko‘k tugma tushdi. Saida uni kaftiga olib, kamzul yoqasidagi bo‘sh o‘ringa tutdi. Ranglari deyarli bir xil, katta-kichikligi ham mos edi. U igna qidirib, oshxona tokchasini titkilay boshladi.\n\nBuvisi supada yong‘oq chaqib o‘tirgan ekan. Saida kamzulni yoyganida kampirning qo‘llari bir lahza ishidan to‘xtadi. «U tugma bu kamzuldan emas», dedi u va tashqaridan yuvilgan ro‘molni olib kirishni so‘radi. Saida ro‘molni keltirib bersa-da, tugmani qo‘lidan qo‘ymadi. «Mos ekan-ku», dedi yana. «Rangi mos», deb javob berdi buvisi. So‘ng sandiq haqidagi eski voqeani aytdi. Bir qish mahallaga ko‘chib kelgan ayolning bolasi ko‘ylaksiz qolgan, buvisi kamzulga atalgan matoning ortganidan unga kiyim tikkan ekan. Ko‘k tugma aynan o‘sha ko‘ylakdan ortib qolibdi.\n\nErtalab Saida kamzulni alohida o‘radi, tugmani esa kichik qutichaga soldi. Ko‘rgazmada qo‘shnisi qutini ochib ko‘rib, «Qop-quruq tugmani nima qilasan?» dedi. Saida kamzuldagi bo‘sh o‘rinni ko‘rsatdi, lekin tugmani u yerga tutmadi. Avval kamzul haqida, keyin qishda tikilgan ko‘ylak haqida gapirdi. Tinglovchilar orasida bir keksa kishi bor edi. U qutichaga engashib, «Onam mening bolaligimdagi bir ko‘k ko‘ylakni ko‘p eslardi», dedi. Saida qutichaning qopqog‘ini ochiq qoldirdi.\n\nOxirgi «qopqog‘ini ochiq qoldirdi» detali nimaga ishora qiladi?",
+      "options_json": {
+        "A": "Tugma va uning hikoyasi endi ko‘rish va eshitish uchun ochiqligiga",
+        "B": "Ko‘ylak yana sandiqdan izlab topilganiga",
+        "C": "Saida qutichasini tashlab ketganiga",
+        "D": "Tugmani kamzulga tikish niyati saqlanganiga"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:27",
+      "izoh": "Qutini ochiq qoldirish Saidaning xotirani boshqalar bilan bo‘lishishga tayyorligini bildiradi."
+    },
+    {
+      "slot_no": 28,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Lutfiy\n\n***\n\n1. Ul oraz-u ruxsor ila zulfi, engi lola,\n   Oydinda yotur gul uza bir hindu uzola.\n2. Sendin tilamay mehrki, devoni azaldin\n   Berahm kishilarga erur husn havola.\n3. Yuzungni bugun yuzuma qo‘y, ey to‘lun oyim,\n   Nuqsonga qo‘yar yuzni chu oy etsa kamola.\n4. Vasfi mayi la’lingni quloq tutti surohi,\n   Kipriklaridin yoshi oqib bo‘ldi piyola.\n5. To qo‘ydi mening bag‘rima naydek qadingiz dog‘,\n   Ushshoq aro soldi nafasim zori-yu nola.\n6. Gar istamas ersang qora baxtimni parishon,\n   Jam’ etma yuzung lolasi ustinda kulola.\n7. Lutfiyni firoq o‘lturadur, tig‘ ne hojat,\n   Ul o‘lsa erur sahl, sen ey, qolma vubola.\n\nMatla haqidagi to‘g‘ri hukmni aniqlang.",
+      "options_json": {
+        "A": "Yorug‘ kunda bir hinduning bog‘ ichida yotishi tasvirlangan.",
+        "B": "Baytdagi badiiy o‘xshatishga qizil rang asos vazifasini bajargan.",
+        "C": "Bir hinduning bog‘ ichida qizil gul uzayotgani tasvirlangan.",
+        "D": "Oshiqning ayriliqdan ko‘rgan azoblari tasvirlangan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:28",
+      "izoh": "Yor engi lolaga, qoramtir zulfi oy nurida gul ustida yotgan hinduga qiyoslangan. Lolaning qizilligi birinchi o‘xshatishga asos."
+    },
+    {
+      "slot_no": 29,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Lutfiy\n\n***\n\n1. Ul oraz-u ruxsor ila zulfi, engi lola,\n   Oydinda yotur gul uza bir hindu uzola.\n2. Sendin tilamay mehrki, devoni azaldin\n   Berahm kishilarga erur husn havola.\n3. Yuzungni bugun yuzuma qo‘y, ey to‘lun oyim,\n   Nuqsonga qo‘yar yuzni chu oy etsa kamola.\n4. Vasfi mayi la’lingni quloq tutti surohi,\n   Kipriklaridin yoshi oqib bo‘ldi piyola.\n5. To qo‘ydi mening bag‘rima naydek qadingiz dog‘,\n   Ushshoq aro soldi nafasim zori-yu nola.\n6. Gar istamas ersang qora baxtimni parishon,\n   Jam’ etma yuzung lolasi ustinda kulola.\n7. Lutfiyni firoq o‘lturadur, tig‘ ne hojat,\n   Ul o‘lsa erur sahl, sen ey, qolma vubola.\n\n2-bayt haqidagi to‘g‘ri hukmni aniqlang.",
+      "options_json": {
+        "A": "Axloqiy masalalar diniy yo‘sinda ochib berilgan.",
+        "B": "Jamiyatdagi muammolar yoritilgan.",
+        "C": "Ijtimoiy-didaktik masalalar yoritilgan.",
+        "D": "Yorning xulq-atvori badiiy tarzda ochib berilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:29",
+      "izoh": "Husn berahm kishilarga berilishi haqidagi misra yorning mehrsizligini bo‘rttiradi. Ijtimoiy mavzu ochilmagan."
+    },
+    {
+      "slot_no": 30,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Lutfiy\n\n***\n\n1. Ul oraz-u ruxsor ila zulfi, engi lola,\n   Oydinda yotur gul uza bir hindu uzola.\n2. Sendin tilamay mehrki, devoni azaldin\n   Berahm kishilarga erur husn havola.\n3. Yuzungni bugun yuzuma qo‘y, ey to‘lun oyim,\n   Nuqsonga qo‘yar yuzni chu oy etsa kamola.\n4. Vasfi mayi la’lingni quloq tutti surohi,\n   Kipriklaridin yoshi oqib bo‘ldi piyola.\n5. To qo‘ydi mening bag‘rima naydek qadingiz dog‘,\n   Ushshoq aro soldi nafasim zori-yu nola.\n6. Gar istamas ersang qora baxtimni parishon,\n   Jam’ etma yuzung lolasi ustinda kulola.\n7. Lutfiyni firoq o‘lturadur, tig‘ ne hojat,\n   Ul o‘lsa erur sahl, sen ey, qolma vubola.\n\n3-bayt haqidagi to‘g‘ri hukmni toping.",
+      "options_json": {
+        "A": "Oyning to‘lgandan keyin kemtiklashib borishi aytilgan.",
+        "B": "Oshiq oyni yorning yuzidan go‘zalroq deb ta’riflagan.",
+        "C": "Oyning to‘lishi husni ta’lil qilingan.",
+        "D": "Oshiq yordan yuz o‘girishini iltimos qilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:30",
+      "izoh": "To‘lin oy o‘z kamoliga yetgach kamaya boshlaydi. Oshiqning murojaati shu hodisaga asoslangan."
+    },
+    {
+      "slot_no": 31,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Lutfiy\n\n***\n\n1. Ul oraz-u ruxsor ila zulfi, engi lola,\n   Oydinda yotur gul uza bir hindu uzola.\n2. Sendin tilamay mehrki, devoni azaldin\n   Berahm kishilarga erur husn havola.\n3. Yuzungni bugun yuzuma qo‘y, ey to‘lun oyim,\n   Nuqsonga qo‘yar yuzni chu oy etsa kamola.\n4. Vasfi mayi la’lingni quloq tutti surohi,\n   Kipriklaridin yoshi oqib bo‘ldi piyola.\n5. To qo‘ydi mening bag‘rima naydek qadingiz dog‘,\n   Ushshoq aro soldi nafasim zori-yu nola.\n6. Gar istamas ersang qora baxtimni parishon,\n   Jam’ etma yuzung lolasi ustinda kulola.\n7. Lutfiyni firoq o‘lturadur, tig‘ ne hojat,\n   Ul o‘lsa erur sahl, sen ey, qolma vubola.\n\n5-bayt haqidagi noto‘g‘ri hukmni aniqlang.",
+      "options_json": {
+        "A": "Yor qaddi nayga o‘xshatilgan.",
+        "B": "Oshiqning nafasi ushshoq orasida nola-yu zorga aylangani aytilgan.",
+        "C": "Yor qaddining egilgani va oshiqdan yuz o‘girgani tasvirlangan.",
+        "D": "Oshiqning bag‘ridagi dog‘ nayning teshiklariga qiyoslangan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:31",
+      "izoh": "Yorning qaddi nayga, dog‘ naydagi teshikka qiyoslangan. Yorning egilib yuz o‘girgani aytilmagan."
+    },
+    {
+      "slot_no": 32,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Lutfiy\n\n***\n\n1. Ul oraz-u ruxsor ila zulfi, engi lola,\n   Oydinda yotur gul uza bir hindu uzola.\n2. Sendin tilamay mehrki, devoni azaldin\n   Berahm kishilarga erur husn havola.\n3. Yuzungni bugun yuzuma qo‘y, ey to‘lun oyim,\n   Nuqsonga qo‘yar yuzni chu oy etsa kamola.\n4. Vasfi mayi la’lingni quloq tutti surohi,\n   Kipriklaridin yoshi oqib bo‘ldi piyola.\n5. To qo‘ydi mening bag‘rima naydek qadingiz dog‘,\n   Ushshoq aro soldi nafasim zori-yu nola.\n6. Gar istamas ersang qora baxtimni parishon,\n   Jam’ etma yuzung lolasi ustinda kulola.\n7. Lutfiyni firoq o‘lturadur, tig‘ ne hojat,\n   Ul o‘lsa erur sahl, sen ey, qolma vubola.\n\nG‘azal baytlari haqidagi xato hukmni toping.",
+      "options_json": {
+        "A": "Qizil rang badiiy o‘xshatishda asos vazifasini bajargan.",
+        "B": "Oshiqning o‘limi uchun tig‘ga hojat yo‘q, ayriliq undan-da kuchli ekanligi aytilgan.",
+        "C": "Oshiqning nafasi ushshoq orasida nola-yu zorga aylanib ketgan.",
+        "D": "Oshiqning ko‘z yoshlari piyolaga o‘xshatilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:32",
+      "izoh": "Surohi yor labining ta’rifini eshitadi, uning ko‘z yoshi bilan piyola hosil bo‘ladi. Oshiqning ko‘z yoshi piyolaga tashbeh qilinmagan."
+    },
+    {
+      "slot_no": 33,
+      "test_kind": "Y-2",
+      "ball": "2",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Moslashtirish",
+      "question_text": "Gaplarni ta’riflar bilan moslashtiring. Har bir ta’rifdan ko‘pi bilan bir marta foydalaning.\n\n**Yupqa** daftar stolga qo‘yildi.",
+      "options_json": {
+        "A": "Vositasiz to‘ldiruvchi",
+        "B": "Sifatlovchi aniqlovchi",
+        "C": "Qaratqich aniqlovchi",
+        "D": "Vositali to‘ldiruvchi",
+        "E": "Izohlovchi",
+        "F": "Payt holi"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:33",
+      "izoh": "Yupqa daftarning belgisini bildiradi."
+    },
+    {
+      "slot_no": 34,
+      "test_kind": "Y-2",
+      "ball": "2",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Moslashtirish",
+      "question_text": "Gaplarni ta’riflar bilan moslashtiring. Har bir ta’rifdan ko‘pi bilan bir marta foydalaning.\n\n**Maktabning** hovlisi keng.",
+      "options_json": {
+        "A": "Vositasiz to‘ldiruvchi",
+        "B": "Sifatlovchi aniqlovchi",
+        "C": "Qaratqich aniqlovchi",
+        "D": "Vositali to‘ldiruvchi",
+        "E": "Izohlovchi",
+        "F": "Payt holi"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:34",
+      "izoh": "-ning shakli hokim ot bilan qarashlilik aloqasini yuzaga keltiradi."
+    },
+    {
+      "slot_no": 35,
+      "test_kind": "Y-2",
+      "ball": "2",
+      "band_count": 1,
+      "answer_key": "E",
+      "section": "Moslashtirish",
+      "question_text": "Gaplarni ta’riflar bilan moslashtiring. Har bir ta’rifdan ko‘pi bilan bir marta foydalaning.\n\nKarimov, **maktab direktori**, bizni kutib oldi.",
+      "options_json": {
+        "A": "Vositasiz to‘ldiruvchi",
+        "B": "Sifatlovchi aniqlovchi",
+        "C": "Qaratqich aniqlovchi",
+        "D": "Vositali to‘ldiruvchi",
+        "E": "Izohlovchi",
+        "F": "Payt holi"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:35",
+      "izoh": "Ajratilgan birlik Karimovning lavozimini izohlaydi."
+    },
+    {
+      "slot_no": 36,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) hayot yo‘li; b) tor",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Qishloq chetidagi tor yo‘l yosh tadqiqotchining hayot yo‘liga aylandi.»\na) Ko‘chma ma’nodagi birikmani yozing.\nb) Jismoniy yo‘lning enini bildirgan sifatni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "hayot yo‘li",
+          "hayot yo‘liga"
+        ],
+        "b": [
+          "tor"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:36",
+      "izoh": "Hayot yo‘li insonning kechmishiga ishora qiladi. Tor yo‘l aniq makon belgisi."
+    },
+    {
+      "slot_no": 37,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) :; b) ,",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "Sa’diy Sheroziy «Bo‘ston» asarida shunday yozadi Shuni unutmaki badaxloq do‘st yovuz dushmandan xavfliroq.\na) «Yozadi»dan keyin, ko‘chirma fikrni ochishdan oldin qo‘yiladigan belgini yozing.\nb) «Unutmaki»dan keyin qaysi tinish belgisi qo‘llanadi?",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          ":",
+          "ikki nuqta"
+        ],
+        "b": [
+          ",",
+          "vergul"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:37",
+      "izoh": "Muallif gapi bilan ko‘chirma gapning orasiga ikki nuqta qo‘yiladi. Unutmaki bilan undan keyingi izoh mazmuni vergul bilan ajratiladi."
+    },
+    {
+      "slot_no": 38,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) sizni; b) sizning",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Men sizni taklifingizni ko‘rib chiqdim».\na) Noto‘g‘ri shakldagi olmoshni yozing.\nb) To‘g‘ri shaklni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "sizni"
+        ],
+        "b": [
+          "sizning"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:38",
+      "izoh": "Taklifingiz egalik shaklida, unga tobelangan sizning qaratqich shaklida bo‘lishi kerak."
+    },
+    {
+      "slot_no": 39,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) o‘rin holi; b) turibdi",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Ot otxonada emas, yaylovda turibdi».\na) «Otxonada» va «yaylovda» qaysi gap bo‘lagi vazifasida?\nb) Ular tobelangan kesimni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "o‘rin holi",
+          "hol"
+        ],
+        "b": [
+          "turibdi"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:39",
+      "izoh": "Har ikkala birlik qayerda so‘rog‘iga javob beradi. Turibdi kesimi ularni boshqaradi."
+    },
+    {
+      "slot_no": 40,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) tobe; b) daftarni",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«U **kitobni** va daftarni tokchadan oldi».\na) Ajratilgan so‘zning kesim bilan qanday sintaktik aloqasi bor?\nb) U bilan teng bog‘langan so‘zni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "tobe",
+          "tobe aloqa",
+          "tobelanish",
+          "boshqaruv"
+        ],
+        "b": [
+          "daftarni"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:40",
+      "izoh": "Olmoq tushum shaklini boshqaradi. Daftarni ham olmoqqa ayni munosabatda bog‘lanadi."
+    },
+    {
+      "slot_no": 41,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) lekin; b) bog‘langan qo‘shma gap",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Havo sovuq edi. O‘quvchilar sayrga chiqishdi.»\na) Ikki gapni zidlov bog‘lovchisi bilan bog‘lang, faqat bog‘lovchini yozing.\nb) Yuzaga kelgan qo‘shma gap turini yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "lekin",
+          "ammo",
+          "biroq"
+        ],
+        "b": [
+          "bog‘langan qo‘shma gap",
+          "zidlov bog‘lovchili bog‘langan qo‘shma gap"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:41",
+      "izoh": "Ikkinchi gap sovuqdan kutiladigan holatga qarshi qo‘yiladi. Zidlov bog‘lovchisi teng aloqani yaratadi."
+    },
+    {
+      "slot_no": 42,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) tazod; b) tashxis",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Sokin tun, uyg‘oq tong\nYuragimda bir jarang».\na) Tun va tongning qarshi qo‘yilishi qaysi san’at?\nb) «Uyg‘oq tong»dagi jonlantirishning istilohini yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "tazod",
+          "antiteza"
+        ],
+        "b": [
+          "tashxis",
+          "jonlantirish"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:42",
+      "izoh": "Tun va tong qarama-qarshi vaqt manzaralaridir. Uyg‘oqlik insonga xos holat."
+    },
+    {
+      "slot_no": 43,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) yonar va sanar; b) edi",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Yo‘limda yog‘dular yonar edi,\nKo‘nglim sirimni sanar edi».\na) Qofiyadosh so‘zlarni yozing.\nb) Radifni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "yonar va sanar",
+          "yonar, sanar",
+          "yonar — sanar",
+          "yonar-sanar"
+        ],
+        "b": [
+          "edi"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:43",
+      "izoh": "Yonar va sanar qofiya o‘rnida. Edi to‘liq takrorlangan radifdir."
+    },
+    {
+      "slot_no": 44,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) dangasalik; b) mehnatsevarlik",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Yerga egilmasang, urug‘ qadalmas,\nBo‘sh chelakdan bir piyola suv ham olinmas.\nYotgan tosh sohilga o‘zi chiqolmas,\nQimirlagan qo‘lning izlari yo‘qolmas».\na) Qaysi illat qoralangan?\nb) Qaysi fazilat ulug‘langan?",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "dangasalik",
+          "yalqovlik",
+          "ishyoqmaslik",
+          "harakatsizlik"
+        ],
+        "b": [
+          "mehnatsevarlik",
+          "tirishqoqlik",
+          "mehnat"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-14:44",
+      "izoh": "Natija kutish uchun harakat qilish kerakligi urug‘, suv va tosh tasvirlari bilan ochilgan."
+    },
+    {
+      "slot_no": 45,
+      "test_kind": "O",
+      "ball": "10",
+      "band_count": 1,
+      "answer_key": "Yozma ish — ustoz baholaydi.",
+      "section": "Yozma savodxonlik",
+      "question_text": "Quyidagi vaziyat yuzasidan o‘z munosabatingizni yozma bayon qiling.\n\nAyrimlar shaxsiy muvaffaqiyatga erishishda tinimsiz mehnatni zarur deb biladi. Boshqalar esa to‘laqonli hordiqni muvaffaqiyatning muhim sharti deb hisoblaydi.\n\n• Fikr-mulohazalaringizni publitsistik uslubda, adabiy til me’yorlariga rioya qilib, mantiqiy izchillikda bayon qiling.\n\nI. Kirish. Vaziyatni ikki-uch jumlada bayon qiling. Berilgan matnni aynan ko‘chirmang.\n\nII. Asosiy qism. Kamida uchta xatboshida har ikki qarash va shaxsiy fikringizni yoriting. Qarashlarni hayotiy misollar, shaxsiy fikringizni asosli dalillar bilan mustahkamlang. Mavzu doirasida qoling.\n\nIII. Xulosa. Asosiy fikrlarni ikki-uch jumlada umumlashtiring.\n\nDIQQAT! Esse uchun reja tuzilmaydi, epigraf qo‘yilmaydi.",
+      "options_json": null,
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-14:45",
+      "izoh": "Rasmiy mezon bo‘yicha jami 24 ball. Har bir band 0, 0,5, 1, 1,5 yoki 2 ball bilan baholanadi.\n\n1. Publitsistik uslub.\n2. Har ikki qarash va shaxsiy fikrning yoritilishi.\n3. Har ikki qarashni mavzuga mos dalillar bilan asoslash.\n4. Kirish, asosiy qism va xulosaning yoritilishi.\n5. Gap va matn qurilishi, xatboshilarga to‘g‘ri ajratish.\n6. Mantiqiy-mazmuniy izchillik, fikrning noo‘rin takrorlanmasligi.\n7. Imloviy savodxonlik.\n8. Punktuatsion savodxonlik.\n9. Qo‘shimchalarni o‘rinli qo‘llash.\n10. So‘z va bog‘lovchi vositalarni o‘rinli qo‘llash.\n11. Leksik xilma-xillik va ifodalilik.\n12. Noo‘rin shevaga xos, vulgar yoki varvar birliklarning uchramasligi.\n\n5–10-bandlarda 0, 1–2, 3–4, 5–6 va 7 yoki undan ortiq nuqson uchun tegishlicha 2, 1,5, 1, 0,5 va 0 ball qo‘llanadi. 5-bandda xatboshilarga umuman ajratmaslik, 6-bandda esa izchillikning buzilishi ham hisobga olinadi. 1–4, 11–12-bandlarda topshiriq bajarilishining to‘liqligi va til birliklarining o‘rinliligi inobatga olinadi.\n\nMavzuga mos kelmagan, 100 so‘zdan kam yoki ko‘chirilgan esse tekshirilmay, 2 ball bilan baholanadi. Esse yozilmasa, faqat kirish yozilsa yoki matn to‘liq kirill yozuvida bo‘lsa, 0 ball beriladi.\n\nMockda 45-topshiriq uchun bot namunasi bo‘yicha eng ko‘p 10 ball ajratilgan. Rasmiy 24 ballik natijani mock ulushiga o‘tkazish uchun 10/24 ga ko‘paytiriladi."
+    }
+  ]
+}

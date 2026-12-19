@@ -1,0 +1,71 @@
+{
+ "_meta": {
+  "mavzu_id": 214,
+  "mavzu": "Cheksiz kamayuvchi geometrik progressiya",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 10
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1116,
+   "usul": "Cheksiz yig'indi formulasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: b₁=6, q=1/3 bo'lsa, cheksiz yig'indini toping. Yechim: S = 6/(1 − 1/3) = 6/(2/3) = 9. Javob: 9."
+  },
+  {
+   "usul_id": 1117,
+   "usul": "Sof davriy o'nlik kasrni oddiy kasrga aylantirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0,(3) = 0,333... cheksiz kasrni oddiy kasrga aylantiring. Yechim: b₁ = 3/10, q = 1/10 ⇒ S = (3/10)/(1 − 1/10) = (3/10)/(9/10) = 3/9 = 1/3. Javob: 1/3."
+  },
+  {
+   "usul_id": 1118,
+   "usul": "Yig'indi va q dan b₁ ni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Cheksiz kamayuvchi progressiya yig'indisi 12, q=1/2. b₁ ni toping. Yechim: 12 = b₁/(1 − 1/2) = 2b₁ ⇒ b₁ = 6. Javob: 6."
+  },
+  {
+   "usul_id": 1119,
+   "usul": "Yig'indi va b₁ dan q ni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Cheksiz kamayuvchi progressiyada b₁=8, yig'indi 16. q ni toping. Yechim: 16 = 8/(1 − q) ⇒ 1 − q = 8/16 = 1/2 ⇒ q = 1/2. Javob: 1/2."
+  },
+  {
+   "usul_id": 1120,
+   "usul": "Ko'p xonali davriy kasrni oddiy kasrga",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 0,(12) = 0,121212... ni oddiy kasrga aylantiring. Yechim: b₁ = 12/100, q = 1/100 ⇒ S = (12/100)/(1 − 1/100) = 12/99 = 4/33. Javob: 4/33."
+  },
+  {
+   "usul_id": 1121,
+   "usul": "Geometrik masala: kvadratlar yuzalari yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Tomoni 4 bo'lgan kvadrat. Har safar tomonlar o'rtasi tutashtirilib yangi kvadrat chiziladi. Barcha kvadratlar yuzalari yig'indisini toping. Yechim: S₁ = 16, har keyingi yuza yarmi (q=1/2) ⇒ S = 16/(1 − 1/2) = 32. Javob: 32."
+  },
+  {
+   "usul_id": 1122,
+   "usul": "Sakrayotgan koptok masofasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Koptok 9 m balandlikdan tushdi, har safar oldingi balandlikning 1/3 iga sakraydi. Sakrashlardagi umumiy yuqoriga masofani toping. Yechim: Yuqoriga: 3, 1, 1/3, ... ⇒ S = 3/(1 − 1/3) = 3/(2/3) = 4,5 m. Javob: 4,5 m."
+  },
+  {
+   "usul_id": 1123,
+   "usul": "Yig'indi va b₁ dan q va navbatdagi had",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Cheksiz kamayuvchi progressiya yig'indisi 9, b₁=6. q va b₂ ni toping. Yechim: 9 = 6/(1 − q) ⇒ 1 − q = 6/9 = 2/3 ⇒ q = 1/3; b₂ = 6·1/3 = 2. Javob: q=1/3, b₂=2."
+  },
+  {
+   "usul_id": 1124,
+   "usul": "Toq (yoki juft) o'rindagi hadlar cheksiz yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Cheksiz progressiya b₁=4, q=1/2. Toq o'rindagi hadlar (b₁+b₃+b₅+...) yig'indisini toping. Yechim: Toq hadlar 4, 1, 1/4, ... maxraji q²=1/4 ⇒ S = 4/(1 − 1/4) = 4/(3/4) = 16/3. Javob: 16/3."
+  },
+  {
+   "usul_id": 1125,
+   "usul": "Parametrli: yig'indi berilganda maxrajni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Cheksiz progressiyada b₁=1, maxraji x. Yig'indi 2 ga teng bo'lsa, x ni toping (|x|<1). Yechim: 2 = 1/(1 − x) ⇒ 1 − x = 1/2 ⇒ x = 1/2 (|1/2|<1, mos). Javob: 1/2."
+  }
+ ]
+}

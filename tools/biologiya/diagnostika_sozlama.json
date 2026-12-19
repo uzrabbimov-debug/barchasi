@@ -1,0 +1,55 @@
+{
+  "izoh": "Diagnostika darvozalari sozlamasi. Qiymatlar bu yerda turadi, kodda emas — metodologik qaror o'zgarsa fayl o'zgaradi, skript emas.",
+  "diagnostic_min_sample_n": null,
+  "diagnostic_min_sample_n_izoh": "Bitta savol bo'yicha empirik ko'rsatkich hisoblash uchun kerak bo'ladigan eng kam urinish soni. QIYMAT ATAYLAB null: uni model o'zi to'qimaydi. null bo'lganda statistics_status = THRESHOLD_NOT_CONFIGURED va diagnostic_eligible = false.",
+  "item_calibration_available": false,
+  "item_calibration_available_izoh": "spec04 da item darajasidagi kalibratsiya berilmagan.",
+  "empirical_statistics_label": "EMPIRICAL_PILOT_STATISTICS",
+  "empirical_statistics_maydonlari": [
+    "sample_n",
+    "empirical_difficulty",
+    "item_total_correlation",
+    "upper_lower_discrimination",
+    "median_response_time"
+  ],
+  "empirical_statistics_izoh": "Pilot javoblaridan chiqadigan ko'rsatkichlar. Nomi doim EMPIRICAL_PILOT_STATISTICS.",
+  "taqiqlangan_atamalar": [
+    "rasch",
+    "official calibration",
+    "official difficulty",
+    "official_calibration",
+    "official_difficulty",
+    "calibrated difficulty"
+  ],
+  "taqiqlangan_atamalar_izoh": "Bu atamalar maydon nomi, ustun sarlavhasi yoki holat qiymati sifatida ISHLATILMAYDI. Sinov ularni qidiradi.",
+  "PILOT_ISOLATION_SPECIFIED": true,
+  "pilot_isolation_specified_izoh": "Izolyatsiya shartlari yozib qo'yilgan (pilot_izolyatsiya). Yozilgani — bajarilgani EMAS: buni PILOT_ISOLATION_IMPLEMENTED ko'rsatadi.",
+  "PILOT_ISOLATION_IMPLEMENTED": false,
+  "pilot_isolation_implemented_izoh": "Pilot runtime hali yozilmagan, shuning uchun izolyatsiya kodi ham yo'q. Bayroq true bo'lishi uchun record_attempt darajasida to'rt yangilanish o'chirilgan bo'lishi va regressiya sinovi bilan isbotlanishi shart.",
+  "pilot_izolyatsiya": {
+    "mastery_update": "OFF",
+    "streak_update": "OFF",
+    "leaderboard_update": "OFF",
+    "adaptive_path_update": "OFF",
+    "enforcement_point": "bot/services/oquv/test_engine.py :: record_attempt",
+    "izoh": "Pilot rejimida berilgan savol o'zlashtirish, streak, reyting va adaptiv yo'lga ta'sir qilmaydi. Yagona to'xtatish nuqtasi record_attempt — o'quvchi rejimi ham aynan o'sha yerda to'xtatilgan."
+  },
+  "ruxsat_etilgan_holatlar": [
+    "PILOT_NOT_STARTED",
+    "COLLECTING",
+    "THRESHOLD_NOT_CONFIGURED",
+    "STATISTICS_INSUFFICIENT",
+    "STATISTICS_READY",
+    "QUALITY_REJECTED",
+    "PRODUCTION_ELIGIBLE"
+  ],
+  "ambiguity_ruxsat": [
+    "OK",
+    "AMBIGUOUS",
+    "UNCERTAIN"
+  ],
+  "ambiguity_pilotga_kiradi": [
+    "OK"
+  ],
+  "ruxsat_etilgan_holatlar_izoh": "Master prompt §37 dagi to'liq lug'at. Hozir kod faqat to'rttasini chiqaradi: THRESHOLD_NOT_CONFIGURED, PILOT_NOT_STARTED, STATISTICS_INSUFFICIENT, STATISTICS_READY. COLLECTING, QUALITY_REJECTED va PRODUCTION_ELIGIBLE pilot runtime yozilgandan keyin hisoblanadi — hozir ularni chiqaradigan kod YO'Q va shartini model o'zi to'qimaydi (§73)."
+}

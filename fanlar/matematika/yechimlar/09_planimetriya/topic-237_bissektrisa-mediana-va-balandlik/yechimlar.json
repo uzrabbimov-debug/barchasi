@@ -1,0 +1,2550 @@
+{
+ "_meta": {
+  "mavzu_id": 237,
+  "mavzu": "Bissektrisa, mediana va balandlik",
+  "kitob_yechimi": 165,
+  "usul_namunasi": 53
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 42672,
+   "kitob": "IDC Geometriya",
+   "raqam": "1",
+   "savol": "$BD$ --- bissektrisa; $AB=4$; $BC=7$; $\\dfrac{AD}{DC}$ --- ?",
+   "javob": "$\\dfrac{4}{7}$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=4$, $BC=7$. Topish kerak: $\\dfrac{AD}{DC}$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$\\dfrac{AD}{DC}=\\dfrac{4}{7}$."
+   ]
+  },
+  {
+   "savol_id": 42673,
+   "kitob": "IDC Geometriya",
+   "raqam": "2",
+   "savol": "$BD$ --- bissektrisa; $AB=4$; $BC=7$; $\\dfrac{DC}{AC}$ --- ?",
+   "javob": "$\\dfrac{7}{11}$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=4$, $BC=7$. Topish kerak: $\\dfrac{DC}{AC}$.",
+    "$AD:DC=4:7$, demak $AC$ 11 ta bo'lakdan iborat.",
+    "$\\dfrac{DC}{AC}=\\dfrac{7}{11}$."
+   ]
+  },
+  {
+   "savol_id": 42674,
+   "kitob": "IDC Geometriya",
+   "raqam": "3",
+   "savol": "$BD$ --- bissektrisa; $AB=9$; $AD=6$; $BC=12$; $DC=x=\\,$?",
+   "javob": "$8$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=9$, $AD=6$, $BC=12$. Topish kerak: $DC$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$\\dfrac{6}{x}=\\dfrac{9}{12}$, $x=8$."
+   ]
+  },
+  {
+   "savol_id": 42675,
+   "kitob": "IDC Geometriya",
+   "raqam": "4",
+   "savol": "$BD$ --- bissektrisa; $AB=6$; $BC=9$; $AD=3$; $DC=x=\\,$?",
+   "javob": "$4{,}5$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=6$, $BC=9$, $AD=3$. Topish kerak: $DC$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$\\dfrac{3}{x}=\\dfrac{6}{9}$, $x=4{,}5$."
+   ]
+  },
+  {
+   "savol_id": 42676,
+   "kitob": "IDC Geometriya",
+   "raqam": "5",
+   "savol": "$BD$ --- bissektrisa; $AB=3$; $BC=4$; $x=\\,$?",
+   "javob": "$1{,}5$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=3$, $BC=4$, $AD=x$, $DC=x+0.5$. Topish kerak: $x$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$\\dfrac{x}{x+0.5}=\\dfrac{3}{4}$: $4x=3x+1{,}5$, $x=1{,}5$."
+   ]
+  },
+  {
+   "savol_id": 42677,
+   "kitob": "IDC Geometriya",
+   "raqam": "6",
+   "savol": "$BD$ --- bissektrisa; $AB=6$; $BC=7$; $x=\\,$?",
+   "javob": "$1{,}5$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=6$, $BC=7$, $AD=2x$, $DC=2x+\\frac12$. Topish kerak: $x$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$\\dfrac{2x}{2x+0.5}=\\dfrac{6}{7}$: $14x=12x+3$, $x=1{,}5$."
+   ]
+  },
+  {
+   "savol_id": 42678,
+   "kitob": "IDC Geometriya",
+   "raqam": "7",
+   "savol": "$BD$ --- bissektrisa; $CD=12$; $BC:AB=2$; $AD=x=\\,$?",
+   "javob": "$6$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $CD=12$, $BC:AB=2$. Topish kerak: $AD$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$\\dfrac{x}{12}=\\dfrac{AB}{BC}=\\dfrac12$, $x=6$."
+   ]
+  },
+  {
+   "savol_id": 42679,
+   "kitob": "IDC Geometriya",
+   "raqam": "8",
+   "savol": "$BD$ --- bissektrisa; $AB=12$; $BC=16$; $AC=14$; $AD$ --- ?; $DC$ --- ?",
+   "javob": "$6;8$",
+   "usul_id": 1540,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=12$, $BC=16$, $AC=14$. Topish kerak: $AD$ va $DC$.",
+    "$AD:DC=12:16=3:4$, jami 7 ta bo'lak.",
+    "$AD=\\dfrac{14\\cdot3}{7}=6$, $DC=8$."
+   ]
+  },
+  {
+   "savol_id": 42680,
+   "kitob": "IDC Geometriya",
+   "raqam": "9",
+   "savol": "$BD$ --- bissektrisa; $P_{ABC}=39$; $AB=10$; $BC=16$; $DC=x$ ?",
+   "javob": "$8$",
+   "usul_id": 1540,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $P_{ABC}=39$, $AB=10$, $BC=16$. Topish kerak: $DC$.",
+    "$AC=39-10-16=13$.",
+    "$DC=\\dfrac{13\\cdot16}{10+16}=8$."
+   ]
+  },
+  {
+   "savol_id": 42681,
+   "kitob": "IDC Geometriya",
+   "raqam": "10",
+   "savol": "$BD$ --- bissektrisa; $BC=3$; $BA=6$; $DA=x$ --- ?",
+   "javob": "$2\\sqrt5$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $\\angle B=90^{\\circ}$, $BC=3$, $BA=6$. Topish kerak: $DA$.",
+    "$CA=\\sqrt{3^2+6^2}=3\\sqrt5$.",
+    "$DA=\\dfrac{CA\\cdot BA}{BC+BA}=\\dfrac{3\\sqrt5\\cdot6}{9}=2\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 42682,
+   "kitob": "IDC Geometriya",
+   "raqam": "11",
+   "savol": "$BD$ --- bissektrisa; $AD=6$; $CB=12$; $DC\\cdot AB=\\,$?",
+   "javob": "$72$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AD=6$, $CB=12$. Topish kerak: $DC\\cdot AB$.",
+    "$\\dfrac{AD}{DC}=\\dfrac{AB}{CB}$, demak $AD\\cdot CB=DC\\cdot AB$.",
+    "$DC\\cdot AB=6\\cdot12=72$."
+   ]
+  },
+  {
+   "savol_id": 42683,
+   "kitob": "IDC Geometriya",
+   "raqam": "12",
+   "savol": "$BD$ --- bissektrisa; $AD=4$; $BC=8$; $AB=DC$; $AB=x$ --- ?",
+   "javob": "$4\\sqrt2$",
+   "usul_id": 1540,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AD=4$, $BC=8$, $AB=DC=x$. Topish kerak: $x$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$\\dfrac{4}{x}=\\dfrac{x}{8}$: $x^2=32$, $x=4\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42684,
+   "kitob": "IDC Geometriya",
+   "raqam": "13",
+   "savol": "$BD$ --- bissektrisa; $\\dfrac{AD}{DC}=\\dfrac{1}{3}$; $AB+BC=48$; $x=\\,$?",
+   "javob": "$36$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $\\dfrac{AD}{DC}=\\dfrac13$, $AB+BC=48$. Topish kerak: $BC$.",
+    "$AB:BC=AD:DC=1:3$.",
+    "$BC=\\dfrac{48\\cdot3}{4}=36$."
+   ]
+  },
+  {
+   "savol_id": 42685,
+   "kitob": "IDC Geometriya",
+   "raqam": "14",
+   "savol": "$BL$ --- bissektrisa; $\\dfrac{AL}{LC}=\\dfrac{1}{3}$; $AB+BC=60$; $x=\\,$?",
+   "javob": "$45$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BL$ --- bissektrisa, $\\dfrac{AL}{LC}=\\dfrac13$, $AB+BC=60$. Topish kerak: $BC$.",
+    "$AB:BC=1:3$.",
+    "$BC=\\dfrac{60\\cdot3}{4}=45$."
+   ]
+  },
+  {
+   "savol_id": 42686,
+   "kitob": "IDC Geometriya",
+   "raqam": "15",
+   "savol": "$\\angle ABC=90^{\\circ}$; $AD$ --- bissektrisa; $BD=3$; $DC=5$; $AC=x$ --- ?",
+   "javob": "$10$",
+   "usul_id": 10282,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=90^{\\circ}$, $AD$ --- bissektrisa, $BD=3$, $DC=5$. Topish kerak: $AC$.",
+    "$\\dfrac{BD}{DC}=\\dfrac{AB}{AC}$: $AB=\\dfrac{3AC}{5}$.",
+    "$AB^2+8^2=AC^2$: $\\dfrac{9AC^2}{25}+64=AC^2$, $AC^2=100$.",
+    "$AC=10$."
+   ]
+  },
+  {
+   "savol_id": 42687,
+   "kitob": "IDC Geometriya",
+   "raqam": "16",
+   "savol": "$\\angle ABC=90^{\\circ}$; $AD$ --- bissektrisa; $BD=5$; $DC=13$; $AC=x$ --- ?",
+   "javob": "$19{,}5$",
+   "usul_id": 10282,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=90^{\\circ}$, $AD$ --- bissektrisa, $BD=5$, $DC=13$. Topish kerak: $AC$.",
+    "$AB=\\dfrac{5AC}{13}$, $BC=18$.",
+    "$\\dfrac{25AC^2}{169}+324=AC^2$: $AC^2=380{,}25$.",
+    "$AC=19{,}5$."
+   ]
+  },
+  {
+   "savol_id": 42688,
+   "kitob": "IDC Geometriya",
+   "raqam": "17",
+   "savol": "$\\angle ABC=90^{\\circ}$; $AD$ --- bissektrisa; $BD=8$; $DC=17$; $AC=x$ --- ?",
+   "javob": "$\\dfrac{85}{3}$",
+   "usul_id": 10282,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=90^{\\circ}$, $AD$ --- bissektrisa, $BD=8$, $DC=17$. Topish kerak: $AC$.",
+    "$AB=\\dfrac{8AC}{17}$, $BC=25$.",
+    "$\\dfrac{64AC^2}{289}+625=AC^2$: $AC^2=\\dfrac{7225}{9}$.",
+    "$AC=\\dfrac{85}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42689,
+   "kitob": "IDC Geometriya",
+   "raqam": "18",
+   "savol": "$\\angle ABC=90^{\\circ}$; $AD$ --- bissektrisa; $BD=6$; $AB=BC$; $DC=x$ --- ?",
+   "javob": "$6\\sqrt2$",
+   "usul_id": 10282,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=90^{\\circ}$, $AD$ --- bissektrisa, $BD=6$, $AB=BC$. Topish kerak: $DC$.",
+    "$AB=BC$ bo'lgani uchun $AC=AB\\sqrt2$.",
+    "$\\dfrac{BD}{DC}=\\dfrac{AB}{AC}=\\dfrac{1}{\\sqrt2}$: $DC=6\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42690,
+   "kitob": "IDC Geometriya",
+   "raqam": "19",
+   "savol": "$\\angle ABC=90^{\\circ}$; $AD$ --- bissektrisa; $BD=8$; $AB=BC$; $DC=x$ --- ?",
+   "javob": "$8\\sqrt2$",
+   "usul_id": 10282,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=90^{\\circ}$, $AD$ --- bissektrisa, $BD=8$, $AB=BC$. Topish kerak: $DC$.",
+    "$\\dfrac{BD}{DC}=\\dfrac{1}{\\sqrt2}$.",
+    "$DC=8\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42691,
+   "kitob": "IDC Geometriya",
+   "raqam": "20",
+   "savol": "$\\angle ABC=90^{\\circ}$; $AD$ --- bissektrisa; $AB=BC=12$; $BD=x$ --- ?",
+   "javob": "$12\\sqrt2-12$",
+   "usul_id": 10282,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=90^{\\circ}$, $AD$ --- bissektrisa, $AB=BC=12$. Topish kerak: $BD$.",
+    "$AC=12\\sqrt2$, $\\dfrac{BD}{DC}=\\dfrac{1}{\\sqrt2}$, $BD+DC=12$.",
+    "$BD=\\dfrac{12}{1+\\sqrt2}=12(\\sqrt2-1)=12\\sqrt2-12$."
+   ]
+  },
+  {
+   "savol_id": 42692,
+   "kitob": "IDC Geometriya",
+   "raqam": "21",
+   "savol": "$AD$ --- bissektrisa; $BA=8$; $BD=6$; $AC=12$; $AD=x$ --- ?",
+   "javob": "$\\sqrt{42}$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $BA=8$, $BD=6$, $AC=12$. Topish kerak: $AD$.",
+    "$DC=\\dfrac{6\\cdot12}{8}=9$.",
+    "Bissektrisa uzunligi: $AD^2=AB\\cdot AC-BD\\cdot DC$.",
+    "$AD^2=8\\cdot12-6\\cdot9=42$, $AD=\\sqrt{42}$."
+   ]
+  },
+  {
+   "savol_id": 42693,
+   "kitob": "IDC Geometriya",
+   "raqam": "22",
+   "savol": "$AD$ --- bissektrisa; $AB=8$; $AC=12$; $DC=8$; $AD=x$ --- ?",
+   "javob": "$\\dfrac{4\\sqrt{30}}{3}$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $AB=8$, $AC=12$, $DC=8$. Topish kerak: $AD$.",
+    "$BD=\\dfrac{8\\cdot8}{12}=\\dfrac{16}{3}$.",
+    "Bissektrisa uzunligi: $AD^2=AB\\cdot AC-BD\\cdot DC$.",
+    "$AD^2=96-\\dfrac{128}{3}=\\dfrac{160}{3}$, $AD=\\dfrac{4\\sqrt{30}}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42694,
+   "kitob": "IDC Geometriya",
+   "raqam": "23",
+   "savol": "$AD$ --- bissektrisa; $BA=12$; $BD=9$; $AC=16$; $AD=x$ --- ?",
+   "javob": "$2\\sqrt{21}$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $BA=12$, $BD=9$, $AC=16$. Topish kerak: $AD$.",
+    "$DC=\\dfrac{9\\cdot16}{12}=12$.",
+    "Bissektrisa uzunligi: $AD^2=AB\\cdot AC-BD\\cdot DC$.",
+    "$AD^2=12\\cdot16-9\\cdot12=84$, $AD=2\\sqrt{21}$."
+   ]
+  },
+  {
+   "savol_id": 42695,
+   "kitob": "IDC Geometriya",
+   "raqam": "24",
+   "savol": "$AD$ --- bissektrisa; $BA=6$; $AC=8$; $BC=7$; $AD=x$ --- ?",
+   "javob": "$6$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $BA=6$, $AC=8$, $BC=7$. Topish kerak: $AD$.",
+    "$BD=\\dfrac{7\\cdot6}{14}=3$, $DC=4$.",
+    "Bissektrisa uzunligi: $AD^2=AB\\cdot AC-BD\\cdot DC$.",
+    "$AD^2=48-12=36$, $AD=6$."
+   ]
+  },
+  {
+   "savol_id": 42696,
+   "kitob": "IDC Geometriya",
+   "raqam": "25",
+   "savol": "$AD$ --- bissektrisa; $BA=8$; $AC=12$; $BC=15$; $AD=x$ --- ?",
+   "javob": "$\\sqrt{42}$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $BA=8$, $AC=12$, $BC=15$. Topish kerak: $AD$.",
+    "$BD=\\dfrac{15\\cdot8}{20}=6$, $DC=9$.",
+    "Bissektrisa uzunligi: $AD^2=AB\\cdot AC-BD\\cdot DC$.",
+    "$AD^2=96-54=42$, $AD=\\sqrt{42}$."
+   ]
+  },
+  {
+   "savol_id": 42697,
+   "kitob": "IDC Geometriya",
+   "raqam": "26",
+   "savol": "$AD$ --- bissektrisa; $BA=9$; $AC=12$; $BC=14$; $AD=x$ --- ?",
+   "javob": "$2\\sqrt{15}$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $BA=9$, $AC=12$, $BC=14$. Topish kerak: $AD$.",
+    "$BD=\\dfrac{14\\cdot9}{21}=6$, $DC=8$.",
+    "Bissektrisa uzunligi: $AD^2=AB\\cdot AC-BD\\cdot DC$.",
+    "$AD^2=108-48=60$, $AD=2\\sqrt{15}$."
+   ]
+  },
+  {
+   "savol_id": 42698,
+   "kitob": "IDC Geometriya",
+   "raqam": "27",
+   "savol": "$AL$ --- bissektrisa; $BA=10$; $AC=8$; $BC=12$; $AL=x$ --- ?",
+   "javob": "$\\dfrac{20}{3}$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AL$ --- bissektrisa, $BA=10$, $AC=8$, $BC=12$. Topish kerak: $AL$.",
+    "$BL=\\dfrac{12\\cdot10}{18}=\\dfrac{20}{3}$, $LC=\\dfrac{16}{3}$.",
+    "$AL^2=80-\\dfrac{320}{9}=\\dfrac{400}{9}$, $AL=\\dfrac{20}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42699,
+   "kitob": "IDC Geometriya",
+   "raqam": "28",
+   "savol": "$CL$ --- bissektrisa; $\\angle ACL=45^{\\circ}$; $AC=6$; $BC=8$; $CL=x$ --- ?",
+   "javob": "$\\dfrac{24\\sqrt2}{7}$",
+   "usul_id": 10283,
+   "qadamlar": [
+    "Berilgan: $CL$ --- bissektrisa, $\\angle ACL=45^{\\circ}$, $AC=6$, $BC=8$. Topish kerak: $CL$.",
+    "$\\angle C=90^{\\circ}$; $l=\\dfrac{2ab\\cos\\frac{\\gamma}{2}}{a+b}$.",
+    "$CL=\\dfrac{2\\cdot6\\cdot8\\cdot\\frac{\\sqrt2}{2}}{14}=\\dfrac{24\\sqrt2}{7}$."
+   ]
+  },
+  {
+   "savol_id": 42700,
+   "kitob": "IDC Geometriya",
+   "raqam": "29",
+   "savol": "$AL$ --- bissektrisa; $\\angle BAL=60^{\\circ}$; $AB=4$; $AC=8$; $AL=x$ --- ?",
+   "javob": "$\\dfrac{8}{3}$",
+   "usul_id": 10283,
+   "qadamlar": [
+    "Berilgan: $AL$ --- bissektrisa, $\\angle BAL=60^{\\circ}$, $AB=4$, $AC=8$. Topish kerak: $AL$.",
+    "$\\angle A=120^{\\circ}$, $\\cos60^{\\circ}=\\dfrac12$.",
+    "$AL=\\dfrac{2\\cdot4\\cdot8\\cdot\\frac12}{12}=\\dfrac{8}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42701,
+   "kitob": "IDC Geometriya",
+   "raqam": "30",
+   "savol": "$AL$ --- bissektrisa; $\\angle CAL=60^{\\circ}$; $AB=6$; $AC=12$; $AL=x$ --- ?",
+   "javob": "$4$",
+   "usul_id": 10283,
+   "qadamlar": [
+    "Berilgan: $AL$ --- bissektrisa, $\\angle CAL=60^{\\circ}$, $AB=6$, $AC=12$. Topish kerak: $AL$.",
+    "$\\angle A=120^{\\circ}$.",
+    "$AL=\\dfrac{2\\cdot6\\cdot12\\cdot\\frac12}{18}=4$."
+   ]
+  },
+  {
+   "savol_id": 42702,
+   "kitob": "IDC Geometriya",
+   "raqam": "31",
+   "savol": "$AD$ --- bissektrisa; $\\angle CAD=30^{\\circ}$; $AB=8$; $AC=12$; $AD=x$ --- ?",
+   "javob": "$4{,}8\\sqrt3$",
+   "usul_id": 10283,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $\\angle CAD=30^{\\circ}$, $AB=8$, $AC=12$. Topish kerak: $AD$.",
+    "$\\angle A=60^{\\circ}$, $\\cos30^{\\circ}=\\dfrac{\\sqrt3}{2}$.",
+    "$AD=\\dfrac{2\\cdot8\\cdot12\\cdot\\frac{\\sqrt3}{2}}{20}=\\dfrac{24\\sqrt3}{5}=4{,}8\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42703,
+   "kitob": "IDC Geometriya",
+   "raqam": "32",
+   "savol": "$AD$ --- bissektrisa; $\\angle BAD=30^{\\circ}$; $AB=6$; $AC=9$; $AD=x$ --- ?",
+   "javob": "$\\dfrac{18\\sqrt3}{5}$",
+   "usul_id": 10283,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $\\angle BAD=30^{\\circ}$, $AB=6$, $AC=9$. Topish kerak: $AD$.",
+    "$\\angle A=60^{\\circ}$.",
+    "$AD=\\dfrac{2\\cdot6\\cdot9\\cdot\\frac{\\sqrt3}{2}}{15}=\\dfrac{18\\sqrt3}{5}$."
+   ]
+  },
+  {
+   "savol_id": 42704,
+   "kitob": "IDC Geometriya",
+   "raqam": "33",
+   "savol": "$AL$ --- bissektrisa; $AB=6$; $AC=12$; $AL=BL$; $AL=x$ --- ?",
+   "javob": "$2\\sqrt6$",
+   "usul_id": 10284,
+   "qadamlar": [
+    "Berilgan: $AL$ --- bissektrisa, $AB=6$, $AC=12$, $AL=BL$. Topish kerak: $AL$.",
+    "$BL:LC=6:12=1:2$; $BL=t$, $LC=2t$, $AL=t$.",
+    "$t^2=6\\cdot12-2t^2$: $3t^2=72$, $t=2\\sqrt6$."
+   ]
+  },
+  {
+   "savol_id": 42705,
+   "kitob": "IDC Geometriya",
+   "raqam": "34",
+   "savol": "$AL$ --- bissektrisa; $LC=AL$; $AB=10$; $AC=15$; $AL=x$ --- ?",
+   "javob": "$3\\sqrt{10}$",
+   "usul_id": 10284,
+   "qadamlar": [
+    "Berilgan: $AL$ --- bissektrisa, $LC=AL$, $AB=10$, $AC=15$. Topish kerak: $AL$.",
+    "$BL:LC=2:3$; $BL=2s$, $LC=3s$, $AL=3s$.",
+    "$9s^2=150-6s^2$: $s^2=10$, $AL=3\\sqrt{10}$."
+   ]
+  },
+  {
+   "savol_id": 42706,
+   "kitob": "IDC Geometriya",
+   "raqam": "35",
+   "savol": "$AL$ --- bissektrisa; $AB=AL$; $BL=4$; $LC=6$; $AL=x$ --- ?",
+   "javob": "$4\\sqrt3$",
+   "usul_id": 10284,
+   "qadamlar": [
+    "Berilgan: $AL$ --- bissektrisa, $AB=AL$, $BL=4$, $LC=6$. Topish kerak: $AL$.",
+    "$\\dfrac{AB}{AC}=\\dfrac{4}{6}$, demak $AC=\\dfrac{3AB}{2}$.",
+    "$AB=AL=x$: $x^2=x\\cdot\\dfrac{3x}{2}-24$, $x^2=48$.",
+    "$AL=4\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42707,
+   "kitob": "IDC Geometriya",
+   "raqam": "36",
+   "savol": "$E$ --- bissektrisalar kesishish nuqtasi; $ED=4$; $DC=6$; $BC=15$; $BE=x$ --- ?",
+   "javob": "$10$",
+   "usul_id": 1543,
+   "qadamlar": [
+    "Berilgan: $E$ --- bissektrisalar kesishish nuqtasi, $ED=4$, $DC=6$, $BC=15$. Topish kerak: $BE$.",
+    "$BDC$ uchburchakda $CE$ --- $C$ burchak bissektrisasi.",
+    "$\\dfrac{BE}{ED}=\\dfrac{CB}{CD}=\\dfrac{15}{6}$: $BE=4\\cdot\\dfrac{15}{6}=10$."
+   ]
+  },
+  {
+   "savol_id": 42708,
+   "kitob": "IDC Geometriya",
+   "raqam": "37",
+   "savol": "$E$ --- bissektrisalar kesishish nuqtasi; $BE=9$; $DC=4$; $BC=12$; $ED=x$ --- ?",
+   "javob": "$3$",
+   "usul_id": 1543,
+   "qadamlar": [
+    "Berilgan: $E$ --- bissektrisalar kesishish nuqtasi, $BE=9$, $DC=4$, $BC=12$. Topish kerak: $ED$.",
+    "$\\dfrac{BE}{ED}=\\dfrac{CB}{CD}=\\dfrac{12}{4}=3$.",
+    "$ED=\\dfrac{9}{3}=3$."
+   ]
+  },
+  {
+   "savol_id": 42709,
+   "kitob": "IDC Geometriya",
+   "raqam": "38",
+   "savol": "$O$ --- bissektrisalar kesishish nuqtasi; $AB=8$; $AC=12$; $BC=10$; $\\dfrac{AO}{OL}$ --- ?",
+   "javob": "$2$",
+   "usul_id": 1543,
+   "qadamlar": [
+    "Berilgan: $O$ --- bissektrisalar kesishish nuqtasi, $AB=8$, $AC=12$, $BC=10$. Topish kerak: $\\dfrac{AO}{OL}$.",
+    "$\\dfrac{AO}{OL}=\\dfrac{AB+AC}{BC}$.",
+    "$\\dfrac{8+12}{10}=2$."
+   ]
+  },
+  {
+   "savol_id": 42710,
+   "kitob": "IDC Geometriya",
+   "raqam": "39",
+   "savol": "$O$ --- bissektrisalar kesishish nuqtasi; $AB=9$; $AC=11$; $BC=15$; $\\dfrac{AO}{OL}$ --- ?",
+   "javob": "$\\dfrac{4}{3}$",
+   "usul_id": 1543,
+   "qadamlar": [
+    "Berilgan: $O$ --- bissektrisalar kesishish nuqtasi, $AB=9$, $AC=11$, $BC=15$. Topish kerak: $\\dfrac{AO}{OL}$.",
+    "$\\dfrac{AO}{OL}=\\dfrac{9+11}{15}=\\dfrac{4}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42711,
+   "kitob": "IDC Geometriya",
+   "raqam": "40",
+   "savol": "$O$ --- bissektrisalar kesishish nuqtasi; $AB=18$; $AC=30$; $BC=24$; $\\dfrac{AO}{OL}$ --- ?",
+   "javob": "$2$",
+   "usul_id": 1543,
+   "qadamlar": [
+    "Berilgan: $O$ --- bissektrisalar kesishish nuqtasi, $AB=18$, $AC=30$, $BC=24$. Topish kerak: $\\dfrac{AO}{OL}$.",
+    "$\\dfrac{AO}{OL}=\\dfrac{18+30}{24}=2$."
+   ]
+  },
+  {
+   "savol_id": 42712,
+   "kitob": "IDC Geometriya",
+   "raqam": "41",
+   "savol": "$CE$ --- tashqi bissektrisa; $AC=10$; $CB=6$; $\\dfrac{BE}{AE}$ --- ?",
+   "javob": "$\\dfrac{3}{5}$",
+   "usul_id": 1546,
+   "qadamlar": [
+    "Berilgan: $CE$ --- tashqi bissektrisa, $AC=10$, $CB=6$. Topish kerak: $\\dfrac{BE}{AE}$.",
+    "Tashqi bissektrisa xossasi: $\\dfrac{BE}{AE}=\\dfrac{CB}{CA}$.",
+    "$\\dfrac{BE}{AE}=\\dfrac{6}{10}=\\dfrac{3}{5}$."
+   ]
+  },
+  {
+   "savol_id": 42713,
+   "kitob": "IDC Geometriya",
+   "raqam": "42",
+   "savol": "$CE$ --- tashqi bissektrisa; $AC=9$; $CB=6$; $\\dfrac{BE}{AE}$ --- ?",
+   "javob": "$\\dfrac{2}{3}$",
+   "usul_id": 1546,
+   "qadamlar": [
+    "Berilgan: $CE$ --- tashqi bissektrisa, $AC=9$, $CB=6$. Topish kerak: $\\dfrac{BE}{AE}$.",
+    "$\\dfrac{BE}{AE}=\\dfrac{CB}{CA}$ (41-masaladagi kabi).",
+    "$\\dfrac{BE}{AE}=\\dfrac{6}{9}=\\dfrac{2}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42714,
+   "kitob": "IDC Geometriya",
+   "raqam": "43",
+   "savol": "$CE$ --- tashqi bissektrisa; $AB=6$; $BE=9$; $\\dfrac{AC}{BC}$ --- ?",
+   "javob": "$\\dfrac{5}{3}$",
+   "usul_id": 1546,
+   "qadamlar": [
+    "Berilgan: $CE$ --- tashqi bissektrisa, $AB=6$, $BE=9$. Topish kerak: $\\dfrac{AC}{BC}$.",
+    "$AE=6+9=15$.",
+    "$\\dfrac{AC}{BC}=\\dfrac{AE}{BE}=\\dfrac{15}{9}=\\dfrac{5}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42715,
+   "kitob": "IDC Geometriya",
+   "raqam": "44",
+   "savol": "$CE$ --- tashqi bissektrisa; $AB=4$; $BE=8$; $\\dfrac{AC}{BC}$ --- ?",
+   "javob": "$\\dfrac{3}{2}$",
+   "usul_id": 1546,
+   "qadamlar": [
+    "Berilgan: $CE$ --- tashqi bissektrisa, $AB=4$, $BE=8$. Topish kerak: $\\dfrac{AC}{BC}$.",
+    "$AE=12$.",
+    "$\\dfrac{AC}{BC}=\\dfrac{12}{8}=\\dfrac{3}{2}$."
+   ]
+  },
+  {
+   "savol_id": 42716,
+   "kitob": "IDC Geometriya",
+   "raqam": "45",
+   "savol": "$CE$ --- tashqi bissektrisa; $AC=10$; $BC=8$; $BE=8$; $AB=x$ --- ?",
+   "javob": "$2$",
+   "usul_id": 1546,
+   "qadamlar": [
+    "Berilgan: $CE$ --- tashqi bissektrisa, $AC=10$, $BC=8$, $BE=8$. Topish kerak: $AB$.",
+    "$\\dfrac{AE}{BE}=\\dfrac{CA}{CB}=\\dfrac{10}{8}$: $AE=10$.",
+    "$AB=AE-BE=10-8=2$."
+   ]
+  },
+  {
+   "savol_id": 42717,
+   "kitob": "IDC Geometriya",
+   "raqam": "46",
+   "savol": "$\\angle DAB=\\angle DCB=90^{\\circ}$; $AD=8$; $CB=6$; $AB\\cdot DC=\\,$?",
+   "javob": "$48$",
+   "usul_id": 10286,
+   "qadamlar": [
+    "Berilgan: $\\angle DAB=\\angle DCB=90^{\\circ}$, $DB$ --- $\\angle ADC$ bissektrisasi, $AD=8$, $CB=6$. Topish kerak: $AB\\cdot DC$.",
+    "$ADB$ va $CDB$ uchburchaklar teng ($DB$ umumiy, burchaklar teng).",
+    "$DC=AD=8$, $AB=CB=6$.",
+    "$AB\\cdot DC=6\\cdot8=48$."
+   ]
+  },
+  {
+   "savol_id": 42718,
+   "kitob": "IDC Geometriya",
+   "raqam": "47",
+   "savol": "$\\angle ABC=90^{\\circ}$; $AB=5$; $BC=4$; $AD=8$; $CD=x=\\,$?",
+   "javob": "$5$",
+   "usul_id": 10286,
+   "qadamlar": [
+    "Berilgan: $\\angle ABC=90^{\\circ}$, $AC$ --- $\\angle BAD$ bissektrisasi, $AB=5$, $BC=4$, $AD=8$. Topish kerak: $CD$.",
+    "$AC=\\sqrt{25+16}=\\sqrt{41}$, $\\cos\\angle BAC=\\dfrac{5}{\\sqrt{41}}$.",
+    "$CD^2=41+64-2\\sqrt{41}\\cdot8\\cdot\\dfrac{5}{\\sqrt{41}}=25$.",
+    "$CD=5$."
+   ]
+  },
+  {
+   "savol_id": 42719,
+   "kitob": "IDC Geometriya",
+   "raqam": "48",
+   "savol": "$DC$ --- bissektrisa; $\\angle DEC=90^{\\circ}$; $DE=5$; $EC=8$; $BC=17$; $BD=x$ --- ?",
+   "javob": "$\\sqrt{106}$",
+   "usul_id": 10287,
+   "qadamlar": [
+    "Berilgan: $DC$ --- bissektrisa, $DE\\perp AC$, $DE=5$, $EC=8$, $BC=17$. Topish kerak: $BD$.",
+    "$D$ bissektrisada, demak $D$ dan $CB$ gacha masofa ham 5; asos $F$ uchun $CF=CE=8$.",
+    "$BF=17-8=9$.",
+    "$BD=\\sqrt{9^2+5^2}=\\sqrt{106}$."
+   ]
+  },
+  {
+   "savol_id": 42720,
+   "kitob": "IDC Geometriya",
+   "raqam": "49",
+   "savol": "$AD$ --- bissektrisa; $AB=12$; $AC=15$; $\\dfrac{S_{ABD}}{S_{ADC}}=\\,$?",
+   "javob": "$\\dfrac{4}{5}$",
+   "usul_id": 10285,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $AB=12$, $AC=15$. Topish kerak: $\\dfrac{S_{ABD}}{S_{ADC}}$.",
+    "Balandlik umumiy: $\\dfrac{S_{ABD}}{S_{ADC}}=\\dfrac{BD}{DC}=\\dfrac{AB}{AC}$.",
+    "$\\dfrac{12}{15}=\\dfrac{4}{5}$."
+   ]
+  },
+  {
+   "savol_id": 42721,
+   "kitob": "IDC Geometriya",
+   "raqam": "50",
+   "savol": "$AD$ --- bissektrisa; $AB=6$; $AC=8$; $\\dfrac{S_{ABD}}{S_{ADC}}=\\,$?",
+   "javob": "$\\dfrac{3}{4}$",
+   "usul_id": 10285,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $AB=6$, $AC=8$. Topish kerak: $\\dfrac{S_{ABD}}{S_{ADC}}$.",
+    "$\\dfrac{6}{8}=\\dfrac{3}{4}$."
+   ]
+  },
+  {
+   "savol_id": 42722,
+   "kitob": "IDC Geometriya",
+   "raqam": "51",
+   "savol": "$AD$ --- bissektrisa; $AB=12$; $AC=16$; $S_{ABD}=36$; $S_{ADC}=\\,$?",
+   "javob": "$48$",
+   "usul_id": 10285,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $AB=12$, $AC=16$, $S_{ABD}=36$. Topish kerak: $S_{ADC}$.",
+    "$\\dfrac{S_{ABD}}{S_{ADC}}=\\dfrac{12}{16}=\\dfrac34$.",
+    "$S_{ADC}=\\dfrac{36\\cdot4}{3}=48$."
+   ]
+  },
+  {
+   "savol_id": 42723,
+   "kitob": "IDC Geometriya",
+   "raqam": "52",
+   "savol": "$AD$ --- bissektrisa; $S_{ADC}-S_{ADB}=20$; $S_{ADB}=\\,$?",
+   "javob": "$25$",
+   "usul_id": 10285,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $AB=10$, $AC=18$, $S_{ADC}-S_{ADB}=20$. Topish kerak: $S_{ADB}$.",
+    "$S_{ADB}:S_{ADC}=10:18=5:9$; $S_{ADB}=5k$, $S_{ADC}=9k$.",
+    "$4k=20$, $k=5$, $S_{ADB}=25$."
+   ]
+  },
+  {
+   "savol_id": 42724,
+   "kitob": "IDC Geometriya",
+   "raqam": "53",
+   "savol": "$AD$ --- bissektrisa; $\\angle CAD=\\angle DAB=45^{\\circ}$; $CA=10$; $AB=15$; $S_{CAD}=\\,$?",
+   "javob": "$30$",
+   "usul_id": 10288,
+   "qadamlar": [
+    "Berilgan: $\\angle CAD=\\angle DAB=45^{\\circ}$, $CA=10$, $AB=15$. Topish kerak: $S_{CAD}$.",
+    "$\\angle A=90^{\\circ}$, $S_{ABC}=\\dfrac12\\cdot10\\cdot15=75$.",
+    "$\\dfrac{S_{CAD}}{S_{DAB}}=\\dfrac{CA}{AB}=\\dfrac{10}{15}$: $S_{CAD}=75\\cdot\\dfrac{2}{5}=30$."
+   ]
+  },
+  {
+   "savol_id": 42725,
+   "kitob": "IDC Geometriya",
+   "raqam": "54",
+   "savol": "$AD$ --- bissektrisa; $\\angle CAD=\\angle DAB=45^{\\circ}$; $CA=15$; $AB=30$; $S_{CAD}=\\,$?",
+   "javob": "$75$",
+   "usul_id": 10288,
+   "qadamlar": [
+    "Berilgan: $\\angle CAD=\\angle DAB=45^{\\circ}$, $CA=15$, $AB=30$. Topish kerak: $S_{CAD}$.",
+    "$S_{ABC}=\\dfrac12\\cdot15\\cdot30=225$.",
+    "$S_{CAD}=225\\cdot\\dfrac{15}{45}=75$."
+   ]
+  },
+  {
+   "savol_id": 42726,
+   "kitob": "IDC Geometriya",
+   "raqam": "55",
+   "savol": "$AD$ --- bissektrisa; $\\angle ABD=90^{\\circ}$; $AC=15$; $BD=4$; $S_{ADC}=\\,$?",
+   "javob": "$30$",
+   "usul_id": 10288,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $\\angle ABD=90^{\\circ}$, $AC=15$, $BD=4$. Topish kerak: $S_{ADC}$.",
+    "$\\tg\\angle BAD=\\dfrac{4}{AB}$, $\\cos\\angle BAC=\\dfrac{AB}{15}$ va $\\angle BAC=2\\angle BAD$.",
+    "$\\dfrac{AB^2-16}{AB^2+16}=\\dfrac{AB}{15}$: $AB=12$.",
+    "$BC=\\sqrt{225-144}=9$, $DC=5$, $S_{ADC}=\\dfrac12\\cdot5\\cdot12=30$."
+   ]
+  },
+  {
+   "savol_id": 42727,
+   "kitob": "IDC Geometriya",
+   "raqam": "56",
+   "savol": "$AD$ --- bissektrisa; $\\angle ABD=90^{\\circ}$; $\\angle BAD=30^{\\circ}$; $AB=4\\sqrt3$; $S_{ADC}=\\,$?",
+   "javob": "$16\\sqrt3$",
+   "usul_id": 10288,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $\\angle ABD=90^{\\circ}$, $\\angle BAD=30^{\\circ}$, $AB=4\\sqrt3$. Topish kerak: $S_{ADC}$.",
+    "$BD=4\\sqrt3\\cdot\\tg30^{\\circ}=4$; $\\angle BAC=60^{\\circ}$, $BC=4\\sqrt3\\cdot\\tg60^{\\circ}=12$.",
+    "$DC=12-4=8$.",
+    "$S_{ADC}=\\dfrac12\\cdot8\\cdot4\\sqrt3=16\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42728,
+   "kitob": "IDC Geometriya",
+   "raqam": "57",
+   "savol": "$AB=AC=10$; $BC=12$; $O$ --- bissektrisalar kesishgan nuqta; $S_{AOC}$ --- ?",
+   "javob": "$15$",
+   "usul_id": 10289,
+   "qadamlar": [
+    "Berilgan: $AB=AC=10$, $BC=12$, $O$ --- ichki markaz. Topish kerak: $S_{AOC}$.",
+    "$h=\\sqrt{100-36}=8$, $S_{ABC}=\\dfrac12\\cdot12\\cdot8=48$.",
+    "$S_{BOC}:S_{AOC}:S_{AOB}=BC:AC:AB=12:10:10$.",
+    "$S_{AOC}=48\\cdot\\dfrac{10}{32}=15$."
+   ]
+  },
+  {
+   "savol_id": 42729,
+   "kitob": "IDC Geometriya",
+   "raqam": "58",
+   "savol": "$AB=AC=13$; $BC=10$; $O$ --- bissektrisalar kesishgan nuqta; $S_{AOC}=\\,$?",
+   "javob": "$\\dfrac{65}{3}$",
+   "usul_id": 10289,
+   "qadamlar": [
+    "Berilgan: $AB=AC=13$, $BC=10$, $O$ --- ichki markaz. Topish kerak: $S_{AOC}$.",
+    "$h=\\sqrt{169-25}=12$, $S_{ABC}=60$.",
+    "$S_{AOC}=60\\cdot\\dfrac{13}{36}=\\dfrac{65}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42730,
+   "kitob": "IDC Geometriya",
+   "raqam": "59",
+   "savol": "$ABC$ uchburchakning $AC$ asosiga $BD$ bissektrisa tushirildi. Agar $AB=6$, $BC=9$ bo'lsa, $AD:DC$ ni toping.",
+   "javob": "$2:3$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=6$, $BC=9$. Topish kerak: $AD:DC$.",
+    "Bissektrisa xossasi: $\\dfrac{AD}{DC}=\\dfrac{AB}{BC}$.",
+    "$AD:DC=6:9=2:3$."
+   ]
+  },
+  {
+   "savol_id": 42731,
+   "kitob": "IDC Geometriya",
+   "raqam": "60",
+   "savol": "$ABC$ uchburchakning $AC$ asosiga $BD$ bissektrisa tushirildi. Agar $AB=8$, $AD=6$, $BC=16$ bo'lsa, $CD$ ni uzunligini toping.",
+   "javob": "$12$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $BD$ --- bissektrisa, $AB=8$, $AD=6$, $BC=16$. Topish kerak: $CD$.",
+    "$\\dfrac{6}{CD}=\\dfrac{8}{16}$.",
+    "$CD=12$."
+   ]
+  },
+  {
+   "savol_id": 42732,
+   "kitob": "IDC Geometriya",
+   "raqam": "61",
+   "savol": "$ABC$ uchburchakda $AB$ tomon $BC$ tomondan 2 marta uzun va $AC=15$. $B$ uchidan $BD$ bissektrisa tushirildi. $AD$ ni toping.",
+   "javob": "$10$",
+   "usul_id": 1539,
+   "qadamlar": [
+    "Berilgan: $AB=2BC$, $AC=15$, $BD$ --- bissektrisa. Topish kerak: $AD$.",
+    "$\\dfrac{AD}{DC}=\\dfrac{AB}{BC}=2$, ya'ni $AC$ 3 ta bo'lak.",
+    "$AD=\\dfrac{15\\cdot2}{3}=10$."
+   ]
+  },
+  {
+   "savol_id": 42733,
+   "kitob": "IDC Geometriya",
+   "raqam": "62",
+   "savol": "$ABC$ uchburchakda $AB$ tomon $BC$ tomondan 4 ga uzun. $B$ uchidan $BD$ bissektrisa tushirilgan bo'lib, $AD=8$ va $CD=6$ bo'lsa, $ABC$ uchburchak perimetrini toping.",
+   "javob": "$42$",
+   "usul_id": 1540,
+   "qadamlar": [
+    "Berilgan: $AB=BC+4$, $BD$ --- bissektrisa, $AD=8$, $CD=6$. Topish kerak: $P_{ABC}$.",
+    "$\\dfrac{AB}{BC}=\\dfrac{8}{6}=\\dfrac43$: $AB=4k$, $BC=3k$, $k=4$.",
+    "$AB=16$, $BC=12$, $AC=14$, $P=42$."
+   ]
+  },
+  {
+   "savol_id": 42734,
+   "kitob": "IDC Geometriya",
+   "raqam": "63",
+   "savol": "To'g'ri burchakli uchburchakning bir o'tkir burchagi uchidan tushirilgan bissektrisasi ikkinchi katetni to'g'ri burchak uchidan boshlab hisoblaganda 5 va 13 kesmalarga ajratsa, uchburchakning perimetrini toping.",
+   "javob": "$45$",
+   "usul_id": 10282,
+   "qadamlar": [
+    "Berilgan: To'g'ri burchakli uchburchak, o'tkir burchak bissektrisasi katetni 5 va 13 ga bo'ladi. Topish kerak: $P$.",
+    "$\\dfrac{AB}{AC}=\\dfrac{5}{13}$, $BC=18$.",
+    "$\\dfrac{25AC^2}{169}+324=AC^2$: $AC=19{,}5$, $AB=7{,}5$.",
+    "$P=7{,}5+18+19{,}5=45$."
+   ]
+  },
+  {
+   "savol_id": 42735,
+   "kitob": "IDC Geometriya",
+   "raqam": "64",
+   "savol": "Teng yonli uchburchakning asosi 16 ga, yon tomoni esa 10 ga teng bo'lsa, asosiga tushirilgan bissektrisa uzunligini toping.",
+   "javob": "$6$",
+   "usul_id": 1545,
+   "qadamlar": [
+    "Berilgan: Teng yonli uchburchak, asosi 16, yon tomoni 10. Topish kerak: asosga tushirilgan bissektrisa.",
+    "Teng yonli uchburchakda asosga tushirilgan bissektrisa --- balandlik va mediana.",
+    "$l=\\sqrt{10^2-8^2}=6$."
+   ]
+  },
+  {
+   "savol_id": 42736,
+   "kitob": "IDC Geometriya",
+   "raqam": "65",
+   "savol": "$ABC$ uchburchakda $AB=6$, $BC=4$ va $\\angle ABC=120^{\\circ}$ bo'lsa, $B$ uchidan tushirilgan bissektrisa uzunligini aniqlang.",
+   "javob": "$2{,}4$",
+   "usul_id": 10283,
+   "qadamlar": [
+    "Berilgan: $AB=6$, $BC=4$, $\\angle ABC=120^{\\circ}$. Topish kerak: $B$ dan chiqqan bissektrisa.",
+    "$l=\\dfrac{2ab\\cos\\frac{\\beta}{2}}{a+b}$, $\\cos60^{\\circ}=\\dfrac12$.",
+    "$l=\\dfrac{2\\cdot6\\cdot4\\cdot\\frac12}{10}=2{,}4$."
+   ]
+  },
+  {
+   "savol_id": 42737,
+   "kitob": "IDC Geometriya",
+   "raqam": "66",
+   "savol": "$ABC$ uchburchakda $AB=15$, $BC=12$. $B$ uchidan $BD$ bissektrisa tushirildi. Agar $CD=8$ bo'lsa, $BD$ ni toping.",
+   "javob": "$10$",
+   "usul_id": 1540,
+   "qadamlar": [
+    "Berilgan: $AB=15$, $BC=12$, $BD$ --- bissektrisa, $CD=8$. Topish kerak: $BD$.",
+    "$\\dfrac{AD}{8}=\\dfrac{15}{12}$: $AD=10$, $AC=18$.",
+    "$BD^2=15\\cdot12-10\\cdot8=100$, $BD=10$."
+   ]
+  },
+  {
+   "savol_id": 42738,
+   "kitob": "IDC Geometriya",
+   "raqam": "67",
+   "savol": "Uchburchakning tomonlari 12, 14 va 16 ga teng bo'lsa, uzunligi 14 ga teng bo'lgan tomonga tushirilgan bissektrisa uzunligini toping.",
+   "javob": "$12$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: Tomonlari 12, 14, 16. Topish kerak: 14 tomonga bissektrisa.",
+    "Bo'laklar $12:16=3:4$: $6$ va $8$.",
+    "$l^2=12\\cdot16-6\\cdot8=144$, $l=12$."
+   ]
+  },
+  {
+   "savol_id": 42739,
+   "kitob": "IDC Geometriya",
+   "raqam": "68",
+   "savol": "Agar $ABC$ uchburchakda $AB=18$, $AC=24$ va $BC=21$ bo'lsa, $A$ nuqtadan tushirilgan bissektrisasi uzunligini toping.",
+   "javob": "$18$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AB=18$, $AC=24$, $BC=21$. Topish kerak: $A$ dan bissektrisa.",
+    "$BD=\\dfrac{21\\cdot18}{42}=9$, $DC=12$.",
+    "$l^2=18\\cdot24-9\\cdot12=324$, $l=18$."
+   ]
+  },
+  {
+   "savol_id": 42740,
+   "kitob": "IDC Geometriya",
+   "raqam": "69",
+   "savol": "Agar $ABC$ uchburchakda $AB=12$, $AC=10$ va $BC=18$. $B$ uchidan $BD$ bissektrisa tushirildi. Agar $I$ --- bissektrisalar kesishgan nuqta bo'lsa, $BI:ID$ ni aniqlang.",
+   "javob": "$3$",
+   "usul_id": 1543,
+   "qadamlar": [
+    "Berilgan: $AB=12$, $AC=10$, $BC=18$, $I$ --- ichki markaz. Topish kerak: $BI:ID$.",
+    "$\\dfrac{BI}{ID}=\\dfrac{AB+BC}{AC}$.",
+    "$\\dfrac{12+18}{10}=3$."
+   ]
+  },
+  {
+   "savol_id": 42741,
+   "kitob": "IDC Geometriya",
+   "raqam": "70",
+   "savol": "Agar $ABC$ uchburchakda $AC=16$ va $BC=12$. $C$ uchidan $CD$ bissektrisa tushirildi. Hosil bo'lgan $ACD$ va $BCD$ uchburchak yuzalari nisbatini toping.",
+   "javob": "$4:3$",
+   "usul_id": 10285,
+   "qadamlar": [
+    "Berilgan: $AC=16$, $BC=12$, $CD$ --- bissektrisa. Topish kerak: $S_{ACD}:S_{BCD}$.",
+    "$\\dfrac{S_{ACD}}{S_{BCD}}=\\dfrac{AD}{DB}=\\dfrac{AC}{BC}$.",
+    "$\\dfrac{16}{12}=4:3$."
+   ]
+  },
+  {
+   "savol_id": 42742,
+   "kitob": "IDC Geometriya",
+   "raqam": "71",
+   "savol": "Perimetri 40 ga teng bo'lgan $ABC$ uchburchakda $CD$ bissektrisa o'tkazilgan. $D$ nuqta $AB$ tomonni uzunliklari 4 va 6 ga teng kesmalarga ajratadi. $ABC$ uchburchak yuzini toping.",
+   "javob": "$40\\sqrt2$",
+   "usul_id": 10291,
+   "qadamlar": [
+    "Berilgan: $P=40$, $CD$ --- bissektrisa, $AD=4$, $DB=6$. Topish kerak: $S_{ABC}$.",
+    "$\\dfrac{CA}{CB}=\\dfrac46=\\dfrac23$: $CA=2t$, $CB=3t$, $AB=10$.",
+    "$10+5t=40$: $t=6$, tomonlar $10,\\ 12,\\ 18$.",
+    "Geron formulasi: $S=\\sqrt{p(p-a)(p-b)(p-c)}$.",
+    "$S=\\sqrt{20\\cdot10\\cdot8\\cdot2}=40\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42743,
+   "kitob": "IDC Geometriya",
+   "raqam": "72",
+   "savol": "$ABC$ uchburchakda $AD$ bissektrisa bo'lsin. $BD=5$; $DC=8$ bo'lsa, $ABC$ uchburchak perimetrining eng katta va eng kichik butun qiymatlarini toping.",
+   "javob": "$P_{max}=69;\\ P_{min}=27$",
+   "usul_id": 10290,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $BD=5$, $DC=8$. Topish kerak: $P$ ning eng katta va eng kichik butun qiymati.",
+    "$AB=5k$, $AC=8k$, $BC=13$; uchburchak tengsizligi: $3k<13$ va $13k>13$, ya'ni $1<k<\\dfrac{13}{3}$.",
+    "$P=13+13k$, demak $26<P<69\\tfrac13$.",
+    "$P_{max}=69$, $P_{min}=27$."
+   ]
+  },
+  {
+   "savol_id": 42744,
+   "kitob": "IDC Geometriya",
+   "raqam": "73",
+   "savol": "To'g'ri burchakli uchburchakning o'tkir burchagi bissektrisasi uchburchak katetini 8 va 10 ga teng kesmalarga ajratadi. Uchburchakning boshqa o'tkir burchagidan o'tkazilgan bissektrisasi uzunligini toping.",
+   "javob": "$9\\sqrt5$",
+   "usul_id": 10295,
+   "qadamlar": [
+    "Berilgan: To'g'ri burchakli uchburchak, bissektrisa katetni 8 va 10 ga bo'ladi. Topish kerak: ikkinchi bissektrisa uzunligi.",
+    "$\\dfrac{8}{10}=\\dfrac{AC}{AB}$, $BC=18$: $AC=24$, $AB=30$.",
+    "Ikkinchi bissektrisa $AC$ ni $30:18=5:3$ bo'ladi: $AE=15$, $EC=9$.",
+    "$l^2=30\\cdot18-15\\cdot9=405$, $l=9\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 42745,
+   "kitob": "IDC Geometriya",
+   "raqam": "74",
+   "savol": "$ABC$ to'g'ri burchakli uchburchakda $I$ --- bissektrisalar kesishgan nuqta bo'lsin. $BI=\\sqrt6$; $CI=\\sqrt{12}$ bo'lsa, $BC$ gipotenuza uzunligini toping.",
+   "javob": "$\\sqrt{30}$",
+   "usul_id": 1544,
+   "qadamlar": [
+    "Berilgan: To'g'ri burchakli uchburchak, $I$ --- ichki markaz, $BI=\\sqrt6$, $CI=\\sqrt{12}$. Topish kerak: $BC$.",
+    "$\\angle BIC=90^{\\circ}+\\dfrac{\\angle A}{2}=135^{\\circ}$.",
+    "$BC^2=6+12-2\\sqrt6\\sqrt{12}\\cos135^{\\circ}=18+12=30$.",
+    "$BC=\\sqrt{30}$."
+   ]
+  },
+  {
+   "savol_id": 42746,
+   "kitob": "IDC Geometriya",
+   "raqam": "75",
+   "savol": "$ABC$ uchburchakda $AD$ bissektrisa uzunligi 8 ga teng. Agar $AB=15$; $AC=12$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$\\dfrac{9\\sqrt{145}}{5}$",
+   "usul_id": 1542,
+   "qadamlar": [
+    "Berilgan: $AD$ --- bissektrisa, $AD=8$, $AB=15$, $AC=12$. Topish kerak: $BC$.",
+    "$BD:DC=15:12=5:4$: $BD=5m$, $DC=4m$, $BC=9m$.",
+    "$64=180-20m^2$: $m^2=\\dfrac{29}{5}$.",
+    "$BC=9\\sqrt{\\dfrac{29}{5}}=\\dfrac{9\\sqrt{145}}{5}$."
+   ]
+  },
+  {
+   "savol_id": 42747,
+   "kitob": "IDC Geometriya",
+   "raqam": "76",
+   "savol": "Agar $ABC$ uchburchakda $AB=6$, $AC=8$ va $BC=7$ bo'lsa, $A$ nuqtadan bissektrisalar kesishgan nuqtasigacha bo'lgan masofani toping.",
+   "javob": "$4$",
+   "usul_id": 10292,
+   "qadamlar": [
+    "Berilgan: $AB=6$, $AC=8$, $BC=7$. Topish kerak: $A$ dan ichki markazgacha masofa.",
+    "$p=10{,}5$, $S=\\dfrac{21\\sqrt{15}}{4}$, $r=\\dfrac{S}{p}=\\dfrac{\\sqrt{15}}{2}$.",
+    "$\\cos A=\\dfrac{36+64-49}{96}=\\dfrac{17}{32}$, $\\sin\\dfrac{A}{2}=\\dfrac{\\sqrt{15}}{8}$.",
+    "$AI=\\dfrac{r}{\\sin\\frac{A}{2}}=4$."
+   ]
+  },
+  {
+   "savol_id": 42748,
+   "kitob": "IDC Geometriya",
+   "raqam": "77",
+   "savol": "$ABC$ uchburchakning $CE$ bissektrisasi $AB$ tomonni 10 va 15 ga teng kesmalarga ajratadi. Agar $CE=24$ bo'lsa, uchburchak yuzini toping.",
+   "javob": "$60\\sqrt{21}$",
+   "usul_id": 10291,
+   "qadamlar": [
+    "Berilgan: $CE$ --- bissektrisa, $AE=10$, $EB=15$, $CE=24$. Topish kerak: $S_{ABC}$.",
+    "$\\dfrac{CA}{CB}=\\dfrac{10}{15}$: $CA=2t$, $CB=3t$.",
+    "$CE^2=CA\\cdot CB-AE\\cdot EB$: $576=6t^2-150$, $t=11$.",
+    "Tomonlar $22,\\ 33,\\ 25$; $p=40$.",
+    "$S=\\sqrt{40\\cdot18\\cdot7\\cdot15}=60\\sqrt{21}$."
+   ]
+  },
+  {
+   "savol_id": 42749,
+   "kitob": "IDC Geometriya",
+   "raqam": "78",
+   "savol": "$ABC$ to'g'ri burchakli uchburchakning $CD$ bissektrisasi $AB$ gipotenuza bilan biri ikkinchisidan $30^{\\circ}$ ga katta bo'lgan qo'shni burchaklar hosil qiladi. $\\angle DBC=30^{\\circ}$ va $BC=\\sqrt3$ bo'lsa, $AD$ kesma uzunligini toping.",
+   "javob": "$\\sqrt3-1$",
+   "usul_id": 10293,
+   "qadamlar": [
+    "Berilgan: $\\angle C=90^{\\circ}$, $CD$ --- bissektrisa, $\\angle DBC=30^{\\circ}$, $BC=\\sqrt3$. Topish kerak: $AD$.",
+    "$\\angle BCD=45^{\\circ}$, $\\angle BDC=105^{\\circ}$, $\\angle A=60^{\\circ}$, $\\angle ADC=75^{\\circ}$.",
+    "$CD=\\dfrac{\\sqrt3\\sin30^{\\circ}}{\\sin105^{\\circ}}=\\dfrac{3\\sqrt2-\\sqrt6}{2}$.",
+    "$AD=CD\\cdot\\dfrac{\\sin45^{\\circ}}{\\sin60^{\\circ}}=\\sqrt3-1$."
+   ]
+  },
+  {
+   "savol_id": 42750,
+   "kitob": "IDC Geometriya",
+   "raqam": "79",
+   "savol": "To'g'ri burchakli uchburchakning to'g'ri burchagidan tushirilgan bissektrisasi gipotenuzani $3:5$ nisbatda bo'ladi. Gipotenuzaga o'tkazilgan balandlik gipotenuzani qanday nisbatda bo'ladi?",
+   "javob": "$9:25$",
+   "usul_id": 10293,
+   "qadamlar": [
+    "Berilgan: To'g'ri burchakdan chiqqan bissektrisa gipotenuzani $3:5$ bo'ladi. Topish kerak: balandlik bo'lgan nisbat.",
+    "Bissektrisa nisbati katetlar nisbatiga teng: $b:a=3:5$.",
+    "Balandlik gipotenuzani katetlar kvadratlari nisbatida bo'ladi.",
+    "$b^2:a^2=9:25$."
+   ]
+  },
+  {
+   "savol_id": 42751,
+   "kitob": "IDC Geometriya",
+   "raqam": "80",
+   "savol": "$ABC$ uchburchakda $AB=12$; $AC=9$ bo'lsin. Uchburchakning $A$ uchidan tushirilgan bissektrisaga $C$ nuqtadan o'tkazilgan perpendikulyar $AB$ ni $D$ nuqtada kesadi. $BD$ kesma uzunligini toping.",
+   "javob": "$3$",
+   "usul_id": 10286,
+   "qadamlar": [
+    "Berilgan: $AB=12$, $AC=9$, $C$ dan bissektrisaga perpendikulyar $AB$ ni $D$ da kesadi. Topish kerak: $BD$.",
+    "Bissektrisa $AC$ va $AD$ ni tenglaydi (perpendikulyar unga nisbatan simmetriya beradi): $AD=AC=9$.",
+    "$BD=12-9=3$."
+   ]
+  },
+  {
+   "savol_id": 42752,
+   "kitob": "IDC Geometriya",
+   "raqam": "81",
+   "savol": "$BC$ asosli $ABC$ teng yonli uchburchakda $\\angle BAC=36^{\\circ}$. $BD$ --- uchburchak bissektrisasi. Agar $AD=1$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$1$",
+   "usul_id": 1545,
+   "qadamlar": [
+    "Berilgan: $AB=AC$, $\\angle BAC=36^{\\circ}$, $BD$ --- bissektrisa, $AD=1$. Topish kerak: $BC$.",
+    "$\\angle B=\\angle C=72^{\\circ}$, $\\angle ABD=36^{\\circ}$, demak $BD=AD=1$.",
+    "$\\angle BDC=180^{\\circ}-36^{\\circ}-72^{\\circ}=72^{\\circ}$, demak $BC=BD$.",
+    "$BC=1$."
+   ]
+  },
+  {
+   "savol_id": 42753,
+   "kitob": "IDC Geometriya",
+   "raqam": "82",
+   "savol": "$ABCD$ qavariq to'rtburchak perimetri 35 ga teng bo'lsin. $DX$ va $BY$ lar mos ravishda $ADC$ va $ABC$ uchburchaklar bissektrisalari bo'lsin. $AY=XY=XC-1=2$ bo'lsa, $3\\cdot AB+2\\cdot CD$ ning qiymatini toping.",
+   "javob": "$30$",
+   "usul_id": 10294,
+   "qadamlar": [
+    "Berilgan: $P_{ABCD}=35$, $AY=XY=XC-1=2$. Topish kerak: $3AB+2CD$.",
+    "$AY=2$, $XY=2$, $XC=3$, demak $AC=7$, $AX=4$.",
+    "$\\dfrac{DA}{DC}=\\dfrac{AX}{XC}=\\dfrac43$, $\\dfrac{BA}{BC}=\\dfrac{AY}{YC}=\\dfrac25$.",
+    "$DA=4m$, $DC=3m$, $AB=2n$, $BC=5n$: $7m+7n=35$, $m+n=5$.",
+    "$3AB+2CD=6n+6m=30$."
+   ]
+  },
+  {
+   "savol_id": 42754,
+   "kitob": "IDC Geometriya",
+   "raqam": "83",
+   "savol": "$ABC$ uchburchak perimetri 63 ga teng. Uchburchakning $A$ uchidan $AE$ bissektrisa o'tkazilgan. $ABE$ va $AEC$ uchburchaklar perimetrlari mos ravishda 45 va 54 bo'lsa, $ABC$ uchburchakning tomonlarini toping.",
+   "javob": "$18;21;24$",
+   "usul_id": 10294,
+   "qadamlar": [
+    "Berilgan: $P_{ABC}=63$, $AE$ --- bissektrisa, $P_{ABE}=45$, $P_{AEC}=54$. Topish kerak: tomonlar.",
+    "Yig'indi: $63+2AE=99$, $AE=18$.",
+    "$AB+BE=27$, $AC+CE=36$, demak $AB:AC=3:4$: $AB=3k$, $AC=4k$.",
+    "$AE^2=AB\\cdot AC-BE\\cdot EC$: $k^2-(9-k)^2=27$, $k=6$.",
+    "$AB=18$, $AC=24$, $BC=21$."
+   ]
+  },
+  {
+   "savol_id": 42755,
+   "kitob": "IDC Geometriya",
+   "raqam": "84",
+   "savol": "$ABC$ uchburchakda $I$ --- ichki chizilgan aylana markazi. $BIC$ uchburchak va $ABIC$ botiq to'rtburchak yuzi mos ravishda 10 va 16 ga teng. Agar uchburchak perimetri 39 ga teng bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$15$",
+   "usul_id": 10289,
+   "qadamlar": [
+    "Berilgan: $I$ --- ichki markaz, $S_{BIC}=10$, $S_{ABIC}=16$, $P=39$. Topish kerak: $BC$.",
+    "$S_{ABC}=16+10=26$ va $S_{ABC}=\\dfrac{P\\cdot r}{2}$: $r=\\dfrac{4}{3}$.",
+    "$S_{BIC}=\\dfrac12\\cdot BC\\cdot r=10$.",
+    "$BC=15$."
+   ]
+  },
+  {
+   "savol_id": 42756,
+   "kitob": "IDC Geometriya",
+   "raqam": "85",
+   "savol": "$ABC$ uchburchakda $AB=20$; $AC=13$; $BC=21$. $M$ va $D$ nuqtalar mos ravishda $BC$ tomonga o'tkazilgan mediana va bissektrisalar asoslari; $I$ --- $ABC$ uchburchakning bissektrisalar kesishish nuqtasi bo'lsin. $IDM$ uchburchak yuzini toping.",
+   "javob": "$\\dfrac{343}{66}$",
+   "usul_id": 10289,
+   "qadamlar": [
+    "Berilgan: $AB=20$, $AC=13$, $BC=21$, $M$ --- mediana asosi, $D$ --- bissektrisa asosi, $I$ --- ichki markaz. Topish kerak: $S_{IDM}$.",
+    "$BD=\\dfrac{21\\cdot20}{33}=\\dfrac{140}{11}$, $BM=10{,}5$: $DM=\\dfrac{49}{22}$.",
+    "$p=27$, $S=126$, $r=\\dfrac{126}{27}=\\dfrac{14}{3}$.",
+    "$S_{IDM}=\\dfrac12\\cdot\\dfrac{49}{22}\\cdot\\dfrac{14}{3}=\\dfrac{343}{66}$."
+   ]
+  },
+  {
+   "savol_id": 42757,
+   "kitob": "IDC Geometriya",
+   "raqam": "1",
+   "savol": "$CD$ --- mediana; $x=\\,$?",
+   "javob": "$5$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $CD$ --- mediana, $AD=5$. Topish kerak: $DB$.",
+    "Mediana asosi $AB$ ni teng ikkiga bo'ladi.",
+    "$x=AD=5$."
+   ]
+  },
+  {
+   "savol_id": 42758,
+   "kitob": "IDC Geometriya",
+   "raqam": "2",
+   "savol": "$CD$ --- mediana; $x=\\,$?",
+   "javob": "$6$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $CD$ --- mediana, $AD=x+2$, $DB=2x-4$. Topish kerak: $x$.",
+    "$AD=DB$.",
+    "$x+2=2x-4$, $x=6$."
+   ]
+  },
+  {
+   "savol_id": 42759,
+   "kitob": "IDC Geometriya",
+   "raqam": "3",
+   "savol": "$AD=DB=CD$; $\\angle ACB=\\,$?",
+   "javob": "$90^{\\circ}$",
+   "usul_id": 1552,
+   "qadamlar": [
+    "Berilgan: $AD=DB=CD$. Topish kerak: $\\angle ACB$.",
+    "$C$ nuqta markazi $D$, radiusi $AD$ bo'lgan aylanada yotadi; $AB$ --- diametr.",
+    "Diametrga tayangan burchak: $\\angle ACB=90^{\\circ}$."
+   ]
+  },
+  {
+   "savol_id": 42760,
+   "kitob": "IDC Geometriya",
+   "raqam": "4",
+   "savol": "$G$ --- og'irlik markazi; $x=\\,$?",
+   "javob": "$6$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $G$ --- og'irlik markazi, $FA=6$, $CF=x$. Topish kerak: $x$.",
+    "$BF$ mediana bo'lgani uchun $F$ --- $CA$ ning o'rtasi.",
+    "$x=CF=FA=6$."
+   ]
+  },
+  {
+   "savol_id": 42761,
+   "kitob": "IDC Geometriya",
+   "raqam": "5",
+   "savol": "$G$ --- og'irlik markazi; $x+2y=\\,$?",
+   "javob": "$13$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $CF=x+2$, $FA=5$, $CE=y+1$, $EB=6$. Topish kerak: $x+2y$.",
+    "$F$ va $E$ --- o'rta nuqtalar: $x+2=5$, $y+1=6$.",
+    "$x=3$, $y=5$; $x+2y=13$."
+   ]
+  },
+  {
+   "savol_id": 42762,
+   "kitob": "IDC Geometriya",
+   "raqam": "6",
+   "savol": "$ABC$ --- teng tomonli uchburchak; $G$ --- og'irlik markazi; $x+y=\\,$?",
+   "javob": "$10$",
+   "usul_id": 1554,
+   "qadamlar": [
+    "Berilgan: Teng tomonli uchburchak, $AF=8$, $EC=3y-4$, $BD=x+2$. Topish kerak: $x+y$.",
+    "$F$ --- $AB$ o'rtasi: $AB=16$, demak barcha tomon 16.",
+    "$EC=8$: $3y-4=8$, $y=4$; $BD=8$: $x+2=8$, $x=6$.",
+    "$x+y=10$."
+   ]
+  },
+  {
+   "savol_id": 42763,
+   "kitob": "IDC Geometriya",
+   "raqam": "7",
+   "savol": "$G$ --- og'irlik markazi; $x+y+z=\\,$?",
+   "javob": "$12$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $CF=2x$, $FA=8$, $CE=y+2$, $EB=5$, $AD=6$, $DB=z+1$. Topish kerak: $x+y+z$.",
+    "O'rta nuqtalar: $2x=8$, $y+2=5$, $z+1=6$.",
+    "$x=4$, $y=3$, $z=5$; $x+y+z=12$."
+   ]
+  },
+  {
+   "savol_id": 42764,
+   "kitob": "IDC Geometriya",
+   "raqam": "8",
+   "savol": "$G$ --- og'irlik markazi; $AG=x=\\,$?",
+   "javob": "$12$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: $G$ --- og'irlik markazi, $GD=6$. Topish kerak: $AG$.",
+    "Og'irlik markazi medianani uchdan boshlab $2:1$ nisbatda bo'ladi.",
+    "$AG=2\\cdot6=12$."
+   ]
+  },
+  {
+   "savol_id": 42765,
+   "kitob": "IDC Geometriya",
+   "raqam": "9",
+   "savol": "$G$ --- og'irlik markazi; $GD=x=\\,$?",
+   "javob": "$9$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: $G$ --- og'irlik markazi, $AG=18$. Topish kerak: $GD$.",
+    "Og'irlik markazi medianani uchdan boshlab $2:1$ nisbatda bo'ladi.",
+    "$GD=\\dfrac{18}{2}=9$."
+   ]
+  },
+  {
+   "savol_id": 42766,
+   "kitob": "IDC Geometriya",
+   "raqam": "10",
+   "savol": "$G$ --- og'irlik markazi; $x=\\,$?",
+   "javob": "$4$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: $CG=3x+2$, $GD=x+3$. Topish kerak: $x$.",
+    "Og'irlik markazi medianani uchdan boshlab $2:1$ nisbatda bo'ladi.",
+    "$3x+2=2(x+3)$, $x=4$."
+   ]
+  },
+  {
+   "savol_id": 42767,
+   "kitob": "IDC Geometriya",
+   "raqam": "11",
+   "savol": "$G$ --- og'irlik markazi; $x+y=\\,$?",
+   "javob": "$10{,}5$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: $CG=3y-6$, $GD=y$, $AG=4x-7$, $GE=x+1$. Topish kerak: $x+y$.",
+    "Og'irlik markazi medianani uchdan boshlab $2:1$ nisbatda bo'ladi.",
+    "$3y-6=2y$: $y=6$; $4x-7=2(x+1)$: $x=4{,}5$.",
+    "$x+y=10{,}5$."
+   ]
+  },
+  {
+   "savol_id": 42768,
+   "kitob": "IDC Geometriya",
+   "raqam": "12",
+   "savol": "$G$ --- og'irlik markazi; $AG\\perp CG$; $AC=x=\\,$?",
+   "javob": "$2\\sqrt{89}$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $AG\\perp CG$, $GH=5$, $GD=8$. Topish kerak: $AC$.",
+    "Og'irlik markazi medianani uchdan boshlab $2:1$ nisbatda bo'ladi.",
+    "$AG=2\\cdot5=10$, $CG=2\\cdot8=16$.",
+    "$AC=\\sqrt{10^2+16^2}=\\sqrt{356}=2\\sqrt{89}$."
+   ]
+  },
+  {
+   "savol_id": 42769,
+   "kitob": "IDC Geometriya",
+   "raqam": "13",
+   "savol": "$G$ --- og'irlik markazi; $\\angle ACG=\\angle GCD$; $CG=x=\\,$?",
+   "javob": "$24$",
+   "usul_id": 10301,
+   "qadamlar": [
+    "Berilgan: $\\angle ACG=\\angle GCD$, $AG=15$, $EB=9$. Topish kerak: $CG$.",
+    "$CG$ --- $ACD$ dagi bissektrisa: $\\dfrac{AG}{GD}=\\dfrac{CA}{CD}$; $\\dfrac{AG}{GD}=2$ bo'lgani uchun $CA=2CD=CB$.",
+    "Uchburchak teng yonli, $CE$ --- balandlik; $AE=9$, $EG=\\sqrt{15^2-9^2}=12$.",
+    "$CE=3\\cdot12=36$, $CG=\\dfrac{2}{3}\\cdot36=24$."
+   ]
+  },
+  {
+   "savol_id": 42770,
+   "kitob": "IDC Geometriya",
+   "raqam": "14",
+   "savol": "$G$ --- og'irlik markazi; $BC=x=\\,$?",
+   "javob": "$24$",
+   "usul_id": 1552,
+   "qadamlar": [
+    "Berilgan: $\\angle A=90^{\\circ}$, $AG=8$. Topish kerak: $BC$.",
+    "To'g'ri burchakdan tushirilgan mediana gipotenuzaning yarmiga teng.",
+    "$AM=\\dfrac{3}{2}\\cdot8=12$, $BC=2\\cdot12=24$."
+   ]
+  },
+  {
+   "savol_id": 42771,
+   "kitob": "IDC Geometriya",
+   "raqam": "15",
+   "savol": "$G$ --- og'irlik markazi; $AG\\perp CG$; $BG=x=\\,$?",
+   "javob": "$20$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $AG\\perp CG$, $AG=16$, $CG=12$. Topish kerak: $BG$.",
+    "$G$ ni boshlanish nuqtasi deb olsak $\\vec{A}+\\vec{B}+\\vec{C}=\\vec{0}$.",
+    "$|\\vec{B}|^2=|\\vec{A}|^2+|\\vec{C}|^2=256+144=400$.",
+    "$BG=20$."
+   ]
+  },
+  {
+   "savol_id": 42772,
+   "kitob": "IDC Geometriya",
+   "raqam": "16",
+   "savol": "$G$ --- og'irlik markazi; $DC=\\,$?",
+   "javob": "$22$",
+   "usul_id": 10302,
+   "qadamlar": [
+    "Berilgan: $\\angle A=90^{\\circ}$, $AG=20$, $GD=6$, $GD\\perp CB$. Topish kerak: $DC$.",
+    "$AM=\\dfrac32\\cdot20=30=\\dfrac{CB}{2}$, demak $CB=60$, $CM=30$.",
+    "$GM=10$, $DM=\\sqrt{10^2-6^2}=8$.",
+    "$DC=30-8=22$."
+   ]
+  },
+  {
+   "savol_id": 42773,
+   "kitob": "IDC Geometriya",
+   "raqam": "17",
+   "savol": "$G$ --- og'irlik markazi; $GD\\perp BC$; $CD=16$; $BD=20$; $GD=x=\\,$?",
+   "javob": "$4\\sqrt2$",
+   "usul_id": 10302,
+   "qadamlar": [
+    "Berilgan: $GD\\perp BC$, $CD=16$, $BD=20$, $\\angle A=90^{\\circ}$. Topish kerak: $GD$.",
+    "$CB=36$, $CM=18$, $DM=18-16=2$.",
+    "$AM=\\dfrac{CB}{2}=18$, $GM=6$.",
+    "$GD=\\sqrt{6^2-2^2}=4\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42774,
+   "kitob": "IDC Geometriya",
+   "raqam": "18",
+   "savol": "$G$ --- og'irlik markazi; $AE$ --- balandlik; $CE=15$; $GE=8$; $GD=x=\\,$?",
+   "javob": "$8{,}5$",
+   "usul_id": 10301,
+   "qadamlar": [
+    "Berilgan: $AE$ --- balandlik, $CE=15$, $GE=8$. Topish kerak: $GD$.",
+    "$G$ balandlikda yotgani uchun $AE$ ayni vaqtda mediana: $AC=AB$, $CB=30$.",
+    "$AE=3\\cdot8=24$, $AC=\\sqrt{24^2+15^2}=\\sqrt{801}$.",
+    "$CD^2=\\dfrac{2\\cdot30^2+2\\cdot801-801}{4}=\\dfrac{2601}{4}$, $CD=25{,}5$.",
+    "$GD=\\dfrac{25{,}5}{3}=8{,}5$."
+   ]
+  },
+  {
+   "savol_id": 42775,
+   "kitob": "IDC Geometriya",
+   "raqam": "19",
+   "savol": "$G$ --- og'irlik markazi; $\\angle ACG=\\angle GCB$; $BC=25$; $AB=40$; $CG=x=\\,$?",
+   "javob": "$10$",
+   "usul_id": 10301,
+   "qadamlar": [
+    "Berilgan: $\\angle ACG=\\angle GCB$, $BC=25$, $AB=40$. Topish kerak: $CG$.",
+    "$CD$ mediana ham bissektrisa, demak $CA=CB=25$.",
+    "$AD=20$, $CD=\\sqrt{625-400}=15$.",
+    "$CG=\\dfrac23\\cdot15=10$."
+   ]
+  },
+  {
+   "savol_id": 42776,
+   "kitob": "IDC Geometriya",
+   "raqam": "20",
+   "savol": "$G$ --- og'irlik markazi; $AE$ --- balandlik; $CG=15$; $BE=10$; $AG=x=\\,$?",
+   "javob": "$10\\sqrt5$",
+   "usul_id": 10301,
+   "qadamlar": [
+    "Berilgan: $AE$ --- balandlik, $CG=15$, $BE=10$. Topish kerak: $AG$.",
+    "$AE$ mediana ham: $AC=AB$, $CB=20$.",
+    "$CD=\\dfrac32\\cdot15=22{,}5$; $CD^2=\\dfrac{2\\cdot400+AC^2}{4}$: $AC=35$.",
+    "$AE=\\sqrt{35^2-10^2}=15\\sqrt5$, $AG=\\dfrac23\\cdot15\\sqrt5=10\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 42777,
+   "kitob": "IDC Geometriya",
+   "raqam": "21",
+   "savol": "$G$ --- og'irlik markazi; $\\angle ACG=\\angle GCB$; $BC=30$; $AB=36$; $CG=x=\\,$?",
+   "javob": "$16$",
+   "usul_id": 10301,
+   "qadamlar": [
+    "Berilgan: $\\angle ACG=\\angle GCB$, $BC=30$, $AB=36$. Topish kerak: $CG$.",
+    "$CA=CB=30$, $AD=18$.",
+    "$CD=\\sqrt{900-324}=24$, $CG=\\dfrac23\\cdot24=16$."
+   ]
+  },
+  {
+   "savol_id": 42778,
+   "kitob": "IDC Geometriya",
+   "raqam": "22",
+   "savol": "$AD$ --- mediana; $AC=6$; $BC=8$; $AB=10$; $AD=x=\\,$?",
+   "javob": "$2\\sqrt{13}$",
+   "usul_id": 1548,
+   "qadamlar": [
+    "Berilgan: $AD$ --- mediana, $AC=6$, $BC=8$, $AB=10$. Topish kerak: $AD$.",
+    "Mediana uzunligi: $m_a^2=\\dfrac{2b^2+2c^2-a^2}{4}$.",
+    "$AD^2=\\dfrac{2\\cdot36+2\\cdot100-64}{4}=52$, $AD=2\\sqrt{13}$."
+   ]
+  },
+  {
+   "savol_id": 42779,
+   "kitob": "IDC Geometriya",
+   "raqam": "23",
+   "savol": "$AD$ --- mediana; $AC=8$; $BC=10$; $AB=12$; $AD=x=\\,$?",
+   "javob": "$\\sqrt{79}$",
+   "usul_id": 1548,
+   "qadamlar": [
+    "Berilgan: $AD$ --- mediana, $AC=8$, $BC=10$, $AB=12$. Topish kerak: $AD$.",
+    "Mediana uzunligi: $m_a^2=\\dfrac{2b^2+2c^2-a^2}{4}$.",
+    "$AD^2=\\dfrac{2\\cdot64+2\\cdot144-100}{4}=79$, $AD=\\sqrt{79}$."
+   ]
+  },
+  {
+   "savol_id": 42780,
+   "kitob": "IDC Geometriya",
+   "raqam": "24",
+   "savol": "$G$ --- og'irlik markazi; $AC=10$; $AB=14$; $GE=3$; $CE=x=\\,$?",
+   "javob": "$\\sqrt{67}$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: $AC=10$, $AB=14$, $GE=3$. Topish kerak: $CE$.",
+    "$AE=3\\cdot3=9$.",
+    "$81=\\dfrac{2\\cdot100+2\\cdot196-CB^2}{4}$: $CB^2=268$.",
+    "$CE=\\dfrac{CB}{2}=\\sqrt{67}$."
+   ]
+  },
+  {
+   "savol_id": 42781,
+   "kitob": "IDC Geometriya",
+   "raqam": "25",
+   "savol": "$G$ --- og'irlik markazi; $GE=4$; $GB=16$; $GD=5$; $CF=x=\\,$?",
+   "javob": "$3\\sqrt2$",
+   "usul_id": 10297,
+   "qadamlar": [
+    "Berilgan: $GE=4$, $GB=16$, $GD=5$. Topish kerak: $CF$.",
+    "$AG=8$, $CG=10$, $BG=16$.",
+    "$G$ ni boshlanish nuqtasi deb olsak $\\vec{A}+\\vec{B}+\\vec{C}=\\vec{0}$. $|\\vec{B}|^2=|\\vec{A}|^2+|\\vec{C}|^2+2\\vec{A}\\vec{C}$: $2\\vec{A}\\vec{C}=92$.",
+    "$AC^2=64+100-92=72$, $AC=6\\sqrt2$.",
+    "$CF=\\dfrac{AC}{2}=3\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42782,
+   "kitob": "IDC Geometriya",
+   "raqam": "26",
+   "savol": "$G$ --- og'irlik markazi; $AG=16$; $CG=18$; $AC=20$; $BG=x=\\,$?",
+   "javob": "$2\\sqrt{190}$",
+   "usul_id": 10297,
+   "qadamlar": [
+    "Berilgan: $AG=16$, $CG=18$, $AC=20$. Topish kerak: $BG$.",
+    "$2\\vec{A}\\vec{C}=256+324-400=180$.",
+    "$BG^2=256+324+180=760$, $BG=2\\sqrt{190}$."
+   ]
+  },
+  {
+   "savol_id": 42783,
+   "kitob": "IDC Geometriya",
+   "raqam": "27",
+   "savol": "$G$ --- og'irlik markazi; $AG=10$; $BG=12$; $AC=14$; $CG=x=\\,$?",
+   "javob": "$\\sqrt{70}$",
+   "usul_id": 10297,
+   "qadamlar": [
+    "Berilgan: $AG=10$, $BG=12$, $AC=14$. Topish kerak: $CG$.",
+    "$\\vec{C}=-(\\vec{A}+\\vec{B})$; $AC^2=|2\\vec{A}+\\vec{B}|^2=400+144+4\\vec{A}\\vec{B}=196$: $\\vec{A}\\vec{B}=-87$.",
+    "$CG^2=100+144-174=70$, $CG=\\sqrt{70}$."
+   ]
+  },
+  {
+   "savol_id": 42784,
+   "kitob": "IDC Geometriya",
+   "raqam": "28",
+   "savol": "$G$ --- og'irlik markazi; $AB=12$; $AC=14$; $CD=8$; $GD=x=\\,$?",
+   "javob": "$\\dfrac{\\sqrt{106}}{3}$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: $AB=12$, $AC=14$, $CD=8$. Topish kerak: $GD$.",
+    "$BC=16$; $AD^2=\\dfrac{2\\cdot144+2\\cdot196-256}{4}=106$.",
+    "$GD=\\dfrac{AD}{3}=\\dfrac{\\sqrt{106}}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42785,
+   "kitob": "IDC Geometriya",
+   "raqam": "29",
+   "savol": "$G$ --- og'irlik markazi; $AB=12$; $AC=16$; $AG=6$; $BD=x=\\,$?",
+   "javob": "$\\sqrt{119}$",
+   "usul_id": 1553,
+   "qadamlar": [
+    "Berilgan: $AB=12$, $AC=16$, $AG=6$. Topish kerak: $BD$.",
+    "$AD=\\dfrac32\\cdot6=9$.",
+    "$81=\\dfrac{2\\cdot144+2\\cdot256-BC^2}{4}$: $BC^2=476$.",
+    "$BD=\\dfrac{BC}{2}=\\sqrt{119}$."
+   ]
+  },
+  {
+   "savol_id": 42786,
+   "kitob": "IDC Geometriya",
+   "raqam": "30",
+   "savol": "$G$ --- og'irlik markazi; $GE=3$; $DG=4$; $AG=x=\\,$?",
+   "javob": "$2\\sqrt5$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $\\angle A=90^{\\circ}$, $GE=3$, $DG=4$. Topish kerak: $AG$.",
+    "$BG=8$, $CG=6$.",
+    "To'g'ri burchak sharti: $2|\\vec{B}|^2+5\\vec{B}\\vec{C}+2|\\vec{C}|^2=0$, $\\vec{B}\\vec{C}=-40$.",
+    "$AG^2=64+36-80=20$, $AG=2\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 42787,
+   "kitob": "IDC Geometriya",
+   "raqam": "31",
+   "savol": "$G$ --- og'irlik markazi; $GD=5$; $BC=20$; $EG=x=\\,$?",
+   "javob": "$\\dfrac{5\\sqrt{11}}{3}$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $\\angle A=90^{\\circ}$, $GD=5$, $BC=20$. Topish kerak: $EG$.",
+    "$CD=15$: $\\dfrac{2\\cdot400+2b^2-c^2}{4}=225$ va $b^2+c^2=400$.",
+    "$b^2=\\dfrac{500}{3}$, $c^2=\\dfrac{700}{3}$.",
+    "$BE^2=\\dfrac{2\\cdot400+2c^2-b^2}{4}=275$, $BE=5\\sqrt{11}$.",
+    "$EG=\\dfrac{BE}{3}=\\dfrac{5\\sqrt{11}}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42788,
+   "kitob": "IDC Geometriya",
+   "raqam": "32",
+   "savol": "$G$ --- og'irlik markazi; $AG\\perp CG$; $AC=10$; $DB=6$; $AE=x=\\,$?",
+   "javob": "$\\sqrt{89}$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $AG\\perp CG$, $AC=10$, $DB=6$. Topish kerak: $AE$.",
+    "$|\\vec{A}|^2+|\\vec{C}|^2=100$; $CB=12$: $4|\\vec{C}|^2+|\\vec{A}|^2=144$.",
+    "$|\\vec{C}|^2=\\dfrac{44}{3}$, $|\\vec{A}|^2=\\dfrac{256}{3}$.",
+    "$AB^2=4|\\vec{A}|^2+|\\vec{C}|^2=356$, $AB=2\\sqrt{89}$.",
+    "$AE=\\dfrac{AB}{2}=\\sqrt{89}$."
+   ]
+  },
+  {
+   "savol_id": 42789,
+   "kitob": "IDC Geometriya",
+   "raqam": "33",
+   "savol": "$G$ --- og'irlik markazi; $AG\\perp CG$; $BD=7$; $EB=6$; $AC=x=\\,$?",
+   "javob": "$2\\sqrt{17}$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $AG\\perp CG$, $BD=7$, $EB=6$. Topish kerak: $AC$.",
+    "$CB=14$: $4|\\vec{C}|^2+|\\vec{A}|^2=196$; $AB=12$: $4|\\vec{A}|^2+|\\vec{C}|^2=144$.",
+    "Qo'shsak $5(|\\vec{A}|^2+|\\vec{C}|^2)=340$.",
+    "$AC^2=|\\vec{A}|^2+|\\vec{C}|^2=68$, $AC=2\\sqrt{17}$."
+   ]
+  },
+  {
+   "savol_id": 42790,
+   "kitob": "IDC Geometriya",
+   "raqam": "34",
+   "savol": "$G$ --- og'irlik markazi; $CG=12$; $GE=4$; $\\angle AGD=60^{\\circ}$; $AD=x=\\,$?",
+   "javob": "$2\\sqrt{13}$",
+   "usul_id": 10300,
+   "qadamlar": [
+    "Berilgan: $CG=12$, $GE=4$, $\\angle AGD=60^{\\circ}$. Topish kerak: $AD$.",
+    "$AG=2\\cdot4=8$, $GD=\\dfrac{12}{2}=6$.",
+    "$AD^2=64+36-2\\cdot8\\cdot6\\cdot\\cos60^{\\circ}=52$.",
+    "$AD=2\\sqrt{13}$."
+   ]
+  },
+  {
+   "savol_id": 42791,
+   "kitob": "IDC Geometriya",
+   "raqam": "35",
+   "savol": "$G$ --- og'irlik markazi; $GD=6$; $GE=4$; $\\angle AGC=120^{\\circ}$; $BG=x=\\,$?",
+   "javob": "$4\\sqrt7$",
+   "usul_id": 10300,
+   "qadamlar": [
+    "Berilgan: $GD=6$, $GE=4$, $\\angle AGC=120^{\\circ}$. Topish kerak: $BG$.",
+    "$AG=8$, $CG=12$.",
+    "$BG^2=64+144+2\\cdot8\\cdot12\\cdot\\dfrac12=112$.",
+    "$BG=4\\sqrt7$."
+   ]
+  },
+  {
+   "savol_id": 42792,
+   "kitob": "IDC Geometriya",
+   "raqam": "36",
+   "savol": "$G$ --- og'irlik markazi; $S(ABC)=100$; $AC=20$; $FG\\perp AC$; $FG=x=\\,$?",
+   "javob": "$\\dfrac{10}{3}$",
+   "usul_id": 10299,
+   "qadamlar": [
+    "Berilgan: $S(ABC)=100$, $AC=20$, $FG\\perp AC$. Topish kerak: $FG$.",
+    "$G$ uchburchakni teng yuzali uch qismga bo'ladi: $S(AGC)=\\dfrac{100}{3}$.",
+    "$\\dfrac12\\cdot20\\cdot FG=\\dfrac{100}{3}$, $FG=\\dfrac{10}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42793,
+   "kitob": "IDC Geometriya",
+   "raqam": "37",
+   "savol": "$G$ --- og'irlik markazi; $AC=12$; $FG=4$; $FG\\perp AC$; $S(ABC)=\\,$?",
+   "javob": "$72$",
+   "usul_id": 10299,
+   "qadamlar": [
+    "Berilgan: $AC=12$, $FG=4$, $FG\\perp AC$. Topish kerak: $S(ABC)$.",
+    "$S(AGC)=\\dfrac12\\cdot12\\cdot4=24$.",
+    "$S(ABC)=3\\cdot24=72$."
+   ]
+  },
+  {
+   "savol_id": 42794,
+   "kitob": "IDC Geometriya",
+   "raqam": "38",
+   "savol": "$CD$ --- mediana; $S(ABC)=120$; $S(ACD)=\\,$?",
+   "javob": "$60$",
+   "usul_id": 1550,
+   "qadamlar": [
+    "Berilgan: $CD$ --- mediana, $S(ABC)=120$. Topish kerak: $S(ACD)$.",
+    "Mediana yuzani teng ikkiga bo'ladi.",
+    "$S(ACD)=60$."
+   ]
+  },
+  {
+   "savol_id": 42795,
+   "kitob": "IDC Geometriya",
+   "raqam": "39",
+   "savol": "$CD$ --- mediana; $S(ACD)=5x-20$; $S(CDB)=3x+40$; $S(ABC)=\\,$?",
+   "javob": "$260$",
+   "usul_id": 1550,
+   "qadamlar": [
+    "Berilgan: $S(ACD)=5x-20$, $S(CDB)=3x+40$. Topish kerak: $S(ABC)$.",
+    "Yuzalar teng: $5x-20=3x+40$, $x=30$.",
+    "Har biri $130$, $S(ABC)=260$."
+   ]
+  },
+  {
+   "savol_id": 42796,
+   "kitob": "IDC Geometriya",
+   "raqam": "40",
+   "savol": "$CD$ --- mediana; $AC=10$; $CD=8$; $\\angle ACD=60^{\\circ}$; $S(ABC)=\\,$?",
+   "javob": "$40\\sqrt3$",
+   "usul_id": 10303,
+   "qadamlar": [
+    "Berilgan: $AC=10$, $CD=8$, $\\angle ACD=60^{\\circ}$. Topish kerak: $S(ABC)$.",
+    "$S(ACD)=\\dfrac12\\cdot10\\cdot8\\cdot\\sin60^{\\circ}=20\\sqrt3$.",
+    "$S(ABC)=2\\cdot20\\sqrt3=40\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42797,
+   "kitob": "IDC Geometriya",
+   "raqam": "41",
+   "savol": "$CD$ --- mediana; $BC=8$; $CD=6$; $\\angle BCD=30^{\\circ}$; $S(ABC)=\\,$?",
+   "javob": "$24$",
+   "usul_id": 10303,
+   "qadamlar": [
+    "Berilgan: $BC=8$, $CD=6$, $\\angle BCD=30^{\\circ}$. Topish kerak: $S(ABC)$.",
+    "$S(BCD)=\\dfrac12\\cdot8\\cdot6\\cdot\\dfrac12=12$.",
+    "$S(ABC)=24$."
+   ]
+  },
+  {
+   "savol_id": 42798,
+   "kitob": "IDC Geometriya",
+   "raqam": "42",
+   "savol": "$G$ --- og'irlik markazi; $S(CGE)=40-x$; $S(AGD)=y+10$; $x+y=\\,$?",
+   "javob": "$30$",
+   "usul_id": 1551,
+   "qadamlar": [
+    "Berilgan: $S(CGE)=40-x$, $S(AGD)=y+10$. Topish kerak: $x+y$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi.",
+    "$40-x=y+10$, $x+y=30$."
+   ]
+  },
+  {
+   "savol_id": 42799,
+   "kitob": "IDC Geometriya",
+   "raqam": "43",
+   "savol": "$G$ --- og'irlik markazi; $S(AFG)=20$; $S(AGB)=\\,$?",
+   "javob": "$40$",
+   "usul_id": 1551,
+   "qadamlar": [
+    "Berilgan: $S(AFG)=20$. Topish kerak: $S(AGB)$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi. Demak $S=6\\cdot20=120$.",
+    "$S(AGB)$ ikkita bo'lakdan iborat: $2\\cdot20=40$."
+   ]
+  },
+  {
+   "savol_id": 42800,
+   "kitob": "IDC Geometriya",
+   "raqam": "44",
+   "savol": "$G$ --- og'irlik markazi; $S(AFG)=10$; $S(CGB)=\\,$?",
+   "javob": "$20$",
+   "usul_id": 1551,
+   "qadamlar": [
+    "Berilgan: $S(AFG)=10$. Topish kerak: $S(CGB)$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi.",
+    "$S(CGB)=2\\cdot10=20$."
+   ]
+  },
+  {
+   "savol_id": 42801,
+   "kitob": "IDC Geometriya",
+   "raqam": "45",
+   "savol": "$G$ --- og'irlik markazi; $S(AFG)=x$; $S(CGE)=y$; $S(BGD)=z$; $x+2y=30$; $x+y+z=\\,$?",
+   "javob": "$30$",
+   "usul_id": 1551,
+   "qadamlar": [
+    "Berilgan: $S(AFG)=x$, $S(CGE)=y$, $S(BGD)=z$, $x+2y=30$. Topish kerak: $x+y+z$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi. Demak $x=y=z$.",
+    "$3x=30$, $x=10$; $x+y+z=30$."
+   ]
+  },
+  {
+   "savol_id": 42802,
+   "kitob": "IDC Geometriya",
+   "raqam": "46",
+   "savol": "$G$ --- og'irlik markazi; $AC=20$; $AB=24$; $S(BGC)=\\,$?",
+   "javob": "$80$",
+   "usul_id": 10299,
+   "qadamlar": [
+    "Berilgan: $\\angle A=90^{\\circ}$, $AC=20$, $AB=24$. Topish kerak: $S(BGC)$.",
+    "$S(ABC)=\\dfrac12\\cdot20\\cdot24=240$.",
+    "$S(BGC)=\\dfrac{240}{3}=80$."
+   ]
+  },
+  {
+   "savol_id": 42803,
+   "kitob": "IDC Geometriya",
+   "raqam": "47",
+   "savol": "$G$ --- og'irlik markazi; $AC=25$; $AB=36$; $S(BGC)=\\,$?",
+   "javob": "$150$",
+   "usul_id": 10299,
+   "qadamlar": [
+    "Berilgan: $\\angle A=90^{\\circ}$, $AC=25$, $AB=36$. Topish kerak: $S(BGC)$.",
+    "$S(ABC)=\\dfrac12\\cdot25\\cdot36=450$.",
+    "$S(BGC)=150$."
+   ]
+  },
+  {
+   "savol_id": 42804,
+   "kitob": "IDC Geometriya",
+   "raqam": "48",
+   "savol": "$G$ --- og'irlik markazi; $AG\\perp CG$; $BG=10$; $GC=6$; $S(ABC)=\\,$?",
+   "javob": "$72$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $AG\\perp CG$, $BG=10$, $GC=6$. Topish kerak: $S(ABC)$.",
+    "$\\vec{A}\\vec{C}=0$ va $\\vec{A}=-(\\vec{B}+\\vec{C})$ dan $\\vec{B}\\vec{C}=-36$.",
+    "$S(GBC)=\\dfrac12\\sqrt{|\\vec{B}|^2|\\vec{C}|^2-(\\vec{B}\\vec{C})^2}=\\dfrac12\\cdot48=24$.",
+    "$S(ABC)=3\\cdot24=72$."
+   ]
+  },
+  {
+   "savol_id": 42805,
+   "kitob": "IDC Geometriya",
+   "raqam": "49",
+   "savol": "$G$ --- og'irlik markazi; $S(CGE)=x+10$; $S(DGEB)=3x-40$; $S(ABC)=\\,$?",
+   "javob": "$420$",
+   "usul_id": 1551,
+   "qadamlar": [
+    "Berilgan: $S(CGE)=x+10$, $S(DGEB)=3x-40$. Topish kerak: $S(ABC)$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi. $DGEB$ --- ikkita bo'lak.",
+    "$2(x+10)=3x-40$, $x=60$.",
+    "$\\dfrac{S}{6}=70$, $S=420$."
+   ]
+  },
+  {
+   "savol_id": 42806,
+   "kitob": "IDC Geometriya",
+   "raqam": "50",
+   "savol": "$AD$ --- mediana; $AB=10$; $AC=12$; $AD=8$; $S(ABC)=\\,$?",
+   "javob": "$3\\sqrt{399}$",
+   "usul_id": 1553,
+   "qadamlar": [
+    "Berilgan: $AD$ --- mediana, $AB=10$, $AC=12$, $AD=8$. Topish kerak: $S(ABC)$.",
+    "Medianani ikki barobar uzaytirsak, tomonlari $10$, $12$, $16$ bo'lgan uchburchak hosil bo'ladi; uning yuzi $S(ABC)$ ga teng.",
+    "$p=19$: $S=\\sqrt{19\\cdot9\\cdot7\\cdot3}=3\\sqrt{399}$."
+   ]
+  },
+  {
+   "savol_id": 42807,
+   "kitob": "IDC Geometriya",
+   "raqam": "51",
+   "savol": "$AD$ --- mediana; $AB=12$; $AC=14$; $AD=8$; $S(ABC)=\\,$?",
+   "javob": "$21\\sqrt{15}$",
+   "usul_id": 1553,
+   "qadamlar": [
+    "Berilgan: $AD$ --- mediana, $AB=12$, $AC=14$, $AD=8$. Topish kerak: $S(ABC)$.",
+    "Tomonlari $12$, $14$, $16$ bo'lgan uchburchak yuzi.",
+    "$p=21$: $S=\\sqrt{21\\cdot9\\cdot7\\cdot5}=21\\sqrt{15}$."
+   ]
+  },
+  {
+   "savol_id": 42808,
+   "kitob": "IDC Geometriya",
+   "raqam": "52",
+   "savol": "$G$ --- og'irlik markazi; $AG=10$; $GD=8$; $\\angle AGD=45^{\\circ}$; $S(ABC)=\\,$?",
+   "javob": "$120\\sqrt2$",
+   "usul_id": 10300,
+   "qadamlar": [
+    "Berilgan: $AG=10$, $GD=8$, $\\angle AGD=45^{\\circ}$. Topish kerak: $S(ABC)$.",
+    "$S(AGD)=\\dfrac12\\cdot10\\cdot8\\cdot\\dfrac{\\sqrt2}{2}=20\\sqrt2$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi.",
+    "$S=6\\cdot20\\sqrt2=120\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42809,
+   "kitob": "IDC Geometriya",
+   "raqam": "53",
+   "savol": "$G$ --- og'irlik markazi; $GE=6$; $GD=8$; $\\angle AGC=120^{\\circ}$; $S(ABC)=\\,$?",
+   "javob": "$144\\sqrt3$",
+   "usul_id": 10300,
+   "qadamlar": [
+    "Berilgan: $GE=6$, $GD=8$, $\\angle AGC=120^{\\circ}$. Topish kerak: $S(ABC)$.",
+    "$AG=12$, $CG=16$.",
+    "$S(AGC)=\\dfrac12\\cdot12\\cdot16\\cdot\\dfrac{\\sqrt3}{2}=48\\sqrt3$.",
+    "$S=3\\cdot48\\sqrt3=144\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42810,
+   "kitob": "IDC Geometriya",
+   "raqam": "54",
+   "savol": "$G$ --- og'irlik markazi; $GE=5$; $GD=6$; $\\angle EGC=60^{\\circ}$; $S(ABC)=\\,$?",
+   "javob": "$90\\sqrt3$",
+   "usul_id": 10300,
+   "qadamlar": [
+    "Berilgan: $GE=5$, $GD=6$, $\\angle EGC=60^{\\circ}$. Topish kerak: $S(ABC)$.",
+    "$CG=12$.",
+    "$S(EGC)=\\dfrac12\\cdot5\\cdot12\\cdot\\dfrac{\\sqrt3}{2}=15\\sqrt3$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi.",
+    "$S=6\\cdot15\\sqrt3=90\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42811,
+   "kitob": "IDC Geometriya",
+   "raqam": "55",
+   "savol": "$G$ --- og'irlik markazi; $AG=6$; $BC=16$; $\\angle BAG=\\angle GAC$; $S(GAC)=\\,$?",
+   "javob": "$24$",
+   "usul_id": 10299,
+   "qadamlar": [
+    "Berilgan: $AG=6$, $BC=16$, $\\angle BAG=\\angle GAC$. Topish kerak: $S(GAC)$.",
+    "Mediana ham bissektrisa, demak $AB=AC$ va $AD\\perp BC$.",
+    "$AD=\\dfrac32\\cdot6=9$, $S(ABC)=\\dfrac12\\cdot16\\cdot9=72$.",
+    "$S(GAC)=\\dfrac{72}{3}=24$."
+   ]
+  },
+  {
+   "savol_id": 42812,
+   "kitob": "IDC Geometriya",
+   "raqam": "56",
+   "savol": "$ABC$ uchburchakning $B$ uchidan $AC$ asosiga $BD$ mediana tushirildi. Agar $AC=12$ bo'lsa, $CD$ ni toping.",
+   "javob": "$6$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $BD$ --- mediana, $AC=12$. Topish kerak: $CD$.",
+    "$D$ --- $AC$ ning o'rtasi.",
+    "$CD=6$."
+   ]
+  },
+  {
+   "savol_id": 42813,
+   "kitob": "IDC Geometriya",
+   "raqam": "57",
+   "savol": "$ABC$ uchburchakda $AB=12$, $BC=10$. Uchburchakning $AD$ va $CE$ medianalari o'tkazildi. $BE-BD$ ni toping.",
+   "javob": "$1$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $AB=12$, $BC=10$, $AD$ va $CE$ --- medianalar. Topish kerak: $BE-BD$.",
+    "$BE=\\dfrac{AB}{2}=6$, $BD=\\dfrac{BC}{2}=5$.",
+    "$BE-BD=1$."
+   ]
+  },
+  {
+   "savol_id": 42814,
+   "kitob": "IDC Geometriya",
+   "raqam": "58",
+   "savol": "$ABC$ uchburchakning $AD$, $BE$ va $CF$ medianalari o'tkazildi. Agar $AE=4$, $CD=5$ va $BF=6$ bo'lsa, $ABC$ uchburchakning perimetrini toping.",
+   "javob": "$30$",
+   "usul_id": 10296,
+   "qadamlar": [
+    "Berilgan: $AE=4$, $CD=5$, $BF=6$ (medianalar asoslari). Topish kerak: $P_{ABC}$.",
+    "$AC=2\\cdot4=8$, $BC=2\\cdot5=10$, $AB=2\\cdot6=12$.",
+    "$P=30$."
+   ]
+  },
+  {
+   "savol_id": 42815,
+   "kitob": "IDC Geometriya",
+   "raqam": "59",
+   "savol": "$ABC$ uchburchakning $A$ uchidan $AD$ mediana tushirildi. Agar $G$ --- medianalar kesishgan nuqta bo'lsa va $GD=4$ bo'lsa, $AG$ ni toping.",
+   "javob": "$8$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: $GD=4$. Topish kerak: $AG$.",
+    "Og'irlik markazi medianani uchdan boshlab $2:1$ nisbatda bo'ladi.",
+    "$AG=8$."
+   ]
+  },
+  {
+   "savol_id": 42816,
+   "kitob": "IDC Geometriya",
+   "raqam": "60",
+   "savol": "Teng yonli uchburchakning $AC$ asosi 24 ga, $AB$ yon tomoni esa 15 ga teng. Uchburchakning $B$ uchidan medianalar kesishgan nuqtasigacha bo'lgan masofani toping.",
+   "javob": "$6$",
+   "usul_id": 1547,
+   "qadamlar": [
+    "Berilgan: Teng yonli uchburchak, $AC=24$, $AB=15$. Topish kerak: $B$ dan og'irlik markazigacha masofa.",
+    "$AC$ ga tushirilgan mediana ayni vaqtda balandlik: $m=\\sqrt{15^2-12^2}=9$.",
+    "$BG=\\dfrac23\\cdot9=6$."
+   ]
+  },
+  {
+   "savol_id": 42817,
+   "kitob": "IDC Geometriya",
+   "raqam": "61",
+   "savol": "Muntazam uchburchakning tomoni $6\\sqrt3$ ga teng bo'lsa, bir uchidan chiqqan medianasi uzunligini toping.",
+   "javob": "$9$",
+   "usul_id": 1554,
+   "qadamlar": [
+    "Berilgan: Muntazam uchburchak, tomoni $6\\sqrt3$. Topish kerak: mediana.",
+    "$m=\\dfrac{a\\sqrt3}{2}$.",
+    "$m=\\dfrac{6\\sqrt3\\cdot\\sqrt3}{2}=9$."
+   ]
+  },
+  {
+   "savol_id": 42818,
+   "kitob": "IDC Geometriya",
+   "raqam": "62",
+   "savol": "To'g'ri burchakli uchburchakning gipotenuzasi 24 ga teng bo'lsa, to'g'ri burchak uchidan medianalar kesishgan nuqtasigacha bo'lgan masofani toping.",
+   "javob": "$8$",
+   "usul_id": 1552,
+   "qadamlar": [
+    "Berilgan: To'g'ri burchakli uchburchak, gipotenuza $24$. Topish kerak: to'g'ri burchak uchidan $G$ gacha masofa.",
+    "Gipotenuzaga mediana $=\\dfrac{24}{2}=12$.",
+    "Masofa $=\\dfrac23\\cdot12=8$."
+   ]
+  },
+  {
+   "savol_id": 42819,
+   "kitob": "IDC Geometriya",
+   "raqam": "63",
+   "savol": "$ABC$ to'g'ri burchakli uchburchakning katetlari 15 va 8 ga teng. Uchburchakning gipotenuzasiga tushirilgan medianasi uzunligini toping.",
+   "javob": "$8{,}5$",
+   "usul_id": 1552,
+   "qadamlar": [
+    "Berilgan: Katetlari $15$ va $8$. Topish kerak: gipotenuzaga mediana.",
+    "Gipotenuza $=\\sqrt{225+64}=17$.",
+    "$m=\\dfrac{17}{2}=8{,}5$."
+   ]
+  },
+  {
+   "savol_id": 42820,
+   "kitob": "IDC Geometriya",
+   "raqam": "64",
+   "savol": "Tomonlarining uzunliklari 8; 10; 12 ga teng bo'lgan uchburchak berilgan. Uchburchakning eng kichik medianasi uzunligini toping.",
+   "javob": "$\\sqrt{46}$",
+   "usul_id": 1548,
+   "qadamlar": [
+    "Berilgan: Tomonlari $8$; $10$; $12$. Topish kerak: eng kichik mediana.",
+    "Eng kichik mediana eng katta tomonga tushiriladi.",
+    "Mediana uzunligi: $m_a^2=\\dfrac{2b^2+2c^2-a^2}{4}$.",
+    "$m^2=\\dfrac{2\\cdot64+2\\cdot100-144}{4}=46$, $m=\\sqrt{46}$."
+   ]
+  },
+  {
+   "savol_id": 42821,
+   "kitob": "IDC Geometriya",
+   "raqam": "65",
+   "savol": "To'g'ri burchakli uchburchakning gipotenuzasiga tushirilgan medianasi va balandligining uzunligi mos ravishda 25 va 24 ga teng. Uchburchak yuzini toping.",
+   "javob": "$600$",
+   "usul_id": 1552,
+   "qadamlar": [
+    "Berilgan: Gipotenuzaga mediana $25$, balandlik $24$. Topish kerak: $S(ABC)$.",
+    "Gipotenuza $=2\\cdot25=50$.",
+    "$S=\\dfrac12\\cdot50\\cdot24=600$."
+   ]
+  },
+  {
+   "savol_id": 42822,
+   "kitob": "IDC Geometriya",
+   "raqam": "66",
+   "savol": "$ABC$ uchburchakning $AD$ va $CE$ medianalari uchburchakni 3 ta uchburchak va bitta to'rtburchakka ajratadi. Agar to'rtburchakning yuzi 12 ga teng bo'lsa, $ABC$ uchburchak yuzini toping.",
+   "javob": "$36$",
+   "usul_id": 1551,
+   "qadamlar": [
+    "Berilgan: $AD$ va $CE$ medianalar, to'rtburchak yuzi $12$. Topish kerak: $S(ABC)$.",
+    "Uchta mediana uchburchakni yuzalari teng oltita uchburchakka ajratadi. To'rtburchak ikkita bo'lakdan iborat.",
+    "$\\dfrac{S}{3}=12$, $S=36$."
+   ]
+  },
+  {
+   "savol_id": 42823,
+   "kitob": "IDC Geometriya",
+   "raqam": "67",
+   "savol": "$ABC$ uchburchakda $AD$ va $BM$ lar mos ravishda balandlik va medianalar bo'lsin. Agar $AC=24$ bo'lsa, $MD$ kesma uzunligini toping.",
+   "javob": "$12$",
+   "usul_id": 10309,
+   "qadamlar": [
+    "Berilgan: $AD$ --- balandlik, $BM$ --- mediana, $AC=24$. Topish kerak: $MD$.",
+    "$ADC$ to'g'ri burchakli, $M$ --- gipotenuza $AC$ ning o'rtasi.",
+    "$MD=\\dfrac{AC}{2}=12$."
+   ]
+  },
+  {
+   "savol_id": 42824,
+   "kitob": "IDC Geometriya",
+   "raqam": "68",
+   "savol": "$ABC$ uchburchakda $AB=3$ va $BC=5$. Uchburchakning $BM$ medianasi uzunligi 2 ga teng bo'lsa, $\\angle ABM$ ni toping.",
+   "javob": "$90^{\\circ}$",
+   "usul_id": 10305,
+   "qadamlar": [
+    "Berilgan: $AB=3$, $BC=5$, $BM=2$ (mediana). Topish kerak: $\\angle ABM$.",
+    "Mediana uzunligi: $m_a^2=\\dfrac{2b^2+2c^2-a^2}{4}$.",
+    "$4=\\dfrac{2\\cdot9+2\\cdot25-AC^2}{4}$: $AC^2=52$, $AM=\\sqrt{13}$.",
+    "$\\cos\\angle ABM=\\dfrac{9+4-13}{2\\cdot3\\cdot2}=0$.",
+    "$\\angle ABM=90^{\\circ}$."
+   ]
+  },
+  {
+   "savol_id": 42825,
+   "kitob": "IDC Geometriya",
+   "raqam": "69",
+   "savol": "$AC$ asosli teng yonli uchburchakda $CM$ va $CD$ lar mos ravishda uchburchakning medianasi va balandligi. $M$ nuqta $BD$ kesmada yotadi. Agar $BM=8{,}5$ va $MD=6{,}5$ bo'lsa, $MDC$ uchburchak yuzini toping.",
+   "javob": "$26$",
+   "usul_id": 10309,
+   "qadamlar": [
+    "Berilgan: $AB=BC$, $CM$ --- mediana, $CD$ --- balandlik, $BM=8{,}5$, $MD=6{,}5$. Topish kerak: $S(MDC)$.",
+    "$M$ --- $AB$ ning o'rtasi: $AB=BC=17$; $BD=15$.",
+    "$CD=\\sqrt{17^2-15^2}=8$.",
+    "$S(MDC)=\\dfrac12\\cdot6{,}5\\cdot8=26$."
+   ]
+  },
+  {
+   "savol_id": 42826,
+   "kitob": "IDC Geometriya",
+   "raqam": "70",
+   "savol": "$ABC$ to'g'ri burchakli uchburchakda $CM$ mediana o'tkazilgan. $M$ nuqtadan $AC$ va $BC$ katetlargacha bo'lgan masofalar 6 va 8 ga teng bo'lsa, $AB$ gipotenuza uzunligini toping.",
+   "javob": "$20$",
+   "usul_id": 1552,
+   "qadamlar": [
+    "Berilgan: $CM$ --- gipotenuzaga mediana, $M$ dan katetlargacha masofalar $6$ va $8$. Topish kerak: $AB$.",
+    "$M$ --- gipotenuza o'rtasi, masofalar katetlarning yarmiga teng: katetlar $12$ va $16$.",
+    "$AB=\\sqrt{144+256}=20$."
+   ]
+  },
+  {
+   "savol_id": 42827,
+   "kitob": "IDC Geometriya",
+   "raqam": "71",
+   "savol": "$G$ --- og'irlik markazi; $AG\\perp CG$; $CG=16$; $BG=20$; $S(GBC)=\\,$?",
+   "javob": "$96$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $AG\\perp CG$, $CG=16$, $BG=20$. Topish kerak: $S(GBC)$.",
+    "$\\vec{B}\\vec{C}=-|\\vec{C}|^2=-256$.",
+    "$S(GBC)=\\dfrac12\\sqrt{400\\cdot256-256^2}=\\dfrac12\\cdot192=96$."
+   ]
+  },
+  {
+   "savol_id": 42828,
+   "kitob": "IDC Geometriya",
+   "raqam": "72",
+   "savol": "$G_1$ --- $ACD$ uchburchakning og'irlik markazi; $G_2$ --- $BCD$ uchburchakning og'irlik markazi; $AD=BD$; $\\dfrac{S(CG_1G_2)}{S(ACB)}=\\,$?",
+   "javob": "$\\dfrac{2}{9}$",
+   "usul_id": 10304,
+   "qadamlar": [
+    "Berilgan: $G_1$, $G_2$ --- $ACD$ va $BCD$ markazlari, $AD=BD$. Topish kerak: $\\dfrac{S(CG_1G_2)}{S(ACB)}$.",
+    "$A(0;0)$, $B(2;0)$, $D(1;0)$, $C(c_1;c_2)$ deb olamiz.",
+    "$G_1G_2=\\dfrac23$, $C$ dan ular chizig'igacha masofa $\\dfrac{2c_2}{3}$.",
+    "$\\dfrac{S(CG_1G_2)}{S(ACB)}=\\dfrac{2c_2/9}{c_2}=\\dfrac{2}{9}$."
+   ]
+  },
+  {
+   "savol_id": 42829,
+   "kitob": "IDC Geometriya",
+   "raqam": "73",
+   "savol": "$ABC$ uchburchakda $BM$ mediana, $\\angle ABM=45^{\\circ}$ va $\\angle CBM=15^{\\circ}$. Agar $BM=\\sqrt6$ bo'lsa, $BC$ tomon uzunligini toping.",
+   "javob": "$4$",
+   "usul_id": 10305,
+   "qadamlar": [
+    "Berilgan: $BM$ --- mediana, $\\angle ABM=45^{\\circ}$, $\\angle CBM=15^{\\circ}$, $BM=\\sqrt6$. Topish kerak: $BC$.",
+    "$AM=MC$ shartidan $\\dfrac{\\sin45^{\\circ}}{\\sin A}=\\dfrac{\\sin15^{\\circ}}{\\sin C}$, $A+C=120^{\\circ}$.",
+    "Bundan $\\angle A\\approx98{,}8^{\\circ}$, $\\angle C\\approx21{,}2^{\\circ}$.",
+    "$BC=\\dfrac{BM\\sin(45^{\\circ}+A)}{\\sin C}=4$."
+   ]
+  },
+  {
+   "savol_id": 42830,
+   "kitob": "IDC Geometriya",
+   "raqam": "74",
+   "savol": "$ABC$ uchburchakning $BE$ medianasi $BC$ tomon bilan $30^{\\circ}$ li burchak hosil qiladi. Uchburchakning $A$ uchidan $AD$ balandlik tushirildi. Agar $AC=10$ va $BD=AE$ bo'lsa, $BE$ ni toping.",
+   "javob": "$5\\sqrt3$",
+   "usul_id": 10305,
+   "qadamlar": [
+    "Berilgan: $BE$ --- mediana, $BE$ va $BC$ orasidagi burchak $30^{\\circ}$, $AD$ --- balandlik, $AC=10$, $BD=AE$. Topish kerak: $BE$.",
+    "$AE=\\dfrac{AC}{2}=5$, demak $BD=5$.",
+    "$B(0;0)$, $D(5;0)$, $A(5;h)$, $C(c;0)$: $h=\\dfrac{5+c}{\\sqrt3}$ va $(c-5)^2+h^2=100$.",
+    "$c=10$, $h=5\\sqrt3$; $BE=\\sqrt{7{,}5^2+(2{,}5\\sqrt3)^2}=5\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 42831,
+   "kitob": "IDC Geometriya",
+   "raqam": "75",
+   "savol": "Tomonlari 10; 10; 12 ga teng bo'lgan teng yonli uchburchak berilgan. Uchburchakning medianalar kesishish nuqtasidan bissektrisalari kesishish nuqtasigacha bo'lgan masofani toping.",
+   "javob": "$\\dfrac{1}{3}$",
+   "usul_id": 10306,
+   "qadamlar": [
+    "Berilgan: Tomonlari $10$; $10$; $12$. Topish kerak: $G$ va ichki markaz orasidagi masofa.",
+    "$h=8$, $G$ asosdan $\\dfrac{8}{3}$ balandlikda.",
+    "$r=\\dfrac{S}{p}=\\dfrac{48}{16}=3$.",
+    "Masofa $=\\left|3-\\dfrac83\\right|=\\dfrac13$."
+   ]
+  },
+  {
+   "savol_id": 42832,
+   "kitob": "IDC Geometriya",
+   "raqam": "76",
+   "savol": "$ABC$ uchburchakda $AB=17$; $BC=11$ va $AC=14$ bo'lsin. Agar $G$ nuqta uchburchakning og'irlik markazi bo'lsa, $G$ nuqtadan $AC$ tomongacha bo'lgan masofani toping.",
+   "javob": "$\\dfrac{2\\sqrt{30}}{3}$",
+   "usul_id": 10299,
+   "qadamlar": [
+    "Berilgan: $AB=17$, $BC=11$, $AC=14$. Topish kerak: $G$ dan $AC$ gacha masofa.",
+    "$p=21$, $S=\\sqrt{21\\cdot4\\cdot10\\cdot7}=14\\sqrt{30}$.",
+    "$B$ dan $AC$ gacha masofa $=\\dfrac{2S}{AC}=2\\sqrt{30}$.",
+    "$G$ uchun bu masofaning uchdan biri: $\\dfrac{2\\sqrt{30}}{3}$."
+   ]
+  },
+  {
+   "savol_id": 42833,
+   "kitob": "IDC Geometriya",
+   "raqam": "77",
+   "savol": "$ABC$ uchburchakning $BC$ tomonida olingan $D$ va $E$ nuqtalar $BC$ ni teng uch qismga bo'ladi. Agar $AD^2-AE^2=1$ bo'lsa, $\\left|AB^2-AC^2\\right|$ ni hisoblang.",
+   "javob": "$3$",
+   "usul_id": 10307,
+   "qadamlar": [
+    "Berilgan: $D$ va $E$ $BC$ ni teng uch qismga bo'ladi, $AD^2-AE^2=1$. Topish kerak: $\\left|AB^2-AC^2\\right|$.",
+    "$B(0;0)$, $C(a;0)$, $A(x;y)$: $AD^2-AE^2=\\dfrac{2ax}{3}-\\dfrac{a^2}{3}$.",
+    "$AB^2-AC^2=2ax-a^2=3\\left(AD^2-AE^2\\right)$.",
+    "$\\left|AB^2-AC^2\\right|=3$."
+   ]
+  },
+  {
+   "savol_id": 42834,
+   "kitob": "IDC Geometriya",
+   "raqam": "78",
+   "savol": "$ABC$ to'g'ri burchakli uchburchakda $AB$ gipotenuza. Agar $AD$ va $CE$ medianalar o'zaro perpendikulyar bo'lsa, $\\ctg(\\angle CBA)$ ni toping.",
+   "javob": "$\\sqrt2$",
+   "usul_id": 10298,
+   "qadamlar": [
+    "Berilgan: $\\angle C=90^{\\circ}$, $AD$ va $CE$ medianalar perpendikulyar. Topish kerak: $\\ctg(\\angle CBA)$.",
+    "$C(0;0)$, $B(a;0)$, $A(0;b)$: $\\vec{AD}=\\left(\\dfrac{a}{2};-b\\right)$, $\\vec{CE}=\\left(\\dfrac{a}{2};\\dfrac{b}{2}\\right)$.",
+    "$\\dfrac{a^2}{4}-\\dfrac{b^2}{2}=0$: $a=b\\sqrt2$.",
+    "$\\ctg\\angle CBA=\\dfrac{a}{b}=\\sqrt2$."
+   ]
+  },
+  {
+   "savol_id": 42835,
+   "kitob": "IDC Geometriya",
+   "raqam": "79",
+   "savol": "$G$ --- $ABC$ uchburchakning og'irlik markazi. $AD$ va $BE$ medianalarda $P$ va $Q$ nuqtalar shunday olinganki, bunda $\\dfrac{AP}{PD}=\\dfrac12$ va $\\dfrac{BQ}{QE}=\\dfrac23$. Agar $ABC$ uchburchak yuzi 30 ga teng bo'lsa, $PQG$ uchburchak yuzini toping.",
+   "javob": "$2$",
+   "usul_id": 10308,
+   "qadamlar": [
+    "Berilgan: $\\dfrac{AP}{PD}=\\dfrac12$, $\\dfrac{BQ}{QE}=\\dfrac23$, $S(ABC)=30$. Topish kerak: $S(PQG)$.",
+    "$A(0;0)$, $B(1;0)$, $C(0;1)$ deb olamiz: $G\\left(\\dfrac13;\\dfrac13\\right)$, $P\\left(\\dfrac16;\\dfrac16\\right)$, $Q\\left(\\dfrac35;\\dfrac15\\right)$.",
+    "$S(PQG)=\\dfrac{1}{30}$, $S(ABC)=\\dfrac12$: nisbat $\\dfrac{1}{15}$.",
+    "$S(PQG)=\\dfrac{30}{15}=2$."
+   ]
+  },
+  {
+   "savol_id": 42836,
+   "kitob": "IDC Geometriya",
+   "raqam": "80",
+   "savol": "$ABC$ uchburchakning $AD$ medianasida $K$ nuqta shunday olinganki, $AK=\\dfrac{BC}{2}$ va $\\angle ADC=120^{\\circ}$ bo'lsa, $\\dfrac{AB}{KC}$ nisbatni toping. \\vfill\\null",
+   "javob": "$1$",
+   "usul_id": 10305,
+   "qadamlar": [
+    "Berilgan: $AD$ --- mediana, $AK=\\dfrac{BC}{2}$, $\\angle ADC=120^{\\circ}$. Topish kerak: $\\dfrac{AB}{KC}$.",
+    "$D$ ni bosh nuqta olamiz: $BD=DC=m$, $AD=t$, $AK=m$ va $DK=t-m$.",
+    "$AB^2=m^2-mt+t^2$ va $KC^2=m^2-mt+t^2$.",
+    "$\\dfrac{AB}{KC}=1$."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 1539,
+   "usul": "Bissektrisa qarama-qarshi tomonni nisbatga bo'lishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: △ABC da AB = 6, AC = 9, BC = 10. A dan chiqqan bissektrisa BC ni D da kesadi. BD va DC ni toping. Yechim: BD/DC = 6/9 = 2/3; BD = 10·6/15 = 4, DC = 10·9/15 = 6. Javob: BD = 4, DC = 6."
+  },
+  {
+   "usul_id": 1547,
+   "usul": "Og'irlik markazi medianani 2:1 bo'lishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Mediana uzunligi 12. Uchdan og'irlik markazigacha va undan asosgacha bo'lgan qismlarni toping. Yechim: 12·(2/3) = 8 va 12·(1/3) = 4. Javob: 8 va 4."
+  },
+  {
+   "usul_id": 1556,
+   "usul": "Balandlikni yuza orqali topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Yuzi 24, tomoni 6 bo'lgan uchburchakda shu tomonga balandlikni toping. Yechim: h = 2·24/6 = 8. Javob: 8."
+  },
+  {
+   "usul_id": 1540,
+   "usul": "Bissektrisa segmentlarini topish (umumiy holat)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Bissektrisaga tegishli tomonlar 8 va 12, qarama-qarshi tomon 15. Segmentlarni toping. Yechim: BD = 15·8/20 = 6, DC = 15·12/20 = 9. Javob: 6 va 9."
+  },
+  {
+   "usul_id": 1548,
+   "usul": "Mediana uzunligi formulasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Tomonlari 10, 10, 12 bo'lgan uchburchakda 12 tomonga tushgan medianani toping. Yechim: m² = (2·100+2·100−144)/4 = 256/4 = 64 ⇒ m = 8. Javob: 8."
+  },
+  {
+   "usul_id": 1557,
+   "usul": "Uch balandlik bir nuqtada kesishishi (ortomarkaz)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: Uchburchak balandliklari nechta nuqtada kesishadi? Yechim: uchtasi bitta nuqtada — ortomarkazda. Javob: 1 nuqta (ortomarkaz)."
+  },
+  {
+   "usul_id": 1541,
+   "usul": "Bissektrisa uzunligi (t² = bc[1−(a/(b+c))²])",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: △ABC da AB = 8, AC = 6, BC = 7. A dan bissektrisa uzunligini toping. Yechim: t² = 8·6·[1−(7/14)²] = 48·(3/4) = 36 ⇒ t = 6. Javob: 6."
+  },
+  {
+   "usul_id": 1549,
+   "usul": "Og'irlik markazi koordinatalari",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: A(0;0), B(6;0), C(0;9) uchburchakning og'irlik markazini toping. Yechim: G = ((0+6+0)/3, (0+0+9)/3) = (2; 3). Javob: (2; 3)."
+  },
+  {
+   "usul_id": 1558,
+   "usul": "To'g'ri burchakli uchburchakda ortomarkaz",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: To'g'ri burchakli uchburchakda ortomarkaz qayerda joylashadi? Yechim: ikki katet o'zi balandlik ⇒ ular to'g'ri burchak uchida kesishadi. Javob: to'g'ri burchak uchida."
+  },
+  {
+   "usul_id": 1542,
+   "usul": "Bissektrisa uzunligi (t = √(bc−BD·DC))",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: b = 6, c = 8, BD = 4, DC = 3 bo'lsa bissektrisa uzunligini toping. Yechim: t = √(6·8 − 4·3) = √(48−12) = √36 = 6. Javob: 6."
+  },
+  {
+   "usul_id": 1550,
+   "usul": "Mediana uchburchakni teng yuzali ikkiga bo'lishi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Yuzi 30 bo'lgan uchburchakda mediana hosil qilgan har bir uchburchak yuzini toping. Yechim: 30/2 = 15. Javob: 15 va 15."
+  },
+  {
+   "usul_id": 1559,
+   "usul": "Teng tomonli uchburchak balandligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Tomoni 8 bo'lgan teng tomonli uchburchak balandligini toping. Yechim: h = 8·√3/2 = 4√3. Javob: 4√3."
+  },
+  {
+   "usul_id": 1543,
+   "usul": "Ichki bissektrisalar bir nuqtada kesishishi (ichki markaz)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Uchburchak ichki bissektrisalari nechta nuqtada kesishadi va bu nuqta nima? Yechim: uchtasi bitta nuqtada — ichki chizilgan aylana markazi (insentr). Javob: 1 nuqta, ichki markaz."
+  },
+  {
+   "usul_id": 1551,
+   "usul": "Uch mediana uchburchakni 6 teng yuzaga bo'lishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Yuzi 60 bo'lgan uchburchak medianalari uni nechta teng yuzali qismga bo'ladi va har biri qancha? Yechim: 6 ta qism, har biri 60/6 = 10. Javob: 6 ta, har biri 10."
+  },
+  {
+   "usul_id": 1560,
+   "usul": "Balandliklarning tomonlarga teskari nisbati",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Tomonlari 3, 4, 5 bo'lgan uchburchak balandliklari nisbatini toping. Yechim: 1/3 : 1/4 : 1/5, hammasini 60 ga ko'paytiramiz ⇒ 20 : 15 : 12. Javob: 20 : 15 : 12."
+  },
+  {
+   "usul_id": 1544,
+   "usul": "Bissektrisalar orasidagi burchak (∠BIC = 90°+A/2)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: ∠A = 50°. B va C dagi bissektrisalar kesishgan I nuqtada ∠BIC ni toping. Yechim: ∠BIC = 90°+50°/2 = 115°. Javob: 115°."
+  },
+  {
+   "usul_id": 1552,
+   "usul": "Gipotenuzaga tushirilgan mediana",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Gipotenuzasi 10 bo'lgan to'g'ri burchakli uchburchakda unga tushirilgan medianani toping. Yechim: m = 10/2 = 5. Javob: 5."
+  },
+  {
+   "usul_id": 1561,
+   "usul": "O'tmas burchakli uchburchakda ortomarkaz",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: O'tmas burchakli uchburchakda ortomarkaz qayerda? Yechim: balandliklar davomlari tashqarida kesishadi. Javob: uchburchakdan tashqarida."
+  },
+  {
+   "usul_id": 1545,
+   "usul": "Teng yonli uchburchakda bissektrisa xossasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Teng yonli uchburchakda uchidan chiqqan bissektrisa yana qanday chiziq bo'ladi? Yechim: u asosga tushirilgan mediana va balandlik bilan ustma-ust tushadi. Javob: mediana va balandlik."
+  },
+  {
+   "usul_id": 1553,
+   "usul": "Berilgan medianadan tomonni topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Teng yonli uchburchak yon tomonlari 10, asosga mediana 8. Asosni toping. Yechim: 64 = (2·100+2·100−a²)/4 ⇒ 256 = 400−a² ⇒ a² = 144 ⇒ a = 12. Javob: 12."
+  },
+  {
+   "usul_id": 1562,
+   "usul": "Gipotenuzaga tushirilgan balandlik",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Katetlari 6, 8 bo'lgan uchburchakda gipotenuzaga balandlikni toping. Yechim: c = 10, h = 6·8/10 = 4.8. Javob: 4.8."
+  },
+  {
+   "usul_id": 1546,
+   "usul": "Tashqi bissektrisa tomonni tashqi nisbatga bo'lishi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB = 6, AC = 4. A dagi tashqi bissektrisa BC davomini D' da kesadi. BD'/D'C nisbatni toping. Yechim: BD'/D'C = AB/AC = 6/4 = 3/2. Javob: 3/2."
+  },
+  {
+   "usul_id": 1554,
+   "usul": "Teng tomonli uchburchak medianasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Tomoni 6 bo'lgan teng tomonli uchburchak medianasini toping. Yechim: m = 6·√3/2 = 3√3. Javob: 3√3."
+  },
+  {
+   "usul_id": 1563,
+   "usul": "Balandlik orqali tomonni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Yuzi 40, bir balandligi 10 bo'lgan uchburchakda shu balandlikka mos tomonni toping. Yechim: a = 2·40/10 = 8. Javob: 8."
+  },
+  {
+   "usul_id": 1555,
+   "usul": "Medianalar kvadratlari yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Tomonlari 3, 4, 5 bo'lgan uchburchak medianalari kvadratlari yig'indisini toping. Yechim: (3/4)(9+16+25) = (3/4)·50 = 37.5. Javob: 37.5."
+  },
+  {
+   "usul_id": 10282,
+   "usul": "To'g'ri burchakli uchburchakda bissektrisa asosi orqali tomon",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: burchak B = 90, BD = 3, DC = 5, AC =? Yechim: AB = 3AC/5, AB^2 + 64 = AC^2. Javob: 10."
+  },
+  {
+   "usul_id": 10283,
+   "usul": "Bissektrisa uzunligi burchak orqali (l = 2ab cos(a/2)/(a+b))",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: burchak A = 120, AB = 4, AC = 8, AL =? Yechim: 2*4*8*cos60/12. Javob: 8/3."
+  },
+  {
+   "usul_id": 10296,
+   "usul": "Mediana asosi tomonni teng ikkiga bo'lishi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: AD = x + 2, DB = 2x - 4, x =? Yechim: x + 2 = 2x - 4. Javob: 6."
+  },
+  {
+   "usul_id": 10284,
+   "usul": "Bissektrisada teng kesmalar sharti (AL = BL, LC = AL)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB = 6, AC = 12, AL = BL, AL =? Yechim: t^2 = 72 - 2t^2. Javob: 2 ildiz(6)."
+  },
+  {
+   "usul_id": 10297,
+   "usul": "Og'irlik markazidan chiquvchi kesmalar (vektor usuli)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AG = 16, CG = 18, AC = 20, BG =? Yechim: |B|^2 = |A|^2 + |C|^2 + 2A*C. Javob: 2 ildiz(190)."
+  },
+  {
+   "usul_id": 10285,
+   "usul": "Bissektrisa uchburchak yuzini tomonlarga proporsional bo'ladi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: AB = 12, AC = 16, S(ABD) = 36, S(ADC) =? Yechim: 36*16/12. Javob: 48."
+  },
+  {
+   "usul_id": 10298,
+   "usul": "O'zaro perpendikulyar medianalar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AG = 16, CG = 12, AG perpendikulyar CG, BG =? Yechim: B = -(A + C), |B|^2 = |A|^2 + |C|^2. Javob: 20."
+  },
+  {
+   "usul_id": 10286,
+   "usul": "Bissektrisa hosil qilgan teng uchburchaklar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: burchak DAB = burchak DCB = 90, AD = 8, CB = 6, AB*DC =? Yechim: DC = AD, AB = CB. Javob: 48."
+  },
+  {
+   "usul_id": 10299,
+   "usul": "Og'irlik markazidan tomongacha masofa va yuza",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: S(ABC) = 100, AC = 20, FG perpendikulyar AC, FG =? Yechim: S(AGC) = S/3 = (1/2)*AC*FG. Javob: 10/3."
+  },
+  {
+   "usul_id": 10287,
+   "usul": "Bissektrisa nuqtasidan tomonlargacha teng masofa",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: DE = 5, EC = 8, BC = 17, BD =? Yechim: CF = 8, DF = 5, BF = 9. Javob: ildiz(106)."
+  },
+  {
+   "usul_id": 10300,
+   "usul": "Medianalar orasidagi burchak orqali yuza",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: GE = 6, GD = 8, burchak AGC = 120, S(ABC) =? Yechim: S(AGC) = (1/2)*12*16*sin120 = 48 ildiz(3), S = 3*S(AGC). Javob: 144 ildiz(3)."
+  },
+  {
+   "usul_id": 10288,
+   "usul": "45 gradusli bissektrisa va uchburchak yuzi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: CA = 10, AB = 15, burchak A = 90, S(CAD) =? Yechim: S = 75, nisbat 10:15. Javob: 30."
+  },
+  {
+   "usul_id": 10301,
+   "usul": "Teng yonli uchburchakda mediana ayni vaqtda balandlik",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: BC = 25, AB = 40 (CA = CB), CG =? Yechim: CD = 15, CG = (2/3)*15. Javob: 10."
+  },
+  {
+   "usul_id": 10289,
+   "usul": "Ichki markaz orqali yuza (S = P*r/2)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AB = AC = 10, BC = 12, S(AOC) =? Yechim: S = 48, nisbat 10/32. Javob: 15."
+  },
+  {
+   "usul_id": 10302,
+   "usul": "Og'irlik markazidan tomonga perpendikulyar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: CD = 16, BD = 20, GD perpendikulyar BC, GD =? Yechim: GM = 6, DM = 2. Javob: 4 ildiz(2)."
+  },
+  {
+   "usul_id": 10290,
+   "usul": "Bissektrisa asoslari bo'yicha perimetr chegaralari",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: BD = 5, DC = 8, P ning eng katta va eng kichik butun qiymati? Yechim: 1 < k < 13/3, P = 13(1+k). Javob: 69 va 27."
+  },
+  {
+   "usul_id": 10303,
+   "usul": "Mediana va burchak orqali yuza",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AC = 10, CD = 8, burchak ACD = 60, S(ABC) =? Yechim: S(ACD) = 20 ildiz(3), S = 2*S(ACD). Javob: 40 ildiz(3)."
+  },
+  {
+   "usul_id": 10291,
+   "usul": "Bissektrisa uzunligi va Geron formulasi bilan yuza",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AE = 10, EB = 15, CE = 24, S(ABC) =? Yechim: CA = 22, CB = 33, AB = 25. Javob: 60 ildiz(21)."
+  },
+  {
+   "usul_id": 10304,
+   "usul": "Ikki uchburchakning og'irlik markazlari",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: G1 va G2 - ACD va BCD markazlari, AD = BD, S(CG1G2)/S(ACB) =? Javob: 2/9."
+  },
+  {
+   "usul_id": 10292,
+   "usul": "Uchdan ichki markazgacha masofa (AI = r/sin(A/2))",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AB = 6, AC = 8, BC = 7, AI =? Yechim: r = ildiz(15)/2, sin(A/2) = ildiz(15)/8. Javob: 4."
+  },
+  {
+   "usul_id": 10305,
+   "usul": "Mediana va trigonometrik munosabatlar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: BM mediana, burchak ABM = 45, burchak CBM = 15, BM = ildiz(6), BC =? Javob: 4."
+  },
+  {
+   "usul_id": 10293,
+   "usul": "Bissektrisa hosil qilgan burchaklar va trigonometriya",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: burchak DBC = 30, BC = ildiz(3), AD =? Yechim: CD = (3ildiz2-ildiz6)/2, AD = CD*ildiz6/3. Javob: ildiz(3) - 1."
+  },
+  {
+   "usul_id": 10306,
+   "usul": "Og'irlik markazi va ichki markaz orasidagi masofa",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: tomonlari 10, 10, 12; masofa =? Yechim: G = h/3 = 8/3, r = 3. Javob: 1/3."
+  },
+  {
+   "usul_id": 10294,
+   "usul": "Perimetrlar orqali tomonlarni topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: P(ABC) = 63, P(ABE) = 45, P(AEC) = 54, tomonlar? Yechim: AE = 18, c:b = 3:4. Javob: 18; 21; 24."
+  },
+  {
+   "usul_id": 10307,
+   "usul": "Kesma kvadratlari ayirmasi (Stewart natijasi)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: D va E BC ni uch teng qismga bo'ladi, AD^2 - AE^2 = 1, |AB^2 - AC^2| =? Javob: 3."
+  },
+  {
+   "usul_id": 10295,
+   "usul": "Ikki o'tkir burchak bissektrisalari (to'g'ri burchakli uchburchak)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: bissektrisa katetni 8 va 10 ga bo'ladi, ikkinchisi? Yechim: tomonlar 18, 24, 30. Javob: 9 ildiz(5)."
+  },
+  {
+   "usul_id": 10308,
+   "usul": "Medianada olingan nuqtalar va yuza nisbati",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: AP:PD = 1:2, BQ:QE = 2:3, S(ABC) = 30, S(PQG) =? Javob: 2."
+  },
+  {
+   "usul_id": 10309,
+   "usul": "Mediana va balandlik asoslari orasidagi kesma",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: AD balandlik, BM mediana, AC = 24, MD =? Yechim: ADC to'g'ri burchakli, M gipotenuza o'rtasi. Javob: 12."
+  }
+ ]
+}

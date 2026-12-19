@@ -1,0 +1,161 @@
+{
+ "_meta": {
+  "mavzu_id": 257,
+  "mavzu": "To'plamlar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 25
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1933,
+   "usul": "Ikki to'plam birlashmasi (A∪B)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: A={1,2,3,4}, B={3,4,5,6}. A∪B ni toping. Yechim: ikkala to'plam elementlarini birlashtiramiz, takrorlar bir marta olinadi. Javob: {1,2,3,4,5,6}."
+  },
+  {
+   "usul_id": 1942,
+   "usul": "Barcha qism to'plamlar soni (2ⁿ)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: A={a,b,c} to'plamning nechta qism to'plami bor? Yechim: n=3, 2³=8. Javob: 8."
+  },
+  {
+   "usul_id": 1950,
+   "usul": "Ikki to'plam birlashmasi formulasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 30 o'quvchidan 18 tasi matematikani, 15 tasi fizikani, 8 tasi ikkalasini yoqtiradi. Kamida bittasini yoqtiradiganlar nechta? Yechim: 18+15−8=25. Javob: 25."
+  },
+  {
+   "usul_id": 1934,
+   "usul": "Ikki to'plam kesishmasi (A∩B)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: A={1,2,3,4}, B={3,4,5,6}. A∩B ni toping. Yechim: ikkalasida ham mavjud elementlar — 3 va 4. Javob: {3,4}."
+  },
+  {
+   "usul_id": 1943,
+   "usul": "Bo'sh bo'lmagan qism to'plamlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 4 elementli to'plamning nechta bo'sh bo'lmagan qism to'plami bor? Yechim: 2⁴−1=16−1=15. Javob: 15."
+  },
+  {
+   "usul_id": 1951,
+   "usul": "Faqat bitta to'plamga tegishlilar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 18 o'quvchi matematikani, ulardan 8 tasi fizikani ham yoqtiradi. Faqat matematikani yoqtiradiganlar nechta? Yechim: 18−8=10. Javob: 10."
+  },
+  {
+   "usul_id": 1935,
+   "usul": "To'plamlar ayirmasi (A∖B)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: A={1,2,3,4}, B={3,4,5,6}. A∖B ni toping. Yechim: A dan B ning elementlarini (3 va 4) chiqarib tashlaymiz. Javob: {1,2}."
+  },
+  {
+   "usul_id": 1944,
+   "usul": "k elementli qism to'plamlar soni (C(n,k))",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 6 elementli to'plamning 2 elementli nechta qism to'plami bor? Yechim: C(6,2)=(6·5)/(2·1)=15. Javob: 15."
+  },
+  {
+   "usul_id": 1952,
+   "usul": "Hech qaysi to'plamga kirmaydiganlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 30 o'quvchidan 25 tasi kamida bitta fanni yoqtiradi. Hech qaysini yoqtirmaydiganlar nechta? Yechim: 30−25=5. Javob: 5."
+  },
+  {
+   "usul_id": 1936,
+   "usul": "To'plamning to'ldiruvchisi (A')",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: U={1,2,3,4,5,6,7,8}, A={2,4,6}. A' ni toping. Yechim: U dan A ning elementlarini chiqaramiz. Javob: {1,3,5,7,8}."
+  },
+  {
+   "usul_id": 1945,
+   "usul": "Bo'sh to'plam va uning qism to'plami",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: Bo'sh to'plamning nechta qism to'plami bor? Yechim: 2⁰=1 (faqat ∅ ning o'zi). Javob: 1."
+  },
+  {
+   "usul_id": 1953,
+   "usul": "Aynan bitta to'plamga tegishlilar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 18 matematika, 15 fizika, 8 ikkalasi. Aynan bitta fanni yoqtiradiganlar nechta? Yechim: (18−8)+(15−8)=10+7=17. Javob: 17."
+  },
+  {
+   "usul_id": 1937,
+   "usul": "Aralash amallar ((A∪B)∩C)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: A={1,2,3}, B={2,3,4}, C={3,4,5}. (A∪B)∩C ni toping. Yechim: A∪B={1,2,3,4}; uni C bilan kesishtiramiz: {3,4}. Javob: {3,4}."
+  },
+  {
+   "usul_id": 1946,
+   "usul": "Berilgan elementni saqlovchi qism to'plamlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: A={1,2,3,4,5}. 1 elementini o'z ichiga olgan nechta qism to'plam bor? Yechim: 1 ni qat'iy olamiz, qolgan 4 element erkin: 2⁴=16. Javob: 16."
+  },
+  {
+   "usul_id": 1954,
+   "usul": "Kesishma elementlarini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 40 kishidan 25 tasi choy, 20 tasi qahva ichadi, 5 tasi hech biri. Ikkalasini ichadiganlar nechta? Yechim: birlashma 40−5=35; kesishma 25+20−35=10. Javob: 10."
+  },
+  {
+   "usul_id": 1938,
+   "usul": "Sonli oraliqlar ustida amallar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: A=[−2;3], B=[1;5]. A∩B va A∪B ni toping. Yechim: umumiy qism [1;3], qamrov [−2;5]. Javob: A∩B=[1;3], A∪B=[−2;5]."
+  },
+  {
+   "usul_id": 1947,
+   "usul": "Qism to'plamlar sonidan n ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: To'plamning 64 ta qism to'plami bor. Elementlar soni nechta? Yechim: 2ⁿ=64=2⁶ ⇒ n=6. Javob: 6."
+  },
+  {
+   "usul_id": 1955,
+   "usul": "Uch to'plam qo'shish-ayirish formulasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 100 kishidan 50 ingliz, 40 nemis, 30 fransuz tilini biladi; 20 ing+nem, 15 ing+fr, 10 nem+fr, 5 uchalasini. Kamida bittasini bilganlar nechta? Yechim: 50+40+30−20−15−10+5=80. Javob: 80."
+  },
+  {
+   "usul_id": 1939,
+   "usul": "Birlashma elementlari soni |A∪B|",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: |A|=15, |B|=12, |A∩B|=5 bo'lsa, |A∪B| ni toping. Yechim: 15+12−5=22. Javob: 22."
+  },
+  {
+   "usul_id": 1948,
+   "usul": "A⊆X⊆B shartli to'plamlar soni",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: A={1,2}, B={1,2,3,4,5}. A⊆X⊆B bo'ladigan nechta X to'plam bor? Yechim: B∖A={3,4,5}, 3 element erkin: 2³=8. Javob: 8."
+  },
+  {
+   "usul_id": 1956,
+   "usul": "Uch to'plamda aynan ikkitasiga tegishlilar",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: n(A∩B)=20, n(A∩C)=15, n(B∩C)=10, n(A∩B∩C)=5. Aynan ikkita to'plamga tegishlilar nechta? Yechim: 20+15+10−3·5=45−15=30. Javob: 30."
+  },
+  {
+   "usul_id": 1940,
+   "usul": "De Morgan qonunlari",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: U={1,2,3,4,5,6,7}, A={1,2,3}, B={3,4,5}. (A∪B)' ni toping. Yechim: A∪B={1,2,3,4,5}, uni U ga to'ldiramiz. Javob: {6,7}."
+  },
+  {
+   "usul_id": 1949,
+   "usul": "Juft elementli qism to'plamlar soni",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 4 elementli to'plamning juft sonli elementga ega nechta qism to'plami bor? Yechim: C(4,0)+C(4,2)+C(4,4)=1+6+1=8. Javob: 8."
+  },
+  {
+   "usul_id": 1957,
+   "usul": "Venn diagrammasi sohalarini to'ldirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 25 kishidan 12 tasi choy, 15 tasi qahva ichadi, har biri kamida bittasini ichadi. Ikkalasini ichadiganlar nechta? Yechim: birlashma 25; kesishma 12+15−25=2. Javob: 2."
+  },
+  {
+   "usul_id": 1941,
+   "usul": "Simmetrik ayirma (A△B)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: A={1,2,3,4}, B={3,4,5,6}. A△B ni toping. Yechim: A∖B={1,2}, B∖A={5,6}, ularni birlashtiramiz. Javob: {1,2,5,6}."
+  }
+ ]
+}

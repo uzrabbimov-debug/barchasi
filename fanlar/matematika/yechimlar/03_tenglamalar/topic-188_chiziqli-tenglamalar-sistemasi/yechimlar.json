@@ -1,0 +1,113 @@
+{
+ "_meta": {
+  "mavzu_id": 188,
+  "mavzu": "Chiziqli tenglamalar sistemasi",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 17
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 583,
+   "usul": "O'rniga qo'yish usuli",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: {y=x+1; 2x+y=7}. Yechim: 2x+(x+1)=7 ⇒ 3x=6 ⇒ x=2, y=3. Javob: (2;3)."
+  },
+  {
+   "usul_id": 592,
+   "usul": "Koeffitsientlar nisbati bo'yicha yechim soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {2x+3y=5; 4x+6y=10} yechimlari soni. Yechim: 2/4=3/6=5/10 ⇒ mos ⇒ cheksiz ko'p. Javob: Cheksiz ko'p."
+  },
+  {
+   "usul_id": 584,
+   "usul": "Qo'shish usuli (o'zgaruvchini yo'qotish)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: {x+y=5; x−y=1}. Yechim: qo'shsak 2x=6 ⇒ x=3, y=2. Javob: (3;2)."
+  },
+  {
+   "usul_id": 593,
+   "usul": "Yechimsiz sistema (parallel chiziqlar)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {x+2y=3; 2x+4y=9} yechimi bormi? Yechim: 1/2=2/4≠3/9 ⇒ parallel ⇒ yechimsiz. Javob: Yechimsiz."
+  },
+  {
+   "usul_id": 585,
+   "usul": "Bitta tenglamani ko'paytirib qo'shish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {2x+3y=12; 4x−3y=6}. Yechim: qo'shsak 6x=18 ⇒ x=3; 6+3y=12 ⇒ y=2. Javob: (3;2)."
+  },
+  {
+   "usul_id": 594,
+   "usul": "Yagona yechim sharti (parametr)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {ax+y=1; 2x+y=3} yagona yechim sharti. Yechim: Δ=a·1−1·2=a−2≠0 ⇒ a≠2. Javob: a≠2."
+  },
+  {
+   "usul_id": 586,
+   "usul": "Ikkala tenglamani ko'paytirib qo'shish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {3x+2y=16; 2x+5y=18}. Yechim: 1-ni 5 ga, 2-ni 2 ga: 15x+10y=80, 4x+10y=36 ⇒ 11x=44 ⇒ x=4, y=2. Javob: (4;2)."
+  },
+  {
+   "usul_id": 595,
+   "usul": "Yechimsizlik sharti (parametr)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: {ax+2y=3; 2x+y=1} qaysi a da yechimsiz? Yechim: a/2=2/1 ⇒ a=4; a=4 da 4x+2y=3 va 4x+2y=2 ⇒ ziddiyat ⇒ yechimsiz. Javob: a=4."
+  },
+  {
+   "usul_id": 587,
+   "usul": "Kasrli koeffitsientli sistemani butunlashtirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {x/2+y/3=3; x−y=1}. Yechim: 1-tenglama 3x+2y=18; x=y+1 ⇒ 5y+3=18 ⇒ y=3, x=4. Javob: (4;3)."
+  },
+  {
+   "usul_id": 596,
+   "usul": "Cheksiz yechim sharti (parametr)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: {ax+3y=b; 2x+y=1} cheksiz yechim sharti. Yechim: a/2=3/1=b/1 ⇒ a=6, b=3. Javob: a=6, b=3."
+  },
+  {
+   "usul_id": 588,
+   "usul": "Ikki noma'lumli matnli masala",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2 daftar va 3 ruchka 13000, 1 daftar va 2 ruchka 8000 so'm. Narxlarni toping. Yechim: {2d+3r=13000; d+2r=8000} ⇒ d=8000−2r ⇒ 16000−r=13000 ⇒ r=3000, d=2000. Javob: daftar 2000, ruchka 3000."
+  },
+  {
+   "usul_id": 597,
+   "usul": "Determinant Δ=0 ni tekshirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: {mx+2y=4; 3x+6y=12} ni m bo'yicha tekshiring. Yechim: Δ=6m−6=0 ⇒ m=1; m=1 da ikki tenglama bir xil ⇒ cheksiz, m≠1 ⇒ yagona. Javob: m=1 cheksiz, m≠1 yagona."
+  },
+  {
+   "usul_id": 589,
+   "usul": "Grafik (geometrik) talqin — kesishish nuqtasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {y=2x−1; y=−x+5} chiziqlar kesishish nuqtasi. Yechim: 2x−1=−x+5 ⇒ 3x=6 ⇒ x=2, y=3. Javob: (2;3)."
+  },
+  {
+   "usul_id": 598,
+   "usul": "Chiziqlarning o'zaro holati (geometrik)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: {y=2x+1; y=2x−3} chiziqlar holati. Yechim: k1=k2=2, ozod hadlar farqli ⇒ parallel, kesishmaydi. Javob: Parallel, yechimsiz."
+  },
+  {
+   "usul_id": 590,
+   "usul": "Uch noma'lumli chiziqli sistema",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: {x+y+z=6; x−y+z=2; x+y−z=0}. Yechim: 1−2: 2y=4 ⇒ y=2; 1−3: 2z=6 ⇒ z=3; x=1. Javob: (1;2;3)."
+  },
+  {
+   "usul_id": 599,
+   "usul": "Yechimni parametr orqali ifodalash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: {x+y=3; x−y=a} yechimini a orqali toping. Yechim: qo'shsak 2x=3+a ⇒ x=(3+a)/2; y=(3−a)/2. Javob: x=(3+a)/2, y=(3−a)/2."
+  },
+  {
+   "usul_id": 591,
+   "usul": "Kramer (determinant) usuli 2×2",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: {2x+y=5; x−y=1} Kramer bilan. Yechim: Δ=2·(−1)−1·1=−3; Δx=5·(−1)−1·1=−6 ⇒ x=2; Δy=2·1−5·1=−3 ⇒ y=1. Javob: (2;1)."
+  }
+ ]
+}

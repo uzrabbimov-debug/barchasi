@@ -1,0 +1,131 @@
+{
+ "_meta": {
+  "mavzu_id": 215,
+  "mavzu": "Ketma-ketliklar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 20
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1126,
+   "usul": "Rekurrent orqali hadlarni ketma-ket hisoblash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: a₁=2, aₙ₊₁ = aₙ + 3 bo'lsa, a₄ ni toping. Yechim: a₂ = 2+3 = 5; a₃ = 5+3 = 8; a₄ = 8+3 = 11. Javob: 11."
+  },
+  {
+   "usul_id": 1136,
+   "usul": "1/(n(n+1)) teleskopik yig'indi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1/(1·2) + 1/(2·3) + ... + 1/(9·10) ni toping. Yechim: Har had 1/k − 1/(k+1) ⇒ yig'indi = 1 − 1/10 = 9/10. Javob: 9/10."
+  },
+  {
+   "usul_id": 1127,
+   "usul": "Chiziqli rekurrent (aₙ₊₁ = k·aₙ + b)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a₁=1, aₙ₊₁ = 2aₙ + 1 bo'lsa, a₄ ni toping. Yechim: a₂ = 2·1+1 = 3; a₃ = 2·3+1 = 7; a₄ = 2·7+1 = 15. Javob: 15."
+  },
+  {
+   "usul_id": 1137,
+   "usul": "1/((2k−1)(2k+1)) teleskopik yig'indi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1/(1·3) + 1/(3·5) + 1/(5·7) + 1/(7·9) + 1/(9·11) ni toping. Yechim: 1/2·(1/(2k−1) − 1/(2k+1)) ⇒ yig'indi = 1/2·(1 − 1/11) = 1/2·10/11 = 5/11. Javob: 5/11."
+  },
+  {
+   "usul_id": 1128,
+   "usul": "Fibonachchi tipidagi rekurrent",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a₁=1, a₂=1, aₙ₊₂ = aₙ₊₁ + aₙ bo'lsa, a₆ ni toping. Yechim: a₃=2, a₄=3, a₅=5, a₆=8. Javob: 8."
+  },
+  {
+   "usul_id": 1138,
+   "usul": "Umumiy had 1/(n(n+1)) uchun Sₙ formulasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: aₙ = 1/(n(n+1)) bo'lsa, dastlabki n ta had yig'indisi Sₙ ni toping. Yechim: aₖ = 1/k − 1/(k+1) ⇒ Sₙ = 1 − 1/(n+1) = n/(n+1). Javob: n/(n+1)."
+  },
+  {
+   "usul_id": 1129,
+   "usul": "Rekurrentdan arifmetik progressiyani aniqlash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a₁=3, aₙ₊₁ = aₙ + 5 bo'lsa, bu qanday progressiya va a₁₀=? Yechim: aₙ₊₁ − aₙ = 5 (o'zgarmas) ⇒ arifmetik, d=5; a₁₀ = 3 + 9·5 = 48. Javob: Arifmetik, a₁₀=48."
+  },
+  {
+   "usul_id": 1139,
+   "usul": "Kvadratlar yig'indisi formulasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1² + 2² + 3² + ... + 10² ni toping. Yechim: n(n+1)(2n+1)/6 = 10·11·21/6 = 2310/6 = 385. Javob: 385."
+  },
+  {
+   "usul_id": 1130,
+   "usul": "Rekurrentdan geometrik progressiyani aniqlash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a₁=5, aₙ₊₁ = 2aₙ bo'lsa, a₅ ni toping. Yechim: aₙ₊₁/aₙ = 2 ⇒ geometrik, q=2; a₅ = 5·2⁴ = 80. Javob: 80."
+  },
+  {
+   "usul_id": 1140,
+   "usul": "Kublar yig'indisi formulasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1³ + 2³ + 3³ + 4³ + 5³ ni toping. Yechim: (5·6/2)² = 15² = 225. Javob: 225."
+  },
+  {
+   "usul_id": 1131,
+   "usul": "Kasrli rekurrent",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: a₁=1, aₙ₊₁ = aₙ/(1 + aₙ) bo'lsa, a₃ ni toping. Yechim: a₂ = 1/(1+1) = 1/2; a₃ = (1/2)/(1 + 1/2) = (1/2)/(3/2) = 1/3. Javob: 1/3."
+  },
+  {
+   "usul_id": 1141,
+   "usul": "Ketma-ket ko'paytmalar yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1·2 + 2·3 + 3·4 + 4·5 ni toping. Yechim: n(n+1)(n+2)/3, n=4 ⇒ 4·5·6/3 = 120/3 = 40. Javob: 40."
+  },
+  {
+   "usul_id": 1132,
+   "usul": "Davriy ketma-ketlik (davrni aniqlash)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: a₁=2, aₙ₊₁ = 1/(1 − aₙ) bo'lsa, a₁₃ ni toping. Yechim: a₂ = 1/(1−2) = −1; a₃ = 1/(1+1) = 1/2; a₄ = 1/(1−1/2) = 2 (davr 3). 13 = 3·4 + 1 ⇒ a₁₃ = a₁ = 2. Javob: 2."
+  },
+  {
+   "usul_id": 1142,
+   "usul": "Irratsional teleskopik (kvadrat ildiz ayirmasi)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1/(√2+√1) + 1/(√3+√2) + ... + 1/(√100+√99) ni toping. Yechim: Har had √(k+1) − √k ⇒ yig'indi = √100 − √1 = 10 − 1 = 9. Javob: 9."
+  },
+  {
+   "usul_id": 1133,
+   "usul": "O'zgaruvchan qadamli rekurrent (aₙ₊₁ = aₙ + g(n))",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a₁=4, aₙ₊₁ = aₙ + 2n bo'lsa, a₄ ni toping. Yechim: a₂ = 4 + 2·1 = 6; a₃ = 6 + 2·2 = 10; a₄ = 10 + 2·3 = 16. Javob: 16."
+  },
+  {
+   "usul_id": 1143,
+   "usul": "Faktorial teleskopik yig'indi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1·1! + 2·2! + 3·3! ni toping. Yechim: k·k! = (k+1)! − k! ⇒ yig'indi = 4! − 1! = 24 − 1 = 23. Javob: 23."
+  },
+  {
+   "usul_id": 1134,
+   "usul": "Yig'indi shartli rekurrent (Sₙ orqali)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: Har n uchun Sₙ = 2aₙ − 1 (Sₙ — dastlabki n had yig'indisi) bo'lsa, a₁ va a₂ ni toping. Yechim: n=1: a₁ = 2a₁ − 1 ⇒ a₁ = 1; n=2: 1 + a₂ = 2a₂ − 1 ⇒ a₂ = 2. Javob: a₁=1, a₂=2."
+  },
+  {
+   "usul_id": 1144,
+   "usul": "Ayirma ko'rinishdagi had (bₙ − bₙ₋₁) yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: aₙ = n² − (n−1)² bo'lsa, a₁ + a₂ + ... + a₁₀ ni toping. Yechim: Teleskopik ⇒ yig'indi = 10² − 0² = 100. Javob: 100."
+  },
+  {
+   "usul_id": 1135,
+   "usul": "Ko'paytmali rekurrent (aₙ₊₁ = n·aₙ)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a₁=2, aₙ₊₁ = n·aₙ bo'lsa, a₄ ni toping. Yechim: a₂ = 1·2 = 2; a₃ = 2·2 = 4; a₄ = 3·4 = 12. Javob: 12."
+  },
+  {
+   "usul_id": 1145,
+   "usul": "Koeffitsientli 1/(n(n+1)) teleskopik yig'indi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2/(1·2) + 2/(2·3) + 2/(3·4) + 2/(4·5) ni toping. Yechim: 2·(1/k − 1/(k+1)) ⇒ yig'indi = 2·(1 − 1/5) = 2·4/5 = 8/5. Javob: 8/5."
+  }
+ ]
+}

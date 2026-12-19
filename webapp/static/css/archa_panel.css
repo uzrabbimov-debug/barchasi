@@ -1,0 +1,41 @@
+/* 🎄 Yangi yil archasi — mini app paneli (alohida fayl, boshqa uslublarga tegmaydi) */
+.ar-banner{position:relative;display:flex;align-items:center;gap:14px;width:100%;margin:14px 0 4px;padding:16px;border:1px solid rgba(217,150,46,.55);border-radius:22px;cursor:pointer;text-align:left;color:#fff;overflow:hidden;
+ background:radial-gradient(120% 140% at 0% 0%,#22306f 0%,#121a4a 45%,#0C112F 100%);box-shadow:0 10px 28px rgba(12,17,47,.35);font-family:inherit}
+.ar-banner:active{transform:scale(.985)}
+.ar-banner::after{content:"";position:absolute;inset:0;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 20%,#fff9,transparent),radial-gradient(2px 2px at 85% 70%,#fff7,transparent),radial-gradient(1.5px 1.5px at 45% 80%,#fff8,transparent),radial-gradient(1.5px 1.5px at 60% 50%,#fff6,transparent);pointer-events:none}
+.ar-b-ikon{flex:none;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:34px;background:linear-gradient(160deg,#1f7a4a,#0f4d2d);box-shadow:inset 0 0 0 1px #ffffff22}
+.ar-b-mat{flex:1;min-width:0}.ar-b-nom{display:block;font-weight:800;font-size:17px;letter-spacing:.01em}
+.ar-b-sub{display:block;font-size:13px;color:#c9d2ea;margin-top:3px;line-height:1.35}
+.ar-b-btn{flex:none;background:#D9962E;color:#0C112F;font-weight:800;font-size:14px;padding:10px 14px;border-radius:14px}
+.ar-yangi{position:absolute;top:10px;right:12px;font-size:10px;font-weight:800;letter-spacing:.08em;color:#0C112F;background:#ffd77a;border-radius:8px;padding:2px 6px}
+.page-archa{background:#0C112F;color:#fff;min-height:100vh;padding:18px 16px 110px}
+.ar-hero{text-align:center;padding:6px 0 14px}
+.ar-hero h2{font-size:28px;font-weight:900;margin:6px 0 4px;letter-spacing:-.01em}.ar-hero h2 span{color:#D9962E}
+.ar-hero p{color:#c9d2ea;font-size:14px;line-height:1.45;margin:0 auto;max-width:320px}
+.ar-yulduz{font-size:40px;filter:drop-shadow(0 0 14px #ffd77a)}
+.ar-karta{position:relative;border-radius:22px;padding:16px;margin:12px 0;overflow:hidden;border:1px solid color-mix(in srgb,var(--c) 45%,transparent);
+ background:linear-gradient(160deg,color-mix(in srgb,var(--c) 26%,#0C112F) 0%,#0C112F 80%)}
+.ar-k-bosh{display:flex;align-items:center;gap:12px}
+.ar-k-ikon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:color-mix(in srgb,var(--c) 30%,transparent)}
+.ar-k-nom{font-weight:800;font-size:18px}.ar-k-son{font-size:12px;color:#c9d2ea;margin-top:2px}
+.ar-k-fon{position:absolute;right:-10px;top:-14px;font-size:86px;opacity:.12;pointer-events:none}
+.ar-top{margin:12px 0 4px;display:grid;gap:6px}
+.ar-qator{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.07);border-radius:12px;padding:8px 12px;font-weight:700;font-size:14px}
+.ar-qator i{font-style:normal;width:22px;text-align:center}.ar-qator span{flex:1}.ar-qator b{color:#86efac}
+.ar-bosh{color:#c9d2ea;font-size:13px;padding:8px 2px}
+.ar-btn{display:block;width:100%;margin-top:10px;border:0;border-radius:14px;padding:13px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer;background:var(--c);color:#0C112F}
+.ar-btn.oq{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.16)}
+.ar-yarat{border-radius:22px;padding:16px;margin:18px 0 8px;background:rgba(255,255,255,.06);border:1px dashed rgba(217,150,46,.6)}
+.ar-yarat h3{font-size:17px;margin:0 0 4px}.ar-yarat p{color:#c9d2ea;font-size:13px;margin:0 0 6px;line-height:1.4}
+.ar-ovl{position:fixed;inset:0;z-index:9999;background:#0C112F;display:none;flex-direction:column}
+.ar-ovl.on{display:flex}
+.ar-ovl-bar{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;color:#fff;font-weight:800;border-bottom:1px solid rgba(255,255,255,.1)}
+.ar-ovl-bar button{border:0;background:rgba(255,255,255,.12);color:#fff;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer}
+.ar-ovl iframe{flex:1;width:100%;border:0;background:#0C112F}
+.ar-skel{height:150px;border-radius:22px;margin:12px 0;background:linear-gradient(90deg,#ffffff0d,#ffffff1a,#ffffff0d);background-size:200% 100%;animation:arSk 1.2s infinite}
+@keyframes arSk{to{background-position:-200% 0}}
+
+.page-archa h2,.page-archa h3,.page-archa .ar-k-nom,.ar-ovl-bar span{color:#fff!important}
+.page-archa .ar-hero h2 span{color:#D9962E!important}
+.page-archa p,.page-archa .ar-k-son,.page-archa .ar-bosh{color:#c9d2ea!important}
+.page-archa .ar-qator span{color:#fff!important}

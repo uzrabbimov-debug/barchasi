@@ -1,0 +1,119 @@
+{
+ "_meta": {
+  "mavzu_id": 193,
+  "mavzu": "Irratsional tenglamalar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 18
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 702,
+   "usul": "√(f(x))=a — ikki tomonni kvadratga oshirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √(2x+3)=5 ni yeching. Yechim: 2x+3=25⇒2x=22⇒x=11. Tekshirish: √(22+3)=√25=5. Javob: x=11."
+  },
+  {
+   "usul_id": 712,
+   "usul": "Ikki marta kvadratga oshirish (ikki radikal)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: √(2x+3)−√(x+1)=1 ni yeching. Yechim: √(2x+3)=1+√(x+1); kvadrat: 2x+3=1+2√(x+1)+x+1⇒x+1=2√(x+1); t=√(x+1): t²=2t⇒t=0; t=2⇒x=−1; x=3. Tekshirish ikkalasi to'g'ri. Javob: x=−1; x=3."
+  },
+  {
+   "usul_id": 703,
+   "usul": "√(f(x))=g(x) — o'ng tomon manfiy emas sharti bilan",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(x+7)=x+1 ni yeching. Yechim: shart x+1≥0. Kvadrat: x+7=x²+2x+1⇒x²+x−6=0⇒x=2; x=−3. x=−3 shartni buzadi. Tekshirish x=2: √9=3=2+1. Javob: x=2."
+  },
+  {
+   "usul_id": 713,
+   "usul": "Yangi o'zgaruvchi t=√x (kvadrat tenglamaga keltirish)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x−5√x+6=0 ni yeching. Yechim: t=√x≥0: t²−5t+6=0⇒t=2; t=3⇒√x=2⇒x=4; √x=3⇒x=9. Javob: x=4; x=9."
+  },
+  {
+   "usul_id": 704,
+   "usul": "√(f)=√(g) — radikallar tengligi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √(2x−1)=√(x+4) ni yeching. Yechim: 2x−1=x+4⇒x=5. Tekshirish: √9=√9. Javob: x=5."
+  },
+  {
+   "usul_id": 714,
+   "usul": "Takrorlanuvchi ifodani almashtirish t=f(x) (radikal ostidagi)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: x²−3x+√(x²−3x+5)=7 ni yeching. Yechim: t=x²−3x: t+√(t+5)=7⇒√(t+5)=7−t; t+5=49−14t+t²⇒t²−15t+44=0⇒t=4 (t=11 shartni buzadi); x²−3x−4=0⇒x=4; x=−1. Javob: x=4; x=−1."
+  },
+  {
+   "usul_id": 705,
+   "usul": "Begona (chetki) ildizni tekshirib chiqarish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(x+5)=x−1 ni yeching. Yechim: x+5=x²−2x+1⇒x²−3x−4=0⇒x=4; x=−1. Tekshirish: x=4: √9=3=4−1 (to'g'ri); x=−1: √4=2≠−2 (begona). Javob: x=4."
+  },
+  {
+   "usul_id": 715,
+   "usul": "√A+√B=c — qo'shib kvadratga oshirish (o'rta had bilan)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: √(x+4)+√(x−1)=5 ni yeching. Yechim: x+4+x−1+2√((x+4)(x−1))=25⇒2√(...)=22−2x⇒√((x+4)(x−1))=11−x; (x+4)(x−1)=121−22x+x²⇒25x=125⇒x=5. Tekshirish: √9+√4=3+2=5. Javob: x=5."
+  },
+  {
+   "usul_id": 706,
+   "usul": "ODZ (aniqlik sohasi) ni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √(x²−9) ifodaning ODZ ini toping. Yechim: x²−9≥0⇒x²≥9⇒|x|≥3. Javob: x∈(−∞;−3]∪[3;+∞)."
+  },
+  {
+   "usul_id": 716,
+   "usul": "Kasr ildiz ostida — √(f/g)=a",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √((x−1)/(x+1))=2 ni yeching. Yechim: (x−1)/(x+1)=4⇒x−1=4x+4⇒3x=−5⇒x=−5/3. Tekshirish: (−5/3−1)/(−5/3+1)=(−8/3)/(−2/3)=4, √4=2. Javob: x=−5/3."
+  },
+  {
+   "usul_id": 707,
+   "usul": "√(f(x))=manfiy son — yechim yo'q",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: √(x+1)=−2 ni yeching. Yechim: kvadrat ildiz manfiy bo'la olmaydi. Javob: yechim yo'q."
+  },
+  {
+   "usul_id": 717,
+   "usul": "Kub ildizli almashtirish t=∛x",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: ∛(x²)−∛x−2=0 ni yeching. Yechim: t=∛x: t²−t−2=0⇒t=2; t=−1⇒∛x=2⇒x=8; ∛x=−1⇒x=−1. Javob: x=8; x=−1."
+  },
+  {
+   "usul_id": 708,
+   "usul": "√(f(x))=0 — ildiz ostini nolga tenglash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √(x²−5x+6)=0 ni yeching. Yechim: x²−5x+6=0⇒x=2; x=3 (ikkalasi ham ODZ da). Javob: x=2; x=3."
+  },
+  {
+   "usul_id": 718,
+   "usul": "Ikki hadli √-tenglama, ildiz ostida bir xil to'rtburchak",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(x+7)−√(x)=1 ni yeching. Yechim: √(x+7)=1+√x; x+7=1+2√x+x⇒6=2√x⇒√x=3⇒x=9. Tekshirish: √16−√9=4−3=1. Javob: x=9."
+  },
+  {
+   "usul_id": 709,
+   "usul": "Kub ildizli (toq darajali) tenglama — ODZ cheklovsiz",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: ∛(x−1)=2 ni yeching. Yechim: x−1=2³=8⇒x=9. Javob: x=9."
+  },
+  {
+   "usul_id": 719,
+   "usul": "Almashtirishdan so'ng manfiy ildizni rad etish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x+√x−6=0 ni yeching. Yechim: t=√x≥0: t²+t−6=0⇒t=2; t=−3 (rad). t=2⇒√x=2⇒x=4. Javob: x=4."
+  },
+  {
+   "usul_id": 710,
+   "usul": "Toq ildiz manfiy qiymatga teng bo'lishi mumkin",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: ∛(2x+1)=−1 ni yeching. Yechim: 2x+1=(−1)³=−1⇒2x=−2⇒x=−1. Javob: x=−1."
+  },
+  {
+   "usul_id": 711,
+   "usul": "Ikkala ildiz ODZ dan biri chiqib ketishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(5−x)=x+1 ni yeching. Yechim: shart x+1≥0. 5−x=x²+2x+1⇒x²+3x−4=0⇒x=1; x=−4. x=−4 shartni buzadi. Tekshirish x=1: √4=2=1+1. Javob: x=1."
+  }
+ ]
+}

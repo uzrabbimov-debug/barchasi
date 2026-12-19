@@ -1,0 +1,1505 @@
+{
+ "_meta": {
+  "mavzu_id": 174,
+  "mavzu": "Qoldiqli bo'lish. Oxirgi raqam",
+  "kitob_yechimi": 84,
+  "usul_namunasi": 41
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 304,
+   "kitob": "Mock 1-40",
+   "raqam": "3",
+   "savol": "(4!)^(5!) sonining oxirgi raqamini toping.",
+   "javob": "C",
+   "usul_id": 166,
+   "qadamlar": [
+    "Avval faktoriallarni hisoblaymiz: $4!=24$, \\ $5!=120$.",
+    "Demak ifoda $24^{120}$ ga teng.",
+    "Oxirgi raqam faqat asosning oxirgi raqamiga bog'liq: $24\\to4$.",
+    "$4$ ning davri: toq darajada $4$, juft darajada $6$.",
+    "$120$ -- juft $\\Rightarrow$ oxirgi raqam $6$."
+   ]
+  },
+  {
+   "savol_id": 463,
+   "kitob": "IDC-1",
+   "raqam": "110",
+   "savol": "1234...9899100 sonida toq o'rindagi raqamlar ketma-ket o'chiriladi. Oxirida qolgan raqam?",
+   "javob": "C",
+   "usul_id": 175,
+   "qadamlar": [
+    "Avval umumiy raqamlar sonini topamiz.",
+    "$1$--$9$: $9$ ta; $10$--$99$: $90\\cdot2=180$ ta; $100$: $3$ ta.",
+    "Jami: $9+180+3=192$ raqam.",
+    "Har bosqichda toq o'rindagilar o'chirilsa, qolganlar soni yarmiga tushadi.",
+    "$192\\to96\\to48\\to24\\to12\\to6\\to3\\to1$ -- ketma-ket yarimlaymiz.",
+    "Oxirgi qolgan raqam qidiriladi."
+   ]
+  },
+  {
+   "savol_id": 636,
+   "kitob": "IDC-1",
+   "raqam": "95",
+   "savol": "1 dan 20 gacha bo'lgan sonlar ketma-ket bitta son kabi yozildi: 1234...1920. Necha xonali son hosil bo'ldi?",
+   "javob": "A",
+   "usul_id": 175,
+   "qadamlar": [
+    "Raqamlarni guruhlab sanaymiz.",
+    "Bir xonali sonlar $1$--$9$: $9$ ta son, $9$ ta raqam.",
+    "Ikki xonali sonlar $10$--$20$: $11$ ta son, $11\\cdot2=22$ ta raqam.",
+    "Jami: $9+22=31$ raqam.",
+    "Demak hosil bo'lgan son $31$ xonali."
+   ]
+  },
+  {
+   "savol_id": 805,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "27 (a4-g15-4)",
+   "savol": "32^4 * 125^13 * 8^6 ko'paytma necha xonali son?",
+   "javob": "B",
+   "usul_id": 187,
+   "qadamlar": [
+    "Barcha asoslarni $2$ va $5$ ga keltiramiz.",
+    "$32^{4}=2^{20}$, \\ $8^{6}=2^{18}$, \\ $125^{13}=5^{39}$.",
+    "Ko'paytma: $2^{38}\\cdot5^{39}=(2\\cdot5)^{38}\\cdot5=10^{38}\\cdot5$.",
+    "Bu $5$ dan keyin $38$ ta nol.",
+    "Xonalar soni: $1+38=39$."
+   ]
+  },
+  {
+   "savol_id": 808,
+   "kitob": "IDC-1",
+   "raqam": "56",
+   "savol": "Berilgan ko'paytma nechta nol raqami bilan tugashini aniqlang: 1*2*3*...*99*100",
+   "javob": "B",
+   "usul_id": 184,
+   "qadamlar": [
+    "Nollar soni $100!$ dagi $5$ ning darajasiga teng ($2$ lar ko'proq).",
+    "Lejandr formulasi: $\\left\\lfloor\\frac{100}{5}\\right\\rfloor+\\left\\lfloor\\frac{100}{25}\\right\\rfloor+\\dots$",
+    "$\\left\\lfloor\\frac{100}{5}\\right\\rfloor=20$.",
+    "$\\left\\lfloor\\frac{100}{25}\\right\\rfloor=4$; $\\left\\lfloor\\frac{100}{125}\\right\\rfloor=0$.",
+    "Jami: $20+4=24$ ta nol."
+   ]
+  },
+  {
+   "savol_id": 908,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "64 (a8-g25-5)",
+   "savol": "2017^2018 * 2018^2017 - 2016^2016 * 2015^2019 sonining birlar raqamini toping.",
+   "javob": "A",
+   "usul_id": 168,
+   "qadamlar": [
+    "Faqat asoslarning oxirgi raqamlari muhim.",
+    "$2017^{2018}\\to7^{2018}$: $2018=4\\cdot504+2$ $\\Rightarrow$ $9$.",
+    "$2018^{2017}\\to8^{2017}$: $2017=4\\cdot504+1$ $\\Rightarrow$ $8$.",
+    "Birinchi ko'paytma: $9\\cdot8=72\\to2$.",
+    "$2016^{2016}\\to6$ (har doim $6$); $2015^{2019}\\to5$; ikkinchi ko'paytma $6\\cdot5=30\\to0$.",
+    "Ayirma: $2-0=2$."
+   ]
+  },
+  {
+   "savol_id": 923,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "8 (a1-g17-1)",
+   "savol": "25+35+40+70+95 yig'indini 6 ga bo'lgandagi qoldiqni toping.",
+   "javob": "A",
+   "usul_id": 151,
+   "qadamlar": [
+    "Ikki yo'l bor: to'g'ridan-to'g'ri qo'shish yoki qoldiqlar arifmetikasi.",
+    "To'g'ridan-to'g'ri: $25+35+40+70+95=265$.",
+    "$265=6\\cdot44+1$ $\\Rightarrow$ qoldiq $1$.",
+    "Qoldiqlar bilan: $25\\to1$, $35\\to5$, $40\\to4$, $70\\to4$, $95\\to5$.",
+    "$1+5+4+4+5=19$; $19$ ni $6$ ga bo'lganda qoldiq $1$ -- bir xil natija."
+   ]
+  },
+  {
+   "savol_id": 964,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "10 (a8-g4-25)",
+   "savol": "2015*2016*2017*2018-24 soni quyidagilardan qaysi biriga qoldiqsiz bo'linadi?",
+   "javob": "C",
+   "usul_id": 152,
+   "qadamlar": [
+    "$2014$ moduli bo'yicha qaraymiz -- variantlar ichida shunga yaqin son bor.",
+    "$2015\\equiv1$, $2016\\equiv2$, $2017\\equiv3$, $2018\\equiv4$.",
+    "Ko'paytma: $1\\cdot2\\cdot3\\cdot4=24$.",
+    "$24-24=0$ -- demak ifoda $2014$ ga qoldiqsiz bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 986,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "37 (a4-g13-33)",
+   "savol": "3^(4n+2) ni 10 ga bo'lgandagi qoldiqni toping.",
+   "javob": "C",
+   "usul_id": 153,
+   "qadamlar": [
+    "$3^{4}=81$, uning $10$ ga bo'lgandagi qoldig'i $1$.",
+    "Demak $3^{4n}=(3^{4})^{n}$ ning qoldig'i ham $1$.",
+    "$3^{4n+2}=3^{4n}\\cdot3^{2}$.",
+    "Qoldiq: $1\\cdot9=9$."
+   ]
+  },
+  {
+   "savol_id": 990,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "39 (a4-g16-1)",
+   "savol": "Natural sonni 17 ga bo'lganda bo'linma 15, qoldiq 21 ga teng. Shu sonni toping.",
+   "javob": "D",
+   "usul_id": 150,
+   "qadamlar": [
+    "Qoldiqli bo'lishda $r<b$ bo'lishi \\textbf{shart}.",
+    "Bu yerda $b=17$, lekin $r=21>17$.",
+    "Demak shart buzilgan -- bunday bo'lish noto'g'ri yozilgan.",
+    "Aslida $21=17+4$, ya'ni yana bitta $17$ ajratish mumkin edi.",
+    "Shuning uchun bunday son mavjud emas."
+   ]
+  },
+  {
+   "savol_id": 1003,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "45 (a5-g5-1)",
+   "savol": "427 ta 427 ning yig'indisini 9 ga bo'lgandagi qoldiqni toping.",
+   "javob": "B",
+   "usul_id": 152,
+   "qadamlar": [
+    "«$427$ ta $427$ ning yig'indisi» -- bu $427\\cdot427$ demakdir.",
+    "$9$ ga bo'lgandagi qoldiq raqamlar yig'indisi orqali topiladi.",
+    "$4+2+7=13$; $1+3=4$ $\\Rightarrow$ $427\\equiv4$.",
+    "Ko'paytma qoldig'i: $4\\cdot4=16$; $16$ ni $9$ ga bo'lganda qoldiq $7$.",
+    "Javob: $7$."
+   ]
+  },
+  {
+   "savol_id": 1006,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "48 (a5-g16-1)",
+   "savol": "x sonini 20, 24 va 32 ga bo'lganda 7 qoldiq qoladi. x ning eng kichik qiymatini toping.",
+   "javob": "A",
+   "usul_id": 160,
+   "qadamlar": [
+    "Har bir bo'lishda qoldiq $7$ bo'lsa, $x-7$ soni uchala songa ham bo'linadi.",
+    "$x-7$ soni $\\text{EKUK}(20;24;32)$ ga karrali.",
+    "$20=2^{2}\\cdot5$, $24=2^{3}\\cdot3$, $32=2^{5}$; $\\text{EKUK}=2^{5}\\cdot3\\cdot5=480$.",
+    "Eng kichik musbat holat: $x-7=480$.",
+    "$x=487$."
+   ]
+  },
+  {
+   "savol_id": 1009,
+   "kitob": "IDC-1",
+   "raqam": "1",
+   "savol": "235 sonini 16 ga bo'lgandagi bo'linma va qoldiqni toping.",
+   "javob": "B",
+   "usul_id": 148,
+   "qadamlar": [
+    "$235$ ichida $16$ necha marta borligini topamiz.",
+    "$16\\cdot14=224\\leq235$; \\ $16\\cdot15=240>235$.",
+    "Demak bo'linma $q=14$.",
+    "Qoldiq: $235-224=11$.",
+    "$11<16$ -- shart bajarildi: $235=16\\cdot14+11$."
+   ]
+  },
+  {
+   "savol_id": 1010,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "51 (a5-g20-1)",
+   "savol": "878787...87 80 xonali sonni 4 ga, 5 ga va 9 ga bo'lgandagi qoldiqlar yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 159,
+   "qadamlar": [
+    "Son $87$ juftligining $40$ marta takrori.",
+    "$4$ ga: oxirgi ikki raqam $87$; $87=4\\cdot21+3$ $\\Rightarrow$ qoldiq $3$.",
+    "$5$ ga: oxirgi raqam $7$ $\\Rightarrow$ qoldiq $2$.",
+    "$9$ ga: raqamlar yig'indisi $(8+7)\\cdot40=600$; $6+0+0=6$ $\\Rightarrow$ qoldiq $6$.",
+    "Yig'indi: $3+2+6=11$."
+   ]
+  },
+  {
+   "savol_id": 1022,
+   "kitob": "IDC-1",
+   "raqam": "8",
+   "savol": "Agar bo'luvchi 15 ga, bo'linma 17 ga va qoldiq 4 ga teng bo'lsa, bo'linuvchini toping.",
+   "javob": "D",
+   "usul_id": 147,
+   "qadamlar": [
+    "Qoldiqli bo'lish formulasi: $a=b\\cdot q+r$.",
+    "Berilgan: bo'luvchi $b=15$, bo'linma $q=17$, qoldiq $r=4$.",
+    "$a=15\\cdot17+4$.",
+    "$15\\cdot17=255$; \\ $255+4=259$.",
+    "Tekshirish: $r=4<15=b$ -- qoldiq sharti bajarildi."
+   ]
+  },
+  {
+   "savol_id": 1083,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "7 (a8-g2-3)",
+   "savol": "2222^7777 sonini 7 ga bo'lgandagi qoldiqni toping.",
+   "javob": "A",
+   "usul_id": 153,
+   "qadamlar": [
+    "Avval asosni soddalashtiramiz: $2222=7\\cdot317+3$, demak $2222\\equiv3$.",
+    "$2222^{7777}\\equiv3^{7777}\\pmod 7$.",
+    "$3$ ning $7$ ga bo'lgandagi darajalari: $3,2,6,4,5,1$ -- davr uzunligi $6$.",
+    "$7777=6\\cdot1296+1$.",
+    "Qoldiq $1$ $\\Rightarrow$ davrning $1$-hadi $=3$."
+   ]
+  },
+  {
+   "savol_id": 1085,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "9 (a9-g1-6)",
+   "savol": "-143 ni 69 ga bo'lgandagi qoldiqni toping.",
+   "javob": "B",
+   "usul_id": 148,
+   "qadamlar": [
+    "Qoldiq ta'rifi manfiy sonlar uchun ham bir xil: $a=bq+r$, bunda $0\\leq r<b$.",
+    "$-143$ dan kichik yoki teng bo'lgan $69$ ning karralisini izlaymiz.",
+    "$69\\cdot(-2)=-138>-143$ -- yaramaydi; $69\\cdot(-3)=-207\\leq-143$.",
+    "$r=-143-(-207)=-143+207=64$.",
+    "$0\\leq64<69$ -- shart bajarildi. Qoldiq manfiy bo'lmaydi."
+   ]
+  },
+  {
+   "savol_id": 1091,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "75 (a8-g5-12)",
+   "savol": "Ikki xonali sonni raqamlari yig'indisiga bo'lganda bo'linma 8, qoldiq 2; ko'paytmasiga bo'lganda bo'linma 5, qoldiq 2. Raqamlarining o'rta arifmetigi.",
+   "javob": "D",
+   "usul_id": 150,
+   "qadamlar": [
+    "Sonni $\\overline{ab}=10a+b$ deb belgilaymiz.",
+    "Birinchi shart: $10a+b=8(a+b)+2$, bundan $2a-7b=2$.",
+    "Ikkinchi shart: $10a+b=5ab+2$.",
+    "Birinchi tenglamadan $b$ ni sinab ko'ramiz: $b=2$ da $2a=16$, $a=8$.",
+    "Son $82$; tekshiramiz: $82:(8+2)=8$ qoldiq $2$ -- to'g'ri; $82:(8\\cdot2)=5$ qoldiq $2$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 1095,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "79 (a8-g20-3)",
+   "savol": "1^2017 + 2^2017 + ... + 2003^2017 yig'indini 13 ga bo'lgandagi qoldiqni aniqlang.",
+   "javob": "C",
+   "usul_id": 151,
+   "qadamlar": [
+    "$2017$ toq son, shuning uchun $r^{2017}$ va $(-r)^{2017}$ qarama-qarshi.",
+    "$13$ ga bo'lganda $13-r\\equiv-r$, demak $r^{2017}+(13-r)^{2017}\\equiv0$.",
+    "Hadlarni shunday juftlaymiz -- har juft $13$ ga bo'linadi.",
+    "$2003=13\\cdot154+1$, ya'ni to'liq juftlanmagan qoldiq hadlar qoladi.",
+    "Qolgan hadlarni sanab qoldiq topiladi."
+   ]
+  },
+  {
+   "savol_id": 1097,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "81 (a9-g4-12)",
+   "savol": "x va y natural sonlar, x+y ni x ga bo'lganda bo'linma y, qoldiq x-2y bo'lsa, x ning qiymati.",
+   "javob": "C",
+   "usul_id": 147,
+   "qadamlar": [
+    "Qoldiqli bo'lish formulasini yozamiz: $x+y=x\\cdot y+(x-2y)$.",
+    "O'ng tomonni ochamiz: $x+y=xy+x-2y$.",
+    "$x$ larni qisqartiramiz: $y=xy-2y$.",
+    "$y$ ni qavsga chiqaramiz: $y=y(x-2)$, demak $x-2=1$.",
+    "$x=3$."
+   ]
+  },
+  {
+   "savol_id": 1180,
+   "kitob": "IDC-1",
+   "raqam": "56",
+   "savol": "Ifodaning oxirgi raqamini toping: 36*57",
+   "javob": "D",
+   "usul_id": 154,
+   "qadamlar": [
+    "Ko'paytmaning oxirgi raqami faqat ko'paytuvchilar oxirgi raqamlariga bog'liq.",
+    "$36$ ning oxiri $6$, $57$ ning oxiri $7$.",
+    "$6\\cdot7=42$.",
+    "Oxirgi raqam: $2$."
+   ]
+  },
+  {
+   "savol_id": 1197,
+   "kitob": "IDC-1",
+   "raqam": "65",
+   "savol": "Ifodaning oxirgi raqamini toping: 28*36*16-19*17*16",
+   "javob": "A",
+   "usul_id": 177,
+   "qadamlar": [
+    "Kamayuvchining oxirgi raqami: $8\\cdot6=48\\to8$; $8\\cdot6=48\\to8$.",
+    "Ayiruvchining oxirgi raqami: $9\\cdot7=63\\to3$; $3\\cdot6=18\\to8$.",
+    "Ayirma: $8-8=0$.",
+    "Javob: $0$."
+   ]
+  },
+  {
+   "savol_id": 1199,
+   "kitob": "IDC-1",
+   "raqam": "66",
+   "savol": "Berilgan ifodaning oxirgi raqamini toping: 2^1001",
+   "javob": "B",
+   "usul_id": 156,
+   "qadamlar": [
+    "$2$ ning oxirgi raqamlari davri: $2,4,8,6$ (uzunlik $4$).",
+    "$1001=4\\cdot250+1$.",
+    "Qoldiq $1$ $\\Rightarrow$ davrning $1$-hadi.",
+    "Javob: $2$."
+   ]
+  },
+  {
+   "savol_id": 1201,
+   "kitob": "IDC-1",
+   "raqam": "67",
+   "savol": "Berilgan ifodaning oxirgi raqamini toping: 2^1502",
+   "javob": "C",
+   "usul_id": 156,
+   "qadamlar": [
+    "Davr: $2,4,8,6$.",
+    "$1502=4\\cdot375+2$.",
+    "Qoldiq $2$ $\\Rightarrow$ davrning $2$-hadi.",
+    "Javob: $4$."
+   ]
+  },
+  {
+   "savol_id": 1209,
+   "kitob": "IDC-1",
+   "raqam": "71",
+   "savol": "Berilgan ifodaning oxirgi raqamini toping: 3^180",
+   "javob": "C",
+   "usul_id": 162,
+   "qadamlar": [
+    "$3$ ning davri: $3,9,7,1$.",
+    "$180=4\\cdot45+0$.",
+    "Qoldiq $0$ $\\Rightarrow$ davrning oxirgi (4-) hadi.",
+    "Javob: $1$."
+   ]
+  },
+  {
+   "savol_id": 1243,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "8.1 (a1-g7-1)",
+   "savol": "2^3215 + 9^326 + 7^425 yig'indining oxirgi raqamini toping.",
+   "javob": "C",
+   "usul_id": 158,
+   "qadamlar": [
+    "Har bir qo'shiluvchining oxirgi raqamini alohida topamiz.",
+    "$2$ davri $(2,4,8,6)$: $3215=4\\cdot803+3$ $\\Rightarrow$ $3$-had $=8$.",
+    "$9$ davri $(9,1)$: $326$ juft $\\Rightarrow$ $1$.",
+    "$7$ davri $(7,9,3,1)$: $425=4\\cdot106+1$ $\\Rightarrow$ $7$.",
+    "Yig'indi: $8+1+7=16$ $\\Rightarrow$ oxirgi raqam $6$."
+   ]
+  },
+  {
+   "savol_id": 1244,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "8.2 (a2-g12-3)",
+   "savol": "25 dan kichik barcha 2 xonali sonlar yig'indisi qanday raqam bilan tugaydi?",
+   "javob": "B",
+   "usul_id": 177,
+   "qadamlar": [
+    "$25$ dan kichik ikki xonali sonlar: $10, 11, \\dots, 24$.",
+    "Hadlar soni: $24-10+1=15$.",
+    "Yig'indi: $S=\\dfrac{(10+24)\\cdot15}{2}=\\dfrac{34\\cdot15}{2}=255$.",
+    "Oxirgi raqam: $5$."
+   ]
+  },
+  {
+   "savol_id": 1246,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "8.4 (a3-g2-2)",
+   "savol": "Birlar xonasidagi raqam 8 bo'lgan 27 ta sonning ko'paytmasi qanday raqam bilan tugaydi?",
+   "javob": "C",
+   "usul_id": 163,
+   "qadamlar": [
+    "Har bir sonning oxiri $8$, ular $27$ ta.",
+    "Ko'paytmaning oxirgi raqami $8^{27}$ nikiga teng.",
+    "$8$ ning davri: $8,4,2,6$ (uzunlik $4$).",
+    "$27=4\\cdot6+3$ $\\Rightarrow$ davrning $3$-hadi.",
+    "Javob: $2$."
+   ]
+  },
+  {
+   "savol_id": 1250,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "8.8 (a6-g25-20)",
+   "savol": "1*2*3*4*...*22 + 3*7*11*19 yig'indi qanday raqam bilan tugaydi?",
+   "javob": "D",
+   "usul_id": 161,
+   "qadamlar": [
+    "Yig'indining har bir qismini alohida ko'ramiz.",
+    "$22!$ ichida $2$ ham, $5$ ham bor, demak $10$ ga bo'linadi -- oxiri $0$.",
+    "$3\\cdot7=21\\to1$; $1\\cdot11=11\\to1$; $1\\cdot19=19\\to9$.",
+    "Yig'indi oxiri: $0+9=9$."
+   ]
+  },
+  {
+   "savol_id": 1255,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "9.1 (a2-g2-2)",
+   "savol": "15*8*50*27*14*125 ko'paytma nechta nol bilan tugaydi?",
+   "javob": "C",
+   "usul_id": 183,
+   "qadamlar": [
+    "Har bir ko'paytuvchini tub ko'paytuvchilarga ajratamiz.",
+    "$15=3\\cdot5$, $8=2^{3}$, $50=2\\cdot5^{2}$, $27=3^{3}$, $14=2\\cdot7$, $125=5^{3}$.",
+    "$2$ larni sanaymiz: $3+1+1=5$.",
+    "$5$ larni sanaymiz: $1+2+3=6$.",
+    "Nollar soni $=\\min(5;6)=5$."
+   ]
+  },
+  {
+   "savol_id": 1256,
+   "kitob": "IDC-1",
+   "raqam": "74",
+   "savol": "4^1000 ifodaning oxirgi raqamini toping",
+   "javob": "B",
+   "usul_id": 162,
+   "qadamlar": [
+    "$4$ ning oxirgi raqamlari: $4,6,4,6,\\dots$ -- davr uzunligi $2$.",
+    "Toq darajada $4$, juft darajada $6$.",
+    "$1000$ -- juft.",
+    "Javob: $6$."
+   ]
+  },
+  {
+   "savol_id": 1258,
+   "kitob": "IDC-1",
+   "raqam": "76",
+   "savol": "5^2222 ifodaning oxirgi raqamini toping",
+   "javob": "B",
+   "usul_id": 157,
+   "qadamlar": [
+    "$5$ ning darajalari: $5, 25, 125, 625,\\dots$",
+    "Har birining oxirgi raqami $5$.",
+    "Sabab: oxiri $5$ bo'lgan sonni $5$ ga ko'paytirsak, $5\\cdot5=25$ -- yana $5$.",
+    "Demak $5^{2222}$ ham $5$ bilan tugaydi."
+   ]
+  },
+  {
+   "savol_id": 1259,
+   "kitob": "IDC-1",
+   "raqam": "77",
+   "savol": "6^1234 ifodaning oxirgi raqamini toping",
+   "javob": "C",
+   "usul_id": 157,
+   "qadamlar": [
+    "$6$ ning darajalari: $6, 36, 216, 1296,\\dots$",
+    "Oxirgi raqam har doim $6$.",
+    "$6\\cdot6=36$ -- oxiri yana $6$, shuning uchun naqsh buzilmaydi.",
+    "Javob: $6$."
+   ]
+  },
+  {
+   "savol_id": 1269,
+   "kitob": "IDC-1",
+   "raqam": "87",
+   "savol": "29^30 ifodaning oxirgi raqamini toping",
+   "javob": "C",
+   "usul_id": 166,
+   "qadamlar": [
+    "$29^{30}$ va $9^{30}$ bir xil raqam bilan tugaydi.",
+    "$9$ ning davri uzunligi $2$: toq darajada $9$, juft darajada $1$.",
+    "$30$ -- juft.",
+    "Javob: $1$."
+   ]
+  },
+  {
+   "savol_id": 1270,
+   "kitob": "IDC-1",
+   "raqam": "88",
+   "savol": "16^(26^(36^(46^56))) ifodaning oxirgi raqamini toping",
+   "javob": "D",
+   "usul_id": 172,
+   "qadamlar": [
+    "Daraja minorasi qanchalik baland bo'lmasin, asosga qaraymiz.",
+    "Asos $16$, uning oxirgi raqami $6$.",
+    "$6$ ning har qanday natural darajasi $6$ bilan tugaydi.",
+    "Demak yuqoridagi darajani hisoblash shart emas.",
+    "Javob: $6$."
+   ]
+  },
+  {
+   "savol_id": 1272,
+   "kitob": "IDC-1",
+   "raqam": "89",
+   "savol": "34^43 + 43^34 yig'indining oxirgi raqamini toping",
+   "javob": "A",
+   "usul_id": 167,
+   "qadamlar": [
+    "Har bir qo'shiluvchini alohida ko'ramiz.",
+    "$34^{43}\\to4^{43}$: $4$ ning davri $2$; $43$ toq $\\Rightarrow$ $4$.",
+    "$43^{34}\\to3^{34}$: $3$ davri $(3,9,7,1)$; $34=4\\cdot8+2$ $\\Rightarrow$ $9$.",
+    "Yig'indi: $4+9=13$.",
+    "Oxirgi raqam: $3$."
+   ]
+  },
+  {
+   "savol_id": 1291,
+   "kitob": "IDC-1",
+   "raqam": "91",
+   "savol": "21^2121 - 17^1717 ayirmaning oxirgi raqamini toping",
+   "javob": "B",
+   "usul_id": 168,
+   "qadamlar": [
+    "$21^{2121}\\to1^{2121}$: $1$ ning har qanday darajasi $1$ bilan tugaydi.",
+    "$17^{1717}\\to7^{1717}$: $7$ davri $(7,9,3,1)$.",
+    "$1717=4\\cdot429+1$ $\\Rightarrow$ $1$-had $=7$.",
+    "Ayirma: $1-7$ -- yetmaydi, $11-7=4$.",
+    "Javob: $4$."
+   ]
+  },
+  {
+   "savol_id": 1295,
+   "kitob": "IDC-1",
+   "raqam": "95",
+   "savol": "4*(3^21 + 79^97) + 7 ifodaning oxirgi raqamini toping",
+   "javob": "D",
+   "usul_id": 158,
+   "qadamlar": [
+    "Qavs ichini avval hisoblaymiz.",
+    "$3^{21}$: davr $(3,9,7,1)$, $21=4\\cdot5+1$ $\\Rightarrow$ $3$.",
+    "$79^{97}\\to9^{97}$: $9$ davri $(9,1)$, $97$ toq $\\Rightarrow$ $9$.",
+    "Qavs oxiri: $3+9=12\\to2$.",
+    "$4\\cdot2=8$; $8+7=15$ $\\Rightarrow$ oxirgi raqam $5$."
+   ]
+  },
+  {
+   "savol_id": 1303,
+   "kitob": "IDC-1",
+   "raqam": "103",
+   "savol": "3,4,5,6 tadan joylaganda oxirgi qutiga 1 ta yetmaydi; konfetlar soni kamida nechta",
+   "javob": "B",
+   "usul_id": 160,
+   "qadamlar": [
+    "Har safar $1$ ta yetmasa, yana $1$ ta qo'shsak to'liq bo'linadi.",
+    "Demak $n+1$ soni $3$, $4$, $5$, $6$ ning har biriga bo'linadi.",
+    "$\\text{EKUK}(3;4;5;6)=60$.",
+    "$n+1$ soni $60$ ga karrali: $60, 120, 180,\\dots$",
+    "Shartga mos eng kichik $n$: $n=59$."
+   ]
+  },
+  {
+   "savol_id": 1338,
+   "kitob": "IDC-1",
+   "raqam": "113",
+   "savol": "1!+2!+3!+...+100! sonining oxirgi raqamini toping.",
+   "javob": "C",
+   "usul_id": 171,
+   "qadamlar": [
+    "$n\\geq5$ da $n!$ ichida $2$ va $5$ bor, demak $0$ bilan tugaydi.",
+    "Shuning uchun $5!$ dan boshlab barcha hadlar oxirgi raqamga ta'sir qilmaydi.",
+    "Faqat $1!+2!+3!+4!$ ni hisoblaymiz.",
+    "$1+2+6+24=33$.",
+    "Oxirgi raqam: $3$."
+   ]
+  },
+  {
+   "savol_id": 1349,
+   "kitob": "IDC-1",
+   "raqam": "116",
+   "savol": "1+1*3+1*3*5+...+1*3*5*...*47*49 sonining oxirgi raqamini toping.",
+   "javob": "D",
+   "usul_id": 171,
+   "qadamlar": [
+    "Hadlar $T_k=1\\cdot3\\cdot5\\cdots(2k-1)$ ko'rinishida -- faqat toq sonlar ko'paytmasi.",
+    "$5$ ko'paytuvchi paydo bo'lgach ($T_3=1\\cdot3\\cdot5=15$), keyingi barcha hadlar $5$ ga bo'linadi va toq bo'lgani uchun $5$ bilan tugaydi.",
+    "Demak $T_3$ dan boshlab har hadning oxiri $5$.",
+    "Hadlar soni: $2k-1=49$ dan $k=25$; ya'ni $T_3$ dan $T_{25}$ gacha $23$ ta had.",
+    "$T_1=1$, $T_2=3$; yig'indi oxiri: $1+3+23\\cdot5=4+115=119\\to9$."
+   ]
+  },
+  {
+   "savol_id": 1358,
+   "kitob": "IDC-1",
+   "raqam": "119",
+   "savol": "x, y natural sonlar bo'lsa, x^4+y^4 soni qanday raqamlar bilan tugashi mumkin?",
+   "javob": "B",
+   "usul_id": 167,
+   "qadamlar": [
+    "To'rtinchi darajaning oxirgi raqamlarini ro'yxatlaymiz.",
+    "$1^{4}=1$, $2^{4}=16\\to6$, $3^{4}=81\\to1$, $4^{4}=256\\to6$, $5^{4}\\to5$.",
+    "$6^{4}\\to6$, $7^{4}=2401\\to1$, $8^{4}=4096\\to6$, $9^{4}\\to1$, $0^{4}=0$.",
+    "Demak $x^{4}$ faqat $0,1,5,6$ bilan tugaydi.",
+    "Ikkita shunday sonning yig'indisi mumkin bo'lgan oxirgi raqamlarni beradi -- variantlardan mos keladigani tanlanadi."
+   ]
+  },
+  {
+   "savol_id": 1516,
+   "kitob": "IDC-1",
+   "raqam": "24",
+   "savol": "16 27 38 49 - 12 23 33 46 ifodaning oxirgi raqamini toping",
+   "javob": "B",
+   "usul_id": 154,
+   "qadamlar": [
+    "Har bir ko'paytmaning oxirgi raqamini alohida topamiz.",
+    "Birinchi: $6\\cdot7=42\\to2$; $2\\cdot8=16\\to6$; $6\\cdot9=54\\to4$.",
+    "Ikkinchi: $2\\cdot3=6$; $6\\cdot3=18\\to8$; $8\\cdot6=48\\to8$.",
+    "Ayirma oxiri: $4-8$ -- yetmaydi, $14-8=6$.",
+    "Javob: $6$."
+   ]
+  },
+  {
+   "savol_id": 1530,
+   "kitob": "IDC-1",
+   "raqam": "30",
+   "savol": "10111213...9899 sonini 99 ga bolgandagi qoldiqni toping",
+   "javob": "C",
+   "usul_id": 159,
+   "qadamlar": [
+    "Son $10,11,\\dots,99$ ikki xonali sonlarni ketma-ket yozishdan hosil bo'lgan -- jami $90$ ta juftlik.",
+    "$99$ ga bo'lishda ikki xonali guruhlar yig'indisi qaraladi ($100\\equiv1\\pmod{99}$).",
+    "Guruhlar yig'indisi: $10+11+\\dots+99=\\dfrac{(10+99)\\cdot90}{2}=4905$.",
+    "$4905$ ni $99$ ga bo'lamiz: $99\\cdot49=4851$, qoldiq $54$.",
+    "Javob: $54$."
+   ]
+  },
+  {
+   "savol_id": 1656,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "52 (a7-g23-2)",
+   "savol": "2 32 necha xonali son?",
+   "javob": "B",
+   "usul_id": 185,
+   "qadamlar": [
+    "$\\lg2^{32}=32\\cdot0{,}30103\\approx9{,}633$.",
+    "Demak $10^{9}<2^{32}<10^{10}$.",
+    "$10^{9}$ -- $10$ xonali chegara; son $10$ xonali.",
+    "Formula bilan: $\\lfloor9{,}633\\rfloor+1=10$."
+   ]
+  },
+  {
+   "savol_id": 1736,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "17 (a6-g23-1)",
+   "savol": "{994}{49995} oddiy kasrning o'nli kasrdagi yoyilmasida verguldan keyingi 2010-o'rinda turgan raqamni toping.",
+   "javob": "B",
+   "usul_id": 174,
+   "qadamlar": [
+    "Kasrni qulay ko'rinishga keltiramiz: $\\dfrac{994}{49995}=\\dfrac{1988}{99990}=\\dfrac{1}{10}\\cdot\\dfrac{1988}{9999}$.",
+    "Maxraji $9999$ bo'lgan kasr $4$ uzunlikdagi davr beradi: $\\dfrac{1988}{9999}=0,(1988)$.",
+    "$\\dfrac{1}{10}$ ga ko'paytirish vergulni bir xona suradi: $0,0(1988)$.",
+    "Demak $1$-raqam $0$, keyin $1988$ takrorlanadi.",
+    "$2010$-raqam: $2010-1=2009$; $2009=4\\cdot502+1$ $\\Rightarrow$ davrning $1$-raqami $=1$."
+   ]
+  },
+  {
+   "savol_id": 2870,
+   "kitob": "IDC-1",
+   "raqam": "18",
+   "savol": "0,1*0,2*0,3*...*9,9 sonida verguldan keyin nechta raqam borligini aniqlang.",
+   "javob": "A",
+   "usul_id": 184,
+   "qadamlar": [
+    "Ko'paytuvchilar: $0{,}1$ dan $9{,}9$ gacha, qadam $0{,}1$ -- $99$ ta.",
+    "Har biri $\\dfrac{k}{10}$ ko'rinishida, demak ko'paytma $\\dfrac{99!}{10^{99}}$.",
+    "Verguldan keyingi raqamlar soni $=99-(\\text{oxiridagi nollar soni})$.",
+    "$99!$ oxiridagi nollar: $19+3=22$.",
+    "$99-22=77$."
+   ]
+  },
+  {
+   "savol_id": 3298,
+   "kitob": "IDC-1",
+   "raqam": "56",
+   "savol": "2^19*25^10 soni necha xonali va raqamlari yig'indisi",
+   "javob": "C",
+   "usul_id": 181,
+   "qadamlar": [
+    "Asoslarni birlashtiramiz: $25^{10}=(5^{2})^{10}=5^{20}$.",
+    "Son: $2^{19}\\cdot5^{20}=5\\cdot(2^{19}\\cdot5^{19})=5\\cdot10^{19}$.",
+    "Bu $5$ dan keyin $19$ ta nol degani.",
+    "Xonalar soni: $1+19=20$.",
+    "Raqamlar yig'indisi: $5+0+\\dots+0=5$."
+   ]
+  },
+  {
+   "savol_id": 12137,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "78 (a9-g14-4)",
+   "savol": "Quyidagi ko'paytma necha xonali sonni hosil qiladi? 48^8 * 250^16",
+   "javob": "A",
+   "usul_id": 181,
+   "qadamlar": [
+    "$48^{8}=(2^{4}\\cdot3)^{8}=2^{32}\\cdot3^{8}$.",
+    "$250^{16}=(2\\cdot5^{3})^{16}=2^{16}\\cdot5^{48}$.",
+    "Ko'paytma: $2^{48}\\cdot5^{48}\\cdot3^{8}=10^{48}\\cdot3^{8}$.",
+    "$3^{8}=6561$ -- $4$ xonali.",
+    "Xonalar soni: $4+48=52$."
+   ]
+  },
+  {
+   "savol_id": 13331,
+   "kitob": "Milliy sertifikat (original)",
+   "raqam": "1",
+   "savol": "8*40^45*36^2*625^25*216 necha xonali son",
+   "javob": "A",
+   "usul_id": 187,
+   "qadamlar": [
+    "Har bir ko'paytuvchini yoyamiz.",
+    "$8=2^{3}$, $40^{45}=2^{135}\\cdot5^{45}$, $36^{2}=2^{4}\\cdot3^{4}$, $625^{25}=5^{100}$, $216=2^{3}\\cdot3^{3}$.",
+    "$2$ lar: $3+135+4+3=145$; \\ $5$ lar: $45+100=145$; \\ $3$ lar: $4+3=7$.",
+    "Ko'paytma $=10^{145}\\cdot3^{7}=10^{145}\\cdot2187$.",
+    "$2187$ -- $4$ xonali; xonalar soni $4+145=149$."
+   ]
+  },
+  {
+   "savol_id": 14604,
+   "kitob": "Milliy sertifikat (hammasi)",
+   "raqam": "1",
+   "savol": "7^2023 o'nlar xonasidagi raqamni toping",
+   "javob": "A",
+   "usul_id": 176,
+   "qadamlar": [
+    "O'nlar xonasi uchun oxirgi \\emph{ikki} raqam kerak.",
+    "$7$ ning $100$ ga bo'lgandagi qoldiqlari: $07, 49, 43, 01$ -- davr $4$.",
+    "$2023=4\\cdot505+3$.",
+    "Qoldiq $3$ $\\Rightarrow$ davrning $3$-hadi $=43$.",
+    "O'nlar xonasi: $4$."
+   ]
+  },
+  {
+   "savol_id": 16148,
+   "kitob": "Mock 1-40",
+   "raqam": "13",
+   "savol": "1 * 2^2 * 3^3 * 4^4 * ... * 100^100 soni nechta nol bilan tugaydi?",
+   "javob": "B",
+   "usul_id": 183,
+   "qadamlar": [
+    "Nollar soni $=\\min$($2$ lar darajasi, $5$ lar darajasi); $2$ lar ko'p, shuning uchun $5$ larni sanaymiz.",
+    "$k^{k}$ ko'paytuvchi $5$ ning $k\\cdot v_5(k)$ darajasini beradi, bunda $v_5(k)$ -- $k$ dagi $5$ lar soni.",
+    "$5$ ga karralilar: $5,10,\\dots,100$ -- har biri $k$ ta $5$ beradi.",
+    "$25$ ga karralilar qo'shimcha yana $k$ ta beradi.",
+    "Yig'indini hisoblab nollar soni topiladi."
+   ]
+  },
+  {
+   "savol_id": 18116,
+   "kitob": "IDC-2",
+   "raqam": "99",
+   "savol": "lg 2 = 0,30103 bo'lsa 2^200 necha xonali son",
+   "javob": "C",
+   "usul_id": 185,
+   "qadamlar": [
+    "Xonalar soni $=\\lfloor\\lg N\\rfloor+1$.",
+    "$\\lg2^{200}=200\\cdot\\lg2\\approx200\\cdot0{,}30103=60{,}206$.",
+    "$\\lfloor60{,}206\\rfloor=60$.",
+    "Xonalar soni: $60+1=61$."
+   ]
+  },
+  {
+   "savol_id": 18119,
+   "kitob": "IDC-2",
+   "raqam": "100",
+   "savol": "lg 2 = 0,30103 bo'lsa 5^800 necha xonali son",
+   "javob": "D",
+   "usul_id": 186,
+   "qadamlar": [
+    "$\\lg5=1-\\lg2\\approx1-0{,}30103=0{,}69897$.",
+    "$\\lg5^{800}=800\\cdot0{,}69897=559{,}176$.",
+    "$\\lfloor559{,}176\\rfloor=559$.",
+    "Xonalar soni: $559+1=560$."
+   ]
+  },
+  {
+   "savol_id": 22535,
+   "kitob": "5-sinf Matematika 1-qism",
+   "raqam": null,
+   "savol": "$85$ ni $9$ ga bo'lgandagi to'liqsiz bo'linmani toping.",
+   "javob": "B",
+   "usul_id": 149,
+   "qadamlar": [
+    "To'liqsiz bo'linma -- bo'luvchiga ko'paytirganda bo'linuvchidan oshmaydigan eng katta butun son.",
+    "$9\\cdot9=81\\leq85$ -- mos.",
+    "$9\\cdot10=90>85$ -- oshib ketdi.",
+    "Demak to'liqsiz bo'linma $q=9$.",
+    "Qoldiq: $85-81=4$; yozuv: $85=9\\cdot9+4$."
+   ]
+  },
+  {
+   "savol_id": 22536,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$a$ ni $7$ ga bo'lganda to'liqsiz bo'linma $12$, qoldiq esa mumkin bo'lgan eng katta qiymatga teng. $a$ ni toping.",
+   "javob": "B",
+   "usul_id": 149,
+   "qadamlar": [
+    "Qoldiqli bo'lish: $a=7\\cdot12+r$.",
+    "Qoldiq bo'luvchidan kichik bo'lishi kerak: $r<7$.",
+    "Eng katta qiymat: $r=6$.",
+    "$a=84+6=90$.",
+    "Tekshirish: $90:7=12$ qoldiq $6$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22537,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$3^{20}$ sonining oxirgi raqamini toping.",
+   "javob": "A",
+   "usul_id": 155,
+   "qadamlar": [
+    "$3$ ning darajalari oxirgi raqamlarini yozamiz: $3^{1}=3$, $3^{2}=9$, $3^{3}=27\\to7$, $3^{4}=81\\to1$.",
+    "Keyin takrorlanadi: $3,9,7,1,3,9,7,1,\\dots$ -- davr uzunligi $4$.",
+    "Ko'rsatkichni davr uzunligiga bo'lamiz: $20=4\\cdot5+0$.",
+    "Qoldiq $0$ -- demak davrning \\textbf{oxirgi} hadi olinadi.",
+    "Davrning oxirgi hadi $1$."
+   ]
+  },
+  {
+   "savol_id": 22538,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$7^{2024}+3^{2024}$ yig'indining oxirgi raqamini toping.",
+   "javob": "B",
+   "usul_id": 155,
+   "qadamlar": [
+    "Har bir qo'shiluvchining oxirgi raqamini alohida topamiz.",
+    "$7$ ning davri: $7,9,3,1$ (uzunlik $4$). $2024=4\\cdot506+0$ $\\Rightarrow$ oxirgi had $=1$.",
+    "$3$ ning davri: $3,9,7,1$. $2024$ ham qoldiqsiz $\\Rightarrow$ oxirgi had $=1$.",
+    "Yig'indi oxiri: $1+1=2$.",
+    "Diqqat: darajalarni hisoblash shart emas -- faqat oxirgi raqamlar bilan ishlaymiz."
+   ]
+  },
+  {
+   "savol_id": 22539,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$n\\geq5$ bo'lganda $n!$ sonining oxirgi raqami qanday bo'ladi?",
+   "javob": "A",
+   "usul_id": 161,
+   "qadamlar": [
+    "$n!=1\\cdot2\\cdot3\\cdots n$ ko'paytmasi.",
+    "$n\\geq5$ bo'lsa, ko'paytmada $2$ ham, $5$ ham qatnashadi.",
+    "$2\\cdot5=10$ -- demak ko'paytma $10$ ga bo'linadi.",
+    "$10$ ga bo'linadigan sonning oxirgi raqami $0$.",
+    "Tekshirish: $5!=120$, $6!=720$, $7!=5040$ -- barchasi $0$ bilan tugaydi."
+   ]
+  },
+  {
+   "savol_id": 22540,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$3^{2015}$ sonining oxirgi raqamini toping.",
+   "javob": "C",
+   "usul_id": 163,
+   "qadamlar": [
+    "$3$ ning oxirgi raqamlari davri: $3,9,7,1$ -- uzunligi $4$.",
+    "$2015$ ni $4$ ga bo'lamiz: $2015=4\\cdot503+3$.",
+    "Qoldiq $3$, demak davrning $3$-hadi kerak.",
+    "Davr: $1$-had $3$, $2$-had $9$, $3$-had $7$.",
+    "Javob: $7$."
+   ]
+  },
+  {
+   "savol_id": 22541,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$2^{100}$ sonining oxirgi raqamini toping.",
+   "javob": "C",
+   "usul_id": 163,
+   "qadamlar": [
+    "$2$ ning davri: $2,4,8,6$ (uzunlik $4$).",
+    "$100=4\\cdot25+0$.",
+    "Qoldiq $0$ $\\Rightarrow$ davrning oxirgi hadi.",
+    "Davrning oxirgi hadi $6$."
+   ]
+  },
+  {
+   "savol_id": 22542,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$4^{2013}$ sonining oxirgi raqamini toping.",
+   "javob": "A",
+   "usul_id": 164,
+   "qadamlar": [
+    "$4$ ning darajalari: $4^{1}=4$, $4^{2}=16\\to6$, $4^{3}=64\\to4$, $4^{4}=256\\to6$.",
+    "Davr $4,6$ -- uzunligi atigi $2$.",
+    "Qoida sodda: \\textbf{toq} darajada oxiri $4$, \\textbf{juft} darajada $6$.",
+    "$2013$ -- toq son.",
+    "Demak oxirgi raqam $4$."
+   ]
+  },
+  {
+   "savol_id": 22543,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$9^{50}$ sonining oxirgi raqamini toping.",
+   "javob": "B",
+   "usul_id": 164,
+   "qadamlar": [
+    "$9$ ning darajalari: $9^{1}=9$, $9^{2}=81\\to1$, $9^{3}\\to9$, $9^{4}\\to1$.",
+    "Davr $9,1$ -- uzunligi $2$.",
+    "Toq darajada $9$, juft darajada $1$.",
+    "$50$ -- juft.",
+    "Javob: $1$."
+   ]
+  },
+  {
+   "savol_id": 22544,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$6^{75}$ sonining oxirgi raqamini toping.",
+   "javob": "A",
+   "usul_id": 165,
+   "qadamlar": [
+    "$6$ ning darajalarini kuzatamiz: $6^{1}=6$, $6^{2}=36\\to6$, $6^{3}=216\\to6$.",
+    "Oxirgi raqam umuman o'zgarmaydi.",
+    "Sabab: oxiri $6$ bo'lgan sonni $6$ ga ko'paytirsak, $6\\cdot6=36$ -- yana $6$.",
+    "Demak $6^{75}$ ham $6$ bilan tugaydi."
+   ]
+  },
+  {
+   "savol_id": 22545,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$5^{99}+1^{2024}+0^{7}$ ifodaning oxirgi raqamini toping.",
+   "javob": "A",
+   "usul_id": 165,
+   "qadamlar": [
+    "$0$, $1$, $5$, $6$ raqamlari darajaga ko'tarilganda oxirgi raqam o'zgarmaydi.",
+    "$5^{99}$ oxiri $5$.",
+    "$1^{2024}$ oxiri $1$.",
+    "$0^{7}=0$ oxiri $0$.",
+    "Yig'indi: $5+1+0=6$."
+   ]
+  },
+  {
+   "savol_id": 22546,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$7^{13}\\cdot3^{18}$ ko'paytmaning oxirgi raqamini toping.",
+   "javob": "B",
+   "usul_id": 169,
+   "qadamlar": [
+    "Ko'paytmaning oxirgi raqami ko'paytuvchilar oxirgi raqamlariga bog'liq -- ularni alohida topamiz.",
+    "$7$ davri: $7,9,3,1$. $13=4\\cdot3+1$ $\\Rightarrow$ $1$-had $=7$.",
+    "$3$ davri: $3,9,7,1$. $18=4\\cdot4+2$ $\\Rightarrow$ $2$-had $=9$.",
+    "$7\\cdot9=63$.",
+    "Oxirgi raqam: $3$."
+   ]
+  },
+  {
+   "savol_id": 22547,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$2^{50}\\cdot3^{50}$ ko'paytmaning oxirgi raqamini toping.",
+   "javob": "A",
+   "usul_id": 169,
+   "qadamlar": [
+    "Bu yerda tezroq yo'l bor: asoslarni birlashtiramiz.",
+    "$2^{50}\\cdot3^{50}=(2\\cdot3)^{50}=6^{50}$.",
+    "$6$ ning har qanday natural darajasi $6$ bilan tugaydi.",
+    "Javob: $6$.",
+    "Uzun yo'l bilan ham tekshirish mumkin: $2^{50}\\to4$, $3^{50}\\to9$; $4\\cdot9=36\\to6$ -- mos."
+   ]
+  },
+  {
+   "savol_id": 22548,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$7^{100}$ sonining oxirgi ikki raqamini toping.",
+   "javob": "B",
+   "usul_id": 170,
+   "qadamlar": [
+    "Oxirgi \\emph{ikki} raqam uchun $100$ ga bo'lgandagi qoldiqni kuzatamiz.",
+    "$7^{1}=07$, $7^{2}=49$, $7^{3}=343\\to43$, $7^{4}=2401\\to01$.",
+    "$7^{4}$ oxiri $01$ -- bu juda qulay: davr uzunligi $4$.",
+    "$7^{100}=(7^{4})^{25}$.",
+    "Oxiri $01$ bo'lgan sonning har qanday darajasi ham $01$ bilan tugaydi."
+   ]
+  },
+  {
+   "savol_id": 22549,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$3^{40}$ sonining oxirgi ikki raqamini toping.",
+   "javob": "A",
+   "usul_id": 170,
+   "qadamlar": [
+    "$3$ ning darajalarini $100$ ga bo'lgandagi qoldiqlar bo'yicha kuzatamiz.",
+    "$3^{1}=03$, $3^{2}=09$, $3^{3}=27$, $3^{4}=81$, $3^{5}=243\\to43$.",
+    "$3^{10}=59049\\to49$; \\ $3^{20}=(3^{10})^{2}\\to49^{2}=2401\\to01$.",
+    "$3^{40}=(3^{20})^{2}$, oxiri $01^{2}=01$.",
+    "Javob: $01$."
+   ]
+  },
+  {
+   "savol_id": 22550,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$2^{(3^{4})}$ sonining oxirgi raqamini toping.",
+   "javob": "A",
+   "usul_id": 172,
+   "qadamlar": [
+    "Avval \\textbf{yuqoridagi} darajani hisoblaymiz -- daraja minorasi yuqoridan pastga o'qiladi.",
+    "$3^{4}=81$.",
+    "Demak ifoda $2^{81}$ ga teng.",
+    "$2$ ning davri: $2,4,8,6$ (uzunlik $4$).",
+    "$81=4\\cdot20+1$ $\\Rightarrow$ davrning $1$-hadi.",
+    "Javob: $2$."
+   ]
+  },
+  {
+   "savol_id": 22551,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$\\dfrac{1}{7}$ ning o'nli yozuvida verguldan keyingi $100$-raqamni toping.",
+   "javob": "C",
+   "usul_id": 173,
+   "qadamlar": [
+    "$\\dfrac{1}{7}=0,(142857)$ -- davr $142857$, uzunligi $6$.",
+    "$100$-raqam davrning nechanchi o'rniga tushishini topamiz.",
+    "$100=6\\cdot16+4$.",
+    "Qoldiq $4$ $\\Rightarrow$ davrning $4$-raqami.",
+    "Davr: $1,4,2,8,5,7$; $4$-raqam $=8$."
+   ]
+  },
+  {
+   "savol_id": 22552,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$\\dfrac{2}{7}=0,(285714)$ bo'lsa, verguldan keyingi $2024$-raqamni toping.",
+   "javob": "C",
+   "usul_id": 173,
+   "qadamlar": [
+    "Davr uzunligi $6$.",
+    "$2024=6\\cdot337+2$.",
+    "Qoldiq $2$ $\\Rightarrow$ davrning $2$-raqami.",
+    "Davr: $2,8,5,7,1,4$.",
+    "$2$-raqam $=8$. Tekshirish uchun qoldiqni qayta hisoblaymiz: $6\\cdot337=2022$, $2024-2022=2$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22553,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$\\dfrac{5}{12}=0,41(6)$ bo'lsa, verguldan keyingi $10$-raqamni toping.",
+   "javob": "C",
+   "usul_id": 174,
+   "qadamlar": [
+    "Kasr \\emph{aralash} davriy: davrsiz qism $41$, davr $6$.",
+    "Verguldan keyingi $1$-raqam $4$, $2$-raqam $1$.",
+    "$3$-raqamdan boshlab faqat $6$ takrorlanadi.",
+    "$10>2$, demak $10$-raqam davr ichida.",
+    "Davr bitta raqamdan iborat, shuning uchun javob $6$."
+   ]
+  },
+  {
+   "savol_id": 22554,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$7^{2019}$ sonining o'nlar xonasidagi raqamni toping.",
+   "javob": "B",
+   "usul_id": 176,
+   "qadamlar": [
+    "O'nlar xonasini bilish uchun oxirgi \\emph{ikki} raqam kerak.",
+    "$7$ ning oxirgi ikki raqamlari davri: $07, 49, 43, 01$ -- uzunligi $4$.",
+    "$2019=4\\cdot504+3$.",
+    "Qoldiq $3$ $\\Rightarrow$ davrning $3$-hadi $=43$.",
+    "Oxirgi ikki raqam $43$, demak o'nlar xonasida $4$."
+   ]
+  },
+  {
+   "savol_id": 22555,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$\\dfrac{1}{7}$ ning verguldan keyingi dastlabki $100$ ta raqami yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 178,
+   "qadamlar": [
+    "$\\dfrac{1}{7}=0,(142857)$, davr uzunligi $6$.",
+    "Bitta davrdagi raqamlar yig'indisi: $1+4+2+8+5+7=27$.",
+    "$100$ ta raqamda nechta to'liq davr bor: $100=6\\cdot16+4$.",
+    "$16$ ta to'liq davr: $16\\cdot27=432$.",
+    "Qolgan $4$ ta raqam -- davrning boshi: $1+4+2+8=15$.",
+    "Jami: $432+15=447$."
+   ]
+  },
+  {
+   "savol_id": 22556,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$3^{8}$ sonining yuzlar xonasidagi raqamni toping.",
+   "javob": "B",
+   "usul_id": 179,
+   "qadamlar": [
+    "Avval sonni hisoblaymiz: $3^{8}=(3^{4})^{2}=81^{2}$.",
+    "$81^{2}=6561$.",
+    "Xonalarni ajratamiz: $6$ -- minglar, $5$ -- yuzlar, $6$ -- o'nlar, $1$ -- birlar.",
+    "Yuzlar xonasidagi raqam $5$."
+   ]
+  },
+  {
+   "savol_id": 22557,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$2^{12}$ sonining o'nlar xonasidagi raqamni toping.",
+   "javob": "A",
+   "usul_id": 179,
+   "qadamlar": [
+    "$2^{12}=2^{10}\\cdot2^{2}=1024\\cdot4$.",
+    "$1024\\cdot4=4096$.",
+    "Xonalar: $4$ -- minglar, $0$ -- yuzlar, $9$ -- o'nlar, $6$ -- birlar.",
+    "O'nlar xonasidagi raqam $9$."
+   ]
+  },
+  {
+   "savol_id": 22558,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$N$ soni $10^{6}\\leq N<10^{7}$ shartni qanoatlantiradi. $N$ necha xonali?",
+   "javob": "B",
+   "usul_id": 180,
+   "qadamlar": [
+    "Qoida: $N$ soni $k$ xonali bo'ladi $\\Leftrightarrow$ $10^{k-1}\\leq N<10^{k}$.",
+    "Shartimiz: $10^{6}\\leq N<10^{7}$.",
+    "Solishtiramiz: $k-1=6$, demak $k=7$.",
+    "$N$ -- $7$ xonali son.",
+    "Tekshirish: eng kichigi $1\\,000\\,000$ ($7$ xona), eng kattasi $9\\,999\\,999$."
+   ]
+  },
+  {
+   "savol_id": 22559,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$2^{10}\\cdot5^{7}$ soni necha xonali?",
+   "javob": "B",
+   "usul_id": 180,
+   "qadamlar": [
+    "$2$ va $5$ ni juftlab $10$ hosil qilamiz.",
+    "$2^{10}\\cdot5^{7}=2^{3}\\cdot(2^{7}\\cdot5^{7})=2^{3}\\cdot10^{7}$.",
+    "$=8\\cdot10^{7}$.",
+    "Bu $8$ dan keyin $7$ ta nol degani.",
+    "Jami xonalar: $1+7=8$."
+   ]
+  },
+  {
+   "savol_id": 22560,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$10^{20}$ soni necha xonali?",
+   "javob": "B",
+   "usul_id": 182,
+   "qadamlar": [
+    "$10^{1}=10$ -- $2$ xonali.",
+    "$10^{2}=100$ -- $3$ xonali.",
+    "Naqsh: $10^{n}$ soni $1$ va $n$ ta noldan iborat.",
+    "Demak xonalar soni $n+1$.",
+    "$n=20$: $20+1=21$ xonali."
+   ]
+  },
+  {
+   "savol_id": 22561,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$10^{15}$ va $10^{12}$ sonlarining xonalar soni ayirmasini toping.",
+   "javob": "A",
+   "usul_id": 182,
+   "qadamlar": [
+    "$10^{n}$ soni $n+1$ xonali.",
+    "$10^{15}$ -- $16$ xonali.",
+    "$10^{12}$ -- $13$ xonali.",
+    "Ayirma: $16-13=3$.",
+    "Umumiy holda ayirma darajalar ayirmasiga teng."
+   ]
+  },
+  {
+   "savol_id": 22562,
+   "kitob": "Muallif - mavzu qoidalari asosida",
+   "raqam": null,
+   "savol": "$\\dfrac{1}{13}=0,(076923)$ bo'lsa, verguldan keyingi dastlabki $50$ ta raqam yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 178,
+   "qadamlar": [
+    "Davr: $076923$, uzunligi $6$.",
+    "Davr raqamlari yig'indisi: $0+7+6+9+2+3=27$.",
+    "$50$ ta raqamda nechta to'liq davr bor: $50=6\\cdot8+2$.",
+    "$8$ ta to'liq davr beradi: $8\\cdot27=216$.",
+    "Qolgan $2$ ta raqam -- davrning boshi: $0+7=7$.",
+    "Jami: $216+7=223$."
+   ]
+  },
+  {
+   "savol_id": 22563,
+   "kitob": "Muallif - mavzu doirasida, 5/5 daraja",
+   "raqam": null,
+   "savol": "$7^{7^{7}}$ sonini $10$ ga bo'lgandagi qoldiqni toping.",
+   "javob": "B",
+   "usul_id": 153,
+   "qadamlar": [
+    "Qoldiq $10$ ga bo'lganda -- bu sonning oxirgi raqami.",
+    "$7$ ning oxirgi raqamlari davri: $7,9,3,1$ -- uzunligi $4$.",
+    "Demak yuqoridagi daraja $7^{7}$ ni $4$ ga bo'lgandagi qoldiq kerak.",
+    "$7\\equiv3\\pmod 4$, va $7^{7}\\equiv3^{7}\\pmod4$.",
+    "$3^{2}=9\\equiv1\\pmod4$, demak $3^{7}=3^{6}\\cdot3\\equiv1\\cdot3=3$.",
+    "Qoldiq $3$ $\\Rightarrow$ davrning $3$-hadi $=3$."
+   ]
+  },
+  {
+   "savol_id": 22564,
+   "kitob": "Muallif - mavzu doirasida, 5/5 daraja",
+   "raqam": null,
+   "savol": "$5$ ga bo'lganda $3$ qoldiq, $7$ ga bo'lganda $4$ qoldiq qoladigan eng kichik natural sonni toping.",
+   "javob": "A",
+   "usul_id": 160,
+   "qadamlar": [
+    "Shartlarni yozamiz: $x=5a+3$ va $x=7b+4$.",
+    "Birinchi shartga mos sonlar: $3, 8, 13, 18, 23, 28, 33,\\dots$",
+    "Ulardan $7$ ga bo'lganda $4$ qoldiq qoldiradiganini izlaymiz.",
+    "$3:7\\to3$; $8:7\\to1$; $13:7\\to6$; $18:7\\to4$ -- topildi!",
+    "Eng kichik son $18$.",
+    "Tekshirish: $18=5\\cdot3+3$ va $18=7\\cdot2+4$ -- ikkala shart bajarildi."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 147,
+   "usul": "Qoldiqli bo'lish formulasi (a=bq+r)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 47 ni 5 ga qoldiqli bo'ling. Yechim: 47=5·9+2 (q=9, r=2). Javob: bo'linma 9, qoldiq 2."
+  },
+  {
+   "usul_id": 162,
+   "usul": "Bir xonali asosli darajaning oxirgi raqami (davriylik)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 7^100 sonining oxirgi raqami nechaga teng? Yechim: 7 ning darajalari oxiri 7,9,3,1 (davr 4). 100 ni 4 ga bo'lganda qoldiq 0 ⇒ davrning oxirgisi. Javob: 1."
+  },
+  {
+   "usul_id": 173,
+   "usul": "Sof davriy kasrning verguldan keyingi n-raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1/7 ning o'nli yozuvida verguldan keyingi 100-raqam? Yechim: 1/7=0,(142857), davr 6. 100=6·16+4 ⇒ davrning 4-raqami. Javob: 8."
+  },
+  {
+   "usul_id": 180,
+   "usul": "Xonalar sonini 10 darajasi orqali aniqlash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: N soni 10^6 ≤ N < 10^7 shartni qanoatlantiradi. Necha xonali? Yechim: 10^(k−1)=10^6 ⇒ k=7. Javob: 7 xonali."
+  },
+  {
+   "usul_id": 148,
+   "usul": "Bo'lishdagi qoldiqni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 100 ni 7 ga bo'lgandagi qoldiqni toping. Yechim: 100=7·14+2 ⇒ qoldiq 2. Javob: 2."
+  },
+  {
+   "usul_id": 163,
+   "usul": "Asos oxiri 2,3,7,8 bo'lganda (4 davrli)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3^2015 ning oxirgi raqami? Yechim: 3 davri 3,9,7,1 (uz. 4). 2015=4·503+3 ⇒ 3-had. Javob: 7."
+  },
+  {
+   "usul_id": 174,
+   "usul": "Aralash davriy kasrning n-raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 5/12 ning verguldan keyingi 10-raqami? Yechim: 5/12=0,41(6). 1-raqam 4, 2-raqam 1, keyingilari 6. 10>2 ⇒ 6. Javob: 6."
+  },
+  {
+   "usul_id": 181,
+   "usul": "2^a·5^b ko'rinishdagi sonning xonalar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2^10·5^15 necha xonali son? Yechim: =5^5·10^10=3125·10^10. 3125 (4 xona) va 10 ta nol ⇒ 14. Javob: 14 xonali."
+  },
+  {
+   "usul_id": 149,
+   "usul": "To'liqsiz bo'linmani topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 85 ni 9 ga bo'lgandagi to'liqsiz bo'linmani toping. Yechim: 85=9·9+4 ⇒ bo'linma 9. Javob: 9."
+  },
+  {
+   "usul_id": 164,
+   "usul": "Asos oxiri 4 yoki 9 bo'lganda (2 davrli)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 4^2013 ning oxirgi raqami? Yechim: 4 ning toq darajasi oxiri 4, juft darajasi oxiri 6. 2013 toq ⇒ 4. Javob: 4."
+  },
+  {
+   "usul_id": 175,
+   "usul": "Natural sonlar qatorida (123456789101112...) n-raqam",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1,2,3,... sonlarni ketma-ket yozganda 15-raqam qaysi? Yechim: 1–9 → 9 ta raqam. Qolgan 6 raqam: 10,11,12. 12 ning 2-raqami 15-o'rinda. Javob: 2."
+  },
+  {
+   "usul_id": 182,
+   "usul": "10 ning darajasining xonalar soni",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 10^20 necha xonali? Yechim: 1 dan keyin 20 ta nol ⇒ 21. Javob: 21 xonali."
+  },
+  {
+   "usul_id": 150,
+   "usul": "Bo'linma va qoldiqdan sonni tiklash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Bir son 6 ga bo'linganda to'liqsiz bo'linma 12, qoldiq 5 chiqdi. Shu sonni toping. Yechim: 6·12+5=77. Javob: 77."
+  },
+  {
+   "usul_id": 165,
+   "usul": "Asos oxiri 0,1,5,6 bo'lganda (o'zgarmas)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 6^75 ning oxirgi raqami? Yechim: 6 ning har qanday natural darajasi 6 bilan tugaydi. Javob: 6."
+  },
+  {
+   "usul_id": 176,
+   "usul": "Katta darajaning o'nlar xonasidagi raqam",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 7^2019 sonining o'nlar xonasidagi raqam? Yechim: 7 mod 100 davri 07,49,43,01. 2019=4·504+3⇒43. O'nlar xonasi 4. Javob: 4."
+  },
+  {
+   "usul_id": 183,
+   "usul": "Sonning oxiridagi nollar soni (2 va 5 darajalari)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 2^5·5^8 sonining oxirida nechta nol bor? Yechim: min(5,8)=5 ta 10 ko'paytuvchi. Javob: 5 ta nol."
+  },
+  {
+   "usul_id": 151,
+   "usul": "Yig'indi qoldig'i (qoldiqlar arifmetikasi)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 23 va 34 ni 5 ga bo'lgandagi qoldiqlardan foydalanib, 23+34 ning 5 ga qoldig'ini toping. Yechim: 23≡3, 34≡4; 3+4=7≡2 (mod 5). Javob: 2."
+  },
+  {
+   "usul_id": 166,
+   "usul": "Ko'p xonali asos (faqat oxirgi raqamga qarab)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2013^2015 ning oxirgi raqami? Yechim: asos oxiri 3, davri 3,9,7,1. 2015=4·503+3 ⇒ 3-had. Javob: 7."
+  },
+  {
+   "usul_id": 177,
+   "usul": "Sonning birlar xonasidagi raqam (ifoda)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 13^13 sonining birlar xonasidagi raqam? Yechim: asos oxiri 3, davr 3,9,7,1; 13=4·3+1⇒1-had. Javob: 3."
+  },
+  {
+   "usul_id": 184,
+   "usul": "n! sonining oxiridagi nollar soni (Lejandr formulasi)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 100! sonining oxirida nechta nol bor? Yechim: [100/5]+[100/25]=20+4=24. Javob: 24 ta nol."
+  },
+  {
+   "usul_id": 152,
+   "usul": "Ko'paytma qoldig'i",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 17·19 ni 5 ga bo'lgandagi qoldiqni toping. Yechim: 17≡2, 19≡4; 2·4=8≡3 (mod 5). Javob: 3."
+  },
+  {
+   "usul_id": 167,
+   "usul": "Ikki darajaning yig'indisi oxirgi raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2^50+3^50 yig'indining oxirgi raqami? Yechim: 2^50 oxiri: davr 2,4,8,6; 50=4·12+2⇒4. 3^50 oxiri: 3,9,7,1; 50⇒2-had 9. 4+9=13. Javob: 3."
+  },
+  {
+   "usul_id": 178,
+   "usul": "Davr raqamlari yig'indisi orqali hisoblash",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1/7 ning verguldan keyingi dastlabki 100 raqami yig'indisi? Yechim: davr 142857, yig'indi 27. 100=6·16+4. 16·27=432; 1+4+2+8=15. 432+15=447. Javob: 447."
+  },
+  {
+   "usul_id": 185,
+   "usul": "Darajaning xonalar sonini logarifm orqali topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2^100 necha xonali (lg2≈0,301)? Yechim: lg(2^100)=100·0,301=30,1. [30,1]+1=31. Javob: 31 xonali."
+  },
+  {
+   "usul_id": 153,
+   "usul": "Darajaning qoldig'i",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2^10 ni 3 ga bo'lgandagi qoldiqni toping. Yechim: 2≡−1 (mod 3) ⇒ 2^10≡(−1)^10=1. Javob: 1."
+  },
+  {
+   "usul_id": 168,
+   "usul": "Ikki darajaning ayirmasi oxirgi raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 8^25−2^40 ayirmaning oxirgi raqami? Yechim: 8 davri 8,4,2,6; 25=4·6+1⇒8. 2 davri 2,4,8,6; 40⇒4-had 6. 8−6=2. Javob: 2."
+  },
+  {
+   "usul_id": 179,
+   "usul": "Ko'p xonali sonning ma'lum xonasidagi raqam (o'rin qiymati)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3^8 sonining yuzlar xonasidagi raqam? Yechim: 3^8=6561. Yuzlar xonasi 5. Javob: 5."
+  },
+  {
+   "usul_id": 186,
+   "usul": "5^n sonining xonalar soni (lg5=1−lg2)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 5^100 necha xonali (lg2≈0,301)? Yechim: lg5=0,699; 100·0,699=69,9; [69,9]+1=70. Javob: 70 xonali."
+  },
+  {
+   "usul_id": 154,
+   "usul": "Ko'paytmaning oxirgi raqami",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 7·8·9 ko'paytmaning oxirgi raqamini toping. Yechim: 7·8=56 (oxiri 6); 6·9=54 (oxiri 4). Javob: 4."
+  },
+  {
+   "usul_id": 169,
+   "usul": "Ikki darajaning ko'paytmasi oxirgi raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 7^13·3^18 ko'paytmaning oxirgi raqami? Yechim: 7^13 oxiri: 7,9,3,1; 13⇒1-had 7. 3^18 oxiri: 3,9,7,1; 18⇒2-had 9. 7·9=63. Javob: 3."
+  },
+  {
+   "usul_id": 187,
+   "usul": "Ko'paytmani 10 darajasiga keltirib xonalar sonini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 4^10·5^20 necha xonali? Yechim: 4^10=2^20 ⇒ 2^20·5^20=10^20 ⇒ 21 xonali. Javob: 21 xonali."
+  },
+  {
+   "usul_id": 155,
+   "usul": "Darajaning oxirgi raqami (davriylik)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 3^20 ning oxirgi raqamini toping. Yechim: 3 ning oxirgi raqamlari davri 3,9,7,1 (uzunlik 4); 20 ni 4 ga qoldig'i 0 ⇒ davr oxiri ⇒ 1. Javob: 1."
+  },
+  {
+   "usul_id": 170,
+   "usul": "Darajaning oxirgi ikki raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 7^100 sonining oxirgi ikki raqami? Yechim: 7^4=2401 oxiri 01 ⇒ 7^100=(7^4)^25 oxiri 01. Javob: 01."
+  },
+  {
+   "usul_id": 156,
+   "usul": "2 ning darajasi oxirgi raqami",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2^15 ning oxirgi raqamini toping. Yechim: 2 davri 2,4,8,6; 15 ni 4 ga qoldig'i 3 ⇒ 3-o'rin ⇒ 8. Javob: 8."
+  },
+  {
+   "usul_id": 171,
+   "usul": "Faktoriallar yig'indisining oxirgi raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1!+2!+3!+...+100! yig'indining oxirgi raqami? Yechim: 5! dan boshlab hammasi 0 bilan tugaydi. 1+2+6+24=33. Javob: 3."
+  },
+  {
+   "usul_id": 157,
+   "usul": "Oxirgi raqami o'zgarmas asoslar darajasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 6^100 ning oxirgi raqamini toping. Yechim: 6 ning har qanday natural darajasi oxiri 6 bo'ladi. Javob: 6."
+  },
+  {
+   "usul_id": 172,
+   "usul": "Daraja minorasi (takror darajaning oxirgi raqami)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2^(3^4) ning oxirgi raqami? Yechim: 3^4=81. 2 davri 2,4,8,6; 81=4·20+1⇒1-had. Javob: 2."
+  },
+  {
+   "usul_id": 158,
+   "usul": "Darajalar yig'indisining oxirgi raqami",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2^10+3^10 ning oxirgi raqamini toping. Yechim: 2^10 oxiri 4 (davr 2,4,8,6; 10 ni 4 ga qoldig'i 2); 3^10 oxiri 9; 4+9=13 ⇒ 3. Javob: 3."
+  },
+  {
+   "usul_id": 159,
+   "usul": "Katta sonning qoldig'i (10 ning darajasi)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 10^6 ni 7 ga bo'lgandagi qoldiqni toping. Yechim: 10≡3 (mod 7); 3^6=729=7·104+1 ⇒ qoldiq 1. Javob: 1."
+  },
+  {
+   "usul_id": 160,
+   "usul": "Bir necha shartli qoldiqdan sonni topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 3 ga ham, 4 ga ham bo'linganda 1 qoldiq beruvchi, 1 dan katta eng kichik sonni toping. Yechim: EKUK(3,4)=12; 12t+1; eng kichigi 13. Javob: 13."
+  },
+  {
+   "usul_id": 161,
+   "usul": "Faktorialning oxirgi raqami",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: n≥5 bo'lganda n! sonining oxirgi raqami qanday bo'ladi? Yechim: 5!=120 dan boshlab ko'paytmada 2·5=10 bor ⇒ oxiri 0. Javob: 0."
+  }
+ ]
+}

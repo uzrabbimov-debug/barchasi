@@ -1,0 +1,125 @@
+{
+ "_meta": {
+  "mavzu_id": 230,
+  "mavzu": "Boshlang'ich funksiya va aniqmas integral",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 19
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1397,
+   "usul": "Darajali funksiya integrali",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: ∫x³dx ni toping. Yechim: x⁴/4+C. Javob: x⁴/4+C."
+  },
+  {
+   "usul_id": 1408,
+   "usul": "Boshlang'ich shart bilan C ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=2x ning F(1)=3 shartni qanoatlantiruvchi boshlang'ich funksiyasini toping. Yechim: F=x²+C, F(1)=1+C=3⇒C=2; F=x²+2. Javob: F(x)=x²+2."
+  },
+  {
+   "usul_id": 1398,
+   "usul": "O'zgarmas funksiya integrali",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: ∫5 dx ni toping. Yechim: 5x+C. Javob: 5x+C."
+  },
+  {
+   "usul_id": 1409,
+   "usul": "Berilgan nuqtadan o'tuvchi boshlang'ich funksiya",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=3x² ning grafigi (1;5) nuqtadan o'tuvchi boshlang'ich funksiyasini toping. Yechim: F=x³+C, 1+C=5⇒C=4; F=x³+4. Javob: F(x)=x³+4."
+  },
+  {
+   "usul_id": 1399,
+   "usul": "Ko'phad integrali",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: ∫(3x²−2x+1)dx ni toping. Yechim: x³−x²+x+C. Javob: x³−x²+x+C."
+  },
+  {
+   "usul_id": 1410,
+   "usul": "Tezlikdan koordinata (boshlang'ich shart)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: v(t)=2t+1, s(0)=3 bo'lsa, s(t) ni toping. Yechim: s=t²+t+C, s(0)=C=3; s=t²+t+3. Javob: s(t)=t²+t+3."
+  },
+  {
+   "usul_id": 1400,
+   "usul": "1/x funksiya integrali",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: ∫dx/x ni toping. Yechim: ln|x|+C. Javob: ln|x|+C."
+  },
+  {
+   "usul_id": 1411,
+   "usul": "Tezlanishdan tezlik (boshlang'ich shart)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a(t)=6t, v(0)=2 bo'lsa, v(t) ni toping. Yechim: v=3t²+C, v(0)=C=2; v=3t²+2. Javob: v(t)=3t²+2."
+  },
+  {
+   "usul_id": 1401,
+   "usul": "Ko'rsatkichli funksiya integrali",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: ∫eˣdx ni toping. Yechim: eˣ+C. Javob: eˣ+C."
+  },
+  {
+   "usul_id": 1412,
+   "usul": "Trigonometrik boshlang'ich funksiya + shart",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=cos x, F(0)=1 bo'lsa, F(x) ni toping. Yechim: F=sin x+C, F(0)=0+C=1⇒C=1; F=sin x+1. Javob: F(x)=sin x+1."
+  },
+  {
+   "usul_id": 1402,
+   "usul": "Trigonometrik funksiya integrali",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: ∫cos x dx ni toping. Yechim: sin x+C. Javob: sin x+C."
+  },
+  {
+   "usul_id": 1413,
+   "usul": "Ko'rsatkichli boshlang'ich funksiya + shart",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=eˣ, F(0)=2 bo'lsa, F(x) ni toping. Yechim: F=eˣ+C, F(0)=1+C=2⇒C=1; F=eˣ+1. Javob: F(x)=eˣ+1."
+  },
+  {
+   "usul_id": 1403,
+   "usul": "Trigonometrik kasrlar integrali",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: ∫dx/cos²x ni toping. Yechim: tg x+C. Javob: tg x+C."
+  },
+  {
+   "usul_id": 1414,
+   "usul": "1/x boshlang'ich funksiya + shart",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=1/x, F(1)=2 (x>0) bo'lsa, F(x) ni toping. Yechim: F=ln x+C, F(1)=0+C=2⇒C=2; F=ln x+2. Javob: F(x)=ln x+2."
+  },
+  {
+   "usul_id": 1404,
+   "usul": "Ildizli funksiya integrali",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: ∫√x dx ni toping. Yechim: ∫x^(1/2)dx=(2/3)x^(3/2)+C. Javob: (2/3)x√x+C."
+  },
+  {
+   "usul_id": 1415,
+   "usul": "Urinma qiyaligidan egri chiziqni tiklash",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: har nuqtasidagi urinma burchak koeffitsienti 2x−3 bo'lgan, (2;1) dan o'tuvchi egri chiziqni toping. Yechim: y'=2x−3, y=x²−3x+C, 1=4−6+C⇒C=3; y=x²−3x+3. Javob: y=x²−3x+3."
+  },
+  {
+   "usul_id": 1405,
+   "usul": "Chiziqli almashtirish integrali",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: ∫(2x+1)³dx ni toping. Yechim: (1/2)·(2x+1)⁴/4+C=(2x+1)⁴/8+C. Javob: (2x+1)⁴/8+C."
+  },
+  {
+   "usul_id": 1406,
+   "usul": "Boshlang'ich funksiyani tekshirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: F(x)=x³ funksiya f(x)=3x² uchun boshlang'ichmi. Yechim: F'(x)=3x²=f(x) ⇒ ha. Javob: ha, boshlang'ich."
+  },
+  {
+   "usul_id": 1407,
+   "usul": "Integralning chiziqlilik xossasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: ∫(4eˣ+3cos x)dx ni toping. Yechim: 4eˣ+3sin x+C. Javob: 4eˣ+3sin x+C."
+  }
+ ]
+}

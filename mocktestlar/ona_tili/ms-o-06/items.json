@@ -1,0 +1,856 @@
+{
+  "meta": {
+    "slug": "ms-o-06",
+    "name": "Ona tili va adabiyot · MS mock №6",
+    "daraja": "o‘rta"
+  },
+  "items": [
+    {
+      "slot_no": 1,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Imlo qoidalari",
+      "question_text": "Imloviy jihatdan to‘g‘ri yozilgan so‘zlar qatorini aniqlang.",
+      "options_json": {
+        "A": "maishiy, tafovut, tafakkur",
+        "B": "tanazzul, muassasa, ma’dad",
+        "C": "muvofiq, taasurot, taalluqli",
+        "D": "taassuf, murojatnoma, tabiiy"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:1",
+      "izoh": "Maishiy, tafovut va tafakkur imlo me’yoriga mos. Qolgan qatorlarda murojaatnoma, madad va taassurot buzib yozilgan."
+    },
+    {
+      "slot_no": 2,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Imlo qoidalari",
+      "question_text": "Qaysi qatorda olmosh va yuklamalar to‘g‘ri yozilgan?",
+      "options_json": {
+        "A": "kimdir, sen-chi, undayku",
+        "B": "kimdir, sen-chi, unday-ku",
+        "C": "kimdir, senchi, unday-ku",
+        "D": "kim-dir, sen-chi, unday-ku"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:2",
+      "izoh": "-dir olmoshga qo‘shiladi, -chi va -ku yuklamalari chiziqcha bilan yoziladi."
+    },
+    {
+      "slot_no": 3,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Lug‘at boyligi",
+      "question_text": "«Sinovdan keyin u yengil tortdi» gapidagi iboraga mos izohni toping.",
+      "options_json": {
+        "A": "jismonan vazn yo‘qotdi",
+        "B": "ishni boshqalardan oldin tugatdi",
+        "C": "birovga yon bosib, fikridan qaytdi",
+        "D": "tashvishdan qutulib, xotirjam bo‘ldi"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:3",
+      "izoh": "Yengil tortmoq iborasi tashvish barham topgandagi ruhiy holatni ifodalaydi."
+    },
+    {
+      "slot_no": 4,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Lug‘at boyligi",
+      "question_text": "Qaysi gapdagi ajratilgan so‘z «uzoq» so‘zi bilan ma’nodoshlik hosil qila olmaydi?",
+      "options_json": {
+        "A": "Oyimning bu gapi menga **qattiq** tegdi.",
+        "B": "Mehmon **olis** qishloqdan kelgan ekan.",
+        "C": "Otam bu yigit bilan qish tunlarida **ko‘p** suhbatlashib o‘tirar edi.",
+        "D": "Ilm-fandan ancha **yiroq** Ahmad Chalabiy ham bir chekkada esnab o‘tirar edi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:4",
+      "izoh": "Qattiq tegmoq og‘ir botmoq demakdir. Ko‘p suhbatlashmoq vaqtning uzoqligini, yiroq va olis esa uzoqlikni bera oladi."
+    },
+    {
+      "slot_no": 5,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Til birliklari uslubiyati",
+      "question_text": "«Bu ko‘rgazma maktabimizda yanada yanada ommalashdi» gapida qaysi tahrir ortiqchalikni bartaraf etadi?",
+      "options_json": {
+        "A": "«ko‘rgazma»ga tushum qo‘shimchasini qo‘shish",
+        "B": "«maktabimizda»ni «maktabimizdan»ga almashtirish",
+        "C": "«yanada»ning bittasini olib tashlash",
+        "D": "«ommalashdi»ni «ommalashtirdi» qilish"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:5",
+      "izoh": "«Yanada» aynan takrorlangan. Qolgan o‘zgarishlar gapni buzadi yoki shu xatoni bartaraf etmaydi."
+    },
+    {
+      "slot_no": 6,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Til birliklari uslubiyati",
+      "question_text": "Qaysi gapda g‘urur so‘zi “kibr ” ma’nosida qo‘llangan?",
+      "options_json": {
+        "A": "G‘ofur aka yuragi g‘ururga to‘la chin inson va otashnafas shoir edi.",
+        "B": "Gapingizni qarang, bunchalik g‘ururga berilmang, g‘urur g‘urbatga solar.",
+        "C": "Uning yigitlik g‘ururi yordam so‘rab borishga yo‘l qo‘ymadi.",
+        "D": "Do‘ppi − o‘zbek xalqining milliy iftixori va milliy g‘ururi hisoblanadi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:6",
+      "izoh": "G‘ururga berilmang tanbehi va g‘urbat haqidagi ogohlantirish ma’noni manmanlikka yo‘naltiradi. Qolgan gaplarda iftixor, oriyat yoki o‘z qadrini bilish ifodalangan."
+    },
+    {
+      "slot_no": 7,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Grammatika",
+      "question_text": "Tuzlangan mahsulotlarni qopqoqli idishga solishdi.\n\nQaysi so‘zda fe’l yasovchi, nisbat va sifatdosh shakli ketma-ket kelgan?",
+      "options_json": {
+        "A": "mahsulotlarni",
+        "B": "qopqoqli",
+        "C": "solishdi",
+        "D": "tuzlangan"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:7",
+      "izoh": "Tuz+la+n+gan tarkibida fe’l yasovchi, majhul nisbat va sifatdosh qo‘shimchalari bor."
+    },
+    {
+      "slot_no": 8,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Grammatika",
+      "question_text": "Ikki do‘st uchrashib, uzoq suhbatlashdi.\n\nQaysi hukm mazmun va shaklga mos?",
+      "options_json": {
+        "A": "Ikki fe’l ham hozirgi zamonni bildiradi.",
+        "B": "Uchrashib ravishdosh shaklida va birgalik ma’nosida kelgan.",
+        "C": "Suhbatlashdi sifatdosh shaklida.",
+        "D": "Uchrashib tushum kelishigidagi harakat nomi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:8",
+      "izoh": "Uchra+sh+ib o‘zaro uchrashish harakatini bog‘lab keladi, asosiy kesim esa suhbatlashdi."
+    },
+    {
+      "slot_no": 9,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Grammatika",
+      "question_text": "Gaplardagi ot turkumiga mansub so‘zlar haqidagi to‘g‘ri hukmni aniqlang. Mening ishim − yozish, tanqidchilarning vazifasi esa tanqid qilish. Tanqidchilar hamma vaqt yozuvchilarga yordam berishgan. Men romanlarim haqidagi tanqidchilarning fikrlaridan xafa bo‘lganim yo‘q.",
+      "options_json": {
+        "A": "Parchada tub va yasama shaxs otlari ishtirok etgan.",
+        "B": "Otlar shaxs, narsa va payt ma’nolarini ifodalab kelgan.",
+        "C": "Parchada atoqli va turdosh shaxs otlari ishtirok etgan.",
+        "D": "Otlarga xos lug‘aviy va munosabat shakllari ishtirok etgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:9",
+      "izoh": "Tanqidchilar so‘zida ko‘plik, tanqidchilarning yoki romanlarim so‘zlarida munosabat shakllari bor. Atoqli ot yo‘q, shaxs bildiruvchi yozuvchi va tanqidchi yasama."
+    },
+    {
+      "slot_no": 10,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Grammatika",
+      "question_text": "Qaysi gapning bosh kesimiga ham payt, ham o‘rin holi bevosita bog‘langan?",
+      "options_json": {
+        "A": "Ular kechqurun uylariga qaytishdi.",
+        "B": "U shu xabar tufayli kechqurun jo‘nadi.",
+        "C": "U qishloqdagi xabarni bugun telefon orqali oldi.",
+        "D": "Qishloqda azonlab ko‘chaga chiqsang, ishini allaqachon boshlagan odamlarni ko‘rasan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:10",
+      "izoh": "Qachon qaytishdi? — kechqurun. Qayerga qaytishdi? — uylariga. Boshqa javoblarda bosh kesimda payt bilan o‘rin juftligi birga kelmagan."
+    },
+    {
+      "slot_no": 11,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Grammatika",
+      "question_text": "Javonda qalin lug‘at va ikki daftar bor edi.\n\nQaysi bo‘laklar uyushgan?",
+      "options_json": {
+        "A": "lug‘at va daftar",
+        "B": "qalin va ikki",
+        "C": "qalin va javonda",
+        "D": "javonda va bor edi"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:11",
+      "izoh": "Lug‘at va daftar otlari bir xil sintaktik vazifada kelib va bilan bog‘langan. Ularning aniqlovchilari o‘zaro teng bog‘lanmagan."
+    },
+    {
+      "slot_no": 12,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "Punktuatsiya",
+      "question_text": "Tire qaysi gapda ajratilgan izohlovchini chegaralagan?",
+      "options_json": {
+        "A": "Bahor keldi — ekin boshlandi.",
+        "B": "«Kuting!» — dedi haydovchi.",
+        "C": "Bu bino — kutubxona.",
+        "D": "Ustozim — sobiq maktab direktori — bu xabarni birinchi bo‘lib eshitdi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:12",
+      "izoh": "Sobiq maktab direktori ustozimni izohlaydi va ikki tomondan ajratiladi. Qolgan tirelar boshqa sintaktik vazifalarda."
+    },
+    {
+      "slot_no": 13,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "«Qalbimda bir armon qoldi, yodimda bir savol qoldi» parchasida takrorlangan radifni toping.",
+      "options_json": {
+        "A": "qalbimda",
+        "B": "armon",
+        "C": "qoldi",
+        "D": "savol"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:13",
+      "izoh": "Qoldi har ikki bo‘lakning oxirida aynan takrorlangan. Armon va savol qofiyadosh o‘rinda turadi."
+    },
+    {
+      "slot_no": 14,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "«Yor yuzi guldek, so‘zi shabnamdek tiniq». Qaysi vosita ikki marta ishlatilgan?",
+      "options_json": {
+        "A": "tashbeh",
+        "B": "istifhom",
+        "C": "talmeh",
+        "D": "tardi aks"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:14",
+      "izoh": "Ikkala -dek shakli o‘xshatish yaratayapti. Misrada tarixiy ishora yoki so‘roq yo‘q."
+    },
+    {
+      "slot_no": 15,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "Qaysi qatorda Fitratning dramatik asari ko‘rsatilgan?",
+      "options_json": {
+        "A": "«Ruhlar isyoni»",
+        "B": "«Abulfayzxon»",
+        "C": "«Xo‘jand qal’asi»",
+        "D": "«Me’mor»"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:15",
+      "izoh": "Fitrat Abulfayzxon dramasini yozgan. Me’mor va Xo‘jand qal’asi roman, Ruhlar isyoni doston."
+    },
+    {
+      "slot_no": 16,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "«Yulduzli tunlar» romanidagi tarixiy shaxs qaysi javobda to‘g‘ri berilgan?",
+      "options_json": {
+        "A": "Abu Rayhon Beruniy",
+        "B": "Zahiriddin Muhammad Bobur",
+        "C": "Mirzo Ulug‘bek",
+        "D": "Abu Ali ibn Sino"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:16",
+      "izoh": "Boburning siyosiy va shaxsiy taqdiri Pirimqul Qodirov romanining markazida turadi."
+    },
+    {
+      "slot_no": 17,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "Adabiyot nazariyasi va adabiyot tarixi",
+      "question_text": "Usmon Nosir satrlaridagi «Sen» nimaga ishora qiladi?\n«Sen o‘rtada ko‘prik bo‘lding-da,\nGeyne bilan o‘rtoq tutindim,\nLermontovdan ko‘mak o‘tindim».",
+      "options_json": {
+        "A": "hayotga",
+        "B": "Vatanga",
+        "C": "she’rga",
+        "D": "ozodlikka"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:17",
+      "izoh": "She’riyat Geyne va Lermontov ijodi bilan bog‘lovchi ko‘prik sifatida tasvirlangan."
+    },
+    {
+      "slot_no": 18,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ikki yo‘l, ikki o‘lchov\n\nMahalla kutubxonasiga boradigan ikki yo‘ldan biri xaritada qisqaroq edi. Botir shu yo‘ldan yursa, ertaroq kitob olaman, deb o‘ylardi. Biroq qisqa yo‘l bo‘yida ikkita serqatnov chorraha bor edi. Uzunroq yo‘lak esa bog‘ ichidan o‘tar, piyoda faqat bitta kichik ko‘chani kesib o‘tardi. Kutubxonaga birga qatnaydigan bolalar qaysi yo‘l amalda tezroq ekanini sinab ko‘rishga qaror qilishdi.\n\nDushanba kungi kuzatuvda Botir qisqa yo‘ldan ketdi, Nigora bog‘ tomondan yurdi. Nigora birinchi bo‘lib yetib keldi. Botir chorrahada ancha kutganini aytdi, biroq Nigora undan tezroq yurishini ham eslatdi. Keyingi safar ularning har biri har ikki yo‘lni bir necha marta, bir xil vaqtda va odatdagi qadamida bosib o‘tdi. Ular yurib o‘tilgan vaqt bilan svetofor yonida kutilgan vaqtni alohida yozishdi. Qisqa yo‘lda yurgan vaqt odatda kamroq bo‘ldi, ammo kutish qo‘shilgach natijalar bir-biriga yaqinlashdi.\n\nShanba kuni bog‘da yarmarka ochilgani uchun Nigora yo‘lakda sekinlashishga majbur bo‘ldi. Bu safar Botir qisqa yo‘ldan o‘tib oldin keldi. Bolalar jadvalga «qaysi yo‘l doim tez?» degan savolni yozishgandi. Natijalarni yonma-yon ko‘rib, savolni o‘zgartirishdi: «Har bir yo‘l qaysi sharoitda qulay?» Kutubxonachi bolalarning jadvalini yangi a’zolar uchun devorga ilib qo‘ydi. U maslahat tagiga vaqt va masofaning bir xil o‘lchov emasligini eslatadigan kichik izoh ham yozdi.\n\nBir martalik natijani takroran sinashga nima turtki bo‘ldi?",
+      "options_json": {
+        "A": "Dushanba kuni kutubxona ochilmagan edi.",
+        "B": "Xaritada ikkala yo‘l bir xil ko‘rsatilgan edi.",
+        "C": "Yarmarka dushanba kuniyoq bog‘ yo‘lini to‘sib qo‘ygan edi.",
+        "D": "Yo‘l ta’siridan tashqari yurish sur’ati ham natijaga ta’sir qilishi mumkin edi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:18",
+      "izoh": "Botir Nigoradan sekinroq yurishi mumkinligini eslatadi. Takroriy kuzatuv bu farqning ta’sirini kamaytiradi."
+    },
+    {
+      "slot_no": 19,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ikki yo‘l, ikki o‘lchov\n\nMahalla kutubxonasiga boradigan ikki yo‘ldan biri xaritada qisqaroq edi. Botir shu yo‘ldan yursa, ertaroq kitob olaman, deb o‘ylardi. Biroq qisqa yo‘l bo‘yida ikkita serqatnov chorraha bor edi. Uzunroq yo‘lak esa bog‘ ichidan o‘tar, piyoda faqat bitta kichik ko‘chani kesib o‘tardi. Kutubxonaga birga qatnaydigan bolalar qaysi yo‘l amalda tezroq ekanini sinab ko‘rishga qaror qilishdi.\n\nDushanba kungi kuzatuvda Botir qisqa yo‘ldan ketdi, Nigora bog‘ tomondan yurdi. Nigora birinchi bo‘lib yetib keldi. Botir chorrahada ancha kutganini aytdi, biroq Nigora undan tezroq yurishini ham eslatdi. Keyingi safar ularning har biri har ikki yo‘lni bir necha marta, bir xil vaqtda va odatdagi qadamida bosib o‘tdi. Ular yurib o‘tilgan vaqt bilan svetofor yonida kutilgan vaqtni alohida yozishdi. Qisqa yo‘lda yurgan vaqt odatda kamroq bo‘ldi, ammo kutish qo‘shilgach natijalar bir-biriga yaqinlashdi.\n\nShanba kuni bog‘da yarmarka ochilgani uchun Nigora yo‘lakda sekinlashishga majbur bo‘ldi. Bu safar Botir qisqa yo‘ldan o‘tib oldin keldi. Bolalar jadvalga «qaysi yo‘l doim tez?» degan savolni yozishgandi. Natijalarni yonma-yon ko‘rib, savolni o‘zgartirishdi: «Har bir yo‘l qaysi sharoitda qulay?» Kutubxonachi bolalarning jadvalini yangi a’zolar uchun devorga ilib qo‘ydi. U maslahat tagiga vaqt va masofaning bir xil o‘lchov emasligini eslatadigan kichik izoh ham yozdi.\n\nYurish va kutish vaqtini ajratish qanday ma’lumot berdi?",
+      "options_json": {
+        "A": "Bog‘ yo‘lining masofasi shanba kuni qisqarganini",
+        "B": "Yarmarka faqat chorrahalar vaqtiga ta’sir qilishini",
+        "C": "Svetoforlar piyodaning qadamini tezlatganini",
+        "D": "Qisqa yo‘lning yurishdagi yutug‘ini ayrim payt kutish kamaytirishini"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:19",
+      "izoh": "Qisqa yo‘lda yurish kamroq vaqt olgan, kutish qo‘shilgach esa natijalar yaqinlashgan."
+    },
+    {
+      "slot_no": 20,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ikki yo‘l, ikki o‘lchov\n\nMahalla kutubxonasiga boradigan ikki yo‘ldan biri xaritada qisqaroq edi. Botir shu yo‘ldan yursa, ertaroq kitob olaman, deb o‘ylardi. Biroq qisqa yo‘l bo‘yida ikkita serqatnov chorraha bor edi. Uzunroq yo‘lak esa bog‘ ichidan o‘tar, piyoda faqat bitta kichik ko‘chani kesib o‘tardi. Kutubxonaga birga qatnaydigan bolalar qaysi yo‘l amalda tezroq ekanini sinab ko‘rishga qaror qilishdi.\n\nDushanba kungi kuzatuvda Botir qisqa yo‘ldan ketdi, Nigora bog‘ tomondan yurdi. Nigora birinchi bo‘lib yetib keldi. Botir chorrahada ancha kutganini aytdi, biroq Nigora undan tezroq yurishini ham eslatdi. Keyingi safar ularning har biri har ikki yo‘lni bir necha marta, bir xil vaqtda va odatdagi qadamida bosib o‘tdi. Ular yurib o‘tilgan vaqt bilan svetofor yonida kutilgan vaqtni alohida yozishdi. Qisqa yo‘lda yurgan vaqt odatda kamroq bo‘ldi, ammo kutish qo‘shilgach natijalar bir-biriga yaqinlashdi.\n\nShanba kuni bog‘da yarmarka ochilgani uchun Nigora yo‘lakda sekinlashishga majbur bo‘ldi. Bu safar Botir qisqa yo‘ldan o‘tib oldin keldi. Bolalar jadvalga «qaysi yo‘l doim tez?» degan savolni yozishgandi. Natijalarni yonma-yon ko‘rib, savolni o‘zgartirishdi: «Har bir yo‘l qaysi sharoitda qulay?» Kutubxonachi bolalarning jadvalini yangi a’zolar uchun devorga ilib qo‘ydi. U maslahat tagiga vaqt va masofaning bir xil o‘lchov emasligini eslatadigan kichik izoh ham yozdi.\n\nYarmarka haqidagi tafsilotning vazifasi nima?",
+      "options_json": {
+        "A": "Nigoraning qadam sur’ati hamisha pastligini bildirish",
+        "B": "Kutubxona a’zolarining kamayishini izohlash",
+        "C": "Yo‘l qulayligi muayyan sharoitga qarab o‘zgarishini ko‘rsatish",
+        "D": "Bog‘ yo‘li xaritada xato belgilanganini isbotlash"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:20",
+      "izoh": "Bog‘ yo‘lagidagi odam ko‘pligi odatdagi yurish vaqtini o‘zgartirgan."
+    },
+    {
+      "slot_no": 21,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ikki yo‘l, ikki o‘lchov\n\nMahalla kutubxonasiga boradigan ikki yo‘ldan biri xaritada qisqaroq edi. Botir shu yo‘ldan yursa, ertaroq kitob olaman, deb o‘ylardi. Biroq qisqa yo‘l bo‘yida ikkita serqatnov chorraha bor edi. Uzunroq yo‘lak esa bog‘ ichidan o‘tar, piyoda faqat bitta kichik ko‘chani kesib o‘tardi. Kutubxonaga birga qatnaydigan bolalar qaysi yo‘l amalda tezroq ekanini sinab ko‘rishga qaror qilishdi.\n\nDushanba kungi kuzatuvda Botir qisqa yo‘ldan ketdi, Nigora bog‘ tomondan yurdi. Nigora birinchi bo‘lib yetib keldi. Botir chorrahada ancha kutganini aytdi, biroq Nigora undan tezroq yurishini ham eslatdi. Keyingi safar ularning har biri har ikki yo‘lni bir necha marta, bir xil vaqtda va odatdagi qadamida bosib o‘tdi. Ular yurib o‘tilgan vaqt bilan svetofor yonida kutilgan vaqtni alohida yozishdi. Qisqa yo‘lda yurgan vaqt odatda kamroq bo‘ldi, ammo kutish qo‘shilgach natijalar bir-biriga yaqinlashdi.\n\nShanba kuni bog‘da yarmarka ochilgani uchun Nigora yo‘lakda sekinlashishga majbur bo‘ldi. Bu safar Botir qisqa yo‘ldan o‘tib oldin keldi. Bolalar jadvalga «qaysi yo‘l doim tez?» degan savolni yozishgandi. Natijalarni yonma-yon ko‘rib, savolni o‘zgartirishdi: «Har bir yo‘l qaysi sharoitda qulay?» Kutubxonachi bolalarning jadvalini yangi a’zolar uchun devorga ilib qo‘ydi. U maslahat tagiga vaqt va masofaning bir xil o‘lchov emasligini eslatadigan kichik izoh ham yozdi.\n\n«Shu yo‘ldan» birikmasi nimaga ishora qiladi?",
+      "options_json": {
+        "A": "Kutubxona ichidagi yo‘lakka",
+        "B": "Yarmarka ochilgan maydonga",
+        "C": "Xaritada qisqaroq ko‘ringan yo‘lga",
+        "D": "Bog‘ ichidan o‘tadigan yo‘lakka"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:21",
+      "izoh": "Olmosh oldingi gapdagi ikki yo‘lning qisqaroq deb ko‘rsatilganiga qaytadi."
+    },
+    {
+      "slot_no": 22,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Ikki yo‘l, ikki o‘lchov\n\nMahalla kutubxonasiga boradigan ikki yo‘ldan biri xaritada qisqaroq edi. Botir shu yo‘ldan yursa, ertaroq kitob olaman, deb o‘ylardi. Biroq qisqa yo‘l bo‘yida ikkita serqatnov chorraha bor edi. Uzunroq yo‘lak esa bog‘ ichidan o‘tar, piyoda faqat bitta kichik ko‘chani kesib o‘tardi. Kutubxonaga birga qatnaydigan bolalar qaysi yo‘l amalda tezroq ekanini sinab ko‘rishga qaror qilishdi.\n\nDushanba kungi kuzatuvda Botir qisqa yo‘ldan ketdi, Nigora bog‘ tomondan yurdi. Nigora birinchi bo‘lib yetib keldi. Botir chorrahada ancha kutganini aytdi, biroq Nigora undan tezroq yurishini ham eslatdi. Keyingi safar ularning har biri har ikki yo‘lni bir necha marta, bir xil vaqtda va odatdagi qadamida bosib o‘tdi. Ular yurib o‘tilgan vaqt bilan svetofor yonida kutilgan vaqtni alohida yozishdi. Qisqa yo‘lda yurgan vaqt odatda kamroq bo‘ldi, ammo kutish qo‘shilgach natijalar bir-biriga yaqinlashdi.\n\nShanba kuni bog‘da yarmarka ochilgani uchun Nigora yo‘lakda sekinlashishga majbur bo‘ldi. Bu safar Botir qisqa yo‘ldan o‘tib oldin keldi. Bolalar jadvalga «qaysi yo‘l doim tez?» degan savolni yozishgandi. Natijalarni yonma-yon ko‘rib, savolni o‘zgartirishdi: «Har bir yo‘l qaysi sharoitda qulay?» Kutubxonachi bolalarning jadvalini yangi a’zolar uchun devorga ilib qo‘ydi. U maslahat tagiga vaqt va masofaning bir xil o‘lchov emasligini eslatadigan kichik izoh ham yozdi.\n\nParchaga qaysi xulosa mos?",
+      "options_json": {
+        "A": "O‘lchovda to‘xtab turilgan vaqtni hisobdan chiqarish kerak.",
+        "B": "Masofa qisqaligi har doim ham safar vaqti qisqaligini anglatmaydi.",
+        "C": "Kutubxonaga piyoda borishda faqat xarita kifoya.",
+        "D": "Har kim uchun bog‘ yo‘li qat’iy ravishda qulayroq."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:22",
+      "izoh": "Kutish va tirbandlik safar muddatini o‘zgartirgan, masofa esa o‘zgarishsiz qolgan."
+    },
+    {
+      "slot_no": 23,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Abdulla Qahhor. «Ayb kimda?» hikoyasidan\n\nHamroyev kechki ovqatdan keyin birpas cho‘zilmoqchi bo‘lgan edi, to‘g‘ri kelmadi: narigi uy to‘polon — bolalar bir-birini yostiq bilan urib o‘ynayotibdi; soat sakkiz yarimda majlisga borish ham kerak. Kecha Hamdam ota-onalar majlisi bo‘lishi to‘g‘risida maktabdan qog‘oz olib kelgan. Hamroyev hech qachon majlisga borgan emas, ammo fursati bo‘lganda bir tayyorlanib bormoqchi va bola tarbiyalashni bilmagan yoki bu ishga sovuq qaragan o‘qituvchilarni uyaltirmoqchi edi. Bu niyat uning xotini Sobiraxonga juda ma’qul bo‘ldi. — Gapiring, izza qiling! Bolalar maktabda o‘qib qayta bevosh bo‘lib ketyapti. Siz uyda yo‘q vaqtlarda Hamdamingizning dastidan menga kun yo‘q. Ilgarilar urib yengar edim, endi uray desam, qochib tomga chiqib ketadi, tomda turib menga tilini ko‘rsatadi. Hamroyev qo‘yin daftariga nimalarnidir yozdi. — Xo‘sh, tag‘in nimalar qiladi? — Tag‘in… ursam “baribir og‘rimaydi” deb xir-xir kuladi… Ha, aytgancha, bir yildan beri biron marta “aya” deganini eshitganim yo‘q, hamisha “Turondot” deydi. Hamroyev kulib yubordi. Bu laqabni Sobiraxonga o‘tgan yili bayramda birovnikiga mehmon bo‘lib borishganida o‘zi qo‘ygan va shu bilan hammani kuldirgan edi. — “Turondot” deydimi-a? Lekin buni majlisda gapirib bo‘lmaydi, chunki… lekin bir tomondan gapirilsa ham bo‘ladi, bola degan kattalarning gapini gapirmasligi kerak. — Albatta! Maktabda shunaqa narsalarni o‘rgatmasa nimani o‘rgatadi? Quruq ilm bilan bola bola bo‘lar ekanmi? Hamroyev Sobiraxonning shikoyatlarini, gazetalarda o‘qigan, odamlardan eshitgan tarbiyaga doir gaplarni yozib qo‘yin daftarini to‘ldirdi, keyin bularning hammasidan xulosa chiqardi: — Men biron qog‘ozga o‘qimasdan qo‘l qo‘ysam, sen biron ko‘ylakning yoqasini qiyshiq qadab qo‘ysang, ishga sovuqqonlik bilan qaraganimiz uchun javobgar bo‘lamiz, nima uchun bola tarbiyasiga sovuqqonlik bilan qaragan o‘qituvchiga qonun yo‘q, qani, chaqir bu yoqqa Hamdamni! Narigi uydan, uvadasi chiqib ketgan yostiqni ko‘tarib, Hamdam chiqdi. — O‘tir, bu yoqqa! Xo‘sh, sen nima uchun ko‘cha bolalariga o‘xshab axloqsizlik qilasan! Hamdam yostiqni kursiga qo‘yib ustiga o‘tirdi va onasiga qaradi. — Nima qildim? — Men so‘rayotibman, menga qara! Nima qilganingni bilmaysanmi? Nima uchun oying urganda… xayr, bu ham mayli. Nima uchun oyingni “aya” demay… yo‘q, nima uchun tomda turib, ayangga… umuman, tomlarda yurar emishsan, yer ko‘tarmaydimi? Maktabda senga shuni ta’lim beradimi? Qani daftarlaring? Hamdam ayasiga qaradi. — Qachon men tomda yuribman? — Yo‘q, tomni qo‘y, menga daftarlaringni ko‘rsat! Bu yil o‘qish boshlangandan beri nechta “a’lo” baho olding? — Bitta ham… yomon baho olganim yo‘q. Mana… Hamroyev daftarlarini varaqlay boshladi. — Xo‘p, hozir ko‘ramiz… “yaxshi”… “o‘rta”… “o‘rta”… Qani “a’lo”? Ruschadan nima uchun “yaxshi”? — A’lo o‘qisam ham o‘qituvchimiz “yaxshi” qo‘yadi, “a’lo”dan “yaxshi” yaxshi deydi. — Ha-ha! Hali siz yolg‘on gapirishni ham bilasizmi?! Qani, beriroq kel, ko‘zimga qara! “Yaxshi” yaxshi deydimi?\n\nHamdam yolg‘on gapirishning bunday oqibatini umrida birinchi ko‘rishi edi, yig‘lab yubordi. — Menga qara deyman! Kim o‘rgatdi senga yolg‘on gapirishni? Qaysi domlang? Sobiraxon aralashdi: — Qo‘ying endi, minba’d yolg‘on gapirmaydi. Voy, tavba, ruschadan nega “yaxshi”, baloday gapiradi shekilli-ku! Hamroyev Hamdamning qulog‘idan cho‘zib, o‘ziga qaratdi. — Tag‘in yolg‘on gapirasanmi? Bundan keyin yolg‘on gapiradigan bo‘lsang, bilib qo‘y, men oyingga o‘xshab og‘rimaydigan qilib urmayman-a!.. Shu yolg‘on gapingdan keyin ruschadan “yaxshi” olganingga ham ishonmayman. Qani, xo‘sh, masalan, choynakning qopqog‘ini ruscha nima deydi? Samovarning jo‘mragini nima deydi? Hamdam ikkovini ham bilmadi va yig‘laganicha nariga uyga kirib ketdi. Hamroyev qo‘yin daftarini olib nimalarnidir o‘chirdi, yana nimalarnidir yozdi. — Yo‘q, — dedi daftarini cho‘ntagiga solib, — bu ishga jiddiy qarash kerak. Shunday bo‘lgandan keyin majlisga jiddiy tayyorgarlik ko‘rib borilmasa bo‘lmaydi. Tarbiyaga doir kitob ko‘p. — Soat sakkiz bo‘ldi, — dedi Sobiraxon. Hamroyev o‘ylanib qoldi: borsa, albatta gapirishi kerak, gapirmaydigan bo‘lsa borishning keragi yo‘q. So‘zga chiqqanda gapni nimadan boshlaydi, nima to‘g‘risida gapiradi va qanday xulosa chiqaradi. — Yo‘q, bu xilda borishdan foyda yo‘q, Turondot, — dedi, — bu safarcha siz boring. Men yanagi safar jiddiy tayyorlik ko‘rib boraman. — Qo‘ysangiz-chi! Umrimda bormagan joyimga qanaqa qilib boraman. Mening borishimdan nima foyda? — Foyda bo‘lmasa ziyon ham yo‘q-ku! Er-xotin foyda-ziyon to‘g‘risida tortishib soatni sakkiz yarim qilishdi. Hamdam chiqdi. — Nima qilib o‘tiribsizlar? Direktor juda tayinlagan edi, xatni topshirmagandirsan deb ertaga meni urishadi. — Oying bormaydi, borishidan foyda ham yo‘q, men yanagi safar boraman. — Mudir so‘rasa shunaqa deymanmi? — Nega? Kap-katta bo‘lib shunga ham vaj topolmaysanmi? Dadam ishdan kech keldi, oyim betob yotibdi degin! Hamdam dadasiga qaraganicha uzoq turib qoldi. U ertaga xuddi shunday deydi.\n\nMatnning asosiy g‘oyasi qaysi javobda to‘g‘ri berilgan?",
+      "options_json": {
+        "A": "Bola tarbiyasida ota-ona o‘zi namuna bo‘lmay, ayb va mas’uliyatni boshqalarga yuklashi qoralangan.",
+        "B": "Bolalar bevoshligining asosiy sababi ta’lim jarayonining zamonaviy usullari ekani ochib berilgan.",
+        "C": "Bola tarbiyasida maktab va o‘qituvchilarning mas’uliyati ota-onaning mas’uliyatidan ustun ekani ta’kidlangan.",
+        "D": "Ota-onalar majlisining samarasizligi uni tashkil etuvchilarning beparvoligidan kelib chiqishi ko‘rsatilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:23",
+      "izoh": "Hamroyev aybni o‘qituvchilardan qidiradi, oxirida o‘zi bolaga yolg‘on gapirishni o‘rgatadi. Shu zidlik ota-onaning shaxsiy namunasini oldinga chiqaradi."
+    },
+    {
+      "slot_no": 24,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Abdulla Qahhor. «Ayb kimda?» hikoyasidan\n\nHamroyev kechki ovqatdan keyin birpas cho‘zilmoqchi bo‘lgan edi, to‘g‘ri kelmadi: narigi uy to‘polon — bolalar bir-birini yostiq bilan urib o‘ynayotibdi; soat sakkiz yarimda majlisga borish ham kerak. Kecha Hamdam ota-onalar majlisi bo‘lishi to‘g‘risida maktabdan qog‘oz olib kelgan. Hamroyev hech qachon majlisga borgan emas, ammo fursati bo‘lganda bir tayyorlanib bormoqchi va bola tarbiyalashni bilmagan yoki bu ishga sovuq qaragan o‘qituvchilarni uyaltirmoqchi edi. Bu niyat uning xotini Sobiraxonga juda ma’qul bo‘ldi. — Gapiring, izza qiling! Bolalar maktabda o‘qib qayta bevosh bo‘lib ketyapti. Siz uyda yo‘q vaqtlarda Hamdamingizning dastidan menga kun yo‘q. Ilgarilar urib yengar edim, endi uray desam, qochib tomga chiqib ketadi, tomda turib menga tilini ko‘rsatadi. Hamroyev qo‘yin daftariga nimalarnidir yozdi. — Xo‘sh, tag‘in nimalar qiladi? — Tag‘in… ursam “baribir og‘rimaydi” deb xir-xir kuladi… Ha, aytgancha, bir yildan beri biron marta “aya” deganini eshitganim yo‘q, hamisha “Turondot” deydi. Hamroyev kulib yubordi. Bu laqabni Sobiraxonga o‘tgan yili bayramda birovnikiga mehmon bo‘lib borishganida o‘zi qo‘ygan va shu bilan hammani kuldirgan edi. — “Turondot” deydimi-a? Lekin buni majlisda gapirib bo‘lmaydi, chunki… lekin bir tomondan gapirilsa ham bo‘ladi, bola degan kattalarning gapini gapirmasligi kerak. — Albatta! Maktabda shunaqa narsalarni o‘rgatmasa nimani o‘rgatadi? Quruq ilm bilan bola bola bo‘lar ekanmi? Hamroyev Sobiraxonning shikoyatlarini, gazetalarda o‘qigan, odamlardan eshitgan tarbiyaga doir gaplarni yozib qo‘yin daftarini to‘ldirdi, keyin bularning hammasidan xulosa chiqardi: — Men biron qog‘ozga o‘qimasdan qo‘l qo‘ysam, sen biron ko‘ylakning yoqasini qiyshiq qadab qo‘ysang, ishga sovuqqonlik bilan qaraganimiz uchun javobgar bo‘lamiz, nima uchun bola tarbiyasiga sovuqqonlik bilan qaragan o‘qituvchiga qonun yo‘q, qani, chaqir bu yoqqa Hamdamni! Narigi uydan, uvadasi chiqib ketgan yostiqni ko‘tarib, Hamdam chiqdi. — O‘tir, bu yoqqa! Xo‘sh, sen nima uchun ko‘cha bolalariga o‘xshab axloqsizlik qilasan! Hamdam yostiqni kursiga qo‘yib ustiga o‘tirdi va onasiga qaradi. — Nima qildim? — Men so‘rayotibman, menga qara! Nima qilganingni bilmaysanmi? Nima uchun oying urganda… xayr, bu ham mayli. Nima uchun oyingni “aya” demay… yo‘q, nima uchun tomda turib, ayangga… umuman, tomlarda yurar emishsan, yer ko‘tarmaydimi? Maktabda senga shuni ta’lim beradimi? Qani daftarlaring? Hamdam ayasiga qaradi. — Qachon men tomda yuribman? — Yo‘q, tomni qo‘y, menga daftarlaringni ko‘rsat! Bu yil o‘qish boshlangandan beri nechta “a’lo” baho olding? — Bitta ham… yomon baho olganim yo‘q. Mana… Hamroyev daftarlarini varaqlay boshladi. — Xo‘p, hozir ko‘ramiz… “yaxshi”… “o‘rta”… “o‘rta”… Qani “a’lo”? Ruschadan nima uchun “yaxshi”? — A’lo o‘qisam ham o‘qituvchimiz “yaxshi” qo‘yadi, “a’lo”dan “yaxshi” yaxshi deydi. — Ha-ha! Hali siz yolg‘on gapirishni ham bilasizmi?! Qani, beriroq kel, ko‘zimga qara! “Yaxshi” yaxshi deydimi?\n\nHamdam yolg‘on gapirishning bunday oqibatini umrida birinchi ko‘rishi edi, yig‘lab yubordi. — Menga qara deyman! Kim o‘rgatdi senga yolg‘on gapirishni? Qaysi domlang? Sobiraxon aralashdi: — Qo‘ying endi, minba’d yolg‘on gapirmaydi. Voy, tavba, ruschadan nega “yaxshi”, baloday gapiradi shekilli-ku! Hamroyev Hamdamning qulog‘idan cho‘zib, o‘ziga qaratdi. — Tag‘in yolg‘on gapirasanmi? Bundan keyin yolg‘on gapiradigan bo‘lsang, bilib qo‘y, men oyingga o‘xshab og‘rimaydigan qilib urmayman-a!.. Shu yolg‘on gapingdan keyin ruschadan “yaxshi” olganingga ham ishonmayman. Qani, xo‘sh, masalan, choynakning qopqog‘ini ruscha nima deydi? Samovarning jo‘mragini nima deydi? Hamdam ikkovini ham bilmadi va yig‘laganicha nariga uyga kirib ketdi. Hamroyev qo‘yin daftarini olib nimalarnidir o‘chirdi, yana nimalarnidir yozdi. — Yo‘q, — dedi daftarini cho‘ntagiga solib, — bu ishga jiddiy qarash kerak. Shunday bo‘lgandan keyin majlisga jiddiy tayyorgarlik ko‘rib borilmasa bo‘lmaydi. Tarbiyaga doir kitob ko‘p. — Soat sakkiz bo‘ldi, — dedi Sobiraxon. Hamroyev o‘ylanib qoldi: borsa, albatta gapirishi kerak, gapirmaydigan bo‘lsa borishning keragi yo‘q. So‘zga chiqqanda gapni nimadan boshlaydi, nima to‘g‘risida gapiradi va qanday xulosa chiqaradi. — Yo‘q, bu xilda borishdan foyda yo‘q, Turondot, — dedi, — bu safarcha siz boring. Men yanagi safar jiddiy tayyorlik ko‘rib boraman. — Qo‘ysangiz-chi! Umrimda bormagan joyimga qanaqa qilib boraman. Mening borishimdan nima foyda? — Foyda bo‘lmasa ziyon ham yo‘q-ku! Er-xotin foyda-ziyon to‘g‘risida tortishib soatni sakkiz yarim qilishdi. Hamdam chiqdi. — Nima qilib o‘tiribsizlar? Direktor juda tayinlagan edi, xatni topshirmagandirsan deb ertaga meni urishadi. — Oying bormaydi, borishidan foyda ham yo‘q, men yanagi safar boraman. — Mudir so‘rasa shunaqa deymanmi? — Nega? Kap-katta bo‘lib shunga ham vaj topolmaysanmi? Dadam ishdan kech keldi, oyim betob yotibdi degin! Hamdam dadasiga qaraganicha uzoq turib qoldi. U ertaga xuddi shunday deydi.\n\nHamroyev obrazi haqidagi to‘g‘ri hukmni aniqlang.",
+      "options_json": {
+        "A": "Tarbiya haqida ko‘p gapirsa-da, amalda rasmiyatchilik va yuzakilikka berilib, bolaning ichki dunyosidan bexabar qoladi.",
+        "B": "Farzandining har bir xatti-harakatini xolisona tahlil qilib, tarbiya masalasiga chuqur kirishadi.",
+        "C": "Maktab va o‘qituvchilarga befarq bo‘lgani sababli majlisga borishni boshidanoq lozim topmaydi.",
+        "D": "Ota-onalik burchini to‘liq anglagani uchun har bir qarorni xotini va bolasi bilan bamaslahat qabul qiladi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:24",
+      "izoh": "Hamroyev avval boshqalarni uyaltirmoqchi bo‘ladi, keyin majlisga bormaslik uchun vaj topadi. Farzandini tinglash o‘rniga unga tahdid qiladi."
+    },
+    {
+      "slot_no": 25,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Abdulla Qahhor. «Ayb kimda?» hikoyasidan\n\nHamroyev kechki ovqatdan keyin birpas cho‘zilmoqchi bo‘lgan edi, to‘g‘ri kelmadi: narigi uy to‘polon — bolalar bir-birini yostiq bilan urib o‘ynayotibdi; soat sakkiz yarimda majlisga borish ham kerak. Kecha Hamdam ota-onalar majlisi bo‘lishi to‘g‘risida maktabdan qog‘oz olib kelgan. Hamroyev hech qachon majlisga borgan emas, ammo fursati bo‘lganda bir tayyorlanib bormoqchi va bola tarbiyalashni bilmagan yoki bu ishga sovuq qaragan o‘qituvchilarni uyaltirmoqchi edi. Bu niyat uning xotini Sobiraxonga juda ma’qul bo‘ldi. — Gapiring, izza qiling! Bolalar maktabda o‘qib qayta bevosh bo‘lib ketyapti. Siz uyda yo‘q vaqtlarda Hamdamingizning dastidan menga kun yo‘q. Ilgarilar urib yengar edim, endi uray desam, qochib tomga chiqib ketadi, tomda turib menga tilini ko‘rsatadi. Hamroyev qo‘yin daftariga nimalarnidir yozdi. — Xo‘sh, tag‘in nimalar qiladi? — Tag‘in… ursam “baribir og‘rimaydi” deb xir-xir kuladi… Ha, aytgancha, bir yildan beri biron marta “aya” deganini eshitganim yo‘q, hamisha “Turondot” deydi. Hamroyev kulib yubordi. Bu laqabni Sobiraxonga o‘tgan yili bayramda birovnikiga mehmon bo‘lib borishganida o‘zi qo‘ygan va shu bilan hammani kuldirgan edi. — “Turondot” deydimi-a? Lekin buni majlisda gapirib bo‘lmaydi, chunki… lekin bir tomondan gapirilsa ham bo‘ladi, bola degan kattalarning gapini gapirmasligi kerak. — Albatta! Maktabda shunaqa narsalarni o‘rgatmasa nimani o‘rgatadi? Quruq ilm bilan bola bola bo‘lar ekanmi? Hamroyev Sobiraxonning shikoyatlarini, gazetalarda o‘qigan, odamlardan eshitgan tarbiyaga doir gaplarni yozib qo‘yin daftarini to‘ldirdi, keyin bularning hammasidan xulosa chiqardi: — Men biron qog‘ozga o‘qimasdan qo‘l qo‘ysam, sen biron ko‘ylakning yoqasini qiyshiq qadab qo‘ysang, ishga sovuqqonlik bilan qaraganimiz uchun javobgar bo‘lamiz, nima uchun bola tarbiyasiga sovuqqonlik bilan qaragan o‘qituvchiga qonun yo‘q, qani, chaqir bu yoqqa Hamdamni! Narigi uydan, uvadasi chiqib ketgan yostiqni ko‘tarib, Hamdam chiqdi. — O‘tir, bu yoqqa! Xo‘sh, sen nima uchun ko‘cha bolalariga o‘xshab axloqsizlik qilasan! Hamdam yostiqni kursiga qo‘yib ustiga o‘tirdi va onasiga qaradi. — Nima qildim? — Men so‘rayotibman, menga qara! Nima qilganingni bilmaysanmi? Nima uchun oying urganda… xayr, bu ham mayli. Nima uchun oyingni “aya” demay… yo‘q, nima uchun tomda turib, ayangga… umuman, tomlarda yurar emishsan, yer ko‘tarmaydimi? Maktabda senga shuni ta’lim beradimi? Qani daftarlaring? Hamdam ayasiga qaradi. — Qachon men tomda yuribman? — Yo‘q, tomni qo‘y, menga daftarlaringni ko‘rsat! Bu yil o‘qish boshlangandan beri nechta “a’lo” baho olding? — Bitta ham… yomon baho olganim yo‘q. Mana… Hamroyev daftarlarini varaqlay boshladi. — Xo‘p, hozir ko‘ramiz… “yaxshi”… “o‘rta”… “o‘rta”… Qani “a’lo”? Ruschadan nima uchun “yaxshi”? — A’lo o‘qisam ham o‘qituvchimiz “yaxshi” qo‘yadi, “a’lo”dan “yaxshi” yaxshi deydi. — Ha-ha! Hali siz yolg‘on gapirishni ham bilasizmi?! Qani, beriroq kel, ko‘zimga qara! “Yaxshi” yaxshi deydimi?\n\nHamdam yolg‘on gapirishning bunday oqibatini umrida birinchi ko‘rishi edi, yig‘lab yubordi. — Menga qara deyman! Kim o‘rgatdi senga yolg‘on gapirishni? Qaysi domlang? Sobiraxon aralashdi: — Qo‘ying endi, minba’d yolg‘on gapirmaydi. Voy, tavba, ruschadan nega “yaxshi”, baloday gapiradi shekilli-ku! Hamroyev Hamdamning qulog‘idan cho‘zib, o‘ziga qaratdi. — Tag‘in yolg‘on gapirasanmi? Bundan keyin yolg‘on gapiradigan bo‘lsang, bilib qo‘y, men oyingga o‘xshab og‘rimaydigan qilib urmayman-a!.. Shu yolg‘on gapingdan keyin ruschadan “yaxshi” olganingga ham ishonmayman. Qani, xo‘sh, masalan, choynakning qopqog‘ini ruscha nima deydi? Samovarning jo‘mragini nima deydi? Hamdam ikkovini ham bilmadi va yig‘laganicha nariga uyga kirib ketdi. Hamroyev qo‘yin daftarini olib nimalarnidir o‘chirdi, yana nimalarnidir yozdi. — Yo‘q, — dedi daftarini cho‘ntagiga solib, — bu ishga jiddiy qarash kerak. Shunday bo‘lgandan keyin majlisga jiddiy tayyorgarlik ko‘rib borilmasa bo‘lmaydi. Tarbiyaga doir kitob ko‘p. — Soat sakkiz bo‘ldi, — dedi Sobiraxon. Hamroyev o‘ylanib qoldi: borsa, albatta gapirishi kerak, gapirmaydigan bo‘lsa borishning keragi yo‘q. So‘zga chiqqanda gapni nimadan boshlaydi, nima to‘g‘risida gapiradi va qanday xulosa chiqaradi. — Yo‘q, bu xilda borishdan foyda yo‘q, Turondot, — dedi, — bu safarcha siz boring. Men yanagi safar jiddiy tayyorlik ko‘rib boraman. — Qo‘ysangiz-chi! Umrimda bormagan joyimga qanaqa qilib boraman. Mening borishimdan nima foyda? — Foyda bo‘lmasa ziyon ham yo‘q-ku! Er-xotin foyda-ziyon to‘g‘risida tortishib soatni sakkiz yarim qilishdi. Hamdam chiqdi. — Nima qilib o‘tiribsizlar? Direktor juda tayinlagan edi, xatni topshirmagandirsan deb ertaga meni urishadi. — Oying bormaydi, borishidan foyda ham yo‘q, men yanagi safar boraman. — Mudir so‘rasa shunaqa deymanmi? — Nega? Kap-katta bo‘lib shunga ham vaj topolmaysanmi? Dadam ishdan kech keldi, oyim betob yotibdi degin! Hamdam dadasiga qaraganicha uzoq turib qoldi. U ertaga xuddi shunday deydi.\n\nMatn haqidagi to‘g‘ri hukmni aniqlang.",
+      "options_json": {
+        "A": "Hamroyev majlisga tayyorgarlik ko‘rish uchun tarbiyaga doir kitoblarni o‘qib chiqadi.",
+        "B": "Sobiraxon bola tarbiyasi masalasida eridan ko‘ra faolroq bo‘lib, majlisga borishga o‘zi astoydil intiladi.",
+        "C": "Hamdamning onasiga “aya” emas, “Turondot” deyishi otasidan o‘rnak olganini ko‘rsatadi.",
+        "D": "Hamdam ota-onalar majlisi haqidagi xatni uyga olib kelmay, uni ota-onasidan yashirib yuradi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:25",
+      "izoh": "Laqabni Hamroyevning o‘zi o‘ylab topgan. Hamdam otasidan eshitganini qaytaradi."
+    },
+    {
+      "slot_no": 26,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Abdulla Qahhor. «Ayb kimda?» hikoyasidan\n\nHamroyev kechki ovqatdan keyin birpas cho‘zilmoqchi bo‘lgan edi, to‘g‘ri kelmadi: narigi uy to‘polon — bolalar bir-birini yostiq bilan urib o‘ynayotibdi; soat sakkiz yarimda majlisga borish ham kerak. Kecha Hamdam ota-onalar majlisi bo‘lishi to‘g‘risida maktabdan qog‘oz olib kelgan. Hamroyev hech qachon majlisga borgan emas, ammo fursati bo‘lganda bir tayyorlanib bormoqchi va bola tarbiyalashni bilmagan yoki bu ishga sovuq qaragan o‘qituvchilarni uyaltirmoqchi edi. Bu niyat uning xotini Sobiraxonga juda ma’qul bo‘ldi. — Gapiring, izza qiling! Bolalar maktabda o‘qib qayta bevosh bo‘lib ketyapti. Siz uyda yo‘q vaqtlarda Hamdamingizning dastidan menga kun yo‘q. Ilgarilar urib yengar edim, endi uray desam, qochib tomga chiqib ketadi, tomda turib menga tilini ko‘rsatadi. Hamroyev qo‘yin daftariga nimalarnidir yozdi. — Xo‘sh, tag‘in nimalar qiladi? — Tag‘in… ursam “baribir og‘rimaydi” deb xir-xir kuladi… Ha, aytgancha, bir yildan beri biron marta “aya” deganini eshitganim yo‘q, hamisha “Turondot” deydi. Hamroyev kulib yubordi. Bu laqabni Sobiraxonga o‘tgan yili bayramda birovnikiga mehmon bo‘lib borishganida o‘zi qo‘ygan va shu bilan hammani kuldirgan edi. — “Turondot” deydimi-a? Lekin buni majlisda gapirib bo‘lmaydi, chunki… lekin bir tomondan gapirilsa ham bo‘ladi, bola degan kattalarning gapini gapirmasligi kerak. — Albatta! Maktabda shunaqa narsalarni o‘rgatmasa nimani o‘rgatadi? Quruq ilm bilan bola bola bo‘lar ekanmi? Hamroyev Sobiraxonning shikoyatlarini, gazetalarda o‘qigan, odamlardan eshitgan tarbiyaga doir gaplarni yozib qo‘yin daftarini to‘ldirdi, keyin bularning hammasidan xulosa chiqardi: — Men biron qog‘ozga o‘qimasdan qo‘l qo‘ysam, sen biron ko‘ylakning yoqasini qiyshiq qadab qo‘ysang, ishga sovuqqonlik bilan qaraganimiz uchun javobgar bo‘lamiz, nima uchun bola tarbiyasiga sovuqqonlik bilan qaragan o‘qituvchiga qonun yo‘q, qani, chaqir bu yoqqa Hamdamni! Narigi uydan, uvadasi chiqib ketgan yostiqni ko‘tarib, Hamdam chiqdi. — O‘tir, bu yoqqa! Xo‘sh, sen nima uchun ko‘cha bolalariga o‘xshab axloqsizlik qilasan! Hamdam yostiqni kursiga qo‘yib ustiga o‘tirdi va onasiga qaradi. — Nima qildim? — Men so‘rayotibman, menga qara! Nima qilganingni bilmaysanmi? Nima uchun oying urganda… xayr, bu ham mayli. Nima uchun oyingni “aya” demay… yo‘q, nima uchun tomda turib, ayangga… umuman, tomlarda yurar emishsan, yer ko‘tarmaydimi? Maktabda senga shuni ta’lim beradimi? Qani daftarlaring? Hamdam ayasiga qaradi. — Qachon men tomda yuribman? — Yo‘q, tomni qo‘y, menga daftarlaringni ko‘rsat! Bu yil o‘qish boshlangandan beri nechta “a’lo” baho olding? — Bitta ham… yomon baho olganim yo‘q. Mana… Hamroyev daftarlarini varaqlay boshladi. — Xo‘p, hozir ko‘ramiz… “yaxshi”… “o‘rta”… “o‘rta”… Qani “a’lo”? Ruschadan nima uchun “yaxshi”? — A’lo o‘qisam ham o‘qituvchimiz “yaxshi” qo‘yadi, “a’lo”dan “yaxshi” yaxshi deydi. — Ha-ha! Hali siz yolg‘on gapirishni ham bilasizmi?! Qani, beriroq kel, ko‘zimga qara! “Yaxshi” yaxshi deydimi?\n\nHamdam yolg‘on gapirishning bunday oqibatini umrida birinchi ko‘rishi edi, yig‘lab yubordi. — Menga qara deyman! Kim o‘rgatdi senga yolg‘on gapirishni? Qaysi domlang? Sobiraxon aralashdi: — Qo‘ying endi, minba’d yolg‘on gapirmaydi. Voy, tavba, ruschadan nega “yaxshi”, baloday gapiradi shekilli-ku! Hamroyev Hamdamning qulog‘idan cho‘zib, o‘ziga qaratdi. — Tag‘in yolg‘on gapirasanmi? Bundan keyin yolg‘on gapiradigan bo‘lsang, bilib qo‘y, men oyingga o‘xshab og‘rimaydigan qilib urmayman-a!.. Shu yolg‘on gapingdan keyin ruschadan “yaxshi” olganingga ham ishonmayman. Qani, xo‘sh, masalan, choynakning qopqog‘ini ruscha nima deydi? Samovarning jo‘mragini nima deydi? Hamdam ikkovini ham bilmadi va yig‘laganicha nariga uyga kirib ketdi. Hamroyev qo‘yin daftarini olib nimalarnidir o‘chirdi, yana nimalarnidir yozdi. — Yo‘q, — dedi daftarini cho‘ntagiga solib, — bu ishga jiddiy qarash kerak. Shunday bo‘lgandan keyin majlisga jiddiy tayyorgarlik ko‘rib borilmasa bo‘lmaydi. Tarbiyaga doir kitob ko‘p. — Soat sakkiz bo‘ldi, — dedi Sobiraxon. Hamroyev o‘ylanib qoldi: borsa, albatta gapirishi kerak, gapirmaydigan bo‘lsa borishning keragi yo‘q. So‘zga chiqqanda gapni nimadan boshlaydi, nima to‘g‘risida gapiradi va qanday xulosa chiqaradi. — Yo‘q, bu xilda borishdan foyda yo‘q, Turondot, — dedi, — bu safarcha siz boring. Men yanagi safar jiddiy tayyorlik ko‘rib boraman. — Qo‘ysangiz-chi! Umrimda bormagan joyimga qanaqa qilib boraman. Mening borishimdan nima foyda? — Foyda bo‘lmasa ziyon ham yo‘q-ku! Er-xotin foyda-ziyon to‘g‘risida tortishib soatni sakkiz yarim qilishdi. Hamdam chiqdi. — Nima qilib o‘tiribsizlar? Direktor juda tayinlagan edi, xatni topshirmagandirsan deb ertaga meni urishadi. — Oying bormaydi, borishidan foyda ham yo‘q, men yanagi safar boraman. — Mudir so‘rasa shunaqa deymanmi? — Nega? Kap-katta bo‘lib shunga ham vaj topolmaysanmi? Dadam ishdan kech keldi, oyim betob yotibdi degin! Hamdam dadasiga qaraganicha uzoq turib qoldi. U ertaga xuddi shunday deydi.\n\nMatn haqidagi xato hukmni aniqlang.",
+      "options_json": {
+        "A": "Hamroyev majlisda so‘zlash uchun xotinining shikoyatlari va eshitgan-o‘qiganlarini daftariga yozib oladi.",
+        "B": "Hamdam a’lo o‘qisa ham o‘qituvchining baholashda xolislik qilmayotganini aytadi.",
+        "C": "Hamroyev yolg‘on gapirgani uchun Hamdamni qamchi bilan kaltaklab jazolaydi.",
+        "D": "Er-xotin majlisga kim borishi borasida bahslashib, vaqtni o‘tkazib yuboradi."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:26",
+      "izoh": "Hamroyev Hamdamning qulog‘idan cho‘zadi va urish bilan qo‘rqitadi. Qamchi ishlatilgani aytilmaydi."
+    },
+    {
+      "slot_no": 27,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Abdulla Qahhor. «Ayb kimda?» hikoyasidan\n\nHamroyev kechki ovqatdan keyin birpas cho‘zilmoqchi bo‘lgan edi, to‘g‘ri kelmadi: narigi uy to‘polon — bolalar bir-birini yostiq bilan urib o‘ynayotibdi; soat sakkiz yarimda majlisga borish ham kerak. Kecha Hamdam ota-onalar majlisi bo‘lishi to‘g‘risida maktabdan qog‘oz olib kelgan. Hamroyev hech qachon majlisga borgan emas, ammo fursati bo‘lganda bir tayyorlanib bormoqchi va bola tarbiyalashni bilmagan yoki bu ishga sovuq qaragan o‘qituvchilarni uyaltirmoqchi edi. Bu niyat uning xotini Sobiraxonga juda ma’qul bo‘ldi. — Gapiring, izza qiling! Bolalar maktabda o‘qib qayta bevosh bo‘lib ketyapti. Siz uyda yo‘q vaqtlarda Hamdamingizning dastidan menga kun yo‘q. Ilgarilar urib yengar edim, endi uray desam, qochib tomga chiqib ketadi, tomda turib menga tilini ko‘rsatadi. Hamroyev qo‘yin daftariga nimalarnidir yozdi. — Xo‘sh, tag‘in nimalar qiladi? — Tag‘in… ursam “baribir og‘rimaydi” deb xir-xir kuladi… Ha, aytgancha, bir yildan beri biron marta “aya” deganini eshitganim yo‘q, hamisha “Turondot” deydi. Hamroyev kulib yubordi. Bu laqabni Sobiraxonga o‘tgan yili bayramda birovnikiga mehmon bo‘lib borishganida o‘zi qo‘ygan va shu bilan hammani kuldirgan edi. — “Turondot” deydimi-a? Lekin buni majlisda gapirib bo‘lmaydi, chunki… lekin bir tomondan gapirilsa ham bo‘ladi, bola degan kattalarning gapini gapirmasligi kerak. — Albatta! Maktabda shunaqa narsalarni o‘rgatmasa nimani o‘rgatadi? Quruq ilm bilan bola bola bo‘lar ekanmi? Hamroyev Sobiraxonning shikoyatlarini, gazetalarda o‘qigan, odamlardan eshitgan tarbiyaga doir gaplarni yozib qo‘yin daftarini to‘ldirdi, keyin bularning hammasidan xulosa chiqardi: — Men biron qog‘ozga o‘qimasdan qo‘l qo‘ysam, sen biron ko‘ylakning yoqasini qiyshiq qadab qo‘ysang, ishga sovuqqonlik bilan qaraganimiz uchun javobgar bo‘lamiz, nima uchun bola tarbiyasiga sovuqqonlik bilan qaragan o‘qituvchiga qonun yo‘q, qani, chaqir bu yoqqa Hamdamni! Narigi uydan, uvadasi chiqib ketgan yostiqni ko‘tarib, Hamdam chiqdi. — O‘tir, bu yoqqa! Xo‘sh, sen nima uchun ko‘cha bolalariga o‘xshab axloqsizlik qilasan! Hamdam yostiqni kursiga qo‘yib ustiga o‘tirdi va onasiga qaradi. — Nima qildim? — Men so‘rayotibman, menga qara! Nima qilganingni bilmaysanmi? Nima uchun oying urganda… xayr, bu ham mayli. Nima uchun oyingni “aya” demay… yo‘q, nima uchun tomda turib, ayangga… umuman, tomlarda yurar emishsan, yer ko‘tarmaydimi? Maktabda senga shuni ta’lim beradimi? Qani daftarlaring? Hamdam ayasiga qaradi. — Qachon men tomda yuribman? — Yo‘q, tomni qo‘y, menga daftarlaringni ko‘rsat! Bu yil o‘qish boshlangandan beri nechta “a’lo” baho olding? — Bitta ham… yomon baho olganim yo‘q. Mana… Hamroyev daftarlarini varaqlay boshladi. — Xo‘p, hozir ko‘ramiz… “yaxshi”… “o‘rta”… “o‘rta”… Qani “a’lo”? Ruschadan nima uchun “yaxshi”? — A’lo o‘qisam ham o‘qituvchimiz “yaxshi” qo‘yadi, “a’lo”dan “yaxshi” yaxshi deydi. — Ha-ha! Hali siz yolg‘on gapirishni ham bilasizmi?! Qani, beriroq kel, ko‘zimga qara! “Yaxshi” yaxshi deydimi?\n\nHamdam yolg‘on gapirishning bunday oqibatini umrida birinchi ko‘rishi edi, yig‘lab yubordi. — Menga qara deyman! Kim o‘rgatdi senga yolg‘on gapirishni? Qaysi domlang? Sobiraxon aralashdi: — Qo‘ying endi, minba’d yolg‘on gapirmaydi. Voy, tavba, ruschadan nega “yaxshi”, baloday gapiradi shekilli-ku! Hamroyev Hamdamning qulog‘idan cho‘zib, o‘ziga qaratdi. — Tag‘in yolg‘on gapirasanmi? Bundan keyin yolg‘on gapiradigan bo‘lsang, bilib qo‘y, men oyingga o‘xshab og‘rimaydigan qilib urmayman-a!.. Shu yolg‘on gapingdan keyin ruschadan “yaxshi” olganingga ham ishonmayman. Qani, xo‘sh, masalan, choynakning qopqog‘ini ruscha nima deydi? Samovarning jo‘mragini nima deydi? Hamdam ikkovini ham bilmadi va yig‘laganicha nariga uyga kirib ketdi. Hamroyev qo‘yin daftarini olib nimalarnidir o‘chirdi, yana nimalarnidir yozdi. — Yo‘q, — dedi daftarini cho‘ntagiga solib, — bu ishga jiddiy qarash kerak. Shunday bo‘lgandan keyin majlisga jiddiy tayyorgarlik ko‘rib borilmasa bo‘lmaydi. Tarbiyaga doir kitob ko‘p. — Soat sakkiz bo‘ldi, — dedi Sobiraxon. Hamroyev o‘ylanib qoldi: borsa, albatta gapirishi kerak, gapirmaydigan bo‘lsa borishning keragi yo‘q. So‘zga chiqqanda gapni nimadan boshlaydi, nima to‘g‘risida gapiradi va qanday xulosa chiqaradi. — Yo‘q, bu xilda borishdan foyda yo‘q, Turondot, — dedi, — bu safarcha siz boring. Men yanagi safar jiddiy tayyorlik ko‘rib boraman. — Qo‘ysangiz-chi! Umrimda bormagan joyimga qanaqa qilib boraman. Mening borishimdan nima foyda? — Foyda bo‘lmasa ziyon ham yo‘q-ku! Er-xotin foyda-ziyon to‘g‘risida tortishib soatni sakkiz yarim qilishdi. Hamdam chiqdi. — Nima qilib o‘tiribsizlar? Direktor juda tayinlagan edi, xatni topshirmagandirsan deb ertaga meni urishadi. — Oying bormaydi, borishidan foyda ham yo‘q, men yanagi safar boraman. — Mudir so‘rasa shunaqa deymanmi? — Nega? Kap-katta bo‘lib shunga ham vaj topolmaysanmi? Dadam ishdan kech keldi, oyim betob yotibdi degin! Hamdam dadasiga qaraganicha uzoq turib qoldi. U ertaga xuddi shunday deydi.\n\n“Hamdam dadasiga qaraganicha uzoq turib qoldi. U ertaga xuddi shunday deydi.” jumlalarining matndagi vazifasi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+      "options_json": {
+        "A": "Voqea yechimini bolaning pushaymonligi bilan yakunlab, muammo hal bo‘lganini bildirgan.",
+        "B": "Hamdamning maktabdagi yutuqlari ota-onani xursand qilganini ifodalagan.",
+        "C": "Otaning o‘z xatosini anglab, farzandidan uzr so‘raganini ta’kidlagan.",
+        "D": "Bolaning otasidan olgan saboq asosida kelgusida ham shunday yo‘l tutishini ko‘rsatib, hikoya g‘oyasini ochishga xizmat qilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:27",
+      "izoh": "Oxirgi ikki jumla ota bergan zararli saboq qanday takrorlanishini ko‘rsatib, hikoyaning kinoyali yechimini yaratadi."
+    },
+    {
+      "slot_no": 28,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Husayniy\n\n1) Nuqtayi xolingajab yo‘q la’li xandon ustina,\n    Kim bo‘lur bir qatra doim obi hayvon ustina.\n\n 2) Hajrin o‘qi to tikilmish ko‘ngluma, ey qoshi yo,\n    La’lgun ashkimga o‘xshar xori mujgon ustina.\n\n 3) Novakingga boqki, dog‘i hasratimdindur nishon.\n    Javharikim, ko‘runur po‘lodi paykon ustina.\n\n 4) Ey sabo, qonlik ko‘zumga ko‘yidin yetkur g‘ubor,\n    Rasm erur tufroq to‘kmak doimo qon ustina.\n\n 5) Ishq tig‘idin buzug‘ ko‘nglumda erdi choklar,\n    Vahki, bo‘ldi bir sari bu dog‘i hijron ustina.\n\n 6) La’li serobing g‘amidin notavon jismim erur\n    Misli xoshokeki, tushgay obi hayvon ustina.\n\n 7) Ey Husayniy, yor kelsa naqdi jon aylay nisor,\n    El sochiq sochkan kibi dilxoh mehmon ustina\n\nG‘azal matla’si haqida berilgan to‘g‘ri hukmni aniqlang.",
+      "options_json": {
+        "A": "Baytda xolning nuqtaday kichikligi litota san’atini hosil qilgan.",
+        "B": "Yorning so‘zlari obi hayvon ustidagi tomchiga qiyoslangan.",
+        "C": "Yor labi ustidagi nuqtadek xol husni ta’lil san’atini vujudga keltirgan.",
+        "D": "La’l so‘zi orqali yor so‘zlari nazarda tutilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:28",
+      "izoh": "Xol nuqtaday kichik qilib tasvirlanadi. Obi hayvon labga, tomchi esa undagi xolga muvofiq keladi."
+    },
+    {
+      "slot_no": 29,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Husayniy\n\n1) Nuqtayi xolingajab yo‘q la’li xandon ustina,\n    Kim bo‘lur bir qatra doim obi hayvon ustina.\n\n 2) Hajrin o‘qi to tikilmish ko‘ngluma, ey qoshi yo,\n    La’lgun ashkimga o‘xshar xori mujgon ustina.\n\n 3) Novakingga boqki, dog‘i hasratimdindur nishon.\n    Javharikim, ko‘runur po‘lodi paykon ustina.\n\n 4) Ey sabo, qonlik ko‘zumga ko‘yidin yetkur g‘ubor,\n    Rasm erur tufroq to‘kmak doimo qon ustina.\n\n 5) Ishq tig‘idin buzug‘ ko‘nglumda erdi choklar,\n    Vahki, bo‘ldi bir sari bu dog‘i hijron ustina.\n\n 6) La’li serobing g‘amidin notavon jismim erur\n    Misli xoshokeki, tushgay obi hayvon ustina.\n\n 7) Ey Husayniy, yor kelsa naqdi jon aylay nisor,\n    El sochiq sochkan kibi dilxoh mehmon ustina\n\n2-bayt haqida berilgan xato hukmni aniqlang.",
+      "options_json": {
+        "A": "Baytda nido san’ati orqali yorga murojaat qilingan.",
+        "B": "Yorning kipriklari oshiq qonini to‘kishi tashxis san’ati vujudga keltirgan.",
+        "C": "Ko‘ngilga qadalgan hajr o‘qi kiprik ustidagi qonli yoshga qiyoslangan.",
+        "D": "Yorning qoshlari kamonga qiyoslangan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:29",
+      "izoh": "Qosh yoyga, hajr o‘qi kiprik ustidagi qon yoshga qiyoslanadi. Kiprikning oshiq qonini to‘kishi ifodalanmagan."
+    },
+    {
+      "slot_no": 30,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "C",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Husayniy\n\n1) Nuqtayi xolingajab yo‘q la’li xandon ustina,\n    Kim bo‘lur bir qatra doim obi hayvon ustina.\n\n 2) Hajrin o‘qi to tikilmish ko‘ngluma, ey qoshi yo,\n    La’lgun ashkimga o‘xshar xori mujgon ustina.\n\n 3) Novakingga boqki, dog‘i hasratimdindur nishon.\n    Javharikim, ko‘runur po‘lodi paykon ustina.\n\n 4) Ey sabo, qonlik ko‘zumga ko‘yidin yetkur g‘ubor,\n    Rasm erur tufroq to‘kmak doimo qon ustina.\n\n 5) Ishq tig‘idin buzug‘ ko‘nglumda erdi choklar,\n    Vahki, bo‘ldi bir sari bu dog‘i hijron ustina.\n\n 6) La’li serobing g‘amidin notavon jismim erur\n    Misli xoshokeki, tushgay obi hayvon ustina.\n\n 7) Ey Husayniy, yor kelsa naqdi jon aylay nisor,\n    El sochiq sochkan kibi dilxoh mehmon ustina\n\n4-bayt haqida xato hukmni aniqlang.",
+      "options_json": {
+        "A": "Baytda qon to‘kilgan yerga tuproq sochish an’anasi keltirilgan.",
+        "B": "Baytda tamsil san’atining chiroyli namunasi aks etgan.",
+        "C": "Oshiq shamoldan o‘z ustiga tuproq sochishni so‘raydi.",
+        "D": "Baytda oshiqning saboga murojaati aks ettirilgan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:30",
+      "izoh": "Oshiq sabodan yor ko‘yining g‘uborini qonli ko‘ziga olib kelishni so‘raydi. Butun badaniga tuproq sepishni so‘ramaydi."
+    },
+    {
+      "slot_no": 31,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "D",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Husayniy\n\n1) Nuqtayi xolingajab yo‘q la’li xandon ustina,\n    Kim bo‘lur bir qatra doim obi hayvon ustina.\n\n 2) Hajrin o‘qi to tikilmish ko‘ngluma, ey qoshi yo,\n    La’lgun ashkimga o‘xshar xori mujgon ustina.\n\n 3) Novakingga boqki, dog‘i hasratimdindur nishon.\n    Javharikim, ko‘runur po‘lodi paykon ustina.\n\n 4) Ey sabo, qonlik ko‘zumga ko‘yidin yetkur g‘ubor,\n    Rasm erur tufroq to‘kmak doimo qon ustina.\n\n 5) Ishq tig‘idin buzug‘ ko‘nglumda erdi choklar,\n    Vahki, bo‘ldi bir sari bu dog‘i hijron ustina.\n\n 6) La’li serobing g‘amidin notavon jismim erur\n    Misli xoshokeki, tushgay obi hayvon ustina.\n\n 7) Ey Husayniy, yor kelsa naqdi jon aylay nisor,\n    El sochiq sochkan kibi dilxoh mehmon ustina\n\nG‘azal mazmuniga oid qaysi ma’lumot to‘g‘ri ekanligini aniqlang.",
+      "options_json": {
+        "A": "Ko‘ngil choklarining davosi uchun ishq tig‘ini hozirlamoq lozimligi keltirilgan.",
+        "B": "Yorning kipriklari oshiq holiga hasrat qilishi mavjud.",
+        "C": "Yorning sochlari alliteratsiya san’ati orqali tasvirlangan.",
+        "D": "Yor lablarining g‘amlari sababli oshiq jismi qurigan xasga qiyoslangan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:31",
+      "izoh": "Oltinchi baytda notavon jism obi hayvonga tushgan xasga o‘xshatiladi. Qolgan tasvirlar baytlarda keltirilmagan."
+    },
+    {
+      "slot_no": 32,
+      "test_kind": "Y-1",
+      "ball": "1,5",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "O‘qish savodxonligi",
+      "question_text": "Husayniy\n\n1) Nuqtayi xolingajab yo‘q la’li xandon ustina,\n    Kim bo‘lur bir qatra doim obi hayvon ustina.\n\n 2) Hajrin o‘qi to tikilmish ko‘ngluma, ey qoshi yo,\n    La’lgun ashkimga o‘xshar xori mujgon ustina.\n\n 3) Novakingga boqki, dog‘i hasratimdindur nishon.\n    Javharikim, ko‘runur po‘lodi paykon ustina.\n\n 4) Ey sabo, qonlik ko‘zumga ko‘yidin yetkur g‘ubor,\n    Rasm erur tufroq to‘kmak doimo qon ustina.\n\n 5) Ishq tig‘idin buzug‘ ko‘nglumda erdi choklar,\n    Vahki, bo‘ldi bir sari bu dog‘i hijron ustina.\n\n 6) La’li serobing g‘amidin notavon jismim erur\n    Misli xoshokeki, tushgay obi hayvon ustina.\n\n 7) Ey Husayniy, yor kelsa naqdi jon aylay nisor,\n    El sochiq sochkan kibi dilxoh mehmon ustina\n\nG‘azal maqta’si haqida berilgan noto‘g‘ri hukmni toping.",
+      "options_json": {
+        "A": "Baytda xalqimizning mehmon ustidan sochiq sochish an’anasi haqida so‘z boradi.",
+        "B": "Oshiq tashrifidan xursand yorning sochiq sochishi keltirilgan.",
+        "C": "Oshiq yor uchun jonini berishga ham tayyor.",
+        "D": "Yor ko‘ngilga yaqin mehmonga qiyoslangan."
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:32",
+      "izoh": "Yor mehmon bo‘lsa, jonini sochiq qiladigan shaxs oshiqdir. Amal yorga nisbat berilmagan."
+    },
+    {
+      "slot_no": 33,
+      "test_kind": "Y-2",
+      "ball": "2",
+      "band_count": 1,
+      "answer_key": "E",
+      "section": "Moslashtirish",
+      "question_text": "Gaplarni ta’riflar bilan moslashtiring. Har bir ta’rifdan ko‘pi bilan bir marta foydalaning.\n\nDo‘stim, ertaga shaxmat o‘ynaymiz.",
+      "options_json": {
+        "A": "Shaxsi ma’lum gap",
+        "B": "To‘liqsiz gap",
+        "C": "Shaxsi noma’lum gap",
+        "D": "Atov gap",
+        "E": "Undalmali gap",
+        "F": "Kiritmali gap"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:33",
+      "izoh": "Do‘stim murojaatni ifodalaydi."
+    },
+    {
+      "slot_no": 34,
+      "test_kind": "Y-2",
+      "ball": "2",
+      "band_count": 1,
+      "answer_key": "A",
+      "section": "Moslashtirish",
+      "question_text": "Gaplarni ta’riflar bilan moslashtiring. Har bir ta’rifdan ko‘pi bilan bir marta foydalaning.\n\nDarsga odatdagidan erta bordim.",
+      "options_json": {
+        "A": "Shaxsi ma’lum gap",
+        "B": "To‘liqsiz gap",
+        "C": "Shaxsi noma’lum gap",
+        "D": "Atov gap",
+        "E": "Undalmali gap",
+        "F": "Kiritmali gap"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:34",
+      "izoh": "Bordimdagi I shaxs birlik belgisi egani ma’lum qiladi."
+    },
+    {
+      "slot_no": 35,
+      "test_kind": "Y-2",
+      "ball": "2",
+      "band_count": 1,
+      "answer_key": "B",
+      "section": "Moslashtirish",
+      "question_text": "Gaplarni ta’riflar bilan moslashtiring. Har bir ta’rifdan ko‘pi bilan bir marta foydalaning.\n\n— Qachon boramiz? — Dushanba kuni.",
+      "options_json": {
+        "A": "Shaxsi ma’lum gap",
+        "B": "To‘liqsiz gap",
+        "C": "Shaxsi noma’lum gap",
+        "D": "Atov gap",
+        "E": "Undalmali gap",
+        "F": "Kiritmali gap"
+      },
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:35",
+      "izoh": "Javobda boramiz kesimi vaziyatdan tiklanadi."
+    },
+    {
+      "slot_no": 36,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) suv quygandek; b) sokin",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Hovli jimjit, lekin ichkari xonadan sokin kuy eshitilardi.»\na) «Jimjit» o‘rnida qo‘llash mumkin bo‘lgan barqaror birikmani yozing.\nb) Shovqinsiz, muloyim ohangni bildirgan sifatni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "suv quygandek",
+          "suv quyganday",
+          "suv quygandek jim"
+        ],
+        "b": [
+          "sokin"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:36",
+      "izoh": "Suv quygandek iborasi to‘la jimlikni beradi. Sokin kuy past, osoyishta ohangda."
+    },
+    {
+      "slot_no": 37,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) :; b) ?",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Savol bitta ishni qachon boshlaymiz» jumlasida ikkinchi qism birinchisini izohlaydi.\na) «Bitta»dan keyingi belgini yozing.\nb) Gap oxiridagi belgini yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          ":",
+          "ikki nuqta"
+        ],
+        "b": [
+          "?",
+          "so‘roq belgisi"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:37",
+      "izoh": "Izohdan oldin ikki nuqta, so‘roq mazmunidagi jumla oxirida so‘roq belgisi qo‘yiladi."
+    },
+    {
+      "slot_no": 38,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) ulg‘ayadigan; b) ulg‘aytiradigan",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Ma’naviyat — insonni ruhan poklanishga chorlaydigan, irodasini baquvvat qiladigan, qalban ulg‘ayadigan beqiyos kuchdir».\na) Insonni ulg‘aytirish mazmuniga mos kelmayotgan so‘zni toping.\nb) Uni orttirma nisbat bilan tahrir qiling.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "ulg‘ayadigan"
+        ],
+        "b": [
+          "ulg‘aytiradigan"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:38",
+      "izoh": "Gap ma’naviyat insonni ulg‘aytirishini bildiradi. Harakat boshqa shaxsga o‘tganini -tir ko‘rsatadi."
+    },
+    {
+      "slot_no": 39,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) ega; b) ham",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Ne’mat ham, Jahongir ham bir taklif bilan chiqdi».\na) Uyushgan bo‘lak turini yozing.\nb) Ularni bog‘lashda takror qo‘llangan birlikni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "ega",
+          "uyushiq ega"
+        ],
+        "b": [
+          "ham"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:39",
+      "izoh": "Ikki shaxs oti bir kesimning egasi. Ham takror kelgan holda ularni birlashtirgan."
+    },
+    {
+      "slot_no": 40,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) nafar; b) daftarlarni",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Yangi daftarlarni **uch** nafar o‘quvchiga tarqatdik».\na) Ajratilgan son bevosita qaysi so‘z bilan birikkan?\nb) Tarqatdikning vositasiz to‘ldiruvchisini bosh so‘z shaklida yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "nafar"
+        ],
+        "b": [
+          "daftarlarni"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:40",
+      "izoh": "Uch nafar sanoq birligi. Nimani tarqatdik so‘rog‘iga daftarlarni javob bo‘ladi."
+    },
+    {
+      "slot_no": 41,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) chunki; b) sabab ergash gap",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Biz biroz kutdik. Yo‘lning ochilishi zarur edi.»\na) Ikkinchi qism sabab bildirishi uchun bog‘lovchini yozing.\nb) Hosil bo‘lgan ergash gapning ma’no turini yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "chunki",
+          "negaki",
+          "zeroki"
+        ],
+        "b": [
+          "sabab ergash gap",
+          "sabab"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:41",
+      "izoh": "Ikkinchi qism kutish sababini bildiradi. Chunki kabi vosita uni bosh gapga tobe qiladi."
+    },
+    {
+      "slot_no": 42,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) tashxis; b) tanosub",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Dengiz g‘uvilladi, to‘lqin shivirlagan ovozda gapirdi».\na) Suvga inson nutqining yuklanishi qaysi san’at?\nb) Dengiz va to‘lqin so‘zlarining bir mazmun doirasida kelishi qaysi san’at?",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "tashxis",
+          "jonlantirish"
+        ],
+        "b": [
+          "tanosub"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:42",
+      "izoh": "Gapirish tashxisni, o‘zaro yaqin dengiz va to‘lqin tanosubni hosil qilgan."
+    },
+    {
+      "slot_no": 43,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) -lar; b) gullar va yellar",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Ko‘kda nurday ochildi gullar,\nYurtga bahor keltirdi yellar».\na) Qofiyadosh so‘zlarning umumiy qo‘shimchasini yozing.\nb) Qofiyadosh so‘zlarni yozing.",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "-lar",
+          "lar"
+        ],
+        "b": [
+          "gullar va yellar",
+          "gullar, yellar",
+          "gullar — yellar",
+          "gullar-yellar"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:43",
+      "izoh": "Ikkalasi -lar ko‘plik shaklida. Misra oxirlarida gullar va yellar turadi."
+    },
+    {
+      "slot_no": 44,
+      "test_kind": "O",
+      "ball": "2+2",
+      "band_count": 2,
+      "answer_key": "a) ochko‘zlik; b) saxovat",
+      "section": "Lingvistik va badiiy tahlil",
+      "question_text": "«Ko‘zim to‘ymadi, deb yana olavermagin,\nOrqada qolganlarga ham ulush qoldir.\nIdishning to‘la ekanidan faxrlanmagin,\nBo‘sh qo‘lga bir dona bo‘lsa ham tutqaz».\na) Qaysi illat qoralangan?\nb) Qaysi fazilat ma’qullangan?",
+      "options_json": null,
+      "accepted_answers": {
+        "a": [
+          "ochko‘zlik",
+          "ochofatlik",
+          "xasislik"
+        ],
+        "b": [
+          "saxovat",
+          "saxiylik",
+          "baham ko‘rish",
+          "muruvvat"
+        ]
+      },
+      "source_ref": "uzzehn-onatili:ms-o-06:44",
+      "izoh": "Ulushni ortiqcha olish o‘rniga boshqalarga qoldirish va berish targ‘ib qilinadi."
+    },
+    {
+      "slot_no": 45,
+      "test_kind": "O",
+      "ball": "10",
+      "band_count": 1,
+      "answer_key": "Yozma ish — ustoz baholaydi.",
+      "section": "Yozma savodxonlik",
+      "question_text": "Quyidagi vaziyat yuzasidan o‘z munosabatingizni yozma bayon qiling.\n\nAyrimlar ta’lim muassasasidagi «a’lochilar doskasi»ni o‘quvchilarni rag‘batlantiradigan vosita deb biladi. Boshqalar bunday doskaning salbiy jihatlari ham borligini ta’kidlaydi.\n\n• Fikr-mulohazalaringizni publitsistik uslubda, adabiy til me’yorlariga rioya qilib, mantiqiy izchillikda bayon qiling.\n\nI. Kirish. Vaziyatni ikki-uch jumlada bayon qiling. Berilgan matnni aynan ko‘chirmang.\n\nII. Asosiy qism. Kamida uchta xatboshida har ikki qarash va shaxsiy fikringizni yoriting. Qarashlarni hayotiy misollar, shaxsiy fikringizni asosli dalillar bilan mustahkamlang. Mavzu doirasida qoling.\n\nIII. Xulosa. Asosiy fikrlarni ikki-uch jumlada umumlashtiring.\n\nDIQQAT! Esse uchun reja tuzilmaydi, epigraf qo‘yilmaydi.",
+      "options_json": null,
+      "accepted_answers": null,
+      "source_ref": "uzzehn-onatili:ms-o-06:45",
+      "izoh": "Rasmiy mezon bo‘yicha jami 24 ball. Har bir band 0, 0,5, 1, 1,5 yoki 2 ball bilan baholanadi.\n\n1. Publitsistik uslub.\n2. Har ikki qarash va shaxsiy fikrning yoritilishi.\n3. Har ikki qarashni mavzuga mos dalillar bilan asoslash.\n4. Kirish, asosiy qism va xulosaning yoritilishi.\n5. Gap va matn qurilishi, xatboshilarga to‘g‘ri ajratish.\n6. Mantiqiy-mazmuniy izchillik, fikrning noo‘rin takrorlanmasligi.\n7. Imloviy savodxonlik.\n8. Punktuatsion savodxonlik.\n9. Qo‘shimchalarni o‘rinli qo‘llash.\n10. So‘z va bog‘lovchi vositalarni o‘rinli qo‘llash.\n11. Leksik xilma-xillik va ifodalilik.\n12. Noo‘rin shevaga xos, vulgar yoki varvar birliklarning uchramasligi.\n\n5–10-bandlarda 0, 1–2, 3–4, 5–6 va 7 yoki undan ortiq nuqson uchun tegishlicha 2, 1,5, 1, 0,5 va 0 ball qo‘llanadi. 5-bandda xatboshilarga umuman ajratmaslik, 6-bandda esa izchillikning buzilishi ham hisobga olinadi. 1–4, 11–12-bandlarda topshiriq bajarilishining to‘liqligi va til birliklarining o‘rinliligi inobatga olinadi.\n\nMavzuga mos kelmagan, 100 so‘zdan kam yoki ko‘chirilgan esse tekshirilmay, 2 ball bilan baholanadi. Esse yozilmasa, faqat kirish yozilsa yoki matn to‘liq kirill yozuvida bo‘lsa, 0 ball beriladi.\n\nMockda 45-topshiriq uchun bot namunasi bo‘yicha eng ko‘p 10 ball ajratilgan. Rasmiy 24 ballik natijani mock ulushiga o‘tkazish uchun 10/24 ga ko‘paytiriladi."
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+ "_meta": {
+  "mavzu_id": 179,
+  "mavzu": "Daraja va uning xossalari, darajali ifodalar",
+  "kitob_yechimi": 1,
+  "usul_namunasi": 29
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 3120,
+   "kitob": "IDC-1",
+   "raqam": "114",
+   "savol": "2^100 31 xonali bo'lsa 5^100 necha xonali",
+   "javob": "D",
+   "usul_id": 186,
+   "qadamlar": [
+    "$2^{100}\\cdot5^{100}=(2\\cdot5)^{100}=10^{100}$ -- bu $101$ xonali son.",
+    "$2^{100}$ $31$ xonali deb berilgan.",
+    "Ikki sonning ko'paytmasi xonalar soni taxminan yig'indiga teng (bir xona farq bilan).",
+    "$101=31+x$ yoki $101=31+x-1$.",
+    "Bu yerda $x=70$: $31+70=101$ -- mos."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 308,
+   "usul": "Bir asosli darajalarni ko'paytirish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 2³·2⁴ ni hisoblang. Yechim: 2³·2⁴ = 2^(3+4) = 2⁷ = 128. Javob: 128."
+  },
+  {
+   "usul_id": 318,
+   "usul": "Katta sonni standart ko'rinishga keltirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 34000 ni standart ko'rinishda yozing. Yechim: vergulni 4 xona chapga ⇒ 3.4·10⁴. Javob: 3.4·10⁴."
+  },
+  {
+   "usul_id": 327,
+   "usul": "Aralash sonli darajali ifodani hisoblash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (2³·3²)/6 ni hisoblang. Yechim: (8·9)/6 = 72/6 = 12. Javob: 12."
+  },
+  {
+   "usul_id": 309,
+   "usul": "Bir asosli darajalarni bo'lish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 5⁶:5⁴ ni hisoblang. Yechim: 5⁶:5⁴ = 5^(6−4) = 5² = 25. Javob: 25."
+  },
+  {
+   "usul_id": 319,
+   "usul": "Kichik (kasr) sonni standart ko'rinishga keltirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 0.00056 ni standart ko'rinishda yozing. Yechim: vergulni 4 xona o'ngga ⇒ 5.6·10⁻⁴. Javob: 5.6·10⁻⁴."
+  },
+  {
+   "usul_id": 328,
+   "usul": "Bir xil asosga keltirib hisoblash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 4³·2⁻⁵ ni hisoblang. Yechim: 4³ = (2²)³ = 2⁶ ⇒ 2⁶·2⁻⁵ = 2¹ = 2. Javob: 2."
+  },
+  {
+   "usul_id": 310,
+   "usul": "Darajani darajaga ko'tarish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (3²)³ ni hisoblang. Yechim: (3²)³ = 3^(2·3) = 3⁶ = 729. Javob: 729."
+  },
+  {
+   "usul_id": 320,
+   "usul": "Standart ko'rinishdan oddiy songa qaytarish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 2.7·10³ ni oddiy son ko'rinishida yozing. Yechim: 2.7·1000 = 2700. Javob: 2700."
+  },
+  {
+   "usul_id": 329,
+   "usul": "Harfli ifodani ko'paytirish/bo'lish orqali soddalashtirish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (x⁵·x³):x⁴ ni soddalashtiring. Yechim: x^(5+3−4) = x⁴. Javob: x⁴."
+  },
+  {
+   "usul_id": 311,
+   "usul": "Ko'paytmani darajaga ko'tarish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (2x)³ ni yoying. Yechim: (2x)³ = 2³·x³ = 8x³. Javob: 8x³."
+  },
+  {
+   "usul_id": 321,
+   "usul": "Standart ko'rinishdagi sonlarni ko'paytirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (2·10³)·(4·10⁵) ni hisoblang. Yechim: (2·4)·10^(3+5) = 8·10⁸. Javob: 8·10⁸."
+  },
+  {
+   "usul_id": 330,
+   "usul": "Koeffitsientli darajalar nisbatini soddalashtirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (12a⁵b³)/(4a²b) ni soddalashtiring. Yechim: (12/4)·a^(5−2)·b^(3−1) = 3a³b². Javob: 3a³b²."
+  },
+  {
+   "usul_id": 312,
+   "usul": "Bo'linmani (kasrni) darajaga ko'tarish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (2/3)³ ni hisoblang. Yechim: (2/3)³ = 2³/3³ = 8/27. Javob: 8/27."
+  },
+  {
+   "usul_id": 322,
+   "usul": "Standart ko'rinishdagi sonlarni bo'lish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (6·10⁷):(3·10²) ni hisoblang. Yechim: (6/3)·10^(7−2) = 2·10⁵. Javob: 2·10⁵."
+  },
+  {
+   "usul_id": 331,
+   "usul": "Qavsli birhadni darajaga ko'tarib soddalashtirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (2a²b)³ ni soddalashtiring. Yechim: 2³·a⁶·b³ = 8a⁶b³. Javob: 8a⁶b³."
+  },
+  {
+   "usul_id": 313,
+   "usul": "Manfiy ko'rsatkichli daraja ta'rifi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 2⁻³ ni hisoblang. Yechim: 2⁻³ = 1/2³ = 1/8. Javob: 1/8."
+  },
+  {
+   "usul_id": 323,
+   "usul": "Standart ko'rinishdagi sonlarni qo'shish (bir xil daraja)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3·10⁴ + 5·10⁴ ni hisoblang. Yechim: (3+5)·10⁴ = 8·10⁴. Javob: 8·10⁴."
+  },
+  {
+   "usul_id": 332,
+   "usul": "Umumiy ko'paytuvchini chiqarib hisoblash",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (2¹⁰−2⁸)/2⁸ ni hisoblang. Yechim: 2⁸(2²−1)/2⁸ = 2²−1 = 3. Javob: 3."
+  },
+  {
+   "usul_id": 314,
+   "usul": "Nol ko'rsatkichli daraja",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 7⁰ + 3⁰ ni hisoblang. Yechim: 7⁰ = 1, 3⁰ = 1 ⇒ 1+1 = 2. Javob: 2."
+  },
+  {
+   "usul_id": 324,
+   "usul": "Ko'paytirish natijasini normallashtirish (mantissa ≥ 10)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (5·10³)·(4·10²) ni standart ko'rinishda yozing. Yechim: 20·10⁵ = 2·10⁶. Javob: 2·10⁶."
+  },
+  {
+   "usul_id": 333,
+   "usul": "Ko'p asosli harfli ifodani soddalashtirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (a³b²)²·(ab³):(a⁴b⁵) ni soddalashtiring. Yechim: a⁶b⁴·ab³:a⁴b⁵ = a⁷b⁷:a⁴b⁵ = a³b². Javob: a³b²."
+  },
+  {
+   "usul_id": 315,
+   "usul": "Manfiy asosli darajaning ishorasi (juft/toq ko'rsatkich)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: (−2)⁴ va (−2)³ ni hisoblang. Yechim: (−2)⁴ = 16 (juft), (−2)³ = −8 (toq). Javob: 16 va −8."
+  },
+  {
+   "usul_id": 325,
+   "usul": "Standart ko'rinishdagi sonni darajaga ko'tarish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (3·10²)³ ni standart ko'rinishda yozing. Yechim: 3³·10⁶ = 27·10⁶ = 2.7·10⁷. Javob: 2.7·10⁷."
+  },
+  {
+   "usul_id": 334,
+   "usul": "Umumiy asosga keltirib hisoblash (manfiy daraja)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 9·3⁻³ ni hisoblang. Yechim: 9 = 3² ⇒ 3²·3⁻³ = 3⁻¹ = 1/3. Javob: 1/3."
+  },
+  {
+   "usul_id": 316,
+   "usul": "Kasr asosli manfiy daraja (teskarisiga o'tish)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (2/3)⁻² ni hisoblang. Yechim: (2/3)⁻² = (3/2)² = 9/4. Javob: 9/4."
+  },
+  {
+   "usul_id": 326,
+   "usul": "Standart ko'rinishdagi sonlarni taqqoslash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3.2·10⁵ va 8.1·10⁴ dan qaysi katta? Yechim: 3.2·10⁵ = 320000, 8.1·10⁴ = 81000 ⇒ birinchisi katta. Javob: 3.2·10⁵."
+  },
+  {
+   "usul_id": 335,
+   "usul": "O'zgaruvchi ko'rsatkichli ifodani soddalashtirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 3^(n+1):3^(n−1) ni soddalashtiring. Yechim: 3^((n+1)−(n−1)) = 3² = 9. Javob: 9."
+  },
+  {
+   "usul_id": 317,
+   "usul": "Bir nechta xossani birga qo'llash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2⁵·2⁻³:2² ni hisoblang. Yechim: 2^(5−3−2) = 2⁰ = 1. Javob: 1."
+  },
+  {
+   "usul_id": 336,
+   "usul": "Manfiy ko'rsatkichli harfli ifodani soddalashtirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (a⁻²b³)⁻¹ ni soddalashtiring. Yechim: a²·b⁻³ = a²/b³. Javob: a²/b³."
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "_meta": {
+  "mavzu_id": 195,
+  "mavzu": "Logarifmik tenglamalar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 27
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 737,
+   "usul": "Logarifm ta'rifi log_a x=b ⇒ x=a^b",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: log_2(x)=5 ni yeching. Yechim: x=2^5=32. Javob: x=32."
+  },
+  {
+   "usul_id": 748,
+   "usul": "Yangi o'zgaruvchi t=log_a x (kvadrat tenglama)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (log_2 x)²−3·log_2 x+2=0 ni yeching. Yechim: t=log_2 x: t²−3t+2=0⇒t=1; t=2⇒log_2 x=1⇒x=2; log_2 x=2⇒x=4. Javob: x=2; x=4."
+  },
+  {
+   "usul_id": 756,
+   "usul": "Logarifm ODZ ini topish (ichki ifoda musbat)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: log_2(x−3) ifodaning ODZ ini toping. Yechim: x−3>0⇒x>3. Javob: x∈(3;+∞)."
+  },
+  {
+   "usul_id": 738,
+   "usul": "Ta'rif bo'yicha ichki ifodani topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: log_3(x−1)=2 ni yeching. Yechim: x−1=3²=9⇒x=10. Javob: x=10."
+  },
+  {
+   "usul_id": 749,
+   "usul": "t=lg x almashtirish (musbat va manfiy ildiz)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: lg²x−lg x−6=0 ni yeching. Yechim: t=lg x: t²−t−6=0⇒t=3; t=−2⇒x=10³=1000; x=10^(−2)=0.01. Javob: x=1000; x=0.01."
+  },
+  {
+   "usul_id": 757,
+   "usul": "Yig'indili tenglamada begona ildizni ODZ orqali chiqarish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_2(x−1)+log_2(x−2)=1 ni yeching. Yechim: log_2((x−1)(x−2))=1⇒x²−3x+2=2⇒x²−3x=0⇒x=0; x=3. ODZ x>2 ⇒ x=0 begona. Javob: x=3."
+  },
+  {
+   "usul_id": 739,
+   "usul": "Potensirlash log_a f=log_a g ⇒ f=g",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: log_5(2x−1)=log_5(x+4) ni yeching. Yechim: 2x−1=x+4⇒x=5 (ODZ da). Javob: x=5."
+  },
+  {
+   "usul_id": 750,
+   "usul": "Asosga ko'ra logarifm — umumiy asosga o'tish (bir necha had)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_4 x+log_16 x=3 ni yeching. Yechim: 2-asosga: (1/2)log_2 x+(1/4)log_2 x=3; t=log_2 x: (3/4)t=3⇒t=4⇒x=16. Tekshirish: log_4 16+log_16 16=2+1=3. Javob: x=16."
+  },
+  {
+   "usul_id": 758,
+   "usul": "Asos sharti a>0, a≠1 (o'zgaruvchi asos ODZ i)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_(x−1)(5) ifoda uchun ODZ ni toping. Yechim: x−1>0 va x−1≠1⇒x>1 va x≠2. Javob: x∈(1;2)∪(2;+∞)."
+  },
+  {
+   "usul_id": 740,
+   "usul": "Yig'indi xossasi log_a f+log_a g=log_a(fg)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_2(x)+log_2(x−2)=3 ni yeching. Yechim: log_2(x(x−2))=3⇒x²−2x=8⇒x²−2x−8=0⇒x=4; x=−2 (ODZ x>2 ⇒ rad). Javob: x=4."
+  },
+  {
+   "usul_id": 751,
+   "usul": "O'zaro teskari logarifmlar log_x b va log_b x",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log_x 2+log_2 x=5/2 ni yeching. Yechim: t=log_2 x, log_x 2=1/t: t+1/t=5/2⇒2t²−5t+2=0⇒t=2; t=1/2⇒x=4; x=√2. Javob: x=4; x=√2."
+  },
+  {
+   "usul_id": 759,
+   "usul": "Ikkala ildiz ham ODZ da (simmetrik yechim)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_2(x²−1)=3 ni yeching. Yechim: x²−1=8⇒x²=9⇒x=±3. ODZ x²−1>0 (|x|>1) ⇒ ikkalasi ham to'g'ri. Javob: x=3; x=−3."
+  },
+  {
+   "usul_id": 741,
+   "usul": "Ayirma xossasi log_a f−log_a g=log_a(f/g)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_3(x+6)−log_3(x)=1 ni yeching. Yechim: log_3((x+6)/x)=1⇒(x+6)/x=3⇒x+6=3x⇒x=3. Javob: x=3."
+  },
+  {
+   "usul_id": 752,
+   "usul": "Asosdagi noma'lum log_x b=c",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_x 3=2 ni yeching. Yechim: x²=3⇒x=√3 (x>0). Javob: x=√3."
+  },
+  {
+   "usul_id": 760,
+   "usul": "Bitta ildiz ODZ dan chiqib ketishi (asos yoki argument)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: lg(x²−4)=lg(3x) ni yeching. Yechim: x²−4=3x⇒x²−3x−4=0⇒x=4; x=−1. ODZ 3x>0 (x>0) ⇒ x=−1 rad. Javob: x=4."
+  },
+  {
+   "usul_id": 742,
+   "usul": "Daraja xossasi k·log_a x=log_a x^k",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2·log_2(x)=log_2(x+6) ni yeching. Yechim: log_2(x²)=log_2(x+6)⇒x²=x+6⇒x²−x−6=0⇒x=3; x=−2 (ODZ x>0 ⇒ rad). Javob: x=3."
+  },
+  {
+   "usul_id": 753,
+   "usul": "Bir nechta asos — geometrik yig'indi ko'rinishida",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_2 x+log_4 x+log_16 x=7 ni yeching. Yechim: t=log_2 x: t+t/2+t/4=7⇒(7/4)t=7⇒t=4⇒x=16. Javob: x=16."
+  },
+  {
+   "usul_id": 761,
+   "usul": "ODZ tufayli yechim yo'q (barcha ildiz begona)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log_2(x−4)=log_2(x²−16) ni yeching. Yechim: x−4=x²−16⇒x²−x−12=0⇒x=4; x=−3. ODZ x−4>0 (x>4) ⇒ x=4 (arg nol) va x=−3 rad. Javob: yechim yo'q."
+  },
+  {
+   "usul_id": 743,
+   "usul": "Logarifm qiymatini hisoblash (kasr asos)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: log_(1/2)(8) ni hisoblang. Yechim: (1/2)^c=8=2³⇒2^(−c)=2³⇒c=−3. Javob: −3."
+  },
+  {
+   "usul_id": 754,
+   "usul": "Turli asosli logarifmlarni tenglashtirish (potensirlash bilan)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: log_4(x+6)=log_2 x ni yeching. Yechim: log_4(x+6)=(1/2)log_2(x+6); (1/2)log_2(x+6)=log_2 x⇒log_2(x+6)=log_2 x²⇒x+6=x²⇒x²−x−6=0⇒x=3 (x=−2 rad). Javob: x=3."
+  },
+  {
+   "usul_id": 762,
+   "usul": "ODZ ni oldindan yozib, so'ng yechish (standart tartib)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_6(x)+log_6(x+1)=1 ni yeching. Yechim: ODZ x>0. log_6(x(x+1))=1⇒x²+x−6=0⇒x=2; x=−3 (ODZ rad). Javob: x=2."
+  },
+  {
+   "usul_id": 744,
+   "usul": "Asosdagi noma'lum log_x b=c ⇒ x=b^(1/c)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_x(27)=3 ni yeching. Yechim: x³=27⇒x=3. Javob: x=3."
+  },
+  {
+   "usul_id": 755,
+   "usul": "Ko'rsatkichda logarifm — t=a^(log) almashtirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (log_3 x)²+log_3 x−2=0 ni yeching. Yechim: t=log_3 x: t²+t−2=0⇒t=1; t=−2⇒x=3; x=3^(−2)=1/9. Javob: x=3; x=1/9."
+  },
+  {
+   "usul_id": 763,
+   "usul": "Kvadrat ostidagi argument — qo'sh ODZ sharti",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: lg(x−3)+lg(x−2)=lg(2) ni yeching. Yechim: (x−3)(x−2)=2⇒x²−5x+4=0⇒x=1; x=4. ODZ x>3 ⇒ x=1 rad. Javob: x=4."
+  },
+  {
+   "usul_id": 745,
+   "usul": "Asosiy ayniyat a^(log_a b)=b va log_a a^k=k",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 5^(log_5(7)) ni hisoblang. Yechim: asosiy logarifmik ayniyat bo'yicha 5^(log_5(7))=7. Javob: 7."
+  },
+  {
+   "usul_id": 746,
+   "usul": "Ikki logarifmni birlashtirib potensirlash (ayirma kvadratlar)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: log_2(x−1)+log_2(x+1)=3 ni yeching. Yechim: log_2(x²−1)=3⇒x²−1=8⇒x²=9⇒x=3 (ODZ x>1 ⇒ x=−3 rad). Javob: x=3."
+  },
+  {
+   "usul_id": 747,
+   "usul": "O'nlik logarifm (lg) bilan tenglama",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: lg(x)+lg(x−3)=1 ni yeching. Yechim: lg(x(x−3))=1⇒x²−3x=10⇒x²−3x−10=0⇒x=5; x=−2 (ODZ x>3 ⇒ rad). Javob: x=5."
+  }
+ ]
+}

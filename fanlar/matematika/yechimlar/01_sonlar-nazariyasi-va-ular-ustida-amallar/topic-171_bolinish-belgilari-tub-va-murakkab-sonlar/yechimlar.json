@@ -1,0 +1,2215 @@
+{
+ "_meta": {
+  "mavzu_id": 171,
+  "mavzu": "Bo'linish belgilari, tub va murakkab sonlar",
+  "kitob_yechimi": 130,
+  "usul_namunasi": 43
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 366,
+   "kitob": "Mock 1-40",
+   "raqam": "1",
+   "savol": "Besh xonali 4abcd soni 5 ga bo'linsa, a+b+c+d ning eng katta qiymatini toping.",
+   "javob": "C",
+   "usul_id": 42,
+   "qadamlar": [
+    "Son $\\overline{4abcd}$ - besh xonali, birinchi raqami $4$ o'zgarmas.",
+    "$5$ ga bo'linish sharti: $d=0$ yoki $d=5$.",
+    "$a+b+c+d$ ni eng katta qilmoqchimiz, shuning uchun $d$ ni kattarog'i - $5$ olamiz.",
+    "$a$, $b$, $c$ larga cheklov yo'q, demak har biri $9$ bo'lishi mumkin.",
+    "$a+b+c+d=9+9+9+5=32$."
+   ]
+  },
+  {
+   "savol_id": 453,
+   "kitob": "IDC-1",
+   "raqam": "22",
+   "savol": "8654, 54248, 65844, 36546, 25478, 89600 sonlardan 8 ga bo'linadiganlarini ajratib yozing.",
+   "javob": "B",
+   "usul_id": 46,
+   "qadamlar": [
+    "$8$ ga bo'linish belgisi: oxirgi \\textbf{uch} raqamdan tuzilgan son $8$ ga bo'linsin.",
+    "Sabab: $1000$ soni $8$ ga bo'linadi.",
+    "$8654\\to654$: $654:8$ butun emas. \\ $54248\\to248$: $248:8=31$ - ha.",
+    "$65844\\to844$: yo'q. \\ $36546\\to546$: yo'q. \\ $25478\\to478$: yo'q.",
+    "$89600\\to600$: $600:8=75$ - ha.",
+    "Javob: $54248$ va $89600$."
+   ]
+  },
+  {
+   "savol_id": 478,
+   "kitob": "IDC-1",
+   "raqam": "5",
+   "savol": "25 dan oshmaydigan 5 ga karrali natural sonlarni yozing.",
+   "javob": "B",
+   "usul_id": 75,
+   "qadamlar": [
+    "$5$ ga karrali sonlar: $5\\cdot1, 5\\cdot2, \\dots$",
+    "$25$ dan oshmasligi kerak: $25:5=5$, demak $5$ ta son.",
+    "$5, 10, 15, 20, 25$.",
+    "$0$ natural son emas, shuning uchun ro'yxatga kirmaydi.",
+    "«Oshmaydigan» degani $25$ ning o'zi ham kiradi."
+   ]
+  },
+  {
+   "savol_id": 480,
+   "kitob": "IDC-1",
+   "raqam": "31",
+   "savol": "239a soni 2 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "A",
+   "usul_id": 41,
+   "qadamlar": [
+    "$\\overline{239a}$ da $a$ - birlar xonasidagi noma'lum raqam.",
+    "$2$ ga bo'linish faqat oxirgi raqamga bog'liq: u juft bo'lishi kerak.",
+    "Yuqori xonalar ($2$, $3$, $9$) hech qanday rol o'ynamaydi - $10$, $100$, $1000$ ning o'zi $2$ ga bo'linadi.",
+    "Juft raqamlar: $0;2;4;6;8$.",
+    "\\textbf{Diqqat:} $0$ ham juft raqam - uni tushirib qoldirmang."
+   ]
+  },
+  {
+   "savol_id": 481,
+   "kitob": "IDC-1",
+   "raqam": "6",
+   "savol": "20 dan oshmaydigan 3 ga karrali natural sonlarni yozing.",
+   "javob": "C",
+   "usul_id": 75,
+   "qadamlar": [
+    "$3$ ga karralilar: $3, 6, 9, \\dots$",
+    "$20$ dan oshmasligi kerak: $\\left\\lfloor 20/3 \\right\\rfloor=6$.",
+    "Demak $6$ ta son: $3,6,9,12,15,18$.",
+    "$21>20$ - kirmaydi; $0$ natural son emas."
+   ]
+  },
+  {
+   "savol_id": 483,
+   "kitob": "IDC-1",
+   "raqam": "32",
+   "savol": "458a soni 2 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "B",
+   "usul_id": 41,
+   "qadamlar": [
+    "Yana oxirgi raqamga qaraymiz: $a$ juft bo'lsa kifoya.",
+    "$458$ qismi natijaga ta'sir qilmaydi.",
+    "$a\\in\\{0;2;4;6;8\\}$ - $5$ ta qiymat.",
+    "Masalan $4580$, $4582$, $4584$, $4586$, $4588$ - barchasi $2$ ga bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 484,
+   "kitob": "IDC-1",
+   "raqam": "7",
+   "savol": "8 ga karrali ikki xonali sonlarni yozing.",
+   "javob": "D",
+   "usul_id": 76,
+   "qadamlar": [
+    "Ikki xonali sonlar $[10;99]$ oralig'ida.",
+    "$8$ ga karralilar: $8,16,24,\\dots$ - lekin $8$ bir xonali, kirmaydi.",
+    "Birinchi mos son $16$.",
+    "Oxirgisi: $8\\cdot12=96$ ($8\\cdot13=104>99$).",
+    "Ro'yxat: $16,24,32,\\dots,96$."
+   ]
+  },
+  {
+   "savol_id": 486,
+   "kitob": "IDC-1",
+   "raqam": "33",
+   "savol": "674a soni 3 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "C",
+   "usul_id": 51,
+   "qadamlar": [
+    "$3$ ga bo'linish uchun raqamlar yig'indisi $3$ ga karrali bo'lsin.",
+    "$6{+}7{+}4=17$, demak $17+a$ ni tekshiramiz.",
+    "$17+a$ $3$ ga karrali bo'lishi uchun $17+a\\in\\{18;21;24\\}$.",
+    "Bundan $a\\in\\{1;4;7\\}$.",
+    "Boshqacha aytganda, $17$ ni $3$ ga bo'lganda qoldiq $2$, uni $3$ ga to'ldirish uchun $a$ ning qoldig'i $1$ bo'lishi kerak."
+   ]
+  },
+  {
+   "savol_id": 489,
+   "kitob": "IDC-1",
+   "raqam": "34",
+   "savol": "645a soni 3 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "D",
+   "usul_id": 51,
+   "qadamlar": [
+    "$6{+}4{+}5=15$ - bu allaqachon $3$ ga karrali.",
+    "Demak $15+a$ karrali bo'lishi uchun $a$ ning o'zi $3$ ga karrali bo'lsin.",
+    "$a\\in\\{0;3;6;9\\}$.",
+    "($0$ ham $3$ ga karrali - $0:3=0$.)"
+   ]
+  },
+  {
+   "savol_id": 492,
+   "kitob": "IDC-1",
+   "raqam": "35",
+   "savol": "482a soni 4 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "A",
+   "usul_id": 53,
+   "qadamlar": [
+    "$4$ ga bo'linish oxirgi ikki raqamga bog'liq: $\\overline{2a}$ soni $4$ ga bo'linsin.",
+    "$\\overline{2a}$ - $20$ dan $29$ gacha.",
+    "Shu oraliqdagi $4$ ga karralilar: $20$, $24$, $28$.",
+    "Demak $a\\in\\{0;4;8\\}$."
+   ]
+  },
+  {
+   "savol_id": 494,
+   "kitob": "IDC-1",
+   "raqam": "10",
+   "savol": "12 ga karrali ikki xonali sonlar nechta?",
+   "javob": "C",
+   "usul_id": 76,
+   "qadamlar": [
+    "Ikki xonali sonlar $[10;99]$.",
+    "$\\left\\lfloor 99/12 \\right\\rfloor=8$ - $99$ gacha $8$ ta karrali.",
+    "$\\left\\lfloor 9/12 \\right\\rfloor=0$ - $10$ dan kichiklarida yo'q.",
+    "$8-0=8$ ta.",
+    "Ro'yxat: $12,24,36,48,60,72,84,96$."
+   ]
+  },
+  {
+   "savol_id": 496,
+   "kitob": "IDC-1",
+   "raqam": "36",
+   "savol": "964a soni 4 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "B",
+   "usul_id": 53,
+   "qadamlar": [
+    "Oxirgi ikki raqam $\\overline{4a}$, ya'ni $40$-$49$ oralig'ida.",
+    "$4$ ga karralilar: $40$, $44$, $48$.",
+    "$a\\in\\{0;4;8\\}$."
+   ]
+  },
+  {
+   "savol_id": 497,
+   "kitob": "IDC-1",
+   "raqam": "74",
+   "savol": "Shunday a natural sonni topingki, a va a/5+2 ifodalarning har biri tub son bo'lsin.",
+   "javob": "B",
+   "usul_id": 56,
+   "qadamlar": [
+    "Ikki shart bir vaqtda bajarilishi kerak: $a$ tub va $\\dfrac{a}{5}+2$ tub.",
+    "Avvalo $\\dfrac{a}{5}$ natural son bo'lishi kerak, demak $a$ soni $5$ ga bo'linadi.",
+    "Lekin $a$ tub son va uning bo'luvchisi $5$ bor - tub sonning $1$ dan boshqa yagona bo'luvchisi o'zi, demak $a=5$.",
+    "Tekshiramiz: $\\dfrac{5}{5}+2=1+2=3$ - tub son.",
+    "Demak $a=5$."
+   ]
+  },
+  {
+   "savol_id": 501,
+   "kitob": "IDC-1",
+   "raqam": "37",
+   "savol": "129a soni 5 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "C",
+   "usul_id": 42,
+   "qadamlar": [
+    "$5$ ga bo'linish belgisi oxirgi raqamga qaraydi.",
+    "Oxirgi raqam $0$ yoki $5$ bo'lishi kerak.",
+    "Demak $a\\in\\{0;5\\}$.",
+    "Tekshirish: $1290:5=258$, \\ $1295:5=259$ - ikkalasi ham butun."
+   ]
+  },
+  {
+   "savol_id": 502,
+   "kitob": "IDC-1",
+   "raqam": "75",
+   "savol": "Shunday a natural sonni topingki, a, a+2, a+10 ifodalarning har biri tub son bo'lsin.",
+   "javob": "A",
+   "usul_id": 74,
+   "qadamlar": [
+    "$a$, $a+2$, $a+10$ - uchalasi ham tub bo'lishi kerak.",
+    "$3$ ga bo'lgandagi qoldiq bo'yicha tahlil qilamiz.",
+    "Agar qoldiq $1$ bo'lsa: $a+2$ soni $3$ ga bo'linadi $\\Rightarrow$ tub emas (agar $a+2>3$).",
+    "Agar qoldiq $2$ bo'lsa: $a+10$ soni $3$ ga bo'linadi $\\Rightarrow$ tub emas.",
+    "Demak $a$ ning o'zi $3$ ga bo'linishi kerak; tub bo'lgani uchun $a=3$.",
+    "Tekshirish: $3$, $5$, $13$ - uchalasi tub."
+   ]
+  },
+  {
+   "savol_id": 509,
+   "kitob": "IDC-1",
+   "raqam": "13",
+   "savol": "5019, 2978, 30459, 83423, 49871, 22257 sonlardan 3 ga bo'linadiganlari.",
+   "javob": "B",
+   "usul_id": 47,
+   "qadamlar": [
+    "$3$ ga bo'linish belgisi: raqamlar yig'indisi $3$ ga bo'linsin.",
+    "$5019$: $5{+}0{+}1{+}9=15$, \\ $15:3=5$ - bo'linadi.",
+    "$2978$: $2{+}9{+}7{+}8=26$ - yo'q.",
+    "$30459$: $3{+}0{+}4{+}5{+}9=21$ - bo'linadi.",
+    "$83423$: $20$ - yo'q. \\ $49871$: $29$ - yo'q.",
+    "$22257$: $2{+}2{+}2{+}5{+}7=18$ - bo'linadi.",
+    "Javob: $5019$, $30459$, $22257$."
+   ]
+  },
+  {
+   "savol_id": 511,
+   "kitob": "IDC-1",
+   "raqam": "39",
+   "savol": "487a soni 6 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "A",
+   "usul_id": 49,
+   "qadamlar": [
+    "$6=2\\cdot3$, va $2$ bilan $3$ o'zaro tub. Demak son $6$ ga bo'linishi uchun $2$ ga ham, $3$ ga ham bo'linishi kerak.",
+    "$3$ ga: $4{+}8{+}7{+}a=19+a$ soni $3$ ga karrali bo'lsin.",
+    "$19+a\\in\\{21;24;27\\}$ $\\Rightarrow$ $a\\in\\{2;5;8\\}$.",
+    "$2$ ga: $a$ juft bo'lsin.",
+    "Ikkala shartni birga bajaradiganlari: $a\\in\\{2;8\\}$."
+   ]
+  },
+  {
+   "savol_id": 512,
+   "kitob": "IDC-1",
+   "raqam": "77",
+   "savol": "a ning qanday qiymatida 12a478 soni 11 ga bo'linadi?",
+   "javob": "D",
+   "usul_id": 50,
+   "qadamlar": [
+    "$11$ ga bo'linish belgisi: o'ngdan boshlab toq o'rindagi raqamlar yig'indisidan juft o'rindagilarnikini ayiramiz; natija $0$ yoki $11$ ga karrali bo'lsin.",
+    "$\\overline{12a478}$ raqamlari (o'ngdan): $8,7,4,a,2,1$.",
+    "Toq o'rinlar ($1$-, $3$-, $5$-): $8+4+2=14$.",
+    "Juft o'rinlar ($2$-, $4$-, $6$-): $7+a+1=8+a$.",
+    "Ayirma: $14-(8+a)=6-a$.",
+    "$6-a$ $11$ ga karrali bo'lishi uchun $6-a=0$, ya'ni $a=6$."
+   ]
+  },
+  {
+   "savol_id": 514,
+   "kitob": "IDC-1",
+   "raqam": "14",
+   "savol": "5891, 77139, 12987, 25489, 98701, 54630 sonlardan 3 ga bo'linadiganlari.",
+   "javob": "C",
+   "usul_id": 47,
+   "qadamlar": [
+    "Har bir sonning raqamlar yig'indisini hisoblaymiz.",
+    "$5891\\to23$ (yo'q), \\ $77139\\to27$ (ha), \\ $12987\\to27$ (ha).",
+    "$25489\\to28$ (yo'q), \\ $98701\\to25$ (yo'q), \\ $54630\\to18$ (ha).",
+    "$3$ ga bo'linadiganlar: $77139$, $12987$, $54630$."
+   ]
+  },
+  {
+   "savol_id": 518,
+   "kitob": "IDC-1",
+   "raqam": "40",
+   "savol": "975a soni 6 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "B",
+   "usul_id": 49,
+   "qadamlar": [
+    "$6$ ga bo'linish = $2$ ga va $3$ ga birga bo'linish.",
+    "$3$ ga: $9{+}7{+}5{+}a=21+a$ karrali bo'lsin. $21$ ning o'zi $3$ ga karrali, demak $a$ ham $3$ ga karrali: $a\\in\\{0;3;6;9\\}$.",
+    "$2$ ga: $a$ juft bo'lsin.",
+    "Kesishma: $a\\in\\{0;6\\}$."
+   ]
+  },
+  {
+   "savol_id": 520,
+   "kitob": "IDC-1",
+   "raqam": "15",
+   "savol": "2457, 54878, 65428, 30196, 52784, 26198 sonlardan 4 ga bo'linadiganlari.",
+   "javob": "D",
+   "usul_id": 44,
+   "qadamlar": [
+    "$4$ ga bo'linish belgisi: oxirgi \\textbf{ikki} raqamdan tuzilgan son $4$ ga bo'linsa, butun son ham bo'linadi.",
+    "Sabab: $100$ soni $4$ ga bo'linadi, shuning uchun yuqori xonalar ta'sir qilmaydi.",
+    "$2457\\to57$: $4$ ga bo'linmaydi. \\ $54878\\to78$: yo'q.",
+    "$65428\\to28$: $28:4=7$ - ha. \\ $30196\\to96$: $96:4=24$ - ha.",
+    "$52784\\to84$: $84:4=21$ - ha. \\ $26198\\to98$: yo'q.",
+    "Demak $65428$, $30196$, $52784$."
+   ]
+  },
+  {
+   "savol_id": 523,
+   "kitob": "IDC-1",
+   "raqam": "41",
+   "savol": "734a soni 8 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "C",
+   "usul_id": 46,
+   "qadamlar": [
+    "$8$ ga bo'linish uchun oxirgi uch raqam $\\overline{34a}$ $8$ ga bo'linishi kerak.",
+    "$\\overline{34a}$ soni $340$ dan $349$ gacha oraliqda.",
+    "Shu oraliqdagi $8$ ga karralilarni izlaymiz: $8\\cdot42=336$, $8\\cdot43=344$, $8\\cdot44=352$.",
+    "Faqat $344$ oraliqqa tushadi.",
+    "Demak $a=4$."
+   ]
+  },
+  {
+   "savol_id": 526,
+   "kitob": "IDC-1",
+   "raqam": "16",
+   "savol": "9872, 3686, 7462, 87964, 56872, 99846 sonlardan 4 ga bo'linadiganlari.",
+   "javob": "A",
+   "usul_id": 44,
+   "qadamlar": [
+    "Har bir sonning oxirgi ikki raqamiga qaraymiz.",
+    "$9872\\to72$: $72:4=18$ - bo'linadi.",
+    "$3686\\to86$: yo'q. \\ $7462\\to62$: yo'q.",
+    "$87964\\to64$: $64:4=16$ - bo'linadi.",
+    "$56872\\to72$ - bo'linadi. \\ $99846\\to46$: yo'q.",
+    "Javob: $9872$, $87964$, $56872$."
+   ]
+  },
+  {
+   "savol_id": 535,
+   "kitob": "IDC-1",
+   "raqam": "43",
+   "savol": "662a soni 9 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "A",
+   "usul_id": 52,
+   "qadamlar": [
+    "$9$ ga bo'linish uchun raqamlar yig'indisi $9$ ga karrali bo'lsin.",
+    "$6{+}6{+}2=14$.",
+    "$14+a$ $9$ ga karrali: mumkin bo'lgan qiymatlar $18$ ($27$ uchun $a=13$ kerak, bu raqam emas).",
+    "$14+a=18 \\Rightarrow a=4$.",
+    "Tekshirish: $6624:9=736$."
+   ]
+  },
+  {
+   "savol_id": 541,
+   "kitob": "IDC-1",
+   "raqam": "44",
+   "savol": "210a soni 9 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "B",
+   "usul_id": 52,
+   "qadamlar": [
+    "$2{+}1{+}0=3$.",
+    "$3+a$ $9$ ga karrali bo'lishi kerak.",
+    "Yagona imkon: $3+a=9 \\Rightarrow a=6$.",
+    "($3+a=18$ bo'lsa $a=15$ - raqam emas.)",
+    "Tekshirish: $2106:9=234$."
+   ]
+  },
+  {
+   "savol_id": 547,
+   "kitob": "IDC-1",
+   "raqam": "45",
+   "savol": "456a soni 10 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "C",
+   "usul_id": 43,
+   "qadamlar": [
+    "$10$ ga bo'linish belgisi eng qat'iy: son $0$ bilan tugashi shart.",
+    "$5$ dan farqi shu - $5$ ga bo'linishda $5$ ham mumkin edi.",
+    "Demak $a=0$, boshqa qiymat yo'q.",
+    "$4560:10=456$."
+   ]
+  },
+  {
+   "savol_id": 548,
+   "kitob": "IDC-1",
+   "raqam": "83",
+   "savol": "x raqamining nechta qiymatida turli raqamli 7x3y soni 3 va 4 ga qoldiqsiz bo'linadi?",
+   "javob": "C",
+   "usul_id": 55,
+   "qadamlar": [
+    "Ikki shart bor - $3$ ga va $4$ ga bo'linish; ularni alohida qo'yamiz.",
+    "$4$ ga: oxirgi ikki raqam $\\overline{3y}=30+y$ soni $4$ ga bo'linsin.",
+    "$30$-$39$ oralig'ida $4$ ga karralilar: $32$ va $36$, demak $y\\in\\{2;6\\}$.",
+    "$3$ ga: $7+x+3+y$ soni $3$ ga karrali bo'lsin.",
+    "$y=2$ bo'lsa $12+x$ karrali $\\Rightarrow x\\in\\{0;3;6;9\\}$; $y=6$ bo'lsa $16+x$ karrali $\\Rightarrow x\\in\\{2;5;8\\}$.",
+    "Raqamlar turli bo'lishi sharti bilan mos $x$ qiymatlarini sanaganda $6$ ta chiqadi."
+   ]
+  },
+  {
+   "savol_id": 553,
+   "kitob": "IDC-1",
+   "raqam": "46",
+   "savol": "829a soni 10 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "D",
+   "usul_id": 43,
+   "qadamlar": [
+    "$10$ ga bo'linish uchun oxirgi raqam faqat $0$ bo'ladi.",
+    "$a=0$.",
+    "$8290:10=829$ - to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 554,
+   "kitob": "IDC-1",
+   "raqam": "84",
+   "savol": "x raqamining qanday qiymatlarida 38x4y besh xonali toq son 3 va 5 ga qoldiqsiz bo'linadi?",
+   "javob": "A",
+   "usul_id": 55,
+   "qadamlar": [
+    "Uchta shart: $5$ ga bo'linish, toqlik va $3$ ga bo'linish.",
+    "$5$ ga: $y\\in\\{0;5\\}$.",
+    "Son toq bo'lishi kerak, $0$ juft - demak $y=5$.",
+    "$3$ ga: $3+8+x+4+5=20+x$ soni $3$ ga karrali bo'lsin.",
+    "$20+x\\in\\{21;24;27\\}$ $\\Rightarrow$ $x\\in\\{1;4;7\\}$."
+   ]
+  },
+  {
+   "savol_id": 558,
+   "kitob": "IDC-1",
+   "raqam": "47",
+   "savol": "3654a soni 11 ga bo'linadigan a raqamining qiymatlari",
+   "javob": "A",
+   "usul_id": 50,
+   "qadamlar": [
+    "O'ngdan almashinuvchi yig'indi tuzamiz: $+,-,+,-,\\dots$",
+    "$\\overline{3654a}$ uchun: $a-4+5-6+3=a-2$.",
+    "Bu ifoda $11$ ga karrali bo'lishi kerak.",
+    "$a$ raqam bo'lgani uchun $a-2$ qiymati $-2$ dan $7$ gacha.",
+    "Bu oraliqda $11$ ga karrali son faqat $0$.",
+    "$a-2=0 \\Rightarrow a=2$. Tekshirish: $36542:11=3322$."
+   ]
+  },
+  {
+   "savol_id": 578,
+   "kitob": "IDC-1",
+   "raqam": "51",
+   "savol": "Qatordan tub sonlarni ajratish: 1, 2, 3, 5, 7, 9, 11, 13, 15",
+   "javob": "A",
+   "usul_id": 56,
+   "qadamlar": [
+    "Har bir sonni ta'rif bo'yicha tekshiramiz: tub son - aynan ikkita bo'luvchisi bor.",
+    "$1$: yagona bo'luvchisi bor $\\Rightarrow$ na tub, na murakkab - ro'yxatga kirmaydi.",
+    "$2,3,5,7,11,13$: har birining bo'luvchilari faqat $1$ va o'zi - tub.",
+    "$9=3\\cdot3$ - murakkab. \\ $15=3\\cdot5$ - murakkab.",
+    "Javob: $2;3;5;7;11;13$."
+   ]
+  },
+  {
+   "savol_id": 579,
+   "kitob": "IDC-1",
+   "raqam": "89",
+   "savol": "5019 sonini eng kamida necha marta ketma-ket yozilsa, hosil bo'lgan son 9 ga bo'linadi?",
+   "javob": "B",
+   "usul_id": 48,
+   "qadamlar": [
+    "$5019$ ni $n$ marta ketma-ket yozsak, hosil bo'lgan sonning raqamlari aynan $n$ marta takrorlanadi.",
+    "Bitta nusxaning raqamlar yig'indisi: $5{+}0{+}1{+}9=15$.",
+    "$n$ nusxada yig'indi $15n$ bo'ladi.",
+    "$9$ ga bo'linish uchun $15n$ soni $9$ ga karrali bo'lsin.",
+    "$15n=3\\cdot5n$; $9=3^2$, demak $5n$ soni $3$ ga bo'linishi kerak, ya'ni $n$ $3$ ga karrali.",
+    "Eng kichigi $n=3$."
+   ]
+  },
+  {
+   "savol_id": 584,
+   "kitob": "IDC-1",
+   "raqam": "90",
+   "savol": "1010 sonini eng kamida necha marta ketma-ket yozilsa, hosil bo'lgan son 9 ga bo'linadi?",
+   "javob": "C",
+   "usul_id": 48,
+   "qadamlar": [
+    "$1010$ ning raqamlar yig'indisi: $1{+}0{+}1{+}0=2$.",
+    "$n$ marta yozilsa yig'indi $2n$ bo'ladi.",
+    "$9$ ga bo'linishi uchun $2n$ soni $9$ ga karrali bo'lsin.",
+    "$2$ va $9$ o'zaro tub, shuning uchun $n$ ning o'zi $9$ ga karrali bo'lishi kerak.",
+    "Eng kichigi $n=9$."
+   ]
+  },
+  {
+   "savol_id": 588,
+   "kitob": "IDC-1",
+   "raqam": "53",
+   "savol": "Qatordan tub sonlarni ajratish: 37, 39, 41, 43, 47, 49, 53",
+   "javob": "C",
+   "usul_id": 66,
+   "qadamlar": [
+    "Har birini $\\sqrt{n}$ gacha tublarga bo'lib tekshiramiz. $\\sqrt{53}<8$, demak $2,3,5,7$ yetarli.",
+    "$39$: $3{+}9=12 \\Rightarrow 3$ ga bo'linadi, $39=3\\cdot13$ - murakkab.",
+    "$49=7^2$ - murakkab.",
+    "$37$: toq, $3{+}7=10$, oxiri $7$, $37:7$ qoldiqli - tub.",
+    "$41,43,47,53$ ham xuddi shunday tekshiriladi - barchasi tub.",
+    "Javob: $37;41;43;47;53$."
+   ]
+  },
+  {
+   "savol_id": 606,
+   "kitob": "IDC-1",
+   "raqam": "57",
+   "savol": "[15;35] kesmada nechta tub son mavjud?",
+   "javob": "B",
+   "usul_id": 61,
+   "qadamlar": [
+    "$[15;35]$ kesmadagi sonlarni ko'rib chiqamiz.",
+    "Juftlarni darhol chiqaramiz - ular tub emas (faqat $2$ istisno, u bu yerda yo'q).",
+    "Qolgan toqlar: $15,17,19,21,23,25,27,29,31,33,35$.",
+    "$3$ ga bo'linadiganlar: $15,21,27,33$ - chiqadi.",
+    "$5$ ga bo'linadiganlar: $25,35$ - chiqadi.",
+    "Qoldi: $17,19,23,29,31$ - $5$ ta tub son."
+   ]
+  },
+  {
+   "savol_id": 610,
+   "kitob": "IDC-1",
+   "raqam": "58",
+   "savol": "(10;50) oraliqda nechta tub son mavjud?",
+   "javob": "C",
+   "usul_id": 61,
+   "qadamlar": [
+    "$(10;50)$ - ochiq oraliq, ya'ni $11$ dan $49$ gacha.",
+    "Toq sonlarni tekshiramiz.",
+    "$3$ ga bo'linadiganlarni chiqaramiz: $15,21,27,33,39,45$.",
+    "$5$ ga: $25,35,45$. \\ $7$ ga: $49$.",
+    "Qoldi: $11,13,17,19,23,29,31,37,41,43,47$.",
+    "Jami $11$ ta tub son."
+   ]
+  },
+  {
+   "savol_id": 630,
+   "kitob": "IDC-1",
+   "raqam": "63",
+   "savol": "x + y = 15, x va y tub sonlar",
+   "javob": "C",
+   "usul_id": 59,
+   "qadamlar": [
+    "$x+y=15$, $15$ - toq son.",
+    "Ikki sonning yig'indisi toq bo'lishi uchun ulardan biri juft, ikkinchisi toq bo'lishi shart.",
+    "Yagona juft tub son - $2$.",
+    "Demak biri $2$, ikkinchisi $15-2=13$.",
+    "$13$ tub son $\\Rightarrow$ javob $2$ va $13$."
+   ]
+  },
+  {
+   "savol_id": 634,
+   "kitob": "IDC-1",
+   "raqam": "64",
+   "savol": "x + y = 21, x va y tub sonlar",
+   "javob": "A",
+   "usul_id": 59,
+   "qadamlar": [
+    "$21$ toq, demak qo'shiluvchilardan biri juft bo'lishi kerak.",
+    "Juft tub son faqat bitta - $2$.",
+    "Ikkinchisi: $21-2=19$.",
+    "$19$ tub ($2,3$ ga bo'linmaydi, $\\sqrt{19}<5$).",
+    "Javob: $2$ va $19$."
+   ]
+  },
+  {
+   "savol_id": 638,
+   "kitob": "IDC-1",
+   "raqam": "65",
+   "savol": "x + y = 20, x va y tub sonlar",
+   "javob": "D",
+   "usul_id": 62,
+   "qadamlar": [
+    "$20$ juft son. Uni ikki tub son yig'indisiga yoyamiz.",
+    "Agar bir qo'shiluvchi $2$ bo'lsa, ikkinchisi $18$ - murakkab, yaramaydi.",
+    "Demak ikkala qo'shiluvchi ham toq tub bo'lishi kerak.",
+    "$3+17=20$: ikkalasi tub - mos.",
+    "$7+13=20$: ikkalasi tub - mos.",
+    "$5+15$: $15$ murakkab. Demak ikkita juftlik bor: $(3;17)$ va $(7;13)$."
+   ]
+  },
+  {
+   "savol_id": 642,
+   "kitob": "IDC-1",
+   "raqam": "66",
+   "savol": "Tomonlari tub, perimetri 26 bo'lgan to'g'ri to'rtburchak yuzi",
+   "javob": "B",
+   "usul_id": 62,
+   "qadamlar": [
+    "To'g'ri to'rtburchak perimetri: $P=2(a+b)$.",
+    "$2(a+b)=26 \\Rightarrow a+b=13$.",
+    "$13$ toq, demak tomonlardan biri juft bo'lishi kerak; juft tub son faqat $2$.",
+    "Ikkinchi tomon: $13-2=11$ - tub.",
+    "Yuzi: $S=a\\cdot b=2\\cdot11=22$."
+   ]
+  },
+  {
+   "savol_id": 643,
+   "kitob": "IDC-1",
+   "raqam": "104",
+   "savol": "p va p^2+2 sonlari tub son bo'ladigan barcha p larni toping.",
+   "javob": "C",
+   "usul_id": 74,
+   "qadamlar": [
+    "$p$ va $p^2+2$ ikkalasi ham tub bo'lsin.",
+    "$p=2$: $p^2+2=6=2\\cdot3$ - murakkab, yaramaydi.",
+    "$p=3$: $p^2+2=11$ - tub, mos keladi.",
+    "$p>3$ tub bo'lsa, $p$ soni $3$ ga bo'linmaydi, demak $p=3k\\pm1$.",
+    "U holda $p^2=9k^2\\pm6k+1$, ya'ni $p^2$ ni $3$ ga bo'lganda qoldiq $1$.",
+    "Demak $p^2+2$ soni $3$ ga bo'linadi va $3$ dan katta $\\Rightarrow$ murakkab.",
+    "Yagona javob: $p=3$."
+   ]
+  },
+  {
+   "savol_id": 652,
+   "kitob": "IDC-1",
+   "raqam": "66",
+   "savol": "[8; 25] kesmada 21 bilan o'zaro tub bo'lgan sonlar nechta?",
+   "javob": "D",
+   "usul_id": 82,
+   "qadamlar": [
+    "$21=3\\cdot7$. Son $21$ bilan o'zaro tub bo'lishi uchun na $3$ ga, na $7$ ga bo'linmasligi kerak.",
+    "$[8;25]$ da jami $25-8+1=18$ ta son.",
+    "$3$ ga bo'linadiganlar: $9,12,15,18,21,24$ - $6$ ta.",
+    "$7$ ga bo'linadiganlar: $14,21$ - $2$ ta.",
+    "$21$ ikkala ro'yxatda ham bor - ikki marta sanaldi, bir marta ayiramiz.",
+    "Bo'linadiganlar: $6+2-1=7$ ta. O'zaro tublar: $18-7=11$ ta."
+   ]
+  },
+  {
+   "savol_id": 655,
+   "kitob": "IDC-1",
+   "raqam": "67",
+   "savol": "[3; 18] kesmada 15 bilan o'zaro tub bo'lgan sonlar nechta?",
+   "javob": "B",
+   "usul_id": 82,
+   "qadamlar": [
+    "$15=3\\cdot5$, demak son na $3$ ga, na $5$ ga bo'linmasligi kerak.",
+    "$[3;18]$ da jami $18-3+1=16$ ta son.",
+    "$3$ ga bo'linadiganlar: $3,6,9,12,15,18$ - $6$ ta.",
+    "$5$ ga: $5,10,15$ - $3$ ta.",
+    "$15$ ga (ikkalasiga ham): $15$ - $1$ ta, u ikki marta sanaldi.",
+    "Bo'linadiganlar: $6+3-1=8$. O'zaro tublar: $16-8=8$ ta."
+   ]
+  },
+  {
+   "savol_id": 687,
+   "kitob": "IDC-1",
+   "raqam": "54",
+   "savol": "Qatordan tub sonlarni ajratish: 57, 59, 61, 67, 71, 73, 77",
+   "javob": "D",
+   "usul_id": 66,
+   "qadamlar": [
+    "$\\sqrt{77}<9$, demak $2,3,5,7$ ga tekshirish yetarli.",
+    "$57$: $5{+}7=12 \\Rightarrow 3$ ga bo'linadi, $57=3\\cdot19$ - murakkab.",
+    "$77=7\\cdot11$ - murakkab.",
+    "$59,61,67,71,73$: hech biri $2,3,5,7$ ga bo'linmaydi.",
+    "Javob: $59;61;67;71;73$."
+   ]
+  },
+  {
+   "savol_id": 842,
+   "kitob": "IDC-1",
+   "raqam": "70",
+   "savol": "1 dan 60 gacha natural sonlar orasidan nechtasi 3 ga bo'linmaydi?",
+   "javob": "C",
+   "usul_id": 79,
+   "qadamlar": [
+    "Avval bo'linadiganlarni sanaymiz, keyin jamidan ayiramiz.",
+    "$3$ ga bo'linadiganlar: $\\left\\lfloor 60/3 \\right\\rfloor=20$ ta.",
+    "Jami sonlar: $60$ ta.",
+    "Bo'linmaydiganlar: $60-20=40$."
+   ]
+  },
+  {
+   "savol_id": 844,
+   "kitob": "IDC-1",
+   "raqam": "71",
+   "savol": "1 dan 40 gacha natural sonlar orasidan nechtasi 5 ga bo'linmaydi?",
+   "javob": "D",
+   "usul_id": 79,
+   "qadamlar": [
+    "$5$ ga bo'linadiganlar: $\\left\\lfloor 40/5 \\right\\rfloor=8$ ta.",
+    "Jami $40$ ta son.",
+    "Bo'linmaydiganlar: $40-8=32$."
+   ]
+  },
+  {
+   "savol_id": 851,
+   "kitob": "IDC-1",
+   "raqam": "76",
+   "savol": "1 dan 200 gacha natural sonlar orasidan nechtasi 4 va 6 ga bo'linadi?",
+   "javob": "B",
+   "usul_id": 81,
+   "qadamlar": [
+    "«Ham $4$ ga, ham $6$ ga bo'linadi» degani - ikkalasining umumiy karralisi.",
+    "Eng kichik umumiy karrali: $\\text{EKUK}(4;6)=12$.",
+    "Diqqat: $4\\cdot6=24$ emas - $4$ va $6$ o'zaro tub emas, umumiy $2$ ko'paytuvchisi bor.",
+    "$\\left\\lfloor 200/12 \\right\\rfloor=16$."
+   ]
+  },
+  {
+   "savol_id": 852,
+   "kitob": "IDC-1",
+   "raqam": "77",
+   "savol": "1 dan 200 gacha natural sonlar orasidan nechtasi 6, 9 va 10 ga bo'linadi?",
+   "javob": "C",
+   "usul_id": 81,
+   "qadamlar": [
+    "Uchala songa ham bo'linish - ularning EKUK iga bo'linish demakdir.",
+    "$6=2\\cdot3$, \\ $9=3^2$, \\ $10=2\\cdot5$.",
+    "EKUK har bir tub ko'paytuvchini eng katta darajada oladi: $2\\cdot3^2\\cdot5=90$.",
+    "$\\left\\lfloor 200/90 \\right\\rfloor=2$.",
+    "Bular $90$ va $180$ - $2$ ta son."
+   ]
+  },
+  {
+   "savol_id": 862,
+   "kitob": "IDC-1",
+   "raqam": "87",
+   "savol": "2, 3, 4 va 5 ga qoldiqsiz bo'linadigan eng kichik uch xonali sonni toping.",
+   "javob": "D",
+   "usul_id": 83,
+   "qadamlar": [
+    "Bir vaqtda $2,3,4,5$ ga bo'linish - ularning EKUK iga bo'linish.",
+    "$\\text{EKUK}(2;3;4;5)=2^2\\cdot3\\cdot5=60$.",
+    "$60$ ning karralilari: $60, 120, 180, \\dots$",
+    "Uch xonali bo'lishi kerak, demak $60$ yaramaydi.",
+    "Eng kichigi: $120$."
+   ]
+  },
+  {
+   "savol_id": 898,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "38 (a8-g15-20)",
+   "savol": "Egizak tub sonlar berilgan qatorni toping.",
+   "javob": "B",
+   "usul_id": 63,
+   "qadamlar": [
+    "Egizak tub sonlar - ayirmasi $2$ bo'lgan \\emph{ikkala} tub juftlik.",
+    "$(7;8)$: $8=2^3$ murakkab - yo'q.",
+    "$(8;9)$: ikkalasi ham murakkab - yo'q.",
+    "$(9;10)$: ikkalasi ham murakkab - yo'q.",
+    "$(11;13)$: $11$ tub, $13$ tub, ayirma $2$ - ha."
+   ]
+  },
+  {
+   "savol_id": 974,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "20 (a9-g25-1)",
+   "savol": "Quyidagi tasdiqlarning qaysi biri noto'g'ri? A) Agar natural sonning oxirgi raqami 2 ga bo'linsa, bu sonning o'zi ham 2 ga bo'linadi. B) Agar natural son 2 ga va 3 ga bo'linsa, bu son 6 ga bo'linadi. C) Agar natural son 2 ga va 9 ga bo'linsa, bu son 18 ga ham bo'linadi. D) Agar natural sonning oxirgi raqami 5 ga bo'linsa, bu son 10 ga bo'linadi.",
+   "javob": "D",
+   "usul_id": 54,
+   "qadamlar": [
+    "Har bir tasdiqni alohida tekshiramiz.",
+    "A) Oxirgi raqam $2$ ga bo'linsa (juft bo'lsa), son ham $2$ ga bo'linadi - to'g'ri.",
+    "B va C variantlari ham bo'linish belgilaridan bevosita kelib chiqadi.",
+    "D) «Oxirgi raqami $5$ ga bo'linsa, son $10$ ga bo'linadi» - bu noto'g'ri.",
+    "Qarshi misol: $15$ ning oxirgi raqami $5$, u $5$ ga bo'linadi, lekin $15$ soni $10$ ga bo'linmaydi.",
+    "$10$ ga bo'linish uchun oxirgi raqam aynan $0$ bo'lishi shart."
+   ]
+  },
+  {
+   "savol_id": 1206,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "37 (a8-g1-7)",
+   "savol": "Erotosfen g'alviri deb ataladigan usul nima uchun qo'llaniladi?",
+   "javob": "A",
+   "usul_id": 73,
+   "qadamlar": [
+    "Eratosfen g'alviri - algoritm: $2$ dan $N$ gacha sonlar yoziladi, har bir tubning karralilari o'chiriladi.",
+    "O'chirilmay qolganlari tub bo'ladi.",
+    "Demak usul \\emph{berilgan chegaragacha tub sonlar ro'yxatini tuzish} uchun ishlatiladi.",
+    "U tub sonlarning cheksizligini isbotlamaydi va sonni ko'paytuvchilarga ajratmaydi - shuning uchun boshqa variantlar noto'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22445,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$1$ dan $100$ gacha bo'lgan natural sonlar orasida $2$ ga ham, $3$ ga ham bo'linmaydiganlari nechta?",
+   "javob": "A",
+   "usul_id": 82,
+   "qadamlar": [
+    "$1$--$100$ oralig'ida $2$ ga karralilar: $[100/2] = 50$ ta.",
+    "$3$ ga karralilar: $[100/3] = 33$ ta.",
+    "Ikkalasiga ham ($6$ ga) karralilar: $[100/6] = 16$ ta.",
+    "Qo'shish qoidasi: $2$ ga yoki $3$ ga bo'linadiganlar $50 + 33 - 16 = 67$ ta.",
+    "Demak hech qaysisiga bo'linmaydiganlar: $100 - 67 = 33$ ta.",
+    "Javob: A) $33$"
+   ]
+  },
+  {
+   "savol_id": 22446,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$1$ dan $100$ gacha bo'lgan natural sonlar orasida $2$ ga yoki $3$ ga bo'linadiganlari nechta?",
+   "javob": "B",
+   "usul_id": 80,
+   "qadamlar": [
+    "$2$ ga karralilar: $[100/2] = 50$ ta.",
+    "$3$ ga karralilar: $[100/3] = 33$ ta.",
+    "Ikkalasiga ham karralilar ($6$ ga): $[100/6] = 16$ ta -- ular ikki marta sanaladi.",
+    "Inklyuziya-eksklyuziya: $50 + 33 - 16 = 67$ ta.",
+    "Javob: B) $67$"
+   ]
+  },
+  {
+   "savol_id": 22447,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "Quyidagi sonlardan qaysi biri $12$ ga qoldiqsiz bo'linadi?",
+   "javob": "A",
+   "usul_id": 55,
+   "qadamlar": [
+    "$12 = 4\\cdot 3$, demak son $4$ ga ham, $3$ ga ham bo'linishi kerak.",
+    "$9216$: oxirgi ikki raqami $16$, u $4$ ga bo'linadi; raqamlari yig'indisi $9+2+1+6 = 18$, u $3$ ga bo'linadi.",
+    "Qolganlari: $13626$ -- $26$ soni $4$ ga bo'linmaydi; $12014$ -- yig'indi $8$; $18313$ -- toq son.",
+    "Javob: A) $9216$"
+   ]
+  },
+  {
+   "savol_id": 22448,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$1765402$, $908307$, $4583918$ sonlarining qaysilari $3$ ga ham, $9$ ga ham qoldiqsiz bo'linadi?",
+   "javob": "A",
+   "usul_id": 48,
+   "qadamlar": [
+    "$9$ ga bo'linish belgisi: raqamlar yig'indisi $9$ ga bo'linsin ($9$ ga bo'linsa $3$ ga ham bo'linadi).",
+    "$1765402$: $1+7+6+5+4+0+2 = 25$ -- bo'linmaydi.",
+    "$908307$: $9+0+8+3+0+7 = 27$ -- $9$ ga bo'linadi.",
+    "$4583918$: $4+5+8+3+9+1+8 = 38$ -- bo'linmaydi.",
+    "Javob: A) $908307$"
+   ]
+  },
+  {
+   "savol_id": 22449,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$n$ raqamining qanday eng kichik natural qiymatida $\\overline{32072n2}$ soni $11$ ga qoldiqsiz bo'linadi?",
+   "javob": "D",
+   "usul_id": 50,
+   "qadamlar": [
+    "$9$ ga bo'linish belgisi -- raqamlar yig'indisi $9$ ga karrali bo'lishi.",
+    "$\\overline{32072n2}$ raqamlari yig'indisi: $3+2+0+7+2+n+2 = 16+n$.",
+    "$16+n$ ning $9$ ga karrali bo'lishi uchun $n = 2$ ($16+2 = 18$).",
+    "$n = 1$ da yig'indi $17$ -- bo'linmaydi, demak $2$ eng kichik qiymat.",
+    "Javob: D) $2$"
+   ]
+  },
+  {
+   "savol_id": 22450,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$n$ ning qanday eng kichik natural qiymatida $147+3n^{2}$ soni $3$ ga qoldiqsiz bo'linadi?",
+   "javob": "D",
+   "usul_id": 51,
+   "qadamlar": [
+    "$147 = 3\\cdot 49$ -- $3$ ga karrali.",
+    "$3n^{2}$ ham har qanday $n$ da $3$ ga karrali.",
+    "Demak yig'indi har qanday natural $n$ da $3$ ga bo'linadi.",
+    "Eng kichik natural qiymat: $n = 1$.",
+    "Javob: D) $1$"
+   ]
+  },
+  {
+   "savol_id": 22451,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "O'zaro tub sonlar juftini ko'rsating.",
+   "javob": "B",
+   "usul_id": 56,
+   "qadamlar": [
+    "O'zaro tub sonlar -- eng katta umumiy bo'luvchisi $1$ ga teng bo'lgan juftlik.",
+    "$(15;36)$: ikkalasi $3$ ga karrali -- EKUB $= 3$.",
+    "$(15;26)$: $15 = 3\\cdot5$, $26 = 2\\cdot13$ -- umumiy tub bo'luvchi yo'q, EKUB $= 1$.",
+    "$(21;27)$: EKUB $= 3$; $(13;39)$: EKUB $= 13$.",
+    "Javob: B) $(15;26)$"
+   ]
+  },
+  {
+   "savol_id": 22452,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$1$ dan $50$ gacha bo'lgan barcha natural sonlarning ko'paytmasi nechta nol bilan tugaydi?",
+   "javob": "D",
+   "usul_id": 61,
+   "qadamlar": [
+    "Ko'paytma oxiridagi nollar soni -- undagi $10 = 2\\cdot5$ juftliklari soni, ya'ni $5$ ko'paytuvchilari soni (ikkilar har doim ortiqcha).",
+    "$1$--$50$ orasida $5$ ga karralilar: $[50/5] = 10$ ta.",
+    "$25$ ga karralilar qo'shimcha bittadan beshlik beradi: $[50/25] = 2$ ta.",
+    "Jami: $10 + 2 = 12$ ta nol.",
+    "Javob: D) $12$"
+   ]
+  },
+  {
+   "savol_id": 22453,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Quyidagi sonlardan qaysi biri $25$ ga bo'linadi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $13\\,775$ & B) $13\\,760$ \\\\[1.6ex]\nC) $13\\,730$ & D) $13\\,715$\n\\end{",
+   "javob": "A)~$13\\,775$",
+   "usul_id": 45,
+   "qadamlar": [
+    "$25$ ga bo'linish belgisi faqat \\textbf{oxirgi ikki} raqamga qaraydi.",
+    "Sabab: $1000$, $100$ - barchasi $25$ ga bo'linadi, shuning uchun yuqori xonalar hech narsani buzmaydi.",
+    "Oxirgi ikki raqam $00$, $25$, $50$ yoki $75$ bo'lishi kerak.",
+    "$75$ - mos; $60$, $30$, $15$ - mos emas.",
+    "Demak $13\\,775$ bo'linadi ($13\\,775:25=551$)."
+   ]
+  },
+  {
+   "savol_id": 22454,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$\\overline{47a5}$ soni $25$ ga bo'linadi. $a$ ning eng katta qiymatini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $2$ & B) $5$ \\\\[1.6ex]\nC) $7$ & D) $9$",
+   "javob": "C)~$7$",
+   "usul_id": 45,
+   "qadamlar": [
+    "$25$ ga bo'linish oxirgi ikki raqamga bog'liq: $\\overline{a5}$.",
+    "$25$ ga karrali ikki xonali sonlar: $25$, $50$, $75$.",
+    "Ulardan $5$ bilan tugaydiganlari: $25$ va $75$.",
+    "Demak $a=2$ yoki $a=7$; eng kattasi $a=7$.",
+    "Tekshirish: $4775:25=191$ - butun."
+   ]
+  },
+  {
+   "savol_id": 22455,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$2$ ga ham, $5$ ga ham bo'linadigan sonning oxirgi raqami qanday bo'ladi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $0$ & B) $5$ \\\\[1.6ex]\nC) $2$ & D) $0$ yoki",
+   "javob": "A)~$0$",
+   "usul_id": 54,
+   "qadamlar": [
+    "$2$ ga bo'linsa oxirgi raqam juft: $0,2,4,6,8$.",
+    "$5$ ga bo'linsa oxirgi raqam $0$ yoki $5$.",
+    "Ikkala shart bir vaqtda bajarilishi kerak - umumiy raqamni izlaymiz.",
+    "Faqat $0$ ikkala ro'yxatda ham bor.",
+    "Demak son $10$ ga bo'linadi va oxiri $0$."
+   ]
+  },
+  {
+   "savol_id": 22456,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Quyidagi sonlardan qaysi biri murakkab son?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $21$ & B) $23$ \\\\[1.6ex]\nC) $29$ & D) $31$\n\\end{tabular}",
+   "javob": "A)~$21$",
+   "usul_id": 57,
+   "qadamlar": [
+    "Murakkab son - ikkitadan ortiq bo'luvchisi bor son.",
+    "$21=3\\cdot7$, demak bo'luvchilari: $1,3,7,21$ - to'rtta.",
+    "$23$, $29$, $31$ ni $2,3,5$ ga bo'lib ko'ramiz - hech biriga bo'linmaydi.",
+    "Ularning kvadrat ildizi $6$ dan kichik, shuning uchun tekshirish tugadi: uchalasi ham tub.",
+    "Demak faqat $21$ murakkab."
+   ]
+  },
+  {
+   "savol_id": 22457,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$1$ dan $20$ gacha (chegaralar ham kiradi) nechta murakkab son bor?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $10$ & B) $11$ \\\\[1.6ex]\nC) $12$ & D) $9$\n\\end{ta",
+   "javob": "B)~$11$",
+   "usul_id": 57,
+   "qadamlar": [
+    "$1$ dan $20$ gacha jami $20$ ta son.",
+    "Ular uchta guruhga bo'linadi: $1$ (na tub, na murakkab), tublar, murakkablar.",
+    "Tublar: $2,3,5,7,11,13,17,19$ - $8$ ta.",
+    "Murakkablar $=20-1-8=11$ ta.",
+    "Tekshirish: $4,6,8,9,10,12,14,15,16,18,20$ - rostdan $11$ ta."
+   ]
+  },
+  {
+   "savol_id": 22458,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$1$ soni haqida qaysi tasdiq to'g'ri?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) Tub son & B) Murakkab son \\\\[1.6ex]\nC) Na tub, na murakkab & D) Ham tub, ham mu",
+   "javob": "C)~Na tub, na murakkab",
+   "usul_id": 58,
+   "qadamlar": [
+    "Tub son ta'rifi: \\emph{aynan ikkita} bo'luvchisi bor ($1$ va o'zi).",
+    "Murakkab son ta'rifi: \\emph{ikkitadan ortiq} bo'luvchisi bor.",
+    "$1$ ning bo'luvchisi esa faqat bitta - $1$ ning o'zi.",
+    "Bitta bo'luvchi na «aynan ikkita», na «ikkitadan ortiq».",
+    "Shuning uchun $1$ - na tub, na murakkab."
+   ]
+  },
+  {
+   "savol_id": 22459,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$1$ dan $10$ gacha bo'lgan natural sonlar orasida nechtasi na tub, na murakkab?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $0$ & B) $1$ \\\\[1.6ex]\nC) $2$ & D) $4",
+   "javob": "B)~$1$",
+   "usul_id": 58,
+   "qadamlar": [
+    "Tublar: $2,3,5,7$ - $4$ ta.",
+    "Murakkablar: $4,6,8,9,10$ - $5$ ta.",
+    "Jami $4+5=9$ ta son tasniflandi.",
+    "$1$ dan $10$ gacha $10$ ta son bor, demak bittasi ortib qoldi - bu $1$.",
+    "Demak faqat $1$ ta son na tub, na murakkab."
+   ]
+  },
+  {
+   "savol_id": 22460,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$10$ va $20$ orasidagi tub sonlar yig'indisini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $60$ & B) $50$ \\\\[1.6ex]\nC) $41$ & D) $36$\n\\end{tabular}",
+   "javob": "A)~$60$",
+   "usul_id": 60,
+   "qadamlar": [
+    "$10$ va $20$ orasidagi sonlar: $11,12,\\dots,19$.",
+    "Juftlarini darhol chiqarib tashlaymiz ($12,14,16,18$) - ular $2$ ga bo'linadi.",
+    "$15$ soni $5$ ga bo'linadi, chiqadi.",
+    "Qolganlari: $11,13,17,19$. Ularni $3$ ga tekshiramiz - hech biri bo'linmaydi ($\\sqrt{19}<5$, shuning uchun $2$ va $3$ yetarli).",
+    "Yig'indi: $11+13+17+19=60$."
+   ]
+  },
+  {
+   "savol_id": 22461,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$30$ va $50$ orasida nechta tub son bor?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $4$ & B) $5$ \\\\[1.6ex]\nC) $6$ & D) $7$\n\\end{tabular}",
+   "javob": "B)~$5$",
+   "usul_id": 60,
+   "qadamlar": [
+    "$30$ dan $50$ gacha bo'lgan toq sonlarni ko'ramiz (juftlar tub emas).",
+    "$31,33,35,37,39,41,43,45,47,49$.",
+    "$3$ ga bo'linadiganlarni chiqaramiz: $33$ ($3{+}3=6$), $39$ ($3{+}9=12$), $45$.",
+    "$5$ ga bo'linadiganlar: $35$, $45$.",
+    "$7$ ga: $49=7\\cdot7$.",
+    "Qoldi: $31,37,41,43,47$ - $5$ ta tub son."
+   ]
+  },
+  {
+   "savol_id": 22462,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Quyidagi juftliklardan qaysi biri egizak tub sonlar?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $(11;13)$ & B) $(13;15)$ \\\\[1.6ex]\nC) $(21;23)$ & D) $(23;25)$\n\\",
+   "javob": "A)~$(11;13)$",
+   "usul_id": 63,
+   "qadamlar": [
+    "Egizak tub sonlar - ayirmasi $2$ bo'lgan \\emph{ikkala} tub juftlik.",
+    "$(11;13)$: $11$ tub, $13$ tub, ayirma $2$ - mos.",
+    "$(13;15)$: $15=3\\cdot5$ murakkab - mos emas.",
+    "$(21;23)$: $21=3\\cdot7$ murakkab - mos emas.",
+    "$(23;25)$: $25=5^2$ murakkab - mos emas.",
+    "Demak faqat $(11;13)$."
+   ]
+  },
+  {
+   "savol_id": 22463,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Eng katta ikki xonali tub sonni toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $99$ & B) $98$ \\\\[1.6ex]\nC) $97$ & D) $91$\n\\end{tabular}",
+   "javob": "C)~$97$",
+   "usul_id": 64,
+   "qadamlar": [
+    "$99$ dan pastga qarab tekshiramiz.",
+    "$99$: raqamlar yig'indisi $18$, $9$ ga bo'linadi - murakkab.",
+    "$98$: juft - murakkab.",
+    "$97$: $\\sqrt{97}<10$, demak $2,3,5,7$ ga bo'lib ko'rish kifoya.",
+    "$97$ toq ($2$ ga yo'q), $9{+}7=16$ ($3$ ga yo'q), oxiri $7$ ($5$ ga yo'q), $97:7=13$ qoldiq $6$ ($7$ ga yo'q).",
+    "Demak $97$ - tub."
+   ]
+  },
+  {
+   "savol_id": 22464,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Eng kichik uch xonali tub sonni toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $100$ & B) $101$ \\\\[1.6ex]\nC) $103$ & D) $107$\n\\end{tabular}",
+   "javob": "B)~$101$",
+   "usul_id": 64,
+   "qadamlar": [
+    "$100$ dan yuqoriga qarab tekshiramiz.",
+    "$100$ juft - murakkab.",
+    "$101$: $\\sqrt{101}\\approx10{,}05$, demak $2,3,5,7$ ga bo'lib ko'ramiz.",
+    "Toq; $1{+}0{+}1=2$ ($3$ ga yo'q); oxiri $1$ ($5$ ga yo'q); $101:7=14$ qoldiq $3$.",
+    "Bo'luvchi topilmadi $\\Rightarrow$ $101$ tub."
+   ]
+  },
+  {
+   "savol_id": 22465,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$91$ sonining $1$ dan katta eng kichik bo'luvchisini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $3$ & B) $7$ \\\\[1.6ex]\nC) $13$ & D) $91$\n\\end{tabular}",
+   "javob": "B)~$7$",
+   "usul_id": 65,
+   "qadamlar": [
+    "Kichik tub sonlardan boshlab tekshiramiz.",
+    "$2$: $91$ toq - yo'q.",
+    "$3$: $9{+}1=10$, $3$ ga bo'linmaydi - yo'q.",
+    "$5$: oxiri $1$ - yo'q.",
+    "$7$: $91:7=13$ - ha!",
+    "Demak eng kichik bo'luvchi $7$. E'tibor bering: u tub son - bu tasodif emas, $1$ dan katta eng kichik bo'luvchi har doim tub bo'ladi."
+   ]
+  },
+  {
+   "savol_id": 22466,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$323$ sonining $1$ dan katta eng kichik bo'luvchisini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $7$ & B) $11$ \\\\[1.6ex]\nC) $17$ & D) $19$\n\\end{tabular}",
+   "javob": "C)~$17$",
+   "usul_id": 65,
+   "qadamlar": [
+    "$\\sqrt{323}\\approx18$, demak $18$ gacha tublarga bo'lib ko'ramiz.",
+    "$2$ - toq, yo'q. $3$: $3{+}2{+}3=8$, yo'q. $5$: oxiri $3$, yo'q.",
+    "$7$: $323:7=46$ qoldiq $1$ - yo'q.",
+    "$11$: $(3{+}3)-2=4$, $11$ ga karrali emas - yo'q.",
+    "$13$: $13\\cdot24=312$, $323-312=11$ - yo'q.",
+    "$17$: $17\\cdot19=323$ - ha! Eng kichik bo'luvchi $17$."
+   ]
+  },
+  {
+   "savol_id": 22467,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$91$ soni haqida to'g'ri tasdiqni tanlang.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) Tub son & B) Murakkab, $91=7\\cdot13$ \\\\[1.6ex]\nC) Murakkab, $91=3\\cdot31$ ",
+   "javob": "B)~Murakkab, $91=7\\cdot13$",
+   "usul_id": 67,
+   "qadamlar": [
+    "Murakkablikni isbotlash uchun \\emph{bitta} bo'luvchi topish kifoya.",
+    "$2,3,5$ ga bo'linmaydi (toq; $9{+}1=10$; oxiri $1$).",
+    "$7$ ni sinaymiz: $91:7=13$ - butun.",
+    "Demak $91=7\\cdot13$, bo'luvchilari $1,7,13,91$ - ikkitadan ortiq.",
+    "$91$ murakkab son. ($3\\cdot31=93$, bu noto'g'ri yoyilma.)"
+   ]
+  },
+  {
+   "savol_id": 22468,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$3302$ sonining murakkab ekanini eng tez qanday ko'rsatish mumkin?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) Oxirgi raqami juft & B) Raqamlar yig'indisi $3$ ga",
+   "javob": "A)~Oxirgi raqami juft",
+   "usul_id": 67,
+   "qadamlar": [
+    "Bo'linish belgilarini eng arzonidan boshlab qo'llaymiz.",
+    "$3302$ ning oxirgi raqami $2$ - juft.",
+    "Demak son $2$ ga bo'linadi: $3302=2\\cdot1651$.",
+    "$1$ va $3302$ dan boshqa bo'luvchi topildi $\\Rightarrow$ murakkab.",
+    "Raqamlar yig'indisi $3{+}3{+}0{+}2=8$ - $3$ ga bo'linmaydi, shuning uchun B varianti noto'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22469,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Eratosfen g'alviri bilan $2$ dan $10$ gacha tub sonlar topildi. Nechta son o'chirildi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $4$ & B) $5$ \\\\[1.6ex]\nC) $6$ ",
+   "javob": "B)~$5$",
+   "usul_id": 68,
+   "qadamlar": [
+    "$2$ dan $10$ gacha jami $9$ ta son bor.",
+    "$2$ ni qoldirib uning karralilarini o'chiramiz: $4,6,8,10$ - $4$ ta.",
+    "$3$ ni qoldirib uning karralilarini o'chiramiz: $9$ (chunki $6$ allaqachon o'chgan) - $1$ ta.",
+    "$5$ va $7$ ning karralilari $10$ gacha yo'q.",
+    "Jami o'chirilgan: $4+1=5$ ta. Qolgani $2,3,5,7$ - $4$ ta tub."
+   ]
+  },
+  {
+   "savol_id": 22470,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Eratosfen g'alviri bilan $25$ gacha tub sonlar topilmoqda. Nechta tub son qoladi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $8$ & B) $9$ \\\\[1.6ex]\nC) $10$ & D)",
+   "javob": "B)~$9$",
+   "usul_id": 68,
+   "qadamlar": [
+    "$2$ dan $25$ gacha sonlarni yozamiz.",
+    "$2$ ning karralilarini o'chiramiz: $4,6,8,\\dots,24$.",
+    "$3$ ning qolgan karralilari: $9,15,21$.",
+    "$5$ ning qolgan karralisi: $25$.",
+    "$\\sqrt{25}=5$, demak tekshirish tugadi.",
+    "Qolganlar: $2,3,5,7,11,13,17,19,23$ - $9$ ta tub son."
+   ]
+  },
+  {
+   "savol_id": 22471,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$100$ dan kichik sonni tublikka tekshirishda qaysi tub sonlarga bo'lib ko'rish kifoya?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $2,3,5$ & B) $2,3,5,7$ \\\\[1.6e",
+   "javob": "B)~$2,3,5,7$",
+   "usul_id": 69,
+   "qadamlar": [
+    "Agar $n=a\\cdot b$ va $a\\leq b$ bo'lsa, $a\\cdot a\\leq a\\cdot b=n$, demak $a\\leq\\sqrt{n}$.",
+    "Ya'ni bo'luvchi bo'lsa, ulardan kichigi $\\sqrt{n}$ dan oshmaydi.",
+    "$n<100$ uchun $\\sqrt{n}<10$.",
+    "$10$ dan kichik tub sonlar: $2,3,5,7$.",
+    "Shu to'rttasiga bo'lib ko'rish yetarli."
+   ]
+  },
+  {
+   "savol_id": 22472,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$500$ dan kichik sonni tublikka tekshirishda eng katta qaysi tub songacha bo'lib ko'rish kerak?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $17$ & B) $19$ \\\\[1.6",
+   "javob": "B)~$19$",
+   "usul_id": 69,
+   "qadamlar": [
+    "Tekshirish chegarasi $\\sqrt{n}$ ga teng.",
+    "$\\sqrt{500}\\approx22{,}4$.",
+    "Demak $22{,}4$ dan oshmaydigan tub sonlarga bo'lib ko'rish kerak.",
+    "Bunday tublar: $2,3,5,7,11,13,17,19$.",
+    "Eng kattasi - $19$. Keyingi tub $23$ bo'lib, $23^2=529>500$, shuning uchun unga bo'lish shart emas."
+   ]
+  },
+  {
+   "savol_id": 22473,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$111$ soni tubmi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) Ha, tub & B) Yo'q, $111=3\\cdot37$ \\\\[1.6ex]\nC) Yo'q, $111=7\\cdot16$ & D) Aniqlab bo'lmaydi\n\\end{tab",
+   "javob": "B)~Yo'q, $111=3\\cdot37$",
+   "usul_id": 70,
+   "qadamlar": [
+    "Eng arzon tekshiruv - raqamlar yig'indisi.",
+    "$1+1+1=3$, bu $3$ ga bo'linadi.",
+    "Demak $111$ ham $3$ ga bo'linadi.",
+    "$111:3=37$.",
+    "$111=3\\cdot37$ $\\Rightarrow$ murakkab."
+   ]
+  },
+  {
+   "savol_id": 22474,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "Quyidagi sonlardan qaysi biri tub?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $117$ & B) $119$ \\\\[1.6ex]\nC) $121$ & D) $127$\n\\end{tabular}",
+   "javob": "D)~$127$",
+   "usul_id": 70,
+   "qadamlar": [
+    "Har birini bo'linish belgilari bilan tez tekshiramiz.",
+    "$117$: $1{+}1{+}7=9 \\Rightarrow 3$ ga bo'linadi - murakkab.",
+    "$119$: $119=7\\cdot17$ - murakkab.",
+    "$121=11^2$ - murakkab.",
+    "$127$: toq; $1{+}2{+}7=10$ ($3$ ga yo'q); oxiri $7$ ($5$ ga yo'q); $127:7$ qoldiqli; $127:11$ qoldiqli.",
+    "$\\sqrt{127}<12$, tekshirish tugadi $\\Rightarrow$ $127$ tub."
+   ]
+  },
+  {
+   "savol_id": 22475,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$51$, $53$, $55$ sonlaridan qaysi biri tub?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $51$ & B) $53$ \\\\[1.6ex]\nC) $55$ & D) Hech qaysi\n\\end{tabular}",
+   "javob": "B)~$53$",
+   "usul_id": 71,
+   "qadamlar": [
+    "$51$: raqamlar yig'indisi $5{+}1=6$, $3$ ga bo'linadi $\\Rightarrow$ $51=3\\cdot17$ murakkab.",
+    "$55$: oxiri $5$ $\\Rightarrow$ $55=5\\cdot11$ murakkab.",
+    "$53$: $\\sqrt{53}<8$, demak $2,3,5,7$ ga tekshiramiz.",
+    "Toq; $5{+}3=8$ ($3$ ga yo'q); oxiri $3$ ($5$ ga yo'q); $53:7=7$ qoldiq $4$.",
+    "Bo'luvchi yo'q $\\Rightarrow$ $53$ tub."
+   ]
+  },
+  {
+   "savol_id": 22476,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$91$, $93$, $95$, $97$ sonlaridan nechtasi tub?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $0$ & B) $1$ \\\\[1.6ex]\nC) $2$ & D) $3$\n\\end{tabular}",
+   "javob": "B)~$1$",
+   "usul_id": 71,
+   "qadamlar": [
+    "$91=7\\cdot13$ - murakkab.",
+    "$93$: $9{+}3=12$, $3$ ga bo'linadi $\\Rightarrow$ $93=3\\cdot31$ murakkab.",
+    "$95$: oxiri $5$ $\\Rightarrow$ murakkab.",
+    "$97$: $2,3,5,7$ ga bo'linmaydi, $\\sqrt{97}<10$ $\\Rightarrow$ tub.",
+    "Demak faqat bittasi - $97$ tub."
+   ]
+  },
+  {
+   "savol_id": 22477,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$143$ soni tubmi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) Ha & B) Yo'q, $143=11\\cdot13$ \\\\[1.6ex]\nC) Yo'q, $143=3\\cdot47$ & D) Yo'q, $143=7\\cdot19$\n\\end{tabu",
+   "javob": "B)~Yo'q, $143=11\\cdot13$",
+   "usul_id": 72,
+   "qadamlar": [
+    "$\\sqrt{143}\\approx11{,}9$, demak $2,3,5,7,11$ ga tekshiramiz.",
+    "Toq; $1{+}4{+}3=8$ ($3$ ga yo'q); oxiri $3$ ($5$ ga yo'q).",
+    "$143:7=20$ qoldiq $3$ - yo'q.",
+    "$11$ ga bo'linish belgisi: $(1{+}3)-4=0$ $\\Rightarrow$ bo'linadi!",
+    "$143:11=13$, demak $143=11\\cdot13$ - murakkab."
+   ]
+  },
+  {
+   "savol_id": 22478,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$211$ soni tubmi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) Ha, tub & B) Yo'q, $211=7\\cdot31$ \\\\[1.6ex]\nC) Yo'q, $211=11\\cdot19$ & D) Yo'q, $211=13\\cdot17$\n\\en",
+   "javob": "A)~Ha, tub",
+   "usul_id": 72,
+   "qadamlar": [
+    "$\\sqrt{211}\\approx14{,}5$, demak $2,3,5,7,11,13$ ga tekshiramiz.",
+    "Toq - $2$ ga yo'q. $2{+}1{+}1=4$ - $3$ ga yo'q. Oxiri $1$ - $5$ ga yo'q.",
+    "$211:7=30$ qoldiq $1$ - yo'q.",
+    "$11$: $(2{+}1)-1=2$, $11$ ga karrali emas - yo'q.",
+    "$13$: $13\\cdot16=208$, $211-208=3$ - yo'q.",
+    "Bo'luvchi topilmadi $\\Rightarrow$ $211$ tub."
+   ]
+  },
+  {
+   "savol_id": 22479,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$1$ dan $30$ gacha nechta tub son bor?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $9$ & B) $10$ \\\\[1.6ex]\nC) $11$ & D) $12$\n\\end{tabular}",
+   "javob": "B)~$10$",
+   "usul_id": 73,
+   "qadamlar": [
+    "$1$ tub emas - uni sanamaymiz.",
+    "Juft tublar faqat $2$.",
+    "Toq sonlarni tekshiramiz: $3,5,7$ - tub; $9=3^2$ - yo'q.",
+    "$11,13$ - tub; $15=3\\cdot5$ - yo'q; $17,19$ - tub; $21=3\\cdot7$ - yo'q; $23$ - tub; $25=5^2$ - yo'q; $27=3^3$ - yo'q; $29$ - tub.",
+    "Ro'yxat: $2,3,5,7,11,13,17,19,23,29$ - $10$ ta."
+   ]
+  },
+  {
+   "savol_id": 22480,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$1$ dan $100$ gacha $10$ ga bo'linadigan sonlar yig'indisini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $550$ & B) $500$ \\\\[1.6ex]\nC) $505$ & D) $450$\n\\",
+   "javob": "A)~$550$",
+   "usul_id": 77,
+   "qadamlar": [
+    "Bunday sonlar: $10,20,30,\\dots,100$.",
+    "Nechta? $\\left\\lfloor 100/10 \\right\\rfloor=10$ ta.",
+    "Har biridan $10$ ni qavsga chiqaramiz: $10(1+2+\\dots+10)$.",
+    "Qavs ichi Gauss yig'indisi: $\\dfrac{10\\cdot11}{2}=55$.",
+    "$10\\cdot55=550$."
+   ]
+  },
+  {
+   "savol_id": 22481,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$1$ dan $200$ gacha $7$ ga bo'linadigan sonlar yig'indisini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $2842$ & B) $2800$ \\\\[1.6ex]\nC) $2856$ & D) $2793",
+   "javob": "A)~$2842$",
+   "usul_id": 77,
+   "qadamlar": [
+    "Sonlar: $7,14,\\dots$; oxirgisi $200$ dan oshmasligi kerak.",
+    "$\\left\\lfloor 200/7 \\right\\rfloor=28$, demak oxirgi had $7\\cdot28=196$.",
+    "Yig'indi $=7(1+2+\\dots+28)$.",
+    "$1+2+\\dots+28=\\dfrac{28\\cdot29}{2}=406$.",
+    "$7\\cdot406=2842$."
+   ]
+  },
+  {
+   "savol_id": 22482,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$20$ dan $60$ gacha (chegaralar kiradi) $4$ ga bo'linadigan sonlar yig'indisini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $400$ & B) $440$ \\\\[1.6ex]\nC)",
+   "javob": "B)~$440$",
+   "usul_id": 78,
+   "qadamlar": [
+    "Birinchi mos son $20$ ($4$ ga bo'linadi), oxirgisi $60$.",
+    "Ular $4$ qadam bilan o'sadi: $20,24,28,\\dots,60$.",
+    "Hadlar soni: $\\dfrac{60-20}{4}+1=10+1=11$.",
+    "Arifmetik progressiya yig'indisi: $\\dfrac{(20+60)\\cdot11}{2}$.",
+    "$=\\dfrac{80\\cdot11}{2}=440$."
+   ]
+  },
+  {
+   "savol_id": 22483,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$100$ dan $300$ gacha $9$ ga bo'linadigan sonlar yig'indisini toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $4455$ & B) $4400$ \\\\[1.6ex]\nC) $4320$ & D) $45",
+   "javob": "A)~$4455$",
+   "usul_id": 78,
+   "qadamlar": [
+    "$100$ dan katta birinchi karrali: $9\\cdot12=108$.",
+    "$300$ dan kichik oxirgi karrali: $9\\cdot33=297$.",
+    "Hadlar soni: $33-12+1=22$.",
+    "Yig'indi $=\\dfrac{(108+297)\\cdot22}{2}=\\dfrac{405\\cdot22}{2}=405\\cdot11$.",
+    "$405\\cdot11=4455$.",
+    "Tekshirish: $9(12+13+\\dots+33)=9\\cdot\\dfrac{(12+33)\\cdot22}{2}=9\\cdot495=4455$."
+   ]
+  },
+  {
+   "savol_id": 22484,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$1$ dan $30$ gacha nechta son $2$ ga yoki $3$ ga bo'linadi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $20$ & B) $25$ \\\\[1.6ex]\nC) $15$ & D) $18$\n\\end{tabular}",
+   "javob": "A)~$20$",
+   "usul_id": 80,
+   "qadamlar": [
+    "Alohida sanaymiz, keyin ikki marta sanalganini ayiramiz.",
+    "$2$ ga bo'linadiganlar: $\\left\\lfloor 30/2 \\right\\rfloor=15$ ta.",
+    "$3$ ga bo'linadiganlar: $\\left\\lfloor 30/3 \\right\\rfloor=10$ ta.",
+    "Ikkalasiga ham bo'linadiganlar $6$ ga bo'linadi: $\\left\\lfloor 30/6 \\right\\rfloor=5$ ta - ular ikki marta sanaldi.",
+    "$15+10-5=20$."
+   ]
+  },
+  {
+   "savol_id": 22485,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$1$ dan $200$ gacha nechta son $4$ ga yoki $6$ ga bo'linadi?\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $66$ & B) $67$ \\\\[1.6ex]\nC) $83$ & D) $50$\n\\end{tabular}",
+   "javob": "B)~$67$",
+   "usul_id": 80,
+   "qadamlar": [
+    "$4$ ga: $\\left\\lfloor 200/4 \\right\\rfloor=50$ ta.",
+    "$6$ ga: $\\left\\lfloor 200/6 \\right\\rfloor=33$ ta.",
+    "Kesishma - ham $4$ ga, ham $6$ ga bo'linadiganlar, ya'ni $\\text{EKUK}(4,6)=12$ ga bo'linadiganlar.",
+    "$\\left\\lfloor 200/12 \\right\\rfloor=16$ ta.",
+    "$50+33-16=67$.",
+    "Diqqat: EKUK $24$ emas, $12$ - $4$ va $6$ o'zaro tub emas."
+   ]
+  },
+  {
+   "savol_id": 22486,
+   "kitob": "Muallif - Usmonov I, 3-§ (237-249-bet) formulalari asosida",
+   "raqam": null,
+   "savol": "$200$ dan katta, $13$ ga bo'linadigan eng kichik sonni toping.\n\\par\\medskip\n\\noindent\\begin{tabular}{@{}p{0.45\\linewidth}p{0.45\\linewidth}@{}}\nA) $208$ & B) $205$ \\\\[1.6ex]\nC) $213$ & D) $195$\n\\end{ta",
+   "javob": "A)~$208$",
+   "usul_id": 83,
+   "qadamlar": [
+    "$200$ ni $13$ ga bo'lamiz: $200:13=15$ qoldiq $5$.",
+    "Demak $13\\cdot15=195$ - bu $200$ dan kichik, yaramaydi.",
+    "Keyingi karrali: $13\\cdot16$.",
+    "$13\\cdot16=208$.",
+    "$208>200$ va $13$ ga bo'linadi - eng kichigi shu."
+   ]
+  },
+  {
+   "savol_id": 41919,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Quyidagi sonlardan qaysi biri $25$ ga qoldiqsiz bo'linadi?",
+   "javob": "D",
+   "usul_id": 45,
+   "qadamlar": [
+    "\\textbf{Berilgan:} sonlar ro'yxati. \\quad \\textbf{Topish:} $25$ ga bo'linadigani -- ?",
+    "$25$ ga bo'linish belgisi: oxirgi ikki raqamdan tuzilgan son $00$, $25$, $50$ yoki $75$ bo'lishi kerak.",
+    "$1375$ da oxirgi ikki raqam $75$ -- bo'linadi.",
+    "Qolganlarida $40$, $60$, $90$ -- hech biri mos emas.",
+    "Javob: D) $1375$"
+   ]
+  },
+  {
+   "savol_id": 41920,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$\\overline{43n5}$ soni $25$ ga bo'linishi uchun $n$ raqamining eng kichik qiymatini toping.",
+   "javob": "B",
+   "usul_id": 45,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $\\overline{43n5}$, $25$ ga bo'linsin. \\quad \\textbf{Topish:} eng kichik $n$ -- ?",
+    "Oxirgi ikki raqam $\\overline{n5}$ bo'lib, u $25$ yoki $75$ bo'lishi mumkin.",
+    "Demak $n = 2$ yoki $n = 7$.",
+    "Eng kichigi: $n = 2$.",
+    "Javob: B) $2$"
+   ]
+  },
+  {
+   "savol_id": 41921,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$\\overline{51n2}$ soni $4$ ga bo'linishi uchun $n$ ning eng kichik qiymati nechaga teng?",
+   "javob": "D",
+   "usul_id": 53,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $\\overline{51n2}$, $4$ ga bo'linsin. \\quad \\textbf{Topish:} eng kichik $n$ -- ?",
+    "$4$ ga bo'linish belgisi -- oxirgi ikki raqamdan tuzilgan son $4$ ga bo'linsin.",
+    "$n=0$: $02 = 2$ -- bo'linmaydi. $n=1$: $12:4 = 3$ -- bo'linadi.",
+    "Javob: D) $1$"
+   ]
+  },
+  {
+   "savol_id": 41922,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$\\overline{47n}$ soni ham $2$ ga, ham $5$ ga bo'linsa, $n$ nechaga teng?",
+   "javob": "A",
+   "usul_id": 54,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $\\overline{47n}$, $2$ ga ham, $5$ ga ham bo'linsin. \\quad \\textbf{Topish:} $n$ -- ?",
+    "$5$ ga bo'linish uchun oxirgi raqam $0$ yoki $5$.",
+    "$2$ ga bo'linish uchun oxirgi raqam juft.",
+    "Ikkala shartni faqat $0$ qanoatlantiradi -- ya'ni son $10$ ga bo'linadi.",
+    "Javob: A) $0$"
+   ]
+  },
+  {
+   "savol_id": 41923,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Quyidagilardan qaysi biri murakkab son?",
+   "javob": "C",
+   "usul_id": 57,
+   "qadamlar": [
+    "\\textbf{Berilgan:} sonlar ro'yxati. \\quad \\textbf{Topish:} murakkab son -- ?",
+    "Murakkab son -- ikkitadan ortiq bo'luvchiga ega natural son.",
+    "$91 = 7\\cdot 13$ -- demak murakkab.",
+    "$89$, $83$, $79$ -- tub sonlar.",
+    "Javob: C) $91$"
+   ]
+  },
+  {
+   "savol_id": 41924,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ dan $20$ gacha bo'lgan natural sonlar orasida nechta murakkab son bor?",
+   "javob": "B",
+   "usul_id": 57,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$--$20$. \\quad \\textbf{Topish:} murakkab sonlar soni -- ?",
+    "Tub sonlar: $2, 3, 5, 7, 11, 13, 17, 19$ -- $8$ ta.",
+    "$1$ soni na tub, na murakkab.",
+    "Murakkablari: $20 - 8 - 1 = 11$ ta.",
+    "Javob: B) $11$"
+   ]
+  },
+  {
+   "savol_id": 41925,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ soni haqida qaysi fikr to'g'ri?",
+   "javob": "B",
+   "usul_id": 58,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$ soni. \\quad \\textbf{Topish:} turi -- ?",
+    "Tub son -- aynan IKKITA bo'luvchiga ega ($1$ va o'zi).",
+    "$1$ ning esa bitta bo'luvchisi bor, shuning uchun u tub emas; ikkitadan ko'p ham emas -- murakkab ham emas.",
+    "Javob: B) na tub, na murakkab"
+   ]
+  },
+  {
+   "savol_id": 41926,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Eng kichik tub son qaysi?",
+   "javob": "B",
+   "usul_id": 58,
+   "qadamlar": [
+    "\\textbf{Berilgan:} tub sonlar. \\quad \\textbf{Topish:} eng kichigi -- ?",
+    "$0$ va $1$ tub emas.",
+    "$2$ ning bo'luvchilari faqat $1$ va $2$ -- demak u tub, hamda eng kichik tub son.",
+    "Javob: B) $2$"
+   ]
+  },
+  {
+   "savol_id": 41927,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$20$ dan $30$ gacha bo'lgan tub sonlarni ko'rsating.",
+   "javob": "C",
+   "usul_id": 60,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $20$--$30$ oralig'i. \\quad \\textbf{Topish:} tub sonlar -- ?",
+    "Juft sonlar ($22, 24, 26, 28$) va $25$, $30$ tushib qoladi.",
+    "Qolgan $21 = 3\\cdot 7$, $27 = 3\\cdot 9$ -- murakkab.",
+    "Tub qolganlari: $23$ va $29$.",
+    "Javob: C) $23$; $29$"
+   ]
+  },
+  {
+   "savol_id": 41928,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$30$ dan $40$ gacha oraliqda nechta tub son bor?",
+   "javob": "A",
+   "usul_id": 60,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $30$--$40$. \\quad \\textbf{Topish:} tub sonlar soni -- ?",
+    "Toq sonlar: $31, 33, 35, 37, 39$.",
+    "$33 = 3\\cdot 11$, $35 = 5\\cdot 7$, $39 = 3\\cdot 13$ -- murakkab.",
+    "Tublari: $31$ va $37$ -- $2$ ta.",
+    "Javob: A) $2$"
+   ]
+  },
+  {
+   "savol_id": 41929,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Egizak tub sonlar juftini ko'rsating.",
+   "javob": "A",
+   "usul_id": 63,
+   "qadamlar": [
+    "\\textbf{Berilgan:} egizak tublar. \\quad \\textbf{Topish:} juftlik -- ?",
+    "Egizak tublar -- ayirmasi $2$ ga teng bo'lgan tub sonlar juftligi.",
+    "$43 - 41 = 2$, ikkalasi ham tub.",
+    "Qolgan juftliklarda ayirma $6$, $4$, $4$.",
+    "Javob: A) $(41;43)$"
+   ]
+  },
+  {
+   "savol_id": 41930,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Eng katta ikki xonali tub sonni toping.",
+   "javob": "A",
+   "usul_id": 64,
+   "qadamlar": [
+    "\\textbf{Berilgan:} ikki xonali sonlar. \\quad \\textbf{Topish:} eng katta tub -- ?",
+    "$99 = 9\\cdot 11$, $98$ juft, $97$ ni tekshiramiz.",
+    "$97$ ni $2, 3, 5, 7$ ga bo'lib ko'ramiz -- hech biriga bo'linmaydi ($\\sqrt{97} < 10$).",
+    "Demak $97$ tub.",
+    "Javob: A) $97$"
+   ]
+  },
+  {
+   "savol_id": 41931,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Eng kichik uch xonali tub son qaysi?",
+   "javob": "A",
+   "usul_id": 64,
+   "qadamlar": [
+    "\\textbf{Berilgan:} uch xonali sonlar. \\quad \\textbf{Topish:} eng kichik tub -- ?",
+    "$100$ murakkab. $101$ ni tekshiramiz: $\\sqrt{101} \\approx 10$, demak $2, 3, 5, 7$ ga bo'lib ko'rish yetarli.",
+    "Hech biriga bo'linmaydi -- $101$ tub.",
+    "Javob: A) $101$"
+   ]
+  },
+  {
+   "savol_id": 41932,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Har qanday $1$ dan katta natural sonning $1$ dan katta eng kichik bo'luvchisi haqida nima deyish mumkin?",
+   "javob": "D",
+   "usul_id": 65,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n>1$. \\quad \\textbf{Topish:} eng kichik bo'luvchi ($1$ dan katta) -- ?",
+    "Faraz qilaylik, bu bo'luvchi $d$ murakkab bo'lsin.",
+    "U holda $d$ ning $1$ dan katta va $d$ dan kichik bo'luvchisi bor edi -- u ham $n$ ni bo'lardi.",
+    "Bu $d$ ning eng kichikligiga zid, demak $d$ tub.",
+    "Javob: D) u har doim tub son bo'ladi"
+   ]
+  },
+  {
+   "savol_id": 41933,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$91$ sonining $1$ dan katta eng kichik bo'luvchisi qaysi?",
+   "javob": "B",
+   "usul_id": 65,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 91$. \\quad \\textbf{Topish:} eng kichik bo'luvchi -- ?",
+    "$91$ juft emas, raqamlar yig'indisi $10$ -- $3$ ga bo'linmaydi, $5$ ga ham.",
+    "$91 : 7 = 13$ -- bo'linadi.",
+    "Demak eng kichik bo'luvchi $7$ (u tub).",
+    "Javob: B) $7$"
+   ]
+  },
+  {
+   "savol_id": 41934,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$323$ sonining murakkab ekanini ko'rsatuvchi bo'luvchini toping.",
+   "javob": "D",
+   "usul_id": 67,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 323$. \\quad \\textbf{Topish:} bo'luvchi -- ?",
+    "$2, 3, 5, 7, 11, 13$ ga bo'linmaydi.",
+    "$323 : 17 = 19$ -- bo'linadi.",
+    "Demak $323 = 17\\cdot 19$ -- murakkab son.",
+    "Javob: D) $17$"
+   ]
+  },
+  {
+   "savol_id": 41935,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$187$ soni murakkabmi? Bo'luvchisini ko'rsating.",
+   "javob": "C",
+   "usul_id": 67,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 187$. \\quad \\textbf{Topish:} tub yoki murakkab -- ?",
+    "$11$ ga bo'linish belgisi: $1-8+7 = 0$ -- bo'linadi.",
+    "$187 : 11 = 17$.",
+    "Javob: C) ha, $11$ ga bo'linadi"
+   ]
+  },
+  {
+   "savol_id": 41936,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Eratosfen g'alviri usulida $1$ dan $50$ gacha tublarni topishda birinchi navbatda qaysi sonning karralilari o'chiriladi?",
+   "javob": "C",
+   "usul_id": 68,
+   "qadamlar": [
+    "\\textbf{Berilgan:} Eratosfen g'alviri. \\quad \\textbf{Topish:} birinchi qadam -- ?",
+    "$1$ oldindan o'chiriladi (u tub emas).",
+    "So'ng eng kichik tub son $2$ qoldirilib, uning barcha karralilari ($4, 6, 8, \\ldots$) o'chiriladi.",
+    "Javob: C) $2$"
+   ]
+  },
+  {
+   "savol_id": 41937,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Eratosfen g'alviri qanday maqsadda ishlatiladi?",
+   "javob": "D",
+   "usul_id": 68,
+   "qadamlar": [
+    "\\textbf{Berilgan:} Eratosfen g'alviri. \\quad \\textbf{Topish:} maqsad -- ?",
+    "Usul ketma-ket tublarning karralilarini o'chirib boradi.",
+    "Oxirida o'chirilmagan sonlar -- tub sonlar.",
+    "Javob: D) berilgan chegaragacha barcha tub sonlarni topish uchun"
+   ]
+  },
+  {
+   "savol_id": 41938,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$149$ sonining tubligini tekshirish uchun uni qaysi sonlargacha bo'lib ko'rish yetarli?",
+   "javob": "C",
+   "usul_id": 69,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 149$. \\quad \\textbf{Topish:} tekshirish chegarasi -- ?",
+    "Sonni faqat $\\sqrt{n}$ dan katta bo'lmagan tublarga bo'lib ko'rish yetarli.",
+    "$12^2 = 144 < 149 < 169 = 13^2$, demak chegara $12$.",
+    "Ya'ni $2, 3, 5, 7, 11$ ga tekshirsak bo'ldi.",
+    "Javob: C) $12$ gacha"
+   ]
+  },
+  {
+   "savol_id": 41939,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "Nima uchun sonni $\\sqrt{n}$ dan katta bo'luvchilarga tekshirish shart emas?",
+   "javob": "A",
+   "usul_id": 69,
+   "qadamlar": [
+    "\\textbf{Berilgan:} tublikni tekshirish. \\quad \\textbf{Topish:} chegara sababi -- ?",
+    "Agar $n = a\\cdot b$ va $a > \\sqrt{n}$ bo'lsa, u holda $b < \\sqrt{n}$.",
+    "Demak kichik bo'luvchi allaqachon tekshirilgan bo'ladi.",
+    "Javob: A) katta bo'luvchi bo'lsa, unga juft bo'lgan kichik bo'luvchi ham bo'ladi"
+   ]
+  },
+  {
+   "savol_id": 41940,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1234$ soni tubmi?",
+   "javob": "B",
+   "usul_id": 70,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 1234$. \\quad \\textbf{Topish:} tubmi -- ?",
+    "Son juft, ya'ni $2$ ga bo'linadi va $2$ dan katta.",
+    "Demak uning kamida uchta bo'luvchisi bor -- tub emas.",
+    "Javob: B) yo'q -- juft son"
+   ]
+  },
+  {
+   "savol_id": 41941,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1233$ sonining tub emasligini eng tez qanday ko'rsatish mumkin?",
+   "javob": "A",
+   "usul_id": 70,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 1233$. \\quad \\textbf{Topish:} tez rad etish -- ?",
+    "$1+2+3+3 = 9$ -- demak son $3$ ga (hatto $9$ ga) bo'linadi.",
+    "Javob: A) raqamlar yig'indisi $9$ -- $3$ ga bo'linadi"
+   ]
+  },
+  {
+   "savol_id": 41942,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$50$, $51$, $52$, $53$ sonlaridan qaysi biri tub?",
+   "javob": "D",
+   "usul_id": 71,
+   "qadamlar": [
+    "\\textbf{Berilgan:} to'rtta ketma-ket son. \\quad \\textbf{Topish:} tub -- ?",
+    "$50$ va $52$ juft; $51 = 3\\cdot 17$.",
+    "$53$: $\\sqrt{53} < 8$, $2, 3, 5, 7$ ga bo'linmaydi.",
+    "Javob: D) $53$"
+   ]
+  },
+  {
+   "savol_id": 41943,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$113$, $114$, $115$, $116$ sonlaridan tubini toping.",
+   "javob": "B",
+   "usul_id": 71,
+   "qadamlar": [
+    "\\textbf{Berilgan:} to'rtta ketma-ket son. \\quad \\textbf{Topish:} tub -- ?",
+    "$114$ va $116$ juft, $115$ oxiri $5$ -- $5$ ga bo'linadi.",
+    "$113$: $\\sqrt{113} < 11$, $2, 3, 5, 7$ ga bo'linmaydi.",
+    "Javob: B) $113$"
+   ]
+  },
+  {
+   "savol_id": 41944,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$221$ soni tubmi?",
+   "javob": "A",
+   "usul_id": 72,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 221$. \\quad \\textbf{Topish:} tubmi -- ?",
+    "$\\sqrt{221} \\approx 14{,}9$, demak $13$ gacha tublarni tekshiramiz.",
+    "$2, 3, 5, 7, 11$ ga bo'linmaydi.",
+    "$221 : 13 = 17$ -- bo'linadi.",
+    "Javob: A) yo'q, $221 = 13\\cdot 17$"
+   ]
+  },
+  {
+   "savol_id": 41945,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$211$ soni tubmi?",
+   "javob": "B",
+   "usul_id": 72,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n = 211$. \\quad \\textbf{Topish:} tubmi -- ?",
+    "$\\sqrt{211} < 15$, demak $2, 3, 5, 7, 11, 13$ ni tekshiramiz.",
+    "Hech biriga bo'linmaydi ($211:7 = 30$ qold. $1$, $211:11 = 19$ qold. $2$, $211:13 = 16$ qold. $3$).",
+    "Javob: B) ha, tub"
+   ]
+  },
+  {
+   "savol_id": 41946,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ dan $30$ gacha bo'lgan oraliqda nechta tub son bor?",
+   "javob": "D",
+   "usul_id": 73,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$--$30$. \\quad \\textbf{Topish:} tublar soni -- ?",
+    "G'alvirdan keyin qoladi: $2, 3, 5, 7, 11, 13, 17, 19, 23, 29$.",
+    "Jami $10$ ta.",
+    "Javob: D) $10$"
+   ]
+  },
+  {
+   "savol_id": 41947,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ dan $100$ gacha bo'lgan sonlar orasida $7$ ga bo'linadiganlarning yig'indisini toping.",
+   "javob": "D",
+   "usul_id": 77,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$--$100$, $d = 7$. \\quad \\textbf{Topish:} yig'indi -- ?",
+    "$7$ ga karralilar: $7, 14, \\ldots, 98$ -- jami $[100/7] = 14$ ta.",
+    "Ular $7(1+2+\\ldots+14)$ ko'rinishida.",
+    "$1+2+\\ldots+14 = \\dfrac{14\\cdot 15}{2} = 105$.",
+    "Yig'indi: $7\\cdot 105 = 735$",
+    "Javob: D) $735$"
+   ]
+  },
+  {
+   "savol_id": 41948,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ dan $50$ gacha $5$ ga bo'linadigan sonlar yig'indisi qancha?",
+   "javob": "B",
+   "usul_id": 77,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$--$50$, $d = 5$. \\quad \\textbf{Topish:} yig'indi -- ?",
+    "$5$ ga karralilar soni: $[50/5] = 10$ ta.",
+    "Yig'indi $= 5(1+2+\\ldots+10) = 5\\cdot 55$.",
+    "$= 275$",
+    "Javob: B) $275$"
+   ]
+  },
+  {
+   "savol_id": 41949,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$20$ dan $60$ gacha bo'lgan oraliqdagi $6$ ga bo'linadigan sonlar yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 78,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $[20;60]$, $d = 6$. \\quad \\textbf{Topish:} yig'indi -- ?",
+    "Oraliqdagi karralilar: $24, 30, 36, 42, 48, 54, 60$ -- $7$ ta.",
+    "Bu arifmetik progressiya: $S = \\dfrac{(24+60)\\cdot 7}{2}$.",
+    "$S = \\dfrac{84\\cdot 7}{2} = 294$",
+    "Javob: A) $294$"
+   ]
+  },
+  {
+   "savol_id": 41950,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$10$ dan $40$ gacha oraliqdagi $4$ ga bo'linadigan sonlar yig'indisi qancha?",
+   "javob": "B",
+   "usul_id": 78,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $[10;40]$, $d = 4$. \\quad \\textbf{Topish:} yig'indi -- ?",
+    "Karralilar: $12, 16, \\ldots, 40$ -- $(40-12):4+1 = 8$ ta.",
+    "$S = \\dfrac{(12+40)\\cdot 8}{2} = \\dfrac{52\\cdot 8}{2}$",
+    "$S = 208$",
+    "Javob: B) $208$"
+   ]
+  },
+  {
+   "savol_id": 41951,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ dan $200$ gacha bo'lgan sonlar orasida $7$ ga bo'linmaydiganlari nechta?",
+   "javob": "C",
+   "usul_id": 79,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$--$200$, $d = 7$. \\quad \\textbf{Topish:} bo'linmaydiganlar soni -- ?",
+    "$7$ ga bo'linadiganlar: $[200/7] = 28$ ta.",
+    "Qolganlari: $200 - 28 = 172$ ta.",
+    "Javob: C) $172$"
+   ]
+  },
+  {
+   "savol_id": 41952,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ dan $100$ gacha $4$ ga yoki $6$ ga bo'linadigan sonlar nechta?",
+   "javob": "C",
+   "usul_id": 80,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$--$100$, $d_1 = 4$, $d_2 = 6$. \\quad \\textbf{Topish:} soni -- ?",
+    "$4$ ga: $[100/4] = 25$ ta; $6$ ga: $[100/6] = 16$ ta.",
+    "Ikkalasiga ham -- EKUK$(4;6) = 12$ ga: $[100/12] = 8$ ta.",
+    "Qo'shish qoidasi: $25 + 16 - 8 = 33$",
+    "Javob: C) $33$"
+   ]
+  },
+  {
+   "savol_id": 41953,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$1$ dan $300$ gacha bo'lgan sonlar orasida ham $6$ ga, ham $10$ ga bo'linadiganlari nechta?",
+   "javob": "B",
+   "usul_id": 81,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $1$--$300$, $6$ ga ham, $10$ ga ham. \\quad \\textbf{Topish:} soni -- ?",
+    "Ikkala shartni qanoatlantirish -- EKUK$(6;10) = 30$ ga bo'linish demak.",
+    "$[300/30] = 10$ ta.",
+    "Javob: B) $10$"
+   ]
+  },
+  {
+   "savol_id": 41954,
+   "kitob": "Muallif - Excel kanonik shabloni asosida",
+   "raqam": null,
+   "savol": "$137$ dan katta bo'lgan, $9$ ga bo'linadigan eng kichik natural sonni toping.",
+   "javob": "B",
+   "usul_id": 83,
+   "qadamlar": [
+    "\\textbf{Berilgan:} $n > 137$, $d = 9$. \\quad \\textbf{Topish:} eng kichik son -- ?",
+    "$137 : 9 = 15$ qoldiq $2$.",
+    "Demak keyingi karrali: $9\\cdot 16 = 144$.",
+    "Javob: B) $144$"
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 41,
+   "usul": "2 ga bo'linish belgisi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 4576 soni 2 ga bo'linadimi? Yechim: oxirgi raqam 6 — juft ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 56,
+   "usul": "Tub sonni aniqlash (ta'rif bo'yicha)",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 23 tub sonmi? Yechim: 23 ning bo'luvchilari faqat 1 va 23 ⇒ tub. Javob: Ha, tub."
+  },
+  {
+   "usul_id": 66,
+   "usul": "Kvadrat ildiz gacha tublarga bo'lib tekshirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 149 tub sonmi? Yechim: ildiz(149)≈12,2; 2,3,5,7,11 ga bo'linmaydi ⇒ tub. Javob: Ha, tub."
+  },
+  {
+   "usul_id": 75,
+   "usul": "[1;n] da d ga bo'linadiganlar soni",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1 dan 100 gacha nechta son 7 ga bo'linadi? Yechim: butun_qism(100/7)=14. Javob: 14."
+  },
+  {
+   "usul_id": 42,
+   "usul": "5 ga bo'linish belgisi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 8235 soni 5 ga bo'linadimi? Yechim: oxirgi raqam 5 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 57,
+   "usul": "Murakkab sonni aniqlash",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 21 murakkab sonmi? Yechim: 21=3·7, 1 va 21 dan tashqari bo'luvchisi bor ⇒ murakkab. Javob: Ha, murakkab."
+  },
+  {
+   "usul_id": 67,
+   "usul": "Kichik tub bo'luvchiga bo'lib murakkablikni ko'rsatish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 91 tub sonmi? Yechim: 91:7=13 ⇒ 7 ga bo'linadi ⇒ murakkab. Javob: Murakkab (91=7·13)."
+  },
+  {
+   "usul_id": 76,
+   "usul": "[a;b] da d ga bo'linadiganlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 50 dan 150 gacha nechta son 9 ga bo'linadi? Yechim: butun_qism(150/9)−butun_qism(49/9)=16−5=11. Javob: 11."
+  },
+  {
+   "usul_id": 43,
+   "usul": "10 ga bo'linish belgisi",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: 4570 soni 10 ga bo'linadimi? Yechim: oxirgi raqam 0 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 58,
+   "usul": "1 sonining maxsus holati",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1 soni tubmi yoki murakkabmi? Yechim: 1 ning yagona bo'luvchisi 1; na tub, na murakkab. Javob: Hech qaysi."
+  },
+  {
+   "usul_id": 68,
+   "usul": "Eratosfen g'alviri usuli",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Eratosfen g'alviri bilan 2 dan 10 gacha tublarni toping. Yechim: 2 ni qoldirib 4,6,8,10 ni; 3 ni qoldirib 9 ni o'chiramiz ⇒ 2,3,5,7. Javob: 2, 3, 5, 7."
+  },
+  {
+   "usul_id": 77,
+   "usul": "[1;n] da d ga bo'linadiganlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1 dan 100 gacha 10 ga bo'linadigan sonlar yig'indisini toping. Yechim: 10+20+...+100 = 10·(1+2+...+10)=10·55=550. Javob: 550."
+  },
+  {
+   "usul_id": 44,
+   "usul": "4 ga bo'linish belgisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3516 soni 4 ga bo'linadimi? Yechim: oxirgi ikki raqam 16; 16:4=4 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 59,
+   "usul": "Yagona juft tub son",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Yagona juft tub son qaysi? Yechim: 2 dan boshqa barcha juft sonlar 2 ga bo'linadi ⇒ faqat 2 tub. Javob: 2."
+  },
+  {
+   "usul_id": 69,
+   "usul": "Tekshirish chegarasini aniqlash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 100 dan kichik sonni tublikka tekshirishda qaysi tub sonlarga bo'lib ko'rish kifoya? Yechim: ildiz(100)=10 ⇒ 2, 3, 5, 7 ga. Javob: 2, 3, 5, 7."
+  },
+  {
+   "usul_id": 78,
+   "usul": "[a;b] da d ga bo'linadiganlar yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 20 dan 60 gacha 4 ga bo'linadigan sonlar yig'indisini toping. Yechim: 20,24,...,60; hadlar soni (60−20)/4+1=11; (20+60)·11/2=440. Javob: 440."
+  },
+  {
+   "usul_id": 45,
+   "usul": "25 ga bo'linish belgisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 13775 soni 25 ga bo'linadimi? Yechim: oxirgi ikki raqam 75 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 60,
+   "usul": "Berilgan oraliqdagi tub sonlarni yozish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 10 va 20 orasidagi tub sonlarni yozing. Yechim: 11, 13, 17, 19. Javob: 11, 13, 17, 19."
+  },
+  {
+   "usul_id": 70,
+   "usul": "Bo'linish belgisi bilan tublikni tez rad etish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 111 tub sonmi? Yechim: 1+1+1=3 ⇒ 3 ga bo'linadi (111=3·37) ⇒ murakkab. Javob: Murakkab."
+  },
+  {
+   "usul_id": 79,
+   "usul": "[1;n] da d ga bo'linmaydiganlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1 dan 50 gacha nechta son 3 ga bo'linmaydi? Yechim: 50−butun_qism(50/3)=50−16=34. Javob: 34."
+  },
+  {
+   "usul_id": 46,
+   "usul": "8 ga bo'linish belgisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 17512 soni 8 ga bo'linadimi? Yechim: oxirgi uch raqam 512; 512:8=64 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 61,
+   "usul": "Oraliqdagi tub sonlar soni",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1 dan 10 gacha nechta tub son bor? Yechim: 2, 3, 5, 7 ⇒ 4 ta. Javob: 4."
+  },
+  {
+   "usul_id": 71,
+   "usul": "Ketma-ket sonlar orasidan tubni tanlash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 51, 53, 55 sonlaridan qaysi biri tub? Yechim: 51=3·17, 55=5·11, 53 esa 2,3,5,7 ga bo'linmaydi ⇒ tub. Javob: 53."
+  },
+  {
+   "usul_id": 80,
+   "usul": "d1 yoki d2 ga bo'linadiganlar soni",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1 dan 30 gacha nechta son 2 ga yoki 3 ga bo'linadi? Yechim: 15+10−5=20. Javob: 20."
+  },
+  {
+   "usul_id": 47,
+   "usul": "3 ga bo'linish belgisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 5124 soni 3 ga bo'linadimi? Yechim: 5+1+2+4=12; 12:3=4 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 62,
+   "usul": "Juft sonni ikki tub son yig'indisiga yoyish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 20 ni ikkita tub son yig'indisi ko'rinishida yozing. Yechim: 20=3+17=7+13. Javob: 3+17 (yoki 7+13)."
+  },
+  {
+   "usul_id": 72,
+   "usul": "Uch xonali sonning tubligini tekshirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 143 tub sonmi? Yechim: 143=11·13 ⇒ murakkab. Javob: Murakkab."
+  },
+  {
+   "usul_id": 81,
+   "usul": "Ham d1 ham d2 ga bo'linadiganlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1 dan 100 gacha nechta son ham 2 ga ham 5 ga bo'linadi? Yechim: EKUK(2,5)=10; butun_qism(100/10)=10. Javob: 10."
+  },
+  {
+   "usul_id": 48,
+   "usul": "9 ga bo'linish belgisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 6831 soni 9 ga bo'linadimi? Yechim: 6+8+3+1=18; 18:9=2 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 63,
+   "usul": "Egizak tub sonlar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Ayirmasi 2 bo'lgan (egizak) tub sonlarga misol keltiring. Yechim: 11 va 13; 17 va 19. Javob: 11 va 13."
+  },
+  {
+   "usul_id": 73,
+   "usul": "G'alvir yordamida oraliqdagi tublar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1 dan 30 gacha nechta tub son bor? Yechim: 2,3,5,7,11,13,17,19,23,29 ⇒ 10 ta. Javob: 10."
+  },
+  {
+   "usul_id": 82,
+   "usul": "Na d1 na d2 ga bo'linmaydiganlar soni",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 1 dan 20 gacha nechta son na 2 ga na 3 ga bo'linadi? Yechim: 2 yoki 3 ga: 10+6−3=13; 20−13=7. Javob: 7."
+  },
+  {
+   "usul_id": 49,
+   "usul": "6 ga bo'linish belgisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 4128 soni 6 ga bo'linadimi? Yechim: oxiri 8 — juft (2 ga); 4+1+2+8=15 (3 ga) ⇒ 6 ga bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 64,
+   "usul": "Eng katta ikki xonali tub son",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Eng katta ikki xonali tub son qaysi? Yechim: 99=9·11, 98=2·49, 97 esa 2,3,5,7 ga bo'linmaydi ⇒ tub. Javob: 97."
+  },
+  {
+   "usul_id": 74,
+   "usul": "3 dan katta tublarning 6k±1 ko'rinishi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 3 dan katta har qanday tub son qanday ko'rinishda bo'ladi? Yechim: 6k±1 (masalan 7=6·1+1, 11=6·2−1). Javob: 6k±1."
+  },
+  {
+   "usul_id": 83,
+   "usul": "Oraliqdagi d ga bo'linadigan eng kichik son",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 200 dan katta, 13 ga bo'linadigan eng kichik sonni toping. Yechim: 200:13≈15,4 ⇒ 13·16=208. Javob: 208."
+  },
+  {
+   "usul_id": 50,
+   "usul": "11 ga bo'linish belgisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2915 soni 11 ga bo'linadimi? Yechim: (5+9)−(1+2)=14−3=11; 11:11=1 ⇒ bo'linadi. Javob: Ha."
+  },
+  {
+   "usul_id": 65,
+   "usul": "1 dan katta eng kichik bo'luvchi tub bo'ladi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 91 sonining 1 dan katta eng kichik bo'luvchisini toping. Yechim: 91=7·13; eng kichik tub bo'luvchi 7. Javob: 7."
+  },
+  {
+   "usul_id": 51,
+   "usul": "3 ga bo'linish uchun noma'lum raqamni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2*4 uch xonali son 3 ga bo'linishi uchun * o'rniga qanday raqamlar mos keladi? Yechim: 2+*+4=6+*, 3 ga karrali ⇒ * ∈ {0,3,6,9}. Javob: 0, 3, 6, 9."
+  },
+  {
+   "usul_id": 52,
+   "usul": "9 ga bo'linish uchun noma'lum raqamni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 3*6 soni 9 ga bo'linishi uchun * nechchiga teng? Yechim: 3+*+6=9+*, 9 ga karrali ⇒ *=0 yoki 9. Javob: 0 yoki 9."
+  },
+  {
+   "usul_id": 53,
+   "usul": "4 ga bo'linish uchun noma'lum raqamni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 51* soni 4 ga bo'linishi uchun * qanday bo'lishi kerak? Yechim: 1* soni 4 ga bo'linsin: 12, 16 ⇒ *=2 yoki 6. Javob: 2 yoki 6."
+  },
+  {
+   "usul_id": 54,
+   "usul": "Bir vaqtda 2 va 5 ga bo'linish (10 ga)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2 ga ham, 5 ga ham bo'linadigan sonning oxirgi raqami qanday? Yechim: 2 va 5 ga birga bo'linsa 10 ga bo'linadi ⇒ oxiri 0. Javob: 0."
+  },
+  {
+   "usul_id": 55,
+   "usul": "Qo'shma songa bo'linish (15 = 3·5)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 6045 soni 15 ga bo'linadimi? Yechim: 15=3·5; 6+0+4+5=15 (3 ga), oxiri 5 (5 ga) ⇒ 15 ga bo'linadi. Javob: Ha."
+  }
+ ]
+}

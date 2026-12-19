@@ -1,0 +1,1330 @@
+{
+ "_meta": {
+  "mavzu_id": 172,
+  "mavzu": "Tub ko'paytuvchilarga ajratish, EKUB va EKUK",
+  "kitob_yechimi": 74,
+  "usul_namunasi": 36
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 32,
+   "kitob": "Mock 1-40",
+   "raqam": "3",
+   "savol": "a va b natural sonlar uchun 2^a * 3^b = 72 bo'lsa, a + b ning qiymatini toping.",
+   "javob": "C",
+   "usul_id": 85,
+   "qadamlar": [
+    "$2^{a}\\cdot3^{b}=72$ tenglikni yechish uchun $72$ ni ajratamiz.",
+    "$72=8\\cdot9$.",
+    "$8=2^{3}$, \\ $9=3^{2}$, demak $72=2^{3}\\cdot3^{2}$.",
+    "Kanonik yoyilma yagona bo'lgani uchun $a=3$, $b=2$.",
+    "$a+b=3+2=5$."
+   ]
+  },
+  {
+   "savol_id": 161,
+   "kitob": "Mock 1-40",
+   "raqam": "2",
+   "savol": "EKUB(x;y) = 12 va x + y = 144 sistemani nechta natural sonlar juftligi qanoatlantiradi?",
+   "javob": "B",
+   "usul_id": 118,
+   "qadamlar": [
+    "$\\text{EKUB}(x;y)=12$ bo'lgani uchun $x=12m$, $y=12n$, bunda $(m;n)=1$.",
+    "Yig'indi: $12m+12n=144$, demak $m+n=12$.",
+    "Endi $m+n=12$ va $(m;n)=1$ shartini qanoatlantiruvchi juftliklarni sanaymiz.",
+    "$(1;11)$, $(5;7)$, $(7;5)$, $(11;1)$ -- $m$ va $n$ ning ikkalasi ham $12$ bilan umumiy bo'luvchiga ega bo'lmasligi kerak.",
+    "Tartiblangan juftliklar $4$ ta."
+   ]
+  },
+  {
+   "savol_id": 515,
+   "kitob": "IDC-1",
+   "raqam": "36",
+   "savol": "1440 va 1200 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+   "javob": "B",
+   "usul_id": 93,
+   "qadamlar": [
+    "Ikkala sonni tub ko'paytuvchilarga ajratamiz.",
+    "$1440=2^{5}\\cdot3^{2}\\cdot5$.",
+    "$1200=2^{4}\\cdot3\\cdot5^{2}$.",
+    "EKUB uchun \\emph{umumiy} tublarning \\textbf{eng kichik} darajalarini olamiz.",
+    "$2$: $\\min(5,4)=4$; \\ $3$: $\\min(2,1)=1$; \\ $5$: $\\min(1,2)=1$.",
+    "$\\text{EKUB}=2^{4}\\cdot3\\cdot5=16\\cdot15=240$."
+   ]
+  },
+  {
+   "savol_id": 522,
+   "kitob": "IDC-1",
+   "raqam": "21",
+   "savol": "32 sonini tub ko'paytuvchilarga ajrating",
+   "javob": "B",
+   "usul_id": 88,
+   "qadamlar": [
+    "$32$ ni ketma-ket $2$ ga bo'lamiz.",
+    "$32:2=16$, $16:2=8$, $8:2=4$, $4:2=2$, $2:2=1$ -- besh marta.",
+    "Demak $32=2^{5}$.",
+    "$2^{3}\\cdot4$ va $4\\cdot8$ ham $32$ beradi, lekin ularda $4$ va $8$ tub emas."
+   ]
+  },
+  {
+   "savol_id": 527,
+   "kitob": "IDC-1",
+   "raqam": "38",
+   "savol": "24; 36 va 80 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+   "javob": "D",
+   "usul_id": 97,
+   "qadamlar": [
+    "Uchala sonni ajratamiz.",
+    "$24=2^{3}\\cdot3$, \\ $36=2^{2}\\cdot3^{2}$, \\ $80=2^{4}\\cdot5$.",
+    "EKUB uchun \\emph{uchalasida ham} bor tublarni olamiz.",
+    "$3$ soni $80$ da yo'q, $5$ soni $24$ va $36$ da yo'q -- faqat $2$ qoladi.",
+    "$2$ ning eng kichik darajasi: $\\min(3,2,4)=2$.",
+    "$\\text{EKUB}=2^{2}=4$."
+   ]
+  },
+  {
+   "savol_id": 528,
+   "kitob": "IDC-1",
+   "raqam": "22",
+   "savol": "72 sonini tub ko'paytuvchilarga ajrating",
+   "javob": "D",
+   "usul_id": 84,
+   "qadamlar": [
+    "$72$ ni ustun usuli bilan ajratamiz.",
+    "$72:2=36$, \\ $36:2=18$, \\ $18:2=9$, \\ $9:3=3$, \\ $3:3=1$.",
+    "$72=2\\cdot2\\cdot2\\cdot3\\cdot3$.",
+    "Darajaga yig'amiz: $72=2^{3}\\cdot3^{2}$.",
+    "$8\\cdot9$ ham to'g'ri qiymat beradi, lekin bu \\emph{tub} ko'paytuvchilarga yoyilma emas -- B yaramaydi."
+   ]
+  },
+  {
+   "savol_id": 533,
+   "kitob": "IDC-1",
+   "raqam": "39",
+   "savol": "120; 96 va 180 sonlarining eng katta umumiy bo'luvchisini (EKUB) toping.",
+   "javob": "B",
+   "usul_id": 97,
+   "qadamlar": [
+    "$120=2^{3}\\cdot3\\cdot5$, \\ $96=2^{5}\\cdot3$, \\ $180=2^{2}\\cdot3^{2}\\cdot5$.",
+    "Uchalasida bor tublar: $2$ va $3$ ($5$ soni $96$ da yo'q).",
+    "$2$: $\\min(3,5,2)=2$; \\ $3$: $\\min(1,1,2)=1$.",
+    "$\\text{EKUB}=2^{2}\\cdot3=12$."
+   ]
+  },
+  {
+   "savol_id": 545,
+   "kitob": "IDC-1",
+   "raqam": "41",
+   "savol": "6 va 28 sonlarining eng kichik umumiy karralisini (EKUK) toping.",
+   "javob": "C",
+   "usul_id": 94,
+   "qadamlar": [
+    "$6=2\\cdot3$, \\ $28=2^{2}\\cdot7$.",
+    "EKUK uchun barcha tublarning \\textbf{eng katta} darajalari olinadi.",
+    "$2$: $\\max(1,2)=2$; \\ $3$: faqat birinchisida; \\ $7$: faqat ikkinchisida.",
+    "$\\text{EKUK}=2^{2}\\cdot3\\cdot7=84$.",
+    "$168=6\\cdot28$ -- bu ko'paytma; sonlar o'zaro tub emas, shuning uchun EKUK ko'paytmadan kichik."
+   ]
+  },
+  {
+   "savol_id": 567,
+   "kitob": "IDC-1",
+   "raqam": "29",
+   "savol": "900 sonini tub ko'paytuvchilarga ajrating",
+   "javob": "C",
+   "usul_id": 88,
+   "qadamlar": [
+    "$900$ to'la kvadrat: $900=30^{2}$.",
+    "$30=2\\cdot3\\cdot5$.",
+    "Darajaga ko'taramiz: $900=(2\\cdot3\\cdot5)^{2}=2^{2}\\cdot3^{2}\\cdot5^{2}$.",
+    "To'la kvadratning yoyilmasida barcha darajalar juft bo'ladi -- bu tez tekshirish usuli."
+   ]
+  },
+  {
+   "savol_id": 591,
+   "kitob": "IDC-1",
+   "raqam": "51",
+   "savol": "12 va 16 sonlarining eng katta umumiy bo'luvchisi va eng kichik umumiy karralisi yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 102,
+   "qadamlar": [
+    "$12=2^{2}\\cdot3$, \\ $16=2^{4}$.",
+    "$\\text{EKUB}$: umumiy tub $2$, eng kichik daraja $2^{2}=4$.",
+    "$\\text{EKUK}$: $2^{4}\\cdot3=48$.",
+    "Yig'indi: $4+48=52$.",
+    "Tekshirish: $\\text{EKUB}\\cdot\\text{EKUK}=4\\cdot48=192=12\\cdot16$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 613,
+   "kitob": "IDC-1",
+   "raqam": "56",
+   "savol": "Elbekda 16 ta kitob va 24 ta daftar bor. U barcha daftar va kitoblarni har bir do'stiga teng bo'ladigan qilib bo'lib bermoqchi. U eng ko'pi bilan nechta do'stiga daftar va kitob bera oladi?",
+   "javob": "D",
+   "usul_id": 99,
+   "qadamlar": [
+    "Do'stlar soni kitoblarni ham, daftarlarni ham teng bo'lishi kerak.",
+    "Demak bu son $16$ ni ham, $24$ ni ham qoldiqsiz bo'lishi shart -- ya'ni umumiy bo'luvchi.",
+    "«Eng ko'pi bilan» so'ralgani uchun \\emph{eng katta} umumiy bo'luvchi kerak.",
+    "$16=2^{4}$, \\ $24=2^{3}\\cdot3$.",
+    "$\\text{EKUB}(16;24)=2^{3}=8$.",
+    "Har bir do'st $2$ ta kitob va $3$ ta daftar oladi."
+   ]
+  },
+  {
+   "savol_id": 622,
+   "kitob": "IDC-1",
+   "raqam": "61",
+   "savol": "xy = 14, x va y tub sonlar",
+   "javob": "B",
+   "usul_id": 87,
+   "qadamlar": [
+    "$xy=14$ va ikkala son ham tub bo'lishi kerak.",
+    "$14$ ni ko'paytuvchilarga yoyamiz: $1\\cdot14$ yoki $2\\cdot7$.",
+    "$1$ tub son emas (bitta bo'luvchisi bor), $14$ ham tub emas -- A yaramaydi.",
+    "$2$ va $7$ -- ikkalasi ham tub.",
+    "$3+11=14$, lekin bu \\emph{yig'indi}; savolda ko'paytma so'ralgan -- C varianti shu bilan chalg'itadi."
+   ]
+  },
+  {
+   "savol_id": 629,
+   "kitob": "IDC-1",
+   "raqam": "60",
+   "savol": "Sinfda 16 ta o'g'il bola va 12 ta qiz bola bor. Guruhlar bir xil sondagi o'quvchidan iborat va har guruh faqat bir jinsdan bo'lsa, bir guruhda eng ko'pi bilan nechta o'quvchi bo'lishi mumkin?",
+   "javob": "A",
+   "usul_id": 99,
+   "qadamlar": [
+    "Guruh hajmi o'g'il bolalar sonini ham, qizlar sonini ham teng bo'lishi kerak.",
+    "Demak guruh hajmi $16$ va $12$ ning umumiy bo'luvchisi.",
+    "Eng katta guruh uchun EKUB olamiz.",
+    "$16=2^{4}$, \\ $12=2^{2}\\cdot3$; \\ $\\text{EKUB}=2^{2}=4$.",
+    "Guruhlar soni: $16:4+12:4=4+3=7$ ta."
+   ]
+  },
+  {
+   "savol_id": 633,
+   "kitob": "IDC-1",
+   "raqam": "61",
+   "savol": "Hasan 18 ga karrali sonlar qatorini, Husan esa 15 ga karrali sonlar qatorini yozmoqda. Qatorlardagi birinchi umumiy sonni toping.",
+   "javob": "D",
+   "usul_id": 100,
+   "qadamlar": [
+    "Ikkala qatordagi birinchi umumiy son -- eng kichik umumiy karrali.",
+    "$18=2\\cdot3^{2}$, \\ $15=3\\cdot5$.",
+    "EKUK: barcha tublarning eng katta darajalari.",
+    "$2^{1}\\cdot3^{2}\\cdot5=2\\cdot9\\cdot5=90$.",
+    "Tekshirish: $90:18=5$, \\ $90:15=6$ -- ikkalasi ham butun."
+   ]
+  },
+  {
+   "savol_id": 722,
+   "kitob": "IDC-1",
+   "raqam": "76",
+   "savol": "Hisoblang: EKUB(12;8)*EKUK(12;8)",
+   "javob": "C",
+   "usul_id": 103,
+   "qadamlar": [
+    "Munosabatni to'g'ridan-to'g'ri qo'llaymiz: $\\text{EKUB}(a;b)\\cdot\\text{EKUK}(a;b)=a\\cdot b$.",
+    "Alohida hisoblash shart emas.",
+    "$12\\cdot8=96$.",
+    "Tekshirish: $\\text{EKUB}(12;8)=4$, $\\text{EKUK}(12;8)=24$; $4\\cdot24=96$ -- mos."
+   ]
+  },
+  {
+   "savol_id": 725,
+   "kitob": "IDC-1",
+   "raqam": "79",
+   "savol": "Ikki natural sonning EKUBi va EKUKi mos ravishda 6 va 72 ga teng bo'lsa, bu sonlarning ko'paytmasini toping.",
+   "javob": "D",
+   "usul_id": 119,
+   "qadamlar": [
+    "Munosabat: $a\\cdot b=\\text{EKUB}\\cdot\\text{EKUK}$.",
+    "$a\\cdot b=6\\cdot72=432$."
+   ]
+  },
+  {
+   "savol_id": 727,
+   "kitob": "IDC-1",
+   "raqam": "81",
+   "savol": "Ikki natural sonning ko'paytmasi 720 ga, EKUBi 12 ga teng bo'lsa, bu sonlarning EKUKini toping.",
+   "javob": "C",
+   "usul_id": 117,
+   "qadamlar": [
+    "$\\text{EKUK}=\\dfrac{a\\cdot b}{\\text{EKUB}}$.",
+    "$\\text{EKUK}=\\dfrac{720}{12}=60$."
+   ]
+  },
+  {
+   "savol_id": 728,
+   "kitob": "IDC-1",
+   "raqam": "82",
+   "savol": "Ikki natural sonning ko'paytmasi 7200 ga, EKUBi 10 ga teng bo'lsa, bu sonlarning EKUKini toping.",
+   "javob": "A",
+   "usul_id": 117,
+   "qadamlar": [
+    "$\\text{EKUK}=\\dfrac{a\\cdot b}{\\text{EKUB}}$.",
+    "$\\text{EKUK}=\\dfrac{7200}{10}=720$."
+   ]
+  },
+  {
+   "savol_id": 729,
+   "kitob": "IDC-1",
+   "raqam": "83",
+   "savol": "Ikki natural sonning ko'paytmasi 2400 ga, EKUKi 120 ga teng bo'lsa, bu sonlarning EKUBini toping.",
+   "javob": "D",
+   "usul_id": 105,
+   "qadamlar": [
+    "$\\text{EKUB}=\\dfrac{a\\cdot b}{\\text{EKUK}}$ formulasidan foydalanamiz.",
+    "$a\\cdot b=2400$, \\ $\\text{EKUK}=120$.",
+    "$\\text{EKUB}=\\dfrac{2400}{120}=20$."
+   ]
+  },
+  {
+   "savol_id": 730,
+   "kitob": "IDC-1",
+   "raqam": "84",
+   "savol": "Ikki natural sonning ko'paytmasi 864 ga, EKUKi 72 ga teng bo'lsa, bu sonlarning EKUBini toping.",
+   "javob": "B",
+   "usul_id": 105,
+   "qadamlar": [
+    "$\\text{EKUB}=\\dfrac{a\\cdot b}{\\text{EKUK}}$.",
+    "$\\text{EKUB}=\\dfrac{864}{72}=12$."
+   ]
+  },
+  {
+   "savol_id": 731,
+   "kitob": "IDC-1",
+   "raqam": "85",
+   "savol": "O'zaro tub sonlarning EKUKi 84 ga teng bo'lsa, ularning ko'paytmasini toping.",
+   "javob": "C",
+   "usul_id": 108,
+   "qadamlar": [
+    "Asosiy munosabat: $\\text{EKUB}\\cdot\\text{EKUK}=a\\cdot b$.",
+    "Sonlar o'zaro tub bo'lgani uchun $\\text{EKUB}=1$.",
+    "Demak $a\\cdot b=1\\cdot\\text{EKUK}$.",
+    "$a\\cdot b=84$."
+   ]
+  },
+  {
+   "savol_id": 741,
+   "kitob": "IDC-1",
+   "raqam": "95",
+   "savol": "EKUB(x;y)=9, x+y=99 shartlarni qanoatlantiruvchi x,y natural sonlarni toping.",
+   "javob": "B",
+   "usul_id": 118,
+   "qadamlar": [
+    "$x=9a$, $y=9b$, bunda $(a;b)=1$.",
+    "$x+y=99$ dan $9a+9b=99$, ya'ni $a+b=11$.",
+    "$11$ tub son, shuning uchun $a$ va $b$ ning har qanday juftligi o'zaro tub.",
+    "$a=1,\\dots,10$ va $b=11-a$.",
+    "Sonlar: $\\{9;90\\}$, $\\{18;81\\}$, $\\{27;72\\}$, $\\{36;63\\}$, $\\{45;54\\}$ va ularning o'rin almashgan variantlari."
+   ]
+  },
+  {
+   "savol_id": 746,
+   "kitob": "IDC-1",
+   "raqam": "100",
+   "savol": "EKUK(x;y)=240, xy=1920 shartlarni qanoatlantiruvchi x,y natural sonlarni toping.",
+   "javob": "B",
+   "usul_id": 110,
+   "qadamlar": [
+    "$\\text{EKUB}=\\dfrac{xy}{\\text{EKUK}}=\\dfrac{1920}{240}=8$.",
+    "$x=8a$, $y=8b$ deb yozamiz, bunda $(a;b)=1$.",
+    "$xy=64ab=1920$, demak $ab=30$.",
+    "$30$ ni o'zaro tub juftlikka yoyamiz: $(1;30)$, $(2;15)$, $(3;10)$, $(5;6)$.",
+    "Mos sonlar: $(8;240)$, $(16;120)$, $(24;80)$, $(40;48)$."
+   ]
+  },
+  {
+   "savol_id": 752,
+   "kitob": "IDC-1",
+   "raqam": "106",
+   "savol": "10 ga bo'linmaydigan ikkita natural son ko'paytmasi 10000 ga teng bo'lsa, bu sonlar yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 87,
+   "qadamlar": [
+    "$10\\,000=10^4=(2\\cdot5)^4=2^4\\cdot5^4$.",
+    "Son $10$ ga bo'linishi uchun unda ham $2$, ham $5$ bo'lishi kerak.",
+    "Ikkala ko'paytuvchi ham $10$ ga bo'linmasligi shart, demak biri barcha ikkilarni, ikkinchisi barcha beshliklarni olishi kerak.",
+    "$2^4=16$ va $5^4=625$.",
+    "Tekshirish: $16\\cdot625=10\\,000$; $16$ va $625$ $10$ ga bo'linmaydi.",
+    "Yig'indi: $16+625=641$."
+   ]
+  },
+  {
+   "savol_id": 754,
+   "kitob": "IDC-1",
+   "raqam": "108",
+   "savol": "Beshta shunday murakkab ikki xonali son mavjudmi, ulardan ixtiyoriy ikkitasi o'zaro tub sonlar bo'lsin?",
+   "javob": "C",
+   "usul_id": 91,
+   "qadamlar": [
+    "Murakkab son $n$ ning eng kichik tub bo'luvchisi $p$ uchun $p^{2}\\leq n$.",
+    "Ikki xonali sonlarda $n\\leq99$, demak $p\\leq9$: mumkin bo'lgan eng kichik tub bo'luvchilar faqat $2,3,5,7$.",
+    "Beshta son o'zaro juft-juft tub bo'lsa, ularning eng kichik tub bo'luvchilari ham har xil bo'lishi kerak.",
+    "Lekin bunday tublar atigi $4$ ta ($2,3,5,7$).",
+    "Beshta songa besh xil tub yetmaydi -- demak bunday beshlik yo'q."
+   ]
+  },
+  {
+   "savol_id": 755,
+   "kitob": "IDC-1",
+   "raqam": "109",
+   "savol": "n natural sonning ixtiyoriy qiymatida 2n+3 va 3n+4 sonlarining EKUBi nechaga teng? (2n+3 va 3n+4 har doim o'zaro tub bo'lishini isbotlang.)",
+   "javob": "A",
+   "usul_id": 109,
+   "qadamlar": [
+    "$d=\\text{EKUB}(2n+3;\\,3n+4)$ deylik.",
+    "$d$ ikkala sonni ham bo'lgani uchun ularning istalgan butun chiziqli birikmasini ham bo'ladi.",
+    "Birikma tuzamiz: $3(2n+3)-2(3n+4)=6n+9-6n-8=1$.",
+    "Demak $d$ soni $1$ ni bo'ladi.",
+    "Bu faqat $d=1$ da mumkin -- sonlar har qanday $n$ da o'zaro tub."
+   ]
+  },
+  {
+   "savol_id": 756,
+   "kitob": "IDC-1",
+   "raqam": "110",
+   "savol": "a va b o'zaro tub natural sonlar uchun 7a=8b tenglik o'rinli bo'lsa, a+b ni toping.",
+   "javob": "D",
+   "usul_id": 111,
+   "qadamlar": [
+    "$7a=8b$ dan $\\dfrac{a}{b}=\\dfrac{8}{7}$.",
+    "$(8;7)=1$, ya'ni kasr qisqarmaydi.",
+    "$a$ va $b$ ham o'zaro tub bo'lgani uchun ular aynan $a=8$, $b=7$.",
+    "(Agar $a=16$, $b=14$ bo'lsa, ular o'zaro tub bo'lmasdi.)",
+    "$a+b=8+7=15$."
+   ]
+  },
+  {
+   "savol_id": 884,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "23 (a5-g7-1)",
+   "savol": "15 dan kichik va 15 bilan o'zaro tub sonlar yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 107,
+   "qadamlar": [
+    "$15=3\\cdot5$, demak $15$ bilan o'zaro tub bo'lish uchun son na $3$ ga, na $5$ ga bo'linmasligi kerak.",
+    "$1$ dan $14$ gacha sonlarni ko'ramiz.",
+    "$3$ ga bo'linadiganlar: $3,6,9,12$ -- chiqadi.",
+    "$5$ ga bo'linadiganlar: $5,10$ -- chiqadi.",
+    "Qoladi: $1,2,4,7,8,11,13,14$.",
+    "Yig'indi: $1+2+4+7+8+11+13+14=60$."
+   ]
+  },
+  {
+   "savol_id": 893,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "33 (a7-g13-2)",
+   "savol": "4200 sonining tub bo'luvchilari yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 86,
+   "qadamlar": [
+    "$4200$ ni ajratamiz: $4200=42\\cdot100$.",
+    "$42=2\\cdot3\\cdot7$, \\ $100=2^{2}\\cdot5^{2}$.",
+    "Demak $4200=2^{3}\\cdot3\\cdot5^{2}\\cdot7$.",
+    "\\textbf{Tub} bo'luvchilari (turli tublar): $2$, $3$, $5$, $7$.",
+    "Yig'indi: $2+3+5+7=17$.",
+    "Diqqat: savolda barcha bo'luvchilar emas, faqat tublari so'ralgan."
+   ]
+  },
+  {
+   "savol_id": 989,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "6 (a3-g9-1)",
+   "savol": "26100 ning tub bo'luvchilari yig'indisini toping.",
+   "javob": "C",
+   "usul_id": 90,
+   "qadamlar": [
+    "Sonni qulay bo'laklarga ajratamiz: $26\\,100=261\\cdot100$.",
+    "$261=9\\cdot29=3^{2}\\cdot29$.",
+    "$100=2^{2}\\cdot5^{2}$.",
+    "$26\\,100=2^{2}\\cdot3^{2}\\cdot5^{2}\\cdot29$.",
+    "Turli tub bo'luvchilar: $2$, $3$, $5$, $29$.",
+    "Yig'indi: $2+3+5+29=39$."
+   ]
+  },
+  {
+   "savol_id": 1012,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "52 (a5-g21-1)",
+   "savol": "m va n o'zaro tub natural sonlar, m+n=20. m*n ning eng katta qiymatini toping.",
+   "javob": "B",
+   "usul_id": 116,
+   "qadamlar": [
+    "Yig'indi qat'iy bo'lganda ko'paytma sonlar bir-biriga yaqinlashganda kattalashadi.",
+    "$m+n=20$ va $(m;n)=1$ bo'lishi kerak.",
+    "$10+10$: ko'paytma $100$, lekin $(10;10)=10\\neq1$ -- yaramaydi.",
+    "$9+11$: $(9;11)=1$ -- mos; ko'paytma $99$.",
+    "Demak eng katta qiymat $99$."
+   ]
+  },
+  {
+   "savol_id": 1045,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "57 (a6-g3-3)",
+   "savol": "7^6 + 7^4 - 86 soni quyidagilardan qaysi biriga qoldiqsiz bo'linadi?",
+   "javob": "D",
+   "usul_id": 86,
+   "qadamlar": [
+    "Umumiy ko'paytuvchini qavsdan chiqaramiz -- bu hisobni ancha yengillashtiradi.",
+    "$7^{6}+7^{4}=7^{4}(7^{2}+1)=2401\\cdot50=120\\,050$.",
+    "Son: $120\\,050-86=119\\,964$.",
+    "Ajratamiz: $119\\,964=2^{2}\\cdot29\\,991=2^{2}\\cdot3\\cdot9997$; $9997=13\\cdot769$.",
+    "$119\\,964=2^{2}\\cdot3\\cdot13\\cdot769$.",
+    "$26=2\\cdot13$ -- ikkalasi ham yoyilmada bor, demak son $26$ ga bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 1100,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "1 (a1-g6-2)",
+   "savol": "Berilgan ikki sondan biri 15 ga teng. Bu sonlarning EKUKi 75, EKUBi 5 ga teng. Ikkinchi sonni toping.",
+   "javob": "B",
+   "usul_id": 106,
+   "qadamlar": [
+    "Munosabatdan ko'paytmani topamiz: $a\\cdot b=\\text{EKUB}\\cdot\\text{EKUK}$.",
+    "$a\\cdot b=5\\cdot75=375$.",
+    "Bir son ma'lum: $a=15$.",
+    "$b=\\dfrac{375}{15}=25$.",
+    "Tekshirish: $\\text{EKUB}(15;25)=5$, $\\text{EKUK}(15;25)=75$ -- mos."
+   ]
+  },
+  {
+   "savol_id": 1113,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "14 (a4-g8-1)",
+   "savol": "24 va 30 sonlarining EKUB va EKUKlari ko'paytmasini toping.",
+   "javob": "B",
+   "usul_id": 103,
+   "qadamlar": [
+    "Yana o'sha munosabat: ko'paytma sonlarning ko'paytmasiga teng.",
+    "$24\\cdot30=720$.",
+    "Tekshirish: $24=2^{3}\\cdot3$, $30=2\\cdot3\\cdot5$; $\\text{EKUB}=6$, $\\text{EKUK}=120$.",
+    "$6\\cdot120=720$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 1115,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "16 (a4-g17-1)",
+   "savol": "Ikki natural o'zaro tub sonning yig'indisi 36 ga teng. Bu sonlar EKUKining eng katta qiymati nechaga teng bo'la oladi?",
+   "javob": "B",
+   "usul_id": 116,
+   "qadamlar": [
+    "O'zaro tub sonlar uchun $\\text{EKUK}=ab$.",
+    "$a+b=36$ da ko'paytma sonlar yaqinlashganda kattalashadi.",
+    "$18+18$: $(18;18)=18$ -- o'zaro tub emas.",
+    "$17+19$: $(17;19)=1$ -- mos.",
+    "$\\text{EKUK}=17\\cdot19=323$."
+   ]
+  },
+  {
+   "savol_id": 1119,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "20 (a5-g1-1)",
+   "savol": "34, 51 va x sonlarining EKUKi 510 ga, EKUBi 17 ga teng bo'lsa, x sonining eng kichik qiymatini toping.",
+   "javob": "D",
+   "usul_id": 106,
+   "qadamlar": [
+    "$34=2\\cdot17$, \\ $51=3\\cdot17$.",
+    "Bu ikkisining EKUKi: $2\\cdot3\\cdot17=102$.",
+    "Talab qilingan umumiy EKUK $510=2\\cdot3\\cdot5\\cdot17$ -- unda qo'shimcha $5$ ko'paytuvchi bor.",
+    "Demak $x$ da $5$ bo'lishi shart; EKUB $17$ bo'lishi uchun $x$ da $17$ ham kerak.",
+    "Eng kichik shunday son: $x=5\\cdot17=85$."
+   ]
+  },
+  {
+   "savol_id": 1122,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "23 (a5-g11-1)",
+   "savol": "a va b sonlarining EKUBi c ga teng bo'lsa, shu sonlar EKUKini toping.",
+   "javob": "B",
+   "usul_id": 104,
+   "qadamlar": [
+    "$\\text{EKUB}(a;b)\\cdot\\text{EKUK}(a;b)=a\\cdot b$ munosabatidan boshlaymiz.",
+    "Shartga ko'ra $\\text{EKUB}=c$.",
+    "$c\\cdot\\text{EKUK}=a\\cdot b$.",
+    "Bundan $\\text{EKUK}=\\dfrac{ab}{c}$."
+   ]
+  },
+  {
+   "savol_id": 1182,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "25 (a5-g15-8)",
+   "savol": "Ikki o'zaro tub sonning EKUKi 225 ga teng. Bu sonlarning har biriga 3 qo'shib yangi son hosil qilindi. Yangi hosil qilingan sonlarning EKUKini toping.",
+   "javob": "D",
+   "usul_id": 108,
+   "qadamlar": [
+    "O'zaro tub sonlar uchun $\\text{EKUK}=a\\cdot b$, demak $ab=225$.",
+    "$225=3^{2}\\cdot5^{2}$. O'zaro tub juftliklar: $(1;225)$ va $(9;25)$.",
+    "$(1;225)$: $1$ ga $3$ qo'shsak $4$, $225$ ga $3$ qo'shsak $228$; $\\text{EKUK}(4;228)=228$.",
+    "$(9;25)$: yangi sonlar $12$ va $28$; $12=2^{2}\\cdot3$, $28=2^{2}\\cdot7$.",
+    "$\\text{EKUK}(12;28)=2^{2}\\cdot3\\cdot7=84$.",
+    "Savol shartiga mos javob -- $84$."
+   ]
+  },
+  {
+   "savol_id": 1186,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "27 (a6-g14-3)",
+   "savol": "1001 va 111111 sonlarining EKUBini toping.",
+   "javob": "B",
+   "usul_id": 93,
+   "qadamlar": [
+    "$1001$ mashhur yoyilmaga ega: $1001=7\\cdot11\\cdot13$.",
+    "$111111$ ni ham shu orqali yoyamiz: $111111=111\\cdot1001$.",
+    "$111=3\\cdot37$, demak $111111=3\\cdot37\\cdot7\\cdot11\\cdot13$.",
+    "Umumiy ko'paytuvchilar: $7$, $11$, $13$.",
+    "$\\text{EKUB}=7\\cdot11\\cdot13=1001$.",
+    "Boshqacha aytganda $111111$ soni $1001$ ga bo'linadi, shuning uchun EKUB kichik sonning o'ziga teng."
+   ]
+  },
+  {
+   "savol_id": 1190,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "29 (a6-g18-18)",
+   "savol": "Ikki sonning EKUKi EKUBidan 6 marta katta va EKUB va EKUKlarning yig'indisi 84 ga teng. Bu ikki sonning ko'paytmasini toping.",
+   "javob": "B",
+   "usul_id": 119,
+   "qadamlar": [
+    "$d=\\text{EKUB}$, $K=\\text{EKUK}$ deylik; shartga ko'ra $K=6d$.",
+    "Yig'indi: $d+6d=84$, ya'ni $7d=84$.",
+    "$d=12$, demak $K=72$.",
+    "$a\\cdot b=d\\cdot K=12\\cdot72=864$."
+   ]
+  },
+  {
+   "savol_id": 1192,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "30 (a6-g23-20)",
+   "savol": "a soni b sonidan n marta katta. Bu sonlarning EKUKi EKUBidan necha marta katta?",
+   "javob": "C",
+   "usul_id": 96,
+   "qadamlar": [
+    "Shart: $a=n\\cdot b$, ya'ni $a$ soni $b$ ga bo'linadi.",
+    "Bir son ikkinchisiga bo'linsa, kichigi EKUB, kattasi EKUK bo'ladi.",
+    "$\\text{EKUB}(a;b)=b$, \\ $\\text{EKUK}(a;b)=a=nb$.",
+    "Nisbat: $\\dfrac{\\text{EKUK}}{\\text{EKUB}}=\\dfrac{nb}{b}=n$."
+   ]
+  },
+  {
+   "savol_id": 1196,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "32 (a7-g1-1)",
+   "savol": "1 dan farqli ikkita o'zaro tub sonlarning EKUB va EKUKi yig'indisi 197 ga teng. Bu sonlarning yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 110,
+   "qadamlar": [
+    "Sonlar o'zaro tub, demak $\\text{EKUB}=1$.",
+    "Shart: $\\text{EKUB}+\\text{EKUK}=197$, bundan $\\text{EKUK}=196$.",
+    "O'zaro tub sonlar uchun $\\text{EKUK}=ab$, demak $ab=196=2^{2}\\cdot7^{2}$.",
+    "Ikkalasi ham $1$ dan farqli va o'zaro tub bo'lishi kerak: $a=4$, $b=49$.",
+    "($2$ va $98$ bo'lmaydi -- ular o'zaro tub emas.)",
+    "Yig'indi: $4+49=53$."
+   ]
+  },
+  {
+   "savol_id": 1327,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "11.43 (a3-g18-3)",
+   "savol": "Qanday eng kichik natural son 10/17, 8/23 va 15/21 sonlarning har biriga qoldiqsiz bo'linadi?",
+   "javob": "D",
+   "usul_id": 94,
+   "qadamlar": [
+    "$N$ soni $\\dfrac{a}{b}$ ga qoldiqsiz bo'linishi uchun $N:\\dfrac{a}{b}=\\dfrac{Nb}{a}$ butun bo'lishi kerak.",
+    "Demak $N$ soni $a$ ga bo'linishi kerak (maxrajlar muhim emas).",
+    "Suratlar: $10$, $8$, $15$.",
+    "$N$ ularning umumiy karralisi bo'lsin, eng kichigi -- EKUK.",
+    "$10=2\\cdot5$, $8=2^{3}$, $15=3\\cdot5$.",
+    "$\\text{EKUK}=2^{3}\\cdot3\\cdot5=120$."
+   ]
+  },
+  {
+   "savol_id": 1524,
+   "kitob": "IDC-1",
+   "raqam": "28",
+   "savol": "29!+30! yigindi qanday eng kichik natural songa bolinmaydi",
+   "javob": "C",
+   "usul_id": 92,
+   "qadamlar": [
+    "Umumiy ko'paytuvchini chiqaramiz: $30!=30\\cdot29!$.",
+    "$29!+30!=29!(1+30)=29!\\cdot31$.",
+    "$23\\leq29$ bo'lgani uchun $23$ soni $29!$ ning ko'paytuvchisi -- bo'linadi.",
+    "$31$ ham alohida ko'paytuvchi sifatida bor -- bo'linadi.",
+    "$41>31$ va $29!$ da ham yo'q... lekin savolda \\emph{eng kichik} bo'linmaydigan son so'ralgan.",
+    "$37$: u $29!$ da yo'q ($37>29$) va $31$ ga ham teng emas -- demak $37$ ga bo'linmaydi, va u $41$ dan kichik."
+   ]
+  },
+  {
+   "savol_id": 1637,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "46 (a7-g10-5)",
+   "savol": "5 6 +6 4 -223 soni quyidagilardan qaysi biriga qoldiqsiz bo'linadi?",
+   "javob": "A",
+   "usul_id": 84,
+   "qadamlar": [
+    "Avval sonni hisoblaymiz.",
+    "$5^{6}=15\\,625$, \\ $6^{4}=1296$.",
+    "$15\\,625+1296-223=16\\,698$.",
+    "Endi ajratamiz: $16\\,698=2\\cdot8349$; \\ $8349=3\\cdot2783$; \\ $2783=11\\cdot253=11\\cdot11\\cdot23$.",
+    "Demak $16\\,698=2\\cdot3\\cdot11^{2}\\cdot23$.",
+    "$22=2\\cdot11$ -- ikkala ko'paytuvchi yoyilmada bor, demak son $22$ ga bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 3521,
+   "kitob": "Mock 24-may 1-smena",
+   "raqam": "12",
+   "savol": "a*b=2^3*5^3*7^2 bolsa EKUB(a;b) ning eng kichik qiymati",
+   "javob": "C",
+   "usul_id": 115,
+   "qadamlar": [
+    "EKUB eng kichik bo'lishi uchun sonlarda umumiy tub bo'lmasin.",
+    "Buning uchun har bir tubning butun darajasini bitta songa beramiz.",
+    "$ab=2^{3}\\cdot5^{3}\\cdot7^{2}$; masalan $a=2^{3}\\cdot5^{3}\\cdot7^{2}$, $b=1$.",
+    "U holda $\\text{EKUB}(a;1)=1$.",
+    "Demak eng kichik qiymat $1$."
+   ]
+  },
+  {
+   "savol_id": 4035,
+   "kitob": "Mock 25-may 2-smena",
+   "raqam": "1",
+   "savol": "a,b natural, a*b=2^3*3^5*7^2 bo'lsa, EKUK(a;b) ning eng kichik qiymatini toping.",
+   "javob": "C",
+   "usul_id": 112,
+   "qadamlar": [
+    "Har bir tub $p$ uchun $a$ va $b$ dagi darajalar yig'indisi berilgan darajaga teng: $e_1+e_2=e$.",
+    "EKUK da esa $\\max(e_1,e_2)$ olinadi.",
+    "$\\max$ eng kichik bo'lishi uchun darajani ikkiga teng bo'lish kerak.",
+    "$ab=2^{3}\\cdot3^{5}\\cdot7^{2}$: $2$ uchun $\\max$ eng kamida $2$; $3$ uchun $3$; $7$ uchun $1$.",
+    "$\\text{EKUK}_{\\min}=2^{2}\\cdot3^{3}\\cdot7=4\\cdot27\\cdot7=756$."
+   ]
+  },
+  {
+   "savol_id": 7291,
+   "kitob": "Mock 1-40",
+   "raqam": "1",
+   "savol": "15! soni nechta tub songa bo'linadi?",
+   "javob": "C",
+   "usul_id": 92,
+   "qadamlar": [
+    "$15!=1\\cdot2\\cdot3\\cdots15$ -- ko'paytmaga $1$ dan $15$ gacha barcha sonlar kiradi.",
+    "Demak $15$ dan oshmaydigan har bir tub son $15!$ ning bo'luvchisi.",
+    "$15$ gacha tublar: $2,3,5,7,11,13$.",
+    "Ularni sanaymiz: $6$ ta.",
+    "$15$ dan katta tublar ($17,19,\\dots$) ko'paytmada qatnashmaydi."
+   ]
+  },
+  {
+   "savol_id": 10591,
+   "kitob": "Milliy sertifikat (hammasi)",
+   "raqam": "1",
+   "savol": "2321 sonining tub bo'luvchilari yig'indisi.",
+   "javob": "C",
+   "usul_id": 90,
+   "qadamlar": [
+    "$2321$ ni tublarga bo'lib sinaymiz.",
+    "$2$, $3$, $5$, $7$ ga bo'linmaydi (toq; $2{+}3{+}2{+}1=8$; oxiri $1$; $2321:7$ qoldiqli).",
+    "$11$: $2321:11=211$ -- butun!",
+    "$211$ tub ekanini tekshiramiz: $\\sqrt{211}<15$, u $2,3,5,7,11,13$ ga bo'linmaydi -- demak tub.",
+    "Tub bo'luvchilar: $11$ va $211$.",
+    "Yig'indi: $11+211=222$."
+   ]
+  },
+  {
+   "savol_id": 10775,
+   "kitob": "Mock 1-40",
+   "raqam": "2",
+   "savol": "EKUK(180;420;630) / EKUB(180;420;630) nisbati",
+   "javob": "C",
+   "usul_id": 102,
+   "qadamlar": [
+    "Uchala sonni ajratamiz.",
+    "$180=2^{2}\\cdot3^{2}\\cdot5$, \\ $420=2^{2}\\cdot3\\cdot5\\cdot7$, \\ $630=2\\cdot3^{2}\\cdot5\\cdot7$.",
+    "$\\text{EKUK}$ -- har tubning eng katta darajasi: $2^{2}\\cdot3^{2}\\cdot5\\cdot7=1260$.",
+    "$\\text{EKUB}$ -- uchalasida bor tublarning eng kichik darajasi: $2\\cdot3\\cdot5=30$.",
+    "Nisbat: $\\dfrac{1260}{30}=42$."
+   ]
+  },
+  {
+   "savol_id": 13351,
+   "kitob": "Milliy sertifikat (original)",
+   "raqam": "5",
+   "savol": "a*b=3^4*5^2*7^3*11 bo'lsa EKUB(a;b) ning eng katta qiymati",
+   "javob": "B",
+   "usul_id": 114,
+   "qadamlar": [
+    "Xuddi shu mulohaza: $d=\\text{EKUB}$ bo'lsa $d^{2}\\mid ab$.",
+    "$ab=3^{4}\\cdot5^{2}\\cdot7^{3}\\cdot11$.",
+    "Har tubning darajasini ikkiga bo'lib, butun qismini olamiz.",
+    "$3^{2}\\cdot5^{1}\\cdot7^{1}=9\\cdot5\\cdot7=315$.",
+    "$11$ ning darajasi $1$, ikkiga bo'linmaydi -- kirmaydi."
+   ]
+  },
+  {
+   "savol_id": 14608,
+   "kitob": "Milliy sertifikat (hammasi)",
+   "raqam": "3",
+   "savol": "A va B natural sonlarining ko'paytmasi 3^4 5^2 7^3 11 EKUB(A;B) ning eng katta qiymatini toping",
+   "javob": "C",
+   "usul_id": 114,
+   "qadamlar": [
+    "$d=\\text{EKUB}(A;B)$ bo'lsa, $d$ soni $A$ ni ham, $B$ ni ham bo'ladi.",
+    "Demak $d^{2}$ soni $A\\cdot B$ ni bo'ladi.",
+    "$AB=3^{4}\\cdot5^{2}\\cdot7^{3}\\cdot11$.",
+    "$d^{2}$ da har bir tubning darajasi juft bo'lishi kerak va $AB$ dagidan oshmasligi shart.",
+    "$3$: $4/2=2$; \\ $5$: $2/2=1$; \\ $7$: $3/2$ dan butun qismi $1$; \\ $11$: $1/2$ dan $0$.",
+    "$d=3^{2}\\cdot5\\cdot7=315$."
+   ]
+  },
+  {
+   "savol_id": 18588,
+   "kitob": "IDC Geometriya",
+   "raqam": "83",
+   "savol": "A(2;7) va B(34;31) AB kesmaga nechta butun koordinatali nuqta tegishli",
+   "javob": "D",
+   "usul_id": 95,
+   "qadamlar": [
+    "$\\Delta x=34-2=32$, \\ $\\Delta y=31-7=24$.",
+    "$\\text{EKUB}(32;24)=8$.",
+    "Kesma $8$ ta teng bo'lakka bo'linadi.",
+    "Butun koordinatali nuqtalar: $8+1=9$ ta."
+   ]
+  },
+  {
+   "savol_id": 18589,
+   "kitob": "IDC Geometriya",
+   "raqam": "84",
+   "savol": "A(3;2) va B(43;27) AB kesmaga nechta butun koordinatali nuqta tegishli",
+   "javob": "C",
+   "usul_id": 95,
+   "qadamlar": [
+    "Kesmadagi butun koordinatali nuqtalar soni koordinata farqlarining EKUBi orqali topiladi.",
+    "$\\Delta x=43-3=40$, \\ $\\Delta y=27-2=25$.",
+    "$\\text{EKUB}(40;25)=5$.",
+    "Kesma ichida $5$ ta teng bo'lak hosil bo'ladi, bo'linish nuqtalari $5+1=6$ ta (ikkala uch ham hisobga olinadi).",
+    "Demak $6$ ta butun koordinatali nuqta."
+   ]
+  },
+  {
+   "savol_id": 21767,
+   "kitob": "Mock 1-40",
+   "raqam": "3",
+   "savol": "Qaysi javobda ozaro tub sonlar juftligi berilgan: (77;19), (132;55), (169;182), (141;177)?",
+   "javob": "A",
+   "usul_id": 107,
+   "qadamlar": [
+    "O'zaro tub -- $\\text{EKUB}=1$, ya'ni umumiy tub bo'luvchi yo'q.",
+    "$(132;55)$: $132=2^{2}\\cdot3\\cdot11$, $55=5\\cdot11$ -- umumiy $11$.",
+    "$(169;182)$: $169=13^{2}$, $182=2\\cdot7\\cdot13$ -- umumiy $13$.",
+    "$(141;177)$: $141=3\\cdot47$, $177=3\\cdot59$ -- umumiy $3$.",
+    "$(77;19)$: $77=7\\cdot11$, $19$ -- tub va $77$ ni bo'lmaydi.",
+    "Demak faqat $(77;19)$ o'zaro tub."
+   ]
+  },
+  {
+   "savol_id": 21829,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "27 (a6-g8-12)",
+   "savol": "o'lchamlari 8 12 15 g'ishtlardan eng kichik kub yasash uchun necha dona g'isht kerak",
+   "javob": "B",
+   "usul_id": 100,
+   "qadamlar": [
+    "Kub yasash uchun uning qirrasi har bir g'isht o'lchamiga bo'linishi kerak.",
+    "Demak qirra $8$, $12$ va $15$ ning umumiy karralisi; eng kichik kub uchun EKUK olamiz.",
+    "$8=2^{3}$, \\ $12=2^{2}\\cdot3$, \\ $15=3\\cdot5$.",
+    "$\\text{EKUK}=2^{3}\\cdot3\\cdot5=120$ sm.",
+    "Kub hajmi: $120^{3}=1\\,728\\,000$ sm$^3$; bitta g'isht hajmi $8\\cdot12\\cdot15=1440$ sm$^3$.",
+    "G'ishtlar soni: $1\\,728\\,000:1440=1200$ dona."
+   ]
+  },
+  {
+   "savol_id": 22487,
+   "kitob": "6-sinf Matematika",
+   "raqam": null,
+   "savol": "$315$ sonining kanonik yoyilmasini toping.",
+   "javob": "A",
+   "usul_id": 85,
+   "qadamlar": [
+    "Ustun usuli bilan ajratamiz: eng kichik tub bo'luvchidan boshlaymiz.",
+    "$315:3=105$, \\ $105:3=35$, \\ $35:5=7$, \\ $7:7=1$.",
+    "Demak $315=3\\cdot3\\cdot5\\cdot7$.",
+    "Bir xil ko'paytuvchilarni darajaga yig'amiz: $315=3^{2}\\cdot5\\cdot7$.",
+    "Kanonik yoyilmada ko'paytuvchilar o'sish tartibida yoziladi."
+   ]
+  },
+  {
+   "savol_id": 22488,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$600$ sonining kanonik yoyilmasidagi tub ko'paytuvchilar darajalari yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 85,
+   "qadamlar": [
+    "Avval $600$ ni ajratamiz.",
+    "$600:2=300$, $300:2=150$, $150:2=75$, $75:3=25$, $25:5=5$, $5:5=1$.",
+    "$600=2\\cdot2\\cdot2\\cdot3\\cdot5\\cdot5=2^{3}\\cdot3\\cdot5^{2}$.",
+    "Darajalar: $3$, $1$, $2$.",
+    "Yig'indi: $3+1+2=6$."
+   ]
+  },
+  {
+   "savol_id": 22489,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$2^{2}\\cdot3\\cdot7$ ko'paytma qaysi songa teng?",
+   "javob": "A",
+   "usul_id": 89,
+   "qadamlar": [
+    "Darajani ochamiz: $2^{2}=4$.",
+    "Ko'paytmani bosqichma-bosqich hisoblaymiz: $4\\cdot3=12$.",
+    "$12\\cdot7=84$.",
+    "Tekshirish: $84=2\\cdot2\\cdot3\\cdot7$ - yoyilma mos."
+   ]
+  },
+  {
+   "savol_id": 22490,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$2^{3}\\cdot3^{2}\\cdot5$ yoyilmaga ega son nechta bo'luvchiga ega?",
+   "javob": "B",
+   "usul_id": 89,
+   "qadamlar": [
+    "Bo'luvchilar soni formulasi: har darajaga $1$ qo'shib ko'paytiriladi.",
+    "$n=p_1^{a_1}p_2^{a_2}p_3^{a_3}$ uchun $(a_1+1)(a_2+1)(a_3+1)$.",
+    "Bu yerda darajalar $3$, $2$, $1$.",
+    "$(3+1)(2+1)(1+1)=4\\cdot3\\cdot2=24$.",
+    "Sonning o'zi $8\\cdot9\\cdot5=360$; uning $24$ ta bo'luvchisi bor."
+   ]
+  },
+  {
+   "savol_id": 22491,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$2023$ sonining eng kichik tub bo'luvchisini toping.",
+   "javob": "B",
+   "usul_id": 91,
+   "qadamlar": [
+    "Kichik tublardan boshlab sinab ko'ramiz.",
+    "$2$: son toq - yo'q.",
+    "$3$: $2{+}0{+}2{+}3=7$, $3$ ga bo'linmaydi - yo'q.",
+    "$5$: oxiri $3$ - yo'q.",
+    "$7$: $2023:7=289$ - butun!",
+    "Demak eng kichik tub bo'luvchi $7$ ($2023=7\\cdot17^{2}$)."
+   ]
+  },
+  {
+   "savol_id": 22492,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "Evklid algoritmi bilan $\\text{EKUB}(645;381)$ ni toping.",
+   "javob": "A",
+   "usul_id": 95,
+   "qadamlar": [
+    "Evklid algoritmi: kattasini kichigiga qoldiqli bo'lamiz, so'ng bo'luvchini qoldiqqa - qoldiq nolga aylanguncha.",
+    "$645=381\\cdot1+264$.",
+    "$381=264\\cdot1+117$.",
+    "$264=117\\cdot2+30$; \\ $117=30\\cdot3+27$; \\ $30=27\\cdot1+3$.",
+    "$27=3\\cdot9+0$ - qoldiq nol.",
+    "Oxirgi nolmas qoldiq $3$, demak $\\text{EKUB}(645;381)=3$."
+   ]
+  },
+  {
+   "savol_id": 22493,
+   "kitob": "6-sinf Matematika",
+   "raqam": null,
+   "savol": "$\\text{EKUB}(15;12)=3$ bo'lsa, $\\text{EKUK}(15;12)$ ni toping.",
+   "javob": "B",
+   "usul_id": 96,
+   "qadamlar": [
+    "Asosiy munosabat: $\\text{EKUB}\\cdot\\text{EKUK}=a\\cdot b$.",
+    "Bundan $\\text{EKUK}=\\dfrac{a\\cdot b}{\\text{EKUB}}$.",
+    "$a\\cdot b=15\\cdot12=180$.",
+    "$\\text{EKUK}=\\dfrac{180}{3}=60$.",
+    "Tekshirish: $60$ soni $15$ ga ham, $12$ ga ham bo'linadi."
+   ]
+  },
+  {
+   "savol_id": 22494,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$\\text{EKUB}(8;15)$ va $\\text{EKUK}(8;15)$ ni toping.",
+   "javob": "A",
+   "usul_id": 98,
+   "qadamlar": [
+    "Sonlarni ajratamiz: $8=2^{3}$, \\ $15=3\\cdot5$.",
+    "Umumiy tub ko'paytuvchi yo'q, demak sonlar o'zaro tub.",
+    "O'zaro tub sonlar uchun $\\text{EKUB}=1$.",
+    "$\\text{EKUK}=\\dfrac{8\\cdot15}{1}=120$.",
+    "Umumiy qoida: o'zaro tub sonlarning EKUK i ko'paytmasiga teng."
+   ]
+  },
+  {
+   "savol_id": 22495,
+   "kitob": "6-sinf Matematika",
+   "raqam": null,
+   "savol": "$\\text{EKUK}(20;33)$ ni toping.",
+   "javob": "A",
+   "usul_id": 98,
+   "qadamlar": [
+    "$20=2^{2}\\cdot5$, \\ $33=3\\cdot11$.",
+    "Umumiy tub bo'luvchi yo'q - sonlar o'zaro tub.",
+    "Demak $\\text{EKUB}=1$.",
+    "$\\text{EKUK}=20\\cdot33=660$."
+   ]
+  },
+  {
+   "savol_id": 22496,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$6$ va $8$ ning $100$ dan kichik umumiy karralilari nechta?",
+   "javob": "B",
+   "usul_id": 101,
+   "qadamlar": [
+    "Umumiy karralilar EKUK ning karralilari bo'ladi.",
+    "$6=2\\cdot3$, \\ $8=2^{3}$; \\ $\\text{EKUK}=2^{3}\\cdot3=24$.",
+    "$24$ ning karralilari: $24, 48, 72, 96, 120,\\dots$",
+    "$100$ dan kichiklari: $24, 48, 72, 96$.",
+    "Jami $4$ ta."
+   ]
+  },
+  {
+   "savol_id": 22497,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$36$ va $48$ ning $500$ dan kichik umumiy karralilari yig'indisini toping.",
+   "javob": "C",
+   "usul_id": 101,
+   "qadamlar": [
+    "$36=2^{2}\\cdot3^{2}$, \\ $48=2^{4}\\cdot3$.",
+    "$\\text{EKUK}=2^{4}\\cdot3^{2}=144$.",
+    "Karralilari: $144, 288, 432, 576,\\dots$",
+    "$500$ dan kichiklari: $144, 288, 432$.",
+    "Yig'indi: $144+288+432=864$."
+   ]
+  },
+  {
+   "savol_id": 22498,
+   "kitob": "Usmonov I",
+   "raqam": null,
+   "savol": "$\\text{EKUB}(645;381)=3$ bo'lsa, $\\text{EKUK}(645;381)$ ni toping.",
+   "javob": "A",
+   "usul_id": 104,
+   "qadamlar": [
+    "$\\text{EKUK}=\\dfrac{a\\cdot b}{\\text{EKUB}}$ formulasidan foydalanamiz.",
+    "$645\\cdot381=245\\,745$.",
+    "$\\text{EKUK}=\\dfrac{245\\,745}{3}=81\\,915$.",
+    "Qulayroq yo'l: avval bo'lamiz - $645:3=215$, so'ng $215\\cdot381=81\\,915$."
+   ]
+  },
+  {
+   "savol_id": 22499,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$n$ va $n+1$ ketma-ket natural sonlarning EKUB i nechaga teng?",
+   "javob": "A",
+   "usul_id": 109,
+   "qadamlar": [
+    "$d$ soni $n$ ni ham, $n+1$ ni ham bo'lsin.",
+    "U holda $d$ ularning ayirmasini ham bo'ladi.",
+    "Ayirma: $(n+1)-n=1$.",
+    "$1$ ni bo'ladigan yagona natural son - $1$ ning o'zi.",
+    "Demak $\\text{EKUB}(n;n+1)=1$: ketma-ket sonlar har doim o'zaro tub."
+   ]
+  },
+  {
+   "savol_id": 22500,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$\\text{EKUB}(a;b)=1$ bo'lsa, $\\text{EKUB}(a;b^{2})$ nechaga teng?",
+   "javob": "A",
+   "usul_id": 111,
+   "qadamlar": [
+    "$\\text{EKUB}(a;b)=1$ degani $a$ va $b$ da umumiy tub bo'luvchi yo'q.",
+    "$b^{2}$ ning tub bo'luvchilari $b$ nikidan farq qilmaydi - faqat darajalari ikki barobar.",
+    "Demak $a$ va $b^{2}$ da ham umumiy tub bo'luvchi yo'q.",
+    "$\\text{EKUB}(a;b^{2})=1$."
+   ]
+  },
+  {
+   "savol_id": 22501,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$a\\cdot b=36$ bo'lsa, $\\text{EKUK}(a;b)$ ning eng kichik qiymatini toping.",
+   "javob": "A",
+   "usul_id": 112,
+   "qadamlar": [
+    "Munosabat: $\\text{EKUB}\\cdot\\text{EKUK}=a\\cdot b=36$.",
+    "EKUK eng kichik bo'lishi uchun EKUB eng katta bo'lishi kerak.",
+    "EKUB eng katta qiymatini $a=b$ bo'lganda oladi.",
+    "$a=b=6$: \\ $\\text{EKUB}=6$, \\ $\\text{EKUK}=\\dfrac{36}{6}=6$.",
+    "Demak eng kichik qiymat $6$."
+   ]
+  },
+  {
+   "savol_id": 22502,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$a\\cdot b=36$ bo'lsa, $\\text{EKUK}(a;b)$ ning eng katta qiymatini toping.",
+   "javob": "C",
+   "usul_id": 113,
+   "qadamlar": [
+    "$\\text{EKUB}\\cdot\\text{EKUK}=36$.",
+    "EKUK eng katta bo'lishi uchun EKUB eng kichik, ya'ni $1$ bo'lsin.",
+    "$\\text{EKUB}=1$ - sonlar o'zaro tub bo'lganda: $(1;36)$ yoki $(4;9)$.",
+    "$\\text{EKUK}=\\dfrac{36}{1}=36$."
+   ]
+  },
+  {
+   "savol_id": 22503,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$a\\cdot b=120$ bo'lsa, $\\text{EKUK}(a;b)$ ning eng katta va eng kichik qiymatlari ayirmasini toping.",
+   "javob": "A",
+   "usul_id": 113,
+   "qadamlar": [
+    "$\\text{EKUB}\\cdot\\text{EKUK}=120$.",
+    "Eng katta EKUK: EKUB $=1$ (o'zaro tub juftlik, masalan $(8;15)$) $\\Rightarrow \\text{EKUK}=120$.",
+    "Eng kichik EKUK: EKUB eng katta bo'lsin. $120=a\\cdot b$ da $a=b$ bo'la olmaydi ($\\sqrt{120}$ butun emas).",
+    "Eng yaqin juftlik $(10;12)$: $\\text{EKUB}=2$, $\\text{EKUK}=\\dfrac{120}{2}=60$.",
+    "Ayirma: $120-60=60$. Boshqa juftliklarni ham tekshiramiz: $(4;30)$ da EKUB $=2$; $(6;20)$ da EKUB $=2$ - eng kattasi $2$.",
+    "Demak $120-60=60$."
+   ]
+  },
+  {
+   "savol_id": 22504,
+   "kitob": "Muallif - 6-sinf Matematika asosida",
+   "raqam": null,
+   "savol": "$a\\cdot b=36$ bo'lsa, $\\text{EKUB}(a;b)$ ning eng kichik qiymatini toping.",
+   "javob": "A",
+   "usul_id": 115,
+   "qadamlar": [
+    "EKUB eng kichik bo'lishi uchun sonlar o'zaro tub bo'lsin.",
+    "$36$ ni o'zaro tub ko'paytuvchilarga yoyish mumkinmi? Ha: $(1;36)$.",
+    "$\\text{EKUB}(1;36)=1$.",
+    "$(4;9)$ juftligi ham o'zaro tub: $4=2^{2}$, $9=3^{2}$ - $\\text{EKUB}=1$.",
+    "Demak eng kichik qiymat $1$."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 84,
+   "usul": "Sonni tub ko'paytuvchilarga ajratish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 360 ni tub ko'paytuvchilarga ajrating. Yechim: 360=2·2·2·45=8·9·5=2³·3²·5. Javob: 2³·3²·5."
+  },
+  {
+   "usul_id": 93,
+   "usul": "EKUB ni tub yoyilma orqali topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUB(48; 60) ni toping. Yechim: 48=2⁴·3, 60=2²·3·5; umumiy 2²·3=12. Javob: 12."
+  },
+  {
+   "usul_id": 103,
+   "usul": "EKUB·EKUK=a·b munosabatini tekshirish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a=12, b=18 uchun EKUB·EKUK=a·b ekanini tekshiring. Yechim: EKUB=6, EKUK=36; 6·36=216=12·18. Javob: 216=216, to'g'ri."
+  },
+  {
+   "usul_id": 112,
+   "usul": "Ko'paytmasi berilgan sonlar EKUK ining eng kichik qiymati",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: a·b=36 bo'lsa EKUK(a,b) ning eng kichik qiymati nechchi? Yechim: a=b=6 ⇒ EKUK=6 (eng kichik). Javob: 6."
+  },
+  {
+   "usul_id": 85,
+   "usul": "Kanonik yoyilmani darajali ko'rinishda yozish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 600 ning kanonik yoyilmasini yozing. Yechim: 600=8·75=2³·3·5² (8·3·25=600). Javob: 2³·3·5²."
+  },
+  {
+   "usul_id": 94,
+   "usul": "EKUK ni tub yoyilma orqali topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUK(48; 60) ni toping. Yechim: 48=2⁴·3, 60=2²·3·5; 2⁴·3·5=240. Javob: 240."
+  },
+  {
+   "usul_id": 104,
+   "usul": "Munosabatdan EKUK ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a=24, b=36, EKUB=12 bo'lsa EKUK ni toping. Yechim: 24·36/12=72. Javob: 72."
+  },
+  {
+   "usul_id": 113,
+   "usul": "Ko'paytmasi berilgan sonlar EKUK ining eng katta qiymati",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a·b=36 bo'lsa EKUK(a,b) ning eng katta qiymati nechchi? Yechim: o'zaro tub juft (1;36) yoki (4;9) ⇒ EKUK=36. Javob: 36."
+  },
+  {
+   "usul_id": 86,
+   "usul": "Katta sonni tub ko'paytuvchilarga ajratish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1000 ni tub ko'paytuvchilarga ajrating. Yechim: 1000=8·125=2³·5³. Javob: 2³·5³."
+  },
+  {
+   "usul_id": 95,
+   "usul": "Evklid algoritmi bilan EKUB",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: EKUB(252; 105) ni Evklid algoritmi bilan toping. Yechim: 252=2·105+42; 105=2·42+21; 42=2·21+0 ⇒ EKUB=21. Javob: 21."
+  },
+  {
+   "usul_id": 105,
+   "usul": "Munosabatdan EKUB ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a·b=180 va EKUK=60 bo'lsa EKUB ni toping. Yechim: 180/60=3. Javob: 3."
+  },
+  {
+   "usul_id": 114,
+   "usul": "Ko'paytmasi berilgan sonlar EKUB ining eng katta qiymati",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a·b=36 bo'lsa EKUB(a,b) ning eng katta qiymati nechchi? Yechim: a=b=6 ⇒ EKUB=6. Javob: 6."
+  },
+  {
+   "usul_id": 87,
+   "usul": "Ikki tub ko'paytuvchili sonni ajratish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 91 ni tub ko'paytuvchilarga ajrating. Yechim: 91=7·13. Javob: 7·13."
+  },
+  {
+   "usul_id": 96,
+   "usul": "EKUK ni EKUB orqali topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUB(18; 24)=6 bo'lsa EKUK(18; 24) nechchi? Yechim: 18·24/6=432/6=72. Javob: 72."
+  },
+  {
+   "usul_id": 106,
+   "usul": "Munosabatdan noma'lum sonni topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: a=9, EKUB=3, EKUK=45 bo'lsa b ni toping. Yechim: b=3·45/9=15 (EKUB(9,15)=3, EKUK=45). Javob: 15."
+  },
+  {
+   "usul_id": 115,
+   "usul": "Ko'paytmasi berilgan sonlar EKUB ining eng kichik qiymati",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a·b=36 bo'lsa EKUB(a,b) ning eng kichik qiymati nechchi? Yechim: (1;36) o'zaro tub ⇒ EKUB=1. Javob: 1."
+  },
+  {
+   "usul_id": 88,
+   "usul": "To'liq daraja sonni ajratish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 144 ni tub ko'paytuvchilarga ajrating. Yechim: 144=12²=(2²·3)²=2⁴·3². Javob: 2⁴·3²."
+  },
+  {
+   "usul_id": 97,
+   "usul": "Uch sonning EKUB ini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUB(12; 18; 24) ni toping. Yechim: 12=2²·3, 18=2·3², 24=2³·3; umumiy 2·3=6. Javob: 6."
+  },
+  {
+   "usul_id": 107,
+   "usul": "O'zaro tub sonlarni aniqlash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 14 va 15 o'zaro tubmi? Yechim: umumiy tub bo'luvchisi yo'q ⇒ EKUB=1 ⇒ o'zaro tub. Javob: Ha."
+  },
+  {
+   "usul_id": 116,
+   "usul": "Yig'indisi berilgan sonlar EKUK ining eng katta qiymati",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: a+b=12 (a,b natural) bo'lsa EKUK(a,b) ning eng katta qiymati nechchi? Yechim: (5;7) o'zaro tub ⇒ EKUK=35 (eng katta). Javob: 35."
+  },
+  {
+   "usul_id": 89,
+   "usul": "Yoyilmadan sonni tiklash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 2²·3·7 ko'paytma qaysi songa teng? Yechim: 4·3·7=84. Javob: 84."
+  },
+  {
+   "usul_id": 98,
+   "usul": "O'zaro tub sonlar uchun EKUB va EKUK",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUB(8; 15) va EKUK(8; 15) ni toping. Yechim: umumiy tub bo'luvchi yo'q ⇒ EKUB=1, EKUK=8·15=120. Javob: 1 va 120."
+  },
+  {
+   "usul_id": 108,
+   "usul": "O'zaro tub sonlar EKUK i ko'paytmaga teng",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 9 va 10 o'zaro tub. EKUK(9,10) ni toping. Yechim: EKUB=1 ⇒ EKUK=9·10=90. Javob: 90."
+  },
+  {
+   "usul_id": 117,
+   "usul": "EKUB va ko'paytma berilgan — EKUK ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUB(a,b)=4 va a·b=192 bo'lsa EKUK(a,b) nechchi? Yechim: EKUK=192/4=48. Javob: 48."
+  },
+  {
+   "usul_id": 90,
+   "usul": "Barcha turli tub bo'luvchilarni aniqlash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2310 ning barcha tub bo'luvchilarini toping. Yechim: 2310=2·3·5·7·11. Javob: 2, 3, 5, 7, 11."
+  },
+  {
+   "usul_id": 99,
+   "usul": "Amaliy masala — EKUB (teng ulushlar)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 36 ta olma va 48 ta nokni bir xil to'plamlarga bo'lmoqchimiz. Eng ko'pi bilan nechta to'plam? Yechim: EKUB(36,48)=12. Javob: 12."
+  },
+  {
+   "usul_id": 109,
+   "usul": "Ketma-ket sonlar o'zaro tubligi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: n va n+1 ketma-ket natural sonlarning EKUB i nechchi? Yechim: ketma-ket sonlar har doim o'zaro tub ⇒ EKUB=1. Javob: 1."
+  },
+  {
+   "usul_id": 118,
+   "usul": "EKUB va yig'indi berilgan — sonlarni topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: EKUB(a,b)=6 va a+b=42 bo'lsa sonlarga misol keltiring. Yechim: a=6m, b=6n, m+n=7; (3;4) ⇒ 18 va 24. Javob: 18 va 24."
+  },
+  {
+   "usul_id": 91,
+   "usul": "Eng kichik tub bo'luvchini topish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2023 ning eng kichik tub bo'luvchisini toping. Yechim: 2023 juft emas, 3 va 5 ga bo'linmaydi, 2023:7=289 ⇒ 7. Javob: 7."
+  },
+  {
+   "usul_id": 100,
+   "usul": "Amaliy masala — EKUK (birga takrorlanish)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Bir avtobus 15 daqiqada, ikkinchisi 20 daqiqada bir marta jo'naydi. Birga jo'nagach, keyingi safar necha daqiqadan so'ng birga jo'naydi? Yechim: EKUK(15,20)=60. Javob: 60 daqiqa."
+  },
+  {
+   "usul_id": 110,
+   "usul": "EKUB va EKUK bo'yicha sonlar juftini tuzish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: EKUB i 6, EKUK i 36 bo'lgan ikkita sonni toping. Yechim: 6·36=216; 12 va 18 (EKUB=6, EKUK=36). Javob: 12 va 18."
+  },
+  {
+   "usul_id": 119,
+   "usul": "EKUB va EKUK berilgan — ko'paytmani topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUB(a,b)=8, EKUK(a,b)=48 bo'lsa a·b nechchi? Yechim: a·b=8·48=384. Javob: 384."
+  },
+  {
+   "usul_id": 92,
+   "usul": "Faktorialni tub ko'paytuvchilarga ajratish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 6! sonining kanonik yoyilmasini yozing. Yechim: 6!=720=16·9·5=2⁴·3²·5. Javob: 2⁴·3²·5."
+  },
+  {
+   "usul_id": 101,
+   "usul": "Berilgan chegaradagi umumiy karralilar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 6 va 8 ning 100 dan kichik umumiy karralilarini toping. Yechim: EKUK(6,8)=24; 24, 48, 72, 96. Javob: 24, 48, 72, 96."
+  },
+  {
+   "usul_id": 111,
+   "usul": "O'zaro tublik xossasi (a va b kvadrati)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: EKUB(a,b)=1 bo'lsa EKUB(a, b²) nechchi? Yechim: a va b umumiy tub bo'luvchiga ega emas ⇒ a va b² ham ⇒ 1. Javob: 1."
+  },
+  {
+   "usul_id": 102,
+   "usul": "EKUB va EKUK ni birga topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: EKUB(20; 30) va EKUK(20; 30) ni toping. Yechim: 20=2²·5, 30=2·3·5; EKUB=2·5=10, EKUK=2²·3·5=60. Javob: 10 va 60."
+  }
+ ]
+}

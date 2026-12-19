@@ -1,0 +1,1553 @@
+{
+ "_meta": {
+  "mavzu_id": 177,
+  "mavzu": "Ratsional sonlar va modul",
+  "kitob_yechimi": 86,
+  "usul_namunasi": 28
+ },
+ "kitob_yechimlari": [
+  {
+   "savol_id": 243,
+   "kitob": "Mock 1-40",
+   "raqam": "13",
+   "savol": "n^200 < 7^300 tengsizlikning eng katta natural yechimini toping.",
+   "javob": "B",
+   "usul_id": 264,
+   "qadamlar": [
+    "$n^{200}<7^{300}$ tengsizlikda ko'rsatkichlar $200$ va $300$; ularning EKUB i $100$.",
+    "$n^{200}=(n^{2})^{100}$.",
+    "$7^{300}=(7^{3})^{100}=343^{100}$.",
+    "Ko'rsatkichlar bir xil bo'lgani uchun asoslarni taqqoslash kifoya: $n^{2}<343$.",
+    "$18^{2}=324<343$ -- mos keladi.",
+    "$19^{2}=361>343$ -- mos kelmaydi.",
+    "Eng katta natural yechim: $n=18$."
+   ]
+  },
+  {
+   "savol_id": 915,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "2-mavzu 6 (a2-g18-2)",
+   "savol": "x — 1 dan kichik butun son bo'lsa, qaysi biri eng katta?",
+   "javob": "D",
+   "usul_id": 267,
+   "qadamlar": [
+    "$x$ butun va $x<1$; kasrlar ma'noga ega bo'lishi uchun $x\\neq0$, $x\\neq\\pm1$, ya'ni $x\\leq-2$.",
+    "$x\\leq-2$ bo'lganda $x<0$, $x-1<0$ va $x+1<0$ -- uchalasi ham manfiy.",
+    "Demak A), B), C) variantlarda maxraj manfiy, kasrning o'zi ham manfiy.",
+    "D) da maxraj $x^{2}>0$ -- manfiy sonning kvadrati doim musbat.",
+    "$\\dfrac{9}{x^{2}}>0$ -- yagona musbat qiymat.",
+    "Musbat son har qanday manfiy sondan katta, shuning uchun eng kattasi D)."
+   ]
+  },
+  {
+   "savol_id": 916,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "2-mavzu 7 (a2-g20-2)",
+   "savol": "Quyidagi mulohazalardan qaysi biri to'g'ri? (juft-toq ko'paytma, ratsional sonlar, toq sonning juft darajasi, to'g'ri kasr)",
+   "javob": "B",
+   "usul_id": 242,
+   "qadamlar": [
+    "Har bir variantni alohida tekshiramiz -- aniq misol keltirib tasdiqlash yoki inkor qilish eng ishonchli yo'l.",
+    "A) Juft va toq sonlar ko'paytmasi: $2\\cdot3=6$ -- juft chiqdi, demak mulohaza noto'g'ri.",
+    "B) Ratsional sonlar $\\dfrac{p}{q}$ va $\\dfrac{r}{s}$ ning ko'paytmasi $\\dfrac{pr}{qs}$ -- yana kasr ko'rinishida, ya'ni ratsional. Demak bu mulohaza \\textbf{to'g'ri}.",
+    "C) Toq sonning juft darajasi: $3^{2}=9$ -- toq, demak noto'g'ri.",
+    "D) To'g'ri kasrda surat maxrajdan kichik, shuning uchun uning qiymati $1$ dan kichik bo'ladi -- noto'g'ri.",
+    "Javob: B."
+   ]
+  },
+  {
+   "savol_id": 1398,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "11.64 (a4-g16-2)",
+   "savol": "5/6 va 6/7 sonlari orasida umumiy maxrajga ega bo'lgan ikkita kasr son bo'lishi uchun ularning maxraji kamida nechaga teng bo'lishi lozim?",
+   "javob": "D",
+   "usul_id": 247,
+   "qadamlar": [
+    "$\\dfrac56$ va $\\dfrac67$ ni umumiy maxrajga keltiramiz. $\\text{EKUK}(6;7)=42$.",
+    "$\\dfrac56=\\dfrac{35}{42}$, \\ $\\dfrac67=\\dfrac{36}{42}$ -- suratlar $35$ va $36$, oralarida butun son yo'q, demak birorta ham kasr yo'q.",
+    "Maxrajni $2$ barobar oshiramiz ($84$): $\\dfrac{70}{84}$ va $\\dfrac{72}{84}$ -- oralarida faqat $\\dfrac{71}{84}$, ya'ni bitta kasr.",
+    "Maxrajni $3$ barobar oshiramiz ($126$): $\\dfrac{105}{126}$ va $\\dfrac{108}{126}$ -- oralarida $106$ va $107$ suratli ikkita kasr bor.",
+    "Bizga aynan ikkita kasr kerak edi.",
+    "Javob: kamida $126$."
+   ]
+  },
+  {
+   "savol_id": 1404,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "11.67 (a4-g21-2)",
+   "savol": "7/8 va 8/9 sonlari orasida umumiy maxrajga ega bo'lgan uchta kasr son bo'lishi uchun ularning maxraji kamida nechaga teng bo'lishi lozim?",
+   "javob": "B",
+   "usul_id": 247,
+   "qadamlar": [
+    "$\\dfrac78$ va $\\dfrac89$ ni umumiy maxrajga keltiramiz: $\\text{EKUK}(8;9)=72$.",
+    "$\\dfrac78=\\dfrac{63}{72}$, \\ $\\dfrac89=\\dfrac{64}{72}$ -- suratlar ketma-ket, oraliqda kasr yo'q.",
+    "$\\times2=144$: $\\dfrac{126}{144}$ va $\\dfrac{128}{144}$ -- bitta kasr ($127$).",
+    "$\\times3=216$: $\\dfrac{189}{216}$ va $\\dfrac{192}{216}$ -- ikkita kasr ($190$, $191$).",
+    "$\\times4=288$: $\\dfrac{252}{288}$ va $\\dfrac{256}{288}$ -- uchta kasr ($253$, $254$, $255$).",
+    "Javob: kamida $288$."
+   ]
+  },
+  {
+   "savol_id": 1535,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "31 (a9-g25-16)",
+   "savol": "x=23/27, y=33/37, z=73/77 sonlarni tartiblang",
+   "javob": "A",
+   "usul_id": 265,
+   "qadamlar": [
+    "Uchala kasrda ham surat maxrajdan $4$ ga kam -- shuning uchun birgacha to'ldirish usuli qulay.",
+    "$1-x=1-\\dfrac{23}{27}=\\dfrac{4}{27}$.",
+    "$1-y=1-\\dfrac{33}{37}=\\dfrac{4}{37}$.",
+    "$1-z=1-\\dfrac{73}{77}=\\dfrac{4}{77}$.",
+    "Suratlar bir xil ($4$), demak maxraji kattasi kichik: $\\dfrac{4}{77}<\\dfrac{4}{37}<\\dfrac{4}{27}$.",
+    "To'ldiruvchisi kichik bo'lgan kasr $1$ ga yaqinroq, ya'ni kattaroq.",
+    "Demak $x<y<z$."
+   ]
+  },
+  {
+   "savol_id": 2198,
+   "kitob": "IDC-1",
+   "raqam": "52",
+   "savol": "Son o'qida A(4{,}8) va B(-7{,}2) nuqtalar berilgan. AB kesma o'rtasining koordinatasini toping.",
+   "javob": "C",
+   "usul_id": 248,
+   "qadamlar": [
+    "Kesma o'rtasining koordinatasi -- uchlar koordinatalarining o'rta arifmetigi.",
+    "$x_{C}=\\dfrac{x_{A}+x_{B}}{2}$.",
+    "$x_{C}=\\dfrac{4{,}8+(-7{,}2)}{2}$.",
+    "Surati: $4{,}8-7{,}2=-2{,}4$.",
+    "$-2{,}4:2=-1{,}2$.",
+    "Javob: $-1{,}2$."
+   ]
+  },
+  {
+   "savol_id": 2202,
+   "kitob": "IDC-1",
+   "raqam": "54",
+   "savol": "Son o'qida A(4{,}6) va B(9{,}4) nuqtalarning o'rtasida C nuqta olingan. AC kesma o'rtasining koordinatasini toping.",
+   "javob": "B",
+   "usul_id": 248,
+   "qadamlar": [
+    "Masala ikki qadamdan iborat: avval $C$, so'ng $AC$ ning o'rtasini topamiz.",
+    "$C$ -- $AB$ ning o'rtasi: $x_{C}=\\dfrac{4{,}6+9{,}4}{2}=\\dfrac{14}{2}=7$.",
+    "Endi $A(4{,}6)$ va $C(7)$ orasidagi o'rtani topamiz.",
+    "$\\dfrac{4{,}6+7}{2}=\\dfrac{11{,}6}{2}=5{,}8$.",
+    "Javob: $5{,}8$."
+   ]
+  },
+  {
+   "savol_id": 2205,
+   "kitob": "IDC-1",
+   "raqam": "55",
+   "savol": "Son o'qida A(3{,}2) nuqtadan 5 birlik uzoqlikda qaysi nuqtalar joylashgan?",
+   "javob": "D",
+   "usul_id": 246,
+   "qadamlar": [
+    "Berilgan nuqtadan bir xil masofada ikkita nuqta bo'ladi: biri o'ngda, biri chapda.",
+    "O'ngdagisi: $3{,}2+5=8{,}2$.",
+    "Chapdagisi: $3{,}2-5=-1{,}8$.",
+    "Tekshirish: $|8{,}2-3{,}2|=5$ va $|-1{,}8-3{,}2|=5$.",
+    "Javob: $8{,}2$ va $-1{,}8$."
+   ]
+  },
+  {
+   "savol_id": 2226,
+   "kitob": "IDC-1",
+   "raqam": "66",
+   "savol": "Hisoblang: |-12|-|3|",
+   "javob": "B",
+   "usul_id": 251,
+   "qadamlar": [
+    "Har bir modulni alohida ochamiz.",
+    "$-12$ manfiy $\\Rightarrow$ $|-12|=12$.",
+    "$3$ musbat $\\Rightarrow$ $|3|=3$.",
+    "Ayiramiz: $12-3=9$.",
+    "Javob: $9$."
+   ]
+  },
+  {
+   "savol_id": 2234,
+   "kitob": "IDC-1",
+   "raqam": "70",
+   "savol": "Hisoblang: |24|:|-2|+2-|-12|",
+   "javob": "D",
+   "usul_id": 251,
+   "qadamlar": [
+    "Modullarni ochamiz: $|24|=24$, \\ $|-2|=2$, \\ $|-12|=12$.",
+    "Ifoda: $24:2+2-12$.",
+    "Amal tartibi bo'yicha avval bo'lish: $24:2=12$.",
+    "So'ng chapdan o'ngga: $12+2=14$.",
+    "$14-12=2$.",
+    "Javob: $2$."
+   ]
+  },
+  {
+   "savol_id": 2237,
+   "kitob": "IDC-1",
+   "raqam": "73",
+   "savol": "Hisoblang: \\bigl|\\,||1-2|-3|-4\\,\\bigr|",
+   "javob": "B",
+   "usul_id": 254,
+   "qadamlar": [
+    "Ichma-ich modullar eng ichkaridan boshlab ochiladi.",
+    "Eng ichki: $|1-2|=|-1|=1$.",
+    "Keyingi qatlam: $|1-3|=|-2|=2$.",
+    "Tashqi qatlam: $|2-4|=|-2|=2$.",
+    "Javob: $2$."
+   ]
+  },
+  {
+   "savol_id": 2239,
+   "kitob": "IDC-1",
+   "raqam": "75",
+   "savol": "Hisoblang: \\bigl|\\,12-|13-|14-15|\\,|\\,\\bigr|",
+   "javob": "C",
+   "usul_id": 254,
+   "qadamlar": [
+    "Eng ichki moduldan boshlaymiz.",
+    "$|14-15|=|-1|=1$.",
+    "Keyingi: $|13-1|=|12|=12$.",
+    "Tashqi: $|12-12|=|0|=0$.",
+    "Javob: $0$."
+   ]
+  },
+  {
+   "savol_id": 2285,
+   "kitob": "IDC-1",
+   "raqam": "97",
+   "savol": "Son o'qida 2{,}3 sonidan 23{,}4 birlik uzoqlikdagi nuqtalar yig'indisini toping.",
+   "javob": "B",
+   "usul_id": 246,
+   "qadamlar": [
+    "Ikkita nuqta bor -- biri o'ngda, biri chapda.",
+    "O'ngdagisi: $2{,}3+23{,}4=25{,}7$.",
+    "Chapdagisi: $2{,}3-23{,}4=-21{,}1$.",
+    "Yig'indisi: $25{,}7+(-21{,}1)=4{,}6$.",
+    "Tezroq yo'l: nuqtalar markazga nisbatan simmetrik, shuning uchun yig'indi doim $2\\cdot2{,}3=4{,}6$ ga teng -- masofani hisoblashning ham hojati yo'q."
+   ]
+  },
+  {
+   "savol_id": 2496,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "16 (a3-g1-6)",
+   "savol": "Quyidagi sonlardan nechtasi ratsional?",
+   "javob": "C",
+   "usul_id": 245,
+   "qadamlar": [
+    "Har bir ifodani soddalashtirib, ratsional yoki irratsional ekanini aniqlaymiz.",
+    "1) $0{,}(256)$ -- davriy o'nli kasr; har qanday davriy kasrni oddiy kasrga aylantirish mumkin $\\Rightarrow$ \\textbf{ratsional}.",
+    "2) $\\dfrac{\\sqrt{14}-\\sqrt{10}}{\\sqrt7-\\sqrt5}$: suratdan $\\sqrt2$ ni chiqaramiz -- $\\sqrt{14}=\\sqrt2\\cdot\\sqrt7$, $\\sqrt{10}=\\sqrt2\\cdot\\sqrt5$; kasr $\\sqrt2$ ga qisqaradi $\\Rightarrow$ irratsional.",
+    "3) $\\dfrac{\\sqrt2}{\\sqrt7}\\cdot\\dfrac{\\sqrt{14}}{4}=\\dfrac{\\sqrt{28}}{4\\sqrt7}=\\dfrac{2\\sqrt7}{4\\sqrt7}=\\dfrac12$ $\\Rightarrow$ \\textbf{ratsional}.",
+    "4) $\\sqrt8-\\sqrt2=2\\sqrt2-\\sqrt2=\\sqrt2$ $\\Rightarrow$ irratsional.",
+    "5) $\\dfrac{\\sqrt{48}+\\sqrt{40}}{\\sqrt{12}+\\sqrt{10}}$: $\\sqrt{48}=2\\sqrt{12}$, $\\sqrt{40}=2\\sqrt{10}$; suratdan $2$ chiqadi va kasr $2$ ga teng $\\Rightarrow$ \\textbf{ratsional}.",
+    "Ratsional sonlar: 1), 3), 5) -- jami $3$ ta."
+   ]
+  },
+  {
+   "savol_id": 3280,
+   "kitob": "IDC-1",
+   "raqam": "71",
+   "savol": "a=5^34 va b=23^17 sonlarini taqqoslang",
+   "javob": "C",
+   "usul_id": 263,
+   "qadamlar": [
+    "Asoslar ($5$ va $23$) har xil, ko'rsatkichlar ($34$ va $17$) ham har xil. Ko'rsatkichlarni tenglashtiramiz.",
+    "$34=2\\cdot17$, shuning uchun $a$ ni $17$-daraja ko'rinishida yozamiz.",
+    "$a=5^{34}=(5^{2})^{17}=25^{17}$.",
+    "Endi $25^{17}$ va $23^{17}$ -- ko'rsatkichlar teng.",
+    "Ko'rsatkichlar teng bo'lsa, asosi kattasi katta: $25>23$.",
+    "Demak $a>b$."
+   ]
+  },
+  {
+   "savol_id": 3283,
+   "kitob": "IDC-1",
+   "raqam": "66",
+   "savol": "a=2^49 va b=4^25 sonlarni taqqoslang",
+   "javob": "B",
+   "usul_id": 263,
+   "qadamlar": [
+    "Asoslarni tenglashtiramiz -- $4$ ni $2$ ning darajasi sifatida yozamiz.",
+    "$b=4^{25}=(2^{2})^{25}=2^{50}$.",
+    "Endi $a=2^{49}$ va $b=2^{50}$ -- asoslar bir xil.",
+    "Asos $1$ dan katta bo'lganda ko'rsatkichi kattasi katta: $49<50$ $\\Rightarrow$ $a<b$.",
+    "Nisbati: $b:a=2^{50}:2^{49}=2^{50-49}=2$.",
+    "Javob: $a<b$, $b:a=2$."
+   ]
+  },
+  {
+   "savol_id": 3297,
+   "kitob": "IDC-1",
+   "raqam": "80",
+   "savol": "a=8^17, b=16^12, c=32^10 sonlarini osish tartibida joylashtiring",
+   "javob": "A",
+   "usul_id": 264,
+   "qadamlar": [
+    "Barcha asoslarni $2$ ga keltiramiz: $8=2^{3}$, $16=2^{4}$, $32=2^{5}$.",
+    "$a=8^{17}=(2^{3})^{17}=2^{51}$.",
+    "$b=16^{12}=(2^{4})^{12}=2^{48}$.",
+    "$c=32^{10}=(2^{5})^{10}=2^{50}$.",
+    "Asoslar bir xil -- ko'rsatkichlarni tartiblaymiz: $48<50<51$.",
+    "Demak $b<c<a$."
+   ]
+  },
+  {
+   "savol_id": 5589,
+   "kitob": "IDC-1",
+   "raqam": "102",
+   "savol": "2^a=33, 3^b=80 va 5^c=626 bolsa a, b, c sonlarini osish tartibida joylashtiring",
+   "javob": "B",
+   "usul_id": 264,
+   "qadamlar": [
+    "Har bir noma'lumni yaqin darajalar bilan chegaralaymiz.",
+    "$2^{a}=33$: $2^{5}=32<33$, demak $a>5$.",
+    "$3^{b}=80$: $3^{4}=81>80$, demak $b<4$.",
+    "$5^{c}=626$: $5^{4}=625<626$, demak $c>4$; ammo $626$ $625$ ga juda yaqin, shuning uchun $c$ $4$ dan sal katta, ya'ni $c<5$.",
+    "Barchasini bitta qatorga yozamiz: $b<4<c<5<a$.",
+    "Demak $b<c<a$."
+   ]
+  },
+  {
+   "savol_id": 12813,
+   "kitob": "Milliy sertifikat (original)",
+   "raqam": "16",
+   "savol": "|3x+6|=15 tenglama ildizlari ko'paytmasini toping.",
+   "javob": "A",
+   "usul_id": 256,
+   "qadamlar": [
+    "$|A|=15$ bo'lsa, $A=15$ yoki $A=-15$ -- ikkala holni ham ko'ramiz.",
+    "1-hol: $3x+6=15$ $\\Rightarrow$ $3x=9$ $\\Rightarrow$ $x=3$.",
+    "2-hol: $3x+6=-15$ $\\Rightarrow$ $3x=-21$ $\\Rightarrow$ $x=-7$.",
+    "Savolda ildizlar ko'paytmasi so'ralgan.",
+    "$3\\cdot(-7)=-21$.",
+    "Javob: $-21$."
+   ]
+  },
+  {
+   "savol_id": 15102,
+   "kitob": "Mock 1-40",
+   "raqam": "21",
+   "savol": "a ning qanday qiymatida |2x-a|=12 tenglama ildizlari yigindisi -10 ga teng boladi",
+   "javob": "A",
+   "usul_id": 256,
+   "qadamlar": [
+    "$|2x-a|=12$ dan ikki hol chiqadi.",
+    "1-hol: $2x-a=12$ $\\Rightarrow$ $x_{1}=\\dfrac{a+12}{2}$.",
+    "2-hol: $2x-a=-12$ $\\Rightarrow$ $x_{2}=\\dfrac{a-12}{2}$.",
+    "Ildizlar yig'indisi: $\\dfrac{a+12}{2}+\\dfrac{a-12}{2}=\\dfrac{2a}{2}=a$.",
+    "$+12$ va $-12$ qisqargani uchun yig'indi faqat $a$ ga bog'liq.",
+    "Shartga ko'ra yig'indi $-10$, demak $a=-10$."
+   ]
+  },
+  {
+   "savol_id": 18175,
+   "kitob": "IDC-1",
+   "raqam": "61",
+   "savol": "Sonlarni o'sish tartibida yozing: a=2sqrt3;quad b=3sqrt2;quad c=4",
+   "javob": "A",
+   "usul_id": 260,
+   "qadamlar": [
+    "Ildiz oldidagi ko'paytuvchini ildiz ostiga kiritamiz: $a\\sqrt b=\\sqrt{a^{2}b}$.",
+    "$a=2\\sqrt3=\\sqrt{4\\cdot3}=\\sqrt{12}$.",
+    "$b=3\\sqrt2=\\sqrt{9\\cdot2}=\\sqrt{18}$.",
+    "$c=4=\\sqrt{16}$.",
+    "Endi hammasi bir xil ko'rinishda -- ildiz ostini taqqoslaymiz: $12<16<18$.",
+    "Demak $a<c<b$."
+   ]
+  },
+  {
+   "savol_id": 18186,
+   "kitob": "IDC-1",
+   "raqam": "64",
+   "savol": "Sonlarni o'sish tartibida yozing: a=7;quad b=4sqrt3;quad c=5sqrt2",
+   "javob": "A",
+   "usul_id": 260,
+   "qadamlar": [
+    "Uchala son ham musbat, shuning uchun kvadratlarini taqqoslash kifoya.",
+    "$a^{2}=7^{2}=49$.",
+    "$b^{2}=(4\\sqrt3)^{2}=16\\cdot3=48$.",
+    "$c^{2}=(5\\sqrt2)^{2}=25\\cdot2=50$.",
+    "Tartiblaymiz: $48<49<50$.",
+    "Demak $b<a<c$."
+   ]
+  },
+  {
+   "savol_id": 18818,
+   "kitob": "IDC-1",
+   "raqam": "113",
+   "savol": "a ning qanday qiymatlarida a+sqrt(35) va 1/a-sqrt(35) butun son boladi",
+   "javob": "A",
+   "usul_id": 243,
+   "qadamlar": [
+    "Birinchi shart: $a+\\sqrt{35}=m$ butun son. Demak $a=m-\\sqrt{35}$.",
+    "Ikkinchi shartga qo'yamiz: $\\dfrac{1}{m-\\sqrt{35}}-\\sqrt{35}$.",
+    "Kasr maxrajini irratsionallikdan qutqaramiz -- surat va maxrajni $m+\\sqrt{35}$ ga ko'paytiramiz: $\\dfrac{m+\\sqrt{35}}{m^{2}-35}$.",
+    "Butun ifoda: $\\dfrac{m}{m^{2}-35}+\\sqrt{35}\\left(\\dfrac{1}{m^{2}-35}-1\\right)$.",
+    "Bu son butun bo'lishi uchun $\\sqrt{35}$ oldidagi qavs nolga teng bo'lishi kerak: $\\dfrac{1}{m^{2}-35}=1$.",
+    "Demak $m^{2}-35=1$, ya'ni $m^{2}=36$ va $m=\\pm6$.",
+    "Qolgan ratsional qism $\\dfrac{m}{1}=m$ -- butun, shart bajariladi.",
+    "Javob: $a=6-\\sqrt{35}$ yoki $a=-6-\\sqrt{35}$."
+   ]
+  },
+  {
+   "savol_id": 18820,
+   "kitob": "IDC-1",
+   "raqam": "114",
+   "savol": "a ning qanday qiymatlarida a+sqrt(15) va 1/a-sqrt(15) butun son boladi",
+   "javob": "B",
+   "usul_id": 243,
+   "qadamlar": [
+    "$a+\\sqrt{15}=m$ butun bo'lsin, u holda $a=m-\\sqrt{15}$.",
+    "Ikkinchi ifoda: $\\dfrac{1}{m-\\sqrt{15}}-\\sqrt{15}$.",
+    "Maxrajni irratsionallikdan qutqaramiz: surat va maxrajni $m+\\sqrt{15}$ ga ko'paytiramiz $\\Rightarrow$ $\\dfrac{m+\\sqrt{15}}{m^{2}-15}$.",
+    "Ayirma: $\\dfrac{m}{m^{2}-15}+\\sqrt{15}\\left(\\dfrac{1}{m^{2}-15}-1\\right)$.",
+    "Natija butun bo'lishi uchun irratsional qism yo'qolishi kerak: $m^{2}-15=1$.",
+    "$m^{2}=16$ $\\Rightarrow$ $m=\\pm4$.",
+    "Javob: $a=4-\\sqrt{15}$ yoki $a=-4-\\sqrt{15}$."
+   ]
+  },
+  {
+   "savol_id": 18847,
+   "kitob": "IDC-1",
+   "raqam": "7",
+   "savol": "sqrt3(x-y-2)+2x-y=7 tenglamani butun sonlarda yeching",
+   "javob": "B",
+   "usul_id": 243,
+   "qadamlar": [
+    "$\\sqrt3$ -- irratsional son, $x$ va $y$ esa butun sonlar.",
+    "Tenglamani $\\sqrt3\\cdot(x-y-2)+(2x-y)=7$ ko'rinishida yozamiz.",
+    "O'ng tomon $7$ -- ratsional. Chap tomonda $\\sqrt3$ oldidagi ko'paytuvchi noldan farqli bo'lsa, yig'indi irratsional bo'lib qoladi.",
+    "Demak $x-y-2=0$ bo'lishi shart.",
+    "Qolgan qism: $2x-y=7$.",
+    "Birinchi tenglikdan $y=x-2$; uni ikkinchisiga qo'yamiz: $2x-(x-2)=7$.",
+    "$x+2=7$ $\\Rightarrow$ $x=5$, so'ng $y=5-2=3$.",
+    "Javob: $(5;\\,3)$."
+   ]
+  },
+  {
+   "savol_id": 18861,
+   "kitob": "IDC-1",
+   "raqam": "21",
+   "savol": "sqrt1; sqrt3; sqrt5; ...; sqrt997; sqrt999 ketma-ketlikning nechta hadi natural son",
+   "javob": "A",
+   "usul_id": 242,
+   "qadamlar": [
+    "Ketma-ketlikda $\\sqrt1,\\sqrt3,\\sqrt5,\\ldots,\\sqrt{999}$ -- ildiz ostida faqat toq sonlar turibdi.",
+    "$\\sqrt m$ natural son bo'lishi uchun $m$ to'la kvadrat bo'lishi kerak, ya'ni $m=k^{2}$.",
+    "$m$ toq bo'lgani uchun $k$ ham toq bo'lishi shart (juft sonning kvadrati juft bo'ladi).",
+    "Chegara: $k^{2}\\leq999$; $31^{2}=961\\leq999$, $33^{2}=1089>999$ $\\Rightarrow$ $k\\leq31$.",
+    "Demak $k=1,3,5,\\ldots,31$.",
+    "Bu toq sonlar soni: $\\dfrac{31-1}{2}+1=16$.",
+    "Javob: $16$ ta."
+   ]
+  },
+  {
+   "savol_id": 21036,
+   "kitob": "Abituriyent 1-9",
+   "raqam": "64 (a7-g12-9)",
+   "savol": "x<0<y va 2|x-2y|+3sqrt(x^2)+5x=16 bo'lsa y ni toping.",
+   "javob": "B",
+   "usul_id": 259,
+   "qadamlar": [
+    "Modullarni ochish uchun ichlaridagi ifodalarning ishorasini aniqlaymiz.",
+    "$x<0$ berilgan $\\Rightarrow$ $\\sqrt{x^{2}}=|x|=-x$.",
+    "$x<0$ va $y>0$ $\\Rightarrow$ $2y>0>x$, demak $x-2y<0$ $\\Rightarrow$ $|x-2y|=2y-x$.",
+    "Tenglamaga qo'yamiz: $2(2y-x)+3\\cdot(-x)+5x=16$.",
+    "Qavsni ochamiz: $4y-2x-3x+5x=16$.",
+    "$x$ li hadlar: $-2x-3x+5x=0$ -- ular yo'qoladi.",
+    "$4y=16$ $\\Rightarrow$ $y=4$."
+   ]
+  },
+  {
+   "savol_id": 21828,
+   "kitob": "Mock 1-40",
+   "raqam": "13",
+   "savol": "a=2+sqrt6, b=sqrt3+sqrt7, c=sqrt2+sqrt8 sonlarni osish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 269,
+   "qadamlar": [
+    "Uchala son ham musbat, shuning uchun kvadratlarini taqqoslaymiz.",
+    "$a^{2}=(2+\\sqrt6)^{2}=4+4\\sqrt6+6=10+4\\sqrt6$.",
+    "$4\\sqrt6=\\sqrt{16\\cdot6}=\\sqrt{96}$, demak $a^{2}=10+\\sqrt{96}$.",
+    "$b^{2}=(\\sqrt3+\\sqrt7)^{2}=3+2\\sqrt{21}+7=10+\\sqrt{84}$ ($2\\sqrt{21}=\\sqrt{4\\cdot21}=\\sqrt{84}$).",
+    "$c=\\sqrt2+\\sqrt8=\\sqrt2+2\\sqrt2=3\\sqrt2$, demak $c^{2}=9\\cdot2=18=10+8=10+\\sqrt{64}$.",
+    "Endi uchalasida ham $10$ bor -- faqat ildizlarni solishtiramiz: $\\sqrt{64}<\\sqrt{84}<\\sqrt{96}$.",
+    "Demak $c^{2}<b^{2}<a^{2}$; sonlar musbat bo'lgani uchun $c<b<a$."
+   ]
+  },
+  {
+   "savol_id": 22604,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt{6+\\sqrt{11}}\\cdot\\sqrt{6-\\sqrt{11}}$ ko'paytma qanday son?",
+   "javob": "A",
+   "usul_id": 242,
+   "qadamlar": [
+    "Ikki ildizning ko'paytmasini bitta ildiz ostiga yig'amiz: $\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{a\\cdot b}$.",
+    "$\\sqrt{(6+\\sqrt{11})(6-\\sqrt{11})}$ hosil bo'ladi.",
+    "Qavs ichida qo'shmalar ko'paytmasi turibdi: $(a-b)(a+b)=a^{2}-b^{2}$.",
+    "$6^{2}-(\\sqrt{11})^{2}=36-11=25$.",
+    "$\\sqrt{25}=5$.",
+    "$5$ ni $\\dfrac{5}{1}$ ko'rinishida yozish mumkin, demak u ratsional son."
+   ]
+  },
+  {
+   "savol_id": 22605,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt3\\cdot\\sqrt{12}$ ko'paytmani hisoblang.",
+   "javob": "A",
+   "usul_id": 244,
+   "qadamlar": [
+    "Ikkala ildiz ham irratsional, lekin ko'paytma ratsional chiqishi mumkin -- tekshiramiz.",
+    "Qoida: $\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab}$.",
+    "$\\sqrt3\\cdot\\sqrt{12}=\\sqrt{3\\cdot12}=\\sqrt{36}$.",
+    "$36=6^{2}$, demak $\\sqrt{36}=6$.",
+    "Javob: $6$ -- ratsional son."
+   ]
+  },
+  {
+   "savol_id": 22606,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt8\\cdot\\sqrt{18}$ ko'paytmani hisoblang.",
+   "javob": "A",
+   "usul_id": 244,
+   "qadamlar": [
+    "Ildizlarni bitta ildiz ostiga birlashtiramiz.",
+    "$\\sqrt8\\cdot\\sqrt{18}=\\sqrt{8\\cdot18}$.",
+    "$8\\cdot18=144$.",
+    "$\\sqrt{144}=12$, chunki $12^{2}=144$.",
+    "Ikkinchi yo'l: $\\sqrt8=2\\sqrt2$, $\\sqrt{18}=3\\sqrt2$; $2\\sqrt2\\cdot3\\sqrt2=6\\cdot2=12$."
+   ]
+  },
+  {
+   "savol_id": 22607,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$(\\sqrt7-\\sqrt3)(\\sqrt7+\\sqrt3)\\cdot\\sqrt2\\cdot\\sqrt8$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 244,
+   "qadamlar": [
+    "Ifodani ikki bo'lakka ajratamiz va har birini alohida hisoblaymiz.",
+    "Birinchi bo'lak -- qo'shmalar ko'paytmasi: $(\\sqrt7)^{2}-(\\sqrt3)^{2}=7-3=4$.",
+    "Ikkinchi bo'lak: $\\sqrt2\\cdot\\sqrt8=\\sqrt{16}=4$.",
+    "Ikkalasini ko'paytiramiz: $4\\cdot4=16$.",
+    "Barcha ko'paytuvchilar irratsional bo'lsa ham, natija ratsional son -- $16$."
+   ]
+  },
+  {
+   "savol_id": 22608,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$(\\sqrt5-1)(\\sqrt5+1)$ ifoda qanday son?",
+   "javob": "A",
+   "usul_id": 245,
+   "qadamlar": [
+    "Qavslarni ochish uchun $(a-b)(a+b)=a^{2}-b^{2}$ formulasidan foydalanamiz.",
+    "Bu yerda $a=\\sqrt5$, $b=1$.",
+    "$(\\sqrt5)^{2}-1^{2}$.",
+    "$(\\sqrt5)^{2}=5$ -- ildiz va kvadrat bir-birini yo'qotadi.",
+    "$5-1=4$.",
+    "$4$ butun son, demak ratsional."
+   ]
+  },
+  {
+   "savol_id": 22609,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$(\\sqrt3+\\sqrt2)^{2}+(\\sqrt3-\\sqrt2)^{2}$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 245,
+   "qadamlar": [
+    "Har bir qavsni $(a\\pm b)^{2}=a^{2}\\pm2ab+b^{2}$ bo'yicha ochamiz.",
+    "$(\\sqrt3+\\sqrt2)^{2}=3+2\\sqrt3\\cdot\\sqrt2+2=5+2\\sqrt6$.",
+    "$(\\sqrt3-\\sqrt2)^{2}=3-2\\sqrt6+2=5-2\\sqrt6$.",
+    "Qo'shamiz: $(5+2\\sqrt6)+(5-2\\sqrt6)$.",
+    "$2\\sqrt6$ va $-2\\sqrt6$ qisqaradi.",
+    "$5+5=10$ -- ratsional son."
+   ]
+  },
+  {
+   "savol_id": 22610,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "Son o'qida $A(-3{,}5)$ nuqtadan $7{,}5$ birlik uzoqlikda joylashgan nuqtalar koordinatalarining yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 246,
+   "qadamlar": [
+    "Berilgan nuqtadan bir xil masofada \\emph{ikkita} nuqta bo'ladi: biri o'ngda, biri chapda.",
+    "O'ngdagisi: $-3{,}5+7{,}5=4$.",
+    "Chapdagisi: $-3{,}5-7{,}5=-11$.",
+    "Yig'indi: $4+(-11)=-7$.",
+    "Tekshirish: $|4-(-3{,}5)|=7{,}5$ va $|-11-(-3{,}5)|=7{,}5$ -- ikkalasi ham to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22611,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\dfrac13$ va $\\dfrac12$ sonlari orasida yotuvchi bir ratsional sonni toping.",
+   "javob": "A",
+   "usul_id": 247,
+   "qadamlar": [
+    "Ikki son orasidagi sonni topishning eng oson yo'li -- ularning o'rta arifmetigini olish.",
+    "O'rta arifmetik $=\\dfrac{a+b}{2}$.",
+    "$\\dfrac13+\\dfrac12$: umumiy maxraj $6$; $\\dfrac26+\\dfrac36=\\dfrac56$.",
+    "Ikkiga bo'lamiz: $\\dfrac56:2=\\dfrac{5}{12}$.",
+    "Tekshirish: $\\dfrac13=\\dfrac{4}{12}$, $\\dfrac12=\\dfrac{6}{12}$; $\\dfrac{4}{12}<\\dfrac{5}{12}<\\dfrac{6}{12}$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22612,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\dfrac37$ va $\\dfrac47$ sonlari orasida yotuvchi, maxraji $14$ bo'lgan kasrni toping.",
+   "javob": "A",
+   "usul_id": 247,
+   "qadamlar": [
+    "Berilgan kasrlarni maxraji $14$ bo'lgan ko'rinishga keltiramiz.",
+    "$\\dfrac37=\\dfrac{3\\cdot2}{7\\cdot2}=\\dfrac{6}{14}$.",
+    "$\\dfrac47=\\dfrac{8}{14}$.",
+    "Endi $\\dfrac{6}{14}$ va $\\dfrac{8}{14}$ orasidagi kasr kerak -- surati $6$ va $8$ orasida bo'lsin.",
+    "Bu $7$: ya'ni $\\dfrac{7}{14}$ (qisqartirilsa $\\dfrac12$).",
+    "Tekshirish: $\\dfrac{6}{14}<\\dfrac{7}{14}<\\dfrac{8}{14}$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22613,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "Son o'qida $A(-3)$ va $B(b)$ nuqtalar berilgan. $AB$ kesmaning o'rtasi $C$, $CB$ kesmaning o'rtasi esa $4{,}5$ koordinatali nuqta bo'lsa, $b$ ni toping.",
+   "javob": "A",
+   "usul_id": 248,
+   "qadamlar": [
+    "O'rta nuqta formulasi: ikki nuqtaning koordinatalari yig'indisini $2$ ga bo'lamiz.",
+    "$C=\\dfrac{-3+b}{2}$.",
+    "$CB$ kesmaning o'rtasi: $\\dfrac{C+b}{2}=4{,}5$.",
+    "Demak $C+b=9$.",
+    "$C$ ning o'rniga ifodasini qo'yamiz: $\\dfrac{-3+b}{2}+b=9$.",
+    "Ikkala tomonni $2$ ga ko'paytiramiz: $-3+b+2b=18$, ya'ni $3b=21$.",
+    "$b=7$. Tekshirish: $C=\\dfrac{-3+7}{2}=2$; $\\dfrac{2+7}{2}=4{,}5$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22614,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt2$; \\ $1{,}5$; \\ $\\sqrt3$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 249,
+   "qadamlar": [
+    "Uchala son ham musbat, shuning uchun ularni kvadratga ko'tarib taqqoslash mumkin -- tartib o'zgarmaydi.",
+    "$(\\sqrt2)^{2}=2$.",
+    "$1{,}5^{2}=2{,}25$.",
+    "$(\\sqrt3)^{2}=3$.",
+    "Kvadratlarni tartiblaymiz: $2<2{,}25<3$.",
+    "Demak $\\sqrt2<1{,}5<\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 22615,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$-\\sqrt5$; \\ $-2$; \\ $-\\sqrt3$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 249,
+   "qadamlar": [
+    "Avval modullarini (ishorasiz qiymatlarini) taqqoslaymiz.",
+    "$\\sqrt3$, $2$, $\\sqrt5$ ni kvadratga ko'taramiz: $3$, $4$, $5$.",
+    "Demak $\\sqrt3<2<\\sqrt5$.",
+    "Manfiy sonlarda tartib \\emph{teskarilanadi}: moduli katta bo'lgan manfiy son kichik.",
+    "Shuning uchun $-\\sqrt5<-2<-\\sqrt3$.",
+    "Taqriban: $-2{,}24<-2<-1{,}73$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22616,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\pi$; \\ $\\sqrt{10}$; \\ $\\dfrac{22}{7}$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 249,
+   "qadamlar": [
+    "Uchala sonni ham o'nli kasr ko'rinishida taqqoslaymiz -- ular juda yaqin, shuning uchun ko'p xona kerak.",
+    "$\\pi=3{,}14159\\ldots$",
+    "$\\dfrac{22}{7}=22:7=3{,}142857\\ldots$",
+    "$\\sqrt{10}$: $3{,}16^{2}=9{,}9856<10$, $3{,}17^{2}=10{,}0489>10$ $\\Rightarrow$ $\\sqrt{10}\\approx3{,}162$.",
+    "Uchinchi xonagacha solishtiramiz: $3{,}1415<3{,}1428<3{,}162$.",
+    "Demak $\\pi<\\dfrac{22}{7}<\\sqrt{10}$."
+   ]
+  },
+  {
+   "savol_id": 22617,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|-5|$ ni toping.",
+   "javob": "A",
+   "usul_id": 250,
+   "qadamlar": [
+    "Modul -- bu sonning son o'qida noldan qanchalik uzoqligi.",
+    "$-5$ noldan $5$ birlik chapda joylashgan.",
+    "Masofa hech qachon manfiy bo'lmaydi.",
+    "Demak $|-5|=5$.",
+    "Qoida bilan: $-5<0$ bo'lgani uchun $|-5|=-(-5)=5$."
+   ]
+  },
+  {
+   "savol_id": 22618,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|-3{,}7|+|2{,}7|$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 250,
+   "qadamlar": [
+    "Har bir modulni alohida ochamiz.",
+    "$-3{,}7$ manfiy, demak $|-3{,}7|=3{,}7$.",
+    "$2{,}7$ musbat, demak $|2{,}7|=2{,}7$.",
+    "Endi qo'shamiz: $3{,}7+2{,}7$.",
+    "Vergullarni ustma-ust qo'yib qo'shamiz: $6{,}4$."
+   ]
+  },
+  {
+   "savol_id": 22619,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "Moduli $4$ dan kichik bo'lgan butun sonlar nechta?",
+   "javob": "A",
+   "usul_id": 250,
+   "qadamlar": [
+    "Shart: $|x|<4$, ya'ni $x$ noldan $4$ birlikdan kam uzoqlikda.",
+    "Bu $-4<x<4$ degani.",
+    "Butun sonlarni sanaymiz: $-3,\\,-2,\\,-1,\\,0,\\,1,\\,2,\\,3$.",
+    "$-4$ va $4$ kirmaydi, chunki ularning moduli aynan $4$ ga teng.",
+    "Jami $3+3+1=7$ ta son."
+   ]
+  },
+  {
+   "savol_id": 22620,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|2-\\sqrt5|+|\\sqrt5-3|$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 251,
+   "qadamlar": [
+    "Har bir modul ostidagi ifodaning ishorasini aniqlaymiz.",
+    "$\\sqrt5\\approx2{,}24$ (chunki $2{,}2^{2}=4{,}84$, $2{,}3^{2}=5{,}29$).",
+    "$2-\\sqrt5\\approx2-2{,}24=-0{,}24<0$ $\\Rightarrow$ $|2-\\sqrt5|=\\sqrt5-2$ (ishorani almashtiramiz).",
+    "$\\sqrt5-3\\approx-0{,}76<0$ $\\Rightarrow$ $|\\sqrt5-3|=3-\\sqrt5$.",
+    "Qo'shamiz: $(\\sqrt5-2)+(3-\\sqrt5)$.",
+    "$\\sqrt5$ va $-\\sqrt5$ qisqaradi: $-2+3=1$."
+   ]
+  },
+  {
+   "savol_id": 22621,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|\\sqrt5-3|$ ni modul belgisisiz yozing.",
+   "javob": "A",
+   "usul_id": 252,
+   "qadamlar": [
+    "Modulni ochish uchun ichidagi ifoda musbatmi yoki manfiymi -- shuni bilish kerak.",
+    "$\\sqrt5$ ni baholaymiz: $2^{2}=4<5<9=3^{2}$, demak $2<\\sqrt5<3$.",
+    "Shuning uchun $\\sqrt5-3<0$.",
+    "Manfiy sonning moduli unga qarama-qarshi songa teng: $|a|=-a$.",
+    "$|\\sqrt5-3|=-(\\sqrt5-3)=3-\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 22622,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|\\sqrt7-2|+|3-\\sqrt7|$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 252,
+   "qadamlar": [
+    "$\\sqrt7$ qaysi butun sonlar orasida ekanini aniqlaymiz: $4<7<9$ $\\Rightarrow$ $2<\\sqrt7<3$.",
+    "$\\sqrt7-2>0$ $\\Rightarrow$ $|\\sqrt7-2|=\\sqrt7-2$ (o'zgarmaydi).",
+    "$3-\\sqrt7>0$ $\\Rightarrow$ $|3-\\sqrt7|=3-\\sqrt7$ (o'zgarmaydi).",
+    "Qo'shamiz: $(\\sqrt7-2)+(3-\\sqrt7)$.",
+    "$\\sqrt7-\\sqrt7=0$, qoladi $-2+3=1$."
+   ]
+  },
+  {
+   "savol_id": 22623,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt{(\\sqrt5-3)^{2}}+\\sqrt{(2-\\sqrt5)^{2}}$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 252,
+   "qadamlar": [
+    "Asosiy qoida: $\\sqrt{a^{2}}=|a|$ -- ildiz ostidan chiqqan son modul ichida bo'ladi.",
+    "$\\sqrt{(\\sqrt5-3)^{2}}=|\\sqrt5-3|$; \\ $2<\\sqrt5<3$ $\\Rightarrow$ ichi manfiy $\\Rightarrow$ $=3-\\sqrt5$.",
+    "$\\sqrt{(2-\\sqrt5)^{2}}=|2-\\sqrt5|$; \\ $2<\\sqrt5$ $\\Rightarrow$ ichi manfiy $\\Rightarrow$ $=\\sqrt5-2$.",
+    "Qo'shamiz: $(3-\\sqrt5)+(\\sqrt5-2)$.",
+    "$-\\sqrt5+\\sqrt5=0$; \\ $3-2=1$.",
+    "Diqqat: javob $\\sqrt5-3+2-\\sqrt5=-1$ emas -- modul manfiy natija bermaydi."
+   ]
+  },
+  {
+   "savol_id": 22624,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt{(-7)^{2}}$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 253,
+   "qadamlar": [
+    "Avval ildiz ostidagi amalni bajaramiz.",
+    "$(-7)^{2}=(-7)\\cdot(-7)=49$ -- ikki manfiy sonning ko'paytmasi musbat.",
+    "$\\sqrt{49}=7$.",
+    "Qoida bilan ham xuddi shu chiqadi: $\\sqrt{a^{2}}=|a|$, ya'ni $|-7|=7$.",
+    "Kvadrat ildiz hech qachon manfiy qiymat bermaydi, shuning uchun $-7$ javob emas."
+   ]
+  },
+  {
+   "savol_id": 22625,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$x<0$ bo'lsa, $\\sqrt{x^{2}}+|x|$ ifodani soddalashtiring.",
+   "javob": "A",
+   "usul_id": 253,
+   "qadamlar": [
+    "$\\sqrt{x^{2}}=|x|$ qoidasidan foydalanamiz.",
+    "Demak ifoda $|x|+|x|=2|x|$ ga aylanadi.",
+    "$x<0$ bo'lgani uchun $|x|=-x$ (masalan $x=-3$ da $|-3|=3=-(-3)$).",
+    "$2|x|=2\\cdot(-x)=-2x$.",
+    "Tekshirish: $x=-3$ da ifoda $\\sqrt9+3=3+3=6$; $-2x=-2\\cdot(-3)=6$ -- mos."
+   ]
+  },
+  {
+   "savol_id": 22626,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$x<3$ bo'lsa, $\\sqrt{x^{2}-6x+9}$ ifodani soddalashtiring.",
+   "javob": "A",
+   "usul_id": 253,
+   "qadamlar": [
+    "Ildiz ostini to'la kvadratga keltiramiz.",
+    "$x^{2}-6x+9$ ni $(a-b)^{2}=a^{2}-2ab+b^{2}$ bilan solishtiramiz: $a=x$, $b=3$.",
+    "Demak $x^{2}-6x+9=(x-3)^{2}$.",
+    "$\\sqrt{(x-3)^{2}}=|x-3|$.",
+    "$x<3$ shartidan $x-3<0$ kelib chiqadi.",
+    "Manfiy ifodaning moduli: $|x-3|=-(x-3)=3-x$.",
+    "Tekshirish: $x=1$ da $\\sqrt{1-6+9}=\\sqrt4=2$ va $3-1=2$ -- mos."
+   ]
+  },
+  {
+   "savol_id": 22627,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$x=-2$ bo'lsa, $\\bigl||x|-|x-3|\\bigr|+|x+1|$ ifodaning qiymatini toping.",
+   "javob": "A",
+   "usul_id": 254,
+   "qadamlar": [
+    "$x$ ning o'rniga $-2$ ni qo'yamiz va ichkaridagi modullardan boshlaymiz.",
+    "$|x|=|-2|=2$.",
+    "$x-3=-2-3=-5$ $\\Rightarrow$ $|x-3|=5$.",
+    "Ichki ayirma: $2-5=-3$; uning moduli $|-3|=3$.",
+    "$x+1=-2+1=-1$ $\\Rightarrow$ $|x+1|=1$.",
+    "Yig'indi: $3+1=4$."
+   ]
+  },
+  {
+   "savol_id": 22628,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|-2\\cdot5|$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 255,
+   "qadamlar": [
+    "Ikki yo'l bilan hisoblash mumkin -- ikkalasi ham bir xil natija beradi.",
+    "1-yo'l: avval qavs ichini hisoblaymiz: $-2\\cdot5=-10$; so'ng $|-10|=10$.",
+    "2-yo'l: $|a\\cdot b|=|a|\\cdot|b|$ xossasidan $|-2|\\cdot|5|=2\\cdot5=10$.",
+    "Javob: $10$."
+   ]
+  },
+  {
+   "savol_id": 22629,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|-3|\\cdot|-4|-|-12|$ ni hisoblang.",
+   "javob": "A",
+   "usul_id": 255,
+   "qadamlar": [
+    "Har bir modulni alohida ochamiz.",
+    "$|-3|=3$, \\ $|-4|=4$, \\ $|-12|=12$.",
+    "Amal tartibi: avval ko'paytirish. $3\\cdot4=12$.",
+    "So'ng ayirish: $12-12=0$.",
+    "Bu $|a\\cdot b|=|a|\\cdot|b|$ xossasini tasdiqlaydi: $|-3\\cdot(-4)|=|12|=12$."
+   ]
+  },
+  {
+   "savol_id": 22630,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|a|=3$, $|b|=5$ va $a\\cdot b<0$ bo'lsa, $a+b$ ning barcha mumkin bo'lgan qiymatlari yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 255,
+   "qadamlar": [
+    "$|a|=3$ dan $a=3$ yoki $a=-3$.",
+    "$|b|=5$ dan $b=5$ yoki $b=-5$.",
+    "$a\\cdot b<0$ sharti ikkalasining ishorasi \\emph{har xil} bo'lishini talab qiladi.",
+    "1-hol: $a=3$, $b=-5$ $\\Rightarrow$ $a+b=-2$.",
+    "2-hol: $a=-3$, $b=5$ $\\Rightarrow$ $a+b=2$.",
+    "Qolgan ikki juftlik ($3$ va $5$; $-3$ va $-5$) shartni qanoatlantirmaydi.",
+    "Qiymatlar yig'indisi: $-2+2=0$."
+   ]
+  },
+  {
+   "savol_id": 22631,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\bigl||x-2|-3\\bigr|=1$ tenglama nechta ildizga ega?",
+   "javob": "A",
+   "usul_id": 256,
+   "qadamlar": [
+    "Tashqi moduldan boshlaymiz: $|A|=1$ bo'lsa $A=1$ yoki $A=-1$.",
+    "Bu yerda $A=|x-2|-3$.",
+    "1-hol: $|x-2|-3=1$ $\\Rightarrow$ $|x-2|=4$.",
+    "Undan $x-2=4$ yoki $x-2=-4$, ya'ni $x=6$ va $x=-2$.",
+    "2-hol: $|x-2|-3=-1$ $\\Rightarrow$ $|x-2|=2$.",
+    "Undan $x-2=2$ yoki $x-2=-2$, ya'ni $x=4$ va $x=0$.",
+    "Hammasi bo'lib $4$ ta har xil ildiz: $-2$, $0$, $4$, $6$."
+   ]
+  },
+  {
+   "savol_id": 22632,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|x-2|<3$ tengsizlikni yeching.",
+   "javob": "A",
+   "usul_id": 257,
+   "qadamlar": [
+    "$|x-2|$ -- bu $x$ dan $2$ gacha bo'lgan masofa.",
+    "Masofa $3$ dan kichik bo'lishi kerak, ya'ni $x$ soni $2$ ning atrofidagi $3$ birlikli oraliqda yotadi.",
+    "Qoida: $|A|<b$ $\\Leftrightarrow$ $-b<A<b$.",
+    "$-3<x-2<3$.",
+    "Uch tomonga ham $2$ ni qo'shamiz: $-3+2<x<3+2$.",
+    "$-1<x<5$, ya'ni $x\\in(-1;\\,5)$."
+   ]
+  },
+  {
+   "savol_id": 22633,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|2x-6|\\leq4$ tengsizlikning nechta butun yechimi bor?",
+   "javob": "A",
+   "usul_id": 257,
+   "qadamlar": [
+    "Modul ostidan $2$ ni qavsga chiqaramiz: $|2(x-3)|\\leq4$.",
+    "$|2(x-3)|=|2|\\cdot|x-3|=2|x-3|$.",
+    "$2|x-3|\\leq4$ $\\Rightarrow$ $|x-3|\\leq2$.",
+    "Demak $-2\\leq x-3\\leq2$, ya'ni $1\\leq x\\leq5$.",
+    "Butun yechimlar: $1,\\,2,\\,3,\\,4,\\,5$.",
+    "Ularning soni $5$ ta."
+   ]
+  },
+  {
+   "savol_id": 22634,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$1<|x-2|<4$ qo'sh tengsizlikning nechta butun yechimi bor?",
+   "javob": "A",
+   "usul_id": 257,
+   "qadamlar": [
+    "$|x-2|$ -- $x$ dan $2$ gacha masofa; u $1$ dan katta, $4$ dan kichik bo'lishi kerak.",
+    "Avval $|x-2|<4$ ni yechamiz: $-4<x-2<4$ $\\Rightarrow$ $-2<x<6$.",
+    "Endi $|x-2|>1$ ni yechamiz: $x-2>1$ yoki $x-2<-1$, ya'ni $x>3$ yoki $x<1$.",
+    "Ikkalasini birlashtiramiz: $-2<x<1$ yoki $3<x<6$.",
+    "Birinchi oraliqdagi butun sonlar: $-1$, $0$.",
+    "Ikkinchi oraliqdagi butun sonlar: $4$, $5$.",
+    "Jami $4$ ta. ($1$ va $3$ kirmaydi -- ularda masofa aynan $1$.)"
+   ]
+  },
+  {
+   "savol_id": 22635,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|x-1|+|x-4|$ ifodaning eng kichik qiymatini toping.",
+   "javob": "A",
+   "usul_id": 258,
+   "qadamlar": [
+    "$|x-1|$ -- $x$ nuqtadan $1$ gacha masofa, $|x-4|$ -- $4$ gacha masofa.",
+    "Demak biz $x$ dan $1$ va $4$ gacha masofalar yig'indisini qidiramiz.",
+    "Agar $x$ ular \\emph{orasida} yotsa, ikki masofa qo'shilib aynan $1$ va $4$ orasidagi masofani beradi.",
+    "$|1-4|=3$.",
+    "Agar $x$ tashqarida bo'lsa, yig'indi kattalashadi (masalan $x=0$ da $1+4=5$).",
+    "Eng kichik qiymat $3$ (barcha $x\\in[1;4]$ da)."
+   ]
+  },
+  {
+   "savol_id": 22636,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|x+2|+|x-5|$ ifodaning eng kichik qiymatini toping.",
+   "javob": "A",
+   "usul_id": 258,
+   "qadamlar": [
+    "Modullarni ayirma ko'rinishiga keltiramiz: $|x+2|=|x-(-2)|$.",
+    "Demak bu $x$ dan $-2$ gacha va $5$ gacha masofalar yig'indisi.",
+    "$x$ shu ikki nuqta orasida bo'lganda yig'indi eng kichik.",
+    "Eng kichik qiymat -- nuqtalar orasidagi masofa: $|-2-5|=7$.",
+    "Tekshirish: $x=0$ da $2+5=7$; $x=6$ da $8+1=9$ -- kattaroq."
+   ]
+  },
+  {
+   "savol_id": 22637,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$|x-1|+|x-3|+|x-7|$ ifodaning eng kichik qiymatini toping.",
+   "javob": "A",
+   "usul_id": 258,
+   "qadamlar": [
+    "Toq sondagi nuqta bo'lsa, eng kichik qiymat \\emph{o'rtadagi} nuqtada bo'ladi.",
+    "Nuqtalar tartibda: $1$, $3$, $7$; o'rtadagisi $3$.",
+    "$x=3$ ni qo'yamiz: $|3-1|+|3-3|+|3-7|$.",
+    "$=2+0+4=6$.",
+    "Nega aynan shu nuqta? $|x-1|+|x-7|$ yig'indisi $[1;7]$ da doim $6$ ga teng, qolgan $|x-3|$ esa $x=3$ da nolga aylanadi.",
+    "Tekshirish: $x=2$ da $1+1+5=7>6$; $x=4$ da $3+1+3=7>6$."
+   ]
+  },
+  {
+   "savol_id": 22638,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$x\\geq2$ bo'lganda $|x-2|$ ni modul belgisisiz yozing.",
+   "javob": "A",
+   "usul_id": 259,
+   "qadamlar": [
+    "Modulni ochish uchun ichidagi ifodaning ishorasini bilish kerak.",
+    "$x\\geq2$ shartining ikkala tomonidan $2$ ni ayiramiz: $x-2\\geq0$.",
+    "Demak modul ostidagi ifoda manfiy emas.",
+    "Manfiy bo'lmagan sonning moduli o'ziga teng: $|a|=a$.",
+    "$|x-2|=x-2$."
+   ]
+  },
+  {
+   "savol_id": 22639,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$2<x<5$ bo'lganda $|x-2|+|x-5|$ ifodani soddalashtiring.",
+   "javob": "A",
+   "usul_id": 259,
+   "qadamlar": [
+    "Har bir modul ostidagi ifodaning ishorasini alohida aniqlaymiz.",
+    "$x>2$ $\\Rightarrow$ $x-2>0$ $\\Rightarrow$ $|x-2|=x-2$.",
+    "$x<5$ $\\Rightarrow$ $x-5<0$ $\\Rightarrow$ $|x-5|=-(x-5)=5-x$.",
+    "Qo'shamiz: $(x-2)+(5-x)$.",
+    "$x$ va $-x$ qisqaradi: $-2+5=3$.",
+    "Demak butun oraliqda ifoda o'zgarmas $3$ ga teng -- bu $2$ va $5$ orasidagi masofa."
+   ]
+  },
+  {
+   "savol_id": 22640,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$a=3\\sqrt5$, \\ $b=2\\sqrt{11}$, \\ $c=5\\sqrt2$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 260,
+   "qadamlar": [
+    "Uchala son ham musbat, shuning uchun kvadratlarini taqqoslash kifoya -- tartib saqlanadi.",
+    "$a^{2}=(3\\sqrt5)^{2}=9\\cdot5=45$.",
+    "$b^{2}=(2\\sqrt{11})^{2}=4\\cdot11=44$.",
+    "$c^{2}=(5\\sqrt2)^{2}=25\\cdot2=50$.",
+    "Kvadratlarni tartiblaymiz: $44<45<50$.",
+    "Demak $b<a<c$."
+   ]
+  },
+  {
+   "savol_id": 22641,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt{10}$ va $3$ sonlarini taqqoslang.",
+   "javob": "A",
+   "usul_id": 261,
+   "qadamlar": [
+    "Butun sonni ham ildiz ko'rinishida yozamiz -- shunda ikkalasi bir xil ko'rinishga keladi.",
+    "$3=\\sqrt{9}$, chunki $3^{2}=9$.",
+    "Endi $\\sqrt{10}$ va $\\sqrt9$ ni taqqoslaymiz.",
+    "Ildiz ostidagi son katta bo'lsa, ildiz ham katta: $10>9$.",
+    "Demak $\\sqrt{10}>3$."
+   ]
+  },
+  {
+   "savol_id": 22642,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$2\\sqrt6$ va $5$ sonlarini taqqoslang.",
+   "javob": "A",
+   "usul_id": 261,
+   "qadamlar": [
+    "Ko'paytuvchini ildiz ostiga kiritamiz: $a\\sqrt b=\\sqrt{a^{2}b}$.",
+    "$2\\sqrt6=\\sqrt{2^{2}\\cdot6}=\\sqrt{24}$.",
+    "$5=\\sqrt{25}$.",
+    "$24<25$ $\\Rightarrow$ $\\sqrt{24}<\\sqrt{25}$.",
+    "Demak $2\\sqrt6<5$."
+   ]
+  },
+  {
+   "savol_id": 22643,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt n<7<\\sqrt{n+3}$ shartni qanoatlantiruvchi barcha natural $n$ larning yig'indisini toping.",
+   "javob": "A",
+   "usul_id": 261,
+   "qadamlar": [
+    "Tengsizlikni ikki bo'lakka ajratamiz.",
+    "$\\sqrt n<7$: ikkala tomon manfiy emas, kvadratga ko'taramiz $\\Rightarrow$ $n<49$.",
+    "$7<\\sqrt{n+3}$: kvadratga ko'taramiz $\\Rightarrow$ $49<n+3$, ya'ni $n>46$.",
+    "Demak $46<n<49$.",
+    "Natural yechimlar: $n=47$ va $n=48$.",
+    "Yig'indisi: $47+48=95$."
+   ]
+  },
+  {
+   "savol_id": 22644,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt[3]{5}$ va $\\sqrt3$ sonlarini taqqoslang.",
+   "javob": "A",
+   "usul_id": 262,
+   "qadamlar": [
+    "Ildiz ko'rsatkichlari har xil ($3$ va $2$) -- ularni tenglashtirish kerak.",
+    "$3$ va $2$ ning EKUK i $6$; demak ikkalasini $6$-darajali ildizga aylantiramiz.",
+    "Qoida: $\\sqrt[n]{a}=\\sqrt[nk]{a^{k}}$.",
+    "$\\sqrt[3]{5}=\\sqrt[6]{5^{2}}=\\sqrt[6]{25}$.",
+    "$\\sqrt3=\\sqrt[6]{3^{3}}=\\sqrt[6]{27}$.",
+    "Endi ildiz ostini solishtiramiz: $25<27$.",
+    "Demak $\\sqrt[3]{5}<\\sqrt3$."
+   ]
+  },
+  {
+   "savol_id": 22645,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt2$ va $\\sqrt[3]{3}$ sonlarini taqqoslang.",
+   "javob": "A",
+   "usul_id": 262,
+   "qadamlar": [
+    "Ko'rsatkichlar $2$ va $3$; EKUK $=6$.",
+    "$\\sqrt2=\\sqrt[6]{2^{3}}=\\sqrt[6]{8}$.",
+    "$\\sqrt[3]{3}=\\sqrt[6]{3^{2}}=\\sqrt[6]{9}$.",
+    "$8<9$ $\\Rightarrow$ $\\sqrt[6]{8}<\\sqrt[6]{9}$.",
+    "Demak $\\sqrt2<\\sqrt[3]{3}$.",
+    "Taqriban tekshiramiz: $1{,}414<1{,}442$ -- to'g'ri."
+   ]
+  },
+  {
+   "savol_id": 22646,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt[3]{2}$, \\ $\\sqrt[4]{3}$, \\ $\\sqrt[6]{5}$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 262,
+   "qadamlar": [
+    "Ko'rsatkichlar $3$, $4$, $6$; ularning EKUK i $12$.",
+    "$\\sqrt[3]{2}=\\sqrt[12]{2^{4}}=\\sqrt[12]{16}$ ($12:3=4$, shuning uchun $4$-daraja).",
+    "$\\sqrt[4]{3}=\\sqrt[12]{3^{3}}=\\sqrt[12]{27}$ ($12:4=3$).",
+    "$\\sqrt[6]{5}=\\sqrt[12]{5^{2}}=\\sqrt[12]{25}$ ($12:6=2$).",
+    "Endi ildiz ostidagi sonlarni tartiblaymiz: $16<25<27$.",
+    "Demak $\\sqrt[3]{2}<\\sqrt[6]{5}<\\sqrt[4]{3}$."
+   ]
+  },
+  {
+   "savol_id": 22647,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$a=2^{40}$, \\ $b=3^{30}$, \\ $c=5^{20}$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 263,
+   "qadamlar": [
+    "Ko'rsatkichlar $40$, $30$, $20$; ularning EKUB i $10$.",
+    "Har birini $(\\ldots)^{10}$ ko'rinishiga keltiramiz.",
+    "$2^{40}=(2^{4})^{10}=16^{10}$.",
+    "$3^{30}=(3^{3})^{10}=27^{10}$.",
+    "$5^{20}=(5^{2})^{10}=25^{10}$.",
+    "Endi darajalar bir xil, faqat asoslarni taqqoslaymiz: $16<25<27$.",
+    "Demak $2^{40}<5^{20}<3^{30}$, ya'ni $a<c<b$."
+   ]
+  },
+  {
+   "savol_id": 22648,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\dfrac{100}{101}$ va $\\dfrac{101}{102}$ kasrlarni taqqoslang.",
+   "javob": "A",
+   "usul_id": 265,
+   "qadamlar": [
+    "Ikkala kasrning ham surati maxrajidan $1$ ga kam -- ular $1$ ga juda yaqin.",
+    "Shuning uchun har birini $1$ gacha \\emph{qancha yetmasligini} hisoblaymiz.",
+    "$1-\\dfrac{100}{101}=\\dfrac{1}{101}$.",
+    "$1-\\dfrac{101}{102}=\\dfrac{1}{102}$.",
+    "Qaysi biri $1$ ga kamroq yetsa, o'sha kasr katta. $\\dfrac{1}{101}>\\dfrac{1}{102}$ (maxraj kichik -- kasr katta).",
+    "Demak birinchi kasr $1$ dan uzoqroq, ya'ni $\\dfrac{100}{101}<\\dfrac{101}{102}$."
+   ]
+  },
+  {
+   "savol_id": 22649,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\dfrac{2018}{2019}$, \\ $\\dfrac{2019}{2020}$, \\ $\\dfrac{2020}{2021}$ kasrlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 265,
+   "qadamlar": [
+    "Uchala kasrda ham surat maxrajdan $1$ ga kam.",
+    "Har birini $1$ dan ayiramiz -- \\emph{to'ldiruvchi} qismini topamiz.",
+    "$1-\\dfrac{2018}{2019}=\\dfrac{1}{2019}$; \\ $1-\\dfrac{2019}{2020}=\\dfrac{1}{2020}$; \\ $1-\\dfrac{2020}{2021}=\\dfrac{1}{2021}$.",
+    "To'ldiruvchilarni taqqoslaymiz: maxraj katta -- kasr kichik, demak $\\dfrac{1}{2021}<\\dfrac{1}{2020}<\\dfrac{1}{2019}$.",
+    "To'ldiruvchi qancha kichik bo'lsa, kasrning o'zi shuncha katta.",
+    "Demak $\\dfrac{2018}{2019}<\\dfrac{2019}{2020}<\\dfrac{2020}{2021}$."
+   ]
+  },
+  {
+   "savol_id": 22650,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt2$, \\ $\\sqrt[3]{3}$, \\ $\\sqrt[6]{5}$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 266,
+   "qadamlar": [
+    "Ko'rsatkichlar $2$, $3$, $6$; ularning EKUK i $6$.",
+    "$\\sqrt2=\\sqrt[6]{2^{3}}=\\sqrt[6]{8}$.",
+    "$\\sqrt[3]{3}=\\sqrt[6]{3^{2}}=\\sqrt[6]{9}$.",
+    "$\\sqrt[6]{5}$ allaqachon $6$-darajali -- o'zgarmaydi.",
+    "Ildiz ostini tartiblaymiz: $5<8<9$.",
+    "Demak $\\sqrt[6]{5}<\\sqrt2<\\sqrt[3]{3}$."
+   ]
+  },
+  {
+   "savol_id": 22651,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt[4]{2}$, \\ $\\sqrt[3]{3}$, \\ $\\sqrt5$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 266,
+   "qadamlar": [
+    "Ko'rsatkichlar $4$, $3$, $2$; ularning EKUK i $12$.",
+    "$\\sqrt[4]{2}=\\sqrt[12]{2^{3}}=\\sqrt[12]{8}$ ($12:4=3$).",
+    "$\\sqrt[3]{3}=\\sqrt[12]{3^{4}}=\\sqrt[12]{81}$ ($12:3=4$).",
+    "$\\sqrt5=\\sqrt[12]{5^{6}}=\\sqrt[12]{15625}$ ($12:2=6$).",
+    "Ildiz ostidagi sonlar: $8<81<15625$.",
+    "Demak $\\sqrt[4]{2}<\\sqrt[3]{3}<\\sqrt5$."
+   ]
+  },
+  {
+   "savol_id": 22652,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt[3]{10}$, \\ $\\sqrt5$, \\ $\\sqrt[6]{200}$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 266,
+   "qadamlar": [
+    "Ko'rsatkichlar $3$, $2$, $6$; ularning EKUK i $6$.",
+    "$\\sqrt[3]{10}=\\sqrt[6]{10^{2}}=\\sqrt[6]{100}$.",
+    "$\\sqrt5=\\sqrt[6]{5^{3}}=\\sqrt[6]{125}$.",
+    "$\\sqrt[6]{200}$ o'zgarishsiz qoladi.",
+    "Ildiz ostidagi sonlarni tartiblaymiz: $100<125<200$.",
+    "Demak $\\sqrt[3]{10}<\\sqrt5<\\sqrt[6]{200}$."
+   ]
+  },
+  {
+   "savol_id": 22653,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$-\\sqrt5$ va $-\\sqrt3$ sonlarini taqqoslang.",
+   "javob": "A",
+   "usul_id": 267,
+   "qadamlar": [
+    "Avval minussiz qiymatlarni taqqoslaymiz.",
+    "$5>3$ $\\Rightarrow$ $\\sqrt5>\\sqrt3$.",
+    "Endi ikkala tomonni $-1$ ga ko'paytiramiz -- tengsizlik belgisi \\emph{teskarisiga} o'zgaradi.",
+    "$-\\sqrt5<-\\sqrt3$.",
+    "Son o'qida: $-\\sqrt5\\approx-2{,}24$ chaproqda, $-\\sqrt3\\approx-1{,}73$ o'ngroqda."
+   ]
+  },
+  {
+   "savol_id": 22654,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$a=-2\\sqrt3$, \\ $b=-3\\sqrt2$, \\ $c=-\\sqrt{10}$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 267,
+   "qadamlar": [
+    "Uchalasi ham manfiy. Avval modullarini taqqoslaymiz.",
+    "$|a|=2\\sqrt3=\\sqrt{4\\cdot3}=\\sqrt{12}$.",
+    "$|b|=3\\sqrt2=\\sqrt{9\\cdot2}=\\sqrt{18}$.",
+    "$|c|=\\sqrt{10}$.",
+    "Ildiz ostini tartiblaymiz: $10<12<18$, ya'ni $|c|<|a|<|b|$.",
+    "Manfiy sonlarda moduli \\emph{kattasi} kichik bo'ladi -- tartib teskarilanadi.",
+    "Demak $b<a<c$."
+   ]
+  },
+  {
+   "savol_id": 22655,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$a=0{,}09$ uchun $a^{2}$, \\ $a$, \\ $\\sqrt a$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 268,
+   "qadamlar": [
+    "Har birini alohida hisoblaymiz.",
+    "$a=0{,}09$.",
+    "$a^{2}=0{,}09\\cdot0{,}09=0{,}0081$.",
+    "$\\sqrt a=\\sqrt{0{,}09}=0{,}3$, chunki $0{,}3^{2}=0{,}09$.",
+    "Tartiblaymiz: $0{,}0081<0{,}09<0{,}3$.",
+    "Demak $a^{2}<a<\\sqrt a$. Bu $0<a<1$ bo'lgan barcha sonlar uchun o'rinli qoida."
+   ]
+  },
+  {
+   "savol_id": 22656,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$a=1{,}44$ uchun $a^{2}$, \\ $a$, \\ $\\sqrt a$ sonlarini o'sish tartibida joylashtiring.",
+   "javob": "A",
+   "usul_id": 268,
+   "qadamlar": [
+    "$a>1$ bo'lgan holni ko'ramiz -- oldingi holdan farqi shunda.",
+    "$\\sqrt a=\\sqrt{1{,}44}=1{,}2$, chunki $1{,}2^{2}=1{,}44$.",
+    "$a=1{,}44$.",
+    "$a^{2}=1{,}44\\cdot1{,}44=2{,}0736$.",
+    "Tartiblaymiz: $1{,}2<1{,}44<2{,}0736$.",
+    "Demak $\\sqrt a<a<a^{2}$ -- $a>1$ da tartib $0<a<1$ dagiga nisbatan teskari."
+   ]
+  },
+  {
+   "savol_id": 22657,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$0<a<1$ bo'lsa, $a$, \\ $a^{2}$, \\ $a^{3}$, \\ $\\sqrt a$, \\ $\\sqrt[3]{a}$ sonlarining o'sish tartibi qanday?",
+   "javob": "A",
+   "usul_id": 268,
+   "qadamlar": [
+    "Umumiy qoidani aniq son bilan tekshirish eng ishonchli yo'l. $a=0{,}064$ olamiz.",
+    "$a^{2}=0{,}004096$; \\ $a^{3}\\approx0{,}000262$.",
+    "$\\sqrt a=\\sqrt{0{,}064}\\approx0{,}253$.",
+    "$\\sqrt[3]{a}=\\sqrt[3]{0{,}064}=0{,}4$, chunki $0{,}4^{3}=0{,}064$.",
+    "Tartiblaymiz: $0{,}00026<0{,}0041<0{,}064<0{,}253<0{,}4$.",
+    "Demak $a^{3}<a^{2}<a<\\sqrt a<\\sqrt[3]{a}$.",
+    "Sabab: $0<a<1$ da darajani oshirish sonni kichraytiradi, ildiz olish esa kattalashtiradi."
+   ]
+  },
+  {
+   "savol_id": 22658,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$\\sqrt6+\\sqrt2$ va $\\sqrt5+\\sqrt3$ sonlarini taqqoslang.",
+   "javob": "A",
+   "usul_id": 269,
+   "qadamlar": [
+    "Ikkala son ham musbat, shuning uchun kvadratga ko'tarish tartibni buzmaydi.",
+    "$(\\sqrt6+\\sqrt2)^{2}=6+2\\sqrt6\\cdot\\sqrt2+2=8+2\\sqrt{12}$.",
+    "$(\\sqrt5+\\sqrt3)^{2}=5+2\\sqrt5\\cdot\\sqrt3+3=8+2\\sqrt{15}$.",
+    "Ikkalasida ham $8$ bor -- faqat $2\\sqrt{12}$ va $2\\sqrt{15}$ ni solishtiramiz.",
+    "$12<15$ $\\Rightarrow$ $\\sqrt{12}<\\sqrt{15}$.",
+    "Demak $\\sqrt6+\\sqrt2<\\sqrt5+\\sqrt3$.",
+    "Qoida: ildiz ostidagi sonlar yig'indisi teng bo'lsa ($6+2=5+3=8$), ko'paytmasi kattasi yig'indisi ham katta."
+   ]
+  },
+  {
+   "savol_id": 22659,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$3+\\sqrt5$ va $\\sqrt7+\\sqrt{11}$ sonlarini taqqoslang.",
+   "javob": "A",
+   "usul_id": 269,
+   "qadamlar": [
+    "Ikkala ifoda ham musbat, kvadratga ko'taramiz.",
+    "$(3+\\sqrt5)^{2}=9+2\\cdot3\\sqrt5+5=14+6\\sqrt5$.",
+    "$(\\sqrt7+\\sqrt{11})^{2}=7+2\\sqrt{77}+11=18+2\\sqrt{77}$.",
+    "Taqriban baholaymiz: $\\sqrt5\\approx2{,}236$ $\\Rightarrow$ $14+6\\cdot2{,}236\\approx27{,}4$.",
+    "$\\sqrt{77}\\approx8{,}775$ $\\Rightarrow$ $18+2\\cdot8{,}775\\approx35{,}55$.",
+    "$27{,}4<35{,}55$ $\\Rightarrow$ kvadratlar orasidagi tartib shu.",
+    "Ikkala son musbat bo'lgani uchun kvadratlarning tartibi sonlarning tartibiga mos: $3+\\sqrt5<\\sqrt7+\\sqrt{11}$."
+   ]
+  },
+  {
+   "savol_id": 22660,
+   "kitob": "Muallif - 8-mavzu bo'shliqlari",
+   "raqam": null,
+   "savol": "$a=\\sqrt2+\\sqrt3$ va $b=\\sqrt2-\\sqrt3$ bo'lsa, $a+b$ va $a\\cdot b$ sonlaridan qaysilari ratsional?",
+   "javob": "A",
+   "usul_id": 243,
+   "qadamlar": [
+    "Ikkala ifodani alohida hisoblaymiz.",
+    "$a+b=(\\sqrt2+\\sqrt3)+(\\sqrt2-\\sqrt3)$.",
+    "$\\sqrt3$ va $-\\sqrt3$ qisqaradi: $a+b=2\\sqrt2$.",
+    "$\\sqrt2$ irratsional, uni ratsional songa ko'paytirsak yana irratsional bo'ladi $\\Rightarrow$ $a+b$ irratsional.",
+    "$a\\cdot b=(\\sqrt2+\\sqrt3)(\\sqrt2-\\sqrt3)$ -- qo'shmalar ko'paytmasi: $(\\sqrt2)^{2}-(\\sqrt3)^{2}$.",
+    "$=2-3=-1$ -- butun son, demak ratsional.",
+    "Javob: faqat $a\\cdot b$ ratsional."
+   ]
+  }
+ ],
+ "usul_namunalari": [
+  {
+   "usul_id": 242,
+   "usul": "Son ratsional yoki irratsionalligini aniqlash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √2 va √16 sonlaridan qaysi biri irratsional? Yechim: √16=4 (ratsional), √2 to'la kvadrat emas (irratsional). Javob: √2."
+  },
+  {
+   "usul_id": 250,
+   "usul": "Sonning modulini topish",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: |−5| ni toping. Yechim: −5<0 ⇒ |−5|=5. Javob: 5."
+  },
+  {
+   "usul_id": 260,
+   "usul": "Ikki ildizni kvadratga ko'tarib taqqoslash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2√3 va 3√2 sonlarini taqqoslang. Yechim: (2√3)²=12, (3√2)²=18; 12<18 ⇒ 2√3<3√2. Javob: 2√3<3√2."
+  },
+  {
+   "usul_id": 243,
+   "usul": "Ratsional va irratsional son yig'indisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 3+√5 soni ratsionalmi? Yechim: √5 irratsional, 3 ratsional ⇒ yig'indi irratsional. Javob: irratsional."
+  },
+  {
+   "usul_id": 251,
+   "usul": "Modulli sonli ifodani hisoblash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: |−3|+|3−7| ni hisoblang. Yechim: |−3|=3; |3−7|=|−4|=4; 3+4=7. Javob: 7."
+  },
+  {
+   "usul_id": 261,
+   "usul": "Ildiz va butun sonni taqqoslash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √10 va 3 sonlarini taqqoslang. Yechim: 3=√9; 10>9 ⇒ √10>3. Javob: √10>3."
+  },
+  {
+   "usul_id": 244,
+   "usul": "Irratsional sonlar ko'paytmasi ratsional bo'lishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √3·√12 ko'paytma qanday son? Yechim: √36=6 ⇒ ratsional. Javob: 6 (ratsional)."
+  },
+  {
+   "usul_id": 252,
+   "usul": "Ishorani aniqlab modulni ochish (ildizli son)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: |√5−3| ni modul belgisisiz yozing. Yechim: √5≈2,24<3 ⇒ √5−3<0 ⇒ |√5−3|=3−√5. Javob: 3−√5."
+  },
+  {
+   "usul_id": 262,
+   "usul": "Har xil darajali ildizlarni umumiy ko'rsatkichga keltirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: ∛5 va √3 sonlarini taqqoslang. Yechim: ∛5=⁶√25, √3=⁶√27; 25<27 ⇒ ∛5<√3. Javob: ∛5<√3."
+  },
+  {
+   "usul_id": 245,
+   "usul": "Ifodani soddalashtirib ratsionallikni aniqlash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (√5−1)(√5+1) qanday son? Yechim: 5−1=4 ⇒ ratsional. Javob: 4 (ratsional)."
+  },
+  {
+   "usul_id": 253,
+   "usul": "√(a²)=|a| xossasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √((−7)²) ni hisoblang. Yechim: √49=7 (yoki |−7|=7). Javob: 7."
+  },
+  {
+   "usul_id": 263,
+   "usul": "Darajalarni bir xil ko'rsatkichga keltirib taqqoslash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 2^30 va 3^20 sonlarini taqqoslang. Yechim: 2^30=8^10, 3^20=9^10; 8<9 ⇒ 2^30<3^20. Javob: 2^30<3^20."
+  },
+  {
+   "usul_id": 246,
+   "usul": "Sonlar o'qida ikki nuqta orasidagi masofa",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: sonlar o'qida A(−4) va B(6) nuqtalar orasidagi masofa? Yechim: |−4−6|=|−10|=10. Javob: 10."
+  },
+  {
+   "usul_id": 254,
+   "usul": "Ichma-ich modulli ifoda",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: ||2−9|−|−3|| ni hisoblang. Yechim: |2−9|=7; |−3|=3; |7−3|=4. Javob: 4."
+  },
+  {
+   "usul_id": 264,
+   "usul": "Katta darajalarni umumiy ko'rsatkich orqali taqqoslash",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: 2^100 va 3^60 sonlarini taqqoslang. Yechim: 2^100=(2^5)^20=32^20, 3^60=(3^3)^20=27^20; 32>27 ⇒ 2^100>3^60. Javob: 2^100>3^60."
+  },
+  {
+   "usul_id": 247,
+   "usul": "Ikki son orasidagi ratsional sonni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1/3 va 1/2 orasida yotuvchi bir sonni toping. Yechim: o'rta arifmetik (1/3+1/2)/2=(5/6)/2=5/12. Javob: 5/12."
+  },
+  {
+   "usul_id": 255,
+   "usul": "Modulning ko'paytma xossasi |a·b|=|a|·|b|",
+   "qiyinlik": "Oson (1/5)",
+   "namuna": "Savol: |−2·5| ni hisoblang. Yechim: |−2|·|5|=2·5=10. Javob: 10."
+  },
+  {
+   "usul_id": 265,
+   "usul": "Birgacha to'ldirish orqali kasrlarni taqqoslash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 100/101 va 101/102 kasrlarni taqqoslang. Yechim: 1−100/101=1/101, 1−101/102=1/102; 1/101>1/102 ⇒ 100/101<101/102. Javob: 100/101<101/102."
+  },
+  {
+   "usul_id": 248,
+   "usul": "Kesma o'rtasining koordinatasi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: uchlari −3 va 7 bo'lgan kesma o'rtasining koordinatasi? Yechim: (−3+7)/2=4/2=2. Javob: 2."
+  },
+  {
+   "usul_id": 256,
+   "usul": "Modulli tenglama |x−a|=b",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: |x−3|=5 tenglamani yeching. Yechim: x−3=5 ⇒ x=8; x−3=−5 ⇒ x=−2. Javob: 8 va −2."
+  },
+  {
+   "usul_id": 266,
+   "usul": "Ildizlarni umumiy ko'rsatkichga keltirib tartiblash",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: √2, ∛3, ⁶√5 sonlarini o'sish tartibida joylashtiring. Yechim: ⁶√8, ⁶√9, ⁶√5; 5<8<9 ⇒ ⁶√5<√2<∛3. Javob: ⁶√5<√2<∛3."
+  },
+  {
+   "usul_id": 249,
+   "usul": "Ratsional va irratsional sonlarni o'qda tartiblash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √2, 1,5, √3 sonlarini o'sish tartibida joylashtiring. Yechim: kvadratlari 2; 2,25; 3 ⇒ √2<1,5<√3. Javob: √2<1,5<√3."
+  },
+  {
+   "usul_id": 257,
+   "usul": "Modulli tengsizlik |x−a|<b",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: |x−2|<3 tengsizlikni yeching. Yechim: −3<x−2<3 ⇒ −1<x<5. Javob: (−1;5)."
+  },
+  {
+   "usul_id": 267,
+   "usul": "Manfiy ildizli/sonlarni taqqoslash",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: −√5 va −√3 sonlarini taqqoslang. Yechim: √5>√3 ⇒ −√5<−√3. Javob: −√5<−√3."
+  },
+  {
+   "usul_id": 258,
+   "usul": "|x−a|+|x−b| ning eng kichik qiymati",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |x−1|+|x−4| ifodaning eng kichik qiymati? Yechim: masofalar yig'indisi ⇒ |1−4|=3. Javob: 3."
+  },
+  {
+   "usul_id": 268,
+   "usul": "0 va 1 orasidagi son, uning kvadrati va ildizini tartiblash",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a=0,09 uchun a², a, √a sonlarini o'sish tartibida joylashtiring. Yechim: √0,09=0,3; a=0,09; a²=0,0081 ⇒ 0,0081<0,09<0,3. Javob: a²<a<√a."
+  },
+  {
+   "usul_id": 259,
+   "usul": "O'zgaruvchili modulni ishora bo'yicha ochish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: x≥2 bo'lganda |x−2| ni modul belgisisiz yozing. Yechim: x−2≥0 ⇒ |x−2|=x−2. Javob: x−2."
+  },
+  {
+   "usul_id": 269,
+   "usul": "Ildizlar yig'indisini kvadratga ko'tarib taqqoslash",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: √6+√2 va √5+√3 sonlarini taqqoslang. Yechim: kvadratlar 8+2√12 va 8+2√15; √12<√15 ⇒ √6+√2<√5+√3. Javob: √6+√2<√5+√3."
+  }
+ ]
+}

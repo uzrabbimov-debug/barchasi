@@ -1,0 +1,119 @@
+{
+ "_meta": {
+  "mavzu_id": 197,
+  "mavzu": "Parametrli tenglama va tengsizliklar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 18
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 792,
+   "usul": "Chiziqli tenglama ax=b yechimlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: (a−2)x=5 tenglama yechimlar sonini a ga qarab aniqlang. Yechim: a−2≠0 (a≠2) ⇒ bitta yechim x=5/(a−2); a=2 ⇒ 0·x=5 ⇒ yechim yo'q. Javob: a≠2 da 1 ta; a=2 da yo'q."
+  },
+  {
+   "usul_id": 801,
+   "usul": "y=f(x) va y=a grafiklari kesishish soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x²=a tenglama nechta yechimga ega bo'lishini a ga qarab aniqlang. Yechim: parabola y=x² va y=a: a>0 ⇒ 2; a=0 ⇒ 1; a<0 ⇒ 0. Javob: a>0 da 2; a=0 da 1; a<0 da 0."
+  },
+  {
+   "usul_id": 793,
+   "usul": "Kvadrat tenglama ildizlari soni diskriminant orqali",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x²−2x+a=0 ildizlari sonini a ga qarab aniqlang. Yechim: D=4−4a. a<1 ⇒ D>0 (2 ildiz); a=1 ⇒ D=0 (1); a>1 ⇒ D<0 (0). Javob: a<1 da 2; a=1 da 1; a>1 da 0."
+  },
+  {
+   "usul_id": 802,
+   "usul": "Ikkala ildiz musbat (Viet + D shartlari)",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: x²−mx+(m+3)=0 ning ikkala ildizi musbat bo'lsin. Yechim: yig'indi m>0, ko'paytma m+3>0 (m>−3), D=m²−4m−12≥0⇒(m−6)(m+2)≥0⇒m≤−2 yoki m≥6. Barchasini birlashtirsak m≥6. Javob: m∈[6;+∞)."
+  },
+  {
+   "usul_id": 794,
+   "usul": "Ikkita har xil ildiz sharti D>0",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x²−mx+4=0 ikkita har xil ildizga ega bo'lsin. Yechim: D=m²−16>0⇒m<−4 yoki m>4. Javob: m∈(−∞;−4)∪(4;+∞)."
+  },
+  {
+   "usul_id": 803,
+   "usul": "Ildizlar har xil ishorali (ko'paytma manfiy)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x²−2x+(m−1)=0 ildizlari har xil ishorali bo'lsin. Yechim: x1·x2=m−1<0⇒m<1. Javob: m∈(−∞;1)."
+  },
+  {
+   "usul_id": 795,
+   "usul": "Yagona (karrali) ildiz sharti D=0",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x²+mx+9=0 bitta karrali ildizga ega bo'lsin. Yechim: D=m²−36=0⇒m=±6. Javob: m=6 yoki m=−6."
+  },
+  {
+   "usul_id": 804,
+   "usul": "Ikkala ildiz berilgan k sonidan katta",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: x²−6x+m=0 ning ikkala ildizi 1 dan katta bo'lsin. Yechim: f(1)=1−6+m>0⇒m>5; uchi x=3>1 (bajarilgan); D=36−4m≥0⇒m≤9. Demak 5<m≤9. Javob: m∈(5;9]."
+  },
+  {
+   "usul_id": 796,
+   "usul": "Ildiz bo'lmasligi sharti D<0",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: x²+2x+m=0 haqiqiy ildizga ega bo'lmasin. Yechim: D=4−4m<0⇒m>1. Javob: m∈(1;+∞)."
+  },
+  {
+   "usul_id": 805,
+   "usul": "Bitta ildiz berilgan oraliqda (f(a)·f(b)<0)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: x²+mx−1=0 ning bitta ildizi (0;1) oraliqda bo'lsin. Yechim: f(0)=−1, f(1)=m; f(0)·f(1)<0⇒−m<0⇒m>0. Javob: m∈(0;+∞)."
+  },
+  {
+   "usul_id": 797,
+   "usul": "Bosh koeffitsient parametrli (chiziqli/kvadratga ajralish)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: (a−1)x²+2x+1=0 yechimlar sonini aniqlang. Yechim: a=1 ⇒ 2x+1=0 ⇒ 1 yechim; a≠1: D=4−4(a−1)=8−4a; a<2 (a≠1) ⇒ 2; a=2 ⇒ 1; a>2 ⇒ 0. Javob: a=1 da 1; a<2 (a≠1) da 2; a=2 da 1; a>2 da 0."
+  },
+  {
+   "usul_id": 806,
+   "usul": "Modullar yig'indisi grafigi va y=a (yechimlar soni)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: |x−2|+|x+2|=a nechta yechimga ega bo'lishini aniqlang. Yechim: chap tomon eng kichik qiymati |2−(−2)|=4. a<4 ⇒ 0; a=4 ⇒ cheksiz ([−2;2]); a>4 ⇒ 2. Javob: a<4 da 0; a=4 da cheksiz; a>4 da 2."
+  },
+  {
+   "usul_id": 798,
+   "usul": "Modulli tenglama |x|=a yechimlar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: |x−1|=a−2 yechimlar sonini a ga qarab aniqlang. Yechim: a−2>0 (a>2) ⇒ 2; a−2=0 (a=2) ⇒ 1; a−2<0 (a<2) ⇒ 0. Javob: a>2 da 2; a=2 da 1; a<2 da 0."
+  },
+  {
+   "usul_id": 807,
+   "usul": "Parabola va to'g'ri chiziq urinishi (bitta umumiy nuqta)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: y=x² va y=2x+m qaysi m da urinadi (bitta umumiy nuqta)? Yechim: x²=2x+m⇒x²−2x−m=0; D=4+4m=0⇒m=−1. Javob: m=−1."
+  },
+  {
+   "usul_id": 799,
+   "usul": "Ko'rsatkichli almashtirishda musbat ildizlar soni",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: 4^x−a·2^x+4=0 yechimlar sonini a ga qarab aniqlang. Yechim: t=2^x>0: t²−at+4=0; prod=4>0, sum=a. a>4 ⇒ D>0, ikki musbat t ⇒ 2 yechim; a=4 ⇒ 1; a<4 ⇒ 0. Javob: a>4 da 2; a=4 da 1; a<4 da 0."
+  },
+  {
+   "usul_id": 808,
+   "usul": "Ildizlar ayirmasi berilgan (|x1−x2| sharti)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: x²−mx+3=0 ildizlari ayirmasining moduli 2 ga teng bo'lsin. Yechim: |x1−x2|=√(m²−12)=2⇒m²−12=4⇒m²=16⇒m=±4. Javob: m=4 yoki m=−4."
+  },
+  {
+   "usul_id": 800,
+   "usul": "Trigonometrik tenglamaning yechimga ega bo'lish sharti",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x=a−1 tenglama yechimga ega bo'lishi uchun a ni toping. Yechim: −1≤a−1≤1⇒0≤a≤2. Javob: a∈[0;2]."
+  },
+  {
+   "usul_id": 809,
+   "usul": "Kvadrat uchburchak (uchi) va ildizlarning nolga nisbati",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: x²+mx+4=0 ning ikkala ildizi manfiy bo'lsin. Yechim: ko'paytma 4>0 (bir xil ishora), yig'indi −m<0⇒m>0, D=m²−16≥0⇒m≥4. Demak m≥4. Javob: m∈[4;+∞)."
+  }
+ ]
+}

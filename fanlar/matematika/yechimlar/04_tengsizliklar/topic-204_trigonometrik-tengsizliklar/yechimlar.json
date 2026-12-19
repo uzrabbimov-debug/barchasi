@@ -1,0 +1,71 @@
+{
+ "_meta": {
+  "mavzu_id": 204,
+  "mavzu": "Trigonometrik tengsizliklar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 10
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 907,
+   "usul": "sin x>a (0<a<1)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x>1/2 ni yeching. Yechim: π/6+2πn<x<5π/6+2πn. Javob: x∈(π/6+2πn; 5π/6+2πn), n∈Z."
+  },
+  {
+   "usul_id": 908,
+   "usul": "sin x<a",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x<1/2 ni yeching. Yechim: −7π/6+2πn<x<π/6+2πn. Javob: x∈(−7π/6+2πn; π/6+2πn), n∈Z."
+  },
+  {
+   "usul_id": 909,
+   "usul": "cos x>a (0<a<1)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: cos x>1/2 ni yeching. Yechim: −π/3+2πn<x<π/3+2πn. Javob: x∈(−π/3+2πn; π/3+2πn), n∈Z."
+  },
+  {
+   "usul_id": 910,
+   "usul": "cos x<a",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: cos x<1/2 ni yeching. Yechim: π/3+2πn<x<5π/3+2πn. Javob: x∈(π/3+2πn; 5π/3+2πn), n∈Z."
+  },
+  {
+   "usul_id": 911,
+   "usul": "tg x>a",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: tg x>1 ni yeching. Yechim: π/4+πn<x<π/2+πn. Javob: x∈(π/4+πn; π/2+πn), n∈Z."
+  },
+  {
+   "usul_id": 912,
+   "usul": "tg x<a",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: tg x<√3 ni yeching. Yechim: −π/2+πn<x<π/3+πn. Javob: x∈(−π/2+πn; π/3+πn), n∈Z."
+  },
+  {
+   "usul_id": 913,
+   "usul": "sin x≥a (yopiq oraliq, √ qiymat)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: sin x≥√3/2 ni yeching. Yechim: π/3+2πn≤x≤2π/3+2πn. Javob: x∈[π/3+2πn; 2π/3+2πn], n∈Z."
+  },
+  {
+   "usul_id": 914,
+   "usul": "cos x≤a (manfiy qiymat)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: cos x≤−1/2 ni yeching. Yechim: 2π/3+2πn≤x≤4π/3+2πn. Javob: x∈[2π/3+2πn; 4π/3+2πn], n∈Z."
+  },
+  {
+   "usul_id": 915,
+   "usul": "Argumentli tengsizlik (sin2x, kx)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: sin2x>1/2 ni yeching. Yechim: π/6+2πn<2x<5π/6+2πn ⇒ π/12+πn<x<5π/12+πn. Javob: x∈(π/12+πn; 5π/12+πn), n∈Z."
+  },
+  {
+   "usul_id": 916,
+   "usul": "Chegaraviy hollar (∅ yoki R)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: sin x>1 ni yeching. Yechim: sin x eng katta qiymati 1, undan katta bo'lmaydi. Javob: ∅ (yechim yo'q)."
+  }
+ ]
+}

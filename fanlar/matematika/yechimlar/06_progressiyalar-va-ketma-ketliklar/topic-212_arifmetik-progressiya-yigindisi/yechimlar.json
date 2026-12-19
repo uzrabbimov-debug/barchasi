@@ -1,0 +1,131 @@
+{
+ "_meta": {
+  "mavzu_id": 212,
+  "mavzu": "Arifmetik progressiya yig'indisi",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 20
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1075,
+   "usul": "Chetki hadlar bilan yig'indi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: a₁=3, a₁₀=30 bo'lsa, S₁₀ ni toping. Yechim: S₁₀ = (3 + 30)·10/2 = 33·5 = 165. Javob: 165."
+  },
+  {
+   "usul_id": 1085,
+   "usul": "Ikki son orasiga k ta had qo'yish (arifmetik interpolatsiya)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 4 va 40 sonlari orasiga 5 ta son qo'yib arifmetik progressiya hosil qilindi. Ayirma d ni toping. Yechim: Jami 7 had, a₁=4, a₇=40 ⇒ 40 = 4 + 6d ⇒ 6d = 36 ⇒ d = 6. Javob: 6."
+  },
+  {
+   "usul_id": 1076,
+   "usul": "a₁ va d bilan yig'indi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: a₁=2, d=3 bo'lsa, S₁₀ ni toping. Yechim: S₁₀ = (2·2 + 9·3)·10/2 = (4 + 27)·5 = 31·5 = 155. Javob: 155."
+  },
+  {
+   "usul_id": 1086,
+   "usul": "Amaliy: qatordagi o'rinlar soni (n-had)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Teatrning 1-qatorida 20 o'rindiq, har keyingi qatorda 2 tadan ortiq. 15-qatorda nechta o'rindiq bor? Yechim: a₁₅ = 20 + (15−1)·2 = 20 + 28 = 48. Javob: 48."
+  },
+  {
+   "usul_id": 1077,
+   "usul": "Dastlabki n ta natural son yig'indisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1 + 2 + 3 + ... + 100 ni toping. Yechim: S = 100·101/2 = 5050. Javob: 5050."
+  },
+  {
+   "usul_id": 1087,
+   "usul": "Amaliy: barcha qatorlardagi jami (yig'indi)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Amfiteatrning 1-qatorida 12 o'rin, har qatorda 3 tadan ortadi. 10 qatordagi jami o'rinlar sonini toping. Yechim: S₁₀ = (2·12 + 9·3)·10/2 = (24 + 27)·5 = 51·5 = 255. Javob: 255."
+  },
+  {
+   "usul_id": 1078,
+   "usul": "Dastlabki toq sonlar yig'indisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 1 + 3 + 5 + ... + 19 ni toping. Yechim: Bu 10 ta toq son (n=10) ⇒ S = 10² = 100. Javob: 100."
+  },
+  {
+   "usul_id": 1088,
+   "usul": "Diapazonda songa karrali sonlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 1 dan 100 gacha 3 ga karrali sonlar yig'indisini toping. Yechim: 3, 6, ..., 99: n = 99/3 = 33 ta; S = (3 + 99)·33/2 = 51·33 = 1683. Javob: 1683."
+  },
+  {
+   "usul_id": 1079,
+   "usul": "Dastlabki juft sonlar yig'indisi",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: 2 + 4 + 6 + ... + 20 ni toping. Yechim: 10 ta juft son (n=10) ⇒ S = 10·11 = 110. Javob: 110."
+  },
+  {
+   "usul_id": 1089,
+   "usul": "Barcha ikki xonali sonlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Barcha ikki xonali sonlar yig'indisini toping. Yechim: 10, 11, ..., 99: n = 90 ta; S = (10 + 99)·90/2 = 109·45 = 4905. Javob: 4905."
+  },
+  {
+   "usul_id": 1080,
+   "usul": "Yig'indi berilganda n ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: a₁=1, d=2 bo'lgan progressiyada Sₙ = 64. n ni toping. Yechim: Sₙ = (2 + (n−1)·2)·n/2 = n·n = n² = 64 ⇒ n = 8. Javob: 8."
+  },
+  {
+   "usul_id": 1090,
+   "usul": "Yig'indi berilganda n ni topish (kvadrat tenglama)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: a₁=3, d=2 bo'lgan progressiyada nechta had olinsa yig'indi 120 bo'ladi? Yechim: Sₙ = (6 + (n−1)·2)·n/2 = n² + 2n = 120 ⇒ n² + 2n − 120 = 0 ⇒ (n−10)(n+12) = 0 ⇒ n = 10. Javob: 10."
+  },
+  {
+   "usul_id": 1081,
+   "usul": "Yig'indi orqali had: aₙ = Sₙ − Sₙ₋₁",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Sₙ = n² + 2n bo'lsa, a₅ ni toping. Yechim: a₅ = S₅ − S₄ = (25+10) − (16+8) = 35 − 24 = 11. Javob: 11."
+  },
+  {
+   "usul_id": 1091,
+   "usul": "S, a₁, n dan oxirgi hadni topish",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: Progressiyada a₁=5, n=10, S₁₀=140. a₁₀ ni toping. Yechim: S₁₀ = (a₁ + a₁₀)·10/2 ⇒ 140 = (5 + a₁₀)·5 ⇒ 28 = 5 + a₁₀ ⇒ a₁₀ = 23. Javob: 23."
+  },
+  {
+   "usul_id": 1082,
+   "usul": "Sₙ = An²+Bn dan a₁ va d ni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Sₙ = 2n² + 3n bo'lsa, a₁ va d ni toping. Yechim: a₁ = S₁ = 2 + 3 = 5; aₙ = Sₙ − Sₙ₋₁ = 4n + 1 ⇒ d = 4. Javob: a₁=5, d=4."
+  },
+  {
+   "usul_id": 1092,
+   "usul": "Amaliy: oshib boruvchi jamg'arma/to'lov",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Ishchi 1-oyda 100 birlik jamg'ardi, har oy 20 birlik ko'proq. 12 oyda jami qancha jamg'aradi? Yechim: S₁₂ = (2·100 + 11·20)·12/2 = (200 + 220)·6 = 420·6 = 2520. Javob: 2520 birlik."
+  },
+  {
+   "usul_id": 1083,
+   "usul": "Oraliqdagi hadlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: Natural sonlar (a₁=1, d=1) uchun a₁₁ + a₁₂ + ... + a₂₀ ni toping. Yechim: S₂₀ − S₁₀ = 20·21/2 − 10·11/2 = 210 − 55 = 155. Javob: 155."
+  },
+  {
+   "usul_id": 1093,
+   "usul": "Ketma-ket sonlar yig'indisidan eng kichigini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 20 ta ketma-ket natural son yig'indisi 250. Eng kichigini toping. Yechim: S = (2a₁ + 19)·20/2 = (2a₁ + 19)·10 = 250 ⇒ 2a₁ + 19 = 25 ⇒ a₁ = 3. Javob: 3."
+  },
+  {
+   "usul_id": 1084,
+   "usul": "Ikki yig'indidan a₁ va d (sistema)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: S₃=9 va S₆=36 bo'lsa, a₁ va d ni toping. Yechim: S₃ = 3a₁ + 3d = 9 ⇒ a₁ + d = 3; S₆ = 6a₁ + 15d = 36 ⇒ 2a₁ + 5d = 12 ⇒ 2(3−d) + 5d = 12 ⇒ 3d = 6 ⇒ d = 2, a₁ = 1. Javob: a₁=1, d=2."
+  },
+  {
+   "usul_id": 1094,
+   "usul": "Berilgan oraliqda karrali sonlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: 100 dan 200 gacha 7 ga karrali sonlar yig'indisini toping. Yechim: 105, 112, ..., 196: n = (196−105)/7 + 1 = 14 ta; S = (105 + 196)·14/2 = 301·7 = 2107. Javob: 2107."
+  }
+ ]
+}

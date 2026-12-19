@@ -1,0 +1,119 @@
+{
+ "_meta": {
+  "mavzu_id": 228,
+  "mavzu": "Funksiyani hosila yordamida tekshirish",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 18
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1360,
+   "usul": "O'sish va kamayish oraliqlari",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²−4x funksiyaning monotonlik oraliqlarini toping. Yechim: f'(x)=2x−4; f'>0⇒x>2 (o'suvchi), f'<0⇒x<2 (kamayuvchi). Javob: (2;+∞) o'suvchi, (−∞;2) kamayuvchi."
+  },
+  {
+   "usul_id": 1369,
+   "usul": "Lokal maksimumni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=−x²+2x ning lokal maksimumini toping. Yechim: f'=−2x+2=0⇒x=1; f(1)=−1+2=1. Javob: x=1 da y_max=1."
+  },
+  {
+   "usul_id": 1361,
+   "usul": "Statsionar (kritik) nuqtalar",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x³−3x ning statsionar nuqtalarini toping. Yechim: f'(x)=3x²−3=0⇒x²=1⇒x=±1. Javob: x=−1 va x=1."
+  },
+  {
+   "usul_id": 1370,
+   "usul": "Lokal minimumni topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²−6x+5 ning lokal minimumini toping. Yechim: f'=2x−6=0⇒x=3; f(3)=9−18+5=−4. Javob: x=3 da y_min=−4."
+  },
+  {
+   "usul_id": 1362,
+   "usul": "Ekstremum nuqtalar soni",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x³−3x nechta ekstremumga ega. Yechim: f'=3x²−3=0⇒x=±1, har ikkalasida ishora o'zgaradi. Javob: 2 ta."
+  },
+  {
+   "usul_id": 1371,
+   "usul": "Kubik funksiya ekstremumlari",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x³−6x²+9x ning ekstremumlarini toping. Yechim: f'=3x²−12x+9=3(x−1)(x−3); x=1 max, f(1)=4; x=3 min, f(3)=0. Javob: max(1;4), min(3;0)."
+  },
+  {
+   "usul_id": 1363,
+   "usul": "Ekstremum nuqta va turini aniqlash (f' ishorasi)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²−4x+3 ning ekstremumini toping. Yechim: f'=2x−4=0⇒x=2; chapda f'<0, o'ngda f'>0 ⇒ minimum; f(2)=−1. Javob: x=2 da min, f(2)=−1."
+  },
+  {
+   "usul_id": 1372,
+   "usul": "Ekstremum qiymatlar yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x³−6x²+9x ning maksimum va minimum qiymatlari yig'indisini toping. Yechim: y_max=f(1)=4, y_min=f(3)=0; 4+0=4. Javob: 4."
+  },
+  {
+   "usul_id": 1364,
+   "usul": "Ikkinchi hosila alomati",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x³−3x ekstremum turlarini ikkinchi hosila bilan aniqlang. Yechim: f''=6x; f''(1)=6>0 min, f''(−1)=−6<0 max. Javob: x=1 min, x=−1 max."
+  },
+  {
+   "usul_id": 1373,
+   "usul": "Ekstremum nuqtalar abssissalari yig'indisi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x³−3x²−9x ning ekstremum nuqtalari abssissalari yig'indisini toping. Yechim: f'=3x²−6x−9=3(x−3)(x+1); x=3 va x=−1; yig'indi=2. Javob: 2."
+  },
+  {
+   "usul_id": 1365,
+   "usul": "Kasr funksiya monotonligi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x+1/x ning statsionar nuqtalarini toping. Yechim: f'=1−1/x²=0⇒x²=1⇒x=±1 (x≠0). Javob: x=−1 va x=1."
+  },
+  {
+   "usul_id": 1374,
+   "usul": "Parametrli funksiyada ekstremum sharti",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: f(x)=x³+ax funksiya ekstremumga ega bo'lishi uchun a qanday qiymatlarda. Yechim: f'=3x²+a=0 yechimga ega ⇒ a<0. Javob: a<0."
+  },
+  {
+   "usul_id": 1366,
+   "usul": "Botiqlik/qavariqlik va burilish nuqtasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x³ ning burilish nuqtasini toping. Yechim: f''=6x=0⇒x=0; atrofida f'' ishorasi o'zgaradi. Javob: x=0."
+  },
+  {
+   "usul_id": 1375,
+   "usul": "Kasr-ratsional funksiya ekstremumi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=(x²+1)/x ning ekstremumlarini toping. Yechim: f=x+1/x, f'=1−1/x²=0⇒x=±1; x=1 min f(1)=2, x=−1 max f(−1)=−2. Javob: min(1;2), max(−1;−2)."
+  },
+  {
+   "usul_id": 1367,
+   "usul": "Funksiya monoton (ekstremumsiz) bo'lishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x³+3x ning ekstremumlari bormi. Yechim: f'=3x²+3>0 har doim ⇒ funksiya o'suvchi, ekstremum yo'q. Javob: yo'q."
+  },
+  {
+   "usul_id": 1376,
+   "usul": "Ekstremum qiymatlar ayirmasi",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=2x³−3x² ning maksimum va minimum qiymatlari ayirmasini toping. Yechim: f'=6x²−6x=6x(x−1); x=0 max f(0)=0, x=1 min f(1)=−1; ayirma=0−(−1)=1. Javob: 1."
+  },
+  {
+   "usul_id": 1368,
+   "usul": "Ekstremum qiymatlar (max/min qiymati)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x³−3x ning ekstremum qiymatlarini toping. Yechim: x=−1 max, f(−1)=−1+3=2; x=1 min, f(1)=1−3=−2. Javob: y_max=2, y_min=−2."
+  },
+  {
+   "usul_id": 1377,
+   "usul": "Grafik (f' grafigi) bo'yicha ekstremum turi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f'(x)=(x−2)(x+1) berilgan. f(x) qaysi nuqtada maksimumga ega. Yechim: f'=0⇒x=−1;2; x=−1 da f' + dan − ga o'tadi ⇒ maksimum. Javob: x=−1."
+  }
+ ]
+}

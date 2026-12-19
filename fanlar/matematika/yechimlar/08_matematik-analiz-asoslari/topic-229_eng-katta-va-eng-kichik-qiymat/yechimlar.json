@@ -1,0 +1,125 @@
+{
+ "_meta": {
+  "mavzu_id": 229,
+  "mavzu": "Eng katta va eng kichik qiymat",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 19
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 1378,
+   "usul": "Kesmada eng katta/kichik qiymat (algoritm)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²−4x+5 ning [0;3] dagi eng katta va eng kichik qiymatini toping. Yechim: f'=2x−4=0⇒x=2; f(0)=5, f(2)=1, f(3)=2. Javob: eng katta 5, eng kichik 1."
+  },
+  {
+   "usul_id": 1387,
+   "usul": "Eng katta yuza (berilgan perimetr)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: perimetri 20 bo'lgan to'g'ri to'rtburchakning eng katta yuzasini toping. Yechim: tomonlari x va 10−x; S=x(10−x)=10x−x², S'=10−2x=0⇒x=5; S=25. Javob: 25."
+  },
+  {
+   "usul_id": 1379,
+   "usul": "Kubik funksiya kesmada",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x³−3x ning [0;2] dagi eng katta/kichik qiymatini toping. Yechim: f'=3x²−3=0⇒x=1; f(0)=0, f(1)=−2, f(2)=2. Javob: eng katta 2, eng kichik −2."
+  },
+  {
+   "usul_id": 1388,
+   "usul": "Eng katta hajm (qutini yasash)",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: tomoni 6 bo'lgan kvadrat varaq burchaklaridan x tomonli kvadratlar qirqilib quti yasaladi. Eng katta hajmni toping. Yechim: V=x(6−2x)²=4x³−24x²+36x, V'=12(x−1)(x−3); x=1; V(1)=1·16=16. Javob: 16."
+  },
+  {
+   "usul_id": 1380,
+   "usul": "Kritik nuqta kesmadan tashqarida",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²−4x ning [3;5] dagi eng katta/kichik qiymatini toping. Yechim: f'=2x−4>0 (x≥3) ⇒ o'suvchi; f(3)=−3, f(5)=5. Javob: eng katta 5, eng kichik −3."
+  },
+  {
+   "usul_id": 1389,
+   "usul": "Eng kam perimetr (berilgan yuza)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: yuzasi 36 bo'lgan to'g'ri to'rtburchakning eng kichik perimetrini toping. Yechim: P=2(x+36/x), P'=2(1−36/x²)=0⇒x=6; P=2(6+6)=24. Javob: 24."
+  },
+  {
+   "usul_id": 1381,
+   "usul": "Eng katta va eng kichik qiymatlar yig'indisi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²−2x ning [0;3] dagi eng katta va eng kichik qiymatlari yig'indisini toping. Yechim: f'=2x−2=0⇒x=1; f(0)=0, f(1)=−1, f(3)=3; M+m=3+(−1)=2. Javob: 2."
+  },
+  {
+   "usul_id": 1390,
+   "usul": "Yig'indisi berilgan ikki son ko'paytmasi maksimum",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: yig'indisi 10 bo'lgan ikki musbat sonning ko'paytmasi eng katta bo'lsin. Yechim: P=x(10−x), P'=10−2x=0⇒x=5, y=5; P=25. Javob: 25."
+  },
+  {
+   "usul_id": 1382,
+   "usul": "Ildizli funksiya kesmada",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x−2√x ning [0;4] dagi eng kichik qiymatini toping. Yechim: f'=1−1/√x=0⇒x=1; f(0)=0, f(1)=−1, f(4)=0. Javob: eng kichik −1."
+  },
+  {
+   "usul_id": 1391,
+   "usul": "Ko'paytmasi berilgan ikki son yig'indisi minimum",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: ko'paytmasi 16 bo'lgan ikki musbat sonning yig'indisi eng kichik bo'lsin. Yechim: S=x+16/x, S'=1−16/x²=0⇒x=4, y=4; S=8. Javob: 8."
+  },
+  {
+   "usul_id": 1383,
+   "usul": "Trigonometrik funksiya kesmada",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=sin x+cos x ning [0;π/2] dagi eng katta qiymatini toping. Yechim: f'=cos x−sin x=0⇒x=π/4; f(π/4)=√2, f(0)=1, f(π/2)=1. Javob: eng katta √2."
+  },
+  {
+   "usul_id": 1392,
+   "usul": "Devorga tegib turgan uchastka (uch tomon)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: bir tomoni devor, qolgan uch tomoniga 100 m to'siq bor. Eng katta yuzali to'g'ri to'rtburchak uchastkani toping. Yechim: 2x+y=100, y=100−2x; S=x(100−2x)=100x−2x², S'=100−4x=0⇒x=25, y=50; S=1250. Javob: 1250 m²."
+  },
+  {
+   "usul_id": 1384,
+   "usul": "Ko'rsatkichli funksiya kesmada",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=eˣ−x ning [0;1] dagi eng kichik qiymatini toping. Yechim: f'=eˣ−1=0⇒x=0; [0;1] da f'≥0 o'suvchi; f(0)=1. Javob: eng kichik 1."
+  },
+  {
+   "usul_id": 1393,
+   "usul": "Eng katta foyda/daromad (iqtisodiy)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: foyda P(x)=−x²+40x−300 bo'lsa, eng katta foydani toping. Yechim: P'=−2x+40=0⇒x=20; P(20)=−400+800−300=100. Javob: 100."
+  },
+  {
+   "usul_id": 1385,
+   "usul": "Kasr funksiya kesmada",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: f(x)=x+4/x ning [1;4] dagi eng kichik qiymatini toping. Yechim: f'=1−4/x²=0⇒x=2; f(1)=5, f(2)=4, f(4)=5. Javob: eng kichik 4."
+  },
+  {
+   "usul_id": 1394,
+   "usul": "Nuqtadan egri chiziqqacha eng kam masofa",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: y=√x egri chizig'ida (4;0) nuqtaga eng yaqin nuqtagacha masofani toping. Yechim: d²=(x−4)²+x=x²−7x+16, hosila=2x−7=0⇒x=7/2; d²=15/4, d=√15/2. Javob: √15/2."
+  },
+  {
+   "usul_id": 1386,
+   "usul": "Eng katta va eng kichik qiymatlar ko'paytmasi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: f(x)=x²−4x+5 ning [0;3] dagi eng katta va eng kichik qiymatlari ko'paytmasini toping. Yechim: M=5, m=1; 5·1=5. Javob: 5."
+  },
+  {
+   "usul_id": 1395,
+   "usul": "Yig'indisi berilgan sonlar kvadratlari yig'indisi minimum",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: yig'indisi 8 bo'lgan ikki sonning kvadratlari yig'indisi eng kichik bo'lsin. Yechim: f=x²+(8−x)²=2x²−16x+64, f'=4x−16=0⇒x=4, y=4; f=32. Javob: 32."
+  },
+  {
+   "usul_id": 1396,
+   "usul": "Ochiq qutining eng kam sirti (berilgan hajm)",
+   "qiyinlik": "Qiyin (5/5)",
+   "namuna": "Savol: asosi kvadrat, hajmi 32, qopqog'i yo'q qutining eng kam sirtini toping. Yechim: h=32/x²; S=x²+128/x, S'=2x−128/x²=0⇒x³=64⇒x=4, h=2; S=16+32=48. Javob: 48."
+  }
+ ]
+}

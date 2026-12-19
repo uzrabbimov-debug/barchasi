@@ -1,0 +1,208 @@
+{
+ "SLUG": "ms-f-02-zirva",
+ "NAME": "MS-F-02 «Zirva»",
+ "DARAJA": "murakkab",
+ "SANA": "2026-08-27",
+ "Y1": {
+  "1": 25391,
+  "2": 35015,
+  "3": 24332,
+  "4": 31346,
+  "5": 22874,
+  "6": 23960,
+  "7": 30492,
+  "8": 24003,
+  "9": 41784,
+  "10": 33162,
+  "11": 30284,
+  "12": 32631,
+  "13": 24509,
+  "14": 31161,
+  "15": 39879,
+  "16": 24442,
+  "17": 29088,
+  "18": 25558,
+  "19": 25713,
+  "20": 24431,
+  "21": 36862,
+  "22": 31777,
+  "23": 31631,
+  "24": 25049,
+  "25": 34766,
+  "26": 25871,
+  "27": 24946,
+  "28": 25785,
+  "29": 36734,
+  "30": 24441,
+  "31": 25369,
+  "32": 23939
+ },
+ "O": {
+  "36": 24031,
+  "37": 24144,
+  "38": 24317,
+  "39": 32319,
+  "40": 32738,
+  "41": 24150,
+  "42": 37447,
+  "43": 37263,
+  "44": 24991,
+  "45": 36169
+ },
+ "Y2_SRC": 31100,
+ "Y2_INTRO": "Chetki vaziyatdan tebranishni boshlagan matematik mayatnikning tebranish amplitudasi $12$ sm ga teng. Mayatnik ilk $0{,}5$ s da amplitudaning yarmini bosib o'tdi.",
+ "Y2_POOL": [
+  "$\\dfrac13$ Hz",
+  "$\\dfrac23$ Hz",
+  "$1{,}5$ s",
+  "$3$ s",
+  "$48$ sm",
+  "$72$ sm"
+ ],
+ "Y2": {
+  "33": [
+   "Tebranish davrini toping.",
+   "D"
+  ],
+  "34": [
+   "Tebranish chastotasini toping.",
+   "A"
+  ],
+  "35": [
+   "Mayatnik keyingi $4{,}5$ s da qancha yo'l bosadi?",
+   "F"
+  ]
+ },
+ "Y2_SOLUTION": "Chetki vaziyatdan boshlangani uchun $x=A\\cos\\omega t$.\n\n$t=0{,}5$ s da amplitudaning yarmi bosilgan, ya'ni $x=\\dfrac{A}{2}$:\n\n$$\\cos(0{,}5\\,\\omega)=\\tfrac12\\ \\Rightarrow\\ 0{,}5\\,\\omega=\\tfrac{\\pi}{3}\\ \\Rightarrow\\ \\omega=\\tfrac{2\\pi}{3}\\ \\text{rad/s}.$$\n\nDavr $T=\\dfrac{2\\pi}{\\omega}=3$ s, chastota $\\nu=\\dfrac1T=\\dfrac13$ Hz.\n\n$4{,}5$ s $=1{,}5\\,T$. Bir davrda mayatnik $4A$ yo'l bosadi, demak\n\n$$S=1{,}5\\cdot 4A=6A=6\\cdot 12=72\\ \\text{sm}.$$\n",
+ "STEM_FIX": {
+  "13": "Minutiga $4$ g kerosin sarflaydigan isitgichda harorati $31\\,^{\\circ}$C bo'lgan $2$ l suv qancha vaqtdan (min) so'ng qaynaydi? Qurilmaning FIK $25\\%$, kerosinning yonish solishtirma issiqligi $q=4{,}6\\cdot10^{7}$ J/kg, suvning solishtirma issiqlik sig'imi $c=4200$ J/(kg$\\cdot$K).",
+  "14": "Ingichka rezinadan qilingan shar ko'lga $65{,}2$ m chuqurlikka botirildi. Uning radiusi necha marta kichrayadi? Suv sirtida harorat $27\\,^{\\circ}$C, berilgan chuqurlikda esa $9\\,^{\\circ}$C. Suv sirtidagi bosim $100$ kPa, suvning zichligi $1000$ kg/m$^{3}$, $g=10$ m/s$^{2}$.",
+  "22": "Zanjirning $K$ va $L$ nuqtalari orasidagi umumiy qarshilikni ($\\Omega$) toping.",
+  "31": "Metall sirtiga $0{,}75\\cdot10^{15}$ Hz chastotali fotonlar oqimi tushmoqda. Fotonlarning chastotasi $2$ marta ortganda tormozlovchi kuchlanish $3$ marta ortgan bo'lsa, metall uchun qizil chegarani (nm) toping. $c=3\\cdot10^{8}$ m/s.",
+  "12": "Diametri $1$ mm bo'lgan ho'llamaydigan shisha kapillyar nay simobga botirildi. Kapillyardagi simob sathi idishdagi simob sathidan qanday farq qiladi (mm)? $\\sigma=470$ mN/m, $\\rho=13600$ kg/m$^{3}$, $g=10$ m/s$^{2}$.",
+  "23": "Bir jinsli \\textbf{gorizontal} elektr maydonda gorizontga og'ish burchagi $37^{\\circ}$ bo'lgan qiya tekislik joylashgan. Uning ustiga $+q$ zaryadli, $m$ massali sharcha qo'yilgan. Ishqalanish bo'lmasa va sharcha muvozanatda tursa, maydon kuchlanganligi $E$ ni aniqlang. ($\\sin37^{\\circ}=0{,}6$)",
+  "27": "Suv bilan to'ldirilgan shaffof devorli idishga difraksion panjara joylashtirilgan bo'lib, unga idishning yon devoridan perpendikulyar ravishda monoxromatik yorug'lik nurlari tushmoqda. Agar idishdagi suv sindirish ko'rsatkichi suvnikidan yuqori bo'lgan boshqa suyuqlikka almashtirilsa, difraksion panjaraga tushayotgan yorug'likning to'lqin uzunligi ($\\lambda$) va ikkinchi tartibli maksimumning ko'rinish burchagi ($\\alpha$) qanday o'zgaradi?",
+  "2": "Uzunligi $1{,}2$ m bo'lgan vaznsiz novga $m_{1}=100$ g, $m_{2}=200$ g, $m_{3}=300$ g, $m_{4}=400$ g, $m_{5}=500$ g bo'lgan sharlar rasmdagidek mahkamlangan. Sharlar markazlari orasidagi masofa bir xil bo'lsa, sistemaning massa markazi $100$ g massali shardan qanday masofada (sm) joylashgan?",
+  "9": "Chizmada ko'ndalang to'lqinning surati berilgan. To'lqin $20$ m/s tezlik bilan tarqalsa, uning chastotasini (Hz) toping.",
+  "15": "Molekulalarining o'rtacha kvadratik tezligi $1$ km/s, massasi $3\\cdot10^{-27}$ kg, konsentratsiyasi $10^{11}$ mm$^{-3}$ bo'lgan ideal gaz idish devoriga qanday bosim ko'rsatadi (Pa)?"
+ },
+ "OPT_FIX": {
+  "6": {
+   "A": "$\\dfrac{3}{4}mg$",
+   "B": "$\\dfrac{5}{3}mg$",
+   "C": "$\\dfrac{3}{5}mg$",
+   "D": "$\\dfrac{8}{9}mg$"
+  },
+  "30": {
+   "A": "$81$",
+   "B": "$-81$",
+   "C": "$40{,}5$",
+   "D": "$-40{,}5$"
+  }
+ },
+ "OPEN_FIX": {
+  "36": [
+   "Qiyalik burchagi $45^{\\circ}$ bo'lgan qiya tekislik etagidan jism yuqoriga qarab turtib yuborildi. Jism bilan tekislik orasidagi ishqalanish koeffitsiyenti $\\mu=0{,}8$, $g=10$ m/s$^{2}$.",
+   "Jismning ko'tarilishidagi tezlanishi modulini (m/s$^{2}$) toping.",
+   "Jismning tushish va ko'tarilish vaqtlari nisbatini toping.",
+   "$9\\sqrt2\\approx12{,}73$ m/s$^{2}$",
+   "$3$"
+  ],
+  "37": [
+   "Kuzatish boshlangandan $0{,}5$ s o'tib, matematik mayatnikning kinetik energiyasi $3$ mJ dan $1$ mJ gacha kamaydi, potensial energiyasi esa $1$ mJ dan $3$ mJ gacha ortdi.",
+   "Mayatnikning tebranish davrini (s) toping.",
+   "Kuzatish boshlangandan $T/6$ vaqt o'tgach, potensial energiya qancha (mJ) bo'ladi?",
+   "$6$ s",
+   "$4$ mJ"
+  ],
+  "38": [
+   "Suvli idishga ipga osilgan alyuminiy sharcha tushirildi. Idish rasmda ko'rsatilgandek gorizontal $a=7{,}5$ m/s$^{2}$ tezlanish bilan harakatlana boshladi. Sharcha hajmi $6$ dm$^{3}$. Suv zichligi $\\rho_{s}=1000$ kg/m$^{3}$, alyuminiyniki $\\rho_{a}=2700$ kg/m$^{3}$, $g=10$ m/s$^{2}$.",
+   "Sharchaga ta'sir etayotgan Arximed kuchini (N) aniqlang.",
+   "Ipning taranglik kuchini (N) toping.",
+   "$75$ N",
+   "$127{,}5$ N"
+  ],
+  "39": [
+   "Massasi $2$ kg bo'lgan geliy gazining $127\\,^{\\circ}$C haroratdagi hajmi $4$ m$^{3}$ edi. Uning zichligi izobarik ravishda $1$ kg/m$^{3}$ gacha ortdi. Geliyning molyar massasi $M=4$ g/mol, $R=8{,}31$ J/(mol$\\cdot$K).",
+   "Gazning oxirgi haroratini (K) toping.",
+   "Gazga berilgan issiqlik miqdorini (J) toping.",
+   "$200$ K",
+   "$\\approx-2{,}08\\cdot10^{6}$ J"
+  ],
+  "40": [
+   "Massalari teng bo'lgan $0\\,^{\\circ}$C temperaturali muz va $100\\,^{\\circ}$C temperaturali suv kalorimetrga solindi. Muzning erish solishtirma issiqligi $\\lambda=3{,}3\\cdot10^{5}$ J/kg, suvning solishtirma issiqlik sig'imi $c=4200$ J/(kg$\\cdot$K).",
+   "Kalorimetrda qanday harorat ($^{\\circ}$C) qaror topadi? (javobni butun songacha yaxlitlang)",
+   "Natijaviy harorat $50\\,^{\\circ}$C bo'lishi uchun suv massasini necha marta oshirish kerak?",
+   "$11\\,^{\\circ}$C",
+   "$\\approx2{,}57$ marta"
+  ],
+  "41": [
+   "O'zgaruvchan elektr tarmog'iga aktiv, sig'im va induktiv qarshiliklar rasmda ko'rsatilgandek ulangan.",
+   "Zanjirdagi tok kuchining effektiv qiymatini (A) toping.",
+   "Zanjirda $5$ s da ajralgan issiqlik miqdorini (J) toping.",
+   "$3\\sqrt2$ A",
+   "$720$ J"
+  ],
+  "42": [
+   "$2$ g suv tarkibidagi atomlarning barcha elektronlari yulib olindi va $10$ km masofaga uzoqlashtirildi. Suvning molyar massasi $M=18$ g/mol, $N_{A}=6{,}02\\cdot10^{23}$ 1/mol, $e=1{,}6\\cdot10^{-19}$ C, $k=9\\cdot10^{9}$ N$\\cdot$m$^{2}$/C$^{2}$.",
+   "Yulib olingan elektronlar sonini toping.",
+   "Elektronlar va yadrolar orasidagi tortishish kuchini (N) toping.",
+   "$\\approx6{,}69\\cdot10^{23}$ ta",
+   "$\\approx1{,}03\\cdot10^{12}$ N"
+  ],
+  "43": [
+   "Ikkita manbadan bir xil $500$ MHz chastotali elektromagnit to'lqin nurlatildi va ular uchrashib, interferensiya kuzatildi. Uchrashish nuqtasida to'lqinlarning yo'llar farqi $10$ sm. Ikkinchi to'lqinning amplitudasi birinchisidan $2$ marta katta bo'lib, uning intensivligi $8$ mkW/m$^{2}$ ga teng. $c=3\\cdot10^{8}$ m/s.",
+   "Birinchi to'lqinning intensivligini (mkW/m$^{2}$) aniqlang.",
+   "To'lqinlar qo'shilishidagi natijaviy intensivlikni (mkW/m$^{2}$) aniqlang.",
+   "$2$ mkW/m$^{2}$",
+   "$14$ mkW/m$^{2}$"
+  ],
+  "44": [
+   "Zarrachaning kinetik energiyasi tinchlikdagi energiyasidan $4$ marta katta. Yorug'lik tezligi $c=3\\cdot10^{5}$ km/s.",
+   "Zarrachaning tezligini (km/s) aniqlang.",
+   "Uning harakatdagi zichligining tinchlikdagi zichligiga nisbatini aniqlang.",
+   "$\\approx2{,}94\\cdot10^{5}$ km/s",
+   "$25$"
+  ],
+  "45": [
+   "Birinchi preparatning aktivligi $A=8\\cdot10^{5}$ Bk, ikkinchisiniki $A/2$ ga teng. Yadrolar soni ikkinchi preparatda $3$ marta ko'p. Birinchi preparatning yarim yemirilish davri $2$ soat.",
+   "Ikkinchi preparatning yarim yemirilish davrini (soat) toping.",
+   "Ikkinchi preparatning $24$ soatdan keyingi aktivligini (Bk) toping.",
+   "$12$ soat",
+   "$10^{5}$ Bk"
+  ]
+ },
+ "SOL_FIX": {},
+ "MAVZU_FIX": {},
+ "CROPPED": [],
+ "PERM": {
+  "2": [
+   "A",
+   "B"
+  ],
+  "3": [
+   "B",
+   "A"
+  ],
+  "5": [
+   "D",
+   "B"
+  ],
+  "6": [
+   "D",
+   "C"
+  ],
+  "8": [
+   "A",
+   "B"
+  ],
+  "16": [
+   "A",
+   "B"
+  ],
+  "31": [
+   "B",
+   "A"
+  ]
+ }
+}

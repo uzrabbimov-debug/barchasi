@@ -1,0 +1,65 @@
+{
+ "_meta": {
+  "mavzu_id": 201,
+  "mavzu": "Irratsional tengsizliklar",
+  "kitob_yechimi": 0,
+  "usul_namunasi": 9
+ },
+ "kitob_yechimlari": [],
+ "usul_namunalari": [
+  {
+   "usul_id": 864,
+   "usul": "√f(x)<g(x) ni sistemaga keltirish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: √(x+2)<x ni yeching. Yechim: {x≥−2; x>0; x+2<x²} ⇒ x²−x−2>0 ⇒ x>2. Javob: x∈(2;+∞)."
+  },
+  {
+   "usul_id": 865,
+   "usul": "√f(x)>g(x) ni ikki holatga ajratish",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: √(x+2)>x ni yeching. Yechim: 1-hol −2≤x<0; 2-hol 0≤x<2 ⇒ birlashma. Javob: x∈[−2;2)."
+  },
+  {
+   "usul_id": 866,
+   "usul": "√f(x)<√g(x) ko'rinishi",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(x−1)<√(2x−3) ni yeching. Yechim: {x−1≥0; x−1<2x−3} ⇒ x>2. Javob: x∈(2;+∞)."
+  },
+  {
+   "usul_id": 867,
+   "usul": "√f(x)≥a (a>0 konstanta)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(2x−1)≥3 ni yeching. Yechim: 2x−1≥9 ⇒ x≥5. Javob: x∈[5;+∞)."
+  },
+  {
+   "usul_id": 868,
+   "usul": "√f(x)≤a (a≥0 konstanta)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(x+3)≤2 ni yeching. Yechim: {x+3≥0; x+3≤4} ⇒ −3≤x≤1. Javob: x∈[−3;1]."
+  },
+  {
+   "usul_id": 869,
+   "usul": "Ildiz ostidagi ifoda ODZ sini topish",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(x²−5x+6) ma'noli bo'lgan x. Yechim: x²−5x+6≥0 ⇒ (x−2)(x−3)≥0. Javob: x∈(−∞;2]∪[3;+∞)."
+  },
+  {
+   "usul_id": 870,
+   "usul": "√f(x)>a bo'lib a<0 (ODZ da doim to'g'ri)",
+   "qiyinlik": "O'rta (3/5)",
+   "namuna": "Savol: √(x−1)>−2 ni yeching. Yechim: ildiz ≥0>−2 ⇒ faqat ODZ x−1≥0. Javob: x∈[1;+∞)."
+  },
+  {
+   "usul_id": 871,
+   "usul": "√f(x)<a bo'lib a≤0 (yechim yo'q)",
+   "qiyinlik": "Oson (2/5)",
+   "namuna": "Savol: √(x+4)<−1 ni yeching. Yechim: √(x+4)≥0, u −1 dan kichik emas. Javob: ∅."
+  },
+  {
+   "usul_id": 872,
+   "usul": "√(x²−k)<a (murakkab ODZ)",
+   "qiyinlik": "Qiyin (4/5)",
+   "namuna": "Savol: √(x²−1)<2 ni yeching. Yechim: {x²−1≥0; x²−1<4} ⇒ 1≤|x|<√5. Javob: x∈(−√5;−1]∪[1;√5)."
+  }
+ ]
+}
