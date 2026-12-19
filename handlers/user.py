@@ -50,6 +50,7 @@ from utils.premium import (
 from utils.promo import get_promo
 from utils.titles import display_title, search_movies
 from services import health
+from utils.roles import is_admin
 from utils.subscription import check_user_subscribed, get_channels_for_kb, get_missing_channels_for_kb
 
 logger = logging.getLogger(__name__)
@@ -477,7 +478,8 @@ async def show_premium_offer(target: Message, paid_movie: bool = False, code: st
 async def deliver_movie(target: Message, user_id: int, bot: Bot, state: FSMContext,
                         code: str, skip_age: bool = False, start_part: int | None = None) -> None:
     """Kodi bo'yicha kinoni yetkazadi (kod yozish ham, tugma bosish ham shu yerga keladi)."""
-    premium = await db.is_premium(user_id)
+    # Adminlar pulli kinolarni ham tekshira oladi (o'zlari qo'shadi).
+    premium = await db.is_premium(user_id) or await is_admin(user_id)
 
     if not premium and not await check_user_subscribed(bot, user_id):
         channels = await get_missing_channels_for_kb(bot, user_id)
@@ -676,7 +678,7 @@ async def next_part(callback: CallbackQuery, bot: Bot) -> None:
         return
 
     user_id = callback.from_user.id
-    if movie.get("paid") and not await db.is_premium(user_id) and not await db.has_purchased(user_id, code):
+    if movie.get("paid") and not await db.is_premium(user_id) and not await is_admin(user_id) and not await db.has_purchased(user_id, code):
         await show_premium_offer(callback.message, paid_movie=True, code=code)
         await callback.answer()
         return
