@@ -11,6 +11,7 @@ from config import BOT_NAME
 from database.db import db
 from keyboards.admin_kb import admin_basic_kb, admin_main_kb
 from keyboards.user_kb import UserCB, gender_kb, join_channel_kb, user_main_kb
+from services import referral
 from utils.misc import is_valid_code, normalize_code
 from utils.roles import is_admin, is_super_admin
 from utils.subscription import check_user_subscribed, get_channels_for_kb, get_missing_channels_for_kb
@@ -96,7 +97,11 @@ async def on_chat_join_request(request: ChatJoinRequest) -> None:
 @router.message(CommandStart())
 async def start_handler(message: Message, bot: Bot, state: FSMContext, command: CommandObject | None = None) -> None:
     user = message.from_user
+    is_new = not await db.get_user_by_telegram_id(user.id)
     await db.add_user(user.id, user.username, user.full_name)
+    referrer = referral.parse(command.args if command else None)
+    if referrer and is_new:
+        await referral.register(user.id, referrer)
 
     # Kanal postidagi havola: t.me/<bot>?start=K1234 — kino to'g'ridan-to'g'ri ochiladi.
     payload = normalize_code(command.args) if command and command.args else ""
@@ -114,6 +119,7 @@ async def start_handler(message: Message, bot: Bot, state: FSMContext, command: 
         await message.answer(text, reply_markup=join_channel_kb(channels))
         return
 
+    await referral.confirm(bot, user.id)
     if payload:
         await state.update_data(pending_code=None)
         await message.answer("🎬 Kinongiz yuborilmoqda…", reply_markup=user_main_kb())
@@ -141,6 +147,7 @@ async def check_subscription(callback: CallbackQuery, bot: Bot, state: FSMContex
 
     await db.add_user(user.id, user.username, user.full_name)
     await callback.answer("✅ Obuna tasdiqlandi")
+    await referral.confirm(bot, user.id)
     pending = (await state.get_data()).get("pending_code")
     if pending:
         await state.update_data(pending_code=None)
@@ -199,3 +206,36 @@ async def cmd_premium(message: Message, state: FSMContext) -> None:
 async def cmd_help(message: Message, state: FSMContext) -> None:
     from handlers.user import help_message
     await help_message(message, state)
+
+
+# Referal: «👥 Do'st taklif qilish» (19.12.2026)
+async def _invite_screen(target: Message, user_id: int, bot: Bot) -> None:
+    from urllib.parse import quote
+    from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
+    username = (await bot.get_me()).username
+    link = referral.ref_link(username, user_id)
+    total = await referral.count(user_id)
+    left = referral.PER_REWARD - total % referral.PER_REWARD
+    share = "https://t.me/share/url?url=" + quote(link) + "&text=" + quote("🍿 O‘zbek tilidagi kino va seriallar — shu botda. Qo‘shiling!")
+    await target.answer(
+        "👥 <b>Do‘stlaringizni taklif qiling — Premium oling</b>\n\n"
+        f"🎁 Har <b>{referral.PER_REWARD}</b> ta yangi do‘st = <b>{referral.REWARD_DAYS} kunlik Premium</b>\n"
+        "Do‘st botga shu havola orqali birinchi marta kirib, kanalga obuna bo‘lsa hisoblanadi.\n\n"
+        f"📊 Taklif qilganlaringiz: <b>{total}</b> · keyingi sovg‘agacha: <b>{left}</b>\n\n"
+        f"🔗 Sizning havolangiz:\n<code>{link}</code>",
+        reply_markup=InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="📤 Do‘stlarga yuborish", url=share)]]),
+        disable_web_page_preview=True,
+    )
+
+
+@router.message(F.text == "👥 Do‘st taklif qilish")
+@router.message(Command("taklif"))
+async def invite_message(message: Message, bot: Bot, state: FSMContext) -> None:
+    await state.clear()
+    await _invite_screen(message, message.from_user.id, bot)
+
+
+@router.callback_query(F.data == UserCB.INVITE)
+async def invite_callback(callback: CallbackQuery, bot: Bot) -> None:
+    await callback.answer()
+    await _invite_screen(callback.message, callback.from_user.id, bot)

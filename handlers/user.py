@@ -123,7 +123,7 @@ async def show_user_menu(message: Message) -> None:
 
 
 # Menyu tugmalari — feedback holatida ham bularni saqlab qolmasdan yo'naltirish kerak.
-NAV_BUTTONS = {BTN_HOME, BTN_GET_MOVIE, BTN_FEEDBACK, BTN_HELP, BTN_TOP, BTN_CATEGORIES, BTN_WINNERS, BTN_PROMO, BTN_SEARCH, BTN_NEW, BTN_PREMIUM}
+NAV_BUTTONS = {"👥 Do‘st taklif qilish", BTN_HOME, BTN_GET_MOVIE, BTN_FEEDBACK, BTN_HELP, BTN_TOP, BTN_CATEGORIES, BTN_WINNERS, BTN_PROMO, BTN_SEARCH, BTN_NEW, BTN_PREMIUM}
 
 
 async def route_nav_button(message: Message, state: FSMContext) -> bool:

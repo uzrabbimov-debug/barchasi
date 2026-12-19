@@ -116,6 +116,9 @@ async def _panel_text() -> str:
         lines.append(f"📺 Buzilgan qismlar: <b>{sum(len(v) for v in parts.values())}</b> ({len(parts)} ta serialda)")
     lines.append(f"📝 Nomsiz kinolar: <b>{len(untitled)}</b>")
     lines.append(f"👥 Faol foydalanuvchilar: 24 soat — <b>{act[0]}</b> · 7 kun — <b>{act[1]}</b> · 30 kun — <b>{act[2]}</b>")
+    from services import referral
+    ref_total, ref_days = await referral.totals()
+    lines.append(f"🎁 Referal: <b>{ref_total}</b> ta do‘st qo‘shildi · <b>{ref_days}</b> kun Premium berildi")
     if last:
         lines.append(f"🕒 Oxirgi tekshiruv: {last.get('at')} (har kuni avtomatik)")
     lines.append("\nKinoni bosing — karta ochiladi 👇")

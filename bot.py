@@ -118,6 +118,8 @@ async def main() -> None:
     try:
         await db.init_db()
         await db.ensure_premium_schema()
+        from services import referral
+        await referral.ensure_schema()
         await db.seed_channels(CHANNELS_SEED)
         await blocklist.load(db)
         try:
@@ -127,6 +129,7 @@ async def main() -> None:
                 BotCommand(command="yangi", description="🆕 Yangi kinolar"),
                 BotCommand(command="top", description="🔥 Eng ko‘p ko‘rilganlar"),
                 BotCommand(command="premium", description="💎 Premium"),
+                BotCommand(command="taklif", description="👥 Do‘st taklif qilish"),
                 BotCommand(command="yordam", description="ℹ️ Yordam"),
             ])
             await bot.set_my_short_description("O‘zbek tilidagi kino va seriallar — kodi yoki nomi bilan toping 🍿")

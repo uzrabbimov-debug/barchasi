@@ -17,6 +17,7 @@ BTN_PROMO = "🎁 Konkurs"
 BTN_PREMIUM = "💎 Premium"
 BTN_FEEDBACK = "💬 Fikr bildirish"
 BTN_HOME = "🏠 Bosh menu"
+BTN_INVITE = "👥 Do‘st taklif qilish"
 
 
 class UserCB:
@@ -35,6 +36,7 @@ class UserCB:
     PART_PREFIX = "u:part"
     PARTS_LIST = "u:pl"
     CATS = "u:cats"
+    INVITE = "u:ref"
 
 
 def user_main_kb() -> ReplyKeyboardMarkup:
@@ -44,6 +46,7 @@ def user_main_kb() -> ReplyKeyboardMarkup:
             [KeyboardButton(text=BTN_NEW), KeyboardButton(text=BTN_TOP)],
             [KeyboardButton(text=BTN_CATEGORIES), KeyboardButton(text=BTN_PREMIUM)],
             [KeyboardButton(text=BTN_HELP), KeyboardButton(text=BTN_FEEDBACK)],
+            [KeyboardButton(text=BTN_INVITE)],
         ],
         resize_keyboard=True,
         input_field_placeholder="Kino kodi yoki nomini yozing...",
@@ -179,6 +182,7 @@ def premium_tiers_kb(code: str | None = None) -> InlineKeyboardMarkup:
          InlineKeyboardButton(text="💎 1 oy", callback_data=f"{UserCB.BUY_PREFIX}:month")],
         [InlineKeyboardButton(text="💎 3 oy", callback_data=f"{UserCB.BUY_PREFIX}:3month"),
          InlineKeyboardButton(text="💎 1 yil", callback_data=f"{UserCB.BUY_PREFIX}:full")],
+        [InlineKeyboardButton(text="🎁 Bepul: 10 do‘st = 1 kun Premium", callback_data=UserCB.INVITE)],
     ])
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
