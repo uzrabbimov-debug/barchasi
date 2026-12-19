@@ -333,3 +333,12 @@ async def card_by_command(message: Message) -> None:
         await message.answer("❗ Kod noto‘g‘ri. Masalan: /k K1234")
         return
     await _show_card(message, code)
+
+
+@router.message(F.text.regexp(r"^/hafta$"))
+async def weekly_now(message: Message) -> None:
+    """Haftalik hisobotni hozir ko'rish (snapshot o'zgarmaydi)."""
+    if not await is_admin(message.from_user.id):
+        return
+    from services.weekly import build_report
+    await message.answer(await build_report())

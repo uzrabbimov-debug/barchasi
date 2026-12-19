@@ -12,7 +12,7 @@ from aiogram.types import BotCommand, ErrorEvent
 from config import ADMINS, BOT_TOKEN, CHANNELS_SEED
 from database.db import db
 from handlers import admin, admin_extra, start, user
-from services import health
+from services import health, weekly
 from keyboards.user_kb import premium_tiers_kb
 from utils import blocklist
 
@@ -129,6 +129,7 @@ async def main() -> None:
         logger.info("Bot started")
         asyncio.create_task(premium_reminder_loop(bot))
         asyncio.create_task(health.health_loop(bot))
+        asyncio.create_task(weekly.weekly_loop(bot))
         # drop_pending_updates=True — restartdan keyin eski xabarlar "bo'roni" bo'lmasin.
         await dp.start_polling(bot, drop_pending_updates=True)
     finally:
