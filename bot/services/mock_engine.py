@@ -602,6 +602,56 @@ def ochiq_javob_togrimi(foydalanuvchi: Optional[str], kalit: str) -> bool:
 # Natija
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------------------
+# Ochiq savolda ism-familiya
+# ---------------------------------------------------------------------------
+# Kalit «I.Karimov», o'quvchi «Islom Karimov» deb yozadi; kalit «Muzaffar»,
+# o'quvchi «Amir Muzaffar». Ikkalasi ham to'g'ri javob, lekin qat'iy
+# solishtiruv ularni xato deb hisoblardi. Yumshatish faqat shu ikki holat
+# uchun: ismning bosh harfi <-> to'liq ism va oldidagi unvon. Boshqa
+# ortiqcha so'z («Buxoro amirligi») qabul qilinmaydi.
+
+_UNVONLAR = {"amir", "xon", "shoh", "sulton", "mirzo", "bek", "hazrat",
+             "podsho", "xalifa", "qirol", "imperator", "prezident"}
+
+
+def _ism_sozlari(s) -> Optional[list[str]]:
+    s = str(s or "").lower()
+    if re.search(r"\d", s):
+        return None
+    for belgi in "\u02bb\u02bc\u2018\u2019'`":
+        s = s.replace(belgi, "")
+    sozlar = [q for q in re.split(r"[^a-z\u0400-\u04ff]+", s) if q]
+    return sozlar or None
+
+
+def _ism_bir_tomon(javob: list[str], kalit: list[str]) -> bool:
+    uzun = [q for q in kalit if len(q) > 1]
+    bosh = [q for q in kalit if len(q) == 1]
+    if not uzun or any(q not in javob for q in uzun):
+        return False
+    ortiqcha = [q for q in javob if q not in uzun]
+    qolgan_bosh = list(bosh)
+    for q in ortiqcha:
+        if q[0] in qolgan_bosh:
+            qolgan_bosh.remove(q[0])
+            continue
+        if q in _UNVONLAR:
+            continue
+        if bosh and q.endswith(("vich", "ovna", "evna", "qizi", "ogli")):
+            continue
+        return False
+    return True
+
+
+def ism_mos(javob, kalit) -> bool:
+    """Ism-familiya javobi kalitga bosh harf/unvon farqi bilangina mosmi."""
+    a, b = _ism_sozlari(javob), _ism_sozlari(kalit)
+    if not a or not b:
+        return False
+    return _ism_bir_tomon(a, b) or _ism_bir_tomon(b, a)
+
+
 @dataclass
 class Pozitsiya:
     """Bitta baholanadigan pozitsiya (yopiq savol yoki ochiq savol bo'lagi)."""
@@ -628,7 +678,11 @@ class Pozitsiya:
 
     @property
     def togri(self) -> bool:
-        return (not self.javobsiz) and javob_togrimi(self.javob, self.kalit)
+        if self.javobsiz:
+            return False
+        if javob_togrimi(self.javob, self.kalit):
+            return True
+        return self.test_kind == "O" and ism_mos(self.javob, self.kalit)
 
     @property
     def olingan_ball(self) -> float:
