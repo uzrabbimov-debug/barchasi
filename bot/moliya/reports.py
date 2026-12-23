@@ -45,7 +45,7 @@ def dashboard(m: Moliya, d0: str, d1: str) -> dict:
     pay = sum(r["qoldiq"] for r in debt if r["direction"] == "olingan")
     groups = expense_by_group(m, d0, d1)
     sales_n = c.execute("SELECT COUNT(*) n FROM revenue_records r JOIN journal_entries e ON e.id=r.entry_id "
-                        "WHERE e.status='posted' AND e.entry_date BETWEEN ? AND ?", (d0, d1)).fetchone()["n"]
+                        "WHERE e.status='posted' AND e.reversed_by_id IS NULL AND e.entry_date BETWEEN ? AND ?", (d0, d1)).fetchone()["n"]
     active = c.execute("SELECT COUNT(DISTINCT COALESCE(tg_id, phone, customer_name)) n FROM revenue_records "
                        "WHERE sub_status='faol' AND (course_end IS NULL OR course_end>=date('now'))").fetchone()["n"]
     from .confirmations import pending
@@ -75,6 +75,29 @@ def dashboard(m: Moliya, d0: str, d1: str) -> dict:
             "bugun": cash_flow(m, *period("kun")), "hafta": cash_flow(m, *period("hafta")),
             "oy": current_month,
             "cheklar_kutilmoqda": c.execute("SELECT COUNT(*) FROM receipts WHERE status IN ('loyiha','moslandi')").fetchone()[0]}
+
+
+def davr_xulosa(m: Moliya, d0: str, d1: str) -> dict:
+    """Bot hisoboti: kirim, xarajat, foyda va bitta odam narxi (barcha xarajat ÷ to‘lagan odamlar)."""
+    pnl = m.pnl(d0, d1, all_subjects=True)
+    xarajat = pnl["expenses"] + pnl["taxes"]
+    odam = "COALESCE('t'||r.tg_id,'c'||r.customer_id,'p'||r.phone,'r'||r.id)"
+    s = m.con.execute(f"""SELECT COUNT(*) n, COUNT(DISTINCT {odam}) odam,
+            COALESCE(SUM(r.tg_id IS NULL AND r.customer_id IS NULL AND r.phone IS NULL),0) nomalum
+            FROM revenue_records r JOIN journal_entries e ON e.id=r.entry_id
+            WHERE e.status='posted' AND e.reversed_by_id IS NULL AND e.entry_date BETWEEN ? AND ?""", (d0, d1)).fetchone()
+    b = m.con.execute("""SELECT COUNT(*) n, COALESCE(-SUM(amount),0) s FROM bank_transactions
+            WHERE amount<0 AND status IN ('kutilmoqda','moslandi') AND txn_date BETWEEN ? AND ?""", (d0, d1)).fetchone()
+    oxirgi = {r["bank"]: r["d"] for r in m.con.execute(
+        "SELECT bank, MAX(txn_date) d FROM bank_transactions GROUP BY bank")}
+    fanlar = [{"fan": f["fan"], "sotuv": f["sotuv"], "soni": f["soni"], "sof": f["sof"],
+               "narx": (f["bevosita_xarajat"] + f["soliq"] + f["umumiy_ulush"]) // f["soni"]
+               if f["soni"] and f["id"] is not None else None}
+              for f in by_subject(m, d0, d1) if f["sotuv"]]
+    return {"kirim": pnl["revenue"], "xarajat": xarajat, "foyda": pnl["net"], "sotuv_soni": s["n"], "odam": s["odam"],
+            "nomalum": s["nomalum"], "odam_narxi": xarajat // s["odam"] if s["odam"] else None,
+            "belgilanmagan": b["n"], "belgilanmagan_summa": b["s"], "bank_oxirgi": oxirgi,
+            "guruhlar": expense_by_group(m, d0, d1), "fanlar": fanlar}
 
 
 def expense_by_group(m: Moliya, d0, d1) -> dict:

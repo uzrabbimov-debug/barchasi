@@ -133,6 +133,11 @@ def _expense(m, t, name):
         m.con.execute("UPDATE journal_lines SET category_id=? WHERE entry_id=? AND debit>0", (cat, eid))
         m.approve(eid)
         return eid
+    mavjud = I.qolda_kiritilgan(m, t, "chiqim")
+    if mavjud:
+        _attach(m, t, mavjud)
+        m.audit("bank_yozuvga_boglandi", "bank_transactions", t["id"], rule=name, entry_id=mavjud)
+        return None
     return m.record_expense(spent_at=m._open_date(t["txn_date"]), amount=-t["amount"], title=name,
                             category=name, cash_account_id=t["cash_account_id"], bank_txn_id=t["id"],
                             receipt_id=t["receipt_id"], source="bank", idem="rule:" + t["fingerprint"])

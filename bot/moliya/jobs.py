@@ -25,9 +25,13 @@ def integrity(m, source):
     actual = {r[0] for r in c.execute("""SELECT r.source_key FROM revenue_records r
         JOIN journal_entries e ON e.id=r.entry_id WHERE e.status='posted' AND e.reversed_by_id IS NULL
         AND (r.source_key LIKE 'bot_sales:%' OR r.source_key LIKE 'bot_payments:%' OR r.source_key LIKE 'bot_guide:%')""")}
-    missing, extra = sorted(expected - actual), sorted(actual - expected)
+    # ataylab bekor qilingan yoki takror deb tekshiruvga chiqqanlari «yetishmaydi» emas
+    bekor = {r[0] for r in c.execute("""SELECT r.source_key FROM revenue_records r JOIN journal_entries e
+        ON e.id=r.entry_id WHERE e.reversed_by_id IS NOT NULL AND r.source_key IS NOT NULL""")}
+    bekor |= {r[0][5:] for r in c.execute("SELECT source_key FROM fin_confirmations WHERE source_key LIKE 'sync:%'")}
+    missing, extra = sorted(expected - actual - bekor), sorted(actual - expected)
     result = dict(farq=debit-credit, sqlite=sqlite_result, tashqi_kalit_xatosi=fk_errors,
-                  takror=duplicates, manbada=len(expected), moliyada=len(actual), yetishmaydi=missing, ortiqcha=extra)
+                  takror=duplicates, manbada=len(expected), moliyada=len(actual), yetishmaydi=missing, ortiqcha=extra, bekor_qilingan=len(expected & bekor))
     error = ("Jurnal, baza yoki manbadagi kirimlar mos kelmadi"
              if debit != credit or sqlite_result != ["ok"] or fk_errors or duplicates or missing or extra else None)
     return result, error

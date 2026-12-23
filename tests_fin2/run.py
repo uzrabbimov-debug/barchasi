@@ -202,7 +202,7 @@ def menu(path):
         actor = SimpleNamespace(from_user=SimpleNamespace(id=10), message=SimpleNamespace(answer=record), answer=record)
         asyncio.run(moliya_bot.open_menu(actor))
         kb = sent[0][1]["reply_markup"].inline_keyboard
-        assert len([b for row in kb for b in row]) == 15
+        assert len([b for row in kb for b in row]) == 19
         assert kb[-1][0].web_app.url == "https://example.test/moliya"
         sent.clear()
         actor.from_user.id = 99

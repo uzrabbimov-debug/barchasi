@@ -23,6 +23,7 @@ from datetime import datetime, timedelta
 from aiogram import F, Router
 from aiogram.dispatcher.event.bases import SkipHandler
 from aiogram.filters import Command
+from aiogram.fsm.context import FSMContext
 from aiogram.types import (CallbackQuery, InlineKeyboardButton,
                            InlineKeyboardMarkup, Message)
 from sqlalchemy import select, update
@@ -201,7 +202,7 @@ def _kim(u: User) -> str:
 # ─────────────────────── /ber ───────────────────────
 
 @router.message(Command("ber"))
-async def cmd_ber(message: Message, session, user: User):
+async def cmd_ber(message: Message, state: FSMContext, session, user: User):
     if not _admin(user):
         return
 
@@ -212,7 +213,7 @@ async def cmd_ber(message: Message, session, user: User):
             "<code>/ber @username</code> — tarif, keyin fan tugmalari\n"
             "<code>/ber 8309493312</code>\n"
             "<code>/ber @username prem_3m</code> — fan so'raladi\n"
-            "<code>/ber @username prem_3m fizika</code> — darrov beradi\n\n"
+            "<code>/ber @username prem_3m fizika</code> — to'lov so'raladi\n\n"
             "Tariflar: " + ", ".join(f"<code>{k}</code>" for k in PACKAGES)
         )
         return
@@ -244,9 +245,9 @@ async def cmd_ber(message: Message, session, user: User):
                     "Masalan: <code>fizika</code>, <code>matematika</code>, "
                     "<code>tarix</code> yoki fan id raqami.")
                 return
-            matn = await _premium_ochish(session, message.bot, target,
-                                         kod, user, fan_id)
-            await message.answer(matn)
+            from bot.handlers.admin.moliya_tugma import tolov_ekrani
+            matn, kb = await tolov_ekrani(session, state, target, kod, fan_id)
+            await message.answer(matn, reply_markup=kb)
             return
 
         # Fan yozilmagan: SO'RALMAYDI, sukut bo'yicha qo'yiladi va
@@ -392,8 +393,8 @@ async def ber_fanni_almashtir(callback: CallbackQuery, session, user: User):
 
 
 @router.callback_query(F.data.startswith("berq:"))
-async def ber_tasdiq_ekrani(callback: CallbackQuery, session, user: User):
-    """3/3 — tasdiqlash: kimga, qaysi fan, tarif, narx, qachongacha."""
+async def ber_tasdiq_ekrani(callback: CallbackQuery, state: FSMContext, session, user: User):
+    """3/3 — to'lov: haqiqatda qancha to'langani so'raladi (23.12.2026)."""
     if not _admin(user):
         await callback.answer("Faqat admin", show_alert=True)
         return
@@ -403,36 +404,14 @@ async def ber_tasdiq_ekrani(callback: CallbackQuery, session, user: User):
     if not target or kod not in PACKAGES:
         await callback.answer("Topilmadi", show_alert=True)
         return
-    paket = PACKAGES[kod]
-    hozir = datetime.utcnow()
-    uzaytirish = bool(target.premium_until and target.premium_until > hozir)
-    boshlanish = target.premium_until if uzaytirish else hozir
-    tugash = boshlanish + timedelta(days=paket["days"])
-    fan_id = (getattr(target, "premium_subject_id", None) if uzaytirish
-              else (int(fan) or None))
-    narx = ("BEPUL" if not paket["price"]
-            else f"{paket['price']:,} so'm".replace(",", " "))
-    izoh = "\n<i>Mavjud premium ustiga qo'shiladi.</i>" if uzaytirish else ""
-    await callback.message.edit_text(
-        f"💎 <b>Premium berish</b>  ·  3/3\n\n"
-        f"👤 {_kim(target)}\n"
-        f"📚 Fan: <b>{await _fan_nomi(session, fan_id)}</b>\n"
-        f"📦 Tarif: <b>{paket['name']}</b>\n"
-        f"💰 Narx: <b>{narx}</b>\n"
-        f"📅 <b>{tugash.strftime('%d.%m.%Y')}</b> gacha ({paket['days']} kun){izoh}\n\n"
-        f"To'g'rimi? Tasdiqlansa o'quvchiga darrov xabar boradi.",
-        reply_markup=InlineKeyboardMarkup(inline_keyboard=[
-            [InlineKeyboardButton(text="✅ Tasdiqlash — premium ochish",
-                                  callback_data=f"ber:{tid}:{kod}:{fan}")],
-            [InlineKeyboardButton(text="◀️ Orqaga",
-                                  callback_data=f"berf:{tid}:{fan}")],
-            [InlineKeyboardButton(text="❌ Bekor qilish",
-                                  callback_data="ber:bekor")]]))
+    from bot.handlers.admin.moliya_tugma import tolov_ekrani
+    matn, kb = await tolov_ekrani(session, state, target, kod, int(fan) or None)
+    await callback.message.edit_text(matn, reply_markup=kb)
     await callback.answer()
 
 
 @router.callback_query(F.data.startswith("ber:"))
-async def ber_tanlandi(callback: CallbackQuery, session, user: User):
+async def ber_tanlandi(callback: CallbackQuery, state: FSMContext, session, user: User):
     if not _admin(user):
         await callback.answer("Faqat admin", show_alert=True)
         return
@@ -465,9 +444,10 @@ async def ber_tanlandi(callback: CallbackQuery, session, user: User):
         return
 
     fan_id = int(qismlar[3]) or None
-    matn = await _premium_ochish(session, callback.bot, target, kod, user, fan_id)
-    await callback.message.edit_text(matn)
-    await callback.answer("✅ Berildi", show_alert=False)
+    from bot.handlers.admin.moliya_tugma import tolov_ekrani
+    matn, kb = await tolov_ekrani(session, state, target, kod, fan_id)
+    await callback.message.edit_text(matn, reply_markup=kb)
+    await callback.answer()
 
 
 async def _fan_nomi(session, fan_id) -> str:
@@ -490,7 +470,8 @@ async def _fan_nomi(session, fan_id) -> str:
 # ─────────────────────── asosiy amal ───────────────────────
 
 async def _premium_ochish(session, bot, target: User, kod: str, admin: User,
-                          fan_id: int | None = None) -> str:
+                          fan_id: int | None = None, *, summa: int,
+                          usul: str, chek: str | None = None) -> str:
     """Premiumni ochadi, to'lov yozuvini qoldiradi va o'quvchiga xabar beradi.
 
     Muddat mavjud premium ustiga qo'shiladi: odam muddati tugamasdan
@@ -548,9 +529,10 @@ async def _premium_ochish(session, bot, target: User, kod: str, admin: User,
     session.add(Payment(
         user_id=target.id,
         package_code=kod,
-        amount_uzs=paket["price"],
+        amount_uzs=summa,          # tarif narxi EMAS — admin kiritgan haqiqiy summa
         status="verified",
-        payment_method="admin",
+        payment_method=usul,
+        receipt_file_id=chek,
         verified_by=admin.id,
         verified_at=hozir,
         activated_at=hozir,
@@ -574,7 +556,8 @@ async def _premium_ochish(session, bot, target: User, kod: str, admin: User,
         f"📚 {fan_nomi}{izoh}\n"
         f"📦 {paket['name']}\n"
         f"📅 {tugash.strftime('%d.%m.%Y')} gacha\n"
-        f"💰 {paket['price']:,} so'm".replace(",", " ")
+        + (f"💰 {summa:,} so'm".replace(",", " ") + ("" if chek else " · ⚠️ cheksiz")
+           if summa else "🎁 Bepul")
     ) + (f"\n\n{kg}" if kg else "")
 
 

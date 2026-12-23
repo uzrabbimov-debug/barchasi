@@ -175,6 +175,8 @@ def qur_dispatcher() -> Dispatcher:
     from bot.handlers.sotuv import manba_admin as _manba_admin
     dp.include_router(_manba_admin.router)   # /manbalar, /havola (19.12.2026)
     from bot.handlers.admin import moliya_bot as _moliya_bot
+    from bot.handlers.admin import moliya_tugma as _moliya_tugma
+    dp.include_router(_moliya_tugma.router)   # ➕ kirim/xarajat va premium to'lovi (faqat o'z holatida)
     dp.include_router(_moliya_bot.router)   # 💰 Moliya: /moliya, /kirim, /chiqim, #chek
     from bot.services.sotuv import kurs_guruh as _kurs_guruh
     dp.include_router(_kurs_guruh.router)   # /kursguruh (guruhda), /kurslar

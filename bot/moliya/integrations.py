@@ -56,13 +56,15 @@ def _payments(src, since, stat):
     ucols = {r[1] for r in src.execute("PRAGMA table_info(users)")} if src.execute(
         "SELECT 1 FROM sqlite_master WHERE name='users'").fetchone() else set()
     subj = "u.premium_subject_id" if "premium_subject_id" in ucols else "NULL"
+    kim = ", ".join(f"{'u.' + k if k in ucols else 'NULL'} AS mijoz_{k}" for k in ("first_name", "tg_user_id"))
     ujoin = "LEFT JOIN users u ON u.id=p.user_id" if ucols else ""
-    for p in src.execute(f"""SELECT p.*, {subj} AS pay_subject FROM payments p {ujoin}
+    for p in src.execute(f"""SELECT p.*, {subj} AS pay_subject, {kim} FROM payments p {ujoin}
                             WHERE p.status='verified' AND p.amount_uzs>0
                             AND COALESCE(p.verified_at,p.created_at)>=? ORDER BY p.id""", (since,)):
         yield dict(sold_at=(p["verified_at"] or p["created_at"])[:19], unit_price=tiyin(p["amount_uzs"]),
                    product_type="obuna", product_name=p["package_code"], payment_type=p["payment_method"], subject_id=p["pay_subject"],
                    receipt_file=p["receipt_file_id"], source_key=f"bot_payments:{p['id']}", source="bot_tolov",
+                   customer_name=p["mijoz_first_name"], tg_id=p["mijoz_tg_user_id"],
                    course_start=(p["activated_at"] or "")[:10] or None, course_end=(p["expires_at"] or "")[:10] or None)
 
 
@@ -139,6 +141,14 @@ def sync_bot_sales(m: Moliya, src_path: str, since: str = "0001-01-01") -> dict:
                        WHERE receipt_file=? AND total=? AND r.source_key IS NOT ? AND e.status='posted'
                          AND e.reversed_by_id IS NULL ORDER BY r.id LIMIT 1""",
                     (receipt, data["unit_price"], key)).fetchone()
+                if not old and not duplicate and data.get("payment_type") != "naqd":
+                    # Pul bank ko‘chirmasidan allaqachon kirim bo‘lgan: ikkinchi marta yozilmaydi, tekshiruvga chiqadi
+                    duplicate = m.con.execute(
+                        """SELECT r.source_key FROM revenue_records r JOIN journal_entries e ON e.id=r.entry_id
+                           WHERE e.source='bank' AND e.status='posted' AND e.reversed_by_id IS NULL AND r.total=?
+                             AND ABS(julianday(substr(r.sold_at,1,10))-julianday(?))<=3
+                           ORDER BY ABS(julianday(substr(r.sold_at,1,10))-julianday(?)) LIMIT 1""",
+                        (data["unit_price"], data["sold_at"][:10], data["sold_at"][:10])).fetchone()
                 if old:
                     subject = data["subject_id"] or infer_subject(old["product_name"], subjects)
                     if subject and old["subject_id"] is None:
@@ -149,7 +159,8 @@ def sync_bot_sales(m: Moliya, src_path: str, since: str = "0001-01-01") -> dict:
                         else:
                             m.con.execute("INSERT INTO fin_revenue_subjects VALUES (?,?)", (old["entry_id"], subject))
                         m.audit("kirim_fanga_boglandi", "revenue_records", old["id"], subject_id=subject)
-                    additions = {field: data[field] for field in ("customer_id", "subscription_id", "course_start", "course_end")
+                    additions = {field: data[field] for field in ("customer_id", "subscription_id", "course_start", "course_end",
+                                                                            "tg_id", "customer_name")
                                  if data.get(field) is not None and old[field] is None}
                     if additions:
                         assignments = ", ".join(f"{field}=?" for field in additions)
@@ -504,6 +515,21 @@ def store_bank_rows(m: Moliya, bank: str, filename: str, sha: str, rows: list[di
     return {"takror_fayl": False, "import_id": iid, "bank": bank, "jami": len(rows), "yangi": new, "takror": dup}
 
 
+def qolda_kiritilgan(m: Moliya, t, kind: str, subject_id: int = None) -> Optional[int]:
+    """Bank qatoriga mos, botda oldinroq kiritilgan va hali bankka bog‘lanmagan yozuv (summa aynan, sana ±3 kun)."""
+    jadval, ustun, sana = (("expense_records", "amount", "spent_at") if kind == "chiqim"
+                           else ("revenue_records", "total", "sold_at"))
+    r = m.con.execute(
+        f"""SELECT e.id FROM {jadval} x JOIN journal_entries e ON e.id=x.entry_id
+            WHERE e.status='posted' AND e.reversed_by_id IS NULL AND x.{ustun}=? AND x.cash_account_id=?
+              AND e.source IN ('telegram','bot_tolov','bot_sotuv','bot_qollanma')
+              AND ABS(julianday(substr(x.{sana},1,10))-julianday(?))<=3
+              AND NOT EXISTS (SELECT 1 FROM bank_transactions b WHERE b.entry_id=e.id)
+            ORDER BY (x.subject_id IS NOT ?), ABS(julianday(substr(x.{sana},1,10))-julianday(?)), e.id LIMIT 1""",
+        (abs(t["amount"]), t["cash_account_id"], t["txn_date"], subject_id, t["txn_date"])).fetchone()
+    return r["id"] if r else None
+
+
 def approve_bank_txn(m: Moliya, txn_id: int, kind: str, *, category: str = None, subject_id: int = None,
                      partner_id: int = None, to_cash: int = None, title: str = None,
                      remember: bool = False) -> Optional[int]:
@@ -522,6 +548,14 @@ def approve_bank_txn(m: Moliya, txn_id: int, kind: str, *, category: str = None,
             if remember:
                 learn_rule(m, t["counterparty"], "etiborsiz")
             return None
+        mavjud = (qolda_kiritilgan(m, t, kind, subject_id)
+                  if (kind == "chiqim" and t["amount"] < 0) or (kind == "kirim_sotuv" and t["amount"] > 0) else None)
+        if mavjud:   # yangi yozuv ochilmaydi — bank qatori mavjud yozuvni tasdiqlaydi
+            m.con.execute("UPDATE bank_transactions SET status='kiritildi', entry_id=? WHERE id=?", (mavjud, txn_id))
+            m.con.execute("UPDATE receipts SET entry_id=?, status='tasdiqlandi' WHERE bank_txn_id=? AND entry_id IS NULL",
+                          (mavjud, txn_id))
+            m.audit("bank_yozuvga_boglandi", "bank_transactions", txn_id, entry_id=mavjud, kind=kind)
+            return mavjud
         idem = f"bank:{t['fingerprint']}"
         if m.con.execute("SELECT 1 FROM journal_entries WHERE idempotency_key=?", (idem,)).fetchone():
             idem += ":" + str(m.con.execute("SELECT COALESCE(MAX(id),0) FROM journal_entries").fetchone()[0])

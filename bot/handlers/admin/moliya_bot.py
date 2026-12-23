@@ -25,6 +25,7 @@ from bot.moliya import Moliya, MoliyaError, Takror, connect, migrate, som, tiyin
 from bot.moliya import integrations as I
 from bot.moliya import reports as R
 from bot.moliya import jobs
+from bot.moliya.core import _today
 
 log = logging.getLogger(__name__)
 router = Router(name="moliya")
@@ -53,7 +54,7 @@ def _role(m: Moliya, uid: int):
 def _kb() -> InlineKeyboardMarkup:
     url = (settings.WEBAPP_URL or "").rstrip("/") + "/moliya"
     items = [
-        ("📊 Umumiy hisobot", "oy"), ("📥 Kirimlar", "kirim"),
+        ("📥 Kirimlar", "kirim"),
         ("📤 Chiqimlar", "chiqim"), ("💳 Kassalar", "kassa"),
         ("🔄 Oldi-berdi", "qarz"), ("🤝 Hamkorlar", "hamkor"),
         ("💼 Investitsiyalar", "inv"), ("📚 Fanlar hisoboti", "fan"),
@@ -62,6 +63,11 @@ def _kb() -> InlineKeyboardMarkup:
     ]
     rows = [[InlineKeyboardButton(text=text, callback_data="ml:" + key) for text, key in items[i:i+2]]
             for i in range(0, len(items), 2)]
+    rows[:0] = [[InlineKeyboardButton(text="📅 Bugun", callback_data="ml:kun"),
+                 InlineKeyboardButton(text="🗓 Hafta", callback_data="ml:hafta"),
+                 InlineKeyboardButton(text="📊 Oy", callback_data="ml:oy")],
+                [InlineKeyboardButton(text="➕ Xarajat", callback_data="mk:x"),
+                 InlineKeyboardButton(text="➕ Kirim", callback_data="mk:k")]]
     rows.append([InlineKeyboardButton(text="📜 Eski to‘lov statistikasi", callback_data="adv:finance:old")])
     if url.startswith("https://"):
         rows.append([InlineKeyboardButton(text="🌐 To‘liq moliya paneli", web_app=WebAppInfo(url=url))])
@@ -88,18 +94,65 @@ async def menyu(msg: Message):
                      reply_markup=_kb(), parse_mode="HTML")
 
 
-def _report(m: Moliya, davr: str) -> str:
-    a, b = R.period(davr)
-    d = R.dashboard(m, a, b)
-    fan = "\n".join(f"  • {escape(f['fan'])}: {som(f['sotuv'])} / sof {som(f['sof'])}" for f in d["fanlar"] if f["sotuv"] or f["sof"])
-    return (f"📊 <b>{'Bugungi' if davr == 'kun' else 'Oylik'} hisobot</b> ({a} — {b})\n\n"
-            f"Daromad: <b>{som(d['daromad'])}</b> so‘m\nXarajat: <b>{som(d['xarajat'])}</b> so‘m\n"
-            f"Tasdiqlangan sof foyda: <b>{som(d['sof_foyda'])}</b> so‘m\n"
-            f"Hamma kutilayotganlar bilan (taxminiy): <b>{som(d['taxminiy_sof_foyda'])}</b> so‘m\n"
-            f"Sotuvlar: {d['sotuvlar_soni']} ta\n"
-            f"Reklama: {som(d['reklama'])} · AI/IT: {som(d['ai_it'])}\n"
-            f"Kassalar qoldig‘i: {som(d['kassalar_qoldigi'])} so‘m\n"
-            f"{d['tasdiqlanmagan']} ta yozuv ({som(d['tasdiq_kutayotgan_summa'])} so‘m) tasdiq kutmoqda" + (f"\n\nFanlar:\n{fan}" if fan else ""))
+OYLAR = ("yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentabr", "oktabr", "noyabr", "dekabr")
+
+
+def _davr(davr: str, siljish: int) -> tuple[str, str, str]:
+    """Davr chegaralari va sarlavhasi; siljish=-1 — oldingi kun, hafta yoki oy."""
+    d = dt.date.fromisoformat(_today())
+    if davr == "oy":
+        n = d.year * 12 + d.month - 1 + siljish
+        d = dt.date(n // 12, n % 12 + 1, 1)
+    else:
+        d += dt.timedelta(days=siljish * (7 if davr == "hafta" else 1))
+    a, b = R.period(davr, d.isoformat())
+    x, y = dt.date.fromisoformat(a), dt.date.fromisoformat(b)
+    if davr == "kun":
+        nom = f"{x.day}-{OYLAR[x.month - 1]}"
+    elif davr == "hafta":
+        nom = f"{x.day}-{OYLAR[x.month - 1]} — {y.day}-{OYLAR[y.month - 1]}"
+    else:
+        nom = f"{OYLAR[x.month - 1]} {x.year}"
+    return a, b, nom
+
+
+def _report(m: Moliya, davr: str, siljish: int = 0) -> str:
+    a, b, nom = _davr(davr, siljish)
+    d = R.davr_xulosa(m, a, b)
+    bosh = {"kun": "📅 <b>Kunlik", "hafta": "🗓 <b>Haftalik", "oy": "📊 <b>Oylik"}[davr]
+    q = [f"{bosh} hisobot</b> · {nom}", "",
+         f"📥 Kirim: <b>{som(d['kirim'])}</b> so‘m ({d['sotuv_soni']} ta to‘lov)",
+         f"📤 Xarajat: <b>{som(d['xarajat'] // 100 * 100)}</b> so‘m",
+         f"{'🟢' if d['foyda'] >= 0 else '🔴'} {'Foyda' if d['foyda'] >= 0 else 'Zarar'}: <b>{som(abs(d['foyda']) // 100 * 100)}</b> so‘m",
+         "", "👤 Bitta odam narxi: " + (f"<b>{som(d['odam_narxi'] // 100 * 100)}</b> so‘m" if d["odam_narxi"] else
+                                       "<b>—</b> (to‘lov yo‘q)" if d["odam_narxi"] is None else "<b>—</b> (xarajat kiritilmagan)")]
+    if d["guruhlar"]:
+        q.append("<i>" + " · ".join(f"{R.EXPENSE_GROUPS.get(g, g)} {som(s // 100 * 100)}" for g, s in
+                                     sorted(d["guruhlar"].items(), key=lambda x: -x[1]) if s) + "</i>")
+    if d["fanlar"]:
+        q += ["", "📚 <b>Fanlar</b>"]
+        q += [f"• {escape(f['fan'])}: {som(f['sotuv'])} · {f['soni']} ta"
+              + (f" · bittasi {som(f['narx'] // 100 * 100)}" if f["narx"] else "") for f in d["fanlar"]]
+    ogoh = []
+    if d["belgilanmagan"]:
+        ogoh.append(f"{d['belgilanmagan']} ta chiqim ({som(d['belgilanmagan_summa'] // 100 * 100)} so‘m) turi belgilanmagan, xarajatga kirmagan.")
+    if d["nomalum"]:
+        ogoh.append(f"{d['nomalum']} ta to‘lovning egasi noma’lum, har biri alohida odam deb sanaldi.")
+    kech = min(b, _today())
+    eski = [f"{bank} {x[8:10]}.{x[5:7]}" for bank, x in sorted(d["bank_oxirgi"].items()) if x < kech]
+    if eski:
+        ogoh.append("Bank ko‘chirmasi shu kungacha: " + ", ".join(eski) + ".")
+    if ogoh:
+        q += ["", "⚠️ " + "\n⚠️ ".join(ogoh)]
+    return "\n".join(q)
+
+
+def _report_kb(davr: str, siljish: int) -> InlineKeyboardMarkup:
+    nav = [InlineKeyboardButton(text="◀️ Oldingi", callback_data=f"ml:h:{davr}:{siljish - 1}")]
+    if siljish < 0:
+        nav.append(InlineKeyboardButton(text="Keyingi ▶️", callback_data=f"ml:h:{davr}:{siljish + 1}"))
+    return InlineKeyboardMarkup(inline_keyboard=[nav, *_kb().inline_keyboard[:2],
+                                                  [InlineKeyboardButton(text="💰 Moliya menyusi", callback_data="ml:menyu")]])
 
 
 @router.callback_query(F.data.startswith("ml:"))
@@ -111,8 +164,16 @@ async def tugma(cb: CallbackQuery):
     k = cb.data[3:]
     if role in ("hamkor", "ustoz") and k not in ("hamkor",):
         return await cb.answer("Bu bo‘lim siz uchun yopiq", show_alert=True)
-    if k in ("kun", "oy"):
-        txt = _report(m, k)
+    if k == "menyu":
+        await cb.message.answer("💰 <b>Moliya va buxgalteriya</b>", parse_mode="HTML", reply_markup=_kb())
+        return await cb.answer()
+    if k in ("kun", "hafta", "oy") or k.startswith("h:"):
+        davr, siljish = (k, 0) if ":" not in k else (k.split(":")[1], int(k.split(":")[2]))
+        if davr not in ("kun", "hafta", "oy") or not -400 <= siljish <= 0:
+            return await cb.answer()
+        chiqar = cb.message.edit_text if ":" in k else cb.message.answer
+        await chiqar(_report(m, davr, siljish), parse_mode="HTML", reply_markup=_report_kb(davr, siljish))
+        return await cb.answer()
     elif k == "kassa":
         txt = "💰 <b>Kassalar</b>\n" + "\n".join(
             f"• {escape(c['name'])}: <b>{som(c['saldo'])}</b>" + (f" (bankda {som(c['bank_balance'])})" if c["bank_balance"] is not None else "")
@@ -161,6 +222,20 @@ async def tugma(cb: CallbackQuery):
     await cb.answer()
 
 
+def _oddiy(s: str) -> str:
+    return "".join(ch for ch in s.casefold() if ch not in "'‘’ʻʼ`")
+
+
+def _nom_top(sozlar: list[str], nomlar: list[str]) -> tuple[str | None, list[str]]:
+    """Bir yoki bir necha so‘zli nomni topadi («Meta Target», «Ona tili»): eng uzun mosi olinadi."""
+    lugat = {_oddiy(n): n for n in nomlar}
+    for uz in range(min(4, len(sozlar)), 0, -1):
+        nom = lugat.get(_oddiy(" ".join(sozlar[:uz])))
+        if nom:
+            return nom, sozlar[uz:]
+    return None, sozlar
+
+
 def _parse_amount(s: str) -> int:
     return tiyin(s.replace(" ", "").replace(",", "."))
 
@@ -175,11 +250,15 @@ async def kirim(msg: Message, command: CommandObject):
     if len(parts) < 3:
         return await msg.answer("Namuna: <code>/kirim 199000 Tarix kurs Mijoz ismi</code>", parse_mode="HTML")
     try:
-        fan = m.con.execute("SELECT id FROM subjects WHERE lower(name)=lower(?)", (parts[1],)).fetchone()
+        fan_nomi, qolgan = _nom_top(parts[1:], [r[0] for r in m.con.execute("SELECT name FROM subjects")])
+        if not fan_nomi or not qolgan:
+            return await msg.answer("❌ Fan yoki mahsulot tushunarsiz. Namuna: <code>/kirim 199000 Ona tili kurs Ali</code>\n"
+                                    "Tugma bilan kiritish osonroq: /moliya → ➕ Kirim", parse_mode="HTML")
+        fan = m.con.execute("SELECT id FROM subjects WHERE name=?", (fan_nomi,)).fetchone()
         tbc = m.con.execute("SELECT id FROM cash_accounts WHERE name='TBC'").fetchone()[0]
-        eid = m.record_sale(sold_at=dt.date.today().isoformat(), cash_account_id=tbc, unit_price=_parse_amount(parts[0]),
-                            subject_id=fan[0] if fan else None, product_type=parts[2].lower(),
-                            product_name=parts[2], customer_name=" ".join(parts[3:]) or None, source="telegram",
+        eid = m.record_sale(sold_at=_today(), cash_account_id=tbc, unit_price=_parse_amount(parts[0]),
+                            subject_id=fan[0] if fan else None, product_type=qolgan[0].lower(),
+                            product_name=qolgan[0], customer_name=" ".join(qolgan[1:]) or None, source="telegram",
                             auto_post=role in ("super", "buxgalter"))
         await msg.answer(f"✅ Kirim #{eid} saqlandi" + ("" if role in ("super", "buxgalter") else " (tasdiq kutmoqda)"))
     except (MoliyaError, ValueError) as e:
@@ -192,16 +271,16 @@ async def chiqim(msg: Message, command: CommandObject):
     role = _role(m, msg.from_user.id)
     if role not in ("super", "buxgalter", "admin"):
         return
-    parts = (command.args or "").split(maxsplit=2)
+    parts = (command.args or "").split()
     if len(parts) < 2:
         return await msg.answer("Namuna: <code>/chiqim 240000 Claude izoh</code>", parse_mode="HTML")
     try:
-        cat = m.con.execute("SELECT name FROM expense_categories WHERE lower(name)=lower(?)", (parts[1],)).fetchone()
+        cat, izoh = _nom_top(parts[1:], [r[0] for r in m.con.execute("SELECT name FROM expense_categories")])
         uzum = m.con.execute("SELECT id FROM cash_accounts WHERE name='Uzum Bank'").fetchone()[0]
-        eid = m.record_expense(spent_at=dt.date.today().isoformat(), amount=_parse_amount(parts[0]),
-                               title=parts[2] if len(parts) > 2 else parts[1], category=cat[0] if cat else "Boshqa xarajatlar",
+        eid = m.record_expense(spent_at=_today(), amount=_parse_amount(parts[0]),
+                               title=" ".join(izoh) or cat, category=cat or "Boshqa xarajatlar",
                                cash_account_id=uzum, source="telegram", auto_post=role in ("super", "buxgalter"))
-        await msg.answer(f"✅ Chiqim #{eid} saqlandi" + ("" if role in ("super", "buxgalter") else " (tasdiq kutmoqda)"))
+        await msg.answer(f"✅ Chiqim #{eid} saqlandi · {cat or 'Boshqa xarajatlar (tur topilmadi)'}" + ("" if role in ("super", "buxgalter") else " (tasdiq kutmoqda)"))
     except (MoliyaError, ValueError) as e:
         await msg.answer(f"❌ {e}")
 
