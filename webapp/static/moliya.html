@@ -232,9 +232,9 @@ const GRP = {reklama:"Reklama",ai_it:"AI va IT",oylik:"Oylik",kontent:"Kontent",
 const V = {};
 V.dash = async v => {
   v.innerHTML = `<div class="kpis">${sk(4)}</div>`;
-  const d = await api("/dashboard?"+q()); S.pending = d.tasdiqlanmagan; nav();
+  const d = await api("/dashboard?"+q()); S.pending = d.navbat?.jami_soni||0; nav();
   if(!("daromad" in d)){ v.innerHTML = `<div class="card"><h3>Mening hisobim</h3>${(d.hamkorlar||[]).map(h=>`<p>${esc(h.izoh)}</p>`).join("")||empty("Hisob yo‘q")}</div>`; return }
-  const hints = ["Kirim va chiqimdan qolgan tasdiqlangan summa.", "Loyihalar va daromad yoki xarajat takliflari qo‘shiladi.",
+  const hints = ["Kirim va chiqimdan qolgan tasdiqlangan summa.", "Shu davrda maqsadi yozilmagan chiqimlar ham ayrilgan holda.",
     "Shu oyda hisobga olingan daromad.", "Shu oyda hisobga olingan xarajat.", "Barcha kassalarda hisoblangan pul.",
     "Investorlarga hali qaytarilmagan mablag‘.", "Boshqalar bizga qaytaradigan pul.", "Biz boshqalarga qaytaradigan pul.",
     "Tanlangan davrdagi reklama sarfi.", "Bugun kassalarga tushgan pul.", "Bugun kassalardan chiqqan pul.",
@@ -244,8 +244,8 @@ V.dash = async v => {
   const K=(t,val,page,period="",cls="")=>`<button class="k ${cls}" data-p="${page}" data-period="${period}"><small>${t}</small><b class="${typeof val==="number"&&val<0?"neg":""}">${typeof val==="number"?sm(val):esc(val)}</b><small>${hints[hint++]}</small></button>`;
   const missing = d.grafik_oylar.filter(x=>x.bank_malumoti_yoq.length);
   const fromMonth = (amount, bank) => !amount && d.oy.bank_malumoti_yoq.includes(bank) ? "Ma’lumot yo‘q" : amount;
-  v.innerHTML = `${d.tasdiqlanmagan? `<button class="btn wait-banner" data-p="tasdiq">${d.tasdiqlanmagan} ta yozuv (${sm(d.tasdiq_kutayotgan_summa)}) tasdiq kutmoqda — hisobot to‘liq emas</button>`:""}
-   <div class="profit-pair">${K("Tasdiqlangan sof foyda",d.sof_foyda,"hisobot","","hero")}${K("Hamma kutilayotganlar bilan (taxminiy)",d.taxminiy_sof_foyda,"tasdiq","","hero")}</div>
+  v.innerHTML = `${d.navbat.davr_soni? `<button class="btn wait-banner" data-p="tasdiq">Shu davrda ${d.navbat.davr_soni} ta yozuv (${sm(d.navbat.davr_summa)}) nima uchunligi belgilanmagan</button>`:""}
+   <div class="profit-pair">${K("Tasdiqlangan sof foyda",d.sof_foyda,"hisobot","","hero")}${d.navbat.davr_chiqim? K("Belgilanmagan chiqimlar ham xarajat bo‘lsa",d.sof_foyda-d.navbat.davr_chiqim,"tasdiq","","hero"):(hint++,"")}</div>
    <div class="kpis">${K("Oylik daromad",fromMonth(d.oy.revenue,"TBC"),"kirim","oy")}${K("Oylik xarajat",fromMonth(d.oy.expenses+d.oy.taxes,"Uzum Bank"),"chiqim","oy")}${K("Kassalar qoldig‘i",d.kassalar_qoldigi,"kassa")}
    ${K("Investitsiya qoldig‘i",d.investitsiya,"inv")}${K("Olinadigan qarzlar",d.olinadigan_qarz,"qarz")}${K("To‘lanadigan qarzlar",d.tolanadigan_qarz,"qarz")}${K("Reklama xarajatlari",d.reklama,"reklama")}
    ${K("Bugungi pul kirimi",d.bugun.kirim,"audit","kun")}${K("Bugungi pul chiqimi",d.bugun.chiqim,"audit","kun")}${K("Haftalik pul kirimi",d.hafta.kirim,"audit","hafta")}${K("Haftalik pul chiqimi",d.hafta.chiqim,"audit","hafta")}${K("Tasdiqlanmagan cheklar",d.cheklar_kutilmoqda+" ta","chek")}${K("Hamkorlar saldosi",d.hamkorlar.reduce((a,x)=>a+x.saldo,0),"hamkor")}</div>

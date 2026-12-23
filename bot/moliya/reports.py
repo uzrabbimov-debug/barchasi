@@ -34,6 +34,34 @@ def period(kind: str, ref: Optional[str] = None) -> tuple[str, str]:
     raise ValueError(kind)
 
 
+# Foydaga ta’sir qilmaydigan navbat bandlari: kartalararo o‘tkazma, chek nusxasi, shaxsiy, sozlama savollari.
+_TASIRSIZ_TUR = {"personal": "shaxsiy", "receipt": "chek", "opening": "sozlama", "partner": "sozlama",
+                 "pair": "sozlama", "rules": "sozlama"}
+_TASIRSIZ_NOM = {"Ichki o‘tkazmani tekshirish": "o‘tkazma", "Hamkorga berilgan mablag'": "hamkorga berilgan",
+                 "O'qituvchilar": "ustozga berilgan"}
+
+
+def navbat_xulosa(queue: list, d0: str, d1: str) -> dict:
+    """Navbatni ikkiga ajratadi: foydani o‘zgartirishi mumkin bo‘lganlar va hisobga kirmaydiganlar."""
+    out = {"davr_soni": 0, "davr_summa": 0, "davr_chiqim": 0, "jami_soni": 0, "jami_summa": 0, "hisobga_kirmaydi": {}}
+    for g in queue:
+        nom = _TASIRSIZ_TUR.get(g["kind"]) or _TASIRSIZ_NOM.get(g["label"])
+        for i in g["items"]:
+            if nom:
+                x = out["hisobga_kirmaydi"].setdefault(nom, {"soni": 0, "summa": 0})
+                x["soni"] += 1
+                x["summa"] += i["amount"]
+                continue
+            out["jami_soni"] += 1
+            out["jami_summa"] += i["amount"]
+            if i.get("date") and d0 <= i["date"][:10] <= d1:
+                out["davr_soni"] += 1
+                out["davr_summa"] += i["amount"]
+                kirim = i.get("signed", 0) > 0 or g["label"] == "Sotuv tushumi"
+                out["davr_chiqim"] += 0 if kirim else i["amount"]
+    return out
+
+
 def dashboard(m: Moliya, d0: str, d1: str) -> dict:
     c = m.con
     pnl = m.pnl(d0, d1, all_subjects=True)
@@ -69,7 +97,7 @@ def dashboard(m: Moliya, d0: str, d1: str) -> dict:
             "sof_foyda": pnl["net"], "taxminiy_sof_foyda": estimated, "tasdiq_kutayotgan_summa": pending_amount, "kassalar_qoldigi": sum(x["saldo"] for x in cash), "kassalar": cash,
             "investitsiya": inv, "olinadigan_qarz": recv, "tolanadigan_qarz": pay,
             "reklama": groups.get("reklama", 0), "ai_it": groups.get("ai_it", 0), "sotuvlar_soni": sales_n,
-            "faol_oquvchilar": active, "tasdiqlanmagan": pending_count,
+            "faol_oquvchilar": active, "tasdiqlanmagan": pending_count, "navbat": navbat_xulosa(queue, d0, d1),
             "grafik_oylar": monthly_series(m, d1), "fanlar": by_subject(m, d0, d1),
             "xarajat_guruhlari": groups, "hamkorlar": partners,
             "bugun": cash_flow(m, *period("kun")), "hafta": cash_flow(m, *period("hafta")),
