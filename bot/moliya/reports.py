@@ -411,6 +411,61 @@ def to_xlsx(m: Moliya, names: list[str], d0: str, d1: str) -> bytes:
     return tables_xlsx([(REPORTS[n], *report_rows(m, n, d0, d1)) for n in names], d0, d1)
 
 
+def toliq_xlsx(m: Moliya, d0: str, d1: str) -> bytes:
+    """Bitta davr bo‘yicha to‘liq Excel: xulosa, har bir kirim va xarajat, fanlar, kassalar, belgilanmaganlar."""
+    from .confirmations import pending
+    x = davr_xulosa(m, d0, d1)
+    queue = pending(m)
+    n = navbat_xulosa(queue, d0, d1)
+    xulosa = [["Kirim, so‘m", x["kirim"] / 100], ["Xarajat, so‘m", x["xarajat"] / 100],
+              ["Sof foyda, so‘m", x["foyda"] / 100], ["To‘lovlar soni", x["sotuv_soni"]],
+              ["To‘lagan odamlar", x["odam"]],
+              ["Bitta odam narxi, so‘m", x["odam_narxi"] / 100 if x["odam_narxi"] is not None else "—"],
+              ["Belgilanmagan yozuvlar soni", n["davr_soni"]], ["Belgilanmagan summa, so‘m", n["davr_summa"] / 100]]
+    xulosa += [[f"{b} ko‘chirmasi shu kungacha", d] for b, d in sorted(x["bank_oxirgi"].items())]
+    kirim = [[r["d"], r["fan"] or "Aniqlanmagan", r["nom"] or "", r["mijoz"] or "", r["kassa"] or "", r["s"] / 100]
+             for r in m.con.execute("""SELECT e.entry_date d, s.name fan, r.product_name nom, r.customer_name mijoz,
+                 k.name kassa, r.total s FROM revenue_records r JOIN journal_entries e ON e.id=r.entry_id
+                 LEFT JOIN subjects s ON s.id=r.subject_id LEFT JOIN cash_accounts k ON k.id=r.cash_account_id
+                 WHERE e.status='posted' AND e.reversed_by_id IS NULL AND e.reverses_id IS NULL
+                 AND e.entry_date BETWEEN ? AND ? ORDER BY e.entry_date, r.id""", (d0, d1))]
+    xarajat = [[r["d"], f"{r['kat'] or 'Xarajat'}, karta to‘lovi" if (r["title"] or "").startswith("Оплата") else r["title"], r["kat"] or "Kategoriyasiz", r["fan"] or "Umumiy", r["kimga"] or "",
+                r["kassa"] or r["hamkor"] or "", r["s"] / 100]
+               for r in m.con.execute("""SELECT e.entry_date d, x.title, c.name kat, s.name fan, x.to_whom kimga,
+                   k.name kassa, p.name hamkor, x.amount + COALESCE(x.bank_fee,0) s
+                   FROM expense_records x JOIN journal_entries e ON e.id=x.entry_id
+                   LEFT JOIN expense_categories c ON c.id=x.category_id LEFT JOIN subjects s ON s.id=x.subject_id
+                   LEFT JOIN cash_accounts k ON k.id=x.cash_account_id LEFT JOIN partners p ON p.id=x.paid_by_partner_id
+                   WHERE e.status='posted' AND e.reversed_by_id IS NULL AND e.reverses_id IS NULL
+                   AND e.entry_date BETWEEN ? AND ? ORDER BY e.entry_date, x.id""", (d0, d1))]
+    # sotuv/xarajat kartochkasi yo‘q qatorlar (keshbek, o‘tkazma komissiyasi) — jami panel bilan teng chiqishi uchun
+    for tur, jadval, ishora in (("revenue", "revenue_records", 1), ("expense", "expense_records", -1)):
+        for r in m.con.execute(f"""SELECT e.entry_date d, e.memo, e.kind, SUM(l.credit-l.debit)*{ishora} s
+                FROM journal_lines l JOIN journal_entries e ON e.id=l.entry_id JOIN accounts a ON a.id=l.account_id
+                WHERE e.status='posted' AND e.reversed_by_id IS NULL AND e.reverses_id IS NULL AND a.type='{tur}'
+                AND e.entry_date BETWEEN ? AND ? AND e.id NOT IN (SELECT entry_id FROM {jadval})
+                GROUP BY e.id HAVING s<>0 ORDER BY d""", (d0, d1)):
+            if tur == "revenue":
+                kirim.append([r["d"], "—", r["memo"] or r["kind"], "", "", r["s"] / 100])
+            else:
+                nom = "O‘tkazma komissiyasi" if r["kind"] == "otkazma" else (r["memo"] or r["kind"])
+                xarajat.append([r["d"], nom, "Bank komissiyasi", "Umumiy", "", "", r["s"] / 100])
+    for rows, k in ((kirim, 6), (xarajat, 7)):
+        rows.sort(key=lambda r: r[0])
+        rows.append(["JAMI"] + [""] * (k - 2) + [sum(r[-1] for r in rows)])
+    belgisiz = sorted(([i["date"][:10], i["amount"] / 100, g["label"], i.get("counterparty") or "", i["reason"]]
+                       for g in queue if not (_TASIRSIZ_TUR.get(g["kind"]) or _TASIRSIZ_NOM.get(g["label"]))
+                       for i in g["items"] if i.get("date") and d0 <= i["date"][:10] <= d1), key=lambda r: r[0])
+    return tables_xlsx([
+        ("Xulosa", ["Ko‘rsatkich", "Qiymat"], xulosa),
+        ("Kirimlar", ["Sana", "Fan", "Mahsulot", "Mijoz", "Kassa", "Summa"], kirim),
+        ("Xarajatlar", ["Sana", "Nima uchun", "Kategoriya", "Fan", "Kimga", "Qayerdan to‘langan", "Summa"], xarajat),
+        ("Kategoriyalar", *report_rows(m, "xarajatlar", d0, d1)),
+        ("Fanlar", *report_rows(m, "fanlar", d0, d1)),
+        ("Kassalar", *report_rows(m, "kassalar", d0, d1)),
+        ("Belgilanmaganlar", ["Sana", "Summa", "Turi", "Kontragent", "Izoh"], belgisiz)], d0, d1)
+
+
 def tables_xlsx(tables, d0: str, d1: str) -> bytes:
     import openpyxl
     from openpyxl.styles import Font, PatternFill
@@ -430,11 +485,14 @@ def tables_xlsx(tables, d0: str, d1: str) -> bytes:
                 if isinstance(cell.value, str):
                     cell.data_type = "s"
         for col in ws.columns:
-            ws.column_dimensions[col[1].column_letter].width = max(12, min(40, max(len(str(c.value or "")) for c in col) + 2))
+            ws.column_dimensions[col[1].column_letter].width = max(12, min(40, max(len(str(c.value or "")) for c in col[1:]) + 2))
         for row in ws.iter_rows(min_row=3):
             for c in row:
                 if isinstance(c.value, float):
                     c.number_format = '#,##0.00'
+                if row[0].value == "JAMI":
+                    c.font = Font(bold=True)
+        ws.freeze_panes = "A3"
     buf = io.BytesIO()
     wb.save(buf)
     return buf.getvalue()

@@ -591,6 +591,30 @@ def eksport(fmt: str = "xlsx", hisobot: str = "pnl,pul_oqimi,fanlar,hamkorlar,ka
 
 
 
+def _botdan_yubor(tg: int, nom: str, fayl: bytes, izoh: str):
+    """Faylni foydalanuvchining bot bilan chatiga yuboradi (Telegram ichida brauzer yuklashi ishlamaydi)."""
+    import httpx
+    from bot.config import settings
+    try:
+        r = httpx.post(f"https://api.telegram.org/bot{settings.BOT_TOKEN}/sendDocument", timeout=60,
+                       data={"chat_id": tg, "caption": izoh}, files={"document": (nom, fayl)})
+        ok = r.status_code == 200 and r.json().get("ok")
+    except Exception:
+        ok = False
+    if not ok:
+        raise HTTPException(502, "Fayl yuborilmadi. Botga /start bosib, qayta urinib ko‘ring.") from None
+
+
+@router.post("/excel-yubor")
+def excel_yubor(davr: str = "oy", d0: str = None, d1: str = None, c: Ctx = Depends(ctx)):
+    c.need(READ_ALL)
+    a, b = _rng(davr, d0, d1)
+    fayl = R.toliq_xlsx(c.m, a, b)
+    _botdan_yubor(c.tg, f"UZZEHN_moliya_{a}_{b}.xlsx", fayl, f"📊 Moliya hisoboti: {a} — {b}")
+    c.m.audit("eksport", None, None, fmt="xlsx", hisobot="toliq", davr=[a, b])
+    return {"ok": True}
+
+
 SECTION_EXPORTS = {
     "kirimlar": ("Kirimlar", {"id":"ID", "sold_at":"Sana", "fan":"Fan", "product_name":"Mahsulot",
                               "unit_price":"Narx", "qty":"Miqdor", "total":"Jami", "customer_name":"Mijoz",

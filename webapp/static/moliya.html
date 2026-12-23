@@ -98,6 +98,7 @@ details summary{cursor:pointer}
       <div class="seg" id="davr"></div>
       <input type="date" class="in" id="d0" style="display:none"><input type="date" class="in" id="d1" style="display:none">
       <button class="btn" id="sync" title="Bot sotuvlari, kurs daromadi va cheklarni yangilash"><svg class="i"><use href="#i-sync"/></svg>Yangilash</button>
+      <button class="btn" id="excel" title="Tanlangan davr hisobotini Excel qilib bot chatiga yuboradi"><svg class="i"><use href="#i-file"/></svg>Excel</button>
     </div>
     <div id="view"></div>
   </main>
@@ -638,6 +639,9 @@ async function render(){
     if(["super","buxgalter","admin","koruvchi"].includes(S.me.rol))addExport(v) }
   catch(e){ v.innerHTML = `<div class="err">${esc(/ruxsat|kirish/.test(e.message)?"Bu bo‘limga kirish huquqingiz yo‘q. Panelni @uzzehn_bot dagi «Moliya» tugmasi orqali oching.":e.message)}</div>` }
 }
+$("#excel").onclick = async e => { const b=e.currentTarget; b.disabled=true; toast("Excel tayyorlanmoqda…");
+  try{ await api("/excel-yubor?"+q(),{method:"POST"}); toast("✅ Excel bot chatingizga yuborildi") }
+  catch(x){ toast(/ruxsat|kirish/.test(x.message)?"Bunga huquqingiz yo‘q":x.message) } finally{ b.disabled=false } };
 S.page = (location.hash||"#dash").slice(1); nav(); render();
 window.addEventListener("hashchange", () => { const p=(location.hash||"#dash").slice(1); if(p!==S.page) go(p) });
 </script>
