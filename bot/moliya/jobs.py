@@ -6,6 +6,7 @@ from pathlib import Path
 import sqlite3
 
 from . import integrations as I
+from . import narx, narx_banner, narx_nazorat, narx_post
 from .core import _now
 
 
@@ -80,6 +81,7 @@ def run_job(m, name, work, *, every=None, is_check=False):
 def due_jobs(m, source):
     for name, interval, work, is_check in (
         ("sinxron", 600, lambda: I.sync_work(m, source), False),
+        ("narx_tekshiruv", 3600, lambda: narx.tekshir(m), False),
         ("yaxlitlik", 86400, lambda: integrity(m, source), True),
     ):
         try:
@@ -87,10 +89,50 @@ def due_jobs(m, source):
         except Exception:
             # run_job recorded the traceback's exception; the other job still runs.
             continue
+    oldin = m.con.execute("SELECT last_run FROM fin_jobs WHERE name='narx_uzatish'").fetchone()
+    if oldin and (dt.datetime.fromisoformat(_now()) - dt.datetime.fromisoformat(oldin[0])).total_seconds() < 290:
+        return
+    try:                                                    # fayl va bot bazasi kutilishi moliya bazasini band qilmasin: tranzaksiyadan tashqarida
+        natija, xato = narx.navbat(m), None
+    except Exception as exc:  # noqa: BLE001
+        natija, xato = None, str(exc) or type(exc).__name__
+    record_job(m, "narx_uzatish", natija, xato)
+    _tashqi(m, "narx_banner", 3600, lambda: {**narx_banner.yangila(m), "joylandi": narx_banner.joyla(m)})
+    _tashqi(m, "narx_nazorat", 6 * 3600, lambda: {k: len(v) if isinstance(v, list) else v for k, v in narx_nazorat.nazorat(m).items()})
+
+
+def _tashqi(m, nom, har, ish):
+    """Tarmoq va fayl bilan ishlaydigan ish: moliya bazasini band qilmasligi uchun tranzaksiyadan tashqarida."""
+    oldin = m.con.execute("SELECT last_run FROM fin_jobs WHERE name=?", (nom,)).fetchone()
+    if oldin and (dt.datetime.fromisoformat(_now()) - dt.datetime.fromisoformat(oldin[0])).total_seconds() < har - 10:
+        return
+    try:
+        natija, xato = ish(), None
+    except Exception as exc:  # noqa: BLE001
+        natija, xato = None, str(exc) or type(exc).__name__
+    record_job(m, nom, natija, xato)
+
+
+async def _narx_xabar(m, send):
+    """Narx nazorati xabari va tasdiqlangan kanal postlarini tahrirlash. Xato chiqsa, moliya ishlari to‘xtamaydi."""
+    try:
+        await narx_nazorat.xabar_yubor(m, lambda tg, t: send(tg, t, parse_mode="HTML"))
+        bot = getattr(send, "__self__", None)                   # chaqiruvchi bot.send_message beradi: post tahriri uchun o‘sha botning o‘zi kerak
+        if bot is not None:
+            async def tahrirla(kanal, xabar, html, media, tugmalar):
+                from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
+                kb = InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text=t["text"], url=t["url"])] for t in tugmalar]) if tugmalar else None
+                k = dict(chat_id="@" + kanal, message_id=xabar, parse_mode="HTML", reply_markup=kb)
+                await (bot.edit_message_caption(caption=html, **k) if media else bot.edit_message_text(text=html, **k))
+            await narx_post.bajar(m, tahrirla)
+    except Exception:  # noqa: BLE001
+        import logging
+        logging.getLogger("moliya.narx").exception("narx xabari")
 
 
 async def notify_failures(m, send):
     """send(tg_id, message) bot adapter; send once per failure streak."""
+    await _narx_xabar(m, send)
     names = [r[0] for r in m.con.execute("""SELECT name FROM fin_jobs
         WHERE consecutive_failures>=2 AND notified_at IS NULL""")]
     recipients = [r[0] for r in m.con.execute("SELECT tg_id FROM fin_roles WHERE role='super' ORDER BY tg_id")]

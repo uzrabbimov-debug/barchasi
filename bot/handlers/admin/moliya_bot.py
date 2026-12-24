@@ -18,7 +18,7 @@ from html import escape
 
 from aiogram import Bot, F, Router
 from aiogram.filters import Command, CommandObject
-from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message, WebAppInfo
+from aiogram.types import BufferedInputFile, CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message, WebAppInfo
 
 from bot.config import settings
 from bot.moliya import Moliya, MoliyaError, Takror, connect, migrate, som, tiyin
@@ -68,6 +68,9 @@ def _kb() -> InlineKeyboardMarkup:
                  InlineKeyboardButton(text="📊 Oy", callback_data="ml:oy")],
                 [InlineKeyboardButton(text="➕ Xarajat", callback_data="mk:x"),
                  InlineKeyboardButton(text="➕ Kirim", callback_data="mk:k")]]
+    rows.append([InlineKeyboardButton(text="📥 Excel: shu oy", callback_data="ml:x:oy"),
+                 InlineKeyboardButton(text="📥 Excel: hammasi", callback_data="ml:x:hammasi")])
+    rows.append([InlineKeyboardButton(text="🏷 Narxlar, Excel", callback_data="ml:x:narx")])
     rows.append([InlineKeyboardButton(text="📜 Eski to‘lov statistikasi", callback_data="adv:finance:old")])
     if url.startswith("https://"):
         rows.append([InlineKeyboardButton(text="🌐 To‘liq moliya paneli", web_app=WebAppInfo(url=url))])
@@ -147,6 +150,20 @@ def _report(m: Moliya, davr: str, siljish: int = 0) -> str:
     return "\n".join(q)
 
 
+def _excel(tg: int, tur: str) -> tuple[str, bytes, str]:
+    """Bot chatiga yuboriladigan Excel: 8 ta moliya jadvali yoki narxlar ro‘yxati."""
+    from bot.moliya import jadvallar as J, narx as X
+    m = _m(tg)
+    with closing(m.con):
+        if tur == "narx":
+            return "UZZEHN_narxlar.xlsx", X.narx_excel(m), "🏷 UZZEHN narxlari"
+        a, b = R.period("oy") if tur == "oy" else ("2020-01-01", f"{_today()[:4]}-12-31")
+        fayl = J.excel(m, list(J.USTUNLAR), a, b)
+        m.audit("eksport", None, None, fmt="xlsx", hisobot="bot_" + tur, davr=[a, b])
+        m.con.commit()
+        return ("UZZEHN_moliya_shu_oy.xlsx", fayl, f"📊 Moliya, 8 ta jadval: {a} — {b}") if tur == "oy" else ("UZZEHN_moliya_hammasi.xlsx", fayl, "📊 Moliya, 8 ta jadval: boshidan bugungacha")
+
+
 def _report_kb(davr: str, siljish: int) -> InlineKeyboardMarkup:
     nav = [InlineKeyboardButton(text="◀️ Oldingi", callback_data=f"ml:h:{davr}:{siljish - 1}")]
     if siljish < 0:
@@ -167,6 +184,19 @@ async def tugma(cb: CallbackQuery):
     if k == "menyu":
         await cb.message.answer("💰 <b>Moliya va buxgalteriya</b>", parse_mode="HTML", reply_markup=_kb())
         return await cb.answer()
+    if k.startswith("x:"):
+        if k[2:] not in ("oy", "hammasi", "narx"):
+            return await cb.answer()
+        await cb.answer("Excel tayyorlanyapti…")
+        try:
+            nom, fayl, izoh = await asyncio.to_thread(_excel, cb.from_user.id, k[2:])
+            await cb.bot.send_document(cb.from_user.id, BufferedInputFile(fayl, nom), caption=izoh)      # guruhda bosilsa ham fayl faqat shaxsiy chatga boradi
+            if cb.message.chat.type != "private":
+                await cb.message.answer("📥 Excel bot bilan shaxsiy chatingizga yuborildi.")
+        except Exception:
+            log.exception("excel yuborilmadi")
+            await cb.message.answer("Excel yuborilmadi. Botga /start bosib, qayta urinib ko‘ring.")
+        return
     if k in ("kun", "hafta", "oy") or k.startswith("h:"):
         davr, siljish = (k, 0) if ":" not in k else (k.split(":")[1], int(k.split(":")[2]))
         if davr not in ("kun", "hafta", "oy") or not -400 <= siljish <= 0:

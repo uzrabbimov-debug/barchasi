@@ -173,6 +173,12 @@ CREATE TABLE IF NOT EXISTS profit_shares (
   percent_bp INTEGER NOT NULL, amount INTEGER NOT NULL, paid INTEGER NOT NULL DEFAULT 0
 );
 
+-- Foyda to‘lovi qaysi ulushga tegishli: bekor qilinganda ulush qoldig‘i tiklanadi
+CREATE TABLE IF NOT EXISTS profit_payments (
+  entry_id INTEGER PRIMARY KEY REFERENCES journal_entries(id),
+  share_id INTEGER NOT NULL REFERENCES profit_shares(id), amount INTEGER NOT NULL
+);
+
 -- Bank importi
 CREATE TABLE IF NOT EXISTS bank_imports (
   id INTEGER PRIMARY KEY, bank TEXT NOT NULL, filename TEXT, file_sha256 TEXT NOT NULL UNIQUE,
@@ -303,4 +309,124 @@ CREATE TABLE IF NOT EXISTS fin_product_prices (
 );
 CREATE TABLE IF NOT EXISTS fin_revenue_subjects (
   entry_id INTEGER PRIMARY KEY REFERENCES journal_entries(id), subject_id INTEGER NOT NULL
+);
+
+-- Tarixiy reyestr va import partiyalari (tarix.py)
+CREATE TABLE IF NOT EXISTS tarix_reyestr (
+  id INTEGER PRIMARY KEY, kalit TEXT NOT NULL UNIQUE, partiya TEXT,
+  sana TEXT, xabar_sanasi TEXT, summa INTEGER NOT NULL, valyuta TEXT DEFAULT 'UZS', asl_summa INTEGER,
+  kimdan TEXT, kimga TEXT, tolovchi TEXT, kim_uchun TEXT, kassadan INTEGER, kassaga INTEGER, fan_id INTEGER, mahsulot TEXT,
+  tur TEXT NOT NULL, kategoriya TEXT, maqsad TEXT, tolov_turi TEXT,
+  chek_id INTEGER, bank_ids TEXT, tg_link TEXT, excel TEXT, dalillar TEXT,
+  daraja TEXT NOT NULL CHECK (daraja IN ('A','B','C','D','E')),
+  holat TEXT NOT NULL DEFAULT 'ochiq' CHECK (holat IN ('kiritilgan','ochiq','takror','biznesga_oid_emas','javob_berildi')),
+  entry_id INTEGER, izoh TEXT, savol TEXT, sabab TEXT, guruh TEXT, taklif TEXT,
+  hamkor_id INTEGER, javob TEXT, javob_bergan INTEGER, javob_vaqti TEXT,
+  javob_yozuvlari TEXT, asl TEXT      -- javob ochgan yozuvlar va savolning javobdan oldingi holati (qaytarish uchun)
+);
+CREATE INDEX IF NOT EXISTS ix_tarix_holat ON tarix_reyestr(holat, guruh);
+CREATE TABLE IF NOT EXISTS tarix_partiya (
+  id TEXT PRIMARY KEY, boshlandi TEXT NOT NULL, tugadi TEXT, qaytarildi TEXT, amallar TEXT NOT NULL DEFAULT '[]',
+  oldin TEXT, keyin TEXT
+);
+
+-- Bitta reklama to‘lovi bir necha fanga tegishli bo‘lsa: aniq ulushlar (subject_id NULL = haqiqatan barcha fanlar uchun)
+CREATE TABLE IF NOT EXISTS fin_xarajat_ulush (
+  id INTEGER PRIMARY KEY, entry_id INTEGER NOT NULL REFERENCES journal_entries(id),
+  subject_id INTEGER, amount INTEGER NOT NULL CHECK (amount > 0)
+);
+CREATE INDEX IF NOT EXISTS ix_xarajat_ulush ON fin_xarajat_ulush(entry_id);
+-- Reklama to‘lovining dalili: qaysi akkaunt, qaysi kvitansiya, qaysi kampaniyalar
+CREATE TABLE IF NOT EXISTS reklama_dalil (
+  entry_id INTEGER PRIMARY KEY REFERENCES journal_entries(id), akkaunt TEXT NOT NULL, sana TEXT, usd REAL, ref TEXT, kampaniya TEXT
+);
+-- Kreditor hisobiga yozilgan foiz va komissiya, hamda to‘lovning qismlari
+CREATE TABLE IF NOT EXISTS kredit_yozuv (
+  entry_id INTEGER PRIMARY KEY REFERENCES journal_entries(id), partner_id INTEGER NOT NULL REFERENCES partners(id),
+  tur TEXT NOT NULL CHECK (tur IN ('foiz','komissiya','tolov')), asosiy INTEGER NOT NULL DEFAULT 0,
+  foiz INTEGER NOT NULL DEFAULT 0, komissiya INTEGER NOT NULL DEFAULT 0, izoh TEXT, receipt_file TEXT
+);
+
+-- Bir marta yuborilgan amal ikkinchi marta yozilmasin (tarmoq uzilib qayta yuborilsa)
+CREATE TABLE IF NOT EXISTS fin_amal (kalit TEXT PRIMARY KEY, javob TEXT NOT NULL, vaqt TEXT NOT NULL);
+
+-- ───────── Mahsulotlar va narxlar (narx.py) ─────────
+CREATE TABLE IF NOT EXISTS narx_mahsulot (
+  id INTEGER PRIMARY KEY, kod TEXT NOT NULL UNIQUE, nomi TEXT NOT NULL,
+  tur TEXT NOT NULL CHECK (tur IN ('kurs_oy','kurs_toliq','premium','el_qollanma','bosma_qollanma','mock','toplam')),
+  fan_id INTEGER REFERENCES subjects(id), kalit TEXT NOT NULL, muddat_kun INTEGER, tavsif TEXT,
+  holat TEXT NOT NULL DEFAULT 'faol' CHECK (holat IN ('faol','arxiv','narxsiz')), yaratildi TEXT NOT NULL,
+  elon_eski INTEGER                                -- e’londa ustidan chizib ko‘rsatiladigan narx (masalan, 599 000), hisob-kitobga kirmaydi
+);
+CREATE TABLE IF NOT EXISTS narx_versiya (
+  id INTEGER PRIMARY KEY, mahsulot_id INTEGER NOT NULL REFERENCES narx_mahsulot(id), narx INTEGER NOT NULL CHECK (narx>=0),
+  amal_dan TEXT NOT NULL, manba TEXT NOT NULL, taklif_id INTEGER, yaratildi TEXT NOT NULL, kim INTEGER
+);
+CREATE INDEX IF NOT EXISTS ix_narx_versiya ON narx_versiya(mahsulot_id, amal_dan);
+CREATE TRIGGER IF NOT EXISTS narx_versiya_ozgarmas BEFORE UPDATE ON narx_versiya BEGIN SELECT RAISE(ABORT,'narx_tarixi_ozgarmaydi'); END;
+CREATE TRIGGER IF NOT EXISTS narx_versiya_ochirilmas BEFORE DELETE ON narx_versiya BEGIN SELECT RAISE(ABORT,'narx_tarixi_ozgarmaydi'); END;
+CREATE TABLE IF NOT EXISTS narx_taklif (
+  id INTEGER PRIMARY KEY, mahsulotlar TEXT NOT NULL, eski TEXT NOT NULL, yangi INTEGER NOT NULL CHECK (yangi>0), amal_dan TEXT NOT NULL, sabab TEXT NOT NULL,
+  kim INTEGER, yaratildi TEXT NOT NULL, holat TEXT NOT NULL DEFAULT 'kutilmoqda' CHECK (holat IN ('kutilmoqda','tasdiqlandi','rad')),
+  qaror_kim INTEGER, qaror_vaqti TEXT, qaror_izoh TEXT,
+  yangilar TEXT,                                   -- {mahsulot_id: narx}: guruhda har biriga alohida narx bo‘lsa (foizli o‘zgartirish, qaytarish)
+  qaytargan INTEGER                                -- qaysi taklifni bekor qilib, oldingi narxni tiklagan
+);
+-- Aksiya (hammaga ko‘rinadigan chegirma) va tarif (faqat sharti to‘g‘ri kelgan o‘quvchiga) bitta jadvalda: hisoblash qoidasi ham bitta
+CREATE TABLE IF NOT EXISTS narx_aksiya (
+  id INTEGER PRIMARY KEY, kod TEXT UNIQUE, nomi TEXT NOT NULL, tur TEXT NOT NULL CHECK (tur IN ('foiz','summa','narx')), qiymat INTEGER NOT NULL CHECK (qiymat>0),
+  kalitlar TEXT NOT NULL, fan_id INTEGER, boshi TEXT, oxiri TEXT, holat TEXT NOT NULL DEFAULT 'kutilmoqda' CHECK (holat IN ('kutilmoqda','tasdiqlandi','rad','toxtatildi')),
+  manba TEXT, izoh TEXT, tarixiy INTEGER NOT NULL DEFAULT 0, kim INTEGER, yaratildi TEXT NOT NULL, qaror_kim INTEGER, qaror_vaqti TEXT,
+  kimga TEXT NOT NULL DEFAULT 'hamma' CHECK (kimga IN ('hamma','birinchi_oy','keyingi_oy','yangi','eski','individual')),
+  promo TEXT, mijoz TEXT, ustuvorlik INTEGER NOT NULL DEFAULT 0, limit_soni INTEGER
+);
+CREATE UNIQUE INDEX IF NOT EXISTS ux_narx_promo ON narx_aksiya(promo) WHERE promo IS NOT NULL AND holat IN ('kutilmoqda','tasdiqlandi');
+CREATE TABLE IF NOT EXISTS narx_kuzatuv (
+  id INTEGER PRIMARY KEY, kalit TEXT NOT NULL, fan_id INTEGER, platforma TEXT NOT NULL, joy TEXT NOT NULL, narx INTEGER, eski_narx INTEGER,
+  sana TEXT, havola TEXT, faol INTEGER NOT NULL DEFAULT 1, jonli INTEGER NOT NULL DEFAULT 0, izoh TEXT, korildi TEXT NOT NULL,
+  UNIQUE(platforma, joy, kalit, fan_id)
+);
+CREATE TABLE IF NOT EXISTS narx_uzatish (
+  id INTEGER PRIMARY KEY, taklif_id INTEGER, aksiya_id INTEGER, tizim TEXT NOT NULL, holat TEXT NOT NULL CHECK (holat IN ('uzatildi','xato','qolda','bajarildi','eskirdi')),
+  natija TEXT, urinish INTEGER NOT NULL DEFAULT 1, vaqt TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS narx_sotuv (
+  entry_id INTEGER PRIMARY KEY REFERENCES journal_entries(id), mahsulot_id INTEGER, kalit TEXT NOT NULL, fan_id INTEGER, soni INTEGER NOT NULL DEFAULT 1,
+  versiya_id INTEGER, katalog_narx INTEGER, aksiya_id INTEGER, manba TEXT NOT NULL
+);
+-- Sotilgan narx o‘zgarmaydi: tuzatish faqat teskari yozuv va yangi yozuv bilan
+CREATE TRIGGER IF NOT EXISTS sotuv_narxi_ozgarmas BEFORE UPDATE OF unit_price, qty, discount, total, sold_at ON revenue_records
+WHEN NEW.unit_price<>OLD.unit_price OR NEW.qty<>OLD.qty OR NEW.discount<>OLD.discount OR NEW.total<>OLD.total OR NEW.sold_at<>OLD.sold_at
+BEGIN SELECT RAISE(ABORT,'sotuv_narxi_ozgarmaydi'); END;
+CREATE TRIGGER IF NOT EXISTS sotuv_ochirilmas BEFORE DELETE ON revenue_records BEGIN SELECT RAISE(ABORT,'sotuv_narxi_ozgarmaydi'); END;
+CREATE TRIGGER IF NOT EXISTS narx_sotuv_ozgarmas BEFORE UPDATE ON narx_sotuv BEGIN SELECT RAISE(ABORT,'sotuv_narxi_ozgarmaydi'); END;
+CREATE TRIGGER IF NOT EXISTS narx_sotuv_ochirilmas BEFORE DELETE ON narx_sotuv BEGIN SELECT RAISE(ABORT,'sotuv_narxi_ozgarmaydi'); END;
+CREATE TRIGGER IF NOT EXISTS narx_taklif_ozgarmas BEFORE UPDATE OF mahsulotlar, eski, yangi, yangilar, amal_dan ON narx_taklif BEGIN SELECT RAISE(ABORT,'narx_tarixi_ozgarmaydi'); END;
+CREATE TRIGGER IF NOT EXISTS narx_aksiya_ozgarmas BEFORE UPDATE OF tur, qiymat, kalitlar, fan_id, boshi, oxiri, kimga, promo, mijoz, ustuvorlik, limit_soni ON narx_aksiya BEGIN SELECT RAISE(ABORT,'narx_tarixi_ozgarmaydi'); END;
+-- Sotuv qaysi dalil bilan mahsulotga bog‘langani; dalili yetmaganlari savol bo‘lib turadi
+CREATE TABLE IF NOT EXISTS narx_dalil (
+  entry_id INTEGER PRIMARY KEY REFERENCES journal_entries(id), holat TEXT NOT NULL CHECK (holat IN ('boglandi','savol','javob')), daraja TEXT,
+  mijoz TEXT, telefon TEXT, qisman INTEGER NOT NULL DEFAULT 0, dalillar TEXT, savol TEXT, kim INTEGER, vaqt TEXT NOT NULL
+);
+-- Kanallardagi narx yozilgan postlar: qaysi mahsulot, qaysi narx, tahrir qilsa bo‘ladimi
+CREATE TABLE IF NOT EXISTS narx_kanal (
+  username TEXT PRIMARY KEY, nomi TEXT NOT NULL, fan_id INTEGER, tahrir INTEGER, qadalgan INTEGER, oxirgi TEXT, xato TEXT
+);
+CREATE TABLE IF NOT EXISTS narx_post (
+  id INTEGER PRIMARY KEY, kanal TEXT NOT NULL REFERENCES narx_kanal(username), xabar INTEGER NOT NULL, sana TEXT NOT NULL, matn TEXT NOT NULL, html TEXT, media TEXT,
+  tugmalar TEXT, emoji INTEGER NOT NULL DEFAULT 0, holat TEXT NOT NULL CHECK (holat IN ('faol','tarixiy','tugagan','ochirilgan')), qolda INTEGER NOT NULL DEFAULT 0, korildi TEXT NOT NULL,
+  UNIQUE(kanal, xabar)
+);
+CREATE TABLE IF NOT EXISTS narx_post_narx (
+  post_id INTEGER NOT NULL REFERENCES narx_post(id), tartib INTEGER NOT NULL, kalit TEXT NOT NULL, fan_id INTEGER, narx INTEGER NOT NULL, eski INTEGER, qator TEXT, PRIMARY KEY(post_id, tartib)
+);
+CREATE TABLE IF NOT EXISTS narx_post_tahrir (
+  id INTEGER PRIMARY KEY, post_id INTEGER NOT NULL REFERENCES narx_post(id), eski TEXT NOT NULL, yangi TEXT NOT NULL, farq TEXT NOT NULL,
+  usul TEXT NOT NULL CHECK (usul IN ('bot','qolda')), sabab TEXT, holat TEXT NOT NULL CHECK (holat IN ('taklif','tasdiqlandi','bajarildi','xato','eskirdi')),
+  kim INTEGER, vaqt TEXT NOT NULL, natija TEXT, urinish INTEGER NOT NULL DEFAULT 0
+);
+-- Bannerlar katalogdan chiziladi; tasdiqlangani amalda turadi, eskisi saqlanadi
+CREATE TABLE IF NOT EXISTS narx_banner (
+  id INTEGER PRIMARY KEY, kalit TEXT NOT NULL, fan_id INTEGER, narx INTEGER NOT NULL, eski_narx INTEGER, aksiya_id INTEGER, tavsif TEXT NOT NULL, fayl TEXT,
+  holat TEXT NOT NULL CHECK (holat IN ('kutilmoqda','amalda','eski','rad')), yaratildi TEXT NOT NULL, kim INTEGER, qaror_vaqti TEXT
 );

@@ -62,6 +62,12 @@ def navbat_xulosa(queue: list, d0: str, d1: str) -> dict:
     return out
 
 
+def hamkor_saldo(m):
+    """Bosh sahifa va Hamkorlar jadvali bitta hisobdan: + hamkorga to‘lanadi, − hamkor qarzdor."""
+    from .jadvallar import hamkorlar
+    return [[r["hamkor"], r["saldo"]] for r in hamkorlar(m)]
+
+
 def dashboard(m: Moliya, d0: str, d1: str) -> dict:
     c = m.con
     pnl = m.pnl(d0, d1, all_subjects=True)
@@ -94,12 +100,12 @@ def dashboard(m: Moliya, d0: str, d1: str) -> dict:
         "SELECT 1 FROM bank_transactions WHERE bank=? AND txn_date BETWEEN ? AND ? LIMIT 1",
         (bank, month_start, month_end)).fetchone()]
     return {"davr": [d0, d1], "daromad": pnl["revenue"], "xarajat": pnl["expenses"] + pnl["taxes"],
-            "sof_foyda": pnl["net"], "taxminiy_sof_foyda": estimated, "tasdiq_kutayotgan_summa": pending_amount, "kassalar_qoldigi": sum(x["saldo"] for x in cash), "kassalar": cash,
+            "sof_foyda": pnl["net"], "jami_sof_foyda": m.pnl("2000-01-01", "2999-12-31", all_subjects=True)["net"], "taxminiy_sof_foyda": estimated, "tasdiq_kutayotgan_summa": pending_amount, "kassalar_qoldigi": sum(x["saldo"] for x in cash), "kassalar": cash,
             "investitsiya": inv, "olinadigan_qarz": recv, "tolanadigan_qarz": pay,
             "reklama": groups.get("reklama", 0), "ai_it": groups.get("ai_it", 0), "sotuvlar_soni": sales_n,
             "faol_oquvchilar": active, "tasdiqlanmagan": pending_count, "navbat": navbat_xulosa(queue, d0, d1),
             "grafik_oylar": monthly_series(m, d1), "fanlar": by_subject(m, d0, d1),
-            "xarajat_guruhlari": groups, "hamkorlar": partners,
+            "xarajat_guruhlari": groups, "hamkorlar": partners, "hamkor_saldo": hamkor_saldo(m), "savol_guruh": c.execute("SELECT COUNT(DISTINCT COALESCE(guruh,kalit)) FROM tarix_reyestr WHERE holat='ochiq'").fetchone()[0], "savollar": c.execute("SELECT COUNT(*) FROM tarix_reyestr WHERE holat='ochiq'").fetchone()[0],
             "bugun": cash_flow(m, *period("kun")), "hafta": cash_flow(m, *period("hafta")),
             "oy": current_month,
             "cheklar_kutilmoqda": c.execute("SELECT COUNT(*) FROM receipts WHERE status IN ('loyiha','moslandi')").fetchone()[0]}
@@ -173,47 +179,77 @@ def monthly_series(m: Moliya, until: str, months: int = 12) -> list[dict]:
     return out
 
 
+def _noaniq_reklama(m: Moliya, d0, d1) -> int:
+    """Qaysi fanniki ekani aniqlanmagan reklama: fanlarga taqsimlanmaydi, alohida qatorda turadi."""
+    # Bekor yozuvi o‘z sanasida ayriladi: yopilgan oyning natijasi keyin o‘zgarmaydi
+    return m.con.execute("""SELECT COALESCE(SUM(CASE WHEN e.id=x.entry_id THEN x.amount+x.bank_fee ELSE -(x.amount+x.bank_fee) END),0) FROM expense_records x
+        JOIN journal_entries e ON e.id=x.entry_id OR e.reverses_id=x.entry_id JOIN expense_categories k ON k.id=x.category_id
+        LEFT JOIN fin_revenue_subjects mp ON mp.entry_id=x.entry_id WHERE k.group_code='reklama' AND e.status='posted'
+        AND COALESCE(x.subject_id,mp.subject_id) IS NULL AND NOT EXISTS(SELECT 1 FROM fin_xarajat_ulush u WHERE u.entry_id=x.entry_id) AND e.entry_date BETWEEN ? AND ?""", (d0, d1)).fetchone()[0]
+
+
+def _oylar(m: Moliya, d0, d1):
+    """Davr ichidagi yozuvi bor oylar: [(birinchi kun, oxirgi kun)], davr chegarasidan chiqmaydi."""
+    out = []
+    for r in m.con.execute("SELECT DISTINCT substr(entry_date,1,7) oy FROM journal_entries WHERE status='posted' AND entry_date BETWEEN ? AND ? ORDER BY 1", (d0, d1)).fetchall():
+        b = (dt.date.fromisoformat(r["oy"] + "-28") + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)
+        out.append((max(r["oy"] + "-01", d0), min(b.isoformat(), d1)))
+    return out
+
+
 def by_subject(m: Moliya, d0, d1) -> list[dict]:
     """Fanlar bo‘yicha: bevosita daromad/xarajat + umumiy xarajat ulushi (sozlamadagi usul bilan)."""
     c = m.con
     subjects = c.execute("SELECT id,name FROM subjects ORDER BY id").fetchall()
     pg = m.pnl(d0, d1, None)            # fanga bog‘lanmagan (umumiy) qatorlar
-    general = pg["expenses"] + pg["taxes"]
+    noaniq = _noaniq_reklama(m, d0, d1)
+    general = pg["expenses"] + pg["taxes"] - noaniq
     method = m.setting("umumiy_taqsimot", "yoq")   # yoq | daromad_ulushi | teng
     rows = []
     for s in [*subjects, {"id": None, "name": "Fan aniqlanmagan"}]:
         unknown = s["id"] is None
-        p = ({"revenue": pg["revenue"], "expenses": 0, "taxes": 0, "net": pg["revenue"]}
+        p = ({"revenue": pg["revenue"], "expenses": noaniq, "taxes": 0, "net": pg["revenue"] - noaniq}
              if unknown else m.pnl(d0, d1, s["id"]))
         mix = {r["t"]: r["s"] for r in c.execute(
             """SELECT COALESCE(r.product_type,'boshqa') t, SUM(r.total) s FROM revenue_records r
-               JOIN journal_entries e ON e.id=r.entry_id WHERE e.status='posted' AND r.subject_id IS ?
+               JOIN journal_entries e ON e.id=r.entry_id LEFT JOIN fin_revenue_subjects mp ON mp.entry_id=e.id WHERE e.status='posted' AND COALESCE(r.subject_id,mp.subject_id) IS ?
                AND e.reversed_by_id IS NULL AND e.entry_date BETWEEN ? AND ? GROUP BY t""", (s["id"], d0, d1))}
-        n = c.execute("SELECT COUNT(*) n FROM revenue_records r JOIN journal_entries e ON e.id=r.entry_id "
-                      "WHERE e.status='posted' AND e.reversed_by_id IS NULL AND r.subject_id IS ? AND e.entry_date BETWEEN ? AND ?",
+        n = c.execute("SELECT COUNT(*) n FROM revenue_records r JOIN journal_entries e ON e.id=r.entry_id LEFT JOIN fin_revenue_subjects mp ON mp.entry_id=e.id "
+                      "WHERE e.status='posted' AND e.reversed_by_id IS NULL AND COALESCE(r.subject_id,mp.subject_id) IS ? AND e.entry_date BETWEEN ? AND ?",
                       (s["id"], d0, d1)).fetchone()["n"]
         grp = {} if unknown else {r["g"]: r["s"] for r in c.execute(
             """SELECT COALESCE(cat.group_code,'boshqa') g, SUM(l.debit-l.credit) s FROM journal_lines l
                JOIN journal_entries e ON e.id=l.entry_id JOIN accounts a ON a.id=l.account_id
-               LEFT JOIN expense_categories cat ON cat.id=l.category_id WHERE e.status='posted' AND a.type='expense'
-               AND l.subject_id=? AND e.entry_date BETWEEN ? AND ? GROUP BY g""", (s["id"], d0, d1))}
+               LEFT JOIN expense_categories cat ON cat.id=l.category_id
+               LEFT JOIN fin_revenue_subjects mp ON mp.entry_id=COALESCE(e.reverses_id,e.id)
+               WHERE e.status='posted' AND a.type='expense' AND COALESCE(l.subject_id,mp.subject_id)=? AND e.entry_date BETWEEN ? AND ? GROUP BY g""", (s["id"], d0, d1))}
+        grp["reklama"] = noaniq if unknown else grp.get("reklama", 0) + c.execute("""SELECT COALESCE(SUM(u.amount),0) FROM fin_xarajat_ulush u JOIN journal_entries e ON e.id=u.entry_id
+            WHERE u.subject_id=? AND e.status='posted' AND e.reversed_by_id IS NULL AND e.entry_date BETWEEN ? AND ?""", (s["id"], d0, d1)).fetchone()[0]
         rows.append({"id": s["id"], "fan": s["name"], "sotuv": p["revenue"], "soni": n,
                      "kurs": mix.get("kurs", 0), "qollanma": mix.get("kitob", 0) + mix.get("qollanma", 0),
                      "mock": mix.get("mock", 0), "obuna": mix.get("obuna", 0), "bevosita_xarajat": p["expenses"],
                      "target": grp.get("reklama", 0), "oqituvchi": grp.get("oylik", 0), "soliq": p["taxes"],
                      "umumiy_ulush": 0, "sof": p["net"]})
-    eligible = [r for r in rows if r["id"] is not None]
-    if method == "teng":   # faqat davrda sotuvi bo‘lgan faol fanlar orasida teng
-        eligible = [r for r in eligible if r["sotuv"] > 0]
-    if method != "yoq" and general > 0 and eligible:
-        tot = sum(r["sotuv"] for r in eligible) or 1
-        for r in eligible:
-            share = general * r["sotuv"] // tot if method == "daromad_ulushi" else general // len(eligible)
-            r["umumiy_ulush"] = share
-            r["sof"] -= share
+    tashqari = set((m.setting("umumiy_taqsimot_tashqari") or "").split(","))    # masalan, matematika alohida yuritiladi
+    # Umumiy xarajat oyma-oy bo‘linadi: har oyning xarajati o‘sha oyda sotuvi bo‘lgan fanlarga tushadi, shuning uchun
+    # oylik taqsimotlar yig‘indisi umumiy jadvalga tiyinigacha teng. Hech qaysi fanda sotuv bo‘lmagan oy bo‘linmay qoladi.
+    if method != "yoq":
+        fan = {r["id"]: r for r in rows if r["id"] is not None and str(r["id"]) not in tashqari}
+        for a, b in _oylar(m, d0, d1):
+            g = m.pnl(a, b, None)
+            g = g["expenses"] + g["taxes"] - _noaniq_reklama(m, a, b)
+            sotuv = [(i, s) for i, s in ((i, m.pnl(a, b, i)["revenue"]) for i in fan) if s > 0]
+            if not g or not sotuv:
+                continue
+            tot, berildi = sum(s for _, s in sotuv), 0
+            for n, (i, s) in enumerate(sotuv):
+                x = g - berildi if n == len(sotuv) - 1 else g * s // tot if method == "daromad_ulushi" else g // len(sotuv)   # tiyin qoldig‘i oxirgisiga
+                berildi += x
+                fan[i]["umumiy_ulush"] += x
+                fan[i]["sof"] -= x
     shared = sum(r["umumiy_ulush"] for r in rows)
     rows.append({"id": None, "fan": "Umumiy", "sotuv": 0, "soni": 0, "kurs": 0,
-                 "qollanma": 0, "mock": 0, "obuna": 0, "bevosita_xarajat": pg["expenses"],
+                 "qollanma": 0, "mock": 0, "obuna": 0, "bevosita_xarajat": pg["expenses"] - noaniq,
                  "target": 0, "oqituvchi": 0, "soliq": pg["taxes"], "umumiy_ulush": -shared,
                  "sof": -general + shared})
     for r in rows:
@@ -236,9 +272,12 @@ def cash_flow(m: Moliya, d0, d1) -> dict:
 
 
 def partner_balances(m: Moliya) -> list[dict]:
+    """Hamkorlar saldosi. Yagona formula: jadvallar.hamkor_hisobi (kassalari bilan birga). Bu yerda musbat `bal` — hamkor qarzdor."""
+    from .jadvallar import hamkor_hisobi
     out = []
-    for p in m.con.execute("SELECT * FROM partners ORDER BY id"):
-        bal = m.balance(p["account_id"])
+    for p in m.con.execute("SELECT * FROM partners WHERE kreditor=0 ORDER BY id").fetchall():
+        h = hamkor_hisobi(m, p)
+        bal = -h["saldo"]
         cap = m.con.execute("SELECT COALESCE(SUM(amount),0) s FROM investments i JOIN journal_entries e ON e.id=i.entry_id WHERE i.partner_id=? AND e.reversed_by_id IS NULL",
                             (p["id"],)).fetchone()["s"]
         spent = m.con.execute("SELECT COALESCE(SUM(amount+bank_fee),0) s FROM expense_records x JOIN journal_entries e "
@@ -251,22 +290,18 @@ def partner_balances(m: Moliya) -> list[dict]:
         for loan in m.con.execute("""SELECT l.id,l.direction FROM loans l JOIN journal_entries e ON e.id=l.entry_id
                                      WHERE l.partner_id=? AND e.reversed_by_id IS NULL""", (p["id"],)):
             lo[loan["direction"]] = lo.get(loan["direction"], 0) + m.loan_outstanding(loan["id"])
-        paid = m.con.execute("""SELECT COALESCE(SUM(CASE WHEN c.name='Oylik' THEN x.amount ELSE 0 END),0) salary,
+        paid = m.con.execute("""SELECT COALESCE(SUM(CASE WHEN c.name='Oylik' OR c.name='O‘qituvchilar' THEN x.amount ELSE 0 END),0) salary,
                                        COALESCE(SUM(CASE WHEN c.name='Xizmat haqi' THEN x.amount ELSE 0 END),0) service
                                 FROM expense_records x JOIN journal_entries e ON e.id=x.entry_id
                                 JOIN expense_categories c ON c.id=x.category_id
                                 WHERE e.status='posted' AND e.reversed_by_id IS NULL AND x.to_whom=?""",
                              (p["name"],)).fetchone()
-        taken = m.con.execute("""SELECT COALESCE(SUM(l.debit-l.credit),0) FROM journal_lines l
-                                 JOIN journal_entries e ON e.id=l.entry_id
-                                 WHERE l.account_id=? AND e.kind IN ('qarz_berilgan','avans')
-                                 AND e.status='posted' AND e.reversed_by_id IS NULL""",
-                              (p["account_id"],)).fetchone()[0]
+        taken = h["olgan"]
         out.append({"id": p["id"], "ism": p["name"], "rol": p["role"], "investitsiya": cap,
                     "shaxsiy_xarajat": spent, "bergan_qarz": lo.get("olingan", 0), "olgan_qarz": lo.get("berilgan", 0),
                     "olgan_mablag": taken, "oylik": paid["salary"], "xizmat_haqi": paid["service"],
                     "qolgan_majburiyat": max(0, -bal), "qolgan_foyda": prof["a"] - prof["p"],
-                    "hisoblangan_foyda": prof["a"], "tolangan_foyda": prof["p"], "saldo": bal,
+                    "hisoblangan_foyda": prof["a"], "tolangan_foyda": prof["p"], "saldo": -bal,
                     "izoh": (f"{p['name']} biznesdan {som(bal)} so‘m qarzdor" if bal > 0 else
                              f"Biznes {p['name']}ga {som(-bal)} so‘m qarzdor" if bal < 0 else "Hisob teng")})
     return out
@@ -295,9 +330,9 @@ def pair_statement(m, first, second, d0=None, d1=None):
     rows = []
     run = 0
     confirmed = False
-    for row in m.con.execute("""SELECT * FROM pair_movements WHERE
+    for row in m.con.execute("""SELECT * FROM pair_movements WHERE cancelled_at IS NULL AND (
                                 (from_partner_id=? AND to_partner_id=?) OR (from_partner_id=? AND to_partner_id=?)
-                                ORDER BY entry_date,id""", (first, second, second, first)):
+                                ) ORDER BY entry_date,id""", (first, second, second, first)):
         r = dict(row)
         confirmed |= r["kind"] == "opening"
         debit = r["from_partner_id"] == first

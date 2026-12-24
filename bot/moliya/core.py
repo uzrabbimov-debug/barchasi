@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from typing import Iterable, Optional
 from zoneinfo import ZoneInfo
 
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 7
 _HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -61,6 +61,7 @@ def connect(path: str) -> sqlite3.Connection:
     con = sqlite3.connect(path, timeout=30, isolation_level=None, check_same_thread=False)
     con.row_factory = sqlite3.Row
     con.execute("PRAGMA foreign_keys = ON")
+    con.execute("PRAGMA recursive_triggers = ON")          # INSERT OR REPLACE ham o‘chirishni to‘sadigan triggerlardan o‘tsin
     con.execute("PRAGMA journal_mode = WAL")
     con.execute("PRAGMA busy_timeout = 30000")
     return con
@@ -97,6 +98,7 @@ DEFAULT_CATEGORIES = [
     ("Video montaj", "kontent"), ("Dizayn", "kontent"), ("Kontent", "kontent"), ("Bosmaxona", "kontent"),
     ("Soliq", "soliq"), ("Soliqlar", "soliq"), ("Xizmat haqi", "oylik"),
     ("Kontent tayyorlash", "kontent"), ("Bank komissiyalari", "bank"), ("Boshqa", "boshqa"), ("Bank komissiyasi", "bank"), ("Boshqa xarajatlar", "boshqa"),
+    ("Kredit foizi", "bank"), ("Kredit komissiyasi", "bank"), ("Telefon va aloqa", "boshqa"),
 ]
 
 DEFAULT_SUBJECTS = [(4, "Fizika"), (5, "Tarix"), (9, "Geografiya"), (1, "Matematika"), (7, "Biologiya"), (8, "Ona tili")]
@@ -122,9 +124,21 @@ def migrate(con: sqlite3.Connection) -> None:
             ("fin_jobs", "consecutive_failures", "INTEGER NOT NULL DEFAULT 0"),
             ("fin_jobs", "notified_at", "TEXT"),
             ("fin_jobs", "notification_claim", "TEXT"),
+            ("pair_movements", "cancelled_at", "TEXT"),
+            ("pair_movements", "cancelled_by", "INTEGER"),
+            ("pair_movements", "replaced_by", "INTEGER"),
+            ("loan_repayments", "receipt_file", "TEXT"),
+            ("loan_repayments", "purpose", "TEXT"),
+            ("cash_accounts", "partner_id", "INTEGER"),
+            ("loans", "foyda", "INTEGER NOT NULL DEFAULT 0"),           # 1 — foyda ulushidan chegiriladigan avans
+            ("partners", "kreditor", "INTEGER NOT NULL DEFAULT 0"),
+            ("loans", "pul_entry_id", "INTEGER"),                       # foyda avansi: pul kassadan hamkorga o‘tgan yozuv
         ):
             if field not in {r[1] for r in con.execute(f"PRAGMA table_info({table})")}:
                 con.execute(f"ALTER TABLE {table} ADD COLUMN {field} {declaration}")
+        # «Rufat kassasi» kabi kassalar egasiga bog‘lanadi: hamkor saldosida unga berilgan pul ko‘rinishi uchun.
+        con.execute("""UPDATE cash_accounts SET partner_id=(SELECT p.id FROM partners p WHERE cash_accounts.name=p.name||' kassasi')
+                       WHERE partner_id IS NULL AND kind='hamkor'""")
         if con.execute("INSERT OR IGNORE INTO schema_version VALUES (?,?)", (SCHEMA_VERSION, _now(),)).rowcount:
             m.audit("sxema_yangilandi", "schema_version", SCHEMA_VERSION)
     with m.tx():
@@ -154,6 +168,8 @@ class Line:
 
 
 class Moliya:
+    narx_nusxa = None             # tahrirlanayotgan sotuv: yangi yozuv uning asl katalog narxini oladi
+
     def __init__(self, con: sqlite3.Connection, actor: Optional[int] = None):
         self.con = con
         self.actor = actor
@@ -184,6 +200,11 @@ class Moliya:
         code = f"{prefix}{n + 1:03d}"
         return self.con.execute("INSERT INTO accounts(code,name,type) VALUES (?,?,?)", (code, name, typ)).lastrowid
 
+    def link_partner_cash(self):
+        """«Rufat kassasi» kabi kassalar egasiga bog‘lanadi: hamkor saldosida unga berilgan pul ko‘rinishi uchun."""
+        self.con.execute("""UPDATE cash_accounts SET partner_id=(SELECT p.id FROM partners p WHERE cash_accounts.name=p.name||' kassasi')
+                            WHERE partner_id IS NULL AND EXISTS(SELECT 1 FROM partners p WHERE cash_accounts.name=p.name||' kassasi')""")
+
     def add_cash_account(self, name: str, kind: str = "bank", purpose: str = None, opening_balance: int = 0) -> int:
         with self.tx():
             acc = self._new_account("11", f"Kassa: {name}", "asset")
@@ -192,6 +213,7 @@ class Moliya:
                 (name, kind, purpose, acc, 0)).lastrowid
             if opening_balance:
                 self.set_opening(cid, opening_balance, _today())
+            self.link_partner_cash()
             self.audit("kassa_qoshildi", "cash_accounts", cid, name=name)
             return cid
 
@@ -200,6 +222,7 @@ class Moliya:
             acc = self._new_account("13", f"Hisob-kitob: {name}", "asset")
             pid = self.con.execute("INSERT INTO partners(name,role,tg_id,account_id) VALUES (?,?,?,?)",
                                    (name, role, tg_id, acc)).lastrowid
+            self.link_partner_cash()
             self.audit("hamkor_qoshildi", "partners", pid, name=name)
             return pid
 
@@ -367,8 +390,24 @@ class Moliya:
                 raise MoliyaError("faqat_tasdiqlangan_yozuv_bekor_qilinadi")
             if e["reversed_by_id"]:
                 raise MoliyaError("allaqachon_bekor_qilingan")
-            if e["reverses_id"] or e["kind"] in ("boshlangich_qoldiq", "foyda_taqsimoti", "foyda_tolovi"):
+            if e["reverses_id"] or e["kind"] == "boshlangich_qoldiq":
                 raise MoliyaError("bu_yozuv_uchun_alohida_tuzatish_kerak")
+            if e["kind"] == "otkazma" and reason != "Tahrir" and self.con.execute(
+                    "SELECT 1 FROM loans n JOIN journal_entries j ON j.id=n.entry_id WHERE n.pul_entry_id=? AND j.reversed_by_id IS NULL", (eid,)).fetchone():
+                raise MoliyaError("avans_bilan_birga_bekor_qilinadi")
+            if e["kind"] in ("foyda_tolovi", "avans_chegirish"):
+                pay = self.con.execute("SELECT * FROM profit_payments WHERE entry_id=?", (eid,)).fetchone()
+                if not pay:
+                    raise MoliyaError("bu_yozuv_uchun_alohida_tuzatish_kerak")
+                self.con.execute("UPDATE profit_shares SET paid=paid-? WHERE id=?", (pay["amount"], pay["share_id"]))
+            if e["kind"] == "foyda_taqsimoti":
+                dist = self.con.execute("SELECT id FROM profit_distributions WHERE entry_id=? AND status='tasdiqlangan'", (eid,)).fetchone()
+                for z in self.con.execute("""SELECT p.entry_id FROM profit_payments p JOIN profit_shares s ON s.id=p.share_id JOIN journal_entries j ON j.id=p.entry_id
+                        WHERE s.distribution_id=? AND j.kind='avans_chegirish' AND j.reversed_by_id IS NULL""", (dist["id"] if dist else 0,)).fetchall():
+                    self.reverse(z["entry_id"], reason=reason)          # taqsimot bekor: chegirilgan avans yana ochiladi
+                if not dist or self.con.execute("SELECT 1 FROM profit_shares WHERE distribution_id=? AND paid>0", (dist["id"],)).fetchone():
+                    raise MoliyaError("avval_foyda_tolovini_bekor_qiling")
+                self.con.execute("UPDATE profit_distributions SET status='bekor', month=month||'#'||id WHERE id=?", (dist["id"],))
             if e["kind"] == "kirim":
                 revenue = self.con.execute("SELECT id FROM revenue_records WHERE entry_id=?", (eid,)).fetchone()
                 if revenue:
@@ -377,14 +416,14 @@ class Moliya:
                         "AND status='posted' AND reversed_by_id IS NULL AND reverses_id IS NULL",
                         (str(revenue["id"]),)).fetchall()
                     for row in recognized:
-                        self.reverse(row["id"], date=date, reason=reason)
+                        self.reverse(row["id"], reason=reason)      # har oy tan olingan qismi o‘z oyida qaytadi
             if e["kind"] == "investitsiya" and self.con.execute(
                     "SELECT 1 FROM investments WHERE entry_id=? AND returned>0", (eid,)).fetchone():
                 raise MoliyaError("qaytarimni_avval_bekor_qiling")
-            loan = self.con.execute("SELECT id,principal FROM loans WHERE entry_id=?", (eid,)).fetchone()
+            loan = self.con.execute("SELECT id,principal,pul_entry_id FROM loans WHERE entry_id=?", (eid,)).fetchone()
             if loan and self.loan_outstanding(loan["id"]) != loan["principal"]:
                 raise MoliyaError("qaytarimni_avval_bekor_qiling")
-            date = date or self._open_date(_today())
+            date = date or self._open_date(e["entry_date"])       # bekor qilish o‘sha oyning o‘zini tuzatadi
             lines = [Line(r["account_id"], debit=r["credit"], credit=r["debit"], subject_id=r["subject_id"],
                           partner_id=r["partner_id"], cash_account_id=r["cash_account_id"],
                           category_id=r["category_id"], product=r["product"], note="bekor")
@@ -397,7 +436,15 @@ class Moliya:
             self.con.execute("UPDATE investments SET returned=returned-COALESCE("
                              "(SELECT amount FROM investment_returns WHERE entry_id=?),0) "
                              "WHERE id=(SELECT investment_id FROM investment_returns WHERE entry_id=?)", (eid, eid))
+            if reason != "Tahrir":        # bank qatori yana navbatga qaytadi; qoida uni o‘zi qayta kiritmaydi (rules.py)
+                self.con.execute("UPDATE bank_transactions SET status='kutilmoqda', entry_id=NULL WHERE entry_id=?", (eid,))
             self.audit("bekor_qilindi", "journal_entries", eid, reversal=rid, reason=reason)
+            if reason != "Tahrir":
+                from .tarix import bekor_boldi, joriy
+                bekor_boldi(self, eid)
+                pul = joriy(self, loan["pul_entry_id"]) if loan and loan["pul_entry_id"] else None
+                if pul:
+                    self.reverse(pul, reason=reason)          # avans bekor: pul o‘tkazmasi ham bekor
             return rid
 
     def _open_date(self, date: str) -> str:
@@ -416,7 +463,8 @@ class Moliya:
                     customer_name: str = None, phone: str = None, tg_id: int = None, payment_type: str = None,
                     received_by: str = None, receipt_file: str = None, course_start: str = None,
                     course_end: str = None, source_key: str = None, source: str = "qolda", note: str = None,
-                    auto_post: bool = True, customer_id: int = None, subscription_id: int = None, journal_date: str = None) -> int:
+                    auto_post: bool = True, customer_id: int = None, subscription_id: int = None, journal_date: str = None,
+                    mahsulot_id: int = None, aksiya_id: int = None) -> int:
         if subject_id is None and product_name:
             from .integrations import infer_subject
             subject_id = infer_subject(product_name, {r["id"]: [r["name"].casefold()]
@@ -448,6 +496,9 @@ class Moliya:
                              (customer_id, subscription_id, self.payment_mode(payment_type, cash_account_id), eid))
             self.con.execute("UPDATE journal_entries SET payment_type=? WHERE id=?",
                              (self.payment_mode(payment_type, cash_account_id), eid))
+            if self.con.execute("SELECT 1 FROM narx_mahsulot").fetchone():      # o‘sha kungi katalog narxi sotuvga muhrlanadi
+                from .narx import sotuvni_bogla
+                sotuvni_bogla(self, eid, mahsulot_id, "tanlangan" if mahsulot_id else "avto", aksiya_id=aksiya_id)
             return eid
 
     def payment_mode(self, method, cash_id=None):
@@ -497,7 +548,7 @@ class Moliya:
                 raise MoliyaError("sotuv_topilmadi")
             refunded = self.con.execute(
                 "SELECT COALESCE(SUM(l.debit),0) s FROM journal_lines l JOIN journal_entries e ON e.id=l.entry_id "
-                "WHERE e.kind='qaytarish' AND e.status='posted' AND e.source_ref=? AND l.account_id=?",
+                "WHERE e.kind='qaytarish' AND e.status='posted' AND e.reversed_by_id IS NULL AND e.source_ref=? AND l.account_id=?",
                 (str(revenue_entry_id), self.acc("4100"))).fetchone()["s"]
             if amount <= 0 or refunded + amount > r["total"]:
                 raise MoliyaError("qaytarish_summasi_notogri")
@@ -566,12 +617,33 @@ class Moliya:
             return self._insert_entry("otkazma", date, memo or f"{a['name']} → {b['name']}", lines, idem=idem,
                                     source="qolda", bank_txn_id=bank_txn_id, status="posted" if auto_post else "draft")
 
+    def egasi_qoplash(self, cid: int, date: str, idem: str = None):
+        """Hamkorning shaxsiy kartasi UZZEHN hisobida manfiy bo‘lsa: yetmagan qismini egasi o‘z pulidan qo‘shgan.
+
+        Kassa nolga chiqadi, summa hamkor oldidagi qarzga yoziladi. Xarajat ham, daromad ham bo‘lmaydi."""
+        c = self.cash(cid)
+        if not c["partner_id"]:
+            raise MoliyaError("karta_egasi_belgilanmagan")
+        kam = -self.balance(c["account_id"], date)
+        p = self.partner(c["partner_id"])
+        if kam <= 0:            # keyin UZZEHN o‘tkazgan pul ortgan bo‘lsa, egasining oldin qo‘shgani shundan qaytadi
+            qosh = self.con.execute("SELECT COALESCE(SUM(l.debit-l.credit),0) FROM journal_lines l JOIN journal_entries e ON e.id=l.entry_id WHERE e.kind='egasi_qopladi' AND e.status='posted' "
+                                    "AND e.reversed_by_id IS NULL AND l.account_id=? AND e.entry_date<=?", (c["account_id"], date)).fetchone()[0]
+            x = min(-kam, qosh)
+            return None if x <= 0 else self._post_entry("egasi_qopladi", date, f"{p['name']} oldin qo‘shgan pul qaytdi: {c['name']}", [
+                Line(p["account_id"], debit=x, partner_id=p["id"]), Line(c["account_id"], credit=x, cash_account_id=cid)], partner_id=p["id"], idem=idem)
+        return self._post_entry("egasi_qopladi", date, f"{p['name']} o‘z pulidan qo‘shgan: {c['name']}", [
+            Line(c["account_id"], debit=kam, cash_account_id=cid), Line(p["account_id"], credit=kam, partner_id=p["id"])], partner_id=p["id"], idem=idem)
+
     # Oldi-berdi
     def loan(self, *, direction: str, partner_id: int, amount: int, cash_account_id: int, date: str,
-             purpose: str = None, due_at: str = None, kind: str = "qarz", note: str = None, idem=None, bank_txn_id=None, receipt_file=None) -> int:
+             purpose: str = None, due_at: str = None, kind: str = "qarz", note: str = None, idem=None, bank_txn_id=None, receipt_file=None,
+             foyda: bool = False) -> int:
         """berilgan: biz pul berdik (u bizdan qarzdor); olingan: biz pul oldik (biz qarzdormiz)."""
         if direction not in ("berilgan", "olingan") or amount <= 0:
             raise MoliyaError("qarz_notogri")
+        if direction == "berilgan" and self.partner(partner_id)["kreditor"]:
+            raise MoliyaError("kreditorga_alohida_tolov")
         p, c = self.partner(partner_id), self.cash(cash_account_id)
         if direction == "berilgan":
             lines = [Line(p["account_id"], debit=amount, partner_id=partner_id),
@@ -586,8 +658,120 @@ class Moliya:
                 "INSERT INTO loans(direction,partner_id,principal,purpose,issued_at,due_at,kind,entry_id,note) "
                 "VALUES (?,?,?,?,?,?,?,?,?)", (direction, partner_id, amount, purpose, date, due_at, kind, eid, note)
             ).lastrowid
-            self.con.execute("UPDATE loans SET receipt_file=? WHERE id=?", (receipt_file, lid))
+            self.con.execute("UPDATE loans SET receipt_file=?,foyda=? WHERE id=?", (receipt_file, int(foyda and direction == "berilgan"), lid))
+            if foyda and direction == "berilgan":
+                self.avans_chegir(partner_id, date)          # hisoblangan, lekin to‘lanmagan ulush bo‘lsa — darrov yopiladi
             return lid
+
+    # ───────────── foyda ulushi hisobidan avans ─────────────
+    def foyda_avanslari(self, pid: int):
+        """To‘liq chegirilmagan foyda avanslari, eskisidan boshlab: [(loan_id, qoldiq)]."""
+        q = [(r["id"], self.loan_outstanding(r["id"])) for r in self.con.execute(
+            """SELECT n.id FROM loans n JOIN journal_entries e ON e.id=n.entry_id WHERE n.partner_id=? AND n.foyda=1 AND n.direction='berilgan'
+               AND e.status='posted' AND e.reversed_by_id IS NULL
+               AND NOT EXISTS(SELECT 1 FROM tarix_reyestr t WHERE t.entry_id=e.id AND t.holat='ochiq' AND t.savol='avansmi') ORDER BY n.issued_at,n.id""", (pid,)).fetchall()]        # «avansmi?» savoliga javob berilmaguncha ulushdan ushlanmaydi
+        return [(i, o) for i, o in q if o > 0]
+
+    def avans_chegir(self, pid: int, date: str) -> int:
+        """Tasdiqlangan foyda ulushidan oldin berilgan avansni chegiradi. Pul harakati yo‘q: hamkor hisobida ulush avansni yopadi.
+
+        Avans ko‘p bo‘lsa qoldig‘i ochiq qoladi va keyingi oy ulushidan chegiriladi."""
+        jami = 0
+        with self.tx():
+            p = self.partner(pid)
+            for s in self.con.execute("""SELECT s.id,s.amount-s.paid qoldi,d.month,d.subject_id FROM profit_shares s JOIN profit_distributions d ON d.id=s.distribution_id
+                    WHERE s.partner_id=? AND d.status='tasdiqlangan' AND s.paid<s.amount ORDER BY d.month,s.id""", (pid,)).fetchall():
+                qoldi = s["qoldi"]
+                for lid, ochiq in self.foyda_avanslari(pid):
+                    x = min(qoldi, ochiq)
+                    if x <= 0:
+                        break
+                    eid = self._post_entry("avans_chegirish", self._open_date(date), f"{p['name']}: avans {s['month']} foyda ulushidan chegirildi",
+                                           [Line(p["account_id"], debit=x, partner_id=pid, subject_id=s["subject_id"]),
+                                            Line(p["account_id"], credit=x, partner_id=pid, subject_id=s["subject_id"])], partner_id=pid, source="tizim")
+                    self.con.execute("INSERT INTO loan_repayments(loan_id,amount,paid_at,entry_id,purpose) VALUES (?,?,?,?,?)",
+                                     (lid, x, date, eid, "Foyda ulushidan chegirildi"))
+                    self.con.execute("UPDATE profit_shares SET paid=paid+? WHERE id=?", (x, s["id"]))
+                    self.con.execute("INSERT INTO profit_payments(entry_id,share_id,amount) VALUES (?,?,?)", (eid, s["id"], x))
+                    qoldi -= x
+                    jami += x
+        return jami
+
+    # ───────────── kreditor: asosiy qarz, foiz, komissiya, to‘lov alohida ─────────────
+    def kredit_holati(self, pid: int) -> dict:
+        h = {"asosiy": 0, "foiz": 0, "komissiya": 0, "t_asosiy": 0, "t_foiz": 0, "t_komissiya": 0}
+        for r in self.con.execute("""SELECT n.principal FROM loans n JOIN journal_entries e ON e.id=n.entry_id WHERE n.partner_id=? AND n.direction='olingan'
+                AND e.status='posted' AND e.reversed_by_id IS NULL""", (pid,)):
+            h["asosiy"] += r["principal"]
+        for r in self.con.execute("""SELECT k.* FROM kredit_yozuv k JOIN journal_entries e ON e.id=k.entry_id WHERE k.partner_id=? AND e.status='posted'
+                AND e.reversed_by_id IS NULL""", (pid,)):
+            t = "t_" if r["tur"] == "tolov" else ""
+            for k in ("asosiy", "foiz", "komissiya"):
+                h[t + k] += r[k]
+        # Oddiy «qarzni qaytarish» bilan yozilgan to‘lov ham asosiy qarzni yopadi
+        h["t_asosiy"] += self.con.execute("""SELECT COALESCE(SUM(q.amount),0) FROM loan_repayments q JOIN loans n ON n.id=q.loan_id JOIN journal_entries e ON e.id=q.entry_id
+            WHERE n.partner_id=? AND n.direction='olingan' AND e.reversed_by_id IS NULL AND q.entry_id NOT IN (SELECT entry_id FROM kredit_yozuv)""", (pid,)).fetchone()[0]
+        for k in ("asosiy", "foiz", "komissiya"):
+            h["q_" + k] = h[k] - h["t_" + k]
+        h["qaytarilgan"] = h["t_asosiy"] + h["t_foiz"] + h["t_komissiya"]
+        h["qoldiq"] = h["q_asosiy"] + h["q_foiz"] + h["q_komissiya"]
+        return h
+
+    def _kreditor(self, pid):
+        p = self.partner(pid)
+        if not p["kreditor"]:
+            raise MoliyaError("kreditor_emas")
+        return p
+
+    def kredit_haq(self, *, partner_id: int, tur: str, amount: int, date: str, izoh: str = None, receipt_file=None, idem=None) -> int:
+        """Bank hisoblagan foiz yoki komissiya: xarajat bo‘ladi, kreditor oldidagi qarz oshadi, kassadan pul chiqmaydi."""
+        p = self._kreditor(partner_id)
+        if tur not in ("foiz", "komissiya") or amount <= 0:
+            raise MoliyaError("qarz_notogri")
+        nom = "Kredit foizi" if tur == "foiz" else "Kredit komissiyasi"
+        with self.tx():
+            eid = self._post_entry("kredit_haqi", date, f"{nom}: {p['name']}", [
+                Line(self.acc("5000"), debit=amount, category_id=self.category_id(nom)), Line(p["account_id"], credit=amount, partner_id=p["id"])],
+                partner_id=p["id"], idem=idem)
+            self.con.execute(f"INSERT INTO kredit_yozuv(entry_id,partner_id,tur,{tur},izoh,receipt_file) VALUES (?,?,?,?,?,?)", (eid, partner_id, tur, amount, izoh, receipt_file))
+            return eid
+
+    def kredit_tola(self, *, partner_id: int, cash_account_id: int, date: str, asosiy: int = 0, foiz: int = 0, komissiya: int = 0, izoh: str = None, receipt_file=None, idem=None) -> int:
+        """Bitta to‘lov qismlarga bo‘lib yoziladi; har qism o‘z qoldig‘idan oshmaydi."""
+        p, c = self._kreditor(partner_id), self.cash(cash_account_id)
+        with self.tx():
+            h = self.kredit_holati(partner_id)
+            if min(asosiy, foiz, komissiya) < 0 or not (asosiy + foiz + komissiya):
+                raise MoliyaError("qarz_notogri")
+            if asosiy > h["q_asosiy"] or foiz > h["q_foiz"] or komissiya > h["q_komissiya"]:
+                raise MoliyaError("qaytarish_qoldiqdan_kop")
+            jami = asosiy + foiz + komissiya
+            eid = self._post_entry("qarz_qaytarish", date, f"Kreditorga to‘lov: {p['name']}", [
+                Line(p["account_id"], debit=jami, partner_id=p["id"]), Line(c["account_id"], credit=jami, cash_account_id=cash_account_id)], partner_id=p["id"], idem=idem)
+            self.con.execute("INSERT INTO kredit_yozuv(entry_id,partner_id,tur,asosiy,foiz,komissiya,izoh,receipt_file) VALUES (?,?,'tolov',?,?,?,?,?)",
+                             (eid, partner_id, asosiy, foiz, komissiya, izoh, receipt_file))
+            qoldi = asosiy
+            for r in self.con.execute("""SELECT n.id FROM loans n JOIN journal_entries e ON e.id=n.entry_id WHERE n.partner_id=? AND n.direction='olingan'
+                    AND e.status='posted' AND e.reversed_by_id IS NULL ORDER BY n.issued_at,n.id""", (partner_id,)).fetchall():
+                x = min(qoldi, self.loan_outstanding(r["id"]))
+                if x > 0:
+                    self.con.execute("INSERT INTO loan_repayments(loan_id,amount,paid_at,entry_id,purpose) VALUES (?,?,?,?,?)", (r["id"], x, date, eid, izoh))
+                    qoldi -= x
+            return eid
+
+    def ozidan_investitsiya(self, *, partner_id: int, amount: int, date: str, purpose: str = None) -> int:
+        """Hamkorning biznesga kiritgan, qaytarilmagan puli uning roziligi bilan investitsiyaga aylanadi: qarz kamayadi, kapital oshadi, pul harakati yo‘q."""
+        with self.tx():
+            p = self.partner(partner_id)
+            if amount <= 0 or amount > self.qaytarsa_boladi(p):
+                raise MoliyaError("qaytariladigan_summa_majburiyatdan_kop")
+            k = self.con.execute("SELECT id FROM cash_accounts WHERE partner_id=? ORDER BY kind='bank' DESC,id", (partner_id,)).fetchone()
+            if not k:
+                raise MoliyaError("kassa_topilmadi")
+            eid = self._post_entry("investitsiya", date, f"Investitsiyaga aylantirildi: {p['name']}", [
+                Line(p["account_id"], debit=amount, partner_id=partner_id), Line(self.acc("3000"), credit=amount, partner_id=partner_id)], partner_id=partner_id)
+            return self.con.execute("""INSERT INTO investments(partner_id,invested_at,amount,currency,cash_account_id,purpose,kind,entry_id,project)
+                VALUES (?,?,?,'UZS',?,?,'kapital',?,'balansdan')""", (partner_id, date, amount, k["id"], purpose or "Biznesga sarflagan o‘z puli", eid)).lastrowid
 
     def loan_outstanding(self, loan_id: int) -> int:
         r = self.con.execute(
@@ -598,7 +782,8 @@ class Moliya:
             raise MoliyaError("qarz_topilmadi")
         return r["o"]
 
-    def repay_loan(self, *, loan_id: int, amount: int, cash_account_id: int, date: str) -> int:
+    def repay_loan(self, *, loan_id: int, amount: int, cash_account_id: int, date: str, purpose: str = None,
+                   receipt_file: str = None) -> int:
         with self.tx():
             ln = self.con.execute("SELECT * FROM loans WHERE id=?", (loan_id,)).fetchone()
             if not ln:
@@ -612,18 +797,42 @@ class Moliya:
             else:                                # biz qaytaramiz
                 lines = [Line(p["account_id"], debit=amount, partner_id=p["id"]),
                          Line(c["account_id"], credit=amount, cash_account_id=cash_account_id)]
-            eid = self._post_entry("qarz_qaytarish", date, f"Qarz qaytarildi: {p['name']}", lines,
+            eid = self._post_entry("qarz_qaytarish", date, purpose or f"Qarz qaytarildi: {p['name']}", lines,
                                    partner_id=p["id"])
-            self.con.execute("INSERT INTO loan_repayments(loan_id,amount,paid_at,entry_id) VALUES (?,?,?,?)",
-                             (loan_id, amount, date, eid))
+            self.con.execute("INSERT INTO loan_repayments(loan_id,amount,paid_at,entry_id,purpose,receipt_file) VALUES (?,?,?,?,?,?)",
+                             (loan_id, amount, date, eid, purpose, receipt_file))
             return eid
+
+    def qaytarsa_boladi(self, p) -> int:
+        """Hamkorga xarajati uchun qaytarish (yoki investitsiyaga aylantirish) mumkin bo‘lgan summa.
+
+        Uning barcha kassalari bilan birga hisoblangan saldosi, to‘lanmagan foyda ulushisiz: ulush alohida to‘lanadi."""
+        from .jadvallar import hamkor_hisobi
+        if p["kreditor"]:
+            raise MoliyaError("kreditorga_alohida_tolov")
+        h = hamkor_hisobi(self, p)
+        return max(0, h["saldo"] - (h["hisoblangan"] - h["tolangan"]))
+
+    def foyda_avansi(self, *, partner_id: int, amount: int, cash_account_id: int, date: str, purpose=None, note=None, receipt_file=None) -> int:
+        """Hamkorga foyda ulushi hisobidan avans: pul o‘tkazmasi va avans bitta amal, birga bekor qilinadi."""
+        from .tarix import _hamkor_kassasi
+        p = self.partner(partner_id)
+        if p["kreditor"]:
+            raise MoliyaError("kreditorga_alohida_tolov")
+        with self.tx():
+            hk, pul = _hamkor_kassasi(self, partner_id), None
+            if cash_account_id != hk:
+                pul = self.transfer(from_cash=cash_account_id, to_cash=hk, amount=amount, date=date, memo=f"{p['name']}: {purpose or 'foydadan avans'}")
+            lid = self.loan(direction="berilgan", partner_id=partner_id, amount=amount, cash_account_id=hk, date=date, purpose=purpose or "Foydadan avans", kind="avans", note=note, receipt_file=receipt_file, foyda=True)
+            self.con.execute("UPDATE loans SET pul_entry_id=? WHERE id=?", (pul, lid))
+            return lid
 
     def reimburse_partner(self, *, partner_id: int, amount: int, cash_account_id: int, date: str,
                           memo: str = None) -> int:
         """Hamkor biznes uchun o‘z pulidan to‘lagan xarajatni qaytarish (xarajat takrorlanmaydi)."""
         p, c = self.partner(partner_id), self.cash(cash_account_id)
         with self.tx():
-            owed = -self.partner_balance(partner_id)
+            owed = self.qaytarsa_boladi(p)
             if amount <= 0 or amount > owed:
                 raise MoliyaError("qaytariladigan_summa_majburiyatdan_kop")
             return self._post_entry("hamkor_qoplash", date, memo or f"{p['name']}ga qoplandi",
@@ -651,13 +860,15 @@ class Moliya:
                 (partner_id, date, amount, currency, orig_amount, cash_account_id, purpose, subject_id, kind, note,
                  eid, project, receipt_file, agreement_file)).lastrowid
 
-    def return_investment(self, investment_id, amount, date):
+    def return_investment(self, investment_id, amount, date, cash_account_id=None):
         with self.tx():
             r = self.con.execute("""SELECT i.* FROM investments i JOIN journal_entries e ON e.id=i.entry_id
                                     WHERE i.id=? AND e.reversed_by_id IS NULL""", (investment_id,)).fetchone()
             if not r or amount <= 0 or amount > r["amount"] - r["returned"]:
                 raise MoliyaError("qaytarish_qoldiqdan_kop")
-            cash = self.cash(r["cash_account_id"])
+            if r["project"] == "balansdan" and not cash_account_id:      # aylantirilgan pul hech qaysi kassaga tushmagan
+                raise MoliyaError("kassa_id_kerak")
+            cash = self.cash(cash_account_id or r["cash_account_id"])
             eid = self._post_entry("investitsiya_qaytarish", date, "Investitsiya qaytarildi",
                                    [Line(self.acc("3000" if r["kind"] == "kapital" else "2200"),
                                          debit=amount, partner_id=r["partner_id"]),
@@ -677,7 +888,7 @@ class Moliya:
             raise MoliyaError("oldi_berdi_notogri")
         with self.tx():
             if kind == "opening" and self.con.execute(
-                    """SELECT 1 FROM pair_movements WHERE kind='opening' AND
+                    """SELECT 1 FROM pair_movements WHERE kind='opening' AND cancelled_at IS NULL AND
                        ((from_partner_id=? AND to_partner_id=?) OR (from_partner_id=? AND to_partner_id=?))""",
                     (sender, receiver, receiver, sender)).fetchone():
                 raise MoliyaError("juftlik_qoldigi_belgilangan")
@@ -685,6 +896,26 @@ class Moliya:
                                       kind,purpose,receipt_file,note) VALUES (?,?,?,?,?,?,?,?)""",
                                    (sender, receiver, date, amount, kind, purpose, receipt, note)).lastrowid
             self.audit("juftlik_harakati", "pair_movements", rid, kind=kind)
+            return rid
+
+    def cancel_pair_movement(self, movement_id, reason="", replacement=None):
+        """Yozuv o‘chirilmaydi: bekor belgisi qo‘yiladi va saldodan chiqadi, tarixda qoladi."""
+        with self.tx():
+            cur = self.con.execute("UPDATE pair_movements SET cancelled_at=?,cancelled_by=?,replaced_by=? "
+                                   "WHERE id=? AND cancelled_at IS NULL", (_now(), self.actor, replacement, movement_id))
+            if cur.rowcount != 1:
+                raise MoliyaError("yozuv_topilmadi")
+            self.audit("juftlik_bekor", "pair_movements", movement_id, reason=reason, replacement=replacement)
+
+    def edit_pair_movement(self, movement_id, **new):
+        with self.tx():
+            old = self.con.execute("SELECT * FROM pair_movements WHERE id=? AND cancelled_at IS NULL", (movement_id,)).fetchone()
+            if not old:
+                raise MoliyaError("yozuv_topilmadi")
+            self.cancel_pair_movement(movement_id, "Tahrir")
+            rid = self.add_pair_movement(new["sender"], new["receiver"], new["amount"], new["date"],
+                                         new.get("kind") or old["kind"], new.get("purpose"), new.get("receipt"), new.get("note"))
+            self.con.execute("UPDATE pair_movements SET replaced_by=? WHERE id=?", (rid, movement_id))
             return rid
 
     def edit_profit_rule(self, rule_id, percent_bp, valid_from):
@@ -755,6 +986,8 @@ class Moliya:
                 WHEN 'qaytarish' THEN CAST(original.source_ref AS INTEGER)
                 ELSE original.id END)) IS ?"""
             args.append(subject_id)
+        if not all_subjects:            # fanlarga bo‘lib berilgan xarajat o‘z ulushlari bilan hisoblanadi
+            cond += " AND NOT EXISTS(SELECT 1 FROM fin_xarajat_ulush u WHERE u.entry_id=original.id AND a.type='expense')"
         q = f"""SELECT a.code, a.type, COALESCE(SUM(l.credit-l.debit),0) s FROM journal_lines l
                 JOIN journal_entries e ON e.id=l.entry_id JOIN accounts a ON a.id=l.account_id
                 JOIN journal_entries original ON original.id=COALESCE(e.reverses_id,e.id)
@@ -764,6 +997,10 @@ class Moliya:
         revenue = sum(r["s"] for r in rows if r["type"] == "revenue")
         tax = -sum(r["s"] for r in rows if r["code"] == "5900")
         expenses = -sum(r["s"] for r in rows if r["type"] == "expense" and r["code"] != "5900")
+        if not all_subjects:
+            expenses += self.con.execute("""SELECT COALESCE(SUM(CASE WHEN e.id=u.entry_id THEN u.amount ELSE -u.amount END),0) FROM fin_xarajat_ulush u
+                JOIN journal_entries e ON e.id=u.entry_id OR e.reverses_id=u.entry_id
+                WHERE u.subject_id IS ? AND e.status='posted' AND e.entry_date BETWEEN ? AND ?""", (subject_id, date_from, date_to)).fetchone()[0]
         return {"revenue": revenue, "expenses": expenses, "taxes": tax, "net": revenue - expenses - tax}
 
     def compute_distribution(self, month: str, subject_id: Optional[int]) -> int:
@@ -773,6 +1010,9 @@ class Moliya:
         rules = self.con.execute("""SELECT * FROM profit_rules WHERE subject_id IS ? AND status='tasdiqlangan'
                                     AND valid_from<=? AND (valid_to IS NULL OR valid_to>?)""",
                                  (subject_id, d1, d1)).fetchall()
+        if not rules and subject_id is not None:      # fanga alohida ulush belgilanmagan bo‘lsa — umumiy ulush
+            rules = self.con.execute("""SELECT * FROM profit_rules WHERE subject_id IS NULL AND status='tasdiqlangan'
+                                        AND valid_from<=? AND (valid_to IS NULL OR valid_to>?)""", (d1, d1)).fetchall()
         if not rules:
             raise MoliyaError("tasdiqlangan_ulush_qoidasi_yoq")
         total_bp = sum(r["percent_bp"] for r in rules)
@@ -809,6 +1049,12 @@ class Moliya:
     def approve_distribution(self, did: int, date: str) -> int:
         with self.tx():
             d = self.con.execute("SELECT * FROM profit_distributions WHERE id=?", (did,)).fetchone()
+            if d and d["status"] == "hisoblangan":
+                from .reports import by_subject
+                oxir = ((dt.date.fromisoformat(d["month"] + "-28") + dt.timedelta(days=4)).replace(day=1) - dt.timedelta(days=1)).isoformat()
+                hozir = next((r["sof"] for r in by_subject(self, d["month"] + "-01", oxir) if r["id"] == d["subject_id"]), None)
+                if hozir != d["net_profit"]:
+                    raise MoliyaError("foyda_ozgargan_qayta_hisoblang")
             cur = self.con.execute("UPDATE profit_distributions SET status='tasdiqlangan', approved_by=?, "
                                    "approved_at=? WHERE id=? AND status='hisoblangan'", (self.actor, _now(), did))
             if cur.rowcount != 1:
@@ -826,6 +1072,8 @@ class Moliya:
                                    idem=f"dist:{did}", source="tizim", subject_id=d["subject_id"])
             self.con.execute("UPDATE profit_distributions SET entry_id=? WHERE id=?", (eid, did))
             self.audit("taqsimot_tasdiqlandi", "profit_distributions", did, entry_id=eid)
+            for s in shares:
+                self.avans_chegir(s["partner_id"], date)
             return eid
 
     def pay_profit(self, *, share_id: int, amount: int, cash_account_id: int, date: str) -> int:
@@ -835,6 +1083,9 @@ class Moliya:
                                  "ON d.id=s.distribution_id WHERE s.id=?", (share_id,)).fetchone()
             if not s or s["ds"] != "tasdiqlangan":
                 raise MoliyaError("taqsimot_tasdiqlanmagan")
+            if self.foyda_avanslari(s["partner_id"]):           # ochiq avans bor ekan, naqd to‘lanmaydi: avval chegiriladi
+                self.avans_chegir(s["partner_id"], date)
+                s = self.con.execute("SELECT s.*, 'tasdiqlangan' ds FROM profit_shares s WHERE s.id=?", (share_id,)).fetchone()
             if amount <= 0 or s["paid"] + amount > s["amount"]:
                 raise MoliyaError("tolov_ulushdan_kop")
             p, c = self.partner(s["partner_id"]), self.cash(cash_account_id)
@@ -843,6 +1094,7 @@ class Moliya:
                                     Line(c["account_id"], credit=amount, cash_account_id=cash_account_id)],
                                    partner_id=p["id"])
             self.con.execute("UPDATE profit_shares SET paid=paid+? WHERE id=?", (amount, share_id))
+            self.con.execute("INSERT INTO profit_payments(entry_id,share_id,amount) VALUES (?,?,?)", (eid, share_id, amount))
             return eid
 
     # ───────────── davrlar ─────────────
@@ -892,7 +1144,10 @@ class Moliya:
         out = []
         for c in self.con.execute("SELECT * FROM cash_accounts ORDER BY id"):
             q = """WITH movement AS (
-                   SELECT l.debit,l.credit,COALESCE(original.kind,e.kind) kind FROM journal_lines l
+                   -- bekor yozuv asl harakatni kamaytiradi: +100 va uning bekori «kirim 0» bo‘ladi, «kirim 100, chiqim 100» emas
+                   SELECT CASE WHEN e.reverses_id IS NULL THEN l.debit ELSE -l.credit END debit,
+                          CASE WHEN e.reverses_id IS NULL THEN l.credit ELSE -l.debit END credit,
+                          COALESCE(original.kind,e.kind) kind FROM journal_lines l
                    JOIN journal_entries e ON e.id=l.entry_id LEFT JOIN journal_entries original ON original.id=e.reverses_id
                    WHERE e.status='posted' AND l.account_id=? AND (? IS NULL OR e.entry_date>=?)
                    AND (? IS NULL OR e.entry_date<=?))
@@ -901,6 +1156,17 @@ class Moliya:
                           COALESCE(SUM(CASE WHEN kind='otkazma' THEN debit-credit END),0) ichki
                    FROM movement"""
             r = self.con.execute(q, (c["account_id"], d0, d0, d1, d1)).fetchone()
+            r = dict(r)
+            # O‘tkazma komissiyasi ichki harakat emas, xarajat: jami «Ichki o‘tkazma» doim nolga teng bo‘ladi.
+            fee = self.con.execute("""SELECT COALESCE(SUM(x.debit-x.credit),0) s FROM journal_lines x JOIN accounts a ON a.id=x.account_id
+                JOIN journal_entries e ON e.id=x.entry_id LEFT JOIN journal_entries o ON o.id=e.reverses_id
+                WHERE a.type='expense' AND e.status='posted' AND COALESCE(o.kind,e.kind)='otkazma'
+                AND (? IS NULL OR e.entry_date>=?) AND (? IS NULL OR e.entry_date<=?)
+                AND EXISTS(SELECT 1 FROM journal_lines l WHERE l.entry_id=e.id AND l.account_id=?
+                           AND CASE WHEN e.reverses_id IS NULL THEN l.credit ELSE l.debit END>0)""",
+                (d0, d0, d1, d1, c["account_id"])).fetchone()["s"]
+            r["chiqim"] += fee
+            r["ichki"] += fee
             bal = self.balance(c["account_id"], d1)
             opening = c["opening_balance"]
             if d0:

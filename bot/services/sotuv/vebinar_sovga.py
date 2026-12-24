@@ -89,7 +89,9 @@ def _yozilish_tugma() -> list[InlineKeyboardButton]:
 
 def _narx_matn(c: dict) -> str:
     fan = next(k for k, v in SOVGA.items() if v is c)
-    return (f"🚀 Intensiv — <b>219 000 so‘m</b>, {SANA[fan]} kuni 23:59 gacha (keyin 399 000 so‘m).\n"
+    from bot.services import narxlar as _N                  # vebinar narxi tugagan: amaldagi katalog narxi aytiladi
+    n = _N.hammasi().get(f"kurs_intensiv_{fan}")
+    return ((f"🚀 Intensiv — <b>{n:,} so‘m</b>.\n".replace(",", " ") if n else f"🎓 Oylik kurs — <b>{_N.som('kurs_oy', fan)} so‘m</b>.\n") +
             f"Yozilish: @{ADMIN} ga «Intensiv» deb yozing — admin tartibini aytadi.")
 
 

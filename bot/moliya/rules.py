@@ -215,6 +215,14 @@ def _pair_candidates(rows, pattern):
     return candidates
 
 
+def bekor_qilingan(m, t):
+    """Odam bekor qilgan bank yozuvini qoida o‘zi qayta kiritmaydi — qaror odamda qoladi."""
+    fp = t["fingerprint"]
+    return m.con.execute("""SELECT 1 FROM journal_entries e WHERE e.reversed_by_id IS NOT NULL
+        AND (e.bank_txn_id=? OR e.idempotency_key IN (?,?,?)) AND NOT EXISTS(SELECT 1 FROM audit_log a WHERE a.action='yozuv_tahrirlandi'
+        AND a.entity='journal_entries' AND a.entity_id=e.id)""", (t["id"], "rule:" + fp, "bank:" + fp, "transfer-rule:" + fp)).fetchone()
+
+
 def apply_rules(m):
     with m.tx():
         seed_rules(m)
@@ -223,7 +231,7 @@ def apply_rules(m):
                       for tid in json.loads(r[0])}
         rows = [t for t in m.con.execute("""SELECT * FROM bank_transactions
             WHERE status IN ('kutilmoqda','moslandi') ORDER BY txn_date,id""")
-                if t["id"] not in suppressed and business_card(t) and m.cash(t["cash_account_id"])["name"] == t["bank"]]
+                if t["id"] not in suppressed and not bekor_qilingan(m, t) and business_card(t) and m.cash(t["cash_account_id"])["name"] == t["bank"]]
         used = set()
         counts = defaultdict(int)
         for rule in rules:

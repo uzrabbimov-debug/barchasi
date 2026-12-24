@@ -77,7 +77,7 @@ _SINF_T = [("t6", "6-sinf · Qadimgi dunyo tarixi")] + [
     for k, n in (("u", "O'zbekiston tarixi"), ("j", "Jahon tarixi"))]
 
 BOSHLANGICH = {
-    "narx": 29000,
+    "narx": 29000,          # qattiq-narx: ruxsat, ishlatilmaydi: narx yagona fayldan olinadi
     "karta": "",
     "fanlar": {
         "fizika": {
@@ -166,21 +166,23 @@ def kitob(kod: str, bid: str) -> Optional[dict]:
     return next((k for k in f["kitoblar"] if k["id"] == bid), None)
 
 
-def narx() -> int:
-    return int(katalog().get("narx") or 29000)
+def narx(kod=None, bid=None) -> int:
+    """Bitta kitob narxi: yagona narx faylidan. Attestatsiya to'plami (fx3) o'z narxida."""
+    from bot.services import narxlar as _N
+    return _N.get("teacher_book") if bid == "fx3" else _N.get("kitob", kod)
 
 
 TOPLAM_CHEGIRMA = 50_000   # 18.11.2026: to'liq to'plam = kitoblar soni × narx − 50 000
 
 
-def jami(kod: str, n: int) -> int:
-    """n ta kitob narxi. Fanning HAMMA kitobi olinsa — 50 000 so'm chegirma."""
-    f = fan(kod) or {}
-    s = n * narx()
-    # Chegirma faqat 6+ kitobli to'plamga (fizika 3 kitob bilan chegirmasiz qoladi)
-    if n >= 6 and n == len(f.get("kitoblar") or []):
-        s -= TOPLAM_CHEGIRMA
-    return s
+def jami(kod: str, n: int, ids=None) -> int:
+    """Tanlangan kitoblar summasi. Fanning HAMMA kitobi olinsa — katalogda tasdiqlangan to'plam narxi."""
+    hamma = [k["id"] for k in (fan(kod) or {}).get("kitoblar") or []]
+    if n > 1 and n == len(hamma):
+        from bot.services import narxlar as _N
+        s = sum(narx(kod, k) for k in hamma)
+        return int(_N.hammasi().get(f"toplam_{kod}") or (s - TOPLAM_CHEGIRMA if n >= 6 else s))
+    return sum(narx(kod, k) for k in ids) if ids else n * narx(kod)
 
 
 def pul(son: int) -> str:
@@ -333,7 +335,9 @@ def kirish_matn(kod: str) -> str:
     satr = "\n".join(f"• {_h(t)}" for t in f.get("tavsif", []))
     m = (f"{f['emoji']} <b>{_h(f['nom'])} · UZZEHN premium qo'llanmalari</b>\n\n"
          f"{satr}\n\n"
-         f"💰 Har bir kitob — <b>{pul(narx())}</b>\n")
+         f"💰 Har bir kitob — <b>{pul(narx(kod))}</b>\n")
+    if any(k["id"] == "fx3" for k in f["kitoblar"]) and narx(kod, "fx3") != narx(kod):
+        m += f"📗 Attestatsiya to'plami — <b>{pul(narx(kod, 'fx3'))}</b>\n"
     if n > 1:
         m += f"📦 To'liq to'plam ({n} ta kitob) — <b>{pul(jami(kod, n))}</b>\n"
     m += ("\nAvval namunani ko'ring, keyin kerakli kitobni tanlang. To'lov kartaga "
@@ -349,7 +353,7 @@ def tanlov_kb(kod: str, tanlov: list[str]) -> InlineKeyboardMarkup:
         belgi = "✅" if k["id"] in tanlov else "▫️"
         q.append([KB(text=f"{belgi} {k['nom']}", callback_data=f"ql:t:{kod}:{k['id']}")])
     if tanlov:
-        _davom = [KB(text=f"➡️ Davom etish · {len(tanlov)} ta · {pul(jami(kod, len(tanlov)))}",
+        _davom = [KB(text=f"➡️ Davom etish · {len(tanlov)} ta · {pul(jami(kod, len(tanlov), tanlov))}",
                      callback_data=f"ql:davom:{kod}")]
         q.insert(0, _davom)
         q.append(list(_davom))
@@ -483,7 +487,7 @@ async def cb_namuna_bir(callback: CallbackQuery):
 
 async def _namuna_yubor(message: Message, kod: str, k: dict) -> None:
     kb = InlineKeyboardMarkup(inline_keyboard=[
-        [KB(text=f"🛒 Shu kitobni olish · {pul(narx())}", callback_data=f"ql:bir:{kod}:{k['id']}")],
+        [KB(text=f"🛒 Shu kitobni olish · {pul(narx(kod, k['id']))}", callback_data=f"ql:bir:{kod}:{k['id']}")],
         [KB(text="📚 Barcha kitoblar", callback_data=f"ql:tan:{kod}")],
     ])
     try:
@@ -503,7 +507,7 @@ async def _namuna_yubor(message: Message, kod: str, k: dict) -> None:
 
 async def _tanlov_korsat(callback: CallbackQuery, kod: str, tanlov: list[str]) -> None:
     matn = (f"🛒 <b>{_h(fan(kod)['nom'])} qo'llanmalari</b>\n\n"
-            f"Kerakli kitoblarni belgilang. Har biri — {pul(narx())}.")
+            f"Kerakli kitoblarni belgilang. Har biri — {pul(narx(kod))}.")
     try:
         await callback.message.edit_text(matn, reply_markup=tanlov_kb(kod, tanlov))
     except Exception:
@@ -586,7 +590,7 @@ async def _buyurtma_och(callback: CallbackQuery, state: FSMContext, session, use
                  "INSERT INTO qollanma_buyurtma (tg_id, user_id, ism, username, fan, kitoblar, summa, manba) "
                  "VALUES (:t, :u, :i, :n, :f, :k, :s, :m)",
                  t=tg.id, u=getattr(user, "id", None), i=(tg.full_name or "")[:120],
-                 n=(tg.username or "")[:64], f=kod, k=json.dumps(ids), s=jami(kod, len(ids)), m=manba)
+                 n=(tg.username or "")[:64], f=kod, k=json.dumps(ids), s=jami(kod, len(ids), ids), m=manba)
     await session.commit()
     bid = r.lastrowid
     b = await buyurtma(session, bid)
@@ -1097,7 +1101,7 @@ async def _kitoblarni_yubor(bot: Bot, b: dict, qayta: bool = False) -> list[str]
         await bot.send_message(
             b["tg_id"],
             f"📚 {_h(f['nom'])} bo'yicha yana <b>{len(qolgan)} ta</b> kitob bor — "
-            f"{pul(len(qolgan) * narx())}. Kerak bo'lsa, istalgan payt shu yerdan olasiz.",
+            f"{pul(sum(narx(b['fan'], k['id']) for k in qolgan))}. Kerak bo'lsa, istalgan payt shu yerdan olasiz.",
             reply_markup=InlineKeyboardMarkup(inline_keyboard=[
                 [KB(text="🛒 Qolgan kitoblarni ko'rish", callback_data=f"ql:tan:{b['fan']}")]]))
     else:

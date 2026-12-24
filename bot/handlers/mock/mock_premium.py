@@ -46,6 +46,12 @@ from bot.services import mock_variant
 from bot.services.oquv.test_engine import is_premium
 
 log = logging.getLogger(__name__)
+
+def _bp_narx() -> str:
+    from bot.services import narxlar as _N
+    return _N.som("bot_premium_birinchi_oy")
+
+
 router = Router()
 
 # Ochiq savol javobi uzunligi — formulaga yetadi, spam'ga yetmaydi
@@ -1876,7 +1882,7 @@ async def _natija_korsat(message: Message, session, user: User, urinish, mock, n
             "• xato sababi — bilmaslikmi, shoshilishmi, vaqtmi\n"
             "• shaxsiy tayyorgarlik rejasi va xatolar bo'yicha test\n"
         )
-        qatorlar.append([InlineKeyboardButton(text="💎 Premium olish — 39 000 so'm",
+        qatorlar.append([InlineKeyboardButton(text=f"💎 Premium olish — {_bp_narx()} so'm",
                                               callback_data="bp:start")])
     else:
         qatorlar += [
@@ -2046,9 +2052,9 @@ async def cb_natija_bolim(callback: CallbackQuery, session, user: User):
         await callback.answer()
         await callback.message.answer(
             "🔒 <b>To'liq tahlil — Bot Premium ichida</b>\n"
-            "Bo'lim kesimi, vaqt tahlili, xato sababi va shaxsiy reja. Birinchi oy — 39 000 so'm.",
+            f"Bo'lim kesimi, vaqt tahlili, xato sababi va shaxsiy reja. Birinchi oy — {_bp_narx()} so'm.",
             reply_markup=InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(
-                text="💎 Premium olish — 39 000 so'm", callback_data="bp:start")]]))
+                text=f"💎 Premium olish — {_bp_narx()} so'm", callback_data="bp:start")]]))
         return
 
     qoshimcha: list = []

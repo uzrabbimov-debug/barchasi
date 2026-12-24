@@ -522,7 +522,7 @@ def qolda_kiritilgan(m: Moliya, t, kind: str, subject_id: int = None) -> Optiona
     r = m.con.execute(
         f"""SELECT e.id FROM {jadval} x JOIN journal_entries e ON e.id=x.entry_id
             WHERE e.status='posted' AND e.reversed_by_id IS NULL AND x.{ustun}=? AND x.cash_account_id=?
-              AND e.source IN ('telegram','bot_tolov','bot_sotuv','bot_qollanma')
+              AND e.source IN ('telegram','qolda','bot_tolov','bot_sotuv','bot_qollanma')
               AND ABS(julianday(substr(x.{sana},1,10))-julianday(?))<=3
               AND NOT EXISTS (SELECT 1 FROM bank_transactions b WHERE b.entry_id=e.id)
             ORDER BY (x.subject_id IS NOT ?), ABS(julianday(substr(x.{sana},1,10))-julianday(?)), e.id LIMIT 1""",
@@ -560,7 +560,7 @@ def approve_bank_txn(m: Moliya, txn_id: int, kind: str, *, category: str = None,
         if m.con.execute("SELECT 1 FROM journal_entries WHERE idempotency_key=?", (idem,)).fetchone():
             idem += ":" + str(m.con.execute("SELECT COALESCE(MAX(id),0) FROM journal_entries").fetchone()[0])
         amt = abs(t["amount"])
-        day = m._open_date(t["txn_date"])
+        day = m._open_date((json.loads(t["raw"] or "{}").get("haqiqiy_sana") or t["txn_date"])[:10])      # bank o‘tkazgan kun emas, to‘langan kun
         cash = t["cash_account_id"]
         if not cash:
             raise MoliyaError("bank_kassasi_belgilanmagan")

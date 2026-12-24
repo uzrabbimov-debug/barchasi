@@ -1863,7 +1863,7 @@ async def cb_start_test(callback: CallbackQuery, state: FSMContext, session, use
                     f"Bugun {DAILY_FREE_LIMIT} ta testni yakunladingiz — "
                     "ertaga yana ochiladi."),
                 reply_markup=InlineKeyboardMarkup(inline_keyboard=[
-                    [InlineKeyboardButton(text="💎 Bot Premium — birinchi oy 39 000", callback_data="bp:start")],
+                    [InlineKeyboardButton(text="💎 Bot Premium — birinchi oy " + __import__("bot.services.narxlar", fromlist=["som"]).som("bot_premium_birinchi_oy"), callback_data="bp:start")],
                     [InlineKeyboardButton(text="🎓 Kurs haqida", callback_data="course:info")],
                 ]),
             )

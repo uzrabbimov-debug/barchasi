@@ -375,8 +375,9 @@ async def q_muddat_sana(message: Message, state: FSMContext, session):
 async def _summa_sora(nishon, state: FSMContext, session):
     d = await state.get_data()
     t = await O.tarif_top(session, d.get("tarif_id"))
-    narx = (t.price if t else 0) or 199000
-    tez = sorted({int(narx), 299000, 399000})
+    from bot.services import narxlar as _N
+    narx = (t.price if t else 0) or _N.get("kurs_oy")
+    tez = sorted({int(narx), _N.get("kurs_oy"), _N.get("kurs_2oy")})
     qatorlar = [[InlineKeyboardButton(text=O.pul(s), callback_data=f"sa:sum:{s}")
                  for s in tez[i:i + 2]] for i in range(0, len(tez), 2)]
     qatorlar.append([InlineKeyboardButton(text="❌ Bekor qilish", callback_data="sa:bosh")])
@@ -396,7 +397,7 @@ async def q_summa(message: Message, state: FSMContext):
     import re
     raqam = re.sub(r"\D", "", message.text or "")
     if not raqam:
-        await message.answer("❌ Summani raqam bilan yozing: <code>199000</code>")
+        await message.answer("❌ Summani raqam bilan yozing: <code>199000</code>")       # qattiq-narx: ruxsat, yozish namunasi
         return
     summa = int(raqam)
     # «199» → 199 000. Hech kim kursga 199 so'm to'lamaydi, lekin

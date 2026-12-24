@@ -293,23 +293,25 @@ def journey_result_kb(topic_id: int, passed: bool, next_topic_id: int = 0) -> In
     return InlineKeyboardMarkup(inline_keyboard=rows)
 
 
-def premium_packages_kb() -> InlineKeyboardMarkup:
+def premium_packages_kb(fan=None) -> InlineKeyboardMarkup:
     """Tariflar — har tugmada oyiga tushadigan narx ham ko'rsatiladi.
 
     Ilgari «eng tejamli» yorlig'i 6 oyda turardi, lekin hisob boshqacha:
     6 oy → oyiga 150 000, 12 oy → oyiga 133 000. Yorliq eng arzon
     variantda turishi kerak, aks holda u odamni noto'g'ri yo'naltiradi.
     """
+    from bot.services import narxlar as _N                # fan: o'quvchi turgan fan, tugmadagi narx to'lov summasi bilan bir xil
+    intensiv = [[InlineKeyboardButton(text=f"🔥 {nom} intensiv — {_N.som('kurs_intensiv', k)} so'm", callback_data=f"pkg:{kod}")]
+                for nom, k, kod in (("Tarix", "tarix", "int_tarix"), ("Geografiya", "geografiya", "int_geo")) if _N.bor("kurs_intensiv", k)]
     return InlineKeyboardMarkup(inline_keyboard=[
         # 29.09.2026: yagona tarif — kanal postidagi narx bilan bir xil.
         # 11.10.2026: asosiy yo'l — admin. U birinchi turadi.
         [InlineKeyboardButton(text="💬 Adminga yozish — ulanish 2 daqiqa", url=settings.admin_url)],
-        [InlineKeyboardButton(text="🔥 Tarix intensiv — 119 000 so'm", callback_data="pkg:int_tarix")],
-        [InlineKeyboardButton(text="🔥 Geografiya intensiv — 119 000 so'm", callback_data="pkg:int_geo")],
+        *intensiv,
         [InlineKeyboardButton(text="💎 Bot Premium — fan bo'yicha obuna", callback_data="bp:start")],
-        [InlineKeyboardButton(text=f"⭐ Oylik kurs — {__import__('bot.services.narxlar', fromlist=['som']).som('kurs_oy')} so'm",
+        [InlineKeyboardButton(text=f"⭐ Oylik kurs — {__import__('bot.services.narxlar', fromlist=['som']).som('kurs_oy', fan)} so'm",
                               callback_data="pkg:prem_1oy")],
-        [InlineKeyboardButton(text=f"📅 2 oylik kurs — {__import__('bot.services.narxlar', fromlist=['som']).som('kurs_2oy')} so'm",
+        [InlineKeyboardButton(text=f"📅 2 oylik kurs — {__import__('bot.services.narxlar', fromlist=['som']).som('kurs_2oy', fan)} so'm",
                               callback_data="pkg:prem_2oy")],
         [InlineKeyboardButton(text="\U0001F3E0 Bosh menyu", callback_data="menu:home")],
     ])

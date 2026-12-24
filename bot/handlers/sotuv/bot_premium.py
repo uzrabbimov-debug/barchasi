@@ -73,10 +73,10 @@ async def _birinchimi(session, user_id: int) -> bool:
     return n == 0
 
 
-async def _bir_fan_narxi(session, user: User) -> int:
+async def _bir_fan_narxi(session, user: User, fan=None) -> int:
     if await _birinchimi(session, user.id):
         return int(narxlar.get("bot_premium_birinchi_oy"))
-    return int(narxlar.get("bot_premium_oy"))
+    return int(narxlar.get("bot_premium_oy", narxlar.FAN.get(fan)))
 
 
 def _ortga() -> list[InlineKeyboardButton]:
@@ -86,10 +86,13 @@ def _ortga() -> list[InlineKeyboardButton]:
 # ───────────────────────── 1. Fan tanlash ─────────────────────────
 
 async def _bosh_ekran(session, user: User) -> tuple[str, InlineKeyboardMarkup]:
-    bir = await _bir_fan_narxi(session, user)
-    oddiy = int(narxlar.get("bot_premium_oy"))
+    birinchi = await _birinchimi(session, user.id)
+    fanlar = await _fanlar(session)
+    narx = {f.id: int(narxlar.get("bot_premium_birinchi_oy") if birinchi else narxlar.get("bot_premium_oy", narxlar.FAN.get(f.id))) for f in fanlar}
+    bir = int(narxlar.get("bot_premium_birinchi_oy"))
+    oylar = sorted({int(narxlar.get("bot_premium_oy", narxlar.FAN.get(f.id))) for f in fanlar}) or [int(narxlar.get("bot_premium_oy"))]
     ikki = int(narxlar.get("bot_premium_2fan"))
-    birinchi = bir < oddiy
+    birinchi = birinchi and bir < oylar[-1]
     matn = (
         "💎 <b>Bot Premium</b>\n\n"
         "Bepulda kuniga 50 ta savol. Premium'da esa:\n"
@@ -97,14 +100,14 @@ async def _bosh_ekran(session, user: User) -> tuple[str, InlineKeyboardMarkup]:
         "• har bir xatoga izoh;\n"
         "• xato qilingan savol 3, 7 va 30 kundan keyin qayta keladi;\n"
         "• natija mavzular kesimida ko'rinadi.\n\n"
-        f"Bitta fan — <b>{_som(oddiy)} so'm/oy</b>"
+        f"Bitta fan — <b>{' – '.join(_som(x) for x in dict.fromkeys((oylar[0], oylar[-1])))} so'm/oy</b>"
         + (f", birinchi oy <b>{_som(bir)} so'm</b>" if birinchi else "") + ".\n"
         f"Ikki fan — <b>{_som(ikki)} so'm/oy</b>.\n\n"
         "Qaysi fan kerak?"
     )
-    qator = [[InlineKeyboardButton(text=f"{f.icon} {f.name_uz_lat} — {_som(bir)} so'm",
+    qator = [[InlineKeyboardButton(text=f"{f.icon} {f.name_uz_lat} — {_som(narx[f.id])} so'm",
                                    callback_data=f"bp:f:{f.id}")]
-             for f in await _fanlar(session)]
+             for f in fanlar]
     qator.append([InlineKeyboardButton(text=f"➕ Ikki fan — {_som(ikki)} so'm",
                                        callback_data="bp:2")])
     qator.append([InlineKeyboardButton(text="💬 Savol bo'lsa — admin", url=settings.admin_url)])
@@ -213,7 +216,7 @@ async def _tolov_ekrani(callback: CallbackQuery, state: FSMContext, session, use
 @router.callback_query(F.data.startswith("bp:f:"))
 async def cb_bir_fan(callback: CallbackQuery, state: FSMContext, session, user: User):
     s = int(callback.data.split(":")[2])
-    await _tolov_ekrani(callback, state, session, user, [s], await _bir_fan_narxi(session, user))
+    await _tolov_ekrani(callback, state, session, user, [s], await _bir_fan_narxi(session, user, getattr(s, "id", s)))
 
 
 @router.callback_query(F.data.startswith("bp:2b:"))

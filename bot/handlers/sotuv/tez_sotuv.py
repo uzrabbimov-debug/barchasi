@@ -73,17 +73,37 @@ class TezSotuv(StatesGroup):
 
 
 # (kod, tugma, mahsulot turi, bazadagi nomi, summa; None — admin yozadi)
-MAHSULOT = (
-    ("q1", "📘 Qo'llanma · 29 000", "kitob", "Qo'llanma (1 ta)", 29_000),
-    ("q2", "📚 2 ta qo'llanma · 58 000", "kitob", "Qo'llanma (2 ta)", 58_000),
-    ("at", "📗 Attestatsiya to'plami · 49 000", "kitob", "Attestatsiya to'plami", 49_000),
-    ("oy", "🎓 Oylik kurs · 299 000", "kurs", "Oylik kurs", 299_000),
-    ("in", "🔥 Intensiv · 399 000", "kurs", "Intensiv kurs", 399_000),
-    ("ik", "🔥 Intensiv, kod so'z bilan · 349 000", "kurs", "Intensiv kurs (kod so'z)", 349_000),
-    ("xk", "✏️ Qo'llanma — boshqa summa", "kitob", "Qo'llanma", None),
-    ("xs", "✏️ Kurs — boshqa summa", "kurs", "Kurs", None),
-)
-MAH = {m[0]: m for m in MAHSULOT}
+def mahsulotlar(fan=None) -> tuple:
+    """Narxlar yagona fayldan; tugma va yoziladigan summa doim bir xil."""
+    from bot.services import narxlar as N
+    kod = {5: "tarix", 9: "geografiya"}.get(fan)
+    nom = {4: "fizika", 5: "tarix", 9: "geografiya", 8: "onatili", 7: "biologiya", 1: "matematika"}.get(fan)
+    k, oy, a = N.get("kitob", nom), N.get("kurs_oy", nom), N.get("teacher_book")
+    s = lambda n: f"{n:,}".replace(",", " ")          # noqa: E731
+    q = [("q1", f"📘 Qo'llanma · {s(k)}", "kitob", "Qo'llanma (1 ta)", k),
+         ("q2", f"📚 2 ta qo'llanma · {s(2 * k)}", "kitob", "Qo'llanma (2 ta)", 2 * k),
+         ("oy", f"🎓 Oylik kurs · {s(oy)}", "kurs", "Oylik kurs", oy)]
+    if fan == 4:
+        q.insert(2, ("at", f"📗 Attestatsiya to'plami · {s(a)}", "kitob", "Attestatsiya to'plami", a))
+    if kod and N.bor("kurs_intensiv", kod):
+        i = N.get("kurs_intensiv", kod)
+        q.append(("in", f"🔥 Intensiv · {s(i)}", "kurs", "Intensiv kurs", i))
+    q += [("xk", "✏️ Qo'llanma — boshqa summa", "kitob", "Qo'llanma", None), ("xs", "✏️ Kurs — boshqa summa", "kurs", "Kurs", None)]
+    return tuple(q)
+
+
+def _mah(d: dict) -> dict:
+    """Tugmalar chizilgan paytdagi ro'yxat: keyin narx o'zgarsa ham admin ko'rgan summa yoziladi."""
+    return {m[0]: m for m in d.get("mahsulotlar") or mahsulotlar(d.get("fan"))}
+
+
+def _tugmalar(tok: str) -> tuple:
+    d = KUTISH.get(tok)
+    if d is None:
+        return mahsulotlar()
+    d["mahsulotlar"] = mahsulotlar(d.get("fan"))
+    return d["mahsulotlar"]
+
 
 KUTISH: dict[str, dict] = {}
 UMR = 24 * 3600
@@ -364,7 +384,7 @@ async def chek_keldi(message: Message, state: FSMContext, session, user: User):
 # ─────────────────────────── fan va mahsulot ───────────────────────────
 
 def _mahsulot_kb(tok: str) -> InlineKeyboardMarkup:
-    qatorlar = [[KB(text=m[1], callback_data=f"tz:m:{tok}:{m[0]}")] for m in MAHSULOT]
+    qatorlar = [[KB(text=m[1], callback_data=f"tz:m:{tok}:{m[0]}")] for m in _tugmalar(tok)]
     qatorlar.append(_x_kb(tok))
     return InlineKeyboardMarkup(inline_keyboard=qatorlar)
 
@@ -396,10 +416,11 @@ async def cb_fan(callback: CallbackQuery, session, user: User):
 async def cb_mahsulot(callback: CallbackQuery, state: FSMContext, session, user: User):
     _, _, tok, kod = callback.data.split(":")
     d = KUTISH.get(tok)
-    if d is None or kod not in MAH or not d.get("fan"):
+    if d is None or not d.get("fan") or kod not in _mah(d):
         await _eskirdi(callback)
         return
     d["mah"] = kod
+    MAH = _mah(d)
     await callback.answer()
     if MAH[kod][4] is None:
         await state.set_state(TezSotuv.summa)
@@ -440,7 +461,7 @@ async def _davom(nishon: Message, state: FSMContext, session, user: User,
     await state.set_state(TezSotuv.ism)
     await state.update_data(tz_tok=tok)
     matn = (f"👤 O'quvchining <b>ismi</b>? ({O.pul(d['summa'])}, "
-            f"{_h(MAH[d['mah']][3])})\nYozing yoki pastdagi tugmani bosing.")
+            f"{_h(_mah(d)[d['mah']][3])})\nYozing yoki pastdagi tugmani bosing.")
     kb = InlineKeyboardMarkup(inline_keyboard=[
         [KB(text="Ismsiz saqlash", callback_data=f"tz:i:{tok}")], _x_kb(tok)])
     if yangi:
@@ -497,7 +518,7 @@ async def _saqla(nishon: Message, session, user: User, tok: str, yangi: bool = F
     if d is None:
         await nishon.answer("Bu chek eskirdi — qaytadan forward qiling.")
         return
-    _, _, tur, nom, _ = MAH[d["mah"]]
+    _, _, tur, nom, _ = _mah(d)[d["mah"]]
     if not await _huquqmi(session, user, d["fan"]):
         await nishon.answer("Bu fanda sotuv huquqingiz yo'q.")
         return

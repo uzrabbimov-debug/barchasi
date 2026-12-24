@@ -33,28 +33,28 @@ PACKAGES = {
     },
     "prem_1m": {
         "name": "Premium 1 oy",
-        "price": 199_000,
+        "price": 199_000,          # qattiq-narx: ruxsat, sotuvdan olingan tarif
         "days": 30,
         "role": "premium",
         "desc": "Tutor, maxsus testlar, cheksiz mashq",
     },
     "prem_3m": {
         "name": "Premium 3 oy",
-        "price": 499_000,
+        "price": 499_000,          # qattiq-narx: ruxsat, sotuvdan olingan tarif
         "days": 90,
         "role": "premium",
         "desc": "1 oydan 16% arzon — eng mashhur",
     },
     "prem_6m": {
         "name": "Premium 6 oy",
-        "price": 899_000,
+        "price": 899_000,          # qattiq-narx: ruxsat, sotuvdan olingan tarif
         "days": 180,
         "role": "premium",
         "desc": "Eng tejamli — 25% arzon",
     },
     "prem_12m": {
         "name": "Premium 12 oy",
-        "price": 1_599_000,
+        "price": 1_599_000,          # qattiq-narx: ruxsat, sotuvdan olingan tarif
         "days": 365,
         "role": "premium",
         "desc": "Yillik — 33% arzon + bonus xizmatlar",
@@ -70,7 +70,7 @@ PACKAGES = {
 # o'qiydi. Ular faqat SOTUVDAN olinadi (`sotuvda_yoq`).
 PACKAGES["prem_55"] = {
     "name": "UZZEHN Premium — 55 kun",
-    "price": 299_000,
+    "price": 299_000,          # qattiq-narx: ruxsat, sotuvdan olingan tarif
     "days": 55,
     "role": "premium",
     "desc": "Milliy sertifikatga 55 kunlik tizimli tayyorgarlik",
@@ -80,46 +80,41 @@ for _kod in ("prem_1m", "prem_3m", "prem_6m", "prem_12m"):
 
 # ── NARX (15.10.2026): 1 oy — 399 000, 2 oy — 599 000 so'm ───────
 # Kanal bannerlari, admin chatlari va bot — hammasida shu ikki narx.
-PACKAGES["prem_1oy"] = {
-    "name": "Oylik kurs",
-    "price": 299_000,
-    "days": 30,
-    "role": "premium",
-    "desc": "Milliy sertifikatga 1 oylik tizimli tayyorgarlik",
-}
-PACKAGES["prem_2oy"] = {
-    "name": "Intensiv kurs (imtihongacha)",
-    "price": 399_000,
-    "days": 30,
-    "role": "premium",
-    "desc": "Imtihongacha intensiv tayyorgarlik",
-}
 PACKAGES["prem_55"]["sotuvda_yoq"] = True
+from bot.services import narxlar as _narx                    # yagona narx manbai: UZZEHN Control Center
+PACKAGES["prem_1oy"] = _narx.Paket("kurs_oy", name="Oylik kurs", days=30, role="premium",
+                                   desc="Milliy sertifikatga 1 oylik tizimli tayyorgarlik")
+PACKAGES["prem_2oy"] = _narx.Paket("kurs_2oy", name="2 oylik kurs", days=60, role="premium",
+                                   desc="Milliy sertifikatga 2 oylik tizimli tayyorgarlik")
 
-# ── NARX (18.11.2026): yagona manba — saytdagi narxlar.json ─────────
-from bot.services import narxlar as _narx
-PACKAGES["prem_1oy"].update(name="Oylik kurs", price=_narx.get("kurs_oy"), days=30,
-                            desc="Milliy sertifikatga 1 oylik tizimli tayyorgarlik")
-PACKAGES["prem_2oy"].update(name="2 oylik kurs", price=_narx.get("kurs_2oy"), days=60,
-                            desc="Milliy sertifikatga 2 oylik tizimli tayyorgarlik")
+# ── BOT PREMIUM: admin /ber orqali beradi, kurs guruhiga qo'shilmaydi ──
+PACKAGES["bp_39"] = _narx.Paket("bot_premium_birinchi_oy", name="Bot Premium · birinchi oy", days=30, role="premium",
+                                desc="Bot Premium — bitta fan, 1 oy", faqat_admin=True, kurs=False)
+PACKAGES["bp_49"] = _narx.Paket("bot_premium_oy", name="Bot Premium · 1 oy", days=30, role="premium",
+                                desc="Bot Premium — bitta fan, 1 oy", faqat_admin=True, kurs=False)
 
-# ── BOT PREMIUM (18.11.2026): admin /ber orqali beradi, kurs guruhiga qo'shilmaydi ──
-PACKAGES["bp_39"] = {"name": "Bot Premium · birinchi oy", "price": _narx.get("bot_premium_birinchi_oy"),
-                     "days": 30, "role": "premium", "desc": "Bot Premium — bitta fan, 1 oy",
-                     "faqat_admin": True, "kurs": False}
-PACKAGES["bp_49"] = {"name": "Bot Premium · 1 oy", "price": _narx.get("bot_premium_oy"),
-                     "days": 30, "role": "premium", "desc": "Bot Premium — bitta fan, 1 oy",
-                     "faqat_admin": True, "kurs": False}
+# ── INTENSIV: tarix va geografiya, imtihon oldidan ──
+PACKAGES["int_tarix"] = _narx.Paket("kurs_intensiv", "tarix", name="Tarix intensiv — 29-dekabr imtihonigacha", days=14, role="premium",
+                                    subject_id=5, desc="Jonli darslar, ertalabki FOKUS, mock va tahlil, uy vazifalari")
+PACKAGES["int_geo"] = _narx.Paket("kurs_intensiv", "geografiya", name="Geografiya intensiv — imtihongacha", days=30, role="premium",
+                                  subject_id=9, desc="Jonli darslar, ertalabki FOKUS, mock va tahlil, uy vazifalari")
 
-# ── INTENSIV 119 000 (18.12.2026): tarix va geografiya, imtihon oldidan ──
-PACKAGES["int_tarix"] = {"name": "Tarix intensiv — 29-dekabr imtihonigacha", "price": 119_000,
-                         "days": 14, "role": "premium", "subject_id": 5,
-                         "desc": "Jonli darslar, ertalabki FOKUS, mock va tahlil, uy vazifalari"}
-PACKAGES["int_geo"] = {"name": "Geografiya intensiv — imtihongacha", "price": 119_000,
-                       "days": 30, "role": "premium", "subject_id": 9,
-                       "desc": "Jonli darslar, ertalabki FOKUS, mock va tahlil, uy vazifalari"}
 
-PREMIUM_SAHIFA = (
+def _intensiv_satr() -> str:
+    """Narxi katalogdan olib tashlangan intensiv ko'rinmaydi."""
+    return "".join(f"🔥 <b>{n} intensiv — {_narx.html('kurs_intensiv', k)} so'm</b> (imtihongacha)\n"
+                   for n, k in (("Tarix", "tarix"), ("Geografiya", "geografiya")) if _narx.bor("kurs_intensiv", k))
+
+
+def __getattr__(nom):
+    """`PREMIUM_SAHIFA` har so'ralganda amaldagi narx bilan yig'iladi."""
+    if nom == "PREMIUM_SAHIFA":
+        return _premium_sahifa()
+    raise AttributeError(nom)
+
+
+def _premium_sahifa(fan=None) -> str:
+    return (
     "💎 <b>UZZEHN PREMIUM</b>\n"
     "<i>Milliy Sertifikat va DTM'ga tizimli tayyorgarlik</i>\n\n"
     "✅ <b>Cheksiz test</b> — bepuldagi kunlik chegara yo'q\n"
@@ -129,8 +124,8 @@ PREMIUM_SAHIFA = (
     "👨‍🏫 <b>AI tutor</b> — savolingizga tushuntirish beradi\n"
     "🎬 <b>Video darslar</b> — har mavzuga mutaxassis darsi\n"
     "📕 <b>Xato daftari</b> — xatolar takrorlanmaguncha qaytariladi\n\n"
-    "🔥 <b>Tarix va Geografiya intensiv — <s>599 000</s> 119 000 so'm</b> (imtihongacha)\n"
-    f"💎 <b>Bot Premium — {_narx.som('bot_premium_oy')} so'm/oy</b> (bitta fan; /botpremium)\n" f"⭐ <b>Oylik kurs — {_narx.som('kurs_oy')} so'm</b> / oy\n" f"📅 <b>2 oylik kurs — {_narx.som('kurs_2oy')} so'm</b>\n" f"📚 Qo'llanmalar — har bir kitob {_narx.som('kitob')} so'm\n" "👥 Kurs a'zolari yopiq guruhga qo'shiladi\n\n"
+    + _intensiv_satr() +
+    f"💎 <b>Bot Premium — {_narx.som('bot_premium_oy', fan)} so'm/oy</b> (bitta fan; /botpremium)\n" f"⭐ <b>Oylik kurs — {_narx.html('kurs_oy', fan)} so'm</b> / oy\n" f"📅 <b>2 oylik kurs — {_narx.html('kurs_2oy', fan)} so'm</b>\n" f"📚 Qo'llanmalar — har bir kitob {_narx.som('kitob', fan)} so'm\n" "👥 Kurs a'zolari yopiq guruhga qo'shiladi\n\n"
     "To'lov uchun pastdagi tugmani bosing 👇"
 )
 
@@ -145,6 +140,7 @@ async def premium_sahifa(session, user: User) -> str:
     """
     from sqlalchemy import func, or_
     from bot.services.sotuv.tarif import KUNLIK_BEPUL
+    fan = _narx.fani(user)
 
     hozir = datetime.utcnow()
     faol = 0
@@ -167,8 +163,8 @@ async def premium_sahifa(session, user: User) -> str:
         "👨‍🏫 <b>AI tutor</b> — savolingizga tushuntirish beradi\n"
         "🎬 <b>Video darslar</b> — har mavzuga mutaxassis darsi\n"
         "📕 <b>Xato daftari</b> — xatolar takrorlanmaguncha qaytariladi\n\n"
-        "🔥 <b>Tarix va Geografiya intensiv — <s>599 000</s> 119 000 so'm</b> (imtihongacha)\n"
-        f"💎 <b>Bot Premium — {_narx.som('bot_premium_oy')} so'm/oy</b> (bitta fan; /obuna)\n" f"⭐ <b>Oylik kurs — {_narx.som('kurs_oy')} so'm</b> / oy\n" f"📅 <b>2 oylik kurs — {_narx.som('kurs_2oy')} so'm</b>\n" f"📚 Qo'llanmalar — har bir kitob {_narx.som('kitob')} so'm\n" "👥 Kurs a'zolari yopiq guruhga qo'shiladi\n\n"
+        + _intensiv_satr() +
+        f"💎 <b>Bot Premium — {_narx.som('bot_premium_oy', fan)} so'm/oy</b> (bitta fan; /obuna)\n" f"⭐ <b>Oylik kurs — {_narx.html('kurs_oy', fan)} so'm</b> / oy\n" f"📅 <b>2 oylik kurs — {_narx.html('kurs_2oy', fan)} so'm</b>\n" f"📚 Qo'llanmalar — har bir kitob {_narx.som('kitob', fan)} so'm\n" "👥 Kurs a'zolari yopiq guruhga qo'shiladi\n\n"
         "<b>Qanday ulanaman?</b>\n"
         "1️⃣ «💬 Adminga yozish» tugmasini bosing\n"
         "2️⃣ To'lovdan so'ng chek, fan, ism va telefonni yuboring\n"
@@ -186,9 +182,9 @@ async def cb_premium_plans(callback: CallbackQuery, state: FSMContext, session, 
     await state.clear()
     matn = await premium_sahifa(session, user)
     try:
-        await callback.message.edit_text(matn, reply_markup=premium_packages_kb())
+        await callback.message.edit_text(matn, reply_markup=premium_packages_kb(_narx.fani(user)))
     except Exception:
-        await callback.message.answer(matn, reply_markup=premium_packages_kb())
+        await callback.message.answer(matn, reply_markup=premium_packages_kb(_narx.fani(user)))
     await callback.answer()
 
 
@@ -196,7 +192,7 @@ async def cb_premium_plans(callback: CallbackQuery, state: FSMContext, session, 
 async def cmd_premium(message: Message, state: FSMContext, session, user: User):
     await state.clear()
     await message.answer(await premium_sahifa(session, user),
-                         reply_markup=premium_packages_kb())
+                         reply_markup=premium_packages_kb(_narx.fani(user)))
 
 
 def admin_aloqa_kb() -> InlineKeyboardMarkup:
@@ -237,13 +233,13 @@ async def select_package(callback: CallbackQuery, state: FSMContext, session, us
 
     # Eski narxli tarif endi sotilmaydi — eski xabardagi tugma bosilsa
     # ham 199 000 kabi eski narx qayta chiqmasin.
-    if pkg.get("sotuvda_yoq"):
+    if pkg.get("sotuvda_yoq") or not _narx.uchun(pkg, user):          # narxi olib tashlangan tarif ham sotilmaydi
         await callback.answer(
-            f"Bu tarif endi sotilmaydi. Amaldagi tariflar: oylik kurs — {_narx.som('kurs_oy')}, 2 oylik — {_narx.som('kurs_2oy')} so'm",
+            f"Bu tarif endi sotilmaydi. Amaldagi tariflar: oylik kurs — {_narx.som('kurs_oy', _narx.fani(user))}, 2 oylik — {_narx.som('kurs_2oy', _narx.fani(user))} so'm",
             show_alert=True)
         try:
             await callback.message.edit_text(
-                PREMIUM_SAHIFA, reply_markup=premium_packages_kb())
+                _premium_sahifa(_narx.fani(user)), reply_markup=premium_packages_kb(_narx.fani(user)))
         except Exception:
             pass
         return
@@ -251,13 +247,13 @@ async def select_package(callback: CallbackQuery, state: FSMContext, session, us
     payment = Payment(
         user_id=user.id,
         package_code=pkg_code,
-        amount_uzs=pkg["price"],
+        amount_uzs=(narx_son := _narx.uchun(pkg, user)),          # summa serverda, bosilgan paytdagi katalog narxidan
         status="pending_payment",
     )
     session.add(payment)
     await session.commit()
 
-    narx = f"{pkg['price']:,}".replace(",", " ")      # 199 000
+    narx = f"{narx_son:,}".replace(",", " ")      # 199 000
     # 19.12.2026: to'lov yana bot ichida — karta katalogdan (bot_premium
     # bilan bir manba), chek shu chatga keladi, admin tugma bilan tasdiqlaydi.
     # Karta sozlanmagan bo'lsa, avvalgidek adminga yo'naltiramiz.
